@@ -8,3 +8,10 @@ dist/
 data/raw/
 data/work/
 .superpowers/
+
+# Biblioteca: se versiona solo el índice (INDEX.md y manifest), no los archivos descargados
+biblioteca/**/*
+!biblioteca/**/
+!biblioteca/**/INDEX.md
+!biblioteca/INDEX.md
+!biblioteca/README.md
