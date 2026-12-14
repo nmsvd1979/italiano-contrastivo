@@ -77,3 +77,54 @@ Inaccesibles o fallidos:
 9. **Incidente de la carpeta compartida:** otro agente usa el mismo scratchpad y sobrescribió `dl.sh` durante mi sesión. Sus descargas crearon carpetas «https:» dentro de `biblioteca/03-metodologia-adquisicion/`, fuera de mi carpeta. No las he tocado. Conviene revisarlas.
 
 Totales: 25 archivos descargados (24 PDF + 1 TXT de Gutenberg), unos 283 MB en PDF (≈270 MiB), más un `.txt` de texto por cada PDF. Presupuesto de ~600 MB: cumplido. Ningún archivo supera 100 MB.
+
+## Ronda 2 (2026-12-14)
+
+Ronda 2: cursos, manuales y unidades de B1 y B2 que faltaban, y lo que quedó de A1/A2. Los **modelos de examen** (CILS, PLIDA, CELI, Cert.IT, Euskadi, Zaragoza) están en `../01-marco-y-examenes/modelos-de-examen/INDEX.md`, con sus audios. Columna «utilidad» empieza por la lectura: **[LEÍDO]** abrí el documento y vi contenido real (puede que solo una parte); **[RESUMEN]** vi solo portada, índice, encabezado o extracto; **[MEMORIA]** no lo abrí (ninguno). Licencia «no verificada» = no aparece declarada en el documento.
+
+Balance: 14 archivos nuevos en esta carpeta (≈ 14 MB; sin contar los modelos de examen). Cada PDF lleva su `.txt`.
+
+| archivo | título | autor/institución | nivel | tipo | URL | licencia | fecha de descarga | utilidad para la app | calidad 1-5 |
+|---|---|---|---|---|---|---|---|---|---|
+| b1/b1_uoa-kpg_students-book-italian.pdf | Preparandosi per gli esami a scuola, livello B (B1 y B2): libro dello studente (158 pp.) | Universidad Nacional y Kapodistriaca de Atenas (A. Nenopoulou, A. Tsopanoglou, A. Ventouris), proyecto nacional griego de exámenes de lengua (MIS 299909, financiado por UE y Estado griego) | B1–B2 | libro (curso completo con ejercicios, en italiano y griego) | https://rcel2.enl.uoa.gr/kpgeschool/images/pdf_files/B_Students_Book_Italian.pdf | no verificada (proyecto público; la portada indica financiación pública, no licencia) | 2026-12-14 | [RESUMEN] portada, créditos e introducción leídos. Es el único curso completo de B1 y B2 que encontré en PDF gratuito. Hay que revisar el contenido antes de usarlo como base. | 4 |
+| general/general_uoa-kpg_teachers-book-italian-b.pdf | Mismo proyecto: libro del docente (124 pp.) | idem | B1–B2 | guía docente | https://rcel2.enl.uoa.gr/kpgeschool/images/pdf_files/B_Teachers_Book_Italian.pdf | no verificada | 2026-12-14 | [RESUMEN] portada leída. Claves y explicaciones para usar el libro del estudiante. | 4 |
+| b1/b1_ucc-cork_upper-intermediate-italian.pdf | Upper Intermediate Italian (esquema del curso) | University College Cork | B1–B2 | programa | https://www.ucc.ie/en/media/academic/italian/UpperIntermediate.pdf | no verificada | 2026-12-14 | [RESUMEN] 1 página (161 palabras). Solo sirve para ver temas de un curso intermedio. | 2 |
+| b1/b1_ff-b1-anteprima.pdf | Facile Facile B1 (vista previa, 16 pp.) | Cassiani y Mattioli, editorial comercial (CPIA) | B1 | muestra comercial | https://files.supersite.aruba.it/media/16747_b2129cd9a80dc65cf98fa5018c1a3fadb8854564.pdf/o/ff%20b1_anteprima.pdf | © editorial, solo muestra | 2026-12-14 | [RESUMEN] introducción leída. Muestra, no curso completo. Solo para ver el formato del libro. | 3 |
+| b1/b1_cils-siena-dipartimento_ud1-demografia.pdf | CILS B1, Unidad 1: Demografia e popolazione italiana (curso) | Università per Stranieri di Siena, Dipartimento | B1 | unidad de curso con ejercicios | https://unistrasi.it/public/articoli/2807/files/B1%20UD1.pdf | no verificada | 2026-12-14 | [RESUMEN] encabezado y objetivos. Lectura con preguntas de verdadero/falso y léxico. Buen modelo de unidad B1. | 4 |
+| b1/b1_unipd-differenze-b1-standard-cittadinanza-cils.pdf | Diferencias entre CILS B1 estándar y B1 cittadinanza | Università di Padova, CLA | B1 | nota informativa | https://cla.unipd.it/en/wp-content/uploads/2025/09/Differenze-tra-B1-standard-e-B1-Cittadinanza_CILS.pdf | no verificada | 2026-12-14 | [RESUMEN] 1 página. Sirve para entender las variantes de B1. | 3 |
+| b2/b2_cils-siena-dipartimento_u1-stampa-informazione.pdf (+ `_u1-chiavi.pdf`) | CILS B2, Unidad 1: Stampa rivolta a cittadini stranieri (curso y claves) | Università per Stranieri di Siena, Dipartimento | B2 | unidad de curso con claves | https://dipartimento.unistrasi.it/public/articoli/480/B2_U1.pdf (y B2_U1_Chiavi.pdf) | no verificada | 2026-12-14 | [LEÍDO] parte del texto: lectura periodística, léxico de prensa, ejercicios de completar con la caja de palabras. Con claves. | 4 |
+| b2/b2_cils-siena-dipartimento_u2-mediazione.pdf (+ `_u2-chiavi.pdf`) | CILS B2, Unidad 2: Mediazione e mediatore culturale (curso y claves) | idem | B2 | unidad de curso con claves | https://dipartimento.unistrasi.it/public/articoli/480/B2_U2.pdf | no verificada | 2026-12-14 | [RESUMEN] encabezado. Tema de mediación cultural: útil para la Salida de B2. | 4 |
+| b2/b2_cils-siena-dipartimento_u3.pdf | CILS B2, Unidad 3 | idem | B2 | unidad de curso | https://dipartimento.unistrasi.it/public/articoli/480/B2_U3.pdf | no verificada | 2026-12-14 | [RESUMEN] encabezado. Sin claves en esta carpeta. | 3 |
+| b2/b2_cils-siena-dipartimento_u4.pdf (+ `_u4-chiavi.pdf`) | CILS B2, Unidad 4 (curso y claves) | idem | B2 | unidad de curso con claves | https://dipartimento.unistrasi.it/public/articoli/480/B2_U4.pdf | no verificada | 2026-12-14 | [RESUMEN] encabezado. | 3 |
+| general/general_hunimed_recursos-autoestudio-italiano.pdf | Recursos para autoestudio de italiano (por nivel A1–C2, actualizado a 2026-07-31) | HUNIMED (Hungría) | A1–C2 | lista de recursos | https://www.hunimed.eu/wp-content/uploads/2026/08/ITALIAN-RESOURCES-for-self-study-updated-2026_07_31.pdf | no verificada | 2026-12-14 | [RESUMEN] índice y primeras páginas. Lista de otras fuentes; no es material. Útil para buscar después. | 3 |
+
+Nota: las unidades 2 a 4 del CILS y el libro del estudiante de B1–B2 del proyecto griego no los leí completos; la calidad es una valoración por el encabezado y el índice.
+
+### Recomendado (de pago o no verificado; no descargado)
+
+- **Hoepli, *CERTIT B1* (Roma Tre; manual con CD/MP3 y transcripciones)**: el audio completo está en el libro (comprar). Transcripciones y hoja de respuestas sí bajé (ver modelos).
+- **Hoepli, *Facciamo il CELI 3!*** (con CD de audio de todas las pruebas de escucha).
+- **Scafi y Loccisano, *Percorso CILS DUE-B2* / *Traguardo CILS DUE-B2*** (Italiano Bello/Ornimi): con mp3 y soluciones, de pago.
+- **PLIDA *Quaderni del PLIDA B2 – Nuovo esame*** (italiano-bello.com, 27,50 €): trae audio descargable.
+- **Alma Edizioni *Dieci* (B1 y B2) y Hueber *Chiaro B1*** (nueva edición): tienen área web gratuita con audio, pero requieren el libro o registro; no las bajé porque el acceso no quedó verificado.
+- **Edilingua *Preparazione al CELI 2 / CELI 3***, **Ornimi *In alto B1***: muestras descargadas (ronda 1 y 2); los libros completos son de pago.
+
+### Fallos y huecos de esta ronda
+
+- **D'accordo! (Iowa, B1–B2, CC BY-NC-SA)**: el PDF de Pressbooks da 403 en directo; la copia de Wayback del botón de descarga da una página intermedia y no el PDF. LibreTexts no resolvió el host del PDF completo. No descargado. Es el hueco más importante de B2 que queda: probar desde el navegador del usuario o desde `human.libretexts.org` con «Download PDF».
+- **Perfetto (Yale), Giornate Italiane (UT Austin), Torniamo a tavola (UMass), Italian in Wonderland (Arizona), Spunti intermedio en Muhlenberg**: 403 o sin enlace de exportación. Solo consulta web; no bajé.
+- **Italian B1–B2 (Villegas Cunja, Primorska, 2023)**: ni la licencia ni el PDF aparecen en la web del editor; no descargado.
+- **Ca' Foscari, *Sillabo B1* (2026, CC BY)**: es un marco, no un curso; no llegué al PDF directo. Pendiente.
+- **Audio gratuito de B2 y CELI**: no encontré audio abierto de CELI 1, 2 ni 3, ni de PLIDA. Solo los audios de CILS y Euskadi.
+- **ICoN y Italiano LinguaDue**: no hay PDF de ejercicios B1/B2 gratuitos accesibles.
+- **Scribd (Universitalia 2.0, etc.)**: no bajé copias de origen desconocido.
+- **Pendiente sin bajar**: CILS A1/A2 para adolescentes y niños (páginas 189–192 del sitio del CILS); la prueba de escucha de B1 cittadinanza del CILS.
+- **Descargas fallidas en esta ronda (máximo dos intentos por URL):** D'accordo (PDF y print), languageadvisor «Quaderno.pdf» 2022 (timeout), unipd «materiales de referencia» (HTML). Euskadi C1 y CILS A2 necesitaron reintento por timeout.
+
+## Ronda 2 (ampliación desde el navegador, 2026-12-14)
+
+| Archivo | Título | Fuente | Nivel | Tipo | URL | Licencia | Utilidad para la app | Calidad | Estado |
+|---|---|---|---|---|---|---|---|---|---|
+| `b2/b2_uiowa_daccordo-intermedio-italiano.pdf` (+ `.txt`) | D'accordo! Intermediate Italian at The University of Iowa (Cinzia Blum y Lucia Gemmani) | University of Iowa Pressbooks, PDF oficial («Digital PDF») | B1–B2 | Libro de texto (324 págs.: gramática I–IV, cultura, vocabulario) | https://pressbooks.uiowa.edu/daccordo/ | CC BY-NC-SA 4.0 (confirmada en la portada del PDF) | Gramática B1–B2 con explicaciones en italiano e inglés; el hueco principal de B2 | 4 | LEÍDO (portada, índice y texto extraído; no leído completo) |
+
+Descargado con el navegador (Chrome) desde el botón oficial de exportación en PDF del propio libro, porque la descarga directa por curl daba 403. Texto extraído con `pdftotext -layout`.

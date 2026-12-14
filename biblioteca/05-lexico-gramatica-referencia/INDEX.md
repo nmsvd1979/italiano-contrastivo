@@ -26,10 +26,10 @@ Las licencias marcadas como «verificada» se comprobaron en la página de orige
 
 | archivo | título | fuente | contenido | URL | licencia verificada | utilidad para la app | calidad |
 |---|---|---|---|---|---|---|---|
-| `wikipedia-it_grammatica-italiana.html` | Grammatica italiana | Wikipedia en italiano (REST API) | HTML con 13 secciones | https://it.wikipedia.org/api/rest_v1/page/html/Grammatica_italiana | **Sí.** Pie de it.wikipedia.org/wiki/Grammatica_italiana: «Il testo è disponibile secondo la licenza Creative Commons Attribuzione-Condividi allo stesso modo». | Visión general para mapear temas. No tiene reglas detalladas. | 3 |
-| `wikibooks-it_italiano.html` | Wikibooks «Italiano» | it.wikibooks.org | HTML de la portada e índice del libro | https://it.wikibooks.org/wiki/Italiano | **Sí.** Pie: «Il testo è disponibile secondo la licenza Creative Commons Attribuzione-Condividi allo stesso modo». | Índice de capítulos gramaticales. Pendiente de revisar el contenido de cada capítulo. | 3 |
-| `wikibooks-en_italian.html` | Italian (Wikibooks en) | en.wikibooks.org | HTML de la portada | https://en.wikibooks.org/wiki/Italian | **Sí.** Pie: «Creative Commons Attribution-ShareAlike License». | Índice y enlaces de estudio en inglés. | 3 |
-| `wiktionary-en_appendix-italian-verbs.html` | Appendix:Italian verbs | en.wiktionary.org | HTML con la lista de verbos italianos agrupados por conjugación | https://en.wiktionary.org/wiki/Appendix:Italian_verbs | **Sí.** Pie de Wiktionary (comprobado en la página «Wiktionary:Frequency lists/Italian», del mismo sitio): «Definitions and other text are available under the Creative Commons Attribution-ShareAlike License». | Útil para verbos irregulares. Las tablas de conjugación completas están en cada página de verbo, que no se descargaron. | 3 |
+| `wikipedia-it_grammatica-italiana.md` | Grammatica italiana | Wikipedia en italiano (REST API) | HTML con 13 secciones | https://it.wikipedia.org/api/rest_v1/page/html/Grammatica_italiana | **Sí.** Pie de it.wikipedia.org/wiki/Grammatica_italiana: «Il testo è disponibile secondo la licenza Creative Commons Attribuzione-Condividi allo stesso modo». | Visión general para mapear temas. No tiene reglas detalladas. | 3 |
+| `wikibooks-it_italiano.md` | Wikibooks «Italiano» | it.wikibooks.org | HTML de la portada e índice del libro | https://it.wikibooks.org/wiki/Italiano | **Sí.** Pie: «Il testo è disponibile secondo la licenza Creative Commons Attribuzione-Condividi allo stesso modo». | Índice de capítulos gramaticales. Pendiente de revisar el contenido de cada capítulo. | 3 |
+| `wikibooks-en_italian.md` | Italian (Wikibooks en) | en.wikibooks.org | HTML de la portada | https://en.wikibooks.org/wiki/Italian | **Sí.** Pie: «Creative Commons Attribution-ShareAlike License». | Índice y enlaces de estudio en inglés. | 3 |
+| `wiktionary-en_appendix-italian-verbs.md` | Appendix:Italian verbs | en.wiktionary.org | HTML con la lista de verbos italianos agrupados por conjugación | https://en.wiktionary.org/wiki/Appendix:Italian_verbs | **Sí.** Pie de Wiktionary (comprobado en la página «Wiktionary:Frequency lists/Italian», del mismo sitio): «Definitions and other text are available under the Creative Commons Attribution-ShareAlike License». | Útil para verbos irregulares. Las tablas de conjugación completas están en cada página de verbo, que no se descargaron. | 3 |
 
 ### datos-abiertos/
 
@@ -96,3 +96,28 @@ Carpeta creada y vacía. No se descargó nada de pronunciación (ver la sección
 - Treccani y Crusca: licencia no verificada; no se guardaron.
 - Nada de pronunciación se descargó: la carpeta `pronunciacion/` está vacía.
 - Ningún archivo de esta biblioteca se revisó por un hablante nativo.
+
+## Ronda 2: rescates (2026-12-14)
+
+Vías usadas: descarga directa de páginas web y conversión a Markdown (`pandoc -f html -t gfm --wrap=none`); copia de archivo `web.archive.org/web/AAAAid_/URL` cuando la directa falló. No se bajó nada de audio ni listas grandes.
+
+| archivo | título | autores/año | URL de origen | vía usada | licencia | utilidad | calidad 1-5 | LEÍDO/RESUMEN/MEMORIA |
+|---|---|---|---|---|---|---|---|---|
+| `gramatica/accademia-crusca_consulenza-linguistica.md` | Accademia della Crusca: índice de «Consulenza linguistica» (unas 50 consultas enlazadas) | Accademia della Crusca (sin autor) | https://www.accademiadellacrusca.it/it/consulenza | directo (200) y conversión a Markdown | no verificada (la página no muestra licencia en el texto convertido) | Solo sirve de índice. **No contiene** consultas sobre preposiciones, ausiliari, congiuntivo ni accenti: los enlaces que aparecen no son de esos temas. Hace falta buscar las consultas concretas | 2 | RESUMEN (índice; no se leyeron consultas) |
+| `pronunciacion/dop-rai_archivo-2024_pagina.md` | DOP, Dizionario d'ortografia e di pronunzia (portada, segunda edición multimedia 2025) | RAI | https://dizionario.rai.it/ (sin conexión: código 000) | copia de archivo 2024 de `dizionario.rai.it` (la respuesta era gzip; se descomprimió) | no verificada | **Solo la portada.** Las entradas de ortografía y pronunciación no están en esta copia. Reintentar la búsqueda de entradas en otra ronda | 1 | RESUMEN (portada) |
+
+**Estado de la lista de fallos de la ronda 1:**
+
+| pendiente de ronda 1 | estado en ronda 2 |
+|---|---|
+| DOP (RAI) | **PARCIAL**: solo la portada, copia de archivo. Las entradas siguen **SIN ACCESO** en esta ronda |
+| Treccani, «Grammatica italiana» | No reintentado en ronda 2 (no se guardó por licencia no verificada) |
+| Accademia della Crusca, consulenza linguistica | **PARCIAL**: índice guardado; las consultas útiles para hispanohablantes **SIN ACCESO** por ahora |
+| Serianni; Salvi–Vanelli | No son abiertos: descartados, como indicaba la ronda 1 |
+| CoLFIS (SNS) y LIP | No reintentados en ronda 2 |
+| Lista Leeds para italiano (itWaC) | No reintentada en ronda 2 |
+| Leipzig (licencia no verificada) | **SIN VERIFICAR**: la página de corpora.uni-leipzig.de (`ita_wikipedia_2021`, versiones `/en?` y `/en/res?`) no muestra el texto de licencia en la copia descargada. Sigue como «no verificada» |
+| Common Voice (solo documentación) | **SIN VERIFICAR**: la página de datasets es una aplicación que carga por JavaScript y en el HTML descargado no aparece la licencia. No se bajó nada |
+| Lingua Libre, Wikidata, Tatoeba, kaikki completo | Sin cambios respecto a la ronda 1 |
+
+**Ficheros que se borraron en esta ronda:** ninguno dentro de esta carpeta. Las páginas fallidas (Cervantes, DOP sin conexión) estaban en la carpeta de scripts de la ronda, fuera de `biblioteca/`.

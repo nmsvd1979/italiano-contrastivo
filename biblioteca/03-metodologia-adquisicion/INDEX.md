@@ -111,3 +111,47 @@ Se indica entre corchetes lo que vi en el texto y lo que viene de la búsqueda o
 - Un error mío de rutas creó carpetas basura dentro de la carpeta (`https:`); las borré. La carpeta `guias-oficiales` quedó vacía: no se logró descargar el MCER ni la guía del Instituto Cervantes en PDF.
 - Un PDF del archivo de Pashler et al. (2006) y otro de Calvi (2004) tenían nombres que no correspondían a su contenido; los renombré y ahora coinciden con el texto. Además, `cepeda_2006` no era el artículo de Cepeda (2006) sino el documento de Pashler, Rohrer y Cepeda.
 - Nada del proyecto se tocó. No hubo commit.
+
+## Ronda 2: rescates (2026-12-14)
+
+Vías usadas, por orden: copia del repositorio institucional o del laboratorio del autor (directo, cuando respondió 200), copia de archivo `web.archive.org/web/AAAAid_/URL` y copia en sitio universitario (curso o repositorio). Cada PDF se comprobó con `file` y tamaño. Los PDF escaneados se leyeron como imagen y se anotó en el campo de lectura.
+
+| archivo | título | autores/año | URL de origen | vía usada | licencia | utilidad | calidad 1-5 | LEÍDO/RESUMEN/MEMORIA |
+|---|---|---|---|---|---|---|---|---|
+| `nation-cuatro-hebras/nation_1996_four-strands-tesol-in-context.pdf` (+ `.txt` con transcripción manual) | The Four Strands of a Language Course (TESOL in Context 6(1), pp. 7–12) | Nation, 1996 | https://openaccess.wgtn.ac.nz/articles/journal_contribution/The_four_strands_of_a_language_course/12560387 | archivo 2020 del repositorio de Victoria (`ndownloader/files/23412128`) | no indicada (repositorio institucional de VUW) | Cuatro hebras con reparto orientativo (~30 % entrada, ~20 % forma, ~20 % salida, ~30 % fluidez) y condiciones de fluidez. **Es la versión de 1996, no la de 2007 de Innovation** (esa no se consiguió). PDF escaneado: transcripción manual, no OCR | 5 | LEÍDO (6 págs. leídas como imagen) |
+| `feedback-correctivo/lyster-saito_2010_oral-feedback-meta.pdf` | Oral feedback in classroom SLA: a meta-analysis (SSLA 32(2), 265–302) | Lyster y Saito, 2010 | https://escholarship.mcgill.ca/downloads/6w924g64b | archivo 2023 de McGill (la copia directa da página anti-bot) | no verificada (repositorio McGill) | Metaanálisis de corrección oral en el aula; recasts frente a prompts | 5 | RESUMEN (resumen y primeras páginas; tablas no leídas) |
+| `feedback-correctivo/lyster-ranta_1997_corrective-feedback-uptake.pdf` | Corrective feedback and learner uptake: negotiation of form in communicative classrooms (SSLA 19(1), 37–66) | Lyster y Ranta, 1997 | https://escholarship.mcgill.ca/downloads/0p096b851 | archivo 2020 de McGill (la copia directa da página anti-bot) | no verificada | Tipología de retroalimentación correctiva (recast, pistas, etc.) y uptake. **Nota:** la cabecera impresa de la copia dice «SSLA, 20»; la cita habitual es vol. 19 (1997). Revisar antes de citar | 5 | RESUMEN (primera página; texto extraído) |
+| `repeticion-espaciada-recuperacion/cepeda_2006_distributed-practice-verbal-recall.pdf` | Distributed practice in verbal recall tasks: a review and quantitative synthesis (Psych. Bull. 132(3), 354–380) | Cepeda, Pashler, Vul, Wixted y Rohrer, 2006 | https://escholarship.org/uc/item/3rr6q10c | archivo 2023 de eScholarship (directo: 403) | copia de autor en repositorio UC; licencia no indicada | Metaanálisis del espaciado en recuerdo verbal | 5 | RESUMEN (primera página y estructura; no leído completo) |
+| `repeticion-espaciada-recuperacion/cepeda_2008_spacing-temporal-ridgeline.pdf` | Spacing effects in learning: a temporal ridgeline of optimal retention (Psych. Sci. 19(11), 1095–1102) | Cepeda, Vul, Rohrer, Wixted y Pashler, 2008 | https://www.evullab.org/pdf/CepedaVulRohrerWixtedPashler-PS-2008.pdf | directo (200) | copia del laboratorio de los autores; licencia no indicada | Intervalo óptimo entre repasos según el tiempo que se quiere retener | 5 | RESUMEN (primera página) |
+| `repeticion-espaciada-recuperacion/roediger-karpicke_2006_test-enhanced-learning.pdf` | Test-enhanced learning: taking memory tests improves long-term retention (Psych. Sci. 17(3), 249–255) | Roediger y Karpicke, 2006 | https://psychology.ecu.edu/wp-content/pv-uploads/sites/216/2019/03/Roediger-Karpicke-2006.pdf | directo; copia en sitio de curso universitario (ECU) | copyright de la editorial (APS/SAGE); licencia no verificada | Efecto de la prueba frente a releer (intervalos de 5 min, 2 días y 1 semana). Base de la recuperación en la app | 5 | RESUMEN (primera página) |
+| `repeticion-espaciada-recuperacion/rowland_2014_testing-vs-restudy-meta.pdf` | The effect of testing versus restudy on retention: a meta-analytic review of the testing effect (Psych. Bull. 140(6), 1432–1463) | Rowland, 2014 | https://courseware.epfl.ch/ (copia en curso de la EPFL; el PDF lleva cabecera de ResearchGate) | directo; copia en sitio de curso universitario | no verificada | Metaanálisis: prueba frente a releer; el efecto se mantiene con varios formatos | 5 | RESUMEN (portada) |
+| `repeticion-espaciada-recuperacion/dunlosky_2013_american-educator-divulgacion.pdf` (+ `.txt`) | «Strengthening the Student Toolbox», American Educator 37(3) (**versión de divulgación**, no el monográfico PSPI 14(1)) | Dunlosky, Rawson, Marsh, Nathan y Willingham, 2013 | https://es.aft.org/sites/default/files/dunlosky_0.pdf | directo (AFT) | copyright AFT; licencia no verificada | Resumen de la valoración de técnicas: prueba y espaciado, valoración alta; releer y subrayar, baja | 4 | RESUMEN (búsqueda de términos clave en el texto; no leído completo) |
+| `noticing-input-output/schmidt_2001_attention-extracto-cambridge.pdf` (+ `.txt`) | «Attention», cap. 1 de Cognition and Second Language Instruction (ed. P. Robinson) — **solo el extracto de muestra** (10 págs.) | Schmidt, 2001 | https://assets.cambridge.org/97805210/03865/excerpt/9780521003865_excerpt.pdf | directo (extracto de muestra de la editorial) | copyright Cambridge University Press; extracto de muestra | Marco de atención y noticing (el aprendiz nota lo que no sabe). Lo leído es la introducción del capítulo | 4 | RESUMEN (introducción del extracto) |
+
+**Estado de la lista de fallos de la ronda 1:**
+
+| pendiente de ronda 1 | estado en ronda 2 |
+|---|---|
+| Nation, «The Four Strands» (2007) | **PARCIAL**: se consiguió la versión de 1996 (TESOL in Context). La de 2007 sigue **SIN ACCESO** |
+| Nation (2014), «How much input…» (core.ac.uk) | **SIN ACCESO**: directo 403 y copia de archivo 404 |
+| Ellis (2009), «Task-based language teaching» (IJAL 19) | **SIN ACCESO**: el único PDF de core.ac.uk es de 2017 (otro artículo) |
+| Ellis, Loewen y Erlam (2006) (SSLA 28(2)) | **SIN ACCESO**: el enlace de Cambridge Core no resuelve; el registro de Auckland no tiene archivo |
+| Lyster y Saito (2010) | **RESUELTO** |
+| Monib et al. (2024), PMC11774797 | **SIN ACCESO**: PMC y Europe PMC devuelven 403 |
+| Pashler et al. (2008), «Learning styles» | **SIN ACCESO**: en la página de USF no hay enlace a PDF; la de UVA no es un PDF |
+| Roediger y Karpicke (2006) | **RESUELTO** (copia en sitio universitario) |
+| Dunlosky et al. (2013), monográfico PSPI | **PARCIAL**: solo la versión de divulgación de AFT. El monográfico **SIN ACCESO** (SAGE 403) |
+| Rowland (2014) | **RESUELTO** |
+| Cepeda et al. (2006) | **RESUELTO** |
+| Cepeda et al. (2008) (no estaba en la lista de ronda 1) | **RESUELTO** (añadido) |
+| Karpicke y Roediger (2008), Science | **SIN ACCESO**: solo se encontró el material suplementario (5 págs.), que no se guardó |
+| Ellis y Loewen et al. (2020) y Spada & Lightbown (2008) (ERIC 404) | No reintentados en ronda 2 |
+| Schmidt (1990), «The role of consciousness…» | No buscado en ronda 2 (de pago según ronda 1) |
+| Swain (2005), «The output hypothesis» | **SIN ACCESO**: la única copia es un documento subido a Scribd (no autorizado). El capítulo está en el Handbook de Hinkel (de pago) |
+| Norris y Ortega (2000) | **SIN ACCESO**: solo aparecen comentarios de terceros (Shin, 2010), que no se guardaron |
+| Li (2010), metaanálisis de la retroalimentación | **SIN ACCESO**: el registro de Auckland (handle 2292/24985) no enlaza a PDF |
+| Nation y Newton (2009) | **SIN ACCESO**: libro comercial. Las copias que aparecen en la búsqueda son de terceros no autorizados, no se usaron |
+| Ferrario (2013), PromoItals | **SIN ACCESO**: directo 404 y copia de archivo 404 |
+| Tablas de referencia del Cervantes (DLE de ELE: atención a la forma, análisis de errores, interlengua, fosilización, enfoque por tareas, transferencia, competencia comunicativa, input/output, retroalimentación) | **SIN ACCESO**: tanto la ruta de la ronda 1 (`biblioteca_Ele/diccio_ele/`) como la variante en minúsculas dan «Página no encontrada» |
+
+**Ficheros que se borraron en esta ronda:** los PDF de búsqueda que no eran del artículo pedido (material suplementario de Karpicke & Roediger y una página de Panova & Lyster, que no estaba en la lista) y las copias fallidas de la ronda.

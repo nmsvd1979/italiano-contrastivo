@@ -66,3 +66,33 @@ Lo que aparece en los documentos leídos (en texto, no en la versión de cada p�
 - **Criterios CELI:** el nivel B1 (CELI 2) pide un mínimo de 0 y un máximo de 40 pts en la Parte A (comprensión). En CELI Impatto A1 la prueba escrita y la oral valen 16 pts cada una, Esos 16 pts figuran en el criterio impreso; el umbral exacto de aprobación no quedó confirmado en el texto leído.
 - **Sillabo de los 4 enti:** es el mismo documento de referencia (Siena, Perugia, Roma Tre, Dante) para los cuatro niveles, por lo que es la mejor base para comparar las exigencias de hablar y escribir entre A1 y B2.
 - **Limitación:** no se leyó en detalle el MCER Companion 2020 (el PDF oficial no se pudo bajar) ni la versión PLIDA A1/A2. Las afirmaciones de escala de oral CELI (escalas globales para CELI 1 y analíticas para el resto) vienen de un resumen de búsqueda, no del vademecum leído.
+
+## Ronda 2: rescates (2026-12-14)
+
+Vías usadas: copia de archivo `web.archive.org/web/AAAAid_/URL` (el sitio del Consejo de Europa responde 403 a la descarga directa). Verificado con `file` (PDF real) y tamaño superior a 5 KB. Los PDF tienen su `.txt` (`pdftotext -layout`) junto al archivo.
+
+| archivo | título | autores/año | URL de origen | vía usada | licencia | utilidad | calidad 1-5 | LEÍDO/RESUMEN/MEMORIA |
+|---|---|---|---|---|---|---|---|---|
+| `todos_coe_cefr-companion-volume-2020_en.pdf` | Common European Framework of Reference for Languages: Learning, teaching, assessment. Companion volume (278 págs.) | Consejo de Europa, 2020 | https://rm.coe.int/16809ea0d4 (403 directo) | copia de archivo 2023 (`web/2023id_/`) del mismo PDF | no verificada: publicación del Consejo de Europa, que el sitio indica como descarga gratuita (no comprobado en esta sesión) | Descriptores actualizados A1–C2, mediación e interacción en línea. Fuente en inglés para citar | 5 | RESUMEN (portada y primeras páginas; texto extraído, no leído completo) |
+| `todos_coe_cefr-companion-volume-2020_it.pdf` | Quadro comune europeo di riferimento per le lingue: volume complementare (versione italiana, 285 págs.) | Consejo de Europa, 2020 (ed. italiana) | https://rm.coe.int/0900001680a52d52 (403 directo) | copia de archivo 2023 | igual que la versión inglesa | Descriptores en italiano para citar en la app. Sustituye a la traducción de 2002, que no se consiguió | 5 | RESUMEN (portada y prefacio) |
+| `todos_coe_cefr-companion-volume-2018_en.pdf` | CEFR Companion Volume with New Descriptors (235 págs.) | Consejo de Europa, 2018 | https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2018/1680787989 (403 directo) | copia de archivo 2023 | igual que la versión 2020 | Versión preliminar de 2020; sirve para comparar cambios de descriptores | 4 | RESUMEN (portada) |
+| `todos_coe_cefr-2001_en.pdf` | Common European Framework of Reference for Languages: Learning, teaching, assessment (2001, 265 págs.) | Consejo de Europa, 2001 | https://rm.coe.int/1680459f97 (403 directo) | copia de archivo 2023 | igual que las anteriores | Texto base de niveles y escalas. Las partes de 2001 que el volumen 2020 remite a él | 5 | RESUMEN (portada e índice) |
+
+**Estado de la lista de fallos de la ronda 1:**
+
+| pendiente de ronda 1 | estado en ronda 2 |
+|---|---|
+| MCER Companion Volume 2020 (EN/FR) | **RESUELTO** en inglés y en italiano (versión francesa no pedida, no descargada) |
+| Versión 2018 y CEFR 2001 en inglés | **RESUELTO** (añadidas) |
+| Versión italiana del CEFR 2001 (La Nuova Italia–Oxford, 2002), `rm.coe.int/168045bc72` | **SIN ACCESO**: 403 directo y 503 en archivo |
+| `Profilo della lingua italiana` (Spinelli y Parizzi) | **SIN ACCESO**: libro comercial, no se buscó más |
+| PLIDA A1 y A2, quaderni delle specifiche | **SIN ACCESO**: en la copia de archivo 2023 de `cms.plida.dante.global` ambas URLs dan 404 |
+| CILS, criterios de C1 (Tre-C1) | **SIN ACCESO**: copia de archivo 2023 da 404 |
+| Griglia di autovalutazione QCER (Provincia de Bolzano) | No reintentado en ronda 2 (no es de un ente certificador) |
+| Linee guida CILS (Padua) | No reintentado: copia de tercero, se mantiene fuera |
+| Calabria «sillabo A1», Bolzano «Contenuti A1», PLIDA 2025 (polito.it) | No reintentados en ronda 2 (alojados por terceros) |
+| Manuales de examen de Roma Tre (CERTIT A2–B2 con criterios) | No reintentado en ronda 2 |
+
+Nota de la ronda 2: el Companion 2020 en italiano aparece en el mismo sitio del Consejo de Europa (`rm.coe.int`) con su propio identificador de documento. Si se necesita con más seguridad, comprobar la licencia en coe.int antes de enlazarlo desde la app.
+
+**Ficheros que se borraron en esta ronda:** ninguno dentro de esta carpeta (las descargas fallidas de la ronda 2 estaban en la carpeta de scripts de la ronda, fuera de `biblioteca/`).
