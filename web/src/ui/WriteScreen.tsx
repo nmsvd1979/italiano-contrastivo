@@ -28,7 +28,11 @@ export function WriteScreen({ pack, store }: { pack: ContentPack; store: Store }
 export const OWN_TEXT_MIN_WORDS = 20;
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, onChecked }: { store: Store; prompt_es?: string; onChecked?: () => void }) {
+export function OwnText({ store, prompt_es, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed }: {
+  store: Store; prompt_es?: string; onChecked?: () => void;
+  /** Palabras mínimas para que el texto cuente (por defecto 20; el examen de hito pide 70). */ minWords?: number;
+  /** Se llama con el texto revisado (palabras y errores típicos encontrados) o con `null` si lo editas después de revisarlo. */ onReviewed?: (r: { words: number; errors: number } | null) => void;
+}) {
   const [text, setText] = useState("");
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(null);
   return (
@@ -36,9 +40,9 @@ export function OwnText({ store, prompt_es, onChecked }: { store: Store; prompt_
       {prompt_es && <p><strong>{prompt_es}</strong></p>}
       <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que tú lo copies para pedir una corrección.</p>
       <label htmlFor="write-text">Tu texto en italiano</label>
-      <textarea id="write-text" lang="it" rows={5} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); }} />
-      <button type="button" disabled={!text.trim()} onClick={() => { setChecked({ text, errors: detectErrors(text) }); if (wordCount(text) >= OWN_TEXT_MIN_WORDS) onChecked?.(); }}>Revisar</button>
-      {onChecked && wordCount(text) < OWN_TEXT_MIN_WORDS && <p><small>Para dar este paso por hecho escribe al menos {OWN_TEXT_MIN_WORDS} palabras ({wordCount(text)} hasta ahora).</small></p>}
+      <textarea id="write-text" lang="it" rows={5} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
+      <button type="button" disabled={!text.trim()} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords) onChecked?.(); }}>Revisar</button>
+      {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && (
         <section aria-live="polite">
           {checked.errors.length === 0 ? (

@@ -7,6 +7,7 @@ import { milestoneListening, milestoneReadings, hitoId, HITO, milestoneItems, mi
 import { setPreview } from "../state/preview";
 import { memoryStore } from "../state/store";
 import { MilestoneScreen } from "./MilestoneScreen";
+import { answerRight } from "../test/answerItem";
 
 import { readItems } from "../test/realPack";
 afterEach(() => { cleanup(); localStorage.clear(); });
@@ -14,22 +15,14 @@ const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8
 const speaking = read("speaking.json");
 const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"), course: read("course.json") } as ContentPack;
 const NOW = new Date("2026-11-18T12:00:00.000Z");
-/** Responde bien todo el examen: elección, escribir y dictados (sale el mismo armado que usa la pantalla). */
+/** Responde bien todo el examen: elegir, completar, ordenar, escribir y dictados (sale el mismo armado que usa la pantalla). */
 async function answerAll(p: ContentPack) {
   const m = milestoneItems(p);
   const used = new Set(m.items.map((i) => (i as { sentence_id?: string }).sentence_id).filter((x): x is string => !!x));
   const write = milestoneWriteItems(p, "A1", used);
   const listen = milestoneListenSentences(p, "A1", used);
-  for (const item of m.items) {
-    const good = (item as unknown as { options: { text: string; correct: boolean }[] }).options.find((o) => o.correct)!.text;
-    fireEvent.click(await screen.findByText(good));
-    fireEvent.click(await screen.findByText("Continuar"));
-  }
-  for (const w of write) {
-    fireEvent.change(await screen.findByLabelText("Tu traducción"), { target: { value: (w as { accepted_it: string[] }).accepted_it[0] } });
-    fireEvent.click(screen.getByRole("button", { name: "Comprobar" }));
-    fireEvent.click(await screen.findByText("Continuar"));
-  }
+  for (const item of m.items) await answerRight(item);
+  for (const w of write) await answerRight(w);
   for (const s of listen) {
     fireEvent.change(await screen.findByLabelText("Lo que escuchaste"), { target: { value: s.it } });
     fireEvent.click(screen.getByRole("button", { name: "Comprobar" }));
@@ -46,7 +39,7 @@ describe("examen de hito A1", () => {
     expect(m.parts.filter((p) => p === "gram").length).toBe(26);
     expect(new Set(m.items.map((i) => i.id)).size).toBe(40);
   });
-  it("aprueba con ≥65 % global y ≥50 % en cada parte", () => {
+  it("aprueba con ≥65 % global y ≥60 % en cada parte", () => {
     const parts = [...Array(14).fill("lex"), ...Array(26).fill("gram")] as ("lex" | "gram")[];
     const all = (n: number, part: "lex" | "gram") => parts.map((p, i) => p === part && i < 100 && n > 0 ? true : false);
     expect(scoreMilestone(parts, parts.map(() => true)).passed).toBe(true);
@@ -54,9 +47,13 @@ describe("examen de hito A1", () => {
     // 65 % total pero 0 % en léxico: no aprueba (la parte lo impide)
     const noLex = parts.map((p) => p === "gram");
     expect(scoreMilestone(parts, noLex)).toMatchObject({ passed: false, total: 26 / 40 });
-    // 27 aciertos de 40 = 67,5 %, con ≥50 % en cada parte: aprueba
-    const mixed = parts.map((p, i) => (p === "lex" ? i < 7 : i - 14 < 20));
+    // 29 de 40 = 72,5 %, con ≥60 % en cada parte (9 de 14 y 20 de 26): aprueba
+    const mixed = parts.map((p, i) => (p === "lex" ? i < 9 : i - 14 < 20));
     expect(scoreMilestone(parts, mixed).passed).toBe(true);
+    // 8 de 14 en léxico = 57 %: bajo el 60 %, no aprueba aunque el total sea 70 %
+    const lexBajo = parts.map((p, i) => (p === "lex" ? i < 8 : i - 14 < 20));
+    expect(scoreMilestone(parts, lexBajo)).toMatchObject({ passed: false });
+    expect(scoreMilestone(parts, lexBajo).total).toBeGreaterThanOrEqual(0.65);
     void all;
   });
   it("se abre al completar todas las unidades A1 y guarda la mejor nota", () => {
@@ -95,11 +92,12 @@ describe("examen de hito A1", () => {
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids.some((i) => before.has(i))).toBe(false);
   });
-  it("no se aprueba con la parte de escribir bajo 50 % aunque el total supere 65 %", () => {
+  it("no se aprueba con la parte de escribir bajo 60 % aunque el total supere 65 %", () => {
     const parts = [...Array(40).fill("gram"), ...Array(12).fill("write")] as ("gram" | "write")[];
     const answers = parts.map((p, i) => (p === "gram" ? true : i - 40 < 4)); // 44 de 52 = 85 %, pero 4 de 12 en escribir
     expect(scoreMilestone(parts, answers)).toMatchObject({ passed: false });
-    expect(scoreMilestone(parts, parts.map((p, i) => (p === "gram" ? true : i - 40 < 6))).passed).toBe(true);
+    expect(scoreMilestone(parts, parts.map((p, i) => (p === "gram" ? true : i - 40 < 7))).passed).toBe(false);   // 7 de 12 = 58 %
+    expect(scoreMilestone(parts, parts.map((p, i) => (p === "gram" ? true : i - 40 < 8))).passed).toBe(true);    // 8 de 12 = 67 %
   });
   it("la parte oral es autoevaluación: pide la mitad de la rúbrica", () => {
     expect(oralPassed(2, 4)).toBe(true);

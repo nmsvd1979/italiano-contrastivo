@@ -110,6 +110,11 @@ export function reserveChoiceItems(unit: Unit, pack: ContentPack): Item[] {
   return [...bySentence.values()].map((list) => list.find((x) => x.type === "choice_l1_distractor")).filter((x): x is Item => !!x);
 }
 
+/** Todos los ejercicios (elegir, completar, ordenar) de las frases reservadas de la unidad: el examen de hito mezcla los tipos para que no se pueda aprobar adivinando. */
+export function reserveAllItems(unit: Unit, pack: ContentPack): Item[] {
+  return [...unitItems(unit, pack, unit.parts.reserva ?? []).values()].flat().filter((i) => i.type === "choice_l1_distractor" || i.type === "cloze" || i.type === "reorder");
+}
+
 /** Ítems de reconocimiento de las oraciones reservadas (una elección por oración y huecos/orden para completar 10): ubicación y examen de hito. */
 export function recognitionItems(unit: Unit, pack: ContentPack): Item[] {
   const bySentence = unitItems(unit, pack, unit.parts.prueba);
