@@ -1997,20 +1997,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "Usted malinterpretó lo que escribí.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442088",
+    "es": "Leíste mal lo que escribí.",
+    "es_author": "IA (Claude)",
     "id": "s_3441647",
     "it": "Hai letto male ciò che ho scritto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3441647",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

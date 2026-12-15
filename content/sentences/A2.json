@@ -4638,13 +4638,13 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "Siempre hemos sido amigas.",
-    "es_author": "Shishir",
-    "es_source_id": "975479",
+    "es": "Siempre hemos sido amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_1019853",
     "it": "Siamo sempre stati amici.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -4653,7 +4653,7 @@
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -4842,20 +4842,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "¿Cuánto dinero has gastado hoy?",
-    "es_author": "saverius",
-    "es_source_id": "10255886",
+    "es": "¿Cuánto dinero gastaste ayer?",
+    "es_author": "IA (Claude)",
     "id": "s_10249417",
     "it": "Quanti soldi hai speso ieri?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "10249417",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Nuel",
@@ -5636,20 +5637,21 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "Ustedes están equivocados.",
-    "es_author": "nancy",
-    "es_source_id": "1228301",
+    "es": "Ustedes se equivocaron.",
+    "es_author": "IA (Claude)",
     "id": "s_1081894",
     "it": "Voi vi siete sbagliati.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1081894",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -8646,20 +8648,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "¿Has cogido pizza?",
-    "es_author": "saverius",
-    "es_source_id": "12316124",
+    "es": "¿Compraste pizza?",
+    "es_author": "IA (Claude)",
     "id": "s_12311832",
     "it": "Hai preso della pizza?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "12311832",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -10760,20 +10763,21 @@
     "error_codes": [
       "ERR_IMPERATIVO_NEG"
     ],
-    "es": "¡No lean esto!",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232475",
+    "es": "¡No leas esto!",
+    "es_author": "IA (Claude)",
     "id": "s_13227835",
     "it": "Non leggere questo!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "13227835",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -12049,20 +12053,21 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "El aparcamiento era una pesadilla.",
-    "es_author": "uptonpark1973",
-    "es_source_id": "7899115",
+    "es": "El estacionamiento fue una pesadilla.",
+    "es_author": "IA (Claude)",
     "id": "s_14008527",
     "it": "Il parcheggio è stato un incubo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14008527",
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -12907,14 +12912,14 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "¿No estás avergonzada?",
+    "es": "¿No está avergonzada?",
     "es_author": "IA (Claude)",
     "id": "s_1461917",
     "it": "Non è imbarazzata?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -13885,20 +13890,21 @@
     "error_codes": [
       "ERR_CLITIC_CI"
     ],
-    "es": "No puedo decirte exactamente cuanto tardará.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1305519",
+    "es": "No puedo decirte exactamente cuánto tardará.",
+    "es_author": "IA (Claude)",
     "id": "s_1543091",
     "it": "Non posso dirti esattamente quanto ci vorrà.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1543091",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -16743,13 +16749,13 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "¿Lo pasasteis bien?",
-    "es_author": "arh",
-    "es_source_id": "7929292",
+    "es": "¿Lo pasaron bien?",
+    "es_author": "IA (Claude)",
     "id": "s_2004952",
     "it": "Vi siete divertiti?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -16758,7 +16764,7 @@
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -19020,20 +19026,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "Se por qué está haciendo eso Tom.",
-    "es_author": "Shishir",
-    "es_source_id": "2486103",
+    "es": "Sé por qué Tom está haciendo eso.",
+    "es_author": "IA (Claude)",
     "id": "s_2436288",
     "it": "Io so perché Tom sta facendo questo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2436288",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21040,20 +21047,21 @@
     "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT_CLITIC"
     ],
-    "es": "No te preocupes, no los he comprado.",
-    "es_author": "ecorralest101",
-    "es_source_id": "3524039",
+    "es": "No se preocupe, no los he comprado.",
+    "es_author": "IA (Claude)",
     "id": "s_2788431",
     "it": "Non si preoccupi, non li ho comprati.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2788431",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT_CLITIC": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -22960,20 +22968,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "¡Adivinen cuanto gasté!",
-    "es_author": "cueyayotl",
-    "es_source_id": "3466299",
+    "es": "¡Adivinen cuánto gasté!",
+    "es_author": "IA (Claude)",
     "id": "s_3183045",
     "it": "Indovinate quanto ho speso!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3183045",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23541,20 +23550,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "¿Te gusta New York?",
-    "es_author": "mamat",
-    "es_source_id": "473672",
+    "es": "¿Le gusta New York?",
+    "es_author": "IA (Claude)",
     "id": "s_3358367",
     "it": "Le piace New York?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3358367",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23770,20 +23780,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "¡Pero ni siquiera lo conocías!",
-    "es_author": "carlosalberto",
-    "es_source_id": "3423603",
+    "es": "¡Pero ustedes ni siquiera lo conocían!",
+    "es_author": "IA (Claude)",
     "id": "s_3423543",
     "it": "Ma voi non lo conoscevate nemmeno!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3423543",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -24024,20 +24035,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "¡Pensé en ti!",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442041",
+    "es": "¡Pensaba en ti!",
+    "es_author": "IA (Claude)",
     "id": "s_3441780",
     "it": "Pensavo a te!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3441780",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -24182,20 +24194,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "¿Cuándo piensan regresar a los Estados Unidos?",
-    "es_author": "gianich73",
-    "es_source_id": "3496622",
+    "es": "¿Cuándo pensaban ustedes regresar a los Estados Unidos?",
+    "es_author": "IA (Claude)",
     "id": "s_3496462",
     "it": "Quando pensavate di ritornare negli Stati Uniti?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3496462",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "martin",
@@ -24939,13 +24952,13 @@
     "error_codes": [
       "ERR_FUTURO_RADICE"
     ],
-    "es": "Sabes donde estaré.",
-    "es_author": "gianich73",
-    "es_source_id": "3406848",
+    "es": "Sabes dónde estaré.",
+    "es_author": "IA (Claude)",
     "id": "s_3532892",
     "it": "Sai dove sarò.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -24954,7 +24967,7 @@
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Vallysing",
@@ -25858,20 +25871,21 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "¿Cómo puedo ayudaros exactamente?",
-    "es_author": "saverius",
-    "es_source_id": "10803474",
+    "es": "¿Cómo puedo ayudarles exactamente?",
+    "es_author": "IA (Claude)",
     "id": "s_3690389",
     "it": "Come posso aiutarvi esattamente?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3690389",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30497,20 +30511,21 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "Por qué no pueden hacerlo?",
-    "es_author": "rafaeldejesus8199",
-    "es_source_id": "9054447",
+    "es": "¿Por qué no pueden hacerla?",
+    "es_author": "IA (Claude)",
     "id": "s_4258137",
     "it": "Perché non possono farla?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4258137",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -31226,13 +31241,13 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "Me disgusta mucho llegar tarde.",
-    "es_author": "Seael",
-    "es_source_id": "10173042",
+    "es": "Lamento mucho llegar tarde.",
+    "es_author": "IA (Claude)",
     "id": "s_4465341",
     "it": "Mi dispiace molto di essere in ritardo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -31241,7 +31256,7 @@
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -31978,20 +31993,21 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "¿Quiere que le traiga un café?",
-    "es_author": "ficion",
-    "es_source_id": "3564869",
+    "es": "¿Quieres que te traiga un café?",
+    "es_author": "IA (Claude)",
     "id": "s_4656914",
     "it": "Posso portarti un caffè?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4656914",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -33449,20 +33465,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "Sacate la chaqueta porque hace mucho calor.",
-    "es_author": "hayastan",
-    "es_source_id": "523796",
+    "es": "Quítate la chaqueta porque hace mucho calor.",
+    "es_author": "IA (Claude)",
     "id": "s_524198",
     "it": "Togliti la giacca perché fa molto caldo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "524198",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -38191,20 +38208,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué no me creíste?",
-    "es_author": "hayastan",
-    "es_source_id": "1070545",
+    "es": "¿Por qué no me creyeron?",
+    "es_author": "IA (Claude)",
     "id": "s_669345",
     "it": "Perché non mi avete creduto?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "669345",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -39124,13 +39142,13 @@
     "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
-    "es": "Mezclá la sopa.",
-    "es_author": "hayastan",
-    "es_source_id": "1405897",
+    "es": "Mezcla la sopa.",
+    "es_author": "IA (Claude)",
     "id": "s_706228",
     "it": "Mescola la minestra.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -39139,7 +39157,7 @@
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -42337,20 +42355,21 @@
     "error_codes": [
       "ERR_PRIMA_DI"
     ],
-    "es": "Lavate la boca antes de hablar de mí.",
-    "es_author": "hayastan",
-    "es_source_id": "9814210",
+    "es": "Lávate la boca antes de hablar de mí.",
+    "es_author": "IA (Claude)",
     "id": "s_8691595",
     "it": "Lavati la bocca prima di parlare di me.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8691595",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -44308,13 +44327,13 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "¡Debbie! ¿Me escuchás?",
-    "es_author": "hayastan",
-    "es_source_id": "1297881",
+    "es": "¡Debbie! ¿Me escuchas?",
+    "es_author": "IA (Claude)",
     "id": "s_991605",
     "it": "Debbie! Puoi sentirmi?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -44323,7 +44342,7 @@
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -44375,20 +44394,21 @@
     "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
-    "es": "Ese pañuelo está muy sucio, así que hay que lavarlo.",
-    "es_author": "hayastan",
-    "es_source_id": "992925",
+    "es": "Esa sábana está muy sucia, así que hay que lavarla.",
+    "es_author": "IA (Claude)",
     "id": "s_992720",
     "it": "Quel lenzuolo è molto sporco, quindi bisogna lavarlo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "992720",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -44442,7 +44462,7 @@
     "error_codes": [
       "ERR_IMPERATIVO_NEG"
     ],
-    "es": "No uses mi lápiz.",
+    "es": "No uses mi bolígrafo.",
     "es_author": "IA (Claude)",
     "id": "s_995629",
     "it": "Non usare la mia penna.",

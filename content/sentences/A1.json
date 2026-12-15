@@ -9673,13 +9673,13 @@
     "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
-    "es": "Ya no eres un niño.",
-    "es_author": "tatoerique",
-    "es_source_id": "345843",
+    "es": "Ya no eres una niña.",
+    "es_author": "IA (Claude)",
     "id": "s_1268766",
     "it": "Non sei più una bambina.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -9688,7 +9688,7 @@
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -12203,20 +12203,21 @@
     "error_codes": [
       "ERR_VOC_UFFICI"
     ],
-    "es": "Firma el contrato.",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232498",
+    "es": "Firme el contrato.",
+    "es_author": "IA (Claude)",
     "id": "s_13220814",
     "it": "Firmi il contratto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "13220814",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -14109,7 +14110,7 @@
     "error_codes": [
       "ERR_VOC_DENARO"
     ],
-    "es": "Mire el precio.",
+    "es": "Mira el precio.",
     "es_author": "IA (Claude)",
     "id": "s_13579221",
     "it": "Guarda il prezzo.",
@@ -17039,7 +17040,7 @@
     "error_codes": [
       "ERR_VOC_PREPOSIZIONI"
     ],
-    "es": "¡Estamos entre nosotros!",
+    "es": "¡Están entre nosotros!",
     "es_author": "IA (Claude)",
     "id": "s_1538636",
     "it": "Sono tra noi!",
@@ -36879,13 +36880,13 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Ésto no está sucediendo.",
-    "es_author": "MrMultilingual",
-    "es_source_id": "5781546",
+    "es": "Esto no está sucediendo.",
+    "es_author": "IA (Claude)",
     "id": "s_3375596",
     "it": "Questo non sta accadendo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -36894,7 +36895,7 @@
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -54340,13 +54341,13 @@
     "error_codes": [
       "ERR_VOC_COMUNICAZIONE"
     ],
-    "es": "Mándele un mensaje a Tom.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4506834",
+    "es": "Manda un mensaje a Tom.",
+    "es_author": "IA (Claude)",
     "id": "s_4506819",
     "it": "Manda un messaggio a Tom.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -54355,7 +54356,7 @@
     "tag_rules": {
       "ERR_VOC_COMUNICAZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -56626,7 +56627,7 @@
     "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
-    "es": "Tom tiene tres lápices en el bolsillo.",
+    "es": "Tom tiene tres bolígrafos en el bolsillo.",
     "es_author": "IA (Claude)",
     "id": "s_4811240",
     "it": "Tom ha tre penne in tasca.",
@@ -67664,13 +67665,13 @@
     "error_codes": [
       "ERR_ACCENT_TRANSFER"
     ],
-    "es": "Habla más fuerte.",
-    "es_author": "hayastan",
-    "es_source_id": "941229",
+    "es": "¡Hablen más fuerte!",
+    "es_author": "IA (Claude)",
     "id": "s_683394",
     "it": "Parlate più forte!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -67679,7 +67680,7 @@
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "dnnywld",
@@ -74368,20 +74369,21 @@
     "error_codes": [
       "ERR_VOC_TEMPOLIBERO"
     ],
-    "es": "Me gusta el futbol.",
-    "es_author": "Jose_Gomez",
-    "es_source_id": "669354",
+    "es": "Me gusta el fútbol.",
+    "es_author": "IA (Claude)",
     "id": "s_858099",
     "it": "Mi piace il calcio.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "858099",
     "tag_rules": {
       "ERR_VOC_TEMPOLIBERO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -77895,13 +77897,13 @@
       "ERR_FALSE_FRIEND",
       "ERR_GEMINATE_SPELLING"
     ],
-    "es": "¿Quién quiere una chocolatada caliente?",
-    "es_author": "hayastan",
-    "es_source_id": "978801",
+    "es": "¿Quién quiere chocolate caliente?",
+    "es_author": "IA (Claude)",
     "id": "s_978795",
     "it": "Chi vuole della cioccolata calda?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -77912,7 +77914,7 @@
       "ERR_FALSE_FRIEND": "falso_amigo_lexicon",
       "ERR_GEMINATE_SPELLING": "geminata_ortografia"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",

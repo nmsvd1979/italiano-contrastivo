@@ -4807,14 +4807,13 @@
     "audio": "20fdb89949cd",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Ya no eres un niño.",
-    "es_author": "tatoerique",
-    "es_source_id": "345843",
+    "es": "Ya no eres una niña.",
+    "es_author": "IA (Claude)",
     "id": "s_1268766",
     "it": "Non sei più una bambina.",
     "license": "CC BY 2.0 FR",
     "source_id": "1268766",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "7089c4ed789f",
@@ -6120,14 +6119,13 @@
     "audio": "e6ddd60083f9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Firma el contrato.",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232498",
+    "es": "Firme el contrato.",
+    "es_author": "IA (Claude)",
     "id": "s_13220814",
     "it": "Firmi il contratto.",
     "license": "CC BY 2.0 FR",
     "source_id": "13220814",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "752a16571d0b",
@@ -7143,7 +7141,7 @@
     "audio": "3c859bb45a48",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Mire el precio.",
+    "es": "Mira el precio.",
     "es_author": "IA (Claude)",
     "id": "s_13579221",
     "it": "Guarda il prezzo.",
@@ -8767,7 +8765,7 @@
     "audio": "b5ae42dea2fb",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¡Estamos entre nosotros!",
+    "es": "¡Están entre nosotros!",
     "es_author": "IA (Claude)",
     "id": "s_1538636",
     "it": "Sono tra noi!",
@@ -19439,14 +19437,13 @@
     "audio": "ee02a1f7263c",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Ésto no está sucediendo.",
-    "es_author": "MrMultilingual",
-    "es_source_id": "5781546",
+    "es": "Esto no está sucediendo.",
+    "es_author": "IA (Claude)",
     "id": "s_3375596",
     "it": "Questo non sta accadendo.",
     "license": "CC BY 2.0 FR",
     "source_id": "3375596",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "e8b90918b251",
@@ -26809,14 +26806,13 @@
     "audio": "1388cd09f1d9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Mándele un mensaje a Tom.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4506834",
+    "es": "Manda un mensaje a Tom.",
+    "es_author": "IA (Claude)",
     "id": "s_4506819",
     "it": "Manda un messaggio a Tom.",
     "license": "CC BY 2.0 FR",
     "source_id": "4506819",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "176deecaa541",
@@ -28024,7 +28020,7 @@
     "audio": "00288512e4a2",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Tom tiene tres lápices en el bolsillo.",
+    "es": "Tom tiene tres bolígrafos en el bolsillo.",
     "es_author": "IA (Claude)",
     "id": "s_4811240",
     "it": "Tom ha tre penne in tasca.",
@@ -33570,14 +33566,13 @@
     "audio": "35ab8f9a6e7d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Habla más fuerte.",
-    "es_author": "hayastan",
-    "es_source_id": "941229",
+    "es": "¡Hablen más fuerte!",
+    "es_author": "IA (Claude)",
     "id": "s_683394",
     "it": "Parlate più forte!",
     "license": "CC BY 2.0 FR",
     "source_id": "683394",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "890228467930",
@@ -37170,14 +37165,13 @@
     "audio": "19d6e841df20",
     "author": "miravalles",
     "cefr_estimate": "A1",
-    "es": "Me gusta el futbol.",
-    "es_author": "Jose_Gomez",
-    "es_source_id": "669354",
+    "es": "Me gusta el fútbol.",
+    "es_author": "IA (Claude)",
     "id": "s_858099",
     "it": "Mi piace il calcio.",
     "license": "CC BY 2.0 FR",
     "source_id": "858099",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "27b4dfe64b13",
@@ -38979,14 +38973,13 @@
     "audio": "7fe286fad756",
     "author": "riccioberto",
     "cefr_estimate": "A1",
-    "es": "¿Quién quiere una chocolatada caliente?",
-    "es_author": "hayastan",
-    "es_source_id": "978801",
+    "es": "¿Quién quiere chocolate caliente?",
+    "es_author": "IA (Claude)",
     "id": "s_978795",
     "it": "Chi vuole della cioccolata calda?",
     "license": "CC BY 2.0 FR",
     "source_id": "978795",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "029f30038066",
@@ -41763,14 +41756,13 @@
     "audio": "10a95a30b8b9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Siempre hemos sido amigas.",
-    "es_author": "Shishir",
-    "es_source_id": "975479",
+    "es": "Siempre hemos sido amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_1019853",
     "it": "Siamo sempre stati amici.",
     "license": "CC BY 2.0 FR",
     "source_id": "1019853",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -41868,14 +41860,13 @@
     "audio": "82044652eabf",
     "author": "Nuel",
     "cefr_estimate": "A2",
-    "es": "¿Cuánto dinero has gastado hoy?",
-    "es_author": "saverius",
-    "es_source_id": "10255886",
+    "es": "¿Cuánto dinero gastaste ayer?",
+    "es_author": "IA (Claude)",
     "id": "s_10249417",
     "it": "Quanti soldi hai speso ieri?",
     "license": "CC BY 2.0 FR",
     "source_id": "10249417",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "904e68ca2fd6",
@@ -42251,14 +42242,13 @@
     "audio": "b625a69d0b71",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Ustedes están equivocados.",
-    "es_author": "nancy",
-    "es_source_id": "1228301",
+    "es": "Ustedes se equivocaron.",
+    "es_author": "IA (Claude)",
     "id": "s_1081894",
     "it": "Voi vi siete sbagliati.",
     "license": "CC BY 2.0 FR",
     "source_id": "1081894",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "1cc1419dfc4b",
@@ -43764,14 +43754,13 @@
     "audio": "9c9661eb54b4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Has cogido pizza?",
-    "es_author": "saverius",
-    "es_source_id": "12316124",
+    "es": "¿Compraste pizza?",
+    "es_author": "IA (Claude)",
     "id": "s_12311832",
     "it": "Hai preso della pizza?",
     "license": "CC BY 2.0 FR",
     "source_id": "12311832",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "5d9c63a95bb1",
@@ -44728,14 +44717,13 @@
     "audio": "f83b508f4470",
     "author": "Rovo",
     "cefr_estimate": "A2",
-    "es": "¡No lean esto!",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232475",
+    "es": "¡No leas esto!",
+    "es_author": "IA (Claude)",
     "id": "s_13227835",
     "it": "Non leggere questo!",
     "license": "CC BY 2.0 FR",
     "source_id": "13227835",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "9b1ae868d350",
@@ -45357,14 +45345,13 @@
     "audio": "9dbcc0911ea0",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
-    "es": "El aparcamiento era una pesadilla.",
-    "es_author": "uptonpark1973",
-    "es_source_id": "7899115",
+    "es": "El estacionamiento fue una pesadilla.",
+    "es_author": "IA (Claude)",
     "id": "s_14008527",
     "it": "Il parcheggio è stato un incubo.",
     "license": "CC BY 2.0 FR",
     "source_id": "14008527",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "9a43eee229d9",
@@ -45826,7 +45813,7 @@
     "audio": "6dfdae2f5ea0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿No estás avergonzada?",
+    "es": "¿No está avergonzada?",
     "es_author": "IA (Claude)",
     "id": "s_1461917",
     "it": "Non è imbarazzata?",
@@ -46341,14 +46328,13 @@
     "audio": "4de8869f7457",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No puedo decirte exactamente cuanto tardará.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1305519",
+    "es": "No puedo decirte exactamente cuánto tardará.",
+    "es_author": "IA (Claude)",
     "id": "s_1543091",
     "it": "Non posso dirti esattamente quanto ci vorrà.",
     "license": "CC BY 2.0 FR",
     "source_id": "1543091",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "5fb6dff21cd9",
@@ -47766,14 +47752,13 @@
     "audio": "d70696973e03",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Lo pasasteis bien?",
-    "es_author": "arh",
-    "es_source_id": "7929292",
+    "es": "¿Lo pasaron bien?",
+    "es_author": "IA (Claude)",
     "id": "s_2004952",
     "it": "Vi siete divertiti?",
     "license": "CC BY 2.0 FR",
     "source_id": "2004952",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -48946,14 +48931,13 @@
     "audio": "b093d2de65bb",
     "author": "al_ex_an_der",
     "cefr_estimate": "A2",
-    "es": "Se por qué está haciendo eso Tom.",
-    "es_author": "Shishir",
-    "es_source_id": "2486103",
+    "es": "Sé por qué Tom está haciendo eso.",
+    "es_author": "IA (Claude)",
     "id": "s_2436288",
     "it": "Io so perché Tom sta facendo questo.",
     "license": "CC BY 2.0 FR",
     "source_id": "2436288",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "240bff77f4fd",
@@ -50024,14 +50008,13 @@
     "audio": "fa5da46155c6",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No te preocupes, no los he comprado.",
-    "es_author": "ecorralest101",
-    "es_source_id": "3524039",
+    "es": "No se preocupe, no los he comprado.",
+    "es_author": "IA (Claude)",
     "id": "s_2788431",
     "it": "Non si preoccupi, non li ho comprati.",
     "license": "CC BY 2.0 FR",
     "source_id": "2788431",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "c6b48d4f320b",
@@ -50967,14 +50950,13 @@
     "audio": "5a32de1bbcb4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¡Adivinen cuanto gasté!",
-    "es_author": "cueyayotl",
-    "es_source_id": "3466299",
+    "es": "¡Adivinen cuánto gasté!",
+    "es_author": "IA (Claude)",
     "id": "s_3183045",
     "it": "Indovinate quanto ho speso!",
     "license": "CC BY 2.0 FR",
     "source_id": "3183045",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "a245c348e89c",
@@ -51242,14 +51224,13 @@
     "audio": "7a522f114e8d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Te gusta New York?",
-    "es_author": "mamat",
-    "es_source_id": "473672",
+    "es": "¿Le gusta New York?",
+    "es_author": "IA (Claude)",
     "id": "s_3358367",
     "it": "Le piace New York?",
     "license": "CC BY 2.0 FR",
     "source_id": "3358367",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "61791c16b4de",
@@ -51365,14 +51346,13 @@
     "audio": "fc5b5cae529b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¡Pero ni siquiera lo conocías!",
-    "es_author": "carlosalberto",
-    "es_source_id": "3423603",
+    "es": "¡Pero ustedes ni siquiera lo conocían!",
+    "es_author": "IA (Claude)",
     "id": "s_3423543",
     "it": "Ma voi non lo conoscevate nemmeno!",
     "license": "CC BY 2.0 FR",
     "source_id": "3423543",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "f03b9b47720d",
@@ -51504,14 +51484,13 @@
     "audio": "5106c45c86f0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¡Pensé en ti!",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442041",
+    "es": "¡Pensaba en ti!",
+    "es_author": "IA (Claude)",
     "id": "s_3441780",
     "it": "Pensavo a te!",
     "license": "CC BY 2.0 FR",
     "source_id": "3441780",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "066f3073c3e6",
@@ -51591,14 +51570,13 @@
     "audio": "d1dae842cd5b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Cuándo piensan regresar a los Estados Unidos?",
-    "es_author": "gianich73",
-    "es_source_id": "3496622",
+    "es": "¿Cuándo pensaban ustedes regresar a los Estados Unidos?",
+    "es_author": "IA (Claude)",
     "id": "s_3496462",
     "it": "Quando pensavate di ritornare negli Stati Uniti?",
     "license": "CC BY 2.0 FR",
     "source_id": "3496462",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -51860,14 +51838,13 @@
     "audio": "c68619569a77",
     "author": "Vallysing",
     "cefr_estimate": "A2",
-    "es": "Sabes donde estaré.",
-    "es_author": "gianich73",
-    "es_source_id": "3406848",
+    "es": "Sabes dónde estaré.",
+    "es_author": "IA (Claude)",
     "id": "s_3532892",
     "it": "Sai dove sarò.",
     "license": "CC BY 2.0 FR",
     "source_id": "3532892",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "0f6f08c4dca8",
@@ -52286,14 +52263,13 @@
     "audio": "7dcf5ab0c0f7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Cómo puedo ayudaros exactamente?",
-    "es_author": "saverius",
-    "es_source_id": "10803474",
+    "es": "¿Cómo puedo ayudarles exactamente?",
+    "es_author": "IA (Claude)",
     "id": "s_3690389",
     "it": "Come posso aiutarvi esattamente?",
     "license": "CC BY 2.0 FR",
     "source_id": "3690389",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "994548e0c447",
@@ -54304,14 +54280,13 @@
     "audio": "daffdad8e196",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Por qué no pueden hacerlo?",
-    "es_author": "rafaeldejesus8199",
-    "es_source_id": "9054447",
+    "es": "¿Por qué no pueden hacerla?",
+    "es_author": "IA (Claude)",
     "id": "s_4258137",
     "it": "Perché non possono farla?",
     "license": "CC BY 2.0 FR",
     "source_id": "4258137",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "8f850e4e0c5f",
@@ -54627,14 +54602,13 @@
     "audio": "fdfd97d0880d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Me disgusta mucho llegar tarde.",
-    "es_author": "Seael",
-    "es_source_id": "10173042",
+    "es": "Lamento mucho llegar tarde.",
+    "es_author": "IA (Claude)",
     "id": "s_4465341",
     "it": "Mi dispiace molto di essere in ritardo.",
     "license": "CC BY 2.0 FR",
     "source_id": "4465341",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "49bf7fc8b74c",
@@ -55028,14 +55002,13 @@
     "audio": "bad77db70f27",
     "author": "erraticfaerie",
     "cefr_estimate": "A2",
-    "es": "¿Quiere que le traiga un café?",
-    "es_author": "ficion",
-    "es_source_id": "3564869",
+    "es": "¿Quieres que te traiga un café?",
+    "es_author": "IA (Claude)",
     "id": "s_4656914",
     "it": "Posso portarti un caffè?",
     "license": "CC BY 2.0 FR",
     "source_id": "4656914",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "317de9f2b90a",
@@ -55783,14 +55756,13 @@
     "audio": "bdc12676ba56",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Sacate la chaqueta porque hace mucho calor.",
-    "es_author": "hayastan",
-    "es_source_id": "523796",
+    "es": "Quítate la chaqueta porque hace mucho calor.",
+    "es_author": "IA (Claude)",
     "id": "s_524198",
     "it": "Togliti la giacca perché fa molto caldo.",
     "license": "CC BY 2.0 FR",
     "source_id": "524198",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "7bf087a39e8b",
@@ -58201,14 +58173,13 @@
     "audio": "237cc518ac72",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Por qué no me creíste?",
-    "es_author": "hayastan",
-    "es_source_id": "1070545",
+    "es": "¿Por qué no me creyeron?",
+    "es_author": "IA (Claude)",
     "id": "s_669345",
     "it": "Perché non mi avete creduto?",
     "license": "CC BY 2.0 FR",
     "source_id": "669345",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "58d94008e42f",
@@ -58648,14 +58619,13 @@
     "audio": "7715b7fdd76b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Mezclá la sopa.",
-    "es_author": "hayastan",
-    "es_source_id": "1405897",
+    "es": "Mezcla la sopa.",
+    "es_author": "IA (Claude)",
     "id": "s_706228",
     "it": "Mescola la minestra.",
     "license": "CC BY 2.0 FR",
     "source_id": "706228",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "4f33f509b9a0",
@@ -60350,14 +60320,13 @@
     "audio": "5a4fe42d7735",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Lavate la boca antes de hablar de mí.",
-    "es_author": "hayastan",
-    "es_source_id": "9814210",
+    "es": "Lávate la boca antes de hablar de mí.",
+    "es_author": "IA (Claude)",
     "id": "s_8691595",
     "it": "Lavati la bocca prima di parlare di me.",
     "license": "CC BY 2.0 FR",
     "source_id": "8691595",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -61292,14 +61261,13 @@
     "audio": "ad902365271c",
     "author": "riccioberto",
     "cefr_estimate": "A2",
-    "es": "¡Debbie! ¿Me escuchás?",
-    "es_author": "hayastan",
-    "es_source_id": "1297881",
+    "es": "¡Debbie! ¿Me escuchas?",
+    "es_author": "IA (Claude)",
     "id": "s_991605",
     "it": "Debbie! Puoi sentirmi?",
     "license": "CC BY 2.0 FR",
     "source_id": "991605",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "6300d9103cd3",
@@ -61317,14 +61285,13 @@
     "audio": "98d826f315e7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Ese pañuelo está muy sucio, así que hay que lavarlo.",
-    "es_author": "hayastan",
-    "es_source_id": "992925",
+    "es": "Esa sábana está muy sucia, así que hay que lavarla.",
+    "es_author": "IA (Claude)",
     "id": "s_992720",
     "it": "Quel lenzuolo è molto sporco, quindi bisogna lavarlo.",
     "license": "CC BY 2.0 FR",
     "source_id": "992720",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "dbfb415dba11",
@@ -61355,7 +61322,7 @@
     "audio": "de319efe6ecd",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No uses mi lápiz.",
+    "es": "No uses mi bolígrafo.",
     "es_author": "IA (Claude)",
     "id": "s_995629",
     "it": "Non usare la mia penna.",
@@ -62030,14 +61997,13 @@
     "audio": "3af5eb94884a",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
-    "es": "Usted malinterpretó lo que escribí.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442088",
+    "es": "Leíste mal lo que escribí.",
+    "es_author": "IA (Claude)",
     "id": "s_3441647",
     "it": "Hai letto male ciò che ho scritto.",
     "license": "CC BY 2.0 FR",
     "source_id": "3441647",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "5b417aa380c8",

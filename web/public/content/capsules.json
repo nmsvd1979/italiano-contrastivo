@@ -11439,7 +11439,7 @@
         "answers": [
           "Non sei più una bambina"
         ],
-        "hint_es": "Ya no eres un niño.",
+        "hint_es": "Ya no eres una niña.",
         "id": "it_cloze_s_1268766_ERR_AVVERBI_PASSATO",
         "requires_server": false,
         "review_status": "validated",
@@ -12734,7 +12734,7 @@
           "te!"
         ],
         "id": "it_reorder_s_3441780_ERR_IMPERFETTO_FORMA",
-        "prompt_es": "Ordena las palabras: «¡Pensé en ti!»",
+        "prompt_es": "Ordena las palabras: «¡Pensaba en ti!»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3441780",
@@ -15681,7 +15681,7 @@
         "answers": [
           "contratto"
         ],
-        "hint_es": "Firma el contrato.",
+        "hint_es": "Firme el contrato.",
         "id": "it_cloze_s_13220814_ERR_VOC_UFFICI",
         "requires_server": false,
         "review_status": "validated",
