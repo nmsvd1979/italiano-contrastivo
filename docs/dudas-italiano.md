@@ -33,3 +33,13 @@ Cosas de las fuentes de NotebookLM que no se deben copiar sin verificar. Cada un
 
 23. **`oceano` como heterotónica (fuente 79103ab3 y catálogo)**: dos auditores IA independientes y el revisor final indican que *oceano* [oˈtʃɛano] y *océano* [oˈθe.a.no] llevan el acento en la misma sílaba (*ce*), así que no sería heterotónica. Sin confirmar con un diccionario; mientras tanto la regla `eterotonica` tiene 1 de 8 aceptadas.
 24. **Auditoría IA, no nativa**: ver `docs/fase2-auditoria.md`.
+
+## Revisión completa de A1 y A2 (2026-12-15)
+
+Dudas que dejó la revisión de `planes/2026-12-15-revision-a1-a2.md`. No se cambió nada en estos puntos; un hablante nativo debería confirmarlos.
+
+25. **«Stare» + adjetivo de estado (u108, ERR_ESSERE_STARE)**: la app enseña que el estándar dice *sono stanco / è malato / è triste* y marca *sto stanco* como calco (uso regional del sur). Un revisor IA opinó que *sta triste* o *sto nervoso* serían válidos para estados pasajeros; otro lo rechazó. Se dejó la clave como está. Confirmar sobre todo *stare triste* y *stare nervoso* en el habla del centro y el norte.
+26. **«Quale è» frente a «qual è» (Tatoeba s_414476)**: *qual è* es la forma normal; *quale è* parece correcta pero rara. No se tocó la frase.
+27. **«Costare» con avere (ficha u76)**: la ficha marca *ha costato* como error y enseña *è costato*. Un revisor dijo que *ha costato* también se acepta; se dejó la ficha porque el estándar usa essere.
+28. **Erratas de Tatoeba con espacio antes de «?»** (s_14008532, s_14084234, s_14000523, s_14029956, s_14032604): no se corrigieron porque cambiar la longitud de la frase reordena las partes de las unidades u31, u38 (A1, congelado) y u86. En «ordenar palabras» el «?» queda como una pieza más.
+29. **«Squadre o arti» (Leggiamo, rd_stemmi)**: para los gremios florentinos lo habitual es *arti* o *corporazioni*; *squadre* es raro. Es el texto del libro y no se cambió; al traducir se acepta también *le corporazioni o le arti*.
