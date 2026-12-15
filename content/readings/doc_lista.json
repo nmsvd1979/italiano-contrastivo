@@ -72,13 +72,13 @@
       "answer": 1
     },
     {
-      "prompt_es": "¿Qué se necesita para hacer pasta?",
+      "prompt_es": "¿Cuál es lo último de la lista?",
       "options": [
-        "Pasta y queso",
-        "Solo huevos",
-        "Café"
+        "Pan",
+        "Café",
+        "Manzanas"
       ],
-      "answer": 0
+      "answer": 1
     }
   ],
   "translation": "IA (Claude), sin revisar por un hablante nativo"

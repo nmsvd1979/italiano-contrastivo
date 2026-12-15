@@ -1125,7 +1125,7 @@
         },
         {
           "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
-          "es": "¿Le escribiste a alguien? ¿Le escribiste o la llamaste por teléfono?",
+          "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
           "audio": "4dc24fdf031f"
         }
       ],
@@ -2969,7 +2969,7 @@
         "id": "iq_ht_a2m04_5",
         "module": "a2m04",
         "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
-        "es": "¿Le escribiste a alguien? ¿Le escribiste o la llamaste por teléfono?",
+        "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
         "task": "ht_a2m04",
         "audio": "4dc24fdf031f"
       },

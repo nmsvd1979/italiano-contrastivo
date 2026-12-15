@@ -2683,13 +2683,13 @@
         "answer": 1
       },
       {
-        "prompt_es": "¿Qué se necesita para hacer pasta?",
+        "prompt_es": "¿Cuál es lo último de la lista?",
         "options": [
-          "Pasta y queso",
-          "Solo huevos",
-          "Café"
+          "Pan",
+          "Café",
+          "Manzanas"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "authored": true,
@@ -4751,7 +4751,7 @@
       {
         "id": "ls_a2m02_12",
         "it": "Io abito qui da due anni e mi piace molto.",
-        "es": "Yo vivo aquí hace dos años y me gusta mucho.",
+        "es": "Vivo aquí desde hace dos años y me gusta mucho.",
         "speaker": "Elena",
         "audio": "bd2e34b12d07"
       },
@@ -13064,11 +13064,11 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿Qué hace el cliente primero?",
+        "prompt_es": "¿Dónde paga el cliente?",
         "options": [
-          "Pide en la barra",
-          "Paga en la caja y recibe el comprobante",
-          "Busca una mesa"
+          "En la barra",
+          "En la caja, y recibe el comprobante",
+          "En la mesa"
         ],
         "answer": 1,
         "evidence": 4
@@ -17682,9 +17682,9 @@
       {
         "prompt_es": "¿Qué quiere mandar a España?",
         "options": [
-          "Un paquete",
+          "Una postal",
           "Una carta",
-          "Una postal"
+          "Un regalo"
         ],
         "answer": 1,
         "evidence": 0
@@ -18182,9 +18182,9 @@
       },
       {
         "id": "rd_programmi_04",
-        "it": "Se vieni, ti porto un panino!",
-        "es": "Si vienes, ¡te llevo un sándwich!",
-        "audio": "81f349b734ae"
+        "it": "Se vieni, ti porto un panino! A presto, Marco.",
+        "es": "Si vienes, ¡te llevo un sándwich! Hasta pronto, Marco.",
+        "audio": "d44824d5e7d3"
       },
       {
         "id": "rd_programmi_05",

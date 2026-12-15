@@ -2555,7 +2555,7 @@
         "ERR_PLURAL_FORMA"
       ],
       "why_here": "Casi todo lo que cuentas con más de una cosa necesita plural, y el español hace el plural con -s: es el calco más probable («i libros»).",
-      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s.\n\nCasos frecuentes: -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i (arancia → arance, camicia → camicie es la excepción cuando la i se pronuncia). Los nombres con tilde y los cortos no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
+      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s.\n\nCasos frecuentes: -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i después de consonante (arancia → arance) y la conservan después de vocal (camicia → camicie). Los nombres con tilde y los acortados o extranjeros no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
       "readings": [
         "rd_passatempi"
       ],
@@ -5142,7 +5142,7 @@
       "id": "u108",
       "level": "A1",
       "title": "Cómo estás: sono stanco (no «sto stanco»)",
-      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare solo en sto bene y sto mangiando.",
+      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare sobre todo en sto bene, sto mangiando y algunas frases fijas.",
       "codes": [
         "ERR_ESSERE_STARE"
       ],
@@ -5607,7 +5607,7 @@
       "readings": [
         "rd_tempolibero"
       ],
-      "ficha_es": "Los verbos en -ere (leggere, vendere) hacen el presente con -o, -i, -e, -iamo, -ete, -ono: leggo, leggi, legge, leggiamo, leggete, leggono. Los en -ire (dormire) igual con -ite: dormo, dormi, dorme, dormiamo, dormite, dormono. Algunos -ire agregan -isc-: finire → finisco, finisci, finisce, finiamo, finite, finiscono.\n\nFíjate en el «noi» (-iamo) y en el «loro» (-ono) que son iguales en todos los grupos. El español tiene «-emos / -imos»: aquí es siempre -iamo.",
+      "ficha_es": "Los verbos en -ere (leggere, vendere) hacen el presente con -o, -i, -e, -iamo, -ete, -ono: leggo, leggi, legge, leggiamo, leggete, leggono. Los en -ire (dormire) igual con -ite: dormo, dormi, dorme, dormiamo, dormite, dormono. Algunos -ire agregan -isc-: finire → finisco, finisci, finisce, finiamo, finite, finiscono.\n\nFíjate en el «noi» (-iamo), igual en todos los verbos, y en el «loro» (-ono), igual en -ere y en -ire (en -are es -ano: parlano). El español tiene «-emos / -imos»: aquí es siempre -iamo.",
       "status": "active",
       "explanation_es": "Los verbos en -ere hacen -o, -i, -e, -iamo, -ete, -ono y los en -ire -o, -i, -e, -iamo, -ite, -ono (algunos añaden -isc-: finisco, finisci, finisce, finiamo, finite, finiscono). El español -es, -emos, -en, -imos no existe: leggi, leggiamo, leggono.",
       "parts": {
@@ -6312,7 +6312,7 @@
         "ERR_RIFLESSIVO_PRONOME"
       ],
       "why_here": "Hablar de tu día con los verbos de presente ya vistos.",
-      "ficha_es": "Los verbos reflexivos (svegliarsi, alzarsi, lavarsi, vestirsi) usan los pronombres mi, ti, si, ci, vi: mi sveglio, ti alzi, si lava, ci vestiamo, vi riposate, si divertono. El español usa me, te, se, nos, os.\n\nEl pronombre va antes del verbo y siempre concuerda con el sujeto. Cuidado: el «se» español se escribe «si» en italiano (si lava) y no se confunde con «sì» (con tilde, «sí») ni con «se» (la conjunción «si» condicional). Algunos verbos son reflexivos en un idioma y no en el otro.",
+      "ficha_es": "Los verbos reflexivos (svegliarsi, alzarsi, lavarsi, vestirsi) usan los pronombres mi, ti, si, ci, vi: mi sveglio, ti alzi, si lava, ci vestiamo, vi riposate, si divertono. El español usa me, te, se, nos, os.\n\nEl pronombre va antes del verbo y siempre concuerda con el sujeto. Cuidado: el «se» español se escribe «si» en italiano (si lava) y no se confunde con «sì» (con tilde, «sí») ni con «se» (la conjunción condicional, el «si» español: se vuoi, vengo). Algunos verbos son reflexivos en un idioma y no en el otro.",
       "readings": [
         "rd_routine"
       ],
@@ -9006,7 +9006,7 @@
       "readings": [
         "rd_viviamo"
       ],
-      "ficha_es": "C'è (hay, singular) y ci sono (hay, plural): c'è un libro, ci sono due libri. El español usa «hay» para los dos; el italiano cambia el verbo según lo que hay.\n\nError típico: «c'è due libri» o «ci sono un libro». También sirve para preguntar: c'è un bagno? ci sono camere libere? Con un lugar delante: qui c'è, lì ci sono.",
+      "ficha_es": "C'è (hay, singular) y ci sono (hay, plural): c'è un libro, ci sono due libri. El español usa «hay» para los dos; el italiano cambia el verbo según lo que hay.\n\nError típico: «c'è due libri» o «ci sono un libro». También sirve para preguntar: c'è un bagno? ci sono camere libere? Con un lugar delante, la regla no cambia: qui c'è un bar, lì ci sono due bar.",
       "status": "active",
       "explanation_es": "C'è se usa con singular y ci sono con plural; el español 'hay' no varía.",
       "parts": {
@@ -13897,7 +13897,7 @@
         "ERR_VOC_ANIMALI"
       ],
       "why_here": "Refuerza el plural en -i y el artículo gli.",
-      "ficha_es": "Los animales: cane, gatto, cavallo, uccello, mucca, topo, maiale, leone, orso, lupo, coniglio, pecora, elefante, scimmia, serpente, mosca, ape, farfalla. Muchos hacen el plural en -i (cani, gatti) y los terminados en -ca/-ga en -che/-ghe.\n\nEl género a veces no coincide con el español: la mosca (la mosca), l'ape (la abeja), il topo (el ratón). Fíjate en el artículo.",
+      "ficha_es": "Los animales: cane, gatto, cavallo, uccello, mucca, topo, maiale, leone, orso, lupo, coniglio, pecora, elefante, scimmia, serpente, mosca, ape, farfalla. Muchos hacen el plural en -i (cani, gatti) y los terminados en -ca/-ga en -che/-ghe.\n\nEl género a veces no coincide con el español: la tigre (el tigre), il serpente (la serpiente). Fíjate en el artículo.",
       "words": [
         {
           "form": "cane",
@@ -15173,7 +15173,7 @@
         "ERR_PARTICIPIO_ES"
       ],
       "why_here": "Contar lo que hiciste con avere; la unidad siguiente (u08) completa el pasado con el auxiliar essere.",
-      "ficha_es": "El passato prossimo se forma con avere + participio: ho mangiato, hai parlato, ha venduto, abbiamo dormito. El participio termina en -ato (-are), -uto (-ere) o -ito (-ire). No es -ado / -ido como en español (comido, hablado).\n\nEs el pasado de «lo que hice» (ho mangiato la pizza). Hay participios irregulares muy comunes (fatto, preso, letto, visto, detto), y muchos verbos de movimiento usan essere en vez de avere (sono andato): eso se trabaja en A2.",
+      "ficha_es": "El passato prossimo se forma con avere + participio: ho mangiato, hai parlato, ha venduto, abbiamo dormito. El participio termina en -ato (-are), -uto (-ere) o -ito (-ire). No es -ado / -ido como en español (comido, hablado).\n\nEs el pasado de «lo que hice» (ho mangiato la pizza). Hay participios irregulares muy comunes (fatto, preso, letto, visto, detto), y muchos verbos de movimiento usan essere en vez de avere (sono andato): eso se trabaja en la unidad «Sono andato».",
       "readings": [
         "rd_viaggio"
       ],
@@ -16058,7 +16058,7 @@
         "ERR_PP_PARTICIPI_IRREG"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.\n\nError típico: *prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto. Válido y no es error: veduto y perduto (válidos); fatto, detto, scritto, aperto (no son errores típicos: el español también es irregular)\n\nQué practicas aquí: Passato prossimo con avere y participios irregulares; Verbos andare, bere, dare, dire, fare, stare, venire en passato prossimo e imperfetto (dato, bevuto, detto, fatto, stato, venuto; davo, stavo, bevevo).\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.\n\nError típico: *prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto. Válido y no es error: veduto y perduto (válidos); fatto, detto, scritto, aperto (no son errores típicos: el español también es irregular)\n\nQué practicas aquí: Passato prossimo con avere y participios irregulares (dato, bevuto, detto, fatto); andare, stare y venire van con essere (sono andato, sono stato, sono venuto); imperfetto de esos verbos (andavo, davo, stavo, bevevo).\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "status": "active",
       "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.",
       "parts": {
@@ -16482,7 +16482,7 @@
         "ERR_AVVERBI_PASSATO"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.\n\nError típico: *già non abito → non abito più; *finisco di arrivare → sono appena arrivato; *non ho mai (ya) visto/ancora non ho mangiato (coloquial). Válido y no es error: ancora non ho mangiato (válido, menos frecuente)\n\nQué practicas aquí: Adverbios con el pasado: già, non… ancora, appena, non… più, mai.\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.\n\nError típico: *già non abito → non abito più; *finisco di arrivare → sono appena arrivato. Válido y no es error: ancora non ho mangiato (válido, menos frecuente)\n\nQué practicas aquí: Adverbios con el pasado: già, non… ancora, appena, non… più, mai.\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "status": "active",
       "explanation_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.",
       "parts": {
@@ -16888,7 +16888,7 @@
         "ERR_VOC_CARATTERE"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: gentile, simpatico, timido, collega, vicino, conoscente, fidanzato, cognato, parente (gentile ≠ «gentil»); y la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)\n\nQué practicas aquí: Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos); Área temática PLIDA A2: Familia; Área temática PLIDA A2: Cualidades personales; Área temática PLIDA A2: Relaciones sociales.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)\n\nQué practicas aquí: Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos); Área temática PLIDA A2: Familia; Área temática PLIDA A2: Cualidades personales; Área temática PLIDA A2: Relaciones sociales.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
       "words": [
         {
           "form": "timido",

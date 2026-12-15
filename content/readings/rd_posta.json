@@ -77,9 +77,9 @@
     {
       "prompt_es": "¿Qué quiere mandar a España?",
       "options": [
-        "Un paquete",
+        "Una postal",
         "Una carta",
-        "Una postal"
+        "Un regalo"
       ],
       "answer": 1,
       "evidence": 0

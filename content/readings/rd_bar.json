@@ -113,11 +113,11 @@
       "evidence": 2
     },
     {
-      "prompt_es": "¿Qué hace el cliente primero?",
+      "prompt_es": "¿Dónde paga el cliente?",
       "options": [
-        "Pide en la barra",
-        "Paga en la caja y recibe el comprobante",
-        "Busca una mesa"
+        "En la barra",
+        "En la caja, y recibe el comprobante",
+        "En la mesa"
       ],
       "answer": 1,
       "evidence": 4

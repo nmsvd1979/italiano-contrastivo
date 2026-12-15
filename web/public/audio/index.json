@@ -27027,13 +27027,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "81f349b734ae",
-    "sha1": "81f349b734aebe882d2cbd39c7eadcfa54057de5",
-    "text": "Se vieni, ti porto un panino!",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "81f91c1d61ed",
     "sha1": "81f91c1d61edb1c587e4c48395687dcd0776663b",
     "text": "C'erano dei bei quadri su quel muro.",
@@ -44173,6 +44166,13 @@
     "id": "d432c3525b9d",
     "sha1": "d432c3525b9d084b90331bbf7a89cc1ebe58998c",
     "text": "radio",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d44824d5e7d3",
+    "sha1": "d44824d5e7d367f0243e9593fdfce7038f4da174",
+    "text": "Se vieni, ti porto un panino! A presto, Marco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
