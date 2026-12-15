@@ -1,0 +1,15 @@
+{
+  "description": "Códigos del catálogo de errores que repiten otro código con unidad propia (2026-12-15). Se dejan en el catálogo, marcados: no se retiran. Ver docs/catalogo-codigos-sin-capsula.md.",
+  "covered_by": {
+    "ERR_NEG_IMPERATIVE": "ERR_IMPERATIVO_NEG",
+    "ERR_PREP_PENSARE": "ERR_PREP_FIXED_GOV",
+    "ERR_FALSE_FRIEND": "ERR_VOC_FALSI_CASA",
+    "ERR_GEMINATE": "ERR_CONSONANTE_DOPPIA",
+    "ERR_GEMINATE_SPELLING": "ERR_CONSONANTE_DOPPIA",
+    "ERR_GENDER_DIVERGENCE": "ERR_GENERE_ES",
+    "ERR_PLURAL_VOWEL": "ERR_PLURAL_FORMA",
+    "ERR_Z_AFFRICATE": "ERR_GN_Z_SPELLING",
+    "ERR_AUX_OVERGENERALIZATION": "ERR_PP_AUSILIARE",
+    "ERR_INDIRECT_PRONOUN_GENDER": "ERR_CLITIC_DIRECT_INDIRECT"
+  }
+}

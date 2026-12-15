@@ -80,3 +80,11 @@ def test_vocabulario_solo_con_una_palabra_y_con_el_mismo_articulo():
     # clase de artículo: «lo zio» y «lo studente» comparten artículo; «il padre» no
     assert vocab.art_class(ents["zio"]) == "S" and vocab.art_class(ents["padre"]) == "C" and vocab.art_class(ents["uomo"]) == "V"
     assert vocab.find_vocab("ERR_VOC_FAMILIA", "Zio Tom è qui.") is None  # «zio» es la única con «lo»: sin sustituta con el mismo artículo no se genera
+
+
+def test_los_codigos_marcados_como_cubiertos_existen():
+    root = Path(__file__).resolve().parents[2] / "schemas/data"
+    covered = json.loads((root / "codes-covered-by.json").read_text(encoding="utf8"))["covered_by"]
+    known = {c["code"] for f in ("error-codes", "topic-codes") for c in json.loads((root / f"{f}.json").read_text(encoding="utf8"))}
+    assert all(k in known and v in known for k, v in covered.items())
+    assert not set(covered) & set(covered.values())
