@@ -4,6 +4,7 @@ import { fixCard, fixesFromCorrection } from "../state/fixes";
 import type { Store } from "../state/store";
 import { buildCorrectionPrompt, extractCorrected, LEVELS, type Level } from "../state/correctionPrompt";
 import { Marked } from "./kit/Feedback";
+import { DETECTED_KINDS } from "../writing/detect";
 
 const AIS = [["Claude", "https://claude.ai/new"], ["ChatGPT", "https://chatgpt.com/"], ["Gemini", "https://gemini.google.com/app"]] as const;
 
@@ -39,7 +40,7 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
   return (
     <section aria-label="Pedir corrección">
       <h2>Pedir una corrección más completa</h2>
-      <p>La revisión de arriba solo busca 8 errores. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
+      <p>La revisión de arriba solo busca {DETECTED_KINDS} tipos de error. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
       <label htmlFor="corr-level">Tu nivel</label>
       <select id="corr-level" value={level} onChange={(e) => setLevel(e.target.value as Level)}>{LEVELS.map((l) => <option key={l}>{l}</option>)}</select>
       <label htmlFor="corr-task">¿Qué querías lograr? (opcional)</label>

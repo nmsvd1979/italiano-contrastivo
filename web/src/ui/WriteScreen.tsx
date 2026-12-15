@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { ContentPack } from "../content/load";
-import { detectErrors, type WritingError } from "../writing/detect";
+import { DETECTED_KINDS, detectErrors, type WritingError } from "../writing/detect";
 import type { Store } from "../state/store";
 import { CorrectionPanel } from "./CorrectionPanel";
 import { useStrandTimer } from "./kit/useStrandTimer";
@@ -42,18 +42,18 @@ export function OwnText({ store, prompt_es, onChecked }: { store: Store; prompt_
       {checked && (
         <section aria-live="polite">
           {checked.errors.length === 0 ? (
-            <p>No encontré ninguno de los 8 errores que sé buscar. Eso no quiere decir que el texto esté bien: no reviso ortografía ni gramática en general.</p>
+            <p>No encontré ninguno de los {DETECTED_KINDS} tipos de error que sé buscar. Eso no quiere decir que el texto esté bien: solo reviso algunos acentos y no reviso la gramática en general.</p>
           ) : (
             <ul>
               {checked.errors.map((e) => (
                 <li key={`${e.code}-${e.start}`}>
-                  <strong lang="it">«{e.found}»</strong>{e.suggestion ? <> → <strong lang="it">{e.suggestion}</strong></> : <> → quitar</>}
+                  <strong lang="it">«{e.found}»</strong>{e.suggestion ? <> → <strong lang="it">{e.suggestion}</strong></> : <> → bórralo</>}
                   <p>{e.message}</p>
                 </li>
               ))}
             </ul>
           )}
-          <p><small>Revisión automática con reglas propias; cubre solo 8 patrones y puede equivocarse.</small></p>
+          <p><small>Revisión automática con reglas propias: cubre solo {DETECTED_KINDS} tipos de error típicos del español y puede equivocarse.</small></p>
         </section>
       )}
       {text.trim() && <CorrectionPanel text={text} store={store} />}

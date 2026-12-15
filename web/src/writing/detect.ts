@@ -1,7 +1,8 @@
 /**
  * Detector de errores típicos de hispanohablantes en texto italiano libre, 100 % local y determinista (sin modelo).
- * Es la inversa de `pipeline/exercises/calques.py`: busca el calco que allí se genera. Cubre 8 códigos con listas
- * cerradas; lo que no encaja en un patrón seguro NO se marca (preferimos no decir nada a marcar italiano correcto).
+ * Es la inversa de `pipeline/exercises/calques.py`: busca el calco que allí se genera. Cubre los códigos de `explanations.json`
+ * con listas cerradas; lo que no encaja en un patrón seguro NO se marca (preferimos no decir nada a marcar italiano correcto).
+ * Cada aviso trae una sugerencia que deja la frase corregida al reemplazar el tramo; "" solo cuando hay que borrar (la «a» personal).
  */
 import explanations from "./explanations.json";
 
@@ -15,16 +16,21 @@ export type WritingError = {
   message: string;
 };
 
+/** Cuántos tipos de error sabe buscar el detector (lo que la pantalla declara). */
+export const DETECTED_KINDS = Object.keys(explanations).length;
+
 const L = String.raw`\p{L}`;
 const B = String.raw`(?<![\p{L}'’])`;
 const E = String.raw`(?![\p{L}])`;
-const CITIES = "Roma|Milano|Napoli|Torino|Firenze|Venezia|Bologna|Parigi|Londra|Madrid";
-const COUNTRIES = "Italia|Spagna|Francia|Germania|Cile|Argentina|Messico|Inghilterra|Portogallo";
+const CITIES = "Roma|Milano|Napoli|Torino|Firenze|Venezia|Bologna|Genova|Palermo|Bari|Verona|Pisa|Siena|Padova|Trieste|Catania|Parma|Parigi|Londra|Madrid|Barcellona|Siviglia|Valencia|Lisbona|Berlino|Monaco|Vienna|Praga|Atene|Mosca|Bruxelles|Amsterdam|Dublino|Varsavia|Budapest|Stoccolma|Zurigo|Ginevra|Santiago|Valparaíso|Lima|Bogotà|Quito|Caracas|Montevideo|Tokyo|Pechino|Istanbul|Capri";
+const COUNTRIES = "Italia|Spagna|Francia|Germania|Cile|Argentina|Messico|Inghilterra|Portogallo|Grecia|Svizzera|Austria|Olanda|Belgio|Irlanda|Polonia|Russia|Cina|Giappone|India|Brasile|Perù|Colombia|Venezuela|Uruguay|Paraguay|Bolivia|Ecuador|Canada|Europa|America|Asia|Africa|Sicilia|Sardegna|Toscana|Lombardia|Puglia|Calabria|Liguria|Umbria|Campania|Veneto|Piemonte";
 const PLACES = `(?:${CITIES}|${COUNTRIES})`;
+const POSS_KIN = "(?:mia|mio|tua|tuo|sua|suo|nostra|nostro|vostra|vostro)";
 const PEOPLE_VERBS = "[Vv]edo|[Vv]edi|[Vv]ede|[Cc]onosco|[Cc]onosci|[Cc]onosce|[Aa]mo|[Aa]mi|[Aa]ma|[Aa]spetto|[Aa]spetti|[Aa]spetta|[Cc]erco|[Cc]erchi|[Cc]erca|[Cc]hiamo|[Cc]hiami|[Cc]hiama";
 const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
 // Tras «casa mia», «amico mio»… el posesivo va pospuesto y sin artículo: si lo que sigue es verbo, pronombre, adverbio o nexo, no es un error.
 const AFTER_POSTPOSED = new Set(["a", "al", "alla", "alle", "ai", "agli", "allo", "in", "nel", "nella", "di", "del", "per", "con", "da", "dal", "dalla", "su", "sul", "tra", "fra", "verso", "dopo", "prima", "è", "era", "sono", "ha", "hanno", "e", "ed", "o", "ma", "che", "non", "mi", "ti", "si", "ci", "lo", "la", "li", "le", "ne", "ieri", "oggi", "domani", "ora", "adesso", "molto", "tanto", "sempre", "ancora", "anche", "già", "subito", "qui", "là", "lì", "stamattina", "stasera", "stanotte", "per", "con", "a", "di", "in", "da", "su", "tra", "fra", "se", "come", "quando", "dove", "poi", "però", "perché", "mai", "più", "meno", "vive", "abita", "sta", "va", "viene", "fa", "dice", "vuole", "può", "deve"]);
+const NUM_WORDS = "due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|venti|ventuno|ventidue|ventitré|trenta|trentuno|quaranta|cinquanta|sessanta|settanta|ottanta|novanta|cento";
 const COPULA = new Set(["è", "era", "sia", "sono", "siano", "fu", "sarà", "sarebbe", "fosse", "essere", "stato", "stata", "siamo", "siete", "sei", "ero", "eri", "eravamo", "erano", "diventa", "diventato", "sembra", "resta", "rimane"]);
 
 const AUX = { ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono" } as const;
@@ -41,10 +47,25 @@ const CONTRACT: Record<string, Record<string, string>> = {
 const DET = new Set(["il", "lo", "la", "i", "gli", "le", "l", "un", "uno", "una", "questo", "questa", "questi", "queste", "quel", "quello", "quella", "quei", "quegli", "quelle", "ogni", "altro", "altra", "altri", "altre", "due", "tre", "quattro", "cinque", "molti", "molte", "pochi", "poche", "tanti", "tante", "alcuni", "alcune", "ciascun", "ciascuna", "nessun", "nessuna", "mamma", "dio", "madonna",
   ...Object.values(CONTRACT).flatMap((m) => Object.values(m)), "col", "coi"]);
 
+// El artículo concuerda con el posesivo, que siempre empieza por consonante simple: il mio, la mia, i miei, le mie.
+function possArticle(w: string): string {
+  if (/^(miei|tuoi|suoi|nostri|vostri)$/.test(w)) return "i";
+  if (/e$/.test(w)) return "le";
+  if (/a$/.test(w)) return "la";
+  return "il";
+}
+
 const cap = (s: string, like: string) => (/^\p{Lu}/u.test(like) ? s[0].toUpperCase() + s.slice(1) : s);
 const norm = (s: string) => s.replace(/’/g, "'");
 const words = (s: string) => s.toLowerCase().match(/[\p{L}']+/gu) ?? [];
 const prevWord = (text: string, at: number) => words(text.slice(0, at)).pop();
+
+function personalSubject(verb: string, before: string): boolean {
+  const w = words(before).filter((x) => !["non", "anche", "ancora", "proprio", "davvero"].includes(x));
+  const p = w[w.length - 1] ?? "";
+  if (/^(lo|la|li|le|ti|vi|ci|mi)$/.test(p)) return false;
+  return /^(tengo|tieni|teniamo|tenete)$/i.test(verb) || /^(lui|lei|loro)$/.test(p);
+}
 
 function afterCopula(before: string): boolean {
   const w = words(before);
@@ -87,7 +108,8 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_PERSONAL_A",
-    run: (t) => all(new RegExp(`${B}(?:${PEOPLE_VERBS}|(?:[Hh]o|[Hh]ai|[Hh]a|[Aa]bbiamo|[Aa]vete|[Hh]anno)\\s+(?:visto|conosciuto|incontrato|chiamato|aspettato|cercato|salutato|invitato|ringraziato))\\s+(a)\\s+(?=\\p{Lu})(?!${PLACES}${E})`, "dgu"), t)
+    run: (t) => all(new RegExp(`${B}(?:${PEOPLE_VERBS}|(?:[Hh]o|[Hh]ai|[Hh]a|[Aa]bbiamo|[Aa]vete|[Hh]anno)\\s+(?:visto|conosciuto|incontrato|chiamato|aspettato|cercato|salutato|invitato|ringraziato))\\s+(a)\\s+(?:(?=\\p{Lu})(?!${PLACES}${E})|(?=${POSS_KIN}\\s+(${L}+)))`, "dgu"), t)
+      .filter((m) => m[2] === undefined || KIN.has(m[2].toLowerCase()))
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1] + 1, suggestion: "" })),
   },
   {
@@ -101,7 +123,14 @@ const RULES: Rule[] = [
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
       return !AFTER_POSTPOSED.has(m[2].toLowerCase());
-    }).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "" })),
+    }).map((m) => {
+      const [s, e] = span(m, 1);
+      const art = possArticle(m[1].toLowerCase());
+      // «a mia casa» → «alla mia casa»: si antes hay una preposición simple, se funde con el artículo.
+      const pm = /(?<![\p{L}'’])(a|in|su|da|di)\s+$/iu.exec(t.slice(0, s));
+      if (pm) return { start: pm.index, end: e, suggestion: `${cap(CONTRACT[pm[1].toLowerCase()][art], pm[1])} ${m[1]}` };
+      return { start: s, end: e, suggestion: cap(`${art} ${m[1].toLowerCase()}`, m[1]) };
+    }),
   },
   {
     code: "ERR_PREP_ARTICLE_CONTRACTION",
@@ -121,8 +150,25 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_TENERE_AVERE",
-    run: (t) => all(new RegExp(`${B}([Tt]engo|[Tt]ieni|[Tt]iene|[Tt]eniamo|[Tt]enete|[Tt]engono)\\s+(?:fame|sete|sonno|freddo|caldo|paura|ragione|fretta|\\d+\\s+anni)${E}`, "dgu"), t)
-      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(TENERE[m[1].toLowerCase() as keyof typeof TENERE], m[1]) })),
+    run: (t) => all(new RegExp(`${B}([Tt]engo|[Tt]ieni|[Tt]iene|[Tt]eniamo|[Tt]enete|[Tt]engono)\\s+(?:(?:molt[oa]|tant[oa]|poc[oa]|un\\s+po['’]\\s+di)\\s+)?(?:fame|sete|sonno|paura|ragione|fretta|(?:\\d+|${NUM_WORDS})\\s+anni|(freddo|caldo))${E}`, "dgu"), t)
+      // «tieni caldo il bambino», «il cappotto tiene caldo», «lo tengo caldo»: tenere + caldo/freddo = mantener. Solo se marca con sujeto persona (1.ª/2.ª persona, o lui/lei/loro delante), sin pronombre átono ni objeto detrás: «tengo freddo», «Lei non tiene caldo?».
+      .filter((m) => !m[2] || (personalSubject(m[1], t.slice(0, span(m, 1)[0])) && !/^\s+\p{L}/u.test(t.slice(span(m, 2)[1]))))
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(TENERE[m[1].toLowerCase() as keyof typeof TENERE], m[1]) }))
+      .concat(all(new RegExp(`${B}anni\\s+([Tt]engo|[Tt]ieni|[Tt]iene|[Tt]eniamo|[Tt]enete|[Tt]engono)${E}`, "dgu"), t)   // «quanti anni tieni?»
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(TENERE[m[1].toLowerCase() as keyof typeof TENERE], m[1]) }))),
+  },
+  {
+    code: "ERR_POSSESSIVE_ARTICLE",   // *il mio fratello → mio fratello. Solo si detrás viene verbo, nexo o fin de frase: con adjetivo sí lleva artículo (la sua madre adottiva).
+    run: (t) => all(new RegExp(`${B}((il|la)\\s+(mio|mia|tuo|tua|suo|sua|nostro|nostra|vostro|vostra))\\s+(${L}+)(?:\\s+(${L}+))?`, "dgiu"), t)
+      .filter((m) => KIN.has(m[4].toLowerCase()) && !["mamma", "papà", "famiglia"].includes(m[4].toLowerCase()) && (m[5] === undefined || AFTER_POSTPOSED.has(m[5].toLowerCase()) || /^(si|vive|lavora|abita|studia|parla|ha|è)$/i.test(m[5])))
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(m[3].toLowerCase(), m[2]) })),
+  },
+  {
+    code: "ERR_ARTICLE_ALLOMORPH",   // *nella università → nell'università: el artículo se apostrofa ante vocal (no «alla una», la hora)
+    run: (t) => all(new RegExp(`${B}((?:n|d|a|s|da)?(?:el)?l[oa]|lo|la)\\s+(?=[aeiouàèéìòùAEIOU])(?!un[ao]?${E})(${L}+)`, "dgu"), t)
+      // Solo preposición + artículo: «lo/la» sueltos pueden ser pronombres («la amo»).
+      .filter((m) => /^(nello|nella|dello|della|allo|alla|dallo|dalla|sullo|sulla)$/i.test(m[1]))
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 2)[0], suggestion: m[1].slice(0, -1) + "'" })),
   },
 ];
 
@@ -143,9 +189,22 @@ const A2_RULES: Rule[] = [
   },
   {
     code: "ERR_PP_AUSILIARE",   // *ho stato, *ha piaciuto. «ha costato/bastato» se aceptan con avere: no se marcan.
-    run: (t) => all(new RegExp(`${B}(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:stat[oaie]|piaciut[oaie])${E}`, "dgiu"), t).map((m) => ({
-      start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap({ ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono" }[m[1].toLowerCase() as "ho"], m[1]),
-    })),
+    run: (t) => [
+      // *abbiamo stato → siamo stati: con essere el participio concuerda con el sujeto (plural si el auxiliar lo es).
+      ...all(new RegExp(`${B}((ho|hai|ha|abbiamo|avete|hanno)\\s+(stat[oaie]))${E}`, "dgiu"), t).map((m) => {
+        const aux = m[2].toLowerCase() as keyof typeof AUX;
+        const plural = ["abbiamo", "avete", "hanno"].includes(aux);
+        const pp = plural && /o$/i.test(m[3]) ? m[3].slice(0, -1) + "i" : m[3];
+        return { start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(`${AUX[aux]} ${pp}`, m[2]) };
+      }),
+      // *ho piaciuto → mi è piaciuto: lo que gusta es el sujeto y la persona va como pronombre (mi, ti, ci, vi).
+      ...all(new RegExp(`${B}(?:(mi|ti|gli|le|ci|vi)\\s+)?(ho|hai|ha|abbiamo|avete|hanno)\\s+(piaciut([oaie]))${E}`, "dgiu"), t).map((m) => {
+        const be = /[ie]$/i.test(m[4]) ? "sono" : "è";
+        const clitic = m[1] ? "" : ({ ho: "mi ", hai: "ti ", abbiamo: "ci ", avete: "vi " } as Record<string, string>)[m[2].toLowerCase()] ?? "";
+        const [s, e] = span(m, 2);
+        return { start: s, end: e, suggestion: cap(clitic + be, m[2]) };
+      }),
+    ],
   },
   {
     code: "ERR_RELATIVO_CHE",    // *lo che → quello che
@@ -155,6 +214,10 @@ const A2_RULES: Rule[] = [
     code: "ERR_OPINIONE",        // *di accordo → d'accordo; *secondo io → secondo me
     run: (t) => [
       ...all(new RegExp(`${B}(?:sono|siamo|sei|è|siete|era|ero)\\s+(di\\s+accordo)${E}`, "dgiu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "d'accordo" })),
+      ...all(new RegExp(`${B}((sto|stai|sta|stiamo|state|stanno)\\s+(?:di\\s+accordo|d['’]accordo))${E}`, "dgiu"), t).map((m) => ({
+        start: span(m, 1)[0], end: span(m, 1)[1],
+        suggestion: cap(`${({ sto: "sono", stai: "sei", sta: "è", stiamo: "siamo", state: "siete", stanno: "sono" } as Record<string, string>)[m[2].toLowerCase()]} d'accordo`, m[2]),
+      })),
       ...all(new RegExp(`${B}[Ss]econdo\\s+(io|tu)${E}`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: m[1] === "io" ? "me" : "te" })),
     ],
   },
@@ -173,7 +236,56 @@ const A2_RULES: Rule[] = [
     code: "ERR_SUBORDINATE",     // *para mangiare → per mangiare («para» no es italiano)
     run: (t) => all(new RegExp(`${B}([Pp]ara)\\s+${L}+(?:are|ere|ire|arsi|ersi|irsi)${E}`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("per", m[1]) })),
   },
+  {
+    code: "ERR_PREP_PENSARE",    // *penso in te → penso a te
+    run: (t) => all(new RegExp(`${B}(?:penso|pensi|pensa|pensiamo|pensate|pensano|pensavo|pensavi|pensava|pensato|pensare|penserò)(?:\\s+(?:sempre|spesso|molto|ancora|anche|mai|tanto))?\\s+(in)\\s+(?!quest|quel|modo|grande|positivo|negativo|italiano|spagnolo|inglese)`, "dgiu"), t)
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("a", m[1]) })),
+  },
+  {
+    code: "ERR_PREP_FIXED_GOV",  // *dipende di te → dipende da te; *vengo di Madrid → vengo da Madrid; *interessato in → a
+    run: (t) => [
+      ...all(new RegExp(`${B}(?:dipend\\p{L}*|vengo|vieni|viene|veniamo|venite|vengono)\\s+(di)\\s+(?=\\p{Lu}|(?:me|te|lui|lei|noi|voi|loro)${E})`, "dgiu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("da", m[1]) })),
+      ...all(new RegExp(`${B}interessat[oaie]\\s+(in)${E}`, "dgiu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("a", m[1]) })),
+    ],
+  },
+  {
+    code: "ERR_ARTICLE_ALLOMORPH", // *il studente → lo studente; *il amore → l'amore; *i amici → gli amici; *un studente → uno studente
+    run: (t) => all(new RegExp(`${B}(il|i|un)\\s+(${L}+)`, "dgiu"), t).flatMap((m) => {
+      const a = m[1].toLowerCase(), w = m[2].toLowerCase();
+      const impura = /^(s[^aeiouàèéìòù]|z|gn|ps|x)/.test(w);
+      const vowel = /^[aeiouàèéìòù]/.test(w);
+      const [s] = span(m, 1);
+      const e = span(m, 2)[0];
+      const to = a === "il" ? (impura ? "lo " : vowel ? "l'" : null) : a === "i" ? (impura || vowel ? "gli " : null) : (impura ? "uno " : null);
+      return to ? [{ start: s, end: e, suggestion: cap(to, m[1]) }] : [];
+    }),
+  },
+  {
+    code: "ERR_ACCENT_TRANSFER", // *piu → più, *perchè → perché, *pò → po', *pérdere → perdere, *parlaró → parlerò (solo el acento)
+    run: (t) => all(new RegExp(`${B}(${L}+)${E}`, "dgu"), t).flatMap((m) => {
+      const w = m[1], lw = w.toLowerCase();
+      const fixed = ACCENT_FIX.get(lw);
+      if (fixed) return [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(fixed, w) }];
+      // Tilde española dentro de la palabra: el italiano no escribe acento en una vocal que no sea la final.
+      // Los nombres propios (con mayúscula y fuera de inicio de frase o no) se dejan: Valparaíso, Bogotá.
+      if (/^\p{Lu}/u.test(w)) return [];
+      let out = w.replace(/[áéíóú](?=\p{L})/gu, (c) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" } as Record<string, string>)[c]);
+      // Acento final: grave en a, o (y en i, u, que es la grafía más común); agudo solo en e cerrada (perché), que no se toca.
+      out = out.replace(/[áó]$/u, (c) => (c === "á" ? "à" : "ò"));
+      return out !== w ? [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: out }] : [];
+    }),
+  },
 ];
+
+// Palabras frecuentes que llevan acento final obligatorio (o lo llevan mal puesto). Lista cerrada: sin ambigüedad con otra palabra.
+const ACCENT_FIX = new Map<string, string>([
+  ["piu", "più"], ["gia", "già"], ["cosi", "così"], ["puo", "può"], ["citta", "città"], ["perche", "perché"], ["perchè", "perché"],
+  ["poichè", "poiché"], ["benchè", "benché"], ["finchè", "finché"], ["affinchè", "affinché"], ["nè", "né"], ["pò", "po'"],
+  ["universita", "università"], ["lunedi", "lunedì"], ["martedi", "martedì"], ["mercoledi", "mercoledì"], ["giovedi", "giovedì"],
+  ["venerdi", "venerdì"], ["caffe", "caffè"], ["percio", "perciò"],
+]);
 
 export function detectErrors(text: string): WritingError[] {
   const out: WritingError[] = [];

@@ -1,0 +1,510 @@
+{
+  "_nota": "Banco para medir el detector: frases como las escribiría un hispanohablante A1–A2, escritas sin mirar las reglas. 'errors' lista TODOS los errores de la frase con su código del catálogo (también los que el detector no busca; OTHER = error sin código en el catálogo). Lo redactó la IA (no un nativo) el 2026-12-14: needs_review.",
+  "items": [
+    {
+      "text": "Ieri sono andato al cinema con mia sorella.",
+      "errors": []
+    },
+    {
+      "text": "Ieri ho andato al cinema con i miei amici.",
+      "errors": [
+        "ERR_AUX_ESSERE"
+      ]
+    },
+    {
+      "text": "Mi piace molto la pizza napoletana.",
+      "errors": []
+    },
+    {
+      "text": "A me mi piace molto il caffè.",
+      "errors": [
+        "ERR_CLITIC_DOUBLING"
+      ]
+    },
+    {
+      "text": "Vivo a Santiago da tre anni.",
+      "errors": []
+    },
+    {
+      "text": "Vivo in Santiago da tre anni.",
+      "errors": [
+        "ERR_PREP_PLACE"
+      ]
+    },
+    {
+      "text": "L'anno prossimo vado in Italia per studiare.",
+      "errors": []
+    },
+    {
+      "text": "L'anno prossimo vado a Italia para studiare.",
+      "errors": [
+        "ERR_PREP_PLACE",
+        "ERR_SUBORDINATE"
+      ]
+    },
+    {
+      "text": "Nel mio quartiere c'è un parco e ci sono due supermercati.",
+      "errors": []
+    },
+    {
+      "text": "Nel mio quartiere ci sono un parco e c'è due supermercati.",
+      "errors": [
+        "ERR_CE_AGREEMENT",
+        "ERR_CE_AGREEMENT"
+      ]
+    },
+    {
+      "text": "Ho conosciuto Lucia all'università.",
+      "errors": []
+    },
+    {
+      "text": "Ho conosciuto a Lucia nella universita.",
+      "errors": [
+        "ERR_PERSONAL_A",
+        "ERR_ARTICLE_ALLOMORPH",
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "Mio padre lavora in banca.",
+      "errors": []
+    },
+    {
+      "text": "Mia madre e mia nonna cucinano insieme.",
+      "errors": []
+    },
+    {
+      "text": "Mia macchina è rossa.",
+      "errors": [
+        "ERR_POSSESSIVE_ARTICLE"
+      ]
+    },
+    {
+      "text": "Ho lasciato le chiavi in mia borsa.",
+      "errors": [
+        "ERR_POSSESSIVE_ARTICLE"
+      ]
+    },
+    {
+      "text": "Il mio fratello si chiama Pablo.",
+      "errors": [
+        "ERR_POSSESSIVE_ARTICLE"
+      ]
+    },
+    {
+      "text": "Mia sorella è più alta di me.",
+      "errors": []
+    },
+    {
+      "text": "Mia sorella è più alta che me.",
+      "errors": [
+        "ERR_COMPARATIVE_DI"
+      ]
+    },
+    {
+      "text": "Ho fame, andiamo a mangiare?",
+      "errors": []
+    },
+    {
+      "text": "Tengo molta fame, andiamo a mangiare?",
+      "errors": [
+        "ERR_TENERE_AVERE"
+      ]
+    },
+    {
+      "text": "Quanti anni hai? Ho venti anni.",
+      "errors": []
+    },
+    {
+      "text": "Quanti anni tieni? Tengo venti anni.",
+      "errors": [
+        "ERR_TENERE_AVERE",
+        "ERR_TENERE_AVERE"
+      ]
+    },
+    {
+      "text": "Stamattina mi sono svegliato alle sette.",
+      "errors": []
+    },
+    {
+      "text": "Stamattina mi ho svegliato alle sette.",
+      "errors": [
+        "ERR_REFLEXIVE_AUX"
+      ]
+    },
+    {
+      "text": "Il film mi è piaciuto tantissimo.",
+      "errors": []
+    },
+    {
+      "text": "Il film mi ha piaciuto tantissimo.",
+      "errors": [
+        "ERR_PP_AUSILIARE"
+      ]
+    },
+    {
+      "text": "Siamo stati a Firenze l'estate scorsa.",
+      "errors": []
+    },
+    {
+      "text": "Abbiamo stato a Firenze l'estate scorsa.",
+      "errors": [
+        "ERR_PP_AUSILIARE"
+      ]
+    },
+    {
+      "text": "Non capisco quello che vuoi dire.",
+      "errors": []
+    },
+    {
+      "text": "Non capisco lo che vuoi dire.",
+      "errors": [
+        "ERR_RELATIVO_CHE"
+      ]
+    },
+    {
+      "text": "Secondo me hai ragione.",
+      "errors": []
+    },
+    {
+      "text": "Secondo io tieni ragione.",
+      "errors": [
+        "ERR_OPINIONE",
+        "ERR_TENERE_AVERE"
+      ]
+    },
+    {
+      "text": "Sono d'accordo con te.",
+      "errors": []
+    },
+    {
+      "text": "Sto di accordo con te.",
+      "errors": [
+        "ERR_OPINIONE"
+      ]
+    },
+    {
+      "text": "Ho comprato qualche libro in centro.",
+      "errors": []
+    },
+    {
+      "text": "Ho comprato qualche libri in centro.",
+      "errors": [
+        "ERR_INDEFINITI"
+      ]
+    },
+    {
+      "text": "Domani andrò dal medico.",
+      "errors": []
+    },
+    {
+      "text": "Domani anderò dal medico.",
+      "errors": [
+        "ERR_FUTURO_RADICE"
+      ]
+    },
+    {
+      "text": "Studio italiano per lavorare in Europa.",
+      "errors": []
+    },
+    {
+      "text": "Penso sempre a te.",
+      "errors": []
+    },
+    {
+      "text": "Penso sempre in te.",
+      "errors": [
+        "ERR_PREP_PENSARE"
+      ]
+    },
+    {
+      "text": "Dipende da te.",
+      "errors": []
+    },
+    {
+      "text": "Dipende di te.",
+      "errors": [
+        "ERR_PREP_FIXED_GOV"
+      ]
+    },
+    {
+      "text": "Lo studente legge il giornale.",
+      "errors": []
+    },
+    {
+      "text": "Il studente legge il giornale.",
+      "errors": [
+        "ERR_ARTICLE_ALLOMORPH"
+      ]
+    },
+    {
+      "text": "Gli zaini sono in macchina.",
+      "errors": []
+    },
+    {
+      "text": "I zaini sono in macchina.",
+      "errors": [
+        "ERR_ARTICLE_ALLOMORPH"
+      ]
+    },
+    {
+      "text": "Perché studi italiano?",
+      "errors": []
+    },
+    {
+      "text": "Perchè studi italiano?",
+      "errors": [
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "Vorrei un po' di acqua, per favore.",
+      "errors": []
+    },
+    {
+      "text": "Vorrei un pò di acqua, per favore.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "La città è più bella di notte.",
+      "errors": []
+    },
+    {
+      "text": "La citta è piu bella di notte.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER",
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "Il lunedì vado in palestra.",
+      "errors": []
+    },
+    {
+      "text": "Il lunedi vado al palestra.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER",
+        "OTHER"
+      ]
+    },
+    {
+      "text": "Il problema è molto difficile.",
+      "errors": []
+    },
+    {
+      "text": "La problema è molto difficile.",
+      "errors": [
+        "ERR_GENDER_DIVERGENCE"
+      ]
+    },
+    {
+      "text": "Il latte è freddo.",
+      "errors": []
+    },
+    {
+      "text": "La latte è fredda.",
+      "errors": [
+        "ERR_GENDER_DIVERGENCE"
+      ]
+    },
+    {
+      "text": "Ho dimenticato il mio ombrello a casa.",
+      "errors": []
+    },
+    {
+      "text": "Mi sono dimenticato il ombrello a casa.",
+      "errors": [
+        "ERR_ARTICLE_ALLOMORPH"
+      ]
+    },
+    {
+      "text": "Ti aspetto alla fermata dell'autobus.",
+      "errors": []
+    },
+    {
+      "text": "Ti aspetto in la fermata del autobus.",
+      "errors": [
+        "ERR_PREP_ARTICLE_CONTRACTION",
+        "ERR_PREP_ARTICLE_CONTRACTION"
+      ]
+    },
+    {
+      "text": "Non mi chiamare dopo le dieci.",
+      "errors": []
+    },
+    {
+      "text": "Non chiamarmi dopo le dieci.",
+      "errors": []
+    },
+    {
+      "text": "Non mi chiami dopo le dieci, per favore.",
+      "errors": []
+    },
+    {
+      "text": "Gliel'ho detto ieri.",
+      "errors": []
+    },
+    {
+      "text": "Le l'ho detto ieri.",
+      "errors": [
+        "ERR_CLITIC_COMBINED"
+      ]
+    },
+    {
+      "text": "Mi manca molto la mia famiglia.",
+      "errors": []
+    },
+    {
+      "text": "Io manco molto la mia famiglia.",
+      "errors": [
+        "ERR_MANCARE"
+      ]
+    },
+    {
+      "text": "Ho una cugina che vive a Berlino.",
+      "errors": []
+    },
+    {
+      "text": "Ho chiamato a Berlino ma non ha risposto nessuno.",
+      "errors": []
+    },
+    {
+      "text": "Ho chiamato a mia madre ieri sera.",
+      "errors": [
+        "ERR_PERSONAL_A"
+      ]
+    },
+    {
+      "text": "Cerco a mio fratello da un'ora.",
+      "errors": [
+        "ERR_PERSONAL_A"
+      ]
+    },
+    {
+      "text": "Ho telefonato a mio fratello.",
+      "errors": []
+    },
+    {
+      "text": "Il cappotto tiene caldo d'inverno.",
+      "errors": []
+    },
+    {
+      "text": "Tieni caldo il bambino, fa freddo.",
+      "errors": []
+    },
+    {
+      "text": "Fa freddo, tengo freddo.",
+      "errors": [
+        "ERR_TENERE_AVERE"
+      ]
+    },
+    {
+      "text": "Sono molto stanco perché ho lavorato tanto.",
+      "errors": []
+    },
+    {
+      "text": "Sono molto stanco perche ho lavorato tanto.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "Sono molto cansato.",
+      "errors": [
+        "ERR_LEXICAL_LEAK"
+      ]
+    },
+    {
+      "text": "Sono imbarazzata: ho sbagliato strada.",
+      "errors": []
+    },
+    {
+      "text": "Il caffè è troppo caldo.",
+      "errors": []
+    },
+    {
+      "text": "Prendo un caffe e una brioche.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER"
+      ]
+    },
+    {
+      "text": "Ci vediamo venerdì sera.",
+      "errors": []
+    },
+    {
+      "text": "Ci vediamo il venerdi in la sera.",
+      "errors": [
+        "ERR_ACCENT_TRANSFER",
+        "ERR_PREP_ARTICLE_CONTRACTION"
+      ]
+    },
+    {
+      "text": "Quando ero piccolo giocavo a calcio.",
+      "errors": []
+    },
+    {
+      "text": "Quando ero piccolo ho giocato a calcio ogni giorno.",
+      "errors": [
+        "OTHER"
+      ]
+    },
+    {
+      "text": "Spero che tu stia bene.",
+      "errors": []
+    },
+    {
+      "text": "Spero che tu stai bene.",
+      "errors": [
+        "ERR_CONGIUNTIVO_OPINION"
+      ]
+    },
+    {
+      "text": "Sono uscita con le mie amiche.",
+      "errors": []
+    },
+    {
+      "text": "Mi piacciono le lingue straniere.",
+      "errors": []
+    },
+    {
+      "text": "Mi piace le lingue straniere.",
+      "errors": [
+        "OTHER"
+      ]
+    },
+    {
+      "text": "Uno zio mio vive a Napoli.",
+      "errors": []
+    },
+    {
+      "text": "Un studente nuovo è arrivato oggi.",
+      "errors": [
+        "ERR_ARTICLE_ALLOMORPH"
+      ]
+    },
+    {
+      "text": "Vengo da Valparaíso, in Cile.",
+      "errors": []
+    },
+    {
+      "text": "Vengo di Valparaíso, a Cile.",
+      "errors": [
+        "ERR_PREP_FIXED_GOV",
+        "ERR_PREP_PLACE"
+      ]
+    },
+    {
+      "text": "Domani andiamo dal dentista con i bambini.",
+      "errors": []
+    },
+    {
+      "text": "Domani anderemo dal dentista.",
+      "errors": [
+        "ERR_FUTURO_RADICE"
+      ]
+    }
+  ]
+}

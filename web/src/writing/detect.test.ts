@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import pairs from "./calque-pairs.json";
 import sentences from "../../public/content/sentences.json";
 import { detectErrors } from "./detect";
+import bank from "./bank.json";
+import explanations from "./explanations.json";
 
 const codes = (t: string) => detectErrors(t).map((e) => e.code);
 
@@ -63,7 +65,7 @@ describe("detectErrors: reglas de A2", () => {
   const malos: [string, string, string][] = [
     ["Ieri mi ho alzato tardi.", "ERR_REFLEXIVE_AUX", "sono"],
     ["Ti hai lavato le mani?", "ERR_REFLEXIVE_AUX", "sei"],
-    ["Ieri ho stato a Roma.", "ERR_PP_AUSILIARE", "sono"],
+    ["Ieri ho stato a Roma.", "ERR_PP_AUSILIARE", "sono stato"],
     ["Non mi ha piaciuto il film.", "ERR_PP_AUSILIARE", "è"],
     ["Non capisco lo che dici.", "ERR_RELATIVO_CHE", "quello che"],
     ["Sono di accordo con te.", "ERR_OPINIONE", "d'accordo"],
@@ -96,10 +98,86 @@ describe("detectErrors: reglas de A2", () => {
     "Non capisco quello che dici.", "Sono d'accordo con te.", "Secondo me è giusto.", "Sono d'accordo, secondo me.",
     "Ho comprato qualche libro.", "C'è stata una crisi: qualche crisi ogni anno.", "Ho qualche amico a Roma.",
     "Domani andrò al mare.", "Verrò da te.", "Potrei venire domani.", "Volerò a Roma domani.", "Viverò a Milano.", "Sarò a casa.",
-    "Ho visto Marco ieri.", "Ho telefonato a Marco ieri.", "Ho chiamato a Roma.", "Vado per mangiare.", "Paradiso e para-medico.",
+    "Ho visto Marco ieri.", "Ho telefonato a Marco ieri.", "Ho chiamato a Roma.", "Ho chiamato a Berlino.", "Telefono a mia madre.", "Vado per mangiare.", "Paradiso e para-medico.",
     "Mi hanno detto che hai comprato i biglietti.",
   ])("no marca italiano correcto: %s", (t) => {
     const hits = detectErrors(t).filter((e) => ["ERR_REFLEXIVE_AUX", "ERR_PP_AUSILIARE", "ERR_RELATIVO_CHE", "ERR_OPINIONE", "ERR_INDEFINITI", "ERR_FUTURO_RADICE", "ERR_SUBORDINATE", "ERR_PERSONAL_A"].includes(e.code));
     expect(hits).toEqual([]);
   });
+});
+
+// Aplicar la sugerencia debe dejar la frase correcta: así se prueba lo que la pantalla muestra, no solo el código.
+const fix = (t: string) => {
+  let out = t;
+  for (const e of [...detectErrors(t)].sort((a, b) => b.start - a.start)) out = out.slice(0, e.start) + e.suggestion + out.slice(e.end);
+  return out;
+};
+
+describe("detectErrors: la sugerencia deja la frase corregida", () => {
+  it.each([
+    ["Mia casa è grande.", "La mia casa è grande."],
+    ["Ha perso tutti suoi soldi.", "Ha perso tutti i suoi soldi."],
+    ["Vado a mia casa.", "Vado alla mia casa."],
+    ["Parlo con miei amici.", "Parlo con i miei amici."],
+    ["Nostre vacanze sono finite.", "Le nostre vacanze sono finite."],
+    ["Ho piaciuto il film.", "Mi è piaciuto il film."],
+    ["Non mi ha piaciuto il film.", "Non mi è piaciuto il film."],
+    ["Mi hanno piaciuti i libri.", "Mi sono piaciuti i libri."],
+    // La concordancia del participio con lo que gusta (piaciuta la cena) no se toca: depende de un sujeto que va después.
+    ["Abbiamo piaciuto il film.", "Ci è piaciuto il film."],
+    ["Abbiamo stato a Roma.", "Siamo stati a Roma."],
+    ["Hanno stato bravi.", "Sono stati bravi."],
+    ["Ho stata malata.", "Sono stata malata."],
+    ["Vedo a mia madre ogni giorno.", "Vedo mia madre ogni giorno."],
+    ["Penso in te.", "Penso a te."],
+    ["Dipende di te.", "Dipende da te."],
+    ["Vengo di Madrid.", "Vengo da Madrid."],
+    ["Sono interessato in questo corso.", "Sono interessato a questo corso."],
+    ["Il studente legge.", "Lo studente legge."],
+    ["Il amore è bello.", "L'amore è bello."],
+    ["I amici arrivano.", "Gli amici arrivano."],
+    ["Ho un zaino.", "Ho uno zaino."],
+    ["È piu bello.", "È più bello."],
+    ["Perchè no?", "Perché no?"],
+    ["Un pò di pane.", "Un po' di pane."],
+    ["Devo pérdere peso.", "Devo perdere peso."],
+    ["Domani parleró.", "Domani parlerò."],
+    ["Tengo fame.", "Ho fame."],
+    ["Tengo molta fame.", "Ho molta fame."],
+    ["Quanti anni tieni?", "Quanti anni hai?"],
+    ["Tengo venti anni.", "Ho venti anni."],
+    ["Il mio fratello si chiama Pablo.", "Mio fratello si chiama Pablo."],
+    ["Sto d'accordo con te.", "Sono d'accordo con te."],
+    ["Stiamo di accordo.", "Siamo d'accordo."],
+    ["Penso sempre in te.", "Penso sempre a te."],
+    ["Studio nella università.", "Studio nell'università."],
+  ] as [string, string][])("%s → %s", (mal, bien) => expect(fix(mal)).toBe(bien));
+
+  it.each([
+    "Tieni caldo il bambino.", "Il cappotto tiene caldo.", "Ho chiamato a Berlino.", "Vado in pensione in agosto.", "Penso in italiano.",
+    "Lo studente legge.", "L'amore è bello.", "Gli amici arrivano.", "Uno zaino nuovo.", "Il signore è qui.", "Lo zero è un numero.",
+    "Più bello di così.", "Perché no?", "Un po' di pane.", "Vengo da Madrid.", "Dipende da te.", "Il pero è un albero.", "Ovviamente la amo.", "Il mio fratello maggiore vive a Roma.", "La mia mamma cucina bene.", "Alla una ci vediamo.", "Vengo da Valparaíso.",
+  ])("no marca: %s", (t) => expect(detectErrors(t)).toEqual([]));
+});
+
+describe("detectErrors: medición sobre un banco aparte (bank.json)", () => {
+  // Multiconjunto: cada aviso del detector cuenta como acierto si la frase tiene un error con ese código aún sin emparejar.
+  const covered = new Set(Object.keys(explanations));
+  let tp = 0, fp = 0, allErrors = 0, coveredErrors = 0;
+  const falsos: string[] = [];
+  for (const { text, errors } of bank.items) {
+    const left = [...errors];
+    for (const c of codes(text)) {
+      const i = left.indexOf(c);
+      if (i >= 0) { tp++; left.splice(i, 1); } else { fp++; falsos.push(`${text} → ${c}`); }
+    }
+    allErrors += errors.length;
+    coveredErrors += errors.filter((c) => covered.has(c)).length;
+  }
+  it("precisión ≥ 95 % (casi nunca marca lo que está bien)", () => {
+    console.info(`[banco] avisos correctos ${tp}, falsos ${fp}; alcance ${tp}/${coveredErrors} de los errores que busca, ${tp}/${allErrors} de todos`);
+    expect(falsos).toEqual([]);
+    expect(tp / (tp + fp)).toBeGreaterThanOrEqual(0.95);
+  });
+  it("alcance ≥ 85 % de los errores de los tipos que dice cubrir", () => expect(tp / coveredErrors).toBeGreaterThanOrEqual(0.85));
 });
