@@ -2023,6 +2023,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "095146a2cf9d",
+    "sha1": "095146a2cf9d4b94099a00511a8223006fe458bd",
+    "text": "Questo pomeriggio potrebbe nevicare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0957b3370b3f",
     "sha1": "0957b3370b3fd6dd8137b94318ad11eb0450eeed",
     "text": "Lì ci sono opere di Michelangelo, Donatello, Ghiberti, Cellini, Giambologna, Ammannati e molti altri scultori.",
@@ -7735,6 +7742,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "25a66ab6edc6",
+    "sha1": "25a66ab6edc6bde001196ee474194713826fca45",
+    "text": "Il tempo non potrebbe essere migliore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "25ba0d77891c",
     "sha1": "25ba0d77891c953d3e41021a68d5611848602593",
     "text": "offerta",
@@ -13209,6 +13223,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "40e17bbafae7",
+    "sha1": "40e17bbafae7895617475513ca048e556bd9a2b5",
+    "text": "Dovrebbe prendersi una vacanza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "40e5ee8d0593",
     "sha1": "40e5ee8d0593baca68e85891cdeb83da131a7976",
     "text": "Dov'è la banca più vicina a casa tua?",
@@ -14045,6 +14066,13 @@
     "id": "455dd6694980",
     "sha1": "455dd6694980729ada2e8daa8bda148c8406a8d7",
     "text": "Tony è un ragazzo educato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "457ce989bace",
+    "sha1": "457ce989bace36670cec65075e9366bb4365e151",
+    "text": "Lei dovrebbe fare i compiti adesso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17220,6 +17248,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "54adb59a2fa9",
+    "sha1": "54adb59a2fa9eba3911918681abea46b0587808d",
+    "text": "Nessun altro uomo potrebbe fare il mio lavoro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "54b1eef15ac0",
     "sha1": "54b1eef15ac0a45a423a067aa2dc82400bcfd6f2",
     "text": "Io ho poco denaro.",
@@ -18973,6 +19008,13 @@
     "id": "5cf9989a1333",
     "sha1": "5cf9989a1333680aeb4772e579ba044c6169d17b",
     "text": "Sono qui da già due anni.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5d051558baab",
+    "sha1": "5d051558baab973d954da8fb965913628873fcce",
+    "text": "Dovrebbe davvero parlare con loro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -25368,6 +25410,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7bc37992ee63",
+    "sha1": "7bc37992ee63655af35dd9f2b6bb5038766ea994",
+    "text": "Senza musica la vita sarebbe un errore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7bc976acc84c",
     "sha1": "7bc976acc84cc5904955fe1bbc7895154d572fd5",
     "text": "Mia madre sta comprando una gonna.",
@@ -26365,6 +26414,13 @@
     "id": "80d0654e164d",
     "sha1": "80d0654e164d63dea0fc90a3b80a664740102115",
     "text": "Rispondere a quella domanda è facile.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "80d1286f23f1",
+    "sha1": "80d1286f23f1e0d025543bd98c8a61985b29803a",
+    "text": "Quale album potrebbe essere?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -28220,6 +28276,13 @@
     "id": "8a22b6f5826e",
     "sha1": "8a22b6f5826e11a2f5299f5c5fd1faa3333ec84f",
     "text": "Non si può andare a casa fino alle due e mezza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8a22f1b48942",
+    "sha1": "8a22f1b48942b2382e33334724a0cb9f369d0257",
+    "text": "Sarebbe troppo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31701,6 +31764,13 @@
     "text": "Piazzale degli Uffizi 6, 50122 Firenze.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "9a8c7de28a6d",
+    "sha1": "9a8c7de28a6ddf7553852e2877c5c8fb47b51dfb",
+    "text": "Cosa sarebbe il mondo senza le donne?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "9a95c67c8277",
@@ -41223,6 +41293,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c8dc3f3a36ca",
+    "sha1": "c8dc3f3a36ca179ab0c4e76009e1348fa63e90ea",
+    "text": "Potrebbe essere divertente, tesoro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c8df13186e0f",
     "sha1": "c8df13186e0f2ae0c967b5bfd122e34c2d6b8abc",
     "text": "Ecco una camicia bianca. Le piace?",
@@ -41359,6 +41436,13 @@
     "id": "c955f207b5ac",
     "sha1": "c955f207b5ac29b9270189c088db19a556fa74dd",
     "text": "Io non parlo irlandese.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c95c059e6b29",
+    "sha1": "c95c059e6b2985d3d0412df28d639bc65dc4f013",
+    "text": "L'elenco potrebbe continuare all'infinito.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -42000,6 +42084,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ccbe74650c8b",
+    "sha1": "ccbe74650c8b1292e345df7a630b1b4109daadd1",
+    "text": "Potrebbe inviarlo a questo indirizzo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ccd3e7da7f5b",
     "sha1": "ccd3e7da7f5b42ac93e1c33c36d26c60724e57bd",
     "text": "Abbiamo un visitatore questo pomeriggio.",
@@ -42080,6 +42171,13 @@
     "id": "cd1df19f8d0a",
     "sha1": "cd1df19f8d0a1cd92f0f5dbcd9e11bca8b200b13",
     "text": "Con quale opinione sei d'accordo? Con quale no? Perché?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cd1ec0a701b9",
+    "sha1": "cd1ec0a701b979d8e8404acf38914f8af6e078f5",
+    "text": "Non bere troppo caffè, potrebbe farti male.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -47925,6 +48023,13 @@
     "id": "ea6e73f97f81",
     "sha1": "ea6e73f97f817cd90f62d789e9c25d46bbcabda1",
     "text": "banconota",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ea989ac24262",
+    "sha1": "ea989ac24262b2fdf07fde86a31bea0d79adb919",
+    "text": "Potrebbe farmi un favore?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

@@ -202,7 +202,7 @@
     "ERR_FUTURO_RADICE": {
       "capsule": true,
       "reason": null,
-      "usable": 57
+      "usable": 72
     },
     "ERR_GENERE_ES": {
       "capsule": true,
@@ -652,17 +652,17 @@
   },
   "levels": {
     "A1": 3441,
-    "A2": 1957,
+    "A2": 1972,
     "B1": 156,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5535,
+    "llm-audit": 5550,
     "me": 26
   },
-  "sentences_used": 4885,
+  "sentences_used": 4900,
   "translation_kind": {
-    "direct": 2562,
-    "llm": 2323
+    "direct": 2572,
+    "llm": 2328
   }
 }

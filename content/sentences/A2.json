@@ -4289,6 +4289,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "riccioberto",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "No tomes demasiado café, te podría hacer daño.",
+    "es_author": "IA (Claude)",
+    "id": "s_1005899",
+    "it": "Non bere troppo caffè, potrebbe farti male.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1005899",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -5563,6 +5586,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "dnnywld",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Sería demasiado.",
+    "es_author": "saverius",
+    "es_source_id": "10802566",
+    "id": "s_10802520",
+    "it": "Sarebbe troppo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10802520",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Eldad",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -5998,6 +6043,30 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Podría hacerme un favor?",
+    "es_author": "Shishir",
+    "es_source_id": "981362",
+    "id": "s_1099793",
+    "it": "Potrebbe farmi un favore?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1099793",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "riccioberto",
@@ -7923,6 +7992,28 @@
     "source_id": "11799949",
     "tag_rules": {
       "ERR_PARTICIPIO_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Nuel",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Podría ser divertido, cariño.",
+    "es_author": "saverius",
+    "es_source_id": "11816494",
+    "id": "s_11814774",
+    "it": "Potrebbe essere divertente, tesoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11814774",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -12311,6 +12402,28 @@
   },
   {
     "author": "unforgiven95",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "El tiempo no podría estar mejor.",
+    "es_author": "marcelostockle",
+    "es_source_id": "2311911",
+    "id": "s_14042031",
+    "it": "Il tempo non potrebbe essere migliore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14042031",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "unforgiven95",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -15431,6 +15544,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "al_ex_an_der",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "La lista podría seguir hasta el infinito.",
+    "es_author": "IA (Claude)",
+    "id": "s_1765949",
+    "it": "L'elenco potrebbe continuare all'infinito.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1765949",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Viscio",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -16063,6 +16199,28 @@
     "source_id": "1868941",
     "tag_rules": {
       "ERR_SI_IMPERSONALE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Qué álbum podría ser?",
+    "es_author": "Shishir",
+    "es_source_id": "1869752",
+    "id": "s_1869309",
+    "it": "Quale album potrebbe essere?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1869309",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -19206,6 +19364,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Ella debería hacer la tarea ahora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2463592",
+    "it": "Lei dovrebbe fare i compiti adesso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2463592",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -19337,6 +19518,28 @@
     "source_id": "2486527",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "makija",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Sin música la vida sería un error.",
+    "es_author": "BlueDecember",
+    "es_source_id": "1467198",
+    "id": "s_2510609",
+    "it": "Senza musica la vita sarebbe un errore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2510609",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -25625,6 +25828,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Debería tomarse unas vacaciones.",
+    "es_author": "IA (Claude)",
+    "id": "s_3677887",
+    "it": "Dovrebbe prendersi una vacanza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3677887",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -29248,6 +29475,30 @@
   },
   {
     "author": "shoras",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Esta tarde podría nevar.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2916862",
+    "id": "s_409350",
+    "it": "Questo pomeriggio potrebbe nevicare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "409350",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "shoras",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -29349,6 +29600,28 @@
     "source_id": "409588",
     "tag_rules": {
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Qué sería del mundo sin las mujeres?",
+    "es_author": "Shishir",
+    "es_source_id": "2866",
+    "id": "s_409608",
+    "it": "Cosa sarebbe il mondo senza le donne?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "409608",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -37208,6 +37481,50 @@
     "translation_kind": "llm"
   },
   {
+    "author": "rado",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Ningún otro hombre podría hacer mi trabajo.",
+    "es_author": "Shishir",
+    "es_source_id": "529597",
+    "id": "s_639108",
+    "it": "Nessun altro uomo potrebbe fare il mio lavoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "639108",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "De veras debería hablar con ellos.",
+    "es_author": "saverius",
+    "es_source_id": "10802639",
+    "id": "s_6397684",
+    "it": "Dovrebbe davvero parlare con loro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6397684",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -44186,6 +44503,29 @@
       "ERR_IMPERATIVO_NEG": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Podría enviarlo a esta dirección?",
+    "es_author": "IA (Claude)",
+    "id": "s_997539",
+    "it": "Potrebbe inviarlo a questo indirizzo?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "997539",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

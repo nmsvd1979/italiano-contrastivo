@@ -4001,6 +4001,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "L'elenco potrebbe continuare all'infinito.",
+    "wrong": "L'elenco potrebbe continuare a l'infinito."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "C'è pochissima acqua nel tuo caffè.",
     "wrong": "C'è pochissima acqua in il tuo caffè."
   },
@@ -5253,6 +5258,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Non siamo venuti.",
     "wrong": "Non abbiamo venuti."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Nessun altro uomo potrebbe fare il mio lavoro.",
+    "wrong": "Nessun altro uomo potrebbe fare mio lavoro."
   },
   {
     "code": "ERR_PREP_PLACE",

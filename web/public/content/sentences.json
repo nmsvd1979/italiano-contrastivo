@@ -41149,6 +41149,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "cd1ec0a701b9",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "No tomes demasiado café, te podría hacer daño.",
+    "es_author": "IA (Claude)",
+    "id": "s_1005899",
+    "it": "Non bere troppo caffè, potrebbe farti male.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1005899",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "2521ca2f2a53",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -41787,6 +41799,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8a22f1b48942",
+    "author": "dnnywld",
+    "cefr_estimate": "A2",
+    "es": "Sería demasiado.",
+    "es_author": "saverius",
+    "es_source_id": "10802566",
+    "id": "s_10802520",
+    "it": "Sarebbe troppo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10802520",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "b1a3762ca885",
     "author": "Eldad",
     "cefr_estimate": "A2",
@@ -42016,6 +42041,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1098236",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "ea989ac24262",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "¿Podría hacerme un favor?",
+    "es_author": "Shishir",
+    "es_source_id": "981362",
+    "id": "s_1099793",
+    "it": "Potrebbe farmi un favore?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1099793",
+    "translation_kind": "direct"
   },
   {
     "audio": "66bc4408c598",
@@ -42958,6 +42996,19 @@
     "it": "Ha bevuto dieci bottiglie di birra.",
     "license": "CC BY 2.0 FR",
     "source_id": "11799949",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "c8dc3f3a36ca",
+    "author": "Nuel",
+    "cefr_estimate": "A2",
+    "es": "Podría ser divertido, cariño.",
+    "es_author": "saverius",
+    "es_source_id": "11816494",
+    "id": "s_11814774",
+    "it": "Potrebbe essere divertente, tesoro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11814774",
     "translation_kind": "direct"
   },
   {
@@ -45086,6 +45137,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "25a66ab6edc6",
+    "author": "unforgiven95",
+    "cefr_estimate": "A2",
+    "es": "El tiempo no podría estar mejor.",
+    "es_author": "marcelostockle",
+    "es_source_id": "2311911",
+    "id": "s_14042031",
+    "it": "Il tempo non potrebbe essere migliore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14042031",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "01a203d1b60e",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
@@ -46716,6 +46780,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c95c059e6b29",
+    "author": "al_ex_an_der",
+    "cefr_estimate": "A2",
+    "es": "La lista podría seguir hasta el infinito.",
+    "es_author": "IA (Claude)",
+    "id": "s_1765949",
+    "it": "L'elenco potrebbe continuare all'infinito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1765949",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "08f75214d74e",
     "author": "Viscio",
     "cefr_estimate": "A2",
@@ -47009,6 +47085,19 @@
     "it": "Dove si può firmare?",
     "license": "CC BY 2.0 FR",
     "source_id": "1868941",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "80d1286f23f1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Qué álbum podría ser?",
+    "es_author": "Shishir",
+    "es_source_id": "1869752",
+    "id": "s_1869309",
+    "it": "Quale album potrebbe essere?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1869309",
     "translation_kind": "direct"
   },
   {
@@ -48627,6 +48716,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "457ce989bace",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella debería hacer la tarea ahora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2463592",
+    "it": "Lei dovrebbe fare i compiti adesso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2463592",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "beb8f1cf21f7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -48700,6 +48801,19 @@
     "it": "Ho letto i suoi diari.",
     "license": "CC BY 2.0 FR",
     "source_id": "2486527",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "7bc37992ee63",
+    "author": "makija",
+    "cefr_estimate": "A2",
+    "es": "Sin música la vida sería un error.",
+    "es_author": "BlueDecember",
+    "es_source_id": "1467198",
+    "id": "s_2510609",
+    "it": "Senza musica la vita sarebbe un errore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2510609",
     "translation_kind": "direct"
   },
   {
@@ -51735,6 +51849,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "40e17bbafae7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Debería tomarse unas vacaciones.",
+    "es_author": "IA (Claude)",
+    "id": "s_3677887",
+    "it": "Dovrebbe prendersi una vacanza.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3677887",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7dcf5ab0c0f7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -53301,6 +53427,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "095146a2cf9d",
+    "author": "shoras",
+    "cefr_estimate": "A2",
+    "es": "Esta tarde podría nevar.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2916862",
+    "id": "s_409350",
+    "it": "Questo pomeriggio potrebbe nevicare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "409350",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "c3eabf08b467",
     "author": "shoras",
     "cefr_estimate": "A2",
@@ -53335,6 +53474,19 @@
     "it": "Suo padre è un bravissimo pianista.",
     "license": "CC BY 2.0 FR",
     "source_id": "409588",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "9a8c7de28a6d",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "¿Qué sería del mundo sin las mujeres?",
+    "es_author": "Shishir",
+    "es_source_id": "2866",
+    "id": "s_409608",
+    "it": "Cosa sarebbe il mondo senza le donne?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "409608",
     "translation_kind": "direct"
   },
   {
@@ -57246,6 +57398,32 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "54adb59a2fa9",
+    "author": "rado",
+    "cefr_estimate": "A2",
+    "es": "Ningún otro hombre podría hacer mi trabajo.",
+    "es_author": "Shishir",
+    "es_source_id": "529597",
+    "id": "s_639108",
+    "it": "Nessun altro uomo potrebbe fare il mio lavoro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "639108",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "5d051558baab",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "De veras debería hablar con ellos.",
+    "es_author": "saverius",
+    "es_source_id": "10802639",
+    "id": "s_6397684",
+    "it": "Dovrebbe davvero parlare con loro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6397684",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "71796c4912e2",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -60789,6 +60967,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "995804",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "ccbe74650c8b",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "¿Podría enviarlo a esta dirección?",
+    "es_author": "IA (Claude)",
+    "id": "s_997539",
+    "it": "Potrebbe inviarlo a questo indirizzo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "997539",
+    "translation_kind": "llm"
   },
   {
     "audio": "5baac8a6feb0",

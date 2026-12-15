@@ -12120,58 +12120,58 @@
       },
       {
         "answers": [
-          "Andrai"
+          "Sarebbe"
         ],
-        "hint_es": "¿Irás con Tom?",
-        "id": "it_cloze_s_375634_ERR_FUTURO_RADICE",
+        "hint_es": "Sería demasiado.",
+        "id": "it_cloze_s_10802520_ERR_FUTURO_RADICE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_10802520",
+        "target_error_codes": [
+          "ERR_FUTURO_RADICE"
+        ],
+        "text": "___ troppo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Andrai",
+          "con",
+          "Tom?"
+        ],
+        "id": "it_reorder_s_375634_ERR_FUTURO_RADICE",
+        "prompt_es": "Ordena las palabras: «¿Irás con Tom?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_375634",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
-        "text": "___ con Tom?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "Sarà",
-          "qui",
-          "presto."
-        ],
-        "id": "it_reorder_s_1020342_ERR_FUTURO_RADICE",
-        "prompt_es": "Ordena las palabras: «Él estará pronto aquí.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1020342",
-        "target_error_codes": [
-          "ERR_FUTURO_RADICE"
-        ],
         "tokens": [
-          "qui",
-          "presto.",
-          "Sarà"
+          "con",
+          "Andrai",
+          "Tom?"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_3306542_ERR_FUTURO_RADICE",
+        "id": "it_choice_s_1020342_ERR_FUTURO_RADICE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_FUTURO_RADICE",
-            "text": "Non averà freddo."
+            "text": "Esserà qui presto."
           },
           {
             "correct": true,
-            "text": "Non avrà freddo."
+            "text": "Sarà qui presto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3306542",
+        "sentence_id": "s_1020342",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
@@ -12179,37 +12179,37 @@
       },
       {
         "answers": [
-          "Andrai"
+          "avrà"
         ],
-        "hint_es": "¿Irás en tren?",
-        "id": "it_cloze_s_399671_ERR_FUTURO_RADICE",
+        "hint_es": "No tendrá frío.",
+        "id": "it_cloze_s_3306542_ERR_FUTURO_RADICE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3306542",
+        "target_error_codes": [
+          "ERR_FUTURO_RADICE"
+        ],
+        "text": "Non ___ freddo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Andrai",
+          "in",
+          "treno?"
+        ],
+        "id": "it_reorder_s_399671_ERR_FUTURO_RADICE",
+        "prompt_es": "Ordena las palabras: «¿Irás en tren?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_399671",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
-        "text": "___ in treno?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "Marie",
-          "avrà",
-          "fame."
-        ],
-        "id": "it_reorder_s_4237589_ERR_FUTURO_RADICE",
-        "prompt_es": "Ordena las palabras: «Marie tendrá hambre.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4237589",
-        "target_error_codes": [
-          "ERR_FUTURO_RADICE"
-        ],
         "tokens": [
-          "avrà",
-          "Marie",
-          "fame."
+          "in",
+          "treno?",
+          "Andrai"
         ],
         "type": "reorder"
       }
