@@ -47,6 +47,9 @@ export const RULE_TEXT: Record<string, string> = {
 export const sieveText = (w: { sieve?: Sieve; rule?: string }): string =>
   w.sieve === "regular" ? `${SIEVE_LABEL.regular}${w.rule ? `: ${RULE_TEXT[w.rule] ?? w.rule}` : ""}` : w.sieve ? SIEVE_LABEL[w.sieve] : "";
 
-/** Tipo léxico de la tarjeta: calibra FSRS (parecidas = intervalos largos; falso amigo = cortos). */
-export const lexicalTypeOf = (w: { sieve?: Sieve; ff?: boolean }): "cognate" | "neutral" | "false_friend" =>
-  w.ff ? "false_friend" : w.sieve === "transparente" || w.sieve === "regular" ? "cognate" : "neutral";
+/**
+ * Tipo léxico de la tarjeta: calibra FSRS (parecidas = intervalos largos; falso amigo = cortos). Solo cuenta como cognado la palabra
+ * transparente y del mismo género: la de cambio regular («notte», «chiave») y la de otro género («il latte») se escriben mal fácilmente.
+ */
+export const lexicalTypeOf = (w: { sieve?: Sieve; ff?: boolean; gdiv?: boolean }): "cognate" | "neutral" | "false_friend" =>
+  w.ff ? "false_friend" : w.sieve === "transparente" && !w.gdiv ? "cognate" : "neutral";

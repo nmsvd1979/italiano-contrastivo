@@ -35,6 +35,14 @@ describe("review: calibración de la primera repetición", () => {
     expect(cg.stability).toBeCloseTo(neutral.stability * 1.8, 5);
     expect(cg.difficulty).toBeCloseTo(Math.max(1, neutral.difficulty - 1.5), 5);
   });
+  it("cognado mal escrito la primera vez: sin ventaja y pasa a neutral", () => {
+    const n = review(newCard(subject("lx_n"), "neutral", NOW), 1, NOW).card;
+    const c = review(newCard(subject("lx_c"), "cognate", NOW), 1, NOW).card;
+    expect(c.fsrs.stability).toBeCloseTo(n.fsrs.stability, 5);
+    expect(c.fsrs.difficulty).toBeCloseTo(n.fsrs.difficulty, 5);
+    expect(c.lexical_type).toBe("neutral");
+    expect(c.calibration).toEqual({ delta_d: 0, gamma_s: 1 });
+  });
   it("la tarjeta resultante y el log son datos válidos", () => {
     const r = review(newCard(subject("lx_a"), "false_friend", NOW), 3, NOW, { origin: "capsule", capsuleId: "cap_x" });
     expect(r.log).toEqual({ card_id: "lexeme:lx_a", rating: 3, reviewed_at: NOW.toISOString(), origin: "capsule", capsule_id: "cap_x" });

@@ -33,12 +33,19 @@ export type ReviewOptions = { origin?: ReviewLog["origin"]; capsuleId?: string }
 /**
  * Aplica ts-fsrs y luego la calibración léxica: en la primera repetición suma ΔD a la dificultad (1–10) y multiplica la
  * estabilidad por γs; un lapso de falso amigo vuelve a multiplicar la estabilidad por γs.
+ * La ventaja del cognado (intervalos más largos) es una hipótesis de diseño sin medir: solo se aplica si la primera
+ * producción fue correcta. Si fallas, la tarjeta pasa a neutral: parecerse al español no basta para saber escribirla.
  */
 export function review(card: Card, rating: 1 | 2 | 3 | 4, now: Date, opts: ReviewOptions = {}): { card: Card; log: ReviewLog } {
   const { card: next } = scheduler.next({ ...card.fsrs, state: card.fsrs.state as State }, now, rating as Grade);
   let { stability, difficulty } = next;
   let recalibrated = false;
-  if (card.fsrs.reps === 0) {
+  let calibration = card.calibration;
+  let lexicalType = card.lexical_type;
+  if (card.fsrs.reps === 0 && card.lexical_type === "cognate" && rating < 3) {
+    calibration = { ...calibrationFor("neutral") };
+    lexicalType = "neutral";
+  } else if (card.fsrs.reps === 0) {
     difficulty = Math.min(10, Math.max(1, difficulty + card.calibration.delta_d));
     stability *= card.calibration.gamma_s;
     recalibrated = true;
@@ -54,6 +61,8 @@ export function review(card: Card, rating: 1 | 2 | 3 | 4, now: Date, opts: Revie
   }
   const updated: Card = {
     ...card,
+    lexical_type: lexicalType,
+    calibration,
     fsrs: {
       due: due.toISOString(), stability, difficulty, scheduled_days: scheduledDays, reps: next.reps, lapses: next.lapses,
       learning_steps: next.learning_steps, state: next.state, last_review: (next.last_review ?? now).toISOString(),

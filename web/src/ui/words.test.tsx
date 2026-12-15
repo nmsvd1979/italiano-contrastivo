@@ -119,7 +119,8 @@ describe("tamices: parentesco con el español", () => {
   it("calibra el repaso: parecidas = cognado (intervalos largos), opacas = neutral, falsos amigos = falso amigo", async () => {
     const { lexicalTypeOf } = await import("../state/words");
     expect(lexicalTypeOf({ sieve: "transparente" })).toBe("cognate");
-    expect(lexicalTypeOf({ sieve: "regular" })).toBe("cognate");
+    expect(lexicalTypeOf({ sieve: "regular" })).toBe("neutral");
+    expect(lexicalTypeOf({ sieve: "transparente", gdiv: true })).toBe("neutral");
     expect(lexicalTypeOf({ sieve: "opaca" })).toBe("neutral");
     expect(lexicalTypeOf({ sieve: "opaca", ff: true })).toBe("false_friend");
     expect(lexicalTypeOf({})).toBe("neutral");
@@ -132,7 +133,9 @@ describe("tamices: parentesco con el español", () => {
     await addWordCards(store, unit, new Date());
     const types = new Map((await store.allCards()).map((c) => [c.id, c.lexical_type]));
     expect(types.get("lexeme:w:burro")).toBe("false_friend");
-    expect(types.get("lexeme:w:latte")).toBe("cognate" /* parecida a «leche» por cambio regular */);
+    expect(types.get("lexeme:w:latte")).toBe("neutral" /* parecida a «leche», pero de otro género: sin ventaja de cognado */);
+    const cognate = unit.words!.find((w) => w.sieve === "transparente" && !w.gdiv && !w.ff);
+    if (cognate) expect(types.get(`lexeme:w:${cognate.form}`)).toBe("cognate");
   });
 });
 
