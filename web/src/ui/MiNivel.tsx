@@ -1,0 +1,63 @@
+import { useEffect, useState } from "react";
+import { localDate, type LevelRecord, type Store } from "../state/store";
+
+const LEVELS = ["—", "A1", "A2", "B1", "B2"] as const;
+const SKILLS = [["escucha", "Escucha"], ["lectura", "Lectura"], ["gramatica", "Gramática y vocabulario"]] as const;
+
+/** Resultados de nivel: los exámenes oficiales que anotas tú (fuera de la app) y los resúmenes del diagnóstico. Más reciente primero. */
+export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date }) {
+  const [records, setRecords] = useState<LevelRecord[] | null>(null);
+  const [examen, setExamen] = useState("CILS A2");
+  const [date, setDate] = useState(localDate(now));
+  const [skills, setSkills] = useState<Record<string, string>>({});
+  const [saved, setSaved] = useState(false);
+
+  const load = () => store.allLevels().then((all) => setRecords([...all].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))));
+  useEffect(() => { void load(); }, [store]);
+
+  const save = async () => {
+    const given = Object.fromEntries(Object.entries(skills).filter(([, v]) => v && v !== "—"));
+    if (!Object.keys(given).length || !examen.trim()) return;
+    await store.putLevel({ id: `oficial-${date}-${Date.now()}`, date, kind: "oficial", examen: examen.trim(), skills: given });
+    setSkills({});
+    setSaved(true);
+    void load();
+  };
+
+  return (
+    <section aria-label="Mi nivel">
+      <h2>Mi nivel</h2>
+      <p className="muted">Anota aquí el resultado de un examen oficial (lo haces fuera de la app). El diagnóstico guarda su propio resumen.</p>
+
+      <div className="card" style={{ marginBottom: 12 }}>
+        <label style={{ display: "block", marginBottom: 8 }}>Examen
+          <input value={examen} onChange={(e) => setExamen(e.target.value)} style={{ display: "block", width: "100%", minHeight: 44 }} />
+        </label>
+        <label style={{ display: "block", marginBottom: 8 }}>Fecha
+          <input type="date" value={date} onChange={(e) => setDate(e.target.value)} style={{ display: "block", width: "100%", minHeight: 44 }} />
+        </label>
+        {SKILLS.map(([key, label]) => (
+          <label key={key} style={{ display: "block", marginBottom: 8 }}>{label}
+            <select aria-label={label} value={skills[key] ?? "—"} onChange={(e) => setSkills({ ...skills, [key]: e.target.value })} style={{ display: "block", width: "100%", minHeight: 44 }}>
+              {LEVELS.map((l) => <option key={l} value={l}>{l === "—" ? "Sin anotar" : l}</option>)}
+            </select>
+          </label>
+        ))}
+        <button type="button" className="primary block" onClick={() => void save()}>Guardar resultado</button>
+        {saved && <p className="muted" role="status">Guardado.</p>}
+      </div>
+
+      {records === null ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
+        <ul>
+          {records.map((r) => (
+            <li key={r.id}>
+              <strong>{r.date}</strong> · {r.kind === "oficial"
+                ? `${r.examen ?? "Examen"}: ${Object.entries(r.skills ?? {}).map(([k, v]) => `${SKILLS.find(([s]) => s === k)?.[1] ?? k} ${v}`).join(" · ")}`
+                : `Diagnóstico: ${r.modules?.sabe ?? 0} módulos sabidos, ${r.modules?.a_medias ?? 0} a medias, ${r.modules?.por_estudiar ?? 0} por estudiar`}
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}

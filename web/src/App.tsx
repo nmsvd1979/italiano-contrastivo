@@ -39,6 +39,7 @@ import { weakSpots } from "./state/weak";
 import { paceSummary } from "./state/pace";
 import { PracticeScreen } from "./ui/PracticeScreen";
 import { ProgressScreen } from "./ui/ProgressScreen";
+import { MiNivel } from "./ui/MiNivel";
 import { DictationTestScreen } from "./ui/DictationTestScreen";
 import { LibraryScreen } from "./ui/LibraryScreen";
 import { ModuleScreen } from "./ui/ModuleScreen";
@@ -104,7 +105,7 @@ function Progress({ pack, store }: Ready) {
   const today = localDate(new Date());
   const modules = moduleViews(pack.course, data.units).modules;
   const current = modules.find((m) => m.state !== "completed")?.module.level ?? "A1";   // el nivel que estás cursando: el del primer módulo sin completar
-  return <ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} />;
+  return <><ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} /><MiNivel store={store} /></>;
 }
 
 function useViews(ready: Ready, hash: string) {

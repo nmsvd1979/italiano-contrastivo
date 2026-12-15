@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import type { ContentPack, CourseModule, Unit } from "../content/load";
 import { classifyModule, diagnosticItems, DIAG_PER_UNIT, moduleUnits, shouldStopDiagnostic, unitDiagnosticItems, unitsToMaster, type DiagClass } from "../state/diagnostico";
 import { placeUnits } from "../state/progress";
-import type { Store } from "../state/store";
+import { localDate, type Store } from "../state/store";
 import { fromItems, ItemRunner } from "./ItemRunner";
 
 type Block = { kind: "modulo"; module: CourseModule } | { kind: "unidad"; module: CourseModule; unit: Unit };
@@ -30,6 +30,9 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   const keep = (units: Unit[]) => (units.length ? placeUnits(store, units, new Date()) : Promise.resolve());
 
   const finish = async (m: Unit[], cls: Result["classes"], stopped: boolean) => {
+    const now = new Date();
+    const count = (k: DiagClass) => cls.filter((c) => c.klass === k).length;
+    void store.putLevel({ id: `diagnostico-${now.toISOString()}`, date: localDate(now), kind: "diagnostico", modules: { sabe: count("sabe"), a_medias: count("a_medias"), por_estudiar: count("por_estudiar") } });
     const done = new Set(m.map((u) => u.id));
     const start = pack.course.units.find((u) => !done.has(u.id) && !u.level.endsWith("+"));
     setResult({ mastered: m, start, classes: cls, stopped });
