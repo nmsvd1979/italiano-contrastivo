@@ -8,16 +8,6 @@ export const stepsFor = (unit?: Unit): StepId[] => (unit ? STEPS.filter((s) => (
 export const STEP_LABEL: Record<StepId, string> = {
   descubre: "Descubre", palabras: "Palabras", lectura: "Lectura", capsula: "Cápsula", practica: "Práctica", escucha: "Escucha", practica2: "Práctica 2", prueba: "Prueba de la unidad",
 };
-export const STEP_PURPOSE: Record<StepId, string> = {
-  descubre: "Bloque de lectura: ejemplos reales con el punto clave resaltado, significado y huecos solo donde el italiano difiere.",
-  palabras: "Las palabras del tema, con significado y audio: míralas, escúchalas y tápalas para comprobar que las recuerdas.",
-  lectura: "Un texto real de un libro abierto: léelo con audio y traducción, y responde preguntas.",
-  capsula: "Gimnasio sintáctico: una explicación corta y práctica guiada de un solo punto.",
-  practica: "Ejercicios variados; lo que falles vuelve una vez más.",
-  escucha: "Bloque de sonidos y voz: escribe lo que oyes y repite frases en voz alta.",
-  practica2: "Segunda tanda de ejercicios, con otras frases y otros tipos, para fijar lo aprendido.",
-  prueba: "Frases que no viste en la práctica. Con 80 % o más, completas la unidad.",
-};
 export const PASS_RATIO = 0.8;
 
 export const emptyProgress = (unitId: string): UnitProgress => ({ unitId, done: {}, testBest: null, completed: false });

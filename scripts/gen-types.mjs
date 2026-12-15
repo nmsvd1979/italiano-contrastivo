@@ -1,4 +1,4 @@
-// Genera tipos TS desde schemas/*.schema.json → web/src/generated/types.d.ts. No editar a mano la salida.
+// Genera tipos TS desde schemas/*.schema.json → un archivo por esquema en web/src/generated/*.d.ts. No editar a mano la salida.
 import { mkdirSync, writeFileSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";

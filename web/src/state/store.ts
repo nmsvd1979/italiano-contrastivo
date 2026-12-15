@@ -74,7 +74,11 @@ function open(name: string): Promise<IDBDatabase> {
         if (!req.result.objectStoreNames.contains(store)) req.result.createObjectStore(store, keyPath ? { keyPath } : { autoIncrement: true });
       }
     };
-    req.onsuccess = () => resolve(req.result);
+    req.onsuccess = () => {
+      // Si otra pestaña con una versión nueva de la app pide actualizar la base, esta cierra su conexión en vez de bloquearla.
+      req.result.onversionchange = () => req.result.close();
+      resolve(req.result);
+    };
     req.onerror = () => reject(new StoreUnavailableError());
     req.onblocked = () => reject(new StoreUnavailableError());
   });

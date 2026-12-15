@@ -1,4 +1,5 @@
-import type { Seg } from "../ui/kit/diff";
+/** Un tramo de texto marcado como cambiado o no (lo usan la alineación y el resaltado de diferencias en la interfaz). */
+export type Seg = { text: string; changed: boolean };
 
 /**
  * Compara dos textos palabra por palabra EN ORDEN (subsecuencia común más larga). A diferencia de `diffWords` (bolsa de palabras),

@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { ContentError, loadContent } from "./load";
+import { ContentError, loadContent, validatePack } from "./load";
 
 const dir = join(__dirname, "../../public/content");
 const read = (name: string) => readFileSync(join(dir, name), "utf8");
@@ -18,6 +18,7 @@ function serve(overrides: Record<string, unknown> = {}) {
 describe("loadContent", () => {
   it("carga el paquete real y todo valida", async () => {
     const pack = await loadContent(serve(), "/");
+    expect(() => validatePack(pack)).not.toThrow();   // el paquete publicado cumple el esquema (la app ya no lo valida al abrir)
     expect(pack.capsules.length).toBeGreaterThan(0);
     expect(pack.capsules[0].retrieval.length).toBeGreaterThanOrEqual(4);
     expect(Object.keys(pack.itemsByCode).length).toBe(pack.capsules.length);
@@ -28,7 +29,7 @@ describe("loadContent", () => {
   it("lanza ContentError en español si una cápsula tiene 3 ítems de recuperación", async () => {
     const caps = JSON.parse(read("capsules.json"));
     caps[0].retrieval = caps[0].retrieval.slice(0, 3);
-    const err = await loadContent(serve({ "capsules.json": caps }), "/").catch((e) => e);
+    const err = await loadContent(serve({ "capsules.json": caps }), "/").then(validatePack).catch((e) => e);
     expect(err).toBeInstanceOf(ContentError);
     expect(err.message).toMatch(/cápsula/i);
     expect(err.message).toContain(caps[0].id);
@@ -55,7 +56,7 @@ describe("loadContent", () => {
     const items = JSON.parse(read("items_A1.json"));
     const code = Object.keys(items)[0];
     items[code][0].options = [];
-    await expect(loadContent(serve({ "items_A1.json": items }), "/")).rejects.toBeInstanceOf(ContentError);
+    await expect(loadContent(serve({ "items_A1.json": items }), "/").then(validatePack)).rejects.toBeInstanceOf(ContentError);
   });
 
   it("lanza ContentError si un archivo no se puede descargar", async () => {

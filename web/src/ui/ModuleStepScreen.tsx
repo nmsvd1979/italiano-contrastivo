@@ -231,5 +231,4 @@ export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: 
   return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} hideTranslation listenOnly={!!reading.listen && !reading.exam} onFinish={() => { void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} /></main>;
 }
 
-export const moduleStepTitle = (s: ModuleStepId) => MODULE_STEP_LABEL[s];
 export type { CourseModule };

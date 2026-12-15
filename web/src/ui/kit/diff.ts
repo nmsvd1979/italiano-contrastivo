@@ -1,5 +1,6 @@
 /** Resalta lo que cambia: devuelve las palabras de la respuesta correcta marcando las que no aparecen en lo que escribió el usuario. */
-export type Seg = { text: string; changed: boolean };
+import type { Seg } from "../../state/align";
+export type { Seg };
 
 const strip = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}']/gu, "");
 

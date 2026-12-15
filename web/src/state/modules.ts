@@ -14,17 +14,8 @@ import { reserveChoiceItems, reserveItems, rotate, testItems } from "./steps";
  * en el mismo almacén de unidades con el id `mod:<id>` (como `hito:A1`).
  */
 export type ModuleStepId = "entrada" | "textos" | "salida" | "fluidez" | "cierre";
-export const MODULE_STEPS: ModuleStepId[] = ["entrada", "textos", "salida", "fluidez", "cierre"];
 export type ModuleNext = ModuleStepId | "capsulas";
 export const MODULE_STEP_LABEL: Record<ModuleNext, string> = { entrada: "Entrada", capsulas: "Cápsulas", textos: "Textos reales", salida: "Salida", fluidez: "Fluidez", cierre: "Cierre" };
-export const MODULE_STEP_PURPOSE: Record<ModuleNext, string> = {
-  entrada: "Un diálogo o texto real de la situación: léelo, escúchalo y entiende la idea antes de estudiar los detalles.",
-  capsulas: "Las unidades del módulo, una por una: cada cápsula trabaja un punto y trae su práctica y su prueba.",
-  textos: "Documentos de la vida real (carteles, menús, horarios…) y una escucha sin texto: se leen o se oyen sin traducción y se responden.",
-  salida: "Usa lo aprendido: juego de roles, tarea oral y un mensaje escrito tuyo. Aquí se pasa de reconocer a producir.",
-  fluidez: "Relee y reescucha lo que ya conoces, cada vez más rápido y con menos apoyo.",
-  cierre: "Marca lo que ya sabes hacer y haz la prueba mezclada del módulo (80 % o más para completarlo).",
-};
 export const MODULE_PASS_RATIO = 0.8;
 /** Forma de un id de módulo en las direcciones de la app: `m01` (A1), `a2m01` (A2)… */
 export const MODULE_ID = String.raw`(?:[ab][12]m\d+|m\d+)`;

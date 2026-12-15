@@ -2,6 +2,21 @@ import type { Capsule } from "../generated/capsule";
 import type { Item } from "../generated/item";
 import { schemaValidator } from "./schemas";
 
+/**
+ * Valida cápsulas e ítems contra el esquema. No corre al abrir la app (eran 16.000 ítems en cada arranque): lo corren las pruebas
+ * sobre el paquete publicado (`load.test.ts`), y el contenido no cambia en el teléfono.
+ */
+export function validatePack(pack: Pick<ContentPack, "capsules" | "itemsByCode">): void {
+  const vCapsule = schemaValidator("capsule");
+  const vItem = schemaValidator("item");
+  for (const c of pack.capsules) {
+    if (!vCapsule(c)) throw new ContentError(`La cápsula ${c.id} no cumple el esquema.`);
+  }
+  for (const [code, items] of Object.entries(pack.itemsByCode)) {
+    for (const it of items) if (!vItem(it)) throw new ContentError(`El ítem ${it.id} del código ${code} no cumple el esquema.`);
+  }
+}
+
 export type Lexeme = { id: string; form: string; gloss_es: string; lexical_type: "false_friend" | "neutral"; source: string; audio?: string; art?: string; gdiv?: boolean; ff?: boolean };
 export type PackSentence = {
   id: string; it: string; es: string; author?: string; es_author?: string; license?: string;
@@ -177,14 +192,6 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<HumanSentence[]>(fetcher, base, "listening_human.json").catch((): HumanSentence[] => []),
   ]);
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
-  const vCapsule = schemaValidator("capsule");
-  const vItem = schemaValidator("item");
-  for (const c of capsules) {
-    if (!vCapsule(c)) throw new ContentError(`La cápsula ${c.id} no cumple el esquema.`);
-  }
-  for (const [code, items] of Object.entries(itemsByCode)) {
-    for (const it of items) if (!vItem(it)) throw new ContentError(`El ítem ${it.id} del código ${code} no cumple el esquema.`);
-  }
   if (!Array.isArray(manifest.capsules)) throw new ContentError("El manifiesto del contenido está incompleto.");
   if (!Array.isArray(course.units) || !Array.isArray(course.levels)) throw new ContentError("La ruta del curso está incompleta.");
   const known = new Set(sentences.map((x) => x.id));
