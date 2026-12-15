@@ -1,0 +1,94 @@
+{
+  "id": "lf_a1_citta",
+  "title": "La mia città",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_citta_00",
+      "it": "Vivo in una città piccola.",
+      "es": "Vivo en una ciudad pequeña."
+    },
+    {
+      "id": "lf_a1_citta_01",
+      "it": "In centro c'è una piazza grande con un bar.",
+      "es": "En el centro hay una plaza grande con un bar."
+    },
+    {
+      "id": "lf_a1_citta_02",
+      "it": "Vicino alla piazza ci sono una chiesa e un museo.",
+      "es": "Cerca de la plaza hay una iglesia y un museo."
+    },
+    {
+      "id": "lf_a1_citta_03",
+      "it": "Ci sono anche una stazione e un mercato.",
+      "es": "También hay una estación y un mercado."
+    },
+    {
+      "id": "lf_a1_citta_04",
+      "it": "La domenica c'è molta gente in piazza.",
+      "es": "Los domingos hay mucha gente en la plaza."
+    },
+    {
+      "id": "lf_a1_citta_05",
+      "it": "Mi piace camminare in centro con i miei amici.",
+      "es": "Me gusta caminar por el centro con mis amigos."
+    },
+    {
+      "id": "lf_a1_citta_06",
+      "it": "La mia città è tranquilla e bella.",
+      "es": "Mi ciudad es tranquila y bonita."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cómo es la ciudad?",
+      "options": [
+        "Grande",
+        "Pequeña",
+        "Muy ruidosa"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Qué hay en el centro?",
+      "options": [
+        "Una plaza con un bar",
+        "Un parque",
+        "Una playa"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué día hay mucha gente en la plaza?",
+      "options": [
+        "El lunes",
+        "El domingo",
+        "El sábado"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Con quién camina por el centro?",
+      "options": [
+        "Con su familia",
+        "Con sus amigos",
+        "Solo"
+      ],
+      "answer": 1,
+      "evidence": 5
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

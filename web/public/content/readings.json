@@ -3063,6 +3063,636 @@
     "sentences": []
   },
   {
+    "id": "lf_a1_casa",
+    "title": "La mia casa",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuántos dormitorios hay?",
+        "options": [
+          "Uno",
+          "Dos",
+          "Tres"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué hay sobre la mesa?",
+        "options": [
+          "Los libros",
+          "Un café",
+          "Una silla"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué ve por la ventana?",
+        "options": [
+          "Una calle",
+          "Un parque",
+          "Una plaza"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Dónde toma el café por la mañana?",
+        "options": [
+          "En la cocina",
+          "En el baño",
+          "En su habitación"
+        ],
+        "answer": 0,
+        "evidence": 5
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_casa_00",
+        "it": "La mia casa è piccola ma bella.",
+        "es": "Mi casa es pequeña pero bonita.",
+        "audio": "3b9dbdf4c850"
+      },
+      {
+        "id": "lf_a1_casa_01",
+        "it": "C'è una cucina, un bagno e due camere.",
+        "es": "Hay una cocina, un baño y dos dormitorios.",
+        "audio": "daf4baacb251"
+      },
+      {
+        "id": "lf_a1_casa_02",
+        "it": "Nella mia camera ho un letto, un tavolo e una sedia.",
+        "es": "En mi habitación tengo una cama, una mesa y una silla.",
+        "audio": "6c32252192fc"
+      },
+      {
+        "id": "lf_a1_casa_03",
+        "it": "Sul tavolo ci sono i miei libri.",
+        "es": "Sobre la mesa están mis libros.",
+        "audio": "ce31f6f2baa6"
+      },
+      {
+        "id": "lf_a1_casa_04",
+        "it": "Dalla finestra vedo un parco.",
+        "es": "Desde la ventana veo un parque.",
+        "audio": "7e481f36789a"
+      },
+      {
+        "id": "lf_a1_casa_05",
+        "it": "Ogni mattina bevo un caffè in cucina.",
+        "es": "Cada mañana tomo un café en la cocina.",
+        "audio": "6b1214d50272"
+      },
+      {
+        "id": "lf_a1_casa_06",
+        "it": "La sera leggo un libro in camera.",
+        "es": "Por la noche leo un libro en mi habitación.",
+        "audio": "a7112eede504"
+      },
+      {
+        "id": "lf_a1_casa_07",
+        "it": "Mi piace molto la mia casa.",
+        "es": "Me gusta mucho mi casa.",
+        "audio": "08f00b19a93f"
+      }
+    ]
+  },
+  {
+    "id": "lf_a1_cena",
+    "title": "Una cena con gli amici",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuántos amigos vienen?",
+        "options": [
+          "Tres",
+          "Cuatro",
+          "Cinco"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué lleva Paolo?",
+        "options": [
+          "El postre",
+          "El vino",
+          "La pasta"
+        ],
+        "answer": 1,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué prepara quien cuenta?",
+        "options": [
+          "Pizza y vino",
+          "Pasta y una ensalada",
+          "Pescado"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿A qué hora comen?",
+        "options": [
+          "A las siete",
+          "A las ocho",
+          "A las nueve"
+        ],
+        "answer": 1,
+        "evidence": 4
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_cena_00",
+        "it": "Stasera ho una cena a casa mia.",
+        "es": "Esta noche tengo una cena en mi casa.",
+        "audio": "08697cd307f2"
+      },
+      {
+        "id": "lf_a1_cena_01",
+        "it": "Vengono quattro amici: Giulia, Paolo, Sara e Luca.",
+        "es": "Vienen cuatro amigos: Giulia, Paolo, Sara y Luca.",
+        "audio": "39c1178d6841"
+      },
+      {
+        "id": "lf_a1_cena_02",
+        "it": "Faccio la pasta e un'insalata.",
+        "es": "Preparo pasta y una ensalada.",
+        "audio": "a26f62d85e43"
+      },
+      {
+        "id": "lf_a1_cena_03",
+        "it": "Paolo porta il vino e Sara porta il dolce.",
+        "es": "Paolo trae el vino y Sara trae el postre.",
+        "audio": "8b541476ffb4"
+      },
+      {
+        "id": "lf_a1_cena_04",
+        "it": "Alle otto mangiamo tutti insieme.",
+        "es": "A las ocho comemos todos juntos.",
+        "audio": "c6145be6a2cb"
+      },
+      {
+        "id": "lf_a1_cena_05",
+        "it": "Mangiamo e parliamo molto.",
+        "es": "Comemos y hablamos mucho.",
+        "audio": "202ceeb0d13b"
+      },
+      {
+        "id": "lf_a1_cena_06",
+        "it": "Alla fine tutti dicono: la pasta è buona!",
+        "es": "Al final todos dicen: ¡la pasta está rica!",
+        "audio": "14c00a07fefa"
+      },
+      {
+        "id": "lf_a1_cena_07",
+        "it": "È una bella serata.",
+        "es": "Es una noche muy agradable.",
+        "audio": "2b89a3aad98f"
+      }
+    ]
+  },
+  {
+    "id": "lf_a1_citta",
+    "title": "La mia città",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cómo es la ciudad?",
+        "options": [
+          "Grande",
+          "Pequeña",
+          "Muy ruidosa"
+        ],
+        "answer": 1,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Qué hay en el centro?",
+        "options": [
+          "Una plaza con un bar",
+          "Un parque",
+          "Una playa"
+        ],
+        "answer": 0,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué día hay mucha gente en la plaza?",
+        "options": [
+          "El lunes",
+          "El domingo",
+          "El sábado"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Con quién camina por el centro?",
+        "options": [
+          "Con su familia",
+          "Con sus amigos",
+          "Solo"
+        ],
+        "answer": 1,
+        "evidence": 5
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_citta_00",
+        "it": "Vivo in una città piccola.",
+        "es": "Vivo en una ciudad pequeña.",
+        "audio": "e65b977cea85"
+      },
+      {
+        "id": "lf_a1_citta_01",
+        "it": "In centro c'è una piazza grande con un bar.",
+        "es": "En el centro hay una plaza grande con un bar.",
+        "audio": "e750358cbe24"
+      },
+      {
+        "id": "lf_a1_citta_02",
+        "it": "Vicino alla piazza ci sono una chiesa e un museo.",
+        "es": "Cerca de la plaza hay una iglesia y un museo.",
+        "audio": "f153cc26b878"
+      },
+      {
+        "id": "lf_a1_citta_03",
+        "it": "Ci sono anche una stazione e un mercato.",
+        "es": "También hay una estación y un mercado.",
+        "audio": "54ffb62f292a"
+      },
+      {
+        "id": "lf_a1_citta_04",
+        "it": "La domenica c'è molta gente in piazza.",
+        "es": "Los domingos hay mucha gente en la plaza.",
+        "audio": "417c079cadf5"
+      },
+      {
+        "id": "lf_a1_citta_05",
+        "it": "Mi piace camminare in centro con i miei amici.",
+        "es": "Me gusta caminar por el centro con mis amigos.",
+        "audio": "8e2dcd665f9a"
+      },
+      {
+        "id": "lf_a1_citta_06",
+        "it": "La mia città è tranquilla e bella.",
+        "es": "Mi ciudad es tranquila y bonita.",
+        "audio": "982973a81989"
+      }
+    ]
+  },
+  {
+    "id": "lf_a1_famiglia",
+    "title": "La mia famiglia",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuántos años tiene Anna?",
+        "options": [
+          "Quince",
+          "Veinte",
+          "Seis"
+        ],
+        "answer": 1,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Dónde trabaja el padre de Anna?",
+        "options": [
+          "En una escuela",
+          "En un banco",
+          "En casa"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Cuántos años tiene Sara?",
+        "options": [
+          "Seis",
+          "Quince",
+          "Veinte"
+        ],
+        "answer": 0,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Dónde comen juntos los domingos?",
+        "options": [
+          "En un restaurante",
+          "En casa de los abuelos",
+          "En casa de Anna"
+        ],
+        "answer": 1,
+        "evidence": 7
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_famiglia_00",
+        "it": "Mi chiamo Anna e ho venti anni.",
+        "es": "Me llamo Anna y tengo veinte años.",
+        "audio": "2d7967a9fd02"
+      },
+      {
+        "id": "lf_a1_famiglia_01",
+        "it": "Abito a Torino con la mia famiglia.",
+        "es": "Vivo en Turín con mi familia.",
+        "audio": "6a1125f9b46e"
+      },
+      {
+        "id": "lf_a1_famiglia_02",
+        "it": "Mio padre si chiama Paolo e lavora in banca.",
+        "es": "Mi padre se llama Paolo y trabaja en un banco.",
+        "audio": "f790a083cd2a"
+      },
+      {
+        "id": "lf_a1_famiglia_03",
+        "it": "Mia madre è insegnante e ama i libri.",
+        "es": "Mi madre es maestra y ama los libros.",
+        "audio": "d325a879bdbc"
+      },
+      {
+        "id": "lf_a1_famiglia_04",
+        "it": "Ho un fratello, Luca, e una sorella, Sara.",
+        "es": "Tengo un hermano, Luca, y una hermana, Sara.",
+        "audio": "b676db6956f6"
+      },
+      {
+        "id": "lf_a1_famiglia_05",
+        "it": "Luca ha quindici anni e studia molto.",
+        "es": "Luca tiene quince años y estudia mucho.",
+        "audio": "c71aa342ee91"
+      },
+      {
+        "id": "lf_a1_famiglia_06",
+        "it": "Sara è piccola: ha sei anni e gioca sempre.",
+        "es": "Sara es pequeña: tiene seis años y siempre juega.",
+        "audio": "bf232c16610d"
+      },
+      {
+        "id": "lf_a1_famiglia_07",
+        "it": "La domenica mangiamo tutti insieme a casa dei nonni.",
+        "es": "Los domingos comemos todos juntos en casa de los abuelos.",
+        "audio": "14b03be86b53"
+      },
+      {
+        "id": "lf_a1_famiglia_08",
+        "it": "Mia nonna cucina molto bene.",
+        "es": "Mi abuela cocina muy bien.",
+        "audio": "7ab894b38093"
+      },
+      {
+        "id": "lf_a1_famiglia_09",
+        "it": "Siamo una famiglia felice.",
+        "es": "Somos una familia feliz.",
+        "audio": "64866306d5fa"
+      }
+    ]
+  },
+  {
+    "id": "lf_a1_piace",
+    "title": "Che cosa mi piace",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué no le gusta?",
+        "options": [
+          "El café",
+          "La leche",
+          "Las manzanas"
+        ],
+        "answer": 1,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Qué le gusta hacer los sábados?",
+        "options": [
+          "Trabajar",
+          "Dormir y leer un libro",
+          "Cocinar"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Qué día trabaja y no tiene tiempo?",
+        "options": [
+          "El lunes",
+          "El sábado",
+          "El domingo"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué frutas le gustan?",
+        "options": [
+          "Manzanas y naranjas",
+          "Uvas",
+          "Peras"
+        ],
+        "answer": 0,
+        "evidence": 1
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_piace_00",
+        "it": "Mi piace il caffè, ma non mi piace il latte.",
+        "es": "Me gusta el café, pero no me gusta la leche.",
+        "audio": "1e5ad9f64f75"
+      },
+      {
+        "id": "lf_a1_piace_01",
+        "it": "Mi piacciono le mele e le arance.",
+        "es": "Me gustan las manzanas y las naranjas.",
+        "audio": "39d239ea507a"
+      },
+      {
+        "id": "lf_a1_piace_02",
+        "it": "Non mi piace la pasta fredda.",
+        "es": "No me gusta la pasta fría.",
+        "audio": "48a5be958f89"
+      },
+      {
+        "id": "lf_a1_piace_03",
+        "it": "Il lunedì lavoro e non ho tempo.",
+        "es": "Los lunes trabajo y no tengo tiempo.",
+        "audio": "d08bc03436b4"
+      },
+      {
+        "id": "lf_a1_piace_04",
+        "it": "Il sabato mi piace dormire e leggere un libro.",
+        "es": "Los sábados me gusta dormir y leer un libro.",
+        "audio": "8d4ecf14a20e"
+      },
+      {
+        "id": "lf_a1_piace_05",
+        "it": "Mi piace anche giocare a calcio con gli amici.",
+        "es": "También me gusta jugar al fútbol con mis amigos.",
+        "audio": "7efd861b94ee"
+      },
+      {
+        "id": "lf_a1_piace_06",
+        "it": "E a te, che cosa piace?",
+        "es": "¿Y a ti qué te gusta?",
+        "audio": "184555f38292"
+      }
+    ]
+  },
+  {
+    "id": "lf_a1_sabato",
+    "title": "Il sabato di Marco",
+    "level": "A1",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Trabaja Marco los sábados?",
+        "options": [
+          "Sí",
+          "No",
+          "Solo por la mañana"
+        ],
+        "answer": 1,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Qué compra en el mercado?",
+        "options": [
+          "Pan",
+          "Fruta y verdura",
+          "Pescado"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Con quién come al mediodía?",
+        "options": [
+          "Con sus amigos",
+          "Con su novia",
+          "Solo"
+        ],
+        "answer": 1,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿A qué juega por la tarde?",
+        "options": [
+          "Al tenis",
+          "Al fútbol",
+          "A las cartas"
+        ],
+        "answer": 1,
+        "evidence": 4
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a1_sabato_00",
+        "it": "Il sabato Marco non lavora.",
+        "es": "Los sábados Marco no trabaja.",
+        "audio": "231a094d81e4"
+      },
+      {
+        "id": "lf_a1_sabato_01",
+        "it": "Si alza alle nove e fa colazione con un caffè e una brioche.",
+        "es": "Se levanta a las nueve y desayuna con un café y una brioche.",
+        "audio": "454b52d9bd4f"
+      },
+      {
+        "id": "lf_a1_sabato_02",
+        "it": "Poi va al mercato e compra frutta e verdura.",
+        "es": "Luego va al mercado y compra fruta y verdura.",
+        "audio": "e3d2fa490fce"
+      },
+      {
+        "id": "lf_a1_sabato_03",
+        "it": "A mezzogiorno mangia a casa con la sua ragazza.",
+        "es": "Al mediodía come en casa con su novia.",
+        "audio": "866d15a46251"
+      },
+      {
+        "id": "lf_a1_sabato_04",
+        "it": "Nel pomeriggio gioca a calcio con gli amici.",
+        "es": "Por la tarde juega al fútbol con sus amigos.",
+        "audio": "2c6ef4bd2ff9"
+      },
+      {
+        "id": "lf_a1_sabato_05",
+        "it": "La sera va al cinema o mangia una pizza con gli amici.",
+        "es": "Por la noche va al cine o come una pizza con sus amigos.",
+        "audio": "7e03d5c3410b"
+      },
+      {
+        "id": "lf_a1_sabato_06",
+        "it": "Torna a casa tardi e dorme bene.",
+        "es": "Vuelve a casa tarde y duerme bien.",
+        "audio": "53d1109898d7"
+      }
+    ]
+  },
+  {
     "id": "ls_a2hito_01",
     "title": "Un viaggio a Firenze",
     "level": "A2",

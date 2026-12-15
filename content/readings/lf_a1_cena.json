@@ -1,0 +1,99 @@
+{
+  "id": "lf_a1_cena",
+  "title": "Una cena con gli amici",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_cena_00",
+      "it": "Stasera ho una cena a casa mia.",
+      "es": "Esta noche tengo una cena en mi casa."
+    },
+    {
+      "id": "lf_a1_cena_01",
+      "it": "Vengono quattro amici: Giulia, Paolo, Sara e Luca.",
+      "es": "Vienen cuatro amigos: Giulia, Paolo, Sara y Luca."
+    },
+    {
+      "id": "lf_a1_cena_02",
+      "it": "Faccio la pasta e un'insalata.",
+      "es": "Preparo pasta y una ensalada."
+    },
+    {
+      "id": "lf_a1_cena_03",
+      "it": "Paolo porta il vino e Sara porta il dolce.",
+      "es": "Paolo trae el vino y Sara trae el postre."
+    },
+    {
+      "id": "lf_a1_cena_04",
+      "it": "Alle otto mangiamo tutti insieme.",
+      "es": "A las ocho comemos todos juntos."
+    },
+    {
+      "id": "lf_a1_cena_05",
+      "it": "Mangiamo e parliamo molto.",
+      "es": "Comemos y hablamos mucho."
+    },
+    {
+      "id": "lf_a1_cena_06",
+      "it": "Alla fine tutti dicono: la pasta è buona!",
+      "es": "Al final todos dicen: ¡la pasta está rica!"
+    },
+    {
+      "id": "lf_a1_cena_07",
+      "it": "È una bella serata.",
+      "es": "Es una noche muy agradable."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuántos amigos vienen?",
+      "options": [
+        "Tres",
+        "Cuatro",
+        "Cinco"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué lleva Paolo?",
+      "options": [
+        "El postre",
+        "El vino",
+        "La pasta"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Qué prepara quien cuenta?",
+      "options": [
+        "Pizza y vino",
+        "Pasta y una ensalada",
+        "Pescado"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿A qué hora comen?",
+      "options": [
+        "A las siete",
+        "A las ocho",
+        "A las nueve"
+      ],
+      "answer": 1,
+      "evidence": 4
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

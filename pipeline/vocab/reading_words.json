@@ -506,6 +506,10 @@
 "g": "abro",
 "k": "opaca"
 },
+"arance": {
+"g": "naranjas",
+"k": "opaca"
+},
 "arancia": {
 "g": "naranja",
 "k": "opaca"
@@ -1169,6 +1173,10 @@
 },
 "camminano": {
 "g": "caminan",
+"k": "transparente"
+},
+"camminare": {
+"g": "caminar",
 "k": "transparente"
 },
 "camminato": {
@@ -2340,6 +2348,10 @@
 "n": "pp → b",
 "r": "otro"
 },
+"dorme": {
+"g": "duerme",
+"k": "opaca"
+},
 "dormire": {
 "g": "dormir",
 "k": "opaca"
@@ -2789,6 +2801,10 @@
 "g": "fin / final",
 "k": "transparente"
 },
+"finestra": {
+"g": "ventana",
+"k": "opaca"
+},
 "finisci": {
 "g": "terminas",
 "k": "transparente"
@@ -2922,6 +2938,10 @@
 },
 "frecciarossa": {
 "g": "Frecciarossa (tren de alta velocidad)",
+"k": "opaca"
+},
+"fredda": {
+"g": "fría",
 "k": "opaca"
 },
 "freddo": {
@@ -3064,6 +3084,10 @@
 "k": "regular",
 "n": "gi- → j-",
 "r": "otro"
+},
+"gioca": {
+"g": "juega",
+"k": "opaca"
 },
 "giocare": {
 "g": "jugar",
@@ -3617,6 +3641,10 @@
 "g": "lavo",
 "k": "transparente"
 },
+"lavora": {
+"g": "trabaja",
+"k": "opaca"
+},
 "lavorano": {
 "g": "trabajan",
 "k": "opaca"
@@ -3937,6 +3965,10 @@
 },
 "mangia": {
 "g": "come",
+"k": "opaca"
+},
+"mangiamo": {
+"g": "comemos",
 "k": "opaca"
 },
 "mangiare": {
@@ -7251,6 +7283,14 @@
 "g": "nombre propio",
 "k": "transparente"
 },
+"torino": {
+"g": "nombre propio",
+"k": "transparente"
+},
+"torna": {
+"g": "vuelve",
+"k": "opaca"
+},
 "tornabuoni": {
 "g": "nombre propio",
 "k": "transparente"
@@ -7636,6 +7676,10 @@
 },
 "vengo": {
 "g": "vengo",
+"k": "transparente"
+},
+"vengono": {
+"g": "vienen",
 "k": "transparente"
 },
 "venire": {

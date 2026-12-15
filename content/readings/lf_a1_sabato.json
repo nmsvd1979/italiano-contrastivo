@@ -1,0 +1,94 @@
+{
+  "id": "lf_a1_sabato",
+  "title": "Il sabato di Marco",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_sabato_00",
+      "it": "Il sabato Marco non lavora.",
+      "es": "Los sábados Marco no trabaja."
+    },
+    {
+      "id": "lf_a1_sabato_01",
+      "it": "Si alza alle nove e fa colazione con un caffè e una brioche.",
+      "es": "Se levanta a las nueve y desayuna con un café y una brioche."
+    },
+    {
+      "id": "lf_a1_sabato_02",
+      "it": "Poi va al mercato e compra frutta e verdura.",
+      "es": "Luego va al mercado y compra fruta y verdura."
+    },
+    {
+      "id": "lf_a1_sabato_03",
+      "it": "A mezzogiorno mangia a casa con la sua ragazza.",
+      "es": "Al mediodía come en casa con su novia."
+    },
+    {
+      "id": "lf_a1_sabato_04",
+      "it": "Nel pomeriggio gioca a calcio con gli amici.",
+      "es": "Por la tarde juega al fútbol con sus amigos."
+    },
+    {
+      "id": "lf_a1_sabato_05",
+      "it": "La sera va al cinema o mangia una pizza con gli amici.",
+      "es": "Por la noche va al cine o come una pizza con sus amigos."
+    },
+    {
+      "id": "lf_a1_sabato_06",
+      "it": "Torna a casa tardi e dorme bene.",
+      "es": "Vuelve a casa tarde y duerme bien."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Trabaja Marco los sábados?",
+      "options": [
+        "Sí",
+        "No",
+        "Solo por la mañana"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Qué compra en el mercado?",
+      "options": [
+        "Pan",
+        "Fruta y verdura",
+        "Pescado"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Con quién come al mediodía?",
+      "options": [
+        "Con sus amigos",
+        "Con su novia",
+        "Solo"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿A qué juega por la tarde?",
+      "options": [
+        "Al tenis",
+        "Al fútbol",
+        "A las cartas"
+      ],
+      "answer": 1,
+      "evidence": 4
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

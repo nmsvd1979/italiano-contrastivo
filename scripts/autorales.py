@@ -439,6 +439,111 @@ ESCUCHAS = [
 ]
 ITEMS += ESCUCHAS
 
+
+# Lecturas cortas de A1 en italiano simple (lectura fácil): solo palabras que el alumno ya vio en las unidades (cobertura ≥ 95 %, medida con scripts/cobertura_lecturas.py).
+# Son input comprensible para leer más: no están ligadas a un módulo y se ofrecen en «Leer más». Escritas por la IA; sin revisión de un nativo.
+LECTURA_FACIL = "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo."
+
+
+def lectura(id, title, lines, questions, adaptation, **extra):
+    return {"id": id, "title": title, "level": "A1", "kind": "lectura", "authored": True, "source": SRC, "adaptation": adaptation,
+            "sentences": [{"id": f"{id}_{i:02d}", "it": it, "es": es} for i, (it, es) in enumerate(lines)],
+            "questions": [{"prompt_es": p, "options": o, "answer": a, "evidence": e} for p, o, a, e in questions], "translation": TR, **extra}
+
+
+LECTURAS_FACILES = [
+    lectura('lf_a1_famiglia', 'La mia famiglia', [
+        ('Mi chiamo Anna e ho venti anni.', 'Me llamo Anna y tengo veinte años.'),
+        ('Abito a Torino con la mia famiglia.', 'Vivo en Turín con mi familia.'),
+        ('Mio padre si chiama Paolo e lavora in banca.', 'Mi padre se llama Paolo y trabaja en un banco.'),
+        ('Mia madre è insegnante e ama i libri.', 'Mi madre es maestra y ama los libros.'),
+        ('Ho un fratello, Luca, e una sorella, Sara.', 'Tengo un hermano, Luca, y una hermana, Sara.'),
+        ('Luca ha quindici anni e studia molto.', 'Luca tiene quince años y estudia mucho.'),
+        ('Sara è piccola: ha sei anni e gioca sempre.', 'Sara es pequeña: tiene seis años y siempre juega.'),
+        ('La domenica mangiamo tutti insieme a casa dei nonni.', 'Los domingos comemos todos juntos en casa de los abuelos.'),
+        ('Mia nonna cucina molto bene.', 'Mi abuela cocina muy bien.'),
+        ('Siamo una famiglia felice.', 'Somos una familia feliz.'),
+    ], [
+        ('¿Cuántos años tiene Anna?', ['Quince', 'Veinte', 'Seis'], 1, 0),
+        ('¿Dónde trabaja el padre de Anna?', ['En una escuela', 'En un banco', 'En casa'], 1, 2),
+        ('¿Cuántos años tiene Sara?', ['Seis', 'Quince', 'Veinte'], 0, 6),
+        ('¿Dónde comen juntos los domingos?', ['En un restaurante', 'En casa de los abuelos', 'En casa de Anna'], 1, 7),
+    ], LECTURA_FACIL),
+    lectura('lf_a1_casa', 'La mia casa', [
+        ('La mia casa è piccola ma bella.', 'Mi casa es pequeña pero bonita.'),
+        ("C'è una cucina, un bagno e due camere.", 'Hay una cocina, un baño y dos dormitorios.'),
+        ('Nella mia camera ho un letto, un tavolo e una sedia.', 'En mi habitación tengo una cama, una mesa y una silla.'),
+        ('Sul tavolo ci sono i miei libri.', 'Sobre la mesa están mis libros.'),
+        ('Dalla finestra vedo un parco.', 'Desde la ventana veo un parque.'),
+        ('Ogni mattina bevo un caffè in cucina.', 'Cada mañana tomo un café en la cocina.'),
+        ('La sera leggo un libro in camera.', 'Por la noche leo un libro en mi habitación.'),
+        ('Mi piace molto la mia casa.', 'Me gusta mucho mi casa.'),
+    ], [
+        ('¿Cuántos dormitorios hay?', ['Uno', 'Dos', 'Tres'], 1, 1),
+        ('¿Qué hay sobre la mesa?', ['Los libros', 'Un café', 'Una silla'], 0, 3),
+        ('¿Qué ve por la ventana?', ['Una calle', 'Un parque', 'Una plaza'], 1, 4),
+        ('¿Dónde toma el café por la mañana?', ['En la cocina', 'En el baño', 'En su habitación'], 0, 5),
+    ], LECTURA_FACIL),
+    lectura('lf_a1_sabato', 'Il sabato di Marco', [
+        ('Il sabato Marco non lavora.', 'Los sábados Marco no trabaja.'),
+        ('Si alza alle nove e fa colazione con un caffè e una brioche.', 'Se levanta a las nueve y desayuna con un café y una brioche.'),
+        ('Poi va al mercato e compra frutta e verdura.', 'Luego va al mercado y compra fruta y verdura.'),
+        ('A mezzogiorno mangia a casa con la sua ragazza.', 'Al mediodía come en casa con su novia.'),
+        ('Nel pomeriggio gioca a calcio con gli amici.', 'Por la tarde juega al fútbol con sus amigos.'),
+        ('La sera va al cinema o mangia una pizza con gli amici.', 'Por la noche va al cine o come una pizza con sus amigos.'),
+        ('Torna a casa tardi e dorme bene.', 'Vuelve a casa tarde y duerme bien.'),
+    ], [
+        ('¿Trabaja Marco los sábados?', ['Sí', 'No', 'Solo por la mañana'], 1, 0),
+        ('¿Qué compra en el mercado?', ['Pan', 'Fruta y verdura', 'Pescado'], 1, 2),
+        ('¿Con quién come al mediodía?', ['Con sus amigos', 'Con su novia', 'Solo'], 1, 3),
+        ('¿A qué juega por la tarde?', ['Al tenis', 'Al fútbol', 'A las cartas'], 1, 4),
+    ], LECTURA_FACIL),
+    lectura('lf_a1_cena', 'Una cena con gli amici', [
+        ('Stasera ho una cena a casa mia.', 'Esta noche tengo una cena en mi casa.'),
+        ('Vengono quattro amici: Giulia, Paolo, Sara e Luca.', 'Vienen cuatro amigos: Giulia, Paolo, Sara y Luca.'),
+        ("Faccio la pasta e un'insalata.", 'Preparo pasta y una ensalada.'),
+        ('Paolo porta il vino e Sara porta il dolce.', 'Paolo trae el vino y Sara trae el postre.'),
+        ('Alle otto mangiamo tutti insieme.', 'A las ocho comemos todos juntos.'),
+        ('Mangiamo e parliamo molto.', 'Comemos y hablamos mucho.'),
+        ('Alla fine tutti dicono: la pasta è buona!', 'Al final todos dicen: ¡la pasta está rica!'),
+        ('È una bella serata.', 'Es una noche muy agradable.'),
+    ], [
+        ('¿Cuántos amigos vienen?', ['Tres', 'Cuatro', 'Cinco'], 1, 1),
+        ('¿Qué lleva Paolo?', ['El postre', 'El vino', 'La pasta'], 1, 3),
+        ('¿Qué prepara quien cuenta?', ['Pizza y vino', 'Pasta y una ensalada', 'Pescado'], 1, 2),
+        ('¿A qué hora comen?', ['A las siete', 'A las ocho', 'A las nueve'], 1, 4),
+    ], LECTURA_FACIL),
+    lectura('lf_a1_citta', 'La mia città', [
+        ('Vivo in una città piccola.', 'Vivo en una ciudad pequeña.'),
+        ("In centro c'è una piazza grande con un bar.", 'En el centro hay una plaza grande con un bar.'),
+        ('Vicino alla piazza ci sono una chiesa e un museo.', 'Cerca de la plaza hay una iglesia y un museo.'),
+        ("Ci sono anche una stazione e un mercato.", 'También hay una estación y un mercado.'),
+        ("La domenica c'è molta gente in piazza.", 'Los domingos hay mucha gente en la plaza.'),
+        ('Mi piace camminare in centro con i miei amici.', 'Me gusta caminar por el centro con mis amigos.'),
+        ('La mia città è tranquilla e bella.', 'Mi ciudad es tranquila y bonita.'),
+    ], [
+        ('¿Cómo es la ciudad?', ['Grande', 'Pequeña', 'Muy ruidosa'], 1, 0),
+        ('¿Qué hay en el centro?', ['Una plaza con un bar', 'Un parque', 'Una playa'], 0, 1),
+        ('¿Qué día hay mucha gente en la plaza?', ['El lunes', 'El domingo', 'El sábado'], 1, 4),
+        ('¿Con quién camina por el centro?', ['Con su familia', 'Con sus amigos', 'Solo'], 1, 5),
+    ], LECTURA_FACIL),
+    lectura('lf_a1_piace', 'Che cosa mi piace', [
+        ('Mi piace il caffè, ma non mi piace il latte.', 'Me gusta el café, pero no me gusta la leche.'),
+        ('Mi piacciono le mele e le arance.', 'Me gustan las manzanas y las naranjas.'),
+        ('Non mi piace la pasta fredda.', 'No me gusta la pasta fría.'),
+        ('Il lunedì lavoro e non ho tempo.', 'Los lunes trabajo y no tengo tiempo.'),
+        ('Il sabato mi piace dormire e leggere un libro.', 'Los sábados me gusta dormir y leer un libro.'),
+        ('Mi piace anche giocare a calcio con gli amici.', 'También me gusta jugar al fútbol con mis amigos.'),
+        ('E a te, che cosa piace?', '¿Y a ti qué te gusta?'),
+    ], [
+        ('¿Qué no le gusta?', ['El café', 'La leche', 'Las manzanas'], 1, 0),
+        ('¿Qué le gusta hacer los sábados?', ['Trabajar', 'Dormir y leer un libro', 'Cocinar'], 1, 4),
+        ('¿Qué día trabaja y no tiene tiempo?', ['El lunes', 'El sábado', 'El domingo'], 0, 3),
+        ('¿Qué frutas le gustan?', ['Manzanas y naranjas', 'Uvas', 'Peras'], 0, 1),
+    ], LECTURA_FACIL),
+]
+ITEMS += LECTURAS_FACILES
+
 if __name__ == "__main__":
     for r in ITEMS:
         (OUT / f"{r['id']}.json").write_text(json.dumps(r, ensure_ascii=False, indent=2) + "\n", encoding="utf8")

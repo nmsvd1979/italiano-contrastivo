@@ -1,0 +1,109 @@
+{
+  "id": "lf_a1_famiglia",
+  "title": "La mia famiglia",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_famiglia_00",
+      "it": "Mi chiamo Anna e ho venti anni.",
+      "es": "Me llamo Anna y tengo veinte años."
+    },
+    {
+      "id": "lf_a1_famiglia_01",
+      "it": "Abito a Torino con la mia famiglia.",
+      "es": "Vivo en Turín con mi familia."
+    },
+    {
+      "id": "lf_a1_famiglia_02",
+      "it": "Mio padre si chiama Paolo e lavora in banca.",
+      "es": "Mi padre se llama Paolo y trabaja en un banco."
+    },
+    {
+      "id": "lf_a1_famiglia_03",
+      "it": "Mia madre è insegnante e ama i libri.",
+      "es": "Mi madre es maestra y ama los libros."
+    },
+    {
+      "id": "lf_a1_famiglia_04",
+      "it": "Ho un fratello, Luca, e una sorella, Sara.",
+      "es": "Tengo un hermano, Luca, y una hermana, Sara."
+    },
+    {
+      "id": "lf_a1_famiglia_05",
+      "it": "Luca ha quindici anni e studia molto.",
+      "es": "Luca tiene quince años y estudia mucho."
+    },
+    {
+      "id": "lf_a1_famiglia_06",
+      "it": "Sara è piccola: ha sei anni e gioca sempre.",
+      "es": "Sara es pequeña: tiene seis años y siempre juega."
+    },
+    {
+      "id": "lf_a1_famiglia_07",
+      "it": "La domenica mangiamo tutti insieme a casa dei nonni.",
+      "es": "Los domingos comemos todos juntos en casa de los abuelos."
+    },
+    {
+      "id": "lf_a1_famiglia_08",
+      "it": "Mia nonna cucina molto bene.",
+      "es": "Mi abuela cocina muy bien."
+    },
+    {
+      "id": "lf_a1_famiglia_09",
+      "it": "Siamo una famiglia felice.",
+      "es": "Somos una familia feliz."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuántos años tiene Anna?",
+      "options": [
+        "Quince",
+        "Veinte",
+        "Seis"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Dónde trabaja el padre de Anna?",
+      "options": [
+        "En una escuela",
+        "En un banco",
+        "En casa"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Cuántos años tiene Sara?",
+      "options": [
+        "Seis",
+        "Quince",
+        "Veinte"
+      ],
+      "answer": 0,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Dónde comen juntos los domingos?",
+      "options": [
+        "En un restaurante",
+        "En casa de los abuelos",
+        "En casa de Anna"
+      ],
+      "answer": 1,
+      "evidence": 7
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

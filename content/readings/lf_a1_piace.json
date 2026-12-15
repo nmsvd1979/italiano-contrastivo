@@ -1,0 +1,94 @@
+{
+  "id": "lf_a1_piace",
+  "title": "Che cosa mi piace",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_piace_00",
+      "it": "Mi piace il caffè, ma non mi piace il latte.",
+      "es": "Me gusta el café, pero no me gusta la leche."
+    },
+    {
+      "id": "lf_a1_piace_01",
+      "it": "Mi piacciono le mele e le arance.",
+      "es": "Me gustan las manzanas y las naranjas."
+    },
+    {
+      "id": "lf_a1_piace_02",
+      "it": "Non mi piace la pasta fredda.",
+      "es": "No me gusta la pasta fría."
+    },
+    {
+      "id": "lf_a1_piace_03",
+      "it": "Il lunedì lavoro e non ho tempo.",
+      "es": "Los lunes trabajo y no tengo tiempo."
+    },
+    {
+      "id": "lf_a1_piace_04",
+      "it": "Il sabato mi piace dormire e leggere un libro.",
+      "es": "Los sábados me gusta dormir y leer un libro."
+    },
+    {
+      "id": "lf_a1_piace_05",
+      "it": "Mi piace anche giocare a calcio con gli amici.",
+      "es": "También me gusta jugar al fútbol con mis amigos."
+    },
+    {
+      "id": "lf_a1_piace_06",
+      "it": "E a te, che cosa piace?",
+      "es": "¿Y a ti qué te gusta?"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué no le gusta?",
+      "options": [
+        "El café",
+        "La leche",
+        "Las manzanas"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Qué le gusta hacer los sábados?",
+      "options": [
+        "Trabajar",
+        "Dormir y leer un libro",
+        "Cocinar"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Qué día trabaja y no tiene tiempo?",
+      "options": [
+        "El lunes",
+        "El sábado",
+        "El domingo"
+      ],
+      "answer": 0,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Qué frutas le gustan?",
+      "options": [
+        "Manzanas y naranjas",
+        "Uvas",
+        "Peras"
+      ],
+      "answer": 0,
+      "evidence": 1
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

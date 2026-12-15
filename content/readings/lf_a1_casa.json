@@ -1,0 +1,99 @@
+{
+  "id": "lf_a1_casa",
+  "title": "La mia casa",
+  "level": "A1",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a1_casa_00",
+      "it": "La mia casa è piccola ma bella.",
+      "es": "Mi casa es pequeña pero bonita."
+    },
+    {
+      "id": "lf_a1_casa_01",
+      "it": "C'è una cucina, un bagno e due camere.",
+      "es": "Hay una cocina, un baño y dos dormitorios."
+    },
+    {
+      "id": "lf_a1_casa_02",
+      "it": "Nella mia camera ho un letto, un tavolo e una sedia.",
+      "es": "En mi habitación tengo una cama, una mesa y una silla."
+    },
+    {
+      "id": "lf_a1_casa_03",
+      "it": "Sul tavolo ci sono i miei libri.",
+      "es": "Sobre la mesa están mis libros."
+    },
+    {
+      "id": "lf_a1_casa_04",
+      "it": "Dalla finestra vedo un parco.",
+      "es": "Desde la ventana veo un parque."
+    },
+    {
+      "id": "lf_a1_casa_05",
+      "it": "Ogni mattina bevo un caffè in cucina.",
+      "es": "Cada mañana tomo un café en la cocina."
+    },
+    {
+      "id": "lf_a1_casa_06",
+      "it": "La sera leggo un libro in camera.",
+      "es": "Por la noche leo un libro en mi habitación."
+    },
+    {
+      "id": "lf_a1_casa_07",
+      "it": "Mi piace molto la mia casa.",
+      "es": "Me gusta mucho mi casa."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuántos dormitorios hay?",
+      "options": [
+        "Uno",
+        "Dos",
+        "Tres"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué hay sobre la mesa?",
+      "options": [
+        "Los libros",
+        "Un café",
+        "Una silla"
+      ],
+      "answer": 0,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Qué ve por la ventana?",
+      "options": [
+        "Una calle",
+        "Un parque",
+        "Una plaza"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Dónde toma el café por la mañana?",
+      "options": [
+        "En la cocina",
+        "En el baño",
+        "En su habitación"
+      ],
+      "answer": 0,
+      "evidence": 5
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}
