@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-15 (59) — «Mi nivel» y diagnóstico terminado (plan `planes/2026-12-15-prueba-de-nivel.md`)
+**Pedido del usuario:** avanzar con lo que se pueda; el examen oficial lo hace él cuando tenga tiempo.
+**Hecho:** (1) Diagnóstico «Qué sabes y qué no» reemplaza la prueba de ubicación: 6 preguntas por módulo (la mitad, escribir), 5 de 6 sabe, 3–4 a medias (se revisa por unidad), 2 o menos por estudiar, corte tras 3 seguidos; guarda al instante lo sabido y su resumen. (2) «Mi nivel» en Progreso: el usuario anota un examen oficial por habilidad y la fecha; almacén `levels` en IndexedDB (versión 3) y copia de seguridad versión 3 (las 1 y 2 siguen aceptándose). (3) Audio de escucha de DUE-B2 descargado; la página de la prueba lo usa (53/53 comprobaciones).
+**Comprobado:** pytest sin `realdata` y web 1.831 pasan; typecheck y compilación ok; pruebas de «Mi nivel», del almacén y de la copia.
+**No comprobado:** captura a 375 px (en Chromium headless la pantalla se queda en «Cargando…»); la actualización de una base v2 a v3 en un navegador real; iPhone; audios nuevos.
+**Pendiente:** que el usuario haga el examen oficial en el Mac y anote el resultado en Mi nivel.
+
 ## 2026-12-15 (58) — Ser/estar en A1 y prueba de nivel (plan `planes/2026-12-15-prueba-de-nivel.md`)
 **Pedido del usuario:** dejar marcados los códigos duplicados; poner ser/estar en A1 («vamos a abrir todo de nuevo»); una prueba de nivel completa, basada en material oficial, que lo ubique y personalice el estudio.
 **Decisión (plan aprobado):** el nivel general se mide con exámenes oficiales reales, fuera de la app (tienen copyright y la app es pública); lo que sabe y no sabe lo mide un diagnóstico dentro de la app, que reemplaza la prueba de ubicación y lo ubica en la ruta.
