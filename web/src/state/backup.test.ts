@@ -31,7 +31,7 @@ describe("copia de seguridad", () => {
   it("con IndexedDB real también guarda y repone el avance de las cápsulas", async () => {
     const a = await filled(await openStore(`bk-a-${Math.random()}`));
     const backup = parseBackup(JSON.stringify(await exportBackup(a, NOW)));
-    expect(backup.version).toBe(2);
+    expect(backup.version).toBe(3);
     const b = await openStore(`bk-b-${Math.random()}`);
     await restoreBackup(b, backup);
     expect(await b.getCapsuleProgress("cap_err_aux_essere")).toEqual({ capsuleId: "cap_err_aux_essere", phase: "retrieval", answers: { it_1: true, it_2: false } });
@@ -73,7 +73,7 @@ describe("copia de seguridad", () => {
   it.each([
     ["no es JSON", "hola"],
     ["es de otra app", JSON.stringify({ app: "otra", version: 1, cards: [], logs: [], days: [] })],
-    ["versión desconocida", JSON.stringify({ app: "italiano-contrastivo", version: 3, cards: [], logs: [], days: [] })],
+    ["versión desconocida", JSON.stringify({ app: "italiano-contrastivo", version: 4, cards: [], logs: [], days: [] })],
     ["cápsula dañada", JSON.stringify({ app: "italiano-contrastivo", version: 2, cards: [], logs: [], days: [], capsules: [{ capsuleId: "c", phase: "otra", answers: {} }] })],
     ["tarjeta dañada", JSON.stringify({ app: "italiano-contrastivo", version: 1, cards: [{ id: "x" }], logs: [], days: [] })],
     ["día dañado", JSON.stringify({ app: "italiano-contrastivo", version: 1, cards: [], logs: [], days: [{ date: "ayer" }] })],

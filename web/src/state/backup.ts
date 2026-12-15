@@ -1,11 +1,11 @@
 import type { Card } from "../generated/card";
 import type { ReviewLog } from "../generated/review-log";
 import { schemaValidator } from "../content/schemas";
-import type { CapsuleProgress, DayProgress, Store, UnitProgress } from "./store";
+import type { CapsuleProgress, DayProgress, LevelRecord, Store, UnitProgress } from "./store";
 
 export const BACKUP_APP = "italiano-contrastivo";
-/** Versión 2 agrega el avance dentro de las cápsulas; las copias de versión 1 se siguen aceptando. */
-export type Backup = { app: typeof BACKUP_APP; version: 1 | 2; exportedAt: string; cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units?: UnitProgress[]; capsules?: CapsuleProgress[] };
+/** Versión 2 agrega el avance dentro de las cápsulas; la 3, los resultados de nivel. Las copias 1 y 2 se siguen aceptando. */
+export type Backup = { app: typeof BACKUP_APP; version: 1 | 2 | 3; exportedAt: string; cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units?: UnitProgress[]; capsules?: CapsuleProgress[]; levels?: LevelRecord[] };
 
 export class BackupError extends Error {
   constructor(message: string) {
@@ -15,8 +15,8 @@ export class BackupError extends Error {
 }
 
 export async function exportBackup(store: Store, now: Date): Promise<Backup> {
-  const [cards, logs, days, units, capsules] = await Promise.all([store.allCards(), store.allLogs(), store.allDays(), store.allUnits(), store.allCapsuleProgress()]);
-  return { app: BACKUP_APP, version: 2, exportedAt: now.toISOString(), cards, logs, days, units, capsules };
+  const [cards, logs, days, units, capsules, levels] = await Promise.all([store.allCards(), store.allLogs(), store.allDays(), store.allUnits(), store.allCapsuleProgress(), store.allLevels()]);
+  return { app: BACKUP_APP, version: 3, exportedAt: now.toISOString(), cards, logs, days, units, capsules, levels };
 }
 
 const isDay = (d: unknown): d is DayProgress => {
@@ -29,6 +29,11 @@ const isUnit = (u: unknown): u is UnitProgress => {
   const x = u as UnitProgress;
   return typeof x?.unitId === "string" && typeof x.completed === "boolean" && typeof x.done === "object" && x.done !== null
     && (x.testBest === null || typeof x.testBest === "number");
+};
+
+const isLevel = (l: unknown): l is LevelRecord => {
+  const x = l as LevelRecord;
+  return typeof x?.id === "string" && typeof x.date === "string" && (x.kind === "oficial" || x.kind === "diagnostico");
 };
 
 const PHASES = ["trigger", "explanation", "retrieval", "closing"];
@@ -46,7 +51,7 @@ export function parseBackup(text: string): Backup {
   } catch {
     throw new BackupError("El archivo no es una copia de seguridad válida.");
   }
-  if (data?.app !== BACKUP_APP || (data.version !== 1 && data.version !== 2) || !Array.isArray(data.cards) || !Array.isArray(data.logs) || !Array.isArray(data.days)) {
+  if (data?.app !== BACKUP_APP || (data.version !== 1 && data.version !== 2 && data.version !== 3) || !Array.isArray(data.cards) || !Array.isArray(data.logs) || !Array.isArray(data.days)) {
     throw new BackupError("El archivo no es una copia de seguridad de esta app.");
   }
   const card = schemaValidator("card");
@@ -57,12 +62,13 @@ export function parseBackup(text: string): Backup {
   if (!data.days.every(isDay)) throw new BackupError("Hay días dañados en la copia; no se importó nada.");
   if (data.units !== undefined && !(Array.isArray(data.units) && data.units.every(isUnit))) throw new BackupError("Hay unidades dañadas en la copia; no se importó nada.");
   if (data.capsules !== undefined && !(Array.isArray(data.capsules) && data.capsules.every(isCapsule))) throw new BackupError("Hay cápsulas dañadas en la copia; no se importó nada.");
+  if (data.levels !== undefined && !(Array.isArray(data.levels) && data.levels.every(isLevel))) throw new BackupError("Hay resultados de nivel dañados en la copia; no se importó nada.");
   return data as Backup;
 }
 
 /** Reemplaza el progreso actual por el de la copia (ya validada), en una sola transacción. */
 export async function restoreBackup(store: Store, backup: Backup): Promise<void> {
-  await store.replaceAll({ cards: backup.cards, logs: backup.logs, days: backup.days, units: backup.units ?? [], capsules: backup.capsules ?? [] });
+  await store.replaceAll({ cards: backup.cards, logs: backup.logs, days: backup.days, units: backup.units ?? [], capsules: backup.capsules ?? [], levels: backup.levels ?? [] });
 }
 
 const LAST_KEY = "lastBackupAt";

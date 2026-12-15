@@ -22,7 +22,9 @@ export type CapsuleProgress = {
 };
 
 /** Todo el progreso de una vez: lo que guarda y repone la copia de seguridad. */
-export type Snapshot = { cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units: UnitProgress[]; capsules: CapsuleProgress[] };
+/** Un resultado de nivel: el examen oficial que la persona anota (por habilidad) o el resumen del diagnóstico por módulo. */
+export type LevelRecord = { id: string; date: string; kind: "oficial" | "diagnostico"; examen?: string; skills?: Record<string, string>; modules?: { sabe: number; a_medias: number; por_estudiar: number } };
+export type Snapshot = { cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units: UnitProgress[]; capsules: CapsuleProgress[]; levels?: LevelRecord[] };
 
 export interface Store {
   getCard(id: string): Promise<Card | undefined>;
@@ -44,6 +46,9 @@ export interface Store {
   allCapsuleProgress(): Promise<CapsuleProgress[]>;
   /** Reemplaza todo el progreso en una sola transacción: si algo falla a mitad, queda el progreso anterior intacto. */
   replaceAll(s: Snapshot): Promise<void>;
+  /** Resultados de nivel (examen oficial anotado y resúmenes del diagnóstico). */
+  putLevel(l: LevelRecord): Promise<void>;
+  allLevels(): Promise<LevelRecord[]>;
 }
 
 export class StoreUnavailableError extends Error {
@@ -58,18 +63,19 @@ export function localDate(now: Date, timeZone?: string): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
 }
 
-const STORES = { cards: "id", logs: undefined, days: "date", capsules: "capsuleId", units: "unitId" } as const;
+const STORES = { cards: "id", logs: undefined, days: "date", capsules: "capsuleId", units: "unitId", levels: "id" } as const;
 
 function open(name: string): Promise<IDBDatabase> {
   return new Promise((resolve, reject) => {
     if (typeof indexedDB === "undefined" || !indexedDB) return reject(new StoreUnavailableError());
     let req: IDBOpenDBRequest;
     try {
-      req = indexedDB.open(name, 2);
+      req = indexedDB.open(name, 3);
     } catch {
       return reject(new StoreUnavailableError());
     }
     req.onupgradeneeded = () => {
+      // v3 agrega «levels»; las versiones anteriores no se tocan.
       for (const [store, keyPath] of Object.entries(STORES)) { // v1→v2 solo agrega lo que falta: no toca los datos existentes
         if (!req.result.objectStoreNames.contains(store)) req.result.createObjectStore(store, keyPath ? { keyPath } : { autoIncrement: true });
       }
@@ -132,6 +138,10 @@ export async function openStore(name = "italiano-contrastivo"): Promise<Store> {
       await wrap(os("capsules", "readwrite").delete(id));
     },
     allCapsuleProgress: () => wrap<CapsuleProgress[]>(os("capsules").getAll()),
+    async putLevel(l) {
+      await wrap(os("levels", "readwrite").put(l));
+    },
+    allLevels: () => wrap<LevelRecord[]>(os("levels").getAll()),
     async replaceAll(s) {
       for (const c of s.cards) checked("card", `La tarjeta ${c.id}`, c);
       for (const l of s.logs) checked("review-log", "El registro de repaso", l);
@@ -149,6 +159,7 @@ export async function openStore(name = "italiano-contrastivo"): Promise<Store> {
         for (const d of s.days) tx.objectStore("days").put(d);
         for (const u of s.units) tx.objectStore("units").put(u);
         for (const c of s.capsules) tx.objectStore("capsules").put(c);
+        for (const l of s.levels ?? []) tx.objectStore("levels").put(l);
       } catch (e) {
         tx.abort();   // un dato que IndexedDB no acepta: se deshace todo, también el borrado
         await done.catch(() => undefined);
@@ -166,7 +177,10 @@ export function memoryStore(): Store {
   const days = new Map<string, DayProgress>();
   const caps = new Map<string, CapsuleProgress>();
   const units = new Map<string, UnitProgress>();
+  const levels = new Map<string, LevelRecord>();
   return {
+    putLevel: async (l) => void levels.set(l.id, l),
+    allLevels: async () => [...levels.values()],
     getUnit: async (id) => units.get(id),
     putUnit: async (p) => void units.set(p.unitId, p),
     allUnits: async () => [...units.values()],
@@ -184,6 +198,7 @@ export function memoryStore(): Store {
       days.clear();
       caps.clear();
       units.clear();
+      levels.clear();
     },
     getCapsuleProgress: async (id) => caps.get(id),
     putCapsuleProgress: async (p) => void caps.set(p.capsuleId, p),
@@ -197,6 +212,7 @@ export function memoryStore(): Store {
       days.clear(); next.days.forEach((v, k) => days.set(k, v));
       units.clear(); next.units.forEach((v, k) => units.set(k, v));
       caps.clear(); next.caps.forEach((v, k) => caps.set(k, v));
+      levels.clear(); (s.levels ?? []).forEach((l) => levels.set(l.id, l));
     },
   };
 }
