@@ -4,6 +4,7 @@ import type { InterviewQuestion } from "../content/load";
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
+import { NoVoiceNote } from "./kit/NoVoiceNote";
 
 type Mark = "bien" | "casi" | "otra";
 const MAX_SECONDS = 15 * 60;
@@ -23,7 +24,9 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
   const started = useRef(0);
   const q = queue[i];
 
-  const ask = (next: InterviewQuestion) => { rec.reset(); setPhase("ask"); void player(next.it); };
+  const [noVoice, setNoVoice] = useState(false);
+  const play = (text: string) => void player(text).then((r) => { if (r === "no_voice") setNoVoice(true); });
+  const ask = (next: InterviewQuestion) => { rec.reset(); setPhase("ask"); play(next.it); };
   const rate = (m: Mark) => {
     setMarks((x) => [...x, m]);
     let next = queue;
@@ -60,10 +63,12 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
   return (
     <main>
       <p role="status">🎧 Pregunta {i + 1} de {queue.length}</p>
-      <p><button type="button" onClick={() => void player(q.it)}>🔊 Oír otra vez</button></p>
+      <p><button type="button" onClick={() => play(q.it)}>🔊 Oír otra vez</button></p>
       {phase === "ask" && (
         <>
-          <p><small>La pregunta no se muestra: escúchala y responde.</small></p>
+          {noVoice
+            ? <><NoVoiceNote>Mientras tanto, lee la pregunta y responde en voz alta.</NoVoiceNote><p lang="it" style={{ fontSize: "1.25em" }}>«{q.it}»</p></>
+            : <p><small>La pregunta no se muestra: escúchala y responde.</small></p>}
           {rec.phase === "idle" && <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => void rec.start()}>🎙 Grabar mi respuesta</button></div>}
           {rec.phase === "recording" && <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { rec.stop(); setPhase("check"); }}>⏹ Terminé de responder</button></div>}
           {rec.phase === "done" && (

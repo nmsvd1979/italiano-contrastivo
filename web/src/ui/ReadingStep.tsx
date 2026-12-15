@@ -5,6 +5,7 @@ import { RULE_TEXT } from "../state/words";
 import { Feedback } from "./kit/Feedback";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
+import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 
 /**
@@ -32,12 +33,15 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const [picked1, setPicked1] = useState<{ i: number; w: string } | null>(null);
   const player = usePlayer();
   const [playing, setPlaying] = useState<number | null>(null);   // frase que suena en «Escuchar todo»
+  const [noVoice, setNoVoice] = useState(false);
   const cancel = useRef(false);
   const listenAll = async () => {
     cancel.current = false;
+    setNoVoice(false);
     for (let i = 0; i < reading.sentences.length && !cancel.current; i++) {
       setPlaying(i);
       const r = await player(reading.sentences[i].it);
+      if (r === "no_voice") setNoVoice(true);
       if (r === "superseded" || r === "no_voice") break;
       await waitCurrentEnd();
     }
@@ -75,6 +79,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
             : <button type="button" onClick={stopAll}>⏹ Detener</button>}{" "}
           {!hideTranslation && <small>Escúchalo primero sin mirar la traducción: es mejor para entrenar el oído.</small>}
         </p>}
+        {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
         {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca 🔊 para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
         {Object.keys(words).length > 0 && !hideTranslation && (
           <p><label><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> Ver el parentesco con el español (tamices)</label></p>
@@ -109,7 +114,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                   })()}
                 </>
               ) : (
-                <button type="button" className="sentence" lang="it" aria-expanded={shown.has(i)} onClick={() => (hideTranslation ? void player(s.it) : toggle(i))}>{listenOnly ? `Frase ${i + 1} (sin texto)` : s.it}</button>
+                <button type="button" className="sentence" lang="it" aria-expanded={shown.has(i)} onClick={() => (hideTranslation ? void player(s.it).then((r) => { if (r === "no_voice") setNoVoice(true); }) : toggle(i))}>{listenOnly && !noVoice ? `Frase ${i + 1} (sin texto)` : s.it}</button>
               )}
               {shown.has(i) && <span className="gloss"><small>{s.es}</small> <SpeakButton text={s.it} /></span>}
             </p>

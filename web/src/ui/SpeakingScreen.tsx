@@ -6,6 +6,7 @@ import { cappedSeconds, missingBefore, type Rating, ratingSummary, speakersOf, s
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
+import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 
 type View = { kind: "home" } | { kind: "fluency"; reading: Reading } | { kind: "phrases" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "alphabet" };
@@ -315,6 +316,7 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
   const [playing, setPlaying] = useState<number | null>(null);
   const [finished, setFinished] = useState<boolean[]>(PASSES.map(() => false));
   const [peek, setPeek] = useState(false);
+  const [noVoice, setNoVoice] = useState(false);
   const cancel = useRef(false);
   const seconds = useRef(0);
   const logged = useRef(false);
@@ -324,6 +326,7 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
     for (let i = 0; i < reading.sentences.length && !cancel.current; i++) {
       setPlaying(i);
       const r = await player(reading.sentences[i].it, PASSES[pass].rate);
+      if (r === "no_voice") setNoVoice(true);
       if (r === "superseded" || r === "no_voice") { cancel.current = true; break; }
       await waitCurrentEnd();
     }
@@ -347,14 +350,25 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
     onExit();
   };
   const p = PASSES[pass];
-  const show = p.showText || peek;
+  const show = p.showText || peek || noVoice;
+  // Sin audio, la pasada se hace leyendo en voz alta (al ritmo de la pasada): así la Fluidez no queda bloqueada.
+  const readAloud = () => {
+    const next = finished.map((v, k) => v || k === pass);
+    setFinished(next);
+    if (next.every(Boolean)) onComplete?.();
+  };
   return (
     <main>
       <h1 lang="it">{reading.title}</h1>
       <p className="runner-meta">Pasada {pass + 1} de {PASSES.length}: {p.label} (×{p.rate})</p>
       <p>{p.help}</p>
       <p>{playing === null ? <button type="button" className="primary" onClick={() => void run()}>🔊 Escuchar esta pasada</button> : <button type="button" onClick={stop}>⏹ Detener</button>}</p>
-      {!p.showText && <p><label><input type="checkbox" checked={peek} onChange={(e) => setPeek(e.target.checked)} /> Ver el texto</label></p>}
+      {noVoice && (
+        <NoVoiceNote>Haz esta pasada leyendo el texto en voz alta{p.rate > 1 ? ", un poco más rápido que la anterior" : ""}.{" "}
+          <button type="button" disabled={finished[pass]} onClick={readAloud}>{finished[pass] ? "Pasada hecha" : "Ya la leí en voz alta"}</button>
+        </NoVoiceNote>
+      )}
+      {!p.showText && !noVoice && <p><label><input type="checkbox" checked={peek} onChange={(e) => setPeek(e.target.checked)} /> Ver el texto</label></p>}
       <div className="reading">
         {reading.sentences.map((s, i) => (
           <p key={s.id} data-playing={playing === i ? "true" : undefined}>
