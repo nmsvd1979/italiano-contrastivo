@@ -155,6 +155,7 @@
         "u01",
         "u02",
         "u41",
+        "u108",
         "u20",
         "u71"
       ],
@@ -2228,6 +2229,20 @@
       "ficha_es": "Para decir que algo ocurre ahora se usa stare + gerundio: Sto mangiando (estoy comiendo), Stai leggendo, Sta piovendo, Stiamo parlando.\n\nEl gerundio termina en -ando (verbos en -are: mangiare → mangiando) y en -endo (-ere e -ire: leggere → leggendo, dormire → dormendo). Ojo: en italiano «estar» aquí es stare, no essere: «sono mangiando» no existe.",
       "readings": [
         "rd_telefono"
+      ]
+    },
+    {
+      "id": "u108",
+      "level": "A1",
+      "title": "Cómo estás: sono stanco (no «sto stanco»)",
+      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare solo en sto bene y sto mangiando.",
+      "codes": [
+        "ERR_ESSERE_STARE"
+      ],
+      "why_here": "Después de describir cómo es la gente toca decir cómo está, y el español «estoy cansado» empuja a decir «sto stanco».",
+      "ficha_es": "En español hay dos verbos, ser y estar; en italiano, para describir, casi siempre basta essere. Sono stanco (estoy cansado), è malata (está enferma), siamo contenti (estamos contentos), sei sposato? (¿estás casado?), sono d'accordo (estoy de acuerdo), il bicchiere è pieno (el vaso está lleno).\n\nStare se usa en pocos casos fijos: la salud con bene o male (sto bene, come stai?), la acción en curso (sto mangiando) y algunas frases hechas (stai tranquillo, sta' zitto). «Sto stanco» o «sto d'accordo» se oyen en el sur de Italia, pero el italiano estándar dice sono.",
+      "readings": [
+        "rd_giornata"
       ]
     },
     {

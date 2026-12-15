@@ -1,7 +1,7 @@
 {
   "authors": {
     "AYDYL84": 9,
-    "Adelpa": 49,
+    "Adelpa": 50,
     "BEASY8": 6,
     "Balamax": 2,
     "Bethanielle": 5,
@@ -16,7 +16,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3475,
+    "Guybrush88": 3508,
     "Hachiko": 1,
     "Heracleum": 40,
     "IA (Claude)": 184,
@@ -143,7 +143,7 @@
     "tiguliano": 6,
     "tiramisu": 2,
     "unforgiven95": 40,
-    "valealb": 20,
+    "valealb": 21,
     "ver": 15,
     "viorayli": 1,
     "wuiwie": 1,
@@ -178,6 +178,7 @@
     "ERR_CONSONANTE_DOPPIA": 61,
     "ERR_C_G_PALATAL": 126,
     "ERR_DATE_ORARI": 74,
+    "ERR_ESSERE_STARE": 35,
     "ERR_FALSE_FRIEND": 5,
     "ERR_FUTURO_RADICE": 72,
     "ERR_GEMINATE": 5,
@@ -348,17 +349,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3441,
+    "A1": 3476,
     "A2": 1972,
     "B1": 156,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5550,
+    "llm-audit": 5585,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2737,
-    "llm": 2839
+    "direct": 2742,
+    "llm": 2869
   }
 }

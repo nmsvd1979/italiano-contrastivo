@@ -429,6 +429,46 @@ def _stare_gerundio(it: str):
     return Calque("ERR_STARE_GERUNDIO", m.start(1), m.end(1), w, _cap(_STARE_ESSERE[w.lower()], w), "l1_calque")
 
 
+def _state_adjectives() -> dict[str, str]:
+    """Adjetivos de estado que en español van con «estar» y en italiano con essere: forma → «s» (singular) o «p» (plural).
+    Fuera quedan los que con stare forman italiano válido: stai tranquillo, state pronti, stai sicuro, sta' zitto, stare seduto, stare attento,
+    stare fermo, stare comodo, stare calmo, stare sveglio, stare (da) solo, stai buono, stare chiuso/aperto («quedarse encerrado»)."""
+    four = ("stanc", "malat", "content", "arrabbiat", "occupat", "preoccupat", "sposat", "nervos", "rott", "pien",
+            "vuot", "sporc", "pulit", "ubriac", "bagnat", "innamorat", "stressat", "annoiat", "fidanzat")
+    out: dict[str, str] = {}
+    for stem in four:
+        hard = stem.endswith("c")   # stanco → stanchi, stanche
+        out |= {stem + "o": "s", stem + "a": "s", stem + ("hi" if hard else "i"): "p", stem + ("he" if hard else "e"): "p"}
+    return out | {"triste": "s", "tristi": "p", "incinta": "s", "d'accordo": ""}
+
+
+STATE_ADJ = _state_adjectives()
+_ESSERE_STATE = re.compile(r"\b(sono|sei|è|siamo|siete)\s+(?:(?:molto|troppo|già|ancora|così|sempre|proprio|davvero|tanto|tutto|tutta|un po')\s+)?("
+                           + "|".join(sorted(map(re.escape, STATE_ADJ), key=len, reverse=True)) + r")(?![\w'])", re.I)
+_ESSERE_TO_STARE = {"sei": "stai", "è": "sta", "siamo": "stiamo", "siete": "state"}
+
+
+def _essere_stare(it: str):
+    """«Sono stanco», «il negozio è chiuso», «sono d'accordo» (no «sto stanco», «sta chiuso», «sto d'accordo»): el estado se dice con essere;
+    el «estar» del español no es stare. Lista cerrada de adjetivos; «sono» se resuelve por el número del adjetivo (o por «io»/«loro» si es invariable)."""
+    found = [m for m in _ESSERE_STATE.finditer(it) if not re.search(r"\b(?:si|mi|ti|ci|vi)\s+$", it[:m.start(1)], re.I)]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    w = m.group(1)
+    if w.lower() == "sono":
+        num = STATE_ADJ[m.group(2).lower()]
+        if not num:
+            subj = re.search(r"\b(io|loro)\s+(?:non\s+)?$", it[:m.start(1)], re.I)
+            num = {"io": "s", "loro": "p"}.get(subj.group(1).lower()) if subj else ""
+        if not num:
+            return None
+        wrong = "sto" if num == "s" else "stanno"
+    else:
+        wrong = _ESSERE_TO_STARE[w.lower()]
+    return Calque("ERR_ESSERE_STARE", m.start(1), m.end(1), w, _cap(wrong, w), "l1_calque")
+
+
 _MI_TI = re.compile(r"\b(mi|ti)\s+(amo|ami|ama|vedo|vedi|vede|sento|senti|sente|capisco|capisci|capisce|aiuto|aiuti|aiuta|conosco|conosci|conosce|chiami|chiama|chiamo|voglio|vuoi|vuole)\b", re.I)
 _MI_TI_ES = {"mi": "me", "ti": "te"}
 
@@ -467,6 +507,7 @@ _GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_IMPERATIVO_FORMA": _imperativo,
     "ERR_PLURAL_FORMA": _plural,
     "ERR_STARE_GERUNDIO": _stare_gerundio,
+    "ERR_ESSERE_STARE": _essere_stare,
     "ERR_CLITICO_MI_TI": _mi_ti,
     "ERR_IMPERATIVO_NEG": _imperativo_neg,
     **{c: _vocab_for(c) for c in _vocab_codes()},

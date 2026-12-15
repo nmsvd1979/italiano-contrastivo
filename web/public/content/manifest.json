@@ -5,6 +5,7 @@
     "cap_err_sc_palatal",
     "cap_err_possessive_spelling",
     "cap_err_clitico_mi_ti",
+    "cap_err_essere_stare",
     "cap_err_imperativo_neg",
     "cap_err_possessive_article",
     "cap_err_present_are",
@@ -198,6 +199,11 @@
       "capsule": true,
       "reason": null,
       "usable": 74
+    },
+    "ERR_ESSERE_STARE": {
+      "capsule": true,
+      "reason": null,
+      "usable": 35
     },
     "ERR_FUTURO_RADICE": {
       "capsule": true,
@@ -651,18 +657,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3441,
+    "A1": 3476,
     "A2": 1972,
     "B1": 156,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5550,
+    "llm-audit": 5585,
     "me": 26
   },
-  "sentences_used": 4900,
+  "sentences_used": 4935,
   "translation_kind": {
-    "direct": 2568,
-    "llm": 2332
+    "direct": 2573,
+    "llm": 2362
   }
 }

@@ -52,6 +52,11 @@ POSITIVES = [
     ("ERR_C_G_PALATAL", "Ho giocato a ghiaccio ieri.", "Ho ghiocato a ghiaccio ieri.", "giocato", "morphological"),
     ("ERR_SC_PALATAL", "Non mi piace uscire quando piove.", "Non mi piace uschire quando piove.", "uscire", "morphological"),
     ("ERR_GLI_PALATAL", "Questo non è mio figlio.", "Questo non è mio fillio.", "figlio", "morphological"),
+    ("ERR_ESSERE_STARE", "Sono stanco.", "Sto stanco.", "Sono", "l1_calque"),
+    ("ERR_ESSERE_STARE", "Loro sono stanchi.", "Loro stanno stanchi.", "sono", "l1_calque"),
+    ("ERR_ESSERE_STARE", "È molto arrabbiata.", "Sta molto arrabbiata.", "È", "l1_calque"),
+    ("ERR_ESSERE_STARE", "Io sono d'accordo con te.", "Io sto d'accordo con te.", "sono", "l1_calque"),
+    ("ERR_ESSERE_STARE", "Siamo sposati da dieci anni.", "Stiamo sposati da dieci anni.", "Siamo", "l1_calque"),
 ]
 
 
@@ -100,6 +105,12 @@ def test_sin_patron_devuelve_none(code):
     ("ERR_PRESENT_MODAL", "Tu vai a casa."),  # andare no es modal
     ("ERR_C_G_PALATAL", "Che cosa fai?"),  # palabras cortas: el «error» sería una palabra real
     ("ERR_SC_PALATAL", "Il pesce esce."),  # «pesche» es una palabra real
+    ("ERR_ESSERE_STARE", "Siete pronti?"),  # «state pronti» es italiano válido
+    ("ERR_ESSERE_STARE", "Sei sicuro?"),  # «stai sicuro» también
+    ("ERR_ESSERE_STARE", "Il negozio è chiuso."),  # «stare chiuso» (quedarse encerrado) es válido
+    ("ERR_ESSERE_STARE", "Sono d'accordo."),  # «sono» sin sujeto ni número: persona ambigua
+    ("ERR_ESSERE_STARE", "La porta si è rotta."),  # pronominal: es passato prossimo
+    ("ERR_ESSERE_STARE", "Sono stanco e sono malato."),  # dos casos
 ])
 def test_casos_ambiguos_o_validos_devuelven_none(code, it):
     assert find_calque(code, it) is None
@@ -119,7 +130,7 @@ def test_los_codigos_cubiertos():
         "ERR_VOC_ASTRATTI", "ERR_VOC_NATURA", "ERR_VOC_CUCINA", "ERR_VOC_SCUOLA",
         "ERR_GENERE_ES", "ERR_INDEFINITE_ARTICLE", "ERR_RIFLESSIVO_PRONOME", "ERR_PARTICIPIO_ES", "ERR_VOC_DIREZIONI",
         "ERR_ORA_ES", "ERR_CHIAMARSI", "ERR_PRONOME_TONICO", "ERR_IMPERATIVO_FORMA", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA", "ERR_VOC_VORREI",
-        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_STARE_GERUNDIO", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
+        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_STARE_GERUNDIO", "ERR_ESSERE_STARE", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
     assert find_calque("ERR_NO_EXISTE", "Ho fame.") is None
 
 
@@ -154,6 +165,8 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
             assert frag not in [x["it"] for x in docs]
             after = re.match(r"\s*\S+", d["it"][c.end:])
             phrase = (c.wrong + (after.group(0) if after else "")).lower()
+            if code == "ERR_ESSERE_STARE":  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no
+                phrase = (c.wrong + d["it"][c.end:c.end + len(calques._ESSERE_STATE.match(d["it"], c.start).group(0)) - len(c.correct)]).lower()
             if code in NEW_CODES:  # su calco solo es error dentro de su contexto («siamo stato», «che è», «il mi»): se busca con la palabra anterior
                 n = 2 if code.startswith("ERR_PRESENT_") or code == "ERR_CONGIUNTIVO_OPINION" else 1  # presente: pronombre + (non) + verbo; «che è successo» es válido tras «quello» (se mira también el verbo de opinión)
                 before = re.search(r"((?:\S+\s+){0,%d}\S+)\s*$" % (n - 1), d["it"][:c.start])

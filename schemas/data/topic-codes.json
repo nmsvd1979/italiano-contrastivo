@@ -784,6 +784,20 @@
     "explanation_es": "La acción que ocurre ahora se dice con stare + gerundio: sto mangiando, stai leggendo, sta piovendo. El español «estar» aquí es stare, no essere: «sono mangiando» no existe en italiano."
   },
   {
+    "code": "ERR_ESSERE_STARE",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "example_wrong": "Sto stanco.",
+    "example_right": "Sono stanco.",
+    "detectors": [
+      "autocheck"
+    ],
+    "review_status": "needs_review",
+    "source": "Proyecto italiano-contrastivo: ser/estar → essere/stare (decisión del usuario 2026-12-15, docs/catalogo-codigos-sin-capsula.md).",
+    "explanation_es": "El español «estar» + estado (cansado, enfermo, contento, casado, de acuerdo) en italiano es essere: sono stanco, è malata, siamo d'accordo. Stare se usa para la salud con bien o mal (sto bene), para la acción en curso (sto mangiando) y en frases fijas (stai tranquillo, sta' zitto), no para describir estados."
+  },
+  {
     "code": "ERR_CLITICO_MI_TI",
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,

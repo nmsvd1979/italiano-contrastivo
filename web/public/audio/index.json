@@ -3353,6 +3353,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "108040205e74",
+    "sha1": "108040205e74182c7c60d728b79cf0b25b8f7b48",
+    "text": "Tu sei nervosa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1085d6ac5d30",
     "sha1": "1085d6ac5d3046d84eb5d1857e27b20278872bf5",
     "text": "Non le piace il calcio.",
@@ -3881,6 +3888,13 @@
     "id": "130e3b7303e4",
     "sha1": "130e3b7303e4fdcb99e4732fff68c8445baf4d2d",
     "text": "Vorrei parlare con Tom.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1317b6a14b1a",
+    "sha1": "1317b6a14b1afe7a73627d5415bcc37b70a68ce5",
+    "text": "L'uomo è malato.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5047,6 +5061,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "18ff6ece2b7e",
+    "sha1": "18ff6ece2b7e3b1805174ed21b1d23996f9e06ed",
+    "text": "Non è incinta.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "18ff7fc59fb3",
     "sha1": "18ff7fc59fb3ef6320dc99b6416775e60f682a4b",
     "text": "traffico",
@@ -5414,6 +5435,13 @@
     "id": "1a783736db08",
     "sha1": "1a783736db08ea07a418e2dda6aa444c4a459b72",
     "text": "Pensavo di essere da solo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1a7d2a638ae7",
+    "sha1": "1a7d2a638ae7c33f75f609f48fa140a76ec6d86b",
+    "text": "Tom è stanco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -7031,6 +7059,13 @@
     "id": "21deb26d32d1",
     "sha1": "21deb26d32d1b62f41d07e5d8fd6a77293cd4bf1",
     "text": "Su quale volo eri?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "21e344da4f1d",
+    "sha1": "21e344da4f1d2552a5d0dd01e1d799af29dce9c1",
+    "text": "Io sono nervosa.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -9835,6 +9870,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2efac3c220c8",
+    "sha1": "2efac3c220c8a57bc746efcdb9a22e82bfbf4a40",
+    "text": "Questa è vuota.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "2f0711f5d26d",
     "sha1": "2f0711f5d26d4d420aeee73c3192fe5cf00ffa21",
     "text": "Tom è arrivato otto giorni fa.",
@@ -10923,6 +10965,13 @@
     "id": "3486c0109a14",
     "sha1": "3486c0109a14e540c23963919071f50c96758f0d",
     "text": "scuola",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "349ab5998ccc",
+    "sha1": "349ab5998ccca0bc3d02548c48376399c4edf78f",
+    "text": "Io sono pieno.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -12288,6 +12337,13 @@
     "id": "3c3b3bc4ce59",
     "sha1": "3c3b3bc4ce598a02a1dba4a5027853c1646488ff",
     "text": "Guardate tutti alla lavagna.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3c405850a0e6",
+    "sha1": "3c405850a0e6051b2d2458e89380cddf0b677e03",
+    "text": "Tom è contento.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -16044,6 +16100,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4dee955072ce",
+    "sha1": "4dee955072ced3fcfe3dfa4c4a2bbb1c33bb8918",
+    "text": "Sono così piena.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4e01ee6d68b4",
     "sha1": "4e01ee6d68b412586a3e93e259fcee8fff5e7a28",
     "text": "È più bello o più comodo di quello che hai già?",
@@ -17258,6 +17321,13 @@
     "id": "53e134fe8950",
     "sha1": "53e134fe895052f3687ee689ef91244d0f156ed6",
     "text": "La macchina corre veloce.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "53e4dd86f7c0",
+    "sha1": "53e4dd86f7c0a46b8e3c59d099bcd9dfb9453093",
+    "text": "La casa è vuota.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18707,6 +18777,13 @@
     "id": "5a9144253fa7",
     "sha1": "5a9144253fa7bcf14d1218606fa137fbf9e17fc3",
     "text": "Scusi, professore, ha un minuto?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5a93a158220a",
+    "sha1": "5a93a158220a738ea8d01b338f63fca2bab6531d",
+    "text": "Lui è ubriaco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -20198,6 +20275,13 @@
     "id": "61dd91838d07",
     "sha1": "61dd91838d0717f9710d71f36a276b462d8f5b3a",
     "text": "Come si scrive il tuo nome?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "61f0d5ad3799",
+    "sha1": "61f0d5ad3799213b2eedde1d819307fb448b3d8d",
+    "text": "Tu sei nervoso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -22995,6 +23079,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6ef2ed91e668",
+    "sha1": "6ef2ed91e6686b8ef650cf6269a21b95ab31a35f",
+    "text": "Non sono stanca.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6efd18e35ab8",
     "sha1": "6efd18e35ab888a45bea075fb117b711dab7a0b1",
     "text": "Ma le piace!",
@@ -23712,6 +23803,13 @@
     "id": "726a947fa29e",
     "sha1": "726a947fa29e9bf83444f8269384454b5f7a21f5",
     "text": "Questa studentessa viene dal Giappone.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "726f2574e7ae",
+    "sha1": "726f2574e7ae82bc13637997e6a121d3892eae75",
+    "text": "È d'accordo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -25403,6 +25501,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7a548d660a76",
+    "sha1": "7a548d660a76a15de0215d80c91c80bcf8b11266",
+    "text": "Io sono triste.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7a555c63d00a",
     "sha1": "7a555c63d00a0062b99a187572efafda43d1924a",
     "text": "Come si chiama questo pesce in inglese?",
@@ -26579,6 +26684,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "805ff25863d2",
+    "sha1": "805ff25863d23dfae54037e2f08d9cf142317566",
+    "text": "Non è malato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8063f033a5a9",
     "sha1": "8063f033a5a9390a038cc2cf76903f8e0460b2b6",
     "text": "Lì piove molto spesso?",
@@ -27254,6 +27366,13 @@
     "id": "83d565eb34fb",
     "sha1": "83d565eb34fbfdeac811604f1f70ad77a20e4de3",
     "text": "Vorrei un'insalata, per favore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "83e115538f89",
+    "sha1": "83e115538f89b2b0c231154deccc28a9c2973497",
+    "text": "Io sono piena.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -27993,6 +28112,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "878619b8c4b4",
+    "sha1": "878619b8c4b41a9848ad1a30970fc32376456ad3",
+    "text": "Non è malata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "879b04e0e755",
     "sha1": "879b04e0e755d4723da9f1e9e6d72889835034c7",
     "text": "Questo è mio fratello.",
@@ -28710,6 +28836,13 @@
     "id": "8acf8c74e6dd",
     "sha1": "8acf8c74e6dd597cc57a4603fd85a08cf53b1686",
     "text": "Io non voglio pensarci.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8ad6fc0440e8",
+    "sha1": "8ad6fc0440e80fdc29c0e3d74d46a357cbc6fa11",
+    "text": "Questo è vuoto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31409,6 +31542,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "979d9a49032c",
+    "sha1": "979d9a49032c73d8a8d02b3d4d545754622bc68e",
+    "text": "Tu sei ubriaca!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "979f136ca6e1",
     "sha1": "979f136ca6e18ac121dc47a5f8b572f8a6044f66",
     "text": "Il tè costa due euro.",
@@ -31496,6 +31636,13 @@
     "id": "980909341d71",
     "sha1": "980909341d710250bb4f96fa6f4c1a348b12b026",
     "text": "Tu sai cos'è?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "980b2aed7d3d",
+    "sha1": "980b2aed7d3dca5ccce791786cb9df2f75c80777",
+    "text": "Tu sei sposata?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -32053,6 +32200,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9a4c54a8c7e2",
+    "sha1": "9a4c54a8c7e2275ffc8f145200c72e7edd969b92",
+    "text": "È stanca, vero?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9a4fde9b28b1",
     "sha1": "9a4fde9b28b10b62cb31518b142767a6661b5db2",
     "text": "Non dipende da me.",
@@ -32574,6 +32728,13 @@
     "id": "9d0c0554e65c",
     "sha1": "9d0c0554e65c560e0cb71f2aba069e96d787c4de",
     "text": "esame",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9d2977aa1bbe",
+    "sha1": "9d2977aa1bbedaebce8914d96009fb714b2e7029",
+    "text": "È già sposata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -34384,6 +34545,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a6beeec1fed1",
+    "sha1": "a6beeec1fed1c3573c3b271e87fabc4de2795630",
+    "text": "È molto malata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a6c09e20ac01",
     "sha1": "a6c09e20ac0140a161012b26d247a1ee491a29fa",
     "text": "Attenzione, prego. Il treno per Roma delle dieci è in ritardo di quindici minuti.",
@@ -34755,6 +34923,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a848fbcbba0d",
+    "sha1": "a848fbcbba0d8493dc04b6e6c61639ee4863e9ba",
+    "text": "Lei è nervosa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a85411b6073f",
     "sha1": "a85411b6073f8dd6381a8408a349ef317b88720d",
     "text": "Che cosa dici quando rispondi al telefono?",
@@ -34870,6 +35045,13 @@
     "id": "a90ab48caec0",
     "sha1": "a90ab48caec09b1cd874b04bca24d6b3a61c0ffa",
     "text": "Il frigorifero è vuoto!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a90cf778e78a",
+    "sha1": "a90cf778e78a668ead3ade16311acfb55a680a44",
+    "text": "Chi è triste?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -35171,6 +35353,13 @@
     "id": "aac4e62b47df",
     "sha1": "aac4e62b47df4e4d4be5f0925a9508304a99b2eb",
     "text": "Perché nessuno sta mangiando?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "aacc99ab98e1",
+    "sha1": "aacc99ab98e16b363a9463f8c57ecbfad5da6d31",
+    "text": "Perché è triste?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -42105,6 +42294,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ca9b07168e1f",
+    "sha1": "ca9b07168e1fd12750647bbe5e067ecd1e2b2afc",
+    "text": "Tu sei triste.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "cabadce6b2ad",
     "sha1": "cabadce6b2adfe0ec39d93028b28cf6851666040",
     "text": "L'uomo che ha dato la sua busta paga alla moglie è stato più saggio di quello che l'ha data all'amante.",
@@ -42311,6 +42507,13 @@
     "id": "cbb34a7be447",
     "sha1": "cbb34a7be4477559743c1978006dcb2f5795f7e6",
     "text": "Chi è il suo amico?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cbbca6ebbd0f",
+    "sha1": "cbbca6ebbd0f11c20bc2273f7122e7b67570bfa4",
+    "text": "Questo è rotto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -42976,6 +43179,13 @@
     "id": "cf69827f93de",
     "sha1": "cf69827f93de09f31c3f3581c6289752366e379b",
     "text": "Quanto era largo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cf8214f64402",
+    "sha1": "cf8214f6440231155906400ee5c25823c47de018",
+    "text": "Io sono ubriaco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -43683,6 +43893,13 @@
     "id": "d31a54d9e980",
     "sha1": "d31a54d9e98008861db1478c1e517a5ec31a7ba3",
     "text": "Puoi dirmi dove sono?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d31ff4ccd936",
+    "sha1": "d31ff4ccd936a2dfeb44aab583c446e7b976072f",
+    "text": "Tu sei malato!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -44982,6 +45199,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d95e42673058",
+    "sha1": "d95e426730581f19ea0919c189774868f628f8de",
+    "text": "Tu sei stanco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d96304446e09",
     "sha1": "d96304446e090b2ef35366ee9213a19810b045b1",
     "text": "Non mi importa quello che pensano.",
@@ -45013,6 +45237,13 @@
     "id": "d996adc65352",
     "sha1": "d996adc65352e2d514333dde686d61c9c0018961",
     "text": "Ti sto aiutando.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d9b807676a1b",
+    "sha1": "d9b807676a1b58de8ca7a506b8daa73a91906a87",
+    "text": "Tom è nervoso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -45647,6 +45878,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "dcce5af356df",
+    "sha1": "dcce5af356dff9d237be7e4ba93ec0d22e0b2dd3",
+    "text": "Perché è stanco?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "dcd893151478",
     "sha1": "dcd893151478d09817a8e564a2f4d19c15cee320",
     "text": "A Tom piace la fantascienza.",
@@ -45888,6 +46126,13 @@
     "id": "ddca9ad4093d",
     "sha1": "ddca9ad4093df41fb8b3ae724f01a76cd86c78db",
     "text": "pigro",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "dddadbab59db",
+    "sha1": "dddadbab59db4acd45e5a6a6a13d854217d412c4",
+    "text": "Tom è triste.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

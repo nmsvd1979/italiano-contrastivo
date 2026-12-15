@@ -242,6 +242,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9d2977aa1bbe",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ya está casada.",
+    "es_author": "IA (Claude)",
+    "id": "s_1008571",
+    "it": "È già sposata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1008571",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Ritorno fra un'ora."
     ],
@@ -3199,6 +3211,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6ef2ed91e668",
+    "author": "Adelpa",
+    "cefr_estimate": "A1",
+    "es": "No estoy cansada.",
+    "es_author": "IA (Claude)",
+    "id": "s_11750014",
+    "it": "Non sono stanca.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11750014",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4e1ba79839db",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -3310,6 +3334,18 @@
     "it": "Mi alzo quando vanno a letto.",
     "license": "CC BY 2.0 FR",
     "source_id": "11832336",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a90cf778e78a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Quién está triste?",
+    "es_author": "IA (Claude)",
+    "id": "s_11839895",
+    "it": "Chi è triste?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11839895",
     "translation_kind": "llm"
   },
   {
@@ -4262,6 +4298,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1249271",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "4dee955072ce",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy tan llena.",
+    "es_author": "IA (Claude)",
+    "id": "s_1250598",
+    "it": "Sono così piena.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1250598",
+    "translation_kind": "llm"
   },
   {
     "audio": "986f71fecd5a",
@@ -5329,6 +5377,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "979d9a49032c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Estás borracha!",
+    "es_author": "IA (Claude)",
+    "id": "s_1294256",
+    "it": "Tu sei ubriaca!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1294256",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4848593977a5",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -5554,6 +5614,19 @@
     "it": "Io ho tre cugini.",
     "license": "CC BY 2.0 FR",
     "source_id": "1307429",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "805ff25863d2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No está enfermo.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1307452",
+    "id": "s_1307470",
+    "it": "Non è malato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1307470",
     "translation_kind": "direct"
   },
   {
@@ -11026,6 +11099,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "980b2aed7d3d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Estás casada?",
+    "es_author": "IA (Claude)",
+    "id": "s_1953686",
+    "it": "Tu sei sposata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1953686",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "913c11c3d8bc",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -11405,6 +11490,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2009106",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "dddadbab59db",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom está triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_2009114",
+    "it": "Tom è triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2009114",
+    "translation_kind": "llm"
   },
   {
     "audio": "ddc0204cbecb",
@@ -11805,6 +11902,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2028811",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cf8214f64402",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy borracho.",
+    "es_author": "IA (Claude)",
+    "id": "s_2029235",
+    "it": "Io sono ubriaco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2029235",
+    "translation_kind": "llm"
   },
   {
     "audio": "e00717424119",
@@ -12392,6 +12501,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3c405850a0e6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom está contento.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190579",
+    "it": "Tom è contento.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2190579",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "6f6289002740",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -12413,6 +12534,18 @@
     "it": "Tom è timido.",
     "license": "CC BY 2.0 FR",
     "source_id": "2190779",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1a7d2a638ae7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom está cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190938",
+    "it": "Tom è stanco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2190938",
     "translation_kind": "llm"
   },
   {
@@ -13853,6 +13986,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ca9b07168e1f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estás triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_2515071",
+    "it": "Tu sei triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2515071",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "2bc17468f746",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -14003,6 +14148,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2523788",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "5a93a158220a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él está borracho.",
+    "es_author": "IA (Claude)",
+    "id": "s_2524448",
+    "it": "Lui è ubriaco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2524448",
+    "translation_kind": "llm"
   },
   {
     "audio": "473a1c75bb3b",
@@ -14711,6 +14868,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2617671",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "d9b807676a1b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom está nervioso.",
+    "es_author": "Shishir",
+    "es_source_id": "1520288",
+    "id": "s_2617909",
+    "it": "Tom è nervoso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2617909",
+    "translation_kind": "direct"
   },
   {
     "audio": "56ee3dcad9a1",
@@ -15438,6 +15608,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "349ab5998ccc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy lleno.",
+    "es_author": "IA (Claude)",
+    "id": "s_2715952",
+    "it": "Io sono pieno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2715952",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "83e115538f89",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy llena.",
+    "es_author": "IA (Claude)",
+    "id": "s_2715953",
+    "it": "Io sono piena.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2715953",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "2610c0227aec",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -15477,6 +15671,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2722898",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "878619b8c4b4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2723384",
+    "it": "Non è malata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2723384",
+    "translation_kind": "llm"
   },
   {
     "audio": "b480ebf5e6b2",
@@ -15544,6 +15750,18 @@
     "it": "Solitamente mi sveglio alle sei.",
     "license": "CC BY 2.0 FR",
     "source_id": "2732828",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1317b6a14b1a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "El hombre está enfermo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2733201",
+    "it": "L'uomo è malato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2733201",
     "translation_kind": "llm"
   },
   {
@@ -18119,6 +18337,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "726f2574e7ae",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Está de acuerdo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3192672",
+    "it": "È d'accordo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3192672",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "2947fd754a62",
     "author": "emigonza",
     "cefr_estimate": "A1",
@@ -20627,6 +20857,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9a4c54a8c7e2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Está cansada, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_3585112",
+    "it": "È stanca, vero?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3585112",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4962448ff70a",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -20736,6 +20978,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "359463",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "d31ff4ccd936",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Estás enfermo!",
+    "es_author": "IA (Claude)",
+    "id": "s_3595571",
+    "it": "Tu sei malato!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3595571",
+    "translation_kind": "llm"
   },
   {
     "audio": "090446580adf",
@@ -22785,6 +23039,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "dcce5af356df",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Por qué está cansado?",
+    "es_author": "IA (Claude)",
+    "id": "s_3790923",
+    "it": "Perché è stanco?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3790923",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "64498300a1f5",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -24550,6 +24816,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "18ff6ece2b7e",
+    "author": "valealb",
+    "cefr_estimate": "A1",
+    "es": "No está embarazada.",
+    "es_author": "IA (Claude)",
+    "id": "s_4047627",
+    "it": "Non è incinta.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4047627",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "f1eb4ff73403",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -24979,6 +25257,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "417975",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "7a548d660a76",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_4183657",
+    "it": "Io sono triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4183657",
+    "translation_kind": "llm"
   },
   {
     "audio": "14cb37e5d050",
@@ -28481,6 +28771,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a6beeec1fed1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Está muy enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_5121658",
+    "it": "È molto malata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5121658",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "497dfc37e511",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -28881,6 +29183,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "21e344da4f1d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5282775",
+    "it": "Io sono nervosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5282775",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7328421fd1e5",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -28967,6 +29281,42 @@
     "it": "Tu sei geloso.",
     "license": "CC BY 2.0 FR",
     "source_id": "5287986",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "61f0d5ad3799",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estás nervioso.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289190",
+    "it": "Tu sei nervoso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5289190",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "108040205e74",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estás nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289193",
+    "it": "Tu sei nervosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5289193",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a848fbcbba0d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella está nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289196",
+    "it": "Lei è nervosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5289196",
     "translation_kind": "llm"
   },
   {
@@ -29102,6 +29452,18 @@
     "it": "Voi siete forti.",
     "license": "CC BY 2.0 FR",
     "source_id": "5326816",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d95e42673058",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estás cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5327066",
+    "it": "Tu sei stanco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5327066",
     "translation_kind": "llm"
   },
   {
@@ -31399,6 +31761,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "53e4dd86f7c0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "La casa está vacía.",
+    "es_author": "darinmex",
+    "es_source_id": "553850",
+    "id": "s_6092335",
+    "it": "La casa è vuota.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6092335",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "44dff8e85cf1",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -31435,6 +31810,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "610262",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cbbca6ebbd0f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esto está roto.",
+    "es_author": "IA (Claude)",
+    "id": "s_6104823",
+    "it": "Questo è rotto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6104823",
+    "translation_kind": "llm"
   },
   {
     "audio": "76213adf5e47",
@@ -33203,6 +33590,32 @@
     "it": "Lei ha paura di cantare.",
     "license": "CC BY 2.0 FR",
     "source_id": "6841342",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "8ad6fc0440e8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Este está vacío.",
+    "es_author": "hayastan",
+    "es_source_id": "2413949",
+    "id": "s_6846127",
+    "it": "Questo è vuoto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6846127",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "2efac3c220c8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Esta está vacía.",
+    "es_author": "Seael",
+    "es_source_id": "13549490",
+    "id": "s_6846128",
+    "it": "Questa è vuota.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6846128",
     "translation_kind": "direct"
   },
   {
@@ -36970,6 +37383,18 @@
     "it": "Forse a Tom piace nuotare.",
     "license": "CC BY 2.0 FR",
     "source_id": "8737899",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "aacc99ab98e1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Por qué está triste?",
+    "es_author": "IA (Claude)",
+    "id": "s_8742951",
+    "it": "Perché è triste?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8742951",
     "translation_kind": "llm"
   },
   {

@@ -546,6 +546,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Ya está casada.",
+    "es_author": "IA (Claude)",
+    "id": "s_1008571",
+    "it": "È già sposata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1008571",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "elgranjuego",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -6592,6 +6615,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "No estoy cansada.",
+    "es_author": "IA (Claude)",
+    "id": "s_11750014",
+    "it": "Non sono stanca.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11750014",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -6814,6 +6861,29 @@
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¿Quién está triste?",
+    "es_author": "IA (Claude)",
+    "id": "s_11839895",
+    "it": "Chi è triste?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11839895",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -8705,6 +8775,29 @@
     "source_id": "1250484",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy tan llena.",
+    "es_author": "IA (Claude)",
+    "id": "s_1250598",
+    "it": "Sono così piena.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1250598",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -10751,6 +10844,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¡Estás borracha!",
+    "es_author": "IA (Claude)",
+    "id": "s_1294256",
+    "it": "Tu sei ubriaca!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1294256",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -11171,6 +11288,30 @@
     "source_id": "1307429",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "No está enfermo.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1307452",
+    "id": "s_1307470",
+    "it": "Non è malato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1307470",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -21074,6 +21215,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¿Estás casada?",
+    "es_author": "IA (Claude)",
+    "id": "s_1953686",
+    "it": "Tu sei sposata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1953686",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SCUOLA"
     ],
     "es": "Mira la pizarra.",
@@ -21732,6 +21897,29 @@
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Tom está triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_2009114",
+    "it": "Tom è triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2009114",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -22419,6 +22607,30 @@
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy borracho.",
+    "es_author": "IA (Claude)",
+    "id": "s_2029235",
+    "it": "Io sono ubriaco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2029235",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "AYDYL84",
@@ -23543,6 +23755,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Tom está contento.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190579",
+    "it": "Tom è contento.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2190579",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_STARE_GERUNDIO"
     ],
     "es": "Tom se está riendo.",
@@ -23581,6 +23816,30 @@
     "source_id": "2190779",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Tom está cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190938",
+    "it": "Tom è stanco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2190938",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -26385,6 +26644,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estás triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_2515071",
+    "it": "Tu sei triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2515071",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "Es triste pero cierto.",
@@ -26656,6 +26938,29 @@
       "ERR_VOC_CUCINA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Él está borracho.",
+    "es_author": "IA (Claude)",
+    "id": "s_2524448",
+    "it": "Lui è ubriaco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2524448",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -27977,6 +28282,28 @@
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Tom está nervioso.",
+    "es_author": "Shishir",
+    "es_source_id": "1520288",
+    "id": "s_2617909",
+    "it": "Tom è nervoso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2617909",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -29411,6 +29738,54 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy lleno.",
+    "es_author": "IA (Claude)",
+    "id": "s_2715952",
+    "it": "Io sono pieno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2715952",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy llena.",
+    "es_author": "IA (Claude)",
+    "id": "s_2715953",
+    "it": "Io sono piena.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2715953",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Me siento bien, gracias.",
@@ -29472,6 +29847,30 @@
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "No está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2723384",
+    "it": "Non è malata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2723384",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -29586,6 +29985,29 @@
     "source_id": "2732828",
     "tag_rules": {
       "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "El hombre está enfermo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2733201",
+    "it": "L'uomo è malato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2733201",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -34380,6 +34802,29 @@
       "ERR_VOC_SALUTE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Está de acuerdo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3192672",
+    "it": "È d'accordo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3192672",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "emigonza",
@@ -39645,6 +40090,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Está cansada, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_3585112",
+    "it": "È stanca, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3585112",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CORPO"
     ],
     "es": "¿Tus manos están limpias?",
@@ -39846,6 +40315,30 @@
       "ERR_VOC_SALUTE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¡Estás enfermo!",
+    "es_author": "IA (Claude)",
+    "id": "s_3595571",
+    "it": "Tu sei malato!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3595571",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -45716,6 +46209,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¿Por qué está cansado?",
+    "es_author": "IA (Claude)",
+    "id": "s_3790923",
+    "it": "Perché è stanco?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3790923",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -49507,6 +50023,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "valealb",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "No está embarazada.",
+    "es_author": "IA (Claude)",
+    "id": "s_4047627",
+    "it": "Non è incinta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4047627",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -50590,6 +51129,29 @@
       "ERR_VOC_SALUTE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_4183657",
+    "it": "Io sono triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4183657",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "meursault",
@@ -57470,6 +58032,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Está muy enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_5121658",
+    "it": "È molto malata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5121658",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
     "es": "Dame la linterna.",
@@ -58282,6 +58868,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5282775",
+    "it": "Io sono nervosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5282775",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPOLIBERO"
     ],
     "es": "Tom toca la guitarra.",
@@ -58436,6 +59046,75 @@
     "source_id": "5287986",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estás nervioso.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289190",
+    "it": "Tu sei nervoso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5289190",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estás nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289193",
+    "it": "Tu sei nervosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5289193",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Ella está nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289196",
+    "it": "Lei è nervosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5289196",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -58735,6 +59414,30 @@
     "source_id": "5326816",
     "tag_rules": {
       "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estás cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5327066",
+    "it": "Tu sei stanco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5327066",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -63452,6 +64155,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "La casa está vacía.",
+    "es_author": "darinmex",
+    "es_source_id": "553850",
+    "id": "s_6092335",
+    "it": "La casa è vuota.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6092335",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_COMUNICAZIONE"
     ],
     "es": "¿Esto es una radio?",
@@ -63539,6 +64264,30 @@
       "ERR_VOC_CLIMA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Esto está roto.",
+    "es_author": "IA (Claude)",
+    "id": "s_6104823",
+    "it": "Questo è rotto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6104823",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -66951,6 +67700,54 @@
     "source_id": "6841342",
     "tag_rules": {
       "ERR_VOC_SALUTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Este está vacío.",
+    "es_author": "hayastan",
+    "es_source_id": "2413949",
+    "id": "s_6846127",
+    "it": "Questo è vuoto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6846127",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Esta está vacía.",
+    "es_author": "Seael",
+    "es_source_id": "13549490",
+    "id": "s_6846128",
+    "it": "Questa è vuota.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6846128",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -73944,6 +74741,30 @@
     "source_id": "8737899",
     "tag_rules": {
       "ERR_VOC_ACCORDO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "¿Por qué está triste?",
+    "es_author": "IA (Claude)",
+    "id": "s_8742951",
+    "it": "Perché è triste?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8742951",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },

@@ -154,6 +154,7 @@
         "u01",
         "u02",
         "u41",
+        "u108",
         "u20",
         "u71"
       ],
@@ -5134,6 +5135,105 @@
           "start": 12,
           "end": 17,
           "wrong": "bionda"
+        }
+      ]
+    },
+    {
+      "id": "u108",
+      "level": "A1",
+      "title": "Cómo estás: sono stanco (no «sto stanco»)",
+      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare solo en sto bene y sto mangiando.",
+      "codes": [
+        "ERR_ESSERE_STARE"
+      ],
+      "why_here": "Después de describir cómo es la gente toca decir cómo está, y el español «estoy cansado» empuja a decir «sto stanco».",
+      "ficha_es": "En español hay dos verbos, ser y estar; en italiano, para describir, casi siempre basta essere. Sono stanco (estoy cansado), è malata (está enferma), siamo contenti (estamos contentos), sei sposato? (¿estás casado?), sono d'accordo (estoy de acuerdo), il bicchiere è pieno (el vaso está lleno).\n\nStare se usa en pocos casos fijos: la salud con bene o male (sto bene, come stai?), la acción en curso (sto mangiando) y algunas frases hechas (stai tranquillo, sta' zitto). «Sto stanco» o «sto d'accordo» se oyen en el sur de Italia, pero el italiano estándar dice sono.",
+      "readings": [
+        "rd_giornata"
+      ],
+      "status": "active",
+      "explanation_es": "El español «estar» + estado (cansado, enfermo, contento, casado, de acuerdo) en italiano es essere: sono stanco, è malata, siamo d'accordo. Stare se usa para la salud con bien o mal (sto bene), para la acción en curso (sto mangiando) y en frases fijas (stai tranquillo, sta' zitto), no para describir estados.",
+      "parts": {
+        "descubre": [
+          "s_3192672",
+          "s_11839895",
+          "s_1307470",
+          "s_2009114"
+        ],
+        "practica": [
+          "s_3192672",
+          "s_11839895",
+          "s_1307470",
+          "s_2009114",
+          "s_2190938",
+          "s_1008571",
+          "s_2515071",
+          "s_2524448",
+          "s_2715952",
+          "s_2715953",
+          "s_3595571",
+          "s_5289196",
+          "s_5327066",
+          "s_1294256",
+          "s_2190579",
+          "s_3585112",
+          "s_4183657",
+          "s_5289190",
+          "s_5289193",
+          "s_6104823",
+          "s_6846128",
+          "s_11750014",
+          "s_1250598",
+          "s_2733201",
+          "s_3790923",
+          "s_5282775",
+          "s_8742951"
+        ],
+        "escucha": [
+          "s_3192672",
+          "s_2009114",
+          "s_2515071",
+          "s_2715953",
+          "s_5327066",
+          "s_3585112",
+          "s_5289193",
+          "s_11750014"
+        ],
+        "prueba": [
+          "s_2723384",
+          "s_2617909",
+          "s_4047627",
+          "s_1953686",
+          "s_5121658",
+          "s_6846127",
+          "s_2029235",
+          "s_6092335"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_3192672",
+          "start": 0,
+          "end": 1,
+          "wrong": "Sta"
+        },
+        {
+          "id": "s_11839895",
+          "start": 4,
+          "end": 5,
+          "wrong": "sta"
+        },
+        {
+          "id": "s_1307470",
+          "start": 4,
+          "end": 5,
+          "wrong": "sta"
+        },
+        {
+          "id": "s_2009114",
+          "start": 4,
+          "end": 5,
+          "wrong": "sta"
         }
       ]
     },
