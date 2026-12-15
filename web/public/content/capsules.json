@@ -136,7 +136,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io abito a Parigi."
+        "Io abito a Parigi.",
+        "Io vivo a Parigi."
       ],
       "id": "it_translate_s_13267842_ERR_C_G_PALATAL",
       "requires_server": false,
@@ -13910,7 +13911,8 @@
       },
       {
         "answers": [
-          "Quello"
+          "Quello",
+          "ciò"
         ],
         "hint_es": "Lo que él dice es cierto.",
         "id": "it_cloze_s_2087186_ERR_RELATIVO_CHE",
@@ -13973,7 +13975,8 @@
       },
       {
         "answers": [
-          "quello"
+          "quello",
+          "ciò"
         ],
         "hint_es": "Es lo que hace todo el mundo.",
         "id": "it_cloze_s_7362356_ERR_RELATIVO_CHE",

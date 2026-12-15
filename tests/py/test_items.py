@@ -80,3 +80,33 @@ def test_translate_valida_y_acepta_la_oracion_original():
 
 def test_item_id_estable():
     assert item_id("choice", "s_1", "ERR_X") == "it_choice_s_1_ERR_X"
+
+
+def test_vivir_acepta_abitare_y_vivere():
+    it = build_translate(sent(5, "Abito a Firenze.", "Vivo en Florencia."), code="ERR_X")
+    assert it["accepted_it"] == ["Abito a Firenze.", "Vivo a Firenze."]
+    assert not list(ITEM.iter_errors(it))
+    # sin «vivir» en el español no se agrega nada (abitare puede ser «habitar»)
+    assert build_translate(sent(6, "Abito qui.", "Estoy aquí."), code="ERR_X")["accepted_it"] == ["Abito qui."]
+
+
+def test_respuestas_extra_revisadas_entran_en_la_clave():
+    from pipeline.exercises import items
+    extra = items._extra()
+    assert extra and all(isinstance(v, list) and v for v in extra.values())
+    assert all(k.startswith(("it_cloze_", "it_translate_")) for k in extra)   # solo tipos donde se escribe la respuesta
+    s = sent(4485370, "Ho tante idee.", "Tengo muchas ideas.")
+    c = find_calque("ERR_VOC_QUANTITA", s["it"])
+    if c:
+        assert "molte" in build_cloze(s, c)["answers"]
+
+
+def test_respuestas_extra_apuntan_a_ejercicios_que_existen():
+    import json
+    from pathlib import Path
+    from pipeline.exercises import items
+    pack = Path("web/public/content")
+    ids = {i["id"] for f in ("items_A1.json", "items_A2.json") for v in json.loads((pack / f).read_text(encoding="utf8")).values() for i in v}
+    ids |= {i["id"] for v in json.loads((pack / "reading_items.json").read_text(encoding="utf8")).values() for i in v}
+    missing = [k for k in items._extra() if k not in ids]
+    assert not missing, missing

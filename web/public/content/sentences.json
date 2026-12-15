@@ -24068,14 +24068,13 @@
     "audio": "1eca8631e35e",
     "author": "Pharamp",
     "cefr_estimate": "A1",
-    "es": "¿Cuál es su maleta?",
-    "es_author": "Fanki",
-    "es_source_id": "3027",
+    "es": "¿Cuál es la maleta de ustedes?",
+    "es_author": "IA (Claude)",
     "id": "s_388482",
     "it": "Qual è la vostra valigia?",
     "license": "CC BY 2.0 FR",
     "source_id": "388482",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "27257f8d1fc3",
@@ -47150,14 +47149,13 @@
     "audio": "8b1650fbde67",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Por qué no vienes a la fiesta con nosotros?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1743450",
+    "es": "¿Por qué no viene a la fiesta con nosotros?",
+    "es_author": "IA (Claude)",
     "id": "s_1743342",
     "it": "Perché non viene alla festa con noi?",
     "license": "CC BY 2.0 FR",
     "source_id": "1743342",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "b6ffbb277c63",
@@ -59882,14 +59880,13 @@
     "audio": "2731a920aec5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Por qué no quieres aprender francés?",
-    "es_author": "pcarolina",
-    "es_source_id": "8637176",
+    "es": "¿Por qué no quieren aprender francés?",
+    "es_author": "IA (Claude)",
     "id": "s_8013139",
     "it": "Perché non volete imparare il francese?",
     "license": "CC BY 2.0 FR",
     "source_id": "8013139",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "bc33a8a5c9a7",

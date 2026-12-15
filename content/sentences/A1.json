@@ -48565,20 +48565,21 @@
     "error_codes": [
       "ERR_VOC_TRASPORTI"
     ],
-    "es": "¿Cuál es su maleta?",
-    "es_author": "Fanki",
-    "es_source_id": "3027",
+    "es": "¿Cuál es la maleta de ustedes?",
+    "es_author": "IA (Claude)",
     "id": "s_388482",
     "it": "Qual è la vostra valigia?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "388482",
     "tag_rules": {
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",

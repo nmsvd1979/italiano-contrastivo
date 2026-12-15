@@ -15488,20 +15488,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué no vienes a la fiesta con nosotros?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1743450",
+    "es": "¿Por qué no viene a la fiesta con nosotros?",
+    "es_author": "IA (Claude)",
     "id": "s_1743342",
     "it": "Perché non viene alla festa con noi?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1743342",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41467,20 +41468,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué no quieres aprender francés?",
-    "es_author": "pcarolina",
-    "es_source_id": "8637176",
+    "es": "¿Por qué no quieren aprender francés?",
+    "es_author": "IA (Claude)",
     "id": "s_8013139",
     "it": "Perché non volete imparare il francese?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8013139",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

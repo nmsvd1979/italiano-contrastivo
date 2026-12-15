@@ -1,0 +1,71 @@
+{
+ "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código.",
+ "it_cloze_s_1520394_ERR_VOC_INTERROG": [
+  "che cosa"
+ ],
+ "it_cloze_s_1137561_ERR_VOC_OGGETTI": [
+  "fotografia"
+ ],
+ "it_cloze_s_4485370_ERR_VOC_QUANTITA": [
+  "molte"
+ ],
+ "it_cloze_s_9712470_ERR_VOC_SALUTI": [
+  "Buongiorno"
+ ],
+ "it_cloze_s_524339_ERR_VOC_SALUTI": [
+  "Buongiorno"
+ ],
+ "it_cloze_s_5508653_ERR_ACCENT_TRANSFER": [
+  "tanto"
+ ],
+ "it_cloze_s_5508657_ERR_ACCENT_TRANSFER": [
+  "tanto"
+ ],
+ "it_cloze_s_13302247_ERR_IMPERFETTO_FORMA": [
+  "Giocava"
+ ],
+ "it_cloze_s_5709064_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  "avvisate"
+ ],
+ "it_cloze_s_5709060_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  "avvertite"
+ ],
+ "it_translate_rd_saluti_00_ERR_CHIAMARSI": [
+  "Buongiorno, professore Rossi, come sta?"
+ ],
+ "it_translate_rd_bargello_00_ERR_VOC_NUMERI": [
+  "Artemisia e sua sorella Giuditta arrivano in piazza del Duomo alle 9:55."
+ ],
+ "it_translate_rd_comesei_14_ERR_POSSESSIVE_ARTICLE": [
+  "Ha i capelli castani e ricci e un bel sorriso."
+ ],
+ "it_translate_rd_david_01_ERR_VOC_AGGETTIVI": [
+  "Nel museo dell'Accademia c'è la famosa statua del David."
+ ],
+ "it_translate_rd_stemmi_10_ERR_VOC_DIMOSTRATIVI": [
+  "Questi stemmi rappresentano le corporazioni o le arti di questi artigiani."
+ ],
+ "it_translate_rd_materie_03_ERR_VOC_TEMPO": [
+  "Sto bene, grazie. Artemisia, sei studentessa?"
+ ],
+ "it_translate_rd_materie_04_ERR_VOC_TEMPO": [
+  "Sì, sono studentessa e sono a Firenze per studiare Storia dell'Arte."
+ ],
+ "it_translate_rd_materie_05_ERR_VOC_TEMPO": [
+  "E tu sei studente?",
+  "E tu sei studentessa?"
+ ],
+ "it_translate_rd_passatempi_04_ERR_VOC_TEMPOLIBERO": [
+  "Agli italiani piace anche guardare lo sport alla TV.",
+  "Agli italiani piace anche guardare sport alla TV."
+ ],
+ "it_translate_rd_passatempi_11_ERR_VOC_TEMPOLIBERO": [
+  "Questo hobby piace soprattutto ai giovani tra i 18 e i 25 anni."
+ ],
+ "it_translate_rd_poste_05_ERR_VOC_DIREZIONI": [
+  "Come vuole andare, a piedi o in autobus?"
+ ],
+ "it_translate_rd_ciao_00_ERR_VOC_SALUTI": [
+  "Salve, mi chiamo Cosimo."
+ ]
+}

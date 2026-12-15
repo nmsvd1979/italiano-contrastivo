@@ -1,12 +1,44 @@
 """Constructores deterministas de ítems (schemas/item.schema.json) a partir de una oración validada y su calco."""
+import json
 import random
+import re
 import zlib
+from functools import cache
+from pathlib import Path
 
 from pipeline.exercises.calques import Calque
 
 
 def item_id(kind: str, sentence_id: str, code: str) -> str:
     return f"it_{kind}_{sentence_id}_{code}"
+
+
+EXTRA_FILE = Path(__file__).resolve().parents[2] / "content" / "respuestas_extra.json"
+
+
+@cache
+def _extra() -> dict[str, list[str]]:
+    """Respuestas correctas que la clave no traía, revisadas una por una (por id de ejercicio)."""
+    if not EXTRA_FILE.exists():
+        return {}
+    return {k: v for k, v in json.loads(EXTRA_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}
+
+
+def _with_extra(item: dict, key: str) -> dict:
+    for a in _extra().get(item["id"], []):
+        if a not in item[key]:
+            item[key].append(a)
+    return item
+
+
+# «Vivir en» se dice abitare o vivere: las dos son correctas, y la clave trae solo la que usó el texto.
+_ABITARE = {"abitare": "vivere", "abito": "vivo", "abiti": "vivi", "abita": "vive", "abitiamo": "viviamo", "abitate": "vivete", "abitano": "vivono"}
+_VIVIR_ES = re.compile(r"\bviv(?:o|es|e|imos|en|ir)\b", re.IGNORECASE)
+
+
+def _abitare_vivere(it: str) -> str | None:
+    out = re.sub(r"\b(" + "|".join(_ABITARE) + r")\b", lambda m: (lambda w: w.capitalize() if m.group(1)[0].isupper() else w)(_ABITARE[m.group(1).lower()]), it, flags=re.IGNORECASE)
+    return out if out != it else None
 
 
 def _base(kind: str, sentence: dict, code: str | None) -> dict:
@@ -62,8 +94,11 @@ def build_cloze(sentence: dict, calque: Calque) -> dict | None:
     if calque.correct in calque.wrong:  # el calco solo agrega texto («a Maria»): el hueco no evaluaría el error
         return None
     it = sentence["it"]
-    return {**_base("cloze", sentence, calque.code), "type": "cloze",
-            "text": it[:calque.start] + "___" + it[calque.end:], "answers": [calque.correct], "hint_es": sentence["es"]}
+    answers = [calque.correct]
+    if calque.correct.lower() == "quello" and re.match(r"\s+che\b", it[calque.end:]):   # «lo que» → quello che o ciò che
+        answers.append("ciò")
+    return _with_extra({**_base("cloze", sentence, calque.code), "type": "cloze",
+                        "text": it[:calque.start] + "___" + it[calque.end:], "answers": answers, "hint_es": sentence["es"]}, "answers")
 
 
 def build_reorder(sentence: dict, seed: int, code: str | None = None) -> dict | None:
@@ -79,8 +114,11 @@ def build_reorder(sentence: dict, seed: int, code: str | None = None) -> dict | 
 
 
 def build_translate(sentence: dict, code: str | None = None) -> dict:
-    return {**_base("translate", sentence, code), "type": "translate_es_it",
-            "source_es": sentence["es"], "accepted_it": [sentence["it"]]}
+    accepted = [sentence["it"]]
+    if _VIVIR_ES.search(sentence["es"]) and (alt := _abitare_vivere(sentence["it"])):
+        accepted.append(alt)
+    return _with_extra({**_base("translate", sentence, code), "type": "translate_es_it",
+                        "source_es": sentence["es"], "accepted_it": accepted}, "accepted_it")
 
 
 def build_meaning(sentence: dict, correct_text: str, code: str, gloss: str, others: tuple[str, str], seed: int) -> dict:
