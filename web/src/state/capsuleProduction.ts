@@ -1,0 +1,24 @@
+import type { Capsule } from "../generated/capsule";
+import type { PackSentence } from "../content/load";
+import { writeItemOf } from "./write";
+
+/**
+ * Producir fija más que reconocer. Las cápsulas traen 6 ejercicios de reconocimiento (elegir, completar, ordenar): al abrirlas, la 2.ª, 4.ª y 6.ª
+ * práctica se piden escribiendo la misma frase desde el español. Se arma al vuelo, sin tocar el contenido publicado: es una función de la cápsula
+ * y de las oraciones, así que siempre sale igual y un avance a medias se puede retomar. Una frase sin traducción se deja como estaba.
+ */
+export function withProduction(c: Capsule, sentences: Map<string, PackSentence>): Capsule {
+  const code = c.target_error_codes[0];
+  const retrieval = c.retrieval.map((it, i) => {
+    if (i % 2 === 0) return it;
+    const s = sentences.get((it as { sentence_id?: string }).sentence_id ?? "");
+    return s?.es ? writeItemOf(s, code) : it;
+  });
+  return { ...c, retrieval } as Capsule;
+}
+
+/** Cada tercera repetición de una tarjeta de tema se pide escribiendo (a partir de la frase del ejercicio que tocaba). */
+export function asProduction<T extends { sentence_id?: string; target_error_codes?: string[] }>(item: T, reps: number, sentences: Map<string, PackSentence>): T | ReturnType<typeof writeItemOf> {
+  const s = reps % 3 === 2 && item.sentence_id ? sentences.get(item.sentence_id) : undefined;
+  return s?.es ? writeItemOf(s, item.target_error_codes?.[0]) : item;
+}

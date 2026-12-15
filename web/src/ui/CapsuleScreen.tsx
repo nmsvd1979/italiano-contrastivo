@@ -1,5 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Capsule } from "../generated/capsule";
+import type { PackSentence } from "../content/load";
+import { withProduction } from "../state/capsuleProduction";
 import { type CapsuleState, initialState, next, score, toProgress, type CapsuleEvent } from "../state/capsuleMachine";
 import { afterCapsule, closeCapsule, normalizeDay } from "../state/session";
 import { localDate, type Store } from "../state/store";
@@ -8,7 +10,9 @@ import { Translate, type TranslateItem } from "./items/Translate";
 import { FocusHead } from "./kit/FocusHead";
 import { RunProvider } from "./kit/RunContext";
 
-export function CapsuleScreen({ capsule, store, now, embedded = false, onComplete, exitHref = "#/" }: { capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string }) {
+export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences }: { capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string; /** Las oraciones del paquete: con ellas, la mitad de la práctica se pide escribiendo (sin ellas, solo reconocimiento). */ sentences?: PackSentence[] }) {
+  const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);
+  const capsule = useMemo(() => (sentences ? withProduction(published, byId) : published), [published, byId, sentences]);
   const [state, setState] = useState<CapsuleState | null>(null);
   const [saveError, setSaveError] = useState(false);
   const busy = useRef(false); // un segundo toque mientras se guarda no debe registrar dos veces
@@ -55,7 +59,7 @@ export function CapsuleScreen({ capsule, store, now, embedded = false, onComplet
   const progress = state.phase === "trigger" ? 0.05 : state.phase === "explanation" ? 0.2 : state.phase === "retrieval" ? 0.3 + 0.6 * (state.index / Math.max(1, total2)) : state.phase === "closing" ? 0.95 : 1;
   return (
     <Wrapper className={embedded ? undefined : "focus"}>
-      <RunProvider value={{ why: capsule.explanation.text_es }}>
+      <RunProvider value={{ why: capsule.explanation.text_es, retry: true }}>
       <FocusHead progress={progress} exitHref={exitHref} />
       {state.phase === "trigger" && <Translate item={capsule.trigger as TranslateItem} onDone={() => advance({ type: "continue" })} />}
       {state.phase === "explanation" && (

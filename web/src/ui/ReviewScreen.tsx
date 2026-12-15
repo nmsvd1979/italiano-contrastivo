@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
 import type { ContentPack, Lexeme } from "../content/load";
 import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
@@ -15,6 +16,7 @@ import { FocusHead } from "./kit/FocusHead";
 import { Ring } from "./kit/Ring";
 import { trackAttempt, trackAttemptCode } from "../state/attempts";
 import { withoutReserve } from "../state/steps";
+import { asProduction } from "../state/capsuleProduction";
 import { RunProvider } from "./kit/RunContext";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
@@ -28,6 +30,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   useEffect(() => {
     Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date()))]).then(([cards, units, day]) => setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day })));
   }, [pack, store, now]);
+  const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
   if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={{ href: "#/", label: "Volver a Hoy" }} />;
   if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2><div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
@@ -97,7 +100,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const why = card?.subject.kind === "error_code" ? pack.capsules.find((c) => c.target_error_codes[0] === card.subject.ref)?.explanation.text_es : undefined;
   return (
     <main className="focus">
-      <RunProvider value={{ why }}>
+      <RunProvider value={{ why, retry: card?.subject.kind === "error_code" }}>
       <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
       <p className="runner-meta">Repaso {i + 1} de {queue.length}</p>
       {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
@@ -123,7 +126,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           )}
         </section>
       ) : (
-        <ItemView key={`${card!.id}-${i}`} item={pickItem(items!, card!.fsrs.reps)} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFromAnswer(c)); }} />
+        <ItemView key={`${card!.id}-${i}`} item={asProduction(pickItem(items!, card!.fsrs.reps) as Item & { sentence_id?: string }, card!.fsrs.reps, sentenceIndex) as Item} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFromAnswer(c)); }} />
       )}
       </RunProvider>
     </main>

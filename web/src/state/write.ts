@@ -38,6 +38,17 @@ export function gradeWrite(answer: string, accepted: string[], es?: string): Wri
   return { result: "wrong", best };
 }
 
+/**
+ * Pista tras un primer intento fallido: no da la respuesta, solo ayuda a reconstruirla. Si las palabras eran las correctas y fallaba el
+ * acento, lo dice; si no, muestra la primera palabra y el largo de las demás («Ho ___ ______»).
+ */
+export function writeHint(first: WriteResult): string {
+  if (first.result === "accent") return "Las palabras son las correctas, pero falta o sobra un acento.";
+  const [head, ...rest] = first.best.split(/\s+/).filter(Boolean);
+  const blanks = rest.map((w) => "_".repeat(Math.max(2, w.replace(/[^\p{L}\p{N}]/gu, "").length)));
+  return `Pista: «${[head, ...blanks].join(" ")}».`;
+}
+
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }>;
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
 export const writeItemOf = (s: PackSentence, code?: string): WriteItem =>
