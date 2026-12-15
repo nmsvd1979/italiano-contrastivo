@@ -21,6 +21,9 @@ export type CapsuleProgress = {
   answers: Record<string, boolean>;
 };
 
+/** Todo el progreso de una vez: lo que guarda y repone la copia de seguridad. */
+export type Snapshot = { cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units: UnitProgress[]; capsules: CapsuleProgress[] };
+
 export interface Store {
   getCard(id: string): Promise<Card | undefined>;
   putCard(c: Card): Promise<void>;
@@ -38,6 +41,9 @@ export interface Store {
   getCapsuleProgress(id: string): Promise<CapsuleProgress | undefined>;
   putCapsuleProgress(p: CapsuleProgress): Promise<void>;
   clearCapsuleProgress(id: string): Promise<void>;
+  allCapsuleProgress(): Promise<CapsuleProgress[]>;
+  /** Reemplaza todo el progreso en una sola transacción: si algo falla a mitad, queda el progreso anterior intacto. */
+  replaceAll(s: Snapshot): Promise<void>;
 }
 
 export class StoreUnavailableError extends Error {
@@ -121,6 +127,31 @@ export async function openStore(name = "italiano-contrastivo"): Promise<Store> {
     async clearCapsuleProgress(id) {
       await wrap(os("capsules", "readwrite").delete(id));
     },
+    allCapsuleProgress: () => wrap<CapsuleProgress[]>(os("capsules").getAll()),
+    async replaceAll(s) {
+      for (const c of s.cards) checked("card", `La tarjeta ${c.id}`, c);
+      for (const l of s.logs) checked("review-log", "El registro de repaso", l);
+      const names = Object.keys(STORES) as (keyof typeof STORES)[];
+      const tx = db.transaction(names, "readwrite");
+      const done = new Promise<void>((resolve, reject) => {
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+        tx.onabort = () => reject(tx.error ?? new Error("Se canceló la restauración."));
+      });
+      try {
+        for (const n of names) tx.objectStore(n).clear();
+        for (const c of s.cards) tx.objectStore("cards").put(c);
+        for (const l of s.logs) tx.objectStore("logs").add(l);
+        for (const d of s.days) tx.objectStore("days").put(d);
+        for (const u of s.units) tx.objectStore("units").put(u);
+        for (const c of s.capsules) tx.objectStore("capsules").put(c);
+      } catch (e) {
+        tx.abort();   // un dato que IndexedDB no acepta: se deshace todo, también el borrado
+        await done.catch(() => undefined);
+        throw e;
+      }
+      await done;
+    },
   };
 }
 
@@ -153,5 +184,15 @@ export function memoryStore(): Store {
     getCapsuleProgress: async (id) => caps.get(id),
     putCapsuleProgress: async (p) => void caps.set(p.capsuleId, p),
     clearCapsuleProgress: async (id) => void caps.delete(id),
+    allCapsuleProgress: async () => [...caps.values()],
+    replaceAll: async (s) => {
+      // Se arma todo aparte y se cambia al final: o entra la copia entera o no cambia nada.
+      const next = { cards: new Map(s.cards.map((c) => [c.id, c])), days: new Map(s.days.map((d) => [d.date, d])), units: new Map(s.units.map((u) => [u.unitId, u])), caps: new Map(s.capsules.map((c) => [c.capsuleId, c])) };
+      cards.clear(); next.cards.forEach((v, k) => cards.set(k, v));
+      logs.length = 0; logs.push(...s.logs);
+      days.clear(); next.days.forEach((v, k) => days.set(k, v));
+      units.clear(); next.units.forEach((v, k) => units.set(k, v));
+      caps.clear(); next.caps.forEach((v, k) => caps.set(k, v));
+    },
   };
 }

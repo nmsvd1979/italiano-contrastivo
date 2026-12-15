@@ -47,7 +47,7 @@ function DailyMinimum({ day }: { day: DayProgress }) {
 }
 
 /** `phrase`: un ejemplo real (frase de fuente abierta) de la cápsula de hoy, para abrir la pantalla con el italiano. */
-export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, week, phrase }: { plan: TodayPlan; day: DayProgress; storeError?: string | null; firstTime?: boolean; streak?: Streak; blocks?: SessionBlock[]; week?: Seconds; phrase?: ContrastData }) {
+export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, week, phrase, backupReminder }: { plan: TodayPlan; day: DayProgress; storeError?: string | null; firstTime?: boolean; streak?: Streak; blocks?: SessionBlock[]; week?: Seconds; phrase?: ContrastData; /** Hace 14 días o más que no guardas una copia de tu progreso. */ backupReminder?: boolean }) {
   const pending = plan.review.due + plan.review.newAvailable;
   const { unit, route } = plan;
   const refuerzoPending = !!blocks?.some((b) => b.href === "#/debiles" && !b.done);
@@ -66,6 +66,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
         )}
       </div>
       {storeError && <p role="alert" className="alert">{storeError}</p>}
+      {backupReminder && <p className="note"><small>Hace más de dos semanas que no guardas una copia de tu progreso, que vive solo en este teléfono. <a href="#/ajustes">Guardar copia</a></small></p>}
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>

@@ -4,7 +4,7 @@ import { isPreview, setPreview } from "../state/preview";
 import { loadSound, saveSound } from "../state/sound";
 import { applyTheme, loadTheme, saveTheme, type Theme } from "../state/theme";
 import { buildInfo, checkForUpdate, repairApp } from "../pwa";
-import { BackupError, exportBackup, parseBackup, restoreBackup } from "../state/backup";
+import { BackupError, exportBackup, lastBackup, markBackup, parseBackup, restoreBackup } from "../state/backup";
 import { localDate, type Store } from "../state/store";
 
 type Notice = { kind: "ok" | "error"; text: string };
@@ -57,6 +57,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
         a.click();
         URL.revokeObjectURL(url);
       }
+      markBackup(now);
       setNotice({ kind: "ok", text: "Copia lista. Guárdala en un lugar seguro (iCloud Drive, correo a ti mismo…)." });
     } catch (e) {
       if ((e as Error).name === "AbortError") return; // el usuario cerró la hoja de compartir
@@ -98,7 +99,8 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       <p>Tu progreso vive solo en este teléfono. Si borras los datos del navegador o desinstalas la app, se pierde. Haz una copia de vez en cuando.</p>
       {memoryOnly && <p role="alert" className="alert">Este navegador no permite guardar el progreso: se perderá al cerrar la app.</p>}
       {protectedStorage === false && <p><small>El sistema aún no marcó tu almacenamiento como protegido; instalar la app en la pantalla de inicio ayuda.</small></p>}
-      <p><button type="button" className="primary" onClick={save}>Guardar copia</button></p>
+      <p><button type="button" className="primary" onClick={save}>Guardar copia</button>{" "}
+        <small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
       <label htmlFor="restore-file">Restaurar desde una copia</label>
       <input id="restore-file" type="file" accept="application/json,.json" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
       <h2>Audio sin conexión</h2>

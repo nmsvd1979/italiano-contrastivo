@@ -1,10 +1,11 @@
 import type { Card } from "../generated/card";
 import type { ReviewLog } from "../generated/review-log";
 import { schemaValidator } from "../content/schemas";
-import type { DayProgress, Store, UnitProgress } from "./store";
+import type { CapsuleProgress, DayProgress, Store, UnitProgress } from "./store";
 
 export const BACKUP_APP = "italiano-contrastivo";
-export type Backup = { app: typeof BACKUP_APP; version: 1; exportedAt: string; cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units?: UnitProgress[] };
+/** Versión 2 agrega el avance dentro de las cápsulas; las copias de versión 1 se siguen aceptando. */
+export type Backup = { app: typeof BACKUP_APP; version: 1 | 2; exportedAt: string; cards: Card[]; logs: ReviewLog[]; days: DayProgress[]; units?: UnitProgress[]; capsules?: CapsuleProgress[] };
 
 export class BackupError extends Error {
   constructor(message: string) {
@@ -14,8 +15,8 @@ export class BackupError extends Error {
 }
 
 export async function exportBackup(store: Store, now: Date): Promise<Backup> {
-  const [cards, logs, days, units] = await Promise.all([store.allCards(), store.allLogs(), store.allDays(), store.allUnits()]);
-  return { app: BACKUP_APP, version: 1, exportedAt: now.toISOString(), cards, logs, days, units };
+  const [cards, logs, days, units, capsules] = await Promise.all([store.allCards(), store.allLogs(), store.allDays(), store.allUnits(), store.allCapsuleProgress()]);
+  return { app: BACKUP_APP, version: 2, exportedAt: now.toISOString(), cards, logs, days, units, capsules };
 }
 
 const isDay = (d: unknown): d is DayProgress => {
@@ -30,6 +31,13 @@ const isUnit = (u: unknown): u is UnitProgress => {
     && (x.testBest === null || typeof x.testBest === "number");
 };
 
+const PHASES = ["trigger", "explanation", "retrieval", "closing"];
+const isCapsule = (c: unknown): c is CapsuleProgress => {
+  const x = c as CapsuleProgress;
+  return typeof x?.capsuleId === "string" && PHASES.includes(x.phase) && typeof x.answers === "object" && x.answers !== null
+    && Object.values(x.answers).every((v) => typeof v === "boolean");
+};
+
 /** Valida el texto de una copia de seguridad entero antes de tocar nada; lanza BackupError con un mensaje claro. */
 export function parseBackup(text: string): Backup {
   let data: Partial<Backup>;
@@ -38,7 +46,7 @@ export function parseBackup(text: string): Backup {
   } catch {
     throw new BackupError("El archivo no es una copia de seguridad válida.");
   }
-  if (data?.app !== BACKUP_APP || data.version !== 1 || !Array.isArray(data.cards) || !Array.isArray(data.logs) || !Array.isArray(data.days)) {
+  if (data?.app !== BACKUP_APP || (data.version !== 1 && data.version !== 2) || !Array.isArray(data.cards) || !Array.isArray(data.logs) || !Array.isArray(data.days)) {
     throw new BackupError("El archivo no es una copia de seguridad de esta app.");
   }
   const card = schemaValidator("card");
@@ -48,14 +56,31 @@ export function parseBackup(text: string): Backup {
   if (data.logs.some((l) => !log(l))) throw new BackupError("Hay registros de repaso dañados en la copia; no se importó nada.");
   if (!data.days.every(isDay)) throw new BackupError("Hay días dañados en la copia; no se importó nada.");
   if (data.units !== undefined && !(Array.isArray(data.units) && data.units.every(isUnit))) throw new BackupError("Hay unidades dañadas en la copia; no se importó nada.");
+  if (data.capsules !== undefined && !(Array.isArray(data.capsules) && data.capsules.every(isCapsule))) throw new BackupError("Hay cápsulas dañadas en la copia; no se importó nada.");
   return data as Backup;
 }
 
-/** Reemplaza el progreso actual por el de la copia (ya validada). */
+/** Reemplaza el progreso actual por el de la copia (ya validada), en una sola transacción. */
 export async function restoreBackup(store: Store, backup: Backup): Promise<void> {
-  await store.clearAll();
-  for (const c of backup.cards) await store.putCard(c);
-  for (const l of backup.logs) await store.addReviewLog(l);
-  for (const d of backup.days) await store.putDay(d);
-  for (const u of backup.units ?? []) await store.putUnit(u);
+  await store.replaceAll({ cards: backup.cards, logs: backup.logs, days: backup.days, units: backup.units ?? [], capsules: backup.capsules ?? [] });
+}
+
+const LAST_KEY = "lastBackupAt";
+/** Se anota al crear una copia, para recordarla en Hoy si pasa mucho tiempo. Vive en localStorage: si falla, no pasa nada. */
+export function markBackup(now: Date): void {
+  try { localStorage.setItem(LAST_KEY, now.toISOString()); } catch { /* sin almacenamiento: el aviso simplemente no se apaga */ }
+}
+export function lastBackup(): Date | null {
+  try {
+    const v = localStorage.getItem(LAST_KEY);
+    return v ? new Date(v) : null;
+  } catch {
+    return null;
+  }
+}
+export const BACKUP_REMINDER_DAYS = 14;
+/** Hay que recordar la copia si hay progreso y la última (o el primer día de uso, si nunca hubo) tiene 14 días o más. */
+export function backupDue(now: Date, firstDay: string | undefined, last: Date | null = lastBackup()): boolean {
+  const since = last ?? (firstDay ? new Date(`${firstDay}T00:00:00`) : null);
+  return since !== null && (now.getTime() - since.getTime()) / 86_400_000 >= BACKUP_REMINDER_DAYS;
 }
