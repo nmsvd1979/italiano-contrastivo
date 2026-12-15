@@ -50,19 +50,19 @@ describe("Hoy: referencia diaria y plan por contenido", () => {
     expect(screen.queryByText(/≈|<1 min/)).toBeNull();
     expect(document.querySelector('a[href="#/practicar"]')).toBeNull();
   });
-  it("muestra los minutos de hoy frente a los 15 de referencia", () => {
+  it("muestra los minutos de hoy frente a los 30 de referencia", () => {
     render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 5 * 60, fluidez: 4 * 60 + 30 } })} />);
-    expect(screen.getByText("Hoy llevas 9 de 15 min")).toBeTruthy();
+    expect(screen.getByText("Hoy llevas 9 de 30 min")).toBeTruthy();
     expect(screen.getByRole("progressbar").getAttribute("aria-valuenow")).toBe("9");
   });
-  it("al llegar a 15 min dice que el mínimo está cumplido y que puede seguir", () => {
-    render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 16 * 60 } })} />);
-    expect(screen.getByText("Hoy llevas 16 min")).toBeTruthy();
+  it("al llegar a 30 min dice que el mínimo está cumplido y que puede seguir", () => {
+    render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 31 * 60 } })} />);
+    expect(screen.getByText("Hoy llevas 31 min")).toBeTruthy();
     expect(screen.getByText(/Mínimo de hoy cumplido/)).toBeTruthy();
   });
-  it("sin tiempo medido muestra 0 de 15", () => {
+  it("sin tiempo medido muestra 0 de 30", () => {
     render(<TodayScreen plan={plan()} day={day()} />);
-    expect(screen.getByText("Hoy llevas 0 de 15 min")).toBeTruthy();
+    expect(screen.getByText("Hoy llevas 0 de 30 min")).toBeTruthy();
   });
   it("el botón principal pasa al Refuerzo cuando toca y no hay repaso vencido", () => {
     const refuerzo = block({ label: "Refuerzo", href: "#/debiles" });

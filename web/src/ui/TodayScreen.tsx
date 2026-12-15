@@ -41,7 +41,7 @@ function DailyMinimum({ day }: { day: DayProgress }) {
       <DayRing seconds={total} goalSeconds={DAILY_MIN_SECONDS} />
       <div className="t">
         <b>{met ? `Hoy llevas ${mins} min` : `Hoy llevas ${mins} de ${DAILY_MIN_SECONDS / 60} min`}</b>
-        <small>{met ? "Mínimo de hoy cumplido. Puedes seguir." : "Es solo una guía: el plan sigue aunque pases de 15 min."}</small>
+        <small>{met ? "Mínimo de hoy cumplido. Puedes seguir." : "Es solo una guía: el plan sigue aunque pases de {DAILY_MIN_SECONDS / 60} min."}</small>
       </div>
     </div>
   );
@@ -72,7 +72,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>
-          <p>Aquí está tu plan de hoy, en orden: cada módulo es una situación (por ejemplo, presentarte): entras con un texto real, estudias sus cápsulas, hablas y escribes tú, y cierras con una prueba. Solo tienes que seguir las filas; el repaso te devuelve lo aprendido justo antes de olvidarlo. Como referencia, apunta a unos 15 minutos al día. Si ya sabes algo, la <a href="#/ubicacion">prueba de ubicación</a> te deja saltarlo.</p>
+          <p>Aquí está tu plan de hoy, en orden: cada módulo es una situación (por ejemplo, presentarte): entras con un texto real, estudias sus cápsulas, hablas y escribes tú, y cierras con una prueba. Solo tienes que seguir las filas; el repaso te devuelve lo aprendido justo antes de olvidarlo. Como referencia, apunta a unos 30 minutos al día. Si ya sabes algo, la <a href="#/ubicacion">prueba de ubicación</a> te deja saltarlo.</p>
         </details>
       )}
       <div className="hero">
