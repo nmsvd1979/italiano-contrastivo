@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 
 import pytest
@@ -148,9 +149,10 @@ def test_native_words_sin_carpeta_origen_no_falla(tmp_path):
 
 
 def test_native_words_reales_tienen_atribucion_y_licencia():
-    src = Path("/Users/administrador/Desktop/Claude/Italiano/.claude/worktrees/italian-learning-app-rebuild-8bb9f0/public/audio")
+    # Carpeta de grabaciones de la app anterior (solo existe en el Mac del autor): ITALIANO_PREV_AUDIO=<app anterior>/public/audio
+    src = Path(os.environ.get("ITALIANO_PREV_AUDIO", "/no-existe"))
     if not src.exists():
-        pytest.skip("no está la carpeta de grabaciones de la app anterior")
+        pytest.skip("no está la carpeta de grabaciones de la app anterior (variable ITALIANO_PREV_AUDIO)")
     lex = json.loads((PACK / "lexemes.json").read_text(encoding="utf8"))
     import tempfile
 
