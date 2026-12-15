@@ -1,6 +1,6 @@
 # Plan: ser/estar en A1 y prueba de nivel completa
 Estado: activo
-Última actualización: 2026-12-15 19:00
+Última actualización: 2026-12-15 20:00
 Objetivo: saber en qué nivel está el usuario (examen oficial, fuera de la app) y qué sabe y qué no (diagnóstico dentro de la app, que lo ubica y personaliza la ruta); antes, agregar essere/stare a A1.
 Terminado cuando: (1) A1 tiene la unidad essere/stare con pruebas verdes y la huella actualizada a propósito; (2) existe la página privada con la escalera CILS A1→B2 que corrige con las soluciones oficiales y da nivel por habilidad; (3) el diagnóstico de la app reemplaza la prueba de ubicación y ubica por módulo y unidad; (4) el usuario hizo ambas.
 Plan detallado de referencia: ~/.claude/plans/swirling-pondering-newt-of-8a119669-38d5-4973-9e32-402406ed42ef.md (aprobado el 2026-12-15)
@@ -12,13 +12,14 @@ Plan detallado de referencia: ~/.claude/plans/swirling-pondering-newt-of-8a11966
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
 | 1 | Marcar los 10 códigos duplicados como «cubierto por» | schemas/data/codes-covered-by.json, tests/py/test_topic_codes.py | - | sí | `pytest tests/py/test_topic_codes.py` | hecha | 25 pruebas pasan; commit 73f39f1 |
-| 2 | Essere/stare en A1: código `ERR_ESSERE_STARE`, unidad en su módulo, ficha, frases (Tatoeba primero), audio, cobertura | schemas/data/*.json, content/, pipeline | - | no | `pytest`, revisión independiente | pendiente | A1 se descongela a propósito |
-| 3 | Reabrir A1: `HUELLA_A1` y recuento 69 → 70 con la razón | tests/py/test_a1_congelado.py | 2 | no | `pytest tests/py`, `npm --prefix web test` | pendiente | |
-| 4 | Página privada del examen oficial: escalera CILS (A2 → B1 → B2, o A1), hoja de respuestas, soluciones cotejadas con el PDF, umbral oficial, nivel por habilidad; tareas de escribir y hablar con rúbrica CILS y encargo para IA externa | biblioteca/prueba-de-nivel/ (no versionado) | - | sí | corrección probada con respuestas simuladas; cada clave cotejada | pendiente | copyright: no se publica |
+| 2 | Essere/stare en A1: código `ERR_ESSERE_STARE`, unidad en su módulo, ficha, frases (Tatoeba primero), audio, cobertura | schemas/data/*.json, content/, pipeline | - | no | `pytest`, revisión independiente | hecha | u108 en m04; 35 frases (revisor IA: 40 aprobadas, 5 más retiradas por mí: «loro» para cosas y «pulito» ambiguo); lectura rd_giornata (rd_valentina está reservada al hito); 35 audios sin escuchar; commit df7a410 |
+| 3 | Reabrir A1: `HUELLA_A1` y recuento 69 → 70 con la razón | tests/py/test_a1_congelado.py | 2 | no | `pytest tests/py`, `npm --prefix web test` | hecha | huella nueva 75d0d887…; las 69 unidades anteriores dan la huella vieja; pytest 1.573 y web 1.816 pasan, typecheck y build ok; commit df7a410 |
+| 4 | Página privada del examen oficial: escalera CILS (A2 → B1 → B2, o A1), hoja de respuestas, soluciones cotejadas con el PDF, umbral oficial, nivel por habilidad; tareas de escribir y hablar con rúbrica CILS y encargo para IA externa | biblioteca/prueba-de-nivel/ (no versionado) | - | sí | corrección probada con respuestas simuladas; cada clave cotejada | en curso | A1, A2 y DUE-B2 listos (43/43 comprobaciones); UNO-B1 del CILS no cuadra → se busca otro B1 oficial; falta el audio de escucha de B2; umbral 60 % provisional (los criterios no dan número) |
 | 5 | «Mi nivel» en Progreso: anotar nivel por habilidad y fecha | web/src/ui/ProgressScreen.tsx, web/src/state | 4 | no | `npm --prefix web test` | pendiente | |
-| 6 | Maqueta del diagnóstico de la app a 375 px | web/ (maqueta) | 3 | no | el usuario la aprueba | pendiente | |
+| 6 | Maqueta del diagnóstico de la app a 375 px | web/ (maqueta) | 3 | no | el usuario la aprueba | hecha, sin probar | docs/specs/2026-12-15-diagnostico-maqueta.html (commit 0538a76); espera el visto bueno |
 | 7 | Diagnóstico dentro de la app: por módulo (≥80 % domina, <50 % por estudiar, entre medias por unidad), mitad producción, frases de reserva, corte tras 3 módulos bajos, resultado guardado, Hoy y «Lo que más te cuesta» lo usan; reemplaza PlacementScreen | web/src/ui, web/src/state | 6 | no | vitest de la lógica, capturas 375 px | pendiente | |
 
 ## Registro
 - 2026-12-15 18:00 · Plan creado. Decisiones del usuario: códigos duplicados marcados; ser/estar en A1 («vamos a abrir todo de nuevo»); prueba de nivel completa para ubicarse.
 - 2026-12-15 19:00 · Plan aprobado: examen oficial fuera de la app (copyright) + diagnóstico dentro que ubica.
+- 2026-12-15 20:00 · Tareas 2 y 3 hechas (ser/estar en A1). Maqueta del diagnóstico lista. Página del examen oficial: A1, A2 y B2 corregibles; B1 en curso.
