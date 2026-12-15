@@ -2980,7 +2980,7 @@
    "text_es": "Adverbios cualificativos y de afirmación y negación (-mente, bene/male, certo, neanche, nemmeno)",
    "scope": "O",
    "origen": "oficial",
-   "status": "covered",
+   "status": "partial",
    "module": "a2m03",
    "refs": {
     "units": [
@@ -3008,7 +3008,8 @@
      "ls_a2m03"
     ]
    },
-   "how_es": "Ficha de a2c10 y relatos (improvvisamente, fortunatamente, finalmente, ovviamente)."
+   "how_es": "Ficha de a2c10 y relatos (improvvisamente, fortunatamente, finalmente, ovviamente).",
+   "gap_es": "Las frases de su módulo solo traen 6 adverbios en -mente (la evidencia pide 10): faltan frases de práctica con -mente."
   },
   {
    "id": "g46",
@@ -4888,16 +4889,19 @@
    "text_es": "Describir una imagen o una foto en un monólogo (personas, lugares, qué hacían)",
    "scope": "O",
    "origen": "oficial",
-   "status": "gap",
+   "status": "covered",
    "module": "a2m02",
-   "refs": {},
+   "refs": {
+    "tasks": [
+     "ht_a2m02_foto"
+    ]
+   },
    "planned": {
     "tasks": [
      "ht_infanzia"
     ]
    },
-   "gap_es": "No hay juego de rol ni tarea de describir una foto o imagen (personas, lugares, qué hacían).",
-   "how_es": "Texto o tarea planificados en el módulo (ver `planned`)."
+   "how_es": "Tarea oral de a2m02 «Una foto della mia infanzia» (monólogo: quién está, dónde, cómo era todo)."
   },
   {
    "id": "t24",

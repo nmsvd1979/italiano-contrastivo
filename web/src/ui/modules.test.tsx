@@ -98,7 +98,7 @@ describe("pantallas de módulo", () => {
         fireEvent.click(screen.getByRole("button", { name: "Comprobar" }));
         fireEvent.click(await screen.findByText("Continuar"));
       }
-      expect(await screen.findByText(right ? "¡Módulo completado!" : "Casi")).toBeTruthy();
+      expect(await screen.findByText(right ? "¡Módulo completado!" : "Todavía no")).toBeTruthy();
       expect(!!screen.queryByRole("img", { name: "Sello del módulo 1, ganado" })).toBe(right);
       expect(!!screen.queryByRole("region", { name: "Ya sabes hacer" })).toBe(right);
       const after = moduleViews(pack.course, await store.allUnits(), false).modules;

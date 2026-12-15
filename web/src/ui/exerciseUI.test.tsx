@@ -32,10 +32,10 @@ describe("avance por tramos", () => {
 });
 
 describe("corrección", () => {
-  it("al fallar con comparación dice «Casi. Mira la diferencia» y muestra Dijiste / Se dice", () => {
+  it("al fallar con comparación dice «No es así. Mira la diferencia» y muestra Dijiste / Se dice", () => {
     render(<ItemRunner items={fromItems([cloze(1)])} onFinish={() => undefined} />);
     check("hai");
-    expect(screen.getByText("Casi. Mira la diferencia")).toBeTruthy();
+    expect(screen.getByText("No es así. Mira la diferencia")).toBeTruthy();
     expect(screen.getByText("Dijiste")).toBeTruthy();
     expect(screen.getByText("Se dice")).toBeTruthy();
   });

@@ -19,7 +19,7 @@ export function Feedback({ ok, answer, said, why, extra, lang = "it", onContinue
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head">{ok ? "¡Correcto!" : said && answer ? "Casi. Mira la diferencia" : "Casi"}</p>
+        <p className="head">{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
         {ok && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">

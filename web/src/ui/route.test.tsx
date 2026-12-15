@@ -229,7 +229,7 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(screen.getByText("Comprobar"));
       fireEvent.click(await screen.findByText("Continuar"));
     }
-    await screen.findByText("Casi");
+    await screen.findByText("Todavía no");
     const saved = await store.getUnit(U1);
     expect(saved?.completed).toBe(false);
     expect(saved?.done.practica).toBeUndefined();

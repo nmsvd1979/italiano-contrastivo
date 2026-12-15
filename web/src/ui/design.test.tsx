@@ -33,7 +33,7 @@ describe("hoja de retroalimentación", () => {
     render(<ItemRunner items={fromItems([choice(1)])} requeueWrong why="El español usa tener; el italiano avere." onFinish={() => undefined} />);
     fireEvent.click(screen.getByText("Io tengo fame."));
     const sheet = screen.getByRole("status");
-    expect(sheet.textContent).toContain("Casi");
+    expect(sheet.textContent).toContain("No es así");
     expect(sheet.textContent).toContain("Se dice");
     expect(sheet.querySelector("mark")?.textContent).toBe("ho");
     expect(screen.getByText("Ver la regla")).toBeTruthy();

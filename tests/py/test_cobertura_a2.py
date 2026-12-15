@@ -207,3 +207,38 @@ def test_al_cerrar_a2_lo_cubierto_se_apoya_en_algo_obligatorio_de_la_ruta():
     oblig = obligatorio("A2")
     flojos = [q["id"] for q in DOC["requisitos"] if q["status"] == "covered" and not any(x in oblig.get(kind, set()) for kind, refs in q["refs"].items() for x in refs)]
     assert not flojos, flojos
+
+
+def _frases_del_modulo(q, course, items, sents, reads):
+    """Frases que de verdad se practican o leen en el módulo del requisito: las de los ítems de sus unidades y las de sus textos."""
+    mods = {m["id"]: m for m in course["modules"]}
+    units = {u["id"]: u for u in course["units"]}
+    m = mods.get(q["module"])
+    us = (set(m["units"]) if m else set()) | set(q["refs"].get("units", []))
+    texts = {sents[it["sentence_id"]] for u in us for c in units[u]["codes"] for it in items.get(c, []) if it.get("sentence_id") in sents}
+    rids = set(q["refs"].get("readings", [])) | {r for u in us for r in units[u].get("readings", [])}
+    if m:
+        rids |= {m["entry_reading"], *m.get("extra_readings", [])}
+    texts |= {s["it"] for r in rids if r in reads for s in reads[r]["sentences"]}
+    return texts
+
+
+def test_lo_cubierto_tiene_en_su_modulo_las_frases_que_declara_su_evidencia():
+    """`evidence.min` es una promesa: tantas frases del módulo deben mostrar el punto. Antes nadie lo comprobaba (g45 declaraba 10 y tenía 6)."""
+    course = json.loads((PACK / "course.json").read_text(encoding="utf8"))
+    sents = {s["id"]: s["it"] for s in json.loads((PACK / "sentences.json").read_text(encoding="utf8"))}
+    items: dict[str, list] = {}
+    for f in sorted(PACK.glob("items_*.json")):
+        for code, lst in json.loads(f.read_text(encoding="utf8")).items():
+            items.setdefault(code, []).extend(lst)
+    reads = {r["id"]: r for r in json.loads((PACK / "readings.json").read_text(encoding="utf8"))}
+    cortos = []
+    for q in DOC["requisitos"]:
+        ev = q.get("evidence")
+        if not ev or q["status"] != "covered":
+            continue
+        rx = re.compile(ev["regex"], re.IGNORECASE)
+        n = sum(1 for t in _frases_del_modulo(q, course, items, sents, reads) if rx.search(t))
+        if n < ev["min"]:
+            cortos.append((q["id"], n, ev["min"]))
+    assert not cortos, cortos

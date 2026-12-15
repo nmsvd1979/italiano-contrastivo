@@ -16,6 +16,7 @@ import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
 import { InterviewRun } from "./InterviewRun";
+import { resultTitle } from "../state/resultTitle";
 import { OwnText } from "./WriteScreen";
 
 type Mode = { kind: "menu" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "interview" } | { kind: "write" } | { kind: "phrases" };
@@ -194,7 +195,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
     <main className="center fin" data-tone={toneOf(view.index)}>
       {res && !res.passed && <ScoreRing correct={res.correct} total={res.total} />}
       {res?.passed && <div className="award"><Stamp index={view.index} earned size="lg" fresh label={`Sello del módulo ${view.number}${view.module.level === "A1" ? "" : ` de ${view.module.level}`}, ganado`} /></div>}
-      <h1>{res?.passed ? "¡Módulo completado!" : "Casi"}</h1>
+      <h1>{resultTitle(res?.correct ?? 0, res?.total ?? 0, !!res?.passed, "¡Módulo completado!")}</h1>
       <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa las cápsulas que más te costaron y reintenta cuando quieras."}</p>
       {res?.passed && (
         <section className="cando-done" aria-label="Ya sabes hacer">

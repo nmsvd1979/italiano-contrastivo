@@ -19,6 +19,7 @@ import { localDate } from "../state/store";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { NoticeStep } from "./NoticeStep";
 import { ReadingStep } from "./ReadingStep";
+import { resultTitle } from "../state/resultTitle";
 import { WordsStep } from "./WordsStep";
 
 type Done = { passed?: boolean; correct?: number; total?: number };
@@ -89,7 +90,7 @@ function StepDone({ view, step, done, pack, store }: { view: UnitView; step: Ste
     return (
       <main className="center fin" data-tone={tone}>
         {summary}
-        <h1>{done.passed ? "¡Unidad completada!" : "Casi"}</h1>
+        <h1>{resultTitle(done.correct ?? 0, done.total ?? 0, !!done.passed, "¡Unidad completada!")}</h1>
         <p>Acertaste {done.correct} de {done.total} ({pct} %). {done.passed ? "Desbloqueaste la siguiente unidad." : "Hacen falta 80 % o más. Vuelve a la práctica: lo que falles se repite, y luego reintentas la prueba."}</p>
         <div className="actions-bottom"><a className="button primary block" href={done.passed ? "#/ruta" : `#/unidad/${unit.id}`}>{done.passed ? "Ver la ruta" : "Volver a la unidad"}</a></div>
       </main>
