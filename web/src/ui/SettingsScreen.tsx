@@ -93,7 +93,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       <h2>Sonido</h2>
       <p><label className="check"><input type="checkbox" checked={sound} onChange={(e) => toggleSound(e.target.checked)} /> Sonido breve al acertar o fallar</label><br /><small>Apagado por defecto. Solo suena si el teléfono no está en silencio.</small></p>
       <ul className="rows">
-        <li><a href="#/ubicacion"><span>Prueba de ubicación<small>Dónde empezar en la app</small></span></a></li>
+        <li><a href="#/ubicacion"><span>Qué sabes y qué no<small>Diagnóstico: dónde empezar en la ruta</small></span></a></li>
         <li><a href="#/acerca"><span>Acerca de<small>Licencias y cómo se revisó el contenido</small></span></a></li>
       </ul>
       <h2>Tu progreso</h2>

@@ -1,3 +1,4 @@
+import { reserveParts } from "../content/load";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
@@ -11,7 +12,7 @@ import { finishModuleStep, finishStep, finishTest, placeUnits } from "../state/p
 import { memoryStore } from "../state/store";
 import { judgeDictation } from "./DictationItem";
 import { fromItems, ItemRunner } from "./ItemRunner";
-import { PlacementScreen, placementPlan, PLACEMENT_PER_UNIT, shouldStop } from "./PlacementScreen";
+import { PlacementScreen } from "./PlacementScreen";
 import { RouteScreen } from "./RouteScreen";
 import { StepScreen } from "./StepScreen";
 import { UnitScreen } from "./UnitScreen";
@@ -89,50 +90,34 @@ describe("persistencia de la ruta", () => {
     expect((await store.allLogs()).length).toBe(1);
     expect((await store.allUnits())[0].mastery).toBe("ubicacion");
   });
-  it("el plan de ubicación pide 4 preguntas por unidad", () => {
-    for (const p of placementPlan(pack.course.units, pack)) expect(p.items.length).toBe(PLACEMENT_PER_UNIT);
+});
+
+describe("diagnóstico «Qué sabes y qué no»", () => {
+  it("al empezar muestra el primer módulo con su número de bloque", async () => {
+    reserveParts(pack.course, pack.sentences);   // igual que al cargar el contenido en la app
+    const store = memoryStore();
+    render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
+    expect(screen.getByText(/Recorre los módulos/)).toBeTruthy();
+    fireEvent.click(screen.getByText("Empezar"));
+    const first = pack.course.modules!.find((m) => m.units.length > 0)!;
+    expect(await screen.findByText(new RegExp(first.title.slice(0, 12)))).toBeTruthy();
+    expect(screen.getByText(/bloque 1 de/)).toBeTruthy();
+    expect((await store.allUnits()).length).toBe(0);
   });
 });
 
-describe("prueba de ubicación adaptativa", () => {
-  it("se detiene tras dos unidades seguidas no dominadas", () => {
-    expect(shouldStop([])).toBe(false);
-    expect(shouldStop([true, false])).toBe(false);
-    expect(shouldStop([true, false, false])).toBe(true);
-    expect(shouldStop([false, true, false])).toBe(false);
-  });
-  it("empezando de cero: pregunta 2 unidades, no marca nada y dice dónde empiezas", async () => {
+describe("diagnóstico: respuestas reales", () => {
+  it("un módulo contestado bien queda sabido y sus unidades se guardan al instante", async () => {
+    const { answerRight } = await import("../test/answerItem");
+    const { diagnosticItems } = await import("../state/diagnostico");
+    reserveParts(pack.course, pack.sentences);
     const store = memoryStore();
+    const first = pack.course.modules!.find((m) => m.units.length > 0)!;
     render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
     fireEvent.click(screen.getByText("Empezar"));
-    const plan = placementPlan(pack.course.units, pack).filter((p) => p.items.length === PLACEMENT_PER_UNIT);
-    for (const p of plan.slice(0, 2)) {
-      for (const item of p.items) {
-        const bad = (item as unknown as { options: { text: string; correct: boolean }[] }).options.find((o) => !o.correct)!.text;
-        fireEvent.click(await screen.findByText(bad));
-        fireEvent.click(await screen.findByText("Continuar"));
-      }
-    }
-    expect(await screen.findByText("Tu punto de partida")).toBeTruthy();
-    expect(screen.getByText(/Ninguna unidad salió dominada/)).toBeTruthy();
-    expect((await store.allUnits()).length).toBe(0);
-    expect(screen.getByText(new RegExp(pack.course.units[0].title.slice(0, 12)))).toBeTruthy();
-  });
-  it("si dominas la primera unidad la completa y sigue con la segunda", async () => {
-    const store = memoryStore();
-    render(<PlacementScreen pack={pack} store={store} units={pack.course.units} />);
-    fireEvent.click(screen.getByText("Empezar"));
-    const plan = placementPlan(pack.course.units, pack).filter((p) => p.items.length === PLACEMENT_PER_UNIT);
-    for (const [k, p] of plan.slice(0, 3).entries()) {
-      for (const item of p.items) {
-        const opts = (item as unknown as { options: { text: string; correct: boolean }[] }).options;
-        const pick = k === 0 ? opts.find((o) => o.correct)! : opts.find((o) => !o.correct)!;
-        fireEvent.click(await screen.findByText(pick.text));
-        fireEvent.click(await screen.findByText("Continuar"));
-      }
-    }
-    await screen.findByText("Tu punto de partida");
-    expect((await store.allUnits()).map((u) => u.unitId)).toEqual([plan[0].unit.id]);
+    for (const item of diagnosticItems(first, pack)) await answerRight(item);
+    await waitFor(async () => expect((await store.allUnits()).length).toBe(first.units.length));
+    expect((await store.allUnits()).every((u) => u.mastery === "ubicacion")).toBe(true);
   });
 });
 
