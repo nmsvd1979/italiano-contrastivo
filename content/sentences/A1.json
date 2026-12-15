@@ -3493,14 +3493,14 @@
     "error_codes": [
       "ERR_ARTICLE_ALLOMORPH"
     ],
-    "es": "Él usa los adverbios.",
+    "es": "Usa los adverbios.",
     "es_author": "IA (Claude)",
     "id": "s_10987113",
     "it": "Usa gli avverbi.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -77296,13 +77296,13 @@
     "error_codes": [
       "ERR_VOC_TRASPORTI"
     ],
-    "es": "Él no sabe conducir un auto.",
-    "es_author": "hayastan",
-    "es_source_id": "990398",
+    "es": "No sabe conducir un auto.",
+    "es_author": "IA (Claude)",
     "id": "s_990389",
     "it": "Non sa guidare una macchina.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -77311,7 +77311,7 @@
     "tag_rules": {
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -77477,20 +77477,21 @@
     "error_codes": [
       "ERR_VOC_FRUTTA"
     ],
-    "es": "Este tarro está lleno de miel.",
-    "es_author": "Virgilia",
-    "es_source_id": "1502028",
+    "es": "Este frasco está lleno de miel.",
+    "es_author": "IA (Claude)",
     "id": "s_995553",
     "it": "Questo vasetto è pieno di miele.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "995553",
     "tag_rules": {
       "ERR_VOC_FRUTTA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

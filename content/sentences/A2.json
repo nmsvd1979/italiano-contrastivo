@@ -7066,7 +7066,7 @@
     "error_codes": [
       "ERR_PARTICIPIO_ES"
     ],
-    "es": "Ella compró un auto nuevo.",
+    "es": "Compró un auto nuevo.",
     "es_author": "IA (Claude)",
     "id": "s_11353547",
     "it": "Ha comprato una macchina nuova.",
@@ -22221,20 +22221,21 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "¡Has estado fatal!",
-    "es_author": "saverius",
-    "es_source_id": "10262544",
+    "es": "¡Estuviste pésimo!",
+    "es_author": "IA (Claude)",
     "id": "s_3033587",
     "it": "Sei stato pessimo!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3033587",
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "al_ex_an_der",
@@ -25699,7 +25700,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "¿Quién es la chica guapa sentada al lado de Jack?",
+    "es": "¿Quién es la chica bonita sentada al lado de Jack?",
     "es_author": "IA (Claude)",
     "id": "s_3650323",
     "it": "Chi è la bella ragazza seduta di fianco a Jack?",
@@ -39590,20 +39591,21 @@
     "error_codes": [
       "ERR_RELATIVO_CHE"
     ],
-    "es": "No me ha dado lo que le he pedido.",
-    "es_author": "Shishir",
-    "es_source_id": "2750036",
+    "es": "No me dieron lo que les pedí.",
+    "es_author": "IA (Claude)",
     "id": "s_717786",
     "it": "Non mi avete dato ciò che ho chiesto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "717786",
     "tag_rules": {
       "ERR_RELATIVO_CHE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

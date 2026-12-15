@@ -1731,7 +1731,7 @@
     "audio": "a2a6cc9a8a1b",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
-    "es": "Él usa los adverbios.",
+    "es": "Usa los adverbios.",
     "es_author": "IA (Claude)",
     "id": "s_10987113",
     "it": "Usa gli avverbi.",
@@ -38644,14 +38644,13 @@
     "audio": "0d71b8d9c9f7",
     "author": "riccioberto",
     "cefr_estimate": "A1",
-    "es": "Él no sabe conducir un auto.",
-    "es_author": "hayastan",
-    "es_source_id": "990398",
+    "es": "No sabe conducir un auto.",
+    "es_author": "IA (Claude)",
     "id": "s_990389",
     "it": "Non sa guidare una macchina.",
     "license": "CC BY 2.0 FR",
     "source_id": "990389",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "3b47a3f155c4",
@@ -38755,14 +38754,13 @@
     "audio": "802b07604ea1",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Este tarro está lleno de miel.",
-    "es_author": "Virgilia",
-    "es_source_id": "1502028",
+    "es": "Este frasco está lleno de miel.",
+    "es_author": "IA (Claude)",
     "id": "s_995553",
     "it": "Questo vasetto è pieno di miele.",
     "license": "CC BY 2.0 FR",
     "source_id": "995553",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "8dca8762f010",
@@ -42506,7 +42504,7 @@
     "audio": "5fab03666f1f",
     "author": "Valdast",
     "cefr_estimate": "A2",
-    "es": "Ella compró un auto nuevo.",
+    "es": "Compró un auto nuevo.",
     "es_author": "IA (Claude)",
     "id": "s_11353547",
     "it": "Ha comprato una macchina nuova.",
@@ -50169,14 +50167,13 @@
     "audio": "645b5dbaffe0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¡Has estado fatal!",
-    "es_author": "saverius",
-    "es_source_id": "10262544",
+    "es": "¡Estuviste pésimo!",
+    "es_author": "IA (Claude)",
     "id": "s_3033587",
     "it": "Sei stato pessimo!",
     "license": "CC BY 2.0 FR",
     "source_id": "3033587",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "a4e4af526140",
@@ -51789,7 +51786,7 @@
     "audio": "50cf9ba04604",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Quién es la chica guapa sentada al lado de Jack?",
+    "es": "¿Quién es la chica bonita sentada al lado de Jack?",
     "es_author": "IA (Claude)",
     "id": "s_3650323",
     "it": "Chi è la bella ragazza seduta di fianco a Jack?",
@@ -58476,14 +58473,13 @@
     "audio": "dbff73a4ebbc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No me ha dado lo que le he pedido.",
-    "es_author": "Shishir",
-    "es_source_id": "2750036",
+    "es": "No me dieron lo que les pedí.",
+    "es_author": "IA (Claude)",
     "id": "s_717786",
     "it": "Non mi avete dato ciò che ho chiesto.",
     "license": "CC BY 2.0 FR",
     "source_id": "717786",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "a51d11b5e12b",
