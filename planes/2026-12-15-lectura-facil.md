@@ -1,0 +1,25 @@
+# Plan: lectura fácil (input comprensible A1–A2)
+Estado: activo
+Última actualización: 2026-12-15 12:00
+Objetivo: que cada nivel A1–A2 tenga lecturas cortas en italiano simple, con al menos 95 % de las palabras ya vistas en la app, y que el progreso de lectura se cuente en palabras.
+Terminado cuando: hay al menos 6 lecturas de texto corrido A1 y 6 A2 que pasan la comprobación de cobertura ≥ 95 % (script del pipeline), cada una tiene preguntas, quedan en el paquete publicado, la Biblioteca las enlaza, y `npm --prefix web test` y `pytest` pasan.
+Plan detallado de referencia: ninguno
+
+## Preguntas para el usuario
+- (respondidas 2026-12-15: T1 = sí, con IA, marcadas `authored`; T2 = 95 %)
+- T1 · ¿Escribimos las lecturas con IA (marcadas `authored`, sin revisión de nativo) o nos limitamos a fuentes abiertas? · Las fuentes abiertas de A1–A2 que tenemos no son lecturas graduadas; sin IA no hay input fácil dentro de la app. CLAUDE.md ya permite textos de IA con condiciones.
+- T2 · ¿Qué cobertura mínima exigimos? · Propuesta: 95 % de palabras ya vistas (el estándar habitual para input comprensible). Más alto, menos textos.
+
+## Tareas
+| # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
+|---|-------|-------------------|------------|----------|--------------|--------|------|
+| 1 | Medir cobertura de las 30 lecturas A1/A2 actuales con el vocabulario visto | scripts/cobertura_lecturas.py (nuevo, solo lectura) | - | sí | informe con % por lectura | hecha | `python scripts/cobertura_lecturas.py` ejecutado: 59 de 141 lecturas A1/A2 llegan a 95 % (A1 25 de 66, A2 34 de 75). De texto corrido (lectura): A1 3 de 12, A2 10 de 18. Las A1 que no llegan son casi todas de libros abiertos (palabras nuevas a propósito, no se editan). Medida conservadora: spaCy lematiza mal algunas conjugaciones y cuenta de más las desconocidas |
+| 2 | Escribir lecturas nuevas de A1 (hacen falta ≥ 3 más para llegar a 6; A2 ya tiene 10) solo con palabras ya vistas, en lotes, con revisión de un auditor IA independiente | content/readings/ | 1 | no | cobertura ≥ 95 % por lectura | pendiente | T1 y T2 respondidas |
+| 3 | Comprobar la cobertura en el pipeline y rechazar lo que no llegue | pipeline/exercises/readings.py | 2 | no | `pytest tests/py` | bloqueada | |
+| 4 | Pantalla «Leer más» en Practicar (hoy no existe ninguna lista de lecturas libres) con contador de palabras leídas, y publicar las lecturas | web/public/content/, web/src/ui/PracticeScreen.tsx, web/src/state/ | 3 | no | `npm --prefix web test` y prueba visual a 375 px | bloqueada | |
+| 5 | Enlazar y atribuir (aviso de «escrito por IA») | web/src/ui/AboutScreen.tsx, content/ATTRIBUZIONI-tatoeba.md | 4 | no | test de «Acerca de» | bloqueada | |
+
+## Registro
+- 2026-12-15 00:00 · Plan creado. Línea base: 30 lecturas A1/A2 ya existen (20 de ellas son documentos o diálogos escritos por IA). Pendiente de decisión: T1 y T2. Ninguna tarea se ha ejecutado.
+- 2026-12-15 · El usuario aprobó T1 (lecturas escritas por IA, marcadas `authored`) y T2 (cobertura ≥ 95 %). Tarea 1 en curso, partiendo de 61702ff.
+- 2026-12-15 · Tarea 1 hecha. Hallazgo que cambia el alcance: A2 ya cumple (10 lecturas de texto corrido ≥ 95 %); A1 necesita ≥ 3 nuevas. Además la app no tiene ninguna pantalla de lecturas libres: Practicar solo lista Repaso, Hablar, Escribir y Lo que más te cuesta. La tarea 4 pasa a incluir esa pantalla y el contador de palabras.
