@@ -37360,20 +37360,21 @@
     "error_codes": [
       "ERR_VOC_TEMPO"
     ],
-    "es": "Le conozco desde hace un año.",
-    "es_author": "Shishir",
-    "es_source_id": "1176577",
+    "es": "Lo conozco desde hace un año.",
+    "es_author": "IA (Claude)",
     "id": "s_3411171",
     "it": "Io lo conosco da un anno.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3411171",
     "tag_rules": {
       "ERR_VOC_TEMPO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -58575,13 +58576,13 @@
     "error_codes": [
       "ERR_ACCENT_TRANSFER"
     ],
-    "es": "Ya no le quiero.",
-    "es_author": "Shishir",
-    "es_source_id": "459170",
+    "es": "Ya no lo amo.",
+    "es_author": "IA (Claude)",
     "id": "s_521260",
     "it": "Non lo amo più.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -58590,7 +58591,7 @@
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",

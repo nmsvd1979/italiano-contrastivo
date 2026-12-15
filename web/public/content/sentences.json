@@ -19662,20 +19662,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt": [
-      "Lo conosco da un anno."
-    ],
     "audio": "7f391bf50e19",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Le conozco desde hace un año.",
-    "es_author": "Shishir",
-    "es_source_id": "1176577",
+    "es": "Lo conozco desde hace un año.",
+    "es_author": "IA (Claude)",
     "id": "s_3411171",
     "it": "Io lo conosco da un anno.",
     "license": "CC BY 2.0 FR",
     "source_id": "3411171",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "7caff981d453",
@@ -29029,14 +29025,13 @@
     "audio": "035488c904ac",
     "author": "Pharamp",
     "cefr_estimate": "A1",
-    "es": "Ya no le quiero.",
-    "es_author": "Shishir",
-    "es_source_id": "459170",
+    "es": "Ya no lo amo.",
+    "es_author": "IA (Claude)",
     "id": "s_521260",
     "it": "Non lo amo più.",
     "license": "CC BY 2.0 FR",
     "source_id": "521260",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "d14ace04ae94",
@@ -49111,14 +49106,13 @@
     "audio": "e9ecf742cf43",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Le conozco desde hace más de diez años.",
-    "es_author": "Shishir",
-    "es_source_id": "2231667",
+    "es": "Lo conozco desde hace más de diez años.",
+    "es_author": "IA (Claude)",
     "id": "s_2459067",
     "it": "Io lo conosco da più di dieci anni.",
     "license": "CC BY 2.0 FR",
     "source_id": "2459067",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "457ce989bace",
@@ -50143,14 +50137,13 @@
     "audio": "7711f60ef507",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Ese restaurante es famoso por sus especialidades.",
-    "es_author": "saverius",
-    "es_source_id": "11857980",
+    "es": "Este restaurante es famoso por sus especialidades.",
+    "es_author": "IA (Claude)",
     "id": "s_2841533",
     "it": "Questo ristorante è rinomato per le sue specialità.",
     "license": "CC BY 2.0 FR",
     "source_id": "2841533",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "b3400a9317ff",
@@ -50406,14 +50399,13 @@
     "audio": "d418a8c603ab",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Él es mi vecino, pero no le conozco bien.",
-    "es_author": "Shishir",
-    "es_source_id": "709621",
+    "es": "Es mi vecino, pero no lo conozco bien.",
+    "es_author": "IA (Claude)",
     "id": "s_2959807",
     "it": "Lui è il mio vicino, però non lo conosco bene.",
     "license": "CC BY 2.0 FR",
     "source_id": "2959807",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "a358130964c3",
@@ -54749,14 +54741,13 @@
     "audio": "d7b496fcfd55",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No le conozco.",
-    "es_author": "Shishir",
-    "es_source_id": "3074",
+    "es": "No lo conozco.",
+    "es_author": "IA (Claude)",
     "id": "s_4549",
     "it": "Non lo conosco.",
     "license": "CC BY 2.0 FR",
     "source_id": "4549",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "da3d8b0d5cd3",
@@ -55728,14 +55719,13 @@
     "audio": "4048a2eae76b",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "He oído hablar de él, pero no le conozco personalmente.",
-    "es_author": "Shishir",
-    "es_source_id": "521323",
+    "es": "He oído hablar de él, pero no lo conozco personalmente.",
+    "es_author": "IA (Claude)",
     "id": "s_521344",
     "it": "Ho sentito parlare di lui, però non lo conosco personalmente.",
     "license": "CC BY 2.0 FR",
     "source_id": "521344",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "4d3e9eade5a5",

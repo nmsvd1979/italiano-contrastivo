@@ -19355,20 +19355,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "Le conozco desde hace más de diez años.",
-    "es_author": "Shishir",
-    "es_source_id": "2231667",
+    "es": "Lo conozco desde hace más de diez años.",
+    "es_author": "IA (Claude)",
     "id": "s_2459067",
     "it": "Io lo conosco da più di dieci anni.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2459067",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21298,20 +21299,21 @@
     "error_codes": [
       "ERR_POSSESSIVE_SPELLING"
     ],
-    "es": "Ese restaurante es famoso por sus especialidades.",
-    "es_author": "saverius",
-    "es_source_id": "11857980",
+    "es": "Este restaurante es famoso por sus especialidades.",
+    "es_author": "IA (Claude)",
     "id": "s_2841533",
     "it": "Questo ristorante è rinomato per le sue specialità.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2841533",
     "tag_rules": {
       "ERR_POSSESSIVE_SPELLING": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21852,20 +21854,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "Él es mi vecino, pero no le conozco bien.",
-    "es_author": "Shishir",
-    "es_source_id": "709621",
+    "es": "Es mi vecino, pero no lo conozco bien.",
+    "es_author": "IA (Claude)",
     "id": "s_2959807",
     "it": "Lui è il mio vicino, però non lo conosco bene.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2959807",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -31517,13 +31520,13 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "No le conozco.",
-    "es_author": "Shishir",
-    "es_source_id": "3074",
+    "es": "No lo conozco.",
+    "es_author": "IA (Claude)",
     "id": "s_4549",
     "it": "Non lo conosco.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -31532,7 +31535,7 @@
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -33403,20 +33406,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "He oído hablar de él, pero no le conozco personalmente.",
-    "es_author": "Shishir",
-    "es_source_id": "521323",
+    "es": "He oído hablar de él, pero no lo conozco personalmente.",
+    "es_author": "IA (Claude)",
     "id": "s_521344",
     "it": "Ho sentito parlare di lui, però non lo conosco personalmente.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "521344",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
