@@ -2,8 +2,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentPack, CourseModule, RolePlay, SpeakingTask } from "../content/load";
 import { canDoKey, setCanDo } from "../state/cando";
 import { emptyProgress } from "../state/course";
-import { finishModuleStep, finishModuleTest, finishModuleText, finishSalidaPart } from "../state/progress";
-import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey } from "../state/modules";
+import { finishFluidezEscucha, finishModuleStep, finishModuleTest, finishModuleText, finishSalidaPart } from "../state/progress";
+import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, fluidezKey, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey } from "../state/modules";
 import { INTERVIEW_ID, INTERVIEW_SIZE, interviewRound } from "../state/interview";
 import type { Store } from "../state/store";
 import { fromDictations, fromItems, ItemRunner, type RunResult } from "./ItemRunner";
@@ -15,6 +15,8 @@ import { ScoreRing } from "./kit/SessionSummary";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
+import { TalkRun } from "./TalkRun";
+import { talkRounds, talkTopics } from "../state/fluency";
 import { InterviewRun } from "./InterviewRun";
 import { resultTitle } from "../state/resultTitle";
 import { OwnText } from "./WriteScreen";
@@ -83,12 +85,17 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
   );
 }
 
+/** Fluidez en dos partes: releer y reescuchar el texto a tres velocidades, y contar el tema del módulo tres veces en menos tiempo (4/3/2). */
 function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const [done, setDone] = useState(false);
+  const [listened, setListened] = useState(!!view.progress.done[fluidezKey("escucha")]);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de este módulo.</p></main>;
-  if (done) return <Done title="Fluidez completada ✓" text="Releíste y reescuchaste el texto a tres velocidades. Lo siguiente es el cierre del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir al cierre" }} />;
-  return <FluencyRun reading={reading} store={store} onExit={() => { window.location.hash = exit; }} onComplete={() => { void finishModuleStep(store, view.module.id, "fluidez", new Date()).then(() => { setDone(true); onDone(); }); }} />;
+  if (done) return <Done title="Fluidez completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es el cierre del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir al cierre" }} />;
+  const leave = () => { window.location.hash = exit; };
+  if (!listened) return <FluencyRun reading={reading} store={store} onExit={leave} onComplete={() => { void finishFluidezEscucha(store, view.module.id, new Date()).then(() => setListened(true)); }} />;
+  return <TalkRun topics={talkTopics(view.module)} rounds={talkRounds(view.module.level)} store={store} exitHref={exit}
+    onComplete={() => { void finishModuleStep(store, view.module.id, "fluidez", new Date()).then(() => { setDone(true); onDone(); }); }} />;
 }
 
 function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onChange: () => void }) {

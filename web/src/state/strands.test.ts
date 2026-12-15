@@ -10,6 +10,7 @@ describe("hebras: tiempo real activo", () => {
     for (const s of STEPS) expect(STRAND_OF_STEP[s], s).toBeTruthy();
     expect(STRAND_OF_STEP.lectura).toBe("entrada");
     expect(STRAND_OF_STEP.prueba).toBe("salida");
+    expect(STRAND_OF_STEP.escucha).toBe("foco");   // el dictado es fijarse en la forma, no fluidez
   });
   it("suma segundos sin tocar lo demás del día", () => {
     const d = addSeconds(addSeconds(day("2026-11-22"), "foco", 30), "foco", 15);

@@ -14,12 +14,12 @@ export const STRAND_LABEL: Record<Strand, string> = { entrada: "Entender", foco:
 export const STRAND_TAG: Record<Strand, string> = { entrada: "Entender", foco: "Estudiar", salida: "Producir", fluidez: "Fluidez" };
 export const STRAND_HELP: Record<Strand, string> = {
   entrada: "leer y escuchar para entender el mensaje (lecturas, textos, series, podcasts)",
-  foco: "estudiar la forma: ver reglas, practicar, repasar tarjetas",
+  foco: "estudiar la forma: reglas, práctica, dictado y tarjetas de repaso",
   salida: "producir tú: escribir frases y textos, hablar",
-  fluidez: "repetir y reconocer rápido lo que ya sabes (escucha y repetición)",
+  fluidez: "decir y oír rápido lo que ya sabes: reescuchar a más velocidad y contar lo mismo en menos tiempo (4/3/2)",
 };
-/** Qué hebra trabaja cada paso de una unidad. */
-export const STRAND_OF_STEP: Record<StepId, Strand> = { descubre: "foco", palabras: "foco", lectura: "entrada", capsula: "foco", practica: "foco", practica2: "foco", escucha: "fluidez", prueba: "salida" };
+/** Qué hebra trabaja cada paso de una unidad. «Escucha» es sobre todo dictado (fijarse en la forma, la ortografía): foco; la fluidez es hablar y oír rápido lo ya sabido. */
+export const STRAND_OF_STEP: Record<StepId, Strand> = { descubre: "foco", palabras: "foco", lectura: "entrada", capsula: "foco", practica: "foco", practica2: "foco", escucha: "foco", prueba: "salida" };
 
 export type Seconds = Partial<Record<Strand, number>>;
 /** Una pausa de más de 2 minutos sin tocar la pantalla (o la app en segundo plano) no cuenta como estudio. */

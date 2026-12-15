@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
-import { dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
+import { dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
 import { readItems } from "../test/realPack";
@@ -42,6 +42,7 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     const heard = new Set(v.filter((x) => x.kind === "dictation").map((x) => x.sentence.id));
     expect(v.filter((x) => x.kind === "shadow").every((x) => !heard.has(x.sentence.id))).toBe(true);
     expect(shadowSentences(unit, pack).every((x) => !!x.audio)).toBe(true);
+    expect(v.filter((x) => x.kind === "shadow").length).toBeLessThanOrEqual(SHADOWS_IN_VOICE);   // el sombreo es poco: nadie corrige la pronunciación
   });
   it("la práctica va de reconocer a producir (elección → hueco → orden)", () => {
     const rank = { choice_l1_distractor: 0, cloze: 1, reorder: 2 } as Record<string, number>;

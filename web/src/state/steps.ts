@@ -12,6 +12,8 @@ export const PRACTICE_TARGET_SECONDS = TARGET_MINUTES.practica * 60; // cada tan
 export const LECTURA_SECONDS = 7 * 60;
 export const VOZ_SECONDS = TARGET_MINUTES.escucha * 60;
 export const DICTATIONS_IN_VOICE = 6;
+/** Frases para repetir en voz alta (sombreo): pocas. Nadie corrige la pronunciación y el dictado es lo que más rinde en este paso; la fluidez se entrena en el módulo. */
+export const SHADOWS_IN_VOICE = 6;
 export const TEST_ITEMS = 10;
 export const PRACTICE_MAX = 40;
 
@@ -151,7 +153,7 @@ export function reconstructionItems(unit: Unit, pack: ContentPack, samples: Samp
 }
 
 /** Frases para repetir en voz alta: cortas y distintas de las del dictado. */
-export function shadowSentences(unit: Unit, pack: ContentPack, n = 14): PackSentence[] {
+export function shadowSentences(unit: Unit, pack: ContentPack, n = SHADOWS_IN_VOICE): PackSentence[] {
   const idx = sentenceIndex(pack);
   const heard = new Set(unit.parts.escucha.slice(0, DICTATIONS_IN_VOICE));
   const words = (x: PackSentence) => x.it.split(/\s+/).length;
@@ -160,7 +162,7 @@ export function shadowSentences(unit: Unit, pack: ContentPack, n = 14): PackSent
 }
 
 export type VoiceItem = { kind: "dictation"; sentence: PackSentence } | { kind: "shadow"; sentence: PackSentence };
-/** Bloque «Sonidos y voz»: dictados y luego repetir en voz alta, hasta ≈8 min. */
+/** Bloque «Sonidos y voz»: 6 dictados y hasta 6 frases para repetir en voz alta. */
 export function voiceItems(unit: Unit, pack: ContentPack, samples: Samples = {}): VoiceItem[] {
   const dict: VoiceItem[] = dictationSentences(unit, pack).slice(0, DICTATIONS_IN_VOICE).map((sentence) => ({ kind: "dictation", sentence }));
   let seconds = dict.length * estimateSeconds("dictation", samples);

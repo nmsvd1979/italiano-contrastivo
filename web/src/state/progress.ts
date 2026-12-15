@@ -1,7 +1,7 @@
 import type { Course, Unit } from "../content/load";
 import type { Card } from "../generated/card";
 import { applyTest, emptyProgress, markStep, masterByPlacement } from "./course";
-import { applyModuleTest, hablaKey, hablaMissing, markModuleStep, moduleProgressId, salidaKey, salidaMissing, textoKey, textosMissing, type ModuleStepId, type SalidaPart } from "./modules";
+import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, moduleProgressId, salidaKey, salidaMissing, textoKey, textosMissing, type ModuleStepId, type SalidaPart } from "./modules";
 import { newCard, review } from "./srs";
 import { localDate, type Store, type StepId, type UnitProgress } from "./store";
 import { normalizeDay } from "./session";
@@ -64,6 +64,14 @@ export async function finishModuleStep(store: Store, moduleId: string, step: Mod
   await store.putUnit(p);
   await bumpDay(store, `${moduleProgressId(moduleId)}:${step}`, now);
   return p;
+}
+
+/** Marca la primera parte de la Fluidez (releer y reescuchar a tres velocidades); la segunda, el 4/3/2, completa el paso. */
+export async function finishFluidezEscucha(store: Store, moduleId: string, now: Date): Promise<UnitProgress> {
+  const p = await load(store, moduleProgressId(moduleId));
+  const q = { ...p, done: { ...p.done, [fluidezKey("escucha")]: p.done[fluidezKey("escucha")] ?? now.toISOString() } };
+  await store.putUnit(q);
+  return q;
 }
 
 /** Marca un texto real del módulo como leído; cuando están todos, el paso «Textos reales» queda hecho. */

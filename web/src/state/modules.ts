@@ -116,7 +116,10 @@ export const markModuleStep = (p: UnitProgress, step: ModuleStepId, now: Date): 
 export const moduleSummary = (views: ModuleView[]) => ({ done: views.filter((m) => m.state === "completed").length, total: views.length });
 
 /** Duración orientativa de cada paso del módulo (el resto se mide con tiempo real). */
-export const MODULE_STEP_SECONDS: Record<ModuleStepId, number> = { entrada: 8 * 60, textos: 6 * 60, salida: 18 * 60, fluidez: 6 * 60, cierre: 10 * 60 };
+export const MODULE_STEP_SECONDS: Record<ModuleStepId, number> = { entrada: 8 * 60, textos: 6 * 60, salida: 18 * 60, fluidez: 9 * 60, cierre: 10 * 60 };
+
+/** Fluidez en dos partes: volver a oír el texto (`fluidez:escucha`) y contar el tema tres veces en menos tiempo (la marca del paso `fluidez`). */
+export const fluidezKey = (part: "escucha") => `fluidez:${part}`;
 
 /** Marca de un texto real leído, en el progreso del módulo (`done`); el paso «Textos reales» se completa con todas. */
 export const textoKey = (id: string) => `texto:${id}`;

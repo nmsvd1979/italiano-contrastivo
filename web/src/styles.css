@@ -629,3 +629,6 @@ button.level { min-height: 44px; padding: 6px 14px; }
 .hero .now-step { color: var(--ink); font-size: var(--t-sm); }
 
 input[type="file"] { min-height: 44px; }
+
+/* 4/3/2: el tiempo que queda es lo único que importa mientras hablas. */
+.talk-timer { font-family: var(--serif); font-size: 72px; line-height: 1.1; text-align: center; margin: var(--sp6, 32px) 0 var(--sp3); font-variant-numeric: tabular-nums; }

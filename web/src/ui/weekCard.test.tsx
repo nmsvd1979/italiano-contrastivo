@@ -14,7 +14,7 @@ describe("Tu semana", () => {
     expect(screen.getByText(/aquí verás cuánto tiempo real/)).toBeTruthy();
     rerender(<WeekCard week={{ foco: 25 * 60, entrada: 5 * 60, salida: 60 }} />);
     expect(screen.getByText("Estudiar la lengua").closest("li")!.textContent).toContain("25 min");
-    expect(screen.getByText(/La que menos trabajas esta semana es «Fluidez»/)).toBeTruthy();
+    expect(screen.getByText(/la que menos trabajas esta semana es «Fluidez»/)).toBeTruthy();
   });
   it("el cronómetro cuenta solo tiempo activo: con toques suma, sin toques en 2 min deja de contar", async () => {
     vi.useFakeTimers();
