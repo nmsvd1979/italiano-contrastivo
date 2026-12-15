@@ -4,8 +4,9 @@
     {
       "id": "A1",
       "title": "A1 · Primeros pasos sin calcos",
-      "guided_hours": "40–50 h guiadas acumuladas",
-      "milestone": true
+      "guided_hours": "≈ 100 h acumuladas",
+      "milestone": true,
+      "ref_hours": 100
     },
     {
       "id": "A1+",
@@ -15,18 +16,21 @@
     {
       "id": "A2",
       "title": "A2 · Pasado, preposiciones y comparaciones",
-      "guided_hours": "90–100 h acumuladas",
-      "milestone": true
+      "guided_hours": "≈ 200 h acumuladas",
+      "milestone": true,
+      "ref_hours": 200
     },
     {
       "id": "B1",
       "title": "B1 · Congiuntivo y clíticos",
-      "guided_hours": "180–240 h acumuladas"
+      "guided_hours": "≈ 400 h acumuladas",
+      "ref_hours": 400
     },
     {
       "id": "B2",
       "title": "B2 · Precisión sintáctica",
-      "guided_hours": "300–400 h acumuladas"
+      "guided_hours": "≈ 600 h acumuladas",
+      "ref_hours": 600
     }
   ],
   "modules": [

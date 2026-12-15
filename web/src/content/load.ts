@@ -105,7 +105,7 @@ export type CourseModule = {
   library: string; library_task_es: string;                        // 10 minutos sugeridos de la Biblioteca
   gap_es?: string;                     // lo que le falta al módulo, declarado
 };
-export type CourseLevel = { id: string; title: string; guided_hours: string; /** El nivel tiene examen de hito que bloquea el paso al siguiente (A2 lo activa al cerrarse). */ milestone?: boolean };
+export type CourseLevel = { id: string; title: string; guided_hours: string; /** Horas guiadas acumuladas de referencia (Cambridge, para quien aprende inglés): una sola cifra por nivel. */ ref_hours?: number; /** El nivel tiene examen de hito que bloquea el paso al siguiente (A2 lo activa al cerrarse). */ milestone?: boolean };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
 export type ContentPack = {
   course: Course;

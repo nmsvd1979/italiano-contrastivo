@@ -1,6 +1,7 @@
 import { canDoSummary } from "../state/cando";
 import { fourWeeks } from "../state/calendar";
 import { DEFERRED_AFTER_DAYS, deferredTrend } from "../state/deferred";
+import type { Pace } from "../state/pace";
 import type { ModuleView } from "../state/modules";
 import type { DayProgress } from "../state/store";
 import type { Seconds } from "../state/strands";
@@ -18,7 +19,7 @@ function total(seconds: number): string {
 }
 
 /** «Progreso»: lo que ya sabes hacer (probado o marcado por ti), tu constancia de cuatro semanas y el tiempo real por tipo de práctica. */
-export function ProgressScreen({ week, days, today, modules, weak }: { week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number } }) {
+export function ProgressScreen({ week, days, today, modules, weak, pace }: { week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number }; pace?: Pace }) {
   const can = canDoSummary(modules);
   const cal = fourWeeks(days, today);
   const trend = deferredTrend(days);
@@ -102,9 +103,35 @@ export function ProgressScreen({ week, days, today, modules, weak }: { week: Sec
         </div>
         <p className="cal-key"><span><i aria-hidden="true" />menos de 10 min</span><span><i aria-hidden="true" />10 min o más</span></p>
       </section>
+      {pace && <PaceCard pace={pace} />}
       <WeekCard week={week} />
       <p><a className="tap" href="#/practicar">Práctica extra (opcional): hablar, escribir y repasar más</a></p>
       <p><a className="tap" href="#/acerca">Acerca de la app, licencias y revisión del contenido</a></p>
     </main>
+  );
+}
+
+const num = (n: number) => n.toLocaleString("es", { maximumFractionDigits: 1 });
+/** «unos 14 meses» o, si pasan de 3 años, «unos 11 años». */
+const span = (months: number) => (months >= 36 ? `unos ${Math.round(months / 12)} años` : `unos ${Math.max(1, Math.round(months))} meses`);
+const hm = (hours: number) => { const m = Math.round(hours * 60); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; };
+
+/** «Tu ritmo»: horas reales de estudio frente a la referencia del nivel y a la meta de B2 en 18–24 meses. La referencia no es una cifra medida para ti. */
+function PaceCard({ pace }: { pace: Pace }) {
+  const { goal, level } = pace;
+  return (
+    <section aria-label="Tu ritmo">
+      <h2>Tu ritmo</h2>
+      <p>{pace.totalHours > 0
+        ? <><b>{hm(pace.totalHours)}</b> de estudio activo en la app{pace.since ? <> desde el {new Date(`${pace.since}T12:00:00`).toLocaleDateString("es", { day: "numeric", month: "long" })}</> : ""}. En las últimas 4 semanas, {num(pace.recentPerWeek)} h por semana.</>
+        : <small>Cuando estudies, aquí verás tus horas reales y las que harían falta para tu meta.</small>}</p>
+      {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
+      {goal && (
+        <p>Para llegar a {goal.id} (≈ {goal.refHours} h de referencia; el FSI da 600–750 h de clase para el italiano){" "}
+          {goal.needs.map((n, i) => <span key={n.months}>{i > 0 ? " y " : ""}en {n.months} meses harían falta unas <b>{num(n.hoursPerWeek)} h por semana</b> (≈ {Math.round(n.minutesPerDay)} min al día)</span>)}.
+          {goal.monthsAtRecentPace !== undefined && <> A tu ritmo de las últimas 4 semanas serían {span(goal.monthsAtRecentPace)}.</>}</p>
+      )}
+      <p><small>La guía de 15 min diarios de Hoy es un mínimo para mantener el hábito: por sí sola no alcanza para esa meta.</small></p>
+    </section>
   );
 }

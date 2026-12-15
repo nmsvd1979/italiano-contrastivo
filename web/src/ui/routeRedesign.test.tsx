@@ -52,7 +52,7 @@ describe("ruta rediseñada", () => {
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
     const summary = screen.getByText("Cómo funciona");
     expect(summary.tagName).toBe("SUMMARY");
-    expect(summary.closest("details")?.textContent).toMatch(/Referencia general/);
+    expect(summary.closest("details")?.textContent).toMatch(/Referencia para llegar al nivel/);
   });
   it("Hablar y Escribir ya no cuelgan de la ruta", () => {
     const v = moduleViews(pack.course, [], false);

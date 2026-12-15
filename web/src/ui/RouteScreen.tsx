@@ -85,7 +85,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
           <small>
             En la app hoy: {units.length} {units.length === 1 ? "unidad" : "unidades"}
             {units.length ? ` (${formatDuration(units.reduce((t, v) => t + stepsFor(v.unit).reduce((a, s) => a + stepSeconds(v.unit, s, pack, samples), 0), 0))} de pasos según tiempos supuestos que se ajustan a los tuyos; sin contar repasos)` : ""}.
-            Referencia general (blogs de academias, no un dato medido) para llegar al nivel: {level.guided_hours}.
+            Referencia para llegar al nivel: {level.guided_hours} (Cambridge, para quien aprende inglés; no hay una cifra medida para hispanohablantes con italiano).
           </small>
         );
         const plannedRows = planned.map((p) => (
@@ -160,7 +160,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
               <p key={level.id}><small>
                 {level.title}. En la app hoy: {units.length} {units.length === 1 ? "unidad" : "unidades"}
                 {units.length ? ` (${formatDuration(units.reduce((t, v) => t + stepsFor(v.unit).reduce((a, st) => a + stepSeconds(v.unit, st, pack, samples), 0), 0))} de pasos según tiempos supuestos que se ajustan a los tuyos; sin contar repasos)` : ""}.
-                Referencia general (blogs de academias, no un dato medido) para llegar al nivel: {level.guided_hours}.
+                Referencia para llegar al nivel: {level.guided_hours} (Cambridge, para quien aprende inglés; no hay una cifra medida para hispanohablantes con italiano).
               </small></p>
             );
           })}

@@ -70,6 +70,11 @@
     "guided_hours": {
      "type": "string"
     },
+    "ref_hours": {
+     "type": "number",
+     "minimum": 0,
+     "description": "Horas guiadas acumuladas de referencia para llegar al nivel (Cambridge English, guía del MCER 2013, para quien aprende inglés). Una sola cifra: el extremo alto del rango. No es una cifra medida para hispanohablantes con italiano."
+    },
     "milestone": {
      "type": "boolean",
      "description": "El nivel tiene examen de hito que bloquea el paso al siguiente."

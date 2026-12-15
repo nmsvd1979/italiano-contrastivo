@@ -12,7 +12,7 @@
 - **Hoy**: «Tu unidad» (siguiente paso + minutos) y «Repaso» (+ minutos). **Ruta** (`#/ruta`): completadas ✓, actual ▶, bloqueadas 🔒, próximamente ⋯. **Prueba de ubicación** (`#/ubicacion`): 3 preguntas por unidad; si aciertas las 3 la unidad queda dominada y entra al repaso.
 - **Tiempos**: ya no son una fórmula. Cada paso suma segundos por tipo de ejercicio (elección 12, hueco 20, orden 30, traducir 45, dictado 50, descubrimiento 25, tarjeta 15) que son **valores a priori**; la app mide cuánto tardas tú y, con 5 mediciones por tipo, usa tu mediana. Mientras tanto los minutos son estimaciones, no mediciones.
   - Estimación actual por unidad: Descubre ≈2 · Cápsula ≈3 · Práctica ≈6 · Escucha ≈7 · Prueba ≈2–3 min (≈21 min por unidad; ≈4 h en total en las 12).
-  - Frente a las fuentes (A1 40–50 h guiadas, A2 90–100 h…) la app cubre una fracción: la ruta lo dice por nivel («En la app hoy: …»).
+  - Frente a la referencia de horas (A1 ≈ 100 h, A2 ≈ 200 h… según Cambridge; ver `ref_hours` en `course.json`) la app cubre una fracción: la ruta lo dice por nivel («En la app hoy: …»).
 - Bloques de la sesión de 30 min de las fuentes → pasos disponibles: ① repaso = Repaso; ② gimnasio sintáctico = Cápsula + Práctica; ③ voz = Escucha (**solo dictado con Serena**, sin ASR: no mide geminadas ni acento); ④ intercomprensión/reconstrucción = Descubre (inferencia de significado con el punto clave resaltado) + huecos de la Práctica. **Faltan** ③ real (ASR en el Mac), ④ con textos y los 7 tamices, y B2.
 
 ## Contenido
