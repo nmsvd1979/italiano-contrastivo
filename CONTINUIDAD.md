@@ -4,6 +4,16 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-15 (52) — Fase 4: intento de cambio de nombres (revertido, pendiente de decisión)
+**Pedido del usuario:** hacer en orden (1) nombres Tom/Mary, (2) lectura fácil desde fuentes abiertas, (3) vocabulario.
+**Hecho y revertido:** (1) El cambio de nombres en la fuente (346 frases de `content/sentences/`, 30 grabaciones de voz humana que dicen los nombres viejos, 301 clips Piper regenerados) funcionó, pero **cambia qué frases entran en las unidades A1 y A2**: `capsules.py` ordena los candidatos por longitud del texto italiano (línea 34) y «Marco» no mide lo mismo que «Tom». La prueba congelada de A1 (`test_a1_congelado`) falla al reconstruir. Revertido todo: el paquete publicado queda igual que en el commit anterior.
+**Decisión pendiente del usuario:** (a) nombres de la misma longitud que los originales (3 letras para Tom: Ugo, Leo, Ivo; 4 para Mary: Nina, Rita, Lara…): no cambia la selección, pero la variedad es mínima y la concentración de nombres sigue; (b) nombres variados y aceptar que cambien las frases de A1 y A2 (habría que reaprobar A1 y actualizar la huella congelada); (c) dejar Tom y Mary y reducir su uso en la selección de la práctica.
+**Hallazgo de paso:** la reconstrucción desde `content/` no reproduce el paquete publicado en otros puntos (reordena `parts` de algunas unidades de A2 y cambia `rp_a2m09_c`→`_d`). No se commitió.
+**(2) Lectura fácil:** no empezada. Las lecturas de la biblioteca tienen licencias NC/ND (Italiano Plus, Palomar, Vorrei): hay que verificar cada una antes de enlazarla. Pendiente.
+**(3) Vocabulario:** la medición ya está en la entrada 51 (33 formas en el top 400, pocas reales). Pendiente: frases de Tatoeba para `sarebbe`, `potrebbe`, `dovuto`, `basta`, `stare`, `pensato`, `avrebbe`. Hay que añadirlas a unidades no congeladas (A2 y B1) para no tocar A1.
+**Comprobado:** pytest sin `realdata` 1540 en verde, árbol de trabajo limpio.
+**Siguiente paso:** que el usuario elija (a), (b) o (c) para los nombres; después (2) y (3).
+
 ## 2026-12-15 (51) — Guía diaria a 30 min y arranque de la Fase 4 (contenido)
 **Pedido del usuario:** «Súbela a 30 min y sigue con la Fase 4».
 **Hecho:** (1) **Guía diaria de Hoy a 30 min** (d6bbe22): `DAILY_MIN_SECONDS`, el texto de «Cómo empezar», Progreso y CLAUDE.md. (2) **Mediciones de la Fase 4** antes de escribir contenido:
