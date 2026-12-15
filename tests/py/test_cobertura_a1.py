@@ -67,3 +67,30 @@ def test_lo_cubierto_se_apoya_en_algo_obligatorio_de_la_ruta():
     oblig = obligatorio("A1")
     flojos = [q["id"] for q in DOC["requisitos"] if q["status"] == "covered" and not any(x in oblig.get(kind, set()) for kind, refs in q["refs"].items() for x in refs)]
     assert not flojos, flojos
+
+
+def test_la_gramatica_de_a1_tiene_evidencia_en_frases_de_sus_unidades():
+    """Cada requisito de gramática de A1 declara un patrón (evidence) que acierta con sus ejemplos y que aparece al menos `min` veces en las frases
+    de las unidades que lo cubren (refs.units). Así «covered» se apoya en frases reales y no solo en el nombre de la unidad (auditoría 2026-12-14)."""
+    import re as _re
+    doc = json.loads((ROOT / "schemas/data/syllabus-a1.json").read_text(encoding="utf8"))
+    pack = ROOT / "web/public/content"
+    course = json.loads((pack / "course.json").read_text(encoding="utf8"))
+    sents = {s["id"]: s["it"] for s in json.loads((pack / "sentences.json").read_text(encoding="utf8"))}
+    units = {u["id"]: u for u in course["units"]}
+    gram = [q for q in doc["requisitos"] if q["area"] == "gramatica"]
+    assert gram and all(q.get("evidence") for q in gram), [q["id"] for q in gram if not q.get("evidence")]
+    cortos = []
+    for q in gram:
+        ev = q["evidence"]
+        rx = _re.compile(ev["regex"], _re.IGNORECASE)
+        assert ev["in"] == "sentences" and 5 <= ev["min"] <= 60, q["id"]
+        for f in ev["si"]:
+            assert rx.search(f), f"{q['id']}: debería detectar «{f}»"
+        for f in ev["no"]:
+            assert not rx.search(f), f"{q['id']}: no debería detectar «{f}»"
+        texts = {sents[i] for u in q["refs"].get("units", []) for part in units[u]["parts"].values() for i in part if i in sents}
+        n = sum(1 for t in texts if rx.search(t))
+        if n < ev["min"]:
+            cortos.append((q["id"], n, ev["min"]))
+    assert not cortos, cortos

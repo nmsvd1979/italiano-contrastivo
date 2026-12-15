@@ -16,6 +16,18 @@
      "u55",
      "u66"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(i|gli|le)\\s+[a-zàèéìòù]+[ie]\\b",
+    "min": 27,
+    "in": "sentences",
+    "si": [
+     "I libri sono qui.",
+     "Le case sono grandi."
+    ],
+    "no": [
+     "Il libro è qui."
+    ]
    }
   },
   {
@@ -27,6 +39,18 @@
    "refs": {
     "units": [
      "u13"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(io|tu|lui|lei|noi|voi|loro)\\s+(sono|sei|è|siamo|siete|ho|hai|ha|abbiamo|avete|hanno)\\b",
+    "min": 36,
+    "in": "sentences",
+    "si": [
+     "Io sono stanco.",
+     "Noi abbiamo fame."
+    ],
+    "no": [
+     "Sono stanco."
     ]
    }
   },
@@ -41,6 +65,18 @@
      "u41",
      "u32"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(grande|grandi|piccol[oaie]|bell[oaie]|bei|brutt[oaie]|nuov[oaie]|vecchi[oaie]?|alt[oaie]|bass[oaie]|simpatic[oaie]|simpatici|buon[oaie]?|stanc[oaie]|stanchi|content[oaie]|felic[ei]|facile|facili|difficile|difficili|car[oaie]|bravo|brava|bravi|brave)\\b",
+    "min": 17,
+    "in": "sentences",
+    "si": [
+     "La casa è grande.",
+     "Sono molto stanca."
+    ],
+    "no": [
+     "Ho un gatto."
+    ]
    }
   },
   {
@@ -54,6 +90,18 @@
      "u01",
      "u02"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(mio|mia|miei|mie|tuo|tua|tuoi|tue|suo|sua|suoi|sue|nostr[oaie]|vostr[oaie])\\b",
+    "min": 36,
+    "in": "sentences",
+    "si": [
+     "Mia madre è qui.",
+     "Questo è il tuo libro."
+    ],
+    "no": [
+     "Mi piace."
+    ]
    }
   },
   {
@@ -65,6 +113,18 @@
    "refs": {
     "units": [
      "u38"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(quest[oaie]|quel|quell[oaie]|quei|quegli|quest'|quell')",
+    "min": 17,
+    "in": "sentences",
+    "si": [
+     "Questo libro è mio.",
+     "Quella casa è grande."
+    ],
+    "no": [
+     "Che cosa è?"
     ]
    }
   },
@@ -78,6 +138,18 @@
     "units": [
      "u30"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(chi|che cosa|cosa|quale|quali|quant[oaie]|dove|quando|perché|come)\\b[^.!]*\\?",
+    "min": 15,
+    "in": "sentences",
+    "si": [
+     "Dove abiti?",
+     "Chi è?"
+    ],
+    "no": [
+     "Abito a Roma."
+    ]
    }
   },
   {
@@ -90,6 +162,18 @@
     "units": [
      "u39"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(molt[oaie]|tant[oaie]|poc[oaie]|pochi|poche|tutt[oaie])\\b",
+    "min": 14,
+    "in": "sentences",
+    "si": [
+     "Ho molti amici.",
+     "Tutti sono qui."
+    ],
+    "no": [
+     "Ho un amico."
+    ]
    }
   },
   {
@@ -101,6 +185,18 @@
    "refs": {
     "units": [
      "u26"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(uno|due|tre|quattro|cinque|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|venti|trenta|quaranta|cinquanta|sessanta|settanta|ottanta|novanta|cento)\\b",
+    "min": 39,
+    "in": "sentences",
+    "si": [
+     "Ho due fratelli.",
+     "Sono le otto."
+    ],
+    "no": [
+     "Tu sei bravo."
     ]
    }
   },
@@ -115,6 +211,18 @@
      "u70",
      "u05"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(a|in)\\s+(casa|scuola|ufficio|centro|banca|montagna|città|treno|macchina|biblioteca|piazza|Italia|Spagna|Francia|Germania|Roma|Milano|Napoli|Firenze|Venezia|Torino|Bologna)\\b",
+    "min": 13,
+    "in": "sentences",
+    "si": [
+     "Vado a Roma.",
+     "Vivo in Italia."
+    ],
+    "no": [
+     "Vado al cinema."
+    ]
    }
   },
   {
@@ -126,6 +234,18 @@
    "refs": {
     "units": [
      "u17"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(posso|puoi|può|possiamo|potete|possono|devo|devi|deve|dobbiamo|dovete|devono|voglio|vuoi|vuole|vogliamo|volete|vogliono)\\s+[a-zàèéìòù]+(are|ere|ire)\\b",
+    "min": 20,
+    "in": "sentences",
+    "si": [
+     "Posso entrare?",
+     "Devo studiare."
+    ],
+    "no": [
+     "Voglio un caffè."
     ]
    }
   },
@@ -141,6 +261,18 @@
      "u15",
      "u16"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(parlo|parli|parla|parliamo|parlate|parlano|lavoro|lavori|lavora|lavoriamo|lavorano|abito|abiti|abita|scrivo|scrivi|scrive|leggo|leggi|legge|dormo|dormi|dorme|prendo|prendi|prende|capisco|capisci|capisce|finisco|finisce|vado|vai|va|andiamo|vanno|faccio|fai|fa|facciamo|fanno)\\b",
+    "min": 27,
+    "in": "sentences",
+    "si": [
+     "Io parlo italiano.",
+     "Lei legge un libro."
+    ],
+    "no": [
+     "Ho parlato ieri."
+    ]
    }
   },
   {
@@ -153,6 +285,18 @@
     "units": [
      "u58",
      "u08"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\\s+[a-zàèéìòù]+(ato|uto|ito|ata|ati|ate|uta|uti|ita|iti)\\b",
+    "min": 38,
+    "in": "sentences",
+    "si": [
+     "Ho mangiato la pizza.",
+     "Sono andata a casa."
+    ],
+    "no": [
+     "Ho fame."
     ]
    }
   },
@@ -169,6 +313,18 @@
      "u62",
      "u67"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(guarda|ascolta|scrivi|leggi|apri|chiudi|vieni|prendi|mangia|parla|aspetta|senti|scusa|dimmi|fammi|guardate|ascoltate|scrivete|leggete|aprite|chiudete|venite|prendete|mangiate|parlate|aspettate)\\b|\\bnon\\s+[a-zàèéìòù]+(are|ere|ire)!",
+    "min": 11,
+    "in": "sentences",
+    "si": [
+     "Apri la finestra!",
+     "Non parlare!"
+    ],
+    "no": [
+     "Ho aperto la finestra."
+    ]
    }
   },
   {
@@ -182,6 +338,18 @@
      "u40",
      "u57"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(oggi|domani|ieri|adesso|ora|sempre|mai|spesso|presto|tardi|qui|qua|lì|là|vicino|lontano|sopra|sotto|dentro|fuori)\\b",
+    "min": 31,
+    "in": "sentences",
+    "si": [
+     "Oggi lavoro.",
+     "Il bar è qui."
+    ],
+    "no": [
+     "Ho un gatto."
+    ]
    }
   },
   {
@@ -193,6 +361,18 @@
    "refs": {
     "units": [
      "u68"
+    ]
+   },
+   "evidence": {
+    "regex": "\\bma\\b|\\b[a-zàèéìòù]+ e (io|tu|lui|lei|noi|voi|loro|non)\\b",
+    "min": 5,
+    "in": "sentences",
+    "si": [
+     "Vorrei venire, ma non posso.",
+     "Io leggo e lui scrive."
+    ],
+    "no": [
+     "Il pane e il latte."
     ]
    }
   },
@@ -209,6 +389,18 @@
      "u30",
      "u70"
     ]
+   },
+   "evidence": {
+    "regex": "\\bperché\\s+[a-zàèéìòù]+|\\bquando\\s+[a-zàèéìòù]+|\\bper\\s+[a-zàèéìòù]+(are|ere|ire)\\b",
+    "min": 5,
+    "in": "sentences",
+    "si": [
+     "Studio perché voglio lavorare.",
+     "Vado a Roma per studiare."
+    ],
+    "no": [
+     "Perché?"
+    ]
    }
   },
   {
@@ -222,6 +414,18 @@
      "u07",
      "u55"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(il|lo|la|i|gli|le|un|uno|una)\\b|\\b(l|un)'",
+    "min": 39,
+    "in": "sentences",
+    "si": [
+     "Il gatto dorme.",
+     "Ho una casa."
+    ],
+    "no": [
+     "Ciao!"
+    ]
    }
   },
   {
@@ -233,6 +437,18 @@
    "refs": {
     "units": [
      "u06"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(al|allo|alla|ai|agli|alle|del|dello|della|dei|degli|delle|nel|nello|nella|nei|negli|nelle|sul|sullo|sulla|sui|sugli|sulle|dal|dallo|dalla|dai|dagli|dalle)\\b|\\b(all|dell|nell|sull|dall)'",
+    "min": 15,
+    "in": "sentences",
+    "si": [
+     "Vado al mare.",
+     "Il libro è sul tavolo."
+    ],
+    "no": [
+     "Vado a casa."
     ]
    }
   },
@@ -246,6 +462,18 @@
     "units": [
      "u71",
      "u61"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(mi|ti)\\s+[a-zàèéìòù]+|\\b(con|per|a|da|di)\\s+(me|te)\\b",
+    "min": 34,
+    "in": "sentences",
+    "si": [
+     "Mi chiamo Ana.",
+     "Vieni con me?"
+    ],
+    "no": [
+     "Ho un libro."
     ]
    }
   },
@@ -261,6 +489,18 @@
      "u56",
      "u44"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(sto|stai|sta|stiamo|state|stanno)\\s+[a-zàèéìòù]+(ando|endo)\\b|\\b(mi|ti|gli|le|ci|vi)\\s+piac[a-zàèéìòù]*|\\b(mi|ti|si|ci|vi)\\s+(alzo|alzi|alza|chiamo|chiami|chiama|lavo|lavi|lava|sveglio|svegli|sveglia)\\b",
+    "min": 48,
+    "in": "sentences",
+    "si": [
+     "Sto mangiando.",
+     "Mi piace il caffè."
+    ],
+    "no": [
+     "Mangio una mela."
+    ]
    }
   },
   {
@@ -273,6 +513,18 @@
     "units": [
      "u03"
     ]
+   },
+   "evidence": {
+    "regex": "\\b(c'è|c’è|ci sono)\\b",
+    "min": 15,
+    "in": "sentences",
+    "si": [
+     "C'è un bar.",
+     "Ci sono due libri."
+    ],
+    "no": [
+     "Ci vediamo."
+    ]
    }
   },
   {
@@ -284,6 +536,18 @@
    "refs": {
     "units": [
      "u04"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(ho|hai|ha|abbiamo|avete|hanno)\\s+(fame|sete|sonno|freddo|caldo|paura|ragione|fretta|[a-zàèéìòù0-9]+\\s+anni)\\b",
+    "min": 19,
+    "in": "sentences",
+    "si": [
+     "Ho fame.",
+     "Ho venti anni."
+    ],
+    "no": [
+     "Ho un cane."
     ]
    }
   },
