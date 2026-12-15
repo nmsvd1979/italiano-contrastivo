@@ -38,6 +38,9 @@ _ENCLITIC = re.compile(r"\b\w{3,}(?:ar|er|ir|ur|rr)(?:ci|ne|lo|la|li|le|gli|ce|c
 _AUX_ESSERE_PP = re.compile(r"\b(?:sono|sei|è|siamo|siete)\s+(?:stat[oiae]|andat[oiae]|venut[oiae]|nat[oiae]|arrivat[oiae]|usc[ie]t[oiae]|partit[oiae]|rimast[oiae]|diventat[oiae]|morti|morto|morta)\b|\b(?:mi|ti|si|ci|vi)\s+(?:sono|sei|è|siamo|siete)\s+\w+(?:at|it|ut)[oaie]\b", re.I)  # passato prossimo con essere: A2 (u08)
 
 
+REPEATED_NAMES = re.compile(r"\b(Tom|Mary)\b")
+
+
 def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
     """En unidades A1 solo entran oraciones que pasan el prefiltro de auditoría (sin tiempos de A2+, demasiado largas, temas
     inadecuados). Antes la prueba tomaba las oraciones más largas y difíciles, y a A1 llegaban imperfetto, congiuntivo y frases de 20 palabras."""
@@ -135,12 +138,24 @@ def balance_by_word(usable: list[dict], code: str, cap: int = MAX_PER_WORD, floo
     return [s for s in usable if s["id"] in keep_ids]
 
 
+A2_MIN_SENTENCES = 30
+
+
+def _without_repeated_names(level: str, usable: list[dict]) -> list[dict]:
+    if level != "A2":
+        return usable
+    kept = [s for s in usable if not REPEATED_NAMES.search(s["it"])]
+    return kept if len(kept) >= A2_MIN_SENTENCES else usable
+
+
 def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     """Devuelve el curso para la app. Una unidad sin oraciones suficientes baja a `planned` con la razón (nunca se inventa)."""
     raw = load_course()
     units, planned = [], [dict(p) for p in raw["planned"]]
     for u in raw["units"]:
-        usable = {c: balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c) for c in u["codes"]}
+        # En A2 se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica. Solo si la unidad conserva al menos
+        # A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 no cambia (su huella está congelada).
+        usable = {c: _without_repeated_names(u["level"], balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c)) for c in u["codes"]}
         total = sum(len(v) for v in usable.values())
         if len(u["codes"]) != 1 or total < MIN_USABLE:  # una unidad = un objetivo atómico (un código)
             planned.append({"level": u["level"], "title": u["title"], "reason": f"Solo {total} oraciones validadas utilizables (se necesitan {MIN_USABLE})."})

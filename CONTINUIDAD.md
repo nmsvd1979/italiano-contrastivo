@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-15 (53) — Nombres repetidos fuera de A1 (opción c)
+**Pedido del usuario:** dejar Tom y Mary y reducir su uso en la práctica.
+**Hecho:** (1) `pipeline/exercises/course.py`: en unidades A2, las frases con Tom o Mary salen del reparto de práctica, escucha, descubre y prueba, siempre que la unidad conserve al menos 30 frases (`A2_MIN_SENTENCES`, el mínimo de la prueba de cierre). (2) Resultado: práctica A2 de 9,0 % (130 de 1.440) a 3,4 % (46 de 1.346). A1 queda igual (4,8 %, 113 de 2.358): está congelado. (3) Al regenerar, el paquete publicado corrige un error: `rp_a2m09_c` aparecía dos veces en a2m09 y el juego `_d` no salía; la fuente ya tenía `_c` y `_d`. (4) Tres unidades A2 no llegan a 30 frases sin nombres y se quedan como estaban: u10 (39 de 56 con nombre, unidad de vocabulario), u82 (4 de 24) y u75 (1 de 25); u78 (2 de 25).
+**No hecho:** el ~3 % restante de A2 y el 4,8 % de A1 (congelado: cambiarlo altera la huella del A1 cerrado). Las cápsulas (`capsules.json`) siguen con nombres en sus ejercicios de recuperación: no se tocaron.
+**Comprobado:** web 1.794 en verde; pytest sin `realdata` 1.540 en verde (incluye huella A1 y cierre de A2); el ejercicio existe para cada frase de práctica nueva (0 de 1.294 sin ejercicio).
+**Siguiente paso:** decidir si u10 y las otras unidades se reescriben a mano con frases nuevas de Tatoeba, o si se acepta el nombre en esas pocas frases.
+
 ## 2026-12-15 (52) — Fase 4: intento de cambio de nombres (revertido, pendiente de decisión)
 **Pedido del usuario:** hacer en orden (1) nombres Tom/Mary, (2) lectura fácil desde fuentes abiertas, (3) vocabulario.
 **Hecho y revertido:** (1) El cambio de nombres en la fuente (346 frases de `content/sentences/`, 30 grabaciones de voz humana que dicen los nombres viejos, 301 clips Piper regenerados) funcionó, pero **cambia qué frases entran en las unidades A1 y A2**: `capsules.py` ordena los candidatos por longitud del texto italiano (línea 34) y «Marco» no mide lo mismo que «Tom». La prueba congelada de A1 (`test_a1_congelado`) falla al reconstruir. Revertido todo: el paquete publicado queda igual que en el commit anterior.
