@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maqueta del diagnóstico</title>
+<style>
+/* Maqueta ESTÁTICA (no es la app): diagnóstico «Qué sabes y qué no» que reemplaza la prueba de ubicación.
+   Colores y tamaños de web/src/styles (tokens de la app). Las cifras del resultado son un ejemplo inventado. */
+:root{
+  --bg:#fbf7f0;--ink:#2b2a27;--muted:#6f695f;--card:#fff;--line:#e2dacb;--fill:#f3ede2;--accent:#a83f2b;--accent-soft:#f6e1d9;
+  --ok:#2d6a4f;--ok-bg:#ddefe4;--bad:#b23a48;--bad-bg:#fbe3e1;--mid:#8f6210;--mid-bg:#f6e8c8;--stage:#e9e3d6;
+  --serif:"Fraunces",ui-serif,"New York","Iowan Old Style",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--stage);color:var(--ink);font:15px/1.4 var(--sans);padding:24px 16px 64px}
+h1.top{max-width:1600px;margin:0 auto 18px;font-size:20px}
+.grid{max-width:1600px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(375px,1fr));gap:28px;justify-items:center}
+figure{margin:0}
+figcaption{margin:10px 4px 0;font-size:13px;color:var(--muted);max-width:375px}
+.phone{width:375px;min-height:760px;background:var(--bg);border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:28px 20px 24px;display:flex;flex-direction:column;font-size:17px}
+.meta{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;margin-bottom:6px}
+.progress{height:6px;border-radius:3px;background:var(--fill);overflow:hidden;margin-bottom:22px}.progress i{display:block;height:100%;background:var(--accent)}
+h2{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.15;margin:4px 0 12px}
+h3{font-size:18px;margin:18px 0 8px}
+p{margin:0 0 12px}
+small,.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.steps{list-style:none;padding:0;margin:0 0 14px}.steps li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}.steps li:last-child{border:0}
+.n{flex:0 0 26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;display:grid;place-items:center;font-size:14px}
+.btn{display:block;width:100%;min-height:50px;border-radius:14px;border:0;background:var(--accent);color:#fff;font:600 17px var(--sans);margin-top:auto}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--line);margin-top:10px}
+.kind{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.prompt{font-family:var(--serif);font-size:26px;margin:4px 0 18px}
+textarea{width:100%;min-height:96px;border-radius:14px;border:1px solid var(--line);padding:12px;font:17px var(--sans);background:var(--card);resize:none}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+.mods{list-style:none;padding:0;margin:0}.mods li{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.mods li span:first-child{flex:1}
+.chip{flex:0 0 auto;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.ok{background:var(--ok-bg);color:var(--ok)}.mid{background:var(--mid-bg);color:var(--mid)}.no{background:var(--bad-bg);color:var(--bad)}.skip{background:var(--fill);color:var(--muted)}
+.big{display:flex;gap:10px;margin:6px 0 14px}.big div{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.big b{display:block;font-family:var(--serif);font-size:26px}
+.units li{font-size:15px}
+</style>
+</head>
+<body>
+<h1 class="top">Maqueta: diagnóstico «Qué sabes y qué no» (reemplaza la prueba de ubicación)</h1>
+<div class="grid">
+
+<figure>
+<div class="phone">
+  <h2>Qué sabes y qué no</h2>
+  <p>Recorre los 22 módulos de A1 y A2 con frases que todavía no viste. La mitad de las preguntas te pide <strong>escribir en italiano</strong>, así que no se aciertan adivinando.</p>
+  <ul class="steps card">
+    <li><span class="n">1</span><span>6 preguntas por módulo. Si aciertas 5 o más, el módulo queda sabido.</span></li>
+    <li><span class="n">2</span><span>Si sale a medias, revisamos sus cápsulas una por una (2 preguntas cada una).</span></li>
+    <li><span class="n">3</span><span>Al final ves tu mapa: lo que te saltas y lo que estudias primero.</span></li>
+  </ul>
+  <p class="muted">Unos 45–60 min si sabes bastante; mucho menos si empiezas de cero (se detiene sola tras 3 módulos flojos seguidos). Puedes pausar y seguir otro día.</p>
+  <p class="muted">Mide lo que enseña esta app. Tu nivel general (MCER) lo da el examen oficial de muestra, fuera de la app.</p>
+  <button class="btn">Empezar</button>
+</div>
+<figcaption>1 · Inicio. Explica las reglas antes de empezar; reemplaza la «Prueba de ubicación» de Ajustes.</figcaption>
+</figure>
+
+<figure>
+<div class="phone">
+  <div class="meta"><span>Módulo 4 de 22 · A1 · Tu familia</span><span>3 / 6</span></div>
+  <div class="progress"><i style="width:16%"></i></div>
+  <span class="kind">Escribe en italiano</span>
+  <p class="prompt">Estoy cansada.</p>
+  <textarea placeholder="Tu frase en italiano"></textarea>
+  <p class="hint">Sin pista ni segundo intento: es un diagnóstico, no una práctica. Si no lo sabes, toca «No lo sé».</p>
+  <button class="btn">Comprobar</button>
+  <button class="btn ghost">No lo sé</button>
+</div>
+<figcaption>2 · Pregunta de producción (la mitad). La otra mitad: completar el hueco u ordenar palabras, y solo a veces elegir.</figcaption>
+</figure>
+
+<figure>
+<div class="phone">
+  <div class="meta"><span>Módulo 4 de 22 · A1</span><span>resultado del módulo</span></div>
+  <div class="progress"><i style="width:18%"></i></div>
+  <h2>A medias: 3 de 6</h2>
+  <p>Hay cosas de este módulo que ya sabes y otras que no. Revisamos sus cápsulas una por una, con 2 preguntas cada una.</p>
+  <ul class="mods units card">
+    <li><span>Vocabulario: la familia</span><span class="chip ok">sabes</span></li>
+    <li><span>El posesivo lleva artículo</span><span class="chip no">por estudiar</span></li>
+    <li><span>Escribir mio, tuo, suo</span><span class="chip ok">sabes</span></li>
+    <li><span>Vocabulario: cómo es</span><span class="chip skip">siguiente</span></li>
+    <li><span>Cómo estás: sono stanco</span><span class="chip skip">pendiente</span></li>
+    <li><span>Sonidos: gli</span><span class="chip skip">pendiente</span></li>
+    <li><span>Pronombres: ti amo</span><span class="chip skip">pendiente</span></li>
+  </ul>
+  <button class="btn">Seguir</button>
+</div>
+<figcaption>3 · Módulo a medias (entre 50 % y 80 %): se baja al detalle por cápsula. Con 5 o 6 aciertos todo el módulo queda sabido; con 2 o menos, por estudiar.</figcaption>
+</figure>
+
+<figure>
+<div class="phone">
+  <h2>Tu mapa</h2>
+  <div class="big"><div><b>31</b><small>cápsulas que te saltas</small></div><div><b>74</b><small>por estudiar</small></div></div>
+  <div class="card"><strong>Empiezas en:</strong> Módulo 4 · Tu familia y cómo es la gente<br><small>Haces sus pasos (entrada, salida, fluidez, cierre) y solo las 3 cápsulas que no sabes.</small></div>
+  <h3>Lo que más te cuesta</h3>
+  <p class="muted" style="margin-bottom:6px">Ser / estar (sono stanco), el posesivo con artículo, el passato prossimo con essere</p>
+  <h3>Por módulo</h3>
+  <ul class="mods">
+    <li><span>A1 · 1 Saludar y presentarte</span><span class="chip ok">sabes</span></li>
+    <li><span>A1 · 2 Dar tus datos</span><span class="chip ok">sabes</span></li>
+    <li><span>A1 · 3 La clase y tus cosas</span><span class="chip ok">sabes</span></li>
+    <li><span>A1 · 4 Tu familia</span><span class="chip mid">a medias</span></li>
+    <li><span>A1 · 5 Tu rutina</span><span class="chip mid">a medias</span></li>
+    <li><span>A1 · 6 Tiempo libre</span><span class="chip no">por estudiar</span></li>
+    <li><span>… 16 más</span><span></span></li>
+  </ul>
+  <p class="muted" style="margin-top:10px">Lo que sabes pasa al repaso espaciado. Repite el diagnóstico cuando quieras para comparar (guardado: 15 dic 2026).</p>
+  <button class="btn">Ver mi ruta</button>
+</div>
+<figcaption>4 · Resultado (cifras de ejemplo). Ubica en la ruta, alimenta «Lo que más te cuesta» y se guarda con fecha. Si todo A1 sale sabido, ofrece el examen de hito de A1 (que abre A2).</figcaption>
+</figure>
+
+</div>
+</body>
+</html>
