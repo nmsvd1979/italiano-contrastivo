@@ -1,24 +1,24 @@
 # Plan: ser/estar en A1 y prueba de nivel completa
 Estado: activo
-Última actualización: 2026-12-15 18:00
-Objetivo: reabrir A1 (y A2 si hace falta) para agregar essere/stare, y construir una prueba que diga en qué nivel de italiano está el usuario hoy, en general.
-Terminado cuando: (1) A1 tiene la unidad essere/stare con pruebas verdes y la huella de A1 actualizada a propósito; (2) existe una prueba de nivel A1–B2 que mide leer, escuchar, gramática y vocabulario, escribir y hablar, y da un nivel por habilidad con su límite declarado; (3) el usuario la hizo en el iPhone.
-Plan detallado de referencia: ninguno (la prueba actual de ubicación: web/src/ui/PlacementScreen.tsx; el examen de hito: web/src/state/milestone.ts)
+Última actualización: 2026-12-15 19:00
+Objetivo: saber en qué nivel está el usuario (examen oficial, fuera de la app) y qué sabe y qué no (diagnóstico dentro de la app, que lo ubica y personaliza la ruta); antes, agregar essere/stare a A1.
+Terminado cuando: (1) A1 tiene la unidad essere/stare con pruebas verdes y la huella actualizada a propósito; (2) existe la página privada con la escalera CILS A1→B2 que corrige con las soluciones oficiales y da nivel por habilidad; (3) el diagnóstico de la app reemplaza la prueba de ubicación y ubica por módulo y unidad; (4) el usuario hizo ambas.
+Plan detallado de referencia: ~/.claude/plans/swirling-pondering-newt-of-8a119669-38d5-4973-9e32-402406ed42ef.md (aprobado el 2026-12-15)
 
 ## Preguntas para el usuario
-- P1 · La prueba, ¿llega hasta B2? El contenido de B1 y B2 de la app es mínimo (1 unidad B1, 156 frases B1, 7 B2). Para medir B1 y B2 haría falta material nuevo escrito por la IA, marcado `authored` y sin revisión de un nativo. · Cambia si T3 usa solo lo que existe (llega bien a A2, B1 aproximado) o si se escribe material nuevo.
-- P2 · La prueba de ubicación actual (`#/ubicacion`) salta unidades ya sabidas y dice que no mide el nivel. ¿La nueva prueba la reemplaza o convive con ella? · Cambia T4.
+- (vacío) P1 y P2 resueltas con el plan aprobado: B1 y B2 se miden con exámenes oficiales, sin preguntas de IA; el diagnóstico nuevo reemplaza la prueba de ubicación.
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 1 | Marcar los 10 códigos duplicados como «cubierto por» (decisión T4 del plan anterior: se dejan, no se retiran) | schemas/data/codes-covered-by.json, tests/py/test_topic_codes.py | - | sí | `pytest tests/py/test_topic_codes.py` | hecha | 25 pruebas pasan (con test_esquemas_datos); commit en el registro |
-| 2 | Essere/stare en A1: medir qué hay (frases A1 con stare, unidades con essere), decidir una o dos unidades, código nuevo `ERR_ESSERE_STARE`, ficha, frases (Tatoeba primero, propias `authored` si no alcanzan), audio | schemas/data/error-codes.json, course.json, syllabus-a1.json, content/, pipeline | - | no | `pytest` (cobertura A1, cierre, textos), revisión independiente | pendiente | A1 se descongela a propósito |
-| 3 | Reabrir A1: actualizar `HUELLA_A1` y el recuento de unidades (69 → 70+) con la razón, módulo donde entra la unidad, aviso si el usuario ya cerró ese módulo | tests/py/test_a1_congelado.py, course.json, web/src/state/modules.ts | 2 | no | `pytest tests/py`, `npm --prefix web test` | pendiente | |
-| 4 | Diseño de la prueba de nivel: partes, cantidad de preguntas, adaptativa o fija, cómo se estima el nivel por habilidad, qué se declara; documento y maqueta (se muestra antes de construir) | docs/specs/ | P1, P2 | no | el usuario aprueba la maqueta | bloqueada | espera P1 y P2 |
-| 5 | Material de la prueba: ítems por nivel A1–B2 y por habilidad, tomados del contenido existente y, si el usuario lo aprueba, escritos por la IA y marcados | content/, scripts/autorales.py | 4 | no | `pytest`, revisión independiente de una muestra | pendiente | |
-| 6 | Pantalla de la prueba y resultado (nivel por habilidad, qué estudiar primero, guardado para ver la evolución) | web/src/ui, web/src/state | 4, 5 | no | `npm --prefix web test`, capturas a 375 px | pendiente | |
-| 7 | Calibración y límites: probar la prueba con respuestas simuladas y comparar con el examen de hito; declarar que no es una certificación | docs/, web/src/ui | 6 | no | simulación con aciertos conocidos; `npm --prefix web test` | pendiente | |
+| 1 | Marcar los 10 códigos duplicados como «cubierto por» | schemas/data/codes-covered-by.json, tests/py/test_topic_codes.py | - | sí | `pytest tests/py/test_topic_codes.py` | hecha | 25 pruebas pasan; commit 73f39f1 |
+| 2 | Essere/stare en A1: código `ERR_ESSERE_STARE`, unidad en su módulo, ficha, frases (Tatoeba primero), audio, cobertura | schemas/data/*.json, content/, pipeline | - | no | `pytest`, revisión independiente | pendiente | A1 se descongela a propósito |
+| 3 | Reabrir A1: `HUELLA_A1` y recuento 69 → 70 con la razón | tests/py/test_a1_congelado.py | 2 | no | `pytest tests/py`, `npm --prefix web test` | pendiente | |
+| 4 | Página privada del examen oficial: escalera CILS (A2 → B1 → B2, o A1), hoja de respuestas, soluciones cotejadas con el PDF, umbral oficial, nivel por habilidad; tareas de escribir y hablar con rúbrica CILS y encargo para IA externa | biblioteca/prueba-de-nivel/ (no versionado) | - | sí | corrección probada con respuestas simuladas; cada clave cotejada | pendiente | copyright: no se publica |
+| 5 | «Mi nivel» en Progreso: anotar nivel por habilidad y fecha | web/src/ui/ProgressScreen.tsx, web/src/state | 4 | no | `npm --prefix web test` | pendiente | |
+| 6 | Maqueta del diagnóstico de la app a 375 px | web/ (maqueta) | 3 | no | el usuario la aprueba | pendiente | |
+| 7 | Diagnóstico dentro de la app: por módulo (≥80 % domina, <50 % por estudiar, entre medias por unidad), mitad producción, frases de reserva, corte tras 3 módulos bajos, resultado guardado, Hoy y «Lo que más te cuesta» lo usan; reemplaza PlacementScreen | web/src/ui, web/src/state | 6 | no | vitest de la lógica, capturas 375 px | pendiente | |
 
 ## Registro
-- 2026-12-15 18:00 · Plan creado. Decisiones del usuario: los códigos duplicados se dejan marcados; ser/estar va en A1 («vamos a abrir todo de nuevo»); quiere una prueba de nivel completa para ubicarse.
+- 2026-12-15 18:00 · Plan creado. Decisiones del usuario: códigos duplicados marcados; ser/estar en A1 («vamos a abrir todo de nuevo»); prueba de nivel completa para ubicarse.
+- 2026-12-15 19:00 · Plan aprobado: examen oficial fuera de la app (copyright) + diagnóstico dentro que ubica.
