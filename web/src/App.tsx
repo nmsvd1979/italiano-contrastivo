@@ -84,7 +84,7 @@ function Today({ pack, store, storeError }: Ready) {
   const samples = loadSamples();
   const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples });
   return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
-    backupReminder={!storeError && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
+    backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
 
 function Practice({ pack, store }: Ready) {
@@ -160,7 +160,7 @@ export function App() {
       {isPreview() && (
         <p role="status" className="banner">
           Modo de prueba: todo abierto y con progreso aparte (tu progreso real no se toca).{" "}
-          <button type="button" style={{ minHeight: 32, padding: "2px 10px" }} onClick={() => { setPreview(false); window.location.reload(); }}>Salir</button>
+          <button type="button" style={{ minHeight: 44, padding: "2px 12px" }} onClick={() => { setPreview(false); window.location.reload(); }}>Salir</button>
         </p>
       )}
       {hash === "#/repaso" ? <ReviewScreen pack={ready.pack} store={ready.store} />

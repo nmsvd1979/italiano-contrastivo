@@ -27,10 +27,10 @@ describe("diálogos y audio de la lectura", () => {
 describe("capa de tamices en la lectura", () => {
   it("sin glosario no ofrece la capa; con él, las palabras se colorean y al tocar una se ve qué es y su parentesco", () => {
     const { unmount } = render(<ReadingStep reading={reading} onFinish={() => undefined} />);
-    expect(screen.queryByLabelText(/Ver el parentesco con el español/)).toBeNull();
+    expect(screen.queryByLabelText(/Ver qué palabras se parecen al español/)).toBeNull();
     unmount();
     render(<ReadingStep reading={reading} words={words} onFinish={() => undefined} />);
-    fireEvent.click(screen.getByLabelText(/Ver el parentesco con el español/));
+    fireEvent.click(screen.getByLabelText(/Ver qué palabras se parecen al español/));
     const first = reading.sentences[0].it.match(/[A-Za-zÀ-ÖØ-öø-ÿ]+/g)!.find((w) => words[w.toLowerCase()])!;
     const tok = screen.getAllByText(first).find((e) => e.tagName === "BUTTON")!;
     expect(tok.getAttribute("data-k")).toBe(words[first.toLowerCase()].k);

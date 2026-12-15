@@ -81,6 +81,7 @@ export function lastBackup(): Date | null {
 export const BACKUP_REMINDER_DAYS = 14;
 /** Hay que recordar la copia si hay progreso y la última (o el primer día de uso, si nunca hubo) tiene 14 días o más. */
 export function backupDue(now: Date, firstDay: string | undefined, last: Date | null = lastBackup()): boolean {
-  const since = last ?? (firstDay ? new Date(`${firstDay}T00:00:00`) : null);
-  return since !== null && (now.getTime() - since.getTime()) / 86_400_000 >= BACKUP_REMINDER_DAYS;
+  if (!firstDay) return false;   // sin progreso no hay nada que perder
+  const since = last ?? new Date(`${firstDay}T00:00:00`);
+  return (now.getTime() - since.getTime()) / 86_400_000 >= BACKUP_REMINDER_DAYS;
 }

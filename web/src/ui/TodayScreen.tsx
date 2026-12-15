@@ -90,7 +90,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
           <>
             <div className="eyebrow">{plan.module.view.module.level} · Módulo {plan.module.view.number}{plan.place ? ` de ${plan.place.modules}` : ""}</div>
             <div className="title">{plan.module.view.module.title}</div>
-            <p><small>Ahora: {MODULE_STEP_LABEL[plan.module.step]}</small></p>
+            <p className="now-step">Ahora: {MODULE_STEP_LABEL[plan.module.step]}</p>
           </>
         ) : plan.milestone && !plan.milestone.passed ? (
           <>

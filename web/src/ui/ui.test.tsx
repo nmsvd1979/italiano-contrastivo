@@ -270,6 +270,10 @@ describe("AboutScreen", () => {
     expect(screen.getByText(/sin validación de nativos/i)).toBeTruthy();
     expect(screen.getByText(/10 oraciones/)).toBeTruthy();
     expect(screen.getByText(/30 oraciones/)).toBeTruthy();
+    expect(screen.queryByText(/autorIT\b/)).toBeNull();   // la lista completa está plegada y no se dibuja hasta abrirla
+    const det = screen.getByText(/Las 2 oraciones, una por una/).closest("details")!;
+    det.open = true;
+    fireEvent(det, new Event("toggle"));
     expect(screen.getByText(/autorIT\b/)).toBeTruthy();
     expect(screen.getAllByText(/traducción de IA/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/CC BY 2.0 FR/, { selector: "p" })).toBeTruthy();

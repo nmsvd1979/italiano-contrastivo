@@ -82,9 +82,9 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
         {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
         {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca 🔊 para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
         {Object.keys(words).length > 0 && !hideTranslation && (
-          <p><label><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> Ver el parentesco con el español (tamices)</label></p>
+          <p><label><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> Ver qué palabras se parecen al español</label></p>
         )}
-        {layer && <p><small><span className="tok" data-k="transparente">verde</span> se parece al español · <span className="tok" data-k="regular">punteada</span> cambio regular · <span className="tok" data-k="opaca">sombreada</span> opaca (hay que aprenderla). Clasificado por IA, sin revisar por un nativo.</small></p>}
+        {layer && <p><small>Se colorea cada palabra según cuánto se parece a su equivalente en español: <span className="tok" data-k="transparente">verde</span> se parece al español · <span className="tok" data-k="regular">punteada</span> cambio regular · <span className="tok" data-k="opaca">sombreada</span> opaca (hay que aprenderla). Clasificado por IA, sin revisar por un nativo.</small></p>}
         <div className="reading">
           {reading.sentences.map((s, i) => (
             <p key={s.id} data-playing={playing === i ? "true" : undefined}>

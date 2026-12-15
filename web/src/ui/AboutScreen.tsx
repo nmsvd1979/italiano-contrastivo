@@ -1,8 +1,10 @@
+import { useState } from "react";
 import type { Manifest, PackSentence, Reading } from "../content/load";
 
 const REVIEWER: Record<string, string> = { me: "revisadas por ti (sin conocimientos de italiano)", "llm-audit": "auditadas por IA" };
 
 export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: Manifest; sentences: PackSentence[]; readings?: Reading[] }) {
+  const [open, setOpen] = useState(false);   // la lista completa (miles de enlaces) solo se dibuja al abrirla
   return (
     <main>
       <p><a className="tap" href="#/progreso" style={{ textDecoration: "none" }}>‹ Progreso</a></p>
@@ -41,15 +43,20 @@ export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: 
           )}
         </>
       )}
-      <ul className="attributions">
-        {sentences.map((s) => (
-          <li key={s.id}>
-            «{s.it}» — {s.source === "authored" ? "oración escrita por la IA para esta app (no es de Tatoeba ni de un libro; no la revisó un nativo)" : <>autor del italiano: {s.author}
-            {s.translation_kind === "llm" ? "; traducción de IA" : `; traducción: ${s.es_author}`}</>}
-            {s.source_id && <> · <a href={`https://tatoeba.org/es/sentences/show/${s.source_id}`}>ver en Tatoeba</a></>}
-          </li>
-        ))}
-      </ul>
+      <details className="how" onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)}>
+        <summary>Las {sentences.length} oraciones, una por una (autor y enlace)</summary>
+        {open && (
+          <ul className="attributions">
+            {sentences.map((s) => (
+              <li key={s.id}>
+                «{s.it}» — {s.source === "authored" ? "oración escrita por la IA para esta app (no es de Tatoeba ni de un libro; no la revisó un nativo)" : <>autor del italiano: {s.author}
+                {s.translation_kind === "llm" ? "; traducción de IA" : `; traducción: ${s.es_author}`}</>}
+                {s.source_id && <> · <a href={`https://tatoeba.org/es/sentences/show/${s.source_id}`}>ver en Tatoeba</a></>}
+              </li>
+            ))}
+          </ul>
+        )}
+      </details>
     </main>
   );
 }

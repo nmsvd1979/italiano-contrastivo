@@ -22,7 +22,8 @@ const OUTCOME: Record<string, string> = {
  */
 export function DictationTestScreen({ pack }: { pack: ContentPack }) {
   const items = useMemo(() => buildDictationItems(pack), [pack]);
-  const SR = recognizerCtor();
+  // En la app instalada en iOS el reconocimiento de voz del navegador no funciona (WebKit 225298): ahí se ofrece solo el dictado del teclado.
+  const SR = standalone() ? null : recognizerCtor();
   const env = `${standalone() ? "app instalada" : "navegador"}; reconocimiento del navegador: ${SR ? "sí" : "no"}; ${navigator.userAgent}`;
   const [stage, setStage] = useState<"intro" | "run" | "summary">("intro");
   const [idx, setIdx] = useState(0);

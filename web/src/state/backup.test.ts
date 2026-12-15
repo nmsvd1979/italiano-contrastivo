@@ -57,6 +57,7 @@ describe("copia de seguridad", () => {
   it("recuerda la copia a los 14 días de la última (o del primer día de uso)", () => {
     const now = new Date("2026-12-14T12:00:00");
     expect(backupDue(now, undefined, null)).toBe(false);
+    expect(backupDue(now, undefined, new Date("2026-11-01T12:00:00"))).toBe(false);   // sin progreso no avisa
     expect(backupDue(now, "2026-12-10", null)).toBe(false);
     expect(backupDue(now, "2026-11-20", null)).toBe(true);
     expect(backupDue(now, "2026-11-20", new Date("2026-12-05T12:00:00"))).toBe(false);

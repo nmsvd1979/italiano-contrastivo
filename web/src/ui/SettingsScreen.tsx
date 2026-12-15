@@ -7,6 +7,8 @@ import { buildInfo, checkForUpdate, repairApp } from "../pwa";
 import { BackupError, exportBackup, lastBackup, markBackup, parseBackup, restoreBackup } from "../state/backup";
 import { localDate, type Store } from "../state/store";
 
+const installed = () => { try { return window.matchMedia("(display-mode: standalone)").matches || (navigator as unknown as { standalone?: boolean }).standalone === true; } catch { return false; } };
+
 type Notice = { kind: "ok" | "error"; text: string };
 
 export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly: boolean }) {
@@ -92,15 +94,25 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       <p><label className="check"><input type="checkbox" checked={sound} onChange={(e) => toggleSound(e.target.checked)} /> Sonido breve al acertar o fallar</label><br /><small>Apagado por defecto. Solo suena si el teléfono no está en silencio.</small></p>
       <ul className="rows">
         <li><a href="#/ubicacion"><span>Prueba de ubicación<small>Dónde empezar en la app</small></span></a></li>
-        <li><a href="#/prueba-dictado"><span>Prueba técnica del dictado<small>Para saber si el iPhone puede comprobar tu pronunciación</small></span></a></li>
         <li><a href="#/acerca"><span>Acerca de<small>Licencias y cómo se revisó el contenido</small></span></a></li>
       </ul>
       <h2>Tu progreso</h2>
       <p>Tu progreso vive solo en este teléfono. Si borras los datos del navegador o desinstalas la app, se pierde. Haz una copia de vez en cuando.</p>
       {memoryOnly && <p role="alert" className="alert">Este navegador no permite guardar el progreso: se perderá al cerrar la app.</p>}
       {protectedStorage === false && <p><small>El sistema aún no marcó tu almacenamiento como protegido; instalar la app en la pantalla de inicio ayuda.</small></p>}
-      <p><button type="button" className="primary" onClick={save}>Guardar copia</button>{" "}
-        <small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
+      {!installed() && (
+        <details className="how">
+          <summary>Instalar la app en el iPhone</summary>
+          <ol>
+            <li>Abre esta página en <strong>Safari</strong>.</li>
+            <li>Toca el botón <strong>Compartir</strong> (el cuadrado con la flecha hacia arriba).</li>
+            <li>Elige <strong>«Añadir a pantalla de inicio»</strong> y luego «Añadir».</li>
+          </ol>
+          <p><small>Instalada, se abre a pantalla completa, funciona sin conexión y el sistema protege mejor tu progreso que en una pestaña de Safari. Los datos de Safari y los de la app instalada no se comparten: si ya avanzaste en Safari, guarda una copia aquí y restáurala en la app.</small></p>
+        </details>
+      )}
+      <p><button type="button" className="primary" onClick={save}>Guardar copia</button></p>
+      <p><small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
       <label htmlFor="restore-file">Restaurar desde una copia</label>
       <input id="restore-file" type="file" accept="application/json,.json" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
       <h2>Audio sin conexión</h2>
@@ -112,17 +124,23 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
           <p><button type="button" disabled={audio.busy || audio.have >= audio.total} onClick={getAudio}>{audio.busy ? "Descargando…" : "Descargar el audio"}</button></p>
         </>
       ) : <p><small>Este navegador no guarda audio para uso sin conexión.</small></p>}
-      <h2>Modo de prueba</h2>
-      <p>Para revisar el contenido sin esperar a desbloquearlo: abre todas las unidades y todos los pasos, y guarda el avance en un lugar aparte. Tu progreso real no cambia.</p>
-      <p>
-        <button type="button" onClick={() => { setPreview(!isPreview()); window.location.reload(); }}>{isPreview() ? "Salir del modo de prueba" : "Activar el modo de prueba"}</button>{" "}
-        {isPreview() && <button type="button" onClick={async () => { if (window.confirm("Se borra solo el avance del modo de prueba. ¿Continuar?")) { await store.clearAll(); window.location.reload(); } }}>Reiniciar la prueba</button>}
-      </p>
-      <h2>Versión de la app</h2>
-      <p>Versión <strong>{buildInfo().id}</strong>{buildInfo().date ? ` · ${buildInfo().date}` : ""}.</p>
-      <p><button type="button" onClick={update}>Buscar actualización</button></p>
-      <p><small>Si algo se ve desactualizado o raro, «Reparar la app» borra la copia guardada y la baja de nuevo. Tu progreso no se toca.</small></p>
-      <p><button type="button" onClick={() => { if (window.confirm("Se borrará la copia guardada de la app y se recargará. Tu progreso se conserva. ¿Continuar?")) void repairApp(); }}>Reparar la app</button></p>
+      <details className="how">
+        <summary>Herramientas</summary>
+        <ul className="rows">
+          <li><a href="#/prueba-dictado"><span>Prueba técnica del dictado<small>Para saber si el iPhone puede comprobar tu pronunciación</small></span></a></li>
+        </ul>
+        <h3>Modo de prueba</h3>
+        <p>Para revisar el contenido sin esperar a desbloquearlo: abre todas las unidades y todos los pasos, y guarda el avance en un lugar aparte. Tu progreso real no cambia.</p>
+        <p>
+          <button type="button" onClick={() => { setPreview(!isPreview()); window.location.reload(); }}>{isPreview() ? "Salir del modo de prueba" : "Activar el modo de prueba"}</button>{" "}
+          {isPreview() && <button type="button" onClick={async () => { if (window.confirm("Se borra solo el avance del modo de prueba. ¿Continuar?")) { await store.clearAll(); window.location.reload(); } }}>Reiniciar la prueba</button>}
+        </p>
+        <h3>Versión de la app</h3>
+        <p>Versión <strong>{buildInfo().id}</strong>{buildInfo().date ? ` · ${buildInfo().date}` : ""}.</p>
+        <p><button type="button" onClick={update}>Buscar actualización</button></p>
+        <p><small>Si algo se ve desactualizado o raro, «Reparar la app» borra la copia guardada y la baja de nuevo. Tu progreso no se toca.</small></p>
+        <p><button type="button" onClick={() => { if (window.confirm("Se borrará la copia guardada de la app y se recargará. Tu progreso se conserva. ¿Continuar?")) void repairApp(); }}>Reparar la app</button></p>
+      </details>
       {notice && <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "alert" : undefined}>{notice.text}</p>}
     </main>
   );
