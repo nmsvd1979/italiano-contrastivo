@@ -19,10 +19,11 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 export type Streak = { streak: number; studiedToday: boolean; protectorUsed: boolean };
 
 /** Qué hace «Continuar»: primero el repaso si hay tarjetas vencidas, luego el refuerzo si toca y, si no, el siguiente paso de tu unidad. */
-export function nextAction(plan: TodayPlan, refuerzoPending = false): { href: string; label: string } {
+export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPending = false): { href: string; label: string } {
   const pending = plan.review.due + plan.review.newAvailable;
   if (plan.review.due > 0) return { href: "#/repaso", label: "Repaso" };
   if (refuerzoPending) return { href: "#/debiles", label: "Refuerzo" };
+  if (diferidaPending) return { href: "#/diferida", label: "Prueba diferida" };
   if (plan.unit) return { href: `#/unidad/${plan.unit.view.unit.id}/${plan.unit.step}`, label: STEP_LABEL[plan.unit.step] };
   if (plan.module) return { href: `#/modulo/${plan.module.view.module.id}/${plan.module.step}`, label: MODULE_STEP_LABEL[plan.module.step] };
   if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Examen de hito ${plan.milestone.level}` };
@@ -51,7 +52,8 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
   const pending = plan.review.due + plan.review.newAvailable;
   const { unit, route } = plan;
   const refuerzoPending = !!blocks?.some((b) => b.href === "#/debiles" && !b.done);
-  const action = nextAction(plan, refuerzoPending);
+  const diferidaPending = !!blocks?.some((b) => b.href === "#/diferida" && !b.done);
+  const action = nextAction(plan, refuerzoPending, diferidaPending);
   const nothingToday = day.reviewsDone === 0 && plan.stepsToday === 0;
   const moduleIndex = plan.place?.view.index ?? plan.module?.view.index;
   const nowIndex = blocks ? blocks.findIndex((x) => !x.done) : -1;

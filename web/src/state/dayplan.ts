@@ -7,6 +7,7 @@ import { stepSeconds } from "./steps";
 import type { ContentPack } from "../content/load";
 import { estimateSeconds, type Samples } from "./timing";
 import type { WeakSpot } from "./weak";
+import { DEFERRED_AFTER_DAYS, DIFERIDA_KEY, DEFERRED_SIZE } from "./deferred";
 
 export type BlockKey = "repaso" | "lectura" | "gimnasio" | "voz";
 export const BLOCKS: Record<BlockKey, { n: string; title: string; color: string }> = {
@@ -39,8 +40,8 @@ export const STEP_HINT: Record<StepId, string> = {
  * (o el paso propio del módulo). Los pasos ya hechos hoy se muestran como hechos. El orden respeta el ciclo de la unidad
  * (descubrir → practicar → escuchar → probar). El tiempo no recorta nada: los minutos son solo una referencia.
  */
-export function planSession(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[] }): SessionBlock[] {
-  const { plan, day, pack, samples = {}, weak = [] } = input;
+export function planSession(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; /** Toca la prueba diferida (hay unidades con 14 días o más y no se hizo una en 14 días). */ deferredDue?: boolean }): SessionBlock[] {
+  const { plan, day, pack, samples = {}, weak = [], deferredDue = false } = input;
   const pending = plan.review.due + plan.review.newAvailable;
   const work = pending + plan.review.filler;
   const blocks: SessionBlock[] = [{
@@ -51,6 +52,12 @@ export function planSession(input: { plan: TodayPlan; day: DayProgress; pack: Co
     blocks.push({
       key: "gimnasio", strand: "foco", label: "Refuerzo", title: BLOCKS.gimnasio.title, seconds: 10 * estimateSeconds("choice", samples), href: "#/debiles",
       done: (day.stepsDone ?? []).includes(REFUERZO_KEY), subtitle: "Lo que más te cuesta: 10 frases",
+    });
+  }
+  if (deferredDue || (day.stepsDone ?? []).includes(DIFERIDA_KEY)) {
+    blocks.push({
+      key: "gimnasio", strand: "salida", label: "Prueba diferida", title: BLOCKS.gimnasio.title, seconds: DEFERRED_SIZE * estimateSeconds("translate", samples), href: "#/diferida",
+      done: (day.stepsDone ?? []).includes(DIFERIDA_KEY), subtitle: `${DEFERRED_SIZE} frases de unidades que terminaste hace ${DEFERRED_AFTER_DAYS} días o más`,
     });
   }
   const unit = plan.unit?.view.unit;

@@ -17,11 +17,14 @@ const chains = new WeakMap<Store, Promise<void>>();
  * intentos (que escriben el mismo día) no se pisen. Un fallo de guardado no rompe el estudio ni la cola.
  */
 export function updateDay(store: Store, now: Date, fn: (d: DayProgress) => DayProgress): Promise<void> {
-  const next = (chains.get(store) ?? Promise.resolve()).then(async () => {
-    try { await store.putDay(fn(await store.getDay(localDate(now)))); } catch { /* sin almacenamiento: se pierde esta anotación, no el estudio */ }
-  });
-  chains.set(store, next);
-  return next;
+  return updateDayStrict(store, now, fn).catch(() => undefined);   // sin almacenamiento: se pierde esta anotación, no el estudio
+}
+
+/** Igual que `updateDay` (misma cola, así que no se pisan), pero un fallo de guardado llega a quien llama. La cola sigue. */
+export function updateDayStrict(store: Store, now: Date, fn: (d: DayProgress) => DayProgress): Promise<void> {
+  const run = (chains.get(store) ?? Promise.resolve()).then(async () => { await store.putDay(fn(await store.getDay(localDate(now)))); });
+  chains.set(store, run.catch(() => undefined));
+  return run;
 }
 
 /** Anota un primer intento en un tema por su código de error. */
