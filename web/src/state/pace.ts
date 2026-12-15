@@ -1,4 +1,5 @@
 import type { DayProgress } from "./store";
+import { readSummary } from "./leerMas";
 import { totalSeconds, weekTotals } from "./strands";
 
 /**
@@ -18,6 +19,8 @@ export type Pace = {
   since?: string;
   /** Promedio semanal de las últimas 4 semanas, en horas. */
   recentPerWeek: number;
+  /** Lecturas terminadas en «Leer más» y sus palabras (cada lectura una vez). */
+  read: { readings: number; words: number };
   /** Horas de referencia del nivel que estás cursando y de la meta (B2). */
   level?: { id: string; refHours: number };
   goal?: { id: string; refHours: number; needs: Need[]; /** Meses que faltarían al ritmo reciente (`undefined` si no estudiaste en 4 semanas). */ monthsAtRecentPace?: number };
@@ -38,8 +41,9 @@ export function paceSummary(days: DayProgress[], today: string, levels: { id: st
   const ref = (id: string) => levels.find((l) => l.id === id)?.ref_hours;
   const lv = ref(currentLevel), goal = ref(goalLevel);
   const remaining = goal === undefined ? 0 : Math.max(0, goal - totalHours);
+  const rs = readSummary(days);
   return {
-    totalHours, since: studied[0], recentPerWeek,
+    totalHours, since: studied[0], recentPerWeek, read: { readings: rs.ids.size, words: rs.words },
     level: lv === undefined ? undefined : { id: currentLevel, refHours: lv },
     goal: goal === undefined ? undefined : {
       id: goalLevel, refHours: goal, needs: GOAL_MONTHS.map((m) => needFor(remaining, m)),

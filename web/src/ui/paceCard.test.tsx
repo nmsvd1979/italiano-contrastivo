@@ -40,3 +40,19 @@ describe("«Tu ritmo» en Progreso", () => {
     expect(card.textContent).toContain("harían falta");
   });
 });
+
+describe("«Tu ritmo» incluye lo leído en «Leer más»", () => {
+  it("con lecturas terminadas muestra palabras y lecturas; cada lectura cuenta una vez", () => {
+    render1([
+      { date: "2026-12-10", reviewsDone: 0, capsulesDone: [], seconds: { entrada: 600 }, freeRead: [{ id: "lf_a1_casa", words: 58 }] } as never,
+      { date: "2026-12-12", reviewsDone: 0, capsulesDone: [], seconds: { entrada: 600 }, freeRead: [{ id: "lf_a1_casa", words: 58 }, { id: "lf_a1_cena", words: 50 }] } as never,
+    ]);
+    const card = screen.getByRole("region", { name: "Tu ritmo" });
+    expect(card.textContent).toContain("108 palabras leídas en 2 lecturas");
+    expect(card.querySelector('a[href="#/leer"]')).toBeTruthy();
+  });
+  it("con estudio pero sin lecturas, invita a «Leer más»", () => {
+    render1([{ date: "2026-12-10", reviewsDone: 0, capsulesDone: [], seconds: { foco: 600 } }]);
+    expect(screen.getByRole("region", { name: "Tu ritmo" }).textContent).toContain("Leer mucho texto fácil también cuenta");
+  });
+});

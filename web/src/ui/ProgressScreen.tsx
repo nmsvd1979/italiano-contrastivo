@@ -125,6 +125,8 @@ function PaceCard({ pace }: { pace: Pace }) {
       <p>{pace.totalHours > 0
         ? <><b>{hm(pace.totalHours)}</b> de estudio activo en la app{pace.since ? <> desde el {new Date(`${pace.since}T12:00:00`).toLocaleDateString("es", { day: "numeric", month: "long" })}</> : ""}. En las últimas 4 semanas, {num(pace.recentPerWeek)} h por semana.</>
         : <small>Cuando estudies, aquí verás tus horas reales y las que harían falta para tu meta.</small>}</p>
+      {pace.read.readings > 0 && <p>En «Leer más»: <b>{pace.read.words.toLocaleString("es")} palabras leídas</b> en {pace.read.readings} {pace.read.readings === 1 ? "lectura" : "lecturas"}. <a href="#/leer">Leer otra</a></p>}
+      {pace.read.readings === 0 && pace.totalHours > 0 && <p><small>Leer mucho texto fácil también cuenta: prueba <a href="#/leer">Leer más</a>.</small></p>}
       {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
       {goal && (
         <p>Para llegar a {goal.id} (≈ {goal.refHours} h de referencia; el FSI da 600–750 h de clase para el italiano){" "}
