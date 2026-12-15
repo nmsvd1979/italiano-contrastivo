@@ -127,7 +127,7 @@
     "ERR_AVVERBI_PASSATO": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 38
     },
     "ERR_CE_AGREEMENT": {
       "capsule": true,
@@ -282,7 +282,7 @@
     "ERR_PERSONAL_A": {
       "capsule": true,
       "reason": null,
-      "usable": 64
+      "usable": 84
     },
     "ERR_PIACERE_ACCORDO": {
       "capsule": true,
@@ -312,7 +312,7 @@
     "ERR_PP_PARTICIPI_IRREG": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 41
     },
     "ERR_PP_VS_IMPERFETTO": {
       "capsule": true,
@@ -457,7 +457,7 @@
     "ERR_VOC_CARATTERE": {
       "capsule": true,
       "reason": null,
-      "usable": 30
+      "usable": 40
     },
     "ERR_VOC_CASA": {
       "capsule": true,
@@ -652,17 +652,17 @@
   },
   "levels": {
     "A1": 3441,
-    "A2": 1910,
+    "A2": 1957,
     "B1": 156,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5488,
+    "llm-audit": 5535,
     "me": 26
   },
-  "sentences_used": 4838,
+  "sentences_used": 4885,
   "translation_kind": {
     "direct": 2562,
-    "llm": 2276
+    "llm": 2323
   }
 }

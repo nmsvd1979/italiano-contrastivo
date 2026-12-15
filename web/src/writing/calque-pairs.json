@@ -2915,6 +2915,11 @@
     "wrong": "Mio migliore amico è marocchino."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Io cerco Chiara da un'ora.",
+    "wrong": "Io cerco a Chiara da un'ora."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ci vuole un'ora e mezza per arrivare al lago.",
     "wrong": "Ci vuole un'ora e mezza per arrivare a il lago."
@@ -2923,6 +2928,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Hai delle foto? Sì, ne ho molte.",
     "wrong": "Hai di le foto? Sì, ne ho molte."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Allora conosci Silvia?",
+    "wrong": "Allora conosci a Silvia?"
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -2940,6 +2950,11 @@
     "wrong": "Siamo d'accordo su il prezzo."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Domani chiamo Francesca.",
+    "wrong": "Domani chiamo a Francesca."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanto ci vuole per arrivare al mare?",
     "wrong": "Quanto ci vuole per arrivare a il mare?"
@@ -2948,6 +2963,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ci metto mezz'ora per andare al lavoro.",
     "wrong": "Ci metto mezz'ora per andare a il lavoro."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Stasera chiamo Elisa.",
+    "wrong": "Stasera chiamo a Elisa."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2960,14 +2980,44 @@
     "wrong": "Ascolti, professore, mia domanda."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho messo le chiavi sul tavolo.",
+    "wrong": "Ho messo le chiavi su il tavolo."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Hai visto Giulia stamattina?",
+    "wrong": "Hai visto a Giulia stamattina?"
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Hai ringraziato Laura per il regalo?",
+    "wrong": "Hai ringraziato a Laura per il regalo?"
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho conosciuto Piero a una festa.",
+    "wrong": "Ho conosciuto a Piero a una festa."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "Senta, signore, c'è una farmacia qui vicino?",
     "wrong": "Senta, signore, ci sono una farmacia qui vicino?"
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Avete visto Giorgio in centro?",
+    "wrong": "Avete visto a Giorgio in centro?"
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Non siamo d'accordo sull'orario.",
     "wrong": "Non siamo d'accordo su l'orario."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio gatto è molto curioso.",
+    "wrong": "Mio gatto è molto curioso."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -2996,6 +3046,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sei gelosa del mio amico?",
+    "wrong": "Sei gelosa di il mio amico?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Penso di andare al mare domani.",
     "wrong": "Penso di andare a il mare domani."
   },
@@ -3003,6 +3058,21 @@
     "code": "ERR_PREP_PLACE",
     "correct": "Per andare a Milano ci metto un'ora e mezza.",
     "wrong": "Per andare in Milano ci metto un'ora e mezza."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Abbiamo visto Roberto al parco.",
+    "wrong": "Abbiamo visto a Roberto al parco."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo visto Roberto al parco.",
+    "wrong": "Abbiamo visto Roberto a il parco."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Io conosco Luca da molti anni.",
+    "wrong": "Io conosco a Luca da molti anni."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3015,14 +3085,44 @@
     "wrong": "Secondo me il treno è più comodo di l'aereo."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Adesso aspetto Sara davanti alla stazione.",
+    "wrong": "Adesso aspetto a Sara davanti alla stazione."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Adesso aspetto Sara davanti alla stazione.",
+    "wrong": "Adesso aspetto Sara davanti a la stazione."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Prenda, signora, la sua borsa.",
     "wrong": "Prenda, signora, sua borsa."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Oggi vedo Marco al lavoro.",
+    "wrong": "Oggi vedo a Marco al lavoro."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Oggi vedo Marco al lavoro.",
+    "wrong": "Oggi vedo Marco a il lavoro."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Hai delle mele? Sì, ne ho tre.",
     "wrong": "Hai di le mele? Sì, ne ho tre."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Abbiamo invitato Davide alla festa.",
+    "wrong": "Abbiamo invitato a Davide alla festa."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo invitato Davide alla festa.",
+    "wrong": "Abbiamo invitato Davide a la festa."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3035,9 +3135,44 @@
     "wrong": "Quante lezioni hai? Ne ho cinque a la settimana."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio fidanzato lavora in banca.",
+    "wrong": "Mio fidanzato lavora in banca."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho chiamato Paolo ieri sera.",
+    "wrong": "Ho chiamato a Paolo ieri sera."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Hai della frutta? Sì, ne ho tanta.",
     "wrong": "Hai di la frutta? Sì, ne ho tanta."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Oggi vedi Stefano?",
+    "wrong": "Oggi vedi a Stefano?"
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Oggi aspetti Franco?",
+    "wrong": "Oggi aspetti a Franco?"
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Lei ama Matteo da due anni.",
+    "wrong": "Lei ama a Matteo da due anni."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "La sua fidanzata è molto simpatica.",
+    "wrong": "Sua fidanzata è molto simpatica."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho salutato Anna in corridoio.",
+    "wrong": "Ho salutato a Anna in corridoio."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3046,8 +3181,38 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Non ho risposto alla sua email.",
+    "wrong": "Non ho risposto a la sua email."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Venga domani, professore, alle nove.",
     "wrong": "Venga domani, professore, a le nove."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il mio ragazzo è molto geloso.",
+    "wrong": "Mio ragazzo è molto geloso."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Adesso cerco Valentina, ma non risponde.",
+    "wrong": "Adesso cerco a Valentina, ma non risponde."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho preso un caffè al bar.",
+    "wrong": "Ho preso un caffè a il bar."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho visto Andrea al supermercato.",
+    "wrong": "Ho visto a Andrea al supermercato."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho visto Andrea al supermercato.",
+    "wrong": "Ho visto Andrea a il supermercato."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

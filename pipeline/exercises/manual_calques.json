@@ -554,6 +554,55 @@
    "wrong": "non lavoriamo ancora",
    "kind": "aspect_mismatch",
    "audit2": "ok"
+  },
+  {
+   "it": "Ho già finito il lavoro.",
+   "correct": "Ho già",
+   "wrong": "Ho ancora",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Sono le due e non ho ancora mangiato.",
+   "correct": "non ho ancora",
+   "wrong": "non ho più",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Sono vegetariana da un anno: non mangio più carne.",
+   "correct": "non mangio più",
+   "wrong": "non mangio ancora",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Mia sorella ha smesso: non studia più francese.",
+   "correct": "non studia più",
+   "wrong": "non studia ancora",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Il film è già finito.",
+   "correct": "è già finito",
+   "wrong": "è ancora finito",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Il treno è in ritardo: non è ancora arrivato.",
+   "correct": "non è ancora",
+   "wrong": "non è più",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
+  },
+  {
+   "it": "Dobbiamo andare: non abbiamo più tempo.",
+   "correct": "non abbiamo più",
+   "wrong": "non abbiamo ancora",
+   "kind": "aspect_mismatch",
+   "audit2": "ok"
   }
  ],
  "ERR_PP_VS_IMPERFETTO": [

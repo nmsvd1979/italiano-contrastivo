@@ -3,6 +3,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Hace una hora que busco a Chiara.",
+    "es_author": "IA (Claude)",
+    "id": "a_001145d9",
+    "it": "Io cerco Chiara da un'ora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes libros en italiano? Sí, tengo muchos.",
@@ -128,6 +150,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Entonces, ¿conoces a Silvia?",
+    "es_author": "IA (Claude)",
+    "id": "a_0b25eac6",
+    "it": "Allora conosci Silvia?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -289,6 +333,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Mañana llamo a Francesca.",
+    "es_author": "IA (Claude)",
+    "id": "a_133fa8ef",
+    "it": "Domani chiamo Francesca.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Mire, señor, el cielo está azul. (usted)",
@@ -326,6 +392,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Leímos el periódico juntos.",
+    "es_author": "IA (Claude)",
+    "id": "a_1689da64",
+    "it": "Abbiamo letto il giornale insieme.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -465,6 +553,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Esta noche llamo a Elisa.",
+    "es_author": "IA (Claude)",
+    "id": "a_22e38ea6",
+    "it": "Stasera chiamo Elisa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Oiga, señora, ¿el tren sale a las ocho? (usted)",
@@ -553,6 +663,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "La película ya terminó.",
+    "es_author": "IA (Claude)",
+    "id": "a_272756ef",
+    "it": "Il film è già finito.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Puse las llaves sobre la mesa.",
+    "es_author": "IA (Claude)",
+    "id": "a_2860c57c",
+    "it": "Ho messo le chiavi sul tavolo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "Se necesitan tres días para terminar el trabajo.",
@@ -597,6 +751,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Viste a Giulia esta mañana?",
+    "es_author": "IA (Claude)",
+    "id": "a_2a37b288",
+    "it": "Hai visto Giulia stamattina?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Le agradeciste a Laura por el regalo?",
+    "es_author": "IA (Claude)",
+    "id": "a_2bdd474e",
+    "it": "Hai ringraziato Laura per il regalo?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Oiga, profesor, no entendí. (usted)",
@@ -612,6 +810,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Ya terminé el trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "a_2f2f06d3",
+    "it": "Ho già finito il lavoro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -744,6 +964,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Conocí a Piero en una fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_389bd001",
+    "it": "Ho conosciuto Piero a una festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -927,6 +1169,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Vieron a Giorgio en el centro?",
+    "es_author": "IA (Claude)",
+    "id": "a_4122001f",
+    "it": "Avete visto Giorgio in centro?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Mire, señora, este bolso es hermosísimo. (usted)",
@@ -964,6 +1228,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Mi hermana lo dejó: ya no estudia francés.",
+    "es_author": "IA (Claude)",
+    "id": "a_46333939",
+    "it": "Mia sorella ha smesso: non studia più francese.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "El tren está atrasado: todavía no ha llegado.",
+    "es_author": "IA (Claude)",
+    "id": "a_46b4037e",
+    "it": "Il treno è in ritardo: non è ancora arrivato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1052,6 +1360,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Mi gato es muy curioso.",
+    "es_author": "IA (Claude)",
+    "id": "a_4afd37cb",
+    "it": "Il mio gatto è molto curioso.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1301,6 +1631,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Mi madre es una persona muy tranquila.",
+    "es_author": "IA (Claude)",
+    "id": "a_5bdadfda",
+    "it": "Mia madre è una persona molto tranquilla.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes hermanos? Sí, tengo uno.",
@@ -1360,6 +1712,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Él es tranquilo y no habla mucho.",
+    "es_author": "IA (Claude)",
+    "id": "a_5e0bd943",
+    "it": "Lui è tranquillo e non parla molto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1433,6 +1807,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "¿Estás celosa de mi amigo?",
+    "es_author": "IA (Claude)",
+    "id": "a_62484639",
+    "it": "Sei gelosa del mio amico?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántos libros tienes? Tengo muchísimos.",
@@ -1470,6 +1866,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Soy vegetariana desde hace un año: ya no como carne.",
+    "es_author": "IA (Claude)",
+    "id": "a_68021a53",
+    "it": "Sono vegetariana da un anno: non mangio più carne.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1609,6 +2027,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Vimos a Roberto en el parque.",
+    "es_author": "IA (Claude)",
+    "id": "a_6f9f7fec",
+    "it": "Abbiamo visto Roberto al parco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Yo conozco a Luca desde hace muchos años.",
+    "es_author": "IA (Claude)",
+    "id": "a_702c722c",
+    "it": "Io conosco Luca da molti anni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Siéntese, señora, la consulta empieza ahora. (usted)",
@@ -1690,6 +2152,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Son las dos y todavía no he comido.",
+    "es_author": "IA (Claude)",
+    "id": "a_74bb5a21",
+    "it": "Sono le due e non ho ancora mangiato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "¿Cerraste la puerta con llave?",
+    "es_author": "IA (Claude)",
+    "id": "a_78b5c351",
+    "it": "Hai chiuso la porta a chiave?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1851,6 +2357,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Ahora espero a Sara frente a la estación.",
+    "es_author": "IA (Claude)",
+    "id": "a_858dec5c",
+    "it": "Adesso aspetto Sara davanti alla stazione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Oiga, señora, ¿cuánto cuesta esto? (usted)",
@@ -1873,6 +2401,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "¡Siempre eres tan curioso!",
+    "es_author": "IA (Claude)",
+    "id": "a_88bbc0e9",
+    "it": "Sei sempre così curioso!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Tome, señora, su bolso. (usted)",
@@ -1888,6 +2438,72 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
+    "es": "Tenemos que irnos: ya no tenemos tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "a_8e352c10",
+    "it": "Dobbiamo andare: non abbiamo più tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Hoy veo a Marco en el trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "a_8f520b21",
+    "it": "Oggi vedo Marco al lavoro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Mi hermano es muy tímido.",
+    "es_author": "IA (Claude)",
+    "id": "a_9071eff0",
+    "it": "Mio fratello è molto timido.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1954,6 +2570,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Eligió un libro muy largo.",
+    "es_author": "IA (Claude)",
+    "id": "a_96d2878f",
+    "it": "Ha scelto un libro molto lungo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Invitamos a Davide a la fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_96e4dbca",
+    "it": "Abbiamo invitato Davide alla festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2042,6 +2702,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Mi novio trabaja en un banco.",
+    "es_author": "IA (Claude)",
+    "id": "a_9975a6e6",
+    "it": "Il mio fidanzato lavora in banca.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Ayer por la noche llamé a Paolo.",
+    "es_author": "IA (Claude)",
+    "id": "a_9b4f9dd3",
+    "it": "Ho chiamato Paolo ieri sera.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2203,6 +2907,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Pidió un vaso de agua.",
+    "es_author": "IA (Claude)",
+    "id": "a_af70e905",
+    "it": "Ha chiesto un bicchiere d'acqua.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántas primas tienes? Tengo tres.",
@@ -2335,6 +3061,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Hoy ves a Stefano?",
+    "es_author": "IA (Claude)",
+    "id": "a_b8f5af44",
+    "it": "Oggi vedi Stefano?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Hoy esperas a Franco?",
+    "es_author": "IA (Claude)",
+    "id": "a_bba0130c",
+    "it": "Oggi aspetti Franco?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Venga, señor, la mesa está aquí. (usted)",
@@ -2372,6 +3142,94 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Ella ama a Matteo desde hace dos años.",
+    "es_author": "IA (Claude)",
+    "id": "a_c61be127",
+    "it": "Lei ama Matteo da due anni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Me quedé en casa todo el día.",
+    "es_author": "IA (Claude)",
+    "id": "a_c8456ace",
+    "it": "Sono rimasto a casa tutto il giorno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Su novia es muy simpática.",
+    "es_author": "IA (Claude)",
+    "id": "a_c9433fd5",
+    "it": "La sua fidanzata è molto simpatica.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Saludé a Anna en el pasillo.",
+    "es_author": "IA (Claude)",
+    "id": "a_c9af22ce",
+    "it": "Ho salutato Anna in corridoio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2489,6 +3347,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "No respondí a su correo.",
+    "es_author": "IA (Claude)",
+    "id": "a_d0343cb8",
+    "it": "Non ho risposto alla sua email.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántas carteras tienes? Tengo dos.",
@@ -2599,6 +3479,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Quiero un amigo sincero.",
+    "es_author": "IA (Claude)",
+    "id": "a_d8c165c5",
+    "it": "Voglio un amico sincero.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes dinero? Tengo poco.",
@@ -2680,6 +3582,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Gasté demasiado este mes.",
+    "es_author": "IA (Claude)",
+    "id": "a_e09dfea3",
+    "it": "Ho speso troppo questo mese.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2775,6 +3699,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_VOC_CARATTERE"
+    ],
+    "es": "Mi novio es muy celoso.",
+    "es_author": "IA (Claude)",
+    "id": "a_e5375fed",
+    "it": "Il mio ragazzo è molto geloso.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Perdóneme, señora, estoy atrasado. (usted)",
@@ -2790,6 +3736,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Ahora busco a Valentina, pero no contesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_e6b41344",
+    "it": "Adesso cerco Valentina, ma non risponde.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2885,6 +3853,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "¿Decidieron adónde ir?",
+    "es_author": "IA (Claude)",
+    "id": "a_f1e1d4a8",
+    "it": "Avete deciso dove andare?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "En mi opinión, este libro es muy bueno.",
@@ -2922,6 +3912,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_PARTICIPI_IRREG"
+    ],
+    "es": "Tomé un café en el bar.",
+    "es_author": "IA (Claude)",
+    "id": "a_f314df57",
+    "it": "Ho preso un caffè al bar.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Vi a Andrea en el supermercado.",
+    "es_author": "IA (Claude)",
+    "id": "a_f36b9047",
+    "it": "Ho visto Andrea al supermercato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
   },
