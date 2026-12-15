@@ -382,6 +382,23 @@
   "warning": "Está hecha para niños nativos, no para aprendices; no confirmé su licencia de reutilización."
  },
  {
+  "id": "rsi-lingua-facile",
+  "title": "Notizie in lingua facile (RSI)",
+  "url": "https://www.rsi.ch/rete-uno/programmi/informazione/notizie-in-lingua-facile/",
+  "kind": "podcast",
+  "levels": [
+   "A2",
+   "B1"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Boletín de noticias de unos 2 minutos en italiano llano, de la radio pública suiza (RSI), con audio y el texto al lado.",
+  "task": "Escucha un boletín una vez sin leer y anota de qué trata; luego léelo mientras lo vuelves a escuchar y subraya 3 palabras que ya conocías de la app.",
+  "verified": "2026-12-15",
+  "warning": "Es contenido con copyright de RSI: la app solo lo enlaza, no lo copia. El nivel (A2) es una estimación a partir de los textos, no un dato de RSI; usa cifras y tiempos del pasado. No escuché el audio."
+ },
+ {
   "id": "oviedo-pronombres",
   "title": "El sistema pronominal italiano (Univ. de Oviedo)",
   "url": "https://digibuo.uniovi.es/dspace/bitstream/handle/10651/71923/El%20sistema%20pronominal%20italiano%20web.pdf?sequence=3&isAllowed=y",
