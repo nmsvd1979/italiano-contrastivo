@@ -33,6 +33,7 @@ import { isPreview, PREVIEW_DB, REAL_DB, setPreview } from "./state/preview";
 import { WriteScreen } from "./ui/WriteScreen";
 import { WeakScreen } from "./ui/WeakScreen";
 import { DeferredScreen } from "./ui/DeferredScreen";
+import { FreeReadingScreen, LeerMasScreen } from "./ui/LeerMasScreen";
 import { deferredDue } from "./state/deferred";
 import { weakSpots } from "./state/weak";
 import { paceSummary } from "./state/pace";
@@ -171,6 +172,8 @@ export function App() {
       {hash === "#/repaso" ? <ReviewScreen pack={ready.pack} store={ready.store} />
         : hash === "#/debiles" ? <WeakScreen pack={ready.pack} store={ready.store} />
         : hash === "#/diferida" ? <DeferredScreen pack={ready.pack} store={ready.store} />
+        : hash === "#/leer" ? <LeerMasScreen pack={ready.pack} store={ready.store} />
+        : hash.startsWith("#/leer/") ? <FreeReadingScreen key={hash} pack={ready.pack} store={ready.store} id={hash.slice("#/leer/".length)} />
         : hash === "#/practicar" ? <Practice {...ready} />
         : hash === "#/progreso" ? <Progress {...ready} />
         : hash === "#/hablar" ? <SpeakingScreen pack={ready.pack} store={ready.store} />

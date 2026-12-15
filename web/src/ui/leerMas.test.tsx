@@ -1,0 +1,68 @@
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { readFileSync } from "node:fs";
+import { afterEach, describe, expect, it } from "vitest";
+import type { ContentPack } from "../content/load";
+import { freeReadings, readingWordCount, readSummary } from "../state/leerMas";
+import { memoryStore } from "../state/store";
+import { FreeReadingScreen, LeerMasScreen } from "./LeerMasScreen";
+import { PracticeScreen } from "./PracticeScreen";
+import { AboutScreen } from "./AboutScreen";
+import { isFocusRoute } from "./kit/TabBar";
+
+afterEach(cleanup);
+const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
+const pack = { readings: read("readings.json"), readingWords: read("reading_words.json") } as unknown as ContentPack;
+const list = freeReadings(pack);
+
+describe("«Leer más»", () => {
+  it("lista las lecturas fáciles con sus palabras y dice que las escribió la IA", async () => {
+    render(<LeerMasScreen pack={pack} store={memoryStore()} />);
+    expect(await screen.findByText("Leer más")).toBeTruthy();
+    expect(screen.getByText(/0 lecturas terminadas · 0 palabras leídas/)).toBeTruthy();
+    for (const r of list) expect(screen.getByText(r.title)).toBeTruthy();
+    expect(screen.getAllByText(/Escrito por la IA, sin revisión de un nativo/)).toHaveLength(list.length);
+    expect(screen.getByText(new RegExp(`${readingWordCount(list[0])} palabras`))).toBeTruthy();
+  });
+
+  it("leer una lectura entera y contestar sus preguntas suma sus palabras y la marca como leída", async () => {
+    const store = memoryStore();
+    const r = list[0];
+    render(<FreeReadingScreen pack={pack} store={store} id={r.id} />);
+    fireEvent.click(await screen.findByText("Ya lo leí: preguntas"));
+    for (const q of r.questions) {
+      fireEvent.click(await screen.findByText(q.options[q.answer]));
+      fireEvent.click(await screen.findByText("Continuar"));
+    }
+    expect(await screen.findByText(`Sumaste ${readingWordCount(r).toLocaleString("es")} palabras leídas.`)).toBeTruthy();
+    await waitFor(async () => expect(readSummary(await store.allDays()).ids.has(r.id)).toBe(true));
+    cleanup();
+    render(<LeerMasScreen pack={pack} store={store} />);
+    expect(await screen.findByText(/1 lectura terminada/)).toBeTruthy();
+    expect(screen.getAllByText("Volver a leer")).toHaveLength(1);
+  });
+
+  it("la lista va de la lectura más corta a la más larga", async () => {
+    render(<LeerMasScreen pack={pack} store={memoryStore()} />);
+    await screen.findByText("Leer más");
+    const counts = screen.getAllByText(/ palabras · /).map((e) => Number(/· (\d+) palabras/.exec(e.textContent ?? "")![1]));
+    expect(counts).toEqual([...counts].sort((a, b) => a - b));
+  });
+
+  it("«Acerca de» las declara entre los textos escritos por la IA (tarea 5 del plan)", () => {
+    render(<AboutScreen manifest={{ reviewers: {} } as never} sentences={[]} readings={pack.readings} />);
+    for (const r of list) expect(screen.getByText(`«${r.title}»`)).toBeTruthy();
+    expect(screen.getByText(/no los revisó un hablante nativo/)).toBeTruthy();
+  });
+
+  it("una lectura que no existe lo dice y vuelve a la lista", () => {
+    render(<FreeReadingScreen pack={pack} store={memoryStore()} id="lf_no_existe" />);
+    expect(screen.getByText("No encuentro esa lectura.")).toBeTruthy();
+  });
+
+  it("Practicar lo ofrece, y leer es una pantalla concentrada (la lista no)", () => {
+    render(<PracticeScreen review={{ due: 0, newAvailable: 0, filler: 0, seconds: 0 } as never} weak={[]} />);
+    expect(document.querySelector('a[href="#/leer"]')).toBeTruthy();
+    expect(isFocusRoute("#/leer/lf_a1_casa")).toBe(true);
+    expect(isFocusRoute("#/leer")).toBe(false);
+  });
+});
