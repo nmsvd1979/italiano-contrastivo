@@ -167,6 +167,10 @@
 "g": "ayudado",
 "k": "opaca"
 },
+"aiuto": {
+"g": "ayudo / ayuda",
+"k": "opaca"
+},
 "al": {
 "g": "al / a el",
 "k": "transparente"
@@ -524,6 +528,10 @@
 "k": "opaca",
 "n": "Parece «aria» (pieza de ópera) pero significa aire"
 },
+"arrabbiata": {
+"g": "enojada",
+"k": "opaca"
+},
 "arriva": {
 "g": "llega",
 "k": "transparente"
@@ -543,6 +551,10 @@
 "arrivato": {
 "g": "llegado",
 "k": "opaca"
+},
+"arrivavo": {
+"g": "llegaba",
+"k": "transparente"
 },
 "arrivederci": {
 "g": "hasta luego",
@@ -602,6 +614,10 @@
 },
 "aspettami": {
 "g": "espérame",
+"k": "opaca"
+},
+"aspettare": {
+"g": "esperar",
 "k": "opaca"
 },
 "aspettatemi": {
@@ -798,6 +814,10 @@
 "bassi": {
 "g": "bajos",
 "k": "opaca"
+},
+"basta": {
+"g": "basta, es suficiente",
+"k": "transparente"
 },
 "bastano": {
 "g": "bastan",
@@ -1703,6 +1723,11 @@
 "g": "cómodo",
 "k": "transparente"
 },
+"compagni": {
+"g": "compañeros",
+"k": "regular",
+"r": "n-gn"
+},
 "compilare": {
 "g": "llenar (un formulario)",
 "k": "opaca"
@@ -2251,6 +2276,10 @@
 "g": "directamente",
 "k": "transparente"
 },
+"dirle": {
+"g": "decirle (a ella)",
+"k": "opaca"
+},
 "disegnare": {
 "g": "dibujar",
 "k": "opaca"
@@ -2378,6 +2407,10 @@
 },
 "dove": {
 "g": "donde / dónde",
+"k": "opaca"
+},
+"dovevo": {
+"g": "tenía que, debía",
 "k": "opaca"
 },
 "dovresti": {
@@ -4360,6 +4393,10 @@
 "g": "número (n.°)",
 "k": "opaca"
 },
+"natale": {
+"g": "Navidad",
+"k": "opaca"
+},
 "nato": {
 "g": "nacido",
 "k": "opaca"
@@ -5039,6 +5076,10 @@
 "g": "bolígrafo",
 "k": "opaca"
 },
+"pensato": {
+"g": "pensado",
+"k": "transparente"
+},
 "penserò": {
 "g": "pensaré",
 "k": "transparente"
@@ -5095,6 +5136,10 @@
 },
 "persona": {
 "g": "persona",
+"k": "transparente"
+},
+"persone": {
+"g": "personas",
 "k": "transparente"
 },
 "perugia": {
@@ -5410,6 +5455,10 @@
 },
 "potresti": {
 "g": "podrías",
+"k": "opaca"
+},
+"pranzato": {
+"g": "almorzado",
 "k": "opaca"
 },
 "pranzo": {
@@ -6158,6 +6207,11 @@
 "g": "restaurantes",
 "k": "transparente"
 },
+"risultato": {
+"g": "resultado",
+"k": "regular",
+"r": "doble"
+},
 "rita": {
 "g": "nombre propio",
 "k": "transparente"
@@ -6897,6 +6951,10 @@
 "g": "sido / fue",
 "k": "opaca"
 },
+"stati": {
+"g": "estado(s) (de essere / stare)",
+"k": "opaca"
+},
 "stato": {
 "g": "estado",
 "k": "regular",
@@ -6947,6 +7005,10 @@
 },
 "stia": {
 "g": "esté",
+"k": "opaca"
+},
+"stiamo": {
+"g": "estamos",
 "k": "opaca"
 },
 "stilista": {

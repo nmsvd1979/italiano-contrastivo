@@ -3693,6 +3693,336 @@
     ]
   },
   {
+    "id": "lf_a2_casa_nonna",
+    "title": "Una settimana dalla nonna",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuánto tiempo se queda en casa de su abuela?",
+        "options": [
+          "Un mes",
+          "Una semana",
+          "Un fin de semana"
+        ],
+        "answer": 1,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Dónde vive la abuela?",
+        "options": [
+          "En una ciudad grande",
+          "En un pueblo cerca del mar",
+          "En la montaña"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué hacen por la tarde?",
+        "options": [
+          "Van a la playa",
+          "Se quedan en casa",
+          "Van al mercado"
+        ],
+        "answer": 1,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Por qué vuelve con dos kilos de más?",
+        "options": [
+          "Porque come demasiado",
+          "Porque no camina",
+          "Porque está enfermo"
+        ],
+        "answer": 0,
+        "evidence": 5
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a2_casa_nonna_00",
+        "it": "Ogni estate vado a stare da mia nonna per una settimana.",
+        "es": "Cada verano voy a quedarme una semana en casa de mi abuela.",
+        "audio": "9f19bf4ab49c"
+      },
+      {
+        "id": "lf_a2_casa_nonna_01",
+        "it": "Mia nonna abita in un paese piccolo vicino al mare.",
+        "es": "Mi abuela vive en un pueblo pequeño cerca del mar.",
+        "audio": "9397e1b2dec2"
+      },
+      {
+        "id": "lf_a2_casa_nonna_02",
+        "it": "Ogni mattina andiamo al mercato a comprare la frutta.",
+        "es": "Cada mañana vamos al mercado a comprar la fruta.",
+        "audio": "cd6557a51826"
+      },
+      {
+        "id": "lf_a2_casa_nonna_03",
+        "it": "Il pomeriggio fa caldo e stiamo a casa.",
+        "es": "Por la tarde hace calor y nos quedamos en casa.",
+        "audio": "5df917356d80"
+      },
+      {
+        "id": "lf_a2_casa_nonna_04",
+        "it": "La sera mia nonna cucina e io la aiuto.",
+        "es": "Por la noche mi abuela cocina y yo la ayudo.",
+        "audio": "90960d1ae659"
+      },
+      {
+        "id": "lf_a2_casa_nonna_05",
+        "it": "Da lei mangio sempre troppo.",
+        "es": "En su casa siempre como demasiado.",
+        "audio": "4bb4fa5876e1"
+      },
+      {
+        "id": "lf_a2_casa_nonna_06",
+        "it": "Infatti torno a casa con due chili in più!",
+        "es": "De hecho, ¡vuelvo a casa con dos kilos de más!",
+        "audio": "0ed95a3c9627"
+      },
+      {
+        "id": "lf_a2_casa_nonna_07",
+        "it": "Durante l'anno penso spesso a lei.",
+        "es": "Durante el año pienso muchas veces en ella.",
+        "audio": "97c836a0d9e3"
+      },
+      {
+        "id": "lf_a2_casa_nonna_08",
+        "it": "Quest'anno voglio andare da lei anche a Natale.",
+        "es": "Este año quiero ir a su casa también en Navidad.",
+        "audio": "19883dddea33"
+      }
+    ]
+  },
+  {
+    "id": "lf_a2_esame",
+    "title": "Il giorno dell'esame",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Hasta qué hora estudió la noche anterior?",
+        "options": [
+          "Hasta las diez",
+          "Hasta medianoche",
+          "Hasta las dos"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cómo fue el examen?",
+        "options": [
+          "Muy difícil",
+          "No era difícil",
+          "No lo terminó"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Adónde fue después del examen?",
+        "options": [
+          "A su casa",
+          "Al bar con sus compañeros",
+          "A la biblioteca"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Qué tiene que hacer ahora?",
+        "options": [
+          "Estudiar más",
+          "Esperar el resultado",
+          "Repetir el examen"
+        ],
+        "answer": 1,
+        "evidence": 7
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a2_esame_00",
+        "it": "Ieri ho avuto l'esame di italiano.",
+        "es": "Ayer tuve el examen de italiano.",
+        "audio": "32d3811e93b6"
+      },
+      {
+        "id": "lf_a2_esame_01",
+        "it": "La sera prima ho dovuto studiare fino a mezzanotte.",
+        "es": "La noche anterior tuve que estudiar hasta medianoche.",
+        "audio": "f46cca17873f"
+      },
+      {
+        "id": "lf_a2_esame_02",
+        "it": "Ho pensato: «Basta, adesso vado a dormire!»",
+        "es": "Pensé: «¡Basta, ahora me voy a dormir!»",
+        "audio": "47844ca15a13"
+      },
+      {
+        "id": "lf_a2_esame_03",
+        "it": "La mattina ero molto stanco, ma sono arrivato presto.",
+        "es": "Por la mañana estaba muy cansado, pero llegué temprano.",
+        "audio": "311c16beddd6"
+      },
+      {
+        "id": "lf_a2_esame_04",
+        "it": "L'esame non era difficile: infatti ho risposto a tutte le domande.",
+        "es": "El examen no era difícil: de hecho, respondí todas las preguntas.",
+        "audio": "c50ea19934d6"
+      },
+      {
+        "id": "lf_a2_esame_05",
+        "it": "Dopo l'esame sono andato al bar con i miei compagni.",
+        "es": "Después del examen fui al bar con mis compañeros.",
+        "audio": "f3091789f3e2"
+      },
+      {
+        "id": "lf_a2_esame_06",
+        "it": "Abbiamo bevuto un caffè e abbiamo parlato delle domande.",
+        "es": "Tomamos un café y hablamos de las preguntas.",
+        "audio": "094784b0dda2"
+      },
+      {
+        "id": "lf_a2_esame_07",
+        "it": "Adesso devo solo aspettare il risultato.",
+        "es": "Ahora solo tengo que esperar el resultado.",
+        "audio": "08e064884ee8"
+      }
+    ]
+  },
+  {
+    "id": "lf_a2_treno",
+    "title": "Il treno in ritardo",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuánto retraso tenía el tren?",
+        "options": [
+          "Media hora",
+          "Una hora",
+          "Dos horas"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué hizo mientras esperaba?",
+        "options": [
+          "Durmió",
+          "Leyó un libro",
+          "Comió"
+        ],
+        "answer": 1,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿A quién llamó?",
+        "options": [
+          "A su madre",
+          "A su hermana",
+          "A un amigo"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿A qué hora llegó a Roma?",
+        "options": [
+          "A las nueve",
+          "A las diez",
+          "A las doce"
+        ],
+        "answer": 2,
+        "evidence": 6
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "lf_a2_treno_00",
+        "it": "Sabato dovevo prendere il treno delle nove per Roma.",
+        "es": "El sábado tenía que tomar el tren de las nueve a Roma.",
+        "audio": "eeb647b8a95f"
+      },
+      {
+        "id": "lf_a2_treno_01",
+        "it": "Il treno era in ritardo di un'ora.",
+        "es": "El tren tenía una hora de retraso.",
+        "audio": "12668b857eb4"
+      },
+      {
+        "id": "lf_a2_treno_02",
+        "it": "Ho dovuto aspettare in stazione con molte altre persone.",
+        "es": "Tuve que esperar en la estación con muchas otras personas.",
+        "audio": "3e136e30fc7f"
+      },
+      {
+        "id": "lf_a2_treno_03",
+        "it": "Per fortuna avevo un libro e ho letto.",
+        "es": "Por suerte tenía un libro y leí.",
+        "audio": "656ec5c59f51"
+      },
+      {
+        "id": "lf_a2_treno_04",
+        "it": "Basta un buon libro e il tempo passa.",
+        "es": "Basta un buen libro y el tiempo pasa.",
+        "audio": "ecb0bf84b57a"
+      },
+      {
+        "id": "lf_a2_treno_05",
+        "it": "Ho anche telefonato a mia sorella per dirle che arrivavo tardi.",
+        "es": "También llamé a mi hermana para decirle que llegaba tarde.",
+        "audio": "61182f9034a3"
+      },
+      {
+        "id": "lf_a2_treno_06",
+        "it": "Alla fine sono arrivato a Roma alle dodici.",
+        "es": "Al final llegué a Roma a las doce.",
+        "audio": "f184ef0547ff"
+      },
+      {
+        "id": "lf_a2_treno_07",
+        "it": "Mia sorella è molto paziente: infatti non era arrabbiata.",
+        "es": "Mi hermana es muy paciente: de hecho, no estaba enojada.",
+        "audio": "db2e9fefe0c5"
+      },
+      {
+        "id": "lf_a2_treno_08",
+        "it": "Abbiamo pranzato insieme e siamo stati bene.",
+        "es": "Almorzamos juntos y lo pasamos bien.",
+        "audio": "b33da1704283"
+      }
+    ]
+  },
+  {
     "id": "ls_a2hito_01",
     "title": "Un viaggio a Firenze",
     "level": "A2",

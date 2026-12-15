@@ -1,0 +1,104 @@
+{
+  "id": "lf_a2_casa_nonna",
+  "title": "Una settimana dalla nonna",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA con palabras ya vistas en las unidades de A1 y A2 (cobertura de vocabulario ≥ 95 %), que muestra verbos y conectores frecuentes (dovuto, pensato, basta, stare, infatti); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a2_casa_nonna_00",
+      "it": "Ogni estate vado a stare da mia nonna per una settimana.",
+      "es": "Cada verano voy a quedarme una semana en casa de mi abuela."
+    },
+    {
+      "id": "lf_a2_casa_nonna_01",
+      "it": "Mia nonna abita in un paese piccolo vicino al mare.",
+      "es": "Mi abuela vive en un pueblo pequeño cerca del mar."
+    },
+    {
+      "id": "lf_a2_casa_nonna_02",
+      "it": "Ogni mattina andiamo al mercato a comprare la frutta.",
+      "es": "Cada mañana vamos al mercado a comprar la fruta."
+    },
+    {
+      "id": "lf_a2_casa_nonna_03",
+      "it": "Il pomeriggio fa caldo e stiamo a casa.",
+      "es": "Por la tarde hace calor y nos quedamos en casa."
+    },
+    {
+      "id": "lf_a2_casa_nonna_04",
+      "it": "La sera mia nonna cucina e io la aiuto.",
+      "es": "Por la noche mi abuela cocina y yo la ayudo."
+    },
+    {
+      "id": "lf_a2_casa_nonna_05",
+      "it": "Da lei mangio sempre troppo.",
+      "es": "En su casa siempre como demasiado."
+    },
+    {
+      "id": "lf_a2_casa_nonna_06",
+      "it": "Infatti torno a casa con due chili in più!",
+      "es": "De hecho, ¡vuelvo a casa con dos kilos de más!"
+    },
+    {
+      "id": "lf_a2_casa_nonna_07",
+      "it": "Durante l'anno penso spesso a lei.",
+      "es": "Durante el año pienso muchas veces en ella."
+    },
+    {
+      "id": "lf_a2_casa_nonna_08",
+      "it": "Quest'anno voglio andare da lei anche a Natale.",
+      "es": "Este año quiero ir a su casa también en Navidad."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuánto tiempo se queda en casa de su abuela?",
+      "options": [
+        "Un mes",
+        "Una semana",
+        "Un fin de semana"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿Dónde vive la abuela?",
+      "options": [
+        "En una ciudad grande",
+        "En un pueblo cerca del mar",
+        "En la montaña"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué hacen por la tarde?",
+      "options": [
+        "Van a la playa",
+        "Se quedan en casa",
+        "Van al mercado"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Por qué vuelve con dos kilos de más?",
+      "options": [
+        "Porque come demasiado",
+        "Porque no camina",
+        "Porque está enfermo"
+      ],
+      "answer": 0,
+      "evidence": 5
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

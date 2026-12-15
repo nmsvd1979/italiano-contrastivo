@@ -1,0 +1,99 @@
+{
+  "id": "lf_a2_esame",
+  "title": "Il giorno dell'esame",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA con palabras ya vistas en las unidades de A1 y A2 (cobertura de vocabulario ≥ 95 %), que muestra verbos y conectores frecuentes (dovuto, pensato, basta, stare, infatti); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a2_esame_00",
+      "it": "Ieri ho avuto l'esame di italiano.",
+      "es": "Ayer tuve el examen de italiano."
+    },
+    {
+      "id": "lf_a2_esame_01",
+      "it": "La sera prima ho dovuto studiare fino a mezzanotte.",
+      "es": "La noche anterior tuve que estudiar hasta medianoche."
+    },
+    {
+      "id": "lf_a2_esame_02",
+      "it": "Ho pensato: «Basta, adesso vado a dormire!»",
+      "es": "Pensé: «¡Basta, ahora me voy a dormir!»"
+    },
+    {
+      "id": "lf_a2_esame_03",
+      "it": "La mattina ero molto stanco, ma sono arrivato presto.",
+      "es": "Por la mañana estaba muy cansado, pero llegué temprano."
+    },
+    {
+      "id": "lf_a2_esame_04",
+      "it": "L'esame non era difficile: infatti ho risposto a tutte le domande.",
+      "es": "El examen no era difícil: de hecho, respondí todas las preguntas."
+    },
+    {
+      "id": "lf_a2_esame_05",
+      "it": "Dopo l'esame sono andato al bar con i miei compagni.",
+      "es": "Después del examen fui al bar con mis compañeros."
+    },
+    {
+      "id": "lf_a2_esame_06",
+      "it": "Abbiamo bevuto un caffè e abbiamo parlato delle domande.",
+      "es": "Tomamos un café y hablamos de las preguntas."
+    },
+    {
+      "id": "lf_a2_esame_07",
+      "it": "Adesso devo solo aspettare il risultato.",
+      "es": "Ahora solo tengo que esperar el resultado."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Hasta qué hora estudió la noche anterior?",
+      "options": [
+        "Hasta las diez",
+        "Hasta medianoche",
+        "Hasta las dos"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cómo fue el examen?",
+      "options": [
+        "Muy difícil",
+        "No era difícil",
+        "No lo terminó"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Adónde fue después del examen?",
+      "options": [
+        "A su casa",
+        "Al bar con sus compañeros",
+        "A la biblioteca"
+      ],
+      "answer": 1,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Qué tiene que hacer ahora?",
+      "options": [
+        "Estudiar más",
+        "Esperar el resultado",
+        "Repetir el examen"
+      ],
+      "answer": 1,
+      "evidence": 7
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

@@ -445,8 +445,8 @@ ITEMS += ESCUCHAS
 LECTURA_FACIL = "Texto breve escrito por la IA solo con palabras ya vistas en las unidades de A1 (cobertura de vocabulario ≥ 95 %); sin revisión de un hablante nativo."
 
 
-def lectura(id, title, lines, questions, adaptation, **extra):
-    return {"id": id, "title": title, "level": "A1", "kind": "lectura", "authored": True, "source": SRC, "adaptation": adaptation,
+def lectura(id, title, lines, questions, adaptation, level="A1", **extra):
+    return {"id": id, "title": title, "level": level, "kind": "lectura", "authored": True, "source": SRC, "adaptation": adaptation,
             "sentences": [{"id": f"{id}_{i:02d}", "it": it, "es": es} for i, (it, es) in enumerate(lines)],
             "questions": [{"prompt_es": p, "options": o, "answer": a, "evidence": e} for p, o, a, e in questions], "translation": TR, **extra}
 
@@ -543,6 +543,60 @@ LECTURAS_FACILES = [
     ], LECTURA_FACIL),
 ]
 ITEMS += LECTURAS_FACILES
+
+# A2: tres lecturas que además muestran verbos y conectores muy frecuentes que ninguna unidad practica (dovuto, pensato, basta, stare, infatti):
+# no encajan en el patrón de ninguna unidad A2, así que entran como lectura con glosa (≤ 5 % de palabras nuevas).
+LECTURA_FACIL_A2 = "Texto breve escrito por la IA con palabras ya vistas en las unidades de A1 y A2 (cobertura de vocabulario ≥ 95 %), que muestra verbos y conectores frecuentes (dovuto, pensato, basta, stare, infatti); sin revisión de un hablante nativo."
+LECTURAS_FACILES_A2 = [
+    lectura('lf_a2_esame', "Il giorno dell'esame", [
+        ("Ieri ho avuto l'esame di italiano.", 'Ayer tuve el examen de italiano.'),
+        ('La sera prima ho dovuto studiare fino a mezzanotte.', 'La noche anterior tuve que estudiar hasta medianoche.'),
+        ('Ho pensato: «Basta, adesso vado a dormire!»', 'Pensé: «¡Basta, ahora me voy a dormir!»'),
+        ('La mattina ero molto stanco, ma sono arrivato presto.', 'Por la mañana estaba muy cansado, pero llegué temprano.'),
+        ("L'esame non era difficile: infatti ho risposto a tutte le domande.", 'El examen no era difícil: de hecho, respondí todas las preguntas.'),
+        ("Dopo l'esame sono andato al bar con i miei compagni.", 'Después del examen fui al bar con mis compañeros.'),
+        ('Abbiamo bevuto un caffè e abbiamo parlato delle domande.', 'Tomamos un café y hablamos de las preguntas.'),
+        ('Adesso devo solo aspettare il risultato.', 'Ahora solo tengo que esperar el resultado.'),
+    ], [
+        ('¿Hasta qué hora estudió la noche anterior?', ['Hasta las diez', 'Hasta medianoche', 'Hasta las dos'], 1, 1),
+        ('¿Cómo fue el examen?', ['Muy difícil', 'No era difícil', 'No lo terminó'], 1, 4),
+        ('¿Adónde fue después del examen?', ['A su casa', 'Al bar con sus compañeros', 'A la biblioteca'], 1, 5),
+        ('¿Qué tiene que hacer ahora?', ['Estudiar más', 'Esperar el resultado', 'Repetir el examen'], 1, 7),
+    ], LECTURA_FACIL_A2, level="A2"),
+    lectura('lf_a2_casa_nonna', 'Una settimana dalla nonna', [
+        ('Ogni estate vado a stare da mia nonna per una settimana.', 'Cada verano voy a quedarme una semana en casa de mi abuela.'),
+        ('Mia nonna abita in un paese piccolo vicino al mare.', 'Mi abuela vive en un pueblo pequeño cerca del mar.'),
+        ('Ogni mattina andiamo al mercato a comprare la frutta.', 'Cada mañana vamos al mercado a comprar la fruta.'),
+        ('Il pomeriggio fa caldo e stiamo a casa.', 'Por la tarde hace calor y nos quedamos en casa.'),
+        ('La sera mia nonna cucina e io la aiuto.', 'Por la noche mi abuela cocina y yo la ayudo.'),
+        ('Da lei mangio sempre troppo.', 'En su casa siempre como demasiado.'),
+        ('Infatti torno a casa con due chili in più!', 'De hecho, ¡vuelvo a casa con dos kilos de más!'),
+        ("Durante l'anno penso spesso a lei.", 'Durante el año pienso muchas veces en ella.'),
+        ("Quest'anno voglio andare da lei anche a Natale.", 'Este año quiero ir a su casa también en Navidad.'),
+    ], [
+        ('¿Cuánto tiempo se queda en casa de su abuela?', ['Un mes', 'Una semana', 'Un fin de semana'], 1, 0),
+        ('¿Dónde vive la abuela?', ['En una ciudad grande', 'En un pueblo cerca del mar', 'En la montaña'], 1, 1),
+        ('¿Qué hacen por la tarde?', ['Van a la playa', 'Se quedan en casa', 'Van al mercado'], 1, 3),
+        ('¿Por qué vuelve con dos kilos de más?', ['Porque come demasiado', 'Porque no camina', 'Porque está enfermo'], 0, 5),
+    ], LECTURA_FACIL_A2, level="A2"),
+    lectura('lf_a2_treno', 'Il treno in ritardo', [
+        ('Sabato dovevo prendere il treno delle nove per Roma.', 'El sábado tenía que tomar el tren de las nueve a Roma.'),
+        ("Il treno era in ritardo di un'ora.", 'El tren tenía una hora de retraso.'),
+        ('Ho dovuto aspettare in stazione con molte altre persone.', 'Tuve que esperar en la estación con muchas otras personas.'),
+        ('Per fortuna avevo un libro e ho letto.', 'Por suerte tenía un libro y leí.'),
+        ('Basta un buon libro e il tempo passa.', 'Basta un buen libro y el tiempo pasa.'),
+        ('Ho anche telefonato a mia sorella per dirle che arrivavo tardi.', 'También llamé a mi hermana para decirle que llegaba tarde.'),
+        ('Alla fine sono arrivato a Roma alle dodici.', 'Al final llegué a Roma a las doce.'),
+        ('Mia sorella è molto paziente: infatti non era arrabbiata.', 'Mi hermana es muy paciente: de hecho, no estaba enojada.'),
+        ('Abbiamo pranzato insieme e siamo stati bene.', 'Almorzamos juntos y lo pasamos bien.'),
+    ], [
+        ('¿Cuánto retraso tenía el tren?', ['Media hora', 'Una hora', 'Dos horas'], 1, 1),
+        ('¿Qué hizo mientras esperaba?', ['Durmió', 'Leyó un libro', 'Comió'], 1, 3),
+        ('¿A quién llamó?', ['A su madre', 'A su hermana', 'A un amigo'], 1, 5),
+        ('¿A qué hora llegó a Roma?', ['A las nueve', 'A las diez', 'A las doce'], 2, 6),
+    ], LECTURA_FACIL_A2, level="A2"),
+]
+ITEMS += LECTURAS_FACILES_A2
 
 if __name__ == "__main__":
     for r in ITEMS:

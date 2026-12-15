@@ -1,0 +1,104 @@
+{
+  "id": "lf_a2_treno",
+  "title": "Il treno in ritardo",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Texto breve escrito por la IA con palabras ya vistas en las unidades de A1 y A2 (cobertura de vocabulario ≥ 95 %), que muestra verbos y conectores frecuentes (dovuto, pensato, basta, stare, infatti); sin revisión de un hablante nativo.",
+  "sentences": [
+    {
+      "id": "lf_a2_treno_00",
+      "it": "Sabato dovevo prendere il treno delle nove per Roma.",
+      "es": "El sábado tenía que tomar el tren de las nueve a Roma."
+    },
+    {
+      "id": "lf_a2_treno_01",
+      "it": "Il treno era in ritardo di un'ora.",
+      "es": "El tren tenía una hora de retraso."
+    },
+    {
+      "id": "lf_a2_treno_02",
+      "it": "Ho dovuto aspettare in stazione con molte altre persone.",
+      "es": "Tuve que esperar en la estación con muchas otras personas."
+    },
+    {
+      "id": "lf_a2_treno_03",
+      "it": "Per fortuna avevo un libro e ho letto.",
+      "es": "Por suerte tenía un libro y leí."
+    },
+    {
+      "id": "lf_a2_treno_04",
+      "it": "Basta un buon libro e il tempo passa.",
+      "es": "Basta un buen libro y el tiempo pasa."
+    },
+    {
+      "id": "lf_a2_treno_05",
+      "it": "Ho anche telefonato a mia sorella per dirle che arrivavo tardi.",
+      "es": "También llamé a mi hermana para decirle que llegaba tarde."
+    },
+    {
+      "id": "lf_a2_treno_06",
+      "it": "Alla fine sono arrivato a Roma alle dodici.",
+      "es": "Al final llegué a Roma a las doce."
+    },
+    {
+      "id": "lf_a2_treno_07",
+      "it": "Mia sorella è molto paziente: infatti non era arrabbiata.",
+      "es": "Mi hermana es muy paciente: de hecho, no estaba enojada."
+    },
+    {
+      "id": "lf_a2_treno_08",
+      "it": "Abbiamo pranzato insieme e siamo stati bene.",
+      "es": "Almorzamos juntos y lo pasamos bien."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuánto retraso tenía el tren?",
+      "options": [
+        "Media hora",
+        "Una hora",
+        "Dos horas"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué hizo mientras esperaba?",
+      "options": [
+        "Durmió",
+        "Leyó un libro",
+        "Comió"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿A quién llamó?",
+      "options": [
+        "A su madre",
+        "A su hermana",
+        "A un amigo"
+      ],
+      "answer": 1,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿A qué hora llegó a Roma?",
+      "options": [
+        "A las nueve",
+        "A las diez",
+        "A las doce"
+      ],
+      "answer": 2,
+      "evidence": 6
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}
