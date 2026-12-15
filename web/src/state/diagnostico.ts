@@ -43,11 +43,20 @@ export function moduleUnits(module: CourseModule, pack: ContentPack): Unit[] {
  * pide la frase escrita desde el español. Sin repetir frases. Si el módulo tiene menos de `DIAG_PER_MODULE`, da las que haya.
  */
 export function diagnosticItems(module: CourseModule, pack: ContentPack, perModule: number = DIAG_PER_MODULE): Item[] {
+  return pickItems(moduleUnits(module, pack).map((u) => reserveAllItems(u, pack)), pack, perModule);
+}
+
+/** Revisión de una unidad «a medias»: `DIAG_PER_UNIT` preguntas (una de elegir o completar, y una de escribir desde el español). */
+export function unitDiagnosticItems(unit: Unit, pack: ContentPack, n: number = DIAG_PER_UNIT): Item[] {
+  return pickItems([reserveAllItems(unit, pack)], pack, n);
+}
+
+function pickItems(poolsIn: Item[][], pack: ContentPack, perModule: number): Item[] {
   const sentences = new Map<string, PackSentence>(pack.sentences.map((s) => [s.id, s]));
-  const pools = moduleUnits(module, pack).map((u) => reserveAllItems(u, pack).filter((i) => i.type !== "translate_es_it"));
+  const pools = poolsIn.map((p) => p.filter((i) => i.type !== "translate_es_it"));
   const seen = new Set<string>();
   const out: Item[] = [];
-  for (let round = 0; out.length < perModule && pools.some((p) => p.length); round++) {
+  while (out.length < perModule && pools.some((p) => p.length)) {
     for (const pool of pools) {
       if (out.length >= perModule) break;
       const next = pool.shift();
