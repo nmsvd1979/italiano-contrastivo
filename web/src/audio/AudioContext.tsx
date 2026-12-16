@@ -1,6 +1,6 @@
 import { createContext, type ReactNode, useContext, useMemo } from "react";
 import type { ContentPack } from "../content/load";
-import { say, type SpeakResult } from "../ui/speech";
+import { comunitariaFile, say, type SpeakResult } from "../ui/speech";
 import { type AudioIndex, audioIdFor } from "./clips";
 
 type Pack = Pick<ContentPack, "sentences" | "lexemes" | "readings"> & Partial<Pick<ContentPack, "course" | "speaking">>;
@@ -27,12 +27,13 @@ export function useClipPlayer(): (text: string, clipId: string) => Promise<Speak
 }
 
 /** Cómo sonará un texto: con clip (voz sintética) o con la voz del sistema, y la función que lo reproduce. */
-export function useSay(text: string): { source: "native" | "clip" | "system"; play: (rate?: number) => Promise<SpeakResult> } {
+export function useSay(text: string): { source: "native" | "comunitaria" | "clip" | "system"; play: (rate?: number) => Promise<SpeakResult> } {
   const ctx = useContext(Ctx);
   const clipId = ctx ? audioIdFor(text, ctx.pack) : undefined;
   const hasClip = !!clipId && !!ctx?.index.has(clipId);
   const nativeFile = ctx?.words.get(text);
-  return { source: nativeFile ? "native" : hasClip ? "clip" : "system", play: (rate = 1) => say(text, { nativeFile, clipId, index: ctx?.index, rate }) };
+  const source = nativeFile ? (comunitariaFile(nativeFile) ? "comunitaria" : "native") : hasClip ? "clip" : "system";
+  return { source, play: (rate = 1) => say(text, { nativeFile, clipId, index: ctx?.index, rate }) };
 }
 
 /** La frase (italiano y español) de una oración por su id, si el paquete la tiene; `undefined` sin id, sin proveedor o sin esa oración. */

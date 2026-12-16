@@ -1,6 +1,7 @@
 import type { AudioIndex } from "../audio/clips";
 
-export type SpeakResult = "native" | "clip" | "system" | "no_voice" | "superseded";
+/** «comunitaria»: voz de un voluntario de Common Voice (CC0), no verificada como nativa. Su archivo lleva el prefijo «cv_» en human/. */
+export type SpeakResult = "native" | "comunitaria" | "clip" | "system" | "no_voice" | "superseded";
 
 /** Lee un texto en italiano con la voz del sistema (iPhone: voz it-IT instalada). */
 export async function speakItalian(text: string, rate = 1): Promise<"ok" | "no_voice"> {
@@ -15,6 +16,11 @@ export async function speakItalian(text: string, rate = 1): Promise<"ok" | "no_v
   synth.cancel();
   synth.speak(u);
   return "ok";
+}
+
+/** ¿Es un archivo de voluntarios de Common Voice? (human/cv_…, ver scripts/voz_humana.py). */
+export function comunitariaFile(file: string): boolean {
+  return file.startsWith("human/cv_");
 }
 
 let current: HTMLAudioElement | null = null;
@@ -36,7 +42,7 @@ export async function say(text: string, opts: { nativeFile?: string; clipId?: st
   if (typeof window !== "undefined") window.speechSynthesis?.cancel?.();
   const { nativeFile, clipId, index, base = import.meta.env.BASE_URL ?? "/", rate = 1 } = opts;
   const attempts: [SpeakResult, string][] = [];
-  if (nativeFile) attempts.push(["native", `${base}audio/${nativeFile.includes("/") ? nativeFile : `words/${nativeFile}`}`]);   // «human/…»: frase con voz humana
+  if (nativeFile) attempts.push([comunitariaFile(nativeFile) ? "comunitaria" : "native", `${base}audio/${nativeFile.includes("/") ? nativeFile : `words/${nativeFile}`}`]);   // «human/…»: frase con voz humana
   if (clipId && index?.has(clipId)) attempts.push(["clip", `${base}audio/tts/${clipId}.mp3`]);
   for (const [kind, url] of attempts) {
     const audio = new Audio(url);

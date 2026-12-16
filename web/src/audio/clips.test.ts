@@ -29,6 +29,11 @@ describe("say", () => {
     expect(r).toBe("clip");
     expect(FakeAudio.made[0].src).toBe("/audio/tts/abc123abc123.mp3");
   });
+  it("una grabación de Common Voice (human/cv_…) se declara comunitaria, no nativa", async () => {
+    expect(await say("È lo stesso.", { nativeFile: "human/cv_common_voice_it_20281096.mp3", base: "/" })).toBe("comunitaria");
+    expect(await say("Ciao.", { nativeFile: "human/1000341.mp3", base: "/" })).toBe("native");
+    expect(FakeAudio.made[0].src).toBe("/audio/human/cv_common_voice_it_20281096.mp3");
+  });
   it("si play() falla cae a la voz del sistema, y a no_voice si no hay", async () => {
     FakeAudio.failPlay = true;
     const opts = { clipId: "abc123abc123", index: new Set(["abc123abc123"]), base: "/" };

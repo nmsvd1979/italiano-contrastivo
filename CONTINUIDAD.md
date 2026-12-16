@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-16 (64) — Voz de Common Voice en 10 frases del curso
+**Pedido del usuario:** descargar Common Voice italiano (CC0) y usarlo; reemplazar el audio de las frases que coinciden; borrar el archivo bajado.
+**Hecho:** de las 4.939 frases del curso, 11 coinciden exactamente con el corpus validado. Se usa un clip por frase. «Mi fa male la testa.» ya tenía grabación de Tatoeba (NM1), que gana. Quedan 10 clips de voluntarios en `web/public/audio/human/cv_*.mp3`, con entrada en `human.json` y atribución en `ATTRIBUZIONI-voz-humana.md`. Las coincidencias aproximadas (28) no se usaron: son otra frase. La app los declara «voz de un voluntario de Common Voice (no verificada como nativa)», no «hablante nativo». Pipeline de Piper sin cambios: sigue de respaldo.
+**Comprobado:** pytest sin `realdata` 1.577 pasan (1 omitida); web 106 archivos, 1.867 pruebas; typecheck; build (precache 13,37 MB).
+**No comprobado:** cómo suenan los clips en el iPhone; ningún nativo los escuchó.
+**Pendiente del usuario:** revocar el token de Cloudflare que apareció en el chat; decidir si se borra el paquete de 10,6 GB de Descargas (se borra solo con su permiso).
+
 ## 2026-12-16 (63) — u47 en m09 y 7 frases de Tatoeba botadas (A1 reabierto a propósito)
 **Decisiones del usuario:** sumar u47; si el italiano de una frase dudosa está bien se deja, si no se arregla o se bota; Common Voice se usará igual (uso no comercial).
 **Hecho:** u47 (tiendas) entró en el módulo m09 de A1 (no en A2: corrige e909623), con 17 frases propias de la IA (`authored`, `needs_review`, revisadas por un agente independiente, sin nativo); f08 la declara. Rechazadas 7 frases de Tatoeba (dudas 30–32 y 34): ti vuole ×2, vogliamo/vogliono Tom, «non mangia o beve», «la potenza», vestido plisado; las demás se dejan (dudas 33, 35, 36). «tabaccheria» pasa a «la tabaquería». A1 pasa a 71 unidades; cambian solo u02, u17, u68, u71 y u47; nueva huella en `test_a1_congelado.py`. Commit f045daa.
