@@ -5,6 +5,7 @@ import { moduleViews } from "../state/modules";
 import { KIND_LABEL, kindsIn, LANG_LABEL, LEVEL_FILTERS, type LevelFilter, pick } from "../state/library";
 import { addDaySeconds, STRAND_LABEL } from "../state/strands";
 import type { Store } from "../state/store";
+import { finishExterna } from "../state/progress";
 
 const MINUTES = [5, 10, 20, 30];
 
@@ -26,6 +27,7 @@ export function LibraryScreen({ pack, store }: { pack: ContentPack; store: Store
 
   const log = async (r: Resource, minutes: number) => {
     await addDaySeconds(store, r.strand, minutes * 60);
+    await finishExterna(store, new Date());
     setLogged((l) => ({ ...l, [r.id]: (l[r.id] ?? 0) + minutes }));
   };
   const items = pick(library, level, kind);

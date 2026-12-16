@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
-import { BLOCK_OF_STEP, planSession, REFUERZO_KEY } from "./dayplan";
+import { BLOCK_OF_STEP, EXTERNA_KEY, planSession, REFUERZO_KEY } from "./dayplan";
 import type { WeakSpot } from "./weak";
 import { emptyProgress, markStep, STEPS, stepsFor } from "./course";
 import { planToday } from "./session";
@@ -65,17 +65,23 @@ describe("sesión de hoy", () => {
   it("con todos los módulos hechos Hoy ofrece el hito y, aprobado, solo el repaso", () => {
     const all = pack.course.units.map((u: { id: string }) => STEPS.reduce((p, s) => markStep({ ...p, completed: true }, s, NOW), emptyProgress(u.id)));
     const mods = pack.course.modules!.map((m) => ({ ...emptyProgress(`mod:${m.id}`), completed: true }));   // y todos los módulos cerrados
-    const b = sessionFor([...all, ...mods]);   // sin hito aprobado, el siguiente tramo del camino es el examen de hito
+    const route = (b: { href: string }[]) => b.filter((x) => x.href !== "#/biblioteca");   // la fila «Italiano real» va siempre al final
+    const b = route(sessionFor([...all, ...mods]));   // sin hito aprobado, el siguiente tramo del camino es el examen de hito
     expect(b.map((x) => x.href)).toEqual(["#/repaso", "#/hito/A1"]);
     const h1 = { ...emptyProgress("hito:A1"), completed: true };
-    expect(sessionFor([...all, ...mods, h1]).map((x) => x.href)).toEqual(["#/repaso", "#/hito/A2"]);   // con el hito A1 aprobado y A2 abierto, el siguiente tramo es el hito A2
-    const passed = sessionFor([...all, ...mods, h1, { ...emptyProgress("hito:A2"), completed: true }]);   // con los dos hitos aprobados solo queda el repaso: no se ofrece ninguna unidad de otro nivel
+    expect(route(sessionFor([...all, ...mods, h1])).map((x) => x.href)).toEqual(["#/repaso", "#/hito/A2"]);   // con el hito A1 aprobado y A2 abierto, el siguiente tramo es el hito A2
+    const passed = route(sessionFor([...all, ...mods, h1, { ...emptyProgress("hito:A2"), completed: true }])) as ReturnType<typeof sessionFor>;   // con los dos hitos aprobados solo queda el repaso: no se ofrece ninguna unidad de otro nivel
     expect(passed.map((x) => x.key)).toEqual(["repaso"]);
   });
   it("al empezar (sin Entrada hecha) la sesión propone la Entrada del primer módulo", () => {
     const b = sessionFor([]);
-    expect(b.map((x) => x.key)).toEqual(["repaso", "lectura"]);
+    expect(b.map((x) => x.key)).toEqual(["repaso", "lectura", "lectura"]);
     expect(b[1]).toMatchObject({ href: `#/modulo/${M1}/entrada`, done: false });
     expect(b[1].subtitle).toContain("Entrada");
+  });
+  it("termina con 10 minutos de italiano real de la Biblioteca, que se marcan al registrar tiempo", () => {
+    const b = sessionFor([]);
+    expect(b.at(-1)).toMatchObject({ label: "Italiano real", href: "#/biblioteca", strand: "entrada", done: false, seconds: 600 });
+    expect(sessionFor([], { ...day, stepsDone: [EXTERNA_KEY] }).at(-1)).toMatchObject({ done: true });
   });
 });

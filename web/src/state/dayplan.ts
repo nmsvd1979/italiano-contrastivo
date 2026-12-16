@@ -27,6 +27,11 @@ export const STRAND_OF_MODULE_STEP: Record<ModuleStepId, Strand> = { entrada: "e
 
 export type SessionBlock = { key: BlockKey; strand: Strand; label: string; title: string; subtitle: string; seconds: number; href: string; done: boolean; step?: StepId };
 
+/** Marca en `DayProgress.stepsDone` del tiempo registrado hoy con italiano real de la Biblioteca. */
+export const EXTERNA_KEY = "externa";
+/** Minutos sugeridos de italiano real fuera de la app: la exposición a italiano auténtico es lo que más falta (to be, 2026-12-15). */
+export const EXTERNA_MINUTES = 10;
+
 /** Marca en `DayProgress.stepsDone` de la tanda de «Lo que más te cuesta» (el Refuerzo del plan de hoy). */
 export const REFUERZO_KEY = "refuerzo";
 /** Qué se hace en cada paso de la unidad, en pocas palabras (la fila de Hoy). */
@@ -40,7 +45,7 @@ export const STEP_HINT: Record<StepId, string> = {
  * (o el paso propio del módulo). Los pasos ya hechos hoy se muestran como hechos. El orden respeta el ciclo de la unidad
  * (descubrir → practicar → escuchar → probar). El tiempo no recorta nada: los minutos son solo una referencia.
  */
-export function planSession(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; /** Toca la prueba diferida (hay unidades con 14 días o más y no se hizo una en 14 días). */ deferredDue?: boolean }): SessionBlock[] {
+function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; /** Toca la prueba diferida (hay unidades con 14 días o más y no se hizo una en 14 días). */ deferredDue?: boolean }): SessionBlock[] {
   const { plan, day, pack, samples = {}, weak = [], deferredDue = false } = input;
   const pending = plan.review.due + plan.review.newAvailable;
   const work = pending + plan.review.filler;
@@ -82,5 +87,18 @@ export function planSession(input: { plan: TodayPlan; day: DayProgress; pack: Co
     if (plan.unit.view.progress.done[step]) continue;
     blocks.push({ key: BLOCK_OF_STEP[step], strand: STRAND_OF_STEP[step], label: STEP_LABEL[step], step, title: BLOCKS[BLOCK_OF_STEP[step]].title, subtitle: STEP_HINT[step], seconds: stepSeconds(unit, step, pack, samples), href: `#/unidad/${unit.id}/${step}`, done: false });
   }
+  return blocks;
+}
+
+/**
+ * El plan de hoy (ver `planCore`) más, al final, 10 minutos de italiano real de la Biblioteca (oír o leer). Va último y no cambia
+ * «Continuar»: es exposición fuera de la app, y se da por hecho al registrar el tiempo en la Biblioteca.
+ */
+export function planSession(input: Parameters<typeof planCore>[0]): SessionBlock[] {
+  const blocks = planCore(input);
+  blocks.push({
+    key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: "#/biblioteca",
+    done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY), subtitle: `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
+  });
   return blocks;
 }
