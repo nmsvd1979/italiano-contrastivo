@@ -110,7 +110,8 @@ def test_generate_con_exceso_de_peso_lanza_y_no_escribe_indice(tmp_path):
 def test_cli_tts_sin_modelo_falla_claro_y_sin_indice(tmp_path, capsys):
     from pipeline import cli
 
-    rc = cli.main(["tts", "--tts-model", str(tmp_path / "no_existe.onnx"), "--audio-dir", str(tmp_path / "audio")])
+    (tmp_path / "paola.onnx").write_bytes(b"x")   # la segunda voz existe aquí (en CI no hay Descargas)
+    rc = cli.main(["tts", "--tts-model", str(tmp_path / "no_existe.onnx"), "--tts-model2", str(tmp_path / "paola.onnx"), "--audio-dir", str(tmp_path / "audio")])
     assert rc != 0
     assert "no_existe.onnx" in capsys.readouterr().err
     assert not (tmp_path / "audio" / "index.json").exists()
