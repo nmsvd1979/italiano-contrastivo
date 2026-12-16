@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-16 (63) — u47 en m09 y 7 frases de Tatoeba botadas (A1 reabierto a propósito)
+**Decisiones del usuario:** sumar u47; si el italiano de una frase dudosa está bien se deja, si no se arregla o se bota; Common Voice se usará igual (uso no comercial).
+**Hecho:** u47 (tiendas) entró en el módulo m09 de A1 (no en A2: corrige e909623), con 17 frases propias de la IA (`authored`, `needs_review`, revisadas por un agente independiente, sin nativo); f08 la declara. Rechazadas 7 frases de Tatoeba (dudas 30–32 y 34): ti vuole ×2, vogliamo/vogliono Tom, «non mangia o beve», «la potenza», vestido plisado; las demás se dejan (dudas 33, 35, 36). «tabaccheria» pasa a «la tabaquería». A1 pasa a 71 unidades; cambian solo u02, u17, u68, u71 y u47; nueva huella en `test_a1_congelado.py`. Commit f045daa.
+**Comprobado:** pytest sin `realdata` 1.576, web 1.866, typecheck y build.
+**No comprobado:** iPhone; audio nuevo (8 clips); italiano de las frases propias sin nativo.
+**Pendiente:** Common Voice (hay que pedir permiso de descarga con archivo, fuente y tamaño; cuenta o términos de Mozilla Data Collective los acepta el usuario); el usuario debe revocar el token de Cloudflare que apareció en el chat.
+
 ## 2026-12-16 (62) — Fase 1 y fábrica de calidad del «to be» (plan `planes/2026-12-15-to-be.md`)
 **Pedido del usuario:** seguir sola de noche hasta dejar lo más posible listo. Decisiones: Cloudflare gratis (D1), sin créditos de API (D2), sin nativo (D3).
 **Hecho:** (1) Worker de Cloudflare con Workers AI gratis y botones «Preguntar a la IA si mi versión vale» y «Corregir con IA» (a654ea8; sin publicar). (2) Repaso: la mitad del relleno de elegir se pide escribiendo (056a2e9). (3) Hoy termina con «Italiano real», 10 min de la Biblioteca (be8dd6e). (4) «Entrena el oído»: 26 pares simple/doble que la voz distingue, medido (cc643ac). (5) «Entrena el acento»: 20 heterotónicas verificadas con Wiktionary y espeak (3930a0d). Ambas en Práctica extra, fuera de la ruta. (6) Fábrica de calidad con dos pasadas de Claude: 4.061 traducciones alternativas aceptadas al escribir (`alt_ia`, separadas de Tatoeba y declaradas en Acerca de; 6e29818), 49 españoles corregidos donde no coincidían con el italiano (c8ebc35), 11 italianos dudosos de Tatoeba a `docs/dudas-italiano.md` 30–36 (4a47c7c). (7) Salida escrita de a2m01 = e-mail a un amigo (PLIDA f15; fb8f3f4). (8) Arreglado el `KeyError: 'v'` de `pipeline alternatives` (8f74c08).
