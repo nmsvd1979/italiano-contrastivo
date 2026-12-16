@@ -3955,22 +3955,16 @@
    "scope": "O",
    "origen": "oficial",
    "status": "covered",
-   "module": "a2m10",
+   "module": "a2m01",
    "refs": {
     "readings": [
      "doc_a2m07_invito"
     ],
     "modules": [
-     "a2m01",
-     "a2m02"
+     "a2m01"
     ]
    },
-   "planned": {
-    "tasks": [
-     "ht_lavoro2"
-    ]
-   },
-   "how_es": "Se produce en los juegos de rol y tareas planificados del módulo."
+   "how_es": "Salida escrita de a2m01 (obligatoria): un e-mail a un amigo con saludo, novedades en pasado y despedida; modelo de lectura en doc_a2m07_invito."
   },
   {
    "id": "f16",
