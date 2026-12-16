@@ -29,6 +29,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section aria-label="Entrena el oído">
         <div className="top"><h2>Entrena el oído</h2><Tag strand="foco" /></div>
         <p><a className="button block" href="#/oido">Consonantes simples y dobles: nono o nonno</a></p>
+        <p><a className="button block" href="#/acento">El acento que cambia: terapìa, no terápia</a></p>
       </section>
       <section aria-label="Leer más">
         <div className="top"><h2>Leer más</h2><Tag strand="entrada" /></div>

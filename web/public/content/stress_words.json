@@ -1,0 +1,303 @@
+[
+ {
+  "it": "terapia",
+  "es": "terapia",
+  "right": [
+   "tera",
+   "pi",
+   "a"
+  ],
+  "wrong": [
+   "te",
+   "ra",
+   "pia"
+  ],
+  "audio": "93a06f8a561d"
+ },
+ {
+  "it": "magia",
+  "es": "magia",
+  "right": [
+   "ma",
+   "gi",
+   "a"
+  ],
+  "wrong": [
+   "",
+   "ma",
+   "gia"
+  ],
+  "audio": "faaa0517939a"
+ },
+ {
+  "it": "nostalgia",
+  "es": "nostalgia",
+  "right": [
+   "nostal",
+   "gi",
+   "a"
+  ],
+  "wrong": [
+   "nos",
+   "tal",
+   "gia"
+  ],
+  "audio": "a67edc88d904"
+ },
+ {
+  "it": "allergia",
+  "es": "alergia",
+  "right": [
+   "aller",
+   "gi",
+   "a"
+  ],
+  "wrong": [
+   "al",
+   "ler",
+   "gia"
+  ],
+  "audio": "0b6860be825f"
+ },
+ {
+  "it": "strategia",
+  "es": "estrategia",
+  "right": [
+   "strate",
+   "gi",
+   "a"
+  ],
+  "wrong": [
+   "stra",
+   "te",
+   "gia"
+  ],
+  "audio": "45e774217f4d"
+ },
+ {
+  "it": "epidemia",
+  "es": "epidemia",
+  "right": [
+   "epide",
+   "mi",
+   "a"
+  ],
+  "wrong": [
+   "epi",
+   "de",
+   "mia"
+  ],
+  "audio": "2411ce517022"
+ },
+ {
+  "it": "anemia",
+  "es": "anemia",
+  "right": [
+   "ane",
+   "mi",
+   "a"
+  ],
+  "wrong": [
+   "a",
+   "ne",
+   "mia"
+  ],
+  "audio": "0c4ade756120"
+ },
+ {
+  "it": "democrazia",
+  "es": "democracia",
+  "right": [
+   "democra",
+   "zi",
+   "a"
+  ],
+  "wrong": [
+   "demo",
+   "cra",
+   "zia"
+  ],
+  "audio": "5f15f32f6727"
+ },
+ {
+  "it": "burocrazia",
+  "es": "burocracia",
+  "right": [
+   "burocra",
+   "zi",
+   "a"
+  ],
+  "wrong": [
+   "buro",
+   "cra",
+   "zia"
+  ],
+  "audio": "45c7819abed4"
+ },
+ {
+  "it": "diplomazia",
+  "es": "diplomacia",
+  "right": [
+   "diploma",
+   "zi",
+   "a"
+  ],
+  "wrong": [
+   "diplo",
+   "ma",
+   "zia"
+  ],
+  "audio": "2198d41f51f8"
+ },
+ {
+  "it": "fobia",
+  "es": "fobia",
+  "right": [
+   "fo",
+   "bi",
+   "a"
+  ],
+  "wrong": [
+   "",
+   "fo",
+   "bia"
+  ],
+  "audio": "e6bc3e409fd3"
+ },
+ {
+  "it": "enciclopedia",
+  "es": "enciclopedia",
+  "right": [
+   "enciclope",
+   "di",
+   "a"
+  ],
+  "wrong": [
+   "enciclo",
+   "pe",
+   "dia"
+  ],
+  "audio": "580076264a8b"
+ },
+ {
+  "it": "anestesia",
+  "es": "anestesia",
+  "right": [
+   "aneste",
+   "si",
+   "a"
+  ],
+  "wrong": [
+   "anes",
+   "te",
+   "sia"
+  ],
+  "audio": "685d58e5e00d"
+ },
+ {
+  "it": "leucemia",
+  "es": "leucemia",
+  "right": [
+   "leuce",
+   "mi",
+   "a"
+  ],
+  "wrong": [
+   "leu",
+   "ce",
+   "mia"
+  ],
+  "audio": "059321bd5e5d"
+ },
+ {
+  "it": "rubrica",
+  "es": "rúbrica",
+  "right": [
+   "ru",
+   "bri",
+   "ca"
+  ],
+  "wrong": [
+   "",
+   "ru",
+   "brica"
+  ],
+  "note_es": "agenda de contactos o sección de un periódico; no es «rúbrica» (firma)",
+  "audio": "9c393c86977c"
+ },
+ {
+  "it": "elettrodo",
+  "es": "electrodo",
+  "right": [
+   "e",
+   "let",
+   "trodo"
+  ],
+  "wrong": [
+   "elet",
+   "tro",
+   "do"
+  ],
+  "audio": "24c5f3004389"
+ },
+ {
+  "it": "regime",
+  "es": "régimen",
+  "right": [
+   "re",
+   "gi",
+   "me"
+  ],
+  "wrong": [
+   "",
+   "re",
+   "gime"
+  ],
+  "audio": "814189e5efb7"
+ },
+ {
+  "it": "alcol",
+  "es": "alcohol",
+  "right": [
+   "",
+   "al",
+   "col"
+  ],
+  "wrong": [
+   "al",
+   "col",
+   ""
+  ],
+  "audio": "505cf9f493e5"
+ },
+ {
+  "it": "Bulgaria",
+  "es": "Bulgaria",
+  "right": [
+   "Bulga",
+   "ri",
+   "a"
+  ],
+  "wrong": [
+   "Bul",
+   "ga",
+   "ria"
+  ],
+  "audio": "5c77726358c5"
+ },
+ {
+  "it": "Albania",
+  "es": "Albania",
+  "right": [
+   "Alba",
+   "ni",
+   "a"
+  ],
+  "wrong": [
+   "Al",
+   "ba",
+   "nia"
+  ],
+  "audio": "79b9d273ac6d"
+ }
+]

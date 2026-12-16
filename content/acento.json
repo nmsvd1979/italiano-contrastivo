@@ -1,0 +1,286 @@
+{
+ "_nota": "Palabras que en italiano llevan el acento en otra sílaba que en español (heterotónicas). Acento comprobado con tres fuentes que coinciden: Wiktionary (sección italiana, 2026-12-15), el diccionario de espeak-ng que usa la voz Piper, y el conocimiento de la IA. Se descartaron las que tienen dos acentos aceptados (Etiopia, zaffiro) o el mismo que en español (ironia, armonia, utopia, oceano, telefono). Glosas escritas por IA (Claude), sin revisión de un nativo.",
+ "words": [
+  {
+   "it": "terapia",
+   "es": "terapia",
+   "right": [
+    "tera",
+    "pi",
+    "a"
+   ],
+   "wrong": [
+    "te",
+    "ra",
+    "pia"
+   ]
+  },
+  {
+   "it": "magia",
+   "es": "magia",
+   "right": [
+    "ma",
+    "gi",
+    "a"
+   ],
+   "wrong": [
+    "",
+    "ma",
+    "gia"
+   ]
+  },
+  {
+   "it": "nostalgia",
+   "es": "nostalgia",
+   "right": [
+    "nostal",
+    "gi",
+    "a"
+   ],
+   "wrong": [
+    "nos",
+    "tal",
+    "gia"
+   ]
+  },
+  {
+   "it": "allergia",
+   "es": "alergia",
+   "right": [
+    "aller",
+    "gi",
+    "a"
+   ],
+   "wrong": [
+    "al",
+    "ler",
+    "gia"
+   ]
+  },
+  {
+   "it": "strategia",
+   "es": "estrategia",
+   "right": [
+    "strate",
+    "gi",
+    "a"
+   ],
+   "wrong": [
+    "stra",
+    "te",
+    "gia"
+   ]
+  },
+  {
+   "it": "epidemia",
+   "es": "epidemia",
+   "right": [
+    "epide",
+    "mi",
+    "a"
+   ],
+   "wrong": [
+    "epi",
+    "de",
+    "mia"
+   ]
+  },
+  {
+   "it": "anemia",
+   "es": "anemia",
+   "right": [
+    "ane",
+    "mi",
+    "a"
+   ],
+   "wrong": [
+    "a",
+    "ne",
+    "mia"
+   ]
+  },
+  {
+   "it": "democrazia",
+   "es": "democracia",
+   "right": [
+    "democra",
+    "zi",
+    "a"
+   ],
+   "wrong": [
+    "demo",
+    "cra",
+    "zia"
+   ]
+  },
+  {
+   "it": "burocrazia",
+   "es": "burocracia",
+   "right": [
+    "burocra",
+    "zi",
+    "a"
+   ],
+   "wrong": [
+    "buro",
+    "cra",
+    "zia"
+   ]
+  },
+  {
+   "it": "diplomazia",
+   "es": "diplomacia",
+   "right": [
+    "diploma",
+    "zi",
+    "a"
+   ],
+   "wrong": [
+    "diplo",
+    "ma",
+    "zia"
+   ]
+  },
+  {
+   "it": "fobia",
+   "es": "fobia",
+   "right": [
+    "fo",
+    "bi",
+    "a"
+   ],
+   "wrong": [
+    "",
+    "fo",
+    "bia"
+   ]
+  },
+  {
+   "it": "enciclopedia",
+   "es": "enciclopedia",
+   "right": [
+    "enciclope",
+    "di",
+    "a"
+   ],
+   "wrong": [
+    "enciclo",
+    "pe",
+    "dia"
+   ]
+  },
+  {
+   "it": "anestesia",
+   "es": "anestesia",
+   "right": [
+    "aneste",
+    "si",
+    "a"
+   ],
+   "wrong": [
+    "anes",
+    "te",
+    "sia"
+   ]
+  },
+  {
+   "it": "leucemia",
+   "es": "leucemia",
+   "right": [
+    "leuce",
+    "mi",
+    "a"
+   ],
+   "wrong": [
+    "leu",
+    "ce",
+    "mia"
+   ]
+  },
+  {
+   "it": "rubrica",
+   "es": "rúbrica",
+   "right": [
+    "ru",
+    "bri",
+    "ca"
+   ],
+   "wrong": [
+    "",
+    "ru",
+    "brica"
+   ],
+   "note_es": "agenda de contactos o sección de un periódico; no es «rúbrica» (firma)"
+  },
+  {
+   "it": "elettrodo",
+   "es": "electrodo",
+   "right": [
+    "e",
+    "let",
+    "trodo"
+   ],
+   "wrong": [
+    "elet",
+    "tro",
+    "do"
+   ]
+  },
+  {
+   "it": "regime",
+   "es": "régimen",
+   "right": [
+    "re",
+    "gi",
+    "me"
+   ],
+   "wrong": [
+    "",
+    "re",
+    "gime"
+   ]
+  },
+  {
+   "it": "alcol",
+   "es": "alcohol",
+   "right": [
+    "",
+    "al",
+    "col"
+   ],
+   "wrong": [
+    "al",
+    "col",
+    ""
+   ]
+  },
+  {
+   "it": "Bulgaria",
+   "es": "Bulgaria",
+   "right": [
+    "Bulga",
+    "ri",
+    "a"
+   ],
+   "wrong": [
+    "Bul",
+    "ga",
+    "ria"
+   ]
+  },
+  {
+   "it": "Albania",
+   "es": "Albania",
+   "right": [
+    "Alba",
+    "ni",
+    "a"
+   ],
+   "wrong": [
+    "Al",
+    "ba",
+    "nia"
+   ]
+  }
+ ]
+}

@@ -35,6 +35,7 @@ import { WeakScreen } from "./ui/WeakScreen";
 import { DeferredScreen } from "./ui/DeferredScreen";
 import { FreeReadingScreen, LeerMasScreen } from "./ui/LeerMasScreen";
 import { OidoScreen } from "./ui/OidoScreen";
+import { AcentoScreen } from "./ui/AcentoScreen";
 import { deferredDue } from "./state/deferred";
 import { weakSpots } from "./state/weak";
 import { paceSummary } from "./state/pace";
@@ -175,6 +176,7 @@ export function App() {
         : hash === "#/debiles" ? <WeakScreen pack={ready.pack} store={ready.store} />
         : hash === "#/diferida" ? <DeferredScreen pack={ready.pack} store={ready.store} />
         : hash === "#/oido" ? <OidoScreen pack={ready.pack} store={ready.store} />
+        : hash === "#/acento" ? <AcentoScreen pack={ready.pack} store={ready.store} />
         : hash === "#/leer" ? <LeerMasScreen pack={ready.pack} store={ready.store} />
         : hash.startsWith("#/leer/") ? <FreeReadingScreen key={hash} pack={ready.pack} store={ready.store} id={hash.slice("#/leer/".length)} />
         : hash === "#/practicar" ? <Practice {...ready} />

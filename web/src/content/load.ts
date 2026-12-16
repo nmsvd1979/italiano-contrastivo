@@ -108,6 +108,8 @@ export type CourseModule = {
   gap_es?: string;                     // lo que le falta al módulo, declarado
 };
 export type CourseLevel = { id: string; title: string; guided_hours: string; /** Horas guiadas acumuladas de referencia (Cambridge, para quien aprende inglés): una sola cifra por nivel. */ ref_hours?: number; /** El nivel tiene examen de hito que bloquea el paso al siguiente (A2 lo activa al cerrarse). */ milestone?: boolean };
+/** «Entrena el acento»: palabra italiana partida en [antes, sílaba con acento, después]; `wrong` pone el acento donde va en español. */
+export type StressWord = { it: string; es: string; right: [string, string, string]; wrong: [string, string, string]; note_es?: string; audio: string };
 export type MinimalPair = { id: string; a: string; b: string; gloss_a: string; gloss_b: string; kind: string; clips: { voice: string; a: string; b: string }[] };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
 export type ContentPack = {
@@ -121,6 +123,7 @@ export type ContentPack = {
   library?: Resource[];
   /** Pares mínimos simple/doble de «Entrena el oído», solo con las voces que los distinguen (medido). */
   minimalPairs?: MinimalPair[];
+  stressWords?: StressWord[];
   speaking?: Speaking | null;
   /** Frases A1 grabadas por una persona (Tatoeba, NM1): el dictado con voz humana de cada módulo. */
   listeningHuman?: HumanSentence[];
@@ -183,7 +186,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -196,6 +199,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<Speaking | null>(fetcher, base, "speaking.json").catch((): Speaking | null => null),
     getJson<HumanSentence[]>(fetcher, base, "listening_human.json").catch((): HumanSentence[] => []),
     getJson<MinimalPair[]>(fetcher, base, "minimal_pairs.json").catch((): MinimalPair[] => []),
+    getJson<StressWord[]>(fetcher, base, "stress_words.json").catch((): StressWord[] => []),
   ]);
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
   if (!Array.isArray(manifest.capsules)) throw new ContentError("El manifiesto del contenido está incompleto.");
@@ -208,5 +212,5 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
-  return { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs };
+  return { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords };
 }
