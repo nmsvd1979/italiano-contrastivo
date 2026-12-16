@@ -1,0 +1,57 @@
+# Corrección con IA en la app: cómo activarla (una sola vez, unos 10 minutos)
+
+## Qué es y por qué
+La app es una página pública: no puede guardar una llave de IA sin que cualquiera la vea. Por eso hay un pequeño programa intermediario (este Worker) que vive en **tu** cuenta gratuita de Cloudflare. La app le manda tu frase, él le pregunta a un modelo de IA gratuito de Cloudflare (Llama 3.3 70B) y devuelve la corrección.
+
+- **Costo:** cero. El plan gratuito da una cuota diaria (unas 130 correcciones al día con este modelo). Al agotarla, la IA deja de responder hasta el día siguiente (00:00 UTC, las 21:00 o 22:00 en Chile). **No cobra nada**.
+- **Privacidad:** Cloudflare declara que no usa lo que se envía a Workers AI para entrenar modelos. Solo se envía la frase o el texto que pides corregir.
+- **Quién puede usarlo:** solo la app publicada (o tu Mac), y solo con tu clave. La clave la inventas tú y no está en el código público.
+- **Límite honesto:** es una IA, no un nativo. Puede equivocarse, y nadie midió todavía qué tan bien corrige italiano (ver «Medir la calidad» abajo).
+
+## Pasos
+Se hacen en la Terminal del Mac, dentro de la carpeta del proyecto. Necesitas conexión.
+
+1. **Crea la cuenta** en https://dash.cloudflare.com/sign-up con tu correo y confirma el correo que te llega. Elige el plan gratuito (Free). Si te pide tarjeta, detente y avísame.
+2. **Entra a la carpeta del intermediario:**
+   ```
+   cd ~/Desktop/Claude/italiano-contrastivo/worker
+   ```
+3. **Conecta la Terminal con tu cuenta** (se abre el navegador para que aceptes):
+   ```
+   npx wrangler login
+   ```
+   La primera vez pregunta si instalar «wrangler» (la herramienta oficial de Cloudflare): responde que sí.
+4. **Inventa tu clave** (una cadena larga al azar) y guárdala como secreto del Worker:
+   ```
+   openssl rand -hex 24
+   ```
+   Copia lo que sale. Luego:
+   ```
+   npx wrangler secret put APP_TOKEN
+   ```
+   Pega la clave cuando la pida. (Si pregunta si crear el Worker, responde que sí.)
+5. **Publica el intermediario:**
+   ```
+   npx wrangler deploy
+   ```
+   Al final muestra una dirección como `https://italiano-corrector.TU-NOMBRE.workers.dev`. Cópiala.
+6. **En la app** (iPhone): Progreso → Ajustes → «Corrección con IA». Pega la dirección y la clave, y toca «Probar conexión». Debe decir «Conectado».
+
+Guarda la clave en tus notas: si cambias de teléfono, la vuelves a pegar en Ajustes.
+
+## Qué hace la IA en la app
+- **Escribe en italiano:** si tu respuesta no coincide con la guardada, puedes tocar «Preguntar a la IA si mi versión vale». Si la IA dice que es correcta, cuenta como acierto (en las pruebas usa el mismo comodín que «Mi versión también es correcta»).
+- **Mi propio texto / Salida de los módulos:** «Corregir con IA» marca hasta 3 errores. Primero te muestra **dónde** están, con una pista, para que intentes corregirlos tú; después puedes ver la solución y guardar las correcciones para el repaso.
+
+## Medir la calidad (recomendado, una vez)
+Con el Worker publicado, en la carpeta del proyecto:
+```
+AI_URL="https://italiano-corrector.TU-NOMBRE.workers.dev" AI_TOKEN="tu clave" python3 evaluacion/evalua_worker.py
+```
+Prueba la IA con frases cuya respuesta conocemos (traducciones correctas revisadas y frases con un error a propósito) y dice cuántas acierta. Consume parte de la cuota del día.
+
+## Si algo falla
+- «clave incorrecta»: la clave de Ajustes no es la misma que guardaste en el paso 4. Repite el paso 4 y vuelve a pegarla.
+- «origen no permitido»: abriste la app desde otra dirección. La permitida está en `wrangler.toml` (`ALLOWED_ORIGINS`).
+- «cuota»: se acabó la cuota gratuita del día; vuelve mañana.
+- Cambiar de modelo: edita `MODEL` en `wrangler.toml` y repite el paso 5.

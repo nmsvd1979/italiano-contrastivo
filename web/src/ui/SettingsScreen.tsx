@@ -6,6 +6,7 @@ import { applyTheme, loadTheme, saveTheme, type Theme } from "../state/theme";
 import { buildInfo, checkForUpdate, repairApp } from "../pwa";
 import { BackupError, exportBackup, lastBackup, markBackup, parseBackup, restoreBackup } from "../state/backup";
 import { localDate, type Store } from "../state/store";
+import { AiSettings } from "./AiSettings";
 
 const installed = () => { try { return window.matchMedia("(display-mode: standalone)").matches || (navigator as unknown as { standalone?: boolean }).standalone === true; } catch { return false; } };
 
@@ -115,6 +116,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       <p><small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
       <label htmlFor="restore-file">Restaurar desde una copia</label>
       <input id="restore-file" type="file" accept="application/json,.json" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
+      <AiSettings />
       <h2>Audio sin conexión</h2>
       {audio ? (
         <>

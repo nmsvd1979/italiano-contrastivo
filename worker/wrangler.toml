@@ -1,0 +1,16 @@
+# Intermediario de corrección con IA (Cloudflare Worker, plan gratuito). Instrucciones en LEEME.md.
+name = "italiano-corrector"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Permiso para usar Workers AI de la cuenta (sin llave: el modelo gratuito se cobra en «neurons» de la cuota diaria gratis).
+[ai]
+binding = "AI"
+
+[vars]
+# Desde dónde se acepta usar el Worker: la app publicada. localhost se acepta siempre, para probar en el Mac.
+ALLOWED_ORIGINS = "https://nmsvd1979.github.io"
+# Modelo gratuito de Workers AI. Alternativa más barata en cuota: "@cf/google/gemma-4-26b-a4b-it".
+MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+
+# APP_TOKEN NO va aquí: es un secreto. Se guarda con `npx wrangler secret put APP_TOKEN` (ver LEEME.md).

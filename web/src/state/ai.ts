@@ -1,0 +1,74 @@
+/**
+ * Corrección con IA en vivo, opcional. La app es pública y no guarda llaves: llama al intermediario del usuario (un Cloudflare Worker
+ * con el modelo gratuito de Workers AI, ver worker/LEEME.md) con la dirección y la clave que el usuario escribe una vez en Ajustes.
+ * Ambas se guardan solo en este dispositivo. Sin configurar, o sin conexión, la app sigue igual que antes.
+ *
+ * La IA no es un nativo y puede equivocarse: por eso solo se usa como segunda opinión, y la interfaz lo dice.
+ */
+export type AiConfig = { url: string; token: string };
+const KEY = "italiano-contrastivo.ai";
+
+export function loadAi(): AiConfig | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) ?? "null");
+    return v && typeof v.url === "string" && typeof v.token === "string" && v.url && v.token ? { url: v.url, token: v.token } : null;
+  } catch {
+    return null;
+  }
+}
+export function saveAi(cfg: AiConfig | null): void {
+  try {
+    if (cfg) localStorage.setItem(KEY, JSON.stringify({ url: cfg.url.trim().replace(/\/+$/, ""), token: cfg.token.trim() }));
+    else localStorage.removeItem(KEY);
+  } catch { /* sin almacenamiento: no se recordará */ }
+}
+
+export class AiError extends Error {}
+
+async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 25000): Promise<T> {
+  if (!cfg) throw new AiError("La corrección con IA no está configurada (Ajustes).");
+  if (typeof navigator !== "undefined" && navigator.onLine === false) throw new AiError("Sin conexión: la IA necesita internet.");
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  let r: Response;
+  try {
+    r = await fetch(`${cfg.url}${path}`, { method: "POST", headers: { "Content-Type": "application/json", "X-App-Token": cfg.token }, body: JSON.stringify(body), signal: ctrl.signal });
+  } catch {
+    throw new AiError("No pude conectar con la IA. Revisa tu conexión o la dirección en Ajustes.");
+  } finally {
+    clearTimeout(timer);
+  }
+  const data = await r.json().catch(() => ({}));
+  if (r.status === 401) throw new AiError("La clave de la IA no coincide (Ajustes).");
+  if (!r.ok) throw new AiError(typeof data?.error === "string" ? data.error : "La IA no respondió bien. Inténtalo más tarde.");
+  return data as T;
+}
+
+export type CheckVerdict = { verdict: "correcta" | "incorrecta" | "dudosa"; explanation: string; correction?: string };
+/** ¿Tu traducción también es correcta? La IA compara con el español y con las respuestas guardadas. */
+export const checkAnswer = (es: string, refs: string[], answer: string) => call<CheckVerdict>("/check", { es, refs, answer });
+
+export type AiError1 = { fragment: string; fix: string; rule: string };
+export type Correction = { errors: AiError1[]; corrected: string; comment?: string };
+/** Corrección de un texto libre: como máximo 3 errores, cada uno con el fragmento exacto, la forma correcta y una pista. */
+export const correctText = (text: string, level: string, task?: string) => call<Correction>("/correct", { text, level, task });
+
+export const pingAi = (cfg: AiConfig) => call<{ ok: boolean; model: string }>("/ping", {}, cfg, 15000);
+
+/** Partes del texto con los fragmentos señalados por la IA marcados (para pedir autocorrección antes de mostrar la solución). */
+export function markFragments(text: string, errors: AiError1[]): { text: string; error?: number }[] {
+  const spans = errors
+    .map((e, i) => ({ i, start: text.indexOf(e.fragment), len: e.fragment.length }))
+    .filter((s) => s.start >= 0)
+    .sort((a, b) => a.start - b.start);
+  const out: { text: string; error?: number }[] = [];
+  let pos = 0;
+  for (const s of spans) {
+    if (s.start < pos) continue;   // se solapa con uno anterior: se omite
+    if (s.start > pos) out.push({ text: text.slice(pos, s.start) });
+    out.push({ text: text.slice(s.start, s.start + s.len), error: s.i });
+    pos = s.start + s.len;
+  }
+  if (pos < text.length) out.push({ text: text.slice(pos) });
+  return out;
+}

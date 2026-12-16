@@ -4,6 +4,7 @@ import { SpeakButton } from "../SpeakButton";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
+import { AiError, checkAnswer, loadAi, type CheckVerdict } from "../../state/ai";
 
 /**
  * «Escribe en italiano»: ves la frase en español y la escribes de memoria. Se corrige contra la traducción guardada; si tu versión
@@ -15,11 +16,24 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const [graded, setGraded] = useState<WriteResult | null>(null);
   const [firstTry, setFirstTry] = useState<WriteResult | null>(null);   // el primer intento fallido, si se pidió una pista
   const [override, setOverride] = useState(false);
+  const [ai, setAi] = useState<{ busy: true } | { verdict: CheckVerdict } | { error: string } | null>(null);
   const run = useRun();
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const ok = graded?.result === "ok" || override;
   const retried = firstTry !== null;
   const grade = () => gradeWrite(value, item.accepted_it, item.source_es);
+  const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
+  // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
+  const askAi = async () => {
+    setAi({ busy: true });
+    try {
+      const verdict = await checkAnswer(item.source_es, item.accepted_it, value);
+      setAi({ verdict });
+      if (verdict.verdict === "correcta") accept();
+    } catch (e) {
+      setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." });
+    }
+  };
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento. El primer intento ya queda anotado como fallo.
   const check = () => {
     const g = grade();
@@ -47,10 +61,21 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           extra={<>
             <SpeakButton text={graded.best} />
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
+            {ai && "verdict" in ai && (
+              <p className="note" role="status"><strong>La IA dice: {ai.verdict.verdict === "correcta" ? "tu versión es correcta" : ai.verdict.verdict === "incorrecta" ? "tu versión tiene un error" : "no está segura"}.</strong>{" "}
+                {ai.verdict.explanation}{ai.verdict.correction && <> <span lang="it">«{ai.verdict.correction}»</span></>}<br />
+                <small>Es una IA, no un nativo: puede equivocarse.</small></p>
+            )}
+            {ai && "error" in ai && <p role="alert" className="alert">{ai.error}</p>}
             {graded.result === "wrong" && allowOverride && !override && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
-              : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setOverride(true); }}>Mi versión también es correcta</button><br />
-                <small>Solo hay una respuesta guardada y a veces el italiano admite otra: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>)}
+              : <>
+                {loadAi() && !(ai && "verdict" in ai) && (
+                  <p><button type="button" disabled={ai !== null && "busy" in ai} onClick={() => void askAi()}>{ai && "busy" in ai ? "Preguntando a la IA…" : "Preguntar a la IA si mi versión vale"}</button></p>
+                )}
+                <p><button type="button" onClick={accept}>Mi versión también es correcta</button><br />
+                <small>Solo hay una respuesta guardada y a veces el italiano admite otra: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
+              </>)}
           </>}
           onContinue={() => onAnswer(retried ? override : ok)} />
       )}

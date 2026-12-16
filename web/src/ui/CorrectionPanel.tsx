@@ -5,6 +5,7 @@ import type { Store } from "../state/store";
 import { buildCorrectionPrompt, extractCorrected, LEVELS, type Level } from "../state/correctionPrompt";
 import { Marked } from "./kit/Feedback";
 import { DETECTED_KINDS } from "../writing/detect";
+import { AiError, correctText, loadAi, markFragments, type Correction } from "../state/ai";
 
 const AIS = [["Claude", "https://claude.ai/new"], ["ChatGPT", "https://chatgpt.com/"], ["Gemini", "https://gemini.google.com/app"]] as const;
 
@@ -38,8 +39,10 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
     try { await navigator.clipboard.writeText(prompt); setCopied("ok"); } catch { setCopied("fail"); }
   };
   return (
+    <>
+    {loadAi() && <AiCorrection text={text} level={level} task={task} store={store} />}
     <section aria-label="Pedir corrección">
-      <h2>Pedir una corrección más completa</h2>
+      <h2>{loadAi() ? "O pídela a otra IA" : "Pedir una corrección más completa"}</h2>
       <p>La revisión de arriba solo busca {DETECTED_KINDS} tipos de error. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
       <label htmlFor="corr-level">Tu nivel</label>
       <select id="corr-level" value={level} onChange={(e) => setLevel(e.target.value as Level)}>{LEVELS.map((l) => <option key={l}>{l}</option>)}</select>
@@ -72,6 +75,62 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
               <br /><small>Cada oración corregida se vuelve un ejercicio de repaso espaciado (un hueco con lo que cambió).</small>
             </p>
           )}
+        </div>
+      )}
+    </section>
+    </>
+  );
+}
+
+/**
+ * Corrección con la IA del intermediario. Según la evidencia sobre corrección escrita: pocos errores (máximo 3), primero DÓNDE están
+ * y una pista para que intentes corregirlos tú, y solo después la solución; lo corregido se puede guardar para el repaso.
+ */
+function AiCorrection({ text, level, task, store }: { text: string; level: Level; task: string; store: Store }) {
+  const [state, setState] = useState<{ busy: true } | { result: Correction; of: string } | { error: string } | null>(null);
+  const [shown, setShown] = useState(false);
+  const [saved, setSaved] = useState<number | null>(null);
+  const run = async () => {
+    setState({ busy: true }); setShown(false); setSaved(null);
+    try { setState({ result: await correctText(text, level, task), of: text }); }
+    catch (e) { setState({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); }
+  };
+  const result = state && "result" in state ? state.result : null;
+  const of = state && "result" in state ? state.of : text;   // el texto que vio la IA (puedes editar el tuyo mientras tanto)
+  const save = async () => {
+    if (!result) return;
+    const have = new Set((await store.allCards()).map((c) => c.id));
+    let added = 0;
+    for (const f of fixesFromCorrection(of, result.corrected)) {
+      const card = fixCard(f, new Date());
+      if (have.has(card.id)) continue;
+      await store.putCard(card);
+      added++;
+    }
+    setSaved(added);
+  };
+  return (
+    <section aria-label="Corregir con IA">
+      <h2>Corregir con IA</h2>
+      <p><small>Marca hasta 3 errores, los más importantes. Es una IA, no un nativo: puede equivocarse.</small></p>
+      <p><button type="button" className="primary" disabled={state !== null && "busy" in state} onClick={() => void run()}>{state && "busy" in state ? "Corrigiendo…" : result ? "Corregir de nuevo" : "Corregir con IA"}</button></p>
+      {state && "error" in state && <p role="alert" className="alert">{state.error}</p>}
+      {result && of !== text && <p><small>Cambiaste el texto: toca «Corregir de nuevo» para comprobar si quedó bien.</small></p>}
+      {result && (
+        <div role="status">
+          {result.errors.length === 0 ? <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
+            <p><strong>{result.errors.length === 1 ? "Hay 1 error" : `Hay ${result.errors.length} errores`}.</strong> {shown ? "Esta es la corrección:" : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}</p>
+            <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>
+            <ol>
+              {result.errors.map((e, i) => (
+                <li key={i}><span lang="it">«{e.fragment}»</span>{shown && <> → <strong lang="it">{e.fix}</strong></>}<br /><small>{e.rule}</small></li>
+              ))}
+            </ol>
+            {!shown ? <p><button type="button" onClick={() => setShown(true)}>Ver la solución</button></p> : (
+              <p><button type="button" className="primary" disabled={saved !== null} onClick={() => void save()}>Guardar para repasar</button>{" "}
+                {saved !== null && <small role="status">{saved === 0 ? "Ya estaban guardadas." : `Guardadas ${saved}: saldrán en tu repaso.`}</small>}</p>
+            )}
+          </>}
         </div>
       )}
     </section>

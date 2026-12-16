@@ -1,0 +1,126 @@
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { AiError, checkAnswer, loadAi, markFragments, saveAi } from "../state/ai";
+import { memoryStore } from "../state/store";
+import { Write } from "./items/Write";
+import { OwnText } from "./WriteScreen";
+import { AiSettings } from "./AiSettings";
+import type { WriteItem } from "../state/write";
+
+const CFG = { url: "https://corrector.example.workers.dev", token: "clave-larga-123" };
+const reply = (body: unknown, status = 200) => vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } }));
+
+beforeEach(() => localStorage.clear());
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+
+describe("configuración de la IA", () => {
+  it("se guarda solo en este dispositivo, sin la barra final, y se puede quitar", () => {
+    expect(loadAi()).toBeNull();
+    saveAi({ url: "https://x.workers.dev/", token: " k1234567 " });
+    expect(loadAi()).toEqual({ url: "https://x.workers.dev", token: "k1234567" });
+    saveAi(null);
+    expect(loadAi()).toBeNull();
+  });
+  it("sin configurar no llama a nadie", async () => {
+    const f = vi.fn(); vi.stubGlobal("fetch", f);
+    await expect(checkAnswer("Hola.", ["Ciao."], "Ciao.")).rejects.toBeInstanceOf(AiError);
+    expect(f).not.toHaveBeenCalled();
+  });
+  it("manda la clave en la cabecera y explica una clave equivocada", async () => {
+    saveAi(CFG);
+    const f = reply({ error: "clave incorrecta" }, 401); vi.stubGlobal("fetch", f);
+    await expect(checkAnswer("Hola.", ["Ciao."], "Ciao.")).rejects.toThrow(/clave/);
+    expect(f.mock.calls[0][0]).toBe(`${CFG.url}/check`);
+    expect(f.mock.calls[0][1].headers["X-App-Token"]).toBe(CFG.token);
+  });
+  it("Ajustes: probar la conexión guarda la configuración", async () => {
+    vi.stubGlobal("fetch", reply({ ok: true, model: "m" }));
+    render(<AiSettings />);
+    fireEvent.change(screen.getByLabelText("Dirección del intermediario"), { target: { value: CFG.url } });
+    fireEvent.change(screen.getByLabelText("Clave"), { target: { value: CFG.token } });
+    fireEvent.click(screen.getByText("Probar conexión"));
+    await screen.findByText(/Conectado/);
+    expect(loadAi()).toEqual(CFG);
+  });
+});
+
+describe("markFragments", () => {
+  it("marca cada fragmento una vez, en orden, y omite los que no están", () => {
+    const parts = markFragments("Vado a la casa e sto stanco.", [{ fragment: "sto stanco", fix: "sono stanco", rule: "" }, { fragment: "a la", fix: "alla", rule: "" }, { fragment: "nada", fix: "x", rule: "" }]);
+    expect(parts).toEqual([{ text: "Vado " }, { text: "a la", error: 1 }, { text: " casa e " }, { text: "sto stanco", error: 0 }, { text: "." }]);
+  });
+});
+
+const item = { id: "w1", type: "translate_es_it", source_es: "Vivo en Roma.", accepted_it: ["Abito a Roma."], requires_server: false, review_status: "validated" } as WriteItem;
+const answerWrong = (text: string) => {
+  fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: text } });
+  fireEvent.click(screen.getByText("Comprobar"));
+};
+
+describe("«Escribe en italiano» con la IA", () => {
+  it("sin IA configurada no aparece el botón", () => {
+    render(<Write item={item} onAnswer={() => undefined} />);
+    answerWrong("Vivo a Roma.");
+    expect(screen.queryByText(/Preguntar a la IA/)).toBeNull();
+    expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
+  });
+  it("si la IA dice «correcta», cuenta como acierto", async () => {
+    saveAi(CFG);
+    const f = reply({ verdict: "correcta", explanation: "Vivere también vale." }); vi.stubGlobal("fetch", f);
+    const onAnswer = vi.fn();
+    render(<Write item={item} onAnswer={onAnswer} />);
+    answerWrong("Vivo a Roma.");
+    fireEvent.click(screen.getByText("Preguntar a la IA si mi versión vale"));
+    await screen.findByText(/tu versión es correcta/);
+    expect(JSON.parse(f.mock.calls[0][1].body)).toEqual({ es: "Vivo en Roma.", refs: ["Abito a Roma."], answer: "Vivo a Roma." });
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onAnswer).toHaveBeenCalledWith(true);
+  });
+  it("si la IA dice «incorrecta», sigue siendo fallo y muestra su corrección", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", reply({ verdict: "incorrecta", explanation: "Con ciudades se usa «a».", correction: "Vivo a Roma." }));
+    const onAnswer = vi.fn();
+    render(<Write item={item} onAnswer={onAnswer} />);
+    answerWrong("Vivo in Roma.");
+    fireEvent.click(screen.getByText("Preguntar a la IA si mi versión vale"));
+    await screen.findByText(/tu versión tiene un error/);
+    expect(screen.getByText(/Con ciudades/)).toBeTruthy();
+    expect(screen.queryByText("Preguntar a la IA si mi versión vale")).toBeNull();
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onAnswer).toHaveBeenCalledWith(false);
+  });
+  it("sin conexión con la IA lo dice y deja el comodín de siempre", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new TypeError("Failed to fetch")));
+    render(<Write item={item} onAnswer={() => undefined} />);
+    answerWrong("Vivo a Roma.");
+    fireEvent.click(screen.getByText("Preguntar a la IA si mi versión vale"));
+    await screen.findByText(/No pude conectar/);
+    expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
+  });
+});
+
+describe("«Corregir con IA» en un texto propio", () => {
+  it("primero muestra dónde están los errores y la pista; la solución, al pedirla; y se guardan para el repaso", async () => {
+    saveAi(CFG);
+    const text = "Ieri ho andato a la stazione.";
+    vi.stubGlobal("fetch", reply({ errors: [{ fragment: "ho andato", fix: "sono andato", rule: "Andare forma el pasado con essere." }, { fragment: "a la", fix: "alla", rule: "La preposición se une al artículo." }], corrected: "Ieri sono andato alla stazione." }));
+    const store = memoryStore();
+    render(<OwnText store={store} />);
+    fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: text } });
+    fireEvent.click(screen.getByRole("button", { name: "Corregir con IA" }));
+    await screen.findByText("Hay 2 errores.");
+    expect(screen.getByText("Andare forma el pasado con essere.")).toBeTruthy();
+    expect(screen.queryByText("sono andato")).toBeNull();   // la solución todavía no
+    fireEvent.click(screen.getByText("Ver la solución"));
+    expect(screen.getByText("sono andato")).toBeTruthy();
+    fireEvent.click(screen.getByText("Guardar para repasar"));
+    await waitFor(async () => expect((await store.allCards()).length).toBeGreaterThan(0));
+  });
+  it("sin IA configurada se ve solo el encargo para otra IA", () => {
+    render(<OwnText store={memoryStore()} />);
+    fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: "Ciao." } });
+    expect(screen.queryByRole("button", { name: "Corregir con IA" })).toBeNull();
+    expect(screen.getByText("Pedir una corrección más completa")).toBeTruthy();
+  });
+});
