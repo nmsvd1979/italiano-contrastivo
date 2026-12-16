@@ -43,3 +43,15 @@ Dudas que dejó la revisión de `planes/2026-12-15-revision-a1-a2.md`. No se cam
 27. **«Costare» con avere (ficha u76)**: la ficha marca *ha costato* como error y enseña *è costato*. Un revisor dijo que *ha costato* también se acepta; se dejó la ficha porque el estándar usa essere.
 28. **Erratas de Tatoeba con espacio antes de «?»** (s_14008532, s_14084234, s_14000523, s_14029956, s_14032604): no se corrigieron porque cambiar la longitud de la frase reordena las partes de las unidades u31, u38 (A1, congelado) y u86. En «ordenar palabras» el «?» queda como una pieza más.
 29. **«Squadre o arti» (Leggiamo, rd_stemmi)**: para los gremios florentinos lo habitual es *arti* o *corporazioni*; *squadre* es raro. Es el texto del libro y no se cambió; al traducir se acepta también *le corporazioni o le arti*.
+
+## Revisión de traducciones en dos pasadas de IA (2026-12-15)
+
+Una sesión de Claude propuso otras traducciones válidas para las 4.935 oraciones de los ejercicios y marcó frases con errores; una segunda sesión independiente verificó cada propuesta. Resultado: 4.012 alternativas aceptadas (`content/alt_revisadas.json`), 49 españoles corregidos (`data/work/retrad/2026-12-15-flags.json`, aplicado con `scripts/retranslate.py`) y 26 marcas refutadas. Ningún hablante nativo lo revisó. Quedaron sin tocar las frases donde el problema está en el **italiano** de Tatoeba, porque cambiarlo rompe la atribución y, en A1, el contenido congelado:
+
+30. **«Ti vuole» por «te quiere» (s_4204389, s_6551171, s_4816466, s_5344996)**: el italiano de Tatoeba dice *Lei ti vuole / Tom ti vuole / Noi vogliamo Tom* para «te quiere / queremos a Tom» en sentido afectivo. En italiano eso es *ti vuole bene*; *ti vuole* es «te busca, te quiere (tener)». Es justo la falsa transparencia que la app combate. Propuesta: excluir estas cuatro frases o pedir confirmación a un nativo.
+31. **«Non mangia o beve» (s_10214882)**: lo normal es *non mangia né beve*.
+32. **«Tu vuoi solo la potenza» (s_3847022)**: para «poder» (dominio) se dice *il potere*; *la potenza* es fuerza o potencia.
+33. **«Era solo un anno fa» (s_7703578, s_7703579, s_7703580)**: dos revisores IA prefieren *è stato solo un anno fa*; la forma con *era* parece posible en registro coloquial. Sin confirmar.
+34. **«Il tuo vestito piegato in forma di soffietto» (s_4347087)**: perífrasis rara; lo habitual sería *plissettato* o *plissé*.
+35. **«Vorrei avere un caffè» (s_2443442)**: correcto pero poco natural; lo habitual es *vorrei un caffè*.
+36. **Pasado remoto en frases de nivel bajo (s_1107219, s_2728604, s_376163)**: *mangiò, chiamarono, accompagnò* son correctos, pero en el habla del centro y el norte se usaría el *passato prossimo*. Se dejaron (el español con pretérito es su traducción fiel).
