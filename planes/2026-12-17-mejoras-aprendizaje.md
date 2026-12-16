@@ -1,0 +1,54 @@
+# Plan: mejoras de aprendizaje (que la app enseñe y compruebe)
+Estado: activo
+Última actualización: 2026-12-16 23:30
+Objetivo: aplicar por fases los arreglos del diagnóstico para que la app enseñe a hablar, entender y escribir italiano y compruebe lo aprendido.
+Terminado cuando: las fases 0 a 5 están «hecha» o «hecha, sin probar» con su comprobación y su commit; `pytest` (sin `realdata`), `npm --prefix web test`, typecheck y build pasan; cada fase tiene su entrada en CONTINUIDAD.md. La fase 6 (B1) tendrá plan propio.
+Plan detallado de referencia: docs/analisis-2026-12-17-app-completa.md (sección 6, «Mapa de arreglos»; los números 0.1, 1.3… son los de ese mapa). Investigación previa: reports/Mejoras app italiano contrastivo.md.
+
+## Preguntas para el usuario
+- T1 · ¿Inicias sesión en tiktok.com en tu Chrome para que pueda ver videos? · Sin sesión TikTok no carga; hoy su cobertura es cero.
+- T2 · Whisper (tarea de la fase 3): al activarlo, tu voz saldría del teléfono hacia tu Worker de Cloudflare para transcribirla. ¿Lo aceptas si antes se mide que entiende bien el italiano? · Hoy la app dice «el audio no sale de tu teléfono».
+
+## Decisiones ya tomadas (2026-12-16)
+- Entran las 21 mejoras del informe y lo nuevo del diagnóstico.
+- A1 y A2 se reabren a propósito cuando una tarea lo pida; la huella se actualiza con la razón escrita.
+- No habrá hablante nativo; todo italiano nuevo nace `needs_review`, pasa por dos revisores IA independientes y se declara.
+- Common Voice: los 10 clips se quedan y se publican (decisión del usuario tras ver el aviso de licencia).
+- Cambios de pantalla: maqueta a 375 px y visto bueno antes de construir. Lo demás avanza sin aprobación tarea por tarea.
+- `git push` al cerrar cada fase con pruebas en verde.
+- Español de las traducciones: neutro latinoamericano («ustedes» es correcto; no se cambia).
+
+## Tareas
+Las fases 2 a 5 se dividen en tareas propias al empezarlas, siguiendo el mapa del diagnóstico.
+
+| # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
+|---|-------|-------------------|------------|----------|--------------|--------|------|
+| 0.1 | Registro de respuestas por ejercicio (ítem, código, acierto, primer intento, tiempo) y exportación | web/src/state/store.ts, attempts.ts, backup.ts, web/src/ui/ItemRunner.tsx | - | no | prueba web: una respuesta crea un registro; una copia de seguridad antigua se restaura | pendiente | elegir al leer el código entre campo en `DayProgress` (sin subir versión de copia) o `ReviewLog` (copia v4) |
+| 0.2 | Pruebas que no dependan de conteos exactos del contenido | web/src/**/ruta.test.ts, hitoA2.test.ts, tests/py/test_cobertura_a2.py, test_course.py, test_calque_pairs.py | - | sí | las suites pasan; un cambio de contenido que respeta la regla no las rompe | pendiente | |
+| 0.3 | Que las pruebas de Python bloqueen la publicación | .github/workflows/pages.yml | - | sí | el trabajo de publicación declara `needs` del de pruebas | pendiente | |
+| 0.4 | Validar el contenido con el esquema al cargar en modo desarrollo | web/src/content/load.ts | - | sí | `npm --prefix web test` | pendiente | |
+| 0.5 | Documentar qué congela la huella de A1 y regenerarla con un comando | tests/py/test_a1_congelado.py, scripts/ | - | sí | `pytest tests/py/test_a1_congelado.py` | pendiente | la huella no cubre las opciones de los ítems |
+| 0.6 | Línea base medida: script que reporta todas las cifras del diagnóstico | scripts/medir_ejercicios.py, docs/ | - | sí | el script reproduce: 28,2 % y 73,1 % (2 opciones), 6 % y 26 % (calcos), 89 % (ordenar), 99,1 % (huecos), 46/42/11 (lecturas) | pendiente | sirve de «antes» para cada tarea |
+| 1.1 | Pistas de hueco sin la respuesta | pipeline/exercises/items.py (`build_cloze`), tests/py/test_items.py | 0.6 | no | pistas con la respuesta: de 359 a 0 | pendiente | |
+| 1.2 | Huecos aceptan variantes revisadas (par «Ciao»/«Salve») | pipeline/exercises/items.py, web/src/ui/items/Cloze.tsx | 1.1 | no | % con una sola respuesta baja de 99,1 %; el par acepta ambas | pendiente | |
+| 1.3 | Barajar las opciones de las lecturas con semilla | pipeline/exercises/readings.py | 0.6 | sí | posición de la correcta ≈ tercios (antes 46/42/11 y 46/40/15) | pendiente | |
+| 1.4 | Ordenar palabras sin mayúscula ni punto delatores; comparación normalizada | pipeline/exercises/items.py, web/src/ui/items/Reorder.tsx | 1.2 | no | resolubles por forma: de 89 % a 0 % | pendiente | detalle visual pequeño: mostrar captura |
+| 1.5 | Ordenar: aceptar los otros órdenes válidos o descartar el ítem | pipeline/exercises/items.py (`build_reorder`) | 1.4 | no | 0 ítems con otro orden válido sin variante | pendiente | |
+| 1.6 | Descartar opciones falsas que son italiano válido (83 de imperativo + 42) | pipeline/exercises/calques.py, vocab.py, items.py | 1.2 | no | 0 opciones falsas que existan como frase del corpus; `it_choice_s_1281042_ERR_IMPERATIVO_NEG` corregido o retirado | pendiente | |
+| 1.7 | Mezclar tipos del mismo punto y no repetir frase antes de 8 ejercicios | web/src/state/steps.ts | - | sí | simulación de sesión: repeticiones cercanas de 25 % a 0 % | pendiente | |
+| 1.8 | Quitar lenguaje interno de las fichas | content/, schemas/data/course.json | - | sí | «Qué practicas aquí» 33 → 0; «Válido y no es error» 23 → 0; referencias tipo «g13» → 0 | pendiente | |
+| 1.9 | Preguntas de lectura con personas que no están en el texto (67) | content/readings/, scripts/autorales.py | 1.3 | no | script: 0 personas ausentes; dos revisores IA | pendiente | |
+| 1.10 | «Leer más» filtra por nivel real | web/src/ui/LeerMasScreen.tsx | - | sí | prueba web: una lectura A2 no sale en la lista A1 | pendiente | |
+| 1.11 | Fallos de pantalla: texto roto en Hoy, barra y resumen que no cuadran, etapas de la Ruta que no abren | web/src/ui/TodayScreen.tsx:44, ItemRunner.tsx, ModuleStepScreen.tsx, RouteScreen.tsx | - | sí | pruebas web; capturas a 375 px | pendiente | el texto roto no necesita maqueta; barra y etapas sí |
+| 1.12 | Etiquetas honestas de voz («voluntario, no verificado como nativo») | web/src/ui/, web/public/audio/ATTRIBUZIONI-voz-humana.md | - | sí | búsqueda de «nativo» solo en frases de declaración | pendiente | |
+| 1.13 | Exportar solo los ejercicios que la ruta muestra | pipeline/exercises/capsules.py (`build_pack`) | 1.6 | no | baja el tamaño del export; la ruta no cambia | pendiente | |
+| 1.14 | Segundo intento inmediato al fallar, antes de mandar el ejercicio al final | web/src/ui/ItemRunner.tsx, items/Cloze.tsx | 1.11 | no | prueba web; maqueta | pendiente | necesita maqueta |
+| 1.15 | Cierre de la fase 1: medir de nuevo, registro, `git push` | scripts/medir_ejercicios.py, CONTINUIDAD.md | 1.1–1.14 | no | tabla antes/después; pytest, web, typecheck y build en verde | pendiente | |
+| 2 | Fase 2: ejercicios que enseñan (3 opciones, calcos reales, cápsulas con respuesta escrita, tipos nuevos, alineación ficha–ejercicio, prerrequisitos, espiral, contenidos ausentes, progresión por gramática, fichas corregidas) | pipeline/exercises/, schemas/, content/, web/src/ui/items/ | fase 1 | no | mapa 2.1–2.19, cada uno con su medición | pendiente | reabre A1 y A2 a propósito; varias pantallas con maqueta |
+| 3 | Fase 3: hablar y escuchar (medir Whisper antes de activarlo, dictado parcial, escucha larga con preguntas, recuerdo oral, tiempo mínimo sin salto, medidor de pausas, rúbrica) | web/src/ui/SpeakingScreen.tsx, TalkRun.tsx, DictationItem.tsx, worker/, pipeline/tts/ | fase 1, T2 | no | mapa 3.1–3.14 | pendiente | casi todo necesita maqueta y prueba en el iPhone |
+| 4 | Fase 4: italiano real (Wikinotizie y Wikipedia con cobertura medida, libros abiertos A2 con licencia leída, audio M-AILABS y MLS, revisar lecturas y traducciones de IA, italiano hablado) | pipeline/, content/readings/, web/public/audio/ | fase 1 | no | mapa 4.1–4.10 | pendiente | absorbe la tarea 7 del plan «to be» |
+| 5 | Fase 5: corrección, repaso adaptativo y medición (detector con género y ortografía, protocolo de IA, repaso que califica por tipo, ciclo error → práctica, cognados sin ventaja, prueba diferida más larga, progreso comprobado) | web/src/writing/detect.ts, web/src/state/srs.ts, session.ts, ReviewScreen.tsx, worker/ | 0.1 | no | mapa 5.1–5.13 | pendiente | absorbe la tarea 5 del plan «to be» (conectores) dentro de 2.9 |
+| 6 | Fase 6: B1 con textos reales | — | fases 1–5 en uso | no | plan propio | pendiente | |
+
+## Registro
+- 2026-12-16 23:30 · Plan creado tras la investigación (`reports/Mejoras app italiano contrastivo.md`) y el diagnóstico (`docs/analisis-2026-12-17-app-completa.md`, 121 problemas: 4 críticos, 34 altos). Reemplaza al plan «to be» (queda pausado, con sus tareas 5 y 7 absorbidas aquí). Decisiones del usuario arriba. Pendiente de la investigación: Reddit (en curso al crear el plan) y TikTok (T1).
