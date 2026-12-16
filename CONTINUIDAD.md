@@ -11,7 +11,8 @@ Registro de avances. Lo más reciente arriba.
 **Aviso (decisión del usuario):** los términos de Mozilla Data Collective prohíben «scrape, mirror, or redistribute the Dataset» (frase releída en la fuente). Los 10 clips de la entrada 64 están en dos commits locales sin subir (92285af, 113d143). Recomendación: no hacer `git push` hasta decidir. Lectura literal, no asesoría legal.
 **Comprobado:** recuento propio de ítems, opciones y tipos de distractor; 10 de 11 enlaces de muestra responden; tres licencias releídas (MDC, MLS, spaCy).
 **No comprobado / no cubierto:** Reddit (0 hilos: la lectura directa está bloqueada y el modo automático rechazó leerlo por archivos públicos); TikTok e Instagram (0 videos; sin sesión no se ven); YouTube 22 videos con contenido visto; la mayoría de artículos solo por resumen; nada por un nativo; no se ejecutaron `pytest` ni las pruebas web (no hubo cambios de código).
-**Pendiente del usuario:** decidir Common Voice; leer el informe y elegir qué mejoras entran; hacer el examen oficial de muestra (`biblioteca/prueba-de-nivel/`).
+**Decisiones del usuario (2026-12-16, tras leer el informe):** (1) Common Voice: los 10 clips se quedan y se publican; lo decidió después de ver el aviso sobre los términos de Mozilla Data Collective. (2) Entran las 21 mejoras del informe. (3) Antes de construir, análisis completo de la app (como alumno, profesor, generadores de ejercicios, hablar y escuchar, desarrollador) en `research_notes/Analisis app completa/`. (4) Autorizó leer Reddit por archivos públicos y ver Instagram y TikTok con su Chrome, solo mirando.
+**Pendiente del usuario:** hacer el examen oficial de muestra (`biblioteca/prueba-de-nivel/`).
 **Siguiente paso:** con su visto bueno, plan por tareas en `planes/` integrado con el «to be»; primero los arreglos baratos de ejercicios (pistas, variantes, barajar, 3 opciones) y registrar aciertos por ítem.
 
 ## 2026-12-16 (64) — Voz de Common Voice en 10 frases del curso
