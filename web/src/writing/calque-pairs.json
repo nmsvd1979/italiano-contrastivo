@@ -1,5 +1,15 @@
 [
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La gelateria è vicino alla piazza.",
+    "wrong": "La gelateria è vicino a la piazza."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La pasticceria apre alle otto.",
+    "wrong": "La pasticceria apre a le otto."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Voglio fare il tuo lavoro.",
     "wrong": "Voglio fare tuo lavoro."
@@ -5808,11 +5818,6 @@
     "code": "ERR_PREP_PLACE",
     "correct": "Lo spagnolo è parlato in Messico.",
     "wrong": "Lo spagnolo è parlato a Messico."
-  },
-  {
-    "code": "ERR_POSSESSIVE_ARTICLE",
-    "correct": "Mi piace molto il tuo vestito piegato in forma di soffietto.",
-    "wrong": "Mi piace molto tuo vestito piegato in forma di soffietto."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",

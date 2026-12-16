@@ -2465,29 +2465,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "saverius",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_POSSESSIVE_SPELLING"
-    ],
-    "es": "Me gusta mucho tu vestido plisado.",
-    "es_author": "IA (Claude)",
-    "id": "s_4347087",
-    "it": "Mi piace molto il tuo vestito piegato in forma di soffietto.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4347087",
-    "tag_rules": {
-      "ERR_POSSESSIVE_SPELLING": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",

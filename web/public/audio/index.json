@@ -364,6 +364,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "01a282b2839b",
+    "sha1": "01a282b2839b732d38c1313f2e5937cba83911c3",
+    "text": "gioielleria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "01a2bc331776",
     "sha1": "01a2bc3317762add6effddba157c90602e83e446",
     "text": "Io amo Mary così tanto.",
@@ -1127,6 +1134,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "04f33a0e2c90",
+    "sha1": "04f33a0e2c907f45790866140cd93a5b0ad31859",
+    "text": "In macelleria compro la carne.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "04f3dc2d7d81",
     "sha1": "04f3dc2d7d817cd480ae1c06da7779cdfbd32dbf",
     "text": "Ho già finito il lavoro.",
@@ -1216,6 +1230,13 @@
     "text": "Ho ventuno anni e sono di Siena.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "0545b40de78a",
+    "sha1": "0545b40de78a352dabd0784be05c62bf624a3d94",
+    "text": "Compro una torta in pasticceria.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "054911cfaae9",
@@ -3780,6 +3801,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "124ed6c5a4dc",
+    "sha1": "124ed6c5a4dcf5f2b3c835c308ad7b8bdcbdf4af",
+    "text": "panificio",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1253cf7ec370",
     "sha1": "1253cf7ec370b33a05315dc88ac1fca96c4fb989",
     "text": "mattina",
@@ -3797,6 +3825,13 @@
     "id": "125660ca7031",
     "sha1": "125660ca70316afd05a8acd194b16dfb80f7e448",
     "text": "Posso nascondermi qui dentro?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1257db893501",
+    "sha1": "1257db893501eaf154fc3b7ec1373d38aeec67e3",
+    "text": "negozi",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -8428,13 +8463,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "27a27d4c57ee",
-    "sha1": "27a27d4c57ee6e1d19f492281947bf98c136d885",
-    "text": "Tom ti vuole.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "27abdb0f8081",
     "sha1": "27abdb0f8081af1b5e85ab987738829cd3dadba4",
     "text": "Prendi il dizionario dallo scaffale.",
@@ -8536,6 +8564,13 @@
     "id": "28189232061d",
     "sha1": "28189232061dd3a8eb8b59d0ab58513aa1e02757",
     "text": "Lui pesa settanta chili.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "281a8b632346",
+    "sha1": "281a8b63234653360a80c59ccf547a1bd89cf53a",
+    "text": "tabaccheria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -8767,6 +8802,13 @@
     "id": "292dc24430f2",
     "sha1": "292dc24430f282158cbb6297d4cd3daccc398469",
     "text": "Qual è il suo romanzo più recente?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "293641708d03",
+    "sha1": "293641708d031079931b03d84302901e314bbc47",
+    "text": "In pescheria il pesce è fresco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -11732,6 +11774,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "385e47259362",
+    "sha1": "385e472593621158537813644ffffc114637f222",
+    "text": "La pasticceria apre alle otto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3874475594b1",
     "sha1": "3874475594b1e58e5101b77db5dd907e5e79b76c",
     "text": "C'è un cucchiaio.",
@@ -11805,6 +11854,13 @@
     "id": "38f1a1a2245a",
     "sha1": "38f1a1a2245a40f43257aedc05e30a5f2c220c28",
     "text": "È la pura verità.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3905019fb46e",
+    "sha1": "3905019fb46eddc3ec2b4f13056db6b8df2b2abd",
+    "text": "La gelateria è vicino alla piazza.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -13146,6 +13202,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "3f4be6d56edb",
+    "sha1": "3f4be6d56edbd579b2a59c13bdc3101073ea668f",
+    "text": "Compro un quaderno in cartoleria.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3f4f9fef7335",
     "sha1": "3f4f9fef7335eaf16c39fe5167162aabdc2d82c7",
     "text": "Hai letto il libro che ti ho regalato?",
@@ -13958,13 +14021,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "4311e010e13d",
-    "sha1": "4311e010e13d32469bcce83a7a7ba1125423dfa5",
-    "text": "Mi piace molto il tuo vestito piegato in forma di soffietto.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "4312dd633a1c",
     "sha1": "4312dd633a1c48c41504d6a14a6f6816bede5b66",
     "text": "Ho incontrato Tom mentre andavo a scuola.",
@@ -14563,6 +14619,13 @@
     "id": "4613b40f6971",
     "sha1": "4613b40f6971154baf4a198a21411c5f78e1d184",
     "text": "Sono a Parigi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "463585d1e13f",
+    "sha1": "463585d1e13ff3eebc765c3824c9455699ecdbad",
+    "text": "pescheria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18560,6 +18623,13 @@
     "id": "5892ced43a66",
     "sha1": "5892ced43a6609b85399a45602e913797afa00fc",
     "text": "scimmia",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "58a21d5ed165",
+    "sha1": "58a21d5ed1655c4b86063af9e9a44ba2d5f20c2e",
+    "text": "gelateria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -22638,6 +22708,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6bb146a05d05",
+    "sha1": "6bb146a05d050ce2dbf1b43e69e4c5063ec7faca",
+    "text": "edicola",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6bbc00bb2303",
     "sha1": "6bbc00bb2303bbc8a21d1838b43aa2731706e7b9",
     "text": "Tutti sono d'accordo con voi.",
@@ -24843,13 +24920,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "76046cd24928",
-    "sha1": "76046cd2492876d3deebd3630f7e340bbf7e04b4",
-    "text": "Lei ti vuole.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "760e0d3b46fa",
     "sha1": "760e0d3b46fabbba607f1ba9e3e1d3446fb042a1",
     "text": "Perché mi fai soffrire così tanto?",
@@ -25917,6 +25987,13 @@
     "id": "7af9de2e0aac",
     "sha1": "7af9de2e0aac2bf4b5f565831137b74b05e1cc7a",
     "text": "Che altro hai in tasca?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7b0f079cb11c",
+    "sha1": "7b0f079cb11ccdca04d6a9288dbb70280349b0a6",
+    "text": "La profumeria è in centro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30296,6 +30373,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "90661269c56e",
+    "sha1": "90661269c56eca0349ecaf290e549ad60cde62fc",
+    "text": "bottega",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9067140310ff",
     "sha1": "9067140310ff275f46574f5552d6eb34c5373d76",
     "text": "Ottimo! Sai suonare uno strumento?",
@@ -30397,6 +30481,13 @@
     "id": "909d56a48dcb",
     "sha1": "909d56a48dcb8de40ccd30bb1b4b455bf197ebee",
     "text": "Va bene. Come viene in albergo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "909fb6a47f44",
+    "sha1": "909fb6a47f443656bbac5fa733fc0e95d3255a53",
+    "text": "pasticceria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -33285,6 +33376,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9dc86f5e4a1b",
+    "sha1": "9dc86f5e4a1bd7af10164baec377949961d439b5",
+    "text": "macelleria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9ddf4ca1c08f",
     "sha1": "07ebf08abcb9b547309f473b4261fa10b1ab9719",
     "text": "A che ora chiude la banca oggi?",
@@ -33806,6 +33904,13 @@
     "id": "a06354caa268",
     "sha1": "a06354caa268c1dbe4a5ecc9391f8180e504c407",
     "text": "Non ho bisogno del tuo permesso.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a07171f62970",
+    "sha1": "a07171f629709ce3f048a7bbc79219cdeafdce63",
+    "text": "Mia madre lavora in una profumeria.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -37485,13 +37590,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "b2c066ff6441",
-    "sha1": "b2c066ff64414ad643443f58e3f1daba64fe8c7f",
-    "text": "Loro vogliono Tom.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "b2c4930c628e",
     "sha1": "b2c4930c628e5a92d210b009b7859a1be19f9da5",
     "text": "Ciao Luca, sei a Milano?",
@@ -38090,6 +38188,13 @@
     "id": "b58e36ac2a15",
     "sha1": "b58e36ac2a150ba2c5fe6d1a11bb9f3433cf8a75",
     "text": "Vorrei porre una domanda.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b596bb79f7d4",
+    "sha1": "b596bb79f7d4a1628f6a733770d7017671413cfd",
+    "text": "Porto i vestiti in lavanderia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -39942,6 +40047,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "be307deacda9",
+    "sha1": "be307deacda9bb0e2105a64f49758814a52b7c78",
+    "text": "In tabaccheria compro i francobolli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "be363fbc68bc",
     "sha1": "be363fbc68bc753ccabcff77bdb4d5772449d082",
     "text": "Hai fame?",
@@ -40299,13 +40411,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "bfbabc88edd7",
-    "sha1": "bfbabc88edd70aff00907f3b4c94ce3e0fc6a002",
-    "text": "Tu vuoi solo la potenza.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "bfbeed506010",
     "sha1": "bfbeed50601044112a8ac8da51f6e430da3cc711",
     "text": "Stamattina ho fatto una bella colazione.",
@@ -40332,6 +40437,13 @@
     "text": "Firenze è la città dove c'è stata la prima sfilata di moda.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "bfd9c7c72132",
+    "sha1": "bfd9c7c721323880be6cee777055f4c6d0b7daa7",
+    "text": "lavanderia",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "bfe3a65a99b6",
@@ -40449,6 +40561,13 @@
     "id": "c0c05f18417b",
     "sha1": "c0c05f18417b25827dc6877923b443a0119ed4da",
     "text": "C'erano alcuni fiori qui.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c0c3ad8b207a",
+    "sha1": "c0c3ad8b207aaea38ef5a5ced00cafe3dcbd0629",
+    "text": "libreria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -41226,13 +41345,6 @@
     "id": "c4320dbf8ffd",
     "sha1": "c4320dbf8ffd52ee597c7edc4b3c45f70fd1d21e",
     "text": "L'acqua non è pulita.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c43618de69f4",
-    "sha1": "c43618de69f4d85b7d52d3c8335150cf6b12153f",
-    "text": "Noi vogliamo Tom.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -43344,13 +43456,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "cd8f1753aac3",
-    "sha1": "cd8f1753aac3274675476974069765c7f3d9363d",
-    "text": "Non mangia o beve.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "cda02eccd746",
     "sha1": "cda02eccd746a25a5e5b339cfb49122201dd541e",
     "text": "Si può fare.",
@@ -44702,6 +44807,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d44f8f23f3c2",
+    "sha1": "d44f8f23f3c28b16860787a912ddee15150c5b1c",
+    "text": "Compro un gelato in gelateria.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d4657faccef8",
     "sha1": "d4657faccef8b831c2c51b25b4a65f13be90ea17",
     "text": "Quante borse hai? Ne ho due.",
@@ -45468,6 +45580,13 @@
     "id": "d80568b136ad",
     "sha1": "d80568b136ad1c8bd86187e43bcaaa9dfcf382f5",
     "text": "Si accomodi, dottore, è pronto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d80be687f9d5",
+    "sha1": "d80be687f9d5eac89f24461763f4abdb68e4f35b",
+    "text": "cartoleria",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -46809,6 +46928,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "def229709406",
+    "sha1": "def229709406f0fa78ea5278dca82238fcaa8331",
+    "text": "La macelleria è chiusa il lunedì.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "def860bca2d3",
     "sha1": "def860bca2d3d413279249b67af05a3b0c6ce35b",
     "text": "Lei non è alta.",
@@ -46870,6 +46996,13 @@
     "text": "Potresti portare anche l'acqua? Io porto il pane.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "df7b42fa9099",
+    "sha1": "df7b42fa90999e16be5beb468908f7c6628de96d",
+    "text": "profumeria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "df7bbcd59562",
@@ -48800,6 +48933,13 @@
     "id": "e8273c7cdf42",
     "sha1": "e8273c7cdf42db0b8848926dfb51f04ac7895c41",
     "text": "Io sono abbastanza stanco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e829b595905e",
+    "sha1": "e829b595905e32c48cf5631ba1c4d8c494aea30e",
+    "text": "La cartoleria vende penne e quaderni.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52944,6 +53084,13 @@
     "id": "fba4d8189223",
     "sha1": "fba4d8189223b6b3236a74a32204cbe0766f838d",
     "text": "Voglio giocare a tennis con te.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fbb429b848c7",
+    "sha1": "fbb429b848c79162a97707afed07ab7aa0f586a1",
+    "text": "Mia sorella lavora in una gioielleria.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

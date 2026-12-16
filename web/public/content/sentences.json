@@ -1,5 +1,173 @@
 [
   {
+    "audio": "293641708d03",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "En la pescadería el pescado es fresco.",
+    "es_author": "IA (Claude)",
+    "id": "a_1abba748",
+    "it": "In pescheria il pesce è fresco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "be307deacda9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "En la tabaquería compro sellos.",
+    "es_author": "IA (Claude)",
+    "id": "a_2b4b3fab",
+    "it": "In tabaccheria compro i francobolli.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d44f8f23f3c2",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Compro un helado en la heladería.",
+    "es_author": "IA (Claude)",
+    "id": "a_33fc3fba",
+    "it": "Compro un gelato in gelateria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3f4be6d56edb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Compro un cuaderno en la papelería.",
+    "es_author": "IA (Claude)",
+    "id": "a_397aca59",
+    "it": "Compro un quaderno in cartoleria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a07171f62970",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Mi madre trabaja en una perfumería.",
+    "es_author": "IA (Claude)",
+    "id": "a_41512322",
+    "it": "Mia madre lavora in una profumeria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "def229709406",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "La carnicería está cerrada los lunes.",
+    "es_author": "IA (Claude)",
+    "id": "a_a8755d59",
+    "it": "La macelleria è chiusa il lunedì.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3905019fb46e",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "La heladería está cerca de la plaza.",
+    "es_author": "IA (Claude)",
+    "id": "a_a93990ce",
+    "it": "La gelateria è vicino alla piazza.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0545b40de78a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Compro un pastel en la pastelería.",
+    "es_author": "IA (Claude)",
+    "id": "a_b4ea8eaa",
+    "it": "Compro una torta in pasticceria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e829b595905e",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "La papelería vende bolígrafos y cuadernos.",
+    "es_author": "IA (Claude)",
+    "id": "a_be300b56",
+    "it": "La cartoleria vende penne e quaderni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7b0f079cb11c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "La perfumería está en el centro.",
+    "es_author": "IA (Claude)",
+    "id": "a_c88ee53f",
+    "it": "La profumeria è in centro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fbb429b848c7",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Mi hermana trabaja en una joyería.",
+    "es_author": "IA (Claude)",
+    "id": "a_d8853243",
+    "it": "Mia sorella lavora in una gioielleria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "385e47259362",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "La pastelería abre a las ocho.",
+    "es_author": "IA (Claude)",
+    "id": "a_d95fad4f",
+    "it": "La pasticceria apre alle otto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "04f33a0e2c90",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "En la carnicería compro la carne.",
+    "es_author": "IA (Claude)",
+    "id": "a_db0cfba4",
+    "it": "In macelleria compro la carne.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b596bb79f7d4",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Llevo la ropa a la lavandería.",
+    "es_author": "IA (Claude)",
+    "id": "a_e15c4707",
+    "it": "Porto i vestiti in lavanderia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Amo il clima estivo."
     ],
@@ -697,21 +865,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1021338",
     "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Non mangia né beve."
-    ],
-    "audio": "cd8f1753aac3",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "No come ni bebe.",
-    "es_author": "IA (Claude)",
-    "id": "s_10214882",
-    "it": "Non mangia o beve.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "10214882",
-    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -27305,22 +27458,6 @@
   },
   {
     "alt_ia": [
-      "Tu vuoi solo il potere."
-    ],
-    "audio": "bfbabc88edd7",
-    "author": "ema_rega",
-    "cefr_estimate": "A1",
-    "es": "Tú solo quieres poder.",
-    "es_author": "cueyayotl",
-    "es_source_id": "3850921",
-    "id": "s_3847022",
-    "it": "Tu vuoi solo la potenza.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "3847022",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
       "Ho un cane nero e bianco."
     ],
     "audio": "1bf45528fde5",
@@ -29269,22 +29406,6 @@
     "it": "Loro amano i tramonti.",
     "license": "CC BY 2.0 FR",
     "source_id": "4203708",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Lei ti vuole bene.",
-      "Lei ti ama."
-    ],
-    "audio": "76046cd24928",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Ella te quiere.",
-    "es_author": "IA (Claude)",
-    "id": "s_4204389",
-    "it": "Lei ti vuole.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4204389",
     "translation_kind": "llm"
   },
   {
@@ -32280,21 +32401,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Noi vogliamo bene a Tom."
-    ],
-    "audio": "c43618de69f4",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Queremos a Tom.",
-    "es_author": "IA (Claude)",
-    "id": "s_4816466",
-    "it": "Noi vogliamo Tom.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4816466",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "25f8bad21a50",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -33967,22 +34073,6 @@
     "it": "Amo i cani.",
     "license": "CC BY 2.0 FR",
     "source_id": "5344867",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Loro vogliono bene a Tom.",
-      "Vogliono bene a Tom."
-    ],
-    "audio": "b2c066ff6441",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Ellos quieren a Tom.",
-    "es_author": "IA (Claude)",
-    "id": "s_5344996",
-    "it": "Loro vogliono Tom.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "5344996",
     "translation_kind": "llm"
   },
   {
@@ -37489,21 +37579,6 @@
     "it": "Abbiamo il cibo.",
     "license": "CC BY 2.0 FR",
     "source_id": "6551084",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Tom ti vuole bene."
-    ],
-    "audio": "27a27d4c57ee",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Tom te quiere.",
-    "es_author": "IA (Claude)",
-    "id": "s_6551171",
-    "it": "Tom ti vuole.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "6551171",
     "translation_kind": "llm"
   },
   {
@@ -72694,22 +72769,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "425792",
     "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Mi piace molto il tuo vestito plissettato.",
-      "Mi piace molto il tuo vestito a pieghe."
-    ],
-    "audio": "4311e010e13d",
-    "author": "saverius",
-    "cefr_estimate": "B1",
-    "es": "Me gusta mucho tu vestido plisado.",
-    "es_author": "IA (Claude)",
-    "id": "s_4347087",
-    "it": "Mi piace molto il tuo vestito piegato in forma di soffietto.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4347087",
-    "translation_kind": "llm"
   },
   {
     "alt_ia": [

@@ -929,7 +929,7 @@
      "productive": true,
      "metodo": "vocabulario (una palabra por frase)",
      "calco_es": "burro, aceto, caldo, largo, vaso, tovaglia, calze, negozio, tasca, morbido, salato, costume, gamba, topo (vaso = florero/maceta; tovaglia = mantel; calze = medias); también minestra, giaccone, sandali, cognato, parente (palabras A2 que A1 no trae)",
-     "nota_es": "u47 (ERR_VOC_NEGOZI, A1, tiendas y comercios) se sumó a este módulo el 2026-12-16 por decisión del usuario: está en la ruta obligatoria de a2m05."
+     "nota_es": "u47 (ERR_VOC_NEGOZI, A1, tiendas y comercios) no se absorbe aquí: el 2026-12-16 se sumó al módulo m09 de A1 («Comprar: ropa, precios y cantidades») por decisión del usuario."
     }
    ],
    "codes": [

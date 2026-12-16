@@ -148,7 +148,7 @@
     "ERR_CLITICO_MI_TI": {
       "capsule": true,
       "reason": null,
-      "usable": 38
+      "usable": 36
     },
     "ERR_CLITICO_POSIZIONE": {
       "capsule": true,
@@ -308,7 +308,7 @@
     "ERR_POSSESSIVE_SPELLING": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 46
     },
     "ERR_PP_AUSILIARE": {
       "capsule": true,
@@ -363,7 +363,7 @@
     "ERR_PRESENT_MODAL": {
       "capsule": true,
       "reason": null,
-      "usable": 78
+      "usable": 75
     },
     "ERR_PRIMA_DI": {
       "capsule": true,
@@ -498,7 +498,7 @@
     "ERR_VOC_CONNETTIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 30
     },
     "ERR_VOC_CORPO": {
       "capsule": true,
@@ -578,7 +578,7 @@
     "ERR_VOC_NEGOZI": {
       "capsule": true,
       "reason": null,
-      "usable": 20
+      "usable": 34
     },
     "ERR_VOC_NUMERI": {
       "capsule": true,
@@ -657,18 +657,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3476,
+    "A1": 3484,
     "A2": 1972,
-    "B1": 156,
+    "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5585,
+    "llm-audit": 5592,
     "me": 26
   },
-  "sentences_used": 4935,
+  "sentences_used": 4942,
   "translation_kind": {
-    "direct": 2484,
-    "llm": 2451
+    "direct": 2483,
+    "llm": 2459
   }
 }

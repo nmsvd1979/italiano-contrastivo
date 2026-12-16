@@ -338,7 +338,8 @@
         "u31",
         "u42",
         "u39",
-        "u61"
+        "u61",
+        "u47"
       ],
       "entry_reading": "rd_moda",
       "roleplays": [
@@ -4613,7 +4614,6 @@
           "s_1005627",
           "s_1306655",
           "s_2841533",
-          "s_4347087",
           "s_4656878"
         ],
         "escucha": [
@@ -5526,25 +5526,23 @@
           "s_7414231",
           "s_8221051",
           "s_13298154",
-          "s_4204389",
-          "s_6551171",
+          "s_1313642",
           "s_1385432",
-          "s_1836070",
           "s_1974590",
+          "s_2020115",
           "s_2510623",
-          "s_2818675",
           "s_3173667",
           "s_3566843",
-          "s_3567040",
+          "s_3567020",
           "s_4158171",
           "s_627751",
-          "s_1188214",
+          "s_698550",
           "s_1261681",
           "s_3042980",
-          "s_4146480",
+          "s_3536686",
           "s_5352195",
           "s_620645",
-          "s_701203",
+          "s_630788",
           "s_716072"
         ],
         "escucha": [
@@ -5552,20 +5550,20 @@
           "s_2742941",
           "s_6759371",
           "s_13298154",
-          "s_1385432",
-          "s_2510623",
-          "s_3566843",
-          "s_627751"
+          "s_1974590",
+          "s_3173667",
+          "s_4158171",
+          "s_1261681"
         ],
         "prueba": [
           "s_3567041",
           "s_11243390",
-          "s_1313642",
-          "s_2020115",
-          "s_3567020",
-          "s_698550",
-          "s_3536686",
-          "s_630788"
+          "s_1836070",
+          "s_2818675",
+          "s_3567040",
+          "s_1188214",
+          "s_4146480",
+          "s_701203"
         ]
       },
       "divergences": [
@@ -7168,12 +7166,10 @@
           "s_3062154",
           "s_3637351",
           "s_3637353",
-          "s_4816466",
           "s_2842789",
           "s_4227899",
-          "s_5344996",
           "s_1999817",
-          "s_4122114",
+          "s_3674671",
           "s_4167344",
           "s_4422894",
           "s_4605345",
@@ -7181,7 +7177,7 @@
           "s_5467308",
           "s_1723311",
           "s_4408264",
-          "s_5344858",
+          "s_4846520",
           "s_5646887",
           "s_7727081",
           "s_2512106",
@@ -7196,15 +7192,14 @@
           "s_2722184",
           "s_6932717",
           "s_812434",
-          "s_5395926",
+          "s_1233789",
           "s_2762217",
-          "s_3847022",
           "s_4703335",
           "s_736718",
           "s_7728791",
           "s_5252118",
           "s_2458199",
-          "s_1295792",
+          "s_2574881",
           "s_1623104",
           "s_2477543",
           "s_3014754",
@@ -7212,7 +7207,7 @@
           "s_1454035",
           "s_1926329",
           "s_4347362",
-          "s_7727142",
+          "s_7568042",
           "s_1261696",
           "s_2020912",
           "s_3388037",
@@ -7228,21 +7223,21 @@
         "escucha": [
           "s_3637341",
           "s_3062154",
-          "s_4122114",
-          "s_5344858",
-          "s_4612690",
-          "s_2762217",
-          "s_1623104",
-          "s_1261696"
+          "s_4422894",
+          "s_7727081",
+          "s_7101124",
+          "s_736718",
+          "s_3485622",
+          "s_14036523"
         ],
         "prueba": [
           "s_5467303",
-          "s_3674671",
-          "s_4846520",
+          "s_4122114",
+          "s_5344858",
           "s_4502927",
-          "s_1233789",
-          "s_2574881",
-          "s_7568042",
+          "s_5395926",
+          "s_1295792",
+          "s_7727142",
           "s_3626019"
         ]
       },
@@ -8414,26 +8409,25 @@
           "s_1211841",
           "s_1710297",
           "s_1710302",
-          "s_1974598",
+          "s_3010961",
           "s_3544259",
           "s_1124292",
           "s_14025427",
           "s_2617671",
           "s_4377966",
           "s_4511706",
-          "s_5085173",
+          "s_735512",
           "s_8803542",
           "s_2160049",
-          "s_2168488",
-          "s_4140535",
-          "s_10214882"
+          "s_2515113",
+          "s_4140535"
         ],
         "escucha": [
           "s_3658996",
           "s_3010949",
           "s_1311084",
           "s_1211841",
-          "s_1974598",
+          "s_3010961",
           "s_14025427",
           "s_4511706",
           "s_2160049"
@@ -8441,10 +8435,10 @@
         "prueba": [
           "s_3010935",
           "s_3010940",
-          "s_3010961",
+          "s_1974598",
           "s_2302238",
-          "s_735512",
-          "s_2515113"
+          "s_5085173",
+          "s_2168488"
         ]
       },
       "divergences": [
@@ -13242,6 +13236,229 @@
           "start": 17,
           "end": 19,
           "wrong": "tu"
+        }
+      ]
+    },
+    {
+      "id": "u47",
+      "level": "A1",
+      "title": "Vocabulario: tiendas y comercios",
+      "goal_es": "Pasticceria, panificio, libreria, edicola, macelleria… y «libreria» = librería, no biblioteca.",
+      "codes": [
+        "ERR_VOC_NEGOZI"
+      ],
+      "why_here": "Saber adónde ir para cada cosa, con la ciudad y las preposiciones ya vistas.",
+      "ficha_es": "Tiendas y comercios: pasticceria, panificio, gelateria, libreria, edicola, macelleria, pescheria, tabaccheria, profumeria, cartoleria, gioielleria, lavanderia. Casi todos terminan en -eria y son femeninos.\n\n«Libreria» es donde se compran libros; la biblioteca es «biblioteca». La «edicola» es el quiosco de diarios y la «tabaccheria» vende tabaco y estampillas. Se va in libreria, in panetteria, en la tienda.",
+      "words": [
+        {
+          "form": "pasticceria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la pastelería",
+          "audio": "909fb6a47f44",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "panificio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la panadería",
+          "audio": "124ed6c5a4dc",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "gelateria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la heladería",
+          "audio": "58a21d5ed165",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "libreria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la librería",
+          "audio": "c0c3ad8b207a",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "edicola",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el quiosco de diarios",
+          "audio": "6bb146a05d05",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "macelleria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la carnicería",
+          "audio": "9dc86f5e4a1b",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "pescheria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la pescadería",
+          "audio": "463585d1e13f",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "tabaccheria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la tabaquería",
+          "audio": "281a8b632346",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "profumeria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la perfumería",
+          "audio": "df7b42fa9099",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "cartoleria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la papelería",
+          "audio": "d80be687f9d5",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "gioielleria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la joyería",
+          "audio": "01a282b2839b",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "joyería→gioielleria (j→gi)"
+        },
+        {
+          "form": "lavanderia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la lavandería",
+          "audio": "bfd9c7c72132",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "negozi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "las tiendas",
+          "audio": "1257db893501",
+          "art": "i",
+          "sieve": "opaca"
+        },
+        {
+          "form": "bottega",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la tienda pequeña",
+          "audio": "90661269c56e",
+          "art": "la",
+          "sieve": "opaca",
+          "note": "Recuerda a 'bodega' pero significa tienda pequeña"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Pasticceria, panificio, gelateria, libreria, edicola… La «libreria» es donde se compran libros (no una biblioteca, que es «biblioteca»). La «edicola» es el quiosco de diarios y la «tabaccheria» vende tabaco y estampillas.",
+      "parts": {
+        "descubre": [
+          "s_1246730",
+          "s_2699616",
+          "s_13995406",
+          "s_2710571"
+        ],
+        "practica": [
+          "s_1246730",
+          "s_2699616",
+          "s_13995406",
+          "s_2710571",
+          "a_c88ee53f",
+          "a_d95fad4f",
+          "a_db0cfba4",
+          "s_13286472",
+          "a_1abba748",
+          "a_b4ea8eaa",
+          "a_397aca59",
+          "a_a8755d59",
+          "s_9920566",
+          "a_41512322",
+          "s_2703962",
+          "a_be300b56",
+          "a_d8853243",
+          "s_11706744",
+          "s_5162305",
+          "s_8797485",
+          "s_948300",
+          "s_13995632",
+          "s_3158946",
+          "s_1851340",
+          "s_9922632"
+        ],
+        "escucha": [
+          "s_1246730",
+          "s_2710571",
+          "a_db0cfba4",
+          "a_b4ea8eaa",
+          "s_9920566",
+          "a_be300b56",
+          "s_5162305",
+          "s_13995632"
+        ],
+        "prueba": [
+          "a_33fc3fba",
+          "a_e15c4707",
+          "s_9058944",
+          "a_a93990ce",
+          "a_2b4b3fab",
+          "s_11706699"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1246730",
+          "start": 9,
+          "end": 19,
+          "wrong": "pescheria"
+        },
+        {
+          "id": "s_2699616",
+          "start": 3,
+          "end": 11,
+          "wrong": "macelleria"
+        },
+        {
+          "id": "s_13995406",
+          "start": 9,
+          "end": 17,
+          "wrong": "profumeria"
+        },
+        {
+          "id": "s_2710571",
+          "start": 3,
+          "end": 14,
+          "wrong": "macelleria"
         }
       ]
     },
@@ -20648,11 +20865,6 @@
       "level": "A1",
       "title": "Alfabeto y vocales",
       "reason": "Las vocales italianas coinciden con las españolas; lo que difiere (c/g, sc, gli, gn y z, consonantes dobles) tiene su unidad o espera audio nativo verificado."
-    },
-    {
-      "level": "A1",
-      "title": "Vocabulario: tiendas y comercios",
-      "reason": "Solo 17 oraciones validadas utilizables (se necesitan 18)."
     }
   ]
 }

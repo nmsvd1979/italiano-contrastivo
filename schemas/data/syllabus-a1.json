@@ -661,6 +661,9 @@
    "text_es": "Pedir un bien o un servicio (bar, restaurante, tienda, hotel)",
    "status": "covered",
    "refs": {
+    "units": [
+     "u47"
+    ],
     "roleplays": [
      "rp_bar",
      "rp_trattoria",

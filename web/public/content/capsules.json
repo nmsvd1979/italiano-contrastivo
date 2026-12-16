@@ -9063,30 +9063,30 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_13286472_ERR_VOC_NEGOZI",
+        "id": "it_choice_a_c88ee53f_ERR_VOC_NEGOZI",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NEGOZI",
-            "text": "La pescheria è vicina al parco."
+            "text": "La tabaccheria è in centro."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NEGOZI",
-            "text": "La gioielleria è vicina al parco."
+            "text": "La cartoleria è in centro."
           },
           {
             "correct": true,
-            "text": "La libreria è vicina al parco."
+            "text": "La profumeria è in centro."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_13286472",
+        "sentence_id": "a_c88ee53f",
         "target_error_codes": [
           "ERR_VOC_NEGOZI"
         ],
@@ -9094,41 +9094,41 @@
       },
       {
         "answers": [
-          "libreria"
+          "gelateria"
         ],
-        "hint_es": "Puedes conseguirlo en una librería.",
-        "id": "it_cloze_s_3014463_ERR_VOC_NEGOZI",
+        "hint_es": "Compro un helado en la heladería.",
+        "id": "it_cloze_a_33fc3fba_ERR_VOC_NEGOZI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3014463",
+        "sentence_id": "a_33fc3fba",
         "target_error_codes": [
           "ERR_VOC_NEGOZI"
         ],
-        "text": "Puoi prenderlo in una ___.",
+        "text": "Compro un gelato in ___.",
         "type": "cloze"
       },
       {
         "answer": [
-          "Mio",
-          "nonno",
-          "possiede",
-          "una",
-          "bottega."
+          "La",
+          "pasticceria",
+          "apre",
+          "alle",
+          "otto."
         ],
-        "id": "it_reorder_s_9058944_ERR_VOC_NEGOZI",
-        "prompt_es": "Ordena las palabras: «Mi abuelo tiene una tienda pequeña.»",
+        "id": "it_reorder_a_d95fad4f_ERR_VOC_NEGOZI",
+        "prompt_es": "Ordena las palabras: «La pastelería abre a las ocho.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_9058944",
+        "sentence_id": "a_d95fad4f",
         "target_error_codes": [
           "ERR_VOC_NEGOZI"
         ],
         "tokens": [
-          "nonno",
-          "possiede",
-          "Mio",
-          "bottega.",
-          "una"
+          "otto.",
+          "alle",
+          "La",
+          "pasticceria",
+          "apre"
         ],
         "type": "reorder"
       }

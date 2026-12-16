@@ -1,5 +1,313 @@
 [
   {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "En la pescadería el pescado es fresco.",
+    "es_author": "IA (Claude)",
+    "id": "a_1abba748",
+    "it": "In pescheria il pesce è fresco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "En la tabaquería compro sellos.",
+    "es_author": "IA (Claude)",
+    "id": "a_2b4b3fab",
+    "it": "In tabaccheria compro i francobolli.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Compro un helado en la heladería.",
+    "es_author": "IA (Claude)",
+    "id": "a_33fc3fba",
+    "it": "Compro un gelato in gelateria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Compro un cuaderno en la papelería.",
+    "es_author": "IA (Claude)",
+    "id": "a_397aca59",
+    "it": "Compro un quaderno in cartoleria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Mi madre trabaja en una perfumería.",
+    "es_author": "IA (Claude)",
+    "id": "a_41512322",
+    "it": "Mia madre lavora in una profumeria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "La carnicería está cerrada los lunes.",
+    "es_author": "IA (Claude)",
+    "id": "a_a8755d59",
+    "it": "La macelleria è chiusa il lunedì.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "La heladería está cerca de la plaza.",
+    "es_author": "IA (Claude)",
+    "id": "a_a93990ce",
+    "it": "La gelateria è vicino alla piazza.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Compro un pastel en la pastelería.",
+    "es_author": "IA (Claude)",
+    "id": "a_b4ea8eaa",
+    "it": "Compro una torta in pasticceria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "La papelería vende bolígrafos y cuadernos.",
+    "es_author": "IA (Claude)",
+    "id": "a_be300b56",
+    "it": "La cartoleria vende penne e quaderni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "La perfumería está en el centro.",
+    "es_author": "IA (Claude)",
+    "id": "a_c88ee53f",
+    "it": "La profumeria è in centro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Mi hermana trabaja en una joyería.",
+    "es_author": "IA (Claude)",
+    "id": "a_d8853243",
+    "it": "Mia sorella lavora in una gioielleria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "La pastelería abre a las ocho.",
+    "es_author": "IA (Claude)",
+    "id": "a_d95fad4f",
+    "it": "La pasticceria apre alle otto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "En la carnicería compro la carne.",
+    "es_author": "IA (Claude)",
+    "id": "a_db0cfba4",
+    "it": "In macelleria compro la carne.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_NEGOZI"
+    ],
+    "es": "Llevo la ropa a la lavandería.",
+    "es_author": "IA (Claude)",
+    "id": "a_e15c4707",
+    "it": "Porto i vestiti in lavanderia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -1211,29 +1519,6 @@
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CONNETTIVI"
-    ],
-    "es": "No come ni bebe.",
-    "es_author": "IA (Claude)",
-    "id": "s_10214882",
-    "it": "Non mangia o beve.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "10214882",
-    "tag_rules": {
-      "ERR_VOC_CONNETTIVI": "capsule_calque"
-    },
-    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -47796,28 +48081,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "ema_rega",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_PRESENT_MODAL"
-    ],
-    "es": "Tú solo quieres poder.",
-    "es_author": "cueyayotl",
-    "es_source_id": "3850921",
-    "id": "s_3847022",
-    "it": "Tu vuoi solo la potenza.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3847022",
-    "tag_rules": {
-      "ERR_PRESENT_MODAL": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -51294,29 +51557,6 @@
     "source_id": "4203708",
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_CLITICO_MI_TI"
-    ],
-    "es": "Ella te quiere.",
-    "es_author": "IA (Claude)",
-    "id": "s_4204389",
-    "it": "Lei ti vuole.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4204389",
-    "tag_rules": {
-      "ERR_CLITICO_MI_TI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -56677,29 +56917,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_PRESENT_MODAL"
-    ],
-    "es": "Queremos a Tom.",
-    "es_author": "IA (Claude)",
-    "id": "s_4816466",
-    "it": "Noi vogliamo Tom.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4816466",
-    "tag_rules": {
-      "ERR_PRESENT_MODAL": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -59708,29 +59925,6 @@
     "source_id": "5344867",
     "tag_rules": {
       "ERR_PLURAL_FORMA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_PRESENT_MODAL"
-    ],
-    "es": "Ellos quieren a Tom.",
-    "es_author": "IA (Claude)",
-    "id": "s_5344996",
-    "it": "Loro vogliono Tom.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5344996",
-    "tag_rules": {
-      "ERR_PRESENT_MODAL": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -66072,29 +66266,6 @@
     "source_id": "6551084",
     "tag_rules": {
       "ERR_VOC_CUCINA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_CLITICO_MI_TI"
-    ],
-    "es": "Tom te quiere.",
-    "es_author": "IA (Claude)",
-    "id": "s_6551171",
-    "it": "Tom ti vuole.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "6551171",
-    "tag_rules": {
-      "ERR_CLITICO_MI_TI": "capsule_calque"
     },
     "translation_kind": "llm"
   },

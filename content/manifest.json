@@ -16,10 +16,10 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3508,
+    "Guybrush88": 3503,
     "Hachiko": 1,
     "Heracleum": 40,
-    "IA (Claude)": 184,
+    "IA (Claude)": 198,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -82,7 +82,7 @@
     "dnnywld": 79,
     "dpu": 1,
     "elgranjuego": 4,
-    "ema_rega": 3,
+    "ema_rega": 2,
     "emigonza": 1,
     "enzolon": 2,
     "erraticfaerie": 3,
@@ -133,7 +133,7 @@
     "riccioberto": 186,
     "rul": 4,
     "samir_t": 1,
-    "saverius": 3,
+    "saverius": 2,
     "scooby": 1,
     "shoras": 36,
     "simonaio": 1,
@@ -158,7 +158,7 @@
     "ERR_CE_AGREEMENT": 34,
     "ERR_CE_IMPERFETTO": 48,
     "ERR_CHIAMARSI": 45,
-    "ERR_CLITICO_MI_TI": 38,
+    "ERR_CLITICO_MI_TI": 36,
     "ERR_CLITICO_POSIZIONE": 48,
     "ERR_CLITIC_CE_NE": 24,
     "ERR_CLITIC_CI": 60,
@@ -210,7 +210,7 @@
     "ERR_PLURAL_FORMA": 48,
     "ERR_PLURAL_VOWEL": 19,
     "ERR_POSSESSIVE_ARTICLE": 49,
-    "ERR_POSSESSIVE_SPELLING": 48,
+    "ERR_POSSESSIVE_SPELLING": 47,
     "ERR_PP_AUSILIARE": 35,
     "ERR_PP_PARTICIPI_IRREG": 41,
     "ERR_PP_VS_IMPERFETTO": 32,
@@ -222,7 +222,7 @@
     "ERR_PRESENT_ERE_IRE": 72,
     "ERR_PRESENT_ESSERE_AVERE": 78,
     "ERR_PRESENT_IRREGULAR": 75,
-    "ERR_PRESENT_MODAL": 78,
+    "ERR_PRESENT_MODAL": 75,
     "ERR_PRIMA_DI": 71,
     "ERR_PRONOME_TONICO": 30,
     "ERR_PRONOMINAL_VERB": 18,
@@ -250,7 +250,7 @@
     "ERR_VOC_CLIMA": 38,
     "ERR_VOC_COLORI": 33,
     "ERR_VOC_COMUNICAZIONE": 33,
-    "ERR_VOC_CONNETTIVI": 34,
+    "ERR_VOC_CONNETTIVI": 33,
     "ERR_VOC_CORPO": 34,
     "ERR_VOC_CUCINA": 40,
     "ERR_VOC_CULTURA": 49,
@@ -266,7 +266,7 @@
     "ERR_VOC_LAVORO": 33,
     "ERR_VOC_NATURA": 33,
     "ERR_VOC_NAZIONALITA": 32,
-    "ERR_VOC_NEGOZI": 20,
+    "ERR_VOC_NEGOZI": 34,
     "ERR_VOC_NUMERI": 82,
     "ERR_VOC_OGGETTI": 33,
     "ERR_VOC_PREPOSIZIONI": 69,
@@ -349,17 +349,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3476,
+    "A1": 3484,
     "A2": 1972,
-    "B1": 156,
+    "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5585,
+    "llm-audit": 5592,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2653,
-    "llm": 2958
+    "direct": 2652,
+    "llm": 2966
   }
 }
