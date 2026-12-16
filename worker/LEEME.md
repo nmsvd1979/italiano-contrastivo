@@ -1,9 +1,9 @@
 # Corrección con IA en la app: cómo activarla (una sola vez, unos 10 minutos)
 
 ## Qué es y por qué
-La app es una página pública: no puede guardar una llave de IA sin que cualquiera la vea. Por eso hay un pequeño programa intermediario (este Worker) que vive en **tu** cuenta gratuita de Cloudflare. La app le manda tu frase, él le pregunta a un modelo de IA gratuito de Cloudflare (Llama 3.3 70B) y devuelve la corrección.
+La app es una página pública: no puede guardar una llave de IA sin que cualquiera la vea. Por eso hay un pequeño programa intermediario (este Worker) que vive en **tu** cuenta gratuita de Cloudflare. La app le manda tu frase, él le pregunta a un modelo de IA de Cloudflare (Qwen 3.8 27B, elegido midiendo cuatro modelos) y devuelve la corrección.
 
-- **Costo:** cero. El plan gratuito da una cuota diaria (unas 130 correcciones al día con este modelo). Al agotarla, la IA deja de responder hasta el día siguiente (00:00 UTC, las 21:00 o 22:00 en Chile). **No cobra nada**.
+- **Costo:** cero. El plan gratuito da una cuota diaria; cuántas correcciones caben con este modelo no está medido (el modelo anterior, Llama 3.3, se calculaba en unas 130 al día, sin verificar). Al agotarla, la IA deja de responder hasta el día siguiente (00:00 UTC, las 21:00 o 22:00 en Chile). **No cobra nada**.
 - **Privacidad:** Cloudflare declara que no usa lo que se envía a Workers AI para entrenar modelos. Solo se envía la frase o el texto que pides corregir.
 - **Quién puede usarlo:** solo la app publicada (o tu Mac), y solo con tu clave. La clave la inventas tú y no está en el código público.
 - **Límite honesto:** es una IA, no un nativo. Puede equivocarse, y nadie midió todavía qué tan bien corrige italiano (ver «Medir la calidad» abajo).
