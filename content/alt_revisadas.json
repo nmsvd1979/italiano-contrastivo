@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior.",
  "a_001145d9": [
   "È un'ora che cerco Chiara."
  ],
@@ -595,9 +595,6 @@
  "s_1012690": [
   "Non ho tempo ora."
  ],
- "s_1012710": [
-  "Le piante devono essersi seccate perché nessuno le ha annaffiate."
- ],
  "s_1012837": [
   "Avevo curiosità di sapere perché la gente mi guardava.",
   "Ero curiosa di sapere perché la gente mi guardava."
@@ -886,9 +883,6 @@
  "s_1073992": [
   "Vuole un caffè?"
  ],
- "s_1074108": [
-  "D'estate a Buenos Aires fa caldo."
- ],
  "s_10744681": [
   "Lo faccio perché mi piace."
  ],
@@ -1037,9 +1031,6 @@
  "s_10881863": [
   "Voglio un telefono nuovo."
  ],
- "s_1089688": [
-  "Ieri era nuvoloso."
- ],
  "s_1097819": [
   "Sei andata dal medico?",
   "Sei stato dal medico?"
@@ -1128,14 +1119,6 @@
  "s_11036021": [
   "Siete liberi dopo la scuola?",
   "Sono libere dopo la scuola?"
- ],
- "s_11036022": [
-  "Sei libero dopo la scuola?",
-  "Sei libera dopo la scuola?"
- ],
- "s_11036023": [
-  "Sei libera dopo la scuola?",
-  "Sei libero dopo la scuola?"
  ],
  "s_11039020": [
   "Sami conosce Layla dalle superiori."
@@ -1299,9 +1282,6 @@
  "s_1128428": [
   "Abbiamo tutti sogni e ambizioni."
  ],
- "s_1129212": [
-  "Mia figlia ha appena compiuto quindici anni."
- ],
  "s_11292168": [
   "Mi serve una penna."
  ],
@@ -1407,9 +1387,6 @@
  ],
  "s_11527002": [
   "Conosci l'inno nazionale greco?"
- ],
- "s_1152782": [
-  "Siamo puntuali."
  ],
  "s_1152783": [
   "Sei venuta in città?"
@@ -2432,9 +2409,6 @@
  "s_13385319": [
   "Sono le due e trenta."
  ],
- "s_1339879": [
-  "Fa troppo caldo e sono molto stanco."
- ],
  "s_1339969": [
   "Ma era seduto sull'aereo accanto a te?"
  ],
@@ -2464,9 +2438,6 @@
  ],
  "s_1349172": [
   "Il programma sembrava molto interessante."
- ],
- "s_1350098": [
-  "C'è stato un problema."
  ],
  "s_13521465": [
   "Di quale colore sono le nuvole?"
@@ -2503,9 +2474,6 @@
  ],
  "s_13661785": [
   "Naturalmente mi piace il golf."
- ],
- "s_1367022": [
-  "Di fatto non siamo stati testimoni di quell'incidente."
  ],
  "s_13684125": [
   "Dopo il sabato viene la domenica."
@@ -2599,9 +2567,6 @@
  "s_14008532": [
   "Che cosa hai nella borsa bianca?",
   "Cosa hai nella borsa bianca?"
- ],
- "s_14009498": [
-  "Tom dice che non gli piace l'aria condizionata."
  ],
  "s_14015269": [
   "È proprio quello che volevo dirti."
@@ -3181,9 +3146,6 @@
  "s_1689790": [
   "Conosco Jim da quando ero piccola."
  ],
- "s_1689806": [
-  "Lui parlava sempre molto forte."
- ],
  "s_1691780": [
   "Dove la posso comprare?"
  ],
@@ -3476,9 +3438,6 @@
  ],
  "s_1931400": [
   "Karam è un professore nuovo."
- ],
- "s_1945187": [
-  "Mi sento meglio."
  ],
  "s_1946463": [
   "Qui nel mio fuso orario è mattina."
@@ -3810,9 +3769,6 @@
  "s_2160405": [
   "Puoi andare con gli occhi chiusi?"
  ],
- "s_2163408": [
-  "Mi piace fare passeggiate nel bosco."
- ],
  "s_2168488": [
   "È basso ma robusto."
  ],
@@ -4140,9 +4096,6 @@
   "Questo autobus può trasportare cinquanta persone.",
   "Questo autobus può portare cinquanta persone."
  ],
- "s_2477543": [
-  "Voglio vivere in campagna."
- ],
  "s_2477604": [
   "Si possono tenere le uova fuori dal frigorifero?"
  ],
@@ -4467,10 +4420,6 @@
  ],
  "s_2700885": [
   "Ieri ho installato un nuovo programma nel mio computer."
- ],
- "s_2701565": [
-  "Cosa ti preoccupa?",
-  "Che cosa ti preoccupa?"
  ],
  "s_2702417": [
   "Tom non vuole andare lì."
@@ -4915,10 +4864,6 @@
  "s_2975152": [
   "Come fa a saperlo?"
  ],
- "s_2987087": [
-  "Può farci un esempio?",
-  "Può darci un esempio?"
- ],
  "s_2990757": [
   "Non lo posso vedere."
  ],
@@ -4995,9 +4940,6 @@
  "s_3028365": [
   "C'è del latte nel frigorifero.",
   "C'è latte in frigorifero."
- ],
- "s_3034461": [
-  "Ho parlato con l'ambasciatore polacco."
  ],
  "s_3050024": [
   "Lei è più alta di lui."
@@ -5385,9 +5327,6 @@
  "s_3356874": [
   "Quante volte ti fai la doccia?"
  ],
- "s_3358101": [
-  "Non dovresti dimenticare che lei è più giovane di te."
- ],
  "s_3359105": [
   "Di solito mi alzo alle otto.",
   "Normalmente mi alzo alle otto."
@@ -5444,9 +5383,6 @@
  "s_3401338": [
   "Ha tanti amici negli Stati Uniti.",
   "Ha molti amici negli USA."
- ],
- "s_3401520": [
-  "Quello non è mio figlio."
  ],
  "s_3401647": [
   "Lavorano per me."
@@ -5551,9 +5487,6 @@
  "s_3475325": [
   "Quei treni partono ogni 3 minuti."
  ],
- "s_3476101": [
-  "Corre molto velocemente."
- ],
  "s_3482744": [
   "Ho alcune domande per Tom."
  ],
@@ -5625,9 +5558,6 @@
  ],
  "s_350763": [
   "I bambini viziati non mi piacciono."
- ],
- "s_3507703": [
-  "Non tornerò."
  ],
  "s_350854": [
   "Mio figlio gioca nella pioggia."
@@ -6262,9 +6192,6 @@
  "s_3778384": [
   "Scusi, dov'è la spiaggia?"
  ],
- "s_3778730": [
-  "Quella è la libertà di stampa."
- ],
  "s_3778843": [
   "Chiudi la finestra, per favore."
  ],
@@ -6337,9 +6264,6 @@
  "s_379137": [
   "Mary capisce cinese."
  ],
- "s_3796095": [
-  "Mi piacerebbe studiare a Parigi."
- ],
  "s_379635": [
   "È la mia canzone favorita."
  ],
@@ -6370,9 +6294,6 @@
  ],
  "s_380192": [
   "Chi è il tuo insegnante?"
- ],
- "s_380207": [
-  "Adoro le lasagne."
  ],
  "s_380208": [
   "Il rock mi piace."
@@ -6655,10 +6576,6 @@
  "s_388789": [
   "Ha esperienza professionale?"
  ],
- "s_388799": [
-  "Sono arrivato in ritardo a scuola.",
-  "Sono arrivata in ritardo a scuola."
- ],
  "s_388801": [
   "Ho bisogno di un computer nuovo.",
   "Mi serve un computer nuovo."
@@ -6778,9 +6695,6 @@
  ],
  "s_398670": [
   "Di solito dormono in questa stanza."
- ],
- "s_398755": [
-  "Durante le vacanze andrò in Francia."
  ],
  "s_399109": [
   "Adoro la cucina coreana."
@@ -6992,9 +6906,6 @@
  ],
  "s_4173361": [
   "Tom fa sempre il suo meglio."
- ],
- "s_4176581": [
-  "È una bambina."
  ],
  "s_417975": [
   "Ho febbre."
@@ -7286,9 +7197,6 @@
   "Per me non è una buona idea.",
   "A mio parere non è una buona idea."
  ],
- "s_4484720": [
-  "Vuoi davvero avere quello sulla coscienza?"
- ],
  "s_4485370": [
   "Ho molte idee."
  ],
@@ -7469,9 +7377,6 @@
  "s_4651877": [
   "Tom non si vergogna di quello che ha fatto."
  ],
- "s_4652716": [
-  "Dove metto queste birre?"
- ],
  "s_4652738": [
   "Benché sia giovane, è molto attento.",
   "Pur essendo giovane, è molto attento."
@@ -7484,9 +7389,6 @@
  ],
  "s_4656914": [
   "Vuoi che ti porti un caffè?"
- ],
- "s_4667408": [
-  "Metti quel libro sopra gli altri."
  ],
  "s_4682": [
   "Non concordo con lui."
@@ -7819,9 +7721,6 @@
  "s_524218": [
   "Miguel non aveva paura di lui e aveva molta curiosità."
  ],
- "s_524249": [
-  "La gente cominciò per questo a sussurrare che il re era nudo e lui capì che avevano ragione, ma terminò la sfilata a testa alta."
- ],
  "s_524265": [
   "Vorrei delle scarpe per un'amica mia."
  ],
@@ -8071,9 +7970,6 @@
  ],
  "s_5533480": [
   "Ha tempo fino alle due e mezza."
- ],
- "s_5534421": [
-  "Giovanni ama Maria."
  ],
  "s_5544909": [
   "Dan conosce Linda fin dall'asilo.",
@@ -8687,10 +8583,6 @@
  ],
  "s_6458851": [
   "Tom deve ascoltare Mary."
- ],
- "s_6463372": [
-  "Quella non è la risposta corretta.",
-  "Quella non è la risposta giusta."
  ],
  "s_6464047": [
   "Su di noi si può sempre contare."
@@ -9400,10 +9292,6 @@
  "s_736833": [
   "Abita in un appartamento."
  ],
- "s_737520": [
-  "Questa frase non ha autore.",
-  "Questa frase non ha un autore."
- ],
  "s_737650": [
   "Questa è una penna a sfera."
  ],
@@ -9715,9 +9603,6 @@
  "s_7823087": [
   "Lei cantava una canzone di cui non conosco il nome."
  ],
- "s_7824015": [
-  "Non ho letto tutti i suoi romanzi."
- ],
  "s_7833887": [
   "Stava visitando sua madre adottiva."
  ],
@@ -9917,9 +9802,6 @@
   "Si è seduta accanto a me.",
   "Si è seduto di fianco a me."
  ],
- "s_826582": [
-  "Non ho ancora mangiato."
- ],
  "s_8267458": [
   "Non dovrebbero andare fuori."
  ],
@@ -9943,10 +9825,6 @@
  ],
  "s_833259": [
   "Resta ancora molto da fare."
- ],
- "s_835535": [
-  "La nostra azienda ha una lunga storia.",
-  "La nostra azienda ha una storia lunga."
  ],
  "s_836019": [
   "Posso fare alcune domande?"
@@ -10418,10 +10296,6 @@
   "Sono stato in Romania qualche anno fa.",
   "Alcuni anni fa sono stato in Romania."
  ],
- "s_934492": [
-  "Ci siamo divertiti molto ieri sera.",
-  "Ieri sera ci siamo divertiti molto."
- ],
  "s_934961": [
   "Ha scelto un tema?"
  ],
@@ -10497,9 +10371,6 @@
   "Siete arrivati troppo tardi.",
   "Sono arrivati troppo tardi.",
   "Siete arrivate troppo tardi."
- ],
- "s_950274": [
-  "Un grande fiume attraversa la città."
  ],
  "s_951720": [
   "Ho la coscienza pulita.",

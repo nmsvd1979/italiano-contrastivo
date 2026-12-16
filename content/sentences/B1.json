@@ -36,13 +36,13 @@
       "ERR_GEMINATE_SPELLING",
       "ERR_PARTICIPLE_AGREEMENT_CLITIC"
     ],
-    "es": "Las plantas se deben haber secado porque nadie las regó.",
-    "es_author": "hayastan",
-    "es_source_id": "1406044",
+    "es": "Las plantas deben de haberse muerto porque nadie las regó.",
+    "es_author": "IA (Claude)",
     "id": "s_1012710",
     "it": "Le piante devono essere morte perché nessuno le ha annaffiate.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -54,7 +54,7 @@
       "ERR_GEMINATE_SPELLING": "geminata_ortografia",
       "ERR_PARTICIPLE_AGREEMENT_CLITIC": "participio_concuerda_con_clitico"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -735,13 +735,14 @@
       "ERR_POSSESSIVE_SPELLING",
       "ERR_PRONOMINAL_VERB"
     ],
-    "es": "Se terminaron para mí todas las farras, mi cuerpo enfermo no resiste más.",
-    "es_author": "carlosalberto",
-    "es_source_id": "13694612",
+    "es": "Se terminaron para mí todas las fiestas, mi cuerpo enfermo no resiste más.",
+    "es_author": "IA (Claude)",
     "id": "s_13694648",
     "it": "Per me è finita con le feste, il mio corpo malato non ce la fa più.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "13694648",
@@ -751,7 +752,7 @@
       "ERR_POSSESSIVE_SPELLING": "possessivo_grafia",
       "ERR_PRONOMINAL_VERB": "verbo_pronominale"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "IdiomHunter",
@@ -1870,13 +1871,13 @@
     "error_codes": [
       "ERR_COMPARATIVE_DI"
     ],
-    "es": "No deberías olvidar que es más joven que tú.",
-    "es_author": "Shishir",
-    "es_source_id": "2364840",
+    "es": "Debes tener presente que ella es mucho más joven que tú.",
+    "es_author": "IA (Claude)",
     "id": "s_3358101",
     "it": "Devi tenere in mente che lei è molto più giovane di te.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -1885,7 +1886,7 @@
     "tag_rules": {
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -2795,13 +2796,14 @@
       "ERR_GEMINATE_SPELLING",
       "ERR_TENERE_AVERE"
     ],
-    "es": "Por eso, la gente empezó a cuchichear que el rey estaba desnudo y él comprendió que tenían razón, pero terminó el desfile con la cabeza bien alta.",
-    "es_author": "hayastan",
-    "es_source_id": "523839",
+    "es": "Por eso, la gente empezó a cuchichear que el rey estaba desnudo y él comprendió que tenían razón, pero continuó el desfile con la cabeza bien alta.",
+    "es_author": "IA (Claude)",
     "id": "s_524249",
     "it": "La gente cominciò per questo a sussurrare che il re era nudo e lui capì che avevano ragione, ma continuò la sfilata a testa alta.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "524249",
@@ -2811,7 +2813,7 @@
       "ERR_GEMINATE_SPELLING": "geminata_ortografia",
       "ERR_TENERE_AVERE": "tener_ragione"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -3261,20 +3263,21 @@
     "error_codes": [
       "ERR_CONGIUNTIVO_OPINION"
     ],
-    "es": "El parece haber vivido en España.",
-    "es_author": "quarzoliquido",
-    "es_source_id": "480193",
+    "es": "Él parece haber vivido en España.",
+    "es_author": "IA (Claude)",
     "id": "s_614240",
     "it": "Sembra che abbia vissuto in Spagna.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "614240",
     "tag_rules": {
       "ERR_CONGIUNTIVO_OPINION": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

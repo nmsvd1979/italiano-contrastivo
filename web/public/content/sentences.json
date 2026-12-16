@@ -2233,14 +2233,10 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Sei libero dopo la scuola?",
-      "Sei libera dopo la scuola?"
-    ],
     "audio": "adfd51af1a3f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Estás libre después de la escuela?",
+    "es": "¿Está libre después de la escuela?",
     "es_author": "IA (Claude)",
     "id": "s_11036022",
     "it": "È libero dopo la scuola?",
@@ -2249,14 +2245,10 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Sei libera dopo la scuola?",
-      "Sei libero dopo la scuola?"
-    ],
     "audio": "9b4dbf2b5ac2",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Estás libre después de la escuela?",
+    "es": "¿Está libre después de la escuela?",
     "es_author": "IA (Claude)",
     "id": "s_11036023",
     "it": "È libera dopo la scuola?",
@@ -2948,13 +2940,10 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Mia figlia ha appena compiuto quindici anni."
-    ],
     "audio": "33348b6e3d58",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Mi hija acaba de cumplir quince años.",
+    "es": "Mi hija tiene apenas quince años.",
     "es_author": "IA (Claude)",
     "id": "s_1129212",
     "it": "Mia figlia ha appena quindici anni.",
@@ -3435,13 +3424,10 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Siamo puntuali."
-    ],
     "audio": "a4744ab29eab",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Estamos a la hora.",
+    "es": "Vamos a tiempo.",
     "es_author": "IA (Claude)",
     "id": "s_1152782",
     "it": "Siamo in orario.",
@@ -9173,20 +9159,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt": [
-      "Come si chiama?"
-    ],
     "audio": "81ef89ba4fd3",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Cómo se llama?",
-    "es_author": "Shishir",
-    "es_source_id": "461028",
+    "es": "¿Y él cómo se llama?",
+    "es_author": "IA (Claude)",
     "id": "s_1441832",
     "it": "Lui come si chiama?",
     "license": "CC BY 2.0 FR",
     "source_id": "1441832",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -12869,26 +12851,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt": [
-      "Io mi sto sentendo meglio.",
-      "Va meglio.",
-      "Sto meglio.",
-      "Io sto meglio."
-    ],
-    "alt_ia": [
-      "Mi sento meglio."
-    ],
     "audio": "3b4a31d52280",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Estoy mejor.",
-    "es_author": "Shishir",
-    "es_source_id": "2075084",
+    "es": "Me estoy sintiendo mejor.",
+    "es_author": "IA (Claude)",
     "id": "s_1945187",
     "it": "Mi sto sentendo meglio.",
     "license": "CC BY 2.0 FR",
     "source_id": "1945187",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -13362,7 +13334,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Questa zuppa è troppo salata."
     ],
     "audio": "ddc0204cbecb",
@@ -14207,14 +14179,13 @@
     "audio": "954b442f9997",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Me gusta tu ciudad.",
-    "es_author": "marcelostockle",
-    "es_source_id": "2130858",
+    "es": "Me encanta tu ciudad.",
+    "es_author": "IA (Claude)",
     "id": "s_2131119",
     "it": "Amo la tua città.",
     "license": "CC BY 2.0 FR",
     "source_id": "2131119",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -14339,24 +14310,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt": [
-      "Mi piace camminare nei boschi.",
-      "Mi piace passeggiare nei boschi."
-    ],
-    "alt_ia": [
-      "Mi piace fare passeggiate nel bosco."
-    ],
     "audio": "e68c35fc85ac",
     "author": "Sirio60",
     "cefr_estimate": "A1",
-    "es": "Me gusta pasear por el bosque.",
-    "es_author": "BraveSentry",
-    "es_source_id": "2368292",
+    "es": "Me encanta pasear por el bosque.",
+    "es_author": "IA (Claude)",
     "id": "s_2163408",
     "it": "Amo fare passeggiate nel bosco.",
     "license": "CC BY 2.0 FR",
     "source_id": "2163408",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -15280,22 +15243,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt": [
-      "So che John è onesto.",
-      "Lo so che John è onesto.",
-      "Io lo so che John è onesto."
-    ],
     "audio": "2e8f5a706e71",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Sé que Juan es honesto.",
-    "es_author": "Leono",
-    "es_source_id": "580483",
+    "es": "Sé que John es honesto.",
+    "es_author": "IA (Claude)",
     "id": "s_2411939",
     "it": "Io so che John è onesto.",
     "license": "CC BY 2.0 FR",
     "source_id": "2411939",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -15859,20 +15816,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Voglio vivere in campagna."
-    ],
     "audio": "e5b7db2bf61c",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Quiero vivir en el campo.",
-    "es_author": "Shishir",
-    "es_source_id": "656227",
+    "es": "Quiero vivir en el pueblo.",
+    "es_author": "IA (Claude)",
     "id": "s_2477543",
     "it": "Io voglio vivere nel paese.",
     "license": "CC BY 2.0 FR",
     "source_id": "2477543",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "09efea44bffa",
@@ -16450,6 +16403,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Io non ho bisogno del permesso di nessuno."
+    ],
     "audio": "e696832ab025",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -17730,21 +17686,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Cosa ti preoccupa?",
-      "Che cosa ti preoccupa?"
-    ],
     "audio": "79570e9e6104",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Qué te preocupa?",
-    "es_author": "darinmex",
-    "es_source_id": "758110",
+    "es": "¿De qué estás preocupado?",
+    "es_author": "IA (Claude)",
     "id": "s_2701565",
     "it": "Di cosa sei preoccupato?",
     "license": "CC BY 2.0 FR",
     "source_id": "2701565",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "c82e2b4a7325",
@@ -22627,20 +22578,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Quello non è mio figlio."
-    ],
     "audio": "3e3f1ae8ebe2",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Ese no es mi hijo.",
-    "es_author": "hayastan",
-    "es_source_id": "3041634",
+    "es": "Este no es mi hijo.",
+    "es_author": "IA (Claude)",
     "id": "s_3401520",
     "it": "Questo non è mio figlio.",
     "license": "CC BY 2.0 FR",
     "source_id": "3401520",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -23050,20 +22997,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Corre molto velocemente."
-    ],
     "audio": "f32795ddc090",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Él corre muy rápido.",
-    "es_author": "ildefonk",
-    "es_source_id": "866002",
+    "es": "Está corriendo muy rápido.",
+    "es_author": "IA (Claude)",
     "id": "s_3476101",
     "it": "Sta correndo molto velocemente.",
     "license": "CC BY 2.0 FR",
     "source_id": "3476101",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -23350,20 +23293,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Non tornerò."
-    ],
     "audio": "55e9721a946f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "No voy a volver.",
-    "es_author": "Fanki",
-    "es_source_id": "726553",
+    "es": "No vuelvo más.",
+    "es_author": "IA (Claude)",
     "id": "s_3507703",
     "it": "Non torno più.",
     "license": "CC BY 2.0 FR",
     "source_id": "3507703",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -26375,20 +26314,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Quella è la libertà di stampa."
-    ],
     "audio": "77ba96deb9c9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Esa es la libertad de prensa.",
-    "es_author": "Seael",
-    "es_source_id": "3778736",
+    "es": "Esta es la libertad de prensa.",
+    "es_author": "IA (Claude)",
     "id": "s_3778730",
     "it": "Questa è la libertà di stampa.",
     "license": "CC BY 2.0 FR",
     "source_id": "3778730",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -26822,20 +26757,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Adoro le lasagne."
-    ],
     "audio": "282ea045bfb2",
     "author": "Pharamp",
     "cefr_estimate": "A1",
-    "es": "Adoro la lasaña.",
-    "es_author": "Shishir",
-    "es_source_id": "2938",
+    "es": "Me gustan las lasañas.",
+    "es_author": "IA (Claude)",
     "id": "s_380207",
     "it": "Mi piacciono le lasagne.",
     "license": "CC BY 2.0 FR",
     "source_id": "380207",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -29210,23 +29141,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt": [
-      "È una ragazza."
-    ],
-    "alt_ia": [
-      "È una bambina."
-    ],
     "audio": "2dd6a5fbe086",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Es una niña.",
-    "es_author": "Shishir",
-    "es_source_id": "1807865",
+    "es": "Es una chica.",
+    "es_author": "IA (Claude)",
     "id": "s_4176581",
     "it": "Lei è una ragazza.",
     "license": "CC BY 2.0 FR",
     "source_id": "4176581",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -30858,20 +30782,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Vuoi davvero avere quello sulla coscienza?"
-    ],
     "audio": "939103ca59c9",
     "author": "Sirio60",
     "cefr_estimate": "A1",
-    "es": "¿Realmente quieres aquello en tu consciencia?",
-    "es_author": "mervert1",
-    "es_source_id": "4282454",
+    "es": "¿Realmente quieres tener esto en tu conciencia?",
+    "es_author": "IA (Claude)",
     "id": "s_4484720",
     "it": "Vuoi veramente avere questo sulla coscienza?",
     "license": "CC BY 2.0 FR",
     "source_id": "4484720",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "38f1a1a2245a",
@@ -31779,36 +31699,28 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Dove metto queste birre?"
-    ],
     "audio": "c223bad1e550",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Dónde coloco estas cervezas?",
-    "es_author": "saverius",
-    "es_source_id": "4652804",
+    "es": "¿Dónde puedo colocar estas cervezas?",
+    "es_author": "IA (Claude)",
     "id": "s_4652716",
     "it": "Dove posso posizionare queste birre?",
     "license": "CC BY 2.0 FR",
     "source_id": "4652716",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Metti quel libro sopra gli altri."
-    ],
     "audio": "4f953594a553",
     "author": "madriot",
     "cefr_estimate": "A1",
-    "es": "Pon ese libro sobre los demás.",
-    "es_author": "termito2nd",
-    "es_source_id": "1671410",
+    "es": "Pon este libro sobre los demás.",
+    "es_author": "IA (Claude)",
     "id": "s_4667408",
     "it": "Metti questo libro sopra agli altri.",
     "license": "CC BY 2.0 FR",
     "source_id": "4667408",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "5a1d54270870",
@@ -35349,14 +35261,13 @@
     "audio": "1932138069fb",
     "author": "dnnywld",
     "cefr_estimate": "A1",
-    "es": "Mi album está aquí.",
-    "es_author": "rains_and_shadows",
-    "es_source_id": "4814785",
+    "es": "Mi álbum está aquí.",
+    "es_author": "IA (Claude)",
     "id": "s_5692302",
     "it": "Il mio album è qui.",
     "license": "CC BY 2.0 FR",
     "source_id": "5692302",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "821c5cd53f79",
@@ -36471,14 +36382,13 @@
     "audio": "241de5aabcf2",
     "author": "rado",
     "cefr_estimate": "A1",
-    "es": "¡Una mano lava a la otra!",
-    "es_author": "Shishir",
-    "es_source_id": "1237381",
+    "es": "¡Una mano lava la otra!",
+    "es_author": "IA (Claude)",
     "id": "s_607500",
     "it": "Una mano lava l'altra.",
     "license": "CC BY 2.0 FR",
     "source_id": "607500",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -37422,21 +37332,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Quella non è la risposta corretta.",
-      "Quella non è la risposta giusta."
-    ],
     "audio": "525164143c00",
     "author": "dnnywld",
     "cefr_estimate": "A1",
-    "es": "Esa no es la respuesta correcta.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1440184",
+    "es": "Esta no es la respuesta correcta.",
+    "es_author": "IA (Claude)",
     "id": "s_6463372",
     "it": "Questa non è la risposta corretta.",
     "license": "CC BY 2.0 FR",
     "source_id": "6463372",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "faf6270315ec",
@@ -37996,6 +37901,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Non sei più una bambina."
+    ],
     "audio": "e9dfb6c58018",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -40408,21 +40316,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Questa frase non ha autore.",
-      "Questa frase non ha un autore."
-    ],
     "audio": "1b866b83e982",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Esta frase no tiene autor.",
-    "es_author": "hayastan",
-    "es_source_id": "950535",
+    "es": "Esta frase no tiene autores.",
+    "es_author": "IA (Claude)",
     "id": "s_737520",
     "it": "Questa frase non ha autori.",
     "license": "CC BY 2.0 FR",
     "source_id": "737520",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -48265,6 +48168,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Dammi il secchio, rapida!"
+    ],
     "alt_ia": [
       "Passami il secchio, rapido!"
     ],
@@ -48614,7 +48520,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Fa tutto quello che le dico di fare."
     ],
     "audio": "0c72bee992df",
@@ -48659,7 +48565,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Mi sono sposato giovane."
     ],
     "audio": "ab2ddf3e19f5",
@@ -48794,20 +48700,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "D'estate a Buenos Aires fa caldo."
-    ],
     "audio": "163710ae5c5a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "En verano hace calor en Buenos Aires.",
-    "es_author": "Espi",
-    "es_source_id": "1437703",
+    "es": "En verano hace muchísimo calor en Buenos Aires.",
+    "es_author": "IA (Claude)",
     "id": "s_1074108",
     "it": "D'estate a Buenos Aires fa caldissimo.",
     "license": "CC BY 2.0 FR",
     "source_id": "1074108",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -48992,6 +48894,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Io lo conosco da un anno."
+    ],
     "alt_ia": [
       "La conosco da un anno."
     ],
@@ -49166,20 +49071,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Ieri era nuvoloso."
-    ],
     "audio": "99ec68a05911",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Ayer estaba nublado.",
-    "es_author": "Shishir",
-    "es_source_id": "1089603",
+    "es": "Ayer estuvo nublado.",
+    "es_author": "IA (Claude)",
     "id": "s_1089688",
     "it": "Ieri è stato nuvoloso.",
     "license": "CC BY 2.0 FR",
     "source_id": "1089688",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -49198,8 +49099,13 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Non ha amici con cui parlare.",
+      "Lui non ha amici con cui parlare.",
+      "Lui non ha amici per chiacchierare.",
+      "Lui non ha nessun amico con cui parlare."
+    ],
+    "alt_ia": [
       "Non ha nessun amico con cui chiacchierare."
     ],
     "audio": "e00554d0fdec",
@@ -49828,7 +49734,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Perché non sei venuta ieri?"
     ],
     "audio": "ae2be5be43a9",
@@ -50721,6 +50627,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Conobbi Mattias in Spagna."
+    ],
     "alt_ia": [
       "Ho incontrato Mattias in Spagna."
     ],
@@ -51015,6 +50924,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Uscì."
+    ],
     "audio": "0f252ea2b070",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -51147,6 +51059,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Lui ha ordinato una birra."
+    ],
     "alt_ia": [
       "Ha ordinato una birra."
     ],
@@ -51178,9 +51093,11 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Mi sono alzata alle cinque di mattina.",
+    "alt": [
       "Mi sono alzato alle cinque del mattino."
+    ],
+    "alt_ia": [
+      "Mi sono alzata alle cinque di mattina."
     ],
     "audio": "7766f2957244",
     "author": "glossboss",
@@ -51522,6 +51439,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "A lui non piace il caffè."
+    ],
     "alt_ia": [
       "Non le piace il caffè."
     ],
@@ -51708,6 +51628,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "A lui non piace il tennis."
+    ],
     "audio": "c1a7935b6b5e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -52134,20 +52057,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Fa troppo caldo e sono molto stanco."
-    ],
     "audio": "2b181d814ebf",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Hace demasiado calor y estoy muy cansado.",
-    "es_author": "hayastan",
-    "es_source_id": "1339936",
+    "es": "Hace demasiado calor y estoy demasiado cansado.",
+    "es_author": "IA (Claude)",
     "id": "s_1339879",
     "it": "Fa troppo caldo e sono troppo stanco.",
     "license": "CC BY 2.0 FR",
     "source_id": "1339879",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -52252,20 +52171,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "C'è stato un problema."
-    ],
     "audio": "f45b2071716a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Ha habido un problema.",
-    "es_author": "Alpha",
-    "es_source_id": "1448291",
+    "es": "Ha habido un accidente.",
+    "es_author": "IA (Claude)",
     "id": "s_1350098",
     "it": "C'è stato un incidente.",
     "license": "CC BY 2.0 FR",
     "source_id": "1350098",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "eb4e0d447452",
@@ -52401,20 +52316,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Di fatto non siamo stati testimoni di quell'incidente."
-    ],
     "audio": "452993426413",
     "author": "riccioberto",
     "cefr_estimate": "A2",
-    "es": "De hecho no fuimos testigos de ese accidente.",
-    "es_author": "BraveSentry",
-    "es_source_id": "777274",
+    "es": "De hecho no fuimos testigos de este accidente.",
+    "es_author": "IA (Claude)",
     "id": "s_1367022",
     "it": "Di fatto non siamo stati testimoni di questo incidente.",
     "license": "CC BY 2.0 FR",
     "source_id": "1367022",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -52514,6 +52425,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Devi focalizzarti sul futuro."
+    ],
     "audio": "5832e1362edf",
     "author": "IdiomHunter",
     "cefr_estimate": "A2",
@@ -52647,20 +52561,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Tom dice che non gli piace l'aria condizionata."
-    ],
     "audio": "9a43eee229d9",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
-    "es": "Tom dice que no le gusta el aire acondicionado.",
-    "es_author": "Shishir",
-    "es_source_id": "9551124",
+    "es": "Tom dijo que no le gusta el aire acondicionado.",
+    "es_author": "IA (Claude)",
     "id": "s_14009498",
     "it": "Tom ha detto che non gli piace l'aria condizionata.",
     "license": "CC BY 2.0 FR",
     "source_id": "14009498",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "6539cebc2f4b",
@@ -52707,7 +52617,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Capisco quello che dici ma non sono d'accordo."
     ],
     "audio": "8e4fe7064163",
@@ -52723,7 +52633,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Capisco quello che dici ma non lo condivido."
     ],
     "audio": "b73f25df2afc",
@@ -53185,7 +53095,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Mostrami la bambola che hai comprato ieri."
     ],
     "audio": "52053e6ad4d7",
@@ -53875,7 +53785,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Ti sei lavata le mani?"
     ],
     "audio": "25a16bc439c7",
@@ -53891,7 +53801,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Ti sei lavato le mani?"
     ],
     "audio": "0fe2dcfd18be",
@@ -54264,14 +54174,13 @@
     "audio": "8c6f61513d50",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Hoy rompí un pedazo de vereda con el martillo.",
-    "es_author": "hayastan",
-    "es_source_id": "1666141",
+    "es": "Hoy rompí un pedazo de acera con el martillo.",
+    "es_author": "IA (Claude)",
     "id": "s_1664673",
     "it": "Oggi ho rotto col martello un pezzo di marciapiede.",
     "license": "CC BY 2.0 FR",
     "source_id": "1664673",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -54405,20 +54314,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Lui parlava sempre molto forte."
-    ],
     "audio": "688f7f56894e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Él siempre hablaba muy fuerte.",
-    "es_author": "hayastan",
-    "es_source_id": "1691132",
+    "es": "Él hablaba cada vez más fuerte.",
+    "es_author": "IA (Claude)",
     "id": "s_1689806",
     "it": "Lui parlava sempre più forte.",
     "license": "CC BY 2.0 FR",
     "source_id": "1689806",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -55320,6 +55225,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Tom riesce ad aiutarci?"
+    ],
     "alt_ia": [
       "Tom ci può aiutare?"
     ],
@@ -55423,6 +55331,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Io ho visto Tom oggi."
+    ],
     "alt_ia": [
       "Oggi ho visto Tom."
     ],
@@ -55751,6 +55662,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Questo romanzo fantascientifico è molto interessante."
+    ],
     "audio": "fc3d0f00eedd",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -55878,7 +55792,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Ciò che dice è vero."
     ],
     "audio": "445b97eb2ad6",
@@ -55894,7 +55808,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Quello che dice è vero."
     ],
     "audio": "35fed49c0989",
@@ -56880,6 +56794,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Io sono stato in India.",
+      "Sono stata in India.",
+      "Io sono stata in India."
+    ],
     "audio": "13d9aafd878d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -56893,6 +56812,11 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Sono stato in India.",
+      "Io sono stato in India.",
+      "Io sono stata in India."
+    ],
     "audio": "ab1518a9ed54",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57018,7 +56942,7 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Perché lui non può venire?"
     ],
     "audio": "f07bbd23a7e0",
@@ -57312,6 +57236,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Conosco Tom."
+    ],
     "audio": "0bbf74aafb70",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -58327,6 +58254,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Non lo vedo da molto tempo."
+    ],
     "alt_ia": [
       "Non lo vedo da tanto tempo.",
       "È da molto tempo che non lo vedo."
@@ -58617,21 +58547,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Può farci un esempio?",
-      "Può darci un esempio?"
-    ],
     "audio": "b8c9072a9c14",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Puede darnos un ejemplo?",
-    "es_author": "emigonza",
-    "es_source_id": "6796830",
+    "es": "¿Puedes darnos un ejemplo?",
+    "es_author": "IA (Claude)",
     "id": "s_2987087",
     "it": "Puoi farci un esempio?",
     "license": "CC BY 2.0 FR",
     "source_id": "2987087",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -58767,20 +58692,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Ho parlato con l'ambasciatore polacco."
-    ],
     "audio": "a4e4af526140",
     "author": "al_ex_an_der",
     "cefr_estimate": "A2",
-    "es": "Hablé con el embajador polaco.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4703685",
+    "es": "Hablaba con el embajador polaco.",
+    "es_author": "IA (Claude)",
     "id": "s_3034461",
     "it": "Parlavo con l'ambasciatore polacco.",
     "license": "CC BY 2.0 FR",
     "source_id": "3034461",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "432640ef9fcc",
@@ -60732,8 +60653,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Nella nostra azienda usiamo Internet."
+    ],
     "alt_ia": [
-      "Nella nostra azienda usiamo Internet.",
       "Nella nostra ditta utilizziamo Internet."
     ],
     "audio": "bce87dee9b07",
@@ -60884,7 +60807,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Si può parlare adesso?"
     ],
     "audio": "8588c9510a96",
@@ -60900,7 +60823,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Si può parlare ora?"
     ],
     "audio": "12aa5dac2eec",
@@ -61011,8 +60934,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Ho visto Bob questa mattina."
+    ],
     "alt_ia": [
-      "Ho visto Bob questa mattina.",
       "Stamattina ho visto Bob."
     ],
     "audio": "e34c0645c9e4",
@@ -61486,23 +61411,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt": [
-      "Vorrei studiare a Parigi."
-    ],
-    "alt_ia": [
-      "Mi piacerebbe studiare a Parigi."
-    ],
     "audio": "aba733b1654a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Me gustaría estudiar en París.",
-    "es_author": "Shishir",
-    "es_source_id": "2906",
+    "es": "A mí me gustaría estudiar en París.",
+    "es_author": "IA (Claude)",
     "id": "s_3796095",
     "it": "A me piacerebbe studiare a Parigi.",
     "license": "CC BY 2.0 FR",
     "source_id": "3796095",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -62118,21 +62036,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Sono arrivato in ritardo a scuola.",
-      "Sono arrivata in ritardo a scuola."
-    ],
     "audio": "a8b0e91a7956",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Llegué tarde a la escuela.",
-    "es_author": "Shishir",
-    "es_source_id": "503046",
+    "es": "Iba tarde a la escuela.",
+    "es_author": "IA (Claude)",
     "id": "s_388799",
     "it": "Ero in ritardo a scuola.",
     "license": "CC BY 2.0 FR",
     "source_id": "388799",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -62433,20 +62346,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Durante le vacanze andrò in Francia."
-    ],
     "audio": "404191601305",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Durante las vacaciones, iré a Francia.",
-    "es_author": "mane",
-    "es_source_id": "398973",
+    "es": "Durante el verano iré a Francia.",
+    "es_author": "IA (Claude)",
     "id": "s_398755",
     "it": "Durante l'estate andrò in Francia.",
     "license": "CC BY 2.0 FR",
     "source_id": "398755",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -62746,6 +62655,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "È andata a Chicago in autobus."
+    ],
     "alt_ia": [
       "Lei è andata a Chicago con l'autobus."
     ],
@@ -63263,6 +63175,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Quando il professore entra, smetti di parlare."
+    ],
     "alt_ia": [
       "Smetti di parlare quando entra il professore.",
       "Smetti di parlare quando entra l'insegnante."
@@ -63520,6 +63435,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Sono d'accordo."
+    ],
     "alt_ia": [
       "Concordo."
     ],
@@ -64046,6 +63964,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Posso portarti un caffè?"
+    ],
     "alt_ia": [
       "Vuole che le porti un caffè?"
     ],
@@ -64560,7 +64481,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Questo è quello che ho sempre voluto."
     ],
     "audio": "d768449d7bc4",
@@ -65285,6 +65206,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Tom ha chiesto un po' di soldi."
+    ],
     "alt_ia": [
       "Tom ha chiesto dei soldi."
     ],
@@ -65301,8 +65225,11 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Mi sono svegliata."
+    "alt": [
+      "Io mi sono svegliato.",
+      "Mi sono svegliata.",
+      "Io mi sono svegliata.",
+      "Mi svegliai."
     ],
     "audio": "3f54a357276a",
     "author": "Guybrush88",
@@ -65317,8 +65244,11 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Mi sono svegliato."
+    "alt": [
+      "Mi sono svegliato.",
+      "Io mi sono svegliato.",
+      "Io mi sono svegliata.",
+      "Mi svegliai."
     ],
     "audio": "1077e9f8468d",
     "author": "Guybrush88",
@@ -65503,7 +65433,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "A lui piace l'insalata di patate."
     ],
     "audio": "4cdaae5a69e0",
@@ -65742,20 +65672,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Giovanni ama Maria."
-    ],
     "audio": "24306cb8fe00",
     "author": "dnnywld",
     "cefr_estimate": "A2",
-    "es": "Juan ama a María.",
-    "es_author": "hayastan",
-    "es_source_id": "1909441",
+    "es": "Jean ama a María.",
+    "es_author": "IA (Claude)",
     "id": "s_5534421",
     "it": "Jean ama Maria.",
     "license": "CC BY 2.0 FR",
     "source_id": "5534421",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -66307,8 +66233,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Posso sedermi accanto a lei?"
+    ],
     "alt_ia": [
-      "Posso sedermi accanto a lei?",
       "Posso sedermi vicino a lei?"
     ],
     "audio": "bf5eb977c164",
@@ -66442,6 +66370,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Promise di venire alle quattro."
+    ],
     "alt_ia": [
       "Ha promesso di venire alle 4."
     ],
@@ -66681,7 +66612,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Dove sei stata quella notte?"
     ],
     "audio": "9956d26aa30a",
@@ -66757,6 +66688,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Non dimenticare di chiudere il gas prima di uscire."
+    ],
     "audio": "91fff2e17e6d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -66876,7 +66810,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Le ho chiesto di venire."
     ],
     "audio": "61f4143f45a5",
@@ -66892,7 +66826,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Gli ho chiesto di venire."
     ],
     "audio": "5d943dfdf4dd",
@@ -66933,8 +66867,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Mi sono sposata giovane."
+    ],
     "alt_ia": [
-      "Mi sono sposata giovane.",
       "Mi sono sposato da giovane."
     ],
     "audio": "4aa404c9fe54",
@@ -67039,6 +66975,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Lui è il mio migliore amico. Siamo come fratelli."
+    ],
     "alt_ia": [
       "È il mio amico migliore. Siamo come fratelli.",
       "È il mio migliore amico. Siamo come due fratelli."
@@ -67102,8 +67041,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "Ho provato a parlare con lui."
+    ],
     "alt_ia": [
-      "Ho provato a parlare con lui.",
       "Ho cercato di parlargli."
     ],
     "audio": "9cbd71c4b49e",
@@ -69612,20 +69553,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Non ho letto tutti i suoi romanzi."
-    ],
     "audio": "ffb10305cb1d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "No he leído todas sus novelas.",
-    "es_author": "darinmex",
-    "es_source_id": "886185",
+    "es": "No he leído todos sus cuentos.",
+    "es_author": "IA (Claude)",
     "id": "s_7824015",
     "it": "Non ho letto tutte le sue novelle.",
     "license": "CC BY 2.0 FR",
     "source_id": "7824015",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -69949,7 +69886,7 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
+    "alt": [
       "Perché non sei venuto ieri?"
     ],
     "audio": "0441f82bde40",
@@ -70108,20 +70045,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Non ho ancora mangiato."
-    ],
     "audio": "a72fab925f3f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Todavía no he comido.",
-    "es_author": "Shishir",
-    "es_source_id": "573187",
+    "es": "Todavía no he almorzado.",
+    "es_author": "IA (Claude)",
     "id": "s_826582",
     "it": "Non ho ancora pranzato.",
     "license": "CC BY 2.0 FR",
     "source_id": "826582",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -70188,21 +70121,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "La nostra azienda ha una lunga storia.",
-      "La nostra azienda ha una storia lunga."
-    ],
     "audio": "2852ffd3a730",
     "author": "riccioberto",
     "cefr_estimate": "A2",
-    "es": "Nuestra empresa tiene una larga historia.",
-    "es_author": "Shishir",
-    "es_source_id": "2476385",
+    "es": "Nuestra empresa tiene una larga, larga historia.",
+    "es_author": "IA (Claude)",
     "id": "s_835535",
     "it": "La nostra azienda ha una lunga, lunga storia.",
     "license": "CC BY 2.0 FR",
     "source_id": "835535",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -70441,8 +70369,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt": [
+      "Due anni fa sono andato in Cina."
+    ],
     "alt_ia": [
-      "Due anni fa sono andato in Cina.",
       "Sono andata in Cina due anni fa.",
       "Sono andato in Cina due anni fa."
     ],
@@ -70899,6 +70829,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt": [
+      "La gente danzava nelle strade."
+    ],
     "alt_ia": [
       "La gente ballava per le strade."
     ],
@@ -71045,31 +70978,25 @@
     "audio": "d425ac3241fb",
     "author": "zhou24",
     "cefr_estimate": "A2",
-    "es": "Visité Rumania hace unos años atrás.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1421122",
+    "es": "Visité Rumania hace unos años.",
+    "es_author": "IA (Claude)",
     "id": "s_934491",
     "it": "Qualche anno fa sono stato in Romania.",
     "license": "CC BY 2.0 FR",
     "source_id": "934491",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Ci siamo divertiti molto ieri sera.",
-      "Ieri sera ci siamo divertiti molto."
-    ],
     "audio": "8747e0c1f23e",
     "author": "zhou24",
     "cefr_estimate": "A2",
-    "es": "Nos divertimos mucho anoche.",
-    "es_author": "lukaszpp",
-    "es_source_id": "464381",
+    "es": "Nos divertimos anoche.",
+    "es_author": "IA (Claude)",
     "id": "s_934492",
     "it": "Ci siamo divertiti ieri sera.",
     "license": "CC BY 2.0 FR",
     "source_id": "934492",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -71317,20 +71244,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Un grande fiume attraversa la città."
-    ],
     "audio": "4900c2a31348",
     "author": "riccioberto",
     "cefr_estimate": "A2",
-    "es": "Un gran río atraviesa la ciudad.",
-    "es_author": "hayastan",
-    "es_source_id": "950310",
+    "es": "Un río ancho atraviesa la ciudad.",
+    "es_author": "IA (Claude)",
     "id": "s_950274",
     "it": "Attraverso la città scorre un largo fiume.",
     "license": "CC BY 2.0 FR",
     "source_id": "950274",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -71895,20 +71818,16 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Le piante devono essersi seccate perché nessuno le ha annaffiate."
-    ],
     "audio": "afae02252abc",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
-    "es": "Las plantas se deben haber secado porque nadie las regó.",
-    "es_author": "hayastan",
-    "es_source_id": "1406044",
+    "es": "Las plantas deben de haberse muerto porque nadie las regó.",
+    "es_author": "IA (Claude)",
     "id": "s_1012710",
     "it": "Le piante devono essere morte perché nessuno le ha annaffiate.",
     "license": "CC BY 2.0 FR",
     "source_id": "1012710",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -72165,14 +72084,13 @@
     "audio": "d46c686f884b",
     "author": "carlosalberto",
     "cefr_estimate": "B1",
-    "es": "Se terminaron para mí todas las farras, mi cuerpo enfermo no resiste más.",
-    "es_author": "carlosalberto",
-    "es_source_id": "13694612",
+    "es": "Se terminaron para mí todas las fiestas, mi cuerpo enfermo no resiste más.",
+    "es_author": "IA (Claude)",
     "id": "s_13694648",
     "it": "Per me è finita con le feste, il mio corpo malato non ce la fa più.",
     "license": "CC BY 2.0 FR",
     "source_id": "13694648",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -72544,20 +72462,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Non dovresti dimenticare che lei è più giovane di te."
-    ],
     "audio": "fee23a2326f0",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
-    "es": "No deberías olvidar que es más joven que tú.",
-    "es_author": "Shishir",
-    "es_source_id": "2364840",
+    "es": "Debes tener presente que ella es mucho más joven que tú.",
+    "es_author": "IA (Claude)",
     "id": "s_3358101",
     "it": "Devi tenere in mente che lei è molto più giovane di te.",
     "license": "CC BY 2.0 FR",
     "source_id": "3358101",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -72945,20 +72859,16 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "La gente cominciò per questo a sussurrare che il re era nudo e lui capì che avevano ragione, ma terminò la sfilata a testa alta."
-    ],
     "audio": "4d248f9fa789",
     "author": "Pharamp",
     "cefr_estimate": "B1",
-    "es": "Por eso, la gente empezó a cuchichear que el rey estaba desnudo y él comprendió que tenían razón, pero terminó el desfile con la cabeza bien alta.",
-    "es_author": "hayastan",
-    "es_source_id": "523839",
+    "es": "Por eso, la gente empezó a cuchichear que el rey estaba desnudo y él comprendió que tenían razón, pero continuó el desfile con la cabeza bien alta.",
+    "es_author": "IA (Claude)",
     "id": "s_524249",
     "it": "La gente cominciò per questo a sussurrare che il re era nudo e lui capì che avevano ragione, ma continuò la sfilata a testa alta.",
     "license": "CC BY 2.0 FR",
     "source_id": "524249",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -73079,14 +72989,13 @@
     "audio": "add060246c3b",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
-    "es": "El parece haber vivido en España.",
-    "es_author": "quarzoliquido",
-    "es_source_id": "480193",
+    "es": "Él parece haber vivido en España.",
+    "es_author": "IA (Claude)",
     "id": "s_614240",
     "it": "Sembra che abbia vissuto in Spagna.",
     "license": "CC BY 2.0 FR",
     "source_id": "614240",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [

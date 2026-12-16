@@ -3848,14 +3848,14 @@
     "error_codes": [
       "ERR_PRIMA_DI"
     ],
-    "es": "¿Estás libre después de la escuela?",
+    "es": "¿Está libre después de la escuela?",
     "es_author": "IA (Claude)",
     "id": "s_11036022",
     "it": "È libero dopo la scuola?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -3872,14 +3872,14 @@
     "error_codes": [
       "ERR_PRIMA_DI"
     ],
-    "es": "¿Estás libre después de la escuela?",
+    "es": "¿Está libre después de la escuela?",
     "es_author": "IA (Claude)",
     "id": "s_11036023",
     "it": "È libera dopo la scuola?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -5244,7 +5244,7 @@
     "error_codes": [
       "ERR_VOC_NUMERI"
     ],
-    "es": "Mi hija acaba de cumplir quince años.",
+    "es": "Mi hija tiene apenas quince años.",
     "es_author": "IA (Claude)",
     "id": "s_1129212",
     "it": "Mia figlia ha appena quindici anni.",
@@ -6000,7 +6000,7 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "Estamos a la hora.",
+    "es": "Vamos a tiempo.",
     "es_author": "IA (Claude)",
     "id": "s_1152782",
     "it": "Siamo in orario.",
@@ -15403,13 +15403,13 @@
     "error_codes": [
       "ERR_VOC_INTERROG"
     ],
-    "es": "¿Cómo se llama?",
-    "es_author": "Shishir",
-    "es_source_id": "461028",
+    "es": "¿Y él cómo se llama?",
+    "es_author": "IA (Claude)",
     "id": "s_1441832",
     "it": "Lui come si chiama?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -15418,7 +15418,7 @@
     "tag_rules": {
       "ERR_VOC_INTERROG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21150,20 +21150,21 @@
     "error_codes": [
       "ERR_GLI_PALATAL"
     ],
-    "es": "Estoy mejor.",
-    "es_author": "Shishir",
-    "es_source_id": "2075084",
+    "es": "Me estoy sintiendo mejor.",
+    "es_author": "IA (Claude)",
     "id": "s_1945187",
     "it": "Mi sto sentendo meglio.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1945187",
     "tag_rules": {
       "ERR_GLI_PALATAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23252,13 +23253,13 @@
     "error_codes": [
       "ERR_ACCENT_TRANSFER"
     ],
-    "es": "Me gusta tu ciudad.",
-    "es_author": "marcelostockle",
-    "es_source_id": "2130858",
+    "es": "Me encanta tu ciudad.",
+    "es_author": "IA (Claude)",
     "id": "s_2131119",
     "it": "Amo la tua città.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -23267,7 +23268,7 @@
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23482,20 +23483,21 @@
     "error_codes": [
       "ERR_VOC_NATURA"
     ],
-    "es": "Me gusta pasear por el bosque.",
-    "es_author": "BraveSentry",
-    "es_source_id": "2368292",
+    "es": "Me encanta pasear por el bosque.",
+    "es_author": "IA (Claude)",
     "id": "s_2163408",
     "it": "Amo fare passeggiate nel bosco.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2163408",
     "tag_rules": {
       "ERR_VOC_NATURA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -25158,20 +25160,21 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Sé que Juan es honesto.",
-    "es_author": "Leono",
-    "es_source_id": "580483",
+    "es": "Sé que John es honesto.",
+    "es_author": "IA (Claude)",
     "id": "s_2411939",
     "it": "Io so che John è onesto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2411939",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -26095,20 +26098,21 @@
     "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
-    "es": "Quiero vivir en el campo.",
-    "es_author": "Shishir",
-    "es_source_id": "656227",
+    "es": "Quiero vivir en el pueblo.",
+    "es_author": "IA (Claude)",
     "id": "s_2477543",
     "it": "Io voglio vivere nel paese.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2477543",
     "tag_rules": {
       "ERR_PRESENT_MODAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -29210,13 +29214,13 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "¿Qué te preocupa?",
-    "es_author": "darinmex",
-    "es_source_id": "758110",
+    "es": "¿De qué estás preocupado?",
+    "es_author": "IA (Claude)",
     "id": "s_2701565",
     "it": "Di cosa sei preoccupato?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -29225,7 +29229,7 @@
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -37199,20 +37203,21 @@
     "error_codes": [
       "ERR_GLI_PALATAL"
     ],
-    "es": "Ese no es mi hijo.",
-    "es_author": "hayastan",
-    "es_source_id": "3041634",
+    "es": "Este no es mi hijo.",
+    "es_author": "IA (Claude)",
     "id": "s_3401520",
     "it": "Questo non è mio figlio.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3401520",
     "tag_rules": {
       "ERR_GLI_PALATAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -37884,13 +37889,13 @@
     "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
-    "es": "Él corre muy rápido.",
-    "es_author": "ildefonk",
-    "es_source_id": "866002",
+    "es": "Está corriendo muy rápido.",
+    "es_author": "IA (Claude)",
     "id": "s_3476101",
     "it": "Sta correndo molto velocemente.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -37899,7 +37904,7 @@
     "tag_rules": {
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -38461,13 +38466,13 @@
     "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
-    "es": "No voy a volver.",
-    "es_author": "Fanki",
-    "es_source_id": "726553",
+    "es": "No vuelvo más.",
+    "es_author": "IA (Claude)",
     "id": "s_3507703",
     "it": "Non torno più.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -38476,7 +38481,7 @@
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "martin",
@@ -45603,20 +45608,21 @@
     "error_codes": [
       "ERR_VOC_ASTRATTI"
     ],
-    "es": "Esa es la libertad de prensa.",
-    "es_author": "Seael",
-    "es_source_id": "3778736",
+    "es": "Esta es la libertad de prensa.",
+    "es_author": "IA (Claude)",
     "id": "s_3778730",
     "it": "Questa è la libertà di stampa.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3778730",
     "tag_rules": {
       "ERR_VOC_ASTRATTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -46754,13 +46760,13 @@
     "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
-    "es": "Adoro la lasaña.",
-    "es_author": "Shishir",
-    "es_source_id": "2938",
+    "es": "Me gustan las lasañas.",
+    "es_author": "IA (Claude)",
     "id": "s_380207",
     "it": "Mi piacciono le lasagne.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -46769,7 +46775,7 @@
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -51094,13 +51100,13 @@
     "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
-    "es": "Es una niña.",
-    "es_author": "Shishir",
-    "es_source_id": "1807865",
+    "es": "Es una chica.",
+    "es_author": "IA (Claude)",
     "id": "s_4176581",
     "it": "Lei è una ragazza.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -51109,7 +51115,7 @@
     "tag_rules": {
       "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "meursault",
@@ -54141,20 +54147,21 @@
     "error_codes": [
       "ERR_SC_PALATAL"
     ],
-    "es": "¿Realmente quieres aquello en tu consciencia?",
-    "es_author": "mervert1",
-    "es_source_id": "4282454",
+    "es": "¿Realmente quieres tener esto en tu conciencia?",
+    "es_author": "IA (Claude)",
     "id": "s_4484720",
     "it": "Vuoi veramente avere questo sulla coscienza?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4484720",
     "tag_rules": {
       "ERR_SC_PALATAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -55671,13 +55678,13 @@
     "error_codes": [
       "ERR_VOC_DIMOSTRATIVI"
     ],
-    "es": "¿Dónde coloco estas cervezas?",
-    "es_author": "saverius",
-    "es_source_id": "4652804",
+    "es": "¿Dónde puedo colocar estas cervezas?",
+    "es_author": "IA (Claude)",
     "id": "s_4652716",
     "it": "Dove posso posizionare queste birre?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -55686,7 +55693,7 @@
     "tag_rules": {
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -55715,20 +55722,21 @@
     "error_codes": [
       "ERR_IMPERATIVO_FORMA"
     ],
-    "es": "Pon ese libro sobre los demás.",
-    "es_author": "termito2nd",
-    "es_source_id": "1671410",
+    "es": "Pon este libro sobre los demás.",
+    "es_author": "IA (Claude)",
     "id": "s_4667408",
     "it": "Metti questo libro sopra agli altri.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4667408",
     "tag_rules": {
       "ERR_IMPERATIVO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -62156,20 +62164,21 @@
     "error_codes": [
       "ERR_VOC_CULTURA"
     ],
-    "es": "Mi album está aquí.",
-    "es_author": "rains_and_shadows",
-    "es_source_id": "4814785",
+    "es": "Mi álbum está aquí.",
+    "es_author": "IA (Claude)",
     "id": "s_5692302",
     "it": "Il mio album è qui.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "5692302",
     "tag_rules": {
       "ERR_VOC_CULTURA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "bruno_b",
@@ -64112,13 +64121,13 @@
     "error_codes": [
       "ERR_VOC_CORPO"
     ],
-    "es": "¡Una mano lava a la otra!",
-    "es_author": "Shishir",
-    "es_source_id": "1237381",
+    "es": "¡Una mano lava la otra!",
+    "es_author": "IA (Claude)",
     "id": "s_607500",
     "it": "Una mano lava l'altra.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -64127,7 +64136,7 @@
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -65823,20 +65832,21 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Esa no es la respuesta correcta.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1440184",
+    "es": "Esta no es la respuesta correcta.",
+    "es_author": "IA (Claude)",
     "id": "s_6463372",
     "it": "Questa non è la risposta corretta.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "6463372",
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -70647,20 +70657,21 @@
     "error_codes": [
       "ERR_VOC_DIMOSTRATIVI"
     ],
-    "es": "Esta frase no tiene autor.",
-    "es_author": "hayastan",
-    "es_source_id": "950535",
+    "es": "Esta frase no tiene autores.",
+    "es_author": "IA (Claude)",
     "id": "s_737520",
     "it": "Questa frase non ha autori.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "737520",
     "tag_rules": {
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

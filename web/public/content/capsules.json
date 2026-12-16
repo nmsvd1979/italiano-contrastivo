@@ -8392,7 +8392,7 @@
           "chiama?"
         ],
         "id": "it_reorder_s_1441832_ERR_VOC_INTERROG",
-        "prompt_es": "Ordena las palabras: «¿Cómo se llama?»",
+        "prompt_es": "Ordena las palabras: «¿Y él cómo se llama?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1441832",
@@ -11422,7 +11422,7 @@
         "answers": [
           "Non torno più"
         ],
-        "hint_es": "No voy a volver.",
+        "hint_es": "No vuelvo más.",
         "id": "it_cloze_s_3507703_ERR_AVVERBI_PASSATO",
         "requires_server": false,
         "review_status": "validated",
@@ -13733,7 +13733,7 @@
         "answers": [
           "dopo la scuola"
         ],
-        "hint_es": "¿Estás libre después de la escuela?",
+        "hint_es": "¿Está libre después de la escuela?",
         "id": "it_cloze_s_11036022_ERR_PRIMA_DI",
         "requires_server": false,
         "review_status": "validated",
@@ -13753,7 +13753,7 @@
           "scuola?"
         ],
         "id": "it_reorder_s_11036023_ERR_PRIMA_DI",
-        "prompt_es": "Ordena las palabras: «¿Estás libre después de la escuela?»",
+        "prompt_es": "Ordena las palabras: «¿Está libre después de la escuela?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11036023",
@@ -15864,7 +15864,7 @@
           "orario."
         ],
         "id": "it_reorder_s_1152782_ERR_VOC_VIAGGIO",
-        "prompt_es": "Ordena las palabras: «Estamos a la hora.»",
+        "prompt_es": "Ordena las palabras: «Vamos a tiempo.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1152782",

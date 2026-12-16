@@ -5363,20 +5363,21 @@
     "error_codes": [
       "ERR_COMPARATIVO_IRREG"
     ],
-    "es": "En verano hace calor en Buenos Aires.",
-    "es_author": "Espi",
-    "es_source_id": "1437703",
+    "es": "En verano hace muchísimo calor en Buenos Aires.",
+    "es_author": "IA (Claude)",
     "id": "s_1074108",
     "it": "D'estate a Buenos Aires fa caldissimo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1074108",
     "tag_rules": {
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -5940,13 +5941,13 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "Ayer estaba nublado.",
-    "es_author": "Shishir",
-    "es_source_id": "1089603",
+    "es": "Ayer estuvo nublado.",
+    "es_author": "IA (Claude)",
     "id": "s_1089688",
     "it": "Ieri è stato nuvoloso.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -5955,7 +5956,7 @@
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "leonardo",
@@ -11229,20 +11230,21 @@
     "error_codes": [
       "ERR_VOC_CLIMA"
     ],
-    "es": "Hace demasiado calor y estoy muy cansado.",
-    "es_author": "hayastan",
-    "es_source_id": "1339936",
+    "es": "Hace demasiado calor y estoy demasiado cansado.",
+    "es_author": "IA (Claude)",
     "id": "s_1339879",
     "it": "Fa troppo caldo e sono troppo stanco.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1339879",
     "tag_rules": {
       "ERR_VOC_CLIMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11413,13 +11415,13 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "Ha habido un problema.",
-    "es_author": "Alpha",
-    "es_source_id": "1448291",
+    "es": "Ha habido un accidente.",
+    "es_author": "IA (Claude)",
     "id": "s_1350098",
     "it": "C'è stato un incidente.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -11428,7 +11430,7 @@
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11670,20 +11672,21 @@
     "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT"
     ],
-    "es": "De hecho no fuimos testigos de ese accidente.",
-    "es_author": "BraveSentry",
-    "es_source_id": "777274",
+    "es": "De hecho no fuimos testigos de este accidente.",
+    "es_author": "IA (Claude)",
     "id": "s_1367022",
     "it": "Di fatto non siamo stati testimoni di questo incidente.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1367022",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -12076,20 +12079,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "Tom dice que no le gusta el aire acondicionado.",
-    "es_author": "Shishir",
-    "es_source_id": "9551124",
+    "es": "Tom dijo que no le gusta el aire acondicionado.",
+    "es_author": "IA (Claude)",
     "id": "s_14009498",
     "it": "Tom ha detto che non gli piace l'aria condizionata.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14009498",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -14704,20 +14708,21 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "Hoy rompí un pedazo de vereda con el martillo.",
-    "es_author": "hayastan",
-    "es_source_id": "1666141",
+    "es": "Hoy rompí un pedazo de acera con el martillo.",
+    "es_author": "IA (Claude)",
     "id": "s_1664673",
     "it": "Oggi ho rotto col martello un pezzo di marciapiede.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1664673",
     "tag_rules": {
       "ERR_VOC_FALSI_CITTA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -14932,13 +14937,13 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Él siempre hablaba muy fuerte.",
-    "es_author": "hayastan",
-    "es_source_id": "1691132",
+    "es": "Él hablaba cada vez más fuerte.",
+    "es_author": "IA (Claude)",
     "id": "s_1689806",
     "it": "Lui parlava sempre più forte.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -14947,7 +14952,7 @@
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21945,20 +21950,21 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "¿Puede darnos un ejemplo?",
-    "es_author": "emigonza",
-    "es_source_id": "6796830",
+    "es": "¿Puedes darnos un ejemplo?",
+    "es_author": "IA (Claude)",
     "id": "s_2987087",
     "it": "Puoi farci un esempio?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2987087",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -22256,20 +22262,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Hablé con el embajador polaco.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4703685",
+    "es": "Hablaba con el embajador polaco.",
+    "es_author": "IA (Claude)",
     "id": "s_3034461",
     "it": "Parlavo con l'ambasciatore polacco.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3034461",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -27486,20 +27493,21 @@
     "error_codes": [
       "ERR_PREP_PLACE"
     ],
-    "es": "Me gustaría estudiar en París.",
-    "es_author": "Shishir",
-    "es_source_id": "2906",
+    "es": "A mí me gustaría estudiar en París.",
+    "es_author": "IA (Claude)",
     "id": "s_3796095",
     "it": "A me piacerebbe studiare a Parigi.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3796095",
     "tag_rules": {
       "ERR_PREP_PLACE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -28622,20 +28630,21 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "Llegué tarde a la escuela.",
-    "es_author": "Shishir",
-    "es_source_id": "503046",
+    "es": "Iba tarde a la escuela.",
+    "es_author": "IA (Claude)",
     "id": "s_388799",
     "it": "Ero in ritardo a scuola.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "388799",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -29140,20 +29149,21 @@
     "error_codes": [
       "ERR_FUTURO_RADICE"
     ],
-    "es": "Durante las vacaciones, iré a Francia.",
-    "es_author": "mane",
-    "es_source_id": "398973",
+    "es": "Durante el verano iré a Francia.",
+    "es_author": "IA (Claude)",
     "id": "s_398755",
     "it": "Durante l'estate andrò in Francia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "398755",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -34777,20 +34787,21 @@
     "error_codes": [
       "ERR_PERSONAL_A"
     ],
-    "es": "Juan ama a María.",
-    "es_author": "hayastan",
-    "es_source_id": "1909441",
+    "es": "Jean ama a María.",
+    "es_author": "IA (Claude)",
     "id": "s_5534421",
     "it": "Jean ama Maria.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "5534421",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -40969,20 +40980,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "No he leído todas sus novelas.",
-    "es_author": "darinmex",
-    "es_source_id": "886185",
+    "es": "No he leído todos sus cuentos.",
+    "es_author": "IA (Claude)",
     "id": "s_7824015",
     "it": "Non ho letto tutte le sue novelle.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "7824015",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41719,13 +41731,13 @@
     "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
-    "es": "Todavía no he comido.",
-    "es_author": "Shishir",
-    "es_source_id": "573187",
+    "es": "Todavía no he almorzado.",
+    "es_author": "IA (Claude)",
     "id": "s_826582",
     "it": "Non ho ancora pranzato.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -41734,7 +41746,7 @@
     "tag_rules": {
       "ERR_PP_AUSILIARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41861,20 +41873,21 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "Nuestra empresa tiene una larga historia.",
-    "es_author": "Shishir",
-    "es_source_id": "2476385",
+    "es": "Nuestra empresa tiene una larga, larga historia.",
+    "es_author": "IA (Claude)",
     "id": "s_835535",
     "it": "La nostra azienda ha una lunga, lunga storia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "835535",
     "tag_rules": {
       "ERR_VOC_FALSI_CITTA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -43188,20 +43201,21 @@
     "error_codes": [
       "ERR_INDEFINITI"
     ],
-    "es": "Visité Rumania hace unos años atrás.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1421122",
+    "es": "Visité Rumania hace unos años.",
+    "es_author": "IA (Claude)",
     "id": "s_934491",
     "it": "Qualche anno fa sono stato in Romania.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "934491",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "zhou24",
@@ -43210,20 +43224,21 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "Nos divertimos mucho anoche.",
-    "es_author": "lukaszpp",
-    "es_source_id": "464381",
+    "es": "Nos divertimos anoche.",
+    "es_author": "IA (Claude)",
     "id": "s_934492",
     "it": "Ci siamo divertiti ieri sera.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "934492",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -43673,20 +43688,21 @@
     "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
-    "es": "Un gran río atraviesa la ciudad.",
-    "es_author": "hayastan",
-    "es_source_id": "950310",
+    "es": "Un río ancho atraviesa la ciudad.",
+    "es_author": "IA (Claude)",
     "id": "s_950274",
     "it": "Attraverso la città scorre un largo fiume.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "950274",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",

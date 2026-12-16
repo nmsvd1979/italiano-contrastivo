@@ -668,7 +668,7 @@
   },
   "sentences_used": 4935,
   "translation_kind": {
-    "direct": 2529,
-    "llm": 2406
+    "direct": 2484,
+    "llm": 2451
   }
 }
