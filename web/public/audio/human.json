@@ -4822,5 +4822,95 @@
   "license": "CC BY 4.0",
   "tatoeba": "2217351",
   "attribution_url": "https://tatoeba.org/en/sentences/show/2217351"
+ },
+ {
+  "form": "Fidati di me!",
+  "file": "cv_common_voice_it_24228973.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_24228973.mp3"
+ },
+ {
+  "form": "Ha tre figlie.",
+  "file": "cv_common_voice_it_25864350.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_25864350.mp3"
+ },
+ {
+  "form": "Io non so niente.",
+  "file": "cv_common_voice_it_19250423.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_19250423.mp3"
+ },
+ {
+  "form": "L'appetito vien mangiando.",
+  "file": "cv_common_voice_it_17552413.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_17552413.mp3"
+ },
+ {
+  "form": "L'ho letto sul giornale.",
+  "file": "cv_common_voice_it_18743177.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_18743177.mp3"
+ },
+ {
+  "form": "Non andare via.",
+  "file": "cv_common_voice_it_20522282.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_20522282.mp3"
+ },
+ {
+  "form": "Si può fare.",
+  "file": "cv_common_voice_it_25587686.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_25587686.mp3"
+ },
+ {
+  "form": "Vive a Roma.",
+  "file": "cv_common_voice_it_23898098.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_23898098.mp3"
+ },
+ {
+  "form": "È lo stesso.",
+  "file": "cv_common_voice_it_20281096.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_20281096.mp3"
+ },
+ {
+  "form": "È mio figlio.",
+  "file": "cv_common_voice_it_17846367.mp3",
+  "speaker": "voluntario de Common Voice",
+  "license": "CC0 1.0",
+  "tatoeba": null,
+  "attribution_url": "https://commonvoice.mozilla.org/",
+  "common_voice_clip": "common_voice_it_17846367.mp3"
  }
 ]

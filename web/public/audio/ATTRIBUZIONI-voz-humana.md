@@ -1,6 +1,6 @@
-# Voz humana (Tatoeba)
+# Voz humana
 
-Grabaciones de frases de [Tatoeba](https://tatoeba.org) hechas por personas, con la licencia que indica cada línea. La app las usa en lugar de la voz sintética cuando el texto coincide.
+Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clips de [Common Voice](https://commonvoice.mozilla.org/) (voluntarios; CC0; no verificados como nativos). La app las usa en lugar de la voz sintética cuando el texto coincide.
 
 - `human/1000341.mp3` — «A Tom piaceva Mary.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5496786
 - `human/1003245.mp3` — «A lei piacciono le arance.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/410587
@@ -605,3 +605,13 @@ Grabaciones de frases de [Tatoeba](https://tatoeba.org) hechas por personas, con
 - `human/1003268.mp3` — «È una principiante.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/949664
 - `human/1001324.mp3` — «È una sorpresa.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/376618
 - `human/1006502.mp3` — «È una storia molto triste.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2217351
+- `human/cv_common_voice_it_24228973.mp3` — «Fidati di me!», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_25864350.mp3` — «Ha tre figlie.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_19250423.mp3` — «Io non so niente.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_17552413.mp3` — «L'appetito vien mangiando.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_18743177.mp3` — «L'ho letto sul giornale.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_20522282.mp3` — «Non andare via.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_25587686.mp3` — «Si può fare.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_23898098.mp3` — «Vive a Roma.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_20281096.mp3` — «È lo stesso.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
+- `human/cv_common_voice_it_17846367.mp3` — «È mio figlio.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/

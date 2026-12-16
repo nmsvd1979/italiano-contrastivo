@@ -29,3 +29,16 @@ def test_banco_del_dictado_aprobado_y_con_audio():
         if m["level"] == "A1":
             assert f"vh_{m['id']}" in m.get("extra_readings", []), m["id"]
             assert any(s["module"] == m["id"] for s in bank), m["id"]
+
+
+def test_clips_de_common_voice_son_comunitarios_y_no_nativos():
+    rows = json.loads((AUDIO / "human.json").read_text(encoding="utf8"))
+    mapeo = json.loads((ROOT / "content/voz_comunitaria.json").read_text(encoding="utf8"))
+    cv = [r for r in rows if r.get("common_voice_clip")]
+    assert {m["form"] for m in mapeo} <= {r["form"] for r in rows}   # toda frase del mapeo tiene voz humana (Tatoeba gana si ya la tenía)
+    assert len(cv) >= 10   # una frase ya tenía grabación de Tatoeba y no se duplica
+    for r in cv:
+        assert r["file"].startswith("cv_") and r["license"] == "CC0 1.0" and r["tatoeba"] is None
+        assert "Common Voice" in r["speaker"] and "nativo" not in r["speaker"]
+    attr = (AUDIO / "ATTRIBUZIONI-voz-humana.md").read_text(encoding="utf8")
+    assert "no verificados como nativos" in attr

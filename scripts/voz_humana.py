@@ -11,6 +11,7 @@ import csv
 import glob
 import json
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -92,15 +93,28 @@ def main() -> None:
             subprocess.run(["lame", "--quiet", "--mp3input", "-m", "m", "--resample", "24", "-b", "40", str(src), str(dest)], check=True)
         rows.append({"form": text, "file": src.name, "speaker": r["user"], "license": r["license"], "tatoeba": sid,
                      "attribution_url": r["url"] or f"https://tatoeba.org/en/sentences/show/{sid}"})
+    # Voluntarios de Common Voice (CC0), según content/voz_comunitaria.json. No están verificados como nativos: el archivo lleva
+    # el prefijo «cv_» y la app lo declara así. Si el mismo texto ya tiene una grabación de Tatoeba, gana Tatoeba.
+    have = {r["form"] for r in rows}
+    for c in json.loads((ROOT / "content" / "voz_comunitaria.json").read_text(encoding="utf8")):
+        if c["form"] in have:
+            continue
+        name = Path(c["clip"]).name
+        dest = AUDIO / "human" / f"cv_{name}"
+        shutil.copyfile(RAW / "common_voice_it" / name, dest)   # ya es mono y liviano: sin recomprimir
+        rows.append({"form": c["form"], "file": dest.name, "speaker": "voluntario de Common Voice", "license": "CC0 1.0", "tatoeba": None,
+                     "attribution_url": "https://commonvoice.mozilla.org/", "common_voice_clip": name})
     keep = {r["file"] for r in rows}
     for f in (AUDIO / "human").glob("*.mp3"):
         if f.name not in keep:
             f.unlink()
     (AUDIO / "human.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-    lines = [f"- `human/{r['file']}` — «{r['form']}», voz de {r['speaker']} ({r['license']}) — https://tatoeba.org/en/sentences/show/{r['tatoeba']}" for r in rows]
+    def link(r: dict) -> str:
+        return r["attribution_url"] if r["tatoeba"] is None else f"https://tatoeba.org/en/sentences/show/{r['tatoeba']}"
+    lines = [f"- `human/{r['file']}` — «{r['form']}», voz de {r['speaker']} ({r['license']}) — {link(r)}" for r in rows]
     (AUDIO / "ATTRIBUZIONI-voz-humana.md").write_text(
-        "# Voz humana (Tatoeba)\n\nGrabaciones de frases de [Tatoeba](https://tatoeba.org) hechas por personas, con la licencia que indica cada línea. "
-        "La app las usa en lugar de la voz sintética cuando el texto coincide.\n\n" + "\n".join(lines) + "\n", encoding="utf8")
+        "# Voz humana\n\nGrabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clips de [Common Voice](https://commonvoice.mozilla.org/) "
+        "(voluntarios; CC0; no verificados como nativos). La app las usa en lugar de la voz sintética cuando el texto coincide.\n\n" + "\n".join(lines) + "\n", encoding="utf8")
     (PACK / "listening_human.json").write_text(json.dumps(bank, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     size = sum(f.stat().st_size for f in (AUDIO / "human").glob("*.mp3"))
     if size > MAX_HUMAN_BYTES:
