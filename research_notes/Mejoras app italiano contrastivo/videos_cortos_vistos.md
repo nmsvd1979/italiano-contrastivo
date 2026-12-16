@@ -184,4 +184,4 @@ Archivos descargados: ninguno de video. Se borraron todos los archivos de video 
 
 - Subtítulos y metadatos (no videos): `/private/tmp/claude-502/s/583342010247/scratchpad/shorts/subs/`
 - Script de conversión de subtítulos (en scratchpad, no en el repositorio): `/private/tmp/claude-502/s/583342010247/scratchpad/vtt2txt.py`
-- Este archivo: `/Users/administrador/Desktop/Claude/italiano-contrastivo/research_notes/Mejoras app italiano contrastivo/videos_cortos_vistos.md`
+- Este archivo: `research_notes/Mejoras app italiano contrastivo/videos_cortos_vistos.md`
