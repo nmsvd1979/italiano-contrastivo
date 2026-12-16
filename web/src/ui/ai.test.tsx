@@ -83,7 +83,7 @@ describe("«Escribe en italiano» con la IA", () => {
     render(<Write item={item} onAnswer={onAnswer} />);
     answerWrong("Vivo in Roma.");
     fireEvent.click(screen.getByText("Preguntar a la IA si mi versión vale"));
-    await screen.findByText(/tu versión tiene un error/);
+    await screen.findByText(/ve un posible error/);
     expect(screen.getByText(/Con ciudades/)).toBeTruthy();
     expect(screen.queryByText("Preguntar a la IA si mi versión vale")).toBeNull();
     fireEvent.click(screen.getByText("Continuar"));

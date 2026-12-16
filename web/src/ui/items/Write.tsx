@@ -62,7 +62,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             <SpeakButton text={graded.best} />
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "verdict" in ai && (
-              <p className="note" role="status"><strong>La IA dice: {ai.verdict.verdict === "correcta" ? "tu versión es correcta" : ai.verdict.verdict === "incorrecta" ? "tu versión tiene un error" : "no está segura"}.</strong>{" "}
+              <p className="note" role="status"><strong>La IA dice: {ai.verdict.verdict === "correcta" ? "tu versión es correcta" : ai.verdict.verdict === "incorrecta" ? "ve un posible error (se equivoca a veces: si crees que está bien, usa «Mi versión también es correcta»)" : "no está segura"}.</strong>{" "}
                 {ai.verdict.explanation}{ai.verdict.correction && <> <span lang="it">«{ai.verdict.correction}»</span></>}<br />
                 <small>Es una IA, no un nativo: puede equivocarse.</small></p>
             )}

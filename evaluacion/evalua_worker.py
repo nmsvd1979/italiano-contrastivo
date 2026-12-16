@@ -27,7 +27,8 @@ CONTENT = ROOT / "web/public/content"
 
 def post(url: str, token: str, path: str, body: dict) -> dict:
     req = urllib.request.Request(url.rstrip("/") + path, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", "X-App-Token": token, "Origin": "http://localhost:5173"})
+                                 headers={"Content-Type": "application/json", "X-App-Token": token, "Origin": "http://localhost:5173",
+                                          "User-Agent": "italiano-contrastivo-evaluacion/1.0"})   # sin esto Cloudflare bloquea el de urllib (error 1010)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
