@@ -16,6 +16,7 @@ export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: 
         ))}
       </ul>
       <p>Algunas oraciones tienen la traducción al español generada por IA (se marcan «traducción de IA»).</p>
+      <p>En «Escribe en italiano» se aceptan otras traducciones además de la guardada: las de Tatoeba (escritas por personas) y unas 4.000 que propuso una IA (Claude) y aprobó una segunda revisión de IA independiente. Esas no las revisó un hablante nativo: solo sirven para no marcarte mal una respuesta válida, no se enseñan.</p>
       <h2>Voces</h2>
       <p>Las oraciones se escuchan con una voz sintética: Piper «it_IT-serena-high» (datos de entrenamiento CC BY 4.0), generada automáticamente; no es una persona. En los diálogos, una segunda voz sintética (Piper «it_IT-paola-medium», CC0) hace de interlocutor; ambas son voces femeninas, así que se distinguen poco.</p>
       <p>Algunas palabras sueltas usan grabaciones de hablantes nativos de Lingua Libre (CC BY-SA 4.0). Si falta el clip, suena la voz del sistema. Licencias y hablantes: <a href={`${import.meta.env.BASE_URL ?? "./"}audio/ATTRIBUZIONI-audio.md`}>Atribuciones de audio</a>.</p>

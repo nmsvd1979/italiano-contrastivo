@@ -439,7 +439,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Scendi da lì."
+        "Scendi da lì.",
+        "Scendi giù da lì."
       ],
       "id": "it_translate_s_3622808_ERR_SC_PALATAL",
       "requires_server": false,
@@ -881,7 +882,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È d'accordo."
+        "È d'accordo.",
+        "Lei è d'accordo.",
+        "Lui è d'accordo."
       ],
       "id": "it_translate_s_3192672_ERR_ESSERE_STARE",
       "requires_server": false,
@@ -1027,7 +1030,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Non essere pigro!"
+        "Non essere pigro!",
+        "Non fare il pigro!"
       ],
       "id": "it_translate_s_3306883_ERR_IMPERATIVO_NEG",
       "requires_server": false,
@@ -1181,7 +1185,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Dov'è la mia auto?"
+        "Dov'è la mia auto?",
+        "Dov'è la mia macchina?"
       ],
       "id": "it_translate_s_1999832_ERR_POSSESSIVE_ARTICLE",
       "requires_server": false,
@@ -1515,7 +1520,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tu vivi qui?"
+        "Tu vivi qui?",
+        "Abiti qui?"
       ],
       "id": "it_translate_s_3410236_ERR_PRESENT_ERE_IRE",
       "requires_server": false,
@@ -1673,7 +1679,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tu sei Tom?"
+        "Tu sei Tom?",
+        "Sei tu Tom?"
       ],
       "id": "it_translate_s_10636969_ERR_PRESENT_ESSERE_AVERE",
       "requires_server": false,
@@ -1831,7 +1838,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tu stai lì."
+        "Tu stai lì.",
+        "Sei lì."
       ],
       "id": "it_translate_s_2584087_ERR_PRESENT_IRREGULAR",
       "requires_server": false,
@@ -1989,7 +1997,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tu vuoi farlo?"
+        "Tu vuoi farlo?",
+        "Lo vuoi fare?"
       ],
       "id": "it_translate_s_3637341_ERR_PRESENT_MODAL",
       "requires_server": false,
@@ -2135,7 +2144,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io sto venendo."
+        "Io sto venendo.",
+        "Sto arrivando."
       ],
       "id": "it_translate_s_4323125_ERR_STARE_GERUNDIO",
       "requires_server": false,
@@ -2281,7 +2291,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È lo stesso."
+        "È lo stesso.",
+        "È la stessa cosa."
       ],
       "id": "it_translate_s_5230097_ERR_ARTICLE_ALLOMORPH",
       "requires_server": false,
@@ -2435,7 +2446,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "C'è un grosso buco."
+        "C'è un grosso buco.",
+        "C'è un grande buco."
       ],
       "id": "it_translate_s_5574429_ERR_CE_AGREEMENT",
       "requires_server": false,
@@ -2581,7 +2593,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Amo i cani."
+        "Amo i cani.",
+        "Adoro i cani."
       ],
       "id": "it_translate_s_5344867_ERR_PLURAL_FORMA",
       "requires_server": false,
@@ -2733,7 +2746,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "La Pasqua è alle porte."
+        "La Pasqua è alle porte.",
+        "La Settimana Santa è dietro l'angolo."
       ],
       "id": "it_translate_s_12531932_ERR_PREP_ARTICLE_CONTRACTION",
       "requires_server": false,
@@ -2879,7 +2893,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Vivo a Roma."
+        "Vivo a Roma.",
+        "Abito a Roma."
       ],
       "id": "it_translate_s_2706916_ERR_PREP_PLACE",
       "requires_server": false,
@@ -3339,7 +3354,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tom ama i fiori."
+        "Tom ama i fiori.",
+        "Tom adora i fiori."
       ],
       "id": "it_translate_s_12764432_ERR_GENERE_ES",
       "requires_server": false,
@@ -3943,7 +3959,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Sono le tre e mezza."
+        "Sono le tre e mezza.",
+        "Sono le tre e trenta."
       ],
       "id": "it_translate_s_1876918_ERR_ORA_ES",
       "requires_server": false,
@@ -4397,7 +4414,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tom non è con te?"
+        "Tom non è con te?",
+        "Tom non è insieme a te?"
       ],
       "id": "it_translate_s_3653848_ERR_PRONOME_TONICO",
       "requires_server": false,
@@ -4857,7 +4875,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Il vestito è verde."
+        "Il vestito è verde.",
+        "L'abito è verde."
       ],
       "id": "it_translate_s_801727_ERR_VOC_ABITI",
       "requires_server": false,
@@ -5028,7 +5047,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È d'accordo?"
+        "È d'accordo?",
+        "Lei è d'accordo?",
+        "Lui è d'accordo?"
       ],
       "id": "it_translate_s_1067466_ERR_VOC_ACCORDO",
       "requires_server": false,
@@ -5186,7 +5207,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È una casa nuova."
+        "È una casa nuova.",
+        "È una nuova casa."
       ],
       "id": "it_translate_s_1241613_ERR_VOC_AGGETTIVI",
       "requires_server": false,
@@ -5834,7 +5856,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È un bar."
+        "È un bar.",
+        "Questo è un bar."
       ],
       "id": "it_translate_s_5393608_ERR_VOC_BAR",
       "requires_server": false,
@@ -5998,7 +6021,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Siete già a casa?"
+        "Siete già a casa?",
+        "Siete già in casa?"
       ],
       "id": "it_translate_s_7716415_ERR_VOC_CASA",
       "requires_server": false,
@@ -6492,7 +6516,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "C'è caldo qui."
+        "C'è caldo qui.",
+        "Qui fa caldo."
       ],
       "id": "it_translate_s_663087_ERR_VOC_CLIMA",
       "requires_server": false,
@@ -6656,7 +6681,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Il mare è blu."
+        "Il mare è blu.",
+        "Il mare è azzurro."
       ],
       "id": "it_translate_s_2698938_ERR_VOC_COLORI",
       "requires_server": false,
@@ -6995,7 +7021,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ma è vero!"
+        "Ma è vero!",
+        "Però è vero!"
       ],
       "id": "it_translate_s_3658996_ERR_VOC_CONNETTIVI",
       "requires_server": false,
@@ -7161,7 +7188,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Cos'hai in mano?"
+        "Cos'hai in mano?",
+        "Cosa hai in mano?",
+        "Che cosa hai in mano?"
       ],
       "id": "it_translate_s_717902_ERR_VOC_CORPO",
       "requires_server": false,
@@ -7321,7 +7350,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Non ho cibo."
+        "Non ho cibo.",
+        "Non ho niente da mangiare."
       ],
       "id": "it_translate_s_2556081_ERR_VOC_CUCINA",
       "requires_server": false,
@@ -7475,7 +7505,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ho i soldi."
+        "Ho i soldi.",
+        "Ho il denaro."
       ],
       "id": "it_translate_s_3005883_ERR_VOC_DENARO",
       "requires_server": false,
@@ -7633,7 +7664,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Questo libro è suo."
+        "Questo libro è suo.",
+        "Questo libro è il suo."
       ],
       "id": "it_translate_s_373933_ERR_VOC_DIMOSTRATIVI",
       "requires_server": false,
@@ -7793,7 +7825,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Lui non è qui."
+        "Lui non è qui.",
+        "Lui non c'è."
       ],
       "id": "it_translate_s_2682935_ERR_VOC_DIREZIONI",
       "requires_server": false,
@@ -8119,7 +8152,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Non c'è sale."
+        "Non c'è sale.",
+        "Manca il sale."
       ],
       "id": "it_translate_s_840498_ERR_VOC_FRUTTA",
       "requires_server": false,
@@ -8283,7 +8317,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Non c'è sapone."
+        "Non c'è sapone.",
+        "Non c'è del sapone."
       ],
       "id": "it_translate_s_4274574_ERR_VOC_IGIENE",
       "requires_server": false,
@@ -8447,7 +8482,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Lui come lo sa?"
+        "Lui come lo sa?",
+        "Come fa a saperlo?"
       ],
       "id": "it_translate_s_2975152_ERR_VOC_INTERROG",
       "requires_server": false,
@@ -9267,7 +9303,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ha venti figli."
+        "Ha venti figli.",
+        "Ha 20 figli."
       ],
       "id": "it_translate_s_3338386_ERR_VOC_NUMERI",
       "requires_server": false,
@@ -9431,7 +9468,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Lei ha una foto."
+        "Lei ha una foto.",
+        "Ha una fotografia."
       ],
       "id": "it_translate_s_1137561_ERR_VOC_OGGETTI",
       "requires_server": false,
@@ -9751,7 +9789,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ti amo molto."
+        "Ti amo molto.",
+        "Ti amo tanto."
       ],
       "id": "it_translate_s_1003979_ERR_VOC_QUANTITA",
       "requires_server": false,
@@ -10075,7 +10114,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ciao, tu sei Ana?"
+        "Ciao, tu sei Ana?",
+        "Ciao, sei Ana?"
       ],
       "id": "it_translate_s_7796553_ERR_VOC_SALUTI",
       "requires_server": false,
@@ -10237,7 +10277,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "A che pagina è?"
+        "A che pagina è?",
+        "In quale pagina è?"
       ],
       "id": "it_translate_s_11879149_ERR_VOC_SCUOLA",
       "requires_server": false,
@@ -10399,7 +10440,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Il pacco è qui."
+        "Il pacco è qui.",
+        "Il pacco è qua."
       ],
       "id": "it_translate_s_10148997_ERR_VOC_SERVIZI",
       "requires_server": false,
@@ -10559,7 +10601,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ora è marzo."
+        "Ora è marzo.",
+        "Adesso è marzo."
       ],
       "id": "it_translate_s_10231742_ERR_VOC_TEMPO",
       "requires_server": false,
@@ -10885,7 +10928,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È sul treno."
+        "È sul treno.",
+        "È nel treno."
       ],
       "id": "it_translate_s_1490161_ERR_VOC_TRASPORTI",
       "requires_server": false,
@@ -11329,7 +11373,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Dove sei nata?"
+        "Dove sei nata?",
+        "Dove sei nato?"
       ],
       "id": "it_translate_s_1669731_ERR_AUX_ESSERE",
       "requires_server": false,
@@ -11629,7 +11674,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "C'era un ponte lì."
+        "C'era un ponte lì.",
+        "C'era un ponte là."
       ],
       "id": "it_translate_s_1283106_ERR_CE_IMPERFETTO",
       "requires_server": false,
@@ -11921,7 +11967,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ma le piace!"
+        "Ma le piace!",
+        "Però le piace!",
+        "Ma gli piace!"
       ],
       "id": "it_translate_s_5276996_ERR_CLITIC_DIRECT_INDIRECT",
       "requires_server": false,
@@ -12221,7 +12269,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tom sta meglio."
+        "Tom sta meglio.",
+        "Tom va meglio."
       ],
       "id": "it_translate_s_2614642_ERR_COMPARATIVO_IRREG",
       "requires_server": false,
@@ -12367,7 +12416,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Sarò a casa."
+        "Sarò a casa.",
+        "Sarò in casa."
       ],
       "id": "it_translate_s_3565314_ERR_FUTURO_RADICE",
       "requires_server": false,
@@ -12523,7 +12573,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Si accomodi, signora, prego."
+        "Si accomodi, signora, prego.",
+        "Si sieda, signora, per favore.",
+        "Si accomodi, signora, per favore."
       ],
       "id": "it_translate_a_ca8f5abd_ERR_IMPERATIVO_LEI",
       "requires_server": false,
@@ -12815,7 +12867,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io non ero a casa."
+        "Io non ero a casa.",
+        "Non ero in casa."
       ],
       "id": "it_translate_s_2554119_ERR_IMPERFETTO_FORMA",
       "requires_server": false,
@@ -12963,7 +13016,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ha qualche libro."
+        "Ha qualche libro.",
+        "Ha alcuni libri.",
+        "Ha dei libri."
       ],
       "id": "it_translate_s_10515033_ERR_INDEFINITI",
       "requires_server": false,
@@ -13113,7 +13168,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io sono d'accordo."
+        "Io sono d'accordo.",
+        "Concordo."
       ],
       "id": "it_translate_s_4438_ERR_OPINIONE",
       "requires_server": false,
@@ -13415,7 +13471,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ho preso la patente!"
+        "Ho preso la patente!",
+        "Ho ottenuto la patente!",
+        "Ho preso la patente di guida!"
       ],
       "id": "it_translate_s_3518231_ERR_PP_PARTICIPI_IRREG",
       "requires_server": false,
@@ -13565,7 +13623,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Contavo sempre i passi mentre salivo."
+        "Contavo sempre i passi mentre salivo.",
+        "Contavo sempre i gradini mentre salivo."
       ],
       "id": "it_translate_s_10082500_ERR_PP_VS_IMPERFETTO",
       "requires_server": false,
@@ -14021,7 +14080,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ciò che dice è vero."
+        "Ciò che dice è vero.",
+        "Quello che dice è vero."
       ],
       "id": "it_translate_s_2087187_ERR_RELATIVO_CHE",
       "requires_server": false,
@@ -14473,7 +14533,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È partito un'ora fa."
+        "È partito un'ora fa.",
+        "Se n'è andato un'ora fa.",
+        "È partita un'ora fa."
       ],
       "id": "it_translate_s_378716_ERR_TEMPO_FA_DA",
       "requires_server": false,
@@ -14625,7 +14687,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Siamo stati lì."
+        "Siamo stati lì.",
+        "Siamo stati là.",
+        "Ci siamo stati."
       ],
       "id": "it_translate_s_8550350_ERR_PARTICIPLE_AGREEMENT",
       "requires_server": false,
@@ -14773,7 +14837,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Parto alle dieci."
+        "Parto alle dieci.",
+        "Parto alle 10."
       ],
       "id": "it_translate_s_1708391_ERR_DATE_ORARI",
       "requires_server": false,
@@ -15247,7 +15312,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Vive accanto a me."
+        "Vive accanto a me.",
+        "Vive di fianco a me.",
+        "Vive al mio fianco."
       ],
       "id": "it_translate_s_1246330_ERR_SPAZIO_PREP",
       "requires_server": false,
@@ -15723,7 +15790,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ha la patente?"
+        "Ha la patente?",
+        "Ha la patente di guida?"
       ],
       "id": "it_translate_s_3482771_ERR_VOC_UFFICI",
       "requires_server": false,
@@ -15883,7 +15951,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È in orario."
+        "È in orario.",
+        "È puntuale."
       ],
       "id": "it_translate_s_2218528_ERR_VOC_VIAGGIO",
       "requires_server": false,
@@ -16047,7 +16116,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Amo la minestra."
+        "Amo la minestra.",
+        "Amo la zuppa.",
+        "Adoro la minestra."
       ],
       "id": "it_translate_s_13297731_ERR_VOC_FALSI_CASA",
       "requires_server": false,
@@ -16359,7 +16430,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Quanto ci vuole?"
+        "Quanto ci vuole?",
+        "Quanto tempo ci vuole?",
+        "Quanto tempo serve?"
       ],
       "id": "it_translate_s_969841_ERR_CLITIC_CI",
       "requires_server": false,
@@ -16511,7 +16584,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Penso che sia meglio non essere maleducati."
+        "Penso che sia meglio non essere maleducati.",
+        "Credo che sia meglio non essere maleducato."
       ],
       "id": "it_translate_s_399292_ERR_CONGIUNTIVO_OPINION",
       "requires_server": false,
@@ -16815,7 +16889,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Hai soldi? Ne ho pochi."
+        "Hai soldi? Ne ho pochi.",
+        "Hai dei soldi? Ne ho pochi.",
+        "Hai denaro? Ne ho poco."
       ],
       "id": "it_translate_a_dbb942e5_ERR_CLITIC_NE",
       "requires_server": false,

@@ -105,6 +105,15 @@ def _catalog() -> list[dict]:
 SENTENCE_FIELDS = ("id", "it", "es", "author", "es_author", "license", "source_id", "es_source_id", "translation_kind", "cefr_estimate")
 
 
+def _alts_of(sid: str, tatoeba: dict) -> dict:
+    """Traducciones aceptadas además de la guardada: `alt` las de Tatoeba (personas, con atribución) y `alt_ia` las que
+    propuso un revisor IA y aprobó otro independiente (sin nativo). Van separadas para que el origen se vea."""
+    from pipeline.exercises.items import reviewed_alts
+    alt = [a["it"] for a in tatoeba.get(sid, [])]
+    alt_ia = [a for a in reviewed_alts().get(sid, []) if a not in alt]
+    return {**({"alt": alt} if alt else {}), **({"alt_ia": alt_ia} if alt_ia else {})}
+
+
 def build_pack(content_dir: Path, out_dir: Path) -> dict:
     content_dir, out_dir = Path(content_dir), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -137,7 +146,7 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     from pipeline.exercises import alternatives
     alts = alternatives.load(content_dir)   # otras traducciones de Tatoeba: solo para aceptar respuestas al escribir
     used_sentences = [{**{k: s[k] for k in SENTENCE_FIELDS if k in s}, **({"source": "authored"} if s.get("source") == "authored" else {}), "audio": clip_id(s["it"]),
-                       **({"alt": [a["it"] for a in alts[s["id"]]]} if s["id"] in alts else {})} for s in sentences if s["id"] in used]
+                       **_alts_of(s["id"], alts)} for s in sentences if s["id"] in used]
 
     from pipeline.exercises.course import write_course  # import local: course.py usa usable_sentences de este módulo
     course = write_course(out_dir, sentences, catalog)

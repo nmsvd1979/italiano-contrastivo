@@ -16,6 +16,18 @@ def item_id(kind: str, sentence_id: str, code: str) -> str:
 EXTRA_FILE = Path(__file__).resolve().parents[2] / "content" / "respuestas_extra.json"
 
 
+REVIEWED_ALTS_FILE = Path(__file__).resolve().parents[2] / "content" / "alt_revisadas.json"
+
+
+@cache
+def reviewed_alts() -> dict[str, list[str]]:
+    """Otras traducciones correctas por id de oración, propuestas por un revisor IA y aprobadas por un segundo revisor independiente
+    (2026-12-15). Solo sirven para ACEPTAR respuestas al escribir: no se enseñan."""
+    if not REVIEWED_ALTS_FILE.exists():
+        return {}
+    return {k: v for k, v in json.loads(REVIEWED_ALTS_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}
+
+
 @cache
 def _extra() -> dict[str, list[str]]:
     """Respuestas correctas que la clave no traía, revisadas una por una (por id de ejercicio)."""
@@ -117,6 +129,7 @@ def build_translate(sentence: dict, code: str | None = None) -> dict:
     accepted = [sentence["it"]]
     if _VIVIR_ES.search(sentence["es"]) and (alt := _abitare_vivere(sentence["it"])):
         accepted.append(alt)
+    accepted += [a for a in reviewed_alts().get(sentence["id"], []) if a not in accepted]
     return _with_extra({**_base("translate", sentence, code), "type": "translate_es_it",
                         "source_es": sentence["es"], "accepted_it": accepted}, "accepted_it")
 
