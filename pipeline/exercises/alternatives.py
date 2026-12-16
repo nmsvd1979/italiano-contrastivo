@@ -34,7 +34,7 @@ def _excluded(content_dir: Path) -> set[tuple[str, str]]:
     for f in sorted((content_dir / "audits").glob("*.json")):
         data = json.loads(f.read_text(encoding="utf8"))
         if isinstance(data, dict):   # las tandas de relleno son listas sin veredictos de alternativas
-            out |= {(v["id"], v["alt"]) for v in data.get("veredictos", []) if v["v"] == "drop_alt"}
+            out |= {(v["id"], v["alt"]) for v in data.get("veredictos", []) if v.get("v") == "drop_alt"}
     return out
 
 

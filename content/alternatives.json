@@ -27,6 +27,13 @@
    "it": "Ritorno fra un'ora."
   }
  ],
+ "s_10154242": [
+  {
+   "author": "Guybrush88",
+   "id": "10154243",
+   "it": "Dammi il secchio, rapida!"
+  }
+ ],
  "s_1019957": [
   {
    "author": "Guybrush88",
@@ -46,6 +53,20 @@
    "author": "Guybrush88",
    "id": "664348",
    "it": "Cosa vuole fare?"
+  }
+ ],
+ "s_10367776": [
+  {
+   "author": "Guybrush88",
+   "id": "10367775",
+   "it": "Fa tutto quello che le dico di fare."
+  }
+ ],
+ "s_10480996": [
+  {
+   "author": "dnnywld",
+   "id": "6143177",
+   "it": "Mi sono sposato giovane."
   }
  ],
  "s_1062078": [
@@ -69,11 +90,40 @@
    "it": "Dicono di non avere pianto."
   }
  ],
+ "s_1082281": [
+  {
+   "author": "Guybrush88",
+   "id": "3411171",
+   "it": "Io lo conosco da un anno."
+  }
+ ],
  "s_1086273": [
   {
    "author": "Guybrush88",
    "id": "717437",
    "it": "Ho due libri."
+  }
+ ],
+ "s_1098101": [
+  {
+   "author": "Guybrush88",
+   "id": "992691",
+   "it": "Non ha amici con cui parlare."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "992692",
+   "it": "Lui non ha amici con cui parlare."
+  },
+  {
+   "author": "leonardo",
+   "id": "1073246",
+   "it": "Lui non ha amici per chiacchierare."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "1098103",
+   "it": "Lui non ha nessun amico con cui parlare."
   }
  ],
  "s_1101599": [
@@ -128,6 +178,13 @@
    "it": "Lei ha una foto."
   }
  ],
+ "s_1143904": [
+  {
+   "author": "Guybrush88",
+   "id": "8012134",
+   "it": "Perché non sei venuta ieri?"
+  }
+ ],
  "s_1170293": [
   {
    "author": "Guybrush88",
@@ -140,6 +197,13 @@
    "author": "Guybrush88",
    "id": "1187121",
    "it": "È il nostro professore di inglese."
+  }
+ ],
+ "s_1224886": [
+  {
+   "author": "Guybrush88",
+   "id": "1224888",
+   "it": "Conobbi Mattias in Spagna."
   }
  ],
  "s_1233789": [
@@ -173,6 +237,13 @@
    "it": "Non sei uno studente."
   }
  ],
+ "s_1255616": [
+  {
+   "author": "Guybrush88",
+   "id": "1255617",
+   "it": "Uscì."
+  }
+ ],
  "s_12559888": [
   {
    "author": "Guybrush88",
@@ -192,6 +263,20 @@
    "author": "Guybrush88",
    "id": "1261682",
    "it": "Lui non mi conosce."
+  }
+ ],
+ "s_1264152": [
+  {
+   "author": "Guybrush88",
+   "id": "1903543",
+   "it": "Lui ha ordinato una birra."
+  }
+ ],
+ "s_12662431": [
+  {
+   "author": "glossboss",
+   "id": "12662427",
+   "it": "Mi sono alzato alle cinque del mattino."
   }
  ],
  "s_12676650": [
@@ -236,6 +321,13 @@
    "it": "Voglio andare a Seattle."
   }
  ],
+ "s_1299368": [
+  {
+   "author": "Guybrush88",
+   "id": "1299369",
+   "it": "A lui non piace il caffè."
+  }
+ ],
  "s_1299369": [
   {
    "author": "Guybrush88",
@@ -255,6 +347,13 @@
    "author": "Pharamp",
    "id": "399820",
    "it": "Ho tre cugini."
+  }
+ ],
+ "s_1308626": [
+  {
+   "author": "Guybrush88",
+   "id": "1308628",
+   "it": "A lui non piace il tennis."
   }
  ],
  "s_1311899": [
@@ -313,11 +412,25 @@
    "it": "Ho un sogno."
   }
  ],
- "s_1441832": [
+ "s_13970884": [
   {
-   "author": "Guybrush88",
-   "id": "1441830",
-   "it": "Come si chiama?"
+   "author": "IdiomHunter",
+   "id": "13970883",
+   "it": "Devi focalizzarti sul futuro."
+  }
+ ],
+ "s_14025248": [
+  {
+   "author": "unforgiven95",
+   "id": "14025249",
+   "it": "Capisco quello che dici ma non sono d'accordo."
+  }
+ ],
+ "s_14025249": [
+  {
+   "author": "unforgiven95",
+   "id": "14025248",
+   "it": "Capisco quello che dici ma non lo condivido."
   }
  ],
  "s_1446016": [
@@ -332,6 +445,13 @@
    "author": "Guybrush88",
    "id": "1454034",
    "it": "Possiamo solo insegnare."
+  }
+ ],
+ "s_1470280": [
+  {
+   "author": "Guybrush88",
+   "id": "1470279",
+   "it": "Mostrami la bambola che hai comprato ieri."
   }
  ],
  "s_1471842": [
@@ -441,6 +561,20 @@
    "author": "Guybrush88",
    "id": "1547613",
    "it": "Sono abbastanza stanco."
+  }
+ ],
+ "s_1548596": [
+  {
+   "author": "Guybrush88",
+   "id": "1548597",
+   "it": "Ti sei lavata le mani?"
+  }
+ ],
+ "s_1548597": [
+  {
+   "author": "Guybrush88",
+   "id": "1548596",
+   "it": "Ti sei lavato le mani?"
   }
  ],
  "s_1551257": [
@@ -715,28 +849,6 @@
    "it": "Voglio andare sulla luna."
   }
  ],
- "s_1945187": [
-  {
-   "author": "Guybrush88",
-   "id": "1945188",
-   "it": "Io mi sto sentendo meglio."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "3834015",
-   "it": "Va meglio."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "4482556",
-   "it": "Sto meglio."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "4482557",
-   "it": "Io sto meglio."
-  }
- ],
  "s_1966458": [
   {
    "author": "Guybrush88",
@@ -761,6 +873,13 @@
    "it": "Che cosa non ti piace?"
   }
  ],
+ "s_1999878": [
+  {
+   "author": "Guybrush88",
+   "id": "1999879",
+   "it": "Tom riesce ad aiutarci?"
+  }
+ ],
  "s_2001704": [
   {
    "author": "Guybrush88",
@@ -773,6 +892,13 @@
    "author": "Guybrush88",
    "id": "2001785",
    "it": "Io ho bisogno di un avvocato."
+  }
+ ],
+ "s_2001880": [
+  {
+   "author": "Guybrush88",
+   "id": "2001881",
+   "it": "Io ho visto Tom oggi."
   }
  ],
  "s_2006957": [
@@ -804,6 +930,13 @@
    "author": "Guybrush88",
    "id": "2009228",
    "it": "Tom si preoccupa molto per i soldi."
+  }
+ ],
+ "s_2010336": [
+  {
+   "author": "Guybrush88",
+   "id": "2010335",
+   "it": "Questa zuppa è troppo salata."
   }
  ],
  "s_2016163": [
@@ -866,6 +999,13 @@
    "it": "Lui abita a Tokyo."
   }
  ],
+ "s_2041978": [
+  {
+   "author": "Guybrush88",
+   "id": "2041977",
+   "it": "Questo romanzo fantascientifico è molto interessante."
+  }
+ ],
  "s_2068383": [
   {
    "author": "Guybrush88",
@@ -878,6 +1018,20 @@
    "author": "Guybrush88",
    "id": "3811747",
    "it": "Bob è mio amico."
+  }
+ ],
+ "s_2087186": [
+  {
+   "author": "Guybrush88",
+   "id": "2087187",
+   "it": "Ciò che dice è vero."
+  }
+ ],
+ "s_2087187": [
+  {
+   "author": "Guybrush88",
+   "id": "2087186",
+   "it": "Quello che dice è vero."
   }
  ],
  "s_2126345": [
@@ -899,18 +1053,6 @@
    "author": "Guybrush88",
    "id": "2159510",
    "it": "Adesso che sei in Italia, devi vedere Napoli."
-  }
- ],
- "s_2163408": [
-  {
-   "author": "Guybrush88",
-   "id": "3322804",
-   "it": "Mi piace camminare nei boschi."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "3322805",
-   "it": "Mi piace passeggiare nei boschi."
   }
  ],
  "s_2180742": [
@@ -976,23 +1118,6 @@
    "it": "Il cielo è blu."
   }
  ],
- "s_2411939": [
-  {
-   "author": "miccap",
-   "id": "2205951",
-   "it": "So che John è onesto."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "2411940",
-   "it": "Lo so che John è onesto."
-  },
-  {
-   "author": "Guybrush88",
-   "id": "2411941",
-   "it": "Io lo so che John è onesto."
-  }
- ],
  "s_2433358": [
   {
    "author": "Guybrush88",
@@ -1007,6 +1132,40 @@
    "it": "Gli italiani mangiano sempre spaghetti."
   }
  ],
+ "s_2448614": [
+  {
+   "author": "Guybrush88",
+   "id": "2448615",
+   "it": "Io sono stato in India."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "2448616",
+   "it": "Sono stata in India."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "2448617",
+   "it": "Io sono stata in India."
+  }
+ ],
+ "s_2448616": [
+  {
+   "author": "Guybrush88",
+   "id": "2448614",
+   "it": "Sono stato in India."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "2448615",
+   "it": "Io sono stato in India."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "2448617",
+   "it": "Io sono stata in India."
+  }
+ ],
  "s_2448704": [
   {
    "author": "Guybrush88",
@@ -1019,6 +1178,13 @@
    "author": "Guybrush88",
    "id": "2448704",
    "it": "Ha mostrato i suoi talenti."
+  }
+ ],
+ "s_2458197": [
+  {
+   "author": "Guybrush88",
+   "id": "2458199",
+   "it": "Perché lui non può venire?"
   }
  ],
  "s_2458199": [
@@ -1054,6 +1220,20 @@
    "author": "Guybrush88",
    "id": "2527207",
    "it": "Non andare nella mia camera."
+  }
+ ],
+ "s_2530949": [
+  {
+   "author": "Guybrush88",
+   "id": "2530950",
+   "it": "Io non ho bisogno del permesso di nessuno."
+  }
+ ],
+ "s_2551050": [
+  {
+   "author": "Guybrush88",
+   "id": "2551049",
+   "it": "Conosco Tom."
   }
  ],
  "s_2560883": [
@@ -1235,6 +1415,13 @@
    "author": "Guybrush88",
    "id": "2851744",
    "it": "Io non lo vedo da molto tempo."
+  }
+ ],
+ "s_2851744": [
+  {
+   "author": "Guybrush88",
+   "id": "2851742",
+   "it": "Non lo vedo da molto tempo."
   }
  ],
  "s_2927230": [
@@ -1486,6 +1673,13 @@
    "it": "Non voglio studiare il tedesco."
   }
  ],
+ "s_3664421": [
+  {
+   "author": "Guybrush88",
+   "id": "3664420",
+   "it": "Nella nostra azienda usiamo Internet."
+  }
+ ],
  "s_373736": [
   {
    "author": "Guybrush88",
@@ -1526,6 +1720,20 @@
    "it": "Io sono di Tokyo."
   }
  ],
+ "s_3744757": [
+  {
+   "author": "Guybrush88",
+   "id": "3744758",
+   "it": "Si può parlare adesso?"
+  }
+ ],
+ "s_3744758": [
+  {
+   "author": "Guybrush88",
+   "id": "3744757",
+   "it": "Si può parlare ora?"
+  }
+ ],
  "s_374685": [
   {
    "author": "Guybrush88",
@@ -1552,6 +1760,13 @@
    "author": "Guybrush88",
    "id": "756441",
    "it": "Mi piace fare foto."
+  }
+ ],
+ "s_375616": [
+  {
+   "author": "Pharamp",
+   "id": "375615",
+   "it": "Ho visto Bob questa mattina."
   }
  ],
  "s_375657": [
@@ -1614,13 +1829,6 @@
   }
  ],
  "s_3796094": [
-  {
-   "author": "Guybrush88",
-   "id": "4461",
-   "it": "Vorrei studiare a Parigi."
-  }
- ],
- "s_3796095": [
   {
    "author": "Guybrush88",
    "id": "4461",
@@ -1740,18 +1948,18 @@
    "it": "Posso aiutare Tom."
   }
  ],
+ "s_409814": [
+  {
+   "author": "Guybrush88",
+   "id": "2189469",
+   "it": "È andata a Chicago in autobus."
+  }
+ ],
  "s_4167171": [
   {
    "author": "Guybrush88",
    "id": "7749116",
    "it": "Lui è inglese ma vive in India."
-  }
- ],
- "s_4176581": [
-  {
-   "author": "Guybrush88",
-   "id": "4176579",
-   "it": "È una ragazza."
   }
  ],
  "s_4204688": [
@@ -1785,6 +1993,13 @@
    "it": "Io devo lavare i piatti."
   }
  ],
+ "s_427755": [
+  {
+   "author": "bailujia",
+   "id": "3343650",
+   "it": "Quando il professore entra, smetti di parlare."
+  }
+ ],
  "s_4297945": [
   {
    "author": "Pharamp",
@@ -1811,6 +2026,13 @@
    "author": "Guybrush88",
    "id": "4356627",
    "it": "Viviamo in una società democratica."
+  }
+ ],
+ "s_4438": [
+  {
+   "author": "axcutul",
+   "id": "335152",
+   "it": "Sono d'accordo."
   }
  ],
  "s_4448": [
@@ -1856,6 +2078,13 @@
    "it": "Sto meglio."
   }
  ],
+ "s_4656911": [
+  {
+   "author": "erraticfaerie",
+   "id": "4656914",
+   "it": "Posso portarti un caffè?"
+  }
+ ],
  "s_475665": [
   {
    "author": "Guybrush88",
@@ -1885,6 +2114,13 @@
    "it": "Ho degli incubi."
   }
  ],
+ "s_4983640": [
+  {
+   "author": "Guybrush88",
+   "id": "4983639",
+   "it": "Questo è quello che ho sempre voluto."
+  }
+ ],
  "s_5093377": [
   {
    "author": "Guybrush88",
@@ -1911,6 +2147,64 @@
    "author": "Guybrush88",
    "id": "2737720",
    "it": "Noi siamo diventati tutti comunisti."
+  }
+ ],
+ "s_5339590": [
+  {
+   "author": "Guybrush88",
+   "id": "5339589",
+   "it": "Tom ha chiesto un po' di soldi."
+  }
+ ],
+ "s_5345809": [
+  {
+   "author": "Guybrush88",
+   "id": "5345810",
+   "it": "Io mi sono svegliato."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345812",
+   "it": "Mi sono svegliata."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345813",
+   "it": "Io mi sono svegliata."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345814",
+   "it": "Mi svegliai."
+  }
+ ],
+ "s_5345812": [
+  {
+   "author": "Guybrush88",
+   "id": "5345809",
+   "it": "Mi sono svegliato."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345810",
+   "it": "Io mi sono svegliato."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345813",
+   "it": "Io mi sono svegliata."
+  },
+  {
+   "author": "Guybrush88",
+   "id": "5345814",
+   "it": "Mi svegliai."
+  }
+ ],
+ "s_5402329": [
+  {
+   "author": "Guybrush88",
+   "id": "5402330",
+   "it": "A lui piace l'insalata di patate."
   }
  ],
  "s_5403465": [
@@ -1946,11 +2240,25 @@
    "it": "Mi posso sedere accanto a lei?"
   }
  ],
+ "s_5775141": [
+  {
+   "author": "Guybrush88",
+   "id": "5775140",
+   "it": "Posso sedermi accanto a lei?"
+  }
+ ],
  "s_5829282": [
   {
    "author": "Guybrush88",
    "id": "5829283",
    "it": "Io ho una barca."
+  }
+ ],
+ "s_5873956": [
+  {
+   "author": "WM3DAS",
+   "id": "5873954",
+   "it": "Promise di venire alle quattro."
   }
  ],
  "s_5903125": [
@@ -1960,11 +2268,60 @@
    "it": "Io non sono un adolescente."
   }
  ],
+ "s_6020583": [
+  {
+   "author": "Julian_L",
+   "id": "6020584",
+   "it": "Dove sei stata quella notte?"
+  }
+ ],
+ "s_609553": [
+  {
+   "author": "Guybrush88",
+   "id": "609554",
+   "it": "Non dimenticare di chiudere il gas prima di uscire."
+  }
+ ],
+ "s_6141494": [
+  {
+   "author": "Guybrush88",
+   "id": "6141496",
+   "it": "Le ho chiesto di venire."
+  }
+ ],
+ "s_6141496": [
+  {
+   "author": "Guybrush88",
+   "id": "6141494",
+   "it": "Gli ho chiesto di venire."
+  }
+ ],
+ "s_6143177": [
+  {
+   "author": "Guybrush88",
+   "id": "10480996",
+   "it": "Mi sono sposata giovane."
+  }
+ ],
  "s_6173166": [
   {
    "author": "Guybrush88",
    "id": "6173167",
    "it": "Abito con Tom."
+  }
+ ],
+ "s_620664": [
+  {
+   "author": "Guybrush88",
+   "id": "3187883",
+   "it": "Lui è il mio migliore amico. Siamo come fratelli."
+  }
+ ],
+ "s_6212367": [
+  {
+   "author": "Guybrush88",
+   "id": "6212365",
+   "it": "Ho provato a parlare con lui."
   }
  ],
  "s_626954": [
@@ -1986,6 +2343,13 @@
    "author": "Guybrush88",
    "id": "643192",
    "it": "Questo è il nostro obbiettivo principale."
+  }
+ ],
+ "s_663766": [
+  {
+   "author": "Guybrush88",
+   "id": "1268766",
+   "it": "Non sei più una bambina."
   }
  ],
  "s_6668447": [
@@ -2278,6 +2642,13 @@
    "it": "Siamo andati al centro commerciale ieri."
   }
  ],
+ "s_8012134": [
+  {
+   "author": "rado",
+   "id": "1143904",
+   "it": "Perché non sei venuto ieri?"
+  }
+ ],
  "s_801736": [
   {
    "author": "Guybrush88",
@@ -2327,6 +2698,13 @@
    "it": "Sei Mary?"
   }
  ],
+ "s_861872": [
+  {
+   "author": "Guybrush88",
+   "id": "861871",
+   "it": "Due anni fa sono andato in Cina."
+  }
+ ],
  "s_872892": [
   {
    "author": "Pharamp",
@@ -2351,6 +2729,13 @@
    "author": "Guybrush88",
    "id": "1623104",
    "it": "Io voglio vivere in Italia."
+  }
+ ],
+ "s_906068": [
+  {
+   "author": "Guybrush88",
+   "id": "906069",
+   "it": "La gente danzava nelle strade."
   }
  ],
  "s_945585": [
