@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import type { PackSentence } from "../content/load";
 import type { Capsule } from "../generated/capsule";
+import type { Item } from "../generated/item";
 import { asProduction, withProduction } from "./capsuleProduction";
 
 const dir = join(__dirname, "../../public/content");
@@ -58,5 +59,18 @@ describe("asProduction: cada tercera repetición de un tema se pide escribiendo"
   it("sin frase conocida no inventa nada", () => {
     const sin = { id: "it_y", type: "cloze", target_error_codes: ["ERR_X"] };
     expect(asProduction(sin, 2, sentences)).toBe(sin);
+  });
+});
+
+describe("relleno del repaso: más producción", () => {
+  it("uno de cada dos ejercicios de elegir se pide escribiendo; los huecos no cambian", async () => {
+    const { fillerShown } = await import("./capsuleProduction");
+    const s = { id: "s1", it: "Abito a Roma.", es: "Vivo en Roma." } as PackSentence;
+    const map = new Map([["s1", s]]);
+    const choice = { id: "c", type: "choice_l1_distractor", sentence_id: "s1", target_error_codes: ["X"], options: [] } as unknown as Item;
+    const cloze = { id: "z", type: "cloze", sentence_id: "s1" } as unknown as Item;
+    expect(fillerShown(choice, 0, map)).toBe(choice);
+    expect(fillerShown(choice, 1, map).type).toBe("translate_es_it");
+    expect(fillerShown(cloze, 1, map)).toBe(cloze);
   });
 });

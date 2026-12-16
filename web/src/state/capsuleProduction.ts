@@ -1,4 +1,5 @@
 import type { Capsule } from "../generated/capsule";
+import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { writeItemOf } from "./write";
 
@@ -21,4 +22,13 @@ export function withProduction(c: Capsule, sentences: Map<string, PackSentence>)
 export function asProduction<T extends { sentence_id?: string; target_error_codes?: string[] }>(item: T, reps: number, sentences: Map<string, PackSentence>): T | ReturnType<typeof writeItemOf> {
   const s = reps % 3 === 2 && item.sentence_id ? sentences.get(item.sentence_id) : undefined;
   return s?.es ? writeItemOf(s, item.target_error_codes?.[0]) : item;
+}
+
+/**
+ * En la práctica de relleno, uno de cada dos ejercicios de elegir se convierte en «Escribe en italiano» con la misma frase: producir
+ * fija más que reconocer (la recuperación productiva rinde más que la de reconocimiento). La respuesta cuenta igual para el tema.
+ */
+export function fillerShown(item: Item, i: number, sentences: Map<string, PackSentence>): Item {
+  const s = item.type === "choice_l1_distractor" && i % 2 === 1 ? sentences.get((item as Item & { sentence_id?: string }).sentence_id ?? "") : undefined;
+  return s?.es ? (writeItemOf(s, (item as { target_error_codes?: string[] }).target_error_codes?.[0]) as Item) : item;
 }

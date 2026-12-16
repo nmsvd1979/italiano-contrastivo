@@ -16,7 +16,7 @@ import { FocusHead } from "./kit/FocusHead";
 import { Ring } from "./kit/Ring";
 import { trackAttempt, trackAttemptCode } from "../state/attempts";
 import { withoutReserve } from "../state/steps";
-import { asProduction } from "../state/capsuleProduction";
+import { asProduction, fillerShown } from "../state/capsuleProduction";
 import { RunProvider } from "./kit/RunContext";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
@@ -53,7 +53,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
         <RunProvider value={{ why: pack.capsules.find((c) => c.target_error_codes[0] === code)?.explanation.text_es }}>
           <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
           <p className="runner-meta">Práctica de unidades anteriores · {i + 1} de {queue.length}</p>
-          <ItemView key={`${entry.filler.id}-${i}`} item={entry.filler} onAnswer={(c) => { void trackAttempt(store, entry.filler, c, now ?? new Date()); void advance(); }} />
+          <ItemView key={`${entry.filler.id}-${i}`} item={fillerShown(entry.filler, i, sentenceIndex)} onAnswer={(c) => { void trackAttempt(store, entry.filler, c, now ?? new Date()); void advance(); }} />
         </RunProvider>
       </main>
     );
@@ -132,3 +132,4 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     </main>
   );
 }
+
