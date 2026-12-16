@@ -1,0 +1,467 @@
+[
+ {
+  "id": "mp_fato_fatto",
+  "a": "fato",
+  "b": "fatto",
+  "gloss_a": "destino",
+  "gloss_b": "hecho",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "c4dc7117a29f",
+    "b": "0e596a8dcc01"
+   },
+   {
+    "voice": "paola",
+    "a": "37faf19dcafb",
+    "b": "05b24809c270"
+   }
+  ]
+ },
+ {
+  "id": "mp_tuta_tutta",
+  "a": "tuta",
+  "b": "tutta",
+  "gloss_a": "ropa deportiva, buzo",
+  "gloss_b": "toda",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "d69efba3cb07",
+    "b": "1e5726fb522d"
+   },
+   {
+    "voice": "paola",
+    "a": "178d0d2dfb25",
+    "b": "9b1765433e66"
+   }
+  ]
+ },
+ {
+  "id": "mp_sete_sette",
+  "a": "sete",
+  "b": "sette",
+  "gloss_a": "sed",
+  "gloss_b": "siete",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "0f961cd8aca6",
+    "b": "6824e8afca7c"
+   },
+   {
+    "voice": "paola",
+    "a": "3619523ba7fe",
+    "b": "7fdd043af89c"
+   }
+  ]
+ },
+ {
+  "id": "mp_capelli_cappelli",
+  "a": "capelli",
+  "b": "cappelli",
+  "gloss_a": "cabellos",
+  "gloss_b": "sombreros",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "418c493657f1",
+    "b": "cabaf168d682"
+   }
+  ]
+ },
+ {
+  "id": "mp_eco_ecco",
+  "a": "eco",
+  "b": "ecco",
+  "gloss_a": "eco",
+  "gloss_b": "aquí está",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "f1a915d3cbdb",
+    "b": "cf865f71e295"
+   },
+   {
+    "voice": "paola",
+    "a": "bfea6fc28da1",
+    "b": "c919165d04d8"
+   }
+  ]
+ },
+ {
+  "id": "mp_note_notte",
+  "a": "note",
+  "b": "notte",
+  "gloss_a": "notas",
+  "gloss_b": "noche",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "c51048b7325d",
+    "b": "0b75eee73228"
+   },
+   {
+    "voice": "paola",
+    "a": "cb51b9b774c2",
+    "b": "915f2c079099"
+   }
+  ]
+ },
+ {
+  "id": "mp_papa_pappa",
+  "a": "papa",
+  "b": "pappa",
+  "gloss_a": "papa (el pontífice)",
+  "gloss_b": "papilla",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "f722f20fc568",
+    "b": "3b079ad1ae4b"
+   }
+  ]
+ },
+ {
+  "id": "mp_copia_coppia",
+  "a": "copia",
+  "b": "coppia",
+  "gloss_a": "copia",
+  "gloss_b": "pareja",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "ac53b3388a18",
+    "b": "6e1f32721a70"
+   }
+  ]
+ },
+ {
+  "id": "mp_dita_ditta",
+  "a": "dita",
+  "b": "ditta",
+  "gloss_a": "dedos",
+  "gloss_b": "empresa",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "8babcf73eb86",
+    "b": "8eca37a28ffb"
+   }
+  ]
+ },
+ {
+  "id": "mp_bruto_brutto",
+  "a": "bruto",
+  "b": "brutto",
+  "gloss_a": "bruto",
+  "gloss_b": "feo",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "116ee7f978c2",
+    "b": "d3854797c96d"
+   },
+   {
+    "voice": "paola",
+    "a": "783e94776d64",
+    "b": "72db3a4fdb8a"
+   }
+  ]
+ },
+ {
+  "id": "mp_moto_motto",
+  "a": "moto",
+  "b": "motto",
+  "gloss_a": "moto",
+  "gloss_b": "lema",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "1f7f1c7a647c",
+    "b": "2926bd39965a"
+   },
+   {
+    "voice": "paola",
+    "a": "bf902c285d5c",
+    "b": "6a7cb4d8c33f"
+   }
+  ]
+ },
+ {
+  "id": "mp_cade_cadde",
+  "a": "cade",
+  "b": "cadde",
+  "gloss_a": "cae",
+  "gloss_b": "cayó",
+  "kind": "oclusiva",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "49b48f56387a",
+    "b": "cc04c30e385c"
+   }
+  ]
+ },
+ {
+  "id": "mp_nono_nonno",
+  "a": "nono",
+  "b": "nonno",
+  "gloss_a": "noveno",
+  "gloss_b": "abuelo",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "a00191c82379",
+    "b": "d44b27aaa9a8"
+   }
+  ]
+ },
+ {
+  "id": "mp_pena_penna",
+  "a": "pena",
+  "b": "penna",
+  "gloss_a": "pena",
+  "gloss_b": "bolígrafo",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "b96ab516bf07",
+    "b": "87a98fc469e6"
+   }
+  ]
+ },
+ {
+  "id": "mp_sono_sonno",
+  "a": "sono",
+  "b": "sonno",
+  "gloss_a": "soy / son",
+  "gloss_b": "sueño (ganas de dormir)",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "bf2a28729844",
+    "b": "68a16a62cc21"
+   },
+   {
+    "voice": "paola",
+    "a": "1114cfcb2992",
+    "b": "c5971175b501"
+   }
+  ]
+ },
+ {
+  "id": "mp_camino_cammino",
+  "a": "camino",
+  "b": "cammino",
+  "gloss_a": "chimenea",
+  "gloss_b": "camino",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "4c2b2db03dcd",
+    "b": "11f5e4e8d5d1"
+   },
+   {
+    "voice": "paola",
+    "a": "985fc872617a",
+    "b": "633ca55ebf83"
+   }
+  ]
+ },
+ {
+  "id": "mp_cane_canne",
+  "a": "cane",
+  "b": "canne",
+  "gloss_a": "perro",
+  "gloss_b": "cañas",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "95df5d1bd9fb",
+    "b": "0a7e2a8df680"
+   },
+   {
+    "voice": "paola",
+    "a": "fed451e7bd83",
+    "b": "f33693bcc5c5"
+   }
+  ]
+ },
+ {
+  "id": "mp_tono_tonno",
+  "a": "tono",
+  "b": "tonno",
+  "gloss_a": "tono",
+  "gloss_b": "atún",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "e7363c558668",
+    "b": "c599d8f6545a"
+   }
+  ]
+ },
+ {
+  "id": "mp_vano_vanno",
+  "a": "vano",
+  "b": "vanno",
+  "gloss_a": "vano, inútil",
+  "gloss_b": "van (ellos van)",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "paola",
+    "a": "48fcd3f7f62c",
+    "b": "f54da1eba115"
+   }
+  ]
+ },
+ {
+  "id": "mp_pane_panne",
+  "a": "pane",
+  "b": "panne",
+  "gloss_a": "pan",
+  "gloss_b": "avería (del auto)",
+  "kind": "nasal",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "61747d255f4a",
+    "b": "a106cbba49d3"
+   },
+   {
+    "voice": "paola",
+    "a": "f7158f126bf5",
+    "b": "9149723ffbdb"
+   }
+  ]
+ },
+ {
+  "id": "mp_pala_palla",
+  "a": "pala",
+  "b": "palla",
+  "gloss_a": "pala",
+  "gloss_b": "pelota",
+  "kind": "lateral",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "95213d57ff5c",
+    "b": "4d90834b94d5"
+   },
+   {
+    "voice": "paola",
+    "a": "83e468f83f55",
+    "b": "e500c7c7cc05"
+   }
+  ]
+ },
+ {
+  "id": "mp_polo_pollo",
+  "a": "polo",
+  "b": "pollo",
+  "gloss_a": "polo",
+  "gloss_b": "pollo",
+  "kind": "lateral",
+  "clips": [
+   {
+    "voice": "paola",
+    "a": "850a66b4a95e",
+    "b": "bb343b89f4c9"
+   }
+  ]
+ },
+ {
+  "id": "mp_vile_ville",
+  "a": "vile",
+  "b": "ville",
+  "gloss_a": "vil, cobarde",
+  "gloss_b": "villas, casas de campo",
+  "kind": "lateral",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "297d499ddfd6",
+    "b": "fc5c457b1c4b"
+   },
+   {
+    "voice": "paola",
+    "a": "8e665b0c8c0b",
+    "b": "8880682b5828"
+   }
+  ]
+ },
+ {
+  "id": "mp_mole_molle",
+  "a": "mole",
+  "b": "molle",
+  "gloss_a": "mole, masa enorme",
+  "gloss_b": "blando",
+  "kind": "lateral",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "a2fff3738704",
+    "b": "8c65125de8e3"
+   }
+  ]
+ },
+ {
+  "id": "mp_sera_serra",
+  "a": "sera",
+  "b": "serra",
+  "gloss_a": "tarde, noche",
+  "gloss_b": "invernadero",
+  "kind": "vibrante",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "46a3775d2e1e",
+    "b": "c385bce4c400"
+   },
+   {
+    "voice": "paola",
+    "a": "32d890fdc915",
+    "b": "3eb879d75cb8"
+   }
+  ]
+ },
+ {
+  "id": "mp_poro_porro",
+  "a": "poro",
+  "b": "porro",
+  "gloss_a": "poro",
+  "gloss_b": "puerro",
+  "kind": "vibrante",
+  "clips": [
+   {
+    "voice": "serena",
+    "a": "734b2a6d9149",
+    "b": "05175bccdb1a"
+   },
+   {
+    "voice": "paola",
+    "a": "eb29bc04774a",
+    "b": "58269f09f26d"
+   }
+  ]
+ }
+]

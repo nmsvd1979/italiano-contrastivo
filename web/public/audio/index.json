@@ -1183,6 +1183,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "05175bccdb1a",
+    "sha1": "05175bccdb1a6aa88bc1e0abb52f6347ce48fd64",
+    "text": "porro",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "05180208d75e",
     "sha1": "05180208d75eea63ff51a87e86f0a64a4dc5ddd8",
     "text": "informazione",
@@ -1293,6 +1300,13 @@
     "text": "Non conosco nessun cieco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "05b24809c270",
+    "sha1": "0e596a8dcc01965edd7ce75d396bd0fd8e6eb88b",
+    "text": "fatto",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "05bcd0e7ceed",
@@ -2236,6 +2250,13 @@
     "id": "0a79afe3b0bf",
     "sha1": "0a79afe3b0bf8684fc314ed6566dacfe717ca9c5",
     "text": "Non chiedere soldi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0a7e2a8df680",
+    "sha1": "0a7e2a8df6802d05103a1d1ac539e4227d60025f",
+    "text": "canne",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3472,6 +3493,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1114cfcb2992",
+    "sha1": "bf2a28729844a04308c5c50eee59b13fa719ff12",
+    "text": "sono",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "1118a631735d",
     "sha1": "1118a631735df2d4918ffc4650d9f6b290d76a07",
     "text": "John è il mio migliore amico.",
@@ -3545,6 +3573,13 @@
     "id": "116268a7f56b",
     "sha1": "116268a7f56beb8fb32856ce28b42544d0347eff",
     "text": "Senza acqua non c'è vita.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "116ee7f978c2",
+    "sha1": "116ee7f978c25ca9ad63ba09be4a1508d8c79eb3",
+    "text": "bruto",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3650,6 +3685,13 @@
     "id": "11f2430ed986",
     "sha1": "11f2430ed986c9467ca736801422390f5244b7a7",
     "text": "Che cosa hai fatto?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "11f5e4e8d5d1",
+    "sha1": "11f5e4e8d5d1a7fb2f57f7197d638105a4aa6d08",
+    "text": "cammino",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4793,6 +4835,13 @@
     "text": "metropolitana",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "178d0d2dfb25",
+    "sha1": "d69efba3cb070e53ced8cd1ee47193d980106026",
+    "text": "tuta",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "17b23dc9b765",
@@ -6247,6 +6296,13 @@
     "id": "1e51474f9050",
     "sha1": "1e51474f90505db9215e1d616b1bd870c8070ee0",
     "text": "Mia sorella Giuditta ha 15 anni: è piccola.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1e5726fb522d",
+    "sha1": "1e5726fb522d8942652b8f4e2e4f243107ab4f10",
+    "text": "tutta",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -8652,6 +8708,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2926bd39965a",
+    "sha1": "2926bd39965a2d53dfca1c0b2492c0148e4b34bc",
+    "text": "motto",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "29285dad85ad",
     "sha1": "29285dad85adbe925ea393a07642598cfb074440",
     "text": "Noi balliamo assieme.",
@@ -8718,6 +8781,13 @@
     "id": "297afc2f682f",
     "sha1": "297afc2f682f78ac2b566edbfa39d18e0a09b8cc",
     "text": "Ha molti amici negli Stati Uniti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "297d499ddfd6",
+    "sha1": "297d499ddfd651a5e3c6689224cbde25135f947b",
+    "text": "vile",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -10654,6 +10724,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "32d890fdc915",
+    "sha1": "46a3775d2e1edfdeb019b376cd02b2335a9ed8e5",
+    "text": "sera",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "32dfad4f079b",
     "sha1": "32dfad4f079b805d89366b3f4e764dadde0de8f3",
     "text": "A che ora è il volo?",
@@ -11277,6 +11354,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "3619523ba7fe",
+    "sha1": "0f961cd8aca6a6011ddcc22de6ee78053b5ab7db",
+    "text": "sete",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "3619ae0dc64c",
     "sha1": "3619ae0dc64c46492a850ee6a860e4761b219200",
     "text": "Parla inglese?",
@@ -11562,6 +11646,13 @@
     "text": "Maria ha bisogno di un consiglio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "37faf19dcafb",
+    "sha1": "c4dc7117a29f55bcab8c30281e630003d403d576",
+    "text": "fato",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "38043ec019f2",
@@ -12050,6 +12141,13 @@
     "id": "3b06c06d9cdf",
     "sha1": "3b06c06d9cdf1b4a00775e454144b2c0c72c3e80",
     "text": "La partita inizia alle due e mezza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3b079ad1ae4b",
+    "sha1": "3b079ad1ae4b018b3d35214a88602e3f90193620",
+    "text": "pappa",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -12906,6 +13004,13 @@
     "text": "Secondo me il tempo è bello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "3eb879d75cb8",
+    "sha1": "c385bce4c400cd32b5d769a171b84eadc22cf9b5",
+    "text": "serra",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "3ebd5c0f8d13",
@@ -14497,6 +14602,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "46a3775d2e1e",
+    "sha1": "46a3775d2e1edfdeb019b376cd02b2335a9ed8e5",
+    "text": "sera",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "46a9ab1eb579",
     "sha1": "46a9ab1eb579549ae822d80076dd273a85c1714e",
     "text": "Questo libro è suo.",
@@ -14924,6 +15036,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "48fcd3f7f62c",
+    "sha1": "f6982d47a2301900a2b52953da8a5c4bd847e100",
+    "text": "vano",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "4900c2a31348",
     "sha1": "4900c2a313484d4804577904ec85fe44639edef7",
     "text": "Attraverso la città scorre un largo fiume.",
@@ -15095,6 +15214,13 @@
     "id": "49b2e78c90e3",
     "sha1": "49b2e78c90e343f0b0ae927f71e686e597c68c54",
     "text": "Però le piace!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "49b48f56387a",
+    "sha1": "49b48f56387af9164312566b3a942b9cb10a22c9",
+    "text": "cade",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15683,6 +15809,13 @@
     "id": "4c266fc1b54a",
     "sha1": "4c266fc1b54aa1cd46bd022cf88e75c6185ab2ff",
     "text": "Il mio appartamento è al quarto piano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4c2b2db03dcd",
+    "sha1": "4c2b2db03dcd1d193c0c345a437d62678c2aed53",
+    "text": "camino",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18256,6 +18389,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "58269f09f26d",
+    "sha1": "05175bccdb1a6aa88bc1e0abb52f6347ce48fd64",
+    "text": "porro",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "5828bb667be1",
     "sha1": "5828bb667be1527ce019c3485b35a1c0dba65e2f",
     "text": "È molto stanco!!",
@@ -20510,6 +20650,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "633ca55ebf83",
+    "sha1": "11f5e4e8d5d1a7fb2f57f7197d638105a4aa6d08",
+    "text": "cammino",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "633e0de4fff8",
     "sha1": "633e0de4fff8e756e6b90393a684e12becfee833",
     "text": "Svuotate le tasche.",
@@ -22134,6 +22281,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6a7cb4d8c33f",
+    "sha1": "2926bd39965a2d53dfca1c0b2492c0148e4b34bc",
+    "text": "motto",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "6a84a3ca6429",
     "sha1": "6a84a3ca6429f407df118af15f409a4e86f781c2",
     "text": "Michelangelo telefona a Artemisia.",
@@ -22858,6 +23012,13 @@
     "id": "6e1db13ecadc",
     "sha1": "6e1db13ecadc4ab019b9e05ac1addb5c760bad9f",
     "text": "Dov'è lo sportello due?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6e1f32721a70",
+    "sha1": "6e1f32721a7003543b2801aa43d84d11f8f40447",
+    "text": "coppia",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -23912,6 +24073,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "72db3a4fdb8a",
+    "sha1": "d3854797c96ddbce000720ff16fa8e7dbfa04797",
+    "text": "brutto",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "72e7ea59848a",
     "sha1": "72e7ea59848a2e62367b1ef749295e56741b118c",
     "text": "Lei non è alta, ma non è bassa.",
@@ -24008,6 +24176,13 @@
     "text": "Ecco a Lei. Arrivederci!",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "734b2a6d9149",
+    "sha1": "734b2a6d9149bedc0726a40259ee1f3699fd30ed",
+    "text": "poro",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "73541eb477f9",
@@ -25149,6 +25324,13 @@
     "text": "Riesci a venire alle nove?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "783e94776d64",
+    "sha1": "116ee7f978c25ca9ad63ba09be4a1508d8c79eb3",
+    "text": "bruto",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "784c9cca70e5",
@@ -26558,6 +26740,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7fdd043af89c",
+    "sha1": "6824e8afca7c384786ea70dee34ddad36324774e",
+    "text": "sette",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "7fdeb2b76999",
     "sha1": "7fdeb2b769990797cc3407f067ceae7caa6c90b1",
     "text": "simpatico",
@@ -27370,6 +27559,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "83e468f83f55",
+    "sha1": "95213d57ff5cdb64e26d82fff061ca86810d2057",
+    "text": "pala",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "83eeed052a4b",
     "sha1": "83eeed052a4bb5b92c01ee4540b7b17a4ea106fc",
     "text": "Dove andremo domani?",
@@ -27564,6 +27760,13 @@
     "text": "Scriva, signore, il suo nome qui.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "850a66b4a95e",
+    "sha1": "d34457023e8cc290b65849828516128d170836d0",
+    "text": "polo",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "850a883df52d",
@@ -28285,6 +28488,13 @@
     "text": "C'erano due torte.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "8880682b5828",
+    "sha1": "fc5c457b1c4bf8ffeac09fd04a39224832ba005c",
+    "text": "ville",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "8885c461dd1c",
@@ -29015,6 +29225,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8babcf73eb86",
+    "sha1": "8babcf73eb86899b6042408d3ad7d65aebe7cc42",
+    "text": "dita",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8bba7553d095",
     "sha1": "8bba7553d095104c9c95c93ab82b070123f9dbc8",
     "text": "Loro lavorano assieme.",
@@ -29116,6 +29333,13 @@
     "id": "8c5f619519c0",
     "sha1": "8c5f619519c0f3dff10afe7f7215e3bbe266ee75",
     "text": "Ha paura di perdere influenza e attenzione.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8c65125de8e3",
+    "sha1": "8c65125de8e39340ba9c7efb2d9db3c05ffb166d",
+    "text": "molle",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29589,6 +29813,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8e665b0c8c0b",
+    "sha1": "297d499ddfd651a5e3c6689224cbde25135f947b",
+    "text": "vile",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "8e69b691d39d",
     "sha1": "8e69b691d39d815e83097d23a27719e91a90dfd8",
     "text": "A che ora chiude questo ristorante?",
@@ -29627,6 +29858,13 @@
     "id": "8ec99c57c98f",
     "sha1": "8ec99c57c98f0f7cd560bba611950b185d082ec6",
     "text": "Annibale, mentre stava per superare le Alpi, rafforzò gli animi dei soldati.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8eca37a28ffb",
+    "sha1": "8eca37a28ffbdae57220d50f4239034cbedfdde5",
+    "text": "ditta",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30219,6 +30457,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9149723ffbdb",
+    "sha1": "a106cbba49d3e97fb573e20291e6665ab9e4e680",
+    "text": "panne",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "914e54ac019c",
     "sha1": "914e54ac019c137cc78ef504257a2dc9a605c2da",
     "text": "Sono più bassa di te.",
@@ -30238,6 +30483,13 @@
     "text": "Hai bisogno di aiuto in cucina?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "915f2c079099",
+    "sha1": "0b75eee732283617a04bef974fbcd43574a34dbc",
+    "text": "notte",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "9162fe5d6278",
@@ -31710,6 +31962,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "985fc872617a",
+    "sha1": "4c2b2db03dcd1d193c0c345a437d62678c2aed53",
+    "text": "camino",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "98632edb6096",
     "sha1": "98632edb6096c7ee105db8f75aa67b0ac8d9969a",
     "text": "Ho un figlio.",
@@ -32352,6 +32611,13 @@
     "text": "Io posso aiutare Tom.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "9b1765433e66",
+    "sha1": "1e5726fb522d8942652b8f4e2e4f243107ab4f10",
+    "text": "tutta",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "9b1ae868d350",
@@ -33523,6 +33789,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a106cbba49d3",
+    "sha1": "a106cbba49d3e97fb573e20291e6665ab9e4e680",
+    "text": "panne",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a106cf04be91",
     "sha1": "a106cf04be915ad7f6b7564dc420ef2764ba96ba",
     "text": "Non posso aiutarti perché sono occupato.",
@@ -33932,6 +34205,13 @@
     "id": "a2fe5c5f13ee",
     "sha1": "a2fe5c5f13ee4765de6f73e94e5038c76c2fb109",
     "text": "Non andare via.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a2fff3738704",
+    "sha1": "a2fff37387041f63fca6cb693eb7e5b48b1b58f5",
+    "text": "mole",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -35703,6 +35983,13 @@
     "id": "ac4e0d942a16",
     "sha1": "ac4e0d942a16bafc4bc5729423d03063bc1e2165",
     "text": "Tom ha un grande problema.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ac53b3388a18",
+    "sha1": "ac53b3388a1823bc85476760c799676279d8bc1d",
+    "text": "copia",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -38885,6 +39172,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bb343b89f4c9",
+    "sha1": "0db6b74aff6927acbd0bfba05c6602cc525dc540",
+    "text": "pollo",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "bb3b3ec1272b",
     "sha1": "bb3b3ec1272b062943079e62a8a7a2d94351fb17",
     "text": "Non ricordo più le parole esatte.",
@@ -39774,6 +40068,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bf2a28729844",
+    "sha1": "bf2a28729844a04308c5c50eee59b13fa719ff12",
+    "text": "sono",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "bf2e569ba460",
     "sha1": "bf2e569ba460bf64506a178b16047d9915b71256",
     "text": "Quanto costa questo vestito?",
@@ -39835,6 +40136,13 @@
     "text": "Amo l'ordine.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "bf902c285d5c",
+    "sha1": "1f7f1c7a647ca2a53cd462b7b4354acf2e2cc907",
+    "text": "moto",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "bf9574613f7d",
@@ -39905,6 +40213,13 @@
     "text": "È carina la tua gonna.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "bfea6fc28da1",
+    "sha1": "f1a915d3cbdb67e6d1f3789c441b576a7c586c18",
+    "text": "eco",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "bff3eaf3c467",
@@ -40614,6 +40929,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c385bce4c400",
+    "sha1": "c385bce4c400cd32b5d769a171b84eadc22cf9b5",
+    "text": "serra",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c387a9cf2a41",
     "sha1": "c387a9cf2a41842c93064ee0ad29060d01c98d0d",
     "text": "Lei soffre di una malattia contagiosa.",
@@ -40971,6 +41293,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c51048b7325d",
+    "sha1": "c51048b7325d60e326d19a9cfbeff2577be1672e",
+    "text": "note",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c51886829788",
     "sha1": "c518868297889c9b48eb308b2d8f1dc6c2b82149",
     "text": "Qual è la sua preferita?",
@@ -41088,6 +41417,13 @@
     "text": "Questa pentola non ha il coperchio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "c5971175b501",
+    "sha1": "68a16a62cc2109adb2d8e75178f9f5a8f71a9c68",
+    "text": "sonno",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "c599d8f6545a",
@@ -41951,6 +42287,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c919165d04d8",
+    "sha1": "cf865f71e295b5e9b06325166d2d8279592b8456",
+    "text": "ecco",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "c9217987d8e5",
     "sha1": "c9217987d8e570293508de90e9017e96e684ab39",
     "text": "Li ha fermati?",
@@ -42301,6 +42644,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "cabaf168d682",
+    "sha1": "cabaf168d6824a5e3a73fa22a523db0fd6008e7d",
+    "text": "cappelli",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "cac145c1b3fd",
     "sha1": "cac145c1b3fd670b5d77facf1f422c6b90b9ba58",
     "text": "sogno",
@@ -42404,6 +42754,13 @@
     "text": "Il telefono non smetteva di suonare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "cb51b9b774c2",
+    "sha1": "c51048b7325d60e326d19a9cfbeff2577be1672e",
+    "text": "note",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "cb65ad3b4d23",
@@ -42544,6 +42901,13 @@
     "text": "Buona giornata a Lei.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "cc04c30e385c",
+    "sha1": "cc04c30e385c896a0cff19f27b7d8694d3a6dc08",
+    "text": "cadde",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "cc0fe6074664",
@@ -43179,6 +43543,13 @@
     "id": "cf8214f64402",
     "sha1": "cf8214f6440231155906400ee5c25823c47de018",
     "text": "Io sono ubriaco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cf865f71e295",
+    "sha1": "cf865f71e295b5e9b06325166d2d8279592b8456",
+    "text": "ecco",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -44635,6 +45006,13 @@
     "id": "d689c712362d",
     "sha1": "d689c712362dcaae7a080997e60463ec68b9cb8f",
     "text": "Che cosa hai mangiato a pranzo oggi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d69efba3cb07",
+    "sha1": "d69efba3cb070e53ced8cd1ee47193d980106026",
+    "text": "tuta",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -47607,6 +47985,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e500c7c7cc05",
+    "sha1": "4d90834b94d59b45bbb3ca26aae0dbdab6095b07",
+    "text": "palla",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "e502eb894096",
     "sha1": "e502eb8940969f43419406534ade2185695ab0ac",
     "text": "Il cielo è azzurro.",
@@ -48095,6 +48480,13 @@
     "text": "Il supermercato è arrivato venti anni fa.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "e7363c558668",
+    "sha1": "e7363c5586685a949a4eb079e2782750192464d5",
+    "text": "tono",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "e744857b080d",
@@ -48872,6 +49264,13 @@
     "text": "Laura ha fatto qualche colloquio di lavoro, ma nessun colloquio era per un lavoro a tempo pieno.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "eb29bc04774a",
+    "sha1": "734b2a6d9149bedc0726a40259ee1f3699fd30ed",
+    "text": "poro",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "eb2d14898dcc",
@@ -50239,6 +50638,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f1a915d3cbdb",
+    "sha1": "f1a915d3cbdb67e6d1f3789c441b576a7c586c18",
+    "text": "eco",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f1aab5664823",
     "sha1": "f1aab5664823b0230de03a4120b3520c2d5da0b5",
     "text": "Questa lezione è interminabile!",
@@ -50594,6 +51000,13 @@
     "text": "Sta correndo molto velocemente.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "f33693bcc5c5",
+    "sha1": "0a7e2a8df6802d05103a1d1ac539e4227d60025f",
+    "text": "canne",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "f3376f0319a9",
@@ -51065,6 +51478,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "f54da1eba115",
+    "sha1": "b1e69f72346516cbf6f19d0ea910b7620654a3a2",
+    "text": "vanno",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "f554830491f8",
     "sha1": "f554830491f889e06eba3d72a8305272b3408f82",
     "text": "Tom ha bisogno di un lavoro.",
@@ -51436,6 +51856,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f7158f126bf5",
+    "sha1": "61747d255f4a6a715394cd36cb8acf19674d0075",
+    "text": "pane",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "f71c461f6a3c",
     "sha1": "f71c461f6a3c3450d839731f0cd5d4735d816510",
     "text": "Quanti anni hai?",
@@ -51453,6 +51880,13 @@
     "id": "f720dcd9cfc4",
     "sha1": "f720dcd9cfc43babd7c550eb6639aa022615271b",
     "text": "È al primo piano di quell'edificio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f722f20fc568",
+    "sha1": "f722f20fc568981ad1702f8075048e08a766bfa0",
+    "text": "papa",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52514,6 +52948,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fc5c457b1c4b",
+    "sha1": "fc5c457b1c4bf8ffeac09fd04a39224832ba005c",
+    "text": "ville",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fc5e11fc6dd3",
     "sha1": "9aed118d9c95e9d1ee3ee925efbf3e6e0d8709bd",
     "text": "Al bar o dal tabaccaio. Costa due euro.",
@@ -52960,6 +53401,13 @@
     "text": "Come si chiama sua madre?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "fed451e7bd83",
+    "sha1": "95df5d1bd9fbc6c52626039f90ab8d1b57406680",
+    "text": "cane",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "fedc6d20b55c",

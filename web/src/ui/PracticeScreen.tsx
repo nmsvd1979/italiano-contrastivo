@@ -26,6 +26,10 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
         <div className="top"><h2>Escribir</h2><Tag strand="salida" /></div>
         <p><a className="button block" href="#/escribir">Reconstruir un texto y escribir el tuyo</a></p>
       </section>
+      <section aria-label="Entrena el oído">
+        <div className="top"><h2>Entrena el oído</h2><Tag strand="foco" /></div>
+        <p><a className="button block" href="#/oido">Consonantes simples y dobles: nono o nonno</a></p>
+      </section>
       <section aria-label="Leer más">
         <div className="top"><h2>Leer más</h2><Tag strand="entrada" /></div>
         <p><a className="button block" href="#/leer">Lecturas cortas y fáciles, con contador de palabras</a></p>

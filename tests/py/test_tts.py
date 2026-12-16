@@ -32,7 +32,8 @@ def test_textos_solo_de_oraciones_y_lexemas_y_nunca_un_distractor():
     course_words = {w["form"] for u in json.loads(cf.read_text(encoding="utf8"))["units"] for w in u.get("words", [])}
     from pipeline.exercises import speaking  # preguntas de las tareas orales, nombres de letras y frases de supervivencia (del libro)
     spoken = set(speaking.texts(json.loads((PACK / "speaking.json").read_text(encoding="utf8"))))
-    assert set(texts) == sentences | forms | reading | course_words | spoken
+    pair_words = gen.pair_words(PACK, "serena")  # palabras de «Entrena el oído» que esta voz distingue
+    assert set(texts) == sentences | forms | reading | course_words | spoken | pair_words
     wrong = {o["text"] for items in load_items(PACK).values()
              for it in items for o in it.get("options", [])
              if not o["correct"] and o.get("distractor_kind") != "different_word"}  # en vocabulario la «otra palabra» es italiano válido (otra oración del paquete): el audio la distingue y la UI solo reproduce la correcta

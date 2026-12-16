@@ -20,6 +20,12 @@ export function usePlayer(): (text: string, rate?: number) => Promise<SpeakResul
   };
 }
 
+/** Reproduce un clip concreto (p. ej. la misma palabra con otra voz); si no está, la voz del sistema. */
+export function useClipPlayer(): (text: string, clipId: string) => Promise<SpeakResult> {
+  const ctx = useContext(Ctx);
+  return (text, clipId) => say(text, { clipId, index: ctx?.index });
+}
+
 /** Cómo sonará un texto: con clip (voz sintética) o con la voz del sistema, y la función que lo reproduce. */
 export function useSay(text: string): { source: "native" | "clip" | "system"; play: (rate?: number) => Promise<SpeakResult> } {
   const ctx = useContext(Ctx);

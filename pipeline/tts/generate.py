@@ -79,14 +79,21 @@ def texts_for_pack(pack_dir: Path) -> list[str]:
         | {q["it"] for q in (speaking.get("interview") or {}).get("questions", [])}
     # Las frases que dice la segunda voz tienen su propio clip: no se genera además el de la primera (a menos que el mismo texto se use en otro sitio).
     first_voice = {s["it"] for r in readings for s in r["sentences"] if s.get("voice") != 2}
-    return sorted({s["it"] for s in sentences} | {l["form"] for l in lexemes} | first_voice | words | spoken)
+    return sorted({s["it"] for s in sentences} | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena"))
+
+
+def pair_words(pack_dir: Path, voice: str) -> set[str]:
+    """Palabras de «Entrena el oído» que esa voz distingue (scripts/pares_minimos.py lo mide y lo deja en minimal_pairs.json)."""
+    f = Path(pack_dir) / "minimal_pairs.json"
+    pairs = json.loads(f.read_text(encoding="utf8")) if f.exists() else []
+    return {w for p in pairs for c in p["clips"] if c["voice"] == voice for w in (p["a"], p["b"])}
 
 
 def second_voice_texts(pack_dir: Path) -> list[str]:
     """Frases de diálogos que dice la segunda voz (marcadas `voice: 2` en readings.json)."""
     rf = Path(pack_dir) / "readings.json"
     readings = json.loads(rf.read_text(encoding="utf8")) if rf.exists() else []
-    return sorted({s["it"] for r in readings for s in r["sentences"] if s.get("voice") == 2})
+    return sorted({s["it"] for r in readings for s in r["sentences"] if s.get("voice") == 2} | pair_words(pack_dir, "paola"))
 
 
 def plan_clips2(texts2: list[str], index: list[dict], out_dir: Path) -> list[str]:
