@@ -7,7 +7,8 @@ import { useRun } from "../kit/RunContext";
 export type ReorderItem = Extract<Item, { type?: "reorder" }>;
 
 /**
- * «Ordena las palabras». Se compara con un solo orden guardado; a veces el italiano admite otro igual de natural
+ * «Ordena las palabras». Las fichas van sin mayúscula inicial ni signo final (el signo, `end`, se muestra aparte): así ninguna delata su lugar.
+ * Se acepta el orden guardado y los otros que existen como oración del corpus (`alt_answers`); a veces el italiano admite uno más
  * («Sono venute solo cinquanta persone» / «Solo cinquanta persone sono venute»). Por eso, como al escribir, quien estudia
  * puede declarar «Mi orden también es correcto»: en la prueba de unidad gasta el comodín de la prueba.
  */
@@ -18,6 +19,10 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const run = useRun();
   const budget = run.overrides;
   const built = chosen.map((i) => item.tokens[i]);
+  const end = item.end ?? "";
+  const same = (order: readonly string[]) => order.join(" ") === built.join(" ");
+  /** La oración como se escribe: primera letra en mayúscula y su signo de cierre. */
+  const written = (order: readonly string[]) => { const t = order.join(" "); return t.charAt(0).toUpperCase() + t.slice(1) + end; };
   const prompt = item.prompt_es.match(/^(.*?):\s*«(.+)»\.?$/); // «Ordena las palabras: «Es lo mismo.»» → consigna + frase en español
   return (
     <div className="item">
@@ -28,6 +33,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
         {chosen.map((idx, pos) => (
           <button key={pos} type="button" lang="it" disabled={result !== null} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{item.tokens[idx]}</button>
         ))}
+        {end && <span className="end" lang="it">{end}</span>}
       </p>
       <p className="bank">
         {item.tokens.map((t, i) => (
@@ -36,15 +42,15 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
       </p>
       {result === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length} onClick={() => setResult(built.join(" ") === item.answer.join(" "))}>Comprobar</button>
+          <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length} onClick={() => setResult(same(item.answer) || (item.alt_answers ?? []).some(same))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={result || override} answer={result ? undefined : <Marked segs={diffWords(item.answer.join(" "), built.join(" "))} />}
-          said={result || override ? undefined : built.join(" ")}
+        <Feedback ok={result || override} answer={result ? undefined : <Marked segs={diffWords(written(item.answer), written(built))} />}
+          said={result || override ? undefined : written(built)}
           extra={!result && !override ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setOverride(true); }}>Mi orden también es correcto</button><br />
-              <small>Solo hay un orden guardado y a veces el italiano admite otro: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : undefined}
+              <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : undefined}
           onContinue={() => onAnswer(result || override)} />
       )}
     </div>

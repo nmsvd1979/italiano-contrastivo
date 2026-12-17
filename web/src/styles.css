@@ -228,6 +228,7 @@ button[data-state="wrong"] { border-color: var(--bad); background: var(--bad-bg)
 .built { border-bottom: 2px solid var(--line); margin-bottom: var(--sp3); }
 .built button, .bank button { font-size: 18px; font-weight: 400; min-height: 46px; padding: 8px 14px; }
 .bank button:disabled { opacity: .25; }
+.built .end { align-self: center; font-size: 22px; color: var(--muted); margin-left: calc(var(--sp1) * -1); }
 
 .feedback { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; padding: var(--sp4) 20px calc(var(--sp4) + env(safe-area-inset-bottom)); border-top: 3px solid; border-radius: 22px 22px 0 0; animation: sheet-in var(--dur) cubic-bezier(.3, 1.15, .5, 1); max-height: 85dvh; overflow-y: auto; box-shadow: 0 -10px 30px -18px color-mix(in srgb, var(--ink) 55%, transparent); }
 @keyframes sheet-in { from { transform: translateY(100%); } to { transform: none; } }

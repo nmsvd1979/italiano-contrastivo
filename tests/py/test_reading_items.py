@@ -27,7 +27,8 @@ def test_items_validan_contra_el_esquema_y_usan_el_texto_del_libro():
         if it["type"] == "translate_es_it":
             assert it["accepted_it"] == [s["it"]] and it["source_es"] == s["es"]
         if it["type"] == "reorder":
-            assert " ".join(it["answer"]) == s["it"] and sorted(it["tokens"]) == sorted(it["answer"])
+            text = " ".join(it["answer"])   # las fichas van sin mayúscula inicial ni signo final: al escribirla, la oración es la del libro
+            assert text[0].upper() + text[1:] + it["end"] == s["it"] and sorted(it["tokens"]) == sorted(it["answer"])
         if it["type"] == "cloze":
             assert it["text"].replace("___", it["answers"][0]) == s["it"]
 

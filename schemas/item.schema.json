@@ -164,6 +164,23 @@
           "items": {
             "type": "string",
             "minLength": 1
+          },
+          "description": "Orden guardado. La primera palabra va en minúscula (salvo nombre propio) y sin el signo de cierre, que viaja en `end`."
+        },
+        "end": {
+          "type": "string",
+          "description": "Signo de cierre de la oración (. ? !), que se muestra fuera de las fichas."
+        },
+        "alt_answers": {
+          "type": "array",
+          "description": "Otros órdenes de las mismas fichas que existen como oración del corpus: también son correctos.",
+          "items": {
+            "type": "array",
+            "minItems": 3,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
           }
         },
         "requires_server": {

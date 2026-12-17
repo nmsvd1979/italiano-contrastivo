@@ -9,7 +9,7 @@ import yaml
 from pipeline import config
 from pipeline.exercises.calques import CALQUE_CODES, find_calque
 from pipeline.tts.ids import clip_id
-from pipeline.exercises.items import build_choice, build_cloze, build_meaning, build_reorder, build_translate
+from pipeline.exercises.items import attested_orders, build_choice, build_cloze, build_meaning, build_reorder, build_translate, reviewed_alts, widen_cloze
 from pipeline.exercises.vocab import VOCAB_CODES, find_vocab
 
 LEVELS = ["A1", "A2", "B1", "B2"]
@@ -41,7 +41,7 @@ def usable_sentences(code: str, sentences: list[dict]) -> list[dict]:
     return out
 
 
-def build_capsule(code: dict, sentences: list[dict]) -> dict | None:
+def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None) -> dict | None:
     c = code["code"]
     usable = usable_sentences(c, sentences)
     if len(usable) < MIN_SENTENCES:
@@ -51,7 +51,7 @@ def build_capsule(code: dict, sentences: list[dict]) -> dict | None:
     builders = [
         lambda s, i: build_choice(s, find_calque(c, s["it"]), seed=i),
         lambda s, i: build_cloze(s, find_calque(c, s["it"])),
-        lambda s, i: build_reorder(s, seed=i, code=c),
+        lambda s, i: build_reorder(s, seed=i, code=c, orders=orders),
     ]
     rounds = [[builders[(i + p) % 3](s, i) for i, s in enumerate(rest)] for p in range(3)]
     retrieval = [it for rnd in rounds for it in rnd if it][:6]
@@ -122,16 +122,22 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     export_manifest = json.loads((content_dir / "manifest.json").read_text(encoding="utf8"))
     catalog = {c["code"]: c for c in _catalog()}
 
+    from pipeline.exercises import alternatives
+    alts = alternatives.load(content_dir)   # otras traducciones de Tatoeba: solo para aceptar respuestas al escribir
+    alt_texts = {s["id"]: [a["it"] for a in alts.get(s["id"], [])] + reviewed_alts().get(s["id"], []) for s in sentences}
+    orders = attested_orders(sentences)     # otros órdenes de las mismas palabras que existen como oración: «ordenar» los acepta
+
     caps, items_by_code, codes_info, used = {}, {}, {}, set()
     for code in CALQUE_CODES:
         usable = usable_sentences(code, sentences)
-        cap = build_capsule(catalog[code], sentences)
+        cap = build_capsule(catalog[code], sentences, orders)
         codes_info[code] = {"usable": len(usable), "capsule": cap is not None, "reason": None if cap else NO_CAPSULE}
         if cap:
             caps[code] = cap
             items_by_code[code] = [it for i, s in enumerate(usable) for it in
                                    (build_choice(s, find_calque(code, s["it"]), seed=i), build_cloze(s, find_calque(code, s["it"])),
-                                    build_reorder(s, seed=i, code=code)) if it]
+                                    build_reorder(s, seed=i, code=code, orders=orders)) if it]
+            items_by_code[code] = widen_cloze(items_by_code[code], alt_texts)
             if code in VOCAB_CODES:  # vocabulario: además, el significado de la palabra del tema
                 for i, s in enumerate(usable):
                     hit = find_vocab(code, s["it"])
@@ -143,8 +149,6 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     lexemes = [{"id": f"lx_{e['form']}", "form": e["form"], "gloss_es": e["gloss_es"], "lexical_type": "false_friend", "source": e["source"],
                 "audio": clip_id(e["form"])}
                for e in sorted(fa, key=lambda e: e["form"])]
-    from pipeline.exercises import alternatives
-    alts = alternatives.load(content_dir)   # otras traducciones de Tatoeba: solo para aceptar respuestas al escribir
     used_sentences = [{**{k: s[k] for k in SENTENCE_FIELDS if k in s}, **({"source": "authored"} if s.get("source") == "authored" else {}), "audio": clip_id(s["it"]),
                        **_alts_of(s["id"], alts)} for s in sentences if s["id"] in used]
 

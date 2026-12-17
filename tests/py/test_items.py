@@ -45,14 +45,14 @@ def test_choice_es_determinista_y_el_orden_depende_de_la_semilla():
 
 
 def test_cloze_tiene_un_solo_hueco_y_la_pista_no_contiene_la_respuesta():
-    for s, code in ((TENERE, "ERR_TENERE_AVERE"), (PLACE, "ERR_PREP_PLACE"), (POSS, "ERR_POSSESSIVE_ARTICLE")):
+    assert build_cloze(PLACE, calque("ERR_PREP_PLACE", PLACE)) is None   # «vado ___ Parigi» con la pista «voy a París»: se copia
+    for s, code in ((TENERE, "ERR_TENERE_AVERE"), (POSS, "ERR_POSSESSIVE_ARTICLE")):
         it = build_cloze(s, calque(code, s))
         assert not list(ITEM.iter_errors(it))
         assert it["text"].count("___") == 1
         assert it["text"].replace("___", it["answers"][0]) == s["it"]
         for a in it["answers"]:
-            if len(a) >= 3:
-                assert not re.search(rf"(?<!\w){re.escape(a)}(?!\w)", it["hint_es"], re.I)
+            assert not re.search(rf"(?<!\w){re.escape(a)}(?!\w)", it["hint_es"], re.I)
 
 
 def test_cloze_none_si_el_calco_solo_agrega_texto():
@@ -62,7 +62,7 @@ def test_cloze_none_si_el_calco_solo_agrega_texto():
 def test_reorder_baraja_distinto_y_con_el_mismo_conjunto():
     it = build_reorder(TENERE, seed=3, code="ERR_TENERE_AVERE")
     assert not list(ITEM.iter_errors(it))
-    assert it["answer"] == ["Vedrai", "che", "ho", "ragione."]
+    assert it["answer"] == ["vedrai", "che", "ho", "ragione"] and it["end"] == "."
     assert it["tokens"] != it["answer"] and sorted(it["tokens"]) == sorted(it["answer"])
     assert build_reorder(TENERE, seed=3, code="ERR_TENERE_AVERE") == it
 
@@ -110,3 +110,82 @@ def test_respuestas_extra_apuntan_a_ejercicios_que_existen():
     ids |= {i["id"] for v in json.loads((pack / "reading_items.json").read_text(encoding="utf8")).values() for i in v}
     missing = [k for k in items._extra() if k not in ids]
     assert not missing, missing
+
+
+# --- Fase 1 del plan de mejoras (2026-12-17): que el ejercicio no delate su respuesta ---
+
+from pipeline.exercises.calque_base import Calque  # noqa: E402
+from pipeline.exercises.items import attested_orders, widen_cloze  # noqa: E402
+
+
+def _cloze_at(s, word, code="ERR_X"):
+    start = s["it"].index(word)
+    return build_cloze(s, Calque(code, start, start + len(word), word, "zzz", "l1_calque"))
+
+
+def test_cloze_none_si_la_pista_trae_la_palabra_que_hay_que_escribir():
+    # cognado idéntico: copiar «clima» de la pista acierta sin saber italiano
+    assert _cloze_at(sent(20, "Mi piace il clima brasiliano.", "Me gusta el clima brasileño."), "clima") is None
+    assert _cloze_at(sent(21, "Non lo conosco.", "No lo conozco."), "lo") is None
+    assert _cloze_at(sent(22, "Lo vedi spesso?", "¿Lo ves seguido?"), "Lo") is None          # sin importar la mayúscula
+    # la pista trae otra palabra: el hueco se conserva
+    assert _cloze_at(sent(23, "È lo stesso.", "Es igual."), "lo")["answers"] == ["lo"]
+    assert _cloze_at(sent(24, "Ho fame.", "Tengo hambre."), "Ho")["answers"] == ["Ho"]
+
+
+def _cz(sid, text, answer, hint):
+    return {"id": f"it_cloze_{sid}_ERR_X", "type": "cloze", "sentence_id": sid, "text": text, "answers": [answer], "hint_es": hint}
+
+
+def test_huecos_con_el_mismo_marco_y_la_misma_pista_comparten_respuestas():
+    a, b = _cz("s_1", "___? C'è nessuno?", "Ciao", "¿Hola? ¿Hay alguien?"), _cz("s_2", "___? C'è nessuno?", "Salve", "¿Hola? ¿Hay alguien?")
+    other = _cz("s_3", "___? C'è nessuno?", "Pronto", "¿Aló? ¿Hay alguien?")   # otra pista: no se mezcla
+    out = widen_cloze([a, b, other], {})
+    assert out[0]["answers"] == ["Ciao", "Salve"] and out[1]["answers"] == ["Salve", "Ciao"] and out[2]["answers"] == ["Pronto"]
+
+
+def test_hueco_acepta_la_palabra_de_otra_traduccion_de_la_misma_oracion():
+    it = _cz("s_1", "Ho ___ idee.", "tante", "Tengo muchas ideas.")
+    out = widen_cloze([it], {"s_1": ["Ho molte idee.", "Io ho un sacco di idee."]})   # la segunda no calza en el marco
+    assert out[0]["answers"] == ["tante", "molte"]
+
+
+def test_un_hueco_cuya_respuesta_ampliada_esta_en_la_pista_se_descarta():
+    it = _cz("s_1", "Il ___ è bello.", "tempo", "El clima está lindo.")
+    assert widen_cloze([it], {"s_1": ["Il clima è bello."]}) == []
+
+
+def test_reorder_no_delata_el_orden_con_mayuscula_ni_punto():
+    it = build_reorder(sent(30, "Domani vado a casa.", "Mañana voy a casa."), seed=3, code="ERR_X")
+    assert not list(ITEM.iter_errors(it))
+    assert it["answer"] == ["domani", "vado", "a", "casa"] and it["end"] == "."
+    assert sorted(it["tokens"]) == sorted(it["answer"]) and it["tokens"] != it["answer"]
+    q = build_reorder(sent(31, "Hai visto il mio cane?", "¿Has visto a mi perro?"), seed=3)
+    assert q["answer"] == ["hai", "visto", "il", "mio", "cane"] and q["end"] == "?"
+
+
+def test_reorder_conserva_la_mayuscula_de_un_nombre_propio():
+    it = build_reorder(sent(32, "Tom vive a Roma adesso.", "Tom vive en Roma ahora."), seed=1, proper={"Tom", "Roma"})
+    assert it["answer"] == ["Tom", "vive", "a", "Roma", "adesso"]
+
+
+def test_reorder_none_si_son_dos_oraciones():
+    assert build_reorder(sent(33, "Sì. Vado a casa ora.", "Sí. Voy a casa ahora."), seed=1) is None
+
+
+def test_reorder_acepta_otro_orden_atestiguado_en_el_corpus():
+    a, b = sent(34, "Ci sono molti fiori nel giardino?", "¿Hay muchas flores en el jardín?"), sent(35, "Nel giardino ci sono molti fiori.", "En el jardín hay muchas flores.")
+    orders = attested_orders([a, b], proper=set())
+    it = build_reorder(a, seed=1, orders=orders)
+    assert it["answer"] == ["ci", "sono", "molti", "fiori", "nel", "giardino"]
+    assert it["alt_answers"] == [["nel", "giardino", "ci", "sono", "molti", "fiori"]]
+    assert "alt_answers" not in build_reorder(sent(36, "Ho molti amici qui.", "Tengo muchos amigos aquí."), seed=1, orders=orders)
+
+
+def test_reorder_casos_de_borde_de_mayuscula_y_signo():
+    from pipeline.exercises.items import reorder_parts
+    assert reorder_parts("La ringrazio molto, signora.", proper={"La", "Lei"}) == (["la", "ringrazio", "molto,", "signora"], ".")   # cortesía: no es nombre propio
+    assert reorder_parts("L'86% dice di sì.", proper=set())[0][0] == "l'86%"
+    assert reorder_parts("TV e radio sono spente.", proper=set())[0][0] == "TV"                     # sigla
+    assert reorder_parts("Come si apre questa porta ?", proper=set()) == (["come", "si", "apre", "questa", "porta"], "?")
+    assert reorder_parts('"Mi piace viaggiare." "Anche a me."', proper=set()) is None              # dos oraciones entre comillas

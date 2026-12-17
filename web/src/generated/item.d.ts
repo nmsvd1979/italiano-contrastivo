@@ -26,9 +26,19 @@ export type Item =
        */
       tokens: [string, string, string, ...string[]];
       /**
+       * Orden guardado. La primera palabra va en minúscula (salvo nombre propio) y sin el signo de cierre, que viaja en `end`.
+       *
        * @minItems 3
        */
       answer: [string, string, string, ...string[]];
+      /**
+       * Signo de cierre de la oración (. ? !), que se muestra fuera de las fichas.
+       */
+      end?: string;
+      /**
+       * Otros órdenes de las mismas fichas que existen como oración del corpus: también son correctos.
+       */
+      alt_answers?: [string, string, string, ...string[]][];
       requires_server?: false;
     })
   | (Base & {

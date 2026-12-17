@@ -19,6 +19,14 @@ class AnswerItem(RootModel[str]):
     root: Annotated[str, Field(min_length=1)]
 
 
+class AltAnswerItem(RootModel[str]):
+    root: Annotated[str, Field(min_length=1)]
+
+
+class AltAnswer(RootModel[list[AltAnswerItem]]):
+    root: Annotated[list[AltAnswerItem], Field(min_length=3)]
+
+
 class Answer(RootModel[str]):
     root: Annotated[str, Field(min_length=1)]
 
@@ -108,7 +116,25 @@ class Item2(Base):
     type: Literal['reorder']
     prompt_es: Annotated[str, Field(min_length=1)]
     tokens: Annotated[list[Token], Field(min_length=3)]
-    answer: Annotated[list[AnswerItem], Field(min_length=3)]
+    answer: Annotated[
+        list[AnswerItem],
+        Field(
+            description='Orden guardado. La primera palabra va en minúscula (salvo nombre propio) y sin el signo de cierre, que viaja en `end`.',
+            min_length=3,
+        ),
+    ]
+    end: Annotated[
+        str | None,
+        Field(
+            description='Signo de cierre de la oración (. ? !), que se muestra fuera de las fichas.'
+        ),
+    ] = None
+    alt_answers: Annotated[
+        list[AltAnswer] | None,
+        Field(
+            description='Otros órdenes de las mismas fichas que existen como oración del corpus: también son correctos.'
+        ),
+    ] = None
     requires_server: Annotated[
         Literal[False], Field(description='true si necesita el Mac (LT/SLM/ASR).')
     ]

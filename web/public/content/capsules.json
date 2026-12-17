@@ -48,10 +48,11 @@
       },
       {
         "answer": [
-          "Forse",
+          "forse",
           "hai",
-          "ragione."
+          "ragione"
         ],
+        "end": ".",
         "id": "it_reorder_s_390103_ERR_C_G_PALATAL",
         "prompt_es": "Ordena las palabras: «Puede que tengas razón.»",
         "requires_server": false,
@@ -61,8 +62,8 @@
           "ERR_C_G_PALATAL"
         ],
         "tokens": [
-          "ragione.",
-          "Forse",
+          "ragione",
+          "forse",
           "hai"
         ],
         "type": "reorder"
@@ -108,11 +109,12 @@
       },
       {
         "answer": [
-          "Forse",
+          "forse",
           "non",
           "è",
-          "giovane."
+          "giovane"
         ],
+        "end": ".",
         "id": "it_reorder_s_3630534_ERR_C_G_PALATAL",
         "prompt_es": "Ordena las palabras: «Quizás no es joven.»",
         "requires_server": false,
@@ -122,10 +124,10 @@
           "ERR_C_G_PALATAL"
         ],
         "tokens": [
-          "giovane.",
+          "giovane",
           "non",
           "è",
-          "Forse"
+          "forse"
         ],
         "type": "reorder"
       }
@@ -199,10 +201,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "mia",
-          "moglie."
+          "moglie"
         ],
+        "end": ".",
         "id": "it_reorder_s_2238067_ERR_GLI_PALATAL",
         "prompt_es": "Ordena las palabras: «Es mi esposa.»",
         "requires_server": false,
@@ -212,9 +215,9 @@
           "ERR_GLI_PALATAL"
         ],
         "tokens": [
-          "moglie.",
+          "moglie",
           "mia",
-          "È"
+          "è"
         ],
         "type": "reorder"
       },
@@ -259,10 +262,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "tua",
-          "moglie?"
+          "moglie"
         ],
+        "end": "?",
         "id": "it_reorder_s_5680247_ERR_GLI_PALATAL",
         "prompt_es": "Ordena las palabras: «¿Es tu esposa?»",
         "requires_server": false,
@@ -273,8 +277,8 @@
         ],
         "tokens": [
           "tua",
-          "È",
-          "moglie?"
+          "è",
+          "moglie"
         ],
         "type": "reorder"
       }
@@ -353,10 +357,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "mi",
-          "capisci."
+          "capisci"
         ],
+        "end": ".",
         "id": "it_reorder_s_1188209_ERR_SC_PALATAL",
         "prompt_es": "Ordena las palabras: «Tú me entiendes.»",
         "requires_server": false,
@@ -366,8 +371,8 @@
           "ERR_SC_PALATAL"
         ],
         "tokens": [
-          "capisci.",
-          "Tu",
+          "capisci",
+          "tu",
           "mi"
         ],
         "type": "reorder"
@@ -413,10 +418,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "la",
-          "conosci."
+          "conosci"
         ],
+        "end": ".",
         "id": "it_reorder_s_2521268_ERR_SC_PALATAL",
         "prompt_es": "Ordena las palabras: «Tú la conoces.»",
         "requires_server": false,
@@ -426,9 +432,9 @@
           "ERR_SC_PALATAL"
         ],
         "tokens": [
-          "conosci.",
+          "conosci",
           "la",
-          "Tu"
+          "tu"
         ],
         "type": "reorder"
       }
@@ -501,11 +507,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "è",
           "la",
-          "mia."
+          "mia"
         ],
+        "end": ".",
         "id": "it_reorder_s_3349015_ERR_POSSESSIVE_SPELLING",
         "prompt_es": "Ordena las palabras: «No es la mía.»",
         "requires_server": false,
@@ -515,9 +522,9 @@
           "ERR_POSSESSIVE_SPELLING"
         ],
         "tokens": [
-          "mia.",
+          "mia",
           "la",
-          "Non",
+          "non",
           "è"
         ],
         "type": "reorder"
@@ -562,11 +569,12 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "la",
           "sua",
-          "casa?"
+          "casa"
         ],
+        "end": "?",
         "id": "it_reorder_s_11078609_ERR_POSSESSIVE_SPELLING",
         "prompt_es": "Ordena las palabras: «¿Es su casa?»",
         "requires_server": false,
@@ -576,10 +584,10 @@
           "ERR_POSSESSIVE_SPELLING"
         ],
         "tokens": [
-          "È",
+          "è",
           "sua",
           "la",
-          "casa?"
+          "casa"
         ],
         "type": "reorder"
       }
@@ -651,10 +659,11 @@
       },
       {
         "answer": [
-          "Lui",
+          "lui",
           "ti",
-          "ama."
+          "ama"
         ],
+        "end": ".",
         "id": "it_reorder_s_2742941_ERR_CLITICO_MI_TI",
         "prompt_es": "Ordena las palabras: «Él te ama.»",
         "requires_server": false,
@@ -665,8 +674,8 @@
         ],
         "tokens": [
           "ti",
-          "ama.",
-          "Lui"
+          "ama",
+          "lui"
         ],
         "type": "reorder"
       },
@@ -710,10 +719,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "mi",
-          "ama!"
+          "ama"
         ],
+        "end": "!",
         "id": "it_reorder_s_3567041_ERR_CLITICO_MI_TI",
         "prompt_es": "Ordena las palabras: «¡Ella no me ama!»",
         "requires_server": false,
@@ -723,9 +733,9 @@
           "ERR_CLITICO_MI_TI"
         ],
         "tokens": [
-          "ama!",
+          "ama",
           "mi",
-          "Non"
+          "non"
         ],
         "type": "reorder"
       }
@@ -799,8 +809,9 @@
         "answer": [
           "Tom",
           "è",
-          "triste."
+          "triste"
         ],
+        "end": ".",
         "id": "it_reorder_s_2009114_ERR_ESSERE_STARE",
         "prompt_es": "Ordena las palabras: «Tom está triste.»",
         "requires_server": false,
@@ -811,7 +822,7 @@
         ],
         "tokens": [
           "Tom",
-          "triste.",
+          "triste",
           "è"
         ],
         "type": "reorder"
@@ -856,10 +867,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "già",
-          "sposata."
+          "sposata"
         ],
+        "end": ".",
         "id": "it_reorder_s_1008571_ERR_ESSERE_STARE",
         "prompt_es": "Ordena las palabras: «Ya está casada.»",
         "requires_server": false,
@@ -869,8 +881,8 @@
           "ERR_ESSERE_STARE"
         ],
         "tokens": [
-          "È",
-          "sposata.",
+          "è",
+          "sposata",
           "già"
         ],
         "type": "reorder"
@@ -945,10 +957,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "essere",
-          "triste."
+          "triste"
         ],
+        "end": ".",
         "id": "it_reorder_s_379545_ERR_IMPERATIVO_NEG",
         "prompt_es": "Ordena las palabras: «No estés triste.»",
         "requires_server": false,
@@ -958,8 +971,8 @@
           "ERR_IMPERATIVO_NEG"
         ],
         "tokens": [
-          "Non",
-          "triste.",
+          "non",
+          "triste",
           "essere"
         ],
         "type": "reorder"
@@ -1004,10 +1017,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "andare",
-          "via."
+          "via"
         ],
+        "end": ".",
         "id": "it_reorder_s_1115434_ERR_IMPERATIVO_NEG",
         "prompt_es": "Ordena las palabras: «No te vayas.»",
         "requires_server": false,
@@ -1018,8 +1032,8 @@
         ],
         "tokens": [
           "andare",
-          "Non",
-          "via."
+          "non",
+          "via"
         ],
         "type": "reorder"
       }
@@ -1092,12 +1106,13 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "mio",
           "cane",
           "non",
-          "morde."
+          "morde"
         ],
+        "end": ".",
         "id": "it_reorder_s_7047758_ERR_POSSESSIVE_ARTICLE",
         "prompt_es": "Ordena las palabras: «Mi perro no muerde.»",
         "requires_server": false,
@@ -1109,9 +1124,9 @@
         "tokens": [
           "non",
           "cane",
-          "Il",
+          "il",
           "mio",
-          "morde."
+          "morde"
         ],
         "type": "reorder"
       },
@@ -1155,12 +1170,13 @@
       },
       {
         "answer": [
-          "La",
+          "la",
           "sua",
           "bicicletta",
           "è",
-          "blu."
+          "blu"
         ],
+        "end": ".",
         "id": "it_reorder_s_1067268_ERR_POSSESSIVE_ARTICLE",
         "prompt_es": "Ordena las palabras: «Su bicicleta es azul.»",
         "requires_server": false,
@@ -1171,8 +1187,8 @@
         ],
         "tokens": [
           "sua",
-          "La",
-          "blu.",
+          "la",
+          "blu",
           "bicicletta",
           "è"
         ],
@@ -1238,10 +1254,11 @@
       },
       {
         "answer": [
-          "Anche",
+          "anche",
           "tu",
-          "cucini?"
+          "cucini"
         ],
+        "end": "?",
         "id": "it_reorder_s_11670258_ERR_PRESENT_ARE",
         "prompt_es": "Ordena las palabras: «¿Tú también cocinas?»",
         "requires_server": false,
@@ -1251,8 +1268,8 @@
           "ERR_PRESENT_ARE"
         ],
         "tokens": [
-          "Anche",
-          "cucini?",
+          "anche",
+          "cucini",
           "tu"
         ],
         "type": "reorder"
@@ -1303,11 +1320,12 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "amo",
           "la",
-          "birra."
+          "birra"
         ],
+        "end": ".",
         "id": "it_reorder_s_4525880_ERR_PRESENT_ARE",
         "prompt_es": "Ordena las palabras: «Yo amo la cerveza.»",
         "requires_server": false,
@@ -1317,8 +1335,8 @@
           "ERR_PRESENT_ARE"
         ],
         "tokens": [
-          "Io",
-          "birra.",
+          "io",
+          "birra",
           "la",
           "amo"
         ],
@@ -1427,11 +1445,12 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "vivi",
           "da",
-          "solo?"
+          "solo"
         ],
+        "end": "?",
         "id": "it_reorder_s_2515188_ERR_PRESENT_ERE_IRE",
         "prompt_es": "Ordena las palabras: «¿Tú vives solo?»",
         "requires_server": false,
@@ -1443,8 +1462,8 @@
         "tokens": [
           "da",
           "vivi",
-          "solo?",
-          "Tu"
+          "solo",
+          "tu"
         ],
         "type": "reorder"
       },
@@ -1494,10 +1513,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "soffri,",
-          "vero?"
+          "vero"
         ],
+        "end": "?",
         "id": "it_reorder_s_3504759_ERR_PRESENT_ERE_IRE",
         "prompt_es": "Ordena las palabras: «Tú sufres, ¿verdad?»",
         "requires_server": false,
@@ -1507,8 +1527,8 @@
           "ERR_PRESENT_ERE_IRE"
         ],
         "tokens": [
-          "vero?",
-          "Tu",
+          "vero",
+          "tu",
           "soffri,"
         ],
         "type": "reorder"
@@ -1588,10 +1608,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "hai",
-          "sete."
+          "sete"
         ],
+        "end": ".",
         "id": "it_reorder_s_3251789_ERR_PRESENT_ESSERE_AVERE",
         "prompt_es": "Ordena las palabras: «Tú tienes sed.»",
         "requires_server": false,
@@ -1601,9 +1622,9 @@
           "ERR_PRESENT_ESSERE_AVERE"
         ],
         "tokens": [
-          "sete.",
+          "sete",
           "hai",
-          "Tu"
+          "tu"
         ],
         "type": "reorder"
       },
@@ -1653,10 +1674,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "sei",
-          "umano."
+          "umano"
         ],
+        "end": ".",
         "id": "it_reorder_s_4570059_ERR_PRESENT_ESSERE_AVERE",
         "prompt_es": "Ordena las palabras: «Tú eres humano.»",
         "requires_server": false,
@@ -1667,8 +1689,8 @@
         ],
         "tokens": [
           "sei",
-          "umano.",
-          "Tu"
+          "umano",
+          "tu"
         ],
         "type": "reorder"
       }
@@ -1747,10 +1769,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "sai",
-          "cos'è?"
+          "cos'è"
         ],
+        "end": "?",
         "id": "it_reorder_s_2942743_ERR_PRESENT_IRREGULAR",
         "prompt_es": "Ordena las palabras: «¿Tú sabes qué es?»",
         "requires_server": false,
@@ -1761,8 +1784,8 @@
         ],
         "tokens": [
           "sai",
-          "Tu",
-          "cos'è?"
+          "tu",
+          "cos'è"
         ],
         "type": "reorder"
       },
@@ -1812,10 +1835,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "sai",
-          "ballare?"
+          "ballare"
         ],
+        "end": "?",
         "id": "it_reorder_s_4242600_ERR_PRESENT_IRREGULAR",
         "prompt_es": "Ordena las palabras: «¿Tú sabes bailar?»",
         "requires_server": false,
@@ -1826,8 +1850,8 @@
         ],
         "tokens": [
           "sai",
-          "Tu",
-          "ballare?"
+          "tu",
+          "ballare"
         ],
         "type": "reorder"
       }
@@ -1906,10 +1930,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "devi",
-          "andare."
+          "andare"
         ],
+        "end": ".",
         "id": "it_reorder_s_2842785_ERR_PRESENT_MODAL",
         "prompt_es": "Ordena las palabras: «Tú debes irte.»",
         "requires_server": false,
@@ -1919,8 +1944,8 @@
           "ERR_PRESENT_MODAL"
         ],
         "tokens": [
-          "andare.",
-          "Tu",
+          "andare",
+          "tu",
           "devi"
         ],
         "type": "reorder"
@@ -1971,10 +1996,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "vuoi",
-          "dormire?"
+          "dormire"
         ],
+        "end": "?",
         "id": "it_reorder_s_4422890_ERR_PRESENT_MODAL",
         "prompt_es": "Ordena las palabras: «¿Tú quieres dormir?»",
         "requires_server": false,
@@ -1984,9 +2010,9 @@
           "ERR_PRESENT_MODAL"
         ],
         "tokens": [
-          "dormire?",
+          "dormire",
           "vuoi",
-          "Tu"
+          "tu"
         ],
         "type": "reorder"
       }
@@ -2059,10 +2085,11 @@
       },
       {
         "answer": [
-          "Lei",
+          "lei",
           "sta",
-          "urlando."
+          "urlando"
         ],
+        "end": ".",
         "id": "it_reorder_s_1255783_ERR_STARE_GERUNDIO",
         "prompt_es": "Ordena las palabras: «Ella está gritando.»",
         "requires_server": false,
@@ -2072,9 +2099,9 @@
           "ERR_STARE_GERUNDIO"
         ],
         "tokens": [
-          "urlando.",
+          "urlando",
           "sta",
-          "Lei"
+          "lei"
         ],
         "type": "reorder"
       },
@@ -2120,8 +2147,9 @@
         "answer": [
           "Tom",
           "sta",
-          "fumando."
+          "fumando"
         ],
+        "end": ".",
         "id": "it_reorder_s_1662985_ERR_STARE_GERUNDIO",
         "prompt_es": "Ordena las palabras: «Tom está fumando.»",
         "requires_server": false,
@@ -2131,7 +2159,7 @@
           "ERR_STARE_GERUNDIO"
         ],
         "tokens": [
-          "fumando.",
+          "fumando",
           "sta",
           "Tom"
         ],
@@ -2206,10 +2234,11 @@
       },
       {
         "answer": [
-          "Amo",
+          "amo",
           "gli",
-          "sport."
+          "sport"
         ],
+        "end": ".",
         "id": "it_reorder_s_2895776_ERR_ARTICLE_ALLOMORPH",
         "prompt_es": "Ordena las palabras: «Amo los deportes.»",
         "requires_server": false,
@@ -2219,8 +2248,8 @@
           "ERR_ARTICLE_ALLOMORPH"
         ],
         "tokens": [
-          "sport.",
-          "Amo",
+          "sport",
+          "amo",
           "gli"
         ],
         "type": "reorder"
@@ -2265,10 +2294,11 @@
       },
       {
         "answer": [
-          "Apri",
+          "apri",
           "gli",
-          "occhi."
+          "occhi"
         ],
+        "end": ".",
         "id": "it_reorder_s_967950_ERR_ARTICLE_ALLOMORPH",
         "prompt_es": "Ordena las palabras: «Abre los ojos.»",
         "requires_server": false,
@@ -2279,8 +2309,8 @@
         ],
         "tokens": [
           "gli",
-          "occhi.",
-          "Apri"
+          "occhi",
+          "apri"
         ],
         "type": "reorder"
       }
@@ -2353,12 +2383,13 @@
       },
       {
         "answer": [
-          "C'è",
+          "c'è",
           "una",
           "lettera",
           "per",
-          "me?"
+          "me"
         ],
+        "end": "?",
         "id": "it_reorder_s_1137911_ERR_CE_AGREEMENT",
         "prompt_es": "Ordena las palabras: «¿Hay una carta para mí?»",
         "requires_server": false,
@@ -2368,10 +2399,10 @@
           "ERR_CE_AGREEMENT"
         ],
         "tokens": [
-          "me?",
+          "me",
           "lettera",
           "per",
-          "C'è",
+          "c'è",
           "una"
         ],
         "type": "reorder"
@@ -2416,12 +2447,13 @@
       },
       {
         "answer": [
-          "C'è",
+          "c'è",
           "un",
           "gatto",
           "sulla",
-          "sedia."
+          "sedia"
         ],
+        "end": ".",
         "id": "it_reorder_s_641855_ERR_CE_AGREEMENT",
         "prompt_es": "Ordena las palabras: «Hay un gato sobre la silla.»",
         "requires_server": false,
@@ -2431,8 +2463,8 @@
           "ERR_CE_AGREEMENT"
         ],
         "tokens": [
-          "sedia.",
-          "C'è",
+          "sedia",
+          "c'è",
           "un",
           "sulla",
           "gatto"
@@ -2508,10 +2540,11 @@
       },
       {
         "answer": [
-          "Odio",
+          "odio",
           "i",
-          "cani."
+          "cani"
         ],
+        "end": ".",
         "id": "it_reorder_s_3557698_ERR_PLURAL_FORMA",
         "prompt_es": "Ordena las palabras: «Odio a los perros.»",
         "requires_server": false,
@@ -2521,9 +2554,9 @@
           "ERR_PLURAL_FORMA"
         ],
         "tokens": [
-          "cani.",
+          "cani",
           "i",
-          "Odio"
+          "odio"
         ],
         "type": "reorder"
       },
@@ -2567,10 +2600,11 @@
       },
       {
         "answer": [
-          "Amo",
+          "amo",
           "le",
-          "feste."
+          "feste"
         ],
+        "end": ".",
         "id": "it_reorder_s_1117015_ERR_PLURAL_FORMA",
         "prompt_es": "Ordena las palabras: «Amo las fiestas.»",
         "requires_server": false,
@@ -2581,8 +2615,8 @@
         ],
         "tokens": [
           "le",
-          "Amo",
-          "feste."
+          "amo",
+          "feste"
         ],
         "type": "reorder"
       }
@@ -2639,28 +2673,14 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "al"
-        ],
-        "hint_es": "A menudo voy al parque.",
-        "id": "it_cloze_s_13186007_ERR_PREP_ARTICLE_CONTRACTION",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_13186007",
-        "target_error_codes": [
-          "ERR_PREP_ARTICLE_CONTRACTION"
-        ],
-        "text": "Di solito vado ___ parco.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Io",
+          "io",
           "ho",
           "paura",
           "delle",
-          "tenebre."
+          "tenebre"
         ],
+        "end": ".",
         "id": "it_reorder_s_1325776_ERR_PREP_ARTICLE_CONTRACTION",
         "prompt_es": "Ordena las palabras: «Yo le temo a la oscuridad.»",
         "requires_server": false,
@@ -2670,10 +2690,10 @@
           "ERR_PREP_ARTICLE_CONTRACTION"
         ],
         "tokens": [
-          "Io",
+          "io",
           "delle",
           "ho",
-          "tenebre.",
+          "tenebre",
           "paura"
         ],
         "type": "reorder"
@@ -2718,11 +2738,12 @@
       },
       {
         "answer": [
-          "Lui",
+          "lui",
           "è",
           "l'autore",
-          "dell'articolo."
+          "dell'articolo"
         ],
+        "end": ".",
         "id": "it_reorder_s_1272203_ERR_PREP_ARTICLE_CONTRACTION",
         "prompt_es": "Ordena las palabras: «Él es el autor del artículo.»",
         "requires_server": false,
@@ -2732,12 +2753,35 @@
           "ERR_PREP_ARTICLE_CONTRACTION"
         ],
         "tokens": [
-          "dell'articolo.",
+          "dell'articolo",
           "l'autore",
           "è",
-          "Lui"
+          "lui"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_383948_ERR_PREP_ARTICLE_CONTRACTION",
+        "options": [
+          {
+            "correct": true,
+            "text": "Voglio parlare del mio amore."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
+            "text": "Voglio parlare di il mio amore."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_383948",
+        "target_error_codes": [
+          "ERR_PREP_ARTICLE_CONTRACTION"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -2808,10 +2852,11 @@
       },
       {
         "answer": [
-          "Sono",
+          "sono",
           "a",
-          "Parigi."
+          "Parigi"
         ],
+        "end": ".",
         "id": "it_reorder_s_1082488_ERR_PREP_PLACE",
         "prompt_es": "Ordena las palabras: «Estoy en París.»",
         "requires_server": false,
@@ -2821,8 +2866,8 @@
           "ERR_PREP_PLACE"
         ],
         "tokens": [
-          "Parigi.",
-          "Sono",
+          "Parigi",
+          "sono",
           "a"
         ],
         "type": "reorder"
@@ -2851,26 +2896,12 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "a"
-        ],
-        "hint_es": "Voy a Londres.",
-        "id": "it_cloze_s_3336672_ERR_PREP_PLACE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3336672",
-        "target_error_codes": [
-          "ERR_PREP_PLACE"
-        ],
-        "text": "Vado ___ Londra.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Sono",
+          "sono",
           "a",
-          "Londra."
+          "Londra"
         ],
+        "end": ".",
         "id": "it_reorder_s_395460_ERR_PREP_PLACE",
         "prompt_es": "Ordena las palabras: «Estoy en Londres.»",
         "requires_server": false,
@@ -2880,11 +2911,34 @@
           "ERR_PREP_PLACE"
         ],
         "tokens": [
-          "Londra.",
-          "Sono",
+          "Londra",
+          "sono",
           "a"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_1100715_ERR_PREP_PLACE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Siamo a Parigi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PREP_PLACE",
+            "text": "Siamo in Parigi."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1100715",
+        "target_error_codes": [
+          "ERR_PREP_PLACE"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -2955,11 +3009,12 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "mi",
           "chiamo",
-          "Sara."
+          "Sara"
         ],
+        "end": ".",
         "id": "it_reorder_s_2579471_ERR_CHIAMARSI",
         "prompt_es": "Ordena las palabras: «Yo me llamo Sara.»",
         "requires_server": false,
@@ -2969,8 +3024,8 @@
           "ERR_CHIAMARSI"
         ],
         "tokens": [
-          "Io",
-          "Sara.",
+          "io",
+          "Sara",
           "mi",
           "chiamo"
         ],
@@ -3016,11 +3071,12 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "mi",
           "chiamo",
-          "Andrea."
+          "Andrea"
         ],
+        "end": ".",
         "id": "it_reorder_s_2695177_ERR_CHIAMARSI",
         "prompt_es": "Ordena las palabras: «Yo me llamo Andrea.»",
         "requires_server": false,
@@ -3031,8 +3087,8 @@
         ],
         "tokens": [
           "chiamo",
-          "Io",
-          "Andrea.",
+          "io",
+          "Andrea",
           "mi"
         ],
         "type": "reorder"
@@ -3106,11 +3162,12 @@
       },
       {
         "answer": [
-          "Ti",
+          "ti",
           "devo",
           "dieci",
-          "dollari."
+          "dollari"
         ],
+        "end": ".",
         "id": "it_reorder_s_1221730_ERR_CONSONANTE_DOPPIA",
         "prompt_es": "Ordena las palabras: «Te debo diez dólares.»",
         "requires_server": false,
@@ -3121,8 +3178,8 @@
         ],
         "tokens": [
           "dieci",
-          "dollari.",
-          "Ti",
+          "dollari",
+          "ti",
           "devo"
         ],
         "type": "reorder"
@@ -3174,11 +3231,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "rubinetto",
           "è",
-          "chiuso."
+          "chiuso"
         ],
+        "end": ".",
         "id": "it_reorder_s_4562309_ERR_CONSONANTE_DOPPIA",
         "prompt_es": "Ordena las palabras: «El grifo está cerrado.»",
         "requires_server": false,
@@ -3188,8 +3246,8 @@
           "ERR_CONSONANTE_DOPPIA"
         ],
         "tokens": [
-          "chiuso.",
-          "Il",
+          "chiuso",
+          "il",
           "è",
           "rubinetto"
         ],
@@ -3263,11 +3321,12 @@
       },
       {
         "answer": [
-          "Questa",
+          "questa",
           "è",
           "una",
-          "penna."
+          "penna"
         ],
+        "end": ".",
         "id": "it_reorder_s_737650_ERR_GENERE_ES",
         "prompt_es": "Ordena las palabras: «Esto es un bolígrafo.»",
         "requires_server": false,
@@ -3278,8 +3337,8 @@
         ],
         "tokens": [
           "è",
-          "penna.",
-          "Questa",
+          "penna",
+          "questa",
           "una"
         ],
         "type": "reorder"
@@ -3324,12 +3383,13 @@
       },
       {
         "answer": [
-          "La",
+          "la",
           "mappa",
           "è",
           "sul",
-          "muro."
+          "muro"
         ],
+        "end": ".",
         "id": "it_reorder_s_2422698_ERR_GENERE_ES",
         "prompt_es": "Ordena las palabras: «El mapa está en la pared.»",
         "requires_server": false,
@@ -3339,10 +3399,10 @@
           "ERR_GENERE_ES"
         ],
         "tokens": [
-          "La",
+          "la",
           "sul",
           "è",
-          "muro.",
+          "muro",
           "mappa"
         ],
         "type": "reorder"
@@ -3420,8 +3480,9 @@
           "Tom",
           "è",
           "un",
-          "poliziotto."
+          "poliziotto"
         ],
+        "end": ".",
         "id": "it_reorder_s_2611941_ERR_GN_Z_SPELLING",
         "prompt_es": "Ordena las palabras: «Tom es un policía.»",
         "requires_server": false,
@@ -3434,7 +3495,7 @@
           "un",
           "è",
           "Tom",
-          "poliziotto."
+          "poliziotto"
         ],
         "type": "reorder"
       },
@@ -3479,11 +3540,12 @@
       },
       {
         "answer": [
-          "Tuo",
+          "tuo",
           "padre",
           "è",
-          "spagnolo?"
+          "spagnolo"
         ],
+        "end": "?",
         "id": "it_reorder_s_7872410_ERR_GN_Z_SPELLING",
         "prompt_es": "Ordena las palabras: «¿Tu padre es español?»",
         "requires_server": false,
@@ -3495,8 +3557,8 @@
         "tokens": [
           "è",
           "padre",
-          "spagnolo?",
-          "Tuo"
+          "spagnolo",
+          "tuo"
         ],
         "type": "reorder"
       }
@@ -3568,11 +3630,12 @@
       },
       {
         "answer": [
-          "Prendi",
+          "prendi",
           "la",
           "mia",
-          "auto."
+          "auto"
         ],
+        "end": ".",
         "id": "it_reorder_s_4230082_ERR_IMPERATIVO_FORMA",
         "prompt_es": "Ordena las palabras: «Toma mi auto.»",
         "requires_server": false,
@@ -3583,8 +3646,8 @@
         ],
         "tokens": [
           "mia",
-          "Prendi",
-          "auto.",
+          "prendi",
+          "auto",
           "la"
         ],
         "type": "reorder"
@@ -3629,11 +3692,12 @@
       },
       {
         "answer": [
-          "Vieni",
+          "vieni",
           "a",
           "trovarmi",
-          "domani."
+          "domani"
         ],
+        "end": ".",
         "id": "it_reorder_s_4587424_ERR_IMPERATIVO_FORMA",
         "prompt_es": "Ordena las palabras: «Ven a visitarme mañana.»",
         "requires_server": false,
@@ -3643,9 +3707,9 @@
           "ERR_IMPERATIVO_FORMA"
         ],
         "tokens": [
-          "domani.",
+          "domani",
           "a",
-          "Vieni",
+          "vieni",
           "trovarmi"
         ],
         "type": "reorder"
@@ -3702,27 +3766,13 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "un'"
-        ],
-        "hint_es": "Esto es un auto.",
-        "id": "it_cloze_s_4002039_ERR_INDEFINITE_ARTICLE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_4002039",
-        "target_error_codes": [
-          "ERR_INDEFINITE_ARTICLE"
-        ],
-        "text": "Questa è ___auto.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Ho",
+          "ho",
           "uno",
           "zio",
-          "ricco."
+          "ricco"
         ],
+        "end": ".",
         "id": "it_reorder_s_6668447_ERR_INDEFINITE_ARTICLE",
         "prompt_es": "Ordena las palabras: «Tengo un tío rico.»",
         "requires_server": false,
@@ -3733,8 +3783,8 @@
         ],
         "tokens": [
           "zio",
-          "Ho",
-          "ricco.",
+          "ho",
+          "ricco",
           "uno"
         ],
         "type": "reorder"
@@ -3779,10 +3829,11 @@
       },
       {
         "answer": [
-          "Sumatra",
+          "sumatra",
           "è",
-          "un'isola."
+          "un'isola"
         ],
+        "end": ".",
         "id": "it_reorder_s_479911_ERR_INDEFINITE_ARTICLE",
         "prompt_es": "Ordena las palabras: «Sumatra es una isla.»",
         "requires_server": false,
@@ -3792,11 +3843,34 @@
           "ERR_INDEFINITE_ARTICLE"
         ],
         "tokens": [
-          "Sumatra",
-          "un'isola.",
+          "sumatra",
+          "un'isola",
           "è"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2611712_ERR_INDEFINITE_ARTICLE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Tom è uno straniero."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_INDEFINITE_ARTICLE",
+            "text": "Tom è un straniero."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2611712",
+        "target_error_codes": [
+          "ERR_INDEFINITE_ARTICLE"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -3866,11 +3940,12 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "l'una",
           "meno",
-          "venticinque."
+          "venticinque"
         ],
+        "end": ".",
         "id": "it_reorder_s_12656242_ERR_ORA_ES",
         "prompt_es": "Ordena las palabras: «Es la una menos veinticinco.»",
         "requires_server": false,
@@ -3882,8 +3957,8 @@
         "tokens": [
           "l'una",
           "meno",
-          "venticinque.",
-          "È"
+          "venticinque",
+          "è"
         ],
         "type": "reorder"
       },
@@ -3927,13 +4002,14 @@
       },
       {
         "answer": [
-          "Sono",
+          "sono",
           "le",
           "otto",
           "meno",
           "un",
-          "quarto."
+          "quarto"
         ],
+        "end": ".",
         "id": "it_reorder_s_1708376_ERR_ORA_ES",
         "prompt_es": "Ordena las palabras: «Son las ocho menos cuarto.»",
         "requires_server": false,
@@ -3943,8 +4019,8 @@
           "ERR_ORA_ES"
         ],
         "tokens": [
-          "quarto.",
-          "Sono",
+          "quarto",
+          "sono",
           "meno",
           "un",
           "otto",
@@ -4021,12 +4097,13 @@
       },
       {
         "answer": [
-          "Sì,",
+          "sì,",
           "Bob",
           "mi",
           "ha",
-          "aiutato."
+          "aiutato"
         ],
+        "end": ".",
         "id": "it_reorder_s_375606_ERR_PARTICIPIO_ES",
         "prompt_es": "Ordena las palabras: «Sí, Bob me ha ayudado.»",
         "requires_server": false,
@@ -4039,8 +4116,8 @@
           "Bob",
           "mi",
           "ha",
-          "aiutato.",
-          "Sì,"
+          "aiutato",
+          "sì,"
         ],
         "type": "reorder"
       },
@@ -4084,12 +4161,13 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "imparato",
           "molto",
           "da",
-          "Tom."
+          "Tom"
         ],
+        "end": ".",
         "id": "it_reorder_s_4990905_ERR_PARTICIPIO_ES",
         "prompt_es": "Ordena las palabras: «He aprendido mucho de Tom.»",
         "requires_server": false,
@@ -4099,11 +4177,11 @@
           "ERR_PARTICIPIO_ES"
         ],
         "tokens": [
-          "Tom.",
+          "Tom",
           "imparato",
           "molto",
           "da",
-          "Ho"
+          "ho"
         ],
         "type": "reorder"
       }
@@ -4175,11 +4253,12 @@
       },
       {
         "answer": [
-          "Mi",
+          "mi",
           "piace",
           "il",
-          "rock."
+          "rock"
         ],
+        "end": ".",
         "id": "it_reorder_s_380208_ERR_PIACERE_ACCORDO",
         "prompt_es": "Ordena las palabras: «Me gusta el rock.»",
         "requires_server": false,
@@ -4189,10 +4268,10 @@
           "ERR_PIACERE_ACCORDO"
         ],
         "tokens": [
-          "Mi",
+          "mi",
           "il",
           "piace",
-          "rock."
+          "rock"
         ],
         "type": "reorder"
       },
@@ -4236,10 +4315,11 @@
       },
       {
         "answer": [
-          "Ti",
+          "ti",
           "piace",
-          "l'estate?"
+          "l'estate"
         ],
+        "end": "?",
         "id": "it_reorder_s_375460_ERR_PIACERE_ACCORDO",
         "prompt_es": "Ordena las palabras: «¿Te gusta el verano?»",
         "requires_server": false,
@@ -4249,9 +4329,9 @@
           "ERR_PIACERE_ACCORDO"
         ],
         "tokens": [
-          "l'estate?",
+          "l'estate",
           "piace",
-          "Ti"
+          "ti"
         ],
         "type": "reorder"
       }
@@ -4323,11 +4403,12 @@
       },
       {
         "answer": [
-          "Prendi",
+          "prendi",
           "Luisa",
           "con",
-          "te."
+          "te"
         ],
+        "end": ".",
         "id": "it_reorder_s_3183017_ERR_PRONOME_TONICO",
         "prompt_es": "Ordena las palabras: «Lleva a Luisa contigo.»",
         "requires_server": false,
@@ -4338,8 +4419,8 @@
         ],
         "tokens": [
           "con",
-          "Prendi",
-          "te.",
+          "prendi",
+          "te",
           "Luisa"
         ],
         "type": "reorder"
@@ -4384,12 +4465,13 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ho",
           "tempo",
           "per",
-          "te."
+          "te"
         ],
+        "end": ".",
         "id": "it_reorder_s_511139_ERR_PRONOME_TONICO",
         "prompt_es": "Ordena las palabras: «No tengo tiempo para ti.»",
         "requires_server": false,
@@ -4399,10 +4481,10 @@
           "ERR_PRONOME_TONICO"
         ],
         "tokens": [
-          "te.",
+          "te",
           "per",
           "tempo",
-          "Non",
+          "non",
           "ho"
         ],
         "type": "reorder"
@@ -4476,12 +4558,13 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "mi",
           "lavo",
           "le",
-          "mani."
+          "mani"
         ],
+        "end": ".",
         "id": "it_reorder_s_2997676_ERR_RIFLESSIVO_PRONOME",
         "prompt_es": "Ordena las palabras: «Me lavo las manos.»",
         "requires_server": false,
@@ -4492,9 +4575,9 @@
         ],
         "tokens": [
           "lavo",
-          "Io",
+          "io",
           "mi",
-          "mani.",
+          "mani",
           "le"
         ],
         "type": "reorder"
@@ -4539,11 +4622,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ti",
           "senti",
-          "umiliata?"
+          "umiliata"
         ],
+        "end": "?",
         "id": "it_reorder_s_8672405_ERR_RIFLESSIVO_PRONOME",
         "prompt_es": "Ordena las palabras: «¿No te sientes humillada?»",
         "requires_server": false,
@@ -4554,9 +4638,9 @@
         ],
         "tokens": [
           "ti",
-          "Non",
+          "non",
           "senti",
-          "umiliata?"
+          "umiliata"
         ],
         "type": "reorder"
       }
@@ -4628,11 +4712,12 @@
       },
       {
         "answer": [
-          "Lei",
+          "lei",
           "non",
           "ha",
-          "paura."
+          "paura"
         ],
+        "end": ".",
         "id": "it_reorder_s_1574207_ERR_TENERE_AVERE",
         "prompt_es": "Ordena las palabras: «No tiene miedo.»",
         "requires_server": false,
@@ -4642,8 +4727,8 @@
           "ERR_TENERE_AVERE"
         ],
         "tokens": [
-          "paura.",
-          "Lei",
+          "paura",
+          "lei",
           "ha",
           "non"
         ],
@@ -4689,11 +4774,12 @@
       },
       {
         "answer": [
-          "So",
+          "so",
           "che",
           "ha",
-          "ragione."
+          "ragione"
         ],
+        "end": ".",
         "id": "it_reorder_s_2023103_ERR_TENERE_AVERE",
         "prompt_es": "Ordena las palabras: «Sé que tiene razón.»",
         "requires_server": false,
@@ -4704,8 +4790,8 @@
         ],
         "tokens": [
           "che",
-          "So",
-          "ragione.",
+          "so",
+          "ragione",
           "ha"
         ],
         "type": "reorder"
@@ -4779,12 +4865,13 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "carina",
           "la",
           "tua",
-          "gonna."
+          "gonna"
         ],
+        "end": ".",
         "id": "it_reorder_s_2808114_ERR_VOC_ABITI",
         "prompt_es": "Ordena las palabras: «Tu falda es bonita.»",
         "requires_server": false,
@@ -4795,9 +4882,9 @@
         ],
         "tokens": [
           "carina",
-          "È",
+          "è",
           "la",
-          "gonna.",
+          "gonna",
           "tua"
         ],
         "type": "reorder"
@@ -4849,10 +4936,11 @@
       },
       {
         "answer": [
-          "Quest'orologio",
+          "quest'orologio",
           "è",
-          "rotto."
+          "rotto"
         ],
+        "end": ".",
         "id": "it_reorder_s_1254484_ERR_VOC_ABITI",
         "prompt_es": "Ordena las palabras: «Este reloj está roto.»",
         "requires_server": false,
@@ -4863,8 +4951,8 @@
         ],
         "tokens": [
           "è",
-          "Quest'orologio",
-          "rotto."
+          "quest'orologio",
+          "rotto"
         ],
         "type": "reorder"
       }
@@ -4989,11 +5077,12 @@
       },
       {
         "answer": [
-          "Lo",
+          "lo",
           "so",
           "per",
-          "certo."
+          "certo"
         ],
+        "end": ".",
         "id": "it_reorder_s_2500270_ERR_VOC_ACCORDO",
         "prompt_es": "Ordena las palabras: «Lo sé con certeza.»",
         "requires_server": false,
@@ -5003,8 +5092,8 @@
           "ERR_VOC_ACCORDO"
         ],
         "tokens": [
-          "Lo",
-          "certo.",
+          "lo",
+          "certo",
           "per",
           "so"
         ],
@@ -5101,27 +5190,13 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "grande"
-        ],
-        "hint_es": "Tu casa es grande.",
-        "id": "it_cloze_s_2137752_ERR_VOC_AGGETTIVI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2137752",
-        "target_error_codes": [
-          "ERR_VOC_AGGETTIVI"
-        ],
-        "text": "Casa tua è ___.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Io",
+          "io",
           "non",
           "sono",
-          "bassa."
+          "bassa"
         ],
+        "end": ".",
         "id": "it_reorder_s_4553342_ERR_VOC_AGGETTIVI",
         "prompt_es": "Ordena las palabras: «Yo no soy baja.»",
         "requires_server": false,
@@ -5132,8 +5207,8 @@
         ],
         "tokens": [
           "sono",
-          "bassa.",
-          "Io",
+          "bassa",
+          "io",
           "non"
         ],
         "type": "reorder"
@@ -5179,11 +5254,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "libro",
           "è",
-          "piccolo."
+          "piccolo"
         ],
+        "end": ".",
         "id": "it_reorder_s_1447156_ERR_VOC_AGGETTIVI",
         "prompt_es": "Ordena las palabras: «El libro es pequeño.»",
         "requires_server": false,
@@ -5193,12 +5269,42 @@
           "ERR_VOC_AGGETTIVI"
         ],
         "tokens": [
-          "Il",
+          "il",
           "libro",
-          "piccolo.",
+          "piccolo",
           "è"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_569349_ERR_VOC_AGGETTIVI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Il caffè è cattivo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_AGGETTIVI",
+            "text": "Il caffè è grasso."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_AGGETTIVI",
+            "text": "Il caffè è vecchio."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_569349",
+        "target_error_codes": [
+          "ERR_VOC_AGGETTIVI"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -5276,11 +5382,12 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "un",
           "lupo",
-          "quello?"
+          "quello"
         ],
+        "end": "?",
         "id": "it_reorder_s_7794216_ERR_VOC_ANIMALI",
         "prompt_es": "Ordena las palabras: «¿Acaso es un lobo?»",
         "requires_server": false,
@@ -5291,9 +5398,9 @@
         ],
         "tokens": [
           "lupo",
-          "quello?",
+          "quello",
           "un",
-          "È"
+          "è"
         ],
         "type": "reorder"
       },
@@ -5344,11 +5451,12 @@
       },
       {
         "answer": [
-          "Questo",
+          "questo",
           "è",
           "un",
-          "gatto."
+          "gatto"
         ],
+        "end": ".",
         "id": "it_reorder_s_3259078_ERR_VOC_ANIMALI",
         "prompt_es": "Ordena las palabras: «Esto es un gato.»",
         "requires_server": false,
@@ -5360,8 +5468,8 @@
         "tokens": [
           "è",
           "un",
-          "Questo",
-          "gatto."
+          "questo",
+          "gatto"
         ],
         "type": "reorder"
       }
@@ -5434,10 +5542,11 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "un",
-          "sogno."
+          "sogno"
         ],
+        "end": ".",
         "id": "it_reorder_s_373736_ERR_VOC_ASTRATTI",
         "prompt_es": "Ordena las palabras: «Tengo un sueño.»",
         "requires_server": false,
@@ -5447,8 +5556,8 @@
           "ERR_VOC_ASTRATTI"
         ],
         "tokens": [
-          "Ho",
-          "sogno.",
+          "ho",
+          "sogno",
           "un"
         ],
         "type": "reorder"
@@ -5500,11 +5609,12 @@
       },
       {
         "answer": [
-          "Qual",
+          "qual",
           "è",
           "il",
-          "segreto?"
+          "segreto"
         ],
+        "end": "?",
         "id": "it_reorder_s_4513254_ERR_VOC_ASTRATTI",
         "prompt_es": "Ordena las palabras: «¿Cuál es el secreto?»",
         "requires_server": false,
@@ -5514,8 +5624,8 @@
           "ERR_VOC_ASTRATTI"
         ],
         "tokens": [
-          "segreto?",
-          "Qual",
+          "segreto",
+          "qual",
           "è",
           "il"
         ],
@@ -5596,11 +5706,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "si",
           "alza",
-          "presto."
+          "presto"
         ],
+        "end": ".",
         "id": "it_reorder_s_630457_ERR_VOC_AVVERBI",
         "prompt_es": "Ordena las palabras: «No se levanta temprano.»",
         "requires_server": false,
@@ -5612,8 +5723,8 @@
         "tokens": [
           "alza",
           "si",
-          "Non",
-          "presto."
+          "non",
+          "presto"
         ],
         "type": "reorder"
       },
@@ -5664,11 +5775,12 @@
       },
       {
         "answer": [
-          "Parla",
+          "parla",
           "spesso",
           "con",
-          "lui."
+          "lui"
         ],
+        "end": ".",
         "id": "it_reorder_s_10513483_ERR_VOC_AVVERBI",
         "prompt_es": "Ordena las palabras: «Habla a menudo con él.»",
         "requires_server": false,
@@ -5678,8 +5790,8 @@
           "ERR_VOC_AVVERBI"
         ],
         "tokens": [
-          "lui.",
-          "Parla",
+          "lui",
+          "parla",
           "con",
           "spesso"
         ],
@@ -5763,8 +5875,9 @@
           "Tom",
           "è",
           "al",
-          "bar."
+          "bar"
         ],
+        "end": ".",
         "id": "it_reorder_s_2018462_ERR_VOC_BAR",
         "prompt_es": "Ordena las palabras: «Tom está en el bar.»",
         "requires_server": false,
@@ -5776,7 +5889,7 @@
         "tokens": [
           "al",
           "è",
-          "bar.",
+          "bar",
           "Tom"
         ],
         "type": "reorder"
@@ -5828,11 +5941,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "è",
           "in",
-          "menù."
+          "menù"
         ],
+        "end": ".",
         "id": "it_reorder_s_3540890_ERR_VOC_BAR",
         "prompt_es": "Ordena las palabras: «No está en el menú.»",
         "requires_server": false,
@@ -5842,8 +5956,8 @@
           "ERR_VOC_BAR"
         ],
         "tokens": [
-          "Non",
-          "menù.",
+          "non",
+          "menù",
           "in",
           "è"
         ],
@@ -5909,27 +6023,13 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "casa"
-        ],
-        "hint_es": "Ésa es su casa.",
-        "id": "it_cloze_s_385339_ERR_VOC_CASA",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_385339",
-        "target_error_codes": [
-          "ERR_VOC_CASA"
-        ],
-        "text": "Quella è ___ sua.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Ho",
+          "ho",
           "una",
           "casa",
-          "grande."
+          "grande"
         ],
+        "end": ".",
         "id": "it_reorder_s_2714862_ERR_VOC_CASA",
         "prompt_es": "Ordena las palabras: «Tengo una casa grande.»",
         "requires_server": false,
@@ -5940,9 +6040,9 @@
         ],
         "tokens": [
           "casa",
-          "grande.",
+          "grande",
           "una",
-          "Ho"
+          "ho"
         ],
         "type": "reorder"
       },
@@ -5993,11 +6093,12 @@
       },
       {
         "answer": [
-          "Perché",
+          "perché",
           "sei",
           "in",
-          "bagno?"
+          "bagno"
         ],
+        "end": "?",
         "id": "it_reorder_s_1104199_ERR_VOC_CASA",
         "prompt_es": "Ordena las palabras: «¿Por qué estás en el baño?»",
         "requires_server": false,
@@ -6009,10 +6110,40 @@
         "tokens": [
           "in",
           "sei",
-          "bagno?",
-          "Perché"
+          "bagno",
+          "perché"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_401031_ERR_VOC_CASA",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Dormo in camera mia."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CASA",
+            "text": "Dormo in sedia mia."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CASA",
+            "text": "Dormo in porta mia."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_401031",
+        "target_error_codes": [
+          "ERR_VOC_CASA"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -6090,11 +6221,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "caffè",
           "è",
-          "freddo."
+          "freddo"
         ],
+        "end": ".",
         "id": "it_reorder_s_1317747_ERR_VOC_CIBO",
         "prompt_es": "Ordena las palabras: «El café está frío.»",
         "requires_server": false,
@@ -6104,8 +6236,8 @@
           "ERR_VOC_CIBO"
         ],
         "tokens": [
-          "Il",
-          "freddo.",
+          "il",
+          "freddo",
           "caffè",
           "è"
         ],
@@ -6158,11 +6290,12 @@
       },
       {
         "answer": [
-          "Ti",
+          "ti",
           "offro",
           "un",
-          "caffè."
+          "caffè"
         ],
+        "end": ".",
         "id": "it_reorder_s_6618046_ERR_VOC_CIBO",
         "prompt_es": "Ordena las palabras: «Te invito a un café.»",
         "requires_server": false,
@@ -6172,9 +6305,9 @@
           "ERR_VOC_CIBO"
         ],
         "tokens": [
-          "caffè.",
+          "caffè",
           "un",
-          "Ti",
+          "ti",
           "offro"
         ],
         "type": "reorder"
@@ -6254,11 +6387,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "mercato",
           "è",
-          "grande."
+          "grande"
         ],
+        "end": ".",
         "id": "it_reorder_s_1098077_ERR_VOC_CITTA",
         "prompt_es": "Ordena las palabras: «El mercado es grande.»",
         "requires_server": false,
@@ -6268,10 +6402,10 @@
           "ERR_VOC_CITTA"
         ],
         "tokens": [
-          "grande.",
+          "grande",
           "mercato",
           "è",
-          "Il"
+          "il"
         ],
         "type": "reorder"
       },
@@ -6322,12 +6456,13 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "lago",
           "è",
           "profondo",
-          "qui."
+          "qui"
         ],
+        "end": ".",
         "id": "it_reorder_s_1253962_ERR_VOC_CITTA",
         "prompt_es": "Ordena las palabras: «El lago es profundo por aquí.»",
         "requires_server": false,
@@ -6340,8 +6475,8 @@
           "è",
           "profondo",
           "lago",
-          "qui.",
-          "Il"
+          "qui",
+          "il"
         ],
         "type": "reorder"
       }
@@ -6420,11 +6555,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "cielo",
           "è",
-          "grigio."
+          "grigio"
         ],
+        "end": ".",
         "id": "it_reorder_s_1559380_ERR_VOC_CLIMA",
         "prompt_es": "Ordena las palabras: «El cielo está gris.»",
         "requires_server": false,
@@ -6436,8 +6572,8 @@
         "tokens": [
           "cielo",
           "è",
-          "grigio.",
-          "Il"
+          "grigio",
+          "il"
         ],
         "type": "reorder"
       },
@@ -6488,11 +6624,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "c'è",
           "freddo",
-          "oggi."
+          "oggi"
         ],
+        "end": ".",
         "id": "it_reorder_s_2825371_ERR_VOC_CLIMA",
         "prompt_es": "Ordena las palabras: «Hoy no hace frío.»",
         "requires_server": false,
@@ -6503,9 +6640,9 @@
         ],
         "tokens": [
           "freddo",
-          "oggi.",
+          "oggi",
           "c'è",
-          "Non"
+          "non"
         ],
         "type": "reorder"
       }
@@ -6585,11 +6722,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "gatto",
           "è",
-          "nero."
+          "nero"
         ],
+        "end": ".",
         "id": "it_reorder_s_1107279_ERR_VOC_COLORI",
         "prompt_es": "Ordena las palabras: «El gato es negro.»",
         "requires_server": false,
@@ -6599,9 +6737,9 @@
           "ERR_VOC_COLORI"
         ],
         "tokens": [
-          "Il",
+          "il",
           "è",
-          "nero.",
+          "nero",
           "gatto"
         ],
         "type": "reorder"
@@ -6653,11 +6791,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "cane",
           "è",
-          "bianco."
+          "bianco"
         ],
+        "end": ".",
         "id": "it_reorder_s_635268_ERR_VOC_COLORI",
         "prompt_es": "Ordena las palabras: «El perro es blanco.»",
         "requires_server": false,
@@ -6667,10 +6806,10 @@
           "ERR_VOC_COLORI"
         ],
         "tokens": [
-          "bianco.",
+          "bianco",
           "cane",
           "è",
-          "Il"
+          "il"
         ],
         "type": "reorder"
       }
@@ -6750,10 +6889,11 @@
       },
       {
         "answer": [
-          "Spegni",
+          "spegni",
           "la",
-          "radio."
+          "radio"
         ],
+        "end": ".",
         "id": "it_reorder_s_374592_ERR_VOC_COMUNICAZIONE",
         "prompt_es": "Ordena las palabras: «Apaga la radio.»",
         "requires_server": false,
@@ -6763,8 +6903,8 @@
           "ERR_VOC_COMUNICAZIONE"
         ],
         "tokens": [
-          "Spegni",
-          "radio.",
+          "spegni",
+          "radio",
           "la"
         ],
         "type": "reorder"
@@ -6816,11 +6956,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ho",
           "una",
-          "radio."
+          "radio"
         ],
+        "end": ".",
         "id": "it_reorder_s_13277185_ERR_VOC_COMUNICAZIONE",
         "prompt_es": "Ordena las palabras: «No tengo una radio.»",
         "requires_server": false,
@@ -6832,8 +6973,8 @@
         "tokens": [
           "ho",
           "una",
-          "radio.",
-          "Non"
+          "radio",
+          "non"
         ],
         "type": "reorder"
       }
@@ -6897,11 +7038,12 @@
       },
       {
         "answer": [
-          "Ma",
+          "ma",
           "non",
           "è",
-          "lì."
+          "lì"
         ],
+        "end": ".",
         "id": "it_reorder_s_3010949_ERR_VOC_CONNETTIVI",
         "prompt_es": "Ordena las palabras: «Pero no está ahí.»",
         "requires_server": false,
@@ -6913,8 +7055,8 @@
         "tokens": [
           "è",
           "non",
-          "Ma",
-          "lì."
+          "ma",
+          "lì"
         ],
         "type": "reorder"
       },
@@ -6950,10 +7092,11 @@
       },
       {
         "answer": [
-          "Però",
+          "però",
           "non",
-          "c'è."
+          "c'è"
         ],
+        "end": ".",
         "id": "it_reorder_s_3010935_ERR_VOC_CONNETTIVI",
         "prompt_es": "Ordena las palabras: «Sin embargo, no está.»",
         "requires_server": false,
@@ -6963,8 +7106,8 @@
           "ERR_VOC_CONNETTIVI"
         ],
         "tokens": [
-          "Però",
-          "c'è.",
+          "però",
+          "c'è",
           "non"
         ],
         "type": "reorder"
@@ -7090,11 +7233,12 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "dei",
           "bei",
-          "capelli."
+          "capelli"
         ],
+        "end": ".",
         "id": "it_reorder_s_3001053_ERR_VOC_CORPO",
         "prompt_es": "Ordena las palabras: «Tengo el pelo bonito.»",
         "requires_server": false,
@@ -7104,8 +7248,8 @@
           "ERR_VOC_CORPO"
         ],
         "tokens": [
-          "Ho",
-          "capelli.",
+          "ho",
+          "capelli",
           "bei",
           "dei"
         ],
@@ -7162,8 +7306,9 @@
           "ha",
           "male",
           "ai",
-          "denti."
+          "denti"
         ],
+        "end": ".",
         "id": "it_reorder_s_1300584_ERR_VOC_CORPO",
         "prompt_es": "Ordena las palabras: «A Tom le duelen los dientes.»",
         "requires_server": false,
@@ -7173,7 +7318,7 @@
           "ERR_VOC_CORPO"
         ],
         "tokens": [
-          "denti.",
+          "denti",
           "Tom",
           "male",
           "ha",
@@ -7258,10 +7403,11 @@
       },
       {
         "answer": [
-          "Sono",
+          "sono",
           "a",
-          "pranzo."
+          "pranzo"
         ],
+        "end": ".",
         "id": "it_reorder_s_719736_ERR_VOC_CUCINA",
         "prompt_es": "Ordena las palabras: «Estoy almorzando.»",
         "requires_server": false,
@@ -7271,8 +7417,8 @@
           "ERR_VOC_CUCINA"
         ],
         "tokens": [
-          "Sono",
-          "pranzo.",
+          "sono",
+          "pranzo",
           "a"
         ],
         "type": "reorder"
@@ -7324,10 +7470,11 @@
       },
       {
         "answer": [
-          "Finisci",
+          "finisci",
           "il",
-          "cibo."
+          "cibo"
         ],
+        "end": ".",
         "id": "it_reorder_s_12784340_ERR_VOC_CUCINA",
         "prompt_es": "Ordena las palabras: «Termina la comida.»",
         "requires_server": false,
@@ -7338,8 +7485,8 @@
         ],
         "tokens": [
           "il",
-          "cibo.",
-          "Finisci"
+          "cibo",
+          "finisci"
         ],
         "type": "reorder"
       }
@@ -7413,10 +7560,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ha",
-          "soldi."
+          "soldi"
         ],
+        "end": ".",
         "id": "it_reorder_s_635160_ERR_VOC_DENARO",
         "prompt_es": "Ordena las palabras: «No tiene dinero.»",
         "requires_server": false,
@@ -7426,9 +7574,9 @@
           "ERR_VOC_DENARO"
         ],
         "tokens": [
-          "soldi.",
+          "soldi",
           "ha",
-          "Non"
+          "non"
         ],
         "type": "reorder"
       },
@@ -7479,10 +7627,11 @@
       },
       {
         "answer": [
-          "Hai",
+          "hai",
           "una",
-          "moneta?"
+          "moneta"
         ],
+        "end": "?",
         "id": "it_reorder_s_13295353_ERR_VOC_DENARO",
         "prompt_es": "Ordena las palabras: «¿Tienes una moneda?»",
         "requires_server": false,
@@ -7492,8 +7641,8 @@
           "ERR_VOC_DENARO"
         ],
         "tokens": [
-          "Hai",
-          "moneta?",
+          "hai",
+          "moneta",
           "una"
         ],
         "type": "reorder"
@@ -7568,11 +7717,12 @@
       },
       {
         "answer": [
-          "Vivono",
+          "vivono",
           "in",
           "questa",
-          "città."
+          "città"
         ],
+        "end": ".",
         "id": "it_reorder_s_351020_ERR_VOC_DIMOSTRATIVI",
         "prompt_es": "Ordena las palabras: «Ellos viven en esta ciudad.»",
         "requires_server": false,
@@ -7582,8 +7732,8 @@
           "ERR_VOC_DIMOSTRATIVI"
         ],
         "tokens": [
-          "città.",
-          "Vivono",
+          "città",
+          "vivono",
           "questa",
           "in"
         ],
@@ -7636,11 +7786,12 @@
       },
       {
         "answer": [
-          "Questa",
+          "questa",
           "strada",
           "è",
-          "animata."
+          "animata"
         ],
+        "end": ".",
         "id": "it_reorder_s_2029567_ERR_VOC_DIMOSTRATIVI",
         "prompt_es": "Ordena las palabras: «Esta calle es animada.»",
         "requires_server": false,
@@ -7650,9 +7801,9 @@
           "ERR_VOC_DIMOSTRATIVI"
         ],
         "tokens": [
-          "animata.",
+          "animata",
           "è",
-          "Questa",
+          "questa",
           "strada"
         ],
         "type": "reorder"
@@ -7727,11 +7878,12 @@
       },
       {
         "answer": [
-          "C'è",
+          "c'è",
           "un",
           "errore",
-          "qui."
+          "qui"
         ],
+        "end": ".",
         "id": "it_reorder_s_6568713_ERR_VOC_DIREZIONI",
         "prompt_es": "Ordena las palabras: «Aquí hay un error.»",
         "requires_server": false,
@@ -7741,8 +7893,8 @@
           "ERR_VOC_DIREZIONI"
         ],
         "tokens": [
-          "qui.",
-          "C'è",
+          "qui",
+          "c'è",
           "un",
           "errore"
         ],
@@ -7795,12 +7947,13 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "tuo",
           "amico",
           "è",
-          "qui."
+          "qui"
         ],
+        "end": ".",
         "id": "it_reorder_s_2684458_ERR_VOC_DIREZIONI",
         "prompt_es": "Ordena las palabras: «Tu amigo está aquí.»",
         "requires_server": false,
@@ -7810,11 +7963,11 @@
           "ERR_VOC_DIREZIONI"
         ],
         "tokens": [
-          "Il",
+          "il",
           "amico",
           "tuo",
           "è",
-          "qui."
+          "qui"
         ],
         "type": "reorder"
       }
@@ -7894,11 +8047,12 @@
       },
       {
         "answer": [
-          "Questa",
+          "questa",
           "è",
           "una",
-          "donna."
+          "donna"
         ],
+        "end": ".",
         "id": "it_reorder_s_3437358_ERR_VOC_FAMILIA",
         "prompt_es": "Ordena las palabras: «Esta es una mujer.»",
         "requires_server": false,
@@ -7909,8 +8063,8 @@
         ],
         "tokens": [
           "è",
-          "donna.",
-          "Questa",
+          "donna",
+          "questa",
           "una"
         ],
         "type": "reorder"
@@ -7962,11 +8116,12 @@
       },
       {
         "answer": [
-          "Questa",
+          "questa",
           "è",
           "mia",
-          "sorella."
+          "sorella"
         ],
+        "end": ".",
         "id": "it_reorder_s_632220_ERR_VOC_FAMILIA",
         "prompt_es": "Ordena las palabras: «Ésta es mi hermana.»",
         "requires_server": false,
@@ -7977,9 +8132,9 @@
         ],
         "tokens": [
           "mia",
-          "Questa",
+          "questa",
           "è",
-          "sorella."
+          "sorella"
         ],
         "type": "reorder"
       }
@@ -8058,10 +8213,11 @@
       },
       {
         "answer": [
-          "Vuoi",
+          "vuoi",
           "una",
-          "banana?"
+          "banana"
         ],
+        "end": "?",
         "id": "it_reorder_s_5690089_ERR_VOC_FRUTTA",
         "prompt_es": "Ordena las palabras: «¿Quieres un plátano?»",
         "requires_server": false,
@@ -8071,8 +8227,8 @@
           "ERR_VOC_FRUTTA"
         ],
         "tokens": [
-          "Vuoi",
-          "banana?",
+          "vuoi",
+          "banana",
           "una"
         ],
         "type": "reorder"
@@ -8124,11 +8280,12 @@
       },
       {
         "answer": [
-          "Lei",
+          "lei",
           "odia",
           "i",
-          "funghi."
+          "funghi"
         ],
+        "end": ".",
         "id": "it_reorder_s_10653833_ERR_VOC_FRUTTA",
         "prompt_es": "Ordena las palabras: «Ella odia los champiñones.»",
         "requires_server": false,
@@ -8139,8 +8296,8 @@
         ],
         "tokens": [
           "odia",
-          "Lei",
-          "funghi.",
+          "lei",
+          "funghi",
           "i"
         ],
         "type": "reorder"
@@ -8221,11 +8378,12 @@
       },
       {
         "answer": [
-          "La",
+          "la",
           "vasca",
           "è",
-          "pronta?"
+          "pronta"
         ],
+        "end": "?",
         "id": "it_reorder_s_3633820_ERR_VOC_IGIENE",
         "prompt_es": "Ordena las palabras: «¿La tina está lista?»",
         "requires_server": false,
@@ -8237,8 +8395,8 @@
         "tokens": [
           "vasca",
           "è",
-          "pronta?",
-          "La"
+          "pronta",
+          "la"
         ],
         "type": "reorder"
       },
@@ -8289,11 +8447,12 @@
       },
       {
         "answer": [
-          "Amo",
+          "amo",
           "il",
           "suo",
-          "profumo!"
+          "profumo"
         ],
+        "end": "!",
         "id": "it_reorder_s_1334666_ERR_VOC_IGIENE",
         "prompt_es": "Ordena las palabras: «¡Amo su perfume!»",
         "requires_server": false,
@@ -8304,9 +8463,9 @@
         ],
         "tokens": [
           "suo",
-          "Amo",
+          "amo",
           "il",
-          "profumo!"
+          "profumo"
         ],
         "type": "reorder"
       }
@@ -8386,11 +8545,12 @@
       },
       {
         "answer": [
-          "Lui",
+          "lui",
           "come",
           "si",
-          "chiama?"
+          "chiama"
         ],
+        "end": "?",
         "id": "it_reorder_s_1441832_ERR_VOC_INTERROG",
         "prompt_es": "Ordena las palabras: «¿Y él cómo se llama?»",
         "requires_server": false,
@@ -8402,8 +8562,8 @@
         "tokens": [
           "si",
           "come",
-          "Lui",
-          "chiama?"
+          "lui",
+          "chiama"
         ],
         "type": "reorder"
       },
@@ -8454,11 +8614,12 @@
       },
       {
         "answer": [
-          "Dove",
+          "dove",
           "sono",
           "i",
-          "ragazzi?"
+          "ragazzi"
         ],
+        "end": "?",
         "id": "it_reorder_s_922822_ERR_VOC_INTERROG",
         "prompt_es": "Ordena las palabras: «¿Dónde están los chicos?»",
         "requires_server": false,
@@ -8469,9 +8630,9 @@
         ],
         "tokens": [
           "sono",
-          "ragazzi?",
+          "ragazzi",
           "i",
-          "Dove"
+          "dove"
         ],
         "type": "reorder"
       }
@@ -8535,28 +8696,14 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "libro"
-        ],
-        "hint_es": "Este libro es tuyo.",
-        "id": "it_cloze_s_402945_ERR_VOC_LAVORO",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_402945",
-        "target_error_codes": [
-          "ERR_VOC_LAVORO"
-        ],
-        "text": "Questo ___ è tuo.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Lui",
+          "lui",
           "non",
           "è",
           "un",
-          "medico."
+          "medico"
         ],
+        "end": ".",
         "id": "it_reorder_s_1516677_ERR_VOC_LAVORO",
         "prompt_es": "Ordena las palabras: «Él no es médico.»",
         "requires_server": false,
@@ -8566,11 +8713,11 @@
           "ERR_VOC_LAVORO"
         ],
         "tokens": [
-          "medico.",
+          "medico",
           "non",
           "è",
           "un",
-          "Lui"
+          "lui"
         ],
         "type": "reorder"
       },
@@ -8605,28 +8752,14 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "libro"
-        ],
-        "hint_es": "¿Dónde va este libro?",
-        "id": "it_cloze_s_390623_ERR_VOC_LAVORO",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_390623",
-        "target_error_codes": [
-          "ERR_VOC_LAVORO"
-        ],
-        "text": "Dove va questo ___?",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "La",
+          "la",
           "mia",
           "penna",
           "è",
-          "nuova."
+          "nuova"
         ],
+        "end": ".",
         "id": "it_reorder_s_841982_ERR_VOC_LAVORO",
         "prompt_es": "Ordena las palabras: «Mi bolígrafo es nuevo.»",
         "requires_server": false,
@@ -8639,8 +8772,64 @@
           "mia",
           "penna",
           "è",
-          "La",
-          "nuova."
+          "la",
+          "nuova"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_717857_ERR_VOC_LAVORO",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Dov'è la classe di Tom?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_LAVORO",
+            "text": "Dov'è la professoressa di Tom?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_LAVORO",
+            "text": "Dov'è la studentessa di Tom?"
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_717857",
+        "target_error_codes": [
+          "ERR_VOC_LAVORO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answer": [
+          "chi",
+          "è",
+          "il",
+          "tuo",
+          "professore"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_380192_ERR_VOC_LAVORO",
+        "prompt_es": "Ordena las palabras: «¿Quién es tu profesor?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_380192",
+        "target_error_codes": [
+          "ERR_VOC_LAVORO"
+        ],
+        "tokens": [
+          "chi",
+          "tuo",
+          "il",
+          "è",
+          "professore"
         ],
         "type": "reorder"
       }
@@ -8713,10 +8902,11 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "fuoco",
-          "brucia."
+          "brucia"
         ],
+        "end": ".",
         "id": "it_reorder_s_379734_ERR_VOC_NATURA",
         "prompt_es": "Ordena las palabras: «El fuego quema.»",
         "requires_server": false,
@@ -8726,8 +8916,8 @@
           "ERR_VOC_NATURA"
         ],
         "tokens": [
-          "Il",
-          "brucia.",
+          "il",
+          "brucia",
           "fuoco"
         ],
         "type": "reorder"
@@ -8779,11 +8969,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "fuoco",
           "è",
-          "caldo."
+          "caldo"
         ],
+        "end": ".",
         "id": "it_reorder_s_2843291_ERR_VOC_NATURA",
         "prompt_es": "Ordena las palabras: «El fuego es caliente.»",
         "requires_server": false,
@@ -8793,8 +8984,8 @@
           "ERR_VOC_NATURA"
         ],
         "tokens": [
-          "Il",
-          "caldo.",
+          "il",
+          "caldo",
           "è",
           "fuoco"
         ],
@@ -8875,11 +9066,12 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "italiano",
           "di",
-          "nascita."
+          "nascita"
         ],
+        "end": ".",
         "id": "it_reorder_s_374394_ERR_VOC_NAZIONALITA",
         "prompt_es": "Ordena las palabras: «Es italiano de nacimiento.»",
         "requires_server": false,
@@ -8889,9 +9081,9 @@
           "ERR_VOC_NAZIONALITA"
         ],
         "tokens": [
-          "nascita.",
+          "nascita",
           "italiano",
-          "È",
+          "è",
           "di"
         ],
         "type": "reorder"
@@ -8943,12 +9135,13 @@
       },
       {
         "answer": [
-          "Karin",
+          "karin",
           "è",
           "un",
           "nome",
-          "tedesco."
+          "tedesco"
         ],
+        "end": ".",
         "id": "it_reorder_s_1655267_ERR_VOC_NAZIONALITA",
         "prompt_es": "Ordena las palabras: «Karin es un nombre alemán.»",
         "requires_server": false,
@@ -8959,9 +9152,9 @@
         ],
         "tokens": [
           "è",
-          "Karin",
+          "karin",
           "nome",
-          "tedesco.",
+          "tedesco",
           "un"
         ],
         "type": "reorder"
@@ -9041,11 +9234,12 @@
       },
       {
         "answer": [
-          "La",
+          "la",
           "gioielleria",
           "è",
-          "aperta."
+          "aperta"
         ],
+        "end": ".",
         "id": "it_reorder_s_2710571_ERR_VOC_NEGOZI",
         "prompt_es": "Ordena las palabras: «La joyería está abierta.»",
         "requires_server": false,
@@ -9056,8 +9250,8 @@
         ],
         "tokens": [
           "è",
-          "La",
-          "aperta.",
+          "la",
+          "aperta",
           "gioielleria"
         ],
         "type": "reorder"
@@ -9109,12 +9303,13 @@
       },
       {
         "answer": [
-          "La",
+          "la",
           "pasticceria",
           "apre",
           "alle",
-          "otto."
+          "otto"
         ],
+        "end": ".",
         "id": "it_reorder_a_d95fad4f_ERR_VOC_NEGOZI",
         "prompt_es": "Ordena las palabras: «La pastelería abre a las ocho.»",
         "requires_server": false,
@@ -9124,9 +9319,9 @@
           "ERR_VOC_NEGOZI"
         ],
         "tokens": [
-          "otto.",
+          "otto",
           "alle",
-          "La",
+          "la",
           "pasticceria",
           "apre"
         ],
@@ -9207,11 +9402,12 @@
       },
       {
         "answer": [
-          "Lui",
+          "lui",
           "ha",
           "otto",
-          "anni."
+          "anni"
         ],
+        "end": ".",
         "id": "it_reorder_s_2808996_ERR_VOC_NUMERI",
         "prompt_es": "Ordena las palabras: «Él tiene ocho años.»",
         "requires_server": false,
@@ -9222,8 +9418,8 @@
         ],
         "tokens": [
           "otto",
-          "anni.",
-          "Lui",
+          "anni",
+          "lui",
           "ha"
         ],
         "type": "reorder"
@@ -9278,8 +9474,9 @@
           "Ken",
           "ha",
           "due",
-          "gatti."
+          "gatti"
         ],
+        "end": ".",
         "id": "it_reorder_s_614989_ERR_VOC_NUMERI",
         "prompt_es": "Ordena las palabras: «Ken tiene dos gatos.»",
         "requires_server": false,
@@ -9289,7 +9486,7 @@
           "ERR_VOC_NUMERI"
         ],
         "tokens": [
-          "gatti.",
+          "gatti",
           "due",
           "Ken",
           "ha"
@@ -9372,11 +9569,12 @@
       },
       {
         "answer": [
-          "Lei",
+          "lei",
           "ha",
           "un",
-          "telefono?"
+          "telefono"
         ],
+        "end": "?",
         "id": "it_reorder_s_2022800_ERR_VOC_OGGETTI",
         "prompt_es": "Ordena las palabras: «¿Usted tiene un teléfono?»",
         "requires_server": false,
@@ -9386,8 +9584,8 @@
           "ERR_VOC_OGGETTI"
         ],
         "tokens": [
-          "telefono?",
-          "Lei",
+          "telefono",
+          "lei",
           "un",
           "ha"
         ],
@@ -9440,11 +9638,12 @@
       },
       {
         "answer": [
-          "Mi",
+          "mi",
           "piace",
           "fare",
-          "foto."
+          "foto"
         ],
+        "end": ".",
         "id": "it_reorder_s_756441_ERR_VOC_OGGETTI",
         "prompt_es": "Ordena las palabras: «Me gusta sacar fotos.»",
         "requires_server": false,
@@ -9454,9 +9653,9 @@
           "ERR_VOC_OGGETTI"
         ],
         "tokens": [
-          "foto.",
+          "foto",
           "fare",
-          "Mi",
+          "mi",
           "piace"
         ],
         "type": "reorder"
@@ -9537,10 +9736,11 @@
       },
       {
         "answer": [
-          "Di",
+          "di",
           "chi",
-          "è?"
+          "è"
         ],
+        "end": "?",
         "id": "it_reorder_s_4528_ERR_VOC_PREPOSIZIONI",
         "prompt_es": "Ordena las palabras: «¿De quién es?»",
         "requires_server": false,
@@ -9550,9 +9750,9 @@
           "ERR_VOC_PREPOSIZIONI"
         ],
         "tokens": [
-          "è?",
+          "è",
           "chi",
-          "Di"
+          "di"
         ],
         "type": "reorder"
       },
@@ -9603,10 +9803,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "per",
-          "voi."
+          "voi"
         ],
+        "end": ".",
         "id": "it_reorder_s_3775495_ERR_VOC_PREPOSIZIONI",
         "prompt_es": "Ordena las palabras: «Es para ustedes.»",
         "requires_server": false,
@@ -9616,8 +9817,8 @@
           "ERR_VOC_PREPOSIZIONI"
         ],
         "tokens": [
-          "voi.",
-          "È",
+          "voi",
+          "è",
           "per"
         ],
         "type": "reorder"
@@ -9697,10 +9898,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "molto",
-          "alta."
+          "alta"
         ],
+        "end": ".",
         "id": "it_reorder_s_3301490_ERR_VOC_QUANTITA",
         "prompt_es": "Ordena las palabras: «Es muy alta.»",
         "requires_server": false,
@@ -9710,8 +9912,8 @@
           "ERR_VOC_QUANTITA"
         ],
         "tokens": [
-          "È",
-          "alta.",
+          "è",
+          "alta",
           "molto"
         ],
         "type": "reorder"
@@ -9763,10 +9965,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "molto",
-          "lenta."
+          "lenta"
         ],
+        "end": ".",
         "id": "it_reorder_s_13299559_ERR_VOC_QUANTITA",
         "prompt_es": "Ordena las palabras: «Es muy lenta.»",
         "requires_server": false,
@@ -9776,8 +9979,8 @@
           "ERR_VOC_QUANTITA"
         ],
         "tokens": [
-          "lenta.",
-          "È",
+          "lenta",
+          "è",
           "molto"
         ],
         "type": "reorder"
@@ -9858,10 +10061,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ho",
-          "fame."
+          "fame"
         ],
+        "end": ".",
         "id": "it_reorder_s_2180742_ERR_VOC_SALUTE",
         "prompt_es": "Ordena las palabras: «No tengo hambre.»",
         "requires_server": false,
@@ -9872,8 +10076,8 @@
         ],
         "tokens": [
           "ho",
-          "fame.",
-          "Non"
+          "fame",
+          "non"
         ],
         "type": "reorder"
       },
@@ -9924,10 +10128,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "ha",
-          "sonno."
+          "sonno"
         ],
+        "end": ".",
         "id": "it_reorder_s_3833128_ERR_VOC_SALUTE",
         "prompt_es": "Ordena las palabras: «No tiene sueño.»",
         "requires_server": false,
@@ -9937,8 +10142,8 @@
           "ERR_VOC_SALUTE"
         ],
         "tokens": [
-          "sonno.",
-          "Non",
+          "sonno",
+          "non",
           "ha"
         ],
         "type": "reorder"
@@ -10018,11 +10223,12 @@
       },
       {
         "answer": [
-          "Scusi,",
+          "scusi,",
           "che",
           "ore",
-          "sono?"
+          "sono"
         ],
+        "end": "?",
         "id": "it_reorder_s_383014_ERR_VOC_SALUTI",
         "prompt_es": "Ordena las palabras: «Disculpe, ¿qué hora es?»",
         "requires_server": false,
@@ -10034,8 +10240,8 @@
         "tokens": [
           "che",
           "ore",
-          "sono?",
-          "Scusi,"
+          "sono",
+          "scusi,"
         ],
         "type": "reorder"
       },
@@ -10085,27 +10291,34 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "Salve.",
-          "Come",
-          "sta",
-          "oggi?"
+        "id": "it_choice_s_2720978_ERR_VOC_SALUTI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Mi sento bene, grazie."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SALUTI",
+            "text": "Mi sento bene, prego."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SALUTI",
+            "text": "Mi sento bene, buongiorno."
+          }
         ],
-        "id": "it_reorder_s_9712470_ERR_VOC_SALUTI",
-        "prompt_es": "Ordena las palabras: «Hola. ¿Cómo está usted hoy?»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_9712470",
+        "sentence_id": "s_2720978",
         "target_error_codes": [
           "ERR_VOC_SALUTI"
         ],
-        "tokens": [
-          "oggi?",
-          "sta",
-          "Come",
-          "Salve."
-        ],
-        "type": "reorder"
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -10183,11 +10396,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "è",
           "una",
-          "parola."
+          "parola"
         ],
+        "end": ".",
         "id": "it_reorder_s_11717501_ERR_VOC_SCUOLA",
         "prompt_es": "Ordena las palabras: «No es una palabra.»",
         "requires_server": false,
@@ -10197,8 +10411,8 @@
           "ERR_VOC_SCUOLA"
         ],
         "tokens": [
-          "Non",
-          "parola.",
+          "non",
+          "parola",
           "è",
           "una"
         ],
@@ -10251,10 +10465,11 @@
       },
       {
         "answer": [
-          "Che",
+          "che",
           "lingua",
-          "parla?"
+          "parla"
         ],
+        "end": "?",
         "id": "it_reorder_s_4461306_ERR_VOC_SCUOLA",
         "prompt_es": "Ordena las palabras: «¿Qué idioma habla?»",
         "requires_server": false,
@@ -10264,8 +10479,8 @@
           "ERR_VOC_SCUOLA"
         ],
         "tokens": [
-          "parla?",
-          "Che",
+          "parla",
+          "che",
           "lingua"
         ],
         "type": "reorder"
@@ -10346,10 +10561,11 @@
       },
       {
         "answer": [
-          "Dov'è",
+          "dov'è",
           "la",
-          "dogana?"
+          "dogana"
         ],
+        "end": "?",
         "id": "it_reorder_s_4782308_ERR_VOC_SERVIZI",
         "prompt_es": "Ordena las palabras: «¿Dónde está la aduana?»",
         "requires_server": false,
@@ -10360,8 +10576,8 @@
         ],
         "tokens": [
           "la",
-          "dogana?",
-          "Dov'è"
+          "dogana",
+          "dov'è"
         ],
         "type": "reorder"
       },
@@ -10412,11 +10628,12 @@
       },
       {
         "answer": [
-          "Dov'è",
+          "dov'è",
           "la",
           "mia",
-          "posta?"
+          "posta"
         ],
+        "end": "?",
         "id": "it_reorder_s_11475944_ERR_VOC_SERVIZI",
         "prompt_es": "Ordena las palabras: «¿Dónde está mi correspondencia?»",
         "requires_server": false,
@@ -10426,9 +10643,9 @@
           "ERR_VOC_SERVIZI"
         ],
         "tokens": [
-          "posta?",
+          "posta",
           "la",
-          "Dov'è",
+          "dov'è",
           "mia"
         ],
         "type": "reorder"
@@ -10509,10 +10726,11 @@
       },
       {
         "answer": [
-          "Adesso",
+          "adesso",
           "è",
-          "marzo."
+          "marzo"
         ],
+        "end": ".",
         "id": "it_reorder_s_10231743_ERR_VOC_TEMPO",
         "prompt_es": "Ordena las palabras: «Ahora es marzo.»",
         "requires_server": false,
@@ -10522,8 +10740,8 @@
           "ERR_VOC_TEMPO"
         ],
         "tokens": [
-          "marzo.",
-          "Adesso",
+          "marzo",
+          "adesso",
           "è"
         ],
         "type": "reorder"
@@ -10575,10 +10793,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "luglio",
-          "adesso."
+          "adesso"
         ],
+        "end": ".",
         "id": "it_reorder_s_12883970_ERR_VOC_TEMPO",
         "prompt_es": "Ordena las palabras: «Ahora es julio.»",
         "requires_server": false,
@@ -10588,9 +10807,9 @@
           "ERR_VOC_TEMPO"
         ],
         "tokens": [
-          "adesso.",
+          "adesso",
           "luglio",
-          "È"
+          "è"
         ],
         "type": "reorder"
       }
@@ -10670,11 +10889,12 @@
       },
       {
         "answer": [
-          "Lei",
+          "lei",
           "ha",
           "una",
-          "fotografia."
+          "fotografia"
         ],
+        "end": ".",
         "id": "it_reorder_s_1137563_ERR_VOC_TEMPOLIBERO",
         "prompt_es": "Ordena las palabras: «Ella tiene una fotografía.»",
         "requires_server": false,
@@ -10684,9 +10904,9 @@
           "ERR_VOC_TEMPOLIBERO"
         ],
         "tokens": [
-          "Lei",
+          "lei",
           "ha",
-          "fotografia.",
+          "fotografia",
           "una"
         ],
         "type": "reorder"
@@ -10738,12 +10958,13 @@
       },
       {
         "answer": [
-          "Qual",
+          "qual",
           "è",
           "la",
           "tua",
-          "chitarra?"
+          "chitarra"
         ],
+        "end": "?",
         "id": "it_reorder_s_373505_ERR_VOC_TEMPOLIBERO",
         "prompt_es": "Ordena las palabras: «¿Cuál es tu guitarra?»",
         "requires_server": false,
@@ -10753,8 +10974,8 @@
           "ERR_VOC_TEMPOLIBERO"
         ],
         "tokens": [
-          "chitarra?",
-          "Qual",
+          "chitarra",
+          "qual",
           "la",
           "tua",
           "è"
@@ -10820,26 +11041,12 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
+        "answer": [
+          "chiama",
+          "un",
           "taxi"
         ],
-        "hint_es": "¿Dónde está el taxi?",
-        "id": "it_cloze_s_2422702_ERR_VOC_TRASPORTI",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2422702",
-        "target_error_codes": [
-          "ERR_VOC_TRASPORTI"
-        ],
-        "text": "Dov'è il ___?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "Chiama",
-          "un",
-          "taxi."
-        ],
+        "end": ".",
         "id": "it_reorder_s_11722159_ERR_VOC_TRASPORTI",
         "prompt_es": "Ordena las palabras: «Llama un taxi.»",
         "requires_server": false,
@@ -10849,8 +11056,8 @@
           "ERR_VOC_TRASPORTI"
         ],
         "tokens": [
-          "taxi.",
-          "Chiama",
+          "taxi",
+          "chiama",
           "un"
         ],
         "type": "reorder"
@@ -10902,10 +11109,11 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "una",
-          "macchina."
+          "macchina"
         ],
+        "end": ".",
         "id": "it_reorder_s_378850_ERR_VOC_TRASPORTI",
         "prompt_es": "Ordena las palabras: «Tengo un auto.»",
         "requires_server": false,
@@ -10915,11 +11123,35 @@
           "ERR_VOC_TRASPORTI"
         ],
         "tokens": [
-          "Ho",
-          "macchina.",
+          "ho",
+          "macchina",
           "una"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_4536428_ERR_VOC_TRASPORTI",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Dov'è l'autobus?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TRASPORTI",
+            "text": "Dov'è l'aereo?"
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4536428",
+        "target_error_codes": [
+          "ERR_VOC_TRASPORTI"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -10991,10 +11223,11 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "vorrei",
-          "aiutare."
+          "aiutare"
         ],
+        "end": ".",
         "id": "it_reorder_s_2006277_ERR_VOC_VORREI",
         "prompt_es": "Ordena las palabras: «Yo quisiera ayudar.»",
         "requires_server": false,
@@ -11005,8 +11238,8 @@
         ],
         "tokens": [
           "vorrei",
-          "Io",
-          "aiutare."
+          "io",
+          "aiutare"
         ],
         "type": "reorder"
       },
@@ -11051,10 +11284,11 @@
       },
       {
         "answer": [
-          "Prendiamo",
+          "prendiamo",
           "un",
-          "treno."
+          "treno"
         ],
+        "end": ".",
         "id": "it_reorder_s_4832572_ERR_VOC_VORREI",
         "prompt_es": "Ordena las palabras: «Tomamos un tren.»",
         "requires_server": false,
@@ -11064,9 +11298,9 @@
           "ERR_VOC_VORREI"
         ],
         "tokens": [
-          "treno.",
+          "treno",
           "un",
-          "Prendiamo"
+          "prendiamo"
         ],
         "type": "reorder"
       }
@@ -11138,10 +11372,11 @@
       },
       {
         "answer": [
-          "Sta",
+          "sta",
           "già",
-          "urlando."
+          "urlando"
         ],
+        "end": ".",
         "id": "it_reorder_s_3102894_ERR_ACCENT_TRANSFER",
         "prompt_es": "Ordena las palabras: «Ya está gritando.»",
         "requires_server": false,
@@ -11152,8 +11387,8 @@
         ],
         "tokens": [
           "già",
-          "Sta",
-          "urlando."
+          "sta",
+          "urlando"
         ],
         "type": "reorder"
       },
@@ -11197,10 +11432,11 @@
       },
       {
         "answer": [
-          "Perché",
+          "perché",
           "hai",
-          "paura?"
+          "paura"
         ],
+        "end": "?",
         "id": "it_reorder_s_1122235_ERR_ACCENT_TRANSFER",
         "prompt_es": "Ordena las palabras: «¿Por qué tienes miedo?»",
         "requires_server": false,
@@ -11210,8 +11446,8 @@
           "ERR_ACCENT_TRANSFER"
         ],
         "tokens": [
-          "Perché",
-          "paura?",
+          "perché",
+          "paura",
           "hai"
         ],
         "type": "reorder"
@@ -11284,11 +11520,12 @@
       },
       {
         "answer": [
-          "Con",
+          "con",
           "chi",
           "sei",
-          "venuto?"
+          "venuto"
         ],
+        "end": "?",
         "id": "it_reorder_s_4406037_ERR_AUX_ESSERE",
         "prompt_es": "Ordena las palabras: «¿Con quién viniste?»",
         "requires_server": false,
@@ -11300,8 +11537,8 @@
         "tokens": [
           "chi",
           "sei",
-          "venuto?",
-          "Con"
+          "venuto",
+          "con"
         ],
         "type": "reorder"
       },
@@ -11345,11 +11582,12 @@
       },
       {
         "answer": [
-          "Sei",
+          "sei",
           "andato",
           "a",
-          "Boston?"
+          "Boston"
         ],
+        "end": "?",
         "id": "it_reorder_s_4511722_ERR_AUX_ESSERE",
         "prompt_es": "Ordena las palabras: «¿Fuiste a Boston?»",
         "requires_server": false,
@@ -11359,9 +11597,9 @@
           "ERR_AUX_ESSERE"
         ],
         "tokens": [
-          "Sei",
+          "sei",
           "a",
-          "Boston?",
+          "Boston",
           "andato"
         ],
         "type": "reorder"
@@ -11435,12 +11673,13 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "sei",
           "più",
           "mio",
-          "amico."
+          "amico"
         ],
+        "end": ".",
         "id": "it_reorder_s_1653296_ERR_AVVERBI_PASSATO",
         "prompt_es": "Ordena las palabras: «Ya no eres mi amigo.»",
         "requires_server": false,
@@ -11451,10 +11690,10 @@
         ],
         "tokens": [
           "più",
-          "Non",
+          "non",
           "sei",
           "mio",
-          "amico."
+          "amico"
         ],
         "type": "reorder"
       },
@@ -11498,11 +11737,12 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "sono",
           "più",
-          "vegetariano."
+          "vegetariano"
         ],
+        "end": ".",
         "id": "it_reorder_s_539113_ERR_AVVERBI_PASSATO",
         "prompt_es": "Ordena las palabras: «Ya no soy vegetariano.»",
         "requires_server": false,
@@ -11513,8 +11753,8 @@
         ],
         "tokens": [
           "sono",
-          "Non",
-          "vegetariano.",
+          "non",
+          "vegetariano",
           "più"
         ],
         "type": "reorder"
@@ -11587,10 +11827,11 @@
       },
       {
         "answer": [
-          "C'erano",
+          "c'erano",
           "due",
-          "ponti."
+          "ponti"
         ],
+        "end": ".",
         "id": "it_reorder_s_5980236_ERR_CE_IMPERFETTO",
         "prompt_es": "Ordena las palabras: «Había dos puentes.»",
         "requires_server": false,
@@ -11601,8 +11842,8 @@
         ],
         "tokens": [
           "due",
-          "ponti.",
-          "C'erano"
+          "ponti",
+          "c'erano"
         ],
         "type": "reorder"
       },
@@ -11646,11 +11887,12 @@
       },
       {
         "answer": [
-          "C'era",
+          "c'era",
           "un",
           "ponte",
-          "qui."
+          "qui"
         ],
+        "end": ".",
         "id": "it_reorder_s_7496792_ERR_CE_IMPERFETTO",
         "prompt_es": "Ordena las palabras: «Había un puente aquí.»",
         "requires_server": false,
@@ -11662,8 +11904,8 @@
         "tokens": [
           "un",
           "ponte",
-          "qui.",
-          "C'era"
+          "qui",
+          "c'era"
         ],
         "type": "reorder"
       }
@@ -11738,8 +11980,9 @@
         "answer": [
           "Tom",
           "può",
-          "aiutarci?"
+          "aiutarci"
         ],
+        "end": "?",
         "id": "it_reorder_s_1999878_ERR_CLITICO_POSIZIONE",
         "prompt_es": "Ordena las palabras: «¿Tom puede ayudarnos?»",
         "requires_server": false,
@@ -11749,7 +11992,7 @@
           "ERR_CLITICO_POSIZIONE"
         ],
         "tokens": [
-          "aiutarci?",
+          "aiutarci",
           "Tom",
           "può"
         ],
@@ -11795,10 +12038,11 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "posso",
-          "vederlo."
+          "vederlo"
         ],
+        "end": ".",
         "id": "it_reorder_s_2990757_ERR_CLITICO_POSIZIONE",
         "prompt_es": "Ordena las palabras: «No lo puedo ver.»",
         "requires_server": false,
@@ -11809,8 +12053,8 @@
         ],
         "tokens": [
           "posso",
-          "vederlo.",
-          "Non"
+          "vederlo",
+          "non"
         ],
         "type": "reorder"
       }
@@ -11866,26 +12110,12 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "lo"
-        ],
-        "hint_es": "Ella lo ayuda.",
-        "id": "it_cloze_s_1297524_ERR_CLITIC_DIRECT_INDIRECT",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1297524",
-        "target_error_codes": [
-          "ERR_CLITIC_DIRECT_INDIRECT"
-        ],
-        "text": "Lei ___ aiuta.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Le",
+          "le",
           "piace",
-          "Tom?"
+          "Tom"
         ],
+        "end": "?",
         "id": "it_reorder_s_2001293_ERR_CLITIC_DIRECT_INDIRECT",
         "prompt_es": "Ordena las palabras: «¿Le gusta Tom?»",
         "requires_server": false,
@@ -11895,8 +12125,8 @@
           "ERR_CLITIC_DIRECT_INDIRECT"
         ],
         "tokens": [
-          "Le",
-          "Tom?",
+          "le",
+          "Tom",
           "piace"
         ],
         "type": "reorder"
@@ -11925,26 +12155,12 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "le"
-        ],
-        "hint_es": "¿Qué le gusta?",
-        "id": "it_cloze_s_1019247_ERR_CLITIC_DIRECT_INDIRECT",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1019247",
-        "target_error_codes": [
-          "ERR_CLITIC_DIRECT_INDIRECT"
-        ],
-        "text": "Cosa ___ piace?",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Io",
+          "io",
           "lo",
-          "conosco?"
+          "conosco"
         ],
+        "end": "?",
         "id": "it_reorder_s_1553650_ERR_CLITIC_DIRECT_INDIRECT",
         "prompt_es": "Ordena las palabras: «¿Yo lo conozco?»",
         "requires_server": false,
@@ -11954,9 +12170,54 @@
           "ERR_CLITIC_DIRECT_INDIRECT"
         ],
         "tokens": [
-          "Io",
-          "conosco?",
+          "io",
+          "conosco",
           "lo"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2943978_ERR_CLITIC_DIRECT_INDIRECT",
+        "options": [
+          {
+            "correct": true,
+            "text": "Lei gli piace!"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
+            "text": "Lei lo piace!"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2943978",
+        "target_error_codes": [
+          "ERR_CLITIC_DIRECT_INDIRECT"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answer": [
+          "le",
+          "piace",
+          "Mosca"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_1008590_ERR_CLITIC_DIRECT_INDIRECT",
+        "prompt_es": "Ordena las palabras: «¿Le gusta Moscú?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1008590",
+        "target_error_codes": [
+          "ERR_CLITIC_DIRECT_INDIRECT"
+        ],
+        "tokens": [
+          "Mosca",
+          "piace",
+          "le"
         ],
         "type": "reorder"
       }
@@ -12030,12 +12291,13 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "più",
           "forte",
           "di",
-          "lei."
+          "lei"
         ],
+        "end": ".",
         "id": "it_reorder_s_2567936_ERR_COMPARATIVE_DI",
         "prompt_es": "Ordena las palabras: «Es más fuerte que ella.»",
         "requires_server": false,
@@ -12045,10 +12307,10 @@
           "ERR_COMPARATIVE_DI"
         ],
         "tokens": [
-          "È",
+          "è",
           "di",
           "più",
-          "lei.",
+          "lei",
           "forte"
         ],
         "type": "reorder"
@@ -12093,12 +12355,13 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "più",
           "famosa",
           "di",
-          "lui."
+          "lui"
         ],
+        "end": ".",
         "id": "it_reorder_s_10231935_ERR_COMPARATIVE_DI",
         "prompt_es": "Ordena las palabras: «Es más famosa que él.»",
         "requires_server": false,
@@ -12108,8 +12371,8 @@
           "ERR_COMPARATIVE_DI"
         ],
         "tokens": [
-          "lui.",
-          "È",
+          "lui",
+          "è",
           "più",
           "famosa",
           "di"
@@ -12184,10 +12447,11 @@
       },
       {
         "answer": [
-          "Vi",
+          "vi",
           "amo",
-          "tantissimo."
+          "tantissimo"
         ],
+        "end": ".",
         "id": "it_reorder_s_1003978_ERR_COMPARATIVO_IRREG",
         "prompt_es": "Ordena las palabras: «Los quiero muchísimo.»",
         "requires_server": false,
@@ -12198,8 +12462,8 @@
         ],
         "tokens": [
           "amo",
-          "tantissimo.",
-          "Vi"
+          "tantissimo",
+          "vi"
         ],
         "type": "reorder"
       },
@@ -12243,10 +12507,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "stato",
-          "bellissimo."
+          "bellissimo"
         ],
+        "end": ".",
         "id": "it_reorder_s_1272886_ERR_COMPARATIVO_IRREG",
         "prompt_es": "Ordena las palabras: «Fue hermosísimo.»",
         "requires_server": false,
@@ -12256,9 +12521,9 @@
           "ERR_COMPARATIVO_IRREG"
         ],
         "tokens": [
-          "bellissimo.",
+          "bellissimo",
           "stato",
-          "È"
+          "è"
         ],
         "type": "reorder"
       }
@@ -12331,10 +12596,11 @@
       },
       {
         "answer": [
-          "Andrai",
+          "andrai",
           "con",
-          "Tom?"
+          "Tom"
         ],
+        "end": "?",
         "id": "it_reorder_s_375634_ERR_FUTURO_RADICE",
         "prompt_es": "Ordena las palabras: «¿Irás con Tom?»",
         "requires_server": false,
@@ -12345,8 +12611,8 @@
         ],
         "tokens": [
           "con",
-          "Andrai",
-          "Tom?"
+          "andrai",
+          "Tom"
         ],
         "type": "reorder"
       },
@@ -12390,10 +12656,11 @@
       },
       {
         "answer": [
-          "Andrai",
+          "andrai",
           "in",
-          "treno?"
+          "treno"
         ],
+        "end": "?",
         "id": "it_reorder_s_399671_ERR_FUTURO_RADICE",
         "prompt_es": "Ordena las palabras: «¿Irás en tren?»",
         "requires_server": false,
@@ -12404,8 +12671,8 @@
         ],
         "tokens": [
           "in",
-          "treno?",
-          "Andrai"
+          "treno",
+          "andrai"
         ],
         "type": "reorder"
       }
@@ -12478,12 +12745,13 @@
       },
       {
         "answer": [
-          "Prenda,",
+          "prenda,",
           "signora,",
           "la",
           "sua",
-          "borsa."
+          "borsa"
         ],
+        "end": ".",
         "id": "it_reorder_a_8c73c3bf_ERR_IMPERATIVO_LEI",
         "prompt_es": "Ordena las palabras: «Tome, señora, su bolso. (usted)»",
         "requires_server": false,
@@ -12493,8 +12761,8 @@
           "ERR_IMPERATIVO_LEI"
         ],
         "tokens": [
-          "Prenda,",
-          "borsa.",
+          "prenda,",
+          "borsa",
           "signora,",
           "sua",
           "la"
@@ -12541,13 +12809,14 @@
       },
       {
         "answer": [
-          "Guardi,",
+          "guardi,",
           "signore,",
           "il",
           "cielo",
           "è",
-          "blu."
+          "blu"
         ],
+        "end": ".",
         "id": "it_reorder_a_144c4990_ERR_IMPERATIVO_LEI",
         "prompt_es": "Ordena las palabras: «Mire, señor, el cielo está azul. (usted)»",
         "requires_server": false,
@@ -12560,9 +12829,9 @@
           "signore,",
           "cielo",
           "il",
-          "Guardi,",
+          "guardi,",
           "è",
-          "blu."
+          "blu"
         ],
         "type": "reorder"
       }
@@ -12636,10 +12905,11 @@
       },
       {
         "answer": [
-          "Dammi",
+          "dammi",
           "la",
-          "mano."
+          "mano"
         ],
+        "end": ".",
         "id": "it_reorder_s_3260739_ERR_IMPERATIVO_PRONOMI",
         "prompt_es": "Ordena las palabras: «Dame la mano.»",
         "requires_server": false,
@@ -12649,8 +12919,8 @@
           "ERR_IMPERATIVO_PRONOMI"
         ],
         "tokens": [
-          "mano.",
-          "Dammi",
+          "mano",
+          "dammi",
           "la"
         ],
         "type": "reorder"
@@ -12695,10 +12965,11 @@
       },
       {
         "answer": [
-          "Dammi",
+          "dammi",
           "una",
-          "mano."
+          "mano"
         ],
+        "end": ".",
         "id": "it_reorder_s_1260386_ERR_IMPERATIVO_PRONOMI",
         "prompt_es": "Ordena las palabras: «Dame una mano.»",
         "requires_server": false,
@@ -12708,8 +12979,8 @@
           "ERR_IMPERATIVO_PRONOMI"
         ],
         "tokens": [
-          "Dammi",
-          "mano.",
+          "dammi",
+          "mano",
           "una"
         ],
         "type": "reorder"
@@ -12782,10 +13053,11 @@
       },
       {
         "answer": [
-          "Pensavo",
+          "pensavo",
           "a",
-          "te!"
+          "te"
         ],
+        "end": "!",
         "id": "it_reorder_s_3441780_ERR_IMPERFETTO_FORMA",
         "prompt_es": "Ordena las palabras: «¡Pensaba en ti!»",
         "requires_server": false,
@@ -12795,8 +13067,8 @@
           "ERR_IMPERFETTO_FORMA"
         ],
         "tokens": [
-          "te!",
-          "Pensavo",
+          "te",
+          "pensavo",
           "a"
         ],
         "type": "reorder"
@@ -12843,8 +13115,9 @@
         "answer": [
           "Tom",
           "abitava",
-          "lì."
+          "lì"
         ],
+        "end": ".",
         "id": "it_reorder_s_2866409_ERR_IMPERFETTO_FORMA",
         "prompt_es": "Ordena las palabras: «Tom vivía ahí.»",
         "requires_server": false,
@@ -12855,7 +13128,7 @@
         ],
         "tokens": [
           "Tom",
-          "lì.",
+          "lì",
           "abitava"
         ],
         "type": "reorder"
@@ -12929,10 +13202,11 @@
       },
       {
         "answer": [
-          "Ha",
+          "ha",
           "qualche",
-          "amico."
+          "amico"
         ],
+        "end": ".",
         "id": "it_reorder_s_6800610_ERR_INDEFINITI",
         "prompt_es": "Ordena las palabras: «Tiene algunos amigos.»",
         "requires_server": false,
@@ -12942,8 +13216,8 @@
           "ERR_INDEFINITI"
         ],
         "tokens": [
-          "amico.",
-          "Ha",
+          "amico",
+          "ha",
           "qualche"
         ],
         "type": "reorder"
@@ -12988,11 +13262,12 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "ho",
           "qualche",
-          "idea."
+          "idea"
         ],
+        "end": ".",
         "id": "it_reorder_s_2439882_ERR_INDEFINITI",
         "prompt_es": "Ordena las palabras: «Tengo alguna idea.»",
         "requires_server": false,
@@ -13003,8 +13278,8 @@
         ],
         "tokens": [
           "ho",
-          "Io",
-          "idea.",
+          "io",
+          "idea",
           "qualche"
         ],
         "type": "reorder"
@@ -13079,11 +13354,12 @@
       },
       {
         "answer": [
-          "Secondo",
+          "secondo",
           "me",
           "ha",
-          "torto."
+          "torto"
         ],
+        "end": ".",
         "id": "it_reorder_s_621056_ERR_OPINIONE",
         "prompt_es": "Ordena las palabras: «En mi opinión, él se equivoca.»",
         "requires_server": false,
@@ -13095,8 +13371,8 @@
         "tokens": [
           "me",
           "ha",
-          "torto.",
-          "Secondo"
+          "torto",
+          "secondo"
         ],
         "type": "reorder"
       },
@@ -13140,11 +13416,12 @@
       },
       {
         "answer": [
-          "Sono",
+          "sono",
           "d'accordo",
           "con",
-          "te."
+          "te"
         ],
+        "end": ".",
         "id": "it_reorder_a_c056a31f_ERR_OPINIONE",
         "prompt_es": "Ordena las palabras: «Estoy de acuerdo contigo.»",
         "requires_server": false,
@@ -13156,8 +13433,8 @@
         "tokens": [
           "con",
           "d'accordo",
-          "Sono",
-          "te."
+          "sono",
+          "te"
         ],
         "type": "reorder"
       }
@@ -13230,11 +13507,12 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "stato",
           "un",
-          "sogno?"
+          "sogno"
         ],
+        "end": "?",
         "id": "it_reorder_s_5688443_ERR_PP_AUSILIARE",
         "prompt_es": "Ordena las palabras: «¿Era un sueño?»",
         "requires_server": false,
@@ -13245,8 +13523,8 @@
         ],
         "tokens": [
           "un",
-          "sogno?",
-          "È",
+          "sogno",
+          "è",
           "stato"
         ],
         "type": "reorder"
@@ -13291,12 +13569,13 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "ho",
           "dormito,",
           "e",
-          "tu?"
+          "tu"
         ],
+        "end": "?",
         "id": "it_reorder_s_1176174_ERR_PP_AUSILIARE",
         "prompt_es": "Ordena las palabras: «Yo dormí, ¿y tú?»",
         "requires_server": false,
@@ -13309,8 +13588,8 @@
           "ho",
           "e",
           "dormito,",
-          "tu?",
-          "Io"
+          "tu",
+          "io"
         ],
         "type": "reorder"
       }
@@ -13382,10 +13661,11 @@
       },
       {
         "answer": [
-          "Che",
+          "che",
           "cos'hai",
-          "risposto?"
+          "risposto"
         ],
+        "end": "?",
         "id": "it_reorder_s_388817_ERR_PP_PARTICIPI_IRREG",
         "prompt_es": "Ordena las palabras: «¿Qué has respondido?»",
         "requires_server": false,
@@ -13395,8 +13675,8 @@
           "ERR_PP_PARTICIPI_IRREG"
         ],
         "tokens": [
-          "Che",
-          "risposto?",
+          "che",
+          "risposto",
           "cos'hai"
         ],
         "type": "reorder"
@@ -13441,12 +13721,13 @@
       },
       {
         "answer": [
-          "Ha",
+          "ha",
           "deciso",
           "che",
           "lo",
-          "farà."
+          "farà"
         ],
+        "end": ".",
         "id": "it_reorder_s_9211547_ERR_PP_PARTICIPI_IRREG",
         "prompt_es": "Ordena las palabras: «Ha decidido que lo hará.»",
         "requires_server": false,
@@ -13459,8 +13740,8 @@
           "che",
           "deciso",
           "lo",
-          "Ha",
-          "farà."
+          "ha",
+          "farà"
         ],
         "type": "reorder"
       }
@@ -13534,11 +13815,12 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "mangiato",
           "mentre",
-          "studiavo."
+          "studiavo"
         ],
+        "end": ".",
         "id": "it_reorder_s_2791747_ERR_PP_VS_IMPERFETTO",
         "prompt_es": "Ordena las palabras: «Comí mientras estudiaba.»",
         "requires_server": false,
@@ -13548,8 +13830,8 @@
           "ERR_PP_VS_IMPERFETTO"
         ],
         "tokens": [
-          "Ho",
-          "studiavo.",
+          "ho",
+          "studiavo",
           "mangiato",
           "mentre"
         ],
@@ -13595,11 +13877,12 @@
       },
       {
         "answer": [
-          "All'improvviso",
+          "all'improvviso",
           "si",
           "è",
-          "ammalato."
+          "ammalato"
         ],
+        "end": ".",
         "id": "it_reorder_s_5170219_ERR_PP_VS_IMPERFETTO",
         "prompt_es": "Ordena las palabras: «De repente se enfermó.»",
         "requires_server": false,
@@ -13609,8 +13892,8 @@
           "ERR_PP_VS_IMPERFETTO"
         ],
         "tokens": [
-          "All'improvviso",
-          "ammalato.",
+          "all'improvviso",
+          "ammalato",
           "è",
           "si"
         ],
@@ -13685,11 +13968,12 @@
       },
       {
         "answer": [
-          "Pensa",
+          "pensa",
           "prima",
           "di",
-          "parlare."
+          "parlare"
         ],
+        "end": ".",
         "id": "it_reorder_s_373890_ERR_PRIMA_DI",
         "prompt_es": "Ordena las palabras: «Piensa antes de hablar.»",
         "requires_server": false,
@@ -13700,9 +13984,9 @@
         ],
         "tokens": [
           "di",
-          "Pensa",
+          "pensa",
           "prima",
-          "parlare."
+          "parlare"
         ],
         "type": "reorder"
       },
@@ -13746,12 +14030,13 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "libera",
           "dopo",
           "la",
-          "scuola?"
+          "scuola"
         ],
+        "end": "?",
         "id": "it_reorder_s_11036023_ERR_PRIMA_DI",
         "prompt_es": "Ordena las palabras: «¿Está libre después de la escuela?»",
         "requires_server": false,
@@ -13761,8 +14046,8 @@
           "ERR_PRIMA_DI"
         ],
         "tokens": [
-          "È",
-          "scuola?",
+          "è",
+          "scuola",
           "la",
           "dopo",
           "libera"
@@ -13837,11 +14122,12 @@
       },
       {
         "answer": [
-          "Chi",
+          "chi",
           "si",
           "è",
-          "sposato?"
+          "sposato"
         ],
+        "end": "?",
         "id": "it_reorder_s_2084388_ERR_REFLEXIVE_AUX",
         "prompt_es": "Ordena las palabras: «¿Quién se ha casado?»",
         "requires_server": false,
@@ -13851,10 +14137,10 @@
           "ERR_REFLEXIVE_AUX"
         ],
         "tokens": [
-          "sposato?",
+          "sposato",
           "si",
           "è",
-          "Chi"
+          "chi"
         ],
         "type": "reorder"
       },
@@ -13898,10 +14184,11 @@
       },
       {
         "answer": [
-          "Mi",
+          "mi",
           "sono",
-          "svegliato."
+          "svegliato"
         ],
+        "end": ".",
         "id": "it_reorder_s_5345809_ERR_REFLEXIVE_AUX",
         "prompt_es": "Ordena las palabras: «Me desperté.»",
         "requires_server": false,
@@ -13912,8 +14199,8 @@
         ],
         "tokens": [
           "sono",
-          "Mi",
-          "svegliato."
+          "mi",
+          "svegliato"
         ],
         "type": "reorder"
       }
@@ -13986,12 +14273,13 @@
       },
       {
         "answer": [
-          "Ritiro",
+          "ritiro",
           "ciò",
           "che",
           "ho",
-          "detto."
+          "detto"
         ],
+        "end": ".",
         "id": "it_reorder_s_8998412_ERR_RELATIVO_CHE",
         "prompt_es": "Ordena las palabras: «Retiro lo dicho.»",
         "requires_server": false,
@@ -14002,9 +14290,9 @@
         ],
         "tokens": [
           "ciò",
-          "detto.",
+          "detto",
           "ho",
-          "Ritiro",
+          "ritiro",
           "che"
         ],
         "type": "reorder"
@@ -14050,12 +14338,13 @@
       },
       {
         "answer": [
-          "Pensi",
+          "pensi",
           "quello",
           "che",
           "penso",
-          "io?"
+          "io"
         ],
+        "end": "?",
         "id": "it_reorder_s_1136149_ERR_RELATIVO_CHE",
         "prompt_es": "Ordena las palabras: «¿Piensas lo mismo que yo?»",
         "requires_server": false,
@@ -14065,8 +14354,8 @@
           "ERR_RELATIVO_CHE"
         ],
         "tokens": [
-          "io?",
-          "Pensi",
+          "io",
+          "pensi",
           "quello",
           "penso",
           "che"
@@ -14142,10 +14431,11 @@
       },
       {
         "answer": [
-          "Si",
+          "si",
           "parla",
-          "greco."
+          "greco"
         ],
+        "end": ".",
         "id": "it_reorder_s_11249978_ERR_SI_IMPERSONALE",
         "prompt_es": "Ordena las palabras: «Se habla griego.»",
         "requires_server": false,
@@ -14155,9 +14445,9 @@
           "ERR_SI_IMPERSONALE"
         ],
         "tokens": [
-          "greco.",
+          "greco",
           "parla",
-          "Si"
+          "si"
         ],
         "type": "reorder"
       },
@@ -14201,11 +14491,12 @@
       },
       {
         "answer": [
-          "Ma",
+          "ma",
           "davvero",
           "si",
-          "può?"
+          "può"
         ],
+        "end": "?",
         "id": "it_reorder_s_2190066_ERR_SI_IMPERSONALE",
         "prompt_es": "Ordena las palabras: «Pero, ¿de verdad se puede?»",
         "requires_server": false,
@@ -14215,9 +14506,9 @@
           "ERR_SI_IMPERSONALE"
         ],
         "tokens": [
-          "Ma",
+          "ma",
           "si",
-          "può?",
+          "può",
           "davvero"
         ],
         "type": "reorder"
@@ -14290,11 +14581,12 @@
       },
       {
         "answer": [
-          "Perché",
+          "perché",
           "sei",
           "andato",
-          "via?"
+          "via"
         ],
+        "end": "?",
         "id": "it_reorder_s_5030936_ERR_SUBORDINATE",
         "prompt_es": "Ordena las palabras: «¿Por qué te fuiste?»",
         "requires_server": false,
@@ -14305,8 +14597,8 @@
         ],
         "tokens": [
           "andato",
-          "via?",
-          "Perché",
+          "via",
+          "perché",
           "sei"
         ],
         "type": "reorder"
@@ -14351,11 +14643,12 @@
       },
       {
         "answer": [
-          "Perché",
+          "perché",
           "sono",
           "così",
-          "stanca?"
+          "stanca"
         ],
+        "end": "?",
         "id": "it_reorder_s_3784104_ERR_SUBORDINATE",
         "prompt_es": "Ordena las palabras: «¿Por qué estoy tan cansada?»",
         "requires_server": false,
@@ -14367,8 +14660,8 @@
         "tokens": [
           "così",
           "sono",
-          "Perché",
-          "stanca?"
+          "perché",
+          "stanca"
         ],
         "type": "reorder"
       }
@@ -14440,12 +14733,13 @@
       },
       {
         "answer": [
-          "Un",
+          "un",
           "anno",
           "fa",
           "eravamo",
-          "qui."
+          "qui"
         ],
+        "end": ".",
         "id": "it_reorder_s_1351004_ERR_TEMPO_FA_DA",
         "prompt_es": "Ordena las palabras: «Hace un año estábamos aquí.»",
         "requires_server": false,
@@ -14456,10 +14750,10 @@
         ],
         "tokens": [
           "anno",
-          "Un",
+          "un",
           "fa",
           "eravamo",
-          "qui."
+          "qui"
         ],
         "type": "reorder"
       },
@@ -14503,12 +14797,13 @@
       },
       {
         "answer": [
-          "Era",
+          "era",
           "soltanto",
           "un",
           "anno",
-          "fa."
+          "fa"
         ],
+        "end": ".",
         "id": "it_reorder_s_7703579_ERR_TEMPO_FA_DA",
         "prompt_es": "Ordena las palabras: «Fue hace apenas un año.»",
         "requires_server": false,
@@ -14520,8 +14815,8 @@
         "tokens": [
           "un",
           "soltanto",
-          "fa.",
-          "Era",
+          "fa",
+          "era",
           "anno"
         ],
         "type": "reorder"
@@ -14596,10 +14891,11 @@
       },
       {
         "answer": [
-          "Siamo",
+          "siamo",
           "state",
-          "là."
+          "là"
         ],
+        "end": ".",
         "id": "it_reorder_s_8550353_ERR_PARTICIPLE_AGREEMENT",
         "prompt_es": "Ordena las palabras: «Estuvimos allá.»",
         "requires_server": false,
@@ -14609,8 +14905,8 @@
           "ERR_PARTICIPLE_AGREEMENT"
         ],
         "tokens": [
-          "là.",
-          "Siamo",
+          "là",
+          "siamo",
           "state"
         ],
         "type": "reorder"
@@ -14655,13 +14951,14 @@
       },
       {
         "answer": [
-          "Siamo",
+          "siamo",
           "stati",
           "qui",
           "per",
           "due",
-          "giorni."
+          "giorni"
         ],
+        "end": ".",
         "id": "it_reorder_s_4415930_ERR_PARTICIPLE_AGREEMENT",
         "prompt_es": "Ordena las palabras: «Estuvimos aquí dos días.»",
         "requires_server": false,
@@ -14671,10 +14968,10 @@
           "ERR_PARTICIPLE_AGREEMENT"
         ],
         "tokens": [
-          "Siamo",
+          "siamo",
           "qui",
           "due",
-          "giorni.",
+          "giorni",
           "stati",
           "per"
         ],
@@ -14750,10 +15047,11 @@
       },
       {
         "answer": [
-          "È",
+          "è",
           "all'ottavo",
-          "piano."
+          "piano"
         ],
+        "end": ".",
         "id": "it_reorder_s_4180606_ERR_DATE_ORARI",
         "prompt_es": "Ordena las palabras: «Está en el octavo piso.»",
         "requires_server": false,
@@ -14763,8 +15061,8 @@
           "ERR_DATE_ORARI"
         ],
         "tokens": [
-          "piano.",
-          "È",
+          "piano",
+          "è",
           "all'ottavo"
         ],
         "type": "reorder"
@@ -14809,11 +15107,12 @@
       },
       {
         "answer": [
-          "Sarò",
+          "sarò",
           "lì",
           "alle",
-          "cinque."
+          "cinque"
         ],
+        "end": ".",
         "id": "it_reorder_s_612198_ERR_DATE_ORARI",
         "prompt_es": "Ordena las palabras: «Estaré allí a las cinco.»",
         "requires_server": false,
@@ -14823,10 +15122,10 @@
           "ERR_DATE_ORARI"
         ],
         "tokens": [
-          "cinque.",
+          "cinque",
           "lì",
           "alle",
-          "Sarò"
+          "sarò"
         ],
         "type": "reorder"
       }
@@ -14884,11 +15183,12 @@
       },
       {
         "answer": [
-          "Per",
+          "per",
           "favore,",
           "chiama",
-          "Tom."
+          "Tom"
         ],
+        "end": ".",
         "id": "it_reorder_s_6476779_ERR_PERSONAL_A",
         "prompt_es": "Ordena las palabras: «Por favor, llama a Tom.»",
         "requires_server": false,
@@ -14899,9 +15199,9 @@
         ],
         "tokens": [
           "chiama",
-          "Per",
+          "per",
           "favore,",
-          "Tom."
+          "Tom"
         ],
         "type": "reorder"
       },
@@ -14930,12 +15230,13 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "conosco",
           "Tom",
           "di",
-          "persona."
+          "persona"
         ],
+        "end": ".",
         "id": "it_reorder_s_2041876_ERR_PERSONAL_A",
         "prompt_es": "Ordena las palabras: «Conozco a Tom en persona.»",
         "requires_server": false,
@@ -14945,11 +15246,11 @@
           "ERR_PERSONAL_A"
         ],
         "tokens": [
-          "persona.",
+          "persona",
           "conosco",
           "di",
           "Tom",
-          "Io"
+          "io"
         ],
         "type": "reorder"
       },
@@ -14978,12 +15279,13 @@
       },
       {
         "answer": [
-          "Sei",
+          "sei",
           "sicura",
           "che",
           "conosci",
-          "Tom?"
+          "Tom"
         ],
+        "end": "?",
         "id": "it_reorder_s_3322047_ERR_PERSONAL_A",
         "prompt_es": "Ordena las palabras: «¿Estás segura de que conoces a Tom?»",
         "requires_server": false,
@@ -14994,10 +15296,10 @@
         ],
         "tokens": [
           "conosci",
-          "Tom?",
+          "Tom",
           "sicura",
           "che",
-          "Sei"
+          "sei"
         ],
         "type": "reorder"
       }
@@ -15069,10 +15371,11 @@
       },
       {
         "answer": [
-          "Pensa",
+          "pensa",
           "a",
-          "lei."
+          "lei"
         ],
+        "end": ".",
         "id": "it_reorder_s_11737423_ERR_PREP_FIXED_GOV",
         "prompt_es": "Ordena las palabras: «Piensa en ella.»",
         "requires_server": false,
@@ -15082,8 +15385,8 @@
           "ERR_PREP_FIXED_GOV"
         ],
         "tokens": [
-          "Pensa",
-          "lei.",
+          "pensa",
+          "lei",
           "a"
         ],
         "type": "reorder"
@@ -15128,10 +15431,11 @@
       },
       {
         "answer": [
-          "Pensate",
+          "pensate",
           "a",
-          "lei."
+          "lei"
         ],
+        "end": ".",
         "id": "it_reorder_s_11737424_ERR_PREP_FIXED_GOV",
         "prompt_es": "Ordena las palabras: «Piensen en ella.»",
         "requires_server": false,
@@ -15141,8 +15445,8 @@
           "ERR_PREP_FIXED_GOV"
         ],
         "tokens": [
-          "Pensate",
-          "lei.",
+          "pensate",
+          "lei",
           "a"
         ],
         "type": "reorder"
@@ -15215,13 +15519,14 @@
       },
       {
         "answer": [
-          "Lui",
+          "lui",
           "vive",
           "di",
           "fianco",
           "a",
-          "me."
+          "me"
         ],
+        "end": ".",
         "id": "it_reorder_s_1246329_ERR_SPAZIO_PREP",
         "prompt_es": "Ordena las palabras: «Él vive al lado mío.»",
         "requires_server": false,
@@ -15231,10 +15536,10 @@
           "ERR_SPAZIO_PREP"
         ],
         "tokens": [
-          "me.",
+          "me",
           "vive",
           "di",
-          "Lui",
+          "lui",
           "fianco",
           "a"
         ],
@@ -15264,29 +15569,15 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "a"
-        ],
-        "hint_es": "Vivía junto a su tío.",
-        "id": "it_cloze_s_3134245_ERR_SPAZIO_PREP",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3134245",
-        "target_error_codes": [
-          "ERR_SPAZIO_PREP"
-        ],
-        "text": "Viveva accanto ___ suo zio.",
-        "type": "cloze"
-      },
-      {
         "answer": [
-          "Si",
+          "si",
           "è",
           "seduta",
           "accanto",
           "a",
-          "me."
+          "me"
         ],
+        "end": ".",
         "id": "it_reorder_s_3268598_ERR_SPAZIO_PREP",
         "prompt_es": "Ordena las palabras: «Se sentó a mi lado.»",
         "requires_server": false,
@@ -15296,14 +15587,37 @@
           "ERR_SPAZIO_PREP"
         ],
         "tokens": [
-          "Si",
-          "me.",
+          "si",
+          "me",
           "a",
           "è",
           "seduta",
           "accanto"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_624959_ERR_SPAZIO_PREP",
+        "options": [
+          {
+            "correct": true,
+            "text": "Ho guardato intorno a me."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SPAZIO_PREP",
+            "text": "Ho guardato intorno di me."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_624959",
+        "target_error_codes": [
+          "ERR_SPAZIO_PREP"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -15382,10 +15696,11 @@
       },
       {
         "answer": [
-          "Tu",
+          "tu",
           "sei",
-          "timido."
+          "timido"
         ],
+        "end": ".",
         "id": "it_reorder_s_2934975_ERR_VOC_CARATTERE",
         "prompt_es": "Ordena las palabras: «Tú eres tímido.»",
         "requires_server": false,
@@ -15395,8 +15710,8 @@
           "ERR_VOC_CARATTERE"
         ],
         "tokens": [
-          "Tu",
-          "timido.",
+          "tu",
+          "timido",
           "sei"
         ],
         "type": "reorder"
@@ -15448,10 +15763,11 @@
       },
       {
         "answer": [
-          "Io",
+          "io",
           "sono",
-          "timido."
+          "timido"
         ],
+        "end": ".",
         "id": "it_reorder_s_2708352_ERR_VOC_CARATTERE",
         "prompt_es": "Ordena las palabras: «Yo soy tímido.»",
         "requires_server": false,
@@ -15461,8 +15777,8 @@
           "ERR_VOC_CARATTERE"
         ],
         "tokens": [
-          "timido.",
-          "Io",
+          "timido",
+          "io",
           "sono"
         ],
         "type": "reorder"
@@ -15536,10 +15852,11 @@
       },
       {
         "answer": [
-          "Amo",
+          "amo",
           "questo",
-          "album."
+          "album"
         ],
+        "end": ".",
         "id": "it_reorder_s_3074768_ERR_VOC_CULTURA",
         "prompt_es": "Ordena las palabras: «Amo este álbum.»",
         "requires_server": false,
@@ -15549,8 +15866,8 @@
           "ERR_VOC_CULTURA"
         ],
         "tokens": [
-          "album.",
-          "Amo",
+          "album",
+          "amo",
           "questo"
         ],
         "type": "reorder"
@@ -15602,11 +15919,12 @@
       },
       {
         "answer": [
-          "Qual",
+          "qual",
           "è",
           "la",
-          "password?"
+          "password"
         ],
+        "end": "?",
         "id": "it_reorder_s_5590696_ERR_VOC_CULTURA",
         "prompt_es": "Ordena las palabras: «¿Cuál es la contraseña?»",
         "requires_server": false,
@@ -15617,9 +15935,9 @@
         ],
         "tokens": [
           "è",
-          "Qual",
+          "qual",
           "la",
-          "password?"
+          "password"
         ],
         "type": "reorder"
       }
@@ -15698,10 +16016,11 @@
       },
       {
         "answer": [
-          "Avete",
+          "avete",
           "la",
-          "patente?"
+          "patente"
         ],
+        "end": "?",
         "id": "it_reorder_s_3482773_ERR_VOC_UFFICI",
         "prompt_es": "Ordena las palabras: «¿Tienen licencia de conducir?»",
         "requires_server": false,
@@ -15712,8 +16031,8 @@
         ],
         "tokens": [
           "la",
-          "patente?",
-          "Avete"
+          "patente",
+          "avete"
         ],
         "type": "reorder"
       },
@@ -15764,10 +16083,11 @@
       },
       {
         "answer": [
-          "Ha",
+          "ha",
           "un",
-          "appuntamento?"
+          "appuntamento"
         ],
+        "end": "?",
         "id": "it_reorder_s_1448591_ERR_VOC_UFFICI",
         "prompt_es": "Ordena las palabras: «¿Tiene una cita?»",
         "requires_server": false,
@@ -15778,8 +16098,8 @@
         ],
         "tokens": [
           "un",
-          "appuntamento?",
-          "Ha"
+          "appuntamento",
+          "ha"
         ],
         "type": "reorder"
       }
@@ -15859,10 +16179,11 @@
       },
       {
         "answer": [
-          "Siamo",
+          "siamo",
           "in",
-          "orario."
+          "orario"
         ],
+        "end": ".",
         "id": "it_reorder_s_1152782_ERR_VOC_VIAGGIO",
         "prompt_es": "Ordena las palabras: «Vamos a tiempo.»",
         "requires_server": false,
@@ -15872,8 +16193,8 @@
           "ERR_VOC_VIAGGIO"
         ],
         "tokens": [
-          "Siamo",
-          "orario.",
+          "siamo",
+          "orario",
           "in"
         ],
         "type": "reorder"
@@ -15925,10 +16246,11 @@
       },
       {
         "answer": [
-          "Abbiamo",
+          "abbiamo",
           "una",
-          "mappa?"
+          "mappa"
         ],
+        "end": "?",
         "id": "it_reorder_s_10248840_ERR_VOC_VIAGGIO",
         "prompt_es": "Ordena las palabras: «¿Tenemos un mapa?»",
         "requires_server": false,
@@ -15939,8 +16261,8 @@
         ],
         "tokens": [
           "una",
-          "Abbiamo",
-          "mappa?"
+          "abbiamo",
+          "mappa"
         ],
         "type": "reorder"
       }
@@ -16020,11 +16342,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "fiume",
           "è",
-          "largo."
+          "largo"
         ],
+        "end": ".",
         "id": "it_reorder_s_967824_ERR_VOC_FALSI_CASA",
         "prompt_es": "Ordena las palabras: «El río es ancho.»",
         "requires_server": false,
@@ -16034,9 +16357,9 @@
           "ERR_VOC_FALSI_CASA"
         ],
         "tokens": [
-          "Il",
+          "il",
           "è",
-          "largo.",
+          "largo",
           "fiume"
         ],
         "type": "reorder"
@@ -16088,11 +16411,12 @@
       },
       {
         "answer": [
-          "Il",
+          "il",
           "burro",
           "è",
-          "morbido."
+          "morbido"
         ],
+        "end": ".",
         "id": "it_reorder_s_3811027_ERR_VOC_FALSI_CASA",
         "prompt_es": "Ordena las palabras: «La mantequilla está blanda.»",
         "requires_server": false,
@@ -16103,9 +16427,9 @@
         ],
         "tokens": [
           "è",
-          "morbido.",
+          "morbido",
           "burro",
-          "Il"
+          "il"
         ],
         "type": "reorder"
       }
@@ -16186,10 +16510,11 @@
       },
       {
         "answer": [
-          "Niente",
+          "niente",
           "è",
-          "pronto."
+          "pronto"
         ],
+        "end": ".",
         "id": "it_reorder_s_5393630_ERR_VOC_FALSI_CITTA",
         "prompt_es": "Ordena las palabras: «No hay nada listo.»",
         "requires_server": false,
@@ -16199,8 +16524,8 @@
           "ERR_VOC_FALSI_CITTA"
         ],
         "tokens": [
-          "pronto.",
-          "Niente",
+          "pronto",
+          "niente",
           "è"
         ],
         "type": "reorder"
@@ -16252,10 +16577,11 @@
       },
       {
         "answer": [
-          "Ho",
+          "ho",
           "detto",
-          "fermo!"
+          "fermo"
         ],
+        "end": "!",
         "id": "it_reorder_s_11815941_ERR_VOC_FALSI_CITTA",
         "prompt_es": "Ordena las palabras: «¡He dicho quieto!»",
         "requires_server": false,
@@ -16266,8 +16592,8 @@
         ],
         "tokens": [
           "detto",
-          "fermo!",
-          "Ho"
+          "fermo",
+          "ho"
         ],
         "type": "reorder"
       }
@@ -16339,11 +16665,12 @@
       },
       {
         "answer": [
-          "Quanto",
+          "quanto",
           "tempo",
           "ci",
-          "vorrà?"
+          "vorrà"
         ],
+        "end": "?",
         "id": "it_reorder_s_611855_ERR_CLITIC_CI",
         "prompt_es": "Ordena las palabras: «¿Cuánto tiempo tomará?»",
         "requires_server": false,
@@ -16353,9 +16680,9 @@
           "ERR_CLITIC_CI"
         ],
         "tokens": [
-          "Quanto",
+          "quanto",
           "ci",
-          "vorrà?",
+          "vorrà",
           "tempo"
         ],
         "type": "reorder"
@@ -16400,12 +16727,13 @@
       },
       {
         "answer": [
-          "Quanto",
+          "quanto",
           "ci",
           "mettete",
           "in",
-          "autobus?"
+          "autobus"
         ],
+        "end": "?",
         "id": "it_reorder_a_53e3fb59_ERR_CLITIC_CI",
         "prompt_es": "Ordena las palabras: «¿Cuánto tardan en bus?»",
         "requires_server": false,
@@ -16415,11 +16743,11 @@
           "ERR_CLITIC_CI"
         ],
         "tokens": [
-          "Quanto",
+          "quanto",
           "in",
           "mettete",
           "ci",
-          "autobus?"
+          "autobus"
         ],
         "type": "reorder"
       }
@@ -16493,11 +16821,12 @@
       },
       {
         "answer": [
-          "Penso",
+          "penso",
           "che",
           "sia",
-          "felice."
+          "felice"
         ],
+        "end": ".",
         "id": "it_reorder_s_850864_ERR_CONGIUNTIVO_OPINION",
         "prompt_es": "Ordena las palabras: «Creo que él es feliz.»",
         "requires_server": false,
@@ -16509,8 +16838,8 @@
         "tokens": [
           "che",
           "sia",
-          "Penso",
-          "felice."
+          "penso",
+          "felice"
         ],
         "type": "reorder"
       },
@@ -16554,12 +16883,13 @@
       },
       {
         "answer": [
-          "Non",
+          "non",
           "penso",
           "che",
           "sia",
-          "felice."
+          "felice"
         ],
+        "end": ".",
         "id": "it_reorder_s_401195_ERR_CONGIUNTIVO_OPINION",
         "prompt_es": "Ordena las palabras: «No creo que ella esté feliz.»",
         "requires_server": false,
@@ -16572,8 +16902,8 @@
           "sia",
           "penso",
           "che",
-          "Non",
-          "felice."
+          "non",
+          "felice"
         ],
         "type": "reorder"
       }
@@ -16646,10 +16976,11 @@
       },
       {
         "answer": [
-          "Le",
+          "le",
           "hai",
-          "viste?"
+          "viste"
         ],
+        "end": "?",
         "id": "it_reorder_s_712869_ERR_PARTICIPLE_AGREEMENT_CLITIC",
         "prompt_es": "Ordena las palabras: «¿Las viste?»",
         "requires_server": false,
@@ -16660,8 +16991,8 @@
         ],
         "tokens": [
           "hai",
-          "Le",
-          "viste?"
+          "le",
+          "viste"
         ],
         "type": "reorder"
       },
@@ -16705,10 +17036,11 @@
       },
       {
         "answer": [
-          "Li",
+          "li",
           "ha",
-          "trovati?"
+          "trovati"
         ],
+        "end": "?",
         "id": "it_reorder_s_5267990_ERR_PARTICIPLE_AGREEMENT_CLITIC",
         "prompt_es": "Ordena las palabras: «¿Los encontró?»",
         "requires_server": false,
@@ -16718,9 +17050,9 @@
           "ERR_PARTICIPLE_AGREEMENT_CLITIC"
         ],
         "tokens": [
-          "trovati?",
+          "trovati",
           "ha",
-          "Li"
+          "li"
         ],
         "type": "reorder"
       }
@@ -16791,33 +17123,6 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "Hai",
-          "matite?",
-          "Sì,",
-          "ne",
-          "ho",
-          "sei."
-        ],
-        "id": "it_reorder_a_38a79fc2_ERR_CLITIC_NE",
-        "prompt_es": "Ordena las palabras: «¿Tienes lápices? Sí, tengo seis.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "a_38a79fc2",
-        "target_error_codes": [
-          "ERR_CLITIC_NE"
-        ],
-        "tokens": [
-          "Sì,",
-          "matite?",
-          "ne",
-          "Hai",
-          "ho",
-          "sei."
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_a_3ca33d4e_ERR_CLITIC_NE",
         "options": [
           {
@@ -16856,31 +17161,42 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "Hai",
-          "dubbi?",
-          "Sì,",
-          "ne",
-          "ho",
-          "molti."
+        "id": "it_choice_a_0bdac384_ERR_CLITIC_NE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Hai fratelli? Sì, ne ho tre."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "omission",
+            "error_code": "ERR_CLITIC_NE",
+            "text": "Hai fratelli? Sì, ho tre."
+          }
         ],
-        "id": "it_reorder_a_1cc14b85_ERR_CLITIC_NE",
-        "prompt_es": "Ordena las palabras: «¿Tienes dudas? Sí, tengo muchas.»",
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_1cc14b85",
+        "sentence_id": "a_0bdac384",
         "target_error_codes": [
           "ERR_CLITIC_NE"
         ],
-        "tokens": [
-          "molti.",
-          "Hai",
-          "ne",
-          "Sì,",
-          "dubbi?",
-          "ho"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "ne ho"
         ],
-        "type": "reorder"
+        "hint_es": "¿Tienes hermanos? Sí, tengo uno.",
+        "id": "it_cloze_a_5cb5167f_ERR_CLITIC_NE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_5cb5167f",
+        "target_error_codes": [
+          "ERR_CLITIC_NE"
+        ],
+        "text": "Hai fratelli? Sì, ___ uno.",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",

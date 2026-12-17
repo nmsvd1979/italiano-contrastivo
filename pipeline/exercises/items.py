@@ -1,8 +1,10 @@
 """Constructores deterministas de ítems (schemas/item.schema.json) a partir de una oración validada y su calco."""
+import glob
 import json
 import random
 import re
 import zlib
+from collections import defaultdict
 from functools import cache
 from pathlib import Path
 
@@ -109,20 +111,132 @@ def build_cloze(sentence: dict, calque: Calque) -> dict | None:
     answers = [calque.correct]
     if calque.correct.lower() == "quello" and re.match(r"\s+che\b", it[calque.end:]):   # «lo que» → quello che o ciò che
         answers.append("ciò")
+    if hint_gives_answer(sentence["es"], answers):   # «Mi piace il ___ brasiliano» con la pista «Me gusta el clima…»: se copia sin saber italiano
+        return None
     return _with_extra({**_base("cloze", sentence, calque.code), "type": "cloze",
                         "text": it[:calque.start] + "___" + it[calque.end:], "answers": answers, "hint_es": sentence["es"]}, "answers")
 
 
-def build_reorder(sentence: dict, seed: int, code: str | None = None) -> dict | None:
-    answer = sentence["it"].split()
+_WORD = re.compile(r"[^\W\d_]+")
+
+
+def _words(text: str) -> list[str]:
+    return [w.lower() for w in _WORD.findall(text)]
+
+
+def hint_gives_answer(hint_es: str, answers: list[str]) -> bool:
+    """La pista en español trae, como palabra suelta, lo mismo que hay que escribir (cognado idéntico o palabra igual en los dos idiomas):
+    copiarla acierta sin saber italiano, así que ese hueco no mide nada."""
+    hint = set(_words(hint_es))
+    return any(w and all(x in hint for x in w) for w in map(_words, answers))
+
+
+def _same(a: str, b: str) -> bool:
+    return a.strip().replace("’", "'").lower() == b.strip().replace("’", "'").lower()
+
+
+def widen_cloze(items: list[dict], alts: dict[str, list[str]]) -> list[dict]:
+    """Amplía la clave de los huecos solo con respuestas atestiguadas (no inventa): (1) la palabra que pone en ese mismo marco otra
+    traducción de la oración (Tatoeba o la lista revisada); (2) la de otro hueco con el mismo marco y la misma pista
+    («___? C'è nessuno?» → Ciao / Salve). Devuelve la lista sin los huecos cuya pista pasa a traer una respuesta."""
+    def add(item: dict, answer: str) -> None:
+        if not any(_same(answer, a) for a in item["answers"]):
+            item["answers"].append(answer.strip())
+
+    groups: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for it in items:
+        if it.get("type") != "cloze":
+            continue
+        before, after = it["text"].split("___")
+        frame = re.compile(re.escape(before) + r"(.+)" + re.escape(after))
+        for alt in alts.get(it.get("sentence_id", ""), []):
+            m = frame.fullmatch(alt.replace("’", "'"))
+            if m and len(m.group(1).split()) <= 3 and not re.search(r"\d", m.group(1)):   # «18» por «diciotto» no: hay que escribir la palabra
+                add(it, m.group(1))
+        groups[(it["text"], it.get("hint_es", ""))].append(it)
+    for group in groups.values():
+        own = [list(it["answers"]) for it in group]
+        for it in group:
+            for answers in own:
+                for a in answers:
+                    add(it, a)
+    return [it for it in items if it.get("type") != "cloze" or not hint_gives_answer(it.get("hint_es", ""), it["answers"])]
+
+
+_COURTESY = {"Lei", "La", "Le", "Suo", "Sua", "Suoi", "Sue", "Loro", "Voi", "Vi", "Ella"}   # el trato de usted se escribe a veces con mayúscula en medio de la frase: no son nombres propios
+_CLOSE = re.compile(r"[.?!…]+$")
+_BARE = re.compile(r"^[\W_]+|[\W_]+$")
+
+
+def _proper_from(texts) -> set[str]:
+    """Palabras que aparecen con mayúscula en medio de una oración (Tom, Roma, Italia): al ordenar conservan la mayúscula aunque vayan primero."""
+    out: set[str] = set()
+    for t in texts:
+        prev = ""
+        for i, tok in enumerate(t.split()):
+            bare = _BARE.sub("", tok)
+            if i and bare[:1].isupper() and tok[:1].isalpha() and prev[-1:] not in ".?!…:\"»“":
+                out.add(bare)
+            prev = tok
+    return out
+
+
+@cache
+def proper_words() -> frozenset[str]:
+    root = Path(__file__).resolve().parents[2] / "content"
+    texts = [s["it"] for f in sorted(glob.glob(str(root / "sentences" / "*.json"))) for s in json.loads(Path(f).read_text(encoding="utf8"))]
+    for f in sorted(glob.glob(str(root / "readings" / "*.json"))):
+        data = json.loads(Path(f).read_text(encoding="utf8"))
+        texts += [s["it"] for r in (data if isinstance(data, list) else [data]) for s in r.get("sentences", []) if s.get("it")]
+    return frozenset(_proper_from(texts))
+
+
+def reorder_parts(it: str, proper=None) -> tuple[list[str], str] | None:
+    """Fichas para «ordena las palabras» y signo de cierre aparte. La primera palabra va en minúscula (salvo nombre propio o sigla) y el
+    signo final se quita de la última: así ninguna ficha delata su lugar por la forma. None si el texto trae dos oraciones."""
+    words = it.split()
+    end = ""
+    if len(words) > 1 and _CLOSE.fullmatch(words[-1]):   # signo separado por un espacio («… bianca ?»)
+        end = words.pop()
+    if not words or any(_CLOSE.search(w.rstrip("\"»”")) for w in words[:-1]):
+        return None
+    proper = proper_words() if proper is None else proper
+    m = _CLOSE.search(words[-1])
+    if m and m.start() and not end:
+        end, words[-1] = m.group(0), words[-1][:m.start()]
+    first = words[0]
+    acronym = first.isupper() and sum(c.isalpha() for c in first) > 1
+    if first[:1].isupper() and not acronym and (_BARE.sub("", first) not in proper or first in _COURTESY):
+        words[0] = first[0].lower() + first[1:]
+    return words, end
+
+
+def attested_orders(sentences: list[dict], proper=None) -> dict[tuple[str, ...], list[list[str]]]:
+    """Órdenes de palabras que existen como oración del corpus, agrupados por su conjunto de fichas: «Ci sono molti fiori nel giardino» y
+    «Nel giardino ci sono molti fiori» son la misma bolsa de palabras, así que cada ejercicio acepta también el otro orden."""
+    out: dict[tuple[str, ...], list[list[str]]] = defaultdict(list)
+    for s in sentences:
+        parts = reorder_parts(s["it"], proper)
+        if parts and parts[0] not in out[tuple(sorted(parts[0]))]:
+            out[tuple(sorted(parts[0]))].append(parts[0])
+    return {k: v for k, v in out.items() if len(v) > 1}
+
+
+def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=None, orders: dict | None = None) -> dict | None:
+    parts = reorder_parts(sentence["it"], proper)
+    if not parts:
+        return None
+    answer, end = parts
     if not 3 <= len(answer) <= 9 or len(set(answer)) < 2:
         return None
     rng = random.Random(zlib.crc32(f"{seed}:{sentence['id']}".encode()))
     tokens = answer[:]
     while tokens == answer:
         rng.shuffle(tokens)
+    alt = [o for o in (orders or {}).get(tuple(sorted(answer)), []) if o != answer]
     return {**_base("reorder", sentence, code), "type": "reorder",
-            "prompt_es": f"Ordena las palabras: «{sentence['es']}»", "tokens": tokens, "answer": answer}
+            "prompt_es": f"Ordena las palabras: «{sentence['es']}»", "tokens": tokens, "answer": answer, "end": end,
+            **({"alt_answers": alt} if alt else {})}
 
 
 def build_translate(sentence: dict, code: str | None = None) -> dict:
