@@ -27,6 +27,12 @@ export const BLOCK_OF_MODULE_STEP: Record<ModuleStepId, BlockKey> = { entrada: "
 /** Hebra de cada paso propio de un módulo (el cierre es una prueba: produce). */
 export const STRAND_OF_MODULE_STEP: Record<ModuleStepId, Strand> = { entrada: "entrada", textos: "entrada", salida: "salida", fluidez: "fluidez", cierre: "salida" };
 
+/** Las tres secciones de «Hoy» (2026-12-17): aprender la lengua, entender italiano real y ganar fluidez. */
+export type PlanSection = "aprender" | "entender" | "fluidez";
+export const SECTION_LABEL: Record<PlanSection, string> = { aprender: "Aprender la lengua", entender: "Entender italiano real", fluidez: "Ganar fluidez" };
+/** En qué sección va una fila del plan: lo que sigue la ruta (repaso, unidad, módulo) aprende; «Italiano real» entiende; lectura y habla dan fluidez. */
+export const sectionOf = (b: { label: string }): PlanSection => (b.label === "Italiano real" ? "entender" : b.label === "Lectura fácil" || b.label === "Habla" ? "fluidez" : "aprender");
+
 export type SessionBlock = { key: BlockKey; strand: Strand; label: string; title: string; subtitle: string; seconds: number; href: string; done: boolean; step?: StepId };
 
 /** Marca en `DayProgress.stepsDone` del tiempo registrado hoy con italiano real de la Biblioteca. */

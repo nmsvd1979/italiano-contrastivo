@@ -46,7 +46,7 @@ export function RealScreen({ pack, store, id }: { pack: ContentPack; store: Stor
         {r.warning && <p className="note"><small>⚠ {r.warning}</small></p>}
         <p><a className="button block" href={r.url} target="_blank" rel="noopener noreferrer">Abrir el recurso ↗</a></p>
         <p><small>¿Cuánto le dedicaste? Suma a «{STRAND_LABEL[r.strand]}».</small></p>
-        <p>{MINUTES.map((m) => <button key={m} type="button" className={minutes === m ? "level primary" : "level"} aria-pressed={minutes === m} style={{ marginRight: 6 }} onClick={() => setMinutes(m)}>{m} min</button>)}</p>
+        <div role="group" aria-label="Minutos" style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>{MINUTES.map((m) => <button key={m} type="button" className={minutes === m ? "level primary" : "level"} aria-pressed={minutes === m} onClick={() => setMinutes(m)}>{m} min</button>)}</div>
         <p><small>La app no es dueña de este contenido ni lo revisó un nativo.</small></p>
       </div>
       <div className="actions-bottom">

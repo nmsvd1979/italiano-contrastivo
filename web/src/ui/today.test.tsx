@@ -1,6 +1,6 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import type { SessionBlock } from "../state/dayplan";
+import { type SessionBlock, sectionOf } from "../state/dayplan";
 import type { TodayPlan } from "../state/session";
 import type { DayProgress } from "../state/store";
 import { nextAction, TodayScreen } from "./TodayScreen";
@@ -99,3 +99,27 @@ describe("barra de la semana", () => {
     expect(screen.getByText(/va corto/).closest("p")?.querySelector("a")).toBeNull();
   });
 });
+
+describe("Hoy: el plan en tres secciones", () => {
+  const rows = [
+    block({ key: "repaso", label: "Repaso", href: "#/repaso", done: true }),
+    block({ key: "lectura", step: "descubre", label: "Descubre", strand: "entrada", href: "#/unidad/u01/descubre" }),
+    block({ key: "lectura", label: "Italiano real", strand: "entrada", href: "#/real/lf_x", seconds: 600 }),
+    block({ key: "voz", label: "Lectura fácil", strand: "fluidez", href: "#/leer/lf_x", seconds: 120 }),
+    block({ key: "voz", label: "Habla", strand: "fluidez", href: "#/habla/m01", seconds: 180 }),
+  ];
+  it("agrupa cada fila en aprender, entender o fluidez", () => {
+    expect(rows.map(sectionOf)).toEqual(["aprender", "aprender", "entender", "fluidez", "fluidez"]);
+  });
+  it("muestra las tres secciones con sus títulos y el total de tareas por hacer", () => {
+    render(<TodayScreen plan={plan()} day={day()} blocks={rows} />);
+    expect(screen.getByRole("region", { name: "Entender italiano real" })).toBeTruthy();
+    expect(screen.getByRole("region", { name: "Ganar fluidez" })).toBeTruthy();
+    expect(screen.getByText(/4 tareas por hacer · unos 18 min/)).toBeTruthy();
+  });
+  it("«Continuar» va a la primera fila que falta, no a la sección del repaso", () => {
+    render(<TodayScreen plan={plan()} day={day({ stepsDone: ["x"] })} blocks={rows} />);
+    expect(screen.getByText(/^(Empezar|Continuar) · Descubre/).closest("a")?.getAttribute("href")).toBe("#/unidad/u01/descubre");
+  });
+});
+
