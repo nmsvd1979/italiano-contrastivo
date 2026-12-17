@@ -134,7 +134,8 @@ describe("TodayScreen", () => {
     const go = screen.getByText(/^Continuar · Descubre/) as HTMLAnchorElement;
     expect(go.getAttribute("href")).toBe("#/unidad/u01/descubre");
     expect(screen.getByText(/2 repasos/)).toBeTruthy();
-    expect(screen.getByText(/Tienes 1 para repasar/)).toBeTruthy();
+    expect(screen.getByText(/Hay repaso pendiente/)).toBeTruthy();
+    expect(screen.queryByText(/Tienes \d+ para repasar/)).toBeNull();   // 5.8: el total no se muestra
   });
   it("con tarjetas vencidas «Continuar» lleva primero al repaso", () => {
     const plan = planToday({ pack: pack(), cards: [newCard({ kind: "error_code", ref: "ERR_TENERE_AVERE" }, "not_applicable", new Date("2026-11-01T00:00:00Z"))], day, now: NOW });
