@@ -14,7 +14,17 @@ from pipeline import nlp  # noqa: E402
 
 MIN_COBERTURA = 0.95
 FILES = sorted(glob.glob(str(ROOT / "content" / "readings" / "lf_*.json")))
-READINGS = [json.loads(Path(f).read_text(encoding="utf8")) for f in FILES]
+ALL = [json.loads(Path(f).read_text(encoding="utf8")) for f in FILES]
+# Las de libros abiertos (lf_libro_*, plan de mejoras 4.1) son texto real: no se les exige el 95 % (decisión del 2026-12-15, entrada 56).
+READINGS = [r for r in ALL if not r["id"].startswith("lf_libro_")]
+BOOKS = [r for r in ALL if r["id"].startswith("lf_libro_")]
+
+
+def test_las_lecturas_de_libros_citan_libro_capitulo_y_licencia_abierta():
+    assert len(BOOKS) >= 3
+    for r in BOOKS:
+        assert not r.get("authored") and r["source"]["book"] and r["source"].get("chapter") and r["source"]["license"].startswith("CC BY"), r["id"]
+        assert len(r["questions"]) >= 4 and all(s["es"] for s in r["sentences"]), r["id"]
 
 
 def test_hay_al_menos_seis_lecturas_faciles_de_a1():

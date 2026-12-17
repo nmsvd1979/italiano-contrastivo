@@ -1,0 +1,154 @@
+{
+  "id": "lf_libro_palomar_spesa",
+  "title": "La spesa per domenica",
+  "level": "A2",
+  "kind": "lectura",
+  "source": {
+    "book": "Welcome to Italian 102!",
+    "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+    "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+    "license": "CC BY 4.0",
+    "chapter": "Unidad 1, «Lettura culturale: La spesa per domenica», págs. 26-27 (número de página impreso)"
+  },
+  "adaptation": "Texto tal cual del libro. Se quitaron el rótulo «Ascolta», el número de página impreso, la glosa en inglés «(bought a lot of it)» y se unieron las palabras y líneas partidas por los saltos de página. Se conserva el guion doble «--» del original. Las oraciones están separadas según el punto final.",
+  "sentences": [
+    {
+      "id": "lf_libro_palomar_spesa_00",
+      "it": "La nostra mamma è molto stanca.",
+      "es": "Nuestra mamá está muy cansada."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_01",
+      "it": "Oggi ha preparato un grande pranzo per la famiglia.",
+      "es": "Hoy preparó un gran almuerzo para la familia."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_02",
+      "it": "Siamo venuti tutti, i figli e i nipoti, a trascorrere insieme la domenica.",
+      "es": "Llegamos todos, los hijos y los nietos, a pasar juntos el domingo."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_03",
+      "it": "Abbiamo mangiato la pasta al forno, l’arrosto con le patate, l’insalata e la frutta.",
+      "es": "Comimos pasta al horno, asado con papas, ensalada y fruta."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_04",
+      "it": "Mamma ha dovuto fare la spesa ieri siccome i negozi sono chiusi la domenica.",
+      "es": "Mamá tuvo que hacer las compras ayer, porque las tiendas están cerradas los domingos."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_05",
+      "it": "È andata in macelleria a comprare un bell’arrosto di manzo e la carne per il ragù.",
+      "es": "Fue a la carnicería a comprar un buen asado de res y la carne para el ragú."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_06",
+      "it": "Poi ha comprato le patate, la lattuga, i pomodori, l’uva e le mele dal fruttivendolo.",
+      "es": "Luego compró las papas, la lechuga, los tomates, las uvas y las manzanas en la frutería."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_07",
+      "it": "I nipotini amano la frutta, quindi mamma ne ha comprata molta.",
+      "es": "A los nietos les encanta la fruta, así que mamá compró mucha."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_08",
+      "it": "È dovuta andare in salumeria per il prosciutto, le olive, e il parmigiano.",
+      "es": "Tuvo que ir a la charcutería por el jamón, las aceitunas y el parmesano."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_09",
+      "it": "Prima di tornare a casa si è fermata al negozio di alimentari per il vino, l’acqua minerale, l’olio, e i maccheroni.",
+      "es": "Antes de volver a casa, paró en el almacén de comestibles por el vino, el agua mineral, el aceite y los macarrones."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_10",
+      "it": "Naturalmente, il pane fresco a tavola non può mancare, e allora nostro padre è andato a comprarlo oggi dal panettiere.",
+      "es": "Por supuesto, el pan fresco no puede faltar en la mesa, así que nuestro papá fue a comprarlo hoy a la panadería."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_11",
+      "it": "I panifici sono aperti la domenica.",
+      "es": "Las panaderías están abiertas los domingos."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_12",
+      "it": "Lui è uscito presto per tornare a casa in tempo a guardare la partita di calcio alla tivù mentre la mamma cucinava.",
+      "es": "Él salió temprano para volver a casa a tiempo y ver el partido de fútbol en la tele mientras mamá cocinaba."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_13",
+      "it": "Noi figli abbiamo portato un mazzo di fiori comprato per strada e dei pasticcini -- anche le pasticcerie sono aperte oggi.",
+      "es": "Nosotros, los hijos, llevamos un ramo de flores comprado en la calle y unos pastelitos; las pastelerías también están abiertas hoy."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_14",
+      "it": "Che pranzo fantastico!",
+      "es": "¡Qué almuerzo fantástico!"
+    },
+    {
+      "id": "lf_libro_palomar_spesa_15",
+      "it": "È stato tutto delizioso, da leccarsi i baffi.",
+      "es": "Todo estuvo delicioso, para chuparse los dedos."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_16",
+      "it": "La mamma è stata sempre una brava cuoca, ma oggi si è davvero superata.",
+      "es": "Mamá siempre ha sido una buena cocinera, pero hoy se superó de verdad."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_17",
+      "it": "Al momento noi laviamo i piatti e puliamo la cucina mentre lei fa un sonnellino molto meritato sul patio.",
+      "es": "Por ahora nosotros lavamos los platos y limpiamos la cocina mientras ella echa una siesta muy merecida en el patio."
+    },
+    {
+      "id": "lf_libro_palomar_spesa_18",
+      "it": "Presto sarà l’ora del dolce, e noi sveglieremo la nostra cara mamma con il profumo del caffè espresso -- naturalmente dalla torrefazione!",
+      "es": "Pronto será la hora del postre, y nosotros despertaremos a nuestra querida mamá con el aroma del café expreso, por supuesto recién comprado en la tostaduría."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué preparó la mamá hoy?",
+      "options": [
+        "Una cena para los vecinos",
+        "Un desayuno en el patio",
+        "Un almuerzo grande para la familia"
+      ],
+      "answer": 2,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿En qué tienda compró la carne?",
+      "options": [
+        "En la pescadería",
+        "En la carnicería",
+        "En la panadería"
+      ],
+      "answer": 1,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Qué compró el papá hoy?",
+      "options": [
+        "El pan fresco",
+        "El parmesano",
+        "Las flores"
+      ],
+      "answer": 0,
+      "evidence": 10
+    },
+    {
+      "prompt_es": "¿Qué hizo el papá mientras la mamá cocinaba?",
+      "options": [
+        "Lavó los platos",
+        "Miró un partido de fútbol en la tele",
+        "Durmió una siesta en el patio"
+      ],
+      "answer": 1,
+      "evidence": 12
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

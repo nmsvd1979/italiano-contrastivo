@@ -1,0 +1,227 @@
+{
+  "id": "lf_libro_palomar_routine",
+  "title": "La giornata di Claudia e Scott",
+  "level": "A2",
+  "kind": "dialogo",
+  "source": {
+    "book": "Welcome to Italian 102!",
+    "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+    "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+    "license": "CC BY 4.0",
+    "chapter": "Unidad 3, «Conversation Practice 3», pág. 64 (número de página impreso)"
+  },
+  "adaptation": "Diálogo tal cual del libro. Se quitaron el título, la consigna «Esercizio 1», las preguntas de verdadero/falso del ejercicio 2 y los números de página. Cada turno se divide en oraciones con su hablante.",
+  "sentences": [
+    {
+      "id": "lf_libro_palomar_routine_00",
+      "speaker": "Scott",
+      "it": "Ciao Claudia.",
+      "es": "Hola, Claudia."
+    },
+    {
+      "id": "lf_libro_palomar_routine_01",
+      "speaker": "Claudia",
+      "it": "Ciao.",
+      "es": "Hola."
+    },
+    {
+      "id": "lf_libro_palomar_routine_02",
+      "speaker": "Scott",
+      "it": "Come stai?",
+      "es": "¿Cómo estás?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_03",
+      "speaker": "Claudia",
+      "it": "Sto bene. E tu?",
+      "es": "Estoy bien. ¿Y tú?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_04",
+      "speaker": "Scott",
+      "it": "Sto bene, grazie.",
+      "es": "Estoy bien, gracias."
+    },
+    {
+      "id": "lf_libro_palomar_routine_05",
+      "speaker": "Scott",
+      "it": "Senti Claudia, che cosa ti piace fare?",
+      "es": "Oye, Claudia, ¿qué te gusta hacer?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_06",
+      "speaker": "Claudia",
+      "it": "Mi piace disegnare, andare al mare, e giocare a calcio.",
+      "es": "Me gusta dibujar, ir al mar y jugar al fútbol."
+    },
+    {
+      "id": "lf_libro_palomar_routine_07",
+      "speaker": "Claudia",
+      "it": "E tu?",
+      "es": "¿Y tú?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_08",
+      "speaker": "Scott",
+      "it": "Anche a me piace giocare a calcio e andare al mare.",
+      "es": "A mí también me gusta jugar al fútbol y ir al mar."
+    },
+    {
+      "id": "lf_libro_palomar_routine_09",
+      "speaker": "Scott",
+      "it": "Io ci sono andato ieri.",
+      "es": "Yo fui ayer."
+    },
+    {
+      "id": "lf_libro_palomar_routine_10",
+      "speaker": "Scott",
+      "it": "Tu, che cosa hai fatto ieri?",
+      "es": "Y tú, ¿qué hiciste ayer?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_11",
+      "speaker": "Claudia",
+      "it": "Ieri ho lavorato molto e poi sono andata al mercato e ho preparato la cena.",
+      "es": "Ayer trabajé mucho y luego fui al mercado y preparé la cena."
+    },
+    {
+      "id": "lf_libro_palomar_routine_12",
+      "speaker": "Scott",
+      "it": "Sei molto occupata.",
+      "es": "Estás muy ocupada."
+    },
+    {
+      "id": "lf_libro_palomar_routine_13",
+      "speaker": "Scott",
+      "it": "Qual è la tua routine del mattino?",
+      "es": "¿Cuál es tu rutina de la mañana?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_14",
+      "speaker": "Claudia",
+      "it": "Di solito mi sveglio alle sette e mi alzo subito.",
+      "es": "Normalmente me despierto a las siete y me levanto enseguida."
+    },
+    {
+      "id": "lf_libro_palomar_routine_15",
+      "speaker": "Claudia",
+      "it": "Mi lavo i denti e mi vesto.",
+      "es": "Me lavo los dientes y me visto."
+    },
+    {
+      "id": "lf_libro_palomar_routine_16",
+      "speaker": "Claudia",
+      "it": "Faccio colazione e mi preparo per il giorno.",
+      "es": "Desayuno y me preparo para el día."
+    },
+    {
+      "id": "lf_libro_palomar_routine_17",
+      "speaker": "Claudia",
+      "it": "Poi parlo con mia sorella prima di lavorare.",
+      "es": "Luego hablo con mi hermana antes de trabajar."
+    },
+    {
+      "id": "lf_libro_palomar_routine_18",
+      "speaker": "Scott",
+      "it": "Parli spesso con tua sorella?",
+      "es": "¿Hablas seguido con tu hermana?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_19",
+      "speaker": "Claudia",
+      "it": "Sì, ci parliamo ogni giorno.",
+      "es": "Sí, hablamos todos los días."
+    },
+    {
+      "id": "lf_libro_palomar_routine_20",
+      "speaker": "Scott",
+      "it": "E quando vi vedete?",
+      "es": "¿Y cuándo se ven?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_21",
+      "speaker": "Claudia",
+      "it": "Ci vediamo ogni sabato.",
+      "es": "Nos vemos cada sábado."
+    },
+    {
+      "id": "lf_libro_palomar_routine_22",
+      "speaker": "Scott",
+      "it": "Bello.",
+      "es": "Qué bien."
+    },
+    {
+      "id": "lf_libro_palomar_routine_23",
+      "speaker": "Scott",
+      "it": "Mio fratello, non lo vedo molto ma ci telefoniamo una volta al mese.",
+      "es": "Mi hermano, no lo veo mucho, pero hablamos por teléfono una vez al mes."
+    },
+    {
+      "id": "lf_libro_palomar_routine_24",
+      "speaker": "Scott",
+      "it": "Hai fame Claudia?",
+      "es": "¿Tienes hambre, Claudia?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_25",
+      "speaker": "Scott",
+      "it": "Andiamo in pizzeria?",
+      "es": "¿Vamos a la pizzería?"
+    },
+    {
+      "id": "lf_libro_palomar_routine_26",
+      "speaker": "Claudia",
+      "it": "Sì, andiamoci!",
+      "es": "¡Sí, vamos!"
+    },
+    {
+      "id": "lf_libro_palomar_routine_27",
+      "speaker": "Scott",
+      "it": "D’accordo.",
+      "es": "De acuerdo."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué le gusta hacer a Claudia?",
+      "options": [
+        "Ir al cine y bailar",
+        "Cocinar y leer",
+        "Dibujar, ir al mar y jugar al fútbol"
+      ],
+      "answer": 2,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Cada cuándo ve Claudia a su hermana?",
+      "options": [
+        "Todos los días",
+        "Cada sábado",
+        "Una vez al mes"
+      ],
+      "answer": 1,
+      "evidence": 21
+    },
+    {
+      "prompt_es": "¿Qué hizo Claudia ayer?",
+      "options": [
+        "Trabajó mucho y fue al mercado",
+        "Fue al mar a dibujar",
+        "Jugó al fútbol con su hermana"
+      ],
+      "answer": 0,
+      "evidence": 11
+    },
+    {
+      "prompt_es": "¿Adónde propone Scott ir?",
+      "options": [
+        "Al mar",
+        "A la pizzería",
+        "Al mercado"
+      ],
+      "answer": 1,
+      "evidence": 25
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

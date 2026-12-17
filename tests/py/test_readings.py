@@ -16,7 +16,7 @@ def test_las_lecturas_del_repo_son_validas():
     assert len(rs) >= 4
     for r in rs:
         assert r["translation"].startswith("IA")
-        assert r.get("authored") or r["source"]["license"].startswith("CC BY-NC")   # los textos propios (authored) lo declaran
+        assert r.get("authored") or r["source"]["license"].startswith("CC BY")   # los textos propios (authored) lo declaran; los de libros, su licencia CC
 
 
 def test_las_unidades_apuntan_a_lecturas_que_existen():

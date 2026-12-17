@@ -26,7 +26,7 @@ export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store
           {list.map((r) => (
             <li key={r.id}>
               <h3 lang="it">{r.title}{done.ids.has(r.id) ? " ✓" : ""}</h3>
-              <p><small>{r.level} · {readingWordCount(r)} palabras · {plural(r.questions.length, "pregunta", "preguntas")}{r.authored ? " · Escrito por la IA, sin revisión de un nativo" : ""}</small></p>
+              <p><small>{r.level} · {readingWordCount(r)} palabras · {plural(r.questions.length, "pregunta", "preguntas")}{r.authored ? " · Escrito por la IA, sin revisión de un nativo" : ` · Del libro «${r.source.book}» (${r.source.license})`}</small></p>
               <a className="button" href={`#/leer/${r.id}`}>{done.ids.has(r.id) ? "Volver a leer" : "Leer"}</a>
             </li>
           ))}

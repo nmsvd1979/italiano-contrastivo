@@ -27,7 +27,7 @@ export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: 
       {readings.length > 0 && (
         <>
           <h2>Lecturas y diálogos</h2>
-          <p>Los textos italianos de las lecturas son de libros abiertos (licencias CC BY-NC). La traducción al español es de IA y no fue revisada por un nativo; las preguntas están escritas en español.</p>
+          <p>Los textos italianos de las lecturas son de libros abiertos (licencias CC BY y CC BY-NC). La traducción al español es de IA y no fue revisada por un nativo; las preguntas están escritas en español.</p>
           <ul className="attributions">
             {readings.filter((r) => !r.authored).map((r) => (
               <li key={r.id}>«{r.title}» — <a href={r.source.url}>{r.source.book}</a>, {r.source.authors} ({r.source.license})</li>

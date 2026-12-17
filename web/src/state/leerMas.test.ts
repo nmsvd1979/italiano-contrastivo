@@ -11,11 +11,12 @@ const NOW = new Date("2026-12-15T10:00:00");
 const next = (n: number) => new Date(NOW.getTime() + n * 86_400_000);
 
 describe("lecturas libres", () => {
-  it("son las lf_* del paquete real: al menos 6 de A1 y 3 de A2, todas declaradas como escritas por la IA", () => {
+  it("son las lf_* del paquete real: al menos 6 de A1 y 3 de A2; cada una, escrita por la IA o tomada de un libro abierto con su licencia", () => {
     const list = freeReadings({ readings });
     expect(list.filter((r) => r.level === "A1").length).toBeGreaterThanOrEqual(6);
     expect(list.filter((r) => r.level === "A2").length).toBeGreaterThanOrEqual(3);
-    for (const r of list) { expect(isFreeReading(r)).toBe(true); expect(r.authored).toBe(true); expect(["A1", "A2"]).toContain(r.level); }
+    for (const r of list) { expect(isFreeReading(r)).toBe(true); expect(r.authored || (r.id.startsWith("lf_libro_") && /CC BY/.test(r.source.license))).toBe(true); expect(["A1", "A2"]).toContain(r.level); }
+    expect(list.filter((r) => r.id.startsWith("lf_libro_")).length).toBeGreaterThanOrEqual(3);   // lecturas reales de libros abiertos (plan de mejoras 4.1)
     expect(readings.filter((r) => !isFreeReading(r)).every((r) => !r.id.startsWith("lf_"))).toBe(true);
   });
   it("cuenta las palabras de las frases de italiano", () => {

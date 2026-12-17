@@ -4023,6 +4023,658 @@
     ]
   },
   {
+    "id": "lf_libro_palomar_routine",
+    "title": "La giornata di Claudia e Scott",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Welcome to Italian 102!",
+      "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+      "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+      "license": "CC BY 4.0",
+      "chapter": "Unidad 3, «Conversation Practice 3», pág. 64 (número de página impreso)"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué le gusta hacer a Claudia?",
+        "options": [
+          "Ir al cine y bailar",
+          "Cocinar y leer",
+          "Dibujar, ir al mar y jugar al fútbol"
+        ],
+        "answer": 2,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Cada cuándo ve Claudia a su hermana?",
+        "options": [
+          "Cada sábado",
+          "Una vez al mes",
+          "Todos los días"
+        ],
+        "answer": 0,
+        "evidence": 21
+      },
+      {
+        "prompt_es": "¿Qué hizo Claudia ayer?",
+        "options": [
+          "Jugó al fútbol con su hermana",
+          "Fue al mar a dibujar",
+          "Trabajó mucho y fue al mercado"
+        ],
+        "answer": 2,
+        "evidence": 11
+      },
+      {
+        "prompt_es": "¿Adónde propone Scott ir?",
+        "options": [
+          "Al mercado",
+          "A la pizzería",
+          "Al mar"
+        ],
+        "answer": 1,
+        "evidence": 25
+      }
+    ],
+    "sentences": [
+      {
+        "id": "lf_libro_palomar_routine_00",
+        "it": "Ciao Claudia.",
+        "es": "Hola, Claudia.",
+        "speaker": "Scott",
+        "audio": "b1a1960da6b2"
+      },
+      {
+        "id": "lf_libro_palomar_routine_01",
+        "it": "Ciao.",
+        "es": "Hola.",
+        "speaker": "Claudia",
+        "audio": "83c41e1d8a52",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_02",
+        "it": "Come stai?",
+        "es": "¿Cómo estás?",
+        "speaker": "Scott",
+        "audio": "7d0277b3bb0f"
+      },
+      {
+        "id": "lf_libro_palomar_routine_03",
+        "it": "Sto bene. E tu?",
+        "es": "Estoy bien. ¿Y tú?",
+        "speaker": "Claudia",
+        "audio": "b2ee0d891d9d",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_04",
+        "it": "Sto bene, grazie.",
+        "es": "Estoy bien, gracias.",
+        "speaker": "Scott",
+        "audio": "f7036687c1ff"
+      },
+      {
+        "id": "lf_libro_palomar_routine_05",
+        "it": "Senti Claudia, che cosa ti piace fare?",
+        "es": "Oye, Claudia, ¿qué te gusta hacer?",
+        "speaker": "Scott",
+        "audio": "03837acd2f8c"
+      },
+      {
+        "id": "lf_libro_palomar_routine_06",
+        "it": "Mi piace disegnare, andare al mare, e giocare a calcio.",
+        "es": "Me gusta dibujar, ir al mar y jugar al fútbol.",
+        "speaker": "Claudia",
+        "audio": "f2558c2c6d3b",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_07",
+        "it": "E tu?",
+        "es": "¿Y tú?",
+        "speaker": "Claudia",
+        "audio": "df9adaa3a599",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_08",
+        "it": "Anche a me piace giocare a calcio e andare al mare.",
+        "es": "A mí también me gusta jugar al fútbol y ir al mar.",
+        "speaker": "Scott",
+        "audio": "ae7ab5464cc8"
+      },
+      {
+        "id": "lf_libro_palomar_routine_09",
+        "it": "Io ci sono andato ieri.",
+        "es": "Yo fui ayer.",
+        "speaker": "Scott",
+        "audio": "82104c1194ca"
+      },
+      {
+        "id": "lf_libro_palomar_routine_10",
+        "it": "Tu, che cosa hai fatto ieri?",
+        "es": "Y tú, ¿qué hiciste ayer?",
+        "speaker": "Scott",
+        "audio": "12e0f40f22ca"
+      },
+      {
+        "id": "lf_libro_palomar_routine_11",
+        "it": "Ieri ho lavorato molto e poi sono andata al mercato e ho preparato la cena.",
+        "es": "Ayer trabajé mucho y luego fui al mercado y preparé la cena.",
+        "speaker": "Claudia",
+        "audio": "ae35ac7f9b17",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_12",
+        "it": "Sei molto occupata.",
+        "es": "Estás muy ocupada.",
+        "speaker": "Scott",
+        "audio": "986a8a814660"
+      },
+      {
+        "id": "lf_libro_palomar_routine_13",
+        "it": "Qual è la tua routine del mattino?",
+        "es": "¿Cuál es tu rutina de la mañana?",
+        "speaker": "Scott",
+        "audio": "e65464a62e4d"
+      },
+      {
+        "id": "lf_libro_palomar_routine_14",
+        "it": "Di solito mi sveglio alle sette e mi alzo subito.",
+        "es": "Normalmente me despierto a las siete y me levanto enseguida.",
+        "speaker": "Claudia",
+        "audio": "2b7555fe558a",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_15",
+        "it": "Mi lavo i denti e mi vesto.",
+        "es": "Me lavo los dientes y me visto.",
+        "speaker": "Claudia",
+        "audio": "a2d087a6ff64",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_16",
+        "it": "Faccio colazione e mi preparo per il giorno.",
+        "es": "Desayuno y me preparo para el día.",
+        "speaker": "Claudia",
+        "audio": "39277a93152e",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_17",
+        "it": "Poi parlo con mia sorella prima di lavorare.",
+        "es": "Luego hablo con mi hermana antes de trabajar.",
+        "speaker": "Claudia",
+        "audio": "2d115accfad5",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_18",
+        "it": "Parli spesso con tua sorella?",
+        "es": "¿Hablas seguido con tu hermana?",
+        "speaker": "Scott",
+        "audio": "53877d3c06d0"
+      },
+      {
+        "id": "lf_libro_palomar_routine_19",
+        "it": "Sì, ci parliamo ogni giorno.",
+        "es": "Sí, hablamos todos los días.",
+        "speaker": "Claudia",
+        "audio": "e570ca08739f",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_20",
+        "it": "E quando vi vedete?",
+        "es": "¿Y cuándo se ven?",
+        "speaker": "Scott",
+        "audio": "3a97e379b572"
+      },
+      {
+        "id": "lf_libro_palomar_routine_21",
+        "it": "Ci vediamo ogni sabato.",
+        "es": "Nos vemos cada sábado.",
+        "speaker": "Claudia",
+        "audio": "472c3693d9d9",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_22",
+        "it": "Bello.",
+        "es": "Qué bien.",
+        "speaker": "Scott",
+        "audio": "aac34875895c"
+      },
+      {
+        "id": "lf_libro_palomar_routine_23",
+        "it": "Mio fratello, non lo vedo molto ma ci telefoniamo una volta al mese.",
+        "es": "Mi hermano, no lo veo mucho, pero hablamos por teléfono una vez al mes.",
+        "speaker": "Scott",
+        "audio": "42232228e71b"
+      },
+      {
+        "id": "lf_libro_palomar_routine_24",
+        "it": "Hai fame Claudia?",
+        "es": "¿Tienes hambre, Claudia?",
+        "speaker": "Scott",
+        "audio": "df3794680cf4"
+      },
+      {
+        "id": "lf_libro_palomar_routine_25",
+        "it": "Andiamo in pizzeria?",
+        "es": "¿Vamos a la pizzería?",
+        "speaker": "Scott",
+        "audio": "51df5ee78a1a"
+      },
+      {
+        "id": "lf_libro_palomar_routine_26",
+        "it": "Sì, andiamoci!",
+        "es": "¡Sí, vamos!",
+        "speaker": "Claudia",
+        "audio": "faf21bc359b0",
+        "voice": 2
+      },
+      {
+        "id": "lf_libro_palomar_routine_27",
+        "it": "D’accordo.",
+        "es": "De acuerdo.",
+        "speaker": "Scott",
+        "audio": "05f3fa8b69ad"
+      }
+    ]
+  },
+  {
+    "id": "lf_libro_palomar_spesa",
+    "title": "La spesa per domenica",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Welcome to Italian 102!",
+      "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+      "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+      "license": "CC BY 4.0",
+      "chapter": "Unidad 1, «Lettura culturale: La spesa per domenica», págs. 26-27 (número de página impreso)"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué preparó la mamá hoy?",
+        "options": [
+          "Un desayuno en el patio",
+          "Un almuerzo grande para la familia",
+          "Una cena para los vecinos"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿En qué tienda compró la carne?",
+        "options": [
+          "En la pescadería",
+          "En la panadería",
+          "En la carnicería"
+        ],
+        "answer": 2,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Qué compró el papá hoy?",
+        "options": [
+          "Las flores",
+          "El parmesano",
+          "El pan fresco"
+        ],
+        "answer": 2,
+        "evidence": 10
+      },
+      {
+        "prompt_es": "¿Qué hizo el papá mientras la mamá cocinaba?",
+        "options": [
+          "Miró un partido de fútbol en la tele",
+          "Durmió una siesta en el patio",
+          "Lavó los platos"
+        ],
+        "answer": 0,
+        "evidence": 12
+      }
+    ],
+    "sentences": [
+      {
+        "id": "lf_libro_palomar_spesa_00",
+        "it": "La nostra mamma è molto stanca.",
+        "es": "Nuestra mamá está muy cansada.",
+        "audio": "f0aa36b33fcf"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_01",
+        "it": "Oggi ha preparato un grande pranzo per la famiglia.",
+        "es": "Hoy preparó un gran almuerzo para la familia.",
+        "audio": "44488d990155"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_02",
+        "it": "Siamo venuti tutti, i figli e i nipoti, a trascorrere insieme la domenica.",
+        "es": "Llegamos todos, los hijos y los nietos, a pasar juntos el domingo.",
+        "audio": "23484141289b"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_03",
+        "it": "Abbiamo mangiato la pasta al forno, l’arrosto con le patate, l’insalata e la frutta.",
+        "es": "Comimos pasta al horno, asado con papas, ensalada y fruta.",
+        "audio": "7c06935c7bf3"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_04",
+        "it": "Mamma ha dovuto fare la spesa ieri siccome i negozi sono chiusi la domenica.",
+        "es": "Mamá tuvo que hacer las compras ayer, porque las tiendas están cerradas los domingos.",
+        "audio": "aa13917f093d"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_05",
+        "it": "È andata in macelleria a comprare un bell’arrosto di manzo e la carne per il ragù.",
+        "es": "Fue a la carnicería a comprar un buen asado de res y la carne para el ragú.",
+        "audio": "7d6a853654a0"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_06",
+        "it": "Poi ha comprato le patate, la lattuga, i pomodori, l’uva e le mele dal fruttivendolo.",
+        "es": "Luego compró las papas, la lechuga, los tomates, las uvas y las manzanas en la frutería.",
+        "audio": "9a53f55cd9f8"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_07",
+        "it": "I nipotini amano la frutta, quindi mamma ne ha comprata molta.",
+        "es": "A los nietos les encanta la fruta, así que mamá compró mucha.",
+        "audio": "817e4c291017"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_08",
+        "it": "È dovuta andare in salumeria per il prosciutto, le olive, e il parmigiano.",
+        "es": "Tuvo que ir a la charcutería por el jamón, las aceitunas y el parmesano.",
+        "audio": "80f57ee432d8"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_09",
+        "it": "Prima di tornare a casa si è fermata al negozio di alimentari per il vino, l’acqua minerale, l’olio, e i maccheroni.",
+        "es": "Antes de volver a casa, paró en el almacén de comestibles por el vino, el agua mineral, el aceite y los macarrones.",
+        "audio": "9e9eed8cc381"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_10",
+        "it": "Naturalmente, il pane fresco a tavola non può mancare, e allora nostro padre è andato a comprarlo oggi dal panettiere.",
+        "es": "Por supuesto, el pan fresco no puede faltar en la mesa, así que nuestro papá fue a comprarlo hoy a la panadería.",
+        "audio": "87e5140b82fb"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_11",
+        "it": "I panifici sono aperti la domenica.",
+        "es": "Las panaderías están abiertas los domingos.",
+        "audio": "79b2516aa826"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_12",
+        "it": "Lui è uscito presto per tornare a casa in tempo a guardare la partita di calcio alla tivù mentre la mamma cucinava.",
+        "es": "Él salió temprano para volver a casa a tiempo y ver el partido de fútbol en la tele mientras mamá cocinaba.",
+        "audio": "7e2a15995742"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_13",
+        "it": "Noi figli abbiamo portato un mazzo di fiori comprato per strada e dei pasticcini -- anche le pasticcerie sono aperte oggi.",
+        "es": "Nosotros, los hijos, llevamos un ramo de flores comprado en la calle y unos pastelitos; las pastelerías también están abiertas hoy.",
+        "audio": "2def5a9f7c80"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_14",
+        "it": "Che pranzo fantastico!",
+        "es": "¡Qué almuerzo fantástico!",
+        "audio": "59dd819c5112"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_15",
+        "it": "È stato tutto delizioso, da leccarsi i baffi.",
+        "es": "Todo estuvo delicioso, para chuparse los dedos.",
+        "audio": "bd23ee564321"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_16",
+        "it": "La mamma è stata sempre una brava cuoca, ma oggi si è davvero superata.",
+        "es": "Mamá siempre ha sido una buena cocinera, pero hoy se superó de verdad.",
+        "audio": "8f66abe97494"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_17",
+        "it": "Al momento noi laviamo i piatti e puliamo la cucina mentre lei fa un sonnellino molto meritato sul patio.",
+        "es": "Por ahora nosotros lavamos los platos y limpiamos la cocina mientras ella echa una siesta muy merecida en el patio.",
+        "audio": "f61adec476a6"
+      },
+      {
+        "id": "lf_libro_palomar_spesa_18",
+        "it": "Presto sarà l’ora del dolce, e noi sveglieremo la nostra cara mamma con il profumo del caffè espresso -- naturalmente dalla torrefazione!",
+        "es": "Pronto será la hora del postre, y nosotros despertaremos a nuestra querida mamá con el aroma del café expreso, por supuesto recién comprado en la tostaduría.",
+        "audio": "9f53bf3d0364"
+      }
+    ]
+  },
+  {
+    "id": "lf_libro_palomar_vacanze",
+    "title": "Sognando le vacanze",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Welcome to Italian 102!",
+      "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+      "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+      "license": "CC BY 4.0",
+      "chapter": "Unidad 5, «Lettura Culturale: Sognando le vacanze», págs. 84-85 (número de página impreso)"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué dice el texto sobre la costumbre de cerrar las tiendas por la tarde?",
+        "options": [
+          "Que todavía es muy común en todas las ciudades",
+          "Que en muchas ciudades está desapareciendo",
+          "Que solo se practica en Sicilia"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Adónde irá la narradora este verano?",
+        "options": [
+          "A Roma",
+          "A las Islas Eolias",
+          "A Sicilia"
+        ],
+        "answer": 2,
+        "evidence": 11
+      },
+      {
+        "prompt_es": "¿Qué trabajo tiene la narradora ahora?",
+        "options": [
+          "Es cocinera en una pensión",
+          "Trabaja en un call center de asistencia técnica",
+          "Es guía turística"
+        ],
+        "answer": 1,
+        "evidence": 8
+      },
+      {
+        "prompt_es": "¿Qué quiere decir la narradora con «el verano no es tiempo de ser una mozzarella»?",
+        "options": [
+          "Que hace demasiado calor para comer",
+          "Que el verano es una época aburrida",
+          "Que el verano es para broncearse y no para estar encerrado"
+        ],
+        "answer": 2,
+        "evidence": 16
+      }
+    ],
+    "sentences": [
+      {
+        "id": "lf_libro_palomar_vacanze_00",
+        "it": "È vero che la vita italiana moderna non è molto diversa da quella negli altri paesi europei.",
+        "es": "Es verdad que la vida italiana moderna no es muy distinta de la de otros países europeos.",
+        "audio": "381a6c613e80"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_01",
+        "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo la famiglia e il futuro.",
+        "es": "Los italianos trabajamos muchas horas y tenemos las preocupaciones típicas por la familia y el futuro.",
+        "audio": "514f0aca29e7"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_02",
+        "it": "In parecchie città italiane, l’usanza di chiudere i negozi e altri luoghi di lavoro per tre ore ogni pomeriggio diventa gradualmente parte del passato.",
+        "es": "En muchas ciudades italianas, la costumbre de cerrar las tiendas y otros lugares de trabajo tres horas cada tarde se va volviendo poco a poco parte del pasado.",
+        "audio": "4600b0fb2b6c"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_03",
+        "it": "Tuttavia, gli italiani amano divertirsi e viaggiare quando possono.",
+        "es": "Sin embargo, a los italianos les encanta divertirse y viajar cuando pueden.",
+        "audio": "6e8c53541db3"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_04",
+        "it": "In questo momento, si preparano per l’esodo estivo in agosto.",
+        "es": "En este momento, se preparan para el éxodo veraniego de agosto.",
+        "audio": "4551c60dbe72"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_05",
+        "it": "Tutti si chiedono «mare o montagna?»",
+        "es": "Todos se preguntan «¿mar o montaña?»",
+        "audio": "ad601da7b144"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_06",
+        "it": "Cioè, scelgono la spiaggia e il sole, o preferiscono la campagna e l’aria fresca?",
+        "es": "Es decir, ¿eligen la playa y el sol, o prefieren el campo y el aire fresco?",
+        "audio": "2d65124858f2"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_07",
+        "it": "Ed io?",
+        "es": "¿Y yo?",
+        "audio": "24255a591c83"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_08",
+        "it": "Al momento io sono al lavoro in un call center.",
+        "es": "Por ahora estoy trabajando en un call center.",
+        "audio": "1a4e4cbef61c"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_09",
+        "it": "Aiuto i clienti che chiamano per assistenza tecnica.",
+        "es": "Ayudo a los clientes que llaman por asistencia técnica.",
+        "audio": "56857d12afbb"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_10",
+        "it": "Ma già sogno le vacanze estive.",
+        "es": "Pero ya sueño con las vacaciones de verano.",
+        "audio": "6a39392856ce"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_11",
+        "it": "Quest’estate andrò in Sicilia.",
+        "es": "Este verano iré a Sicilia.",
+        "audio": "aa8bfa4fe871"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_12",
+        "it": "Ho già fatto le valigie!",
+        "es": "¡Ya hice las maletas!",
+        "audio": "2cba2fb03080"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_13",
+        "it": "Partirò il dieci agosto e soggiornerò per quindici giorni.",
+        "es": "Partiré el 10 de agosto y me quedaré quince días.",
+        "audio": "40670906869a"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_14",
+        "it": "È vero che in quell’isola ci sono molti monumenti storici e luoghi d’interesse.",
+        "es": "Es verdad que en esa isla hay muchos monumentos históricos y lugares de interés.",
+        "audio": "de3216fa2a7e"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_15",
+        "it": "Ma io amo la natura.",
+        "es": "Pero a mí me encanta la naturaleza.",
+        "audio": "2f8b4bc6757c"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_16",
+        "it": "Nuoterò nel mare azzurro e mi abbronzerò come Persefone ... perché l’estate non è il tempo di essere una mozzarella!",
+        "es": "Nadaré en el mar azul y me broncearé como Perséfone... porque el verano no es tiempo de ser una mozzarella.",
+        "audio": "bb818bb25ab3"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_17",
+        "it": "Mangerò molte arancine e panelle.",
+        "es": "Comeré muchas arancinas y panelle.",
+        "audio": "17f96df9a47e"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_18",
+        "it": "Berrò molto marsala.",
+        "es": "Beberé mucho marsala.",
+        "audio": "fc2a817066b9"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_19",
+        "it": "Leggerò i fumetti Diabolik al mare, e la sera dormirò sulla terrazza della pensione.",
+        "es": "Leeré los cómics de Diabolik en la playa, y por la noche dormiré en la terraza de la pensión.",
+        "audio": "69023074879b"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_20",
+        "it": "Indubbiamente ci sarà qualche festa popolare all’aperto.",
+        "es": "Sin duda habrá alguna fiesta popular al aire libre.",
+        "audio": "d91e74b04f30"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_21",
+        "it": "Faranno pure i fuochi d’artificio la sera del ferragosto.",
+        "es": "También habrá fuegos artificiales la noche del Ferragosto.",
+        "audio": "235e4757ffaf"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_22",
+        "it": "Penso anche di prendere il traghetto per le Isole Eolie.",
+        "es": "También pienso tomar el ferry a las Islas Eolias.",
+        "audio": "511cf3e2f108"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_23",
+        "it": "Là mi coprirò tutta con il fango terapeutico ai piedi del vulcano, e al ritorno passerò davanti all’isola della mitica Circe.",
+        "es": "Allí me cubriré entera de barro terapéutico a los pies del volcán, y a la vuelta pasaré frente a la isla de la mítica Circe.",
+        "audio": "9b2ae8316388"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_24",
+        "it": "Ahimè!",
+        "es": "¡Ay de mí!",
+        "audio": "49eb1db35f1a"
+      },
+      {
+        "id": "lf_libro_palomar_vacanze_25",
+        "it": "La sindrome di rientro sarà brutale.",
+        "es": "El síndrome de la vuelta será brutal.",
+        "audio": "18be96986a4e"
+      }
+    ]
+  },
+  {
     "id": "ls_a2hito_01",
     "title": "Un viaggio a Firenze",
     "level": "A2",

@@ -1,0 +1,189 @@
+{
+  "id": "lf_libro_palomar_vacanze",
+  "title": "Sognando le vacanze",
+  "level": "A2",
+  "kind": "lectura",
+  "source": {
+    "book": "Welcome to Italian 102!",
+    "authors": "Scott Nelson; Provvidenza Scaduto (lecturas culturales)",
+    "url": "https://www.palomar.edu/worldlanguages/wp-content/uploads/sites/185/2019/12/Welcome-to-Italian-102-1.pdf",
+    "license": "CC BY 4.0",
+    "chapter": "Unidad 5, «Lettura Culturale: Sognando le vacanze», págs. 84-85 (número de página impreso)"
+  },
+  "adaptation": "Texto tal cual del libro. Se quitaron el rótulo «Ascolta», los números de página impresos y los caracteres invisibles de formato alrededor de «call center» y «Diabolik». Se conserva la forma «Patirò» del original, que es una errata del libro por «Partirò». Las oraciones están separadas según el punto final. Se corrigió una errata del libro: «Patirò» → «Partirò».",
+  "sentences": [
+    {
+      "id": "lf_libro_palomar_vacanze_00",
+      "it": "È vero che la vita italiana moderna non è molto diversa da quella negli altri paesi europei.",
+      "es": "Es verdad que la vida italiana moderna no es muy distinta de la de otros países europeos."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_01",
+      "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo la famiglia e il futuro.",
+      "es": "Los italianos trabajamos muchas horas y tenemos las preocupaciones típicas por la familia y el futuro."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_02",
+      "it": "In parecchie città italiane, l’usanza di chiudere i negozi e altri luoghi di lavoro per tre ore ogni pomeriggio diventa gradualmente parte del passato.",
+      "es": "En muchas ciudades italianas, la costumbre de cerrar las tiendas y otros lugares de trabajo tres horas cada tarde se va volviendo poco a poco parte del pasado."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_03",
+      "it": "Tuttavia, gli italiani amano divertirsi e viaggiare quando possono.",
+      "es": "Sin embargo, a los italianos les encanta divertirse y viajar cuando pueden."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_04",
+      "it": "In questo momento, si preparano per l’esodo estivo in agosto.",
+      "es": "En este momento, se preparan para el éxodo veraniego de agosto."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_05",
+      "it": "Tutti si chiedono «mare o montagna?»",
+      "es": "Todos se preguntan «¿mar o montaña?»"
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_06",
+      "it": "Cioè, scelgono la spiaggia e il sole, o preferiscono la campagna e l’aria fresca?",
+      "es": "Es decir, ¿eligen la playa y el sol, o prefieren el campo y el aire fresco?"
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_07",
+      "it": "Ed io?",
+      "es": "¿Y yo?"
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_08",
+      "it": "Al momento io sono al lavoro in un call center.",
+      "es": "Por ahora estoy trabajando en un call center."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_09",
+      "it": "Aiuto i clienti che chiamano per assistenza tecnica.",
+      "es": "Ayudo a los clientes que llaman por asistencia técnica."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_10",
+      "it": "Ma già sogno le vacanze estive.",
+      "es": "Pero ya sueño con las vacaciones de verano."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_11",
+      "it": "Quest’estate andrò in Sicilia.",
+      "es": "Este verano iré a Sicilia."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_12",
+      "it": "Ho già fatto le valigie!",
+      "es": "¡Ya hice las maletas!"
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_13",
+      "it": "Partirò il dieci agosto e soggiornerò per quindici giorni.",
+      "es": "Partiré el 10 de agosto y me quedaré quince días."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_14",
+      "it": "È vero che in quell’isola ci sono molti monumenti storici e luoghi d’interesse.",
+      "es": "Es verdad que en esa isla hay muchos monumentos históricos y lugares de interés."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_15",
+      "it": "Ma io amo la natura.",
+      "es": "Pero a mí me encanta la naturaleza."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_16",
+      "it": "Nuoterò nel mare azzurro e mi abbronzerò come Persefone ... perché l’estate non è il tempo di essere una mozzarella!",
+      "es": "Nadaré en el mar azul y me broncearé como Perséfone... porque el verano no es tiempo de ser una mozzarella."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_17",
+      "it": "Mangerò molte arancine e panelle.",
+      "es": "Comeré muchas arancinas y panelle."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_18",
+      "it": "Berrò molto marsala.",
+      "es": "Beberé mucho marsala."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_19",
+      "it": "Leggerò i fumetti Diabolik al mare, e la sera dormirò sulla terrazza della pensione.",
+      "es": "Leeré los cómics de Diabolik en la playa, y por la noche dormiré en la terraza de la pensión."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_20",
+      "it": "Indubbiamente ci sarà qualche festa popolare all’aperto.",
+      "es": "Sin duda habrá alguna fiesta popular al aire libre."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_21",
+      "it": "Faranno pure i fuochi d’artificio la sera del ferragosto.",
+      "es": "También habrá fuegos artificiales la noche del Ferragosto."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_22",
+      "it": "Penso anche di prendere il traghetto per le Isole Eolie.",
+      "es": "También pienso tomar el ferry a las Islas Eolias."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_23",
+      "it": "Là mi coprirò tutta con il fango terapeutico ai piedi del vulcano, e al ritorno passerò davanti all’isola della mitica Circe.",
+      "es": "Allí me cubriré entera de barro terapéutico a los pies del volcán, y a la vuelta pasaré frente a la isla de la mítica Circe."
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_24",
+      "it": "Ahimè!",
+      "es": "¡Ay de mí!"
+    },
+    {
+      "id": "lf_libro_palomar_vacanze_25",
+      "it": "La sindrome di rientro sarà brutale.",
+      "es": "El síndrome de la vuelta será brutal."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué dice el texto sobre la costumbre de cerrar las tiendas por la tarde?",
+      "options": [
+        "Que todavía es muy común en todas las ciudades",
+        "Que en muchas ciudades está desapareciendo",
+        "Que solo se practica en Sicilia"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Adónde irá la narradora este verano?",
+      "options": [
+        "A las Islas Eolias",
+        "A Sicilia",
+        "A Roma"
+      ],
+      "answer": 1,
+      "evidence": 11
+    },
+    {
+      "prompt_es": "¿Qué trabajo tiene la narradora ahora?",
+      "options": [
+        "Es guía turística",
+        "Trabaja en un call center de asistencia técnica",
+        "Es cocinera en una pensión"
+      ],
+      "answer": 1,
+      "evidence": 8
+    },
+    {
+      "prompt_es": "¿Qué quiere decir la narradora con «el verano no es tiempo de ser una mozzarella»?",
+      "options": [
+        "Que el verano es para broncearse y no para estar encerrado",
+        "Que hace demasiado calor para comer",
+        "Que el verano es una época aburrida"
+      ],
+      "answer": 0,
+      "evidence": 16
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

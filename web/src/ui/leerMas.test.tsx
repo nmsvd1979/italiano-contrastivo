@@ -20,7 +20,8 @@ describe("«Leer más»", () => {
     expect(await screen.findByText("Leer más")).toBeTruthy();
     expect(screen.getByText(/0 lecturas terminadas · 0 palabras leídas/)).toBeTruthy();
     for (const r of list) expect(screen.getByText(r.title)).toBeTruthy();
-    expect(screen.getAllByText(/Escrito por la IA, sin revisión de un nativo/)).toHaveLength(list.length);
+    expect(screen.getAllByText(/Escrito por la IA, sin revisión de un nativo/)).toHaveLength(list.filter((r) => r.authored).length);
+    expect(screen.getAllByText(/Del libro «Welcome to Italian 102!»/).length).toBeGreaterThanOrEqual(3);   // las de libros abiertos dicen de dónde salen
     expect(screen.getByText(new RegExp(`${readingWordCount(list[0])} palabras`))).toBeTruthy();
   });
 
@@ -52,7 +53,7 @@ describe("«Leer más»", () => {
 
   it("«Acerca de» las declara entre los textos escritos por la IA (tarea 5 del plan)", () => {
     render(<AboutScreen manifest={{ reviewers: {} } as never} sentences={[]} readings={pack.readings} />);
-    for (const r of list) expect(screen.getByText(`«${r.title}»`)).toBeTruthy();
+    for (const r of list.filter((x) => x.authored)) expect(screen.getByText(`«${r.title}»`)).toBeTruthy();
     expect(screen.getByText(/no los revisó un hablante nativo/)).toBeTruthy();
   });
 

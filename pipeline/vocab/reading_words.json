@@ -20,6 +20,10 @@
 "k": "regular",
 "r": "doble"
 },
+"abbronzerò": {
+"g": "me broncearé",
+"k": "opaca"
+},
 "abili": {
 "g": "hábiles",
 "k": "transparente"
@@ -151,6 +155,10 @@
 "g": "a los",
 "k": "opaca"
 },
+"agosto": {
+"g": "agosto",
+"k": "transparente"
+},
 "ah": {
 "g": "ah",
 "k": "transparente"
@@ -158,6 +166,10 @@
 "ahah": {
 "g": "jaja",
 "k": "transparente"
+},
+"ahimè": {
+"g": "¡ay de mí!",
+"k": "opaca"
 },
 "ai": {
 "g": "a los",
@@ -396,6 +408,10 @@
 "g": "vamos",
 "k": "opaca"
 },
+"andiamoci": {
+"g": "vayamos allí",
+"k": "opaca"
+},
 "andrea": {
 "g": "Andrea (nombre)",
 "k": "transparente"
@@ -466,6 +482,10 @@
 "g": "abierta",
 "k": "opaca"
 },
+"aperte": {
+"g": "abiertas",
+"k": "opaca"
+},
 "aperti": {
 "g": "abiertos",
 "k": "opaca"
@@ -532,6 +552,10 @@
 },
 "arancia": {
 "g": "naranja",
+"k": "opaca"
+},
+"arancine": {
+"g": "arancine (bolitas de arroz fritas sicilianas)",
 "k": "opaca"
 },
 "architetto": {
@@ -604,6 +628,10 @@
 "g": "artículos",
 "k": "transparente"
 },
+"artificio": {
+"g": "artificio (en «fuochi d'artificio»: fuegos artificiales)",
+"k": "transparente"
+},
 "artigiani": {
 "g": "artesanos",
 "k": "transparente"
@@ -671,6 +699,10 @@
 "assaggiavo": {
 "g": "probaba",
 "k": "opaca"
+},
+"assistenza": {
+"g": "asistencia, servicio de ayuda",
+"k": "transparente"
 },
 "attento": {
 "g": "atento",
@@ -756,6 +788,10 @@
 "avvocato": {
 "g": "abogado",
 "k": "opaca"
+},
+"azzurro": {
+"g": "azul celeste",
+"k": "transparente"
 },
 "baffi": {
 "g": "bigotes",
@@ -855,6 +891,10 @@
 "g": "bello",
 "k": "transparente"
 },
+"bell": {
+"g": "bello, lindo (forma apocopada)",
+"k": "transparente"
+},
 "bella": {
 "g": "bella",
 "k": "transparente"
@@ -915,6 +955,10 @@
 "g": "beber",
 "k": "regular",
 "r": "inf-e"
+},
+"berrò": {
+"g": "beberé",
+"k": "opaca"
 },
 "beva": {
 "g": "beba",
@@ -1082,6 +1126,10 @@
 "g": "moreno",
 "k": "opaca"
 },
+"brutale": {
+"g": "brutal, muy duro",
+"k": "transparente"
+},
 "brutta": {
 "g": "fea",
 "k": "opaca"
@@ -1194,6 +1242,10 @@
 "g": "nombre propio",
 "k": "transparente"
 },
+"call": {
+"g": "llamada (inglés; en «call center»)",
+"k": "opaca"
+},
 "calma": {
 "g": "calma",
 "k": "transparente"
@@ -1251,6 +1303,10 @@
 "g": "caminado",
 "k": "regular",
 "r": "doble"
+},
+"campagna": {
+"g": "campo (zona rural; no «campaña»)",
+"k": "opaca"
 },
 "campanile": {
 "g": "campanario",
@@ -1335,6 +1391,10 @@
 "g": "nombre propio",
 "k": "transparente"
 },
+"carne": {
+"g": "carne",
+"k": "transparente"
+},
 "caro": {
 "g": "caro",
 "k": "transparente"
@@ -1402,6 +1462,10 @@
 },
 "ceno": {
 "g": "ceno",
+"k": "opaca"
+},
+"center": {
+"g": "centro (inglés; en «call center»)",
 "k": "opaca"
 },
 "centesimi": {
@@ -1545,6 +1609,10 @@
 "g": "pido / pregunto",
 "k": "opaca"
 },
+"chiedono": {
+"g": "preguntan, piden",
+"k": "opaca"
+},
 "chiesa": {
 "g": "iglesia",
 "k": "opaca"
@@ -1575,6 +1643,10 @@
 },
 "chiude": {
 "g": "cierra",
+"k": "opaca"
+},
+"chiudere": {
+"g": "cerrar",
 "k": "opaca"
 },
 "chiudi": {
@@ -1645,8 +1717,16 @@
 "g": "chocolate",
 "k": "opaca"
 },
+"cioè": {
+"g": "es decir, o sea",
+"k": "opaca"
+},
 "circa": {
 "g": "aproximadamente",
+"k": "transparente"
+},
+"circe": {
+"g": "Circe (personaje mitológico)",
 "k": "transparente"
 },
 "città": {
@@ -1664,6 +1744,10 @@
 },
 "classe": {
 "g": "clase",
+"k": "transparente"
+},
+"claudia": {
+"g": "Claudia (nombre)",
 "k": "transparente"
 },
 "clienti": {
@@ -1826,6 +1910,10 @@
 "g": "comprarlo",
 "k": "transparente"
 },
+"comprata": {
+"g": "comprada",
+"k": "transparente"
+},
 "comprate": {
 "g": "compren (ustedes)",
 "k": "transparente"
@@ -1983,6 +2071,10 @@
 "g": "convencida",
 "k": "opaca"
 },
+"coprirò": {
+"g": "me cubriré",
+"k": "opaca"
+},
 "coraggioso": {
 "g": "valiente",
 "k": "transparente"
@@ -2105,6 +2197,10 @@
 "g": "cocinado",
 "k": "opaca"
 },
+"cucinava": {
+"g": "cocinaba",
+"k": "opaca"
+},
 "cucinerò": {
 "g": "cocinaré",
 "k": "opaca"
@@ -2115,6 +2211,10 @@
 },
 "cugini": {
 "g": "primos",
+"k": "opaca"
+},
+"cuoca": {
+"g": "cocinera",
 "k": "opaca"
 },
 "cupola": {
@@ -2233,6 +2333,10 @@
 "g": "delicado",
 "k": "transparente"
 },
+"delizioso": {
+"g": "delicioso",
+"k": "transparente"
+},
 "dell": {
 "g": "del / de la (se une a la palabra siguiente)",
 "k": "opaca"
@@ -2309,6 +2413,10 @@
 },
 "di": {
 "g": "de",
+"k": "opaca"
+},
+"diabolik": {
+"g": "Diabolik (cómic italiano)",
 "k": "opaca"
 },
 "dica": {
@@ -2400,12 +2508,20 @@
 "g": "se vuelve",
 "k": "opaca"
 },
+"diversa": {
+"g": "diferente",
+"k": "transparente"
+},
 "divertente": {
 "g": "divertido",
 "k": "transparente"
 },
 "divertiremo": {
 "g": "nos divertiremos",
+"k": "transparente"
+},
+"divertirsi": {
+"g": "divertirse",
 "k": "transparente"
 },
 "dividere": {
@@ -2488,6 +2604,10 @@
 "dormire": {
 "g": "dormir",
 "k": "opaca"
+},
+"dormirò": {
+"g": "dormiré",
+"k": "transparente"
 },
 "dormito": {
 "g": "dormido",
@@ -2638,6 +2758,10 @@
 "g": "dentro de / antes de",
 "k": "opaca"
 },
+"eolie": {
+"g": "Eolias (islas Eolie, en Sicilia)",
+"k": "opaca"
+},
 "era": {
 "g": "era / estaba",
 "k": "transparente"
@@ -2714,6 +2838,14 @@
 "n": "ej-→es-: ejercicio→esercizio",
 "r": "otro"
 },
+"esodo": {
+"g": "éxodo (salida masiva de vacaciones)",
+"k": "transparente"
+},
+"espresso": {
+"g": "café espresso",
+"k": "transparente"
+},
 "esse": {
 "g": "ese (letra S)",
 "k": "regular",
@@ -2727,12 +2859,24 @@
 "g": "verano",
 "k": "opaca"
 },
+"estive": {
+"g": "de verano (estivas)",
+"k": "transparente"
+},
+"estivo": {
+"g": "de verano, estival",
+"k": "transparente"
+},
 "euro": {
 "g": "euro",
 "k": "transparente"
 },
 "eurochocolate": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"europei": {
+"g": "europeos",
 "k": "transparente"
 },
 "eventi": {
@@ -2822,6 +2966,10 @@
 "g": "famoso",
 "k": "transparente"
 },
+"fango": {
+"g": "lodo, barro (fango termal)",
+"k": "transparente"
+},
 "fanno": {
 "g": "hacen",
 "k": "opaca"
@@ -2829,6 +2977,10 @@
 "fantastico": {
 "g": "fantástico",
 "k": "transparente"
+},
+"faranno": {
+"g": "harán",
+"k": "opaca"
 },
 "fare": {
 "g": "hacer",
@@ -2899,6 +3051,10 @@
 "g": "detenido / me detuve",
 "k": "opaca"
 },
+"ferragosto": {
+"g": "Ferragosto (fiesta del 15 de agosto)",
+"k": "opaca"
+},
 "ferro": {
 "g": "hierro",
 "k": "regular",
@@ -2928,6 +3084,10 @@
 "fido": {
 "g": "nombre propio",
 "k": "transparente"
+},
+"figli": {
+"g": "hijos",
+"k": "opaca"
 },
 "figlia": {
 "g": "hija",
@@ -3023,6 +3183,10 @@
 "g": "panaderías / hornos",
 "k": "regular",
 "r": "h-f"
+},
+"forno": {
+"g": "horno (al forno: al horno)",
+"k": "opaca"
 },
 "forse": {
 "g": "quizás",
@@ -3138,6 +3302,10 @@
 "k": "regular",
 "r": "doble"
 },
+"fruttivendolo": {
+"g": "verdulero (tienda de frutas y verduras)",
+"k": "opaca"
+},
 "fuentes": {
 "g": "nombre propio",
 "k": "transparente"
@@ -3155,6 +3323,10 @@
 "k": "regular",
 "n": "funziona → funciona",
 "r": "cion-zione"
+},
+"fuochi": {
+"g": "fuegos",
+"k": "opaca"
 },
 "fuori": {
 "g": "fuera",
@@ -3384,6 +3556,10 @@
 "g": "grados",
 "k": "transparente"
 },
+"gradualmente": {
+"g": "gradualmente",
+"k": "transparente"
+},
 "graffio": {
 "g": "rasguño",
 "k": "opaca"
@@ -3591,6 +3767,10 @@
 "g": "dirección",
 "k": "opaca"
 },
+"indubbiamente": {
+"g": "indudablemente",
+"k": "transparente"
+},
 "infatti": {
 "g": "de hecho",
 "k": "opaca"
@@ -3671,6 +3851,10 @@
 "g": "interesantes",
 "k": "transparente"
 },
+"interesse": {
+"g": "interés",
+"k": "transparente"
+},
 "invece": {
 "g": "en cambio",
 "k": "opaca"
@@ -3705,6 +3889,10 @@
 },
 "irlandese": {
 "g": "irlandés",
+"k": "transparente"
+},
+"isola": {
+"g": "isla",
 "k": "transparente"
 },
 "isole": {
@@ -3786,6 +3974,10 @@
 "g": "leche",
 "k": "opaca"
 },
+"lattuga": {
+"g": "lechuga",
+"k": "opaca"
+},
 "laura": {
 "g": "nombre propio",
 "k": "transparente"
@@ -3801,6 +3993,10 @@
 "lavatrice": {
 "g": "lavadora",
 "k": "opaca"
+},
+"laviamo": {
+"g": "lavamos",
+"k": "transparente"
 },
 "lavo": {
 "g": "lavo",
@@ -3838,12 +4034,20 @@
 "g": "trabajas; trabajos",
 "k": "opaca"
 },
+"lavoriamo": {
+"g": "trabajamos",
+"k": "opaca"
+},
 "lavoro": {
 "g": "trabajo / trabajo (verbo)",
 "k": "opaca"
 },
 "le": {
 "g": "las / le",
+"k": "opaca"
+},
+"leccarsi": {
+"g": "relamerse",
 "k": "opaca"
 },
 "legge": {
@@ -3861,6 +4065,10 @@
 },
 "leggere": {
 "g": "leer",
+"k": "opaca"
+},
+"leggerò": {
+"g": "leeré",
 "k": "opaca"
 },
 "leggeva": {
@@ -4041,6 +4249,10 @@
 "g": "largos",
 "k": "opaca"
 },
+"luoghi": {
+"g": "lugares",
+"k": "opaca"
+},
 "luogo": {
 "g": "lugar",
 "k": "opaca"
@@ -4057,6 +4269,10 @@
 "g": "pero",
 "k": "opaca"
 },
+"maccheroni": {
+"g": "macarrones",
+"k": "transparente"
+},
 "macchiato": {
 "g": "café macchiato (con un poco de leche)",
 "k": "opaca"
@@ -4072,6 +4288,10 @@
 "k": "regular",
 "n": "cch → qu",
 "r": "otro"
+},
+"macelleria": {
+"g": "carnicería",
+"k": "opaca"
 },
 "macroeconomia": {
 "g": "macroeconomía",
@@ -4133,6 +4353,14 @@
 "g": "mal / dolor",
 "k": "transparente"
 },
+"mamma": {
+"g": "mamá",
+"k": "transparente"
+},
+"mancare": {
+"g": "faltar",
+"k": "opaca"
+},
 "manda": {
 "g": "envía",
 "k": "opaca",
@@ -4151,6 +4379,10 @@
 "g": "envío",
 "k": "opaca",
 "n": "Parece 'mando' pero significa envío"
+},
+"mangerò": {
+"g": "comeré",
+"k": "opaca"
 },
 "mangia": {
 "g": "come",
@@ -4184,6 +4416,10 @@
 "g": "mano",
 "k": "transparente"
 },
+"manzo": {
+"g": "vaca (carne de vaca)",
+"k": "opaca"
+},
 "marco": {
 "g": "nombre propio",
 "k": "transparente"
@@ -4201,6 +4437,10 @@
 "k": "regular",
 "n": "d→t",
 "r": "otro"
+},
+"marsala": {
+"g": "marsala (vino siciliano)",
+"k": "transparente"
 },
 "marta": {
 "g": "nombre propio",
@@ -4248,6 +4488,10 @@
 },
 "mattino": {
 "g": "mañana (parte del día)",
+"k": "opaca"
+},
+"mazzo": {
+"g": "ramo, manojo",
 "k": "opaca"
 },
 "me": {
@@ -4315,6 +4559,10 @@
 },
 "merisi": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"meritato": {
+"g": "merecido",
 "k": "transparente"
 },
 "meriti": {
@@ -4455,6 +4703,10 @@
 "g": "mixto",
 "k": "transparente"
 },
+"mitica": {
+"g": "mítica, legendaria",
+"k": "transparente"
+},
 "mmm": {
 "g": "mmm",
 "k": "transparente"
@@ -4473,6 +4725,10 @@
 },
 "modena": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"moderna": {
+"g": "moderna",
 "k": "transparente"
 },
 "moderno": {
@@ -4528,10 +4784,18 @@
 "g": "montan / arman",
 "k": "transparente"
 },
+"monumenti": {
+"g": "monumentos",
+"k": "transparente"
+},
 "morbidissima": {
 "g": "suavísima",
 "k": "opaca",
 "n": "falso amigo: morbido es suave, no «mórbido»"
+},
+"mozzarella": {
+"g": "mozzarella (aquí: alguien blando, sin energía)",
+"k": "transparente"
 },
 "murano": {
 "g": "nombre propio",
@@ -4565,12 +4829,24 @@
 "g": "nacido",
 "k": "opaca"
 },
+"natura": {
+"g": "naturaleza",
+"k": "transparente"
+},
 "naturale": {
 "g": "natural",
 "k": "transparente"
 },
+"naturalmente": {
+"g": "naturalmente",
+"k": "transparente"
+},
 "ne": {
 "g": "de eso / de ello",
+"k": "opaca"
+},
+"negli": {
+"g": "en los",
 "k": "opaca"
 },
 "negozi": {
@@ -4657,6 +4933,10 @@
 "g": "nietos / sobrinos",
 "k": "opaca"
 },
+"nipotini": {
+"g": "nietitos",
+"k": "opaca"
+},
 "no": {
 "g": "no",
 "k": "transparente"
@@ -4692,6 +4972,10 @@
 "nonno": {
 "g": "abuelo",
 "k": "opaca"
+},
+"nostra": {
+"g": "nuestra",
+"k": "transparente"
 },
 "nostro": {
 "g": "nuestro",
@@ -4740,6 +5024,10 @@
 "g": "nadaba",
 "k": "opaca"
 },
+"nuoterò": {
+"g": "nadaré",
+"k": "opaca"
+},
 "nuova": {
 "g": "nueva",
 "k": "regular",
@@ -4773,6 +5061,10 @@
 },
 "occupa": {
 "g": "ocupa",
+"k": "transparente"
+},
+"occupata": {
+"g": "ocupada",
 "k": "transparente"
 },
 "oddio": {
@@ -4814,6 +5106,14 @@
 },
 "ok": {
 "g": "ok",
+"k": "transparente"
+},
+"olio": {
+"g": "aceite",
+"k": "opaca"
+},
+"olive": {
+"g": "aceitunas",
 "k": "transparente"
 },
 "oltretomba": {
@@ -4947,6 +5247,10 @@
 "g": "pueblo / país",
 "k": "transparente"
 },
+"paesi": {
+"g": "países",
+"k": "transparente"
+},
 "paga": {
 "g": "paga",
 "k": "transparente"
@@ -5008,6 +5312,18 @@
 "g": "pan",
 "k": "transparente"
 },
+"panelle": {
+"g": "panelle (buñuelos sicilianos de harina de garbanzo)",
+"k": "opaca"
+},
+"panettiere": {
+"g": "panadero",
+"k": "opaca"
+},
+"panifici": {
+"g": "panaderías",
+"k": "opaca"
+},
 "panificio": {
 "g": "panadería",
 "k": "opaca"
@@ -5059,6 +5375,10 @@
 "g": "parque",
 "k": "transparente"
 },
+"parecchie": {
+"g": "varias, bastantes",
+"k": "opaca"
+},
 "parenti": {
 "g": "parientes",
 "k": "regular",
@@ -5094,6 +5414,10 @@
 },
 "parlavo": {
 "g": "hablaba",
+"k": "opaca"
+},
+"parli": {
+"g": "hablas",
 "k": "opaca"
 },
 "parliamo": {
@@ -5137,6 +5461,14 @@
 },
 "partiremo": {
 "g": "saldremos",
+"k": "opaca"
+},
+"partirò": {
+"g": "partiré (saldré de viaje)",
+"k": "transparente"
+},
+"partita": {
+"g": "partido (de fútbol)",
 "k": "opaca"
 },
 "parto": {
@@ -5188,6 +5520,10 @@
 "n": "paseo→passeggiata",
 "r": "otro"
 },
+"passerò": {
+"g": "pasaré",
+"k": "transparente"
+},
 "passo": {
 "g": "paso / paso (aspiradora)",
 "k": "transparente"
@@ -5214,6 +5550,14 @@
 "n": "pastel→pasticc-",
 "r": "otro"
 },
+"pasticcerie": {
+"g": "pastelerías",
+"k": "opaca"
+},
+"pasticcini": {
+"g": "pastelitos, pasteles pequeños",
+"k": "opaca"
+},
 "pastiglie": {
 "g": "pastillas",
 "k": "regular",
@@ -5221,6 +5565,10 @@
 },
 "patate": {
 "g": "papas / patatas",
+"k": "transparente"
+},
+"patio": {
+"g": "patio",
 "k": "transparente"
 },
 "patrimonio": {
@@ -5272,6 +5620,10 @@
 "g": "pensamiento",
 "k": "transparente"
 },
+"pensione": {
+"g": "pensión (alojamiento sencillo)",
+"k": "transparente"
+},
 "penso": {
 "g": "pienso",
 "k": "transparente"
@@ -5303,6 +5655,10 @@
 "g": "permiso",
 "k": "regular",
 "r": "doble"
+},
+"persefone": {
+"g": "Perséfone (personaje mitológico)",
+"k": "transparente"
 },
 "perseo": {
 "g": "Perseo",
@@ -5484,6 +5840,10 @@
 "g": "pizza",
 "k": "transparente"
 },
+"pizzeria": {
+"g": "pizzería",
+"k": "transparente"
+},
 "pizzerie": {
 "g": "pizzerías",
 "k": "transparente"
@@ -5547,6 +5907,10 @@
 },
 "popolano": {
 "g": "el Popular (apodo)",
+"k": "transparente"
+},
+"popolare": {
+"g": "popular",
 "k": "transparente"
 },
 "popolari": {
@@ -5782,12 +6146,20 @@
 "g": "reservo",
 "k": "opaca"
 },
+"preoccupazioni": {
+"g": "preocupaciones",
+"k": "transparente"
+},
 "prepara": {
 "g": "prepara",
 "k": "transparente"
 },
 "preparando": {
 "g": "preparando",
+"k": "transparente"
+},
+"preparano": {
+"g": "preparan",
 "k": "transparente"
 },
 "preparate": {
@@ -5874,6 +6246,10 @@
 "g": "perfumería",
 "k": "transparente"
 },
+"profumo": {
+"g": "aroma, perfume",
+"k": "opaca"
+},
 "programma": {
 "g": "programa",
 "k": "regular",
@@ -5940,6 +6316,10 @@
 },
 "pub": {
 "g": "pub",
+"k": "transparente"
+},
+"puliamo": {
+"g": "limpiamos",
 "k": "transparente"
 },
 "pulire": {
@@ -6075,6 +6455,10 @@
 "n": "quel- = aquel-",
 "r": "otro"
 },
+"quell": {
+"g": "aquella (forma apocopada de quell'isola)",
+"k": "opaca"
+},
 "quella": {
 "g": "aquella",
 "k": "regular",
@@ -6198,6 +6582,10 @@
 "g": "razón",
 "k": "transparente"
 },
+"ragù": {
+"g": "ragú (salsa de carne)",
+"k": "transparente"
+},
 "rappresentano": {
 "g": "representan",
 "k": "transparente"
@@ -6318,6 +6706,10 @@
 "g": "llena",
 "k": "opaca"
 },
+"rientro": {
+"g": "vuelta, regreso",
+"k": "opaca"
+},
 "riesci": {
 "g": "logras / consigues",
 "k": "opaca"
@@ -6328,6 +6720,10 @@
 },
 "rifare": {
 "g": "rehacer",
+"k": "opaca"
+},
+"riguardo": {
+"g": "respecto a, sobre",
 "k": "opaca"
 },
 "rilassate": {
@@ -6517,6 +6913,10 @@
 "g": "sala de estar",
 "k": "opaca"
 },
+"salumeria": {
+"g": "charcutería, tienda de embutidos",
+"k": "opaca"
+},
 "salumi": {
 "g": "fiambres",
 "k": "opaca"
@@ -6595,6 +6995,10 @@
 },
 "scelgo": {
 "g": "elijo",
+"k": "opaca"
+},
+"scelgono": {
+"g": "eligen",
 "k": "opaca"
 },
 "scelta": {
@@ -6748,6 +7152,10 @@
 "g": "oiga (usted)",
 "k": "opaca"
 },
+"senti": {
+"g": "oye, escucha",
+"k": "opaca"
+},
 "sentiamo": {
 "g": "nos hablamos (ci sentiamo)",
 "k": "opaca"
@@ -6836,6 +7244,10 @@
 "g": "somos",
 "k": "opaca"
 },
+"siccome": {
+"g": "como, ya que",
+"k": "opaca"
+},
 "sicilia": {
 "g": "Sicilia",
 "k": "transparente"
@@ -6896,6 +7308,10 @@
 "g": "simpático",
 "k": "transparente"
 },
+"sindrome": {
+"g": "síndrome",
+"k": "transparente"
+},
 "single": {
 "g": "soltero",
 "k": "opaca"
@@ -6940,6 +7356,14 @@
 "g": "se aloja",
 "k": "opaca"
 },
+"soggiornerò": {
+"g": "me alojaré, me quedaré",
+"k": "opaca"
+},
+"sogno": {
+"g": "sueño (sogno: sueño con)",
+"k": "opaca"
+},
 "sola": {
 "g": "sola",
 "k": "transparente"
@@ -6974,6 +7398,10 @@
 },
 "somiglianze": {
 "g": "semejanzas",
+"k": "opaca"
+},
+"sonnellino": {
+"g": "siesta",
 "k": "opaca"
 },
 "sonno": {
@@ -7281,6 +7709,10 @@
 "n": "pierde la h inicial; ie → o",
 "r": "otro"
 },
+"storici": {
+"g": "históricos",
+"k": "transparente"
+},
 "strada": {
 "g": "calle, camino",
 "k": "opaca"
@@ -7395,6 +7827,10 @@
 "k": "regular",
 "r": "ue-uo"
 },
+"superata": {
+"g": "se superó (superó lo esperado)",
+"k": "transparente"
+},
 "supermercato": {
 "g": "supermercado",
 "k": "transparente"
@@ -7409,6 +7845,10 @@
 },
 "svegliavo": {
 "g": "despertaba",
+"k": "opaca"
+},
+"sveglieremo": {
+"g": "despertaremos",
 "k": "opaca"
 },
 "sveglio": {
@@ -7464,6 +7904,10 @@
 "g": "tecla",
 "k": "opaca"
 },
+"tavola": {
+"g": "mesa",
+"k": "opaca"
+},
 "tavolo": {
 "g": "mesa",
 "k": "opaca"
@@ -7484,6 +7928,10 @@
 },
 "teatro": {
 "g": "teatro",
+"k": "transparente"
+},
+"tecnica": {
+"g": "técnica",
 "k": "transparente"
 },
 "telefona": {
@@ -7521,6 +7969,10 @@
 },
 "tennis": {
 "g": "tenis",
+"k": "transparente"
+},
+"terapeutico": {
+"g": "terapéutico",
 "k": "transparente"
 },
 "terra": {
@@ -7565,6 +8017,10 @@
 "g": "tímido",
 "k": "transparente"
 },
+"tipiche": {
+"g": "típicas",
+"k": "transparente"
+},
 "tipici": {
 "g": "típicos",
 "k": "transparente"
@@ -7579,6 +8035,10 @@
 },
 "tisana": {
 "g": "infusión",
+"k": "opaca"
+},
+"tivù": {
+"g": "televisión (tele)",
 "k": "opaca"
 },
 "toccare": {
@@ -7633,6 +8093,10 @@
 "g": "torre",
 "k": "transparente"
 },
+"torrefazione": {
+"g": "tostadora de café",
+"k": "opaca"
+},
 "torta": {
 "g": "pastel",
 "k": "opaca"
@@ -7675,6 +8139,10 @@
 "g": "tranquilo",
 "k": "regular",
 "r": "doble"
+},
+"trascorrere": {
+"g": "pasar (un tiempo), transcurrir",
+"k": "transparente"
 },
 "tratto": {
 "g": "tramo",
@@ -7785,6 +8253,10 @@
 "g": "toda",
 "k": "opaca"
 },
+"tuttavia": {
+"g": "sin embargo",
+"k": "opaca"
+},
 "tutte": {
 "g": "todas",
 "k": "opaca"
@@ -7864,6 +8336,10 @@
 "g": "gritado",
 "k": "opaca"
 },
+"usanza": {
+"g": "costumbre",
+"k": "transparente"
+},
 "usare": {
 "g": "usar",
 "k": "regular",
@@ -7893,6 +8369,10 @@
 "g": "útil",
 "k": "transparente"
 },
+"uva": {
+"g": "uva",
+"k": "transparente"
+},
 "va": {
 "g": "va / está",
 "k": "opaca"
@@ -7900,6 +8380,10 @@
 "vacanza": {
 "g": "vacaciones",
 "k": "opaca"
+},
+"vacanze": {
+"g": "vacaciones",
+"k": "transparente"
 },
 "vada": {
 "g": "vaya",
@@ -7919,6 +8403,10 @@
 },
 "valeria": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"valigie": {
+"g": "maletas",
 "k": "transparente"
 },
 "vanno": {
@@ -7944,6 +8432,10 @@
 },
 "vedere": {
 "g": "ver",
+"k": "opaca"
+},
+"vedete": {
+"g": "ven (ustedes)",
 "k": "opaca"
 },
 "vedi": {
@@ -8049,6 +8541,10 @@
 "g": "venidas",
 "k": "transparente"
 },
+"venuti": {
+"g": "venidos, llegados",
+"k": "opaca"
+},
 "verde": {
 "g": "verde",
 "k": "transparente"
@@ -8112,6 +8608,10 @@
 "via": {
 "g": "calle",
 "k": "opaca"
+},
+"viaggiare": {
+"g": "viajar",
+"k": "transparente"
 },
 "viaggio": {
 "g": "viaje",
@@ -8239,6 +8739,10 @@
 "vu": {
 "g": "vu (nombre de la letra v)",
 "k": "opaca"
+},
+"vulcano": {
+"g": "volcán",
+"k": "transparente"
 },
 "vuoi": {
 "g": "quieres",
