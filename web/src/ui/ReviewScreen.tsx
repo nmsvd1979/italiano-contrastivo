@@ -4,7 +4,7 @@ import { EmptyState, Loading } from "./kit/EmptyState";
 import type { ContentPack, Lexeme } from "../content/load";
 import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
 import type { Card } from "../generated/card";
-import { afterReview, normalizeDay, pickItem, ratingFromAnswer, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
+import { afterReview, normalizeDay, pickItem, ratingFor, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
 import { fixItemOf } from "../state/fixes";
 import { newCard, review } from "../state/srs";
 import { localDate, type Store } from "../state/store";
@@ -91,7 +91,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
           <p className="runner-meta">Repaso {i + 1} de {queue.length} · una corrección de tu texto</p>
           {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
-          <ItemView key={`${card!.id}-${i}`} item={fixItem} onAnswer={(c) => grade(ratingFromAnswer(c))} />
+          <ItemView key={`${card!.id}-${i}`} item={fixItem} onAnswer={(c) => grade(ratingFor(fixItem, c))} />
         </RunProvider>
       </main>
     );
@@ -126,7 +126,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           )}
         </section>
       ) : (
-        <ItemView key={`${card!.id}-${i}`} item={asProduction(pickItem(items!, card!.fsrs.reps) as Item & { sentence_id?: string }, card!.fsrs.reps, sentenceIndex) as Item} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFromAnswer(c)); }} />
+        (() => { const shownItem = asProduction(pickItem(items!, card!.fsrs.reps) as Item & { sentence_id?: string }, card!.fsrs.reps, sentenceIndex) as Item; return <ItemView key={`${card!.id}-${i}`} item={shownItem} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFor(shownItem, c)); }} />; })()
       )}
       </RunProvider>
     </main>

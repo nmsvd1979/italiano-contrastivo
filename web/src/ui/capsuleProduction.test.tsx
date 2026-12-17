@@ -60,8 +60,8 @@ describe("ReviewScreen con producción", () => {
     await store.putCard({ ...c, fsrs: { ...c.fsrs, reps } });
     return store;
   };
-  it("la tercera repetición pide escribir, con pista, y el rating cuenta el primer intento", async () => {
-    const store = await due(2);
+  it("una repetición de cada dos pide escribir, con pista, y el rating cuenta el primer intento", async () => {
+    const store = await due(1);
     render(<ReviewScreen pack={pack} store={store} now={NOW} />);
     expect(await screen.findByText("Escribe en italiano")).toBeTruthy();
     fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "tengo fame" } });
@@ -75,7 +75,7 @@ describe("ReviewScreen con producción", () => {
     expect((await store.getDay("2026-12-15")).attempts?.ERR_TENERE_AVERE).toEqual({ ok: 0, n: 1 });
   });
   it("las demás repeticiones siguen siendo de reconocimiento", async () => {
-    render(<ReviewScreen pack={pack} store={await due(1)} now={NOW} />);
+    render(<ReviewScreen pack={pack} store={await due(2)} now={NOW} />);
     expect(await screen.findByLabelText("Respuesta")).toBeTruthy();
     expect(screen.queryByText("Escribe en italiano")).toBeNull();
   });

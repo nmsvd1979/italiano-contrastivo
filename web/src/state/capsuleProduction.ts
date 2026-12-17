@@ -21,9 +21,10 @@ export function withProduction(c: Capsule, sentences: Map<string, PackSentence>)
   return { ...c, retrieval } as Capsule;
 }
 
-/** Cada tercera repetición de una tarjeta de tema se pide escribiendo (a partir de la frase del ejercicio que tocaba). */
+/** Una de cada dos repeticiones de una tarjeta de tema se pide escribiendo (a partir de la frase del ejercicio que tocaba). Antes era una de
+ * cada tres: con tan poca producción el repaso medía sobre todo reconocer (diagnóstico 2026-12-17, J-5). */
 export function asProduction<T extends { sentence_id?: string; target_error_codes?: string[] }>(item: T, reps: number, sentences: Map<string, PackSentence>): T | ReturnType<typeof writeItemOf> {
-  const s = reps % 3 === 2 && item.sentence_id ? sentences.get(item.sentence_id) : undefined;
+  const s = reps % 2 === 1 && item.sentence_id ? sentences.get(item.sentence_id) : undefined;
   return s?.es ? writeItemOf(s, item.target_error_codes?.[0]) : item;
 }
 

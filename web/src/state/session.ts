@@ -161,6 +161,13 @@ export function pickItem(items: Item[], reps: number, lastId?: string): Item {
 }
 
 export const ratingFromAnswer = (correct: boolean): 3 | 1 => (correct ? 3 : 1);
+/** Tipos en los que se produce italiano (escribir la frase o la forma): un acierto ahí vale más que reconocerla entre opciones. */
+const PRODUCTION = new Set(["translate_es_it", "cloze", "cloze_text"]);
+/**
+ * Nota FSRS según el tipo: acertar escribiendo = «Bien» (3); acertar eligiendo u ordenando = «Difícil» (2), porque reconocer no es
+ * recordar y FSRS sobrestimaba a quien solo reconoce (diagnóstico 2026-12-17, J-1); fallar = «Otra vez» (1). Sin «Fácil» hasta medirlo.
+ */
+export const ratingFor = (item: { type?: string }, correct: boolean): 1 | 2 | 3 => (!correct ? 1 : PRODUCTION.has(item.type ?? "") ? 3 : 2);
 
 /** Al cerrar una cápsula nace la tarjeta de su código, con un primer repaso según el acierto (≥80% Bien, ≥50% Difícil). */
 export function closeCapsule(c: Capsule, state: CapsuleState, cards: Card[], now: Date): { card: Card; log: ReviewLog } | null {

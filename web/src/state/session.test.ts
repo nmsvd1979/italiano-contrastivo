@@ -190,3 +190,15 @@ describe("cupo diario de palabras nuevas", () => {
     expect(afterReview(emptyDay, false).newWords).toBeUndefined();
   });
 });
+
+
+describe("nota del repaso según el tipo de ejercicio (J-1)", () => {
+  it("escribir bien = Bien; elegir u ordenar bien = Difícil; fallar = Otra vez", async () => {
+    const { ratingFor } = await import("./session");
+    expect(ratingFor({ type: "translate_es_it" }, true)).toBe(3);
+    expect(ratingFor({ type: "cloze" }, true)).toBe(3);
+    expect(ratingFor({ type: "choice_l1_distractor" }, true)).toBe(2);
+    expect(ratingFor({ type: "reorder" }, true)).toBe(2);
+    for (const type of ["translate_es_it", "choice_l1_distractor"]) expect(ratingFor({ type }, false)).toBe(1);
+  });
+});

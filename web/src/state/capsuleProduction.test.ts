@@ -48,13 +48,9 @@ describe("withProduction: la mitad de la práctica de la cápsula se pide escrib
 
 describe("asProduction: cada tercera repetición de un tema se pide escribiendo", () => {
   const item = { id: "it_x", type: "cloze", sentence_id: [...sentences.keys()][0], target_error_codes: ["ERR_X"] };
-  it("reps 0, 1 → como estaba; reps 2 → escribir; reps 3, 4 → como estaba; reps 5 → escribir", () => {
-    expect(asProduction(item, 0, sentences)).toBe(item);
-    expect(asProduction(item, 1, sentences)).toBe(item);
-    expect(asProduction(item, 2, sentences).type).toBe("translate_es_it");
-    expect(asProduction(item, 3, sentences)).toBe(item);
-    expect(asProduction(item, 4, sentences)).toBe(item);
-    expect(asProduction(item, 5, sentences).type).toBe("translate_es_it");
+  it("una de cada dos repeticiones se escribe: reps 0, 2, 4 → como estaba; reps 1, 3, 5 → escribir", () => {
+    for (const r of [0, 2, 4]) expect(asProduction(item, r, sentences)).toBe(item);
+    for (const r of [1, 3, 5]) expect(asProduction(item, r, sentences).type).toBe("translate_es_it");
   });
   it("sin frase conocida no inventa nada", () => {
     const sin = { id: "it_y", type: "cloze", target_error_codes: ["ERR_X"] };
