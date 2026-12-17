@@ -1,5 +1,5 @@
 import { INTERVIEW_ID } from "./interview";
-import type { Course, CourseModule } from "../content/load";
+import type { Course, CourseModule, Unit } from "../content/load";
 import { emptyProgress, isOptional, unitViews, type UnitView } from "./course";
 import { hitoId } from "./milestone";
 import { isPreview } from "./preview";
@@ -116,7 +116,7 @@ export const markModuleStep = (p: UnitProgress, step: ModuleStepId, now: Date): 
 export const moduleSummary = (views: ModuleView[]) => ({ done: views.filter((m) => m.state === "completed").length, total: views.length });
 
 /** Duración orientativa de cada paso del módulo (el resto se mide con tiempo real). */
-export const MODULE_STEP_SECONDS: Record<ModuleStepId, number> = { entrada: 8 * 60, textos: 6 * 60, salida: 18 * 60, fluidez: 9 * 60, cierre: 10 * 60 };
+export const MODULE_STEP_SECONDS: Record<ModuleStepId, number> = { entrada: 8 * 60, textos: 6 * 60, salida: 18 * 60, fluidez: 9 * 60, cierre: 15 * 60 };
 
 /** Fluidez en dos partes: volver a oír el texto (`fluidez:escucha`) y contar el tema tres veces en menos tiempo (la marca del paso `fluidez`). */
 export const fluidezKey = (part: "escucha") => `fluidez:${part}`;
@@ -142,23 +142,41 @@ export function salidaMissing(m: CourseModule, p: UnitProgress): SalidaPart[] {
   return out;
 }
 
-export const MODULE_TEST_MAX = 12;
+export const MODULE_TEST_MAX = 20;
 export const MODULE_TEST_PER_UNIT = 2;
+export const MODULE_TEST_OWN = 16;
+export const MODULE_TEST_REVIEW = 4;
 /**
- * Prueba de cierre: de cada cápsula, frases de su reserva (que no viste practicando ni escribiste en la prueba de la cápsula), de a dos por unidad y
- * mezcladas entre unidades; se escribe desde el español. Solo si la reserva no alcanza se completa con frases de la prueba de la cápsula
- * (auditoría 2026-11-25: antes la mitad eran frases ya escritas y el Cierre medía en parte memoria). Cada reintento (`attempt`) empieza en otra frase.
+ * Prueba de cierre: de cada cápsula, frases de su reserva (que no viste practicando ni escribiste en la prueba de la cápsula), mezcladas entre
+ * unidades; se escribe desde el español. Son hasta 16 del módulo (con 8 frases, una sola falla ya decidía el 80 %) y, desde el segundo módulo
+ * del nivel, hasta 4 de los dos módulos anteriores: lo visto vuelve. Solo si la reserva no alcanza se completa con frases de la prueba de la
+ * cápsula. Cada reintento (`attempt`) empieza en otra frase.
  */
 export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0): Item[] {
-  const perUnit = view.units.length < 3 ? MODULE_TEST_PER_UNIT + 1 : MODULE_TEST_PER_UNIT;   // con solo dos cápsulas, tres frases de cada una para no quedar en una prueba corta
-  const pools = view.units.map((v) => {
-    const seen = rotate(testItems(v.unit, pack), attempt), fresh = rotate(v.unit.productive === false ? reserveChoiceItems(v.unit, pack) : reserveItems(v.unit, pack), attempt);
-    return [...fresh, ...seen].slice(0, perUnit);
-  });
+  const perUnit = Math.min(4, Math.max(MODULE_TEST_PER_UNIT, Math.ceil(MODULE_TEST_OWN / Math.max(1, view.units.length))));
+  const reserveOf = (unit: Unit) => (unit.productive === false ? reserveChoiceItems(unit, pack) : reserveItems(unit, pack));
+  const pools = view.units.map((v) => [...rotate(reserveOf(v.unit), attempt), ...rotate(testItems(v.unit, pack), attempt)].slice(0, perUnit));
   const out: Item[] = [];
-  for (let round = 0; round < perUnit && out.length < MODULE_TEST_MAX; round++) {
-    for (const pool of pools) if (pool[round] && out.length < MODULE_TEST_MAX) out.push(pool[round]);
+  for (let round = 0; round < perUnit && out.length < MODULE_TEST_OWN; round++) {
+    for (const pool of pools) if (pool[round] && out.length < MODULE_TEST_OWN) out.push(pool[round]);
   }
+  // Repaso: una frase de la reserva de cada una de las últimas cápsulas de los dos módulos anteriores del mismo nivel (la que el Cierre de ese
+  // módulo no trajo en su primer intento).
+  const mods = pack.course.modules ?? [], at = mods.findIndex((m) => m.id === view.module.id);
+  const before = mods.slice(0, Math.max(0, at)).filter((m) => m.level === view.module.level).slice(-2);
+  const units = new Map(pack.course.units.map((u) => [u.id, u]));
+  const used = new Set(out.map((i) => i.id));
+  const review: Item[] = [];
+  for (let k = 0; review.length < MODULE_TEST_REVIEW && k < 4; k++) {
+    for (const m of before) {
+      const unit = units.get(m.units[m.units.length - 1 - k] ?? "");
+      const reserved = unit ? reserveOf(unit) : [];
+      const pool = reserved.length || !unit ? reserved : testItems(unit, pack);   // sin reserva (unidad corta), una frase de su prueba
+      const pick = pool.length ? pool[(pool.length - 1 - attempt % pool.length + pool.length) % pool.length] : undefined;
+      if (pick && !used.has(pick.id) && review.length < MODULE_TEST_REVIEW) { review.push(pick); used.add(pick.id); }
+    }
+  }
+  out.push(...review);
   // El Cierre de un módulo con relatos incluye uno (cambia en cada reintento): mide el contraste passato prossimo / imperfetto en un texto.
   const relatos = view.units.flatMap((v) => pack.readingItems?.[`${v.unit.id}:relatos`] ?? []);
   if (relatos.length) out.push(relatos[attempt % relatos.length]);

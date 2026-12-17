@@ -45,7 +45,8 @@ describe("cápsulas de solo reconocer (productive: false)", () => {
   it("su prueba y el Cierre piden elegir, no escribir", () => {
     const { p, v } = view(false);
     for (const u of v.units) for (const it of testItems(u.unit, p)) expect(it.type, u.unit.id).not.toBe("translate_es_it");
-    for (const it of moduleTestItems(v, p)) expect(it.type).not.toBe("translate_es_it");
+    const own = new Set(v.units.map((u) => u.unit.codes[0]));   // las de repaso de módulos anteriores siguen su propia regla
+    for (const it of moduleTestItems(v, p)) if (own.has((it as { target_error_codes?: string[] }).target_error_codes?.[0] ?? "")) expect(it.type).not.toBe("translate_es_it");
   });
   it("las que se producen siguen pidiendo escribir", () => {
     const { p, v } = view(true);

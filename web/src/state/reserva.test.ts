@@ -26,7 +26,7 @@ describe("frases reservadas (contenido real de A1)", () => {
   });
   it("la práctica sigue siendo suficiente y ninguna tanda de práctica usa la reserva", () => {
     for (const u of a1) {
-      expect(u.parts.practica.length + u.parts.prueba.length, u.id).toBeGreaterThanOrEqual(27);
+      expect(u.parts.practica.length + u.parts.prueba.length, u.id).toBeGreaterThanOrEqual(25);   // 30 menos las 5 de la reserva
       const ids = new Set(u.parts.reserva);
       for (const part of [1, 2] as const) for (const it of practiceItems(u, pack, {}, undefined, part)) expect(ids.has(sid(it)), u.id).toBe(false);
     }
@@ -40,7 +40,7 @@ describe("frases reservadas (contenido real de A1)", () => {
   });
   it("el Cierre de cada módulo A1 usa solo frases de la reserva (ninguna ya escrita en la prueba de la cápsula)", () => {
     for (const mv of moduleViews(pack.course, [], true).modules.filter((m) => m.module.level === "A1")) {
-      const reserved = new Set(mv.units.flatMap((v) => v.unit.parts.reserva ?? []));
+      const reserved = new Set(pack.course.units.flatMap((u) => u.parts.reserva ?? []));   // las suyas y las de repaso de los módulos anteriores
       for (const n of [0, 1, 2]) for (const i of moduleTestItems(mv, pack, n)) expect(reserved.has(sid(i)), `${mv.module.id}:${sid(i)}`).toBe(true);
     }
   });

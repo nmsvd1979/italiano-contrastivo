@@ -96,9 +96,29 @@ describe("módulos: salida y prueba de cierre", () => {
       expect(items.length, m.id).toBeGreaterThan(5);
       expect(items.length, m.id).toBeLessThanOrEqual(MODULE_TEST_MAX);
       expect(new Set(all.map((i) => i.id)).size, m.id).toBe(all.length);
-      const recognition = m.units.some((u) => pack.course.units.find((x) => x.id === u)?.productive === false);   // las cápsulas [A] se prueban eligiendo
+      const k = pack.course.modules!.indexOf(m);
+      const around = [m, ...pack.course.modules!.slice(Math.max(0, k - 12), k)].flatMap((x) => x.units);   // el Cierre repasa módulos anteriores
+      const recognition = around.some((u) => pack.course.units.find((x) => x.id === u)?.productive === false);   // las cápsulas [A] se prueban eligiendo
       expect(items.every((i) => i.type === "translate_es_it" || (recognition && (i.type === "choice_l1_distractor" || i.type === "cloze"))), m.id).toBe(true);
     }
+  });
+  it("el Cierre tiene frases suficientes para que el 80 % signifique algo, y desde el segundo módulo repasa los dos anteriores", () => {
+    const views = moduleViews(pack.course, [], true).modules;
+    const unitOf = new Map(views.flatMap((v) => v.units.map((u) => [u.unit.codes[0], v.module.id] as const)));
+    views.forEach((view, k) => {
+      const items = moduleTestItems(view, pack).filter((i) => i.type !== "cloze_text");
+      expect(items.length, view.module.id).toBeGreaterThanOrEqual(view.units.length >= 3 ? 12 : 8);
+      const from = items.map((i) => unitOf.get((i as { target_error_codes?: string[] }).target_error_codes?.[0] ?? ""));
+      const review = from.filter((m) => m !== view.module.id);
+      const sameLevelBefore = views.slice(0, k).filter((v) => v.module.level === view.module.level);
+      if (!sameLevelBefore.length) expect(review, view.module.id).toHaveLength(0);
+      else {
+        expect(review.length, view.module.id).toBeGreaterThanOrEqual(2);
+        expect(review.length, view.module.id).toBeLessThanOrEqual(4);
+        const allowed = new Set(sameLevelBefore.slice(-2).map((v) => v.module.id));
+        for (const m of review) expect(allowed.has(m!), `${view.module.id} repasa ${m}`).toBe(true);
+      }
+    });
   });
   it("M2 tiene verbos en -are (parlo, abito) para poder hablar de tus datos", () => {
     expect(M2.units).toContain("u14");

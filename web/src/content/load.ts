@@ -135,7 +135,7 @@ export type ContentPack = {
 };
 
 const LEVEL_RANK: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3 };
-export const RESERVE_SIZE = 3;
+export const RESERVE_SIZE = 5;   // 5 por unidad (eran 3): el Cierre pasa de 8–12 frases a 16–20 y cada reintento trae otras
 export const RESERVE_MAX_WORDS = 9;
 
 /**
