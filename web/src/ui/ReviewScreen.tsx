@@ -4,7 +4,7 @@ import { EmptyState, Loading } from "./kit/EmptyState";
 import type { ContentPack, Lexeme } from "../content/load";
 import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
 import type { Card } from "../generated/card";
-import { afterReview, normalizeDay, pickItem, ratingFor, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
+import { afterReview, normalizeDay, pendingMisses, pickItem, ratingFor, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
 import { fixItemOf } from "../state/fixes";
 import { newCard, review } from "../state/srs";
 import { localDate, type Store } from "../state/store";
@@ -27,8 +27,12 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const [saveError, setSaveError] = useState(false);
   useStrandTimer(store, "foco");
   const busy = useRef(false); // un segundo toque mientras se guarda no debe calificar dos veces
+  const [missed, setMissed] = useState<Set<string>>(new Set());
   useEffect(() => {
-    Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date()))]).then(([cards, units, day]) => setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day })));
+    Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date())), store.allDays()]).then(([cards, units, day, days]) => {
+      setMissed(pendingMisses(days, now ?? new Date()));
+      setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day }));
+    });
   }, [pack, store, now]);
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
@@ -126,7 +130,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           )}
         </section>
       ) : (
-        (() => { const shownItem = asProduction(pickItem(items!, card!.fsrs.reps) as Item & { sentence_id?: string }, card!.fsrs.reps, sentenceIndex) as Item; return <ItemView key={`${card!.id}-${i}`} item={shownItem} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFor(shownItem, c)); }} />; })()
+        (() => { const shownItem = asProduction(pickItem(items!, card!.fsrs.reps, undefined, missed) as Item & { sentence_id?: string }, card!.fsrs.reps, sentenceIndex) as Item; return <ItemView key={`${card!.id}-${i}`} item={shownItem} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); grade(ratingFor(shownItem, c)); }} />; })()
       )}
       </RunProvider>
     </main>

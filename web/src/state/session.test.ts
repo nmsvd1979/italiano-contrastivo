@@ -202,3 +202,23 @@ describe("nota del repaso según el tipo de ejercicio (J-1)", () => {
     for (const type of ["translate_es_it", "choice_l1_distractor"]) expect(ratingFor({ type }, false)).toBe(1);
   });
 });
+
+
+describe("el repaso trae primero lo que fallaste (J-4)", () => {
+  it("pendingMisses: fallado y no vuelto a acertar, en los últimos 14 días", async () => {
+    const { pendingMisses } = await import("./session");
+    const days = [
+      { date: "2026-12-01", answers: [{ id: "viejo", ok: false }] },
+      { date: "2026-12-10", answers: [{ id: "a", ok: false }, { id: "b", ok: false }, { id: "c", ok: true }] },
+      { date: "2026-12-12", answers: [{ id: "b", ok: true }] },
+    ];
+    expect([...pendingMisses(days, new Date("2026-12-17T12:00:00Z"))]).toEqual(["a"]);
+  });
+  it("pickItem: elige el fallado si está entre los del tema y no fue el último", async () => {
+    const { pickItem } = await import("./session");
+    const items = [{ id: "x" }, { id: "y" }, { id: "z" }] as unknown as Item[];
+    expect(pickItem(items, 0, undefined, new Set(["z"])).id).toBe("z");
+    expect(pickItem(items, 0, "z", new Set(["z"])).id).toBe("x");
+    expect(pickItem(items, 1).id).toBe("y");
+  });
+});

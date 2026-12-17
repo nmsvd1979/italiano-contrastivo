@@ -153,8 +153,21 @@ export function reviewQueue(input: { pack: ContentPack; cards: Card[]; now: Date
   return queue;
 }
 
-/** Ítem de repaso de un código: rota con el número de repeticiones y evita repetir el último mostrado. */
-export function pickItem(items: Item[], reps: number, lastId?: string): Item {
+/**
+ * Ejercicios que fallaste en los últimos `days` días y todavía no volviste a acertar (registro de respuestas, tarea 0.1). El repaso los
+ * trae primero: así una frase practicada y fallada vuelve días después (diagnóstico 2026-12-17, J-4).
+ */
+export function pendingMisses(days: { date: string; answers?: { id: string; ok: boolean }[] }[], now: Date, windowDays = 14): Set<string> {
+  const from = new Date(now.getTime() - windowDays * 86_400_000).toISOString().slice(0, 10);
+  const last = new Map<string, boolean>();
+  for (const d of [...days].filter((d) => d.date >= from).sort((a, b) => a.date.localeCompare(b.date))) for (const a of d.answers ?? []) last.set(a.id, a.ok);
+  return new Set([...last].filter(([, ok]) => !ok).map(([id]) => id));
+}
+
+/** Ítem de repaso de un código: primero uno que fallaste y no volviste a acertar; si no hay, rota con el número de repeticiones y evita repetir el último. */
+export function pickItem(items: Item[], reps: number, lastId?: string, missed?: Set<string>): Item {
+  const again = missed?.size ? items.find((x) => missed.has(x.id) && x.id !== lastId) : undefined;
+  if (again) return again;
   let i = reps % items.length;
   if (items.length > 1 && items[i].id === lastId) i = (i + 1) % items.length;
   return items[i];
