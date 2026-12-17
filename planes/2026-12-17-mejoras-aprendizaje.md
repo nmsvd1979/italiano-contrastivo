@@ -112,7 +112,7 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 5.5 | Ciclo error–práctica con los 2 códigos más flojos | pendiente | maqueta pequeña |
 | 5.6 | Frases practicadas entran al repaso espaciado | pendiente |  |
 | 5.7 | Cognados sin ventaja hasta medir | hecha | 2fdf5b1: calibration.json neutro y pruebas actualizadas |
-| 5.8 | Tope de vencidas sin mostrar el total | pendiente | maqueta pequeña |
+| 5.8 | Tope de vencidas sin mostrar el total | hecha, sin probar | eb15d62: Hoy dice «Hay repaso pendiente», sin cifra; prueba en `ui.test.tsx`. Falta captura y iPhone |
 | 5.9 | Prueba diferida de 20–30 frases | hecha | 021f0d8: 20 frases; el tope de 30 queda por decidir |
 | 5.10 | Progreso separa «marcado» de «comprobado» | pendiente | maqueta |
 | 5.11 | Worker: corrección completa, límite por hora, registro sin datos personales | bloqueada | cambia el Worker ya publicado (ver 5.1) |
@@ -129,3 +129,4 @@ Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
 - 2026-12-17 · Plan de la fase 2 aprobado por el usuario: solo la fase 2; las pantallas las decide Claude y muestra capturas al final; A1 y A2 se reabren. Bloque 1 (contenido y orden): 2.12, 2.11, 2.7 hechas; 2.10 y 2.8 comprobadas sin cambios; 2.9 al final. Se instaló `lame` con Homebrew (lo pide el audio). Respaldo de la base: `data/work/authoring.pre-fase2.db`.
 - 2026-12-17 · Bloques 2 y 3 de la fase 2. Hechas: 2.1, 2.4, 2.6, 2.13, 2.14, 2.15, 2.16, 2.17, 2.18; parciales: 2.2, 2.5, 2.19; 2.3 ya existía; 2.9 pendiente. pytest 1.613, web 2.127, typecheck y build (precaché 13,49 MB) en verde. Capturas a 375 px en `data/work/capturas/fase2-*.png`. Dos commits (eeecf0b, 3a2351e) entraron antes de terminar la suite por un encadenado mal hecho; se comprobaron después (el segundo necesitó 5362575). No se hizo `git push`: la fase no está cerrada.
 - 2026-12-17 · Fases 3 a 5 divididas en 42 tareas. Hechas: 5.7 (2fdf5b1) y 5.9 (021f0d8). Bloqueadas por decisiones tuyas: 3.11 (Whisper, T2), 5.1 y 5.11 (cambian el Worker ya publicado), 5.12 (examen oficial). El resto queda pendiente.
+- 2026-12-17 · Pasada de tareas sin bloqueo: 5.8 hecha (eb15d62). Quedan pendientes las demás de las fases 3 a 5 sin bloqueo.
