@@ -41,7 +41,7 @@ function DailyMinimum({ day }: { day: DayProgress }) {
       <DayRing seconds={total} goalSeconds={DAILY_MIN_SECONDS} />
       <div className="t">
         <b>{met ? `Hoy llevas ${mins} min` : `Hoy llevas ${mins} de ${DAILY_MIN_SECONDS / 60} min`}</b>
-        <small>{met ? "Mínimo de hoy cumplido. Puedes seguir." : "Es solo una guía: el plan sigue aunque pases de {DAILY_MIN_SECONDS / 60} min."}</small>
+        <small>{met ? "Mínimo de hoy cumplido. Puedes seguir." : `Es solo una guía: el plan sigue aunque pases de ${DAILY_MIN_SECONDS / 60} min.`}</small>
       </div>
     </div>
   );

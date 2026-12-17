@@ -64,6 +64,11 @@ describe("Hoy: referencia diaria y plan por contenido", () => {
     render(<TodayScreen plan={plan()} day={day()} />);
     expect(screen.getByText("Hoy llevas 0 de 30 min")).toBeTruthy();
   });
+  it("la nota de la guía dice los minutos y no muestra código sin procesar", () => {
+    render(<TodayScreen plan={plan()} day={day()} />);
+    expect(screen.getByText("Es solo una guía: el plan sigue aunque pases de 30 min.")).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/[{}]/);
+  });
   it("el botón principal pasa al Refuerzo cuando toca y no hay repaso vencido", () => {
     const refuerzo = block({ label: "Refuerzo", href: "#/debiles" });
     render(<TodayScreen plan={plan()} day={day()} blocks={[refuerzo]} />);
