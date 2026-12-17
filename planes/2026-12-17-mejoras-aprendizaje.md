@@ -81,20 +81,20 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 ## Fases 3 a 5: tareas (dividida el 2026-12-17 según el mapa)
 | # | Tarea | Estado | Nota |
 |---|-------|--------|------|
-| 3.1 | Medidor de pausas y voz | pendiente | Prueba en iPhone del micrófono; sin decisiones |
+| 3.1 | Medidor de pausas y voz | hecha, sin probar | 69e3e43: tras cada ronda del 4/3/2, segundos hablados y pausas de 1 s o más, medidos en el teléfono sin enviar el audio. Falta línea base de 3 repeticiones en el iPhone |
 | 3.2 | Tiempo mínimo y sin salto en el 4/3/2 y tareas orales | hecha, sin probar | fe6b5c6: el 4/3/2 no cierra antes de la mitad; «Ver cómo se dice» tras grabar; la tarea oral suma solo el tiempo grabado. Falta iPhone |
-| 3.3 | Recuerdo oral (decir la frase antes de oír la respuesta) | pendiente |  |
-| 3.4 | Rúbrica de 3 criterios | pendiente | maqueta |
+| 3.3 | Recuerdo oral (decir la frase antes de oír la respuesta) | hecha | Ya existía en los juegos de rol («Tu turno: di en italiano» con el español a la vista); desde fe6b5c6 el modelo aparece solo después de grabar. No hecho: prueba diferida oral a 3–7 días |
+| 3.4 | Rúbrica de 3 criterios | hecha, sin probar | d061ffd: rúbrica de 3 criterios (sabía qué decir, en italiano, me entenderían) en la tarea oral |
 | 3.5 | Interlocutor con respuestas variables (PLIDA parte 2) | pendiente | maqueta; contenido nuevo |
 | 3.6 | Escucha larga de 2–4 min con 6–10 preguntas | pendiente | contenido; audio sin escuchar |
-| 3.7 | Fluidez con una pregunta por pasada | pendiente | maqueta |
+| 3.7 | Fluidez con una pregunta por pasada | hecha | 380e136: pregunta de comprensión al terminar cada pasada; la siguiente espera la respuesta; sin audio se avanza leyendo |
 | 3.8 | Dictado parcial (una de cada tres palabras en blanco) | hecha, sin probar | 349a5fc: en la práctica, uno de cada dos dictados deja en blanco una de cada tres palabras; en pruebas, completo. Falta medir aciertos frente al completo |
-| 3.9 | Escucha con distractores de sonido | pendiente | en pipeline (calques.py) |
+| 3.9 | Escucha con distractores de sonido | hecha | 5a6dc80: en escucha de vocabulario, la tercera opción es la misma palabra mal escrita según suena (265 A1, 68 A2). Pares mínimos de «Entrena el oído» siguen con 2 opciones |
 | 3.10 | Acento visible en la palabra | hecha, sin probar | e4c2a43: sílaba tónica en mayúsculas en cada opción (decisión del usuario: «lo mejor para aprender»); se sigue eligiendo por el oído |
 | 3.11 | Whisper: medir antes de activar | hecha, sin probar | Decisión del usuario 2026-12-17: sí. Medido antes (docs/whisper-medicion-2026-12-17.md): humana 93 %, sintética 96,7 %, conserva errores 22/30 (no ve «a le»/«alle»). 038b5c1: «Ver lo que dije» en juegos de rol, apagado por defecto. Worker publicado (versión 223dcb49). Falta probar con tu voz en el iPhone |
-| 3.12 | Audio por módulo sin conexión | pendiente | prueba en iPhone |
-| 3.13 | Shadowing (repetir a la vez que el audio) | pendiente | maqueta |
-| 3.14 | Guardar la grabación en el dispositivo, con permiso | pendiente | maqueta pequeña |
+| 3.12 | Audio por módulo sin conexión | hecha, sin probar | 6f575e3: «Bajar el audio de este módulo (≈ N MB)» en la pantalla del módulo. Falta probar sin conexión en el iPhone |
+| 3.13 | Shadowing (repetir a la vez que el audio) | hecha | 19229f6: la 2.ª pasada de Fluidez es de sombreo (decir el texto a la vez que la voz). Versión mínima |
+| 3.14 | Guardar la grabación en el dispositivo, con permiso | hecha, sin probar | 439c5a2: «Guardar mi grabación» descarga el audio al teléfono con la fecha, en la tarea oral y en el 4/3/2 |
 | 4.1 | Libros abiertos A2 como lecturas reales (licencia leída) | pendiente | hay que leer cada licencia antes de enlazar |
 | 4.2 | Wikinotizie y Wikipedia A2–B1 con cobertura medida | pendiente | licencias CC BY-SA a verificar |
 | 4.3 | Revisión IA de las 109 lecturas de IA (correcto, natural, nivel) | pendiente | muestra para que la revises tú |
@@ -107,14 +107,14 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 4.10 | Fichas de cognados y muletillas | pendiente |  |
 | 5.1 | Corrección con IA con protocolo | hecha | 80aee18 y de30d69: «La IA ve N posibles errores» con aviso de que se equivoca (1 de cada 3 correctas en la medición). La autocorrección previa y el tope de 3 ya existían |
 | 5.2 | Reglas de género y ortografía en el detector | hecha | 9f11055: «uno amico» y palabras españolas (cansato…); 3 de los 4 errores de R1 detectados; «Qual'è» sin código en el catálogo. Mensaje sin avisos: «Revisión limitada: no te puedo decir si está bien» |
-| 5.3 | Escritura con frase concreta | pendiente | maqueta |
+| 5.3 | Escritura con frase concreta | hecha, sin cambios | Comprobado: las 22 consignas de escritura piden un texto concreto (pedido, mensaje, e-mail…). Corregir con IA ya disponible. La tarea de responder a un mensaje (I-5) sigue en 2.19 |
 | 5.4 | Repaso por tipo y producción | hecha | beb60a6: elegir u ordenar bien = Difícil (2), escribir bien = Bien (3); escritura en una de cada dos repeticiones |
 | 5.5 | Ciclo error–práctica con los 2 códigos más flojos | hecha, sin probar | aec1ae2: el refuerzo usa los 2 temas más flojos y escribe uno de cada dos ejercicios |
 | 5.6 | Frases practicadas entran al repaso espaciado | hecha | 4e9b3ef: el repaso trae primero los ejercicios fallados en 14 días y no vueltos a acertar (registro 0.1) |
 | 5.7 | Cognados sin ventaja hasta medir | hecha | 2fdf5b1: calibration.json neutro y pruebas actualizadas |
 | 5.8 | Tope de vencidas sin mostrar el total | hecha, sin probar | eb15d62: Hoy dice «Hay repaso pendiente», sin cifra; prueba en `ui.test.tsx`. Falta captura y iPhone |
 | 5.9 | Prueba diferida de 20–30 frases | hecha | 021f0d8: 20 frases; el tope de 30 queda por decidir |
-| 5.10 | Progreso separa «marcado» de «comprobado» | pendiente | maqueta |
+| 5.10 | Progreso separa «marcado» de «comprobado» | hecha, sin probar | 034c9bc: «Ya sabes hacer» cuenta solo lo comprobado con la prueba de cierre; lo marcado y lo saltado van aparte |
 | 5.11 | Worker: corrección completa, límite por hora, registro sin datos personales | hecha | cc31f0c: replaceAll, límite 20/min (Workers no admite ventana de una hora), registro sin texto. Publicado (223dcb49); comprobado 401 sin clave y 403 de otro origen |
 | 5.12 | Examen oficial de muestra CILS A1 | bloqueada | lo hace el usuario en el Mac y anota la nota |
 | 5.13 | Actualizar FSRS 6.0.1 con prueba comparativa | hecha | a017bff: 8 secuencias, intervalos idénticos en 6.0.0 y 6.0.1; actualizado |
@@ -131,3 +131,4 @@ Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
 - 2026-12-17 · Fases 3 a 5 divididas en 42 tareas. Hechas: 5.7 (2fdf5b1) y 5.9 (021f0d8). Bloqueadas por decisiones tuyas: 3.11 (Whisper, T2), 5.1 y 5.11 (cambian el Worker ya publicado), 5.12 (examen oficial). El resto queda pendiente.
 - 2026-12-17 · Pasada de tareas sin bloqueo: 5.8 hecha (eb15d62). Quedan pendientes las demás de las fases 3 a 5 sin bloqueo.
 - 2026-12-17 · Decisiones del usuario: Whisper sí, publicar el Worker sí, acento «lo mejor para aprender». Hechas 3.2, 3.8, 3.10, 3.11, 5.1, 5.2, 5.4, 5.5, 5.6, 5.11, 5.13. Se instaló wrangler 4.171.0 con npx para publicar.
+- 2026-12-17 · Hechas 3.1, 3.3, 3.4, 3.7, 3.9, 3.12, 3.13, 3.14, 5.3 y 5.10. Quedan de la fase 3: 3.5 y 3.6 (contenido nuevo).
