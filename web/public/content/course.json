@@ -561,7 +561,8 @@
       ],
       "units": [
         "u83",
-        "u84"
+        "u84",
+        "u109"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -842,7 +843,8 @@
       "units": [
         "u103",
         "u104",
-        "u105"
+        "u105",
+        "u110"
       ],
       "entry_reading": "rd_a2m09_entrada",
       "roleplays": [
@@ -17504,6 +17506,126 @@
       ]
     },
     {
+      "id": "u109",
+      "level": "A2",
+      "title": "Colocaciones: rendersi conto, fare una passeggiata",
+      "goal_es": "Colocaciones: rendersi conto, fare una passeggiata",
+      "codes": [
+        "ERR_COLLOCATION_CALQUE"
+      ],
+      "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
+      "ficha_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata.\n\nError típico: *mi sono dato conto → mi sono reso conto; *dare una passeggiata → fare una passeggiata; *mettere attenzione → fare attenzione.\n\nTambién es correcto: prestare attenzione (prestar atención); fare un giro (dar una vuelta).",
+      "status": "active",
+      "explanation_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata.",
+      "parts": {
+        "descubre": [
+          "s_1497522",
+          "s_1008460",
+          "s_2222702",
+          "s_11490465"
+        ],
+        "practica": [
+          "s_1497522",
+          "s_1008460",
+          "s_2222702",
+          "s_11490465",
+          "s_11490467",
+          "s_3967015",
+          "s_3967014",
+          "s_1607339",
+          "s_3783550",
+          "s_3589590",
+          "s_3589591",
+          "s_3555318",
+          "s_3555321",
+          "s_6156965",
+          "s_2163408",
+          "s_3640921",
+          "s_1552076",
+          "s_1552078",
+          "s_1552075",
+          "s_8220652",
+          "s_1763820",
+          "s_2198449",
+          "s_5541267",
+          "s_3642669",
+          "s_645027",
+          "s_9197276",
+          "s_3673884",
+          "s_12763379",
+          "s_12763381",
+          "s_1763819",
+          "s_1012385",
+          "s_1012386",
+          "s_1012387",
+          "s_1516113",
+          "s_2399622",
+          "s_670820",
+          "s_11708780",
+          "s_2506978",
+          "s_378160",
+          "s_12042436",
+          "s_709301",
+          "s_1187128",
+          "s_5541263",
+          "s_7746145",
+          "s_7746146",
+          "s_3290895",
+          "s_5541264",
+          "s_2742699",
+          "s_1244035",
+          "s_10478799",
+          "s_13905381"
+        ],
+        "escucha": [
+          "s_1497522",
+          "s_3967014",
+          "s_3555321",
+          "s_1552075",
+          "s_645027",
+          "s_1012385",
+          "s_11708780",
+          "s_5541263"
+        ],
+        "prueba": [
+          "s_3967016",
+          "s_2220582",
+          "s_1552077",
+          "s_3642670",
+          "s_11760339",
+          "s_11708777",
+          "s_2169578",
+          "s_3254290"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1497522",
+          "start": 7,
+          "end": 11,
+          "wrong": "dare"
+        },
+        {
+          "id": "s_1008460",
+          "start": 10,
+          "end": 14,
+          "wrong": "dare"
+        },
+        {
+          "id": "s_2222702",
+          "start": 10,
+          "end": 14,
+          "wrong": "dare"
+        },
+        {
+          "id": "s_11490465",
+          "start": 0,
+          "end": 3,
+          "wrong": "Metti"
+        }
+      ]
+    },
+    {
       "id": "u85",
       "level": "A2",
       "title": "Lo/la/li/le o gli/le: el verbo decide",
@@ -20507,6 +20629,108 @@
           "start": 9,
           "end": 15,
           "wrong": "atterraggio"
+        }
+      ]
+    },
+    {
+      "id": "u110",
+      "level": "A2",
+      "title": "Mancare: extrañar al revés",
+      "goal_es": "Mancare: extrañar al revés",
+      "codes": [
+        "ERR_MANCARE"
+      ],
+      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).\n\nError típico: *mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi.\n\nTambién es correcto: a me manca… (con «a me» delante, para insistir).",
+      "status": "active",
+      "explanation_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).",
+      "parts": {
+        "descubre": [
+          "s_8693744",
+          "s_8693745",
+          "s_2993686",
+          "s_714025"
+        ],
+        "practica": [
+          "s_8693744",
+          "s_8693745",
+          "s_2993686",
+          "s_714025",
+          "s_1315627",
+          "s_4367289",
+          "s_5161283",
+          "s_2560872",
+          "s_2719080",
+          "s_2565314",
+          "s_2858194",
+          "s_383301",
+          "s_11822369",
+          "s_3366195",
+          "s_3261849",
+          "s_2459434",
+          "s_12069073",
+          "s_1504725",
+          "s_4367290",
+          "s_10665401",
+          "s_1264175",
+          "s_2560873",
+          "s_2719081",
+          "s_10665403",
+          "s_3498979",
+          "s_12586923",
+          "s_2920736",
+          "s_1301484",
+          "s_2556097",
+          "s_646997",
+          "s_3261850",
+          "s_385069",
+          "s_9437957"
+        ],
+        "escucha": [
+          "s_8693744",
+          "s_1315627",
+          "s_2719080",
+          "s_11822369",
+          "s_12069073",
+          "s_1264175",
+          "s_3498979",
+          "s_2556097"
+        ],
+        "prueba": [
+          "s_5161282",
+          "s_2565313",
+          "s_3498978",
+          "s_2556098",
+          "s_1504726",
+          "s_2858196",
+          "s_1362615",
+          "s_10044577"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_8693744",
+          "start": 3,
+          "end": 8,
+          "wrong": "mancano"
+        },
+        {
+          "id": "s_8693745",
+          "start": 3,
+          "end": 8,
+          "wrong": "mancano"
+        },
+        {
+          "id": "s_2993686",
+          "start": 3,
+          "end": 8,
+          "wrong": "mancano"
+        },
+        {
+          "id": "s_714025",
+          "start": 15,
+          "end": 22,
+          "wrong": "manca"
         }
       ]
     },

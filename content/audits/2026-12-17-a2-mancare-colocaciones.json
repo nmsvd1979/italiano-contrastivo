@@ -1,0 +1,966 @@
+[
+ {
+  "id": "s_1315627",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "¡Me falta un libro!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9437957",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Sé que echas de menos a tus amigos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8693745",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Ella echa de menos a su ex.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4367289",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos la universidad.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5411670",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "doubt",
+  "nota": "«una calza» para un calcetín suelto es uso no estándar; vocabulario dudoso para A1."
+ },
+ {
+  "id": "s_2993686",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Ella echa mucho de menos a su familia.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3366195",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Hoy me falta inspiración.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2565314",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mis niñas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2459434",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "De verdad echo de menos los viejos tiempos.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5161282",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi gato.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1504725",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A ella le falta sentido común.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2565313",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mis hijos.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8693744",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Ella echa de menos a su ex.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3261849",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "De verdad echo de menos a mi novia.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_383301",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Él echa de menos a su familia.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11822369",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "¿Echas de menos a tus padres?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2560872",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi familia.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2858194",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi hermanita.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5161283",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi gata.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10044577",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "De verdad echamos de menos a nuestras esposas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2719080",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo mucho de menos a mi madre.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12069073",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "¿No echas de menos a tu madre?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3498978",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mis padres.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_385069",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A él le falta talento para ser actor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3135360",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "doubt",
+  "nota": "Nivel: «per dirla in breve» es fórmula de registro B1; el A2 declarado no se sostiene."
+ },
+ {
+  "id": "s_13201059",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "reject",
+  "nota": "nivel B1 (subordinada con «ardentemente», «perseguirlo»). / Nivel B1 (oración compleja con «ardentemente» y subordinada)."
+ },
+ {
+  "id": "s_1365608",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "reject",
+  "nota": "nivel B2 (gerundio absoluto «vivendo da solo» y registro narrativo). / Nivel B2."
+ },
+ {
+  "id": "s_1365609",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "reject",
+  "nota": "nivel B2 (gerundio absoluto «vivendo da sola» y registro narrativo). / Nivel B2."
+ },
+ {
+  "id": "s_1607339",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado al cruzar la calle.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10478799",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no chocar con otros coches mientras conduces.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_709301",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ella ha salido a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1516113",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Fuimos a dar un paseo por el bosque.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_989683",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "reject",
+  "nota": "nivel B1 (subordinada causal con «siccome» y «ho voglia di»). / Nivel B1 («siccome» + «ho voglia di»)."
+ },
+ {
+  "id": "s_3589590",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¡Ten cuidado! Viene un coche.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640921",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Puedo salir a dar un paseo?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3555321",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tengan cuidado con las abejas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3595316",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "doubt",
+  "nota": "«borseggiatori» (carteristas) es vocabulario de B1 para A1."
+ },
+ {
+  "id": "s_3967015",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Va a dar un paseo?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3589591",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¡Tengan cuidado! Viene un coche.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1763819",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Me apetece dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3555318",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado con las abejas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3783550",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado. El suelo está resbaladizo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11490467",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tengan cuidado con ese cuchillo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1552076",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado con lo que dice.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3595319",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "doubt",
+  "nota": "«borseggiatori» (carteristas) es vocabulario de B1 para A1."
+ },
+ {
+  "id": "s_3967014",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Vas a dar un paseo?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2220582",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado con tu comida.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1008460",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Vamos a dar un paseo?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1552075",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado con lo que dice.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4727762",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tom tiene que tener más cuidado.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11490465",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado con ese cuchillo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6156965",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Quiero dar un paseo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1497522",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Voy a dar un paseo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2222702",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Salimos a dar un paseo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_645027",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Deberían tener cuidado con un cuchillo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12042436",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado por dónde caminas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3967016",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Van a dar un paseo?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1552077",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tengan cuidado con lo que dice.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1552078",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tengan cuidado con lo que dice.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2169578",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ella ha salido a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1012385",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Debes tener cuidado al nadar en el mar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5541264",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Fuimos a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6300583",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "doubt",
+  "nota": "Dudosa: «dare una passeggiata» puede leerse como «dar un paseo a alguien o algo» (p. ej. al perro); el error no es seguro."
+ },
+ {
+  "id": "s_11708780",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tengan cuidado de no dejar caer la botella.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11708777",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no dejar caer la botella.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2885663",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "doubt",
+  "nota": "Nivel B1 (participio absoluto «una volta scottato»)."
+ },
+ {
+  "id": "s_3290895",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no meterte en problemas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1076038",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tom debe tener cuidado con lo que come.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5541267",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Nosotros fuimos a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3642670",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Solo voy a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5541263",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Nosotras fuimos a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7746146",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Nosotras salimos a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1012387",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Deben tener cuidado al nadar en el mar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13905381",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ha dado un paseo antes del desayuno.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1763820",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "A mí me apetece dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3673884",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Es divertido ir a dar un paseo por el bosque.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7575614",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tom ha dado un paseo por el parque.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11760339",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no romper los huevos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8220652",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Me gustaría dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13629881",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "reject",
+  "nota": "la variante cambia también la forma verbal («date» en lugar de «dà»): no es solo el error de colocación. / Nivel B1 (passato remoto «si rese conto»). Además «si date» es un error de conjugación distinto del calco."
+ },
+ {
+  "id": "s_7746145",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Salimos a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1187128",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ella ha salido a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3254290",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no resbalar en las baldosas mojadas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2198449",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten más cuidado de ahora en adelante.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1244035",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Doy un paseo todos los días, excepto cuando llueve.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_670820",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Ten cuidado de no resfriarte.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1012386",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Debe tener cuidado al nadar en el mar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4230243",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "doubt",
+  "nota": "Nivel B1 («rendersi conto che» + indicativo)."
+ },
+ {
+  "id": "s_2399622",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Deben tener más cuidado de ahora en adelante.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7889085",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Tom sale a dar un paseo cada tarde.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3642669",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Solo voy a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2742699",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Hay que tener cuidado con los consejos gratuitos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1264175",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A él le falta motivación.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1278589",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A Tom le falta experiencia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1504726",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A ella le falta sentido común.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2556098",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi esposa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2560873",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi familia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2719081",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo mucho de menos a mi madre.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2856386",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Tom echa de menos a su esposa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2858196",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi hermanita.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2920736",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Él echa mucho de menos a su familia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3261850",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "De verdad echo de menos a mi novia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3261851",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "doubt",
+  "nota": "«morosa» es coloquial y regional, vocabulario fuera de A2 y registro ambiguo."
+ },
+ {
+  "id": "s_3498979",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mis padres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4367290",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos la universidad.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5582263",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A Tom le falta motivación.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7727941",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A Tom le falta valor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10665403",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Ella echa de menos a su familia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11551086",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "reject",
+  "nota": "nivel B1: superlativo más oración de relativo explicativa («la cosa più importante alla tua età, che è l'amore»). / Nivel B1: relativa con «che è» y «alla tua età» tras superlativo «la cosa più importante»; además la frase resulta forzada."
+ },
+ {
+  "id": "s_12586923",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A esta guitarra le falta una cuerda.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12852122",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Mary echa de menos a su marido.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13996020",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A Tom le falta un dedo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9197276",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Todos los días mi abuelo sale a dar un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10665401",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Ella echa de menos a su familia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2506978",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¿Qué te parece si salimos a dar un paseo después de cenar?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_646997",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A él le falta disciplina.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12763379",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¡Ten cuidado, un perro!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12763381",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "¡Tengan cuidado, un perro!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1301484",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos Italia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1362615",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "¡Echo de menos el verano!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2556097",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "Echo de menos a mi esposa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_378160",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Di un paseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2163408",
+  "codigo": "ERR_COLLOCATION_CALQUE",
+  "veredicto": "keep",
+  "espanol": "Me encanta pasear por el bosque.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_714025",
+  "codigo": "ERR_MANCARE",
+  "veredicto": "keep",
+  "espanol": "A este libro le faltan dos páginas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

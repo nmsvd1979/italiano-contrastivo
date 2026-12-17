@@ -447,6 +447,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "a215cdcaf204",
+    "author": "elgranjuego",
+    "cefr_estimate": "A1",
+    "es": "¿Vamos a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_1008460",
+    "it": "Andiamo a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1008460",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lei è già sposata."
     ],
@@ -3601,6 +3613,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9c8208d1dfbb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado con ese cuchillo.",
+    "es_author": "IA (Claude)",
+    "id": "s_11490465",
+    "it": "Fai attenzione con quel coltello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11490465",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fbe62bad2a6e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengan cuidado con ese cuchillo.",
+    "es_author": "IA (Claude)",
+    "id": "s_11490467",
+    "it": "Fate attenzione con quel coltello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11490467",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e250c1416a5c",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -4116,6 +4152,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "910e2d08d03d",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "¿Echas de menos a tus padres?",
+    "es_author": "IA (Claude)",
+    "id": "s_11822369",
+    "it": "Ti mancano i tuoi genitori?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11822369",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi alzo quando vanno a dormire."
     ],
@@ -4577,6 +4625,18 @@
     "it": "Odio gli incubi.",
     "license": "CC BY 2.0 FR",
     "source_id": "12041591",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "eebae8b5e885",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "¿No echas de menos a tu madre?",
+    "es_author": "IA (Claude)",
+    "id": "s_12069073",
+    "it": "Non ti manca tua madre?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12069073",
     "translation_kind": "llm"
   },
   {
@@ -7189,6 +7249,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "13153647",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "5efd415c23a2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Me falta un libro!",
+    "es_author": "marcelostockle",
+    "es_source_id": "2504941",
+    "id": "s_1315627",
+    "it": "Mi manca un libro!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1315627",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -9894,6 +9967,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4cc38a0791e0",
+    "author": "marco87",
+    "cefr_estimate": "A1",
+    "es": "Voy a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1497522",
+    "it": "Vado a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1497522",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Domani non andrò al cinema.",
       "Non vado al cinema domani."
@@ -10749,6 +10834,54 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "433a4267f6bf",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552075",
+    "it": "Fai attenzione a quello che dice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1552075",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8466fe79a5eb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552076",
+    "it": "Fai attenzione a ciò che dice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1552076",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "83c27d1e0f91",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengan cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552077",
+    "it": "Fate attenzione a quello che dice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1552077",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a639a5bcfa87",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengan cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552078",
+    "it": "Fate attenzione a ciò che dice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1552078",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "010c1d22470f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -11085,6 +11218,19 @@
     "it": "Voglio una stanza con doccia.",
     "license": "CC BY 2.0 FR",
     "source_id": "1605645",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "7c6c25e5459a",
+    "author": "hitori37",
+    "cefr_estimate": "A1",
+    "es": "Cuidado al cruzar la calle.",
+    "es_author": "lukaszpp",
+    "es_source_id": "434309",
+    "id": "s_1607339",
+    "it": "Fai attenzione attraversando la strada.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1607339",
     "translation_kind": "direct"
   },
   {
@@ -15020,6 +15166,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "0cc71ba15da4",
+    "author": "miccap",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado con tu comida.",
+    "es_author": "IA (Claude)",
+    "id": "s_2220582",
+    "it": "Fai attenzione al tuo cibo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2220582",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "b5d52fd58b42",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -15041,6 +15199,18 @@
     "it": "Non sono timida.",
     "license": "CC BY 2.0 FR",
     "source_id": "2221445",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5042ecb02078",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Salimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2222702",
+    "it": "Usciamo a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2222702",
     "translation_kind": "llm"
   },
   {
@@ -15896,6 +16066,18 @@
     "it": "Sto andando nella direzione giusta?",
     "license": "CC BY 2.0 FR",
     "source_id": "2459083",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "edeb362859ad",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "De verdad echo de menos los viejos tiempos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2459434",
+    "it": "Mi mancano davvero i vecchi tempi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2459434",
     "translation_kind": "llm"
   },
   {
@@ -16966,6 +17148,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3ba3c9c7afd6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mi familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2560872",
+    "it": "Mi manca la mia famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2560872",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Ho bisogno di più spazio."
     ],
@@ -17049,6 +17243,30 @@
     "it": "Tom è tranquillo.",
     "license": "CC BY 2.0 FR",
     "source_id": "2565200",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "477cc4d985e6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mis hijos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565313",
+    "it": "Mi mancano i miei bambini.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2565313",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bb964ee94027",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mis niñas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565314",
+    "it": "Mi mancano le mie bambine.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2565314",
     "translation_kind": "llm"
   },
   {
@@ -18275,6 +18493,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "402209ccee1e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo mucho de menos a mi madre.",
+    "es_author": "IA (Claude)",
+    "id": "s_2719080",
+    "it": "Mi manca molto mia madre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2719080",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sto bene, grazie."
     ],
@@ -19400,6 +19630,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e91c6ff1874c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mi hermanita.",
+    "es_author": "IA (Claude)",
+    "id": "s_2858194",
+    "it": "Mi manca la mia sorellina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2858194",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Oggi è già lunedì."
     ],
@@ -20364,6 +20606,18 @@
     "it": "Voi scrivete in arabo?",
     "license": "CC BY 2.0 FR",
     "source_id": "2992648",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "949ead7acc83",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella echa mucho de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2993686",
+    "it": "Le manca molto la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2993686",
     "translation_kind": "llm"
   },
   {
@@ -21706,6 +21960,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "66d7deb9ccf2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "De verdad echo de menos a mi novia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3261849",
+    "it": "Mi manca davvero la mia ragazza.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3261849",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Chiaramente non è vero."
     ],
@@ -22589,6 +22855,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a90327d28629",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hoy me falta inspiración.",
+    "es_author": "IA (Claude)",
+    "id": "s_3366195",
+    "it": "Oggi mi manca l'ispirazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3366195",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "3e0514f46e63",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -23451,6 +23729,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "1bf81b9ae9eb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mis padres.",
+    "es_author": "IA (Claude)",
+    "id": "s_3498978",
+    "it": "Mi mancano i miei genitori.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3498978",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "58dafeb9e3ed",
     "author": "martin",
     "cefr_estimate": "A1",
@@ -24056,6 +24346,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "dd7b64fa9fd6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado con las abejas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3555318",
+    "it": "Fai attenzione alle api.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3555318",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "50903ec63ed4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengan cuidado con las abejas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3555321",
+    "it": "Fate attenzione alle api.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3555321",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "d915c15ecb7f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -24326,6 +24640,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3589270",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "6a4f742eb87a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Ten cuidado! Viene un coche.",
+    "es_author": "IA (Claude)",
+    "id": "s_3589590",
+    "it": "Fai attenzione! Sta arrivando una macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3589590",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c9ee9009dbf3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Tengan cuidado! Viene un coche.",
+    "es_author": "IA (Claude)",
+    "id": "s_3589591",
+    "it": "Fate attenzione! Sta arrivando una macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3589591",
+    "translation_kind": "llm"
   },
   {
     "audio": "f966fa494a49",
@@ -24814,6 +25152,18 @@
     "it": "Voi volete farla?",
     "license": "CC BY 2.0 FR",
     "source_id": "3637353",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d3792f4493fb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Puedo salir a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3640921",
+    "it": "Posso uscire per fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640921",
     "translation_kind": "llm"
   },
   {
@@ -26708,6 +27058,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3ad7744fd6a5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ten cuidado. El suelo está resbaladizo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3783550",
+    "it": "Fai attenzione. Il pavimento è scivoloso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3783550",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4a5c868f0376",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -27366,6 +27728,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "383298",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "4080efcbc350",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Él echa de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_383301",
+    "it": "Gli manca la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "383301",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -28509,6 +28883,42 @@
     "it": "L'auto è gialla.",
     "license": "CC BY 2.0 FR",
     "source_id": "3966973",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b34d029d338c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Vas a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967014",
+    "it": "Stai andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3967014",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e70ef7fa53c1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Va a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967015",
+    "it": "Sta andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3967015",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "18d5749e8ba3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Van a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967016",
+    "it": "State andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3967016",
     "translation_kind": "llm"
   },
   {
@@ -30267,6 +30677,18 @@
     "it": "Voi state pagando.",
     "license": "CC BY 2.0 FR",
     "source_id": "4366655",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "84db0d2e36ee",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos la universidad.",
+    "es_author": "IA (Claude)",
+    "id": "s_4367289",
+    "it": "Mi manca l'università.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4367289",
     "translation_kind": "llm"
   },
   {
@@ -32174,6 +32596,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a507020cd7a9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom tiene que tener más cuidado.",
+    "es_author": "IA (Claude)",
+    "id": "s_4727762",
+    "it": "Tom deve fare più attenzione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4727762",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "72ab4206590a",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -33431,6 +33865,30 @@
     "it": "Finiscila prima di andare a letto.",
     "license": "CC BY 2.0 FR",
     "source_id": "5142966",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5081c0ba8169",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mi gato.",
+    "es_author": "IA (Claude)",
+    "id": "s_5161282",
+    "it": "Mi manca il mio gatto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5161282",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4d36e01fb8ca",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Echo de menos a mi gata.",
+    "es_author": "IA (Claude)",
+    "id": "s_5161283",
+    "it": "Mi manca la mia gatta.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5161283",
     "translation_kind": "llm"
   },
   {
@@ -36816,6 +37274,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "614989",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b729f272b60e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Quiero dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_6156965",
+    "it": "Voglio fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6156965",
+    "translation_kind": "llm"
   },
   {
     "audio": "c582d176c1e5",
@@ -43114,6 +43584,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "fdc03a339cbd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella echa de menos a su ex.",
+    "es_author": "IA (Claude)",
+    "id": "s_8693744",
+    "it": "Le manca il suo ex.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8693744",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b9abf138a0b8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella echa de menos a su ex.",
+    "es_author": "IA (Claude)",
+    "id": "s_8693745",
+    "it": "Le manca la sua ex.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8693745",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi deve molto denaro."
     ],
@@ -48213,6 +48707,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "55305c70389f",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "De verdad echamos de menos a nuestras esposas.",
+    "es_author": "IA (Claude)",
+    "id": "s_10044577",
+    "it": "Ci mancano davvero le nostre mogli.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10044577",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "La sua attività è sempre piena di clienti."
     ],
@@ -48299,6 +48805,42 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1010025",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "57595880f13c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Debes tener cuidado al nadar en el mar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1012385",
+    "it": "Devi fare attenzione a nuotare in mare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1012385",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "89605d5e3137",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Debe tener cuidado al nadar en el mar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1012386",
+    "it": "Deve fare attenzione a nuotare in mare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1012386",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a5eb03714396",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Deben tener cuidado al nadar en el mar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1012387",
+    "it": "Dovete fare attenzione a nuotare in mare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1012387",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -48744,6 +49286,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c868c86466b5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no chocar con otros automóviles mientras conduces.",
+    "es_author": "emigonza",
+    "es_source_id": "11173239",
+    "id": "s_10478799",
+    "it": "Fai attenzione a non urtare le altre automobili mentre guidi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10478799",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "Mi sono sposato giovane."
     ],
@@ -48810,6 +49365,30 @@
     "it": "Sto parcheggiando nel parcheggio del cinema.",
     "license": "CC BY 2.0 FR",
     "source_id": "10652146",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "abbafa8c9c9b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella echa de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_10665401",
+    "it": "Le manca la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10665401",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9770142dfe08",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella echa de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_10665403",
+    "it": "A lei manca la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10665403",
     "translation_kind": "llm"
   },
   {
@@ -48935,6 +49514,18 @@
     "it": "Tutti sono d'accordo.",
     "license": "CC BY 2.0 FR",
     "source_id": "1075940",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8d343057a795",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom debe tener cuidado con lo que come.",
+    "es_author": "IA (Claude)",
+    "id": "s_1076038",
+    "it": "Tom deve fare attenzione a ciò che mangia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1076038",
     "translation_kind": "llm"
   },
   {
@@ -50182,6 +50773,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "bf699544250c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no dejar caer la botella.",
+    "es_author": "IA (Claude)",
+    "id": "s_11708777",
+    "it": "Fai attenzione a non fare cadere la bottiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11708777",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "11feab971bbf",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tengan cuidado de no dejar caer la botella.",
+    "es_author": "IA (Claude)",
+    "id": "s_11708780",
+    "it": "Fate attenzione a non fare cadere la bottiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11708780",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e2dba9779e3e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -50342,6 +50957,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "11759900",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e376e248146b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no romper los huevos.",
+    "es_author": "IA (Claude)",
+    "id": "s_11760339",
+    "it": "Fai attenzione a non rompere le uova.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11760339",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -50510,6 +51137,18 @@
     "it": "Prendiamo il nostro tè con lo zucchero.",
     "license": "CC BY 2.0 FR",
     "source_id": "11862231",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "57b949775c57",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella ha salido a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1187128",
+    "it": "È uscita per fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1187128",
     "translation_kind": "llm"
   },
   {
@@ -50691,6 +51330,18 @@
     "it": "La partenza è adesso.",
     "license": "CC BY 2.0 FR",
     "source_id": "12019645",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "db6a6f787997",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado por dónde caminas.",
+    "es_author": "IA (Claude)",
+    "id": "s_12042436",
+    "it": "Fai attenzione a dove cammini.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12042436",
     "translation_kind": "llm"
   },
   {
@@ -50997,6 +51648,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c6d4eaf0ce4d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Doy un paseo todos los días, excepto cuando llueve.",
+    "es_author": "IA (Claude)",
+    "id": "s_1244035",
+    "it": "Faccio una passeggiata ogni giorno, tranne quando piove.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1244035",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0ef188ecd92e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -51209,6 +51872,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "bcd0f682d81a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A esta guitarra le falta una cuerda.",
+    "es_author": "IA (Claude)",
+    "id": "s_12586923",
+    "it": "A questa chitarra manca una corda.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12586923",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0060059ec717",
     "author": "Adelpa",
     "cefr_estimate": "A2",
@@ -51254,6 +51929,19 @@
     "it": "Ha chiesto una birra.",
     "license": "CC BY 2.0 FR",
     "source_id": "1264152",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "3b5a9e691f50",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A él le falta motivación.",
+    "es_author": "alexmarcelo",
+    "es_source_id": "1656886",
+    "id": "s_1264175",
+    "it": "A lui manca la motivazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1264175",
     "translation_kind": "direct"
   },
   {
@@ -51428,6 +52116,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "58a3e1752360",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Ten cuidado, un perro!",
+    "es_author": "IA (Claude)",
+    "id": "s_12763379",
+    "it": "Fai attenzione, un cane!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12763379",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "990a95710bb1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Tengan cuidado, un perro!",
+    "es_author": "IA (Claude)",
+    "id": "s_12763381",
+    "it": "Fate attenzione, un cane!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12763381",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tom non andrà solo."
     ],
@@ -51442,6 +52154,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1277446",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "8ad6ea88ea17",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A Tom le falta experiencia.",
+    "es_author": "IA (Claude)",
+    "id": "s_1278589",
+    "it": "A Tom manca l'esperienza.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1278589",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -51547,6 +52271,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1283470",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "86a82aefa325",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Mary echa de menos a su marido.",
+    "es_author": "IA (Claude)",
+    "id": "s_12852122",
+    "it": "A Mary manca suo marito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12852122",
+    "translation_kind": "llm"
   },
   {
     "audio": "e438c7247c69",
@@ -51680,6 +52416,18 @@
     "it": "Solitamente mi alzo alle sei.",
     "license": "CC BY 2.0 FR",
     "source_id": "1300771",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1935983b9c9e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Extraño Italia.",
+    "es_author": "IA (Claude)",
+    "id": "s_1301484",
+    "it": "Mi manca l'Italia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1301484",
     "translation_kind": "llm"
   },
   {
@@ -52479,6 +53227,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "fe19396b81cf",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Extraño el verano!",
+    "es_author": "IA (Claude)",
+    "id": "s_1362615",
+    "it": "Mi manca l'estate!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1362615",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non gli piace essere al centro dell'attenzione."
     ],
@@ -52559,6 +53319,18 @@
     "it": "Aspetta fino alle sei.",
     "license": "CC BY 2.0 FR",
     "source_id": "1389527",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "76083fa82352",
+    "author": "unforgiven95",
+    "cefr_estimate": "A2",
+    "es": "Ha dado un paseo antes del desayuno.",
+    "es_author": "IA (Claude)",
+    "id": "s_13905381",
+    "it": "Ha fatto una passeggiata prima di colazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13905381",
     "translation_kind": "llm"
   },
   {
@@ -52696,6 +53468,18 @@
     "it": "Scusami. Voglio un libro. Dov'è la libreria?",
     "license": "CC BY 2.0 FR",
     "source_id": "13995632",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fd70a8be9759",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A Tom le falta un dedo.",
+    "es_author": "IA (Claude)",
+    "id": "s_13996020",
+    "it": "A Tom manca un dito.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13996020",
     "translation_kind": "llm"
   },
   {
@@ -53436,6 +54220,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "fde5d6f9f47d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A ella le falta sentido común.",
+    "es_author": "IA (Claude)",
+    "id": "s_1504725",
+    "it": "Le manca il buon senso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1504725",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1513331bd080",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A ella le falta sentido común.",
+    "es_author": "IA (Claude)",
+    "id": "s_1504726",
+    "it": "A lei manca il buon senso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1504726",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "d48b80e2cba1",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -53538,6 +54346,19 @@
     "it": "Si può vedere il monte Fuji da qui.",
     "license": "CC BY 2.0 FR",
     "source_id": "1516070",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "6fc1d3f64822",
+    "author": "marco87",
+    "cefr_estimate": "A2",
+    "es": "Fuimos a dar un paseo en el bosque.",
+    "es_author": "djoco13",
+    "es_source_id": "1515123",
+    "id": "s_1516113",
+    "it": "Andammo a fare una passeggiata nel bosco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1516113",
     "translation_kind": "direct"
   },
   {
@@ -54852,6 +55673,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1750942",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "597d6fc2377f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me apetece dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1763819",
+    "it": "Mi va di fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1763819",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "899c78eebc6d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A mí me apetece dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1763820",
+    "it": "A me va di fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1763820",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -56227,6 +57072,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "79e62a31d17e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella ha salido a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2169578",
+    "it": "Lei è andata a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2169578",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quanto ci vuole per andare a Okinawa in aereo?"
     ],
@@ -56410,6 +57267,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2196565",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "32758159c64f",
+    "author": "hitori37",
+    "cefr_estimate": "A2",
+    "es": "Ten más cuidado de ahora en adelante.",
+    "es_author": "IA (Claude)",
+    "id": "s_2198449",
+    "it": "Fai più attenzione d'ora in poi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2198449",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -56717,6 +57586,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2399609",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "134784b4e6b0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Deben tener más cuidado de ahora en adelante.",
+    "es_author": "IA (Claude)",
+    "id": "s_2399622",
+    "it": "Dovete fare più attenzione da ora in avanti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2399622",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -57255,6 +58136,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "23aca68e6e29",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Qué te parece si salimos a dar un paseo después de cenar?",
+    "es_author": "IA (Claude)",
+    "id": "s_2506978",
+    "it": "Cosa ne dici di uscire a fare una passeggiata dopo cena?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2506978",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7bc37992ee63",
     "author": "makija",
     "cefr_estimate": "A2",
@@ -57562,6 +58455,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "59d6f7c3e8d5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo de menos a mi esposa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2556098",
+    "it": "A me manca mia moglie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2556098",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi manca mia moglie."
     ],
@@ -57614,6 +58519,18 @@
     "it": "Non amo Tom.",
     "license": "CC BY 2.0 FR",
     "source_id": "2560817",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7c5ab5e2f19d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo de menos a mi familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2560873",
+    "it": "A me manca la mia famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2560873",
     "translation_kind": "llm"
   },
   {
@@ -57957,6 +58874,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "726078e970e6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo mucho de menos a mi madre.",
+    "es_author": "IA (Claude)",
+    "id": "s_2719081",
+    "it": "A me manca molto mia madre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2719081",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "804b9a8f4bd9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -58098,6 +59027,18 @@
     "it": "Quanto ci vuole ad arrivare alla stazione?",
     "license": "CC BY 2.0 FR",
     "source_id": "2736413",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0acbe9ae8e52",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hay que tener cuidado con los consejos gratuitos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2742699",
+    "it": "Si deve fare attenzione con i consigli gratuiti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2742699",
     "translation_kind": "llm"
   },
   {
@@ -58496,6 +59437,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2e231d73c6a6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom echa de menos a su esposa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2856386",
+    "it": "A Tom manca sua moglie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2856386",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "51c213e8f0c9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo de menos a mi hermanita.",
+    "es_author": "IA (Claude)",
+    "id": "s_2858196",
+    "it": "A me manca la mia sorellina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2858196",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Posso aiutarti in qualche maniera?"
     ],
@@ -58593,6 +59558,18 @@
     "it": "Mary è entrata.",
     "license": "CC BY 2.0 FR",
     "source_id": "2918316",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3ffd0b6eae90",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él echa mucho de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2920736",
+    "it": "A lui manca molto la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2920736",
     "translation_kind": "llm"
   },
   {
@@ -59407,6 +60384,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b02369ce9531",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no resbalar en las baldosas mojadas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3254290",
+    "it": "Fai attenzione a non scivolare sulle piastrelle bagnate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3254290",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "33c0ea644444",
     "author": "carlosalberto",
     "cefr_estimate": "A2",
@@ -59444,6 +60433,18 @@
     "it": "Tom non conosce Mary.",
     "license": "CC BY 2.0 FR",
     "source_id": "3257923",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d754de5bb488",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "De verdad echo de menos a mi novia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3261850",
+    "it": "Mi manca davvero la mia fidanzata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3261850",
     "translation_kind": "llm"
   },
   {
@@ -59490,6 +60491,18 @@
     "it": "Si è seduta accanto a me.",
     "license": "CC BY 2.0 FR",
     "source_id": "3268598",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "70a73f465b5f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no meterte en problemas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3290895",
+    "it": "Fai attenzione a non metterti nei guai.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3290895",
     "translation_kind": "llm"
   },
   {
@@ -60059,6 +61072,18 @@
     "it": "Quando pensavate di ritornare negli Stati Uniti?",
     "license": "CC BY 2.0 FR",
     "source_id": "3496462",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ca33d066fd2d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo de menos a mis padres.",
+    "es_author": "IA (Claude)",
+    "id": "s_3498979",
+    "it": "A me mancano i miei genitori.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3498979",
     "translation_kind": "llm"
   },
   {
@@ -60768,6 +61793,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "b4533e61aa28",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Solo voy a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3642669",
+    "it": "Sto solo andando a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3642669",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fad270da36db",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Solo voy a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3642670",
+    "it": "Io sto solo andando a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3642670",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "È incredibile ciò che può succedere."
     ],
@@ -60865,6 +61914,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3665277",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "f5c28873af17",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Es divertido ir a dar un paseo por el bosque.",
+    "es_author": "IA (Claude)",
+    "id": "s_3673884",
+    "it": "È divertente andare a fare una passeggiata tra i boschi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3673884",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -61485,6 +62546,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7295a7fb8b23",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Di un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_378160",
+    "it": "Ho fatto una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "378160",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Cammina lungo il marciapiede."
     ],
@@ -62026,6 +63099,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "385056",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "efb67c02519e",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "A él le falta talento para ser actor.",
+    "es_author": "IA (Claude)",
+    "id": "s_385069",
+    "it": "Gli manca il talento per essere un attore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "385069",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -63517,6 +64602,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4346837",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "8e52375b06bc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Echo de menos la universidad.",
+    "es_author": "IA (Claude)",
+    "id": "s_4367290",
+    "it": "A me manca l'università.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4367290",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -65863,6 +66960,42 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e5f475f8bd47",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nosotras fuimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5541263",
+    "it": "Siamo andate a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5541263",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "117e7ee79b75",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Fuimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5541264",
+    "it": "Noi siamo andati a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5541264",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "86349b49e49b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nosotros fuimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5541267",
+    "it": "Noi andammo a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5541267",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dan conosce Linda fin dall'asilo.",
       "Dan conosce Linda dalla scuola materna."
@@ -65923,6 +67056,18 @@
     "it": "Tom è nato a ottobre.",
     "license": "CC BY 2.0 FR",
     "source_id": "5570671",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d957bf166fca",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A Tom le falta motivación.",
+    "es_author": "IA (Claude)",
+    "id": "s_5582263",
+    "it": "A Tom manca la motivazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5582263",
     "translation_kind": "llm"
   },
   {
@@ -67627,6 +68772,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6037e17afe79",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Deberían tener cuidado con un cuchillo.",
+    "es_author": "IA (Claude)",
+    "id": "s_645027",
+    "it": "Dovreste fare attenzione con un coltello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "645027",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Su di noi si può sempre contare."
     ],
@@ -68050,6 +69207,18 @@
     "it": "Il negozio chiude alle undici.",
     "license": "CC BY 2.0 FR",
     "source_id": "6705206",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8e0ceadea4cc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ten cuidado de no resfriarte.",
+    "es_author": "IA (Claude)",
+    "id": "s_670820",
+    "it": "Fai attenzione a non prendere un raffreddore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "670820",
     "translation_kind": "llm"
   },
   {
@@ -68581,6 +69750,19 @@
     "it": "Posso chiederti un favore?",
     "license": "CC BY 2.0 FR",
     "source_id": "708374",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "527889d980c8",
+    "author": "Heracleum",
+    "cefr_estimate": "A2",
+    "es": "Ella se fue a dar un paseo.",
+    "es_author": "Shishir",
+    "es_source_id": "709302",
+    "id": "s_709301",
+    "it": "È andata a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "709301",
     "translation_kind": "direct"
   },
   {
@@ -69246,6 +70428,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4724d7e55585",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom ha dado un paseo por el parque.",
+    "es_author": "IA (Claude)",
+    "id": "s_7575614",
+    "it": "Tom ha fatto una passeggiata al parco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7575614",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "C'è una biro tra la mela e il libro.",
       "C'è una penna fra la mela e il libro.",
@@ -69527,6 +70721,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "81f5ad9c61e8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A Tom le falta valor.",
+    "es_author": "IA (Claude)",
+    "id": "s_7727941",
+    "it": "A Tom manca il coraggio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7727941",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e4ead96502c9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69538,6 +70744,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "7728990",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1d51cad474b3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Salimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_7746145",
+    "it": "Siamo usciti a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7746145",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "93445a339515",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nosotras salimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_7746146",
+    "it": "Siamo uscite a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7746146",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -69796,6 +71026,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "7844546",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "86411325daa0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom sale a dar un paseo cada tarde.",
+    "es_author": "IA (Claude)",
+    "id": "s_7889085",
+    "it": "Tom va a fare una passeggiata ogni pomeriggio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7889085",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -70205,6 +71447,18 @@
     "it": "Non è il mio argomento preferito.",
     "license": "CC BY 2.0 FR",
     "source_id": "8198426",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8a2f2a8d9278",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me gustaría dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_8220652",
+    "it": "Vorrei fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8220652",
     "translation_kind": "llm"
   },
   {
@@ -71060,6 +72314,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "22ad5ea41737",
+    "author": "madriot",
+    "cefr_estimate": "A2",
+    "es": "Todos los días mi abuelo sale a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_9197276",
+    "it": "Ogni giorno mio nonno va a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9197276",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ha deciso di farlo."
     ],
@@ -71235,6 +72501,19 @@
     "it": "Si può cenare tra le nove e le dodici.",
     "license": "CC BY 2.0 FR",
     "source_id": "940167",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "05a8cf34c72c",
+    "author": "jacopofar",
+    "cefr_estimate": "A2",
+    "es": "Sé que echas de menos a tus amigos.",
+    "es_author": "saverius",
+    "es_source_id": "10803526",
+    "id": "s_9437957",
+    "it": "So che ti mancano i tuoi amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9437957",
     "translation_kind": "direct"
   },
   {

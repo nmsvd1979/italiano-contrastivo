@@ -98,6 +98,8 @@
     "cap_err_personal_a",
     "cap_err_prep_fixed_gov",
     "cap_err_spazio_prep",
+    "cap_err_collocation_calque",
+    "cap_err_mancare",
     "cap_err_voc_carattere",
     "cap_err_voc_cultura",
     "cap_err_voc_uffici",
@@ -169,6 +171,11 @@
       "capsule": true,
       "reason": null,
       "usable": 43
+    },
+    "ERR_COLLOCATION_CALQUE": {
+      "capsule": true,
+      "reason": null,
+      "usable": 63
     },
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
@@ -259,6 +266,11 @@
       "capsule": true,
       "reason": null,
       "usable": 44
+    },
+    "ERR_MANCARE": {
+      "capsule": true,
+      "reason": null,
+      "usable": 47
     },
     "ERR_OPINIONE": {
       "capsule": true,
@@ -393,7 +405,7 @@
     "ERR_SC_PALATAL": {
       "capsule": true,
       "reason": null,
-      "usable": 46
+      "usable": 47
     },
     "ERR_SI_IMPERSONALE": {
       "capsule": true,
@@ -657,18 +669,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3492,
-    "A2": 1972,
+    "A1": 3533,
+    "A2": 2032,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5600,
+    "llm-audit": 5701,
     "me": 26
   },
-  "sentences_used": 4950,
+  "sentences_used": 5056,
   "translation_kind": {
-    "direct": 2491,
-    "llm": 2459
+    "direct": 2498,
+    "llm": 2558
   }
 }

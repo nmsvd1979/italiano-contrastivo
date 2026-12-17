@@ -854,6 +854,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "elgranjuego",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Vamos a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_1008460",
+    "it": "Andiamo a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1008460",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -6323,6 +6346,52 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado con ese cuchillo.",
+    "es_author": "IA (Claude)",
+    "id": "s_11490465",
+    "it": "Fai attenzione con quel coltello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11490465",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Tengan cuidado con ese cuchillo.",
+    "es_author": "IA (Claude)",
+    "id": "s_11490467",
+    "it": "Fate attenzione con quel coltello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11490467",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -7197,6 +7266,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "¿Echas de menos a tus padres?",
+    "es_author": "IA (Claude)",
+    "id": "s_11822369",
+    "it": "Ti mancano i tuoi genitori?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11822369",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_RIFLESSIVO_PRONOME"
     ],
     "es": "Me levanto cuando se van a dormir.",
@@ -8011,6 +8104,29 @@
     "source_id": "12041591",
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "¿No echas de menos a tu madre?",
+    "es_author": "IA (Claude)",
+    "id": "s_12069073",
+    "it": "Non ti manca tua madre?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12069073",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -12281,6 +12397,28 @@
       "ERR_POSSESSIVE_SPELLING": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "¡Me falta un libro!",
+    "es_author": "marcelostockle",
+    "es_source_id": "2504941",
+    "id": "s_1315627",
+    "it": "Mi manca un libro!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1315627",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "giullina",
@@ -16572,6 +16710,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "marco87",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Voy a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1497522",
+    "it": "Vado a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1497522",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Virgilia",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -17941,6 +18102,102 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552075",
+    "it": "Fai attenzione a quello che dice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1552075",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552076",
+    "it": "Fai attenzione a ciò che dice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1552076",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Tengan cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552077",
+    "it": "Fate attenzione a quello che dice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1552077",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Tengan cuidado con lo que dice.",
+    "es_author": "IA (Claude)",
+    "id": "s_1552078",
+    "it": "Fate attenzione a ciò che dice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1552078",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
     "es": "Ustedes son guapos.",
@@ -18488,6 +18745,28 @@
     "source_id": "1605645",
     "tag_rules": {
       "ERR_VOC_IGIENE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "hitori37",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Cuidado al cruzar la calle.",
+    "es_author": "lukaszpp",
+    "es_source_id": "434309",
+    "id": "s_1607339",
+    "it": "Fai attenzione attraversando la strada.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1607339",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -23900,6 +24179,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_COLLOCATION_CALQUE",
       "ERR_VOC_NATURA"
     ],
     "es": "Me encanta pasear por el bosque.",
@@ -23914,6 +24194,7 @@
     "source": "tatoeba",
     "source_id": "2163408",
     "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque",
       "ERR_VOC_NATURA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -24723,6 +25004,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "miccap",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado con tu comida.",
+    "es_author": "IA (Claude)",
+    "id": "s_2220582",
+    "it": "Fai attenzione al tuo cibo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2220582",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -24767,6 +25071,29 @@
     "source_id": "2221445",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Salimos a dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2222702",
+    "it": "Usciamo a fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2222702",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -26251,6 +26578,29 @@
     "source_id": "2459083",
     "tag_rules": {
       "ERR_VOC_DIREZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "De verdad echo de menos los viejos tiempos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2459434",
+    "it": "Mi mancano davvero i vecchi tempi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2459434",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -28015,6 +28365,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mi familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2560872",
+    "it": "Mi manca la mia famiglia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2560872",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
     "es": "Necesito más espacio.",
@@ -28148,6 +28521,54 @@
     "source_id": "2565200",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mis hijos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565313",
+    "it": "Mi mancano i miei bambini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2565313",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mis niñas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565314",
+    "it": "Mi mancano le mie bambine.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2565314",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30234,6 +30655,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo mucho de menos a mi madre.",
+    "es_author": "IA (Claude)",
+    "id": "s_2719080",
+    "it": "Mi manca molto mia madre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2719080",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Me siento bien, gracias.",
@@ -32051,6 +32495,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mi hermanita.",
+    "es_author": "IA (Claude)",
+    "id": "s_2858194",
+    "it": "Mi manca la mia sorellina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2858194",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPO"
     ],
     "es": "Hoy ya es lunes.",
@@ -33564,6 +34031,29 @@
     "source_id": "2992648",
     "tag_rules": {
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Ella echa mucho de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2993686",
+    "it": "Le manca molto la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2993686",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -35761,6 +36251,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "De verdad echo de menos a mi novia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3261849",
+    "it": "Mi manca davvero la mia ragazza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3261849",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_ACCORDO"
     ],
     "es": "Obviamente no es verdad.",
@@ -37235,6 +37748,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Hoy me falta inspiración.",
+    "es_author": "IA (Claude)",
+    "id": "s_3366195",
+    "it": "Oggi mi manca l'ispirazione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3366195",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
     "es": "Nosotros estamos solos.",
@@ -38646,6 +39182,29 @@
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mis padres.",
+    "es_author": "IA (Claude)",
+    "id": "s_3498978",
+    "it": "Mi mancano i miei genitori.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3498978",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "martin",
@@ -40102,6 +40661,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado con las abejas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3555318",
+    "it": "Fai attenzione alle api.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3555318",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Tengan cuidado con las abejas.",
+    "es_author": "IA (Claude)",
+    "id": "s_3555321",
+    "it": "Fate attenzione alle api.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3555321",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_FORMA"
     ],
     "es": "Odio a los perros.",
@@ -40604,6 +41209,52 @@
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¡Ten cuidado! Viene un coche.",
+    "es_author": "IA (Claude)",
+    "id": "s_3589590",
+    "it": "Fai attenzione! Sta arrivando una macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3589590",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¡Tengan cuidado! Viene un coche.",
+    "es_author": "IA (Claude)",
+    "id": "s_3589591",
+    "it": "Fate attenzione! Sta arrivando una macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3589591",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41395,6 +42046,29 @@
     "source_id": "3637353",
     "tag_rules": {
       "ERR_PRESENT_MODAL": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Puedo salir a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3640921",
+    "it": "Posso uscire per fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640921",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -46340,6 +47014,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Ten cuidado. El suelo está resbaladizo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3783550",
+    "it": "Fai attenzione. Il pavimento è scivoloso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3783550",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_VORREI"
     ],
     "es": "Quiero una cama de agua.",
@@ -47925,6 +48623,30 @@
       "ERR_GLI_PALATAL": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Él echa de menos a su familia.",
+    "es_author": "IA (Claude)",
+    "id": "s_383301",
+    "it": "Gli manca la sua famiglia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "383301",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -49834,6 +50556,75 @@
     "source_id": "3966973",
     "tag_rules": {
       "ERR_VOC_COLORI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Vas a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967014",
+    "it": "Stai andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3967014",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Va a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967015",
+    "it": "Sta andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3967015",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Van a dar un paseo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3967016",
+    "it": "State andando a fare una passeggiata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3967016",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -53211,6 +54002,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos la universidad.",
+    "es_author": "IA (Claude)",
+    "id": "s_4367289",
+    "it": "Mi manca l'università.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4367289",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "¡Aprende tú también!",
@@ -56525,6 +57340,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Tom tiene que tener más cuidado.",
+    "es_author": "IA (Claude)",
+    "id": "s_4727762",
+    "it": "Tom deve fare più attenzione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4727762",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -58687,6 +59525,52 @@
     "source_id": "5142966",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mi gato.",
+    "es_author": "IA (Claude)",
+    "id": "s_5161282",
+    "it": "Mi manca il mio gatto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5161282",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Echo de menos a mi gata.",
+    "es_author": "IA (Claude)",
+    "id": "s_5161283",
+    "it": "Mi manca la mia gatta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5161283",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -64945,6 +65829,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Quiero dar un paseo.",
+    "es_author": "IA (Claude)",
+    "id": "s_6156965",
+    "it": "Voglio fare una passeggiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6156965",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "rado",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -69986,6 +70893,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_MANCARE",
       "ERR_VOC_DIMOSTRATIVI"
     ],
     "es": "A este libro le faltan dos páginas.",
@@ -69999,6 +70907,7 @@
     "source": "tatoeba",
     "source_id": "714025",
     "tag_rules": {
+      "ERR_MANCARE": "capsule_calque",
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -75019,6 +75928,52 @@
       "ERR_TENERE_AVERE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Ella echa de menos a su ex.",
+    "es_author": "IA (Claude)",
+    "id": "s_8693744",
+    "it": "Le manca il suo ex.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8693744",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_MANCARE"
+    ],
+    "es": "Ella echa de menos a su ex.",
+    "es_author": "IA (Claude)",
+    "id": "s_8693745",
+    "it": "Le manca la sua ex.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8693745",
+    "tag_rules": {
+      "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "PazEr",

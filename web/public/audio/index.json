@@ -1323,6 +1323,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "05a8cf34c72c",
+    "sha1": "05a8cf34c72c28c62cb9802de9cc3cbee9788f05",
+    "text": "So che ti mancano i tuoi amici.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "05ad95273df5",
     "sha1": "05ad95273df52258832aca5927e1b32067e9406d",
     "text": "Buongiorno. Come sta oggi?",
@@ -2436,6 +2443,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0acbe9ae8e52",
+    "sha1": "0acbe9ae8e52e04fa45f7ccae052fada40b5f9a3",
+    "text": "Si deve fare attenzione con i consigli gratuiti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0ad524feb3bc",
     "sha1": "0ad524feb3bc83a78bda1c492ee9276e72c7b90b",
     "text": "Penso di restare a casa.",
@@ -2796,6 +2810,13 @@
     "id": "0cb9e93dfa22",
     "sha1": "0cb9e93dfa22115eb2ed3d18a18701bca3664199",
     "text": "temperatura",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0cc71ba15da4",
+    "sha1": "0cc71ba15da417374c8bb51b1137be28332d76d7",
+    "text": "Fai attenzione al tuo cibo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3675,6 +3696,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "117e7ee79b75",
+    "sha1": "117e7ee79b75f28af345dbbe05b4f9d51f33dccf",
+    "text": "Noi siamo andati a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1187c0b5e46c",
     "sha1": "1187c0b5e46c584c8c9e4f46195716da2684582c",
     "text": "argentina",
@@ -3797,6 +3825,13 @@
     "id": "11f5e4e8d5d1",
     "sha1": "11f5e4e8d5d1a7fb2f57f7197d638105a4aa6d08",
     "text": "cammino",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "11feab971bbf",
+    "sha1": "11feab971bbffc901df7facbdc66387e3881beb0",
+    "text": "Fate attenzione a non fare cadere la bottiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4112,6 +4147,13 @@
     "id": "1344cfdd2fc4",
     "sha1": "1344cfdd2fc4cad18eadbe46c30ec8147e3a0a84",
     "text": "È con noi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "134784b4e6b0",
+    "sha1": "134784b4e6b04b9812ed36689e60361ae03329a8",
+    "text": "Dovete fare più attenzione da ora in avanti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4497,6 +4539,13 @@
     "id": "1510916379c0",
     "sha1": "1510916379c026f934b851edb69b8a6e875fac0e",
     "text": "Lei si è alzata tardi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1513331bd080",
+    "sha1": "1513331bd080a8f402ec29243d74619421695e6d",
+    "text": "A lei manca il buon senso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5278,6 +5327,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "18d5749e8ba3",
+    "sha1": "18d5749e8ba3b8779b2af1c93cdd4e234f54b355",
+    "text": "State andando a fare una passeggiata?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "18ff6ece2b7e",
     "sha1": "18ff6ece2b7e3b1805174ed21b1d23996f9e06ed",
     "text": "Non è incinta.",
@@ -5323,6 +5379,13 @@
     "id": "1932138069fb",
     "sha1": "1932138069fb577fe789e5e4d237df54dccef3f9",
     "text": "Il mio album è qui.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1935983b9c9e",
+    "sha1": "1935983b9c9e9af506ef18312aa45c36e11635de",
+    "text": "Mi manca l'Italia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5985,6 +6048,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1bf81b9ae9eb",
+    "sha1": "1bf81b9ae9eb1fdb4c47ecf94e4ee0da043c81c4",
+    "text": "Mi mancano i miei genitori.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1bfe2ca7346d",
     "sha1": "1bfe2ca7346d8340b8a2550a8f38c91a891625a9",
     "text": "Sei mai stato in Italia?",
@@ -6324,6 +6394,13 @@
     "id": "1d5160fc4448",
     "sha1": "1d5160fc44489fcc178a747fe1c31c76b4e0f050",
     "text": "Prendiamo un bus.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1d51cad474b3",
+    "sha1": "1d51cad474b3dab6d3bcfe9d66650b543c41fafa",
+    "text": "Siamo usciti a fare una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -7483,6 +7560,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "22ad5ea41737",
+    "sha1": "22ad5ea41737f3f321317fbae1c7f53c036565a2",
+    "text": "Ogni giorno mio nonno va a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "22b15315a36b",
     "sha1": "22b15315a36b4ff4655c23a6dd8605875ba525e6",
     "text": "Si può parcheggiare nel cortile solo con il permesso.",
@@ -7689,6 +7773,13 @@
     "id": "239900e7fa31",
     "sha1": "239900e7fa31d63c8fc7af2a4b395d63399bd551",
     "text": "C'è un cane sotto il tavolo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "23aca68e6e29",
+    "sha1": "23aca68e6e29dec63cd502d1e003064eecf6dcc0",
+    "text": "Cosa ne dici di uscire a fare una passeggiata dopo cena?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -10115,6 +10206,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2e231d73c6a6",
+    "sha1": "2e231d73c6a6948ccf9cba513584f10bd04e383a",
+    "text": "A Tom manca sua moglie.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "2e2a873aae9f",
     "sha1": "2e2a873aae9fdf702369e056612a819ba9ba88bc",
     "text": "Non posso accettare questo regalo.",
@@ -11051,6 +11149,13 @@
     "text": "Certo, ho dieci minuti. Dimmi pure!",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "32758159c64f",
+    "sha1": "32758159c64f6c80743f168aa5bf7dbcf3f361cf",
+    "text": "Fai più attenzione d'ora in poi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "327fbe6d693d",
@@ -12635,6 +12740,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "3ad7744fd6a5",
+    "sha1": "3ad7744fd6a546590aa9f96c4c07d6f5eb148f06",
+    "text": "Fai attenzione. Il pavimento è scivoloso.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3af5eb94884a",
     "sha1": "3af5eb94884aedd1a17e4c12fd6e3ce1d3346e44",
     "text": "Hai letto male ciò che ho scritto.",
@@ -12705,6 +12817,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "3b5a9e691f50",
+    "sha1": "3b5a9e691f50c0abefb04d4b2b6a54fce9580373",
+    "text": "A lui manca la motivazione.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3b6c0c1a8b5d",
     "sha1": "3b6c0c1a8b5dc05fa223bd076c7b0368565b3d1a",
     "text": "Tom non ascolta quello che dice Mary.",
@@ -12764,6 +12883,13 @@
     "id": "3b9dbdf4c850",
     "sha1": "3b9dbdf4c850683f29c10b9b2f98c9264be26dbe",
     "text": "La mia casa è piccola ma bella.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3ba3c9c7afd6",
+    "sha1": "3ba3c9c7afd647443d0191ff9c81d5a8935943b0",
+    "text": "Mi manca la mia famiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -13867,6 +13993,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "3ffd0b6eae90",
+    "sha1": "3ffd0b6eae907ebe06508a3ce1ec0d0d32a1309f",
+    "text": "A lui manca molto la sua famiglia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "400026ae2c6d",
     "sha1": "400026ae2c6d95452cb30bc3f819444f1a800172",
     "text": "Studiare o no dipende da te.",
@@ -13891,6 +14024,13 @@
     "id": "40156ce5ad1f",
     "sha1": "40156ce5ad1f8c449d110c0a90856111a9829d64",
     "text": "Non è un problema. Riesci a venire il sabato?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "402209ccee1e",
+    "sha1": "402209ccee1e98db810c50a015b2df99012640da",
+    "text": "Mi manca molto mia madre.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14003,6 +14143,13 @@
     "id": "407a8150d218",
     "sha1": "407a8150d2186b037212d11a111ecfd3f002d151",
     "text": "Voi sapete chi è?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4080efcbc350",
+    "sha1": "4080efcbc3503a9c01bfe24eeddf11ac90a7692a",
+    "text": "Gli manca la sua famiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14535,6 +14682,13 @@
     "id": "43329ec7c4c4",
     "sha1": "43329ec7c4c493f341162fd0e1ccfb30b0ebc53d",
     "text": "Mio figlio è più alto di me.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "433a4267f6bf",
+    "sha1": "433a4267f6bfa8512a831fe2bd62045d11128cda",
+    "text": "Fai attenzione a quello che dice.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15344,6 +15498,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4724d7e55585",
+    "sha1": "4724d7e5558538970fa94b753c5c8810509988e4",
+    "text": "Tom ha fatto una passeggiata al parco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "472a997c8159",
     "sha1": "472a997c81592385dec7c4dd48e50e419426badc",
     "text": "Giocavo a pallone e andavo in bici ogni giorno.",
@@ -15424,6 +15585,13 @@
     "id": "476638108f80",
     "sha1": "476638108f80c70764be216134bb4a3e2cd8b631",
     "text": "La rivoluzione ha portato molti cambiamenti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "477cc4d985e6",
+    "sha1": "477cc4d985e68f2b1645348d7be61f56eaed92fc",
+    "text": "Mi mancano i miei bambini.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -16562,6 +16730,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4cc38a0791e0",
+    "sha1": "4cc38a0791e0506c59045f24b2015d418968471b",
+    "text": "Vado a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4cc87e2f3433",
     "sha1": "a27c92973ee99540c3f91c717fc167ae9342d8e0",
     "text": "Sì, c'è anche il mio ragazzo, Tommaso.",
@@ -16691,6 +16866,13 @@
     "id": "4d26117d3ec9",
     "sha1": "4d26117d3ec908fe358a76e0b89237a132267460",
     "text": "Lui ha provato a imparare il francese.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4d36e01fb8ca",
+    "sha1": "4d36e01fb8caf133d6a39e8d20223564e4cbbe06",
+    "text": "Mi manca la mia gatta.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17402,6 +17584,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5042ecb02078",
+    "sha1": "5042ecb02078aa6beecf1b4df457de20fe17c4fc",
+    "text": "Usciamo a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5046858e6a00",
     "sha1": "5046858e6a000b8ff3a4bfb86c28c491b5629b47",
     "text": "L'ufficio è stato trasferito al sesto piano.",
@@ -17472,6 +17661,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5081c0ba8169",
+    "sha1": "5081c0ba81699a9175ccb098bd0b9768df1fbb56",
+    "text": "Mi manca il mio gatto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "50857090839e",
     "sha1": "50857090839e58e671198c4251f9087060920f16",
     "text": "Loro lavorano con Marie.",
@@ -17496,6 +17692,13 @@
     "id": "50903a65b614",
     "sha1": "50903a65b614f0fc2efcf2a3245f318c81196c37",
     "text": "quartiere",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "50903ec63ed4",
+    "sha1": "50903ec63ed4ffd33de76e0ab7850a68efe65d2a",
+    "text": "Fate attenzione alle api.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17794,6 +17997,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "51c213e8f0c9",
+    "sha1": "51c213e8f0c97f555a4989dd0226579dcbcbfc6f",
+    "text": "A me manca la mia sorellina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "51cb30047833",
     "sha1": "51cb30047833c7d2f726ba9a1301bf80b318db7f",
     "text": "Vivono in questa città.",
@@ -17923,6 +18133,13 @@
     "id": "525164143c00",
     "sha1": "525164143c005145861e4eb7e4843bddd05e17fa",
     "text": "Questa non è la risposta corretta.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "527889d980c8",
+    "sha1": "527889d980c893f7883c1406c8e460cafbfadd17",
+    "text": "È andata a fare una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18508,6 +18725,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "55305c70389f",
+    "sha1": "55305c70389f1f181fd6484e88ac9803d6b54d19",
+    "text": "Ci mancano davvero le nostre mogli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "55544adceb7f",
     "sha1": "55544adceb7f02f5ff52ace74d2d5fc90f29f79f",
     "text": "erre",
@@ -18998,6 +19222,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "57595880f13c",
+    "sha1": "57595880f13c36b9c5570e7bcd9eb42868dab02e",
+    "text": "Devi fare attenzione a nuotare in mare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "575e5b9f5e62",
     "sha1": "575e5b9f5e621003aab79523100219ccef3f639b",
     "text": "Cerco un regalo per Chiara. Che cosa dici?",
@@ -19085,6 +19316,13 @@
     "id": "57b832bc2ef0",
     "sha1": "57b832bc2ef002f1a66bebe7e45ae9b827add94e",
     "text": "Questa lasagna è bollente!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "57b949775c57",
+    "sha1": "57b949775c57ccab4494fcb5ee03967f9772b458",
+    "text": "È uscita per fare una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -19327,6 +19565,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "58a3e1752360",
+    "sha1": "58a3e17523601db1cfbce2f2dd17e0c880942d15",
+    "text": "Fai attenzione, un cane!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "58a9e061e74b",
     "sha1": "58a9e061e74b44d1d4c0323a3d77f89a23c3537b",
     "text": "A quale temperatura congela l'acqua?",
@@ -19460,6 +19705,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "597d6fc2377f",
+    "sha1": "597d6fc2377f3043ec0f81e376592b4d49d46c6c",
+    "text": "Mi va di fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5984c1dd418f",
     "sha1": "5984c1dd418f51cf5595817e40bcf8818303524f",
     "text": "Hai visto Giulia stamattina?",
@@ -19554,6 +19806,13 @@
     "id": "59cff60007fd",
     "sha1": "59cff60007fdef5d890a700592b457f73de78ecd",
     "text": "Ciao Tommaso, cosa fai qui?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "59d6f7c3e8d5",
+    "sha1": "59d6f7c3e8d5350e15c647e1db071ff104b40be6",
+    "text": "A me manca mia moglie.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -20727,6 +20986,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5efd415c23a2",
+    "sha1": "5efd415c23a22696ba721fe3215c7b25b5fb9141",
+    "text": "Mi manca un libro!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5f12a6db9a5a",
     "sha1": "5f12a6db9a5ac128379d6cc395f2e2e806d7113c",
     "text": "grigio",
@@ -20933,6 +21199,13 @@
     "id": "6033f6c9e207",
     "sha1": "6033f6c9e2075f275e579d63bc9436a92dd2ff8e",
     "text": "Sai chi ha inventato il telegrafo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6037e17afe79",
+    "sha1": "6037e17afe798077deeb8df90bf87ce0957d4d1e",
+    "text": "Dovreste fare attenzione con un coltello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -22379,6 +22652,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "66d7deb9ccf2",
+    "sha1": "66d7deb9ccf232b5745bfb3bdf4ba60843311900",
+    "text": "Mi manca davvero la mia ragazza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "66d80b58c92d",
     "sha1": "66d80b58c92d02a769103e5b66617898b020dba7",
     "text": "speranza",
@@ -23187,6 +23467,13 @@
     "id": "6a44be50e12a",
     "sha1": "6a44be50e12a0c716154d80dc5f1dd972a536a13",
     "text": "rivista",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6a4f742eb87a",
+    "sha1": "6a4f742eb87a2ccdd85a6e8b38d03a5682a01a55",
+    "text": "Fai attenzione! Sta arrivando una macchina.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -24367,6 +24654,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6fc1d3f64822",
+    "sha1": "6fc1d3f64822926433703f65a05bbfd517ca1de7",
+    "text": "Andammo a fare una passeggiata nel bosco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6fca97481ef7",
     "sha1": "6fca97481ef7938f5157b5474e12ea9818bf343d",
     "text": "Venerdì posso.",
@@ -24552,6 +24846,13 @@
     "id": "70a2fd77ae67",
     "sha1": "70a2fd77ae6717d4682816330169d27340187824",
     "text": "Giochiamo a tennis dopo la scuola.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "70a73f465b5f",
+    "sha1": "70a73f465b5f708d0f710de97c2552cd1cd9e5b2",
+    "text": "Fai attenzione a non metterti nei guai.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -24941,6 +25242,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "726078e970e6",
+    "sha1": "726078e970e688f427ba0223314c7a9a31b5b940",
+    "text": "A me manca molto mia madre.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "726525ae84ce",
     "sha1": "726525ae84ceba9345f3f6a5975ec38f3ff764bd",
     "text": "Dammi un lavoro.",
@@ -25000,6 +25308,13 @@
     "id": "728993213e09",
     "sha1": "728993213e099c97f62d0cf097eda9e82ae678b8",
     "text": "Che tipo di shampoo utilizza?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7295a7fb8b23",
+    "sha1": "7295a7fb8b23beae71ded7c1ec26d7b921a12bfc",
+    "text": "Ho fatto una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -25756,6 +26071,13 @@
     "id": "76008286b091",
     "sha1": "76008286b09136c6d3322dda2d1e0ae3263aa5dd",
     "text": "Sono le otto meno un quarto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "76083fa82352",
+    "sha1": "76083fa82352e94beee62e2d0ff20bf7a5ad68e6",
+    "text": "Ha fatto una passeggiata prima di colazione.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -26593,6 +26915,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "79e62a31d17e",
+    "sha1": "79e62a31d17e3354b3775f6aa1b4f1b57d0ed724",
+    "text": "Lei è andata a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "79e9725b18e0",
     "sha1": "79e9725b18e037d774e9fdb5cf71a1a47249715b",
     "text": "Non posso sopportarlo.",
@@ -27146,6 +27475,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "7c5ab5e2f19d",
+    "sha1": "7c5ab5e2f19d0b67671fcd812aced0bfaeb842d1",
+    "text": "A me manca la mia famiglia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7c665797ee54",
     "sha1": "7c665797ee54f85c28bb1d17fd7371c5b401e4a9",
     "text": "Da che cosa dipende il tuo fine settimana?",
@@ -27156,6 +27492,13 @@
     "id": "7c6a20fac15d",
     "sha1": "7c6a20fac15de12527adf1c410de0a5308a054ab",
     "text": "È il suo DVD?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7c6c25e5459a",
+    "sha1": "7c6c25e5459afb2c39f8f1fe21a4047848b3768e",
+    "text": "Fai attenzione attraversando la strada.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -28322,6 +28665,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "81f5ad9c61e8",
+    "sha1": "81f5ad9c61e8855707c45aac8316927c01156edc",
+    "text": "A Tom manca il coraggio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "81f91c1d61ed",
     "sha1": "81f91c1d61edb1c587e4c48395687dcd0776663b",
     "text": "C'erano dei bei quadri su quel muro.",
@@ -28637,6 +28987,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "83c27d1e0f91",
+    "sha1": "83c27d1e0f9148851bef74c182a9246675985ca3",
+    "text": "Fate attenzione a quello che dice.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "83c41e1d8a52",
     "sha1": "adba2659a3beb58641bc2099d0205b0ed378fca7",
     "text": "Ciao.",
@@ -28798,6 +29155,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8466fe79a5eb",
+    "sha1": "8466fe79a5eb3cf5dcf6fe8f716783a7353a14f6",
+    "text": "Fai attenzione a ciò che dice.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "846cff3f1c9d",
     "sha1": "846cff3f1c9d749027686e1328912a511aefb61e",
     "text": "Qual è il suo cibo preferito?",
@@ -28857,6 +29221,13 @@
     "id": "84c35d001601",
     "sha1": "84c35d001601511d04f0e240dad41f9b35d59fa8",
     "text": "Questo cibo è sufficiente per tre persone.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "84db0d2e36ee",
+    "sha1": "84db0d2e36eebd4375698fefeffbec17f6a7f98f",
+    "text": "Mi manca l'università.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29127,11 +29498,25 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "86349b49e49b",
+    "sha1": "86349b49e49bd307a32f8082376d2a69b0c723ff",
+    "text": "Noi andammo a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8637397c8d39",
     "sha1": "3cfac56585825af1eea0a0d623e805e1d1130e71",
     "text": "Sì, sono nuova. Mi chiamo Marta. E tu, come ti chiami?",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "86411325daa0",
+    "sha1": "86411325daa01ce99def8d1e8f2de2804973b2b3",
+    "text": "Tom va a fare una passeggiata ogni pomeriggio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "864ce40f036f",
@@ -29228,6 +29613,13 @@
     "id": "86a5f558fbc8",
     "sha1": "86a5f558fbc8a1dcc11ab2beb286dcf3b67248ac",
     "text": "Vengo dall'Italia e parlo italiano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "86a82aefa325",
+    "sha1": "86a82aefa3259d6d3ce787e349fb52b5a64a5b10",
+    "text": "A Mary manca suo marito.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29890,6 +30282,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "89605d5e3137",
+    "sha1": "89605d5e3137ef5bf892a0a2f6c0fa4001412103",
+    "text": "Deve fare attenzione a nuotare in mare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8963a30a284d",
     "sha1": "8963a30a284dbacf4c6d28f23618607b0431c9b8",
     "text": "Si possono mangiare le ostriche crude?",
@@ -29907,6 +30306,13 @@
     "id": "899bb2c0e7bb",
     "sha1": "899bb2c0e7bb637208ad71ff31bfdd737458f389",
     "text": "Quel neo che hai, tesoro mio, vicino alla bocca, non darlo a nessuno, tesoro mio, perché tocca a me.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "899c78eebc6d",
+    "sha1": "899c78eebc6d84348477c2b988adce5f25fe8982",
+    "text": "A me va di fare una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30058,6 +30464,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8a2f2a8d9278",
+    "sha1": "8a2f2a8d9278fa465c9dbf84167103bc382c5fd0",
+    "text": "Vorrei fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8a315200da49",
     "sha1": "8a315200da491a3a63e613edaa1d7e5276fde284",
     "text": "Voglio parlare del mio amore.",
@@ -30201,6 +30614,13 @@
     "id": "8ad47125686e",
     "sha1": "8ad47125686e0efce21f0d14e64eb0e73971ce22",
     "text": "Voglio cambiare la mia vita.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8ad6ea88ea17",
+    "sha1": "8ad6ea88ea17878085417c18936cc7cb4e5845a9",
+    "text": "A Tom manca l'esperienza.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30709,6 +31129,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8d343057a795",
+    "sha1": "8d343057a7952e827a29e15428f7df72ebc510a6",
+    "text": "Tom deve fare attenzione a ciò che mangia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8d4444fac750",
     "sha1": "8d4444fac750c723916db3d04e338866fb1e47ba",
     "text": "È un sistema molto pericoloso.",
@@ -30905,6 +31332,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8e0ceadea4cc",
+    "sha1": "8e0ceadea4ccf4e6cdf5f1bae0c63f08ef7b9930",
+    "text": "Fai attenzione a non prendere un raffreddore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8e14c9b72150",
     "sha1": "8e14c9b72150f3170e0900ca9d47753b1f50786c",
     "text": "Ti ho mandato una e-mail.",
@@ -30971,6 +31405,13 @@
     "id": "8e4fe7064163",
     "sha1": "8e4fe7064163ae1579658092ad291ac7c763aae6",
     "text": "Capisco quello che dici ma non lo condivido.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8e52375b06bc",
+    "sha1": "8e52375b06bce015077c0665e9d4ca532f132da0",
+    "text": "A me manca l'università.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31612,6 +32053,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "910e2d08d03d",
+    "sha1": "910e2d08d03d1e73e9aca4250cf7ea684b2dd3d8",
+    "text": "Ti mancano i tuoi genitori?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "911111cc214c",
     "sha1": "911111cc214c97eab8f9c66034592ada66ef6eb4",
     "text": "Scusi, posso chiederle un'informazione?",
@@ -32116,6 +32564,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "93445a339515",
+    "sha1": "93445a339515c43928fb076db13cb821290bf55f",
+    "text": "Siamo uscite a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "934d7127b163",
     "sha1": "fa7cfa6e31c75ee1bbfd018d32c320c64a460939",
     "text": "Ecco fatto. Posso anche prelevare cinquanta euro?",
@@ -32413,6 +32868,13 @@
     "id": "949e421ab4f2",
     "sha1": "949e421ab4f281874a7ee7dbf71ad5391a1c3c63",
     "text": "Ho una foto di un aeroporto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "949ead7acc83",
+    "sha1": "949ead7acc8387bdc065ecba5f6940f2cdbebc00",
+    "text": "Le manca molto la sua famiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -33040,6 +33502,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9770142dfe08",
+    "sha1": "9770142dfe088e64d4c4dc55e1e843d8df4d8c4a",
+    "text": "A lei manca la sua famiglia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9778b06e2f41",
     "sha1": "9778b06e2f41df0f3db9d2787a35f05fbd308be9",
     "text": "Cerca di calmarti.",
@@ -33451,6 +33920,13 @@
     "text": "Grazie, altrettanto. Arrivederci!",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "990a95710bb1",
+    "sha1": "990a95710bb14b7621042734facff64907da0919",
+    "text": "Fate attenzione, un cane!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "990adbbafeee",
@@ -34177,6 +34653,13 @@
     "id": "9c73bad0324a",
     "sha1": "9c73bad0324a9e966df06eb81422ac0564f1b631",
     "text": "Chi sta pagando?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9c8208d1dfbb",
+    "sha1": "9c8208d1dfbb3d6427a0d9c86f2a44ae9cc648c9",
+    "text": "Fai attenzione con quel coltello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -35385,6 +35868,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a215cdcaf204",
+    "sha1": "a215cdcaf204020236e0dd234a8ad65d173022ae",
+    "text": "Andiamo a fare una passeggiata?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a21f0d885715",
     "sha1": "a21f0d885715bd98f852301cb9e77653a3c5dcb1",
     "text": "Sono le nove e un quarto di mattina.",
@@ -35917,6 +36407,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a507020cd7a9",
+    "sha1": "a507020cd7a98512fb21f749aa2ff59440f3a008",
+    "text": "Tom deve fare più attenzione.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a50d3c18bd47",
     "sha1": "a50d3c18bd478d6e6629d5b3f96a9a98d32ce6fc",
     "text": "Dammi il numero.",
@@ -36064,6 +36561,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a5eb03714396",
+    "sha1": "a5eb03714396c88fc4b4b8fe1547129054b78fd5",
+    "text": "Dovete fare attenzione a nuotare in mare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a5eb9d5b26a9",
     "sha1": "a5eb9d5b26a9144a900a5f25318ee219426e6e48",
     "text": "Tom ha solo tredici anni.",
@@ -36116,6 +36620,13 @@
     "id": "a63678afbf50",
     "sha1": "a63678afbf50f28a32123948c8b9b82a1d3724c0",
     "text": "Tom è un immigrato messicano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a639a5bcfa87",
+    "sha1": "a639a5bcfa87359f06709dcad97dfdc86544b0de",
+    "text": "Fate attenzione a ciò che dice.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36729,6 +37240,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a90327d28629",
+    "sha1": "a90327d28629f8541b02f8aa72d3e109f83cb7b6",
+    "text": "Oggi mi manca l'ispirazione.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a90ab48caec0",
     "sha1": "a90ab48caec09b1cd874b04bca24d6b3a61c0ffa",
     "text": "Il frigorifero è vuoto!",
@@ -37250,6 +37768,13 @@
     "id": "abab8abe3598",
     "sha1": "abab8abe35986ffe1d75a8d42ab9315de1a1158b",
     "text": "Ho preso in prestito due libri.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "abbafa8c9c9b",
+    "sha1": "abbafa8c9c9bc1ffdc4e32a0b1d8113e11dab63d",
+    "text": "Le manca la sua famiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -38199,6 +38724,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b02369ce9531",
+    "sha1": "b02369ce95314e894bf628e43093b703efcd6fe3",
+    "text": "Fai attenzione a non scivolare sulle piastrelle bagnate.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b02e5b66ace6",
     "sha1": "b02e5b66ace6dc3b459be661062c452b50ea1c13",
     "text": "pi",
@@ -38962,6 +39494,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b34d029d338c",
+    "sha1": "b34d029d338cb2e15c3b07bd125a7e6d93f897e2",
+    "text": "Stai andando a fare una passeggiata?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b353f6e0745d",
     "sha1": "b353f6e0745d8448e03b622d8675341d75d8e472",
     "text": "cuore",
@@ -39210,6 +39749,13 @@
     "id": "b451bfbc570c",
     "sha1": "b451bfbc570c8bd42d72ec9e59826731234eca70",
     "text": "Si alza alle sette.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b4533e61aa28",
+    "sha1": "b4533e61aa28d1044351ad10ef44f82f305e010a",
+    "text": "Sto solo andando a fare una passeggiata.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -39837,6 +40383,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b729f272b60e",
+    "sha1": "b729f272b60e821a276299a87e4ef307b5aa377b",
+    "text": "Voglio fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b72b545014b3",
     "sha1": "b72b545014b310e427db1b17ab271b6c0df3a5b1",
     "text": "luglio",
@@ -40334,6 +40887,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "b9abf138a0b8",
+    "sha1": "b9abf138a0b8083385e4e41891e9e4cc8adb49ee",
+    "text": "Le manca la sua ex.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b9ac7babc493",
     "sha1": "b9ac7babc493c44f1b332d2a636a805219856441",
     "text": "Io amo la birra.",
@@ -40810,6 +41370,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bb964ee94027",
+    "sha1": "bb964ee94027724b3d55768002b29a82be556e4c",
+    "text": "Mi mancano le mie bambine.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "bb96f739a1dc",
     "sha1": "bb96f739a1dc320102c81d261d897aa80605dd8c",
     "text": "Sei libera questo fine settimana?",
@@ -41051,6 +41618,13 @@
     "id": "bccfb853e844",
     "sha1": "bccfb853e8448fa40f4ee870f3ec6b4aa7bf46eb",
     "text": "Se sei in ritardo, devi pagare un euro al giorno.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bcd0f682d81a",
+    "sha1": "bcd0f682d81a32b7416a1f224c4bf86e1c40878a",
+    "text": "A questa chitarra manca una corda.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -41681,6 +42255,13 @@
     "id": "bf5eb977c164",
     "sha1": "bf5eb977c1641433e549fe38c7d2030df09dd151",
     "text": "Mi posso sedere accanto a lei?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bf699544250c",
+    "sha1": "bf699544250ce97312aadf1c87848a239140d4ae",
+    "text": "Fai attenzione a non fare cadere la bottiglia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -43386,6 +43967,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c6d4eaf0ce4d",
+    "sha1": "c6d4eaf0ce4d3b4d6d81d0414e023887e0ec754d",
+    "text": "Faccio una passeggiata ogni giorno, tranne quando piove.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c6d6bbbbb9d5",
     "sha1": "a07e22ded64ad807805592870e714c3c6aa846a5",
     "text": "In centro, al secondo piano di un palazzo vicino al Duomo.",
@@ -43743,6 +44331,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c868c86466b5",
+    "sha1": "c868c86466b5403a827044bf5b04417316627ae2",
+    "text": "Fai attenzione a non urtare le altre automobili mentre guidi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c86e31f96903",
     "sha1": "c86e31f969039ddcd7e7169b1f32dd2065a2bd36",
     "text": "State indossando le calze al contrario.",
@@ -44079,6 +44674,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c9ee9009dbf3",
+    "sha1": "c9ee9009dbf3a0f425c9737a088e51bd7121d2de",
+    "text": "Fate attenzione! Sta arrivando una macchina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c9f7aa313a0d",
     "sha1": "c9f7aa313a0d3be318dc321f0cea97a53dc67c74",
     "text": "Quanto è largo questo fiume?",
@@ -44110,6 +44712,13 @@
     "id": "ca30d859b234",
     "sha1": "ca30d859b2346f13345d7bf43124bfb1af3bbb14",
     "text": "Vengo a luglio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ca33d066fd2d",
+    "sha1": "ca33d066fd2d8563735f80907b9285df03b9acac",
+    "text": "A me mancano i miei genitori.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -46011,6 +46620,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d3792f4493fb",
+    "sha1": "d3792f4493fbf4d061fb5cd9dbc217c93cfbe349",
+    "text": "Posso uscire per fare una passeggiata?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d37d3f9258c9",
     "sha1": "d37d3f9258c96f1a5146fa910129d5bcdd5afc8a",
     "text": "Lui canta molto bene.",
@@ -46858,6 +47474,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d754de5bb488",
+    "sha1": "d754de5bb488070bc8c7e3c9d2ff1658eb7bf6e9",
+    "text": "Mi manca davvero la mia fidanzata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d7593ed707e4",
     "sha1": "d7593ed707e42ce55ddb9f1d057347b362655ea0",
     "text": "Siamo d'accordo.",
@@ -47288,6 +47911,13 @@
     "id": "d95218d29cd4",
     "sha1": "d95218d29cd4cba38b76150fc7c993426dd6458e",
     "text": "Dice sempre la stessa cosa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d957bf166fca",
+    "sha1": "d957bf166fca17f6d4a65f7c12c53dd0c56b5a42",
+    "text": "A Tom manca la motivazione.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -47747,6 +48377,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "db6a6f787997",
+    "sha1": "db6a6f7879971479bc0738562d6488fce3214907",
+    "text": "Fai attenzione a dove cammini.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "db785fbce1c8",
     "sha1": "db785fbce1c8830f6372a41e477cbb3849f660c0",
     "text": "Chiama questo numero.",
@@ -48107,6 +48744,13 @@
     "id": "dd78e3b3b693",
     "sha1": "dd78e3b3b693fadf3308f56fd297dd797dca2ce7",
     "text": "Dove siete andate?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "dd7b64fa9fd6",
+    "sha1": "dd7b64fa9fd67e8fb0993314ca4fcdd7d57c446a",
+    "text": "Fai attenzione alle api.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -49420,6 +50064,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e376e248146b",
+    "sha1": "e376e248146bc57a2837832c5e3af30146e09936",
+    "text": "Fai attenzione a non rompere le uova.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e37e19ee167e",
     "sha1": "e37e19ee167ea3f3ec4626cb76c79526f1b0d53e",
     "text": "automobile",
@@ -49966,6 +50617,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e5f475f8bd47",
+    "sha1": "e5f475f8bd47e48c3dc6c53a8141db146ebc57d9",
+    "text": "Siamo andate a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e5f61dae6b3e",
     "sha1": "e5f61dae6b3ee5c3342f78c290fb690d0ee3c02b",
     "text": "Domenica non posso.",
@@ -50249,6 +50907,13 @@
     "id": "e7042fcaa6b4",
     "sha1": "e7042fcaa6b46cfd50752bfc07c6e1c381348ab7",
     "text": "Lei non sa cosa fare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e70ef7fa53c1",
+    "sha1": "e70ef7fa53c141a1a682675f7a41b7e000e0cbd6",
+    "text": "Sta andando a fare una passeggiata?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50634,6 +51299,13 @@
     "id": "e915a18b5ed6",
     "sha1": "e915a18b5ed6bc64a1b2f8710735907a861b72fa",
     "text": "Lui vive a Roma.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e91c6ff1874c",
+    "sha1": "e91c6ff1874c8d33f5ff4f88f7c91c46e75e4e4b",
+    "text": "Mi manca la mia sorellina.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -51625,6 +52297,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "edeb362859ad",
+    "sha1": "edeb362859ad9a070fbeb0fea86c11e5b48bb77c",
+    "text": "Mi mancano davvero i vecchi tempi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "eded73c08ecd",
     "sha1": "eded73c08ecd9a87b7130787f26624c948f44776",
     "text": "L'uomo dietro di loro sta suonando il pianoforte.",
@@ -51789,6 +52468,13 @@
     "id": "eeb647b8a95f",
     "sha1": "eeb647b8a95f2afb84edd0d23984abd4e119d345",
     "text": "Sabato dovevo prendere il treno delle nove per Roma.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "eebae8b5e885",
+    "sha1": "eebae8b5e885f735577798411f55b431e126c6bb",
+    "text": "Non ti manca tua madre?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52020,6 +52706,13 @@
     "id": "efb5d8fa58c2",
     "sha1": "efb5d8fa58c274e8236eee7923466c77205bceda",
     "text": "Non sei così vecchia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "efb67c02519e",
+    "sha1": "efb67c02519e5b984ecfebd9d8c7f9252991d4b2",
+    "text": "Gli manca il talento per essere un attore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -53452,6 +54145,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f5c28873af17",
+    "sha1": "f5c28873af172394455780de751aea68d30f621f",
+    "text": "È divertente andare a fare una passeggiata tra i boschi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f5c44c2be5af",
     "sha1": "f5c44c2be5afe425d84f46d68bcbb61a8266be85",
     "text": "materia",
@@ -54523,6 +55223,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fad270da36db",
+    "sha1": "fad270da36db615b69e85757f0e0cd522e8b3541",
+    "text": "Io sto solo andando a fare una passeggiata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fadb4a36e9ee",
     "sha1": "fadb4a36e9eeb5c268ea0ab9c3f2ea14eb863274",
     "text": "Tu ti lavi le mani prima di mangiare?",
@@ -54757,6 +55464,13 @@
     "id": "fbe28a56cb17",
     "sha1": "fbe28a56cb178e76da47aeae3d7b22372775f86c",
     "text": "Quanto ci vorrà per finire il lavoro?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fbe62bad2a6e",
+    "sha1": "fbe62bad2a6eb52f795e5412801b464b95cb9400",
+    "text": "Fate attenzione con quel coltello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -55083,6 +55797,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fd70a8be9759",
+    "sha1": "fd70a8be97594391f489e292bb686cd79b175ea2",
+    "text": "A Tom manca un dito.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fd7a883797cc",
     "sha1": "fd7a883797cc585078528c158ad6409b9083e1f6",
     "text": "Io non ricordo esattamente.",
@@ -55139,6 +55860,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fdc03a339cbd",
+    "sha1": "fdc03a339cbdcd16ebd8a09261bcbcd78ac61fe1",
+    "text": "Le manca il suo ex.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fdc1fc60d595",
     "sha1": "fdc1fc60d5958811e38e0f8fc51bee6c3db9eb6f",
     "text": "Il cielo è blu.",
@@ -55156,6 +55884,13 @@
     "id": "fdcbb822acbb",
     "sha1": "fdcbb822acbbfc41091844077ddefa4fd5ad1288",
     "text": "E mercoledì?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fde5d6f9f47d",
+    "sha1": "fde5d6f9f47dbdcdae532a8ae177e565d31e429b",
+    "text": "Le manca il buon senso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -55198,6 +55933,13 @@
     "id": "fe15cd1bc696",
     "sha1": "fe15cd1bc696100dc8dce9402bdfc187d2af1540",
     "text": "Hai una moneta?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fe19396b81cf",
+    "sha1": "fe19396b81cfdfc85fb67dab62b5cb6a27fd1288",
+    "text": "Mi manca l'estate!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

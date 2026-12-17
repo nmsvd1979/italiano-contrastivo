@@ -400,6 +400,11 @@
     "wrong": "Tutti noi riconosciamo tua intelligenza."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ti mancano i tuoi genitori?",
+    "wrong": "Ti mancano tuoi genitori?"
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Agli orsi piace il miele.",
     "wrong": "A gli orsi piace il miele."
@@ -1096,6 +1101,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Fai attenzione al tuo cibo.",
+    "wrong": "Fai attenzione a il tuo cibo."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "State bevendo del tè verde?",
     "wrong": "State bevendo di il tè verde?"
   },
@@ -1208,6 +1218,16 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Io non amo Tom.",
     "wrong": "Io non amo a Tom."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi mancano i miei bambini.",
+    "wrong": "Mi mancano miei bambini."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi mancano le mie bambine.",
+    "wrong": "Mi mancano mie bambine."
   },
   {
     "code": "ERR_COMPARATIVE_DI",
@@ -1370,6 +1390,11 @@
     "wrong": "Dove vive tuo migliore amico?"
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi manca la mia sorellina.",
+    "wrong": "Mi manca mia sorellina."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Cosa c'è nella valigia?",
     "wrong": "Cosa c'è in la valigia?"
@@ -1526,6 +1551,11 @@
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi manca davvero la mia ragazza.",
+    "wrong": "Mi manca davvero mia ragazza."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Dimmi il tuo nome.",
     "wrong": "Dimmi tuo nome."
   },
@@ -1610,6 +1640,11 @@
     "wrong": "A che ora hai entrata?"
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi mancano i miei genitori.",
+    "wrong": "Mi mancano miei genitori."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Non ha paura di niente.",
     "wrong": "Non tiene paura di niente."
@@ -1638,6 +1673,16 @@
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un messaggio per te.",
     "wrong": "Ci sono un messaggio per te."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Fai attenzione alle api.",
+    "wrong": "Fai attenzione a le api."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Fate attenzione alle api.",
+    "wrong": "Fate attenzione a le api."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2178,6 +2223,16 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Come si chiama il vostro avvocato?",
     "wrong": "Come si chiama vostro avvocato?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi manca il mio gatto.",
+    "wrong": "Mi manca mio gatto."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi manca la mia gatta.",
+    "wrong": "Mi manca mia gatta."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -2800,6 +2855,16 @@
     "wrong": "Lei tiene paura dei tuoni."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Le manca il suo ex.",
+    "wrong": "Le manca suo ex."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Le manca la sua ex.",
+    "wrong": "Le manca sua ex."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Vi piace il risotto allo zafferano?",
     "wrong": "Vi piace il risotto a lo zafferano?"
@@ -3281,6 +3346,11 @@
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ci mancano davvero le nostre mogli.",
+    "wrong": "Ci mancano davvero nostre mogli."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Il suo negozio è sempre pieno di clienti.",
     "wrong": "Suo negozio è sempre pieno di clienti."
   },
@@ -3488,6 +3558,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Prendiamo il nostro tè con lo zucchero.",
     "wrong": "Prendiamo nostro tè con lo zucchero."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "È uscita per fare una passeggiata.",
+    "wrong": "Ha uscita per fare una passeggiata."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3808,6 +3883,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Mia madre è nata nel nord del Messico.",
     "wrong": "Mia madre ha nata nel nord del Messico."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Andammo a fare una passeggiata nel bosco.",
+    "wrong": "Andammo a fare una passeggiata in il bosco."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4180,6 +4260,11 @@
     "wrong": "Ora che sei a Italia, devi vedere Napoli."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Lei è andata a fare una passeggiata.",
+    "wrong": "Lei ha andata a fare una passeggiata."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "Finché c'è un obiettivo, c'è speranza.",
     "wrong": "Finché ci sono un obiettivo, c'è speranza."
@@ -4380,6 +4465,11 @@
     "wrong": "Ci sono un albero alto davanti a casa mia."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "A me manca la mia sorellina.",
+    "wrong": "A me manca mia sorellina."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanto ci vuole ad andare a piedi alla stazione?",
     "wrong": "Quanto ci vuole ad andare a piedi a la stazione?"
@@ -4500,9 +4590,24 @@
     "wrong": "Si adatta perfettamente a tutte tue esigenze?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Fai attenzione a non scivolare sulle piastrelle bagnate.",
+    "wrong": "Fai attenzione a non scivolare su le piastrelle bagnate."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Tom non conosce Mary.",
     "wrong": "Tom non conosce a Mary."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Mi manca davvero la mia fidanzata.",
+    "wrong": "Mi manca davvero mia fidanzata."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Fai attenzione a non metterti nei guai.",
+    "wrong": "Fai attenzione a non metterti in i guai."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -4563,6 +4668,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quando pensavate di ritornare negli Stati Uniti?",
     "wrong": "Quando pensavate di ritornare in gli Stati Uniti?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "A me mancano i miei genitori.",
+    "wrong": "A me mancano miei genitori."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -5150,6 +5260,16 @@
     "wrong": "Jean ama a Maria."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Siamo andate a fare una passeggiata.",
+    "wrong": "Abbiamo andate a fare una passeggiata."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Noi siamo andati a fare una passeggiata.",
+    "wrong": "Noi abbiamo andati a fare una passeggiata."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Dan conosce Linda dall'asilo.",
     "wrong": "Dan conosce a Linda dall'asilo."
@@ -5430,6 +5550,11 @@
     "wrong": "Riesci a distinguere l'argento da lo stagno?"
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "È andata a fare una passeggiata.",
+    "wrong": "Ha andata a fare una passeggiata."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il ghiaccio nel mare artico sta scomparendo.",
     "wrong": "Il ghiaccio in il mare artico sta scomparendo."
@@ -5480,6 +5605,11 @@
     "wrong": "L'ho sentito a la radio."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Tom ha fatto una passeggiata al parco.",
+    "wrong": "Tom ha fatto una passeggiata a il parco."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è una biro fra la mela e il libro.",
     "wrong": "Ci sono una biro fra la mela e il libro."
@@ -5528,6 +5658,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Noi siamo al terzo piano.",
     "wrong": "Noi siamo a il terzo piano."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Siamo usciti a fare una passeggiata.",
+    "wrong": "Abbiamo usciti a fare una passeggiata."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Siamo uscite a fare una passeggiata.",
+    "wrong": "Abbiamo uscite a fare una passeggiata."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5688,6 +5828,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "È venuto qui dieci minuti fa.",
     "wrong": "Ha venuto qui dieci minuti fa."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "So che ti mancano i tuoi amici.",
+    "wrong": "So che ti mancano tuoi amici."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

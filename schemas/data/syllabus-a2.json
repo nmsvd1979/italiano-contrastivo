@@ -693,11 +693,26 @@
      "formas_validas_es": [
       "dopo mangiato (coloquial)"
      ]
+    },
+    {
+     "id": "a2c37",
+     "code": "ERR_COLLOCATION_CALQUE",
+     "title_es": "Colocaciones: rendersi conto, fare una passeggiata, fare attenzione",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador (tablas cerradas)",
+     "calco_es": "*mi sono dato conto → mi sono reso conto; *dare una passeggiata → fare una passeggiata; *mettere attenzione → fare attenzione",
+     "formas_validas_es": [
+      "prestare attenzione (prestar atención)",
+      "fare un giro (dar una vuelta)"
+     ],
+     "nota_es": "Plan de mejoras 2.2 (2026-12-17). Frases aprobadas por dos auditores IA independientes; sin revisión de un nativo."
     }
    ],
    "codes": [
     "ERR_PP_VS_IMPERFETTO",
-    "ERR_PRIMA_DI"
+    "ERR_PRIMA_DI",
+    "ERR_COLLOCATION_CALQUE"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1307,12 +1322,26 @@
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
      "calco_es": "ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1"
+    },
+    {
+     "id": "a2c38",
+     "code": "ERR_MANCARE",
+     "title_es": "Mancare: lo que extrañas es el sujeto",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador (tablas cerradas)",
+     "calco_es": "*mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi",
+     "formas_validas_es": [
+      "a me manca… (con «a me» delante, para insistir)"
+     ],
+     "nota_es": "Plan de mejoras 2.2 (2026-12-17). Frases aprobadas por dos auditores IA independientes; sin revisión de un nativo."
     }
    ],
    "codes": [
     "ERR_CLITIC_CI",
     "ERR_VOC_FALSI_CITTA",
-    "ERR_VOC_VIAGGIO"
+    "ERR_VOC_VIAGGIO",
+    "ERR_MANCARE"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -4943,6 +4972,73 @@
     "a2c31"
    ],
    "how_es": "a2c31."
+  },
+  {
+   "id": "g50",
+   "area": "gramatica",
+   "source": "Ampliado: errores contrastivos (catálogo del proyecto, plan de mejoras 2.2)",
+   "text_es": "Colocaciones que el español calca: rendersi conto, fare una passeggiata, fare attenzione",
+   "scope": "O",
+   "origen": "proyecto",
+   "status": "covered",
+   "module": "a2m03",
+   "refs": {
+    "units": [
+     "u109"
+    ]
+   },
+   "capsulas": [
+    "a2c37"
+   ],
+   "how_es": "a2c37 con tablas cerradas; los dos auditores IA aprobaron las frases.",
+   "evidence": {
+    "regex": "\\b(?:rend\\w*|res[oaie]) conto\\b|\\b(?:fa\\w*|fatt[oaie]) (?:una )?(?:\\w+ )?passeggiat[ae]\\b|\\b(?:fa\\w*|fatt[oaie]) (?:più |molta )?attenzione\\b",
+    "min": 25,
+    "in": "sentences",
+    "si": [
+     "Mi sono reso conto dell'errore.",
+     "Facciamo una passeggiata.",
+     "Fai attenzione!"
+    ],
+    "no": [
+     "Mi ha dato una mano.",
+     "Presta attenzione.",
+     "Il conto, per favore."
+    ]
+   }
+  },
+  {
+   "id": "g51",
+   "area": "gramatica",
+   "source": "Ampliado: errores contrastivos (catálogo del proyecto, plan de mejoras 2.2)",
+   "text_es": "Mancare para «extrañar»: el verbo concuerda con lo que se extraña (mi mancano i miei amici)",
+   "scope": "O",
+   "origen": "proyecto",
+   "status": "covered",
+   "module": "a2m09",
+   "refs": {
+    "units": [
+     "u110"
+    ]
+   },
+   "capsulas": [
+    "a2c38"
+   ],
+   "how_es": "a2c38 con tablas cerradas; los dos auditores IA aprobaron las frases.",
+   "evidence": {
+    "regex": "\\b(?:mi|ti|gli|le|ci|vi|a \\w+) (?:\\w+ )?manc(?:a|ano|herà|heranno)\\b",
+    "min": 25,
+    "in": "sentences",
+    "si": [
+     "Mi mancano i miei amici.",
+     "A Tom manca la motivazione.",
+     "Ci mancherà la nostra casa."
+    ],
+    "no": [
+     "Manca il pane.",
+     "Mi piace la pasta."
+    ]
+   }
   }
  ]
 }

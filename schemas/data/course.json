@@ -562,7 +562,8 @@
       ],
       "units": [
         "u83",
-        "u84"
+        "u84",
+        "u109"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -843,7 +844,8 @@
       "units": [
         "u103",
         "u104",
-        "u105"
+        "u105",
+        "u110"
       ],
       "entry_reading": "rd_a2m09_entrada",
       "roleplays": [
@@ -2738,6 +2740,28 @@
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare).\n\nTambién es correcto: per questo."
+    },
+    {
+      "id": "u109",
+      "level": "A2",
+      "title": "Colocaciones: rendersi conto, fare una passeggiata",
+      "goal_es": "Colocaciones: rendersi conto, fare una passeggiata",
+      "codes": [
+        "ERR_COLLOCATION_CALQUE"
+      ],
+      "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
+      "ficha_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata.\n\nError típico: *mi sono dato conto → mi sono reso conto; *dare una passeggiata → fare una passeggiata; *mettere attenzione → fare attenzione.\n\nTambién es correcto: prestare attenzione (prestar atención); fare un giro (dar una vuelta)."
+    },
+    {
+      "id": "u110",
+      "level": "A2",
+      "title": "Mancare: extrañar al revés",
+      "goal_es": "Mancare: extrañar al revés",
+      "codes": [
+        "ERR_MANCARE"
+      ],
+      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).\n\nError típico: *mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi.\n\nTambién es correcto: a me manca… (con «a me» delante, para insistir)."
     }
   ],
   "planned": [

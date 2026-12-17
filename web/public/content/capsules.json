@@ -6597,6 +6597,21 @@
         "type": "choice_l1_distractor"
       },
       {
+        "answers": [
+          "mercato"
+        ],
+        "hint_es": "El mercado es grande.",
+        "id": "it_cloze_s_1098077_ERR_VOC_CITTA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1098077",
+        "target_error_codes": [
+          "ERR_VOC_CITTA"
+        ],
+        "text": "Il ___ è grande.",
+        "type": "cloze"
+      },
+      {
         "answer": [
           "sabrina",
           "va",
@@ -6690,36 +6705,6 @@
           "scuola"
         ],
         "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_5432126_ERR_VOC_CITTA",
-        "listen": true,
-        "options": [
-          {
-            "correct": true,
-            "text": "C'è un grande supermercato."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CITTA",
-            "text": "C'è un grande teatro."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CITTA",
-            "text": "C'è un grande ristorante."
-          }
-        ],
-        "prompt_es": "Escucha la frase y elige cómo se escribe.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5432126",
-        "target_error_codes": [
-          "ERR_VOC_CITTA"
-        ],
-        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -7360,6 +7345,21 @@
         "type": "choice_l1_distractor"
       },
       {
+        "answers": [
+          "e"
+        ],
+        "hint_es": "Tiene hambre y sed.",
+        "id": "it_cloze_s_1710297_ERR_VOC_CONNETTIVI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1710297",
+        "target_error_codes": [
+          "ERR_VOC_CONNETTIVI"
+        ],
+        "text": "Ha fame ___ sete.",
+        "type": "cloze"
+      },
+      {
         "answer": [
           "ho",
           "fame",
@@ -7412,28 +7412,6 @@
           "ERR_VOC_CONNETTIVI"
         ],
         "type": "choice_l1_distractor"
-      },
-      {
-        "answer": [
-          "c'è",
-          "anche",
-          "Paolo"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_1124292_ERR_VOC_CONNETTIVI",
-        "prompt_es": "Ordena las palabras: «También está Paolo.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1124292",
-        "target_error_codes": [
-          "ERR_VOC_CONNETTIVI"
-        ],
-        "tokens": [
-          "anche",
-          "c'è",
-          "Paolo"
-        ],
-        "type": "reorder"
       }
     ],
     "review_status": "validated",
@@ -16105,6 +16083,328 @@
       "source_es": "Vive a mi lado.",
       "target_error_codes": [
         "ERR_SPAZIO_PREP"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata."
+    },
+    "id": "cap_err_collocation_calque",
+    "retrieval": [
+      {
+        "id": "it_choice_s_1008460_ERR_COLLOCATION_CALQUE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Andiamo a fare una passeggiata?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_COLLOCATION_CALQUE",
+            "text": "Andiamo a dare una passeggiata?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1008460",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "fare"
+        ],
+        "hint_es": "Salimos a dar un paseo.",
+        "id": "it_cloze_s_2222702_ERR_COLLOCATION_CALQUE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2222702",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "text": "Usciamo a ___ una passeggiata.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "fai",
+          "attenzione",
+          "con",
+          "quel",
+          "coltello"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_11490465_ERR_COLLOCATION_CALQUE",
+        "prompt_es": "Ordena las palabras: «Ten cuidado con ese cuchillo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_11490465",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "tokens": [
+          "quel",
+          "attenzione",
+          "coltello",
+          "con",
+          "fai"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_11490467_ERR_COLLOCATION_CALQUE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_COLLOCATION_CALQUE",
+            "text": "Mettete attenzione con quel coltello."
+          },
+          {
+            "correct": true,
+            "text": "Fate attenzione con quel coltello."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_11490467",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "fare"
+        ],
+        "hint_es": "¿Va a dar un paseo?",
+        "id": "it_cloze_s_3967015_ERR_COLLOCATION_CALQUE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3967015",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "text": "Sta andando a ___ una passeggiata?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "stai",
+          "andando",
+          "a",
+          "fare",
+          "una",
+          "passeggiata"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_3967014_ERR_COLLOCATION_CALQUE",
+        "prompt_es": "Ordena las palabras: «¿Vas a dar un paseo?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3967014",
+        "target_error_codes": [
+          "ERR_COLLOCATION_CALQUE"
+        ],
+        "tokens": [
+          "passeggiata",
+          "andando",
+          "fare",
+          "una",
+          "stai",
+          "a"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Vado a fare una passeggiata."
+      ],
+      "id": "it_translate_s_1497522_ERR_COLLOCATION_CALQUE",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1497522",
+      "source_es": "Voy a dar un paseo.",
+      "target_error_codes": [
+        "ERR_COLLOCATION_CALQUE"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño)."
+    },
+    "id": "cap_err_mancare",
+    "retrieval": [
+      {
+        "id": "it_choice_s_8693745_ERR_MANCARE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Le manca la sua ex."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Las manca la sua ex."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_MANCARE",
+            "text": "Le mancano la sua ex."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_8693745",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "manca"
+        ],
+        "hint_es": "Ella echa mucho de menos a su familia.",
+        "id": "it_cloze_s_2993686_ERR_MANCARE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2993686",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "text": "Le ___ molto la sua famiglia.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "a",
+          "questo",
+          "libro",
+          "mancano",
+          "due",
+          "pagine"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_714025_ERR_MANCARE",
+        "prompt_es": "Ordena las palabras: «A este libro le faltan dos páginas.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_714025",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "tokens": [
+          "libro",
+          "pagine",
+          "mancano",
+          "due",
+          "questo",
+          "a"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_1315627_ERR_MANCARE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_MANCARE",
+            "text": "Mi mancano un libro!"
+          },
+          {
+            "correct": true,
+            "text": "Mi manca un libro!"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1315627",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "manca"
+        ],
+        "hint_es": "Echo de menos la universidad.",
+        "id": "it_cloze_s_4367289_ERR_MANCARE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4367289",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "text": "Mi ___ l'università.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "mi",
+          "manca",
+          "il",
+          "mio",
+          "gatto"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_5161282_ERR_MANCARE",
+        "prompt_es": "Ordena las palabras: «Echo de menos a mi gato.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5161282",
+        "target_error_codes": [
+          "ERR_MANCARE"
+        ],
+        "tokens": [
+          "gatto",
+          "mio",
+          "il",
+          "manca",
+          "mi"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_MANCARE"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Le manca il suo ex."
+      ],
+      "id": "it_translate_s_8693744_ERR_MANCARE",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_8693744",
+      "source_es": "Ella echa de menos a su ex.",
+      "target_error_codes": [
+        "ERR_MANCARE"
       ],
       "type": "translate_es_it"
     }
