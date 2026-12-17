@@ -34,6 +34,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section aria-label="Leer más">
         <div className="top"><h2>Leer más</h2><Tag strand="entrada" /></div>
         <p><a className="button block" href="#/leer">Lecturas cortas y fáciles, con contador de palabras</a></p>
+        <p><a className="button block" href="#/fichas">Fichas útiles: el género de las palabras parecidas y el italiano hablado</a></p>
       </section>
       <section aria-label="Lo que más te cuesta">
         <div className="top"><h2>Lo que más te cuesta</h2><Tag strand="foco" /></div>

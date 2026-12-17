@@ -1,0 +1,89 @@
+{
+ "nota": "Fichas escritas por la IA (Claude) el 2026-12-17 para el plan de mejoras (4.5 y 4.10). Sin revisión de un nativo: tómalas como guía.",
+ "fichas": [
+  {
+   "id": "cognados",
+   "titulo": "El género de las palabras parecidas al español",
+   "intro": "Casi todas las palabras italianas que se parecen a una española tienen el mismo género. Hay reglas que no fallan y unas pocas trampas.",
+   "puntos": [
+    [
+     "-zione, -sione",
+     "femeninas, como en español (-ción, -sión): la nazione, la stazione, la televisione."
+    ],
+    [
+     "-tà, -tù",
+     "femeninas, como -dad y -tud: la città, l'università, la virtù."
+    ],
+    [
+     "-ma (de origen griego)",
+     "masculinas, como en español: il problema, il programma, il clima."
+    ],
+    [
+     "-ore",
+     "siempre masculinas: il colore, il dolore… y también il fiore, aunque en español es «la flor»."
+    ],
+    [
+     "-e",
+     "pueden ser de los dos géneros: aquí están casi todas las trampas. il latte (la leche), il sale (la sal), il miele (la miel), il sangue (la sangre), la fine (el fin)."
+    ]
+   ],
+   "consejo": "Si la palabra termina en -e, apréndela siempre con su artículo: il latte, la fine."
+  },
+  {
+   "id": "muletillas",
+   "titulo": "Palabras del italiano hablado",
+   "intro": "Palabras cortas que se oyen todo el tiempo al hablar y casi no salen en los libros. Sirven para entender a la gente y para ganar tiempo mientras piensas.",
+   "puntos": [
+    [
+     "allora",
+     "«entonces» o «bueno…» para empezar a hablar: Allora, cosa prendi?"
+    ],
+    [
+     "dunque",
+     "«entonces», «pues», un poco más formal que allora."
+    ],
+    [
+     "cioè",
+     "«o sea», «es decir»: para explicar mejor lo que dijiste."
+    ],
+    [
+     "insomma",
+     "«en fin», «total», para resumir; también «más o menos» como respuesta."
+    ],
+    [
+     "ecco",
+     "«aquí está», «eso es»: Ecco il caffè. Ecco, proprio così."
+    ],
+    [
+     "boh",
+     "«no sé», «ni idea», con un gesto de hombros. Muy informal."
+    ],
+    [
+     "beh",
+     "«bueno…» al empezar una respuesta: Beh, non lo so."
+    ],
+    [
+     "dai",
+     "«¡vamos!», «¡anda!», para animar o insistir: Dai, vieni con noi!"
+    ],
+    [
+     "figurati",
+     "«¡de nada!», «¡faltaba más!», al responder a un «grazie» (a alguien de tú)."
+    ],
+    [
+     "magari",
+     "«ojalá» o «a lo mejor», según la frase: Magari! / Magari vengo domani."
+    ],
+    [
+     "comunque",
+     "«de todos modos», «igual»: Comunque, ci vediamo dopo."
+    ],
+    [
+     "anzi",
+     "«es más» o «al contrario»: Non è caro, anzi è economico."
+    ]
+   ],
+   "consejo": "Úsalas con moderación: una o dos por conversación suenan naturales; muchas seguidas suenan forzadas."
+  }
+ ]
+}
