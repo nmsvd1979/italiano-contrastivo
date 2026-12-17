@@ -113,3 +113,15 @@ describe("prueba de unidad: comodín limitado", () => {
     expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
   });
 });
+
+describe("Salida escrita de A2: responder a un mensaje (2.19)", () => {
+  it("muestra el mensaje en italiano, la traducción a pedido y la lista de comprobación", async () => {
+    const { OwnText } = await import("./WriteScreen");
+    const { memoryStore } = await import("../state/store");
+    render(<OwnText store={memoryStore()} prompt_es="Responde a Paolo." message={{ from: "Paolo", it: "Hai comprato il latte?", es: "¿Compraste la leche?" }} checklist={["Contestas cada pregunta.", "Usas lo, la, li o le."]} />);
+    expect(screen.getByText("Mensaje de Paolo")).toBeTruthy();
+    expect(screen.getByText("Hai comprato il latte?")).toBeTruthy();
+    expect(screen.getByText("Ver la traducción")).toBeTruthy();
+    expect(screen.getByText("Usas lo, la, li o le.")).toBeTruthy();
+  });
+});

@@ -113,7 +113,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
     return (
       <main>
         <h1>Tu mensaje escrito</h1>
-        <OwnText store={store} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} onChecked={() => void mark("escritura")} />
+        <OwnText store={store} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} checklist={module.writing_check_es} onChecked={() => void mark("escritura")} />
         <p><button type="button" onClick={back}>‹ Volver a la Salida</button></p>
       </main>
     );

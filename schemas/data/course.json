@@ -487,12 +487,22 @@
       "phrase_groups": [],
       "library": "piacere",
       "library_task_es": "Lee la «Lettura» y haz la «Conversazione» del capítulo de passato prossimo de Piacere!; después cuéntale en voz alta a alguien lo que hiciste ayer.",
-      "writing_es": "Escribe un e-mail de 40–60 palabras a un amigo italiano con tus novedades: qué hiciste ayer o el fin de semana. Empieza con un saludo («Ciao Marco,» o «Cara Anna,»), usa al menos 3 verbos con avere, 2 con essere y un verbo reflexivo en pasado («mi sono alzato/a») y termina con una despedida («A presto!» o «Un abbraccio»).",
+      "writing_es": "Responde a Giulia en 40 a 60 palabras: cuéntale qué hiciste el fin de semana.",
       "writing_short_es": "Escribe un mensaje de 25–50 palabras a un amigo para contarle cómo estuvo tu fin de semana. Usa «già» o «non… più» y al menos una vez «è piaciuto» o «sono andato/a».",
       "extra_readings": [
         "ls_a2m01",
         "doc_a2m01_agenda",
         "vh_a2m01"
+      ],
+      "writing_message": {
+        "from": "Giulia",
+        "it": "Ciao! Sono tornata ieri da Napoli: ho visitato il centro, ho mangiato una pizza buonissima e ho conosciuto due ragazzi simpatici. E tu? Cosa hai fatto il fine settimana? Un abbraccio, Giulia",
+        "es": "¡Hola! Volví ayer de Nápoles: visité el centro, comí una pizza buenísima y conocí a dos chicos simpáticos. ¿Y tú? ¿Qué hiciste el fin de semana? Un abrazo, Giulia"
+      },
+      "writing_check_es": [
+        "Saludas y te despides.",
+        "Cuentas al menos tres cosas que hiciste.",
+        "Le preguntas algo sobre su viaje a Nápoles."
       ]
     },
     {
@@ -523,12 +533,22 @@
       "phrase_groups": [],
       "library": "easy-italian",
       "library_task_es": "Mira un video corto de Easy Italian sin pausar; después cuéntalo en pasado con «ero», «avevo» y «c'era».",
-      "writing_es": "Describe en 40–60 palabras cómo era tu casa o tu barrio cuando eras niño/a. Usa al menos 3 verbos en imperfetto y un «c'era» o «c'erano».",
+      "writing_es": "Responde a Luca en 40 a 60 palabras: cuéntale cómo era tu ciudad o tu barrio cuando eras niño o niña.",
       "writing_short_es": "Escribe un correo de 25–50 palabras a un viejo amigo: dile hace cuánto tiempo no se ven («da… anni»), cómo era él/ella antes y cómo eran ustedes juntos. Usa «fa» o «da» y al menos 2 verbos en imperfetto.",
       "extra_readings": [
         "ls_a2m02",
         "doc_a2m02_prima_adesso",
         "vh_a2m02"
+      ],
+      "writing_message": {
+        "from": "Luca",
+        "it": "Ciao! Sto scrivendo un articolo per il giornale della scuola su com'erano i quartieri trent'anni fa. Com'era la tua città quando avevi dieci anni? Cosa c'era vicino a casa tua? Grazie! Luca",
+        "es": "¡Hola! Estoy escribiendo un artículo para el diario de la escuela sobre cómo eran los barrios hace treinta años. ¿Cómo era tu ciudad cuando tenías diez años? ¿Qué había cerca de tu casa? ¡Gracias! Luca"
+      },
+      "writing_check_es": [
+        "Describes cómo era el lugar y qué hacías allí.",
+        "Dices qué había cerca de tu casa.",
+        "Dices algo que hoy es distinto."
       ]
     },
     {
@@ -555,12 +575,22 @@
       "phrase_groups": [],
       "library": "podcast-italiano",
       "library_task_es": "Escucha 5 minutos de un episodio de Podcast Italiano y cuenta en voz alta, con passato prossimo e imperfetto, lo que entendiste.",
-      "writing_es": "Escribe un relato de 40 a 60 palabras sobre una anécdota tuya (un viaje, una fiesta o un día raro). Debe tener al menos 3 verbos en passato prossimo para lo que pasó, al menos 3 en imperfetto para cómo era la situación, y al menos dos conectores entre mentre, quando, infatti, invece, anzi, allora, all'improvviso.",
+      "writing_es": "Responde a Sara en 40 a 60 palabras: cuéntale algo raro o divertido que te pasó.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo para contarle por qué ayer no contestaste el teléfono: qué hacías cuando sonó (imperfetto) y qué pasó después (passato prossimo). Usa prima di + infinitivo o dopo + sustantivo al menos una vez.",
       "extra_readings": [
         "ls_a2m03",
         "doc_a2m03_cronologia",
         "vh_a2m03"
+      ],
+      "writing_message": {
+        "from": "Sara",
+        "it": "Ciao! Ieri mi è successa una cosa strana: mentre aspettavo l'autobus, ho trovato un portafoglio per terra. L'ho portato alla polizia. E a te è mai successo qualcosa di strano? Sara",
+        "es": "¡Hola! Ayer me pasó algo raro: mientras esperaba el autobús, encontré una billetera en el suelo. La llevé a la policía. ¿Y a ti te ha pasado alguna vez algo raro? Sara"
+      },
+      "writing_check_es": [
+        "Dices dónde estabas y qué hacías cuando pasó.",
+        "Cuentas qué pasó, en orden.",
+        "Dices cómo terminó."
       ]
     },
     {
@@ -591,12 +621,22 @@
       "phrase_groups": [],
       "library": "reverso-context",
       "library_task_es": "En Reverso Context busca «lo prendo», «gli telefono» y «ne ho»; lee 5 ejemplos de cada uno y fíjate dónde va el pronombre.",
-      "writing_es": "Escribe una nota a un compañero de piso, de 40 a 60 palabras. Cuéntale qué compraste y dónde dejaste las cosas, y a quién escribiste o a quién viste. Usa al menos 3 pronombres de objeto directo (lo, la, li, le), 1 pronombre indirecto (gli o le), 1 pronombre pegado al infinitivo (como «farlo») y 1 «ne» de cantidad.",
+      "writing_es": "Responde a Paolo, tu compañero de casa, en 40 a 60 palabras.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a una amiga: pregúntale si ha visto tu chaqueta o tus llaves y dile dónde ya las buscaste. Usa al menos 2 pronombres directos con passato prossimo (por ejemplo «l'hai vista?», «le ho cercate») y 1 pronombre indirecto.",
       "extra_readings": [
         "ls_a2m04",
         "doc_a2m04_nota",
         "vh_a2m04"
+      ],
+      "writing_message": {
+        "from": "Paolo",
+        "it": "Ciao! Sono al lavoro fino alle otto. Hai comprato il latte? E le uova? Se non le hai comprate, le compro io stasera. Ah, hai visto le mie chiavi? Non le trovo! Paolo",
+        "es": "¡Hola! Estoy en el trabajo hasta las ocho. ¿Compraste la leche? ¿Y los huevos? Si no los compraste, los compro yo esta noche. Ah, ¿viste mis llaves? ¡No las encuentro! Paolo"
+      },
+      "writing_check_es": [
+        "Contestas cada una de sus preguntas.",
+        "Usas lo, la, li o le para no repetir las cosas.",
+        "Le dices dónde dejaste algo."
       ]
     },
     {
@@ -627,7 +667,7 @@
       "phrase_groups": [],
       "library": "linguee",
       "library_task_es": "Cuando dudes cómo se dice «el mejor» o «tan… como», búscalo completo en Linguee y compara 3 ejemplos antes de elegir.",
-      "writing_es": "Escribe de 40 a 60 palabras sobre un regalo o una compra que quieres hacer: compara dos cosas de una tienda y di cuál es mejor y por qué. Usa al menos 2 comparaciones con «più… di» o «più… che», «meglio» o «migliore», 1 superlativo en -issimo y «qualche» con singular o «nessun».",
+      "writing_es": "Responde a Elena en 40 a 60 palabras: ayúdala a elegir y cuéntale un regalo que hiciste tú.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: dile que quieres comprar algo para la casa (por ejemplo una tovaglia o un vaso) y pídele ayuda para elegir. Usa «qualcosa di» más un adjetivo, «quello che» y una comparación.",
       "extra_readings": [
         "ls_a2m05",
@@ -636,6 +676,16 @@
         "doc_a2m05_volantino",
         "vh_a2m05",
         "ls_a2m05_largo"
+      ],
+      "writing_message": {
+        "from": "Elena",
+        "it": "Ciao! Devo comprare un regalo per mia sorella: una borsa o un profumo. La borsa costa quaranta euro e il profumo trentacinque. Secondo te, cosa è meglio? Tu cosa hai regalato a tua madre a Natale? Elena",
+        "es": "¡Hola! Tengo que comprar un regalo para mi hermana: un bolso o un perfume. El bolso cuesta cuarenta euros y el perfume, treinta y cinco. Según tú, ¿qué es mejor? ¿Tú qué le regalaste a tu mamá en Navidad? Elena"
+      },
+      "writing_check_es": [
+        "Comparas las dos cosas (più… di, meno… di).",
+        "Dices cuál es mejor y por qué.",
+        "Cuentas qué regalaste tú."
       ]
     },
     {
@@ -666,7 +716,7 @@
       "phrase_groups": [],
       "library": "integrazione-migranti",
       "library_task_es": "Elige en el Portale Integrazione Migranti un recurso de nivel A2 sobre servicios y trámites y haz 10 minutos de sus ejercicios.",
-      "writing_es": "Escribe en italiano un texto de 40–60 palabras sobre tu barrio: dónde están el banco y la oficina de correos. Usa al menos 3 expresiones de lugar (di fronte a, accanto a, in fondo a) y una frase con «si può».",
+      "writing_es": "Responde a Anna en 40 a 60 palabras: explícale dónde están los lugares que busca.",
       "writing_short_es": "Escribe en italiano un mensaje de 25–50 palabras a una oficina de correos: pregunta el horario del sábado y qué documento debes llevar para retirar un paquete. Usa «vorrei» y una hora con «dalle… alle…».",
       "extra_readings": [
         "ls_a2m06",
@@ -675,6 +725,16 @@
         "doc_a2m06_orari",
         "ls_a2m06_segreteria",
         "vh_a2m06"
+      ],
+      "writing_message": {
+        "from": "Anna",
+        "it": "Ciao! Sono appena arrivata nel tuo quartiere. Dove si trova l'ufficio postale? C'è una banca qui vicino? E dove si compra il pane buono? Grazie mille! Anna",
+        "es": "¡Hola! Acabo de llegar a tu barrio. ¿Dónde queda la oficina de correos? ¿Hay un banco aquí cerca? ¿Y dónde se compra el pan bueno? ¡Muchas gracias! Anna"
+      },
+      "writing_check_es": [
+        "Dices dónde está cada lugar (di fronte a, accanto a, in fondo a…).",
+        "Usas una frase con «si» (si compra, si trova…).",
+        "La saludas y le das la bienvenida."
       ]
     },
     {
@@ -704,7 +764,7 @@
       "phrase_groups": [],
       "library": "leggiamo",
       "library_task_es": "Lee en Leggiamo un texto de la unidad que coincide con tu tema y resume en una frase en italiano qué planea el protagonista.",
-      "writing_es": "Escribe en italiano un texto de 40–60 palabras sobre tus planes para el próximo fin de semana. Usa al menos 3 verbos en futuro (uno irregular: verrò, andrò, sarò o avrò) y una frase con «se + presente» (por ejemplo, se piove, resto a casa).",
+      "writing_es": "Responde a Marco en 40 a 60 palabras: acepta o di que no puedes, y cuéntale tus planes.",
       "writing_short_es": "Escribe en italiano un mensaje de 25–50 palabras para invitar a un amigo al cine o a cenar. Usa «vorrei», indica día y hora, y un verbo con preposición (smettere di, cercare di o pensare a).",
       "extra_readings": [
         "ls_a2m07",
@@ -714,6 +774,16 @@
         "ls_a2m07_radio",
         "doc_a2m07_notizia",
         "vh_a2m07"
+      ],
+      "writing_message": {
+        "from": "Marco",
+        "it": "Ciao! Sabato prossimo andrò al mare con alcuni amici. Partiremo alle nove in macchina e torneremo domenica sera. Vuoi venire con noi? Se piove, andremo al cinema. Mi rispondi presto? Marco",
+        "es": "¡Hola! El sábado que viene iré a la playa con unos amigos. Saldremos a las nueve en auto y volveremos el domingo en la noche. ¿Quieres venir con nosotros? Si llueve, iremos al cine. ¿Me respondes pronto? Marco"
+      },
+      "writing_check_es": [
+        "Aceptas o rechazas y das una razón.",
+        "Cuentas qué harás ese fin de semana.",
+        "Propones algo para otro día."
       ]
     },
     {
@@ -741,13 +811,23 @@
       "phrase_groups": [],
       "library": "loescher-italiano",
       "library_task_es": "Busca en Loescher la ficha de gramática del imperativo y haz sus ejercicios; compara con tu cápsula.",
-      "writing_es": "Escribe un texto de 40 a 60 palabras: explica a un amigo, con instrucciones, cómo se usa un aparato de tu casa (la cafetera, la lavadora, el microondas). Usa al menos 4 imperativos tú, y al menos 2 con pronombre (ponlo, ábrela: mettilo, aprila).",
+      "writing_es": "Responde a Chiara en 40 a 60 palabras.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: pídele un favor para el fin de semana (cuidar tus plantas o a tu gato) y dale dos instrucciones con imperativo (dammi, dimmi, aspettami, chiamami).",
       "extra_readings": [
         "ls_a2m08",
         "doc_a2m08_cartelli",
         "doc_a2m08_istruzioni",
         "vh_a2m08"
+      ],
+      "writing_message": {
+        "from": "Chiara",
+        "it": "Ciao! Domani parto per una settimana. Mi fai un favore? Puoi dare da mangiare al mio gatto? Ti lascio le chiavi dalla vicina. Dimmi se hai bisogno di altre informazioni! Chiara",
+        "es": "¡Hola! Mañana me voy por una semana. ¿Me haces un favor? ¿Puedes darle de comer a mi gato? Te dejo las llaves en casa de la vecina. ¡Dime si necesitas más información! Chiara"
+      },
+      "writing_check_es": [
+        "Aceptas el favor.",
+        "Le preguntas lo que necesitas saber del gato.",
+        "Le das dos consejos para el viaje con el imperativo (porta…, non dimenticare…)."
       ]
     },
     {
@@ -778,7 +858,7 @@
       "phrase_groups": [],
       "library": "wordreference",
       "library_task_es": "Busca en WordReference 3 palabras del viaje que parezcan españolas y comprueba si son falsos amigos; escribe una frase tuya con cada una.",
-      "writing_es": "Escribe un texto de 40 a 60 palabras sobre un viaje que hiciste o quieres hacer: cómo llegas, cuánto tiempo ci vuole o ci metti y dónde te alojas. Usa al menos 3 veces «ci» de lugar o de tiempo (ci vado, ci vuole, ci metto, ci sono stato).",
+      "writing_es": "Responde al hotel en 40 a 60 palabras, de usted (Lei).",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un hotel: reserva una camera para dos noches, pregunta si el desayuno está incluido y a qué hora puedes llegar. Usa un trato formal (Lei).",
       "extra_readings": [
         "ls_a2m09",
@@ -788,6 +868,16 @@
         "ls_a2m09_avvisi",
         "doc_a2m09_depliant",
         "vh_a2m09"
+      ],
+      "writing_message": {
+        "from": "Hotel Sole",
+        "it": "Gentile cliente, grazie per la prenotazione. La camera è prenotata dal dieci al dodici maggio. A che ora arriva? Dalla stazione ci vogliono dieci minuti a piedi. Cordiali saluti, Hotel Sole",
+        "es": "Estimado cliente: gracias por la reserva. La habitación está reservada del diez al doce de mayo. ¿A qué hora llega? Desde la estación se tarda diez minutos a pie. Saludos cordiales, Hotel Sole"
+      },
+      "writing_check_es": [
+        "Saludas y te despides de forma formal.",
+        "Dices a qué hora llegas y cómo.",
+        "Haces una pregunta al hotel (el desayuno, el estacionamiento…)."
       ]
     },
     {
@@ -816,7 +906,7 @@
       "phrase_groups": [],
       "library": "vikidia-it",
       "library_task_es": "Lee en Vikidia un artículo corto de un tema que te guste y escribe en italiano tu opinión en dos frases con «secondo me».",
-      "writing_es": "Escribe un texto de 40 a 60 palabras: cuenta que no te sientes bien (dos síntomas: mi fa male..., ho la...), qué piensas hacer y por qué. Usa al menos 2 de estas fórmulas: secondo me, credo di, penso di sì/no, e un «perché» o un «per + infinitivo».",
+      "writing_es": "Responde a Davide en 40 a 60 palabras.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: propón un plan para el fin de semana y pídele su opinión (che ne pensi?). Usa «secondo me» o «credo di», y di cuándo y para qué.",
       "extra_readings": [
         "ls_a2m10",
@@ -824,6 +914,16 @@
         "doc_a2m10_bigliettovisita",
         "vh_a2m10",
         "ls_a2m10_largo"
+      ],
+      "writing_message": {
+        "from": "Davide",
+        "it": "Ciao! Oggi non eri in ufficio: stai bene? Il capo ha chiesto di te. Domani c'è una riunione importante. Pensi di venire? Davide",
+        "es": "¡Hola! Hoy no estabas en la oficina: ¿estás bien? El jefe preguntó por ti. Mañana hay una reunión importante. ¿Piensas venir? Davide"
+      },
+      "writing_check_es": [
+        "Dices cómo te sientes (mi fa male…, ho la febbre…).",
+        "Dices qué piensas hacer mañana (penso di…, credo di…).",
+        "Das tu opinión sobre algo (secondo me…)."
       ]
     }
   ],

@@ -28,8 +28,10 @@ export function WriteScreen({ pack, store }: { pack: ContentPack; store: Store }
 export const OWN_TEXT_MIN_WORDS = 20;
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed }: {
+export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed }: {
   store: Store; prompt_es?: string; onChecked?: () => void;
+  /** Mensaje en italiano que se contesta (con su traducción a pedido) y qué debe hacer la respuesta (plan de mejoras 2.19). */
+  message?: { from: string; it: string; es: string }; checklist?: string[];
   /** Palabras mínimas para que el texto cuente (por defecto 20; el examen de hito pide 70). */ minWords?: number;
   /** Se llama con el texto revisado (palabras y errores típicos encontrados) o con `null` si lo editas después de revisarlo. */ onReviewed?: (r: { words: number; errors: number } | null) => void;
 }) {
@@ -37,7 +39,17 @@ export function OwnText({ store, prompt_es, onChecked, minWords = OWN_TEXT_MIN_W
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(null);
   return (
     <section>
+      {message && (
+        <div className="ask">
+          <p className="eyebrow">Mensaje de {message.from}</p>
+          <p className="big" lang="it">{message.it}</p>
+          <details><summary>Ver la traducción</summary><p>{message.es}</p></details>
+        </div>
+      )}
       {prompt_es && <p><strong>{prompt_es}</strong></p>}
+      {checklist && checklist.length > 0 && (
+        <div><p><small>Antes de revisar, comprueba que tu respuesta:</small></p><ul>{checklist.map((c) => <li key={c}>{c}</li>)}</ul></div>
+      )}
       <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />

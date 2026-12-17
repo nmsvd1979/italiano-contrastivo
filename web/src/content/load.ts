@@ -104,6 +104,8 @@ export type CourseModule = {
   roleplays: string[]; tasks: string[]; phrase_groups: string[];   // salida (ids de speaking.json)
   extra_readings?: string[];           // textos reales opcionales (documentos, mensajes) del tema
   writing_es?: string;                 // propuesta del mensaje escrito de la Salida
+  writing_message?: { from: string; it: string; es: string };   // mensaje en italiano que se contesta (A2, plan de mejoras 2.19)
+  writing_check_es?: string[];         // qué debe hacer la respuesta (lista de comprobación)
   library: string; library_task_es: string;                        // 10 minutos sugeridos de la Biblioteca
   gap_es?: string;                     // lo que le falta al módulo, declarado
 };

@@ -172,6 +172,40 @@
     },
     "gap_es": {
      "type": "string"
+    },
+    "writing_message": {
+     "type": "object",
+     "description": "Mensaje en italiano que el alumno contesta en la Salida escrita (A2; plan de mejoras 2.19). Escrito por IA, revisado por dos agentes IA, sin nativo.",
+     "additionalProperties": false,
+     "required": [
+      "from",
+      "it",
+      "es"
+     ],
+     "properties": {
+      "from": {
+       "type": "string",
+       "minLength": 1
+      },
+      "it": {
+       "type": "string",
+       "minLength": 1
+      },
+      "es": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "writing_check_es": {
+     "type": "array",
+     "description": "Lista de comprobación de la Salida escrita: qué debe hacer la respuesta (en vez de restricciones de forma).",
+     "minItems": 2,
+     "maxItems": 5,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
     }
    }
   },
