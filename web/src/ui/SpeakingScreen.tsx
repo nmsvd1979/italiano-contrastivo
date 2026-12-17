@@ -225,6 +225,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
         <>
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
           <h2>Autoevaluación</h2>
+          <Rubric3 />
           <p><small>Escúchate y marca lo que sí cumpliste. No hay nota automática: sirve para ver qué repetir.</small></p>
           <ul className="options">
             {task.checklist_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
@@ -244,6 +245,24 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       )}
       {phase !== "check" && <p><button type="button" onClick={onExit}>‹ Volver</button></p>}
     </main>
+  );
+}
+
+/** Tres criterios fijos para escucharte con referencia (como los de CILS, sin nota automática de pronunciación; diagnóstico G-4, tarea 3.4). */
+export const RUBRIC3 = ["Sabía qué decir: no me quedé en blanco.", "Lo dije en italiano, sin pasar al español.", "Alguien que habla italiano me entendería."] as const;
+export function Rubric3() {
+  const [vals, setVals] = useState<(string | null)[]>(RUBRIC3.map(() => null));
+  return (
+    <fieldset className="rubric">
+      <legend>Escucha tu grabación y responde</legend>
+      {RUBRIC3.map((c, i) => (
+        <div key={c} role="radiogroup" aria-label={c}>
+          <p>{c}</p>
+          {["Sí", "A medias", "No"].map((o) => <label key={o} style={{ marginRight: 12 }}><input type="radio" name={`rub${i}`} checked={vals[i] === o} onChange={() => setVals((v) => v.map((x, k) => (k === i ? o : x)))} /> {o}</label>)}
+        </div>
+      ))}
+      {vals.every(Boolean) && <p role="status"><small>{vals.every((v) => v === "Sí") ? "Bien: la próxima vez intenta hablar un poco más." : `Para la próxima: ${RUBRIC3.filter((_, i) => vals[i] !== "Sí").map((c) => c.split(":")[0].replace(/\.$/, "").toLowerCase()).join("; ")}.`}</small></p>}
+    </fieldset>
   );
 }
 

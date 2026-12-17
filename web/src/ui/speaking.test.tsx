@@ -148,3 +148,16 @@ describe("fluidez: releer y reescuchar", () => {
     void rerender;
   });
 });
+
+
+describe("rúbrica de 3 criterios (3.4)", () => {
+  it("pregunta los tres criterios y, contestados, dice qué mejorar", async () => {
+    const { Rubric3, RUBRIC3 } = await import("./SpeakingScreen");
+    render(<Rubric3 />);
+    for (const c of RUBRIC3) expect(screen.getByRole("radiogroup", { name: c })).toBeTruthy();
+    fireEvent.click(screen.getAllByRole("radio", { name: "Sí" })[0]);   // criterio 1
+    fireEvent.click(screen.getAllByRole("radio", { name: "No" })[1]);   // criterio 2
+    fireEvent.click(screen.getAllByRole("radio", { name: "Sí" })[2]);   // criterio 3
+    expect(screen.getByRole("status").textContent).toMatch(/lo dije en italiano/);
+  });
+});
