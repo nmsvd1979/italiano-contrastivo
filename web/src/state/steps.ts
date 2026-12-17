@@ -39,7 +39,13 @@ const ORDER: Record<string, number> = { choice_l1_distractor: 0, cloze: 1, reord
 export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = {}, targetSeconds = PRACTICE_TARGET_SECONDS, part: 1 | 2 = 1): Item[] {
   const bySentence = unitItems(unit, pack, unit.parts.practica);
   const sentences = sentenceIndex(pack);
-  for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0])); } // producir: escribir la frase entera desde el español
+  if (unit.productive === false) {
+    // Lo que solo se reconoce (futuro, «ne», «ci», fórmulas de Lei) no se pide escribir: ni la frase entera ni la forma en un hueco.
+    // Antes la ficha decía «solo reconocer» y la práctica hacía producir (diagnóstico 2026-12-17, C-3). Quedan elegir y ordenar.
+    for (const [id, list] of bySentence) bySentence.set(id, list.filter((x) => x.type !== "cloze"));
+  } else {
+    for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0])); } // producir: escribir la frase entera desde el español
+  }
   for (const list of bySentence.values()) list.sort((a, b) => (ORDER[a.type ?? ""] ?? 9) - (ORDER[b.type ?? ""] ?? 9));
   // Secuencia completa: en cada vuelta cada oración aporta un tipo distinto (elección → hueco → orden), sin repetir ítems.
   const seq: Item[] = [];

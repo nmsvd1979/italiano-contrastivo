@@ -188,7 +188,7 @@ export function App() {
         : hash === "#/ajustes" ? <SettingsScreen store={ready.store} memoryOnly={ready.storeError !== null} />
         : hash === "#/acerca" ? <AboutScreen manifest={ready.pack.manifest} sentences={ready.pack.sentences} readings={ready.pack.readings} />
         : hash === "#/ruta" || hash === "#/ubicacion" || hash.startsWith("#/hito/") || hash.startsWith("#/unidad/") || hash.startsWith("#/modulo/") ? <Routes ready={ready} hash={hash} />
-        : capsule ? <CapsuleScreen key={capsule.id} capsule={capsule} store={ready.store} sentences={ready.pack.sentences} />
+        : capsule ? <CapsuleScreen key={capsule.id} capsule={capsule} store={ready.store} sentences={ready.pack.course?.units.find((u) => u.codes[0] === capsule.target_error_codes[0])?.productive === false ? undefined : ready.pack.sentences} />
         : <Today {...ready} />}
     {!isFocusRoute(hash) && <footer className="version"><small>Versión {buildInfo().id}</small></footer>}
     {!isFocusRoute(hash) && <TabBar hash={hash} />}

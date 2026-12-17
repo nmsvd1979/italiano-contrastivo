@@ -18,7 +18,8 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     const a = practiceItems(unit, pack), b = practiceItems(unit, pack, {}, undefined, 2);
     const secs = (xs: typeof a) => xs.reduce((s, i) => s + estimateSeconds(kindOf(i)), 0);
     expect(new Set(a.map((i) => i.id)).size).toBe(a.length);
-    expect(secs(a)).toBeGreaterThanOrEqual(9.5 * 60);
+    expect(secs(a)).toBeGreaterThanOrEqual((unit.productive === false ? 6.5 : 9.5) * 60);   // lo que solo se reconoce no trae huecos ni escritura: su práctica es más corta
+    if (unit.productive === false) expect([...a, ...b].some((i) => i.type === "cloze" || i.type === "translate_es_it")).toBe(false);
     expect(secs(a)).toBeLessThanOrEqual(11.5 * 60);
     expect(a.some((i) => b.some((j) => j.id === i.id))).toBe(false);
     expect(secs(b)).toBeLessThanOrEqual(11.5 * 60); // la tanda 2 es lo que queda: con ≈25 oraciones por unidad no da para 10 min (lo muestra el auditor)
