@@ -54,6 +54,22 @@ export type WriteItem = Extract<Item, { type?: "translate_es_it" }>;
 export const writeItemOf = (s: PackSentence, code?: string): WriteItem =>
   ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}) }) as WriteItem;
 
+/**
+ * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir
+ * (misma corrección), con otra consigna: en vez de traducir, se repara. El error mostrado sale de una pregunta de elegir ya publicada.
+ */
+export type FixItem = WriteItem & { fix_wrong: string };
+export const fixItemOf = (s: PackSentence, code: string | undefined, wrong: string): FixItem =>
+  ({ ...writeItemOf(s, code), id: `fix_${s.id}`, fix_wrong: wrong }) as FixItem;
+/** Errores que lo son por su forma: la frase mostrada no es italiano (no vale «otra palabra» ni otro tiempo, que son frases correctas). */
+const FIXABLE = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
+/** La frase errónea de una pregunta de elegir, si su error es de forma; si no, nada. */
+export function fixableWrong(item: Item): string | undefined {
+  if (item.type !== "choice_l1_distractor") return undefined;
+  const calque = (item as { target_error_codes?: string[] }).target_error_codes?.[0];
+  return item.options.find((o) => !o.correct && FIXABLE.has(o.distractor_kind ?? "") && (!o.error_code || o.error_code === calque))?.text;
+}
+
 export type WordGrade = { rating: 1 | 2 | 3; result: "ok" | "sin_articulo" | "articulo" | "acento" | "wrong"; expected: string };
 /**
  * Corrige el repaso de una palabra en dirección español → italiano: se escribe la palabra CON su artículo («il latte»). Un sustantivo con

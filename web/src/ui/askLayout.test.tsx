@@ -70,3 +70,16 @@ describe("frase en español al centro", () => {
     expect(screen.getByText("casa (hogar)").classList.contains("es")).toBe(true);
   });
 });
+
+describe("«Corrige el error»", () => {
+  it("muestra la frase con el error tachada, lo que quiere decir, y corrige como al escribir", () => {
+    const fix = { ...base, id: "fix_s1", type: "translate_es_it", source_es: "¿Tú eres Tom?", accepted_it: ["Tu sei Tom?"], fix_wrong: "Tu siete Tom?" } as unknown as Item;
+    const { container } = render(<ItemView item={fix} onAnswer={() => undefined} />);
+    expect(ask(container).textContent).toContain("Esta frase tiene un error");
+    expect(container.querySelector(".ask del")!.textContent).toBe("Tu siete Tom?");
+    expect(ask(container).textContent).toContain("Quiere decir: ¿Tú eres Tom?");
+    fireEvent.change(screen.getByLabelText("La frase corregida"), { target: { value: "Tu sei Tom?" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText("¡Correcto!")).toBeTruthy();
+  });
+});

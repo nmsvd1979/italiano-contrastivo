@@ -1,11 +1,11 @@
 import type { Capsule } from "../generated/capsule";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
-import { writeItemOf } from "./write";
+import { fixableWrong, fixItemOf, writeItemOf } from "./write";
 
 /**
  * Producir fija más que reconocer. Las cápsulas traen 6 ejercicios de reconocimiento (elegir, completar, ordenar): al abrirlas, la 2.ª, 4.ª y 6.ª
- * práctica se piden escribiendo la misma frase desde el español. Se arma al vuelo, sin tocar el contenido publicado: es una función de la cápsula
+ * práctica se piden escribiendo la misma frase desde el español (o, si tocaba elegir, corrigiendo la frase con el error típico). Se arma al vuelo, sin tocar el contenido publicado: es una función de la cápsula
  * y de las oraciones, así que siempre sale igual y un avance a medias se puede retomar. Una frase sin traducción se deja como estaba.
  */
 export function withProduction(c: Capsule, sentences: Map<string, PackSentence>): Capsule {
@@ -13,7 +13,10 @@ export function withProduction(c: Capsule, sentences: Map<string, PackSentence>)
   const retrieval = c.retrieval.map((it, i) => {
     if (i % 2 === 0) return it;
     const s = sentences.get((it as { sentence_id?: string }).sentence_id ?? "");
-    return s?.es ? writeItemOf(s, code) : it;
+    if (!s?.es) return it;
+    // Si lo que tocaba era elegir entre la frase buena y la del error típico, se muestra la del error y se pide escribirla bien.
+    const wrong = fixableWrong(it as Item);
+    return wrong ? fixItemOf(s, code, wrong) : writeItemOf(s, code);
   });
   return { ...c, retrieval } as Capsule;
 }

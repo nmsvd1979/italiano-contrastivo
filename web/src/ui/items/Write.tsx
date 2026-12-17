@@ -18,6 +18,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const [override, setOverride] = useState(false);
   const [ai, setAi] = useState<{ busy: true } | { verdict: CheckVerdict } | { error: string } | null>(null);
   const run = useRun();
+  const fix = (item as WriteItem & { fix_wrong?: string }).fix_wrong;   // «Corrige el error»: la frase con el error típico a la vista
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const ok = graded?.result === "ok" || override;
   const retried = firstTry !== null;
@@ -42,8 +43,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   };
   return (
     <div className="item">
-      <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p></div>
-      <textarea lang="it" aria-label="Tu traducción" rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
+      {fix
+        ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="es" lang="it"><del>{fix}</del></p><p className="es-line">Quiere decir: {item.source_es}</p></div>
+        : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p></div>}
+      <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
         <p className="note" role="status"><strong>Todavía no.</strong> {writeHint(firstTry)} Corrige tu frase y vuelve a comprobar.</p>

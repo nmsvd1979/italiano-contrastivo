@@ -74,3 +74,16 @@ describe("relleno del repaso: más producción", () => {
     expect(fillerShown(cloze, 1, map)).toBe(cloze);
   });
 });
+
+describe("«Corrige el error» en las cápsulas", () => {
+  const fixes = capsules.flatMap((c) => withProduction(c, sentences).retrieval.filter((it) => "fix_wrong" in it).map((it) => ({ c, it: it as unknown as { fix_wrong: string; accepted_it: string[]; id: string } })));
+  it("muchas cápsulas de gramática traen una frase con el error típico para corregir", () => {
+    expect(new Set(fixes.map((f) => f.c.id)).size).toBeGreaterThanOrEqual(30);
+  });
+  it("la frase mostrada es de verdad errónea: no coincide con ninguna respuesta aceptada, y el vocabulario no trae este ejercicio", () => {
+    for (const { c, it } of fixes) {
+      expect(it.accepted_it, it.id).not.toContain(it.fix_wrong);
+      expect(c.target_error_codes[0].startsWith("ERR_VOC_"), c.id).toBe(false);   // ahí la otra opción es otra palabra, no un error
+    }
+  });
+});
