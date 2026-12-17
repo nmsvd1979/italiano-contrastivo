@@ -197,7 +197,7 @@ def test_elegir_entre_dos_palabras_pregunta_por_el_significado():
     start = s["it"].index("gatto")
     it = build_choice(s, Calque("ERR_VOC_ANIMALI", start, start + 5, "gatto", "cane", "different_word"), seed=0)
     assert it["prompt_es"] == "¿Cuál dice esto en italiano?"
-    assert build_choice(TENERE, calque("ERR_TENERE_AVERE", TENERE), seed=1)["prompt_es"] == "¿Cuál es la frase correcta en italiano?"
+    assert build_choice(TENERE, calque("ERR_TENERE_AVERE", TENERE), seed=1)["prompt_es"] == "¿Cuál es la frase correcta en italiano? Fíjate en el verbo."
 
 
 def test_el_error_de_imperativo_es_un_calco_y_no_una_forma_inexistente():

@@ -512,7 +512,7 @@
             "text": "È il tu DVD?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_12939128",
@@ -580,7 +580,7 @@
             "text": "È la sua casa?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11078609",
@@ -670,7 +670,7 @@
             "text": "Lei me ama."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2552857",
@@ -730,7 +730,7 @@
             "text": "Tom mi ama."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_6759371",
@@ -818,7 +818,7 @@
             "text": "Chi sta triste?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11839895",
@@ -878,7 +878,7 @@
             "text": "Tu sei triste."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2515071",
@@ -968,7 +968,7 @@
             "text": "Non sei pigra!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3306884",
@@ -1028,7 +1028,7 @@
             "text": "Non essere ridicolo!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_898424",
@@ -1123,7 +1123,7 @@
             "text": "Fai tuoi compiti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1084099",
@@ -1185,7 +1185,7 @@
             "text": "Odio i suoi genitori."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1655825",
@@ -1284,7 +1284,7 @@
             "text": "Io amiamo l'amore."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3440351",
@@ -1352,7 +1352,7 @@
             "text": "Tu pensi troppo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_374400",
@@ -1403,7 +1403,7 @@
             "text": "Noi compramos CD."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1539457",
@@ -1460,7 +1460,7 @@
             "text": "Voi viveis qui?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3410241",
@@ -1528,7 +1528,7 @@
             "text": "Tu vendi scarpe."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2865496",
@@ -1625,7 +1625,7 @@
             "text": "Tu siete qui."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_5292938",
@@ -1691,7 +1691,7 @@
             "text": "Tu sei Mary?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_8453033",
@@ -1786,7 +1786,7 @@
             "text": "Tu sapete com'è."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1682738",
@@ -1852,7 +1852,7 @@
             "text": "Tu sai tutto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3781189",
@@ -1947,7 +1947,7 @@
             "text": "Tu volete farla?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3637343",
@@ -2013,7 +2013,7 @@
             "text": "Tu devi venire."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4227895",
@@ -2102,7 +2102,7 @@
             "text": "Lei è urlando."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1255783",
@@ -2162,7 +2162,7 @@
             "text": "Tom sta fumando."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1662985",
@@ -2251,7 +2251,7 @@
             "text": "Dov'è il zoo?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_868634",
@@ -2313,7 +2313,7 @@
             "text": "Noi abbiamo lo stesso problema."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_7727140",
@@ -2402,7 +2402,7 @@
             "text": "Ci sono un ristorante qui."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1008292",
@@ -2466,7 +2466,7 @@
             "text": "C'è un problema, Tom?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3132020",
@@ -2565,7 +2565,7 @@
             "text": "Amo i libros."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el plural.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2883964",
@@ -2631,7 +2631,7 @@
             "text": "Amo i gatti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el plural.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_373502",
@@ -2726,7 +2726,7 @@
             "text": "La colpa è di il governo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición con el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1459263",
@@ -2775,7 +2775,7 @@
             "text": "Guardate tutti alla lavagna."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición con el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_989905",
@@ -2839,7 +2839,7 @@
             "text": "Ha molti amici in gli Stati Uniti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición con el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3401338",
@@ -2897,7 +2897,7 @@
             "text": "Vive in Roma."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2706954",
@@ -2963,7 +2963,7 @@
             "text": "Vive a Londra."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1311898",
@@ -3014,7 +3014,7 @@
             "text": "Siamo in Parigi."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1100715",
@@ -3066,7 +3066,7 @@
             "text": "So come te chiami."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_14070041",
@@ -3134,7 +3134,7 @@
             "text": "Io mi chiamo John."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2695312",
@@ -3393,7 +3393,7 @@
             "text": "Io odio la latte."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el género.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3681983",
@@ -3461,7 +3461,7 @@
             "text": "A me piace il latte."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el género.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4581472",
@@ -3723,7 +3723,7 @@
             "text": "Beve il tuo vino."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11710396",
@@ -3785,7 +3785,7 @@
             "text": "Apri la tua valigia."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_6007453",
@@ -3875,7 +3875,7 @@
             "text": "Torno tra un ora."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1008747",
@@ -3928,7 +3928,7 @@
             "text": "Questa è un'ombra."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3892643",
@@ -3994,7 +3994,7 @@
             "text": "Tom è un straniero."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2611712",
@@ -4051,7 +4051,7 @@
             "text": "Sono le otto e media."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la hora.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4752049",
@@ -4119,7 +4119,7 @@
             "text": "Sono le nove e un quarto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la hora.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1708380",
@@ -4220,7 +4220,7 @@
             "text": "Hai portado il libro?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4711094",
@@ -4290,7 +4290,7 @@
             "text": "Abbiamo ordinato il pasto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_653850",
@@ -4388,7 +4388,7 @@
             "text": "A Susan piace i gatti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo piacere.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_850891",
@@ -4456,7 +4456,7 @@
             "text": "Mi piace il pane."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo piacere.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3254660",
@@ -4554,7 +4554,7 @@
             "text": "Tom è dietro di tu."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2018463",
@@ -4624,7 +4624,7 @@
             "text": "A me piace il reggae."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_5840606",
@@ -4679,7 +4679,7 @@
             "text": "Anche a io piace ballare."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3512064",
@@ -4730,7 +4730,7 @@
             "text": "Lui se alza presto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1636882",
@@ -4798,7 +4798,7 @@
             "text": "Io capisco come ti senti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2259841",
@@ -4896,7 +4896,7 @@
             "text": "Tieni paura di me?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2028139",
@@ -4962,7 +4962,7 @@
             "text": "Hanno paura di Tom."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3700270",
@@ -11639,7 +11639,7 @@
             "text": "Sta gia urlando."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en los acentos y las consonantes dobles.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3102894",
@@ -11701,7 +11701,7 @@
             "text": "Sono così nervosa."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en los acentos y las consonantes dobles.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3812030",
@@ -11791,7 +11791,7 @@
             "text": "Come hai entrato?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1671814",
@@ -11859,7 +11859,7 @@
             "text": "Sei venuto in città?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1152783",
@@ -12104,7 +12104,7 @@
             "text": "C'erano un ponte là."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1283107",
@@ -12164,7 +12164,7 @@
             "text": "C'era una volta..."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_9045437",
@@ -12255,7 +12255,7 @@
             "text": "Tom vuole farela."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4049878",
@@ -12315,7 +12315,7 @@
             "text": "Posso sedermi lì ?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_14032604",
@@ -12403,7 +12403,7 @@
             "text": "Lei gli aiuta."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1297524",
@@ -12454,7 +12454,7 @@
             "text": "Io lo conosco?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1553650",
@@ -12505,7 +12505,7 @@
             "text": "La piace il tè?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1098236",
@@ -12586,7 +12586,7 @@
             "text": "È più bassa che me."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2894293",
@@ -12656,7 +12656,7 @@
             "text": "È più basso di Tom."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3759154",
@@ -12814,7 +12814,7 @@
             "text": "Tom è giovanissimo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2410930",
@@ -12903,7 +12903,7 @@
             "text": "Esserebbe troppo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_10802520",
@@ -12969,7 +12969,7 @@
             "text": "Andrai in treno?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_399671",
@@ -13221,7 +13221,7 @@
             "text": "Dimi di Tom."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2018428",
@@ -13281,7 +13281,7 @@
             "text": "Dammi la pala."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4043130",
@@ -13375,7 +13375,7 @@
             "text": "Io non era occupato."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2859867",
@@ -13441,7 +13441,7 @@
             "text": "Io ero deluso."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4582580",
@@ -13532,7 +13532,7 @@
             "text": "Ho qualche amici."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el indefinido.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_386325",
@@ -13592,7 +13592,7 @@
             "text": "Ha qualche amica."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el indefinido.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_6800612",
@@ -13684,7 +13684,7 @@
             "text": "Penso avere fame."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fórmula para opinar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_207847c9",
@@ -13744,7 +13744,7 @@
             "text": "Secondo me hai torto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fórmula para opinar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3641072",
@@ -13841,7 +13841,7 @@
             "text": "Ha stato in India."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1306591",
@@ -13901,7 +13901,7 @@
             "text": "È stato divertente?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3808104",
@@ -13997,7 +13997,7 @@
             "text": "Le ho chieduto consiglio."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_14070048",
@@ -14061,7 +14061,7 @@
             "text": "Ha chiesto un bicchiere d'acqua."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_af70e905",
@@ -14164,7 +14164,7 @@
             "text": "Di solito il teatro ha aperto a quest'ora."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2409009",
@@ -14234,7 +14234,7 @@
             "text": "Il palazzo è crollato all'improvviso."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3512161",
@@ -14333,7 +14333,7 @@
             "text": "È libera dopo di la scuola?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la construcción con prima y dopo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11036023",
@@ -14397,7 +14397,7 @@
             "text": "Siete liberi dopo la scuola?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la construcción con prima y dopo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11036020",
@@ -14491,7 +14491,7 @@
             "text": "Si ha arrabbiata."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_618233",
@@ -14553,7 +14553,7 @@
             "text": "Chi si è fermato?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4569287",
@@ -14647,7 +14647,7 @@
             "text": "Lo che dice è vero."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el relativo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2087186",
@@ -14718,7 +14718,7 @@
             "text": "Condivido quello che dici."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el relativo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3166949",
@@ -14814,7 +14814,7 @@
             "text": "Se vive una volta sola."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2732199",
@@ -14878,7 +14878,7 @@
             "text": "In Egitto si parla arabo."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11896096",
@@ -14971,7 +14971,7 @@
             "text": "Per che sono così stanca?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3784104",
@@ -15039,7 +15039,7 @@
             "text": "Perché le piante sono verdi?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_13954806",
@@ -15132,7 +15132,7 @@
             "text": "Fa un anno eravamo qui."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la expresión de tiempo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1351004",
@@ -15196,7 +15196,7 @@
             "text": "Tom era qui un minuto fa."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la expresión de tiempo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2074930",
@@ -15289,7 +15289,7 @@
             "text": "Siamo stato lì."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_8550351",
@@ -15349,7 +15349,7 @@
             "text": "Siamo stati fuori."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3081279",
@@ -15445,7 +15445,7 @@
             "text": "Parto a le quattro."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fecha o la hora.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1708386",
@@ -15507,7 +15507,7 @@
             "text": "Il treno parte alle sei."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fecha o la hora.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1708390",
@@ -15606,7 +15606,7 @@
             "text": "Io amo a Mary così tanto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en lo que sigue al verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2023151",
@@ -15661,7 +15661,7 @@
             "text": "Tom conosce Mary molto bene."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en lo que sigue al verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1469188",
@@ -15718,7 +15718,7 @@
             "text": "Io non amo a Tom."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en lo que sigue al verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2560818",
@@ -15803,7 +15803,7 @@
             "text": "Pensa in me."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11737452",
@@ -15863,7 +15863,7 @@
             "text": "Pensi a lei."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11737425",
@@ -15957,7 +15957,7 @@
             "text": "Abita accanto di me."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2458097",
@@ -16029,7 +16029,7 @@
             "text": "Era seduto accanto a me."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_8466609",
@@ -17095,7 +17095,7 @@
             "text": "Quanto vuole in macchina?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4727159",
@@ -17167,7 +17167,7 @@
             "text": "Quanto ci mettete in autobus?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_53e3fb59",
@@ -17269,7 +17269,7 @@
             "text": "Credo che è felice."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el modo del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_380758",
@@ -17337,7 +17337,7 @@
             "text": "Credi che debba farlo?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el modo del verbo.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3176207",
@@ -17436,7 +17436,7 @@
             "text": "Le ho visto."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4721619",
@@ -17496,7 +17496,7 @@
             "text": "Li avete visti?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_712870",
@@ -17586,7 +17586,7 @@
             "text": "Quante zie hai? Ho tre."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_3ca33d4e",
@@ -17624,7 +17624,7 @@
             "text": "Quante camere hai? Ne ho tre."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_6ed039d6",
@@ -17662,7 +17662,7 @@
             "text": "Quanti amici hai? Ho molti."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_5da790f8",

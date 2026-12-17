@@ -149,7 +149,11 @@ def _choice_prompt(calque: Calque) -> str:
     if calque.listen:
         return "Escucha la frase y elige cómo se escribe."
     # Con otra palabra del tema («gatto» / «cane») las dos frases son italiano correcto: se pregunta cuál dice lo del español.
-    return "¿Cuál dice esto en italiano?" if calque.kind == "different_word" else "¿Cuál es la frase correcta en italiano?"
+    if calque.kind == "different_word":
+        return "¿Cuál dice esto en italiano?"
+    from pipeline.exercises.focus import FOCUS
+    focus = FOCUS.get(calque.code)   # dónde mirar, sin decir la regla
+    return "¿Cuál es la frase correcta en italiano?" + (f" Fíjate en {focus}." if focus else "")
 
 
 def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
