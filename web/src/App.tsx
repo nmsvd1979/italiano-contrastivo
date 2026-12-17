@@ -135,7 +135,7 @@ function Routes({ ready, hash }: { ready: Ready; hash: string }) {
   if (txt) return <ModuleTextScreen key={hash} moduleId={txt[1]} textId={txt[2]} pack={ready.pack} store={ready.store} />;
   if (mod && mod[2]) return <ModuleStepScreen key={hash} moduleId={mod[1]} step={mod[2] as ModuleStepId} pack={ready.pack} store={ready.store} />;
   const modView = mod && views.modules.find((v) => v.module.id === mod[1]);
-  if (modView) return <ModuleScreen view={modView} pack={ready.pack} />;
+  if (modView) return <ModuleScreen view={modView} pack={ready.pack} store={ready.store} />;
   if (m && m[2]) return <StepScreen key={hash} unitId={m[1]} step={m[2] as StepId} pack={ready.pack} store={ready.store} />;
   const view = m && views.units.find((v) => v.unit.id === m[1]);
   if (view) return <UnitScreen view={view} pack={ready.pack} />;

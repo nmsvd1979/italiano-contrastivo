@@ -164,3 +164,10 @@ export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0
   if (relatos.length) out.push(relatos[attempt % relatos.length]);
   return out;
 }
+
+/**
+ * «Para hablar con tu pareja»: hasta 3 misiones de conversación por módulo, sacadas de lo que el módulo enseña a hacer (`can_do_es`).
+ * Son opcionales: no abren ni cierran nada y no se miden en minutos. Se marcan en el progreso del módulo con `pareja:<n>`.
+ */
+export const parejaKey = (k: number) => `pareja:${k}`;
+export const parejaMissions = (m: CourseModule): string[] => m.can_do_es.slice(0, 3);

@@ -1,7 +1,7 @@
 import type { Course, Unit } from "../content/load";
 import type { Card } from "../generated/card";
 import { applyTest, emptyProgress, markStep, masterByPlacement } from "./course";
-import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, moduleProgressId, salidaKey, salidaMissing, textoKey, textosMissing, type ModuleStepId, type SalidaPart } from "./modules";
+import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, moduleProgressId, parejaKey, salidaKey, salidaMissing, textoKey, textosMissing, type ModuleStepId, type SalidaPart } from "./modules";
 import { newCard, review } from "./srs";
 import { localDate, type Store, type StepId, type UnitProgress } from "./store";
 import { normalizeDay } from "./session";
@@ -112,4 +112,12 @@ export async function finishModuleTest(store: Store, moduleId: string, correct: 
   await store.putUnit(r.progress);
   await bumpDay(store, `${moduleProgressId(moduleId)}:cierre`, now);
   return r;
+}
+
+/** Marca una misión de conversación («Para hablar con tu pareja») como hecha. No cuenta como paso del día ni completa nada. */
+export async function finishPareja(store: Store, moduleId: string, k: number, now: Date): Promise<UnitProgress> {
+  const p = await load(store, moduleProgressId(moduleId));
+  const q = { ...p, done: { ...p.done, [parejaKey(k)]: p.done[parejaKey(k)] ?? now.toISOString() } };
+  await store.putUnit(q);
+  return q;
 }

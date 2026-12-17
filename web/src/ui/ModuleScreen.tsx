@@ -6,6 +6,8 @@ import type { Strand } from "../state/strands";
 import { formatDuration, loadSamples, type Samples } from "../state/timing";
 import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
 import { Tag } from "./kit/Tag";
+import { PartnerTalk } from "./PartnerTalk";
+import type { Store } from "../state/store";
 
 const STRAND_OF: Record<ModuleNext, Strand> = { entrada: "entrada", capsulas: "foco", textos: "entrada", salida: "salida", fluidez: "fluidez", cierre: "salida" };
 const STATE_TEXT = { done: "hecho", current: "toca ahora", todo: "pendiente" } as const;
@@ -22,7 +24,7 @@ export function moduleAction(view: ModuleView, pack: ContentPack, samples: Sampl
 }
 
 /** Un módulo: lo que sabrás hacer y sus etapas (Entrada, Cápsulas, Textos reales si los tiene, Salida, Fluidez, Cierre) como línea de tiempo. */
-export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPack }) {
+export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: ContentPack; store?: Store }) {
   const { module } = view;
   const samples = loadSamples();
   const entry = (pack.readings ?? []).find((r) => r.id === module.entry_reading);
@@ -98,6 +100,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
         <summary>Al terminar sabrás</summary>
         <ul>{module.can_do_es.map((c) => <li key={c}>{c}</li>)}</ul>
       </details>
+      {store && view.state !== "locked" && <PartnerTalk module={module} store={store} done={view.progress.done} />}
       {view.progress.testBest !== null && <p><small>Mejor nota en la prueba de cierre: {Math.round(view.progress.testBest * 100)} %.</small></p>}
       {action && (
         <div className="actions-bottom above-tabs">
