@@ -35,7 +35,8 @@ def test_textos_solo_de_oraciones_y_lexemas_y_nunca_un_distractor():
     pair_words = gen.pair_words(PACK, "serena")  # palabras de «Entrena el oído» que esta voz distingue
     assert set(texts) == sentences | forms | reading | course_words | spoken | pair_words | gen.stress_words(PACK)
     wrong = {o["text"] for items in load_items(PACK).values()
-             for it in items for o in it.get("options", [])
+             for it in items if not it["id"].startswith("it_meaning")   # «¿qué significa…?»: sus opciones son glosas en español, no italiano
+             for o in it.get("options", [])
              if not o["correct"] and o.get("distractor_kind") != "different_word"}  # en vocabulario la «otra palabra» es italiano válido (otra oración del paquete): el audio la distingue y la UI solo reproduce la correcta
     assert wrong and not (set(texts) & wrong)
 

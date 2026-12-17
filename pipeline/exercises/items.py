@@ -316,10 +316,20 @@ def build_translate(sentence: dict, code: str | None = None) -> dict:
                         "source_es": sentence["es"], "accepted_it": accepted}, "accepted_it")
 
 
+_GLOSS_NOTE = re.compile(r"\s*\((?:no |eso ).*\)$")   # «ancho (no es «largo»: eso es lungo)»: la aclaración delataba la respuesta
+
+
 def build_meaning(sentence: dict, correct_text: str, code: str, gloss: str, others: tuple[str, str], seed: int) -> dict:
-    """Vocabulario: «¿qué significa X?» con la glosa correcta y dos de otras palabras del tema (errores por construcción)."""
-    options = [{"text": gloss, "correct": True}] + [
-        {"text": g, "correct": False, "error_code": code, "distractor_kind": "different_word"} for g in others]
+    """Vocabulario: «¿qué significa X?» con la glosa correcta y dos de otras palabras del tema (errores por construcción).
+    Si la palabra es un falso amigo, una de las dos falsas es lo que el hispanohablante cree que significa (burro → «el burro»)."""
+    from pipeline.exercises.vocab import traps
+    gloss = _GLOSS_NOTE.sub("", gloss)
+    others = tuple(_GLOSS_NOTE.sub("", g) for g in others)
+    trap = traps().get(correct_text.lower())
+    wrong = [{"text": g, "correct": False, "error_code": code, "distractor_kind": "different_word"} for g in others if g != gloss]
+    if trap and trap != gloss:
+        wrong = [w for w in wrong if w["text"] != trap][:1] + [{"text": trap, "correct": False, "error_code": code, "distractor_kind": "l1_calque"}]
+    options = [{"text": gloss, "correct": True}] + wrong
     rng = random.Random(zlib.crc32(f"{seed}:{sentence['id']}".encode()))
     rng.shuffle(options)
     return {**_base("meaning", sentence, code), "type": "choice_l1_distractor",

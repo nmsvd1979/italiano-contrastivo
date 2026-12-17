@@ -1,0 +1,30 @@
+{
+  "nota": "Falsos amigos del vocabulario: lo que un hispanohablante CREE que significa la palabra italiana por parecerse a una española. Se usa como opción falsa en «¿qué significa…?» (plan de mejoras 2.2). El texto es español; lo escribió la IA a partir de las notas de pipeline/vocab/sieves.json. Sin revisión de un nativo.",
+  "trampas": {
+    "burro": "el burro",
+    "gamba": "el camarón",
+    "gambe": "los camarones",
+    "spalla": "la espalda",
+    "topo": "el topo",
+    "modulo": "el módulo",
+    "carta": "la carta",
+    "caldo": "el caldo",
+    "aceto": "el aceite",
+    "bugia": "la bujía",
+    "largo": "largo",
+    "vaso": "el vaso de beber",
+    "morbido": "mórbido",
+    "tasca": "la taberna",
+    "tasche": "las tabernas",
+    "minestra": "la menestra",
+    "calze": "las calzas",
+    "pronto": "pronto",
+    "imbarazzato": "embarazado",
+    "imbarazzata": "embarazada",
+    "argomento": "el argumento",
+    "officina": "la oficina",
+    "fattoria": "la fábrica",
+    "patente": "la patente",
+    "romanzo": "el romance"
+  }
+}

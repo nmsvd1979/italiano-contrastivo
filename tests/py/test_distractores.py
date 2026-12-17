@@ -101,3 +101,13 @@ def test_sonidos_tercera_grafia_imposible_del_mismo_sonido():
         assert second and second not in (it, it[:first[0]] + first[3] + it[first[1]:]), code
         word = next(w for w, o in zip(second.split(), it.split()) if w != o).strip(".")
         assert not phonetics.is_word(word), word
+
+
+def test_significado_de_un_falso_amigo_ofrece_la_trampa_y_no_delata_la_respuesta():
+    """«¿Qué significa burro?»: una de las falsas es «el burro» (lo que cree el hispanohablante) y ninguna opción trae la aclaración «(no es…)»."""
+    from pipeline.exercises.items import build_meaning
+    it = build_meaning({"id": "m1", "it": "Il burro è buono."}, "burro", "ERR_VOC_CIBO", "la mantequilla", ("la pasta", "el pan"), seed=0)
+    assert {o["text"] for o in it["options"]} == {"la mantequilla", "el burro", "la pasta"}
+    assert next(o for o in it["options"] if o["text"] == "el burro")["distractor_kind"] == "l1_calque"
+    it = build_meaning({"id": "m2", "it": "Il tavolo è largo."}, "largo", "ERR_VOC_FALSI_CASA", "ancho (no es «largo»: eso es lungo)", ("la sopa (no es «menestra»)", "suave (no es «mórbido»)"), seed=0)
+    assert {o["text"] for o in it["options"]} == {"ancho", "largo", "la sopa"}

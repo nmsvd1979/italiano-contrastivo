@@ -163,6 +163,12 @@ def sieves() -> dict[str, dict]:
 
 
 @lru_cache(maxsize=1)
+def traps() -> dict[str, str]:
+    """Lo que el hispanohablante cree que significa cada falso amigo del vocabulario (`pipeline/vocab/trampas.json`, texto en español)."""
+    return json.loads((config.ROOT / "pipeline" / "vocab" / "trampas.json").read_text(encoding="utf8"))["trampas"]
+
+
+@lru_cache(maxsize=1)
 def false_friend_forms() -> frozenset[str]:
     """Formas italianas que el catálogo de falsos amigos (fuentes leídas) marca como engañosas para quien habla español."""
     fa = yaml.safe_load((config.LEXICONS_DIR / "false_friends.yaml").read_text(encoding="utf8"))["entries"]
