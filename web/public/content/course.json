@@ -10293,7 +10293,7 @@
       "codes": [
         "ERR_VOC_PREPOSIZIONI"
       ],
-      "why_here": "Completa a / in (u05) y las contracciones (u06): «de», «desde», «sobre», «para» y «por» no se reparten igual que en español.",
+      "why_here": "Completa a / in y las contracciones: «de», «desde», «sobre», «para» y «por» no se reparten igual que en español.",
       "ficha_es": "di (de: la casa di Tom), da (desde y a casa de: vengo da Roma, vado da Marco), con (con), su (sobre: sul tavolo), per (para y por: è per te), tra y fra (entre: tra noi), senza (sin), verso (hacia) y contro (contra).\n\nOjo: «de» no siempre es di; «desde» y «a casa de» son da; «para» y «por» son per; y «en» casi nunca es su: se usa in o a (unidad de a / in).",
       "words": [
         {
@@ -11532,7 +11532,7 @@
         "ERR_CONSONANTE_DOPPIA"
       ],
       "why_here": "Cierra los sonidos de A1: la diferencia de duración que el español casi no usa.",
-      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» y carro es «carro».\\n\\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). Medimos la voz sintética Serena con pares mínimos: alarga el cierre de las oclusivas entre 1,5 y 3,5 veces y también las nasales y la l; no lo hace bien con la «ss», por eso esta unidad no la incluye. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
+      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» y carro es «carro».\\n\\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). La «ss» no se practica aquí porque la voz sintética de la app no la alarga bien. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
       "words": [
         {
           "form": "fato",
@@ -15389,7 +15389,7 @@
       "codes": [
         "ERR_PARTICIPIO_ES"
       ],
-      "why_here": "Contar lo que hiciste con avere; la unidad siguiente (u08) completa el pasado con el auxiliar essere.",
+      "why_here": "Contar lo que hiciste con avere; la unidad siguiente completa el pasado con el auxiliar essere.",
       "ficha_es": "El passato prossimo se forma con avere + participio: ho mangiato, hai parlato, ha venduto, abbiamo dormito. El participio termina en -ato (-are), -uto (-ere) o -ito (-ire). No es -ado / -ido como en español (comido, hablado).\n\nEs el pasado de «lo que hice» (ho mangiato la pizza). Hay participios irregulares muy comunes (fatto, preso, letto, visto, detto), y muchos verbos de movimiento usan essere en vez de avere (sono andato): eso se trabaja en la unidad «Sono andato».",
       "readings": [
         "rd_viaggio"
@@ -15694,8 +15694,8 @@
       "codes": [
         "ERR_IMPERATIVO_NEG"
       ],
-      "why_here": "Completa el imperativo (u62): también hay que saber decir lo que no se debe hacer.",
-      "ficha_es": "Para prohibir o pedir que no hagan algo se usa non + infinitivo: Non parlare! Non mangiare qui! Non dormire! (con «tu»). El español usa una forma distinta del verbo (no hables), pero en italiano «Non parli» significa «tú no hablas», no una orden.\n\nAfirmativo (u62): Parla! Mangia! Apri! Negativo: Non parlare! Non mangiare! Non aprire!",
+      "why_here": "Completa el imperativo: también hay que saber decir lo que no se debe hacer.",
+      "ficha_es": "Para prohibir o pedir que no hagan algo se usa non + infinitivo: Non parlare! Non mangiare qui! Non dormire! (con «tu»). El español usa una forma distinta del verbo (no hables), pero en italiano «Non parli» significa «tú no hablas», no una orden.\n\nAfirmativo: Parla! Mangia! Apri! Negativo: Non parlare! Non mangiare! Non aprire!",
       "readings": [
         "rd_professore"
       ],
@@ -17105,7 +17105,7 @@
         "ERR_VOC_CARATTERE"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)\n\nQué practicas aquí: Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos); Área temática PLIDA A2: Familia; Área temática PLIDA A2: Cualidades personales; Área temática PLIDA A2: Relaciones sociales.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)\n\nQué practicas aquí: Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos); Familia; Cualidades personales; Relaciones sociales.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
       "words": [
         {
           "form": "timido",
@@ -18448,7 +18448,7 @@
         "ERR_VOC_FALSI_CASA"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nError típico: burro, aceto, caldo, largo, vaso, tovaglia, calze, negozio, tasca, morbido, salato, costume, gamba, topo (vaso = florero/maceta; tovaglia = mantel; calze = medias); también minestra, giaccone, sandali, cognato, parente (palabras A2 que A1 no trae)\n\nQué practicas aquí: Falsos amigos de nivel A2 (casa, comida, compras, ciudad y viaje); Área temática PLIDA A2: Comida y bebida; Área temática PLIDA A2: Compras y pagar; Área temática PLIDA A2: Ropa y accesorios.\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
+      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nError típico: burro, aceto, caldo, largo, vaso, tovaglia, calze, negozio, tasca, morbido, salato, costume, gamba, topo (vaso = florero/maceta; tovaglia = mantel; calze = medias); también minestra, giaccone, sandali, cognato, parente (palabras A2 que A1 no trae)\n\nQué practicas aquí: Falsos amigos de nivel A2 (casa, comida, compras, ciudad y viaje); Comida y bebida; Compras y pagar; Ropa y accesorios.\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
       "words": [
         {
           "form": "largo",
@@ -18656,7 +18656,7 @@
         "ERR_SPAZIO_PREP"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a\n\nQué practicas aquí: Preposiciones articuladas con di, a, da, su; Área temática PLIDA A2: Casa; Área temática PLIDA A2: Ciudad; Situar en el espacio (davanti a, dietro, vicino a, sotto, di fronte a).\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a\n\nQué practicas aquí: Preposiciones articuladas con di, a, da, su; Casa; Ciudad; Situar en el espacio (davanti a, dietro, vicino a, sotto, di fronte a).\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "status": "active",
       "explanation_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).",
       "parts": {
@@ -18995,7 +18995,7 @@
         "ERR_VOC_UFFICI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nError típico: firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya están en u74/A1)\n\nQué practicas aquí: Área temática PLIDA A2: Instituciones y vida política; Área temática PLIDA A2: Oficinas públicas y servicios; Hacer un trámite en una oficina pública (comune, anagrafe, questura): pedir un documento.\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nError típico: firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya las viste en A1)\n\nQué practicas aquí: Instituciones y vida política; Oficinas públicas y servicios; Hacer un trámite en una oficina pública (comune, anagrafe, questura): pedir un documento.\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "words": [
         {
           "form": "bancomat",
@@ -19446,7 +19446,7 @@
         "ERR_VOC_CULTURA"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nError típico: mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password (sin repetir u73)\n\nQué practicas aquí: Área temática PLIDA A2: Arte, cultura y tiempo libre; Área temática PLIDA A2: Comunicación y medios; Área temática PLIDA A2: Tecnología y ciencia.\n\nSituación del módulo: Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
+      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nError típico: mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password\n\nQué practicas aquí: Arte, cultura y tiempo libre; Comunicación y medios; Tecnología y ciencia.\n\nSituación del módulo: Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
       "words": [
         {
           "form": "telegiornale",
@@ -19663,7 +19663,7 @@
         "ERR_IMPERATIVO_PRONOMI"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi); cierra g13 de A1. Válido y no es error: non farlo / non lo fare (las dos valen); dicci, dalle (formas válidas)\n\nQué practicas aquí: Imperativo de tu y voi, afirmativo (Vai subito! Non andare via!) y con pronombres pegados (dammi, fallo); Dar sugerencias, órdenes y permisos simples (Vai subito! Non andare via! Posso…?).\n\nSituación del módulo: Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
+      "ficha_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi). Válido y no es error: non farlo / non lo fare (las dos valen); dicci, dalle (formas válidas)\n\nQué practicas aquí: Imperativo de tu y voi, afirmativo (Vai subito! Non andare via!) y con pronombres pegados (dammi, fallo); Dar sugerencias, órdenes y permisos simples (Vai subito! Non andare via! Posso…?).\n\nSituación del módulo: Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
       "status": "active",
       "explanation_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.",
       "parts": {
@@ -20296,7 +20296,7 @@
         "ERR_VOC_VIAGGIO"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nError típico: ritardo, volo, orario, sciopero, coincidenza, prenotare, ostello, guasto, reception (binario, biglietto, valigia y camera ya están en A1)\n\nQué practicas aquí: Área temática PLIDA A2: Transportes; Área temática PLIDA A2: Viajes y turismo; Moverse en autobús y en taxi (billete, parada, pedir que te lleven); Reservar un alojamiento o un billete.\n\nSituación del módulo: La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nError típico: ritardo, volo, orario, sciopero, coincidenza, prenotare, ostello, guasto, reception (binario, biglietto, valigia y camera ya están en A1)\n\nQué practicas aquí: Transportes; Viajes y turismo; Moverse en autobús y en taxi (billete, parada, pedir que te lleven); Reservar un alojamiento o un billete.\n\nSituación del módulo: La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
       "words": [
         {
           "form": "ritardo",
@@ -20644,7 +20644,7 @@
         "ERR_SUBORDINATE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare); cierra g16 de A1. Válido y no es error: per questo (válido)\n\nQué practicas aquí: Subordinadas causales, temporales y finales (perché, quando, per + infinitivo).\n\nSituación del módulo: El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
+      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare). Válido y no es error: per questo (válido)\n\nQué practicas aquí: Subordinadas causales, temporales y finales (perché, quando, per + infinitivo).\n\nSituación del módulo: El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "status": "active",
       "explanation_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).",
       "parts": {

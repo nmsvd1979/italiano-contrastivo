@@ -1027,7 +1027,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya están en u74/A1)"
+     "calco_es": "firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya las viste en A1)"
     }
    ],
    "codes": [
@@ -1129,7 +1129,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password (sin repetir u73)"
+     "calco_es": "mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password"
     }
    ],
    "codes": [
@@ -1193,7 +1193,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador (tabla, inicio de frase)",
-     "calco_es": "*dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi); cierra g13 de A1",
+     "calco_es": "*dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi)",
      "formas_validas_es": [
       "non farlo / non lo fare (las dos valen)",
       "dicci, dalle (formas válidas)"
@@ -1391,7 +1391,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador parcial",
-     "calco_es": "*perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare); cierra g16 de A1",
+     "calco_es": "*perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare)",
      "formas_validas_es": [
       "per questo (válido)"
      ]
