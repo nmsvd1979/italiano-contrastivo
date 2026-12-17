@@ -4,7 +4,8 @@ import type { ContentPack, Reading } from "../content/load";
 export type Pass = { rate: number; label: string; showText: boolean; help: string };
 export const PASSES: Pass[] = [
   { rate: 0.8, label: "Despacio", showText: true, help: "Sigue el texto con los ojos mientras lo oyes." },
-  { rate: 1, label: "Normal", showText: true, help: "Sigue el texto; intenta ir un poco por delante de la voz." },
+  // Sombreo (tarea 3.13): decir el texto a la vez que la voz, al mismo ritmo, leyéndolo. Entrena ritmo y entonación sin pausas.
+  { rate: 1, label: "Sombreo", showText: true, help: "Di el texto en voz alta a la vez que la voz, leyéndolo, sin pararte. Si te quedas atrás, sigue desde donde va la voz." },
   { rate: 1.15, label: "Rápido", showText: false, help: "Sin mirar el texto: solo escucha y entiende. Si te pierdes, míralo." },
 ];
 
