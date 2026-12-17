@@ -23,14 +23,14 @@ describe("pantalla Progreso", () => {
   it("sin datos: «Ya sabes hacer» en cero y el calendario explica cómo se llena", () => {
     show();
     expect(screen.getByRole("heading", { name: "Ya sabes hacer" })).toBeTruthy();
-    expect(screen.getByText(`0 de ${TOTAL}`)).toBeTruthy();
+    expect(screen.getByText(`0 de ${TOTAL} comprobados`)).toBeTruthy();
     expect(screen.getByText(/Cuando estudies, aquí verás tu constancia/)).toBeTruthy();
   });
   it("un módulo completado con la prueba de cierre se rotula «módulo completado»", () => {
     const cierre: UnitProgress = { ...emptyProgress(moduleProgressId(mods[0].id)), completed: true, done: { cierre: "x" } };
     const units = [...mods[0].units.map((id) => ({ ...emptyProgress(id), completed: true, testBest: 1, mastery: "prueba" as const })), cierre];
     show(units);
-    expect(screen.getByText(`${mods[0].can_do_es.length} de ${TOTAL}`)).toBeTruthy();
+    expect(screen.getByText(`${mods[0].can_do_es.length} de ${TOTAL} comprobados`)).toBeTruthy();
     expect(screen.getAllByText("módulo completado (prueba de cierre)")).toHaveLength(mods[0].can_do_es.length);
   });
   it("un módulo saltado por la prueba de ubicación se rotula como tal, no como completado", () => {

@@ -50,7 +50,20 @@ describe("resumen de «sé hacer»", () => {
     expect(s.groups.map((g) => g.moduleId)).toEqual(["m01", "m02", "m03"]);
   });
   it("sin módulos, o con módulos sin «sé hacer», no hay grupos", () => {
-    expect(canDoSummary([])).toEqual({ known: 0, total: 0, groups: [] });
-    expect(canDoSummary([mod("m01", 0, "current", [])])).toEqual({ known: 0, total: 0, groups: [] });
+    expect(canDoSummary([])).toEqual({ known: 0, checked: 0, marked: 0, skipped: 0, total: 0, groups: [] });
+    expect(canDoSummary([mod("m01", 0, "current", [])])).toEqual({ known: 0, checked: 0, marked: 0, skipped: 0, total: 0, groups: [] });
+  });
+});
+
+
+describe("solo lo comprobado cuenta como avance (K-3)", () => {
+  it("lo marcado por ti y lo saltado se cuentan aparte, no en «comprobados»", async () => {
+    const { canDoSummary, setCanDo } = await import("./cando");
+    const m = mod("m01", 0, "current", ["Saludar", "Presentarte"]);
+    const marked = { ...m, progress: setCanDo(m.progress, "Saludar", true, new Date("2026-12-17T00:00:00Z")) };
+    const s = canDoSummary([marked as never]);
+    expect(s.checked).toBe(0);
+    expect(s.marked).toBe(1);
+    expect(s.known).toBe(1);
   });
 });

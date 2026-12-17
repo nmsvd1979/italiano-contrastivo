@@ -19,11 +19,12 @@ export type CanDoItem = { text: string; state: "completado" | "saltado" | "marca
 export type CanDoGroup = { moduleId: string; title: string; index: number; /** Posición dentro de su nivel. */ number: number; level: string; state: ModuleView["state"]; items: CanDoItem[] };
 
 /**
- * Lo que ya sabes hacer. «Completado»: el módulo se completó con la prueba de cierre (hasta 12 frases escritas, ≥ 80 %); no evalúa cada punto
+ * Lo que ya sabes hacer. «Completado»: el módulo se completó con la prueba de cierre (hasta 20 frases escritas, ≥ 80 %); no evalúa cada punto
  * ni la pronunciación. «Saltado»: el módulo se dio por hecho con la prueba de ubicación (de reconocimiento). «Marcado»: lo marcaste tú en el
- * Cierre (autoevaluación). `known` suma todos menos los pendientes.
+ * Cierre (autoevaluación). `checked` cuenta solo lo comprobado con la prueba de cierre (diagnóstico 2026-12-17, K-3); `known` suma todos menos
+ * los pendientes.
  */
-export function canDoSummary(modules: ModuleView[]): { known: number; total: number; groups: CanDoGroup[] } {
+export function canDoSummary(modules: ModuleView[]): { known: number; checked: number; marked: number; skipped: number; total: number; groups: CanDoGroup[] } {
   const groups: CanDoGroup[] = [];
   let known = 0, total = 0;
   for (const m of modules) {
@@ -35,5 +36,7 @@ export function canDoSummary(modules: ModuleView[]): { known: number; total: num
     total += items.length;
     groups.push({ moduleId: m.module.id, title: m.module.title, index: m.index, number: m.number, level: m.module.level, state: m.state, items });
   }
-  return { known, total, groups };
+  const all = groups.flatMap((g) => g.items);
+  const count = (s: CanDoItem["state"]) => all.filter((i) => i.state === s).length;
+  return { known, checked: count("completado"), marked: count("marcado"), skipped: count("saltado"), total, groups };
 }
