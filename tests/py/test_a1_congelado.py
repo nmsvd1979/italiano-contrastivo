@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "80d427dd6cd6413c35066070f3b82430467f34eb6dc863d5fe06edbac8bca550"   # 2026-12-17: 71 unidades A1. Reabierto a propósito (plan de mejoras, 2.11): las frases de cada unidad se ordenan por carga gramatical (pipeline/exercises/difficulty.py) y, a igualdad, por largo; cambia el reparto de todas las unidades, no las frases que entran. Antes: 84f0acbc…
+HUELLA_A1 = "83cab13f265287c43d6f4137d341ea25a5ae9c598d22ac3a3236f1685611403c"   # 2026-12-17: 71 unidades A1. Reabierto a propósito (plan de mejoras, 2.7): fuera de A1 dos frases en imperfetto de u01 (portava, abbreviava). Antes: 80d427dd…
 
 
 def _huella(course: dict) -> tuple[int, str]:

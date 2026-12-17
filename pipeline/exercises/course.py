@@ -39,6 +39,7 @@ _AUX_ESSERE_PP = re.compile(r"\b(?:sono|sei|è|siamo|siete)\s+(?:stat[oiae]|anda
 
 
 REPEATED_NAMES = re.compile(r"\b(Tom|Mary)\b")
+_IMPF_ARE = re.compile(r"\b(?!schiava\b)\w{4,}(?:ava|avano|avamo)\b", re.I)   # imperfetto de verbos en -are con raíz de 4 letras o más (no «brava», «lava», «ottava»)
 
 
 def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
@@ -55,6 +56,8 @@ def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
     if _ENCLITIC.search(s["it"]) or (_AUX_ESSERE_PP.search(s["it"]) and code != "ERR_AUX_ESSERE") or (code in SOUND_CODES and len(s["it"].split()) > SOUND_MAX_WORDS):  # «pensarci», «farcela»: pronombres enclíticos y ci/ne son de A2+
         return False
     if _A2_CONGIUNTIVO.search(s["it"]):   # presente de subjuntivo («benché sia», «prima che»): B1, el prefiltro de A1 solo veía el imperfecto
+        return False
+    if _IMPF_ARE.search(s["it"]):         # «portava», «abbreviavano»: el prefiltro solo conoce el imperfetto de una lista de verbos
         return False
     return not (italian_issue(s["it"], "A1") or spanish_issue(s.get("es")) or length_issue(s["it"], s.get("es")))
 
