@@ -241,7 +241,8 @@
       "writing_es": "Escribe un mensaje a un amigo para proponerle un plan y decirle cuándo y dónde se ven.",
       "extra_readings": [
         "ls_m06",
-        "vh_m06"
+        "vh_m06",
+        "ls_m06_largo"
       ]
     },
     {
@@ -451,7 +452,8 @@
         "doc_etichetta",
         "doc_lista",
         "rd_avvisi",
-        "vh_m12"
+        "vh_m12",
+        "ls_m12_largo"
       ],
       "writing_es": "Escribe un mensaje para dejar en un contestador: quién eres, por qué llamas y a qué número te pueden llamar.",
       "library": "integrazione-migranti",
@@ -631,7 +633,8 @@
         "doc_a2m05_catalogo",
         "ls_a2m05_pubblicita",
         "doc_a2m05_volantino",
-        "vh_a2m05"
+        "vh_a2m05",
+        "ls_a2m05_largo"
       ]
     },
     {
@@ -818,7 +821,8 @@
         "ls_a2m10",
         "doc_a2m10_annuncio",
         "doc_a2m10_bigliettovisita",
-        "vh_a2m10"
+        "vh_a2m10",
+        "ls_a2m10_largo"
       ]
     }
   ],

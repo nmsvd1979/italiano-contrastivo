@@ -73,6 +73,14 @@
 "g": "al lado",
 "k": "opaca"
 },
+"acceso": {
+"g": "encendido",
+"k": "opaca"
+},
+"accettare": {
+"g": "aceptar",
+"k": "transparente"
+},
 "accomodarvi": {
 "g": "acomodarse (ustedes)",
 "k": "regular",
@@ -388,6 +396,10 @@
 "g": "vamos",
 "k": "opaca"
 },
+"andrea": {
+"g": "Andrea (nombre)",
+"k": "transparente"
+},
 "andremo": {
 "g": "iremos",
 "k": "opaca"
@@ -481,6 +493,10 @@
 "appunti": {
 "g": "apuntes",
 "k": "opaca"
+},
+"apre": {
+"g": "abre",
+"k": "transparente"
 },
 "apri": {
 "g": "abre (tú)",
@@ -644,6 +660,10 @@
 "g": "aspiradora",
 "k": "opaca"
 },
+"aspirina": {
+"g": "aspirina",
+"k": "transparente"
+},
 "assaggiare": {
 "g": "probar (comida)",
 "k": "opaca"
@@ -674,6 +694,10 @@
 "g": "atravesar",
 "k": "transparente"
 },
+"auguro": {
+"g": "deseo (te deseo)",
+"k": "opaca"
+},
 "aurora": {
 "g": "nombre propio",
 "k": "transparente"
@@ -700,6 +724,10 @@
 },
 "avevo": {
 "g": "tenía",
+"k": "opaca"
+},
+"avrai": {
+"g": "tendrás",
 "k": "opaca"
 },
 "avrò": {
@@ -1029,10 +1057,18 @@
 "n": "ll → gli (botella → bottiglia)",
 "r": "otro"
 },
+"brava": {
+"g": "hábil, ¡bien hecho!",
+"k": "opaca"
+},
 "bravissima": {
 "g": "buenísima / muy hábil",
 "k": "opaca",
 "n": "falso amigo: bravo/a no es «bravo», sino bueno, capaz"
+},
+"bravo": {
+"g": "hábil, ¡bien hecho!",
+"k": "opaca"
 },
 "brioche": {
 "g": "brioche (bollo dulce)",
@@ -1094,6 +1130,14 @@
 "g": "buenos",
 "k": "regular",
 "r": "ue-uo"
+},
+"buonissima": {
+"g": "buenísima",
+"k": "transparente"
+},
+"buonissimo": {
+"g": "buenísimo",
+"k": "transparente"
 },
 "buono": {
 "g": "bueno",
@@ -1178,6 +1222,10 @@
 "g": "mesero",
 "k": "transparente"
 },
+"camerini": {
+"g": "probadores (de una tienda)",
+"k": "opaca"
+},
 "camerino": {
 "g": "probador",
 "k": "opaca"
@@ -1249,6 +1297,10 @@
 "cappella": {
 "g": "capilla",
 "k": "transparente"
+},
+"cappotto": {
+"g": "abrigo",
+"k": "opaca"
 },
 "cappuccini": {
 "g": "capuchinos (cafés)",
@@ -1614,6 +1666,10 @@
 "g": "clase",
 "k": "transparente"
 },
+"clienti": {
+"g": "clientes",
+"k": "transparente"
+},
 "cognome": {
 "g": "apellido",
 "k": "opaca"
@@ -1631,6 +1687,10 @@
 "g": "colega",
 "k": "regular",
 "r": "doble"
+},
+"collezione": {
+"g": "colección",
+"k": "transparente"
 },
 "colloqui": {
 "g": "entrevistas",
@@ -1732,6 +1792,10 @@
 "g": "llenar (un formulario)",
 "k": "opaca"
 },
+"compilato": {
+"g": "completado, llenado (un formulario)",
+"k": "opaca"
+},
 "compili": {
 "g": "llene / complete",
 "k": "opaca"
@@ -1758,6 +1822,10 @@
 "k": "regular",
 "r": "inf-e"
 },
+"comprarlo": {
+"g": "comprarlo",
+"k": "transparente"
+},
 "comprate": {
 "g": "compren (ustedes)",
 "k": "transparente"
@@ -1768,6 +1836,10 @@
 },
 "comprato": {
 "g": "comprado",
+"k": "transparente"
+},
+"compravo": {
+"g": "compraba",
 "k": "transparente"
 },
 "compri": {
@@ -1831,6 +1903,10 @@
 "n": "conosciuta ~ conocida",
 "r": "otro"
 },
+"conosco": {
+"g": "conozco",
+"k": "transparente"
+},
 "considerata": {
 "g": "considerada",
 "k": "transparente"
@@ -1886,9 +1962,17 @@
 "k": "regular",
 "r": "doble"
 },
+"controllato": {
+"g": "revisado, controlado",
+"k": "transparente"
+},
 "convalidi": {
 "g": "valides (el boleto)",
 "k": "opaca"
+},
+"conveniente": {
+"g": "barato, conveniente",
+"k": "transparente"
 },
 "conversazione": {
 "g": "conversación",
@@ -1967,6 +2051,10 @@
 "k": "regular",
 "r": "ue-o"
 },
+"costava": {
+"g": "costaba",
+"k": "transparente"
+},
 "così": {
 "g": "así",
 "k": "opaca"
@@ -2037,6 +2125,10 @@
 "g": "curioso",
 "k": "transparente"
 },
+"curriculum": {
+"g": "currículum",
+"k": "transparente"
+},
 "d": {
 "g": "de (se une a la palabra siguiente)",
 "k": "opaca"
@@ -2055,6 +2147,10 @@
 },
 "dal": {
 "g": "del / desde el",
+"k": "opaca"
+},
+"dall": {
+"g": "del, desde el",
 "k": "opaca"
 },
 "dalla": {
@@ -2151,6 +2247,10 @@
 },
 "dello": {
 "g": "del",
+"k": "transparente"
+},
+"denaro": {
+"g": "dinero",
 "k": "transparente"
 },
 "denti": {
@@ -2347,6 +2447,10 @@
 "k": "regular",
 "r": "u-o"
 },
+"dolore": {
+"g": "dolor",
+"k": "transparente"
+},
 "domanda": {
 "g": "pregunta",
 "k": "opaca"
@@ -2481,6 +2585,10 @@
 "g": "economía",
 "k": "transparente"
 },
+"economica": {
+"g": "barata, económica",
+"k": "transparente"
+},
 "economiche": {
 "g": "económicas / baratas",
 "k": "transparente"
@@ -2512,6 +2620,10 @@
 },
 "enne": {
 "g": "ene (nombre de la letra n)",
+"k": "opaca"
+},
+"entrambi": {
+"g": "ambos",
 "k": "opaca"
 },
 "entrano": {
@@ -2766,6 +2878,10 @@
 "k": "regular",
 "n": "y b → bb",
 "r": "ie-e"
+},
+"federica": {
+"g": "Federica (nombre)",
+"k": "transparente"
 },
 "felice": {
 "g": "feliz",
@@ -3056,6 +3172,10 @@
 "g": "garaje",
 "k": "transparente"
 },
+"garibaldi": {
+"g": "Garibaldi (nombre)",
+"k": "transparente"
+},
 "gassata": {
 "g": "con gas",
 "k": "transparente"
@@ -3220,6 +3340,10 @@
 },
 "giulietta": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"giusto": {
+"g": "justo, correcto",
 "k": "transparente"
 },
 "già": {
@@ -3411,6 +3535,10 @@
 "g": "embarque",
 "k": "transparente"
 },
+"imparato": {
+"g": "aprendido",
+"k": "opaca"
+},
 "importante": {
 "g": "importante",
 "k": "transparente"
@@ -3546,6 +3674,10 @@
 "invece": {
 "g": "en cambio",
 "k": "opaca"
+},
+"inverno": {
+"g": "invierno",
+"k": "transparente"
 },
 "invitare": {
 "g": "invitar",
@@ -3694,6 +3826,18 @@
 "g": "trabajadores",
 "k": "opaca"
 },
+"lavoravo": {
+"g": "trabajaba",
+"k": "opaca"
+},
+"lavorerò": {
+"g": "trabajaré",
+"k": "opaca"
+},
+"lavori": {
+"g": "trabajas; trabajos",
+"k": "opaca"
+},
 "lavoro": {
 "g": "trabajo / trabajo (verbo)",
 "k": "opaca"
@@ -3710,6 +3854,10 @@
 "g": "leyendo",
 "k": "regular",
 "r": "otro"
+},
+"leggera": {
+"g": "ligera, liviana",
+"k": "transparente"
 },
 "leggere": {
 "g": "leer",
@@ -3941,6 +4089,10 @@
 "g": "maestra",
 "k": "transparente"
 },
+"maestro": {
+"g": "maestro, profesor",
+"k": "transparente"
+},
 "magari": {
 "g": "ojalá / quizás",
 "k": "opaca"
@@ -3989,6 +4141,10 @@
 "mandare": {
 "g": "mandar / enviar",
 "k": "transparente"
+},
+"mandato": {
+"g": "enviado",
+"k": "opaca"
 },
 "mando": {
 "ff": true,
@@ -4307,6 +4463,14 @@
 "g": "moda",
 "k": "transparente"
 },
+"modelli": {
+"g": "modelos",
+"k": "transparente"
+},
+"modello": {
+"g": "modelo",
+"k": "transparente"
+},
 "modena": {
 "g": "nombre propio",
 "k": "transparente"
@@ -4533,6 +4697,10 @@
 "g": "nuestro",
 "k": "transparente"
 },
+"notizie": {
+"g": "noticias",
+"k": "transparente"
+},
 "notte": {
 "g": "noche",
 "k": "regular",
@@ -4678,6 +4846,10 @@
 "n": "h inicial muda",
 "r": "otro"
 },
+"orario": {
+"g": "horario",
+"k": "transparente"
+},
 "ordinano": {
 "g": "piden (en un local)",
 "k": "transparente"
@@ -4703,6 +4875,10 @@
 },
 "organizzare": {
 "g": "organizar",
+"k": "transparente"
+},
+"organizzato": {
+"g": "organizado",
 "k": "transparente"
 },
 "origine": {
@@ -4798,6 +4974,10 @@
 },
 "pagine": {
 "g": "páginas",
+"k": "transparente"
+},
+"pago": {
+"g": "pago (yo)",
 "k": "transparente"
 },
 "paio": {
@@ -5150,6 +5330,10 @@
 "g": "pero / sin embargo",
 "k": "transparente"
 },
+"pesante": {
+"g": "pesado",
+"k": "transparente"
+},
 "pescaia": {
 "g": "nombre propio",
 "k": "transparente"
@@ -5215,6 +5399,10 @@
 "g": "piso",
 "k": "opaca",
 "n": "Parece «piano» (instrumento) pero aquí significa piso o planta"
+},
+"pianoforte": {
+"g": "piano (instrumento)",
+"k": "opaca"
 },
 "piante": {
 "g": "plantas",
@@ -5465,6 +5653,10 @@
 "g": "almuerzo",
 "k": "opaca"
 },
+"pratica": {
+"g": "práctica; trámite",
+"k": "transparente"
+},
 "praticare": {
 "g": "practicar",
 "k": "transparente"
@@ -5507,6 +5699,10 @@
 },
 "preferito": {
 "g": "preferido",
+"k": "transparente"
+},
+"preferivo": {
+"g": "prefería",
 "k": "transparente"
 },
 "prego": {
@@ -5723,6 +5919,10 @@
 },
 "provare": {
 "g": "probar",
+"k": "transparente"
+},
+"provarla": {
+"g": "probarla",
 "k": "transparente"
 },
 "provato": {
@@ -6098,9 +6298,17 @@
 "g": "recibo",
 "k": "opaca"
 },
+"richiama": {
+"g": "vuelve a llamar",
+"k": "opaca"
+},
 "richiamata": {
 "g": "vuelta a llamar",
 "k": "opaca"
+},
+"ricordarlo": {
+"g": "recordarlo",
+"k": "transparente"
 },
 "ricordi": {
 "g": "recuerdas",
@@ -6317,6 +6525,10 @@
 "g": "saludados (nos saludamos)",
 "k": "transparente"
 },
+"salute": {
+"g": "salud",
+"k": "transparente"
+},
 "saluto": {
 "g": "saludo",
 "k": "transparente"
@@ -6466,6 +6678,10 @@
 "k": "regular",
 "r": "ue-uo"
 },
+"scura": {
+"g": "oscura",
+"k": "transparente"
+},
 "scusa": {
 "g": "perdona",
 "k": "opaca"
@@ -6502,6 +6718,10 @@
 "g": "señal",
 "k": "regular",
 "r": "otro"
+},
+"segretaria": {
+"g": "secretaria",
+"k": "transparente"
 },
 "segreteria": {
 "g": "secretaría",
@@ -6576,6 +6796,10 @@
 "g": "hacen falta / sirven",
 "k": "opaca"
 },
+"sessanta": {
+"g": "sesenta",
+"k": "transparente"
+},
 "settanta": {
 "g": "setenta",
 "k": "regular",
@@ -6611,6 +6835,10 @@
 "siamo": {
 "g": "somos",
 "k": "opaca"
+},
+"sicilia": {
+"g": "Sicilia",
+"k": "transparente"
 },
 "siedono": {
 "g": "se sientan",
@@ -6826,6 +7054,10 @@
 "g": "enviar",
 "k": "opaca"
 },
+"spedito": {
+"g": "enviado (por correo)",
+"k": "opaca"
+},
 "spegnerlo": {
 "g": "apagarlo",
 "k": "opaca"
@@ -6833,6 +7065,10 @@
 "spegni": {
 "g": "apaga",
 "k": "opaca"
+},
+"speriamo": {
+"g": "esperemos, ojalá",
+"k": "transparente"
 },
 "spero": {
 "g": "espero",
@@ -6881,6 +7117,10 @@
 "g": "jugo exprimido",
 "k": "opaca"
 },
+"squadra": {
+"g": "equipo",
+"k": "opaca"
+},
 "squadre": {
 "g": "gremios, equipos",
 "k": "opaca"
@@ -6907,6 +7147,10 @@
 },
 "stampare": {
 "g": "imprimir",
+"k": "opaca"
+},
+"stampato": {
+"g": "impreso",
 "k": "opaca"
 },
 "stampo": {
@@ -7271,6 +7515,10 @@
 "g": "tenerla",
 "k": "transparente"
 },
+"tengo": {
+"g": "mantengo, tengo (de tenere)",
+"k": "opaca"
+},
 "tennis": {
 "g": "tenis",
 "k": "transparente"
@@ -7363,6 +7611,10 @@
 },
 "tornati": {
 "g": "vuelve",
+"k": "opaca"
+},
+"tornato": {
+"g": "vuelto, regresado",
 "k": "opaca"
 },
 "torneremo": {
@@ -7728,6 +7980,10 @@
 "g": "vendo",
 "k": "transparente"
 },
+"venduto": {
+"g": "vendido",
+"k": "transparente"
+},
 "venerdì": {
 "g": "viernes",
 "k": "opaca"
@@ -7907,6 +8163,10 @@
 "g": "visitado",
 "k": "transparente"
 },
+"visiterà": {
+"g": "visitará",
+"k": "transparente"
+},
 "vista": {
 "g": "vista",
 "k": "transparente"
@@ -8032,6 +8292,10 @@
 },
 "zii": {
 "g": "tíos",
+"k": "opaca"
+},
+"zio": {
+"g": "tío",
 "k": "opaca"
 },
 "zona": {

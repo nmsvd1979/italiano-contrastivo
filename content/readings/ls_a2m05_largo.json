@@ -1,0 +1,304 @@
+{
+  "id": "ls_a2m05_largo",
+  "title": "Quanto costa la giacca?",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Escucha larga escrita por la IA para el módulo a2m05: diálogo de 2 a 3 minutos con lo visto hasta ese módulo; se oye sin ver el texto, dos veces.",
+  "sentences": [
+    {
+      "id": "ls_a2m05_largo_00",
+      "it": "Buongiorno! Posso aiutarla?",
+      "es": "¡Buenos días! ¿Le puedo ayudar?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_01",
+      "it": "Sì, grazie. Cerco una giacca per l'inverno.",
+      "es": "Sí, gracias. Busco una chaqueta para el invierno.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_02",
+      "it": "Ne abbiamo due modelli. Questa blu è più leggera di quella nera.",
+      "es": "Tenemos dos modelos. Esta azul es más ligera que la negra.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_03",
+      "it": "Quanto costa la blu?",
+      "es": "¿Cuánto cuesta la azul?",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_04",
+      "it": "Costa sessanta euro. Quella nera costa meno: cinquanta euro.",
+      "es": "Cuesta sesenta euros. La negra cuesta menos: cincuenta euros.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_05",
+      "it": "Mmm, la nera è più economica, ma la blu è più bella.",
+      "es": "Mmm, la negra es más barata, pero la azul es más bonita.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_06",
+      "it": "Dipende dall'uso. Per la città la nera è più pratica.",
+      "es": "Depende del uso. Para la ciudad, la negra es más práctica.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_07",
+      "it": "Ho già comprato una giacca nera l'anno scorso.",
+      "es": "Ya compré una chaqueta negra el año pasado.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_08",
+      "it": "Allora la blu è una buona scelta! È il modello più venduto.",
+      "es": "¡Entonces la azul es una buena elección! Es el modelo más vendido.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_09",
+      "it": "Davvero? Io preferivo la nera. È più scura.",
+      "es": "¿De verdad? Yo prefería la negra. Es más oscura.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_10",
+      "it": "Capisco. Ma questa giacca è più calda della nera.",
+      "es": "Entiendo. Pero esta chaqueta es más abrigada que la negra.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_11",
+      "it": "Vorrei provarla, per favore. Dove sono i camerini?",
+      "es": "Quisiera probármela, por favor. ¿Dónde están los probadores?",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_12",
+      "it": "Là, in fondo a destra.",
+      "es": "Allí, al fondo a la derecha.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_13",
+      "it": "Mi piace molto. È più comoda di quella che avevo.",
+      "es": "Me gusta mucho. Es más cómoda que la que tenía.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_14",
+      "it": "È la più comoda della collezione! Vuole anche una sciarpa?",
+      "es": "¡Es la más cómoda de la colección! ¿Quiere también una bufanda?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_15",
+      "it": "No, grazie. Ho già una sciarpa.",
+      "es": "No, gracias. Ya tengo una bufanda.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_16",
+      "it": "Allora la giacca blu costa sessanta euro, giusto?",
+      "es": "Entonces la chaqueta azul cuesta sesenta euros, ¿verdad?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_17",
+      "it": "Sì, pago con la carta. Si può pagare in contanti?",
+      "es": "Sí, pago con tarjeta. ¿Se puede pagar en efectivo?",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_18",
+      "it": "Certo, possiamo accettare entrambi.",
+      "es": "Claro, podemos aceptar los dos.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_19",
+      "it": "Quando ero più giovane compravo sempre i vestiti nel mercato.",
+      "es": "Cuando era más joven, siempre compraba la ropa en el mercado.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_20",
+      "it": "Adesso i prezzi del mercato sono più alti?",
+      "es": "¿Ahora los precios del mercado son más altos?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_21",
+      "it": "Non sempre, ma i negozi grandi sono spesso più cari.",
+      "es": "No siempre, pero las tiendas grandes suelen ser más caras.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_22",
+      "it": "È vero. Io preferisco il mercato, ma il negozio è più comodo.",
+      "es": "Es verdad. Yo prefiero el mercado, pero la tienda es más cómoda.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_23",
+      "it": "Ieri ho visto un cappotto al mercato. Era bellissimo.",
+      "es": "Ayer vi un abrigo en el mercado. Era hermosísimo.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_24",
+      "it": "Quanto costava?",
+      "es": "¿Cuánto costaba?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_25",
+      "it": "Costava tanto quanto questa giacca, ma era più pesante.",
+      "es": "Costaba tanto como esta chaqueta, pero era más pesado.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_26",
+      "it": "Allora hai fatto bene a non comprarlo!",
+      "es": "¡Entonces hiciste bien en no comprarlo!",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_27",
+      "it": "Forse sì. Non l'ho comprato, perché avevo poco denaro.",
+      "es": "Quizás sí. No lo compré, porque tenía poco dinero.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_28",
+      "it": "Capisco. Oggi c'è uno sconto del dieci per cento.",
+      "es": "Entiendo. Hoy hay un descuento del diez por ciento.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_29",
+      "it": "Ottimo! È il negozio più conveniente della zona.",
+      "es": "¡Genial! Es la tienda más conveniente de la zona.",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_30",
+      "it": "Grazie! Ecco lo scontrino. Vuole la borsa?",
+      "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere el bolso?",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_31",
+      "it": "Sì, grazie. Quanto costa la borsa?",
+      "es": "Sí, gracias. ¿Cuánto cuesta el bolso?",
+      "speaker": "Valentina"
+    },
+    {
+      "id": "ls_a2m05_largo_32",
+      "it": "Dieci euro. È molto più economica della giacca.",
+      "es": "Diez euros. Es mucho más barata que la chaqueta.",
+      "speaker": "Matteo"
+    },
+    {
+      "id": "ls_a2m05_largo_33",
+      "it": "Allora la prendo! Grazie, buona giornata.",
+      "es": "¡Entonces lo llevo! Gracias, buen día.",
+      "speaker": "Valentina"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué busca Valentina en la tienda?",
+      "options": [
+        "Un abrigo ligero para el verano en la playa",
+        "Una chaqueta para el invierno",
+        "Una bufanda de lana para la playa"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cuánto cuesta la chaqueta negra?",
+      "options": [
+        "Cincuenta euros",
+        "Sesenta euros, como la chaqueta azul",
+        "Diez euros, el precio de un bolso"
+      ],
+      "answer": 0,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Qué opina Valentina de la chaqueta que se probó?",
+      "options": [
+        "Que no le gusta nada, y prefiere la negra",
+        "Que le gusta mucho y es más cómoda",
+        "Que es más barata que la negra, y más fea"
+      ],
+      "answer": 1,
+      "evidence": 13
+    },
+    {
+      "prompt_es": "¿Qué formas de pago aceptan en la tienda?",
+      "options": [
+        "Solo tarjeta",
+        "Tarjeta y efectivo",
+        "Solo efectivo"
+      ],
+      "answer": 1,
+      "evidence": 18
+    },
+    {
+      "prompt_es": "¿Dónde compraba Valentina su ropa cuando era más joven?",
+      "options": [
+        "En tiendas grandes",
+        "Por internet",
+        "En el mercado"
+      ],
+      "answer": 2,
+      "evidence": 19
+    },
+    {
+      "prompt_es": "¿Qué opina Valentina de las tiendas grandes?",
+      "options": [
+        "A menudo son más caras que en el mercado",
+        "Siempre son más baratas que en el mercado",
+        "Cuestan siempre lo mismo que en el mercado"
+      ],
+      "answer": 0,
+      "evidence": 21
+    },
+    {
+      "prompt_es": "¿Cómo era el abrigo del mercado, comparado con la chaqueta de la tienda?",
+      "options": [
+        "Más barato y más ligero que la chaqueta",
+        "Más ligero y más caro que la chaqueta",
+        "Igual de caro, pero más pesado"
+      ],
+      "answer": 2,
+      "evidence": 25
+    },
+    {
+      "prompt_es": "¿Cuánto cuesta el bolso que compra Valentina?",
+      "options": [
+        "Sesenta euros",
+        "Diez euros",
+        "Cincuenta euros"
+      ],
+      "answer": 1,
+      "evidence": 32
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "listen": true
+}

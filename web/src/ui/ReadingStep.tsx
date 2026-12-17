@@ -87,6 +87,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
             : <button type="button" onClick={stopAll}>⏹ Detener</button>}{" "}
           {!hideTranslation && <small>Escúchalo primero sin mirar la traducción: es mejor para entrenar el oído.</small>}
         </p>}
+        {listenOnly && reading.sentences.length >= 20 && <p className="note"><small>Escucha larga, como en el examen: óyela entera <strong>dos veces</strong> antes de pasar a las preguntas. La primera para la idea general; la segunda para los detalles.</small></p>}
         {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
         {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca 🔊 para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
         {Object.keys(words).length > 0 && !hideTranslation && (

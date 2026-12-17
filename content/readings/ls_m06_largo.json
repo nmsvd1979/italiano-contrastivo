@@ -1,0 +1,292 @@
+{
+  "id": "ls_m06_largo",
+  "title": "Che cosa facciamo venerdì?",
+  "level": "A1",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Escucha larga escrita por la IA para el módulo m06: diálogo de 2 a 3 minutos con lo visto hasta ese módulo; se oye sin ver el texto, dos veces.",
+  "sentences": [
+    {
+      "id": "ls_m06_largo_00",
+      "it": "Ciao Davide! Che cosa fai venerdì sera?",
+      "es": "¡Hola, Davide! ¿Qué haces el viernes por la noche?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_01",
+      "it": "Non lo so. Forse non faccio niente. Perché?",
+      "es": "No lo sé. Quizás no hago nada. ¿Por qué?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_02",
+      "it": "C'è una festa a casa di Paola. Vuoi venire con me?",
+      "es": "Hay una fiesta en casa de Paola. ¿Quieres venir conmigo?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_03",
+      "it": "Volentieri! Venerdì sera posso, ma sabato lavoro.",
+      "es": "¡Con gusto! El viernes por la noche puedo, pero el sábado trabajo.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_04",
+      "it": "Perfetto, la festa è venerdì! Dove abita Paola?",
+      "es": "¡Perfecto, la fiesta es el viernes! ¿Dónde vive Paola?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_05",
+      "it": "Abita in via Garibaldi, vicino al parco. Come ci andiamo?",
+      "es": "Vive en la calle Garibaldi, cerca del parque. ¿Cómo vamos?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_06",
+      "it": "Io vado in bici. Tu vai in autobus o a piedi?",
+      "es": "Yo voy en bici. ¿Tú vas en autobús o a pie?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_07",
+      "it": "Io prendo l'autobus. Il numero dodici passa vicino a casa mia.",
+      "es": "Yo tomo el autobús. El número doce pasa cerca de mi casa.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_08",
+      "it": "Bene. Ci vediamo alle otto davanti al bar?",
+      "es": "Bien. ¿Nos vemos a las ocho frente al bar?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_09",
+      "it": "Alle otto è presto per me. Preferisco alle nove.",
+      "es": "A las ocho es temprano para mí. Prefiero las nueve.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_10",
+      "it": "Va bene, alle nove. Perché preferisci così tardi?",
+      "es": "De acuerdo, a las nueve. ¿Por qué prefieres tan tarde?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_11",
+      "it": "Perché il venerdì lavoro fino alle otto.",
+      "es": "Porque el viernes trabajo hasta las ocho.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_12",
+      "it": "Ah, capisco. Allora alle nove va bene.",
+      "es": "Ah, entiendo. Entonces a las nueve está bien.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_13",
+      "it": "Sì, perfetto! Tu che cosa fai il sabato?",
+      "es": "¡Sí, perfecto! ¿Y tú qué haces el sábado?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_14",
+      "it": "Io studio italiano al mattino e poi pranzo con mia madre.",
+      "es": "Yo estudio italiano por la mañana y luego almuerzo con mi madre.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_15",
+      "it": "Ottimo! Io voglio studiare il pianoforte, ma non ho tempo.",
+      "es": "¡Genial! Quiero estudiar piano, pero no tengo tiempo.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_16",
+      "it": "Puoi prendere una lezione il martedì? Conosco un bravo maestro.",
+      "es": "¿Puedes tomar una clase el martes? Conozco un buen maestro.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_17",
+      "it": "Il martedì va bene. Grazie, sei molto gentile.",
+      "es": "El martes está bien. Gracias, eres muy amable.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_18",
+      "it": "Prego! Allora venerdì andiamo insieme alla festa.",
+      "es": "¡De nada! Entonces el viernes vamos juntos a la fiesta.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_19",
+      "it": "Sì, andiamo insieme. Porto io il vino, va bene?",
+      "es": "Sí, vamos juntos. Yo llevo el vino, ¿de acuerdo?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_20",
+      "it": "Perfetto! Io porto i dolci e il pane.",
+      "es": "¡Perfecto! Yo llevo los dulces y el pan.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_21",
+      "it": "Domenica vuoi fare una passeggiata al parco?",
+      "es": "¿El domingo quieres dar un paseo por el parque?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_22",
+      "it": "Domenica non posso. Devo studiare per l'esame.",
+      "es": "El domingo no puedo. Tengo que estudiar para el examen.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_23",
+      "it": "Peccato! Quando hai tempo? Lunedì sera?",
+      "es": "¡Qué pena! ¿Cuándo tienes tiempo? ¿El lunes por la noche?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_24",
+      "it": "Lunedì sera sono stanca. Preferisco il mercoledì.",
+      "es": "El lunes por la noche estoy cansada. Prefiero el miércoles.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_25",
+      "it": "Il mercoledì va bene per me. Dove ci vediamo?",
+      "es": "El miércoles me va bien. ¿Dónde nos vemos?",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_26",
+      "it": "Al caffè vicino alla stazione. Alle sei, perché alle sette ho la lezione.",
+      "es": "En el café cerca de la estación. A las seis, porque a las siete tengo clase.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_27",
+      "it": "Benissimo, a me va bene. Ci vediamo lì!",
+      "es": "¡Muy bien, me va bien! ¡Nos vemos allí!",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_28",
+      "it": "Vorrei un gelato dopo il caffè. Tu vuoi?",
+      "es": "Me gustaría un helado después del café. ¿Tú quieres?",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_29",
+      "it": "Sì, volentieri! Il gelato è buono qui.",
+      "es": "¡Sí, con gusto! El helado es bueno aquí.",
+      "speaker": "Davide"
+    },
+    {
+      "id": "ls_m06_largo_30",
+      "it": "Certo, il gelato qui è buonissimo. Ci vediamo mercoledì, allora.",
+      "es": "Claro, el helado aquí es buenísimo. Entonces, nos vemos el miércoles.",
+      "speaker": "Chiara"
+    },
+    {
+      "id": "ls_m06_largo_31",
+      "it": "Ci vediamo! Grazie per l'invito.",
+      "es": "¡Nos vemos! Gracias por la invitación.",
+      "speaker": "Davide"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿A dónde invita Chiara a Davide el viernes?",
+      "options": [
+        "Un concierto en el parque central",
+        "Cenar en un restaurante del centro",
+        "Una fiesta en casa de Paola"
+      ],
+      "answer": 2,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Qué pasa con Davide el sábado?",
+      "options": [
+        "Va a la fiesta",
+        "Trabaja",
+        "Va al parque"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Cómo va a ir Davide a casa de Paola?",
+      "options": [
+        "A pie",
+        "En autobús",
+        "En bicicleta"
+      ],
+      "answer": 1,
+      "evidence": 7
+    },
+    {
+      "prompt_es": "¿A qué hora quedan para verse el viernes?",
+      "options": [
+        "A las nueve",
+        "A las ocho de la noche",
+        "A las seis de la tarde"
+      ],
+      "answer": 0,
+      "evidence": 12
+    },
+    {
+      "prompt_es": "¿Qué quiere estudiar Davide?",
+      "options": [
+        "Inglés",
+        "Italiano",
+        "Piano"
+      ],
+      "answer": 2,
+      "evidence": 15
+    },
+    {
+      "prompt_es": "¿Qué le ofrece Chiara a Davide?",
+      "options": [
+        "Un libro de música y un piano nuevo",
+        "Una clase con un buen maestro",
+        "Una cena en su casa con amigos"
+      ],
+      "answer": 1,
+      "evidence": 16
+    },
+    {
+      "prompt_es": "¿Por qué Chiara no puede el domingo?",
+      "options": [
+        "Tiene que estudiar para un examen",
+        "Tiene que trabajar todo el domingo",
+        "Está enferma y no puede salir de casa"
+      ],
+      "answer": 0,
+      "evidence": 22
+    },
+    {
+      "prompt_es": "¿Dónde y a qué hora se ven el miércoles?",
+      "options": [
+        "En el café de la estación, a las seis",
+        "En el bar del parque cerca del museo, a las nueve",
+        "En casa de Paola, a las siete y media de la noche"
+      ],
+      "answer": 0,
+      "evidence": 26
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "listen": true
+}

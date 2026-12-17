@@ -5317,6 +5317,360 @@
     ]
   },
   {
+    "id": "ls_a2m05_largo",
+    "title": "Quanto costa la giacca?",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué busca Valentina en la tienda?",
+        "options": [
+          "Una chaqueta para el invierno",
+          "Una bufanda de lana para la playa",
+          "Un abrigo ligero para el verano en la playa"
+        ],
+        "answer": 0,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cuánto cuesta la chaqueta negra?",
+        "options": [
+          "Cincuenta euros",
+          "Diez euros, el precio de un bolso",
+          "Sesenta euros, como la chaqueta azul"
+        ],
+        "answer": 0,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Qué opina Valentina de la chaqueta que se probó?",
+        "options": [
+          "Que le gusta mucho y es más cómoda",
+          "Que no le gusta nada, y prefiere la negra",
+          "Que es más barata que la negra, y más fea"
+        ],
+        "answer": 0,
+        "evidence": 13
+      },
+      {
+        "prompt_es": "¿Qué formas de pago aceptan en la tienda?",
+        "options": [
+          "Solo efectivo",
+          "Tarjeta y efectivo",
+          "Solo tarjeta"
+        ],
+        "answer": 1,
+        "evidence": 18
+      },
+      {
+        "prompt_es": "¿Dónde compraba Valentina su ropa cuando era más joven?",
+        "options": [
+          "En el mercado",
+          "Por internet",
+          "En tiendas grandes"
+        ],
+        "answer": 0,
+        "evidence": 19
+      },
+      {
+        "prompt_es": "¿Qué opina Valentina de las tiendas grandes?",
+        "options": [
+          "Siempre son más baratas que en el mercado",
+          "A menudo son más caras que en el mercado",
+          "Cuestan siempre lo mismo que en el mercado"
+        ],
+        "answer": 1,
+        "evidence": 21
+      },
+      {
+        "prompt_es": "¿Cómo era el abrigo del mercado, comparado con la chaqueta de la tienda?",
+        "options": [
+          "Más ligero y más caro que la chaqueta",
+          "Más barato y más ligero que la chaqueta",
+          "Igual de caro, pero más pesado"
+        ],
+        "answer": 2,
+        "evidence": 25
+      },
+      {
+        "prompt_es": "¿Cuánto cuesta el bolso que compra Valentina?",
+        "options": [
+          "Diez euros",
+          "Sesenta euros",
+          "Cincuenta euros"
+        ],
+        "answer": 0,
+        "evidence": 32
+      }
+    ],
+    "listen": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "ls_a2m05_largo_00",
+        "it": "Buongiorno! Posso aiutarla?",
+        "es": "¡Buenos días! ¿Le puedo ayudar?",
+        "speaker": "Matteo",
+        "audio": "37433a8a5e10"
+      },
+      {
+        "id": "ls_a2m05_largo_01",
+        "it": "Sì, grazie. Cerco una giacca per l'inverno.",
+        "es": "Sí, gracias. Busco una chaqueta para el invierno.",
+        "speaker": "Valentina",
+        "audio": "1c448571a143",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_02",
+        "it": "Ne abbiamo due modelli. Questa blu è più leggera di quella nera.",
+        "es": "Tenemos dos modelos. Esta azul es más ligera que la negra.",
+        "speaker": "Matteo",
+        "audio": "1aebfbe3e235"
+      },
+      {
+        "id": "ls_a2m05_largo_03",
+        "it": "Quanto costa la blu?",
+        "es": "¿Cuánto cuesta la azul?",
+        "speaker": "Valentina",
+        "audio": "2dd301091ef0",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_04",
+        "it": "Costa sessanta euro. Quella nera costa meno: cinquanta euro.",
+        "es": "Cuesta sesenta euros. La negra cuesta menos: cincuenta euros.",
+        "speaker": "Matteo",
+        "audio": "1c4b9945eacb"
+      },
+      {
+        "id": "ls_a2m05_largo_05",
+        "it": "Mmm, la nera è più economica, ma la blu è più bella.",
+        "es": "Mmm, la negra es más barata, pero la azul es más bonita.",
+        "speaker": "Valentina",
+        "audio": "8ee7a80721d5",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_06",
+        "it": "Dipende dall'uso. Per la città la nera è più pratica.",
+        "es": "Depende del uso. Para la ciudad, la negra es más práctica.",
+        "speaker": "Matteo",
+        "audio": "3da4ac1137ef"
+      },
+      {
+        "id": "ls_a2m05_largo_07",
+        "it": "Ho già comprato una giacca nera l'anno scorso.",
+        "es": "Ya compré una chaqueta negra el año pasado.",
+        "speaker": "Valentina",
+        "audio": "937ab0a91353",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_08",
+        "it": "Allora la blu è una buona scelta! È il modello più venduto.",
+        "es": "¡Entonces la azul es una buena elección! Es el modelo más vendido.",
+        "speaker": "Matteo",
+        "audio": "f564107c1507"
+      },
+      {
+        "id": "ls_a2m05_largo_09",
+        "it": "Davvero? Io preferivo la nera. È più scura.",
+        "es": "¿De verdad? Yo prefería la negra. Es más oscura.",
+        "speaker": "Valentina",
+        "audio": "9afbeefa3062",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_10",
+        "it": "Capisco. Ma questa giacca è più calda della nera.",
+        "es": "Entiendo. Pero esta chaqueta es más abrigada que la negra.",
+        "speaker": "Matteo",
+        "audio": "0c64fec2434f"
+      },
+      {
+        "id": "ls_a2m05_largo_11",
+        "it": "Vorrei provarla, per favore. Dove sono i camerini?",
+        "es": "Quisiera probármela, por favor. ¿Dónde están los probadores?",
+        "speaker": "Valentina",
+        "audio": "7f5a8065ddde",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_12",
+        "it": "Là, in fondo a destra.",
+        "es": "Allí, al fondo a la derecha.",
+        "speaker": "Matteo",
+        "audio": "555a56ab6606"
+      },
+      {
+        "id": "ls_a2m05_largo_13",
+        "it": "Mi piace molto. È più comoda di quella che avevo.",
+        "es": "Me gusta mucho. Es más cómoda que la que tenía.",
+        "speaker": "Valentina",
+        "audio": "680cfe802eac",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_14",
+        "it": "È la più comoda della collezione! Vuole anche una sciarpa?",
+        "es": "¡Es la más cómoda de la colección! ¿Quiere también una bufanda?",
+        "speaker": "Matteo",
+        "audio": "9512b9826d36"
+      },
+      {
+        "id": "ls_a2m05_largo_15",
+        "it": "No, grazie. Ho già una sciarpa.",
+        "es": "No, gracias. Ya tengo una bufanda.",
+        "speaker": "Valentina",
+        "audio": "f92cefbe61cc",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_16",
+        "it": "Allora la giacca blu costa sessanta euro, giusto?",
+        "es": "Entonces la chaqueta azul cuesta sesenta euros, ¿verdad?",
+        "speaker": "Matteo",
+        "audio": "a35c0cf4c0a0"
+      },
+      {
+        "id": "ls_a2m05_largo_17",
+        "it": "Sì, pago con la carta. Si può pagare in contanti?",
+        "es": "Sí, pago con tarjeta. ¿Se puede pagar en efectivo?",
+        "speaker": "Valentina",
+        "audio": "a74ceb61e72a",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_18",
+        "it": "Certo, possiamo accettare entrambi.",
+        "es": "Claro, podemos aceptar los dos.",
+        "speaker": "Matteo",
+        "audio": "932c5697eebc"
+      },
+      {
+        "id": "ls_a2m05_largo_19",
+        "it": "Quando ero più giovane compravo sempre i vestiti nel mercato.",
+        "es": "Cuando era más joven, siempre compraba la ropa en el mercado.",
+        "speaker": "Valentina",
+        "audio": "004c3c0c4878",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_20",
+        "it": "Adesso i prezzi del mercato sono più alti?",
+        "es": "¿Ahora los precios del mercado son más altos?",
+        "speaker": "Matteo",
+        "audio": "2ec5ca374dd8"
+      },
+      {
+        "id": "ls_a2m05_largo_21",
+        "it": "Non sempre, ma i negozi grandi sono spesso più cari.",
+        "es": "No siempre, pero las tiendas grandes suelen ser más caras.",
+        "speaker": "Valentina",
+        "audio": "33abed50ac98",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_22",
+        "it": "È vero. Io preferisco il mercato, ma il negozio è più comodo.",
+        "es": "Es verdad. Yo prefiero el mercado, pero la tienda es más cómoda.",
+        "speaker": "Matteo",
+        "audio": "62aaea921259"
+      },
+      {
+        "id": "ls_a2m05_largo_23",
+        "it": "Ieri ho visto un cappotto al mercato. Era bellissimo.",
+        "es": "Ayer vi un abrigo en el mercado. Era hermosísimo.",
+        "speaker": "Valentina",
+        "audio": "cb64699da700",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_24",
+        "it": "Quanto costava?",
+        "es": "¿Cuánto costaba?",
+        "speaker": "Matteo",
+        "audio": "c558417565eb"
+      },
+      {
+        "id": "ls_a2m05_largo_25",
+        "it": "Costava tanto quanto questa giacca, ma era più pesante.",
+        "es": "Costaba tanto como esta chaqueta, pero era más pesado.",
+        "speaker": "Valentina",
+        "audio": "56be11a8051e",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_26",
+        "it": "Allora hai fatto bene a non comprarlo!",
+        "es": "¡Entonces hiciste bien en no comprarlo!",
+        "speaker": "Matteo",
+        "audio": "62f13b1ce78d"
+      },
+      {
+        "id": "ls_a2m05_largo_27",
+        "it": "Forse sì. Non l'ho comprato, perché avevo poco denaro.",
+        "es": "Quizás sí. No lo compré, porque tenía poco dinero.",
+        "speaker": "Valentina",
+        "audio": "a2b8b6c4ad8d",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_28",
+        "it": "Capisco. Oggi c'è uno sconto del dieci per cento.",
+        "es": "Entiendo. Hoy hay un descuento del diez por ciento.",
+        "speaker": "Matteo",
+        "audio": "3e92541f5924"
+      },
+      {
+        "id": "ls_a2m05_largo_29",
+        "it": "Ottimo! È il negozio più conveniente della zona.",
+        "es": "¡Genial! Es la tienda más conveniente de la zona.",
+        "speaker": "Valentina",
+        "audio": "50b046747362",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_30",
+        "it": "Grazie! Ecco lo scontrino. Vuole la borsa?",
+        "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere el bolso?",
+        "speaker": "Matteo",
+        "audio": "aa4cc2a4a6a1"
+      },
+      {
+        "id": "ls_a2m05_largo_31",
+        "it": "Sì, grazie. Quanto costa la borsa?",
+        "es": "Sí, gracias. ¿Cuánto cuesta el bolso?",
+        "speaker": "Valentina",
+        "audio": "894fdb216a6e",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m05_largo_32",
+        "it": "Dieci euro. È molto più economica della giacca.",
+        "es": "Diez euros. Es mucho más barata que la chaqueta.",
+        "speaker": "Matteo",
+        "audio": "f75673851daa"
+      },
+      {
+        "id": "ls_a2m05_largo_33",
+        "it": "Allora la prendo! Grazie, buona giornata.",
+        "es": "¡Entonces lo llevo! Gracias, buen día.",
+        "speaker": "Valentina",
+        "audio": "a6224cb37a08",
+        "voice": 2
+      }
+    ]
+  },
+  {
     "id": "ls_a2m05_pubblicita",
     "title": "Pubblicità alla radio: Moda Facile",
     "level": "A2",
@@ -6784,6 +7138,345 @@
     ]
   },
   {
+    "id": "ls_a2m10_largo",
+    "title": "Non mi sento bene",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué le pasa a Marta?",
+        "options": [
+          "Ha ido al médico ayer",
+          "Le duele la cabeza",
+          "Ha dormido ocho horas"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Qué tomó Marta para el dolor?",
+        "options": [
+          "Nada, y el dolor se fue",
+          "Una aspirina, pero el dolor no se fue",
+          "Un jarabe, y el dolor se fue"
+        ],
+        "answer": 1,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Qué le recomienda Alessio a Marta?",
+        "options": [
+          "Ir a trabajar hoy",
+          "Ir al banco",
+          "Ir al médico"
+        ],
+        "answer": 2,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿Cómo trabajaba Alessio antes?",
+        "options": [
+          "No trabajaba nunca",
+          "Trabajaba poco",
+          "Trabajaba mucho"
+        ],
+        "answer": 2,
+        "evidence": 13
+      },
+      {
+        "prompt_es": "¿Dónde trabajaba Alessio antes?",
+        "options": [
+          "En un banco",
+          "En una tienda",
+          "En un colegio"
+        ],
+        "answer": 0,
+        "evidence": 17
+      },
+      {
+        "prompt_es": "¿Cómo encontró Marta su trabajo?",
+        "options": [
+          "Solo llamó por teléfono",
+          "Lo encontró en un banco",
+          "Mandó muchos currículums y tuvo una entrevista"
+        ],
+        "answer": 2,
+        "evidence": 20
+      },
+      {
+        "prompt_es": "¿Qué dejó de hacer Alessio el año pasado?",
+        "options": [
+          "Fumar",
+          "Ir al gimnasio",
+          "Correr"
+        ],
+        "answer": 0,
+        "evidence": 23
+      },
+      {
+        "prompt_es": "¿Qué decide Marta sobre correr el sábado?",
+        "options": [
+          "Dice que no, porque trabaja",
+          "Dice que sí, sin dudar",
+          "Cree que sí, pero antes debe curarse"
+        ],
+        "answer": 2,
+        "evidence": 26
+      }
+    ],
+    "listen": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "ls_a2m10_largo_00",
+        "it": "Ciao Alessio! Come va il lavoro?",
+        "es": "¡Hola, Alessio! ¿Cómo va el trabajo?",
+        "speaker": "Marta",
+        "audio": "0efbd0303544"
+      },
+      {
+        "id": "ls_a2m10_largo_01",
+        "it": "Bene, ma sono stanco. Lavoro molto.",
+        "es": "Bien, pero estoy cansado. Trabajo mucho.",
+        "speaker": "Alessio",
+        "audio": "aa8e17343a83",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_02",
+        "it": "Anch'io non sto bene. Ho mal di testa da ieri.",
+        "es": "Yo tampoco estoy bien. Me duele la cabeza desde ayer.",
+        "speaker": "Marta",
+        "audio": "9475afa2233b"
+      },
+      {
+        "id": "ls_a2m10_largo_03",
+        "it": "Mi dispiace! Hai dormito poco?",
+        "es": "¡Lo siento! ¿Dormiste poco?",
+        "speaker": "Alessio",
+        "audio": "25e9e3bc5ce1",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_04",
+        "it": "Sì, ho dormito solo cinque ore. Ero molto stanca.",
+        "es": "Sí, dormí solo cinco horas. Estaba muy cansada.",
+        "speaker": "Marta",
+        "audio": "b76256ccb53d"
+      },
+      {
+        "id": "ls_a2m10_largo_05",
+        "it": "Hai preso qualcosa?",
+        "es": "¿Tomaste algo?",
+        "speaker": "Alessio",
+        "audio": "ec0ad906f727",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_06",
+        "it": "Sì, ho preso un'aspirina, ma il dolore non è passato.",
+        "es": "Sí, tomé una aspirina, pero el dolor no se fue.",
+        "speaker": "Marta",
+        "audio": "a9ff9883f29c"
+      },
+      {
+        "id": "ls_a2m10_largo_07",
+        "it": "Secondo me devi andare dal medico.",
+        "es": "En mi opinión, debes ir al médico.",
+        "speaker": "Alessio",
+        "audio": "e94721b17681",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_08",
+        "it": "Lo so. Penso di andare domani mattina.",
+        "es": "Lo sé. Pienso ir mañana por la mañana.",
+        "speaker": "Marta",
+        "audio": "97ed024edda6"
+      },
+      {
+        "id": "ls_a2m10_largo_09",
+        "it": "Brava! Il medico ti visiterà bene.",
+        "es": "¡Bien! El médico te examinará bien.",
+        "speaker": "Alessio",
+        "audio": "6af14ac225c8",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_10",
+        "it": "Spero di stare meglio.",
+        "es": "Espero estar mejor.",
+        "speaker": "Marta",
+        "audio": "1838649e733b"
+      },
+      {
+        "id": "ls_a2m10_largo_11",
+        "it": "Intanto lavorerò io con i clienti oggi.",
+        "es": "Mientras tanto, yo atenderé a los clientes hoy.",
+        "speaker": "Alessio",
+        "audio": "8f029e468fff",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_12",
+        "it": "Grazie! Sei molto gentile. Ieri ho lavorato fino a tardi.",
+        "es": "¡Gracias! Eres muy amable. Ayer trabajé hasta tarde.",
+        "speaker": "Marta",
+        "audio": "68e1276e5664"
+      },
+      {
+        "id": "ls_a2m10_largo_13",
+        "it": "Anche io lavoravo tanto, prima. Adesso lavoro meno.",
+        "es": "Yo también trabajaba mucho, antes. Ahora trabajo menos.",
+        "speaker": "Alessio",
+        "audio": "ca62da821f73",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_14",
+        "it": "Davvero? Secondo me lavori ancora troppo.",
+        "es": "¿De verdad? En mi opinión, sigues trabajando demasiado.",
+        "speaker": "Marta",
+        "audio": "2a99ed4dc336"
+      },
+      {
+        "id": "ls_a2m10_largo_15",
+        "it": "Forse hai ragione. Ma il lavoro mi piace molto.",
+        "es": "Quizás tienes razón. Pero el trabajo me gusta mucho.",
+        "speaker": "Alessio",
+        "audio": "5796372e059c",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_16",
+        "it": "Da quanti anni lavori in questo ufficio?",
+        "es": "¿Cuántos años llevas en esta oficina?",
+        "speaker": "Marta",
+        "audio": "a77e899637ac"
+      },
+      {
+        "id": "ls_a2m10_largo_17",
+        "it": "Lavoro qui da otto anni. Prima lavoravo in banca.",
+        "es": "Trabajo aquí desde hace ocho años. Antes trabajaba en un banco.",
+        "speaker": "Alessio",
+        "audio": "7ee78e98e2b2",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_18",
+        "it": "Io ho studiato chimica, ma non ho trovato lavoro.",
+        "es": "Yo estudié química, pero no encontré trabajo.",
+        "speaker": "Marta",
+        "audio": "58ac748fdf39"
+      },
+      {
+        "id": "ls_a2m10_largo_19",
+        "it": "Come hai trovato questo lavoro?",
+        "es": "¿Cómo encontraste este trabajo?",
+        "speaker": "Alessio",
+        "audio": "4f9187de0e62",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_20",
+        "it": "Ho mandato molti curriculum. Ho avuto un colloquio a marzo.",
+        "es": "Mandé muchos currículums. Tuve una entrevista en marzo.",
+        "speaker": "Marta",
+        "audio": "f556f527fa2d"
+      },
+      {
+        "id": "ls_a2m10_largo_21",
+        "it": "Bravissima! Un giorno avrai un lavoro che ti piace.",
+        "es": "¡Muy bien! Algún día tendrás un trabajo que te guste.",
+        "speaker": "Alessio",
+        "audio": "3e70782fd918",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_22",
+        "it": "Speriamo! La salute, secondo me, è importante.",
+        "es": "¡Ojalá! En mi opinión, la salud es importante.",
+        "speaker": "Marta",
+        "audio": "d0ed4c06afe4"
+      },
+      {
+        "id": "ls_a2m10_largo_23",
+        "it": "Hai ragione. Io ho smesso di fumare l'anno scorso.",
+        "es": "Tienes razón. Yo dejé de fumar el año pasado.",
+        "speaker": "Alessio",
+        "audio": "2fc4a91ea18b",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_24",
+        "it": "Bravo tu! Io farò più sport dal mese prossimo.",
+        "es": "¡Qué bien por ti! Yo haré más deporte desde el mes que viene.",
+        "speaker": "Marta",
+        "audio": "11e161d9b3c1"
+      },
+      {
+        "id": "ls_a2m10_largo_25",
+        "it": "Ottimo. Vuoi venire a correre con me sabato?",
+        "es": "Genial. ¿Quieres venir a correr conmigo el sábado?",
+        "speaker": "Alessio",
+        "audio": "419ec1445c90",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_26",
+        "it": "Penso di sì, ma prima devo guarire.",
+        "es": "Creo que sí, pero antes tengo que recuperarme.",
+        "speaker": "Marta",
+        "audio": "39fbb2ed2a0c"
+      },
+      {
+        "id": "ls_a2m10_largo_27",
+        "it": "Certo, quando stai meglio andiamo insieme.",
+        "es": "Claro, cuando estés mejor vamos juntos.",
+        "speaker": "Alessio",
+        "audio": "74c5d8452d1e",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_28",
+        "it": "Grazie. Sono contenta di lavorare con te.",
+        "es": "Gracias. Me alegra trabajar contigo.",
+        "speaker": "Marta",
+        "audio": "8b591ddb1140"
+      },
+      {
+        "id": "ls_a2m10_largo_29",
+        "it": "Anche io. Secondo me siamo una bella squadra.",
+        "es": "Yo también. En mi opinión, somos un buen equipo.",
+        "speaker": "Alessio",
+        "audio": "5ded133f3dcc",
+        "voice": 2
+      },
+      {
+        "id": "ls_a2m10_largo_30",
+        "it": "Allora domani vado dal medico, poi torno al lavoro.",
+        "es": "Entonces mañana voy al médico y luego vuelvo al trabajo.",
+        "speaker": "Marta",
+        "audio": "5bbb1f251123"
+      },
+      {
+        "id": "ls_a2m10_largo_31",
+        "it": "Bene. Ti auguro una buona giornata!",
+        "es": "Bien. ¡Te deseo un buen día!",
+        "speaker": "Alessio",
+        "audio": "732160f8473c",
+        "voice": 2
+      }
+    ]
+  },
+  {
     "id": "ls_m01",
     "title": "Il primo giorno di corso",
     "level": "A1",
@@ -7570,6 +8263,345 @@
     ]
   },
   {
+    "id": "ls_m06_largo",
+    "title": "Che cosa facciamo venerdì?",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿A dónde invita Chiara a Davide el viernes?",
+        "options": [
+          "Una fiesta en casa de Paola",
+          "Cenar en un restaurante del centro",
+          "Un concierto en el parque central"
+        ],
+        "answer": 0,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Qué pasa con Davide el sábado?",
+        "options": [
+          "Va a la fiesta",
+          "Trabaja",
+          "Va al parque"
+        ],
+        "answer": 1,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Cómo va a ir Davide a casa de Paola?",
+        "options": [
+          "En bicicleta",
+          "A pie",
+          "En autobús"
+        ],
+        "answer": 2,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿A qué hora quedan para verse el viernes?",
+        "options": [
+          "A las ocho de la noche",
+          "A las nueve",
+          "A las seis de la tarde"
+        ],
+        "answer": 1,
+        "evidence": 12
+      },
+      {
+        "prompt_es": "¿Qué quiere estudiar Davide?",
+        "options": [
+          "Inglés",
+          "Piano",
+          "Italiano"
+        ],
+        "answer": 1,
+        "evidence": 15
+      },
+      {
+        "prompt_es": "¿Qué le ofrece Chiara a Davide?",
+        "options": [
+          "Un libro de música y un piano nuevo",
+          "Una clase con un buen maestro",
+          "Una cena en su casa con amigos"
+        ],
+        "answer": 1,
+        "evidence": 16
+      },
+      {
+        "prompt_es": "¿Por qué Chiara no puede el domingo?",
+        "options": [
+          "Tiene que estudiar para un examen",
+          "Tiene que trabajar todo el domingo",
+          "Está enferma y no puede salir de casa"
+        ],
+        "answer": 0,
+        "evidence": 22
+      },
+      {
+        "prompt_es": "¿Dónde y a qué hora se ven el miércoles?",
+        "options": [
+          "En el bar del parque cerca del museo, a las nueve",
+          "En casa de Paola, a las siete y media de la noche",
+          "En el café de la estación, a las seis"
+        ],
+        "answer": 2,
+        "evidence": 26
+      }
+    ],
+    "listen": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "ls_m06_largo_00",
+        "it": "Ciao Davide! Che cosa fai venerdì sera?",
+        "es": "¡Hola, Davide! ¿Qué haces el viernes por la noche?",
+        "speaker": "Chiara",
+        "audio": "e1381a25941d"
+      },
+      {
+        "id": "ls_m06_largo_01",
+        "it": "Non lo so. Forse non faccio niente. Perché?",
+        "es": "No lo sé. Quizás no hago nada. ¿Por qué?",
+        "speaker": "Davide",
+        "audio": "1d19b1cae5e9",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_02",
+        "it": "C'è una festa a casa di Paola. Vuoi venire con me?",
+        "es": "Hay una fiesta en casa de Paola. ¿Quieres venir conmigo?",
+        "speaker": "Chiara",
+        "audio": "ce43540b0216"
+      },
+      {
+        "id": "ls_m06_largo_03",
+        "it": "Volentieri! Venerdì sera posso, ma sabato lavoro.",
+        "es": "¡Con gusto! El viernes por la noche puedo, pero el sábado trabajo.",
+        "speaker": "Davide",
+        "audio": "d7cf9e66dfd1",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_04",
+        "it": "Perfetto, la festa è venerdì! Dove abita Paola?",
+        "es": "¡Perfecto, la fiesta es el viernes! ¿Dónde vive Paola?",
+        "speaker": "Chiara",
+        "audio": "d657cac1f4ee"
+      },
+      {
+        "id": "ls_m06_largo_05",
+        "it": "Abita in via Garibaldi, vicino al parco. Come ci andiamo?",
+        "es": "Vive en la calle Garibaldi, cerca del parque. ¿Cómo vamos?",
+        "speaker": "Davide",
+        "audio": "bbb03c4bfb70",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_06",
+        "it": "Io vado in bici. Tu vai in autobus o a piedi?",
+        "es": "Yo voy en bici. ¿Tú vas en autobús o a pie?",
+        "speaker": "Chiara",
+        "audio": "1bbcafd482fc"
+      },
+      {
+        "id": "ls_m06_largo_07",
+        "it": "Io prendo l'autobus. Il numero dodici passa vicino a casa mia.",
+        "es": "Yo tomo el autobús. El número doce pasa cerca de mi casa.",
+        "speaker": "Davide",
+        "audio": "1ba755cb5b92",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_08",
+        "it": "Bene. Ci vediamo alle otto davanti al bar?",
+        "es": "Bien. ¿Nos vemos a las ocho frente al bar?",
+        "speaker": "Chiara",
+        "audio": "4f685662e0e2"
+      },
+      {
+        "id": "ls_m06_largo_09",
+        "it": "Alle otto è presto per me. Preferisco alle nove.",
+        "es": "A las ocho es temprano para mí. Prefiero las nueve.",
+        "speaker": "Davide",
+        "audio": "44500fb35aea",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_10",
+        "it": "Va bene, alle nove. Perché preferisci così tardi?",
+        "es": "De acuerdo, a las nueve. ¿Por qué prefieres tan tarde?",
+        "speaker": "Chiara",
+        "audio": "815f5d7d8515"
+      },
+      {
+        "id": "ls_m06_largo_11",
+        "it": "Perché il venerdì lavoro fino alle otto.",
+        "es": "Porque el viernes trabajo hasta las ocho.",
+        "speaker": "Davide",
+        "audio": "6cf30c93af96",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_12",
+        "it": "Ah, capisco. Allora alle nove va bene.",
+        "es": "Ah, entiendo. Entonces a las nueve está bien.",
+        "speaker": "Chiara",
+        "audio": "ffea629626a1"
+      },
+      {
+        "id": "ls_m06_largo_13",
+        "it": "Sì, perfetto! Tu che cosa fai il sabato?",
+        "es": "¡Sí, perfecto! ¿Y tú qué haces el sábado?",
+        "speaker": "Davide",
+        "audio": "92a0f43f984f",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_14",
+        "it": "Io studio italiano al mattino e poi pranzo con mia madre.",
+        "es": "Yo estudio italiano por la mañana y luego almuerzo con mi madre.",
+        "speaker": "Chiara",
+        "audio": "57ad7cbca98a"
+      },
+      {
+        "id": "ls_m06_largo_15",
+        "it": "Ottimo! Io voglio studiare il pianoforte, ma non ho tempo.",
+        "es": "¡Genial! Quiero estudiar piano, pero no tengo tiempo.",
+        "speaker": "Davide",
+        "audio": "6e3f27e2f38b",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_16",
+        "it": "Puoi prendere una lezione il martedì? Conosco un bravo maestro.",
+        "es": "¿Puedes tomar una clase el martes? Conozco un buen maestro.",
+        "speaker": "Chiara",
+        "audio": "921fe045a296"
+      },
+      {
+        "id": "ls_m06_largo_17",
+        "it": "Il martedì va bene. Grazie, sei molto gentile.",
+        "es": "El martes está bien. Gracias, eres muy amable.",
+        "speaker": "Davide",
+        "audio": "d295e4d23f3c",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_18",
+        "it": "Prego! Allora venerdì andiamo insieme alla festa.",
+        "es": "¡De nada! Entonces el viernes vamos juntos a la fiesta.",
+        "speaker": "Chiara",
+        "audio": "168630e326a8"
+      },
+      {
+        "id": "ls_m06_largo_19",
+        "it": "Sì, andiamo insieme. Porto io il vino, va bene?",
+        "es": "Sí, vamos juntos. Yo llevo el vino, ¿de acuerdo?",
+        "speaker": "Davide",
+        "audio": "e80f05d7cf81",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_20",
+        "it": "Perfetto! Io porto i dolci e il pane.",
+        "es": "¡Perfecto! Yo llevo los dulces y el pan.",
+        "speaker": "Chiara",
+        "audio": "7d79ee50c6df"
+      },
+      {
+        "id": "ls_m06_largo_21",
+        "it": "Domenica vuoi fare una passeggiata al parco?",
+        "es": "¿El domingo quieres dar un paseo por el parque?",
+        "speaker": "Davide",
+        "audio": "573bf287edb3",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_22",
+        "it": "Domenica non posso. Devo studiare per l'esame.",
+        "es": "El domingo no puedo. Tengo que estudiar para el examen.",
+        "speaker": "Chiara",
+        "audio": "3ee08a07a85e"
+      },
+      {
+        "id": "ls_m06_largo_23",
+        "it": "Peccato! Quando hai tempo? Lunedì sera?",
+        "es": "¡Qué pena! ¿Cuándo tienes tiempo? ¿El lunes por la noche?",
+        "speaker": "Davide",
+        "audio": "cc0a4409d2e7",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_24",
+        "it": "Lunedì sera sono stanca. Preferisco il mercoledì.",
+        "es": "El lunes por la noche estoy cansada. Prefiero el miércoles.",
+        "speaker": "Chiara",
+        "audio": "ce19faed5100"
+      },
+      {
+        "id": "ls_m06_largo_25",
+        "it": "Il mercoledì va bene per me. Dove ci vediamo?",
+        "es": "El miércoles me va bien. ¿Dónde nos vemos?",
+        "speaker": "Davide",
+        "audio": "153b51a4870e",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_26",
+        "it": "Al caffè vicino alla stazione. Alle sei, perché alle sette ho la lezione.",
+        "es": "En el café cerca de la estación. A las seis, porque a las siete tengo clase.",
+        "speaker": "Chiara",
+        "audio": "65bc58b9ff5d"
+      },
+      {
+        "id": "ls_m06_largo_27",
+        "it": "Benissimo, a me va bene. Ci vediamo lì!",
+        "es": "¡Muy bien, me va bien! ¡Nos vemos allí!",
+        "speaker": "Davide",
+        "audio": "ad6b9cc05319",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_28",
+        "it": "Vorrei un gelato dopo il caffè. Tu vuoi?",
+        "es": "Me gustaría un helado después del café. ¿Tú quieres?",
+        "speaker": "Chiara",
+        "audio": "2d64f138c694"
+      },
+      {
+        "id": "ls_m06_largo_29",
+        "it": "Sì, volentieri! Il gelato è buono qui.",
+        "es": "¡Sí, con gusto! El helado es bueno aquí.",
+        "speaker": "Davide",
+        "audio": "4a477d615db7",
+        "voice": 2
+      },
+      {
+        "id": "ls_m06_largo_30",
+        "it": "Certo, il gelato qui è buonissimo. Ci vediamo mercoledì, allora.",
+        "es": "Claro, el helado aquí es buenísimo. Entonces, nos vemos el miércoles.",
+        "speaker": "Chiara",
+        "audio": "85f9d15cf2a9"
+      },
+      {
+        "id": "ls_m06_largo_31",
+        "it": "Ci vediamo! Grazie per l'invito.",
+        "es": "¡Nos vemos! Gracias por la invitación.",
+        "speaker": "Davide",
+        "audio": "46ba11f938ca",
+        "voice": 2
+      }
+    ]
+  },
+  {
     "id": "ls_m07",
     "title": "Scusi, dov'è la stazione?",
     "level": "A1",
@@ -8220,6 +9252,352 @@
         "speaker": "Matteo",
         "audio": "7c506408471e",
         "voice": 2
+      }
+    ]
+  },
+  {
+    "id": "ls_m12_largo",
+    "title": "Pronto, sono Federica",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué pasó con la llamada de Federica de ayer?",
+        "options": [
+          "Andrea no contestó la llamada",
+          "Federica habló con la madre de Andrea",
+          "Andrea llamó a Federica ayer"
+        ],
+        "answer": 0,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿A quién envió Andrea un paquete?",
+        "options": [
+          "A un amigo, en Roma",
+          "A su madre, en Florencia",
+          "A su tío, en Sicilia"
+        ],
+        "answer": 2,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Cómo volvió Andrea a casa?",
+        "options": [
+          "A pie",
+          "En autobús",
+          "En bicicleta"
+        ],
+        "answer": 0,
+        "evidence": 9
+      },
+      {
+        "prompt_es": "¿Qué dejó Federica en el mensaje para el médico?",
+        "options": [
+          "Su dirección y su correo",
+          "Su nombre y la hora",
+          "Su nombre y su número"
+        ],
+        "answer": 2,
+        "evidence": 12
+      },
+      {
+        "prompt_es": "¿Cuándo viaja Federica a Florencia?",
+        "options": [
+          "El sábado por la mañana",
+          "El domingo por la noche",
+          "El viernes por la tarde"
+        ],
+        "answer": 0,
+        "evidence": 16
+      },
+      {
+        "prompt_es": "¿Qué hizo Andrea en Florencia?",
+        "options": [
+          "Visitó un museo y compró un libro",
+          "Trabajó en la oficina de correos",
+          "Visitó el Duomo y comió una pizza"
+        ],
+        "answer": 2,
+        "evidence": 21
+      },
+      {
+        "prompt_es": "¿A qué hora cierra el museo?",
+        "options": [
+          "A las ocho de la mañana",
+          "A las seis de la tarde",
+          "A las nueve de la noche"
+        ],
+        "answer": 1,
+        "evidence": 24
+      },
+      {
+        "prompt_es": "¿Cuándo volverán a hablar Federica y Andrea?",
+        "options": [
+          "Mañana, después de comer",
+          "Hoy por la noche",
+          "El sábado por la mañana"
+        ],
+        "answer": 0,
+        "evidence": 28
+      }
+    ],
+    "listen": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "ls_m12_largo_00",
+        "it": "Pronto, Andrea? Sono Federica. Come stai?",
+        "es": "¿Hola, Andrea? Soy Federica. ¿Cómo estás?",
+        "speaker": "Federica",
+        "audio": "49e35392f57e"
+      },
+      {
+        "id": "ls_m12_largo_01",
+        "it": "Ciao Federica! Scusa, non ho sentito il telefono.",
+        "es": "¡Hola, Federica! Perdona, no escuché el teléfono.",
+        "speaker": "Andrea",
+        "audio": "ef2458ade6f7",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_02",
+        "it": "Non fa niente. Ho chiamato ieri, ma non hai risposto.",
+        "es": "No importa. Llamé ayer, pero no contestaste.",
+        "speaker": "Federica",
+        "audio": "59ac05db0195"
+      },
+      {
+        "id": "ls_m12_largo_03",
+        "it": "Hai ragione, ieri sono andato alla posta con mia madre.",
+        "es": "Tienes razón, ayer fui a correos con mi madre.",
+        "speaker": "Andrea",
+        "audio": "c56aacb21c84",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_04",
+        "it": "Alla posta? Perché?",
+        "es": "¿A correos? ¿Por qué?",
+        "speaker": "Federica",
+        "audio": "e40da09d63f5"
+      },
+      {
+        "id": "ls_m12_largo_05",
+        "it": "Ho spedito un pacco a mio zio, in Sicilia.",
+        "es": "Envié un paquete a mi tío, a Sicilia.",
+        "speaker": "Andrea",
+        "audio": "8cded163ee9c",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_06",
+        "it": "Che bello! Hai compilato il modulo?",
+        "es": "¡Qué bien! ¿Llenaste el formulario?",
+        "speaker": "Federica",
+        "audio": "375c50178c33"
+      },
+      {
+        "id": "ls_m12_largo_07",
+        "it": "Sì, ho scritto il nome, l'indirizzo e il numero.",
+        "es": "Sí, escribí el nombre, la dirección y el número.",
+        "speaker": "Andrea",
+        "audio": "7cd9bade6102",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_08",
+        "it": "Ottimo. Poi sei tornato a casa in bici?",
+        "es": "Muy bien. ¿Luego volviste a casa en bici?",
+        "speaker": "Federica",
+        "audio": "95c9094abe52"
+      },
+      {
+        "id": "ls_m12_largo_09",
+        "it": "No, sono andato a casa a piedi. Fa bel tempo.",
+        "es": "No, fui a casa a pie. Hace buen tiempo.",
+        "speaker": "Andrea",
+        "audio": "30cc96144561",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_10",
+        "it": "Ho chiamato anche il dottore. Ho lasciato un messaggio.",
+        "es": "También llamé al médico. Dejé un mensaje.",
+        "speaker": "Federica",
+        "audio": "ccfe28b2fbba"
+      },
+      {
+        "id": "ls_m12_largo_11",
+        "it": "Hai parlato con la segretaria?",
+        "es": "¿Hablaste con la secretaria?",
+        "speaker": "Andrea",
+        "audio": "c52e2c0b9bb2",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_12",
+        "it": "No, ho lasciato il mio nome e il mio numero.",
+        "es": "No, dejé mi nombre y mi número.",
+        "speaker": "Federica",
+        "audio": "f74c6ad8b6ac"
+      },
+      {
+        "id": "ls_m12_largo_13",
+        "it": "Perfetto. Il dottore ti richiama domani, certo?",
+        "es": "Perfecto. El médico te devuelve la llamada mañana, ¿seguro?",
+        "speaker": "Andrea",
+        "audio": "41d19bf50a4d",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_14",
+        "it": "Forse. Ho anche preso un biglietto per il treno.",
+        "es": "Quizás. También compré un boleto de tren.",
+        "speaker": "Federica",
+        "audio": "63d2add9ba56"
+      },
+      {
+        "id": "ls_m12_largo_15",
+        "it": "Dove vai?",
+        "es": "¿A dónde vas?",
+        "speaker": "Andrea",
+        "audio": "d6477f71319d",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_16",
+        "it": "A Firenze, sabato mattina. Il treno parte alle otto.",
+        "es": "A Florencia, el sábado por la mañana. El tren sale a las ocho.",
+        "speaker": "Federica",
+        "audio": "36675b6a3f98"
+      },
+      {
+        "id": "ls_m12_largo_17",
+        "it": "Hai il biglietto?",
+        "es": "¿Tienes el boleto?",
+        "speaker": "Andrea",
+        "audio": "c3ec0c4f2738",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_18",
+        "it": "Sì, l'ho stampato. Il biglietto è qui.",
+        "es": "Sí, lo imprimí. El boleto está aquí.",
+        "speaker": "Federica",
+        "audio": "353af8188daa"
+      },
+      {
+        "id": "ls_m12_largo_19",
+        "it": "Ah, sono andato anche a Firenze l'anno scorso.",
+        "es": "Ah, yo también fui a Florencia el año pasado.",
+        "speaker": "Andrea",
+        "audio": "c93adb5832fa",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_20",
+        "it": "Che cosa hai visto?",
+        "es": "¿Qué viste?",
+        "speaker": "Federica",
+        "audio": "5448d8ac0e10"
+      },
+      {
+        "id": "ls_m12_largo_21",
+        "it": "Ho visitato il Duomo e ho mangiato una pizza buonissima.",
+        "es": "Visité el Duomo y comí una pizza buenísima.",
+        "speaker": "Andrea",
+        "audio": "1dff71d2df92",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_22",
+        "it": "Bravo! Io voglio andare al museo, ma non so l'orario.",
+        "es": "¡Qué bien! Quiero ir al museo, pero no sé el horario.",
+        "speaker": "Federica",
+        "audio": "8abe4f5992b8"
+      },
+      {
+        "id": "ls_m12_largo_23",
+        "it": "L'orario lo trovi sul sito. Ho già controllato.",
+        "es": "El horario lo encuentras en la web. Ya lo revisé.",
+        "speaker": "Andrea",
+        "audio": "b49602e28ef5",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_24",
+        "it": "Grazie! Il museo apre alle nove e chiude alle diciotto.",
+        "es": "¡Gracias! El museo abre a las nueve y cierra a las seis de la tarde.",
+        "speaker": "Federica",
+        "audio": "576b18292e8f"
+      },
+      {
+        "id": "ls_m12_largo_25",
+        "it": "Perfetto. Scrivo un messaggio per ricordarlo.",
+        "es": "Perfecto. Escribo un mensaje para acordarme.",
+        "speaker": "Andrea",
+        "audio": "13b42520c291",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_26",
+        "it": "Bravo, sei molto organizzato!",
+        "es": "¡Qué bien, eres muy organizado!",
+        "speaker": "Federica",
+        "audio": "21b023c67465"
+      },
+      {
+        "id": "ls_m12_largo_27",
+        "it": "Grazie. Ho imparato da mia madre.",
+        "es": "Gracias. Lo aprendí de mi madre.",
+        "speaker": "Andrea",
+        "audio": "23ee0de6eabe",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_28",
+        "it": "Ci sentiamo domani? Ti chiamo dopo pranzo.",
+        "es": "¿Hablamos mañana? Te llamo después de comer.",
+        "speaker": "Federica",
+        "audio": "864ce40f036f"
+      },
+      {
+        "id": "ls_m12_largo_29",
+        "it": "Ah, ieri sono andato anche in farmacia. Ho comprato una crema.",
+        "es": "Ah, ayer también fui a la farmacia. Compré una crema.",
+        "speaker": "Andrea",
+        "audio": "3c251daa461e",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_30",
+        "it": "Bene! Il dottore è molto bravo. Ti chiamo se ho notizie.",
+        "es": "¡Qué bien! El médico es muy bueno. Te llamo si tengo noticias.",
+        "speaker": "Federica",
+        "audio": "606bd67a5fa0"
+      },
+      {
+        "id": "ls_m12_largo_31",
+        "it": "Va bene. Tengo il telefono acceso. Ciao!",
+        "es": "De acuerdo. Tengo el teléfono encendido. ¡Adiós!",
+        "speaker": "Andrea",
+        "audio": "b942dc8575a7",
+        "voice": 2
+      },
+      {
+        "id": "ls_m12_largo_32",
+        "it": "Ciao, a domani!",
+        "es": "¡Adiós, hasta mañana!",
+        "speaker": "Federica",
+        "audio": "fe3c69c923aa"
       }
     ]
   },

@@ -1,0 +1,298 @@
+{
+  "id": "ls_m12_largo",
+  "title": "Pronto, sono Federica",
+  "level": "A1",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Escucha larga escrita por la IA para el módulo m12: diálogo de 2 a 3 minutos con lo visto hasta ese módulo; se oye sin ver el texto, dos veces.",
+  "sentences": [
+    {
+      "id": "ls_m12_largo_00",
+      "it": "Pronto, Andrea? Sono Federica. Come stai?",
+      "es": "¿Hola, Andrea? Soy Federica. ¿Cómo estás?",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_01",
+      "it": "Ciao Federica! Scusa, non ho sentito il telefono.",
+      "es": "¡Hola, Federica! Perdona, no escuché el teléfono.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_02",
+      "it": "Non fa niente. Ho chiamato ieri, ma non hai risposto.",
+      "es": "No importa. Llamé ayer, pero no contestaste.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_03",
+      "it": "Hai ragione, ieri sono andato alla posta con mia madre.",
+      "es": "Tienes razón, ayer fui a correos con mi madre.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_04",
+      "it": "Alla posta? Perché?",
+      "es": "¿A correos? ¿Por qué?",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_05",
+      "it": "Ho spedito un pacco a mio zio, in Sicilia.",
+      "es": "Envié un paquete a mi tío, a Sicilia.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_06",
+      "it": "Che bello! Hai compilato il modulo?",
+      "es": "¡Qué bien! ¿Llenaste el formulario?",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_07",
+      "it": "Sì, ho scritto il nome, l'indirizzo e il numero.",
+      "es": "Sí, escribí el nombre, la dirección y el número.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_08",
+      "it": "Ottimo. Poi sei tornato a casa in bici?",
+      "es": "Muy bien. ¿Luego volviste a casa en bici?",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_09",
+      "it": "No, sono andato a casa a piedi. Fa bel tempo.",
+      "es": "No, fui a casa a pie. Hace buen tiempo.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_10",
+      "it": "Ho chiamato anche il dottore. Ho lasciato un messaggio.",
+      "es": "También llamé al médico. Dejé un mensaje.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_11",
+      "it": "Hai parlato con la segretaria?",
+      "es": "¿Hablaste con la secretaria?",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_12",
+      "it": "No, ho lasciato il mio nome e il mio numero.",
+      "es": "No, dejé mi nombre y mi número.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_13",
+      "it": "Perfetto. Il dottore ti richiama domani, certo?",
+      "es": "Perfecto. El médico te devuelve la llamada mañana, ¿seguro?",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_14",
+      "it": "Forse. Ho anche preso un biglietto per il treno.",
+      "es": "Quizás. También compré un boleto de tren.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_15",
+      "it": "Dove vai?",
+      "es": "¿A dónde vas?",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_16",
+      "it": "A Firenze, sabato mattina. Il treno parte alle otto.",
+      "es": "A Florencia, el sábado por la mañana. El tren sale a las ocho.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_17",
+      "it": "Hai il biglietto?",
+      "es": "¿Tienes el boleto?",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_18",
+      "it": "Sì, l'ho stampato. Il biglietto è qui.",
+      "es": "Sí, lo imprimí. El boleto está aquí.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_19",
+      "it": "Ah, sono andato anche a Firenze l'anno scorso.",
+      "es": "Ah, yo también fui a Florencia el año pasado.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_20",
+      "it": "Che cosa hai visto?",
+      "es": "¿Qué viste?",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_21",
+      "it": "Ho visitato il Duomo e ho mangiato una pizza buonissima.",
+      "es": "Visité el Duomo y comí una pizza buenísima.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_22",
+      "it": "Bravo! Io voglio andare al museo, ma non so l'orario.",
+      "es": "¡Qué bien! Quiero ir al museo, pero no sé el horario.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_23",
+      "it": "L'orario lo trovi sul sito. Ho già controllato.",
+      "es": "El horario lo encuentras en la web. Ya lo revisé.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_24",
+      "it": "Grazie! Il museo apre alle nove e chiude alle diciotto.",
+      "es": "¡Gracias! El museo abre a las nueve y cierra a las seis de la tarde.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_25",
+      "it": "Perfetto. Scrivo un messaggio per ricordarlo.",
+      "es": "Perfecto. Escribo un mensaje para acordarme.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_26",
+      "it": "Bravo, sei molto organizzato!",
+      "es": "¡Qué bien, eres muy organizado!",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_27",
+      "it": "Grazie. Ho imparato da mia madre.",
+      "es": "Gracias. Lo aprendí de mi madre.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_28",
+      "it": "Ci sentiamo domani? Ti chiamo dopo pranzo.",
+      "es": "¿Hablamos mañana? Te llamo después de comer.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_29",
+      "it": "Ah, ieri sono andato anche in farmacia. Ho comprato una crema.",
+      "es": "Ah, ayer también fui a la farmacia. Compré una crema.",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_30",
+      "it": "Bene! Il dottore è molto bravo. Ti chiamo se ho notizie.",
+      "es": "¡Qué bien! El médico es muy bueno. Te llamo si tengo noticias.",
+      "speaker": "Federica"
+    },
+    {
+      "id": "ls_m12_largo_31",
+      "it": "Va bene. Tengo il telefono acceso. Ciao!",
+      "es": "De acuerdo. Tengo el teléfono encendido. ¡Adiós!",
+      "speaker": "Andrea"
+    },
+    {
+      "id": "ls_m12_largo_32",
+      "it": "Ciao, a domani!",
+      "es": "¡Adiós, hasta mañana!",
+      "speaker": "Federica"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué pasó con la llamada de Federica de ayer?",
+      "options": [
+        "Andrea llamó a Federica ayer",
+        "Andrea no contestó la llamada",
+        "Federica habló con la madre de Andrea"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿A quién envió Andrea un paquete?",
+      "options": [
+        "A su tío, en Sicilia",
+        "A su madre, en Florencia",
+        "A un amigo, en Roma"
+      ],
+      "answer": 0,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Cómo volvió Andrea a casa?",
+      "options": [
+        "En bicicleta",
+        "En autobús",
+        "A pie"
+      ],
+      "answer": 2,
+      "evidence": 9
+    },
+    {
+      "prompt_es": "¿Qué dejó Federica en el mensaje para el médico?",
+      "options": [
+        "Su dirección y su correo",
+        "Su nombre y la hora",
+        "Su nombre y su número"
+      ],
+      "answer": 2,
+      "evidence": 12
+    },
+    {
+      "prompt_es": "¿Cuándo viaja Federica a Florencia?",
+      "options": [
+        "El viernes por la tarde",
+        "El domingo por la noche",
+        "El sábado por la mañana"
+      ],
+      "answer": 2,
+      "evidence": 16
+    },
+    {
+      "prompt_es": "¿Qué hizo Andrea en Florencia?",
+      "options": [
+        "Visitó el Duomo y comió una pizza",
+        "Visitó un museo y compró un libro",
+        "Trabajó en la oficina de correos"
+      ],
+      "answer": 0,
+      "evidence": 21
+    },
+    {
+      "prompt_es": "¿A qué hora cierra el museo?",
+      "options": [
+        "A las nueve de la noche",
+        "A las seis de la tarde",
+        "A las ocho de la mañana"
+      ],
+      "answer": 1,
+      "evidence": 24
+    },
+    {
+      "prompt_es": "¿Cuándo volverán a hablar Federica y Andrea?",
+      "options": [
+        "Hoy por la noche",
+        "Mañana, después de comer",
+        "El sábado por la mañana"
+      ],
+      "answer": 1,
+      "evidence": 28
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "listen": true
+}

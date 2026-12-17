@@ -1,0 +1,292 @@
+{
+  "id": "ls_a2m10_largo",
+  "title": "Non mi sento bene",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Escucha larga escrita por la IA para el módulo a2m10: diálogo de 2 a 3 minutos con lo visto hasta ese módulo; se oye sin ver el texto, dos veces.",
+  "sentences": [
+    {
+      "id": "ls_a2m10_largo_00",
+      "it": "Ciao Alessio! Come va il lavoro?",
+      "es": "¡Hola, Alessio! ¿Cómo va el trabajo?",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_01",
+      "it": "Bene, ma sono stanco. Lavoro molto.",
+      "es": "Bien, pero estoy cansado. Trabajo mucho.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_02",
+      "it": "Anch'io non sto bene. Ho mal di testa da ieri.",
+      "es": "Yo tampoco estoy bien. Me duele la cabeza desde ayer.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_03",
+      "it": "Mi dispiace! Hai dormito poco?",
+      "es": "¡Lo siento! ¿Dormiste poco?",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_04",
+      "it": "Sì, ho dormito solo cinque ore. Ero molto stanca.",
+      "es": "Sí, dormí solo cinco horas. Estaba muy cansada.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_05",
+      "it": "Hai preso qualcosa?",
+      "es": "¿Tomaste algo?",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_06",
+      "it": "Sì, ho preso un'aspirina, ma il dolore non è passato.",
+      "es": "Sí, tomé una aspirina, pero el dolor no se fue.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_07",
+      "it": "Secondo me devi andare dal medico.",
+      "es": "En mi opinión, debes ir al médico.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_08",
+      "it": "Lo so. Penso di andare domani mattina.",
+      "es": "Lo sé. Pienso ir mañana por la mañana.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_09",
+      "it": "Brava! Il medico ti visiterà bene.",
+      "es": "¡Bien! El médico te examinará bien.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_10",
+      "it": "Spero di stare meglio.",
+      "es": "Espero estar mejor.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_11",
+      "it": "Intanto lavorerò io con i clienti oggi.",
+      "es": "Mientras tanto, yo atenderé a los clientes hoy.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_12",
+      "it": "Grazie! Sei molto gentile. Ieri ho lavorato fino a tardi.",
+      "es": "¡Gracias! Eres muy amable. Ayer trabajé hasta tarde.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_13",
+      "it": "Anche io lavoravo tanto, prima. Adesso lavoro meno.",
+      "es": "Yo también trabajaba mucho, antes. Ahora trabajo menos.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_14",
+      "it": "Davvero? Secondo me lavori ancora troppo.",
+      "es": "¿De verdad? En mi opinión, sigues trabajando demasiado.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_15",
+      "it": "Forse hai ragione. Ma il lavoro mi piace molto.",
+      "es": "Quizás tienes razón. Pero el trabajo me gusta mucho.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_16",
+      "it": "Da quanti anni lavori in questo ufficio?",
+      "es": "¿Cuántos años llevas en esta oficina?",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_17",
+      "it": "Lavoro qui da otto anni. Prima lavoravo in banca.",
+      "es": "Trabajo aquí desde hace ocho años. Antes trabajaba en un banco.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_18",
+      "it": "Io ho studiato chimica, ma non ho trovato lavoro.",
+      "es": "Yo estudié química, pero no encontré trabajo.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_19",
+      "it": "Come hai trovato questo lavoro?",
+      "es": "¿Cómo encontraste este trabajo?",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_20",
+      "it": "Ho mandato molti curriculum. Ho avuto un colloquio a marzo.",
+      "es": "Mandé muchos currículums. Tuve una entrevista en marzo.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_21",
+      "it": "Bravissima! Un giorno avrai un lavoro che ti piace.",
+      "es": "¡Muy bien! Algún día tendrás un trabajo que te guste.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_22",
+      "it": "Speriamo! La salute, secondo me, è importante.",
+      "es": "¡Ojalá! En mi opinión, la salud es importante.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_23",
+      "it": "Hai ragione. Io ho smesso di fumare l'anno scorso.",
+      "es": "Tienes razón. Yo dejé de fumar el año pasado.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_24",
+      "it": "Bravo tu! Io farò più sport dal mese prossimo.",
+      "es": "¡Qué bien por ti! Yo haré más deporte desde el mes que viene.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_25",
+      "it": "Ottimo. Vuoi venire a correre con me sabato?",
+      "es": "Genial. ¿Quieres venir a correr conmigo el sábado?",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_26",
+      "it": "Penso di sì, ma prima devo guarire.",
+      "es": "Creo que sí, pero antes tengo que recuperarme.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_27",
+      "it": "Certo, quando stai meglio andiamo insieme.",
+      "es": "Claro, cuando estés mejor vamos juntos.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_28",
+      "it": "Grazie. Sono contenta di lavorare con te.",
+      "es": "Gracias. Me alegra trabajar contigo.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_29",
+      "it": "Anche io. Secondo me siamo una bella squadra.",
+      "es": "Yo también. En mi opinión, somos un buen equipo.",
+      "speaker": "Alessio"
+    },
+    {
+      "id": "ls_a2m10_largo_30",
+      "it": "Allora domani vado dal medico, poi torno al lavoro.",
+      "es": "Entonces mañana voy al médico y luego vuelvo al trabajo.",
+      "speaker": "Marta"
+    },
+    {
+      "id": "ls_a2m10_largo_31",
+      "it": "Bene. Ti auguro una buona giornata!",
+      "es": "Bien. ¡Te deseo un buen día!",
+      "speaker": "Alessio"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué le pasa a Marta?",
+      "options": [
+        "Le duele la cabeza",
+        "Ha dormido ocho horas",
+        "Ha ido al médico ayer"
+      ],
+      "answer": 0,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Qué tomó Marta para el dolor?",
+      "options": [
+        "Un jarabe, y el dolor se fue",
+        "Nada, y el dolor se fue",
+        "Una aspirina, pero el dolor no se fue"
+      ],
+      "answer": 2,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Qué le recomienda Alessio a Marta?",
+      "options": [
+        "Ir a trabajar hoy",
+        "Ir al médico",
+        "Ir al banco"
+      ],
+      "answer": 1,
+      "evidence": 7
+    },
+    {
+      "prompt_es": "¿Cómo trabajaba Alessio antes?",
+      "options": [
+        "Trabajaba poco",
+        "Trabajaba mucho",
+        "No trabajaba nunca"
+      ],
+      "answer": 1,
+      "evidence": 13
+    },
+    {
+      "prompt_es": "¿Dónde trabajaba Alessio antes?",
+      "options": [
+        "En un banco",
+        "En una tienda",
+        "En un colegio"
+      ],
+      "answer": 0,
+      "evidence": 17
+    },
+    {
+      "prompt_es": "¿Cómo encontró Marta su trabajo?",
+      "options": [
+        "Lo encontró en un banco",
+        "Solo llamó por teléfono",
+        "Mandó muchos currículums y tuvo una entrevista"
+      ],
+      "answer": 2,
+      "evidence": 20
+    },
+    {
+      "prompt_es": "¿Qué dejó de hacer Alessio el año pasado?",
+      "options": [
+        "Ir al gimnasio",
+        "Correr",
+        "Fumar"
+      ],
+      "answer": 2,
+      "evidence": 23
+    },
+    {
+      "prompt_es": "¿Qué decide Marta sobre correr el sábado?",
+      "options": [
+        "Cree que sí, pero antes debe curarse",
+        "Dice que no, porque trabaja",
+        "Dice que sí, sin dudar"
+      ],
+      "answer": 0,
+      "evidence": 26
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "listen": true
+}
