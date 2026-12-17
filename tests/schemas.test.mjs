@@ -175,9 +175,8 @@ describe("card + ts-fsrs real", async () => {
       expect(check("card", card), JSON.stringify(ajv.errors)).toBe(true);
     }
   });
-  it("calibración: cognados bajan dificultad, falsos amigos la suben", () => {
-    expect(cal.cognate.delta_d).toBeLessThan(0);
-    expect(cal.cognate.gamma_s).toBeGreaterThan(1);
+  it("calibración: cognados neutros hasta medirlos (plan de mejoras 5.7), falsos amigos suben la dificultad", () => {
+    expect(cal.cognate).toEqual({ delta_d: 0, gamma_s: 1 });
     expect(cal.false_friend.delta_d).toBeGreaterThan(0);
     expect(cal.false_friend.gamma_s).toBeLessThan(1);
     expect(cal.neutral).toEqual({ delta_d: 0, gamma_s: 1 });
