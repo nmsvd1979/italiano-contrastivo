@@ -65,7 +65,7 @@ describe("sesión de hoy", () => {
   it("con todos los módulos hechos Hoy ofrece el hito y, aprobado, solo el repaso", () => {
     const all = pack.course.units.map((u: { id: string }) => STEPS.reduce((p, s) => markStep({ ...p, completed: true }, s, NOW), emptyProgress(u.id)));
     const mods = pack.course.modules!.map((m) => ({ ...emptyProgress(`mod:${m.id}`), completed: true }));   // y todos los módulos cerrados
-    const route = (b: { href: string }[]) => b.filter((x) => x.href !== "#/biblioteca");   // la fila «Italiano real» va siempre al final
+    const route = (b: { href: string }[]) => b.filter((x) => x.href !== "#/real");   // la fila «Italiano real» va siempre al final
     const b = route(sessionFor([...all, ...mods]));   // sin hito aprobado, el siguiente tramo del camino es el examen de hito
     expect(b.map((x) => x.href)).toEqual(["#/repaso", "#/hito/A1"]);
     const h1 = { ...emptyProgress("hito:A1"), completed: true };
@@ -81,7 +81,7 @@ describe("sesión de hoy", () => {
   });
   it("termina con 10 minutos de italiano real de la Biblioteca, que se marcan al registrar tiempo", () => {
     const b = sessionFor([]);
-    expect(b.at(-1)).toMatchObject({ label: "Italiano real", href: "#/biblioteca", strand: "entrada", done: false, seconds: 600 });
+    expect(b.at(-1)).toMatchObject({ label: "Italiano real", href: "#/real", strand: "entrada", done: false, seconds: 600 });
     expect(sessionFor([], { ...day, stepsDone: [EXTERNA_KEY] }).at(-1)).toMatchObject({ done: true });
   });
   it("«Italiano real» propone un recurso concreto de tu nivel, gratuito o con parte gratuita, y lo cambia de un día a otro", () => {
@@ -96,13 +96,13 @@ describe("sesión de hoy", () => {
       expect(r.levels).toContain("A1");
       expect(r.strand).toBe("entrada");
       expect(r.cost).not.toBe("pago");
-      expect(b.href).toBe(`#/biblioteca/${r.id}`);
+      expect(b.href).toBe(`#/real/${r.id}`);
       names.add(r.id);
     }
     expect(names.size).toBeGreaterThan(2);
     expect(on("2026-12-01").subtitle).toBe(on("2026-12-01").subtitle);   // el mismo día, la misma propuesta
   });
-  it("sin biblioteca cargada, «Italiano real» sigue llevando a la Biblioteca", () => {
-    expect(sessionFor([]).at(-1)!.href).toBe("#/biblioteca");
+  it("sin biblioteca cargada, «Italiano real» lleva a su pantalla", () => {
+    expect(sessionFor([]).at(-1)!.href).toBe("#/real");
   });
 });

@@ -100,7 +100,7 @@ export function planSession(input: Parameters<typeof planCore>[0]): SessionBlock
   const level = input.plan.place?.level ?? input.plan.unit?.view.unit.level ?? "A1";
   const pick = suggestExternal(input.pack.library ?? [], level, input.day.date);   // una propuesta concreta, no «ve a la Biblioteca»
   blocks.push({
-    key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: pick ? `#/biblioteca/${pick.id}` : "#/biblioteca",
+    key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: pick ? `#/real/${pick.id}` : "#/real",
     done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY),
     subtitle: pick ? `Hoy: ${pick.title} · ${EXTERNA_MINUTES} min (${LANG_LABEL[pick.lang]})` : `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
   });
