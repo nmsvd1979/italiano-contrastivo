@@ -476,6 +476,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "È el tuo DVD?"
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_POSSESSIVE_SPELLING",
             "text": "È il tu DVD?"
@@ -537,6 +543,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_POSSESSIVE_SPELLING",
             "text": "Non è il mi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Non è el mio."
           },
           {
             "correct": true,
@@ -1072,6 +1084,12 @@
           {
             "correct": true,
             "text": "Fai i tuoi compiti."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Fai i tuoi compitos."
           },
           {
             "correct": false,
@@ -2264,6 +2282,12 @@
             "text": "Ho i incubi."
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Ho gli incubos."
+          },
+          {
             "correct": true,
             "text": "Ho gli incubi."
           }
@@ -2415,6 +2439,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CE_AGREEMENT",
             "text": "Ci sono una mela sul tavolo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
+            "text": "C'è una mela su il tavolo."
           },
           {
             "correct": true,
@@ -3600,6 +3630,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Bevi el tuo vino."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_FORMA",
             "text": "Beve il tuo vino."
           }
@@ -3972,6 +4008,12 @@
             "text": "Sono le nove e quarto."
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Sono le novas e un quarto."
+          },
+          {
             "correct": true,
             "text": "Sono le nove e un quarto."
           }
@@ -4067,6 +4109,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Laura no ha dormito."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_PARTICIPIO_ES",
             "text": "Laura non ha dormido."
           }
@@ -4129,6 +4177,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PARTICIPIO_ES",
             "text": "Ho capido il mio errore."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Ho capito el mio errore."
           },
           {
             "correct": true,
@@ -4222,6 +4276,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Mi piace el pane."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PIACERE_ACCORDO",
             "text": "Mi piacciono il pane."
@@ -4283,6 +4343,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PIACERE_ACCORDO",
             "text": "A me piacciono questo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "A io piace questo."
           },
           {
             "correct": true,
@@ -4528,6 +4594,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "A que ora ti alzi?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_RIFLESSIVO_PRONOME",
             "text": "A che ora te alzi?"
           }
@@ -4682,6 +4754,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Ha paura de noi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_TENERE_AVERE",
             "text": "Tiene paura di noi."
           }
@@ -4742,6 +4820,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_TENERE_AVERE",
             "text": "Tu non tieni caldo?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tu no hai caldo?"
           },
           {
             "correct": true,
@@ -11552,6 +11636,12 @@
             "text": "Hai venuto in città?"
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "Sei venuto in citta?"
+          },
+          {
             "correct": true,
             "text": "Sei venuto in città?"
           }
@@ -12260,6 +12350,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "È piu bassa di me."
+          },
+          {
+            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_COMPARATIVE_DI",
             "text": "È più bassa che me."
@@ -12323,6 +12419,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_COMPARATIVE_DI",
             "text": "È più basso che Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "È piu basso di Tom."
           },
           {
             "correct": true,
@@ -12874,6 +12976,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Dimmi de Tom."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_IMPERATIVO_PRONOMI",
             "text": "Dimi di Tom."
@@ -13019,6 +13127,12 @@
           {
             "correct": true,
             "text": "Io non ero occupato."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Io no ero occupato."
           },
           {
             "correct": false,
@@ -13630,6 +13744,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Ho letto el rapporto."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
             "text": "Ho leggiuto il rapporto."
@@ -13689,6 +13809,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
             "text": "Hai prenduto della pizza?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
+            "text": "Hai preso di la pizza?"
           },
           {
             "correct": true,
@@ -14242,6 +14368,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Farò quello que posso."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_RELATIVO_CHE",
             "text": "Farò lo che posso."
           }
@@ -14305,6 +14437,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_RELATIVO_CHE",
             "text": "Credi a lo che ha detto?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Credi a ciò que ha detto?"
           },
           {
             "correct": true,
@@ -14400,6 +14538,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "Come si puo?"
+          },
+          {
+            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SI_IMPERSONALE",
             "text": "Come se può?"
@@ -14459,6 +14603,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SI_IMPERSONALE",
             "text": "Se può rompere."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "Si puo rompere."
           },
           {
             "correct": true,
@@ -14765,6 +14915,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_TEMPO_FA_DA",
             "text": "Ho pranzato fa due ore."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTICIPIO_ES",
+            "text": "Ho pranzado due ore fa."
           },
           {
             "correct": true,
@@ -15215,6 +15371,12 @@
             "text": "Io non vedo a Tom da mesi."
           },
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Io no vedo Tom da mesi."
+          },
+          {
             "correct": true,
             "text": "Io non vedo Tom da mesi."
           }
@@ -15260,6 +15422,12 @@
           {
             "correct": true,
             "text": "Tu conosci Tom di persona?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tu conosci Tom de persona?"
           },
           {
             "correct": false,
@@ -15337,6 +15505,12 @@
           {
             "correct": true,
             "text": "Pensa a me."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "Pensa a io."
           },
           {
             "correct": false,
@@ -15488,6 +15662,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "Abita accanto a io."
+          },
+          {
+            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SPAZIO_PREP",
             "text": "Abita accanto di me."
@@ -15555,6 +15735,12 @@
             "text": "Era seduto accanto di me."
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "Era seduto accanto a io."
+          },
+          {
             "correct": true,
             "text": "Era seduto accanto a me."
           }
@@ -15602,6 +15788,12 @@
           {
             "correct": true,
             "text": "Ho guardato intorno a me."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "Ho guardato intorno a io."
           },
           {
             "correct": false,
@@ -16634,6 +16826,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Quanto ci vuole en macchina?"
+          },
+          {
+            "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_CI",
             "text": "Quanto vuole in macchina?"
@@ -16791,6 +16989,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Credo que sia felice."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_CONGIUNTIVO_OPINION",
             "text": "Credo che è felice."
           }
@@ -16851,6 +17055,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CONGIUNTIVO_OPINION",
             "text": "Credi che deve farlo?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Credi que debba farlo?"
           },
           {
             "correct": true,

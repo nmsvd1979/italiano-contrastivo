@@ -37,3 +37,46 @@ def test_la_mayoria_de_las_elecciones_del_paquete_tienen_tres_opciones_sin_repet
     for i in items:
         texts = [o["text"] for o in i["options"]]
         assert len(set(texts)) == len(texts) and sum(o["correct"] for o in i["options"]) == 1, i["id"]
+
+
+def test_tercera_opcion_con_otro_error_real_cuando_el_codigo_no_tiene_segunda_variante():
+    """«Vedo Maria nella piazza»: el calco de la «a» personal da una sola opción falsa; la tercera sale de otro error seguro de la misma frase (la contracción)."""
+    from pipeline.exercises.calques import find_calque
+    s = {"id": "x1", "it": "Io vedo Maria nella piazza.", "es": "Veo a María en la plaza."}
+    item = build_choice(s, find_calque("ERR_PERSONAL_A", s["it"]), seed=0)
+    texts = [o["text"] for o in item["options"]]
+    assert len(texts) == 3 and len(set(texts)) == 3
+    assert "Io vedo Maria in la piazza." in texts
+    other = next(o for o in item["options"] if o["text"] == "Io vedo Maria in la piazza.")
+    assert other["correct"] is False and other["error_code"] == "ERR_PREP_ARTICLE_CONTRACTION"
+    assert sum(o["correct"] for o in item["options"]) == 1
+
+
+def test_la_tercera_opcion_cruzada_solo_usa_errores_que_son_error_por_su_forma():
+    """Nunca una forma que en otra lectura sea italiano válido («Chiude la porta» por «Chiudi la porta»)."""
+    from pipeline.exercises.items import CROSS_SAFE, cross_wrong
+    from pipeline.exercises.calques import find_calque
+    assert "ERR_IMPERATIVO_FORMA" not in CROSS_SAFE and not any(c.startswith(("ERR_PRESENT", "ERR_VOC")) for c in CROSS_SAFE)
+    it = "Chiudi la porta prima di andare."
+    assert cross_wrong(it, find_calque("ERR_PRIMA_DI", it)) is None
+
+
+def test_la_tercera_opcion_cruzada_no_toca_el_tramo_del_error_principal():
+    from pipeline.exercises.items import cross_wrong
+    from pipeline.exercises.calques import find_calque
+    it = "Vado nella casa."
+    c = find_calque("ERR_PREP_ARTICLE_CONTRACTION", it)
+    assert c is not None and cross_wrong(it, c) is None   # el único error de forma posible es el del propio tramo
+
+
+def test_ultimo_recurso_de_tercera_opcion_una_palabra_escrita_a_la_espanola():
+    """Si la frase no admite otro error de forma, la tercera opción cambia una palabrita por su gemela española (non → no, di → de, in → en,
+    il → el, che → que): se cuela al escribir y nunca es italiano."""
+    from pipeline.exercises.items import spanish_word_wrong
+    from pipeline.exercises.calques import find_calque
+    it = "Io vedo Maria e non parlo."
+    c = find_calque("ERR_PERSONAL_A", it)
+    assert spanish_word_wrong(it, c) == {"text": "Io vedo Maria e no parlo.", "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
+    assert spanish_word_wrong("Non vedo Maria.", find_calque("ERR_PERSONAL_A", "Non vedo Maria.")) is None      # al inicio «No vedo» se confunde con «No, vedo»
+    two = "Io vedo Maria che dice che no."
+    assert spanish_word_wrong(two, find_calque("ERR_PERSONAL_A", two)) is None                                  # la palabra aparece dos veces: no se toca

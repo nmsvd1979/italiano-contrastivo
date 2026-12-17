@@ -88,6 +88,43 @@ def extra_wrong_text(it: str, calque: Calque) -> str | None:
     return None
 
 
+# Errores que lo son por su forma, en cualquier frase: «in la», «piu», «cuginos», «giocado», «con io», «i occhi», «un spazzolino»,
+# «esseranno», «ho andato», «mi ho alzato». Sirven de tercera opción en frases de otro tema. Quedan fuera los que en otra lectura
+# dan italiano válido (otra persona del verbo, el imperativo, otra palabra del tema, el posesivo sin artículo).
+CROSS_SAFE = ("ERR_PREP_ARTICLE_CONTRACTION", "ERR_ACCENT_TRANSFER", "ERR_PLURAL_FORMA", "ERR_PARTICIPIO_ES", "ERR_PP_PARTICIPI_IRREG",
+              "ERR_PRONOME_TONICO", "ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "ERR_FUTURO_RADICE", "ERR_AUX_ESSERE", "ERR_REFLEXIVE_AUX")
+
+
+def cross_wrong(it: str, calque: Calque) -> dict | None:
+    """Tercera opción para los códigos sin segunda variante propia: la misma frase con OTRO error real del hispanohablante, en otro tramo.
+    Con dos opciones se acierta el 50 % por azar. Devuelve la opción entera (con su código) o None si la frase no admite ninguno."""
+    from pipeline.exercises.calques import find_calque
+    for code in CROSS_SAFE:
+        if code == calque.code:
+            continue
+        other = find_calque(code, it)
+        if other and not other.manual and not other.listen and (other.end <= calque.start or other.start >= calque.end):
+            return {"text": it[:other.start] + other.wrong + it[other.end:], "correct": False, "error_code": code, "distractor_kind": other.kind}
+    return None
+
+
+# Palabritas que el hispanohablante escribe «a la española» sin darse cuenta. Ninguna de las formas españolas existe en italiano
+# con ese uso; «no» solo vale como respuesta («No, grazie»), por eso no se toca al inicio de la frase.
+_SPANISH_TWINS = (("non", "no"), ("di", "de"), ("in", "en"), ("il", "el"), ("che", "que"))
+
+
+def spanish_word_wrong(it: str, calque: Calque) -> dict | None:
+    """Último recurso de tercera opción: la misma frase con una sola palabrita cambiada por su gemela española, fuera del tramo del error."""
+    for word, twin in _SPANISH_TWINS:
+        found = list(re.finditer(rf"(?<= ){word}(?= )", it))
+        if len(found) != 1 or re.search(rf"\b{twin}\b", it, re.IGNORECASE):
+            continue
+        m = found[0]
+        if m.end() <= calque.start or m.start() >= calque.end:
+            return {"text": it[:m.start()] + twin + it[m.end():], "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
+    return None
+
+
 def _choice_prompt(calque: Calque) -> str:
     if calque.listen:
         return "Escucha la frase y elige cómo se escribe."
@@ -104,6 +141,10 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
     extra = extra_wrong_text(it, calque)
     if extra:
         options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": calque.kind})
+    elif not calque.listen and calque.kind != "different_word":   # al oír, o entre dos palabras del tema, un error de otro tipo se descarta solo
+        third = cross_wrong(it, calque) or spanish_word_wrong(it, calque)
+        if third:
+            options.insert((seed + 1) % 3, third)
     item = {**_base("choice", sentence, calque.code), "type": "choice_l1_distractor",
             "prompt_es": _choice_prompt(calque), "options": options}
     if calque.listen:
