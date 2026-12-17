@@ -47,13 +47,39 @@ Las fases 2 a 5 se dividen en tareas propias al empezarlas, siguiendo el mapa de
 | F.1 | «Italiano real» en Hoy propone un recurso concreto por nivel y día; 5 recursos nuevos verificados | web/public/content/library.json, web/src/state/library.ts, dayplan.ts, LibraryScreen.tsx | 1.15 | sí | pruebas web; captura a 375 px | hecha, sin probar | 1885 pruebas web; captura vista; falta iPhone. A1 solo tiene 3 recursos de escucha (2 explican en inglés); 2e698f6 |
 | F.2 | «Para hablar con tu pareja»: misiones opcionales por módulo y corrección anotada al repaso | web/src/ui/PartnerTalk.tsx, ModuleScreen.tsx, state/modules.ts, progress.ts | 1.15 | sí | pruebas web; captura a 375 px | hecha, sin probar | 1889 pruebas web; captura vista; falta iPhone; 9682c1d |
 | F.3 | Guía de la semana en Progreso (cuánto de cada cosa, con tus minutos reales) | web/src/ui/WeekCard.tsx, ProgressScreen | F.1 | no | maqueta aprobada por el usuario | pendiente | ya existe «Tu semana» con minutos reales por hebra; falta decidir qué añade la guía (necesita maqueta) |
-| 2 | Fase 2: ejercicios que enseñan (3 opciones, calcos reales, cápsulas con respuesta escrita, tipos nuevos, alineación ficha–ejercicio, prerrequisitos, espiral, contenidos ausentes, progresión por gramática, fichas corregidas) | pipeline/exercises/, schemas/, content/, web/src/ui/items/ | fase 1 | no | mapa 2.1–2.19, cada uno con su medición | pendiente | reabre A1 y A2 a propósito; varias pantallas con maqueta |
+| 2 | Fase 2: ejercicios que enseñan (3 opciones, calcos reales, cápsulas con respuesta escrita, tipos nuevos, alineación ficha–ejercicio, prerrequisitos, espiral, contenidos ausentes, progresión por gramática, fichas corregidas) | pipeline/exercises/, schemas/, content/, web/src/ui/items/ | fase 1 | no | mapa 2.1–2.19, cada uno con su medición | en curso | tareas 2.1–2.19 abajo; 2.1, 2.16 y 2.17 parciales; reabre A1 y A2 a propósito; varias pantallas con maqueta |
 | 3 | Fase 3: hablar y escuchar (medir Whisper antes de activarlo, dictado parcial, escucha larga con preguntas, recuerdo oral, tiempo mínimo sin salto, medidor de pausas, rúbrica) | web/src/ui/SpeakingScreen.tsx, TalkRun.tsx, DictationItem.tsx, worker/, pipeline/tts/ | fase 1, T2 | no | mapa 3.1–3.14 | pendiente | casi todo necesita maqueta y prueba en el iPhone |
 | 4 | Fase 4: italiano real (Wikinotizie y Wikipedia con cobertura medida, libros abiertos A2 con licencia leída, audio M-AILABS y MLS, revisar lecturas y traducciones de IA, italiano hablado) | pipeline/, content/readings/, web/public/audio/ | fase 1 | no | mapa 4.1–4.10 | pendiente | absorbe la tarea 7 del plan «to be» |
 | 5 | Fase 5: corrección, repaso adaptativo y medición (detector con género y ortografía, protocolo de IA, repaso que califica por tipo, ciclo error → práctica, cognados sin ventaja, prueba diferida más larga, progreso comprobado) | web/src/writing/detect.ts, web/src/state/srs.ts, session.ts, ReviewScreen.tsx, worker/ | 0.1 | no | mapa 5.1–5.13 | pendiente | absorbe la tarea 5 del plan «to be» (conectores) dentro de 2.9 |
 | 6 | Fase 6: B1 con textos reales | — | fases 1–5 en uso | no | plan propio | pendiente | |
 
+## Fase 2: tareas (dividida el 2026-12-17 según el mapa)
+Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta» esperan visto bueno antes de tocar la pantalla.
+
+| # | Tarea | Depende de | Estado | Nota |
+|---|-------|------------|--------|------|
+| 2.1 | Tercera opción en calcos (otro error real de la misma frase) | - | parcial | 44df40c: elegir con 2 opciones A1 28,2 → 20,8 %, A2 73,1 → 44,2 %. Falta el azar del hito |
+| 2.2 | Calcos reales: falsos amigos y género | - | pendiente | |
+| 2.3 | Cápsulas con respuesta escrita | - | pendiente | maqueta |
+| 2.4 | Distractores de otras fichas | 2.1 | pendiente | |
+| 2.5 | Tipos nuevos: corregir, transformar, emparejar | - | pendiente | maqueta |
+| 2.6 | Alineación ficha–ítem (11 unidades) | - | pendiente | |
+| 2.7 | Prerrequisitos (stare, imperfetto, imperativo de Lei) | - | pendiente | cambia huella A1 y A2: escribir la razón |
+| 2.8 | Espiral de repaso | 2.7 | pendiente | |
+| 2.9 | Contenidos ausentes (partitivo, ci/ne, neanche…) | 2.7 | pendiente | unidad nueva: decisión de estructura |
+| 2.10 | Sílabo con unidad (requisitos «covered» sin unidad) | 2.9 | pendiente | |
+| 2.11 | Progresión por gramática (no por longitud) | - | pendiente | cambia huella A1 y A2 |
+| 2.12 | Filtro B1 en A1 y nombres | - | pendiente | cambia huella |
+| 2.13 | Consigna de elegir con el punto gramatical | - | pendiente | maqueta |
+| 2.14 | Lecturas: opciones de la misma longitud (705 preguntas) | - | pendiente | revisión llm-audit, sin nativo |
+| 2.15 | Traducción solo después de responder | - | pendiente | maqueta |
+| 2.16 | Corrección de fichas (14 imprecisiones) | - | parcial | fc109dd: fichas A2 reescritas y explicaciones corregidas; falta comprobar las 14 |
+| 2.17 | Cierre con 20 frases y mezcla de módulos | - | parcial | b1619e0: 16 frases del módulo y 4 de repaso; objetivo 20 |
+| 2.18 | Entrada con una pregunta de escribir | - | pendiente | |
+| 2.19 | Condicional y escritura de A2 | - | pendiente | |
+
 ## Registro
 - 2026-12-16 23:30 · Plan creado tras la investigación (`reports/Mejoras app italiano contrastivo.md`) y el diagnóstico (`docs/analisis-2026-12-17-app-completa.md`, 121 problemas: 4 críticos, 34 altos). Reemplaza al plan «to be» (queda pausado, con sus tareas 5 y 7 absorbidas aquí). Decisiones del usuario arriba. Pendiente de la investigación: Reddit (en curso al crear el plan) y TikTok (T1).
 - 2026-12-17 00:30 · Fases 0 y 1 hechas salvo 0.2, 0.4, 0.5 y 1.13 (pendientes, no bloquean). pytest 1589, web 1879, typecheck en verde. Decisión del usuario: ejecutar todo el plan e integrar recursos externos y la conversación con su pareja (opcional, no medible) en la app.
 - 2026-12-17 02:00 · Parte F: propuesta diaria de «Italiano real» y misiones de conversación con la pareja, hechas y sin probar en el iPhone. Language Transfer se enlaza en /italian (la dirección «complete-italian» no existe).
+- 2026-12-17 · Retomado. Commit c2dce1b (detector: género y estar con estado) con pruebas en verde. Los commits 021f0d8, b1619e0, fc109dd y 44df40c, que no estaban aquí, se registran como parciales de la fase 2 (2.1, 2.16, 2.17). Fase 2 dividida en tareas (sección «Fase 2: tareas»). Pendiente: maquetas de 2.3, 2.5, 2.13 y 2.15; decisión sobre 2.7, 2.11 y 2.12.

@@ -4,6 +4,19 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (69) — Detector de «la latte» y «sto stanco»; fase 2 dividida en tareas
+**Pedido del usuario:** «dale con todo» (retomar el plan de mejoras).
+**Hecho:**
+- Revisados los cambios sin commitear del detector y los cinco commits que no estaban en el registro (021f0d8, b1619e0, fc109dd, 44df40c, c4f1c58).
+- El detector no pasaba 4 pruebas nuevas. Corregido: «un studente» ya lo marcaba `ERR_ARTICLE_ALLOMORPH` (regla nueva eliminada); «stiamo d'accordo» ya lo marcaba `ERR_OPINIONE`; el plural «stanchi» no se reconocía (corregido). El banco usaba el código antiguo `ERR_GENDER_DIVERGENCE`, que `codes-covered-by.json` declara equivalente a `ERR_GENERE_ES`; se alineó.
+- Commit `c2dce1b`: «la latte» (género) y «sto stanco» (estar con estado).
+- Plan: fase 2 dividida en 19 tareas, con su estado.
+**Estado de la fase 2:** en curso. 2.1 (tercera opción en elegir) parcial: A1 de 28,2 % a 20,8 %, A2 de 73,1 % a 44,2 %. 2.16 (fichas) y 2.17 (cierre con 16 frases, objetivo 20) parciales. Pendientes 15 tareas.
+**Comprobado:** web 1.905 pruebas en verde (todas las del commit c2dce1b y los cinco commits antes sin registrar); pytest completo 1.601 en verde antes de los cambios del detector, y `test_calque_pairs` en verde después; typecheck sin errores.
+**No comprobado:** iPhone; nada revisado por un nativo; el detector sobre texto real de un alumno.
+**Pendiente:** maqueta de las tareas con pantalla (2.3, 2.5, 2.13, 2.15) antes de tocarlas; decisión para 2.7, 2.11 y 2.12, que cambian la huella de A1 y A2.
+**Siguiente paso:** elegir cuál de las tareas sin pantalla seguir (2.2, 2.6, 2.14, 2.18 o 2.19), y mostrar las maquetas de las de pantalla.
+
 ## 2026-12-17 (68) — Recursos externos en el plan diario y conversación con la pareja
 **Hecho:**
 - «Italiano real» (última fila de Hoy) ya no dice «ve a la Biblioteca»: propone un recurso concreto de tu nivel, distinto cada día, y la Biblioteca lo muestra arriba con su tarea de 10 minutos y el registro de tiempo abierto (`suggestExternal` en `web/src/state/library.ts`).
