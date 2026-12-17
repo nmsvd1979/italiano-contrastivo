@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from scripts.fichas_a2 import compose_ficha  # noqa: E402
 mod_id = sys.argv[1]
 COURSE = ROOT / "schemas/data/course.json"
 SPEAK = ROOT / "schemas/data/speaking.json"
@@ -44,10 +46,7 @@ for c in m["capsulas"]:
     if uid in REUSE.values():
         continue
     e = catalog[c["code"]]
-    # lo que pide el programa oficial para esta cápsula, sin el rótulo interno del sílabo («Área temática PLIDA A2: Casa» → «Casa»)
-    prog = [q["text_es"].removeprefix("Área temática PLIDA A2: ") for q in syl["requisitos"] if c["id"] in q.get("capsulas", [])]
-    ficha = (e["explanation_es"] + "\n\nError típico: " + c["calco_es"] + (". Válido y no es error: " + "; ".join(c["formas_validas_es"]) if c.get("formas_validas_es") else "")
-             + ("\n\nQué practicas aquí: " + "; ".join(prog) + "." if prog else "") + "\n\nSituación del módulo: " + m["situacion_es"])
+    ficha = compose_ficha(e, c)   # explicación + error típico o palabras + lo que también es correcto (scripts/fichas_a2.py)
     u = {"id": uid, "level": "A2", "title": c["title_es"], "goal_es": c["title_es"] + (" (solo reconocer)" if c.get("productive") is False else ""),
          "codes": [c["code"]], "why_here": m["situacion_es"], "ficha_es": ficha}
     if c.get("productive") is False:

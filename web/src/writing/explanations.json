@@ -1,11 +1,11 @@
 {
-  "ERR_ACCENT_TRANSFER": "Tildes puestas por analogía con el español: en italiano las palabras llanas no llevan tilde (perdere, no pérdere); solo se escribe acento en la vocal final de las agudas (parlerò, città).",
+  "ERR_ACCENT_TRANSFER": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
   "ERR_ARTICLE_ALLOMORPH": "Elección il / lo / l': il studente, il stesso Dante e il amore son errores frecuentes de hispanohablantes.",
   "ERR_AUX_ESSERE": "El español usa solo 'haber'; en italiano los verbos de movimiento con meta, cambio de estado y reflexivos piden essere.",
   "ERR_CE_AGREEMENT": "C'è se usa con singular y ci sono con plural; el español 'hay' no varía.",
   "ERR_COMPARATIVE_DI": "En el segundo término de una comparación entre nombres o pronombres el italiano usa di; el español usa 'que'.",
   "ERR_FUTURO_RADICE": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.",
-  "ERR_INDEFINITI": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Delante de un nombre masculino que no empieza por s + consonante, nessuno se apocopa: nessun libro (no *nessuno libro).",
+  "ERR_INDEFINITI": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.",
   "ERR_OPINIONE": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.",
   "ERR_PERSONAL_A": "El español marca el objeto directo animado con 'a'; el italiano no. Verbos típicos: cercare, chiamare, aspettare, vedere, aiutare.",
   "ERR_POSSESSIVE_ARTICLE": "En italiano el posesivo lleva artículo (il mio libro), salvo con parentesco singular (mio fratello). El español 'mi libro' no lo lleva, y 'mi hermano' tampoco, lo que induce a omitirlo o a sobreusarlo.",

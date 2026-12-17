@@ -3013,7 +3013,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Sc ante i/e es un único sonido /ʃ/ (geminado entre vocales), no s + c.",
+      "explanation_es": "Sc ante e, i es un único sonido, como la «sh» inglesa de «she»: pesce, scena, uscire. No se lee s + c.",
       "parts": {
         "descubre": [
           "s_3622808",
@@ -4676,7 +4676,7 @@
       "readings": [
         "rd_david"
       ],
-      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes y cambian de forma (un bel libro, un buon amico).",
+      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes y cambian de forma (un bel libro, un buon amico, un gran libro).",
       "words": [
         {
           "form": "alto",
@@ -5147,7 +5147,7 @@
         "ERR_ESSERE_STARE"
       ],
       "why_here": "Después de describir cómo es la gente toca decir cómo está, y el español «estoy cansado» empuja a decir «sto stanco».",
-      "ficha_es": "En español hay dos verbos, ser y estar; en italiano, para describir, casi siempre basta essere. Sono stanco (estoy cansado), è malata (está enferma), siamo contenti (estamos contentos), sei sposato? (¿estás casado?), sono d'accordo (estoy de acuerdo), il bicchiere è pieno (el vaso está lleno).\n\nStare se usa en pocos casos fijos: la salud con bene o male (sto bene, come stai?), la acción en curso (sto mangiando) y algunas frases hechas (stai tranquillo, sta' zitto). «Sto stanco» o «sto d'accordo» se oyen en el sur de Italia, pero el italiano estándar dice sono.",
+      "ficha_es": "En español hay dos verbos, ser y estar; en italiano, para describir, casi siempre basta essere. Sono stanco (estoy cansado), è malata (está enferma), siamo contenti (estamos contentos), sei sposato? (¿estás casado?), sono d'accordo (estoy de acuerdo), il bicchiere è pieno (el vaso está lleno).\n\nStare se usa en pocos casos fijos: la salud con bene o male (sto bene, come stai?), la acción en curso (sto mangiando) y algunas frases hechas (stai tranquillo, sta' zitto). «Sto stanco» o «sto d'accordo» no son italiano estándar: se dice sono stanco, sono d'accordo.",
       "readings": [
         "rd_giornata"
       ],
@@ -5502,7 +5502,7 @@
         "ERR_CLITICO_MI_TI"
       ],
       "why_here": "Son los pronombres que más usas con personas cercanas (te quiero, me entiendes) y el español te tienta a escribir «te» y «me».",
-      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Los demás pronombres átonos son lo, la, li, le (para cosas y personas terceras) y gli, le (a él, a ella): Lo vedo. La conosco. Gli parlo.",
+      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Para la tercera persona hay dos series. Objeto directo: lo, la, li, le (lo, la, los, las): Lo vedo. La conosco. Objeto indirecto: gli (a él) y le (a ella): Gli parlo. Le scrivo.",
       "readings": [
         "rd_telefono"
       ],
@@ -10804,7 +10804,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Pane, latte, acqua, mela, pesce… Ojo con los falsos amigos: «burro» es mantequilla, no el animal; «torta» es pastel, no una torta de pan. Casi todas las palabras de comida tienen artículo: il pane, la carne, l'acqua.",
+      "explanation_es": "Pane, latte, acqua, mela, pesce… Ojo con los falsos amigos: «burro» es mantequilla, no el animal; «torta» es pastel o tarta. Casi todas las palabras de comida tienen artículo: il pane, la carne, l'acqua.",
       "parts": {
         "descubre": [
           "s_1513672",
@@ -11532,7 +11532,7 @@
         "ERR_CONSONANTE_DOPPIA"
       ],
       "why_here": "Cierra los sonidos de A1: la diferencia de duración que el español casi no usa.",
-      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» y carro es «carro».\\n\\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). La «ss» no se practica aquí porque la voz sintética de la app no la alarga bien. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
+      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» (o «caro») y carro es un carro de carga, no un coche.\\n\\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). La «ss» no se practica aquí porque la voz sintética de la app no la alarga bien. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
       "words": [
         {
           "form": "fato",
@@ -16275,7 +16275,7 @@
         "ERR_PP_PARTICIPI_IRREG"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.\n\nError típico: *prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto. Válido y no es error: veduto y perduto (válidos); fatto, detto, scritto, aperto (no son errores típicos: el español también es irregular)\n\nQué practicas aquí: Passato prossimo con avere y participios irregulares (dato, bevuto, detto, fatto); andare, stare y venire van con essere (sono andato, sono stato, sono venuto); imperfetto de esos verbos (andavo, davo, stavo, bevevo).\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.\n\nError típico: *prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto.\n\nTambién es correcto: veduto y perduto; fatto, detto, scritto, aperto (irregulares también en español: hecho, dicho, escrito, abierto).",
       "status": "active",
       "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.",
       "parts": {
@@ -16375,7 +16375,7 @@
         "ERR_PP_AUSILIARE"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).\n\nError típico: *ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato. Válido y no es error: ha successo (= tener éxito); sono corso a casa / ho corso; ho/sono salito, ho/sono cambiato, ho/è finito, ha/è piovuto (doble auxiliar); ho dovuto andare / sono dovuto andare\n\nQué practicas aquí: Elegir avere o essere (verbos de estado y de movimiento sin meta); Modales en passato prossimo e imperfetto (ho dovuto / sono dovuto andare; dovevo, potevo, volevo).\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).\n\nError típico: *ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato.\n\nTambién es correcto: ha successo (tener éxito); sono corso a casa / ho corso; ho / sono salito, ho / sono cambiato, ho / è finito, ha / è piovuto (admiten los dos auxiliares); ho dovuto andare / sono dovuto andare.",
       "status": "active",
       "explanation_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).",
       "parts": {
@@ -16471,7 +16471,7 @@
         "ERR_REFLEXIVE_AUX"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).\n\nError típico: *mi ho alzato, *si ha svegliato → mi sono alzato/a, si è svegliato/a. Válido y no es error: mi sono dovuto alzare / ho dovuto alzarmi (las dos valen)\n\nQué practicas aquí: Verbos reflexivos en passato prossimo.\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).\n\nError típico: *mi ho alzato, *si ha svegliato → mi sono alzato/a, si è svegliato/a.\n\nTambién es correcto: mi sono dovuto alzare / ho dovuto alzarmi.",
       "status": "active",
       "explanation_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).",
       "parts": {
@@ -16699,7 +16699,7 @@
         "ERR_AVVERBI_PASSATO"
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
-      "ficha_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.\n\nError típico: *già non abito → non abito più; *finisco di arrivare → sono appena arrivato. Válido y no es error: ancora non ho mangiato (válido, menos frecuente)\n\nQué practicas aquí: Adverbios con el pasado: già, non… ancora, appena, non… più, mai.\n\nSituación del módulo: El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
+      "ficha_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.\n\nError típico: *già non abito → non abito più; *finisco di arrivare → sono appena arrivato.\n\nTambién es correcto: ancora non ho mangiato (menos frecuente).",
       "status": "active",
       "explanation_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.",
       "parts": {
@@ -16795,7 +16795,7 @@
         "ERR_IMPERFETTO_FORMA"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "En español la 1.ª y la 3.ª persona del imperfecto son iguales (yo hablaba, él hablaba). En italiano no: io parlavo, lui parlava; io ero, lui era. Además se escribe con v: parlavo, no *parlabo.\n\nError típico: *io parlava, *io era… (en español 1.ª y 3.ª coinciden); b/v: *parlaba → parlavo; ero, facevo, dicevo, bevevo. Válido y no es error: diceva, faceva (3.ª persona válidas); bevo (es presente, no error de forma)\n\nQué practicas aquí: Imperfetto regular e irregular (ero, facevo, dicevo, bevevo); Verbos andare, bere, dare, dire, fare, stare, venire en passato prossimo e imperfetto (dato, bevuto, detto, fatto, stato, venuto; davo, stavo, bevevo).\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "En español la 1.ª y la 3.ª persona del imperfecto son iguales (yo hablaba, él hablaba). En italiano no: io parlavo, lui parlava; io ero, lui era. Además se escribe con v: parlavo, no *parlabo.\n\nError típico: *io parlava, *io era → io parlavo, io ero; *parlaba → parlavo (con v); irregulares: ero, facevo, dicevo, bevevo.\n\nTambién es correcto: lui diceva, lui faceva (3.ª persona).",
       "status": "active",
       "explanation_es": "En español la 1.ª y la 3.ª persona del imperfecto son iguales (yo hablaba, él hablaba). En italiano no: io parlavo, lui parlava; io ero, lui era. Además se escribe con v: parlavo, no *parlabo.",
       "parts": {
@@ -16896,7 +16896,7 @@
         "ERR_CE_IMPERFETTO"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.\n\nError típico: *c'era molte persone, *c'erano una casa → c'erano molte persone, c'era una casa. Válido y no es error: ci sono stati / c'è stato (existencial)\n\nQué practicas aquí: C'era, c'erano, c'è stato.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.\n\nError típico: *c'era molte persone, *c'erano una casa → c'erano molte persone, c'era una casa.\n\nTambién es correcto: ci sono stati / c'è stato.",
       "status": "active",
       "explanation_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.",
       "parts": {
@@ -17005,7 +17005,7 @@
         "ERR_TEMPO_FA_DA"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.\n\nError típico: *fa due anni → due anni fa; *in due giorni → fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio. Válido y no es error: ho studiato per due anni (pasado cerrado: válido); la settimana passata (válida)\n\nQué practicas aquí: Expresiones de tiempo: fa, da, per, fra/tra, scorso, prossimo; Decir la hora, las fechas y situar en el tiempo (la settimana prossima, fra due giorni).\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.\n\nError típico: *fa due anni → due anni fa; *in due giorni → fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio.\n\nTambién es correcto: ho studiato per due anni (pasado cerrado); la settimana passata.",
       "status": "active",
       "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.",
       "parts": {
@@ -17105,7 +17105,7 @@
         "ERR_VOC_CARATTERE"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)\n\nQué practicas aquí: Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos); Familia; Cualidades personales; Relaciones sociales.\n\nSituación del módulo: La infancia, un lugar antes y ahora, costumbres de antes.",
+      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: *gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche.",
       "words": [
         {
           "form": "timido",
@@ -17294,7 +17294,7 @@
         "ERR_PP_VS_IMPERFETTO"
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
-      "ficha_es": "El passato prossimo cuenta lo que pasó (una acción terminada); el imperfetto describe el fondo, la costumbre o lo que estaba pasando: Mentre dormivo, è suonato il telefono. Se elige por la función de la frase, no por la palabra que la acompaña: «Quando ero piccolo giocavo…» lleva imperfetto aunque haya «quando».\n\nError típico: elegir por función (acción puntual y terminada vs fondo, estado o hábito), nunca por la palabra conectora: «Quando ero piccolo…» lleva imperfetto. Válido y no es error: ieri alle 8 facevo / ho fatto colazione según el sentido; dovevo partire / sono dovuto partire (cambia el sentido)\n\nQué practicas aquí: Passato prossimo e imperfetto en un mismo relato (contar un evento pasado: dónde, cuándo, quién, cómo fue; mentre, quindi).\n\nSituación del módulo: Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
+      "ficha_es": "El passato prossimo cuenta lo que pasó (una acción terminada); el imperfetto describe el fondo, la costumbre o lo que estaba pasando: Mentre dormivo, è suonato il telefono. Se elige por la función de la frase, no por la palabra que la acompaña: «Quando ero piccolo giocavo…» lleva imperfetto aunque haya «quando».\n\nClave: se elige por la función (acción puntual y terminada, o fondo, estado y hábito), nunca por la palabra conectora: «Quando ero piccolo…» lleva imperfetto.\n\nTambién es correcto: ieri alle 8 facevo / ho fatto colazione según el sentido; dovevo partire / sono dovuto partire (cambia el sentido).",
       "status": "active",
       "explanation_es": "El passato prossimo cuenta lo que pasó (una acción terminada); el imperfetto describe el fondo, la costumbre o lo que estaba pasando: Mentre dormivo, è suonato il telefono. Se elige por la función de la frase, no por la palabra que la acompaña: «Quando ero piccolo giocavo…» lleva imperfetto aunque haya «quando».",
       "parts": {
@@ -17385,7 +17385,7 @@
         "ERR_PRIMA_DI"
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
-      "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato. Válido y no es error: dopo mangiato (coloquial válido)\n\nQué practicas aquí: Temporales implícitas con «prima di» (+ dopo + sustantivo); Secuenciar eventos (prima… poi, dopo, alla fine).\n\nSituación del módulo: Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
+      "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial).",
       "productive": false,
       "status": "active",
       "explanation_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.",
@@ -17516,7 +17516,7 @@
         "ERR_CLITIC_DIRECT_INDIRECT"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian.\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos). Válido y no es error: gli ho detto a Marco (coloquial); a me mi piace (coloquial: se explica como «evitar al escribir»); Il libro l'ho letto (con objeto antepuesto el pronombre es obligatorio)\n\nQué practicas aquí: Pronombres átonos directos lo, la, li, le; Pronombres átonos indirectos gli, le, ci, vi (y mi, ti).\n\nSituación del módulo: En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
+      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian.\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio).",
       "status": "active",
       "explanation_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian.",
       "parts": {
@@ -17622,7 +17622,7 @@
         "ERR_PERSONAL_A"
       ],
       "why_here": "Verbos de uso diario; sigue al estudio de los complementos.",
-      "ficha_es": "En español la «a» personal se usa con personas (veo a Juan). En italiano no existe: veo Marco, amo mia madre, chiamo il dottore.\n\nError típico: «vedo a Marco». La preposición a solo se usa si el verbo la pide (telefono a Marco: llamo por teléfono a Marco).",
+      "ficha_es": "En español la «a» personal se usa con personas (veo a Juan). En italiano no existe: vedo Marco, amo mia madre, chiamo il dottore.\n\nError típico: «vedo a Marco». La preposición a solo se usa si el verbo la pide (telefono a Marco: llamo por teléfono a Marco).",
       "status": "active",
       "explanation_es": "El español marca el objeto directo animado con 'a'; el italiano no. Verbos típicos: cercare, chiamare, aspettare, vedere, aiutare.",
       "parts": {
@@ -17722,7 +17722,7 @@
         "ERR_CLITICO_POSIZIONE"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.\n\nError típico: *farelo, *fare lo, *vederela → farlo, vederla (se quita la -e); *lo cerco di fare → cercare di farlo (no sube con estos verbos). Válido y no es error: lo posso fare / posso farlo; lo vado a prendere (con andare a, venire a y modales sí sube); non lo fare / non farlo\n\nQué practicas aquí: Posición del pronombre con infinitivo y verbos modales (farlo, lo posso fare).\n\nSituación del módulo: En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
+      "ficha_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.\n\nError típico: *farelo, *fare lo, *vederela → farlo, vederla (se quita la -e); *lo cerco di fare → cercare di farlo (no sube con estos verbos).\n\nTambién es correcto: lo posso fare / posso farlo; lo vado a prendere (con andare a, venire a y los modales el pronombre sí puede subir); non lo fare / non farlo.",
       "status": "active",
       "explanation_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.",
       "parts": {
@@ -17828,7 +17828,7 @@
         "ERR_PARTICIPLE_AGREEMENT_CLITIC"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.\n\nError típico: *le ho comprato (las camisetas), *l'ho visto (hablando de una mujer) → le ho comprate, l'ho vista (concuerda con lo/la/li/le; con mi/ti/ci/vi es opcional). Válido y no es error: mi ha visto / mi ha vista (opcional)\n\nQué practicas aquí: Concordancia del participio con lo, la, li, le (l'ho vista, li ho comprati).\n\nSituación del módulo: En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
+      "ficha_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.\n\nError típico: *le ho comprato (las camisetas), *l'ho visto (hablando de una mujer) → le ho comprate, l'ho vista (concuerda con lo/la/li/le; con mi/ti/ci/vi es opcional).\n\nTambién es correcto: mi ha visto / mi ha vista (con mi, ti, ci, vi es opcional).",
       "status": "active",
       "explanation_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.",
       "parts": {
@@ -17928,10 +17928,10 @@
         "ERR_CLITIC_NE"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Ne partitivo: obliga a repetir la cantidad y el participio concuerda con el objeto.\n\nError típico: *Ho due → Ne ho due; *Quanti fratelli hai? Ho due. → Ne ho due\n\nQué practicas aquí: Ne de cantidad (Ne ho due).\n\nSituación del módulo: En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
+      "ficha_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).\n\nError típico: *Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre.",
       "productive": false,
       "status": "active",
-      "explanation_es": "Ne partitivo: obliga a repetir la cantidad y el participio concuerda con el objeto.",
+      "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).",
       "parts": {
         "descubre": [
           "a_dbb942e5",
@@ -18140,7 +18140,7 @@
         "ERR_COMPARATIVO_IRREG"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo.\n\nError típico: *più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo. Válido y no es error: più buono, più cattivo (válidos)\n\nQué practicas aquí: Meglio/migliore, peggio/peggiore y el superlativo (il più…, -issimo).\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
+      "ficha_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo.\n\nError típico: *più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo.\n\nTambién es correcto: più buono, più cattivo.",
       "status": "active",
       "explanation_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo.",
       "parts": {
@@ -18242,9 +18242,9 @@
         "ERR_INDEFINITI"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Delante de un nombre masculino que no empieza por s + consonante, nessuno se apocopa: nessun libro (no *nessuno libro).\n\nError típico: *qualche libri, *uni ragazzi, *qualcosa buono, *nessuno libro → qualche libro, dei ragazzi, qualcosa di buono, nessun libro. Válido y no es error: ogni giorno (singular); ogni tanto\n\nQué practicas aquí: Cuantificadores: tutto, niente, nessuno, un po', abbastanza.\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
+      "ficha_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.\n\nError típico: *qualche libri, *uni ragazzi, *qualcosa buono, *nessuno libro → qualche libro, dei ragazzi, qualcosa di buono, nessun libro.\n\nTambién es correcto: ogni giorno (ogni también va con singular); ogni tanto.",
       "status": "active",
-      "explanation_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Delante de un nombre masculino que no empieza por s + consonante, nessuno se apocopa: nessun libro (no *nessuno libro).",
+      "explanation_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.",
       "parts": {
         "descubre": [
           "s_10515033",
@@ -18346,7 +18346,7 @@
         "ERR_RELATIVO_CHE"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.\n\nError típico: *lo che → quello che / ciò che; *la persona chi → la persona che. Válido y no es error: con cui (solo reconocer)\n\nQué practicas aquí: Relativas con «che» centradas en el sujeto (la persona che…, il libro che…).\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
+      "ficha_es": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.\n\nError típico: *lo che → quello che / ciò che; *la persona chi → la persona che.\n\nTambién es correcto: con cui (solo reconocer).",
       "status": "active",
       "explanation_es": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.",
       "parts": {
@@ -18448,7 +18448,7 @@
         "ERR_VOC_FALSI_CASA"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nError típico: burro, aceto, caldo, largo, vaso, tovaglia, calze, negozio, tasca, morbido, salato, costume, gamba, topo (vaso = florero/maceta; tovaglia = mantel; calze = medias); también minestra, giaccone, sandali, cognato, parente (palabras A2 que A1 no trae)\n\nQué practicas aquí: Falsos amigos de nivel A2 (casa, comida, compras, ciudad y viaje); Comida y bebida; Compras y pagar; Ropa y accesorios.\n\nSituación del módulo: Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
+      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nPalabras de la unidad: burro (mantequilla), aceto (vinagre), caldo (caliente), largo (ancho), vaso (florero o maceta), tovaglia (mantel), calze (medias), negozio (tienda), tasca (bolsillo), morbido (suave), gamba (pierna), topo (ratón), cognato (cuñado), parente (pariente, no «padre»).",
       "words": [
         {
           "form": "largo",
@@ -18656,7 +18656,7 @@
         "ERR_SPAZIO_PREP"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a\n\nQué practicas aquí: Preposiciones articuladas con di, a, da, su; Casa; Ciudad; Situar en el espacio (davanti a, dietro, vicino a, sotto, di fronte a).\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a.",
       "status": "active",
       "explanation_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).",
       "parts": {
@@ -18751,7 +18751,7 @@
         "ERR_DATE_ORARI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio)\n\nQué practicas aquí: Numerales cardinales (también años y precios); Numerales ordinales hasta décimo y fechas (il primo maggio, al terzo piano); Preposiciones articuladas con di, a, da, su; Decir la hora, las fechas y situar en el tiempo (la settimana prossima, fra due giorni).\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
       "status": "active",
       "explanation_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.",
       "parts": {
@@ -18886,7 +18886,7 @@
         "ERR_SI_IMPERSONALE"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.\n\nError típico: *se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles. Válido y no es error: si è andati (impersonal en pasado)\n\nQué practicas aquí: «Si» impersonal (si può, si dice, si vendono).\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.\n\nError típico: *se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles.\n\nTambién es correcto: si è andati (impersonal en pasado).",
       "productive": false,
       "status": "active",
       "explanation_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.",
@@ -18995,7 +18995,7 @@
         "ERR_VOC_UFFICI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nError típico: firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya las viste en A1)\n\nQué practicas aquí: Instituciones y vida política; Oficinas públicas y servicios; Hacer un trámite en una oficina pública (comune, anagrafe, questura): pedir un documento.\n\nSituación del módulo: Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
+      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1.",
       "words": [
         {
           "form": "bancomat",
@@ -19220,7 +19220,7 @@
         "ERR_FUTURO_RADICE"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò/*parlaría → parlerò/parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo ≠ vorremo; «voy a llover» → *va a piovere → pioverà (sto per = a punto de). Válido y no es error: quando arrivi ti chiamo (presente de «tu»: válido); se pioverà / se piove (ambas válidas); volerò (de volare, válido); vado a mangiare (con movimiento); vorrei (volerei es válido)\n\nQué practicas aquí: Futuro simple regular e irregular (reconocer); Condicional de cortesía en fórmulas para pedir un favor: vorrei, potrei (dovresti y mi piacerebbe: solo reconocer).\n\nSituación del módulo: Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
+      "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover».\n\nTambién es correcto: quando arrivi ti chiamo (el presente con valor de futuro); se pioverà / se piove; vado a mangiare (con movimiento real: voy a comer); volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei).",
       "productive": false,
       "status": "active",
       "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.",
@@ -19349,7 +19349,7 @@
         "ERR_PREP_FIXED_GOV"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).\n\nError típico: *lasciare di, *trattare di → smettere di, cercare di; *pensare in te → pensare a te; dipendere da; sognare di. Válido y no es error: penso a questo (válido; el error real es no usar ci)\n\nQué practicas aquí: Verbos con preposición (smettere di, cercare di, pensare a, dipendere da).\n\nSituación del módulo: Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
+      "ficha_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
       "status": "active",
       "explanation_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).",
       "parts": {
@@ -19446,7 +19446,7 @@
         "ERR_VOC_CULTURA"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nError típico: mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password\n\nQué practicas aquí: Arte, cultura y tiempo libre; Comunicación y medios; Tecnología y ciencia.\n\nSituación del módulo: Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
+      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nPalabras de la unidad: mostra, spettacolo, concerto, telegiornale, notizia, puntata (episodio), scaricare (descargar), caricare (subir o cargar), password.",
       "words": [
         {
           "form": "telegiornale",
@@ -19663,7 +19663,7 @@
         "ERR_IMPERATIVO_PRONOMI"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi). Válido y no es error: non farlo / non lo fare (las dos valen); dicci, dalle (formas válidas)\n\nQué practicas aquí: Imperativo de tu y voi, afirmativo (Vai subito! Non andare via!) y con pronombres pegados (dammi, fallo); Dar sugerencias, órdenes y permisos simples (Vai subito! Non andare via! Posso…?).\n\nSituación del módulo: Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
+      "ficha_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi).\n\nTambién es correcto: non farlo / non lo fare; dicci, dalle.",
       "status": "active",
       "explanation_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.",
       "parts": {
@@ -19771,7 +19771,7 @@
         "ERR_IMPERATIVO_LEI"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Con «lei» (trato formal) el imperativo usa la forma de lei: scusi, senta, prenda, venga, si accomodi, mi dica. Mezclar la forma de tu (scusa, senti, prendi) con un trato formal es un error de registro.\n\nError típico: *Scusa, signore → Scusi, signore; mezclar tu y Lei es un error de registro. Válido y no es error: Prenda, Senta, Mi dica (formas Lei correctas)\n\nQué practicas aquí: Fórmulas fijas de Lei en ventanilla y servicios (scusi, senta, mi dica, si accomodi); Paradigma completo del imperativo de Lei (prenda, venga, vada, entri).\n\nSituación del módulo: Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
+      "ficha_es": "Con «lei» (trato formal) el imperativo usa la forma de lei: scusi, senta, prenda, venga, si accomodi, mi dica. Mezclar la forma de tu (scusa, senti, prendi) con un trato formal es un error de registro.\n\nError típico: *Scusa, signore → Scusi, signore; mezclar tu y Lei es un error de registro.\n\nTambién es correcto: Prenda, Senta, Mi dica.",
       "productive": false,
       "status": "active",
       "explanation_es": "Con «lei» (trato formal) el imperativo usa la forma de lei: scusi, senta, prenda, venga, si accomodi, mi dica. Mezclar la forma de tu (scusa, senti, prendi) con un trato formal es un error de registro.",
@@ -19876,9 +19876,9 @@
         "ERR_ACCENT_TRANSFER"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Tildes puestas por analogía con el español: en italiano las palabras llanas no llevan tilde (perdere, no pérdere); solo se escribe acento en la vocal final de las agudas (parlerò, città).\n\nError típico: *perchè, *perche → perché; *pò → po'; *qual'è → qual è; è/e; più, già, può, città; dammi, dimmi, -issimo; vorremmo/vorremo\n\nQué practicas aquí: Acentos gráficos y dobles consonantes de A2 (perché, po', qual è, dammi, -issimo); Consonantes dobles y acentos gráficos en las formas nuevas de A2.\n\nSituación del módulo: Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
+      "ficha_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).\n\nError típico: *perchè, *perche → perché; *pò → po'; *qual'è → qual è; è/e; più, già, può, città; dammi, dimmi, -issimo; vorremmo/vorremo.",
       "status": "active",
-      "explanation_es": "Tildes puestas por analogía con el español: en italiano las palabras llanas no llevan tilde (perdere, no pérdere); solo se escribe acento en la vocal final de las agudas (parlerò, città).",
+      "explanation_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
       "parts": {
         "descubre": [
           "s_2001320",
@@ -19976,7 +19976,7 @@
         "ERR_CLITIC_CI"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: *vado lì (válido, menos natural) → ci vado; *tardo due ore → ci metto due ore; *se tarda dos horas → ci vogliono due ore; *mi vado → me ne vado. Válido y no es error: vado lì (válido); penso a questo (válido; el error real es no usar ci)\n\nQué practicas aquí: Ci de lugar, ci vuole y ci metto.\n\nSituación del módulo: La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
       "productive": false,
       "status": "active",
       "explanation_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.",
@@ -20084,7 +20084,7 @@
         "ERR_VOC_FALSI_CITTA"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Palabras de la ciudad, el viaje y las acciones que engañan: pronto es «listo» (lo pronto es presto), imbarazzato/a es «avergonzado» (embarazada es incinta), officina es «taller» (oficina es ufficio), argomento es «tema», fattoria es «granja», coincidenza es el enlace entre trenes, azienda es «empresa», marciapiede es «acera», parcheggio es «estacionamiento».\n\nError típico: salire/uscire, scendere, guardare, fermare/firmare, guidare, camera, coincidenza, affittare, pronto/presto/subito, aspettare/sperare, imbarazzata, cascare, carta/lettera, mi dispiace (no *lo sento)\n\nQué practicas aquí: Falsos amigos de nivel A2 (casa, comida, compras, ciudad y viaje).\n\nSituación del módulo: La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "Palabras de la ciudad, el viaje y las acciones que engañan: pronto es «listo» (lo pronto es presto), imbarazzato/a es «avergonzado» (embarazada es incinta), officina es «taller» (oficina es ufficio), argomento es «tema», fattoria es «granja», coincidenza es el enlace entre trenes, azienda es «empresa», marciapiede es «acera», parcheggio es «estacionamiento».\n\nPalabras de la unidad: salire/uscire, scendere, guardare, fermare/firmare, guidare, camera, coincidenza, affittare, pronto/presto/subito, aspettare/sperare, imbarazzata, cascare, carta/lettera, mi dispiace (no *lo sento).",
       "words": [
         {
           "form": "pronto",
@@ -20296,7 +20296,7 @@
         "ERR_VOC_VIAGGIO"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nError típico: ritardo, volo, orario, sciopero, coincidenza, prenotare, ostello, guasto, reception (binario, biglietto, valigia y camera ya están en A1)\n\nQué practicas aquí: Transportes; Viajes y turismo; Moverse en autobús y en taxi (billete, parada, pedir que te lleven); Reservar un alojamiento o un billete.\n\nSituación del módulo: La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1.",
       "words": [
         {
           "form": "ritardo",
@@ -20525,7 +20525,7 @@
         "ERR_OPINIONE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.\n\nError típico: *secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì. Válido y no es error: penso che è (coloquial: «evitar en formal», no se marca como error)\n\nQué practicas aquí: Subordinadas objetivas con «che» + indicativo (dice che…, so che…, vedo che…); Opinar sin congiuntivo (secondo me, penso di sì, credo di + infinitivo, sono d'accordo).\n\nSituación del módulo: El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
+      "ficha_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.\n\nError típico: *secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1).",
       "status": "active",
       "explanation_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.",
       "parts": {
@@ -20644,7 +20644,7 @@
         "ERR_SUBORDINATE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare). Válido y no es error: per questo (válido)\n\nQué practicas aquí: Subordinadas causales, temporales y finales (perché, quando, per + infinitivo).\n\nSituación del módulo: El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
+      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare).\n\nTambién es correcto: per questo.",
       "status": "active",
       "explanation_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).",
       "parts": {

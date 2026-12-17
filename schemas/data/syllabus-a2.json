@@ -452,8 +452,8 @@
      "metodo": "generador (tabla cerrada)",
      "calco_es": "*prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto",
      "formas_validas_es": [
-      "veduto y perduto (válidos)",
-      "fatto, detto, scritto, aperto (no son errores típicos: el español también es irregular)"
+      "veduto y perduto",
+      "fatto, detto, scritto, aperto (irregulares también en español: hecho, dicho, escrito, abierto)"
      ]
     },
     {
@@ -465,9 +465,9 @@
      "metodo": "generador (listas disjuntas de u08)",
      "calco_es": "*ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato",
      "formas_validas_es": [
-      "ha successo (= tener éxito)",
+      "ha successo (tener éxito)",
       "sono corso a casa / ho corso",
-      "ho/sono salito, ho/sono cambiato, ho/è finito, ha/è piovuto (doble auxiliar)",
+      "ho / sono salito, ho / sono cambiato, ho / è finito, ha / è piovuto (admiten los dos auxiliares)",
       "ho dovuto andare / sono dovuto andare"
      ],
      "nota_es": "Verbos de doble auxiliar fuera del generador: correre, salire, scendere, passare, cambiare, finire, cominciare, crescere, aumentare, vivere, piovere, nevicare. Absorbe ERR_AUX_OVERGENERALIZATION (que no se usa como unidad aparte). Incluye los modales en pasado (ho dovuto / sono dovuto andare: las dos valen) y el imperfetto de los modales (dovevo, potevo, volevo) como contraste (CILS A2 los pide en passato prossimo e imperfetto)."
@@ -481,7 +481,7 @@
      "metodo": "generador (concordancia con sujeto cerrado)",
      "calco_es": "*mi ho alzato, *si ha svegliato → mi sono alzato/a, si è svegliato/a",
      "formas_validas_es": [
-      "mi sono dovuto alzare / ho dovuto alzarmi (las dos valen)"
+      "mi sono dovuto alzare / ho dovuto alzarmi"
      ],
      "existe": "error-codes.json (sin generador)"
     },
@@ -507,7 +507,7 @@
      "metodo": "variante a mano (auditada dos veces) · rediseñada: la equivocada es italiano válido con otro significado (non… più / non… ancora)",
      "calco_es": "*già non abito → non abito più; *finisco di arrivare → sono appena arrivato",
      "formas_validas_es": [
-      "ancora non ho mangiato (válido, menos frecuente)"
+      "ancora non ho mangiato (menos frecuente)"
      ]
     }
    ],
@@ -573,10 +573,9 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador (tabla cerrada)",
-     "calco_es": "*io parlava, *io era… (en español 1.ª y 3.ª coinciden); b/v: *parlaba → parlavo; ero, facevo, dicevo, bevevo",
+     "calco_es": "*io parlava, *io era → io parlavo, io ero; *parlaba → parlavo (con v); irregulares: ero, facevo, dicevo, bevevo",
      "formas_validas_es": [
-      "diceva, faceva (3.ª persona válidas)",
-      "bevo (es presente, no error de forma)"
+      "lui diceva, lui faceva (3.ª persona)"
      ],
      "nota_es": "Un solo código para regulares e irregulares: el único irregular difícil es ero."
     },
@@ -589,7 +588,7 @@
      "metodo": "variante a mano + generador de concordancia",
      "calco_es": "*c'era molte persone, *c'erano una casa → c'erano molte persone, c'era una casa",
      "formas_validas_es": [
-      "ci sono stati / c'è stato (existencial)"
+      "ci sono stati / c'è stato"
      ],
      "nota_es": "Código nuevo: u03 (ERR_CE_AGREEMENT) es del presente y no se toca."
     },
@@ -602,8 +601,8 @@
      "metodo": "mixto: generador («N anni fa») + variante a mano",
      "calco_es": "*fa due anni → due anni fa; *in due giorni → fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio",
      "formas_validas_es": [
-      "ho studiato per due anni (pasado cerrado: válido)",
-      "la settimana passata (válida)"
+      "ho studiato per due anni (pasado cerrado)",
+      "la settimana passata"
      ]
     },
     {
@@ -613,7 +612,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (palabras de una sola palabra; sin formas de A1)",
-     "calco_es": "la concordancia nombre–adjetivo que CILS A2 pide producir: *gente simpatici, *case grande → gente simpatica, case grandi; -co/-ca → -chi/-che (amici simpatici)"
+     "calco_es": "*gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche"
     }
    ],
    "codes": [
@@ -676,7 +675,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "ejercicio de relato (cloze_text) + frases con disparador inequívoco",
-     "calco_es": "elegir por función (acción puntual y terminada vs fondo, estado o hábito), nunca por la palabra conectora: «Quando ero piccolo…» lleva imperfetto",
+     "calco_es": "se elige por la función (acción puntual y terminada, o fondo, estado y hábito), nunca por la palabra conectora: «Quando ero piccolo…» lleva imperfetto",
      "formas_validas_es": [
       "ieri alle 8 facevo / ho fatto colazione según el sentido",
       "dovevo partire / sono dovuto partire (cambia el sentido)"
@@ -692,7 +691,7 @@
      "metodo": "variante a mano (dopo aver: solo reconocer)",
      "calco_es": "*prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato",
      "formas_validas_es": [
-      "dopo mangiato (coloquial válido)"
+      "dopo mangiato (coloquial)"
      ]
     }
    ],
@@ -763,8 +762,8 @@
      "calco_es": "*gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos)",
      "formas_validas_es": [
       "gli ho detto a Marco (coloquial)",
-      "a me mi piace (coloquial: se explica como «evitar al escribir»)",
-      "Il libro l'ho letto (con objeto antepuesto el pronombre es obligatorio)"
+      "a me mi piace (coloquial: evítalo al escribir)",
+      "Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio)"
      ],
      "existe": "error-codes.json (sin generador)"
     },
@@ -788,7 +787,7 @@
      "calco_es": "*farelo, *fare lo, *vederela → farlo, vederla (se quita la -e); *lo cerco di fare → cercare di farlo (no sube con estos verbos)",
      "formas_validas_es": [
       "lo posso fare / posso farlo",
-      "lo vado a prendere (con andare a, venire a y modales sí sube)",
+      "lo vado a prendere (con andare a, venire a y los modales el pronombre sí puede subir)",
       "non lo fare / non farlo"
      ]
     },
@@ -801,7 +800,7 @@
      "metodo": "generador (solo li, le seguras)",
      "calco_es": "*le ho comprato (las camisetas), *l'ho visto (hablando de una mujer) → le ho comprate, l'ho vista (concuerda con lo/la/li/le; con mi/ti/ci/vi es opcional)",
      "formas_validas_es": [
-      "mi ha visto / mi ha vista (opcional)"
+      "mi ha visto / mi ha vista (con mi, ti, ci, vi es opcional)"
      ],
      "existe": "error-codes.json (nivel B1 hoy: se reclasifica a A2)"
     },
@@ -812,7 +811,7 @@
      "scope": "A",
      "productive": false,
      "metodo": "variante a mano + frases propias (el corpus da pocas válidas)",
-     "calco_es": "*Ho due → Ne ho due; *Quanti fratelli hai? Ho due. → Ne ho due",
+     "calco_es": "*Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre",
      "existe": "error-codes.json (nivel B2 hoy: se reclasifica a A2, solo reconocer)"
     }
    ],
@@ -877,9 +876,9 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador ampliado + frases",
-     "calco_es": "*più alto che Marco → più alto di Marco; che entre dos adjetivos o ante preposición/infinitivo; così… come, tanto… quanto",
+     "calco_es": "*più alto che Marco → più alto di Marco; se usa che entre dos adjetivos, o delante de preposición o infinitivo (più bello che utile); igualdad: così… come, tanto… quanto",
      "formas_validas_es": [
-      "più grande, più buono (válidos)"
+      "più grande, più buono"
      ],
      "existe": "u11 (A2): hoy «planificada» (17 de 18 frases con el filtro A2); se amplía a ≥30 frases"
     },
@@ -892,7 +891,7 @@
      "metodo": "generador (listas cerradas)",
      "calco_es": "*più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo",
      "formas_validas_es": [
-      "più buono, più cattivo (válidos)"
+      "più buono, più cattivo"
      ]
     },
     {
@@ -904,7 +903,7 @@
      "metodo": "generador",
      "calco_es": "*qualche libri, *uni ragazzi, *qualcosa buono, *nessuno libro → qualche libro, dei ragazzi, qualcosa di buono, nessun libro",
      "formas_validas_es": [
-      "ogni giorno (singular)",
+      "ogni giorno (ogni también va con singular)",
       "ogni tanto"
      ],
      "nota_es": "CILS lo pide solo en recepción; se exige por ser calco frecuente (decisión del proyecto)."
@@ -928,7 +927,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (una palabra por frase)",
-     "calco_es": "burro, aceto, caldo, largo, vaso, tovaglia, calze, negozio, tasca, morbido, salato, costume, gamba, topo (vaso = florero/maceta; tovaglia = mantel; calze = medias); también minestra, giaccone, sandali, cognato, parente (palabras A2 que A1 no trae)",
+     "calco_es": "burro (mantequilla), aceto (vinagre), caldo (caliente), largo (ancho), vaso (florero o maceta), tovaglia (mantel), calze (medias), negozio (tienda), tasca (bolsillo), morbido (suave), gamba (pierna), topo (ratón), cognato (cuñado), parente (pariente, no «padre»)",
      "nota_es": "u47 (ERR_VOC_NEGOZI, A1, tiendas y comercios) no se absorbe aquí: el 2026-12-16 se sumó al módulo m09 de A1 («Comprar: ropa, precios y cantidades») por decisión del usuario."
     }
    ],
@@ -1027,7 +1026,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "firma, ricevuta, prelevare, versare, bancomat, codice fiscale, spedire (≠ «expedir»), raccomandata (sportello, modulo, pacco y bolletta ya las viste en A1)"
+     "calco_es": "firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1"
     }
    ],
    "codes": [
@@ -1099,13 +1098,12 @@
      "scope": "A",
      "productive": false,
      "metodo": "generador (tablas cerradas)",
-     "calco_es": "*parlarò/*parlaría → parlerò/parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo ≠ vorremo; «voy a llover» → *va a piovere → pioverà (sto per = a punto de)",
+     "calco_es": "*parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover»",
      "formas_validas_es": [
-      "quando arrivi ti chiamo (presente de «tu»: válido)",
-      "se pioverà / se piove (ambas válidas)",
-      "volerò (de volare, válido)",
-      "vado a mangiare (con movimiento)",
-      "vorrei (volerei es válido)"
+      "quando arrivi ti chiamo (el presente con valor de futuro)",
+      "se pioverà / se piove",
+      "vado a mangiare (con movimiento real: voy a comer)",
+      "volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei)"
      ],
      "nota_es": "La cápsula es solo reconocer (A). Lo que sí se exige producir (vorrei, potrei, dovresti; «se/quando + presente») se practica en rp_favore, rp_invito y en la escritura del módulo (g26, g32)."
     },
@@ -1116,9 +1114,9 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador restringido",
-     "calco_es": "*lasciare di, *trattare di → smettere di, cercare di; *pensare in te → pensare a te; dipendere da; sognare di",
+     "calco_es": "«dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di",
      "formas_validas_es": [
-      "penso a questo (válido; el error real es no usar ci)"
+      "penso a questo (con pronombre: ci penso)"
      ],
      "existe": "error-codes.json; absorbe ERR_PREP_PENSARE"
     },
@@ -1129,7 +1127,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "mostra, spettacolo, concerto, telegiornale, notizia, puntata, scaricare, caricare, password"
+     "calco_es": "mostra, spettacolo, concerto, telegiornale, notizia, puntata (episodio), scaricare (descargar), caricare (subir o cargar), password"
     }
    ],
    "codes": [
@@ -1195,8 +1193,8 @@
      "metodo": "generador (tabla, inicio de frase)",
      "calco_es": "*dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi)",
      "formas_validas_es": [
-      "non farlo / non lo fare (las dos valen)",
-      "dicci, dalle (formas válidas)"
+      "non farlo / non lo fare",
+      "dicci, dalle"
      ]
     },
     {
@@ -1208,7 +1206,7 @@
      "metodo": "generador con vocativo formal + variante a mano",
      "calco_es": "*Scusa, signore → Scusi, signore; mezclar tu y Lei es un error de registro",
      "formas_validas_es": [
-      "Prenda, Senta, Mi dica (formas Lei correctas)"
+      "Prenda, Senta, Mi dica"
      ],
      "nota_es": "Solo reconocer fórmulas; error de registro, no morfológico."
     },
@@ -1284,10 +1282,10 @@
      "scope": "A",
      "productive": false,
      "metodo": "variante a mano",
-     "calco_es": "*vado lì (válido, menos natural) → ci vado; *tardo due ore → ci metto due ore; *se tarda dos horas → ci vogliono due ore; *mi vado → me ne vado",
+     "calco_es": "«voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado",
      "formas_validas_es": [
-      "vado lì (válido)",
-      "penso a questo (válido; el error real es no usar ci)"
+      "vado lì",
+      "penso a questo (con pronombre: ci penso)"
      ],
      "existe": "error-codes.json (B1 hoy: se reclasifica a A2, solo reconocer)",
      "nota_es": "Corpus escaso (ci locativo ~30 tras limpiar): cupo de frases propias."
@@ -1308,7 +1306,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "ritardo, volo, orario, sciopero, coincidenza, prenotare, ostello, guasto, reception (binario, biglietto, valigia y camera ya están en A1)"
+     "calco_es": "ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1"
     }
    ],
    "codes": [
@@ -1378,10 +1376,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador",
-     "calco_es": "*secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì",
-     "formas_validas_es": [
-      "penso che è (coloquial: «evitar en formal», no se marca como error)"
-     ],
+     "calco_es": "*secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1)",
      "nota_es": "Sin «ragione» en el generador: ya es de u04 (ERR_TENERE_AVERE)."
     },
     {
@@ -1393,7 +1388,7 @@
      "metodo": "generador parcial",
      "calco_es": "*perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare)",
      "formas_validas_es": [
-      "per questo (válido)"
+      "per questo"
      ]
     }
    ],

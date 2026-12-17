@@ -306,7 +306,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Sc ante i/e es un único sonido /ʃ/ (geminado entre vocales), no s + c."
+      "text_es": "Sc ante e, i es un único sonido, como la «sh» inglesa de «she»: pesce, scena, uscire. No se lee s + c."
     },
     "id": "cap_err_sc_palatal",
     "retrieval": [
@@ -6254,7 +6254,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Pane, latte, acqua, mela, pesce… Ojo con los falsos amigos: «burro» es mantequilla, no el animal; «torta» es pastel, no una torta de pan. Casi todas las palabras de comida tienen artículo: il pane, la carne, l'acqua."
+      "text_es": "Pane, latte, acqua, mela, pesce… Ojo con los falsos amigos: «burro» es mantequilla, no el animal; «torta» es pastel o tarta. Casi todas las palabras de comida tienen artículo: il pane, la carne, l'acqua."
     },
     "id": "cap_err_voc_cibo",
     "retrieval": [
@@ -11412,7 +11412,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Tildes puestas por analogía con el español: en italiano las palabras llanas no llevan tilde (perdere, no pérdere); solo se escribe acento en la vocal final de las agudas (parlerò, città)."
+      "text_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono)."
     },
     "id": "cap_err_accent_transfer",
     "retrieval": [
@@ -13272,7 +13272,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Delante de un nombre masculino que no empieza por s + consonante, nessuno se apocopa: nessun libro (no *nessuno libro)."
+      "text_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio."
     },
     "id": "cap_err_indefiniti",
     "retrieval": [
@@ -17290,7 +17290,7 @@
     "cefr": "B2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Ne partitivo: obliga a repetir la cantidad y el participio concuerda con el objeto."
+      "text_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele)."
     },
     "id": "cap_err_clitic_ne",
     "retrieval": [

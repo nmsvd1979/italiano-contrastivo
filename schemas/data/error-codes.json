@@ -177,7 +177,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "B2",
-    "explanation_es": "Ne partitivo: obliga a repetir la cantidad y el participio concuerda con el objeto.",
+    "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).",
     "example_wrong": "Ho comprato due",
     "example_right": "Ne ho comprate due",
     "detectors": [
@@ -413,7 +413,7 @@
     "category": "PHONETIC",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Sc ante i/e es un único sonido /ʃ/ (geminado entre vocales), no s + c.",
+    "explanation_es": "Sc ante e, i es un único sonido, como la «sh» inglesa de «she»: pesce, scena, uscire. No se lee s + c.",
     "example_wrong": "pesce pronunciado con s y c separadas",
     "example_right": "pesce /ˈpeʃ.ʃe/",
     "detectors": [
@@ -649,7 +649,7 @@
     "category": "ORTHOGRAPHIC",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Tildes puestas por analogía con el español: en italiano las palabras llanas no llevan tilde (perdere, no pérdere); solo se escribe acento en la vocal final de las agudas (parlerò, città).",
+    "explanation_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
     "example_wrong": "pérdere",
     "example_right": "perdere",
     "detectors": [
