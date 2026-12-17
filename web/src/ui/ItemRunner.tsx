@@ -56,8 +56,9 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const register = (correct: boolean) => {
     if (first.current[idx] !== null) return;
     first.current[idx] = correct;
-    recordSample(current.kind, (Date.now() - started.current) / 1000);
-    if (track && current.item) trackAttempt(current.item, correct);
+    const seconds = (Date.now() - started.current) / 1000;
+    recordSample(current.kind, seconds);
+    if (track && current.item) trackAttempt(current.item, correct, seconds);
     if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
   };
   const answer = (correct: boolean) => {

@@ -9,7 +9,7 @@ const Ctx = createContext<Store | null>(null);
 export const AttemptsProvider = ({ store, children }: { store: Store; children: ReactNode }) => <Ctx.Provider value={store}>{children}</Ctx.Provider>;
 
 /** Función para anotar un primer intento; no hace nada si no hay proveedor (pruebas, pantallas sueltas). */
-export function useTrackAttempt(): (item: Item, correct: boolean) => void {
+export function useTrackAttempt(): (item: Item, correct: boolean, seconds?: number) => void {
   const store = useContext(Ctx);
-  return useCallback((item, correct) => { if (store) void trackAttempt(store, item, correct); }, [store]);
+  return useCallback((item, correct, seconds) => { if (store) void trackAttempt(store, item, correct, new Date(), seconds); }, [store]);
 }

@@ -1,5 +1,5 @@
 import type { Item } from "../generated/item";
-import { localDate, type DayProgress, type Store } from "./store";
+import { localDate, type DayProgress, type ItemAnswer, type Store } from "./store";
 
 /** Primeros intentos de un tema en un día: aciertos y total. */
 export type Attempts = Record<string, { ok: number; n: number }>;
@@ -8,6 +8,14 @@ export type Attempts = Record<string, { ok: number; n: number }>;
 export function recordAttempt(day: DayProgress, code: string, correct: boolean): DayProgress {
   const prev = day.attempts?.[code];
   return { ...day, attempts: { ...day.attempts, [code]: { ok: (prev?.ok ?? 0) + (correct ? 1 : 0), n: (prev?.n ?? 0) + 1 } } };
+}
+
+/** Suma al día el primer intento de un ejercicio concreto. Pura: no muta. */
+export function recordAnswer(day: DayProgress, item: Item, correct: boolean, seconds?: number): DayProgress {
+  const options = (item as { options?: unknown[] }).options;
+  const answer: ItemAnswer = { id: item.id, t: item.type ?? "", ok: correct,
+    ...(seconds !== undefined ? { s: Math.round(seconds * 10) / 10 } : {}), ...(item.type === "choice_l1_distractor" && options ? { n: options.length } : {}) };
+  return { ...day, answers: [...(day.answers ?? []), answer] };
 }
 
 const chains = new WeakMap<Store, Promise<void>>();
@@ -32,8 +40,8 @@ export function trackAttemptCode(store: Store, code: string, correct: boolean, n
   return updateDay(store, now, (d) => recordAttempt(d, code, correct));
 }
 
-/** Anota el primer intento de un ejercicio en su tema (`target_error_codes[0]`); sin tema no hace nada. */
-export function trackAttempt(store: Store, item: Item, correct: boolean, now = new Date()): Promise<void> {
+/** Anota el primer intento de un ejercicio: en su tema (`target_error_codes[0]`, si lo tiene) y en el registro por ejercicio del día. */
+export function trackAttempt(store: Store, item: Item, correct: boolean, now = new Date(), seconds?: number): Promise<void> {
   const code = (item as { target_error_codes?: string[] }).target_error_codes?.[0];
-  return code ? trackAttemptCode(store, code, correct, now) : Promise.resolve();
+  return updateDay(store, now, (d) => recordAnswer(code ? recordAttempt(d, code, correct) : d, item, correct, seconds));
 }

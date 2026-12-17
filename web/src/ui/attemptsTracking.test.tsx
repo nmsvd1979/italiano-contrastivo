@@ -65,3 +65,36 @@ describe("primeros intentos por tema", () => {
     expect((await day(store)).attempts?.ERR_A).toEqual({ ok: 0, n: 1 });
   });
 });
+
+describe("registro de respuestas por ejercicio", () => {
+  const choice = (id: string, n: number): Item => ({ ...base, id, type: "choice_l1_distractor", prompt_es: "¿Cuál?", target_error_codes: ["ERR_C"],
+    options: [{ text: "Io ho fame.", correct: true }, ...Array.from({ length: n - 1 }, (_, i) => ({ text: `Io tengo fame ${i}.`, correct: false, error_code: "ERR_C", distractor_kind: "l1_calque" }))] }) as unknown as Item;
+  it("guarda de cada primer intento: ejercicio, tipo, acierto y segundos; de elegir, cuántas opciones tenía", async () => {
+    const store = memoryStore();
+    runner(store, [cloze("a", "ERR_A"), choice("c", 3)]);
+    answer("hai");
+    fireEvent.click(screen.getByText("Io ho fame."));
+    await waitFor(async () => expect((await day(store)).answers).toHaveLength(2));
+    const [a, c] = (await day(store)).answers!;
+    expect(a).toMatchObject({ id: "a", t: "cloze", ok: false });
+    expect(c).toMatchObject({ id: "c", t: "choice_l1_distractor", ok: true, n: 3 });
+    expect(typeof a.s).toBe("number");
+    expect(a.n).toBeUndefined();
+  });
+  it("lo fallado que vuelve no se anota dos veces, y un ejercicio sin tema también queda registrado", async () => {
+    const store = memoryStore();
+    runner(store, [cloze("a")], { requeueWrong: true });
+    answer("hai");
+    answer("ho");
+    await new Promise((r) => setTimeout(r, 40));
+    expect((await day(store)).answers).toEqual([expect.objectContaining({ id: "a", ok: false })]);
+    expect((await day(store)).attempts).toBeUndefined();
+  });
+  it("con track={false} (la ubicación) no se registra", async () => {
+    const store = memoryStore();
+    runner(store, [cloze("a", "ERR_A")], { track: false });
+    answer("hai");
+    await new Promise((r) => setTimeout(r, 30));
+    expect((await day(store)).answers).toBeUndefined();
+  });
+});

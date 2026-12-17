@@ -47,6 +47,14 @@ describe("copia de seguridad", () => {
     expect(await a.allDays()).toEqual(before.days);
     expect(await a.allCapsuleProgress()).toEqual(before.capsules);
   });
+  it("la copia lleva y repone el registro de respuestas por ejercicio; un día sin él (copia anterior) sigue valiendo", async () => {
+    const a = await filled();
+    await a.putDay({ date: "2026-12-17", reviewsDone: 0, capsulesDone: [], answers: [{ id: "it_cloze_s_1_ERR_X", t: "cloze", ok: false, s: 7.2 }, { id: "it_choice_s_1_ERR_X", t: "choice_l1_distractor", ok: true, s: 3, n: 3 }] });
+    const b = memoryStore();
+    await restoreBackup(b, parseBackup(JSON.stringify(await exportBackup(a, NOW))));
+    expect((await b.getDay("2026-12-17")).answers).toEqual((await a.getDay("2026-12-17")).answers);
+    expect((await b.getDay("2026-11-17")).answers).toBeUndefined();
+  });
   it("acepta las copias antiguas (versión 1, sin cápsulas)", async () => {
     const old = JSON.stringify({ app: "italiano-contrastivo", version: 1, exportedAt: NOW.toISOString(), cards: [], logs: [], days: [{ date: "2026-11-17", reviewsDone: 1, capsulesDone: [] }] });
     const b = await filled();
