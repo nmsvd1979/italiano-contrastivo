@@ -10,7 +10,7 @@ export type ChoiceItem = Extract<Item, { type?: "choice_l1_distractor" }>;
 const WHY: Record<string, string> = {
   l1_calque: "Esa versión es un error típico de hispanohablantes.",
   omission: "Esa versión omite algo que el italiano exige.",
-  morphological: "Esa forma no existe en italiano.",
+  morphological: "Esa forma no es la que va en esta frase.",   // a veces la forma existe («io siamo», «lei vanno»): no se puede decir que no existe
   hypercorrection: "Esa versión corrige de más.",
   tense_mismatch: "El tiempo verbal no corresponde.",
   aspect_mismatch: "El aspecto verbal no corresponde.",

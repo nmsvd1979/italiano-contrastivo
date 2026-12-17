@@ -189,3 +189,18 @@ def test_reorder_casos_de_borde_de_mayuscula_y_signo():
     assert reorder_parts("TV e radio sono spente.", proper=set())[0][0] == "TV"                     # sigla
     assert reorder_parts("Come si apre questa porta ?", proper=set()) == (["come", "si", "apre", "questa", "porta"], "?")
     assert reorder_parts('"Mi piace viaggiare." "Anche a me."', proper=set()) is None              # dos oraciones entre comillas
+
+
+def test_elegir_entre_dos_palabras_pregunta_por_el_significado():
+    # «Questo è un gatto.» y «Questo è un cane.» son las dos italiano correcto: la pregunta es cuál dice lo del español, no cuál «es correcta»
+    s = sent(40, "Questo è un gatto.", "Esto es un gato.")
+    start = s["it"].index("gatto")
+    it = build_choice(s, Calque("ERR_VOC_ANIMALI", start, start + 5, "gatto", "cane", "different_word"), seed=0)
+    assert it["prompt_es"] == "¿Cuál dice esto en italiano?"
+    assert build_choice(TENERE, calque("ERR_TENERE_AVERE", TENERE), seed=1)["prompt_es"] == "¿Cuál es la frase correcta en italiano?"
+
+
+def test_el_error_de_imperativo_es_un_calco_y_no_una_forma_inexistente():
+    # «Non guardi la TV.» existe (es «no miras» o el mandato de usted) y «Beve il tuo tè.» también («bebe su té»): no se puede decir que la forma no existe
+    for code, text in (("ERR_IMPERATIVO_NEG", "Non guardare la TV."), ("ERR_IMPERATIVO_FORMA", "Bevi il tuo tè.")):
+        assert find_calque(code, text).kind == "l1_calque"

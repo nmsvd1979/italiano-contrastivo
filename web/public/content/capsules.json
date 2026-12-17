@@ -926,7 +926,7 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_NEG",
             "text": "Non sei pigra!"
           }
@@ -982,7 +982,7 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_NEG",
             "text": "Non sei ridicolo!"
           },
@@ -3599,7 +3599,7 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_FORMA",
             "text": "Beve il tuo vino."
           }
@@ -3657,7 +3657,7 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_FORMA",
             "text": "Apre la tua valigia."
           },
@@ -12421,7 +12421,7 @@
             "text": "Stai migliore ora?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4641407",
@@ -12481,7 +12481,7 @@
             "text": "Sta meglio adesso?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4641414",
@@ -12719,7 +12719,7 @@
             "text": "Scusa, signore, che ore sono?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_cdae3676",
@@ -12783,7 +12783,7 @@
             "text": "Scusi, dottore, posso entrare?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano?",
+        "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_fb291adb",

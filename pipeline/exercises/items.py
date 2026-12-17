@@ -88,6 +88,13 @@ def extra_wrong_text(it: str, calque: Calque) -> str | None:
     return None
 
 
+def _choice_prompt(calque: Calque) -> str:
+    if calque.listen:
+        return "Escucha la frase y elige cómo se escribe."
+    # Con otra palabra del tema («gatto» / «cane») las dos frases son italiano correcto: se pregunta cuál dice lo del español.
+    return "¿Cuál dice esto en italiano?" if calque.kind == "different_word" else "¿Cuál es la frase correcta en italiano?"
+
+
 def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
     it = sentence["it"]
     good = {"text": it, "correct": True}
@@ -98,7 +105,7 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
     if extra:
         options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": calque.kind})
     item = {**_base("choice", sentence, calque.code), "type": "choice_l1_distractor",
-            "prompt_es": "Escucha la frase y elige cómo se escribe." if calque.listen else "¿Cuál es la frase correcta en italiano?", "options": options}
+            "prompt_es": _choice_prompt(calque), "options": options}
     if calque.listen:
         item["listen"] = True
     return item

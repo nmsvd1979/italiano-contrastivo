@@ -366,7 +366,7 @@ def _imperativo(it: str):
     if re.search(r"\b(io|tu|lui|lei|noi|voi|loro)\b", it, re.I):  # con sujeto expreso no es un mandato
         return None
     w = m.group(1)
-    return Calque("ERR_IMPERATIVO_FORMA", m.start(1), m.end(1), w, _cap(IMPER_3SG[w.lower()], w), "morphological")
+    return Calque("ERR_IMPERATIVO_FORMA", m.start(1), m.end(1), w, _cap(IMPER_3SG[w.lower()], w), "l1_calque")   # «beve» existe (él bebe): es el calco de «bebe (tú)», no una forma inexistente
 
 
 _PLURAL_ART = r"(?:i|gli|le|dei|degli|delle|questi|queste|quei|quelle)"
@@ -412,7 +412,7 @@ def _imperativo_neg(it: str):
     tu = _tu_forms().get(m.group(1).lower())
     if not tu or tu == m.group(1).lower():
         return None
-    return Calque("ERR_IMPERATIVO_NEG", m.start(1), m.end(1), m.group(1), tu, "morphological")
+    return Calque("ERR_IMPERATIVO_NEG", m.start(1), m.end(1), m.group(1), tu, "l1_calque")   # «non guardi» existe (no miras; mandato de usted): es el calco de «no mires»
 
 
 _STARE = re.compile(r"\b(sto|stai|sta|stiamo|state|stanno)\s+(\w+(?:ando|endo))\b", re.I)
