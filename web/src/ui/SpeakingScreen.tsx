@@ -8,10 +8,11 @@ import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
 import { WhatISaid } from "./WhatISaid";
 import { SaveRecording } from "./SaveRecording";
+import { AgendaRun } from "./AgendaRun";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 
-type View = { kind: "home" } | { kind: "fluency"; reading: Reading } | { kind: "phrases" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "alphabet" };
+type View = { kind: "home" } | { kind: "agenda" } | { kind: "fluency"; reading: Reading } | { kind: "phrases" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "alphabet" };
 
 /**
  * Hablar: tres formas de practicar la voz sin pagar y sin que la app finja corregirte. (1) Juegos de roles con diálogos de libros abiertos: la
@@ -30,6 +31,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   if (view.kind === "fluency") return <FluencyRun reading={view.reading} store={store} onExit={back} />;
   if (view.kind === "phrases" && sp.phrases) return <PhrasesPanel phrases={sp.phrases} onExit={back} />;
   if (view.kind === "alphabet") return <AlphabetPanel speaking={sp} onExit={back} />;
+  if (view.kind === "agenda" && sp.agenda) return <AgendaRun agenda={sp.agenda} onExit={back} />;
   const fluent = fluencyReadings(pack, done);
   const titleOf = (id: string) => pack.course.units.find((u) => u.id === id)?.title ?? id;
   const hint = (after: string[]) => { const m = missingBefore(after, done); return m.length ? `Mejor después de: ${m.map(titleOf).join("; ")}.` : "Ya viste lo que necesita."; };
@@ -42,6 +44,13 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         <p>No se puede medir la pronunciación gratis en el teléfono: te escuchas, te comparas con el modelo y marcas cómo te fue. Lo que hables suma a «Escribir y hablar» en «Tu semana».</p>
         <p><small>{sp.note}</small></p>
       </details>
+      {sp.agenda && (
+        <>
+          <h2>Decidir juntos</h2>
+          <p><small>Como en la prueba oral: la otra persona dice qué días puede y tú propones uno en que puedan verse. Cambia cada vez.</small></p>
+          <p><button type="button" className="block" onClick={() => setView({ kind: "agenda" })}>¿Qué día nos vemos?</button></p>
+        </>
+      )}
       <h2>Juegos de roles</h2>
       <p><small>Un diálogo real: la app dice una voz y tú respondes la otra, mirando solo el español.</small></p>
       <ul className="library">

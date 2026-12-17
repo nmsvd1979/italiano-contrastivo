@@ -75,8 +75,8 @@ def texts_for_pack(pack_dir: Path) -> list[str]:
     words = {w["form"] for u in (json.loads(cf.read_text(encoding="utf8"))["units"] if cf.exists() else []) for w in u.get("words", [])}
     sp = pack_dir / "speaking.json"
     speaking = json.loads(sp.read_text(encoding="utf8")) if sp.exists() else {"tasks": [], "alphabet": {"letters": []}}
-    spoken = {q["it"] for t in speaking["tasks"] for q in t["questions"]} | {x["name"] for x in speaking["alphabet"]["letters"]} | {x["it"] for g in speaking.get("phrases", {}).get("groups", []) for x in g["items"]} \
-        | {q["it"] for q in (speaking.get("interview") or {}).get("questions", [])}
+    from pipeline.exercises import speaking as speaking_mod   # una sola lista de textos de «Hablar» (antes estaba duplicada aquí)
+    spoken = set(speaking_mod.texts({"tasks": [], "alphabet": {"letters": []}, **speaking}))
     # Las frases que dice la segunda voz tienen su propio clip: no se genera además el de la primera (a menos que el mismo texto se use en otro sitio).
     first_voice = {s["it"] for r in readings for s in r["sentences"] if s.get("voice") != 2}
     return sorted({s["it"] for s in sentences} | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena") | stress_words(pack_dir))

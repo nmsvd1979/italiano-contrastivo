@@ -3558,5 +3558,42 @@
         "audio": "8b02dbf7af30"
       }
     ]
+  },
+  "agenda": {
+    "note": "«¿Qué día nos vemos?»: tarea de información incompleta (plan de mejoras 3.5; PLIDA parte 2 «decidid juntos»). Cada vez la otra persona puede otros días; hay que proponer en voz alta uno que les sirva a los dos. Frases escritas por la IA, sin nativo.",
+    "days": [
+      {
+        "it": "lunedì",
+        "es": "lunes"
+      },
+      {
+        "it": "martedì",
+        "es": "martes"
+      },
+      {
+        "it": "mercoledì",
+        "es": "miércoles"
+      },
+      {
+        "it": "giovedì",
+        "es": "jueves"
+      },
+      {
+        "it": "venerdì",
+        "es": "viernes"
+      },
+      {
+        "it": "sabato",
+        "es": "sábado"
+      },
+      {
+        "it": "domenica",
+        "es": "domingo"
+      }
+    ],
+    "can": "{D} posso.",
+    "cannot": "{D} non posso.",
+    "propose": "Ci vediamo {d}?",
+    "agree": "Perfetto, allora ci vediamo {d}!"
   }
 }

@@ -91,6 +91,8 @@ export type Speaking = {
   roleplays: RolePlay[]; tasks: SpeakingTask[];
   /** Preguntas por voz de la Salida: las de las tareas orales (Piacere!) y las escritas por la IA para los módulos sin tarea (`authored`). */
   interview?: { note: string; questions: InterviewQuestion[] };
+  /** «¿Qué día nos vemos?»: tarea de información incompleta (plan de mejoras 3.5). */
+  agenda?: { note: string; days: { it: string; es: string }[]; can: string; cannot: string; propose: string; agree: string };
 };
 export type HumanSentence = { id: string; module: string; it: string; es: string; tatoeba: string };
 export type InterviewQuestion = { id: string; module: string; it: string; es: string; audio?: string; authored?: boolean; task?: string };

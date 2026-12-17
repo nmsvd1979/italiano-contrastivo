@@ -90,10 +90,22 @@ def interview_errors(bank: list[dict], course: dict) -> list[str]:
     return [f"{m}: solo {n} preguntas por voz (mínimo {MIN_INTERVIEW})" for m, n in counts.items() if n < MIN_INTERVIEW]
 
 
+def agenda_texts(agenda: dict | None) -> list[str]:
+    """Frases de «¿Qué día nos vemos?» (3.5): por cada día, puedo / no puedo / la propuesta / el acuerdo."""
+    if not agenda:
+        return []
+    out = []
+    for day in agenda["days"]:
+        d = day["it"]
+        out += [agenda["can"].format(D=d.capitalize()), agenda["cannot"].format(D=d.capitalize()), agenda["propose"].format(d=d), agenda["agree"].format(d=d)]
+    return out
+
+
 def texts(doc: dict) -> list[str]:
-    """Textos italianos que necesitan audio: preguntas de las tareas y nombres de las letras."""
+    """Textos italianos que necesitan audio: preguntas de las tareas, nombres de las letras, frases útiles, preguntas por voz y la agenda."""
     return ([q["it"] for t in doc["tasks"] for q in t["questions"]] + [x["name"] for x in doc["alphabet"]["letters"]]
-            + [x["it"] for g in doc.get("phrases", {}).get("groups", []) for x in g["items"]] + [q["it"] for q in (doc.get("interview") or {}).get("questions", [])])
+            + [x["it"] for g in doc.get("phrases", {}).get("groups", []) for x in g["items"]] + [q["it"] for q in (doc.get("interview") or {}).get("questions", [])]
+            + agenda_texts(doc.get("agenda")))
 
 
 def build_pack(pack_dir: Path) -> dict:
