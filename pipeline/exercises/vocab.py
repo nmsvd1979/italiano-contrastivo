@@ -85,7 +85,7 @@ def find_vocab(code: str, it: str):
         return None
     m = hits[0]
     e = by_form[m.group(0).lower()]
-    same = [x for x in entries if x.form != e.form and (x.gender, x.num) == (e.gender, e.num) and art_class(x) == art_class(e)]
+    same = _substitutes(entries, e, it, m.start())
     if not same:
         return None
     repl = _pick(same, it + e.form).form
@@ -97,6 +97,18 @@ def find_vocab(code: str, it: str):
     return m.start(), m.end(), m.group(0), repl, e.gloss, (d1, d2)
 
 
+def _substitutes(entries: list[Entry], e: Entry, it: str, start: int) -> list[Entry]:
+    """Palabras del tema que caben en el lugar de `e`: mismo género, número y artículo. Tras apóstrofo (l', un', d', quest') solo una
+    que empiece por vocal: antes salía «l'francese» o «È d'esatto?». Se prefieren las palabras que la unidad enseña a las que solo
+    sirven de sustituta, para no evaluar una palabra que la ficha no trae (diagnóstico 2026-12-17, C-4)."""
+    elided = start > 0 and it[start - 1] in "'’"
+    same = [x for x in entries if x.form != e.form and (x.gender, x.num) == (e.gender, e.num) and art_class(x) == art_class(e)
+            and (not elided or x.form[0].lower() in _VOWELS)]
+    if elided and not same and e.gender not in ("m", "f"):   # «l'inglese» (el idioma) no tiene otra palabra invariable con vocal: vale «l'italiano»
+        same = [x for x in entries if x.form != e.form and x.num == e.num and x.gender == "m" and x.form[0].lower() in _VOWELS]
+    return [x for x in same if x.target] or same
+
+
 def second_replacement(code: str, it: str) -> str | None:
     """Otra palabra del tema (distinta de la sustituta de `find_vocab`) para un tercer distractor; None si no hay otra con el mismo género y número."""
     hit = find_vocab(code, it)
@@ -104,7 +116,7 @@ def second_replacement(code: str, it: str) -> str | None:
         return None
     start, end, word, first = hit[0], hit[1], hit[2], hit[3]
     e = next(x for x in topics()[code] if x.form.lower() == word.lower())
-    same = [x for x in topics()[code] if x.form != e.form and x.form.lower() != first.lower() and (x.gender, x.num) == (e.gender, e.num) and art_class(x) == art_class(e)]
+    same = [x for x in _substitutes(topics()[code], e, it, start) if x.form.lower() != first.lower()]
     if not same:
         return None
     repl = _pick(same, it + e.form + "2").form

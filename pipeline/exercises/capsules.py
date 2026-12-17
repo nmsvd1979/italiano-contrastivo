@@ -9,6 +9,7 @@ import yaml
 from pipeline import config
 from pipeline.exercises.calques import CALQUE_CODES, find_calque
 from pipeline.exercises.difficulty import grammar_load
+from pipeline.exercises.phonetics import RULES as SOUND_CODES   # unidades de sonidos: se practican oyendo y escribiendo, no ordenando
 from pipeline.tts.ids import clip_id
 from pipeline.exercises.items import attested_orders, build_choice, build_cloze, build_meaning, build_reorder, build_translate, reviewed_alts, widen_cloze
 from pipeline.exercises.vocab import VOCAB_CODES, find_vocab
@@ -52,7 +53,7 @@ def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None)
     builders = [
         lambda s, i: build_choice(s, find_calque(c, s["it"]), seed=i),
         lambda s, i: build_cloze(s, find_calque(c, s["it"])),
-        lambda s, i: build_reorder(s, seed=i, code=c, orders=orders),
+        lambda s, i: None if c in SOUND_CODES else build_reorder(s, seed=i, code=c, orders=orders),   # ordenar palabras no prueba un sonido
     ]
     rounds = [[builders[(i + p) % 3](s, i) for i, s in enumerate(rest)] for p in range(3)]
     retrieval = [it for rnd in rounds for it in rnd if it][:6]
@@ -137,7 +138,7 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
             caps[code] = cap
             items_by_code[code] = [it for i, s in enumerate(usable) for it in
                                    (build_choice(s, find_calque(code, s["it"]), seed=i), build_cloze(s, find_calque(code, s["it"])),
-                                    build_reorder(s, seed=i, code=code, orders=orders)) if it]
+                                    None if code in SOUND_CODES else build_reorder(s, seed=i, code=code, orders=orders)) if it]
             items_by_code[code] = widen_cloze(items_by_code[code], alt_texts)
             if code in VOCAB_CODES:  # vocabulario: además, el significado de la palabra del tema
                 for i, s in enumerate(usable):

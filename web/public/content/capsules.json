@@ -53,30 +53,6 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "la",
-          "donna",
-          "ha",
-          "ragione"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_13300838_ERR_C_G_PALATAL",
-        "prompt_es": "Ordena las palabras: «La mujer tiene razón.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_13300838",
-        "target_error_codes": [
-          "ERR_C_G_PALATAL"
-        ],
-        "tokens": [
-          "donna",
-          "la",
-          "ha",
-          "ragione"
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_s_1082492_ERR_C_G_PALATAL",
         "listen": true,
         "options": [
@@ -122,28 +98,49 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "sua",
-          "zia",
-          "sembra",
-          "giovane"
+        "id": "it_choice_s_2808377_ERR_C_G_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Forse loro sono felici."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Forse loro sono felitchi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Forse loro sono felichi."
+          }
         ],
-        "end": ".",
-        "id": "it_reorder_s_1078515_ERR_C_G_PALATAL",
-        "prompt_es": "Ordena las palabras: «Su tía parece joven.»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1078515",
+        "sentence_id": "s_2808377",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
-        "tokens": [
-          "sembra",
-          "zia",
-          "sua",
-          "giovane"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "città"
         ],
-        "type": "reorder"
+        "hint_es": "Roma es una ciudad antigua.",
+        "id": "it_cloze_s_382866_ERR_C_G_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_382866",
+        "target_error_codes": [
+          "ERR_C_G_PALATAL"
+        ],
+        "text": "Roma è una ___ antica.",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",
@@ -220,28 +217,6 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "è",
-          "mia",
-          "moglie"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2238067_ERR_GLI_PALATAL",
-        "prompt_es": "Ordena las palabras: «Es mi esposa.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2238067",
-        "target_error_codes": [
-          "ERR_GLI_PALATAL"
-        ],
-        "tokens": [
-          "moglie",
-          "mia",
-          "è"
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_s_2870293_ERR_GLI_PALATAL",
         "listen": true,
         "options": [
@@ -287,26 +262,43 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "è",
-          "tua",
-          "moglie"
+        "id": "it_choice_s_5680251_ERR_GLI_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "È sua moglie?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GLI_PALATAL",
+            "text": "È sua molie?"
+          }
         ],
-        "end": "?",
-        "id": "it_reorder_s_5680247_ERR_GLI_PALATAL",
-        "prompt_es": "Ordena las palabras: «¿Es tu esposa?»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5680247",
+        "sentence_id": "s_5680251",
         "target_error_codes": [
           "ERR_GLI_PALATAL"
         ],
-        "tokens": [
-          "tua",
-          "è",
-          "moglie"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "migliore"
         ],
-        "type": "reorder"
+        "hint_es": "¡Es el mejor!",
+        "id": "it_cloze_s_1633132_ERR_GLI_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1633132",
+        "target_error_codes": [
+          "ERR_GLI_PALATAL"
+        ],
+        "text": "È il ___!",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",
@@ -382,28 +374,6 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "io",
-          "amo",
-          "sciare"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_13297701_ERR_SC_PALATAL",
-        "prompt_es": "Ordena las palabras: «Me encanta esquiar.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_13297701",
-        "target_error_codes": [
-          "ERR_SC_PALATAL"
-        ],
-        "tokens": [
-          "sciare",
-          "io",
-          "amo"
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_s_1805304_ERR_SC_PALATAL",
         "listen": true,
         "options": [
@@ -449,26 +419,49 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "tu",
-          "la",
-          "capisci"
+        "id": "it_choice_s_5884991_ERR_SC_PALATAL",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Scegli l'arma."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "Schegli l'arma."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "schegli l'arma."
+          }
         ],
-        "end": "?",
-        "id": "it_reorder_s_4358583_ERR_SC_PALATAL",
-        "prompt_es": "Ordena las palabras: «¿Tú la entiendes?»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4358583",
+        "sentence_id": "s_5884991",
         "target_error_codes": [
           "ERR_SC_PALATAL"
         ],
-        "tokens": [
-          "tu",
-          "capisci",
-          "la"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "moschea"
         ],
-        "type": "reorder"
+        "hint_es": "¿Es una mezquita?",
+        "id": "it_cloze_s_9059195_ERR_SC_PALATAL",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_9059195",
+        "target_error_codes": [
+          "ERR_SC_PALATAL"
+        ],
+        "text": "È una ___?",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",
@@ -3263,35 +3256,6 @@
         "type": "cloze"
       },
       {
-        "alt_answers": [
-          [
-            "l'inverno",
-            "sta",
-            "arrivando"
-          ]
-        ],
-        "answer": [
-          "sta",
-          "arrivando",
-          "l'inverno"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_2362996_ERR_CONSONANTE_DOPPIA",
-        "prompt_es": "Ordena las palabras: «Está llegando el invierno.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_2362996",
-        "target_error_codes": [
-          "ERR_CONSONANTE_DOPPIA"
-        ],
-        "tokens": [
-          "sta",
-          "l'inverno",
-          "arrivando"
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_s_3796401_ERR_CONSONANTE_DOPPIA",
         "listen": true,
         "options": [
@@ -3337,28 +3301,49 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "accetta",
-          "carte",
-          "di",
-          "credito"
+        "id": "it_choice_s_5133701_ERR_CONSONANTE_DOPPIA",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "È orgoglioso e arrogante."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "È orgoglioso e aroggante."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "È orgoglioso e arogante."
+          }
         ],
-        "end": "?",
-        "id": "it_reorder_s_4641_ERR_CONSONANTE_DOPPIA",
-        "prompt_es": "Ordena las palabras: «¿Acepta tarjeta de crédito?»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4641",
+        "sentence_id": "s_5133701",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
-        "tokens": [
-          "di",
-          "carte",
-          "accetta",
-          "credito"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "gioielli"
         ],
-        "type": "reorder"
+        "hint_es": "Estas joyas son caras.",
+        "id": "it_cloze_s_1701522_ERR_CONSONANTE_DOPPIA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1701522",
+        "target_error_codes": [
+          "ERR_CONSONANTE_DOPPIA"
+        ],
+        "text": "Questi ___ sono cari.",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",
@@ -3601,30 +3586,6 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "ho",
-          "bisogno",
-          "di",
-          "amici"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_812801_ERR_GN_Z_SPELLING",
-        "prompt_es": "Ordena las palabras: «Necesito tener amigos.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_812801",
-        "target_error_codes": [
-          "ERR_GN_Z_SPELLING"
-        ],
-        "tokens": [
-          "bisogno",
-          "ho",
-          "amici",
-          "di"
-        ],
-        "type": "reorder"
-      },
-      {
         "id": "it_choice_s_470141_ERR_GN_Z_SPELLING",
         "listen": true,
         "options": [
@@ -3670,26 +3631,49 @@
         "type": "cloze"
       },
       {
-        "answer": [
-          "è",
-          "l'unica",
-          "spiegazione"
+        "id": "it_choice_s_3162320_ERR_GN_Z_SPELLING",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Tom ha bisogno di noi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "Tom ha bisonio di noi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "Tom ha bisoño di noi."
+          }
         ],
-        "end": ".",
-        "id": "it_reorder_s_1520685_ERR_GN_Z_SPELLING",
-        "prompt_es": "Ordena las palabras: «Es la única explicación.»",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1520685",
+        "sentence_id": "s_3162320",
         "target_error_codes": [
           "ERR_GN_Z_SPELLING"
         ],
-        "tokens": [
-          "l'unica",
-          "spiegazione",
-          "è"
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "mezzanotte"
         ],
-        "type": "reorder"
+        "hint_es": "Tienes hasta la medianoche.",
+        "id": "it_cloze_s_4226433_ERR_GN_Z_SPELLING",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4226433",
+        "target_error_codes": [
+          "ERR_GN_Z_SPELLING"
+        ],
+        "text": "Hai fino a ___.",
+        "type": "cloze"
       }
     ],
     "review_status": "validated",
@@ -5276,7 +5260,7 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
-            "text": "Siete d'volentieri?"
+            "text": "Siete d'esatto?"
           },
           {
             "correct": true,
@@ -5343,13 +5327,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
-            "text": "Lei è d'volentieri?"
+            "text": "Lei è d'esatto?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
-            "text": "Lei è d'purtroppo?"
+            "text": "Lei è d'ovviamente?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9383,13 +9367,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NAZIONALITA",
-            "text": "Lei parla bene l'francese."
+            "text": "Lei parla bene l'italiano."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NAZIONALITA",
-            "text": "Lei parla bene l'portoghese."
+            "text": "Lei parla bene l'americano."
           },
           {
             "correct": true,
@@ -16202,13 +16186,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CARATTERE",
-            "text": "Tu sei fidanzata."
+            "text": "Tu sei gelosa."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CARATTERE",
-            "text": "Tu sei straniera."
+            "text": "Tu sei tranquilla."
           },
           {
             "correct": true,
@@ -16459,13 +16443,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Hai la fila?"
+            "text": "Hai la firma?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Hai la firma?"
+            "text": "Hai la multa?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -16522,13 +16506,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Dov'è un Comune?"
+            "text": "Dov'è un Pagamento?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Dov'è un Certificato?"
+            "text": "Dov'è un Contratto?"
           },
           {
             "correct": true,
@@ -16622,13 +16606,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VIAGGIO",
-            "text": "Ho la frontiera."
+            "text": "Ho la partenza."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VIAGGIO",
-            "text": "Ho la gita."
+            "text": "Ho la frontiera."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -16681,12 +16665,6 @@
         "id": "it_choice_s_2218526_ERR_VOC_VIAGGIO",
         "listen": true,
         "options": [
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_VIAGGIO",
-            "text": "Siete in arrivo."
-          },
           {
             "correct": false,
             "distractor_kind": "different_word",
@@ -16785,7 +16763,7 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FALSI_CASA",
-            "text": "Il buco è morbido."
+            "text": "Il buco è vaso."
           },
           {
             "correct": false,
@@ -16851,12 +16829,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FALSI_CASA",
             "text": "Svuotate le calze."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FALSI_CASA",
-            "text": "Svuotate le pesche."
           },
           {
             "correct": true,

@@ -8552,7 +8552,7 @@
           "id": "s_1067466",
           "start": 4,
           "end": 11,
-          "wrong": "naturalmente"
+          "wrong": "ovviamente"
         },
         {
           "id": "s_5902796",
@@ -8570,7 +8570,7 @@
           "id": "s_335152",
           "start": 7,
           "end": 14,
-          "wrong": "certo"
+          "wrong": "ovviamente"
         }
       ]
     },
@@ -17155,7 +17155,7 @@
           "id": "s_5017650",
           "start": 6,
           "end": 12,
-          "wrong": "fidanzata"
+          "wrong": "tranquilla"
         },
         {
           "id": "s_2934975",
@@ -17167,7 +17167,7 @@
           "id": "s_2934977",
           "start": 7,
           "end": 13,
-          "wrong": "fidanzata"
+          "wrong": "gelosa"
         },
         {
           "id": "s_5287986",
@@ -18517,7 +18517,7 @@
           "id": "s_13297731",
           "start": 7,
           "end": 15,
-          "wrong": "pesca"
+          "wrong": "tasca"
         },
         {
           "id": "s_2002702",
@@ -18529,13 +18529,13 @@
           "id": "s_2565086",
           "start": 10,
           "end": 16,
-          "wrong": "pesche"
+          "wrong": "calze"
         },
         {
           "id": "s_967824",
           "start": 11,
           "end": 16,
-          "wrong": "rubinetto"
+          "wrong": "lenzuolo"
         }
       ]
     },
@@ -19081,25 +19081,25 @@
           "id": "s_3482771",
           "start": 6,
           "end": 13,
-          "wrong": "multa"
+          "wrong": "tassa"
         },
         {
           "id": "s_3482769",
           "start": 7,
           "end": 14,
-          "wrong": "firma"
+          "wrong": "multa"
         },
         {
           "id": "s_11939100",
           "start": 10,
           "end": 15,
-          "wrong": "fila"
+          "wrong": "firma"
         },
         {
           "id": "s_3482773",
           "start": 9,
           "end": 16,
-          "wrong": "fila"
+          "wrong": "tassa"
         }
       ]
     },
@@ -20392,13 +20392,13 @@
           "id": "s_2556068",
           "start": 6,
           "end": 11,
-          "wrong": "gita"
+          "wrong": "frontiera"
         },
         {
           "id": "s_13383845",
           "start": 9,
           "end": 14,
-          "wrong": "guida"
+          "wrong": "partenza"
         },
         {
           "id": "s_1152782",
