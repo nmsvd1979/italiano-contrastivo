@@ -11,7 +11,8 @@ import { writeItemOf } from "./write";
  */
 export const DEFERRED_AFTER_DAYS = 14;   // una unidad entra a la prueba cuando lleva 14 días completada
 export const DEFERRED_EVERY_DAYS = 14;   // y la prueba se ofrece de nuevo cada 14 días
-export const DEFERRED_SIZE = 10;
+export const DEFERRED_SIZE = 20;   // eran 10: con tan pocas, una frase movía la nota 10 puntos
+export const DEFERRED_PER_UNIT = 2;
 /** Marca en `DayProgress.stepsDone` de que hoy se hizo la prueba diferida (la fila del plan de Hoy). */
 export const DIFERIDA_KEY = "diferida";
 
@@ -36,8 +37,8 @@ export function deferredDue(course: Pick<Course, "units">, units: UnitProgress[]
 }
 
 /**
- * Hasta 10 frases para escribir, una por unidad y rotando entre ellas: cada prueba arranca en otras unidades y otras frases que la anterior.
- * `nth` es el número de pruebas diferidas hechas antes.
+ * Hasta 20 frases para escribir, rotando entre las unidades: cada prueba arranca en otras unidades y otras frases que la anterior. Primero
+ * una por unidad; si las unidades no alcanzan, una segunda frase de cada una (nunca más de dos). `nth` es el número de pruebas hechas antes.
  */
 export function deferredItems(course: Pick<Course, "units">, sentences: PackSentence[], units: UnitProgress[], now: Date, nth: number, size = DEFERRED_SIZE): { item: Item; unit: Unit }[] {
   const pool = deferredUnits(course, units, now);
@@ -45,11 +46,14 @@ export function deferredItems(course: Pick<Course, "units">, sentences: PackSent
   const byId = new Map(sentences.map((s) => [s.id, s]));
   const start = (nth * size) % pool.length;
   const out: { item: Item; unit: Unit }[] = [];
-  for (let i = 0; i < pool.length && out.length < size; i++) {
-    const unit = pool[(start + i) % pool.length];
-    const ids = [...unit.parts.prueba, ...unit.parts.practica];
-    const s = ids.map((_, k) => byId.get(ids[(nth + k) % ids.length])).find((x): x is PackSentence => !!x?.es);
-    if (s) out.push({ item: writeItemOf(s, unit.codes[0]), unit });
+  const used = new Set<string>();
+  for (let round = 0; round < DEFERRED_PER_UNIT && out.length < size; round++) {
+    for (let i = 0; i < pool.length && out.length < size; i++) {
+      const unit = pool[(start + i) % pool.length];
+      const ids = [...unit.parts.prueba, ...unit.parts.practica];
+      const s = ids.map((_, k) => byId.get(ids[(nth + k) % ids.length])).find((x): x is PackSentence => !!x?.es && !used.has(x.id));
+      if (s) { used.add(s.id); out.push({ item: writeItemOf(s, unit.codes[0]), unit }); }
+    }
   }
   return out;
 }

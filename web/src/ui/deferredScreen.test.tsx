@@ -26,23 +26,23 @@ describe("DeferredScreen", () => {
     expect(await screen.findByText(/Todavía no hay unidades/)).toBeTruthy();
   });
 
-  it("10 frases escritas sin pista; al terminar, el resultado, las unidades para repasar y el registro del día", async () => {
+  it("20 frases escritas sin pista (dos por unidad con 10 unidades); al terminar, el resultado, las unidades para repasar y el registro del día", async () => {
     const store = memoryStore();
     for (const u of unitsOf(10)) await store.putUnit(u);
     render(<AttemptsProvider store={store}><DeferredScreen pack={pack} store={store} /></AttemptsProvider>);
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 20; i++) {
       fireEvent.change(await screen.findByLabelText("Tu traducción"), { target: { value: "zzz" } });
       fireEvent.click(screen.getByText("Comprobar"));
       expect(screen.queryByText(/Pista/)).toBeNull();            // es una prueba: sin pista ni segundo intento
       fireEvent.click(screen.getByText("Continuar"));
     }
-    expect(await screen.findByText(/Acertaste 0 de 10 a la primera \(0 %\)/)).toBeTruthy();
+    expect(await screen.findByText(/Acertaste 0 de 20 a la primera \(0 %\)/)).toBeTruthy();
     expect(screen.getByText(/Se está perdiendo bastante/)).toBeTruthy();
     expect(screen.getByText("Para repasar")).toBeTruthy();
     expect(screen.getAllByText("Abrir la unidad")).toHaveLength(10);
-    await waitFor(async () => expect((await store.getDay(localDate(new Date()))).deferred).toEqual({ ok: 0, n: 10 }));
+    await waitFor(async () => expect((await store.getDay(localDate(new Date()))).deferred).toEqual({ ok: 0, n: 20 }));
     const day = await store.getDay(localDate(new Date()));
-    expect(Object.values(day.attempts ?? {}).reduce((a, x) => a + x.n, 0)).toBe(10);   // cada intento alimenta «Lo que más te cuesta»
+    expect(Object.values(day.attempts ?? {}).reduce((a, x) => a + x.n, 0)).toBe(20);   // cada intento alimenta «Lo que más te cuesta»
   });
 });
 

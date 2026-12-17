@@ -40,10 +40,12 @@ describe("deferredDue", () => {
 
 describe("deferredItems", () => {
   const many = ids.slice(0, 14).map((id, i) => done(id, daysAgo(20 + i)));
-  it("hasta 10 frases para escribir, una por unidad, con su pista en español y su respuesta", () => {
+  it("hasta 20 frases para escribir: una por unidad y, si no alcanzan, una segunda; sin repetir frase", () => {
     const list = deferredItems(course, sentences, many, NOW, 0);
-    expect(list).toHaveLength(10);
-    expect(new Set(list.map((x) => x.unit.id)).size).toBe(10);
+    expect(list).toHaveLength(20);
+    expect(new Set(list.map((x) => x.unit.id)).size).toBe(14);
+    expect(new Set(list.slice(0, 14).map((x) => x.unit.id)).size).toBe(14);   // primero una de cada unidad
+    expect(new Set(list.map((x) => x.item.id)).size).toBe(20);
     for (const { item, unit } of list) {
       expect(item.type).toBe("translate_es_it");
       const s = sentences.find((x) => x.id === (item as { sentence_id: string }).sentence_id)!;
@@ -57,8 +59,8 @@ describe("deferredItems", () => {
     expect(a.filter((x) => b.includes(x)).length).toBeLessThan(a.length);
     expect(b.slice(0, 4)).not.toEqual(a.slice(0, 4));
   });
-  it("con pocas unidades, menos de 10; sin unidades, ninguna", () => {
-    expect(deferredItems(course, sentences, many.slice(0, 3), NOW, 0)).toHaveLength(3);
+  it("con pocas unidades, dos frases de cada una; sin unidades, ninguna", () => {
+    expect(deferredItems(course, sentences, many.slice(0, 3), NOW, 0)).toHaveLength(6);
     expect(deferredItems(course, sentences, [], NOW, 0)).toEqual([]);
   });
 });
