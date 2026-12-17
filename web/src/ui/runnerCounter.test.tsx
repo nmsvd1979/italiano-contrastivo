@@ -88,7 +88,7 @@ describe("«Ver ficha» desde el ejercicio", () => {
     const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
     const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"), course: read("course.json") } as ContentPack;
     setPreview(true);   // modo de prueba: todos los pasos abiertos
-    const U1 = pack.course.units[0].id;
+    const U1 = pack.course.units.find((u) => !u.codes[0].startsWith("ERR_VOC_"))!.id;   // las de vocabulario empiezan con «Empareja»
     render(<StepScreen unitId={U1} step="practica" pack={pack} store={memoryStore()} />);
     for (let i = 0; i < 8 && !screen.queryByRole("link", { name: "Ver ficha" }); i++) {
       const option = (await screen.findAllByRole("button")).find((b) => b.closest("ul.options"));

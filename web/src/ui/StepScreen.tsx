@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { EmptyState, Loading } from "./kit/EmptyState";
+import { matchSet } from "../state/match";
+import type { Unit } from "../content/load";
 import type { ContentPack } from "../content/load";
 import { canDoStep, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
 import { moduleViews } from "../state/modules";
@@ -9,7 +11,7 @@ import { practiceItems, readingOf, reconstructionItems, stepSeconds, testItems, 
 import type { StepId, Store } from "../state/store";
 import { formatDuration, loadSamples } from "../state/timing";
 import { CapsuleScreen } from "./CapsuleScreen";
-import { fromItems, fromVoice, ItemRunner, type RunResult } from "./ItemRunner";
+import { fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
 import { contrastCards } from "./kit/ContrastCard";
 import { SessionSummary } from "./kit/SessionSummary";
 import { STRAND_OF_STEP } from "../state/strands";
@@ -65,8 +67,8 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
       {step === "palabras" && <WordsStep unit={unit} exitHref={exit} onFinish={() => void finish()} />}
       {step === "lectura" && readingOf(unit, pack) && <ReadingStep reading={readingOf(unit, pack)!} words={pack.readingWords} exitHref={exit} learnerLevel={unit.level} onFinish={() => void finish()} />}
       {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
-      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica`} items={fromItems(practiceItems(unit, pack, samples))} requeueWrong onFinish={(r) => void finish(r)} />}
-      {step === "practica2" && <ItemRunner {...run} persistKey={`${unitId}:practica2`} items={fromItems(practiceItems(unit, pack, samples, undefined, 2))} requeueWrong onFinish={(r) => void finish(r)} />}
+      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica`} items={withMatch(unit, 0, fromItems(practiceItems(unit, pack, samples)))} requeueWrong onFinish={(r) => void finish(r)} />}
+      {step === "practica2" && <ItemRunner {...run} persistKey={`${unitId}:practica2`} items={withMatch(unit, 1, fromItems(practiceItems(unit, pack, samples, undefined, 2)))} requeueWrong onFinish={(r) => void finish(r)} />}
       {step === "escucha" && <ItemRunner {...run} persistKey={`${unitId}:escucha`} items={fromVoice(voiceItems(unit, pack, samples))} onFinish={(r) => void finish(r)} />}
       {step === "prueba" && <ItemRunner {...run} persistKey={`${unitId}:prueba`} overrideBudget={1} items={fromItems(testItems(unit, pack))} onFinish={(r) => void finish(r)} />}
     </main>
@@ -110,4 +112,10 @@ function StepDone({ view, step, done, pack, store }: { view: UnitView; step: Ste
       </div>
     </main>
   );
+}
+
+/** En las unidades de vocabulario, la práctica empieza con un «Empareja» de 4 palabras (otras en la segunda tanda). */
+function withMatch(unit: Unit, round: number, items: RunItem[]): RunItem[] {
+  const set = matchSet(unit, round);
+  return set ? [{ id: `match_${unit.id}_${round}`, kind: "match", match: set }, ...items] : items;
 }

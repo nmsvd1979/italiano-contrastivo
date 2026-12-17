@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { PackSentence } from "../content/load";
+import { MatchItem } from "./MatchItem";
+import type { MatchSet } from "../state/match";
 import type { Item } from "../generated/item";
 import { clearRun, loadRun, loadRunFrozen, saveRun, signature, type RunSnapshot } from "../state/runState";
 import { kindOf } from "../state/steps";
@@ -11,7 +13,7 @@ import { FocusHead } from "./kit/FocusHead";
 import { useTrackAttempt } from "./kit/AttemptsContext";
 import { RunProvider } from "./kit/RunContext";
 
-export type RunItem = { id: string; kind: Kind; item?: Item; dictation?: PackSentence; shadow?: PackSentence };
+export type RunItem = { id: string; kind: Kind; item?: Item; dictation?: PackSentence; shadow?: PackSentence; match?: MatchSet };
 export const fromItems = (items: Item[]): RunItem[] => items.map((item) => ({ id: item.id, kind: kindOf(item), item }));
 export const fromVoice = (v: { kind: "dictation" | "shadow"; sentence: PackSentence }[]): RunItem[] =>
   v.map((x) => (x.kind === "dictation" ? { id: `dict_${x.sentence.id}`, kind: "dictation" as const, dictation: x.sentence } : { id: `shadow_${x.sentence.id}`, kind: "shadow" as const, shadow: x.sentence }));
@@ -93,7 +95,9 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
       <FocusHead progress={list.length ? done.length / list.length : 0} exitHref={exitHref} count={count} segments={{ total: list.length, done: done.length }} />
       {saved && pos === saved.pos && pos > 0 && <p className="runner-meta">Retomado donde lo dejaste</p>}
       {streak > 0 && streak % 5 === 0 && <p className="cheer" role="note">¡{streak} aciertos seguidos!</p>}
-      {current.dictation
+      {current.match
+        ? <MatchItem key={`${idx}-${pos}`} set={current.match} onAnswer={answer} />
+        : current.dictation
         ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
