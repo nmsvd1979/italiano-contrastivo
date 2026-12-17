@@ -1,6 +1,6 @@
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { readFileSync } from "node:fs";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { ContentPack } from "../content/load";
 import { emptyProgress } from "../state/course";
 import { fluidezKey, moduleProgressId } from "../state/modules";
@@ -9,7 +9,7 @@ import { memoryStore, type UnitProgress } from "../state/store";
 import { ModuleStepScreen } from "./ModuleStepScreen";
 import { readItems } from "../test/realPack";
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); vi.useRealTimers(); });
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"),
   course: read("course.json"), readings: read("readings.json"), readingWords: read("reading_words.json"), speaking: read("speaking.json"), library: read("library.json") } as ContentPack;
@@ -44,8 +44,11 @@ describe("Fluidez del módulo en dos partes", () => {
     await open(store, { [fluidezKey("escucha")]: at });
     render(<ModuleStepScreen moduleId={m.id} step="fluidez" pack={pack} store={store} />);
     fireEvent.click(await screen.findByText("Empezar"));
+    vi.useFakeTimers({ toFake: ["setInterval", "clearInterval", "Date"] });
     for (let i = 0; i < 3; i++) {
       fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
+      // «Terminé» se habilita a la mitad de la ronda: se avanza el reloj hasta entonces (sin llegar al final, que la cerraría sola).
+      for (let k = 0; k < 120 && (screen.getByText("Terminé") as HTMLButtonElement).disabled; k++) await act(async () => { await vi.advanceTimersByTimeAsync(1000); });
       fireEvent.click(await screen.findByText("Terminé"));
       fireEvent.click(await screen.findByText(i < 2 ? /Siguiente ronda/ : "Terminar"));
     }

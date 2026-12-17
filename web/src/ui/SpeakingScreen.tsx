@@ -154,7 +154,9 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
                 {rec.phase === "recording" && <button type="button" onClick={rec.stop}>⏹ Terminar</button>}
                 {rec.phase === "done" && <span>{rec.problem ?? "Grabado."} {rec.url && <audio controls src={rec.url} aria-label="Tu grabación" />}</span>}
               </p>
-              <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { setReveal(true); void player(t.sentence.it); }}>Ver cómo se dice</button></div>
+              {rec.phase === "done"   /* el modelo se ve después de intentarlo (o si el micrófono no funciona); antes se podía mirar sin hablar (G-2) */
+                ? <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { setReveal(true); void player(t.sentence.it); }}>Ver cómo se dice</button></div>
+                : <p><small>Primero dilo tú: después verás y oirás cómo se dice.</small></p>}
             </>
           )}
           {reveal && (
@@ -186,10 +188,11 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
   const started = useRef(0);
   const [minutes, setMinutes] = useState(0);
   const prompt = voicePrompt(task);
-  const finish = async () => {
-    const m = Math.max(1, Math.min(task.minutes * 2, Math.round((Date.now() - started.current) / 60000)));
-    setMinutes(m);
-    await addDaySeconds(store, "salida", m * 60);
+  // Solo cuenta el tiempo que de verdad se grabó: antes sumaba al menos un minuto aunque no hablaras (diagnóstico 2026-12-17, G-2).
+  const finish = async (recording: boolean) => {
+    const secs = recording ? Math.min(task.minutes * 2 * 60, Math.round((Date.now() - started.current) / 1000)) : 0;
+    setMinutes(Math.round(secs / 60));
+    if (secs > 0) await addDaySeconds(store, "salida", secs);
     setPhase("check");
   };
   const copy = async () => { try { await navigator.clipboard.writeText(prompt); setCopied("ok"); } catch { setCopied("fail"); } };
@@ -213,7 +216,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       {phase === "speak" && (
         <>
           <p role="status">{rec.phase === "recording" ? "Grabando… habla todo lo que puedas." : rec.problem ?? "Habla en voz alta."}</p>
-          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { if (rec.phase === "recording") rec.stop(); void finish(); }}>Terminé</button></div>
+          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { const recording = rec.phase === "recording"; if (recording) rec.stop(); void finish(recording); }}>Terminé</button></div>
         </>
       )}
       {phase === "check" && (

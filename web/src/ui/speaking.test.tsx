@@ -77,6 +77,8 @@ describe("pantalla Hablar", () => {
       if (t.speaker === "Vittoria") {
         expect(screen.getByText(t.sentence.es)).toBeTruthy();
         expect(screen.queryByText(t.sentence.it)).toBeNull();            // el italiano no se ve hasta pedir el modelo
+        expect(screen.queryByRole("button", { name: "Ver cómo se dice" })).toBeNull();   // primero hay que decirlo (G-2)
+        fireEvent.click(screen.getByRole("button", { name: "🎙 Grabarme" }));             // jsdom no graba: avisa y deja seguir
         fireEvent.click(screen.getByRole("button", { name: "Ver cómo se dice" }));
         expect(screen.getByText(t.sentence.it)).toBeTruthy();
         fireEvent.click(screen.getByRole("button", { name: "Bien" }));

@@ -54,16 +54,19 @@ describe("TalkRun (4/3/2)", () => {
     expect((await store.getDay(localDate(new Date()))).seconds?.fluidez).toBe(6);              // 3 + 2 + 1 s hablados
   });
 
-  it("«Terminé» cierra la ronda antes y solo cuenta el tiempo hablado", async () => {
+  it("«Terminé» no cierra la ronda antes de la mitad; después sí y solo cuenta el tiempo hablado", async () => {
     const store = memoryStore();
     render(<TalkRun topics={["Saludar"]} rounds={[60, 45, 30]} store={store} exitHref="#/" onComplete={() => {}} />);
     fireEvent.click(screen.getByText("Empezar"));
     fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
     await act(async () => { await vi.advanceTimersByTimeAsync(10_000); });
     expect(screen.getByRole("timer").textContent).toBe("0:50");
+    expect((screen.getByText("Terminé") as HTMLButtonElement).disabled).toBe(true);   // a los 10 s de 60 no se puede cerrar
+    expect(screen.getByText(/podrás terminar en 0:20/)).toBeTruthy();
+    await act(async () => { await vi.advanceTimersByTimeAsync(25_000); });
     fireEvent.click(screen.getByText("Terminé"));
     expect(await screen.findByText("Ronda 1 lista.")).toBeTruthy();
-    expect((await store.getDay(localDate(new Date()))).seconds?.fluidez).toBe(10);
+    expect((await store.getDay(localDate(new Date()))).seconds?.fluidez).toBe(35);
   });
 
   it("sin micrófono sigue funcionando: avisa y deja hablar igual", async () => {

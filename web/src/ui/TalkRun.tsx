@@ -89,7 +89,9 @@ export function TalkRun({ topics, rounds, store, exitHref, onComplete }: { topic
           <p className="talk-timer" role="timer" aria-label="Tiempo que queda">{mmss(left)}</p>
           <progress max={total} value={total - left} aria-label="Avance de la ronda" />
           {rec.problem && <p role="status"><small>{rec.problem}</small></p>}
-          <div className="actions-bottom"><button type="button" className="block" onClick={() => finishRound((Date.now() - started.current) / 1000)}>Terminé</button></div>
+          {/* No se cierra antes de la mitad del tiempo: antes «Terminé» cerraba la ronda sin hablar (diagnóstico 2026-12-17, G-2). */}
+          {total - left < total / 2 && <p><small>Sigue hablando: podrás terminar en {mmss(Math.ceil(left - total / 2))}.</small></p>}
+          <div className="actions-bottom"><button type="button" className="block" disabled={total - left < total / 2} onClick={() => finishRound((Date.now() - started.current) / 1000)}>Terminé</button></div>
         </>
       )}
       {phase === "after" && (
