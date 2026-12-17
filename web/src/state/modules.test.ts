@@ -107,7 +107,7 @@ describe("módulos: salida y prueba de cierre", () => {
     const unitOf = new Map(views.flatMap((v) => v.units.map((u) => [u.unit.codes[0], v.module.id] as const)));
     views.forEach((view, k) => {
       const items = moduleTestItems(view, pack).filter((i) => i.type !== "cloze_text");
-      expect(items.length, view.module.id).toBeGreaterThanOrEqual(view.units.length >= 3 ? 12 : 8);
+      expect(items.length, view.module.id).toBeGreaterThanOrEqual(view.units.length >= 3 ? 19 : 14);   // 20 en casi todos; con 2 cápsulas, 5 de reserva cada una y 4 de repaso
       const from = items.map((i) => unitOf.get((i as { target_error_codes?: string[] }).target_error_codes?.[0] ?? ""));
       const review = from.filter((m) => m !== view.module.id);
       const sameLevelBefore = views.slice(0, k).filter((v) => v.module.level === view.module.level);

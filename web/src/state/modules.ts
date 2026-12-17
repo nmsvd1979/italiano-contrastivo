@@ -148,22 +148,25 @@ export const MODULE_TEST_OWN = 16;
 export const MODULE_TEST_REVIEW = 4;
 /**
  * Prueba de cierre: de cada cápsula, frases de su reserva (que no viste practicando ni escribiste en la prueba de la cápsula), mezcladas entre
- * unidades; se escribe desde el español. Son hasta 16 del módulo (con 8 frases, una sola falla ya decidía el 80 %) y, desde el segundo módulo
+ * unidades; se escribe desde el español. Son 20 en total (con 8 frases, una sola falla ya decidía el 80 %): hasta 16 del módulo y, desde el segundo módulo
  * del nivel, hasta 4 de los dos módulos anteriores: lo visto vuelve. Solo si la reserva no alcanza se completa con frases de la prueba de la
  * cápsula. Cada reintento (`attempt`) empieza en otra frase.
  */
 export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0): Item[] {
-  const perUnit = Math.min(4, Math.max(MODULE_TEST_PER_UNIT, Math.ceil(MODULE_TEST_OWN / Math.max(1, view.units.length))));
+  const mods = pack.course.modules ?? [], at = mods.findIndex((m) => m.id === view.module.id);
+  const before = mods.slice(0, Math.max(0, at)).filter((m) => m.level === view.module.level).slice(-2);
+  // El primer módulo de un nivel no tiene qué repasar: sus 20 frases son propias. Un módulo de 2 o 3 cápsulas necesita más de 4 por cápsula
+  // para acercarse a 16 (antes se quedaba en 12): toma la reserva entera (5), sin tocar las frases ya escritas en la prueba de la cápsula.
+  const own = MODULE_TEST_OWN + (before.length ? 0 : MODULE_TEST_REVIEW);
+  const perUnit = Math.min(5, Math.max(MODULE_TEST_PER_UNIT, Math.ceil(own / Math.max(1, view.units.length))));
   const reserveOf = (unit: Unit) => (unit.productive === false ? reserveChoiceItems(unit, pack) : reserveItems(unit, pack));
   const pools = view.units.map((v) => [...rotate(reserveOf(v.unit), attempt), ...rotate(testItems(v.unit, pack), attempt)].slice(0, perUnit));
   const out: Item[] = [];
-  for (let round = 0; round < perUnit && out.length < MODULE_TEST_OWN; round++) {
-    for (const pool of pools) if (pool[round] && out.length < MODULE_TEST_OWN) out.push(pool[round]);
+  for (let round = 0; round < perUnit && out.length < own; round++) {
+    for (const pool of pools) if (pool[round] && out.length < own) out.push(pool[round]);
   }
   // Repaso: una frase de la reserva de cada una de las últimas cápsulas de los dos módulos anteriores del mismo nivel (la que el Cierre de ese
   // módulo no trajo en su primer intento).
-  const mods = pack.course.modules ?? [], at = mods.findIndex((m) => m.id === view.module.id);
-  const before = mods.slice(0, Math.max(0, at)).filter((m) => m.level === view.module.level).slice(-2);
   const units = new Map(pack.course.units.map((u) => [u.id, u]));
   const used = new Set(out.map((i) => i.id));
   const review: Item[] = [];
