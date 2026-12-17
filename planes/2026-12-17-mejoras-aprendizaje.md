@@ -78,6 +78,49 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 2.18 | Entrada con una pregunta de escribir | - | hecha, sin probar | 3a2351e y 5362575: la última pregunta que el texto responde con una frase se contesta escribiendo; se compara con esa frase, con avisos del detector, y el alumno marca si dijo lo mismo. Se cambió una pregunta, no dos. Captura a 375 px. Falta iPhone |
 | 2.19 | Condicional y escritura de A2 | - | parcial | eeecf0b: las 7 unidades de «solo reconocer» ya no piden escribir (ni la frase, ni el hueco, ni en la cápsula). No hecho: tarea de escritura con un mensaje que responder (I-5) ni condicional productivo |
 
+## Fases 3 a 5: tareas (dividida el 2026-12-17 según el mapa)
+| # | Tarea | Estado | Nota |
+|---|-------|--------|------|
+| 3.1 | Medidor de pausas y voz | pendiente | Prueba en iPhone del micrófono; sin decisiones |
+| 3.2 | Tiempo mínimo y sin salto en el 4/3/2 y tareas orales | pendiente |  |
+| 3.3 | Recuerdo oral (decir la frase antes de oír la respuesta) | pendiente |  |
+| 3.4 | Rúbrica de 3 criterios | pendiente | maqueta |
+| 3.5 | Interlocutor con respuestas variables (PLIDA parte 2) | pendiente | maqueta; contenido nuevo |
+| 3.6 | Escucha larga de 2–4 min con 6–10 preguntas | pendiente | contenido; audio sin escuchar |
+| 3.7 | Fluidez con una pregunta por pasada | pendiente | maqueta |
+| 3.8 | Dictado parcial (una de cada tres palabras en blanco) | pendiente |  |
+| 3.9 | Escucha con distractores de sonido | pendiente | en pipeline (calques.py) |
+| 3.10 | Acento visible en la palabra | pendiente | maqueta pequeña |
+| 3.11 | Whisper: medir antes de activar | bloqueada | T2: tu voz saldría del teléfono hacia el Worker de Cloudflare. Sin tu sí no se activa; los umbrales se escriben antes de medir |
+| 3.12 | Audio por módulo sin conexión | pendiente | prueba en iPhone |
+| 3.13 | Shadowing (repetir a la vez que el audio) | pendiente | maqueta |
+| 3.14 | Guardar la grabación en el dispositivo, con permiso | pendiente | maqueta pequeña |
+| 4.1 | Libros abiertos A2 como lecturas reales (licencia leída) | pendiente | hay que leer cada licencia antes de enlazar |
+| 4.2 | Wikinotizie y Wikipedia A2–B1 con cobertura medida | pendiente | licencias CC BY-SA a verificar |
+| 4.3 | Revisión IA de las 109 lecturas de IA (correcto, natural, nivel) | pendiente | muestra para que la revises tú |
+| 4.4 | Revisar 2.968 traducciones de A2 y 91 frases con pronombre de más | pendiente | muestra de 50 para tu revisión |
+| 4.5 | Italiano hablado y errores típicos de los creadores (fichas) | pendiente | no copiar guiones de vídeos |
+| 4.6 | Vocabulario por lema con KELLY | pendiente |  |
+| 4.7 | Vocabulario como contraste con el español (12 cápsulas) | pendiente |  |
+| 4.8 | Series cerradas y temas repetidos | pendiente | cambia A1 si se hace allí |
+| 4.9 | Idioma de explicación en la Biblioteca | pendiente | maqueta |
+| 4.10 | Fichas de cognados y muletillas | pendiente |  |
+| 5.1 | Corrección con IA con protocolo | bloqueada | cambia el Worker ya publicado: necesita tu visto bueno para publicar de nuevo |
+| 5.2 | Reglas de género y ortografía en el detector | pendiente | medir con los 53 correctos |
+| 5.3 | Escritura con frase concreta | pendiente | maqueta |
+| 5.4 | Repaso por tipo y producción | pendiente |  |
+| 5.5 | Ciclo error–práctica con los 2 códigos más flojos | pendiente | maqueta pequeña |
+| 5.6 | Frases practicadas entran al repaso espaciado | pendiente |  |
+| 5.7 | Cognados sin ventaja hasta medir | hecha | 2fdf5b1: calibration.json neutro y pruebas actualizadas |
+| 5.8 | Tope de vencidas sin mostrar el total | pendiente | maqueta pequeña |
+| 5.9 | Prueba diferida de 20–30 frases | hecha | 021f0d8: 20 frases; el tope de 30 queda por decidir |
+| 5.10 | Progreso separa «marcado» de «comprobado» | pendiente | maqueta |
+| 5.11 | Worker: corrección completa, límite por hora, registro sin datos personales | bloqueada | cambia el Worker ya publicado (ver 5.1) |
+| 5.12 | Examen oficial de muestra CILS A1 | bloqueada | lo hace el usuario en el Mac y anota la nota |
+| 5.13 | Actualizar FSRS 6.0.1 con prueba comparativa | pendiente |  |
+
+Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
+
 ## Registro
 - 2026-12-16 23:30 · Plan creado tras la investigación (`reports/Mejoras app italiano contrastivo.md`) y el diagnóstico (`docs/analisis-2026-12-17-app-completa.md`, 121 problemas: 4 críticos, 34 altos). Reemplaza al plan «to be» (queda pausado, con sus tareas 5 y 7 absorbidas aquí). Decisiones del usuario arriba. Pendiente de la investigación: Reddit (en curso al crear el plan) y TikTok (T1).
 - 2026-12-17 00:30 · Fases 0 y 1 hechas salvo 0.2, 0.4, 0.5 y 1.13 (pendientes, no bloquean). pytest 1589, web 1879, typecheck en verde. Decisión del usuario: ejecutar todo el plan e integrar recursos externos y la conversación con su pareja (opcional, no medible) en la app.
@@ -85,3 +128,4 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 - 2026-12-17 · Retomado. Commit c2dce1b (detector: género y estar con estado) con pruebas en verde. Los commits 021f0d8, b1619e0, fc109dd y 44df40c, que no estaban aquí, se registran como parciales de la fase 2 (2.1, 2.16, 2.17). Fase 2 dividida en tareas (sección «Fase 2: tareas»). Pendiente: maquetas de 2.3, 2.5, 2.13 y 2.15; decisión sobre 2.7, 2.11 y 2.12.
 - 2026-12-17 · Plan de la fase 2 aprobado por el usuario: solo la fase 2; las pantallas las decide Claude y muestra capturas al final; A1 y A2 se reabren. Bloque 1 (contenido y orden): 2.12, 2.11, 2.7 hechas; 2.10 y 2.8 comprobadas sin cambios; 2.9 al final. Se instaló `lame` con Homebrew (lo pide el audio). Respaldo de la base: `data/work/authoring.pre-fase2.db`.
 - 2026-12-17 · Bloques 2 y 3 de la fase 2. Hechas: 2.1, 2.4, 2.6, 2.13, 2.14, 2.15, 2.16, 2.17, 2.18; parciales: 2.2, 2.5, 2.19; 2.3 ya existía; 2.9 pendiente. pytest 1.613, web 2.127, typecheck y build (precaché 13,49 MB) en verde. Capturas a 375 px en `data/work/capturas/fase2-*.png`. Dos commits (eeecf0b, 3a2351e) entraron antes de terminar la suite por un encadenado mal hecho; se comprobaron después (el segundo necesitó 5362575). No se hizo `git push`: la fase no está cerrada.
+- 2026-12-17 · Fases 3 a 5 divididas en 42 tareas. Hechas: 5.7 (2fdf5b1) y 5.9 (021f0d8). Bloqueadas por decisiones tuyas: 3.11 (Whisper, T2), 5.1 y 5.11 (cambian el Worker ya publicado), 5.12 (examen oficial). El resto queda pendiente.
