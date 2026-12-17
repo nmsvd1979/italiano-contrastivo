@@ -2,15 +2,32 @@ import { useState } from "react";
 import type { Item } from "../../generated/item";
 import { fillSegments } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
+import { useRun } from "../kit/RunContext";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
 const norm = (s: string) => s.trim().replace(/\s+/g, " ").replace(/’/g, "'").toLowerCase();
 
+/** Pista para el segundo intento: no dice la palabra, solo cómo empieza y cuánto mide (si es muy corta, ni eso: sería regalarla). */
+export function clozeHint(answer: string): string {
+  const a = answer.trim(), words = a.split(/\s+/);
+  if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
+  return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
+}
+
 export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct: boolean) => void }) {
   const [value, setValue] = useState("");
   const [result, setResult] = useState<boolean | null>(null);
+  const [retried, setRetried] = useState(false);
+  const run = useRun();
   const [before, after] = item.text.split("___");
+  // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
+  // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
+  const check = () => {
+    const ok = item.answers.some((a) => norm(a) === norm(value));
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); return; }
+    setResult(ok);
+  };
   return (
     <div className="item">
       <div className="ask">
@@ -22,13 +39,19 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           {after}
         </p>
       </div>
+      {retried && result === null && (
+        <p className="note" role="status"><strong>Todavía no.</strong> {clozeHint(item.answers[0])} Prueba otra vez.</p>
+      )}
       {result === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setResult(item.answers.some((a) => norm(a) === norm(value)))}>Comprobar</button>
+          <button type="button" className="primary block" disabled={!value.trim()} onClick={check}>Comprobar</button>
+          {retried && <button type="button" className="block" onClick={() => setResult(false)}>Ver la respuesta</button>}
         </div>
       ) : (
         <Feedback ok={result} answer={result ? undefined : <Marked segs={fillSegments(item.text, item.answers[0])} glue="" />}
-          said={result ? undefined : `${before}${value.trim()}${after}`} onContinue={() => onAnswer(result)} />
+          said={result ? undefined : `${before}${value.trim()}${after}`}
+          extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}
+          onContinue={() => onAnswer(retried ? false : result)} />
       )}
     </div>
   );

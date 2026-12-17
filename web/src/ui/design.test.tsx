@@ -71,7 +71,7 @@ describe("modo concentrado", () => {
     fireEvent.click(screen.getByText("Io tengo fame.")); // falla el 2.º: no avanza
     fireEvent.click(screen.getByText("Continuar"));
     expect(now()).toBe(50);
-    expect(screen.getByText("3 / 3")).toBeTruthy(); // vuelve al final
+    expect(screen.getByText("Repaso 1 / 1")).toBeTruthy(); // vuelve al final, aparte
   });
   it("tiene salida (×) a donde se indica y felicita cada 5 aciertos seguidos", () => {
     render(<ItemRunner items={fromItems([1, 2, 3, 4, 5, 6].map(choice))} exitHref="#/unidad/u01" onFinish={() => undefined} />);

@@ -42,6 +42,7 @@ describe("«Ver ficha» no borra un fallo", () => {
     render(<ItemRunner items={items} requeueWrong persistKey="u01:prueba" fichaHref="#/unidad/u01" onFinish={() => undefined} />);
     fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "hai" } });
     fireEvent.click(screen.getByText("Comprobar"));
+    fireEvent.click(screen.getByText("Ver la respuesta"));   // el primer fallo da una pista; la ficha se ofrece con la corrección
     fireEvent.click(screen.getByRole("link", { name: "Ver ficha" }));
     const saved = loadRun("u01:prueba", ids);
     expect(saved?.first[0]).toBe(false);

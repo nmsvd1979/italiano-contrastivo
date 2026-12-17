@@ -11,6 +11,7 @@ const cloze = (id: string, code?: string): Item => ({ ...base, id, type: "cloze"
 const answer = (text: string) => {
   fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: text } });
   fireEvent.click(screen.getByText("Comprobar"));
+  const see = screen.queryByText("Ver la respuesta"); if (see) fireEvent.click(see);   // en la práctica el primer fallo da una pista: aquí se pasa directo a la respuesta
   fireEvent.click(screen.getByText("Continuar"));
 };
 const day = (store: ReturnType<typeof memoryStore>) => store.getDay(localDate(new Date()));

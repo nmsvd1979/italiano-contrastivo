@@ -43,6 +43,7 @@ describe("ItemRunner", () => {
   const answerCloze = (text: string) => {
     fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: text } });
     fireEvent.click(screen.getByText("Comprobar"));
+    const see = screen.queryByText("Ver la respuesta"); if (see) fireEvent.click(see);   // en la práctica el primer fallo da una pista
     fireEvent.click(screen.getByText("Continuar"));
   };
   it("lo fallado vuelve una vez y la nota cuenta solo el primer intento", async () => {
@@ -51,7 +52,7 @@ describe("ItemRunner", () => {
     expect(screen.getByText("1 / 2")).toBeTruthy();
     answerCloze("ho");       // 1.º correcto
     answerCloze("hai");      // 2.º falla → vuelve
-    expect(screen.getByText("3 / 3")).toBeTruthy();
+    expect(screen.getByText("Repaso 1 / 1")).toBeTruthy();
     answerCloze("hai");      // falla otra vez: no vuelve de nuevo
     await waitFor(() => expect(result).not.toBeNull());
     expect(result).toEqual({ correct: 1, total: 2, answers: [true, false] });

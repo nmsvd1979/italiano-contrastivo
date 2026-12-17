@@ -83,9 +83,13 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
     }
   };
 
+  // El total no crece con los fallos: la primera vuelta cuenta sobre los ejercicios de la tanda y lo fallado vuelve aparte, como «Repaso».
+  const again = pos >= list.length;
+  const count = again ? `Repaso ${pos - list.length + 1} / ${queue.length - list.length}` : `${pos + 1} / ${list.length}`;
+
   return (
     <RunProvider value={{ why, fichaHref, onCheck: register, onOverride: () => { first.current[idx] = true; }, requeue: requeueWrong && !requeued.current.has(idx), retry: requeueWrong && !requeued.current.has(idx), overrides: overrideBudget === undefined ? undefined : { left: overridesLeft, use: () => setOverridesLeft((n) => Math.max(0, n - 1)) } }}>
-      <FocusHead progress={list.length ? done.length / list.length : 0} exitHref={exitHref} count={`${pos + 1} / ${queue.length}`} segments={{ total: list.length, done: done.length }} />
+      <FocusHead progress={list.length ? done.length / list.length : 0} exitHref={exitHref} count={count} segments={{ total: list.length, done: done.length }} />
       {saved && pos === saved.pos && pos > 0 && <p className="runner-meta">Retomado donde lo dejaste</p>}
       {streak > 0 && streak % 5 === 0 && <p className="cheer" role="note">¡{streak} aciertos seguidos!</p>}
       {current.dictation

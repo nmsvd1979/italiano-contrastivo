@@ -17,6 +17,7 @@ const cloze = (n: number): Item => ({ ...base, id: `z${n}`, type: "cloze", text:
 const answer = (text: string) => {
   fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: text } });
   fireEvent.click(screen.getByText("Comprobar"));
+  const see = screen.queryByText("Ver la respuesta"); if (see) fireEvent.click(see);   // en la práctica el primer fallo da una pista: aquí se pasa directo a la respuesta
   fireEvent.click(screen.getByText("Continuar"));
 };
 
@@ -27,11 +28,38 @@ describe("contador de ejercicios", () => {
     expect(screen.queryByText(/quedan/)).toBeNull();
     expect(screen.queryByText(/Ejercicio 1 de/)).toBeNull();
   });
-  it("al fallar y reencolarse el total crece una vez", () => {
+  it("al fallar, el total no crece: lo fallado vuelve aparte como «Repaso»", () => {
     render(<ItemRunner items={fromItems([cloze(1), cloze(2)])} requeueWrong onFinish={() => undefined} />);
     answer("ho");
+    expect(screen.getByText("2 / 2")).toBeTruthy();
     answer("hai");
-    expect(screen.getByText("3 / 3")).toBeTruthy();
+    expect(screen.getByText("Repaso 1 / 1")).toBeTruthy();
+  });
+  it("en la práctica, el primer fallo de un hueco da una pista y un segundo intento, sin mostrar la respuesta", () => {
+    const done: boolean[][] = [];
+    render(<ItemRunner items={fromItems([{ ...cloze(1), text: "Io ___ a casa.", answers: ["vado"] } as Item])} requeueWrong onFinish={(r) => done.push(r.answers)} />);
+    fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "voy" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText(/Empieza con «v» y tiene 4 letras/)).toBeTruthy();
+    expect(screen.queryByText("Se dice")).toBeNull();
+    fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "vado" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText(/Con la pista salió/)).toBeTruthy();
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(screen.getByText("Repaso 1 / 1")).toBeTruthy();   // la nota cuenta el primer intento: vuelve al final igual
+  });
+  it("la pista no regala una palabra de una o dos letras", () => {
+    render(<ItemRunner items={fromItems([cloze(1)])} requeueWrong onFinish={() => undefined} />);
+    fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "hai" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText(/palabra muy corta/)).toBeTruthy();
+    expect(screen.queryByText(/Empieza con/)).toBeNull();
+  });
+  it("fuera de la práctica (prueba) el hueco no da segundo intento", () => {
+    render(<ItemRunner items={fromItems([cloze(1)])} onFinish={() => undefined} />);
+    fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "hai" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText("Se dice")).toBeTruthy();
   });
   it("lo retomado lo dice", () => {
     const items = fromItems([cloze(1), cloze(2), cloze(3)]);
