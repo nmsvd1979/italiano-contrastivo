@@ -94,7 +94,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
       {saved && pos === saved.pos && pos > 0 && <p className="runner-meta">Retomado donde lo dejaste</p>}
       {streak > 0 && streak % 5 === 0 && <p className="cheer" role="note">¡{streak} aciertos seguidos!</p>}
       {current.dictation
-        ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} onAnswer={answer} />
+        ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
           : <ItemView key={`${idx}-${pos}`} item={current.item!} onAnswer={answer} />}

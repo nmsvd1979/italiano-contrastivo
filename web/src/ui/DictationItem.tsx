@@ -34,7 +34,58 @@ const NOTE: Record<DictationVerdict, string> = {
   exact: "¡Correcto!", accent: "Correcto, pero revisa las tildes.", near: "Casi: te faltó o te sobró una letra.", wrong: "No coincide con lo que se dijo.",
 };
 
-export function DictationItem({ sentence, onAnswer }: { sentence: PackSentence; onAnswer: (correct: boolean) => void }) {
+/** Palabras de la frase con su posición; una de cada tres (la 2.ª, 5.ª, 8.ª…) queda en blanco en el dictado parcial. */
+export function partialBlanks(it: string): { parts: string[]; blanks: number[] } {
+  const parts = it.split(/(\s+)/);
+  const words = parts.map((p, i) => ({ p, i })).filter(({ p }) => /\p{L}/u.test(p));
+  const blanks = words.filter((_, k) => k % 3 === 1).map(({ i }) => i);
+  return { parts, blanks };
+}
+const bare = (w: string) => w.replace(/^[^\p{L}']+|[^\p{L}']+$/gu, "");
+
+/** Dictado parcial: la frase escrita con una de cada tres palabras en blanco (diagnóstico 2026-12-17, tarea 3.8). Puente hacia el completo. */
+function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswer: (correct: boolean) => void }) {
+  const { play } = useSay(sentence.it);
+  const { parts, blanks } = partialBlanks(sentence.it);
+  const [vals, setVals] = useState<string[]>(blanks.map(() => ""));
+  const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
+  const check = () => {
+    const each = blanks.map((i, k) => judgeDictation(vals[k], bare(parts[i])));
+    setVerdict(each.every((v) => v === "exact") ? "exact" : each.every((v) => v === "exact" || v === "accent") ? "accent" : "wrong");
+  };
+  return (
+    <section className="item">
+      <p>Escucha la frase y escribe las palabras que faltan.</p>
+      <p className="speak">
+        <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
+        <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
+      </p>
+      <p className="big" lang="it">
+        {parts.map((p, i) => {
+          const k = blanks.indexOf(i);
+          if (k < 0) return <span key={i}>{p}</span>;
+          const tail = p.slice(bare(p).length + p.indexOf(bare(p)));
+          return <span key={i}>{p.slice(0, p.indexOf(bare(p)))}<input type="text" lang="it" aria-label={`Palabra ${k + 1}`} size={Math.max(3, bare(p).length)} value={vals[k]} disabled={verdict !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
+            onChange={(e) => setVals((v) => v.map((x, j) => (j === k ? e.target.value : x)))} />{tail}</span>;
+        })}
+      </p>
+      {verdict === null ? (
+        <div className="actions-bottom">
+          <button type="button" className="primary block" disabled={vals.some((v) => !v.trim())} onClick={check}>Comprobar</button>
+        </div>
+      ) : (
+        <Feedback ok={verdict !== "wrong"} answer={sentence.it} extra={<p><small>{NOTE[verdict]} {sentence.es}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+      )}
+    </section>
+  );
+}
+
+export function DictationItem({ sentence, onAnswer, partial = false }: { sentence: PackSentence; onAnswer: (correct: boolean) => void; partial?: boolean }) {
+  if (partial && partialBlanks(sentence.it).blanks.length > 0) return <PartialDictation sentence={sentence} onAnswer={onAnswer} />;
+  return <FullDictation sentence={sentence} onAnswer={onAnswer} />;
+}
+
+function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswer: (correct: boolean) => void }) {
   const { play } = useSay(sentence.it);
   const [value, setValue] = useState("");
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
