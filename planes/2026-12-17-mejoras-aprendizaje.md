@@ -59,7 +59,7 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | # | Tarea | Depende de | Estado | Nota |
 |---|-------|------------|--------|------|
 | 2.1 | Tercera opción en calcos (otro error real de la misma frase) | - | parcial | 44df40c: elegir con 2 opciones A1 28,2 → 20,8 %, A2 73,1 → 44,2 %. Falta el azar del hito |
-| 2.2 | Calcos reales: falsos amigos y género | - | pendiente | |
+| 2.2 | Calcos reales: falsos amigos y género | - | pendiente (investigada) | Línea base 2026-12-17 (`medir_ejercicios.py`): A1 «otra palabra» 72,7 %, calco real 8,2 %; A2 «otra palabra» 37,5 %, calco real 31,1 %. Solo 14 de los 33 falsos amigos están en temas de vocabulario, así que usarlos como distractor mueve poco la cifra. Hace falta generar calcos para los 18 códigos sin generador (`calques.py`, `calques_a2.py`); es tarea de varias sesiones |
 | 2.3 | Cápsulas con respuesta escrita | - | pendiente | maqueta |
 | 2.4 | Distractores de otras fichas | 2.1 | pendiente | |
 | 2.5 | Tipos nuevos: corregir, transformar, emparejar | - | pendiente | maqueta |
