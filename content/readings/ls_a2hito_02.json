@@ -23,13 +23,13 @@
     {
       "id": "ls_a2hito_02_01",
       "it": "Buongiorno. Ieri ho comprato questa giacca, ma è troppo piccola.",
-      "es": "Buenos días. Ayer compré esta chaqueta, pero es muy pequeña.",
+      "es": "Buenos días. Ayer compré esta chaqueta, pero es demasiado pequeña.",
       "speaker": "Giulia"
     },
     {
       "id": "ls_a2hito_02_02",
       "it": "Ha lo scontrino? Così posso cambiarla subito.",
-      "es": "¿Tiene la boleta? Así puedo cambiarla de inmediato.",
+      "es": "¿Tiene el recibo? Así puedo cambiarla de inmediato.",
       "speaker": "Elena"
     },
     {
@@ -47,19 +47,19 @@
     {
       "id": "ls_a2hito_02_05",
       "it": "Sì, vorrei la taglia media, se c'è. Grazie.",
-      "es": "Sí, quisiera la talla media, si hay. Gracias.",
+      "es": "Sí, quisiera la talla mediana, si hay. Gracias.",
       "speaker": "Giulia"
     },
     {
       "id": "ls_a2hito_02_06",
       "it": "Mi dispiace, la media è finita. Ne abbiamo una nera.",
-      "es": "Lo siento, la media se agotó. Tenemos una negra.",
+      "es": "Lo siento, la talla mediana se agotó. Tenemos una en negro.",
       "speaker": "Elena"
     },
     {
       "id": "ls_a2hito_02_07",
       "it": "Nera? Io preferisco il blu. Il blu è più elegante, secondo me.",
-      "es": "¿Negra? Yo prefiero el azul. El azul es más elegante, creo yo.",
+      "es": "¿En negro? Yo prefiero el azul. El azul es más elegante, creo yo.",
       "speaker": "Giulia"
     },
     {

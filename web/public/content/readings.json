@@ -1132,7 +1132,7 @@
       {
         "id": "doc_a2m07_invito_03",
         "it": "Sabato sera sarò a Firenze da mia nonna.",
-        "es": "El sábado en la noche estaré en Florencia donde mi abuela.",
+        "es": "El sábado en la noche estaré en Florencia, en casa de mi abuela.",
         "audio": "8ae37532af2b"
       },
       {
@@ -1359,7 +1359,7 @@
       {
         "id": "doc_a2m07_notizia_05",
         "it": "Anna, una signora del quartiere, ha preparato venti torte.",
-        "es": "Anna, una señora del barrio, preparó veinte tortas.",
+        "es": "Anna, una señora del barrio, preparó veinte pasteles.",
         "audio": "132f16c89753"
       },
       {
@@ -4290,7 +4290,7 @@
       {
         "id": "ls_a2hito_02_01",
         "it": "Buongiorno. Ieri ho comprato questa giacca, ma è troppo piccola.",
-        "es": "Buenos días. Ayer compré esta chaqueta, pero es muy pequeña.",
+        "es": "Buenos días. Ayer compré esta chaqueta, pero es demasiado pequeña.",
         "speaker": "Giulia",
         "audio": "e8d82b1a85a9",
         "voice": 2
@@ -4298,7 +4298,7 @@
       {
         "id": "ls_a2hito_02_02",
         "it": "Ha lo scontrino? Così posso cambiarla subito.",
-        "es": "¿Tiene la boleta? Así puedo cambiarla de inmediato.",
+        "es": "¿Tiene el recibo? Así puedo cambiarla de inmediato.",
         "speaker": "Elena",
         "audio": "1dcf8824835b"
       },
@@ -4320,7 +4320,7 @@
       {
         "id": "ls_a2hito_02_05",
         "it": "Sì, vorrei la taglia media, se c'è. Grazie.",
-        "es": "Sí, quisiera la talla media, si hay. Gracias.",
+        "es": "Sí, quisiera la talla mediana, si hay. Gracias.",
         "speaker": "Giulia",
         "audio": "7281f4e85365",
         "voice": 2
@@ -4328,14 +4328,14 @@
       {
         "id": "ls_a2hito_02_06",
         "it": "Mi dispiace, la media è finita. Ne abbiamo una nera.",
-        "es": "Lo siento, la media se agotó. Tenemos una negra.",
+        "es": "Lo siento, la talla mediana se agotó. Tenemos una en negro.",
         "speaker": "Elena",
         "audio": "dcb5ca1cb54a"
       },
       {
         "id": "ls_a2hito_02_07",
         "it": "Nera? Io preferisco il blu. Il blu è più elegante, secondo me.",
-        "es": "¿Negra? Yo prefiero el azul. El azul es más elegante, creo yo.",
+        "es": "¿En negro? Yo prefiero el azul. El azul es más elegante, creo yo.",
         "speaker": "Giulia",
         "audio": "cefa2de66a87",
         "voice": 2
@@ -5171,7 +5171,7 @@
       {
         "prompt_es": "¿Qué no tiene Chiara?",
         "options": [
-          "Una cartera",
+          "Un bolso",
           "Una bufanda",
           "Bombones"
         ],
@@ -5191,7 +5191,7 @@
       {
         "prompt_es": "¿Qué compran al final?",
         "options": [
-          "Solo la cartera",
+          "Solo el bolso",
           "Un par de zapatos negros, de cuero",
           "La bufanda y los bombones"
         ],
@@ -5212,7 +5212,7 @@
       {
         "id": "ls_a2m05_01",
         "it": "Hai visto questa borsa? È bellissima!",
-        "es": "¿Viste esta cartera? ¡Es hermosísima!",
+        "es": "¿Viste este bolso? ¡Es hermosísimo!",
         "speaker": "Marco",
         "audio": "c4a4dfcd0be8",
         "voice": 2
@@ -5220,14 +5220,14 @@
       {
         "id": "ls_a2m05_02",
         "it": "Sì, ma costa più di quella grigia.",
-        "es": "Sí, pero cuesta más que la gris.",
+        "es": "Sí, pero cuesta más que el gris.",
         "speaker": "Sara",
         "audio": "b324e989ef2e"
       },
       {
         "id": "ls_a2m05_03",
         "it": "È vero. Ma questa è più grande.",
-        "es": "Es verdad. Pero esta es más grande.",
+        "es": "Es verdad. Pero este es más grande.",
         "speaker": "Marco",
         "audio": "745d361a511e",
         "voice": 2
@@ -5235,7 +5235,7 @@
       {
         "id": "ls_a2m05_04",
         "it": "Chiara ha già qualche borsa. Non ha nessuna sciarpa.",
-        "es": "Chiara ya tiene alguna cartera. No tiene ninguna bufanda.",
+        "es": "Chiara ya tiene algún bolso. No tiene ninguna bufanda.",
         "speaker": "Sara",
         "audio": "7889162f242f"
       },

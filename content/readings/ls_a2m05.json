@@ -22,25 +22,25 @@
     {
       "id": "ls_a2m05_01",
       "it": "Hai visto questa borsa? È bellissima!",
-      "es": "¿Viste esta cartera? ¡Es hermosísima!",
+      "es": "¿Viste este bolso? ¡Es hermosísimo!",
       "speaker": "Marco"
     },
     {
       "id": "ls_a2m05_02",
       "it": "Sì, ma costa più di quella grigia.",
-      "es": "Sí, pero cuesta más que la gris.",
+      "es": "Sí, pero cuesta más que el gris.",
       "speaker": "Sara"
     },
     {
       "id": "ls_a2m05_03",
       "it": "È vero. Ma questa è più grande.",
-      "es": "Es verdad. Pero esta es más grande.",
+      "es": "Es verdad. Pero este es más grande.",
       "speaker": "Marco"
     },
     {
       "id": "ls_a2m05_04",
       "it": "Chiara ha già qualche borsa. Non ha nessuna sciarpa.",
-      "es": "Chiara ya tiene alguna cartera. No tiene ninguna bufanda.",
+      "es": "Chiara ya tiene algún bolso. No tiene ninguna bufanda.",
       "speaker": "Sara"
     },
     {
@@ -128,7 +128,7 @@
     {
       "prompt_es": "¿Qué no tiene Chiara?",
       "options": [
-        "Una cartera",
+        "Un bolso",
         "Una bufanda",
         "Bombones"
       ],
@@ -148,7 +148,7 @@
     {
       "prompt_es": "¿Qué compran al final?",
       "options": [
-        "Solo la cartera",
+        "Solo el bolso",
         "La bufanda y los bombones",
         "Un par de zapatos"
       ],
