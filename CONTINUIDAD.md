@@ -4,6 +4,18 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (68) — Recursos externos en el plan diario y conversación con la pareja
+**Hecho:**
+- «Italiano real» (última fila de Hoy) ya no dice «ve a la Biblioteca»: propone un recurso concreto de tu nivel, distinto cada día, y la Biblioteca lo muestra arriba con su tarea de 10 minutos y el registro de tiempo abierto (`suggestExternal` en `web/src/state/library.ts`).
+- Biblioteca: 5 recursos nuevos (Coffee Break Italian, Language Transfer, Super Easy Italian, Lucrezia, Italiano Automatico). Cada ficha dice en qué idioma explica y qué no se pudo verificar.
+- «Para hablar con tu pareja (opcional)» en la pantalla de cada módulo: hasta 3 misiones tomadas de `can_do_es`, botón «Lo hice» (se guarda como `pareja:<n>` en el progreso del módulo, no cuenta como etapa) y un formulario para anotar una corrección, que entra al repaso como las de escritura.
+**Decisiones:** las misiones salen de lo que el módulo ya declara que enseña, sin escribir italiano nuevo. La app no comprueba la corrección anotada y lo dice.
+**Comprobado:** 1889 pruebas web, typecheck, capturas a 375 px.
+**No comprobado:** iPhone. De los canales de YouTube solo se comprobó que existen con ese nombre; nivel e idioma de cada video, no.
+**Hallazgo:** en A1 solo hay 3 recursos externos de escucha y 2 explican en inglés. No encontramos uno verificado que explique en español.
+**Pendiente:** guía de la semana (necesita maqueta); fases 2–5 del plan; 0.2, 0.4, 0.5 y 1.13.
+**Siguiente paso:** fase 2 (tres opciones en «elegir», calcos reales, respuesta escrita en las cápsulas). Reabre A1 y A2.
+
 ## 2026-12-17 (67) — Fases 0 y 1 del plan de mejoras: ejercicios que no delatan la respuesta
 **Pedido del usuario:** armar el plan con todo y ejecutarlo; incluir recursos externos; puede hablar italiano con su pareja, pero de forma ocasional y no medible.
 **Hecho (plan `planes/2026-12-17-mejoras-aprendizaje.md`):**
@@ -20,18 +32,6 @@ Registro de avances. Lo más reciente arriba.
 **No comprobado:** iPhone; audio; nada revisado por un nativo.
 **Sigue pendiente de la fase 1:** la correcta sigue siendo la opción más larga en el 46 % de las lecturas (reescribir opciones, fase 2); 2 opciones en el 73 % de elegir de A2 (fase 2).
 **Siguiente paso:** recursos externos y conversación con la pareja en la app; luego fase 2.
-
-## 2026-12-17 (68) — Recursos externos en el plan diario y conversación con la pareja
-**Hecho:**
-- «Italiano real» (última fila de Hoy) ya no dice «ve a la Biblioteca»: propone un recurso concreto de tu nivel, distinto cada día, y la Biblioteca lo muestra arriba con su tarea de 10 minutos y el registro de tiempo abierto (`suggestExternal` en `web/src/state/library.ts`).
-- Biblioteca: 5 recursos nuevos (Coffee Break Italian, Language Transfer, Super Easy Italian, Lucrezia, Italiano Automatico). Cada ficha dice en qué idioma explica y qué no se pudo verificar.
-- «Para hablar con tu pareja (opcional)» en la pantalla de cada módulo: hasta 3 misiones tomadas de `can_do_es`, botón «Lo hice» (se guarda como `pareja:<n>` en el progreso del módulo, no cuenta como etapa) y un formulario para anotar una corrección, que entra al repaso como las de escritura.
-**Decisiones:** las misiones salen de lo que el módulo ya declara que enseña, sin escribir italiano nuevo. La app no comprueba la corrección anotada y lo dice.
-**Comprobado:** 1889 pruebas web, typecheck, capturas a 375 px.
-**No comprobado:** iPhone. De los canales de YouTube solo se comprobó que existen con ese nombre; nivel e idioma de cada video, no.
-**Hallazgo:** en A1 solo hay 3 recursos externos de escucha y 2 explican en inglés. No encontramos uno verificado que explique en español.
-**Pendiente:** guía de la semana (necesita maqueta); fases 2–5 del plan; 0.2, 0.4, 0.5 y 1.13.
-**Siguiente paso:** fase 2 (tres opciones en «elegir», calcos reales, respuesta escrita en las cápsulas). Reabre A1 y A2.
 
 ## 2026-12-16 (66) — Diagnóstico completo de la app y plan de mejoras
 **Pedido del usuario:** analizar la app como desarrollador y como quien sabe cómo se aprende italiano, encontrar todo lo que está mal y mejorarla a fondo; cubrir Reddit, Instagram y TikTok.
