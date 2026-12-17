@@ -7,7 +7,7 @@ Plan detallado de referencia: docs/analisis-2026-12-17-app-completa.md (sección
 
 ## Preguntas para el usuario
 - T1 · ¿Inicias sesión en tiktok.com en tu Chrome para que pueda ver videos? · Sin sesión TikTok no carga; hoy su cobertura es cero.
-- T2 · Whisper (tarea de la fase 3): al activarlo, tu voz saldría del teléfono hacia tu Worker de Cloudflare para transcribirla. ¿Lo aceptas si antes se mide que entiende bien el italiano? · Hoy la app dice «el audio no sale de tu teléfono».
+- T2 · Respondida 2026-12-17: sí a Whisper (medido antes) y sí a volver a publicar el Worker.
 
 ## Decisiones ya tomadas (2026-12-16)
 - Entran las 21 mejoras del informe y lo nuevo del diagnóstico.
@@ -82,16 +82,16 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | # | Tarea | Estado | Nota |
 |---|-------|--------|------|
 | 3.1 | Medidor de pausas y voz | pendiente | Prueba en iPhone del micrófono; sin decisiones |
-| 3.2 | Tiempo mínimo y sin salto en el 4/3/2 y tareas orales | pendiente |  |
+| 3.2 | Tiempo mínimo y sin salto en el 4/3/2 y tareas orales | hecha, sin probar | fe6b5c6: el 4/3/2 no cierra antes de la mitad; «Ver cómo se dice» tras grabar; la tarea oral suma solo el tiempo grabado. Falta iPhone |
 | 3.3 | Recuerdo oral (decir la frase antes de oír la respuesta) | pendiente |  |
 | 3.4 | Rúbrica de 3 criterios | pendiente | maqueta |
 | 3.5 | Interlocutor con respuestas variables (PLIDA parte 2) | pendiente | maqueta; contenido nuevo |
 | 3.6 | Escucha larga de 2–4 min con 6–10 preguntas | pendiente | contenido; audio sin escuchar |
 | 3.7 | Fluidez con una pregunta por pasada | pendiente | maqueta |
-| 3.8 | Dictado parcial (una de cada tres palabras en blanco) | pendiente |  |
+| 3.8 | Dictado parcial (una de cada tres palabras en blanco) | hecha, sin probar | 349a5fc: en la práctica, uno de cada dos dictados deja en blanco una de cada tres palabras; en pruebas, completo. Falta medir aciertos frente al completo |
 | 3.9 | Escucha con distractores de sonido | pendiente | en pipeline (calques.py) |
-| 3.10 | Acento visible en la palabra | pendiente | maqueta pequeña |
-| 3.11 | Whisper: medir antes de activar | bloqueada | T2: tu voz saldría del teléfono hacia el Worker de Cloudflare. Sin tu sí no se activa; los umbrales se escriben antes de medir |
+| 3.10 | Acento visible en la palabra | hecha, sin probar | e4c2a43: sílaba tónica en mayúsculas en cada opción (decisión del usuario: «lo mejor para aprender»); se sigue eligiendo por el oído |
+| 3.11 | Whisper: medir antes de activar | hecha, sin probar | Decisión del usuario 2026-12-17: sí. Medido antes (docs/whisper-medicion-2026-12-17.md): humana 93 %, sintética 96,7 %, conserva errores 22/30 (no ve «a le»/«alle»). 038b5c1: «Ver lo que dije» en juegos de rol, apagado por defecto. Worker publicado (versión 223dcb49). Falta probar con tu voz en el iPhone |
 | 3.12 | Audio por módulo sin conexión | pendiente | prueba en iPhone |
 | 3.13 | Shadowing (repetir a la vez que el audio) | pendiente | maqueta |
 | 3.14 | Guardar la grabación en el dispositivo, con permiso | pendiente | maqueta pequeña |
@@ -105,19 +105,19 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 4.8 | Series cerradas y temas repetidos | pendiente | cambia A1 si se hace allí |
 | 4.9 | Idioma de explicación en la Biblioteca | pendiente | maqueta |
 | 4.10 | Fichas de cognados y muletillas | pendiente |  |
-| 5.1 | Corrección con IA con protocolo | bloqueada | cambia el Worker ya publicado: necesita tu visto bueno para publicar de nuevo |
-| 5.2 | Reglas de género y ortografía en el detector | pendiente | medir con los 53 correctos |
+| 5.1 | Corrección con IA con protocolo | hecha | 80aee18 y de30d69: «La IA ve N posibles errores» con aviso de que se equivoca (1 de cada 3 correctas en la medición). La autocorrección previa y el tope de 3 ya existían |
+| 5.2 | Reglas de género y ortografía en el detector | hecha | 9f11055: «uno amico» y palabras españolas (cansato…); 3 de los 4 errores de R1 detectados; «Qual'è» sin código en el catálogo. Mensaje sin avisos: «Revisión limitada: no te puedo decir si está bien» |
 | 5.3 | Escritura con frase concreta | pendiente | maqueta |
-| 5.4 | Repaso por tipo y producción | pendiente |  |
-| 5.5 | Ciclo error–práctica con los 2 códigos más flojos | pendiente | maqueta pequeña |
-| 5.6 | Frases practicadas entran al repaso espaciado | pendiente |  |
+| 5.4 | Repaso por tipo y producción | hecha | beb60a6: elegir u ordenar bien = Difícil (2), escribir bien = Bien (3); escritura en una de cada dos repeticiones |
+| 5.5 | Ciclo error–práctica con los 2 códigos más flojos | hecha, sin probar | aec1ae2: el refuerzo usa los 2 temas más flojos y escribe uno de cada dos ejercicios |
+| 5.6 | Frases practicadas entran al repaso espaciado | hecha | 4e9b3ef: el repaso trae primero los ejercicios fallados en 14 días y no vueltos a acertar (registro 0.1) |
 | 5.7 | Cognados sin ventaja hasta medir | hecha | 2fdf5b1: calibration.json neutro y pruebas actualizadas |
 | 5.8 | Tope de vencidas sin mostrar el total | hecha, sin probar | eb15d62: Hoy dice «Hay repaso pendiente», sin cifra; prueba en `ui.test.tsx`. Falta captura y iPhone |
 | 5.9 | Prueba diferida de 20–30 frases | hecha | 021f0d8: 20 frases; el tope de 30 queda por decidir |
 | 5.10 | Progreso separa «marcado» de «comprobado» | pendiente | maqueta |
-| 5.11 | Worker: corrección completa, límite por hora, registro sin datos personales | bloqueada | cambia el Worker ya publicado (ver 5.1) |
+| 5.11 | Worker: corrección completa, límite por hora, registro sin datos personales | hecha | cc31f0c: replaceAll, límite 20/min (Workers no admite ventana de una hora), registro sin texto. Publicado (223dcb49); comprobado 401 sin clave y 403 de otro origen |
 | 5.12 | Examen oficial de muestra CILS A1 | bloqueada | lo hace el usuario en el Mac y anota la nota |
-| 5.13 | Actualizar FSRS 6.0.1 con prueba comparativa | pendiente |  |
+| 5.13 | Actualizar FSRS 6.0.1 con prueba comparativa | hecha | a017bff: 8 secuencias, intervalos idénticos en 6.0.0 y 6.0.1; actualizado |
 
 Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
 
@@ -130,3 +130,4 @@ Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
 - 2026-12-17 · Bloques 2 y 3 de la fase 2. Hechas: 2.1, 2.4, 2.6, 2.13, 2.14, 2.15, 2.16, 2.17, 2.18; parciales: 2.2, 2.5, 2.19; 2.3 ya existía; 2.9 pendiente. pytest 1.613, web 2.127, typecheck y build (precaché 13,49 MB) en verde. Capturas a 375 px en `data/work/capturas/fase2-*.png`. Dos commits (eeecf0b, 3a2351e) entraron antes de terminar la suite por un encadenado mal hecho; se comprobaron después (el segundo necesitó 5362575). No se hizo `git push`: la fase no está cerrada.
 - 2026-12-17 · Fases 3 a 5 divididas en 42 tareas. Hechas: 5.7 (2fdf5b1) y 5.9 (021f0d8). Bloqueadas por decisiones tuyas: 3.11 (Whisper, T2), 5.1 y 5.11 (cambian el Worker ya publicado), 5.12 (examen oficial). El resto queda pendiente.
 - 2026-12-17 · Pasada de tareas sin bloqueo: 5.8 hecha (eb15d62). Quedan pendientes las demás de las fases 3 a 5 sin bloqueo.
+- 2026-12-17 · Decisiones del usuario: Whisper sí, publicar el Worker sí, acento «lo mejor para aprender». Hechas 3.2, 3.8, 3.10, 3.11, 5.1, 5.2, 5.4, 5.5, 5.6, 5.11, 5.13. Se instaló wrangler 4.171.0 con npx para publicar.
