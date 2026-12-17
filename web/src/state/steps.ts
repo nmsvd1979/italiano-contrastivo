@@ -203,14 +203,21 @@ export const noticeCards = (unit: Unit, pack: ContentPack): NoticeCard[] => {
 
 export type MeaningQuestion = { sentence: PackSentence; options: string[]; answer: number };
 /**
- * Preguntas de inferencia: «¿qué significa?» con 3 traducciones (la real y dos de otras oraciones de la unidad con
- * traducción distinta). Los distractores salen de toda la unidad, no solo de las tarjetas mostradas.
+ * Preguntas de inferencia: «¿qué significa?» con 3 traducciones. Se pregunta por frases de la unidad que NO se acaban de mostrar en
+ * «Fíjate» y las dos falsas son traducciones de otras frases tampoco mostradas, las de largo más parecido. Antes las tres opciones eran
+ * las traducciones que el alumno acababa de leer: se acertaba por eliminación (diagnóstico 2026-12-17, A-7). Si la unidad no tiene
+ * frases de sobra, se pregunta por las tarjetas como antes.
  */
 export function meaningQuestions(cards: NoticeCard[], pool: PackSentence[] = [], count = 2): MeaningQuestion[] {
-  const universe = [...cards.map((c) => c.sentence), ...pool];
-  return cards.slice(0, count).map(({ sentence }, qi) => {
+  const shown = new Set(cards.flatMap((c) => [c.sentence.it, c.sentence.es]));
+  const fresh = pool.filter((s, k) => !shown.has(s.it) && !shown.has(s.es) && pool.findIndex((x) => x.es === s.es) === k);
+  const enough = fresh.length >= count + 2;
+  const asked = enough ? fresh.slice(0, count) : cards.slice(0, count).map((c) => c.sentence);
+  const source = enough ? fresh.slice(count) : [...cards.map((c) => c.sentence), ...pool];
+  return asked.map((sentence, qi) => {
     const others: string[] = [];
-    for (const s of universe) {
+    const near = enough ? [...source].sort((a, b) => Math.abs(a.es.length - sentence.es.length) - Math.abs(b.es.length - sentence.es.length)) : source;
+    for (const s of near) {
       if (others.length >= 2) break;
       if (s.es !== sentence.es && !others.includes(s.es)) others.push(s.es);
     }

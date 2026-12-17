@@ -88,4 +88,19 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
       expect(q.options.length).toBe(3);
     }
   });
+  it("las preguntas de significado no usan las frases ni las traducciones recién mostradas en «Fíjate»", () => {
+    const cards = noticeCards(unit, pack);
+    const shown = new Set(cards.flatMap((c) => [c.sentence.it, c.sentence.es]));
+    const qs = meaningQuestions(cards, unitSentences(unit, pack));
+    expect(qs.length).toBe(2);
+    for (const q of qs) {
+      expect(shown.has(q.sentence.it)).toBe(false);
+      expect(q.options.some((o) => shown.has(o))).toBe(false);
+    }
+  });
+  it("sin frases de sobra, las preguntas de significado vuelven a las tarjetas", () => {
+    const cards = noticeCards(unit, pack);
+    const qs = meaningQuestions(cards, []);
+    expect(qs.map((q) => q.sentence.it)).toEqual(cards.slice(0, 2).map((c) => c.sentence.it));
+  });
 });
