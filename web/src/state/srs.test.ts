@@ -8,7 +8,7 @@ const subject = (ref: string, kind: "lexeme" | "error_code" = "lexeme") => ({ ki
 describe("newCard", () => {
   it("aplica la calibración según el tipo léxico", () => {
     expect(newCard(subject("lx_burro"), "false_friend", NOW).calibration).toEqual({ delta_d: 2.5, gamma_s: 0.5 });
-    expect(newCard(subject("lx_x"), "cognate", NOW).calibration).toEqual({ delta_d: -1.5, gamma_s: 1.8 });
+    expect(newCard(subject("lx_x"), "cognate", NOW).calibration).toEqual({ delta_d: 0, gamma_s: 1 });   // sin ventaja hasta medirla (plan de mejoras, 5.7)
     expect(newCard(subject("ERR_X", "error_code"), "not_applicable", NOW).calibration).toEqual({ delta_d: 0, gamma_s: 1 });
     expect(newCard(subject("lx_y"), "neutral", NOW).calibration).toEqual({ delta_d: 0, gamma_s: 1 });
   });
@@ -30,10 +30,10 @@ describe("review: calibración de la primera repetición", () => {
     expect(ff.stability).toBeCloseTo(neutral.stability * 0.5, 5);
     expect(ff.difficulty).toBeCloseTo(Math.min(10, neutral.difficulty + 2.5), 5);
   });
-  it("cognado: estabilidad ×1,8 y dificultad −1,5 con mínimo 1", () => {
+  it("cognado: sin ventaja hasta medirla, igual que una palabra neutra", () => {
     const cg = first("cognate");
-    expect(cg.stability).toBeCloseTo(neutral.stability * 1.8, 5);
-    expect(cg.difficulty).toBeCloseTo(Math.max(1, neutral.difficulty - 1.5), 5);
+    expect(cg.stability).toBeCloseTo(neutral.stability, 5);
+    expect(cg.difficulty).toBeCloseTo(neutral.difficulty, 5);
   });
   it("cognado mal escrito la primera vez: sin ventaja y pasa a neutral", () => {
     const n = review(newCard(subject("lx_n"), "neutral", NOW), 1, NOW).card;

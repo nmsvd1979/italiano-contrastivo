@@ -1,9 +1,9 @@
 {
   "source": "NotebookLM 5f4ef3d8 §1.3 (Capa de Calibración Lexicográfica Pre-FSRS)",
-  "note": "Hipótesis de diseño sin medir en este usuario. Cognado = palabra transparente y del mismo género; la ventaja solo se aplica si la primera producción es correcta (web/src/state/srs.ts).",
+  "note": "Hipótesis de diseño sin medir en este usuario. Desde 2026-12-17 los cognados van en neutro (sin ventaja) hasta medirlos: en el registro de repaso (tarea 0.1 y 5.7 del plan de mejoras) no hay datos que la justifiquen. Cognado = palabra transparente y del mismo género. La ventaja solo se aplica si la primera producción es correcta (web/src/state/srs.ts).",
   "cognate": {
-    "delta_d": -1.5,
-    "gamma_s": 1.8
+    "delta_d": 0,
+    "gamma_s": 1
   },
   "neutral": {
     "delta_d": 0,
