@@ -7,6 +7,7 @@ import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
+import { detectErrors } from "../writing/detect";
 
 /**
  * «Lectura»: un texto real de un libro abierto, con audio y traducción de cada oración (marcada como traducción de IA),
@@ -17,8 +18,10 @@ const RANK: Record<string, number> = { A1: 0, "A1+": 0, A2: 1, B1: 2, B2: 3 };
 export const aboveLevel = (reading: Reading, learnerLevel?: string): boolean =>
   learnerLevel !== undefined && learnerLevel in RANK && reading.level in RANK && RANK[reading.level] > RANK[learnerLevel];
 
-export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel }: {
+export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false }: {
   reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number) => void; exitHref?: string;
+  /** Entrada del módulo: una de las preguntas se responde escribiendo en italiano y se compara con la frase del texto. */
+  writeAnswer?: boolean;
   /** Nivel de la unidad o módulo: si el texto es de un nivel más alto, se avisa. */
   learnerLevel?: string;
   /** Examen: sin traducción ni tamices, para medir si entiendes el texto de verdad. */
@@ -51,6 +54,11 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const [q, setQ] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const hits = useRef(0);
+  const [typed, setTyped] = useState("");
+  const [revealed, setRevealed] = useState(false);
+  // En la Entrada del módulo, la última pregunta que el texto responde con una frase se contesta ESCRIBIENDO en italiano: el primer paso
+  // del módulo eran cinco preguntas de elegir seguidas, sin producir nada (diagnóstico 2026-12-17, A-8). El modelo es la frase del texto.
+  const writeIndex = writeAnswer && !hideTranslation ? reading.questions.reduce((last, x, i) => (x.evidence !== undefined && reading.sentences[x.evidence] ? i : last), -1) : -1;
   const toggle = (i: number) => setShown((s) => { const n = new Set(s); if (n.has(i)) n.delete(i); else n.add(i); return n; });
 
   if (phase === "read") {
@@ -126,7 +134,39 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   }
   const question = reading.questions[q];
   const ok = picked === question.answer;
-  const next = () => { if (ok) hits.current += 1; setPicked(null); if (q + 1 >= reading.questions.length) onFinish(hits.current, reading.questions.length); else setQ(q + 1); };
+  const advance = (hit: boolean) => { if (hit) hits.current += 1; setPicked(null); setTyped(""); setRevealed(false); if (q + 1 >= reading.questions.length) onFinish(hits.current, reading.questions.length); else setQ(q + 1); };
+  const next = () => advance(ok);
+  if (q === writeIndex && question.evidence !== undefined) {
+    const model = reading.sentences[question.evidence];
+    const warnings = revealed ? detectErrors(typed) : [];
+    return (
+      <div>
+        <FocusHead progress={0.2 + 0.8 * (q / reading.questions.length)} exitHref={exitHref} />
+        <p className="runner-meta">Pregunta {q + 1} de {reading.questions.length}</p>
+        <div className="ask">
+          <p className="eyebrow">Responde en italiano, con una frase corta</p>
+          <p className="es">{question.prompt_es}</p>
+        </div>
+        <textarea id="read-write" lang="it" rows={2} aria-label="Tu respuesta en italiano" value={typed} disabled={revealed} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setTyped(e.target.value)} />
+        {!revealed && <div className="actions-bottom"><button type="button" className="primary block" disabled={!typed.trim()} onClick={() => setRevealed(true)}>Ver la frase del texto</button></div>}
+        {revealed && (
+          <div className="feedback" role="status">
+            <div>
+              <p className="head">Así lo dice el texto</p>
+              <p className="answer" lang="it">{model.it}</p>
+              <p className="why">{model.es}</p>
+              {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
+              <p className="why">La app no puede corregir una frase libre: compara tú. No hace falta que sea igual, sino que diga lo mismo.</p>
+              <div className="acts">
+                <button type="button" className="primary" onClick={() => advance(true)}>Dije lo mismo</button>
+                <button type="button" onClick={() => advance(false)}>No lo tenía</button>
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
   return (
     <div>
       <FocusHead progress={0.2 + 0.8 * (q / reading.questions.length)} exitHref={exitHref} />

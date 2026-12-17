@@ -90,3 +90,34 @@ describe("aviso de nivel en pantalla", () => {
     expect(screen.queryByText(/un poco por encima del tuyo/)).toBeNull();
   });
 });
+
+describe("Entrada del módulo: una respuesta escrita", () => {
+  const mk = (): Reading => ({
+    ...reading, id: "t1",
+    sentences: [{ id: "t1_00", it: "Il libro è sul tavolo.", es: "El libro está sobre la mesa." }, { id: "t1_01", it: "Marco legge.", es: "Marco lee." }],
+    questions: [{ prompt_es: "¿Quién lee?", options: ["Marco", "Anna", "Luca"], answer: 0 }, { prompt_es: "¿Dónde está el libro?", options: ["En la mesa", "En la silla", "En el piso"], answer: 0, evidence: 0 }],
+  } as unknown as Reading);
+  it("la pregunta con frase de respaldo se responde escribiendo y se compara con la frase del texto", () => {
+    const done = vi.fn();
+    render(<ReadingStep reading={mk()} writeAnswer onFinish={done} />);
+    fireEvent.click(screen.getByText(/Ya lo leí: preguntas/));
+    fireEvent.click(screen.getByRole("button", { name: "Marco" }));
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(screen.getByText("Responde en italiano, con una frase corta")).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "En la mesa" })).toBeNull();           // sin opciones: hay que producir
+    expect((screen.getByText("Ver la frase del texto") as HTMLButtonElement).disabled).toBe(true);
+    fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
+    fireEvent.click(screen.getByText("Ver la frase del texto"));
+    expect(screen.getByText("Il libro è sul tavolo.")).toBeTruthy();
+    expect(screen.getByText(/Revisa «in il»/)).toBeTruthy();                             // el detector avisa del error típico
+    fireEvent.click(screen.getByText("Dije lo mismo"));
+    expect(done).toHaveBeenCalledWith(2, 2);
+  });
+  it("fuera de la Entrada, la misma pregunta sigue siendo de elegir", () => {
+    render(<ReadingStep reading={mk()} onFinish={() => undefined} />);
+    fireEvent.click(screen.getByText(/Ya lo leí: preguntas/));
+    fireEvent.click(screen.getByRole("button", { name: "Marco" }));
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(screen.getByRole("button", { name: "En la mesa" })).toBeTruthy();
+  });
+});
