@@ -165,6 +165,10 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
             assert frag not in [x["it"] for x in docs]
             after = re.match(r"\s*\S+", d["it"][c.end:])
             phrase = (c.wrong + (after.group(0) if after else "")).lower()
+            if code == "ERR_COLLOCATION_CALQUE":   # «dato una mano» es válido: el calco es el verbo junto a su sustantivo
+                phrase = (c.wrong + re.match(r".*?\b(?:conto|passeggiat[ae]|attenzione)\b", d["it"][c.end:]).group(0)).lower()
+            if code == "ERR_MANCARE":   # «mi mancano davvero» es válido: el calco es el verbo con el determinante que fija el número
+                phrase = (c.wrong + re.match(r"(?:\s+(?:molto|tanto|davvero|ancora))?\s+\S+", d["it"][c.end:]).group(0)).lower()
             if code == "ERR_ESSERE_STARE":  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no
                 phrase = (c.wrong + d["it"][c.end:c.end + len(calques._ESSERE_STATE.match(d["it"], c.start).group(0)) - len(c.correct)]).lower()
             if code in NEW_CODES:  # su calco solo es error dentro de su contexto («siamo stato», «che è», «il mi»): se busca con la palabra anterior

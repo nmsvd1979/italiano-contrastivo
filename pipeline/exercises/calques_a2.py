@@ -360,6 +360,72 @@ def si_impersonale(it: str):
     return m and _mk("ERR_SI_IMPERSONALE", m, 1, "se", "l1_calque")
 
 
+
+# ── ERR_CONGIUNTIVO_OVERUSE_FORSE: «quizás sea» → *forse sia (forse va con indicativo) ─────────────────────────────────────────────
+# Lista cerrada de formas sin ambigüedad (no «sono»: puede ser io o loro). Si hay «che» antes de forse, el subjuntivo
+# podría ser correcto (penso che forse sia…): la frase se descarta. Plan de mejoras 2.2.
+# NO REGISTRADO (2026-12-17): dos auditores IA independientes rechazaron las 41 frases porque «forse sia» puede ser italiano válido
+# (duda, registro). Se deja el código para no repetir el intento; no se usa hasta que lo revise alguien que domine el idioma.
+FORSE_CONG = {"è": "sia", "ha": "abbia", "hanno": "abbiano", "può": "possa", "possono": "possano", "deve": "debba", "devono": "debbano",
+              "vuole": "voglia", "vogliono": "vogliano", "sa": "sappia", "sanno": "sappiano", "viene": "venga", "vengono": "vengano",
+              "va": "vada", "vanno": "vadano", "fa": "faccia", "fanno": "facciano", "piove": "piova", "arrivano": "arrivino",
+              # 1.ª y 2.ª persona: el subjuntivo de estas formas no coincide con ningún indicativo (sei → sia, hai → abbia…). Fuera los -are en 3.ª
+              # singular (arriva → arrivi sería el indicativo de «tú») y siamo/abbiamo (subjuntivo igual al indicativo).
+              "ho": "abbia", "hai": "abbia", "sei": "sia", "posso": "possa", "puoi": "possa", "devo": "debba",
+              "voglio": "voglia", "vuoi": "voglia", "so": "sappia", "sai": "sappia", "vado": "vada", "vai": "vada", "faccio": "faccia",
+              "fai": "faccia", "conosci": "conosca", "conosce": "conosca", "sta": "stia",
+              "stai": "stia", "sto": "stia", "esiste": "esista", "serve": "serva", "dice": "dica", "dici": "dica", "capisce": "capisca", "vive": "viva"}
+_FORSE = re.compile(r"\b[Ff]orse,? (?:(?:io|tu|lui|lei|[A-Z][a-z]+) )?(?:non )?(?:(?:lo|la|li|le|ci|ne|mi|ti|si|gli) )?(" + "|".join(sorted(FORSE_CONG, key=len, reverse=True)) + r")\b")
+_FORSE_CE = re.compile(r"\b[Ff]orse,? (?:non )?(c'è)")
+
+
+def forse_indicativo(it: str):
+    if re.search(r"\bche\b.*\bforse\b", it, re.I):
+        return None
+    m = _only(_FORSE_CE, it)
+    if m:
+        return _mk("ERR_CONGIUNTIVO_OVERUSE_FORSE", m, 1, "ci sia", "l1_calque")
+    m = _only(_FORSE, it)
+    return m and _mk("ERR_CONGIUNTIVO_OVERUSE_FORSE", m, 1, FORSE_CONG[m.group(1).lower()], "l1_calque")
+
+
+# ── ERR_MANCARE: mancare concuerda con lo que se extraña (como piacere): *mi manca i miei amici / *mi mancano la mia casa ──────
+# Solo con un artículo o posesivo detrás que fije el número. No se genera «ti manco» por «mi manchi»: es válido con el sentido contrario.
+_MANCA_SG = re.compile(r"\b(?:mi|ti|gli|le|ci|vi|[Aa] (?:me|te|lui|lei|noi|voi|loro|[A-Z][a-z]+))(?: non)? (?:\w+ )?(manca|mancherà)(?= (?:(?:molto|tanto|davvero|ancora) )?(?:il|lo|la|l'|un|una|uno|mio|mia|tuo|tua|suo|sua|nostro|nostra|vostro|vostra|questo|questa|quest'|quel|quella|quell')\b)", re.I)
+_MANCA_PL = re.compile(r"\b(?:mi|ti|gli|le|ci|vi|[Aa] (?:me|te|lui|lei|noi|voi|loro|[A-Z][a-z]+))(?: non)? (?:\w+ )?(mancano|mancheranno)(?= (?:(?:molto|tanto|davvero|ancora) )?(?:i|gli|le|miei|mie|tuoi|tue|suoi|sue|nostri|nostre|vostri|vostre|questi|queste|quei|quelle|tanti|tante|molti|molte|due|tre|quattro|cinque|sei|dieci|venti|cento|pochi|poche|\d+)\b)", re.I)
+
+
+def mancare_accordo(it: str):
+    m1, m2 = _only(_MANCA_SG, it), _only(_MANCA_PL, it)
+    if bool(m1) == bool(m2):
+        return None
+    swap = {"manca": "mancano", "mancano": "manca", "mancherà": "mancheranno", "mancheranno": "mancherà"}
+    m = m1 or m2
+    return _mk("ERR_MANCARE", m, 1, swap[m.group(1).lower()], "morphological")
+
+
+# ── ERR_COLLOCATION_CALQUE: darse cuenta → *darsi conto (rendersi conto); dar un paseo → *dare una passeggiata ─────────────────
+RENDERE_DARE = {"rendo": "do", "rendi": "dai", "rende": "dà", "rendiamo": "diamo", "rendete": "date", "rendono": "danno",
+                "rendersi": "darsi", "rendermi": "darmi", "renderti": "darti", "renderci": "darci", "rendervi": "darvi",
+                "reso": "dato", "resa": "data", "resi": "dati", "rese": "date"}
+_RENDERSI = re.compile(r"\b(" + "|".join(sorted(RENDERE_DARE, key=len, reverse=True)) + r") conto\b", re.I)
+FARE_DARE = {"fare": "dare", "faccio": "do", "fai": "dai", "fa": "dà", "facciamo": "diamo", "fate": "date", "fanno": "danno",
+             "fatto": "dato", "facevo": "davo", "faceva": "dava", "facevamo": "davamo", "facevano": "davano"}
+# poner atención → *mettere attenzione (fare attenzione / prestare attenzione)
+FARE_METTERE = {"fare": "mettere", "faccio": "metto", "fai": "metti", "fa": "mette", "facciamo": "mettiamo", "fate": "mettete",
+                "fanno": "mettono", "fatto": "messo"}
+_ATTENZIONE = re.compile(r"\b(" + "|".join(sorted(FARE_METTERE, key=len, reverse=True)) + r") (?:più |molta |bene )?attenzione\b", re.I)
+_PASSEGGIATA = re.compile(r"\b(" + "|".join(sorted(FARE_DARE, key=len, reverse=True)) + r") (?:una )?(?:bella |lunga |breve )?passeggiat[ae]\b", re.I)
+
+
+def collocazioni(it: str):
+    found = [(m, table) for m, table in ((_only(_RENDERSI, it), RENDERE_DARE), (_only(_PASSEGGIATA, it), FARE_DARE),
+                                         (_only(_ATTENZIONE, it), FARE_METTERE)) if m]
+    if len(found) != 1:
+        return None
+    m, table = found[0]
+    return _mk("ERR_COLLOCATION_CALQUE", m, 1, table[m.group(1).lower()], "l1_calque")
+
 GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_PP_PARTICIPI_IRREG": pp_participi_irreg,
     "ERR_PP_AUSILIARE": pp_ausiliare,
@@ -383,6 +449,8 @@ GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_SPAZIO_PREP": spazio_prep,
     "ERR_DATE_ORARI": date_orari,
     "ERR_SI_IMPERSONALE": si_impersonale,
+    "ERR_MANCARE": mancare_accordo,
+    "ERR_COLLOCATION_CALQUE": collocazioni,
 }
 # Se añaden a generadores que ya existen en A1/u09/u10: el original manda; si no encuentra patrón, se prueba el de A2.
 EXTENSIONS: dict[str, Callable[[str], Calque | None]] = {

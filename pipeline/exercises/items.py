@@ -192,7 +192,7 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
 
 
 def build_cloze(sentence: dict, calque: Calque) -> dict | None:
-    if calque.correct in calque.wrong:  # el calco solo agrega texto («a Maria»): el hueco no evaluaría el error
+    if re.search(rf"(?<!\w){re.escape(calque.correct)}(?!\w)", calque.wrong):  # el calco solo agrega palabras («a Maria»): el hueco no evaluaría el error (manca → mancano sí sirve)
         return None
     it = sentence["it"]
     answers = [calque.correct]

@@ -76,6 +76,13 @@ POSITIVOS = [
     ("ERR_DATE_ORARI", "Sono nato nel 1990.", "nel 1990", "in 1990"),
     ("ERR_SI_IMPERSONALE", "Qui si parla italiano.", "si", "se"),
     ("ERR_SI_IMPERSONALE", "Si può entrare?", "Si", "Se"),
+    ("ERR_MANCARE", "Mi mancano i miei amici.", "mancano", "manca"),
+    ("ERR_MANCARE", "Mi manca molto la mia famiglia.", "manca", "mancano"),
+    ("ERR_MANCARE", "Ci mancherà la nostra casa.", "mancherà", "mancheranno"),
+    ("ERR_COLLOCATION_CALQUE", "Non mi sono reso conto dell'ora.", "reso", "dato"),
+    ("ERR_COLLOCATION_CALQUE", "Ti rendi conto?", "rendi", "dai"),
+    ("ERR_COLLOCATION_CALQUE", "Abbiamo fatto una lunga passeggiata.", "fatto", "dato"),
+    ("ERR_COLLOCATION_CALQUE", "Fai attenzione!", "Fai", "Metti"),
 ]
 
 
@@ -115,6 +122,10 @@ VALIDAS = [
     ("ERR_REFLEXIVE_AUX", "Mi sono dovuto alzare presto."),     # modal + reflexivo: dos formas válidas
     ("ERR_TEMPO_FA_DA", "Ho studiato per due anni."),           # per + pasado cerrado
     ("ERR_TEMPO_FA_DA", "Che cosa fa tuo padre?"),
+    ("ERR_MANCARE", "Mi manchi."),                                      # sin artículo detrás no se sabe el número
+    ("ERR_MANCARE", "Manca il pane."),                                  # «faltar» concuerda igual en español: no es el calco
+    ("ERR_COLLOCATION_CALQUE", "Presta attenzione."),
+    ("ERR_COLLOCATION_CALQUE", "Ho fatto una passeggiata e mi sono reso conto dell'ora."),   # dos patrones: ambiguo
 ]
 
 
@@ -154,3 +165,8 @@ def test_scusi_solo_no_es_error_de_registro():
 def test_si_deve_no_es_si_impersonal():
     from pipeline.exercises.calques import find_calque
     assert find_calque("ERR_SI_IMPERSONALE", "Si deve fermare.") is None
+
+
+def test_forse_no_se_genera_porque_los_auditores_lo_rechazaron():
+    assert find_calque("ERR_CONGIUNTIVO_OVERUSE_FORSE", "Forse è vero.") is None
+    assert a2.forse_indicativo("Forse è vero.").wrong == "sia"   # el generador existe, pero no está registrado
