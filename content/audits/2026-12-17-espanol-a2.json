@@ -1,0 +1,23 @@
+{
+ "descripcion": "Revisión del español de una muestra al azar de 80 frases A2 con traducción de IA (plan de mejoras 4.4), 2026-12-17. 3 de 80 corregidas (3,8 %). Revisor IA más comprobación propia; sin nativo.",
+ "veredictos": [
+  {
+   "id": "s_2793115",
+   "es": "Las frambuesas son carísimas.",
+   "nota": "«están» invitaba a escribir stanno (ser/estar): el italiano dice sono",
+   "it": "I lamponi sono carissimi."
+  },
+  {
+   "id": "s_4721597",
+   "es": "¿En qué vuelo estabas?",
+   "nota": "eri es estabas (essere), no ibas (andare)",
+   "it": "Su quale volo eri?"
+  },
+  {
+   "id": "s_945974",
+   "es": "Ya estuvimos aquí bastante tiempo.",
+   "nota": "passato prossimo: «llevamos» es presente continuo",
+   "it": "Siamo stati qui abbastanza a lungo."
+  }
+ ]
+}

@@ -21147,7 +21147,7 @@
     "error_codes": [
       "ERR_COMPARATIVO_IRREG"
     ],
-    "es": "Las frambuesas están carísimas.",
+    "es": "Las frambuesas son carísimas.",
     "es_author": "IA (Claude)",
     "id": "s_2793115",
     "it": "I lamponi sono carissimi.",
@@ -32293,14 +32293,14 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "¿En qué vuelo ibas?",
+    "es": "¿En qué vuelo estabas?",
     "es_author": "IA (Claude)",
     "id": "s_4721597",
     "it": "Su quale volo eri?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -43424,7 +43424,7 @@
     "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT"
     ],
-    "es": "Llevamos aquí bastante tiempo.",
+    "es": "Ya estuvimos aquí bastante tiempo.",
     "es_author": "IA (Claude)",
     "id": "s_945974",
     "it": "Siamo stati qui abbastanza a lungo.",
