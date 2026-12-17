@@ -279,6 +279,23 @@ const A2_RULES: Rule[] = [
   },
 ];
 
+// Dos errores que el detector no veía (diagnóstico 2026-12-17: «la latte», «sto stanco»). Listas cerradas: no se arriesga.
+// «un studente» ya lo marca ERR_ARTICLE_ALLOMORPH, así que no se repite aquí.
+const MASC_NOUNS = "latte|miele|sangue|fiore|mare|ponte|colore|dolore|sapore|odore|valore|naso";   // femeninos en español, masculinos en italiano
+const STATES = "stanc[oa]|stanch[ie]|content[oaie]|felic[ei]|trist[ei]|malat[oaie]|sposat[oaie]|arrabbiat[oaie]|occupat[oaie]|d['’]accordo";
+const STARE = { sto: "sono", stai: "sei", sta: "è", stiamo: "siamo", state: "siete", stanno: "sono" } as const;
+const EXTRA_RULES: Rule[] = [
+  {
+    code: "ERR_GENERE_ES",            // «la latte», «una fiore» → il latte, un fiore
+    run: (t) => all(new RegExp(`${B}([Ll]a|[Uu]na)\\s+(?=(?:${MASC_NOUNS})${E})`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(m[1].toLowerCase() === "la" ? "il" : "un", m[1]) })),
+  },
+  {
+    code: "ERR_ESSERE_STARE",         // «sto stanco», «stiamo d'accordo» → sono stanco, siamo d'accordo
+    run: (t) => all(new RegExp(`${B}(sto|stai|sta|stiamo|state|stanno)\\s+(?:(?:molto|tanto|troppo|un po['’])\\s+)?(?:${STATES})${E}`, "dgiu"), t)
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(STARE[m[1].toLowerCase() as keyof typeof STARE], m[1]) })),
+  },
+];
+
 // Palabras frecuentes que llevan acento final obligatorio (o lo llevan mal puesto). Lista cerrada: sin ambigüedad con otra palabra.
 const ACCENT_FIX = new Map<string, string>([
   ["piu", "più"], ["gia", "già"], ["cosi", "così"], ["puo", "può"], ["citta", "città"], ["perche", "perché"], ["perchè", "perché"],
@@ -289,10 +306,13 @@ const ACCENT_FIX = new Map<string, string>([
 
 export function detectErrors(text: string): WritingError[] {
   const out: WritingError[] = [];
-  for (const rule of [...RULES, ...A2_RULES]) {
+  for (const rule of [...RULES, ...A2_RULES, ...EXTRA_RULES]) {
     for (const h of rule.run(text)) {
       out.push({ code: rule.code, start: h.start, end: h.end, found: text.slice(h.start, h.end), suggestion: h.suggestion, message: explanations[rule.code] });
     }
   }
-  return out.sort((a, b) => a.start - b.start);
+  // Dos reglas pueden ver el mismo tramo («un zaino», «sto d'accordo»): queda la primera, para no aplicar la corrección dos veces.
+  const kept: WritingError[] = [];
+  for (const e of out) if (!kept.some((k) => e.start < k.end && k.start < e.end)) kept.push(e);
+  return kept.sort((a, b) => a.start - b.start);
 }

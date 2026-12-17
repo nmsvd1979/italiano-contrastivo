@@ -296,7 +296,7 @@
     {
       "text": "La problema è molto difficile.",
       "errors": [
-        "ERR_GENDER_DIVERGENCE"
+        "ERR_GENERE_ES"
       ]
     },
     {
@@ -306,7 +306,7 @@
     {
       "text": "La latte è fredda.",
       "errors": [
-        "ERR_GENDER_DIVERGENCE"
+        "ERR_GENERE_ES"
       ]
     },
     {
