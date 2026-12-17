@@ -49,8 +49,28 @@ def validate(r: dict) -> list[str]:
     return errs
 
 
+OPTIONS_OVERLAY = "readings_opciones.json"
+
+
+def apply_option_overlay(readings: list[dict], path: Path) -> None:
+    """Opciones falsas reescritas para que el largo no delate la correcta (plan de mejoras, 2.14). Viven aparte de las lecturas porque
+    `scripts/autorales.py` reescribe varias de ellas. Solo cambian las falsas: si la correcta ya no coincide con la de la lectura, la
+    pregunta cambió en su fuente y el reemplazo se rechaza en vez de aplicarse a ciegas."""
+    if not path.exists():
+        return
+    overlay = json.loads(path.read_text(encoding="utf8"))["opciones"]
+    by_id = {r["id"]: r for r in readings}
+    for rid, questions in overlay.items():
+        for qi, options in questions.items():
+            q = by_id[rid]["questions"][int(qi)]
+            if len(options) != len(q["options"]) or options[q["answer"]] != q["options"][q["answer"]] or len(set(options)) != len(options):
+                raise ValueError(f"{path.name}: {rid} pregunta {qi}: las opciones nuevas no conservan la correcta")
+            q["options"] = list(options)
+
+
 def load_readings(src_dir: Path) -> list[dict]:
     out = [json.loads(p.read_text(encoding="utf8")) for p in sorted(Path(src_dir).glob("*.json"))]
+    apply_option_overlay(out, Path(src_dir).parent / OPTIONS_OVERLAY)
     errs = [e for r in out for e in validate(r)]
     if errs:
         raise ValueError("Lecturas inválidas:\n" + "\n".join(errs))

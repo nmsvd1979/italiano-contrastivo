@@ -1,0 +1,738 @@
+{
+ "nota": "Opciones falsas reescritas (2026-12-17, plan de mejoras 2.14) para que la opción correcta no sea siempre la más larga. Solo cambian las dos falsas; la correcta queda igual. Redactadas por IA y revisadas por otros agentes IA contra el texto italiano (los diálogos, con el nombre de quien habla). Las preguntas con alguna duda se dejaron como estaban. Sin revisión de un nativo. Clave: id de la lectura → número de pregunta → las tres opciones en el orden de la fuente.",
+ "opciones": {
+  "doc_a2m02_prima_adesso": {
+   "1": [
+    "Tres cines, como hay ahora",
+    "Uno solo",
+    "Ninguno: el centro solo tenía la plaza"
+   ],
+   "4": [
+    "Estrechas, tranquilas y sin autos",
+    "Anchas y con mucho tráfico",
+    "Pequeñas y silenciosas"
+   ]
+  },
+  "doc_a2m03_cronologia": {
+   "1": [
+    "Pizza con dos tipos de queso.",
+    "Pasta al pesto con patatas.",
+    "Focaccia."
+   ]
+  },
+  "doc_a2m04_nota": {
+   "2": [
+    "Quien escribe la nota",
+    "Marco, que compró cinco manzanas esta mañana",
+    "Luca, que devolverá el libro a Anna mañana"
+   ]
+  },
+  "doc_a2m06_modulo": {
+   "0": [
+    "La fecha, por ejemplo 3 maggio 2024",
+    "El precio",
+    "El número de la ventanilla donde se paga el envío"
+   ]
+  },
+  "doc_a2m06_regolamento": {
+   "0": [
+    "Dejar las bicicletas",
+    "Hablar en voz alta con los vecinos",
+    "Esperar a un amigo en la entrada"
+   ],
+   "3": [
+    "El primer martes del mes",
+    "El último viernes",
+    "Cada lunes, a las siete de la tarde"
+   ]
+  },
+  "doc_a2m07_invito": {
+   "1": [
+    "En Roma, en casa de una amiga",
+    "En Florencia",
+    "En Milán, trabajando hasta tarde"
+   ]
+  },
+  "doc_a2m07_meteo": {
+   "3": [
+    "Nublado",
+    "Sol",
+    "Lluvia y viento"
+   ]
+  },
+  "doc_a2m08_cartelli": {
+   "1": [
+    "Pagar en la caja antes de entrar a la oficina",
+    "Sacar un número y esperar el turno",
+    "Dar el número de teléfono al personal de la entrada"
+   ]
+  },
+  "doc_a2m08_istruzioni": {
+   "2": [
+    "Cuando suena una alarma y la máquina se apaga sola",
+    "Cuando la luz se pone verde",
+    "A los diez minutos de haber encendido la máquina"
+   ]
+  },
+  "doc_a2m09_depliant": {
+   "3": [
+    "Los niños menores de diez años",
+    "Todos los domingos, porque el museo es gratis",
+    "Los turistas"
+   ]
+  },
+  "doc_a2m10_annuncio": {
+   "4": [
+    "Desde el 1 de marzo",
+    "Desde el 1 de mayo",
+    "Desde hoy mismo, sin esperar"
+   ]
+  },
+  "doc_annuncio": {
+   "2": [
+    "En el centro, cerca del metro",
+    "Cerca del mar, con vistas a la playa",
+    "En las afueras, lejos del metro y del centro"
+   ]
+  },
+  "doc_biglietto": {
+   "0": [
+    "De Florencia",
+    "De Bolonia, desde el andén tres",
+    "De Roma"
+   ]
+  },
+  "doc_menu": {
+   "1": [
+    "Spaghetti al pomodoro",
+    "Lasagne della casa al ragù",
+    "Risotto ai funghi porcini"
+   ]
+  },
+  "lf_a1_casa": {
+   "1": [
+    "Los libros",
+    "Un café en la cocina",
+    "Una silla en mi habitación"
+   ]
+  },
+  "lf_a1_cena": {
+   "2": [
+    "Pizza y vino",
+    "Pasta y una ensalada",
+    "Pescado al horno con patatas"
+   ]
+  },
+  "lf_a1_piace": {
+   "3": [
+    "Manzanas y naranjas",
+    "Solo uvas",
+    "Peras y fresas, pero no manzanas"
+   ]
+  },
+  "lf_a2_casa_nonna": {
+   "1": [
+    "En una ciudad grande, lejos del mar",
+    "En un pueblo cerca del mar",
+    "En la montaña, lejos de la costa"
+   ],
+   "3": [
+    "Porque come demasiado",
+    "Porque no camina",
+    "Porque está enfermo y necesita reposo en cama"
+   ]
+  },
+  "lf_a2_esame": {
+   "1": [
+    "Muy difícil, con preguntas que no sabía",
+    "No era difícil",
+    "No lo terminó, porque se quedó sin tiempo"
+   ]
+  },
+  "lf_a2_treno": {
+   "1": [
+    "Durmió todo el tiempo y no leyó nada",
+    "Leyó un libro",
+    "Comió un bocadillo y no leyó nada"
+   ]
+  },
+  "ls_a2hito_01": {
+   "0": [
+    "A Roma",
+    "A Florencia",
+    "A Venecia, en barco por los canales"
+   ],
+   "3": [
+    "Treinta euros por noche, con desayuno incluido",
+    "Ochenta euros por dos noches",
+    "Ochenta euros por noche, sin desayuno incluido"
+   ]
+  },
+  "ls_a2m02": {
+   "2": [
+    "Hace dos años",
+    "Hace veinte años",
+    "Hace diez años, cuando abrió la panadería"
+   ]
+  },
+  "ls_a2m03": {
+   "2": [
+    "A un colega, Paolo.",
+    "A Anna, en la puerta de la estación.",
+    "A un vendedor de periódicos junto a la taquilla."
+   ],
+   "4": [
+    "Ir a la oficina juntos mañana a primera hora, en el coche de Paolo.",
+    "Llamar a Paolo para pedirle disculpas por el tren.",
+    "Encontrarse en el bar a las tres."
+   ]
+  },
+  "ls_a2m05": {
+   "4": [
+    "Solo la cartera",
+    "La bufanda y los bombones",
+    "Un par de zapatos negros, de cuero"
+   ]
+  },
+  "ls_a2m05_pubblicita": {
+   "1": [
+    "La tercera es gratis",
+    "Pagas la mitad del precio de las dos",
+    "Te regalan unos zapatos nuevos de cuero"
+   ]
+  },
+  "ls_a2m06": {
+   "1": [
+    "Un documento de identidad y el aviso",
+    "Solo una fotocopia del documento, sin original",
+    "El contrato de alquiler"
+   ],
+   "3": [
+    "La uno, la ventanilla de la entrada",
+    "La dos, al final del pasillo",
+    "La tres"
+   ]
+  },
+  "ls_a2m07": {
+   "0": [
+    "Sol todo el día, con mucho calor",
+    "Lluvia todo el día",
+    "Nieve todo el día, con mucho frío"
+   ]
+  },
+  "ls_a2m08": {
+   "0": [
+    "Los restos de comida",
+    "Las etiquetas",
+    "El agua sucia del fregadero, antes de cargar"
+   ],
+   "3": [
+    "Una hora, el programa más rápido",
+    "Dos horas y media, con secado extra",
+    "Tres horas"
+   ]
+  },
+  "ls_a2m09": {
+   "1": [
+    "Diez minutos",
+    "Veinte minutos",
+    "Una hora y media de retraso"
+   ]
+  },
+  "ls_a2m09_avvisi": {
+   "4": [
+    "Tarjeta de embarque y pasaporte",
+    "El billete de tren y la tarjeta de crédito",
+    "Solo el pasaporte y el visado de entrada al país"
+   ]
+  },
+  "ls_m05": {
+   "0": [
+    "Viendo una película en la tele",
+    "Leyendo un libro",
+    "Durmiendo"
+   ],
+   "2": [
+    "A las tres y media, cuando sales del trabajo",
+    "A las cuatro y media",
+    "A las seis de la tarde, cuando termina el trabajo"
+   ]
+  },
+  "ls_m07": {
+   "3": [
+    "Después del puente, cerca del supermercado",
+    "En la plaza",
+    "Al lado de la farmacia, en la plaza, a la izquierda"
+   ]
+  },
+  "ls_m10": {
+   "2": [
+    "Que vaya a trabajar como siempre, sin faltar",
+    "Que se quede en casa tres días",
+    "Que salga a caminar por el parque, aunque llueva"
+   ]
+  },
+  "ls_m11": {
+   "3": [
+    "Con Elena",
+    "Con su hermana",
+    "Solo, sin avisar a nadie"
+   ]
+  },
+  "rd_a2hito_avviso": {
+   "4": [
+    "El sábado en la mañana",
+    "El domingo por la mañana, a las diez en la sala principal",
+    "El lunes en la tarde, a partir de las cinco"
+   ]
+  },
+  "rd_a2hito_email": {
+   "2": [
+    "Una fiesta en casa de Matteo con música",
+    "Una excursión a la montaña",
+    "Una cena en casa"
+   ]
+  },
+  "rd_a2hito_relato": {
+   "2": [
+    "Un helado de chocolate en la playa",
+    "Una pizza en el restaurante del pueblo",
+    "Un sándwich"
+   ]
+  },
+  "rd_a2m01_b": {
+   "2": [
+    "Fue al cine",
+    "Fue a caminar al lago con Chiara el domingo",
+    "Se quedó en casa descansando"
+   ]
+  },
+  "rd_a2m02_a": {
+   "3": [
+    "Grande, con piscina y un garaje muy amplio",
+    "Pequeña, con un lindo jardín",
+    "Pequeña, sin jardín, en un quinto piso de ciudad"
+   ]
+  },
+  "rd_a2m03_a": {
+   "3": [
+    "Muy mal.",
+    "Solo tiene un rasguño.",
+    "Fue al hospital y le dieron puntos."
+   ]
+  },
+  "rd_a2m03_b": {
+   "4": [
+    "Verse y hablar mañana.",
+    "Ir al cine juntos esta noche.",
+    "Llamarse esta noche para aclarar todo."
+   ]
+  },
+  "rd_a2m05_a": {
+   "2": [
+    "Muy grande, con mucho espacio para libros",
+    "Mediana, con un bolsillo extra",
+    "Muy pequeña"
+   ]
+  },
+  "rd_a2m06_a": {
+   "1": [
+    "Al final del formulario",
+    "En el sobre",
+    "En el recibo, debajo del número de cuenta"
+   ],
+   "4": [
+    "A las cuatro",
+    "A las doce del mediodía, en punto",
+    "A las seis de la tarde, sin excepción"
+   ]
+  },
+  "rd_a2m06_entrada": {
+   "0": [
+    "Un paquete",
+    "Una carta certificada",
+    "Una postal de vacaciones con foto de la playa"
+   ]
+  },
+  "rd_a2m07_a": {
+   "4": [
+    "A Sara, para preguntarle por el sábado",
+    "A Paolo",
+    "A Luca, para preguntarle por la cena"
+   ]
+  },
+  "rd_a2m07_b": {
+   "1": [
+    "Marco y Anna",
+    "Sara y Luca",
+    "Nadie más, solo nosotros dos"
+   ]
+  },
+  "rd_a2m08_a": {
+   "1": [
+    "Un formulario",
+    "Una carta",
+    "Una encuesta de opinión sobre la biblioteca"
+   ]
+  },
+  "rd_a2m08_entrada": {
+   "2": [
+    "En el balcón, junto a las plantas",
+    "Sobre la mesa",
+    "En el buzón de la entrada del edificio"
+   ]
+  },
+  "rd_a2m09_b": {
+   "0": [
+    "Diez minutos",
+    "Veinte minutos",
+    "Una hora y media de retraso en total"
+   ]
+  },
+  "rd_a2m09_entrada": {
+   "0": [
+    "A Bolonia",
+    "A Florencia",
+    "A Roma, con el tren regional de las tres"
+   ],
+   "4": [
+    "Validar el boleto",
+    "Pagar de nuevo el boleto en la taquilla",
+    "Pedir un taxi en la puerta de la estación"
+   ]
+  },
+  "rd_a2m10_a": {
+   "4": [
+    "Ir a trabajar",
+    "Quedarse en casa dos días",
+    "Tomar un jarabe fuerte y seguir con la rutina"
+   ]
+  },
+  "rd_a2m10_b": {
+   "1": [
+    "Dicen que habrá sol",
+    "Ya hace calor desde esta mañana en la ciudad",
+    "Irán al sur, donde el clima siempre es cálido"
+   ]
+  },
+  "rd_a2m10_c": {
+   "3": [
+    "Cerrando y abriendo el programa",
+    "Llamando a un técnico para revisar el equipo",
+    "Reiniciando la computadora por completo, con todo apagado"
+   ]
+  },
+  "rd_albergo": {
+   "2": [
+    "Ir al museo",
+    "Dormir una siesta antes de la cena",
+    "Hacer las compras"
+   ]
+  },
+  "rd_aspetto": {
+   "0": [
+    "En el de la Academia",
+    "En los Uffizi, frente al río Arno y el Ponte Vecchio",
+    "En el Bargello, a dos calles de la plaza del Duomo"
+   ],
+   "3": [
+    "Joven, baja y bonita; no es delgada",
+    "Alta y delgada",
+    "Mayor, alta y delgada, con el pelo muy corto"
+   ]
+  },
+  "rd_bar": {
+   "0": [
+    "Un café solo, sin azúcar y sin leche",
+    "Un capuchino y una brioche",
+    "Un té con limón y un cuerno de crema"
+   ]
+  },
+  "rd_bargello": {
+   "1": [
+    "A la pintura del Renacimiento, con retratos y frescos",
+    "A la escultura",
+    "A la música clásica y a la ópera italiana del siglo XVIII"
+   ]
+  },
+  "rd_casa": {
+   "0": [
+    "Florencia",
+    "Siena, en el centro, cerca de la plaza",
+    "Roma, en el centro, cerca del Coliseo"
+   ]
+  },
+  "rd_chiarire": {
+   "2": [
+    "Más rápido",
+    "Más despacio",
+    "Más fuerte, con la voz más alta"
+   ]
+  },
+  "rd_comesei": {
+   "0": [
+    "En la plaza del Duomo",
+    "En el museo de los Uffizi, junto a la entrada",
+    "En casa de Tommaso, en Roma, a las diez"
+   ]
+  },
+  "rd_dati": {
+   "0": [
+    "Cuatro",
+    "Dos",
+    "Seis entradas, una para cada uno de los invitados"
+   ]
+  },
+  "rd_david": {
+   "1": [
+    "Viejo y débil, con la espalda encorvada",
+    "Joven, guapo, fuerte y valiente",
+    "Bajo, gordo y muy tímido, sin fuerza"
+   ]
+  },
+  "rd_descriviamo": {
+   "3": [
+    "Irlandesa",
+    "Sueca",
+    "Italiana, nacida en Bari"
+   ]
+  },
+  "rd_dovesei": {
+   "0": [
+    "De Alepo, Siria",
+    "De Florencia, donde nació de niña",
+    "De Roma, donde trabaja en un museo"
+   ],
+   "3": [
+    "De la Academia",
+    "De los Uffizi, en el Piazzale degli Uffizi 6",
+    "Del Bargello, a dos calles de la plaza del Duomo"
+   ]
+  },
+  "rd_eurochocolate": {
+   "1": [
+    "Sacaba fotos de cada stand, sin probar nada",
+    "Probaba un chocolate caliente",
+    "Dormía en el hotel"
+   ]
+  },
+  "rd_festa": {
+   "0": [
+    "Qué hace Luca esta noche",
+    "Dónde vive Luca",
+    "Cuántos años tiene Luca y dónde estudia"
+   ],
+   "2": [
+    "Al cine, a la sesión de las nueve de la noche",
+    "A la playa, a tomar el sol y nadar",
+    "A una fiesta"
+   ]
+  },
+  "rd_firenze": {
+   "1": [
+    "Cuatro",
+    "Una sola, en el centro histórico",
+    "Diez"
+   ]
+  },
+  "rd_giornata": {
+   "2": [
+    "En la biblioteca",
+    "En casa de Elena, junto a la cocina",
+    "En el gimnasio, corriendo treinta minutos"
+   ],
+   "4": [
+    "A medianoche",
+    "A las 22:00, después de ver la tele",
+    "A las 19:00, cuando sale del gimnasio"
+   ]
+  },
+  "rd_giornatabrutta": {
+   "2": [
+    "La espalda",
+    "Las piernas y los brazos, con mucho dolor",
+    "La cabeza y el estómago"
+   ],
+   "4": [
+    "Un sándwich de jamón y queso con una cerveza",
+    "Un pastel y un capuchino",
+    "Solo agua mineral fría, sin nada para comer"
+   ]
+  },
+  "rd_incontro": {
+   "2": [
+    "Con su familia",
+    "Con un amigo",
+    "Sola, en un apartamento pequeño del centro"
+   ]
+  },
+  "rd_medici": {
+   "3": [
+    "Ninguna",
+    "Una hermana mayor que vive en Roma",
+    "Dos hermanas, ambas casadas con Medici"
+   ]
+  },
+  "rd_miastoria": {
+   "0": [
+    "Porque le gustan los números",
+    "Porque ya trabaja en un banco los sábados",
+    "Porque le gusta el inglés más que el italiano"
+   ],
+   "2": [
+    "Que es más útil que el italiano",
+    "Que es una lengua difícil",
+    "Que es inútil para cualquier trabajo"
+   ],
+   "4": [
+    "Para sanar pronto",
+    "Para trabajar en la tienda de libros los sábados",
+    "Para estudiar economía hasta tarde"
+   ]
+  },
+  "rd_moda": {
+   "2": [
+    "Roma",
+    "Milán, donde se hizo el primer desfile",
+    "Florencia"
+   ]
+  },
+  "rd_passatempi": {
+   "2": [
+    "A los niños menores de diez años, sobre todo los fines de semana",
+    "A los mayores de 60 años, que van al cine cada semana",
+    "A los jóvenes de 18 a 25 años"
+   ]
+  },
+  "rd_pasticceria": {
+   "0": [
+    "Dolci di Firenze",
+    "Il Duomo",
+    "Caffè Roma Nuova, en la plaza central"
+   ],
+   "3": [
+    "Un café, dos capuchinos y pasteles",
+    "Solo agua mineral con limón y hielo, sin nada más",
+    "Una pizza margarita y dos cervezas en la barra"
+   ]
+  },
+  "rd_poste": {
+   "0": [
+    "La oficina de correos",
+    "Un banco, el que está al otro lado del semáforo",
+    "Un museo de arte, al final de la calle Cavour"
+   ]
+  },
+  "rd_professore": {
+   "2": [
+    "Leer un párrafo",
+    "Escuchar con atención, sin mirar el teléfono",
+    "Responder una pregunta"
+   ]
+  },
+  "rd_programmi": {
+   "1": [
+    "A las ocho y media de la mañana",
+    "A las nueve",
+    "A las diez y media de la noche"
+   ]
+  },
+  "rd_ristorante2": {
+   "1": [
+    "Esta mañana, antes de ir al trabajo",
+    "Ayer por la noche",
+    "Mañana"
+   ]
+  },
+  "rd_saluti": {
+   "3": [
+    "Bastante bien",
+    "Muy mal",
+    "Enferma, con mucha fiebre desde ayer"
+   ]
+  },
+  "rd_signoria": {
+   "4": [
+    "Un escultor, autor del león Marzocco de la plaza",
+    "El primer crítico de arte",
+    "Un cocinero de la cocina toscana, muy famoso"
+   ]
+  },
+  "rd_spese": {
+   "0": [
+    "Un día a la semana",
+    "Todos los días, desde temprano en la mañana",
+    "Una vez al mes, al comienzo de cada mes"
+   ],
+   "2": [
+    "Solo fruta fresca, sin ropa ni zapatos",
+    "Solo ropa",
+    "Un poco de todo"
+   ]
+  },
+  "rd_stazione": {
+   "4": [
+    "A las diez y veinte, cuando sale el tren",
+    "A las doce y media del mediodía",
+    "A las once y cincuenta"
+   ]
+  },
+  "rd_stemmi": {
+   "2": [
+    "De su playa de arena blanca, muy famosa",
+    "De sus montañas",
+    "De sus artesanos"
+   ],
+   "4": [
+    "A los herreros, que trabajan el hierro en la ciudad",
+    "A los mercaderes de telas",
+    "A los cocineros, que preparan platos típicos"
+   ]
+  },
+  "rd_telefono": {
+   "3": [
+    "Mañana en la mañana",
+    "Hoy en la tarde",
+    "Pasado mañana por la tarde, después de la consulta"
+   ]
+  },
+  "rd_tempolibero": {
+   "1": [
+    "Pesas o yoga",
+    "Nadar en la piscina del gimnasio",
+    "Bailar salsa en la sala de clases"
+   ],
+   "3": [
+    "El «San Paolo»",
+    "El «Duomo», cerca de la catedral y con terraza",
+    "Ninguno"
+   ]
+  },
+  "rd_trattoria": {
+   "1": [
+    "Vino tinto, porque le gusta más que el blanco",
+    "Vino blanco",
+    "Té frío con limón y mucho hielo"
+   ]
+  },
+  "rd_valentina": {
+   "1": [
+    "Corre en el parque de Parma antes de ir a la universidad",
+    "Toma un café en el bar bajo su casa",
+    "Desayuna en la biblioteca con sus amigas Francesca y Antonella"
+   ],
+   "4": [
+    "La clásica",
+    "La estadounidense",
+    "La italiana, sobre todo la de cantautores"
+   ]
+  },
+  "rd_viaggio": {
+   "4": [
+    "Visitó museos y galerías de arte en la Toscana, cada día",
+    "Pasó una semana en el mar",
+    "Trabajó en una oficina de Castiglione della Pescaia toda la semana"
+   ]
+  }
+ }
+}
