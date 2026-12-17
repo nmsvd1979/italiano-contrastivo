@@ -82,3 +82,16 @@ describe("ejercicios de los puntos débiles", () => {
     expect(weakItems([spot("ERR_NO")], pack, TODAY)).toEqual([]);
   });
 });
+
+
+describe("refuerzo con producción (5.5)", () => {
+  it("withWriting: uno de cada dos se pide escribiendo, con la frase del ejercicio", async () => {
+    const { withWriting } = await import("./weak");
+    const sentences = new Map([["s1", { id: "s1", it: "Ho fame.", es: "Tengo hambre.", cefr_estimate: "A1" }], ["s2", { id: "s2", it: "Ho sete.", es: "Tengo sed.", cefr_estimate: "A1" }]]) as never;
+    const items = [{ id: "a", type: "cloze", sentence_id: "s1" }, { id: "b", type: "cloze", sentence_id: "s2", target_error_codes: ["ERR_TENERE_AVERE"] }] as never;
+    const out = withWriting(items, sentences);
+    expect(out[0]).toBe((items as unknown[])[0]);
+    expect(out[1].type).toBe("translate_es_it");
+    expect((out[1] as unknown as { source_es: string }).source_es).toBe("Tengo sed.");
+  });
+});

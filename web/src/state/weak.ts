@@ -3,6 +3,8 @@ import type { Item } from "../generated/item";
 import type { DayProgress } from "./store";
 import { lastDates } from "./strands";
 import { withoutReserve } from "./steps";
+import type { PackSentence } from "../content/load";
+import { writeItemOf } from "./write";
 
 /** Intentos mínimos de un tema para opinar sobre él, aciertos por debajo de los cuales es «débil» y días que se miran. Valores del proyecto. */
 export const WEAK_MIN_ATTEMPTS = 5;
@@ -64,4 +66,15 @@ export function weakItems(spots: WeakSpot[], pack: Pick<ContentPack, "itemsByCod
     }
   }
   return out;
+}
+
+/**
+ * Ciclo error → práctica con producción: en el refuerzo, uno de cada dos ejercicios se pide escribiendo la frase entera desde el español.
+ * Reconocer el error no basta para dejar de cometerlo (diagnóstico 2026-12-17, J-2; tarea 5.5 del plan).
+ */
+export function withWriting(items: Item[], sentences: Map<string, PackSentence>): Item[] {
+  return items.map((it, i) => {
+    const s = i % 2 === 1 ? sentences.get((it as Item & { sentence_id?: string }).sentence_id ?? "") : undefined;
+    return s?.es ? (writeItemOf(s, (it as { target_error_codes?: string[] }).target_error_codes?.[0]) as Item) : it;
+  });
 }
