@@ -46,3 +46,10 @@ def test_ninguna_opcion_de_vocabulario_deja_un_apostrofo_ante_consonante():
     """«Lei parla bene l'francese», «È d'esatto?»: la palabra que reemplaza a otra tras apóstrofo debe empezar por vocal."""
     malas = [o["text"] for _u, _w, it in _vocab_choices() for o in it["options"] if re.search(r"\b(?:l|un|d|quest|quell|dell|all|nell|sull|dall)['’][^aeiouàèéìòùAEIOUhH ]", o["text"])]
     assert malas == []
+
+
+def test_toda_ficha_de_vocabulario_dice_en_que_se_diferencia_del_espanol():
+    """Plan de mejoras 4.7 (diagnóstico E-2): ninguna ficha de vocabulario es solo una lista; todas traen el contraste con el español."""
+    rx = re.compile(r"español|no es\b|\bojo\b|\(no\b|cuidado|se parece|parece|distinto|diferente|a diferencia|en cambio", re.I)
+    sin = [u["id"] for u in COURSE["units"] if u["codes"][0].startswith("ERR_VOC_") and not rx.search(u.get("ficha_es", ""))]
+    assert sin == []

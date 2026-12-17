@@ -123,6 +123,28 @@ def _with_contrast(w: dict) -> dict:
     return out
 
 
+_CONTRAST = re.compile(r"español|no es\b|\bojo\b|\(no\b|cuidado|se parece|parece|distinto|diferente|a diferencia|en cambio", re.I)
+
+
+def _with_spanish_contrast(ficha: str, code: str, words: list[dict]) -> str:
+    """Si la ficha de vocabulario no dice en qué se diferencia del español, añade «Ojo con el español: …» con las palabras de género distinto
+    y los falsos amigos de la unidad (datos ya revisados); si no hay, la línea escrita a mano (plan de mejoras 4.7; diagnóstico E-2)."""
+    if _CONTRAST.search(ficha):
+        return ficha
+    gen = [f"{w.get('art', '')}{'' if w.get('art', '').endswith("'") else ' '}{w['form']}".strip() for w in words if w.get("gdiv")]
+    glos = [w["gloss"] for w in words if w.get("gdiv")]
+    parts = []
+    if gen:
+        parts.append(f"{', '.join(gen)} {'tiene' if len(gen) == 1 else 'tienen'} otro género que en español ({', '.join(glos)})")
+    parts += [f"{w['form']}: {w['note'].rstrip('.')}" for w in words if w.get("ff") and w.get("note")]
+    if not parts:
+        manual = json.loads((config.ROOT / "pipeline/vocab/contraste_manual.json").read_text(encoding="utf8"))["lineas"]
+        if code not in manual:
+            return ficha
+        parts = [manual[code].rstrip(".")]
+    return (ficha + "\n\n" if ficha else "") + "Ojo con el español: " + "; ".join(parts) + "."
+
+
 MAX_PER_WORD = 12  # una palabra del tema no debe dominar la unidad (u42 tenía 28 de 35 oraciones con «soldi»)
 
 
@@ -175,6 +197,8 @@ def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
         words = [{"form": e.form, "gender": "x" if verbal else e.gender, "num": "x" if verbal else e.num, "gloss": e.gloss, "audio": clip_id(e.form)} for e in vocab.topics().get(code, []) if e.target]
         words = words or [{**w, "audio": clip_id(w["form"])} for w in u.get("words", [])]  # unidades de sonidos: palabras clave definidas en el curso
         words = [_with_contrast(w) for w in words]
+        if code.startswith("ERR_VOC_"):
+            u = {**u, "ficha_es": _with_spanish_contrast(u.get("ficha_es", ""), code, words)}
         units.append({**u, **({"words": words} if words else {}), "status": "active", "explanation_es": catalog[code]["explanation_es"], "parts": parts,
                       "divergences": [_divergence(code, by_id[i]) for i in parts["descubre"]]})
     active = {u["id"] for u in units}

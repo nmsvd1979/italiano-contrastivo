@@ -1572,7 +1572,7 @@
         "ERR_VOC_NAZIONALITA"
       ],
       "why_here": "Decir de dónde eres y qué idiomas hablas, con essere y los adjetivos ya vistos.",
-      "ficha_es": "Las nacionalidades y los idiomas se escriben con minúscula en italiano: sono cileno, parlo spagnolo, è italiana. Cambian como los adjetivos: italiano/italiana/italiani/italiane. Las terminadas en -e (francese, inglese, giapponese, cinese) valen para masculino y femenino.\n\nEl idioma es masculino y suele llevar artículo: l'italiano è bello; pero con parlare y con in no lo lleva: parlo italiano, scrivo in italiano.",
+      "ficha_es": "Las nacionalidades y los idiomas se escriben con minúscula en italiano: sono cileno, parlo spagnolo, è italiana. Cambian como los adjetivos: italiano/italiana/italiani/italiane. Las terminadas en -e (francese, inglese, giapponese, cinese) valen para masculino y femenino.\n\nEl idioma es masculino y suele llevar artículo: l'italiano è bello; pero con parlare y con in no lo lleva: parlo italiano, scrivo in italiano.\n\nOjo con el español: francese, inglese, cinese, giapponese y portoghese terminan en -e y sirven igual para hombre y mujer (un ragazzo inglese, una ragazza inglese); en español cambian: inglés, inglesa. Para «estadounidense» se dice americano.",
       "readings": [
         "rd_descriviamo"
       ],
@@ -3554,7 +3554,7 @@
         "ERR_VOC_COLORI"
       ],
       "why_here": "Describir cosas y personas con colores que concuerdan con lo que describen.",
-      "ficha_es": "Los colores concuerdan con el sustantivo: rosso/rossa/rossi/rosse. Pero rosa, viola y blu no cambian nunca (due gonne blu), y verde cambia solo en plural (verdi). Azzurro es el azul claro (el cielo) y blu es el azul oscuro.\n\nLos colores se usan después del sustantivo: una gonna rossa, un gatto nero. Con el artículo se pueden nombrar solos: il rosso, il blu.",
+      "ficha_es": "Los colores concuerdan con el sustantivo: rosso/rossa/rossi/rosse. Pero rosa, viola y blu no cambian nunca (due gonne blu), y verde cambia solo en plural (verdi). Azzurro es el azul claro (el cielo) y blu es el azul oscuro.\n\nLos colores se usan después del sustantivo: una gonna rossa, un gatto nero. Con el artículo se pueden nombrar solos: il rosso, il blu.\n\nOjo con el español: azzurro es el celeste y blu el azul oscuro; marrone es «café» o «marrón», según el país. rosa, viola y blu no cambian: una gonna rosa, due gonne viola.",
       "readings": [
         "rd_aspetto"
       ],
@@ -3698,7 +3698,7 @@
           "gloss": "café",
           "audio": "0c5f50ed4a16",
           "sieve": "opaca",
-          "note": "En español «marrón» existe, pero en Chile el color se dice «café»."
+          "note": "En español se dice «marrón» o «café», según el país."
         },
         {
           "form": "arancione",
@@ -3821,7 +3821,7 @@
         "ERR_VOC_SCUOLA"
       ],
       "why_here": "Hablar de estudiar y de idiomas, con las nacionalidades ya vistas.",
-      "ficha_es": "El idioma y el estudio: lavagna, gomma, voto, corso, maestro, maestra, compagno, materia, testo, pagina, frase, parola, lingua, grammatica, traduzione, diploma, laurea. «Lingua» es el idioma y también la lengua del cuerpo.\n\n«Voto» es la nota de un examen (y también el voto político). «Laurea» es el título universitario. «Corso» es un curso.",
+      "ficha_es": "El idioma y el estudio: lavagna, gomma, voto, corso, maestro, maestra, compagno, materia, testo, pagina, frase, parola, lingua, grammatica, traduzione, diploma, laurea. «Lingua» es el idioma y también la lengua del cuerpo.\n\n«Voto» es la nota de un examen (y también el voto político). «Laurea» es el título universitario. «Corso» es un curso.\n\nOjo con el español: la frase es la oración entera, no solo una frase hecha. il voto es también la nota de un examen. la laurea es el título universitario y la materia es la asignatura.",
       "words": [
         {
           "form": "lavagna",
@@ -4093,7 +4093,7 @@
       "readings": [
         "rd_incontro"
       ],
-      "ficha_es": "La familia: madre, padre, fratello (hermano), sorella (hermana), figlio, figlia, nonno, nonna, zio, zia, cugino, cugina, marito, moglie. Plurales: i genitori (los padres), i figli (los hijos, hijos e hijas), i nonni.\n\n«Genitori» son los padres (madre y padre); «parenti» son los parientes. «Famiglia» y «amici» se usan mucho con posesivo: la mia famiglia. Mira la lista de palabras y fíjate en el género de cada una.",
+      "ficha_es": "La familia: madre, padre, fratello (hermano), sorella (hermana), figlio, figlia, nonno, nonna, zio, zia, cugino, cugina, marito, moglie. Plurales: i genitori (los padres), i figli (los hijos, hijos e hijas), i nonni.\n\n«Genitori» son los padres (madre y padre); «parenti» son los parientes. «Famiglia» y «amici» se usan mucho con posesivo: la mia famiglia. Mira la lista de palabras y fíjate en el género de cada una.\n\nOjo con el español: i genitori son el padre y la madre. Con mio, tuo, suo… los parientes en singular van sin artículo (mio padre, mia sorella) y en plural con artículo (i miei fratelli): en español no hay artículo en ninguno de los dos.",
       "words": [
         {
           "form": "madre",
@@ -4646,7 +4646,7 @@
       "readings": [
         "rd_david"
       ],
-      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes y cambian de forma (un bel libro, un buon amico, un gran libro).",
+      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes y cambian de forma (un bel libro, un buon amico, un gran libro).\n\nOjo con el español: lungo es largo, y el italiano largo significa ancho. cattivo es malo (se parece a «cautivo», pero no tiene nada que ver).",
       "words": [
         {
           "form": "alto",
@@ -5700,7 +5700,7 @@
       "readings": [
         "rd_materie"
       ],
-      "ficha_es": "Los días van sin mayúscula: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Los meses también: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre. Las estaciones: primavera, estate, autunno, inverno.\n\n«Il lunedì» (con artículo) es «los lunes» (todos); «lunedì» solo es «este lunes». «In estate / d'estate» es «en verano». Los meses se usan con «a» o «in»: a marzo, in marzo.",
+      "ficha_es": "Los días van sin mayúscula: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Los meses también: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre. Las estaciones: primavera, estate, autunno, inverno.\n\n«Il lunedì» (con artículo) es «los lunes» (todos); «lunedì» solo es «este lunes». «In estate / d'estate» es «en verano». Los meses se usan con «a» o «in»: a marzo, in marzo.\n\nOjo con el español: la domenica tiene otro género que en español (el domingo).",
       "words": [
         {
           "form": "giorno",
@@ -6373,7 +6373,7 @@
       "readings": [
         "rd_albergo"
       ],
-      "ficha_es": "Ieri (ayer), oggi (hoy), domani (mañana), adesso (ahora), stasera (esta tarde-noche), presto (temprano), tardi (tarde), sempre (siempre), mai (nunca), già (ya), ancora (todavía), spesso (a menudo).\n\nLos adverbios no cambian. Con «mai» el verbo lleva «non»: non vado mai (nunca voy). «Ancora» significa «todavía» y también «otra vez»: non è ancora qui. «Domani» es mañana (el día siguiente); «mañana por la mañana» es domani mattina.",
+      "ficha_es": "Ieri (ayer), oggi (hoy), domani (mañana), adesso (ahora), stasera (esta tarde-noche), presto (temprano), tardi (tarde), sempre (siempre), mai (nunca), già (ya), ancora (todavía), spesso (a menudo).\n\nLos adverbios no cambian. Con «mai» el verbo lleva «non»: non vado mai (nunca voy). «Ancora» significa «todavía» y también «otra vez»: non è ancora qui. «Domani» es mañana (el día siguiente); «mañana por la mañana» es domani mattina.\n\nOjo con el español: presto es «temprano» o «pronto»; stasera es «esta tarde» o «esta noche», y la tarde del día (después del almuerzo) es il pomeriggio. domani es solo «mañana» el día siguiente: «la mañana» es la mattina.",
       "words": [
         {
           "form": "ieri",
@@ -6615,7 +6615,7 @@
         "ERR_VOC_IGIENE"
       ],
       "why_here": "Hablar de tu rutina de aseo con los verbos de presente.",
-      "ficha_es": "Higiene personal: sapone, spazzolino, dentifricio, asciugamano, pettine, doccia, vasca, rasoio, shampoo, profumo, crema, deodorante, spazzola, trucco. Con estas palabras: fare la doccia (ducharse), lavarsi i denti (lavarse los dientes), pettinarsi.\n\n«Spazzolino» es el cepillo de dientes; «spazzola» es el del pelo. «Pettine» es el peine.",
+      "ficha_es": "Higiene personal: sapone, spazzolino, dentifricio, asciugamano, pettine, doccia, vasca, rasoio, shampoo, profumo, crema, deodorante, spazzola, trucco. Con estas palabras: fare la doccia (ducharse), lavarsi i denti (lavarse los dientes), pettinarsi.\n\n«Spazzolino» es el cepillo de dientes; «spazzola» es el del pelo. «Pettine» es el peine.\n\nOjo con el español: vasca: vasca significa 'tina/bañera'; en español 'vasca' es la mujer del País Vasco.",
       "words": [
         {
           "form": "sapone",
@@ -7218,7 +7218,7 @@
         "ERR_VOC_TEMPOLIBERO"
       ],
       "why_here": "Contar qué haces en tu tiempo libre con los verbos de presente.",
-      "ficha_es": "Tiempo libre: il calcio, il tennis, la musica, il film, la canzone, la festa, il concerto, la passeggiata, le vacanze. Con giocare se dice giocare a calcio, a tennis (con «a»); con suonare, suonare la chitarra, il pianoforte (con artículo).\n\n«Film», «sport» y «hobby» no cambian en plural (i film, gli sport). Una passeggiata es un paseo; fare una passeggiata, «dar un paseo».",
+      "ficha_es": "Tiempo libre: il calcio, il tennis, la musica, il film, la canzone, la festa, il concerto, la passeggiata, le vacanze. Con giocare se dice giocare a calcio, a tennis (con «a»); con suonare, suonare la chitarra, il pianoforte (con artículo).\n\n«Film», «sport» y «hobby» no cambian en plural (i film, gli sport). Una passeggiata es un paseo; fare una passeggiata, «dar un paseo».\n\nOjo con el español: la partita tiene otro género que en español (el partido).",
       "readings": [
         "rd_passatempi"
       ],
@@ -8410,7 +8410,7 @@
         "ERR_VOC_ACCORDO"
       ],
       "why_here": "El programa de A1 pide expresar acuerdo, desacuerdo y duda de forma sencilla.",
-      "ficha_es": "Para reaccionar: certo (claro), d'accordo (de acuerdo), esatto (exacto), ovviamente y naturalmente (obviamente), volentieri (con gusto). Para dudar: forse (quizás) y magari (ojalá, quizás). Para lamentar: purtroppo (lamentablemente).\n\nSe usan solas o al comienzo de la frase: Forse hai ragione. Sono d'accordo. Ti aiuto volentieri.",
+      "ficha_es": "Para reaccionar: certo (claro), d'accordo (de acuerdo), esatto (exacto), ovviamente y naturalmente (obviamente), volentieri (con gusto). Para dudar: forse (quizás) y magari (ojalá, quizás). Para lamentar: purtroppo (lamentablemente).\n\nSe usan solas o al comienzo de la frase: Forse hai ragione. Sono d'accordo. Ti aiuto volentieri.\n\nOjo con el español: magari no tiene una sola traducción: es «ojalá» o «a lo mejor», según la frase. certo es «claro» (sí, claro) y d'accordo se escribe con apóstrofo.",
       "words": [
         {
           "form": "certo",
@@ -8586,7 +8586,7 @@
       "readings": [
         "rd_casa"
       ],
-      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es la mesa; la «tavola» es la mesa puesta para comer. «Piano» es el piso: al secondo piano (en el segundo piso).",
+      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es la mesa; la «tavola» es la mesa puesta para comer. «Piano» es el piso: al secondo piano (en el segundo piso).\n\nOjo con el español: camera es el dormitorio, no una cámara (la de fotos es la macchina fotografica); stanza es cualquier habitación. il tavolo es la mesa de comer.",
       "words": [
         {
           "form": "casa",
@@ -9027,7 +9027,7 @@
       "readings": [
         "rd_firenze"
       ],
-      "ficha_es": "La ciudad: città, strada, piazza, chiesa, stazione, aeroporto, ponte, mercato, parco, museo, biblioteca, quartiere, spiaggia, montagna, mare, fiume, lago. Muchas palabras en -e no revelan el género: il ponte, il mare, il fiume, pero la stazione, la città.\n\n«Biblioteca» es la que presta libros; «libreria» es la que los vende. «Piazza» es la plaza; «strada» es la calle; «via» se usa en los nombres (via Roma).",
+      "ficha_es": "La ciudad: città, strada, piazza, chiesa, stazione, aeroporto, ponte, mercato, parco, museo, biblioteca, quartiere, spiaggia, montagna, mare, fiume, lago. Muchas palabras en -e no revelan el género: il ponte, il mare, il fiume, pero la stazione, la città.\n\n«Biblioteca» es la que presta libros; «libreria» es la que los vende. «Piazza» es la plaza; «strada» es la calle; «via» se usa en los nombres (via Roma).\n\nOjo con el español: la banca tiene otro género que en español (el banco).",
       "words": [
         {
           "form": "città",
@@ -9896,7 +9896,7 @@
         "ERR_VOC_TRASPORTI"
       ],
       "why_here": "Moverte por la ciudad y viajar, con las preposiciones de lugar ya vistas.",
-      "ficha_es": "Transportes y viaje: treno, autobus, aereo, macchina, bicicletta, biglietto, fermata, binario, nave, valigia, passaporto, viaggio, traffico. Se viaja in treno, in autobus, in macchina, in aereo (con «in»), pero a piedi.\n\n«Biglietto» es el boleto o la entrada. «Macchina» es el auto (también «automobile»). «Il treno parte dal binario 3»: el binario es el andén.",
+      "ficha_es": "Transportes y viaje: treno, autobus, aereo, macchina, bicicletta, biglietto, fermata, binario, nave, valigia, passaporto, viaggio, traffico. Se viaja in treno, in autobus, in macchina, in aereo (con «in»), pero a piedi.\n\n«Biglietto» es el boleto o la entrada. «Macchina» es el auto (también «automobile»). «Il treno parte dal binario 3»: el binario es el andén.\n\nOjo con el español: l'automobile, la metropolitana tienen otro género que en español (el automóvil, el metro).",
       "words": [
         {
           "form": "treno",
@@ -10930,7 +10930,7 @@
       "readings": [
         "rd_pasticceria"
       ],
-      "ficha_es": "En el bar: un caffè, un cappuccino, un tè, una spremuta (jugo exprimido), un panino (sándwich), il conto (la cuenta), la mancia (la propina). Para pedir: vorrei un caffè (quisiera un café), per favore, il conto, per favore.\n\nMenù y tè no cambian en plural (due menù, due tè). En un bar italiano se paga en la caja antes, o al final en la mesa, según el lugar.",
+      "ficha_es": "En el bar: un caffè, un cappuccino, un tè, una spremuta (jugo exprimido), un panino (sándwich), il conto (la cuenta), la mancia (la propina). Para pedir: vorrei un caffè (quisiera un café), per favore, il conto, per favore.\n\nMenù y tè no cambian en plural (due menù, due tè). En un bar italiano se paga en la caja antes, o al final en la mesa, según el lugar.\n\nOjo con el español: il cucchiaio tiene otro género que en español (la cuchara).",
       "words": [
         {
           "form": "menù",
@@ -11711,7 +11711,7 @@
         "ERR_VOC_FRUTTA"
       ],
       "why_here": "Pedir y cocinar con la comida básica ya vista.",
-      "ficha_es": "Frutas, verduras y condimentos: patata, cipolla, carota, fragola, uva, banana, noce, miele, marmellata, sale, pepe, aceto, panna, fagioli, funghi, spinaci. «Patata» y «cipolla» son femeninas; «sale» y «pepe» son masculinos.\n\n«Fagioli», «funghi» y «spinaci» se usan casi siempre en plural. «Panna» es la crema de leche; «marmellata» es la mermelada.",
+      "ficha_es": "Frutas, verduras y condimentos: patata, cipolla, carota, fragola, uva, banana, noce, miele, marmellata, sale, pepe, aceto, panna, fagioli, funghi, spinaci. «Patata» y «cipolla» son femeninas; «sale» y «pepe» son masculinos.\n\n«Fagioli», «funghi» y «spinaci» se usan casi siempre en plural. «Panna» es la crema de leche; «marmellata» es la mermelada.\n\nOjo con el español: il miele, il sale, gli spinaci tienen otro género que en español (la miel, la sal, las espinacas); aceto: Parece 'aceite' pero significa vinagre; aceite = olio.",
       "words": [
         {
           "form": "patata",
@@ -12015,7 +12015,7 @@
         "ERR_VOC_CUCINA"
       ],
       "why_here": "Hablar de cocinar y comer, con la comida ya vista.",
-      "ficha_es": "La cocina y las comidas: pentola, padella, cucchiaino, tovaglia, frigorifero, forno, fornello, lavastoviglie, cibo, spuntino, porzione, ingrediente, sapore, cena, pranzo. La «pentola» es la olla y la «padella», la sartén.\n\n«Cena» (la cena) y «pranzo» (el almuerzo) son también formas verbales: io ceno, io pranzo. «Forno» es el horno y también la panadería.",
+      "ficha_es": "La cocina y las comidas: pentola, padella, cucchiaino, tovaglia, frigorifero, forno, fornello, lavastoviglie, cibo, spuntino, porzione, ingrediente, sapore, cena, pranzo. La «pentola» es la olla y la «padella», la sartén.\n\n«Cena» (la cena) y «pranzo» (el almuerzo) son también formas verbales: io ceno, io pranzo. «Forno» es el horno y también la panadería.\n\nOjo con el español: il cucchiaino, il fornello tienen otro género que en español (la cucharita, la hornalla).",
       "words": [
         {
           "form": "pentola",
@@ -12260,7 +12260,7 @@
       "readings": [
         "rd_moda"
       ],
-      "ficha_es": "La ropa: camicia, maglia, giacca, cappotto, pantaloni, gonna, vestito, scarpe, calzini, cappello, sciarpa, guanti, occhiali, orologio, anello, taglia, saldi.\n\n«Pantaloni», «scarpe» y «occhiali» se usan casi siempre en plural (i pantaloni, gli occhiali). «Maglia» es una prenda de punto (jersey o camiseta), no «malla». «Taglia» es la talla; «saldi» son las rebajas.",
+      "ficha_es": "La ropa: camicia, maglia, giacca, cappotto, pantaloni, gonna, vestito, scarpe, calzini, cappello, sciarpa, guanti, occhiali, orologio, anello, taglia, saldi.\n\n«Pantaloni», «scarpe» y «occhiali» se usan casi siempre en plural (i pantaloni, gli occhiali). «Maglia» es una prenda de punto (jersey o camiseta), no «malla». «Taglia» es la talla; «saldi» son las rebajas.\n\nOjo con el español: la borsa tiene otro género que en español (el bolso).",
       "words": [
         {
           "form": "camicia",
@@ -12587,7 +12587,7 @@
       "readings": [
         "rd_gonna"
       ],
-      "ficha_es": "Dinero y compras: euro, soldi, prezzo, sconto, contanti, banconota, cassa, spesa, offerta, portafoglio, affitto. Frases: quanto costa? (¿cuánto cuesta?), quanto costano? (¿cuánto cuestan?), costa dieci euro.\n\n«Euro» no cambia en plural (due euro). «Soldi» es el dinero y va en plural (non ho soldi). «Pago in contanti» es «pago en efectivo». «Spesa» es la compra (fare la spesa).",
+      "ficha_es": "Dinero y compras: euro, soldi, prezzo, sconto, contanti, banconota, cassa, spesa, offerta, portafoglio, affitto. Frases: quanto costa? (¿cuánto cuesta?), quanto costano? (¿cuánto cuestan?), costa dieci euro.\n\n«Euro» no cambia en plural (due euro). «Soldi» es el dinero y va en plural (non ho soldi). «Pago in contanti» es «pago en efectivo». «Spesa» es la compra (fare la spesa).\n\nOjo con el español: i soldi (el dinero) va en plural. La moneda de metal es la moneta y el billete es la banconota. «Hacer las compras» del supermercado es fare la spesa.",
       "words": [
         {
           "form": "euro",
@@ -12819,7 +12819,7 @@
         "ERR_VOC_QUANTITA"
       ],
       "why_here": "Decir cuánto o cuántos, con el vocabulario de las cosas ya visto.",
-      "ficha_es": "Molto, poco, troppo, tanto, abbastanza. Antes de un sustantivo concuerdan: molta acqua, molti amici, poche ore. Como adverbio no cambian: mangio molto, studia poco.\n\n«Abbastanza» (bastante) no cambia nunca. Atención con el sentido: «poco» es «poco» (tengo poco tempo); «un poco» se dice un po' (un po' di pane).",
+      "ficha_es": "Molto, poco, troppo, tanto, abbastanza. Antes de un sustantivo concuerdan: molta acqua, molti amici, poche ore. Como adverbio no cambian: mangio molto, studia poco.\n\n«Abbastanza» (bastante) no cambia nunca. Atención con el sentido: «poco» es «poco» (tengo poco tempo); «un poco» se dice un po' (un po' di pane).\n\nOjo con el español: molto, poco, troppo y tanto concuerdan con el sustantivo como en español (molte case, pochi amici), pero junto a un adjetivo o a un verbo no cambian: molto belle, mangio molto.",
       "words": [
         {
           "form": "molto",
@@ -13154,7 +13154,7 @@
         "ERR_VOC_NEGOZI"
       ],
       "why_here": "Saber adónde ir para cada cosa, con la ciudad y las preposiciones ya vistas.",
-      "ficha_es": "Tiendas y comercios: pasticceria, panificio, gelateria, libreria, edicola, macelleria, pescheria, tabaccheria, profumeria, cartoleria, gioielleria, lavanderia. Casi todos terminan en -eria y son femeninos.\n\n«Libreria» es donde se compran libros; la biblioteca es «biblioteca». La «edicola» es el quiosco de diarios y la «tabaccheria» vende tabaco y estampillas. Se va in libreria, in panetteria, en la tienda.",
+      "ficha_es": "Tiendas y comercios: pasticceria, panificio, gelateria, libreria, edicola, macelleria, pescheria, tabaccheria, profumeria, cartoleria, gioielleria, lavanderia. Casi todos terminan en -eria y son femeninos.\n\n«Libreria» es donde se compran libros; la biblioteca es «biblioteca». La «edicola» es el quiosco de diarios y la «tabaccheria» vende tabaco y estampillas. Se va in libreria, in panetteria, en la tienda.\n\nOjo con el español: libreria es la librería, donde se compran libros; donde se prestan es la biblioteca. En la tabaccheria también se compran boletos de bus y estampillas.",
       "words": [
         {
           "form": "pasticceria",
@@ -14767,7 +14767,7 @@
         "ERR_VOC_SALUTE"
       ],
       "why_here": "Decir cómo te sientes, con tener/avere y el cuerpo ya vistos.",
-      "ficha_es": "La salud: salute, febbre, tosse, dolore, malattia, raffreddore, influenza, medicina, pastiglia, ricetta, ambulanza, ferita, visita, paziente. Con avere: ho la febbre, ho la tosse, ho mal di testa, ho fame, ho sete, ho sonno, ho paura.\n\nPara el dolor: mi fa male la testa, ho mal di testa o ho male alla testa (me duele la cabeza). «Medicina» es el remedio y también la carrera.",
+      "ficha_es": "La salud: salute, febbre, tosse, dolore, malattia, raffreddore, influenza, medicina, pastiglia, ricetta, ambulanza, ferita, visita, paziente. Con avere: ho la febbre, ho la tosse, ho mal di testa, ho fame, ho sete, ho sonno, ho paura.\n\nPara el dolor: mi fa male la testa, ho mal di testa o ho male alla testa (me duele la cabeza). «Medicina» es el remedio y también la carrera.\n\nOjo con el español: influenza es la gripe y raffreddore el resfriado. ricetta es la receta del médico y también la de cocina. «Tener hambre, sed, sueño o miedo» se dice con avere: ho fame, ho sete, ho sonno, ho paura.",
       "words": [
         {
           "form": "salute",
@@ -15036,7 +15036,7 @@
         "ERR_VOC_NATURA"
       ],
       "why_here": "Describir el paisaje, con el clima y la ciudad ya vistos.",
-      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es un bosque pequeño y «foresta», uno grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el campo y también el campo deportivo.",
+      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es un bosque pequeño y «foresta», uno grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el campo y también el campo deportivo.\n\nOjo con el español: la valle tiene otro género que en español (el valle).",
       "words": [
         {
           "form": "bosco",
@@ -15934,7 +15934,7 @@
         "ERR_VOC_SERVIZI"
       ],
       "why_here": "Cierra el área «oficinas públicas y servicios» del programa A1: mandar un paquete, llenar un formulario, comprar un boleto.",
-      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: Compili questo modulo. Ho bisogno di un francobollo. Dov'è la biglietteria?",
+      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: Compili questo modulo. Ho bisogno di un francobollo. Dov'è la biglietteria?\n\nOjo con el español: modulo: modulo = formulario (no «módulo»); carta: carta = tarjeta o papel (no «carta» de correo: es lettera).",
       "words": [
         {
           "form": "posta",
@@ -16997,7 +16997,7 @@
         "ERR_VOC_CARATTERE"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: *gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche.",
+      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: *gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche.\n\nOjo con el español: geloso se escribe con g (en español, celoso). il fidanzato y la fidanzata son el novio y la novia.",
       "words": [
         {
           "form": "timido",
@@ -18887,7 +18887,7 @@
         "ERR_VOC_UFFICI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1.",
+      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1.\n\nOjo con el español: patente: Parece 'patente' pero es el carné de conducir.",
       "words": [
         {
           "form": "bancomat",
@@ -20188,7 +20188,7 @@
         "ERR_VOC_VIAGGIO"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1.",
+      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1.\n\nOjo con el español: la mappa tiene otro género que en español (el mapa).",
       "words": [
         {
           "form": "ritardo",

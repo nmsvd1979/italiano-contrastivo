@@ -1,0 +1,18 @@
+{
+ "nota": "Línea «Ojo con el español» de las unidades de vocabulario sin palabras de género distinto ni falsos amigos en sus datos (plan de mejoras, 4.7). Español escrito por la IA el 2026-12-17; sin revisión de un nativo.",
+ "lineas": {
+  "ERR_VOC_NAZIONALITA": "francese, inglese, cinese, giapponese y portoghese terminan en -e y sirven igual para hombre y mujer (un ragazzo inglese, una ragazza inglese); en español cambian: inglés, inglesa. Para «estadounidense» se dice americano.",
+  "ERR_VOC_FAMILIA": "i genitori son el padre y la madre. Con mio, tuo, suo… los parientes en singular van sin artículo (mio padre, mia sorella) y en plural con artículo (i miei fratelli): en español no hay artículo en ninguno de los dos.",
+  "ERR_VOC_AGGETTIVI": "lungo es largo, y el italiano largo significa ancho. cattivo es malo (se parece a «cautivo», pero no tiene nada que ver).",
+  "ERR_VOC_QUANTITA": "molto, poco, troppo y tanto concuerdan con el sustantivo como en español (molte case, pochi amici), pero junto a un adjetivo o a un verbo no cambian: molto belle, mangio molto.",
+  "ERR_VOC_DENARO": "i soldi (el dinero) va en plural. La moneda de metal es la moneta y el billete es la banconota. «Hacer las compras» del supermercado es fare la spesa.",
+  "ERR_VOC_SCUOLA": "la frase es la oración entera, no solo una frase hecha. il voto es también la nota de un examen. la laurea es el título universitario y la materia es la asignatura.",
+  "ERR_VOC_CARATTERE": "geloso se escribe con g (en español, celoso). il fidanzato y la fidanzata son el novio y la novia.",
+  "ERR_VOC_COLORI": "azzurro es el celeste y blu el azul oscuro; marrone es «café» o «marrón», según el país. rosa, viola y blu no cambian: una gonna rosa, due gonne viola.",
+  "ERR_VOC_AVVERBI": "presto es «temprano» o «pronto»; stasera es «esta tarde» o «esta noche», y la tarde del día (después del almuerzo) es il pomeriggio. domani es solo «mañana» el día siguiente: «la mañana» es la mattina.",
+  "ERR_VOC_ACCORDO": "magari no tiene una sola traducción: es «ojalá» o «a lo mejor», según la frase. certo es «claro» (sí, claro) y d'accordo se escribe con apóstrofo.",
+  "ERR_VOC_CASA": "camera es el dormitorio, no una cámara (la de fotos es la macchina fotografica); stanza es cualquier habitación. il tavolo es la mesa de comer.",
+  "ERR_VOC_NEGOZI": "libreria es la librería, donde se compran libros; donde se prestan es la biblioteca. En la tabaccheria también se compran boletos de bus y estampillas.",
+  "ERR_VOC_SALUTE": "influenza es la gripe y raffreddore el resfriado. ricetta es la receta del médico y también la de cocina. «Tener hambre, sed, sueño o miedo» se dice con avere: ho fame, ho sete, ho sonno, ho paura."
+ }
+}
