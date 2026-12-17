@@ -11,7 +11,8 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store }) {
   const [days, setDays] = useState<DayProgress[] | null>(null);
   useEffect(() => { void store.allDays().then(setDays); }, [store]);
-  const list = [...freeReadings(pack)].sort((a, b) => readingWordCount(a) - readingWordCount(b) || a.title.localeCompare(b.title));   // de la más corta a la más larga
+  // por nivel real (un texto A2 no se mezcla entre los de A1) y, dentro del nivel, de la más corta a la más larga
+  const list = [...freeReadings(pack)].sort((a, b) => a.level.localeCompare(b.level) || readingWordCount(a) - readingWordCount(b) || a.title.localeCompare(b.title));
   if (!days) return <p>Cargando…</p>;
   const done = readSummary(days);
   return (

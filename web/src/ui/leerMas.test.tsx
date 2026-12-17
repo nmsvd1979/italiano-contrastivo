@@ -41,11 +41,13 @@ describe("«Leer más»", () => {
     expect(screen.getAllByText("Volver a leer")).toHaveLength(1);
   });
 
-  it("la lista va de la lectura más corta a la más larga", async () => {
+  it("la lista va por nivel (primero A1, luego A2) y, dentro de cada nivel, de la más corta a la más larga", async () => {
     render(<LeerMasScreen pack={pack} store={memoryStore()} />);
     await screen.findByText("Leer más");
-    const counts = screen.getAllByText(/ palabras · /).map((e) => Number(/· (\d+) palabras/.exec(e.textContent ?? "")![1]));
-    expect(counts).toEqual([...counts].sort((a, b) => a - b));
+    const rows = screen.getAllByText(/ palabras · /).map((e) => { const m = /^(A\d) · (\d+) palabras/.exec(e.textContent ?? "")!; return { level: m[1], words: Number(m[2]) }; });
+    expect(rows.length).toBe(list.length);
+    expect(rows).toEqual([...rows].sort((a, b) => a.level.localeCompare(b.level) || a.words - b.words));
+    expect(rows.map((r) => r.level).join("")).toMatch(/^(A1)+(A2)+$/);   // un texto A2 no se mezcla entre los de A1
   });
 
   it("«Acerca de» las declara entre los textos escritos por la IA (tarea 5 del plan)", () => {
