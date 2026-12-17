@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "84f0acbc95c0d00ddf7c7d437ceab44f5c214d271536cbd89e0a2eeb6eb892ce"   # 2026-12-17: 71 unidades A1. Reabierto a propósito (plan de mejoras, 2.12): fuera el presente de subjuntivo (5 frases, B1) y las frases con Tom o Mary en las unidades que conservan 32 frases sin ellos; u01 recibe 8 frases de Tatoeba auditadas (content/audits/2026-12-17-u01-relleno.json). Antes: 253be400…
+HUELLA_A1 = "80d427dd6cd6413c35066070f3b82430467f34eb6dc863d5fe06edbac8bca550"   # 2026-12-17: 71 unidades A1. Reabierto a propósito (plan de mejoras, 2.11): las frases de cada unidad se ordenan por carga gramatical (pipeline/exercises/difficulty.py) y, a igualdad, por largo; cambia el reparto de todas las unidades, no las frases que entran. Antes: 84f0acbc…
 
 
 def _huella(course: dict) -> tuple[int, str]:

@@ -8,6 +8,7 @@ import yaml
 
 from pipeline import config
 from pipeline.exercises.calques import CALQUE_CODES, find_calque
+from pipeline.exercises.difficulty import grammar_load
 from pipeline.tts.ids import clip_id
 from pipeline.exercises.items import attested_orders, build_choice, build_cloze, build_meaning, build_reorder, build_translate, reviewed_alts, widen_cloze
 from pipeline.exercises.vocab import VOCAB_CODES, find_vocab
@@ -29,9 +30,9 @@ def curriculum_order(codes: list[dict]) -> list[str]:
 
 def usable_sentences(code: str, sentences: list[dict]) -> list[dict]:
     """Oraciones etiquetadas con el código en las que el generador de calco encuentra su patrón, de la más fácil
-    (nivel y largo) a la más difícil; desempata por id para que el resultado sea estable."""
+    (nivel, carga gramatical y, a igualdad, largo) a la más difícil; desempata por id para que el resultado sea estable."""
     ok = (s for s in sentences if code in s.get("error_codes", []) and find_calque(code, s["it"]))
-    ordered = sorted(ok, key=lambda s: (LEVELS.index(s["cefr_estimate"]), len(s["it"]), s["id"]))
+    ordered = sorted(ok, key=lambda s: (LEVELS.index(s["cefr_estimate"]), grammar_load(s["it"]), len(s["it"]), s["id"]))
     seen, out = set(), []
     for s in ordered:  # «Ci sono fiori.» y «Ci sono fiori?» cuentan como una sola
         k = re.sub(r"\W+", "", s["it"].lower())
