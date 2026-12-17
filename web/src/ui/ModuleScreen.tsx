@@ -7,6 +7,7 @@ import { formatDuration, loadSamples, type Samples } from "../state/timing";
 import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
 import { Tag } from "./kit/Tag";
 import { PartnerTalk } from "./PartnerTalk";
+import { ModuleAudio } from "./ModuleAudio";
 import type { Store } from "../state/store";
 
 const STRAND_OF: Record<ModuleNext, Strand> = { entrada: "entrada", capsulas: "foco", textos: "entrada", salida: "salida", fluidez: "fluidez", cierre: "salida" };
@@ -101,6 +102,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
         <ul>{module.can_do_es.map((c) => <li key={c}>{c}</li>)}</ul>
       </details>
       {store && view.state !== "locked" && <PartnerTalk module={module} store={store} done={view.progress.done} />}
+      {view.state !== "locked" && <ModuleAudio module={module} pack={pack} />}
       {view.progress.testBest !== null && <p><small>Mejor nota en la prueba de cierre: {Math.round(view.progress.testBest * 100)} %.</small></p>}
       {action && (
         <div className="actions-bottom above-tabs">

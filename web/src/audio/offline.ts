@@ -43,3 +43,29 @@ export async function downloadAudio(urls: string[], onProgress: (done: number, t
   }));
   return { saved: done, failed };
 }
+
+/** Peso medio de un clip (83 MB / 7.709 clips, medido el 2026-12-17): sirve para avisar del tamaño antes de bajar. */
+export const AVG_CLIP_KB = 11;
+
+/**
+ * Clips de un módulo: las frases de sus unidades (todas sus partes) y de sus textos (entrada, textos reales y lecturas de las unidades).
+ * Para bajar solo lo que se usará sin conexión, en vez de todo el audio (diagnóstico 2026-12-17, H-7; tarea 3.12).
+ */
+export function moduleTexts(module: { units: string[]; entry_reading: string; extra_readings?: string[] }, pack: {
+  course: { units: { id: string; parts: Record<string, string[] | undefined>; readings?: string[] }[] };
+  sentences: { id: string; it: string }[]; readings?: { id: string; sentences: { it: string }[] }[];
+}): Set<string> {
+  const byId = new Map(pack.sentences.map((s) => [s.id, s.it]));
+  const units = pack.course.units.filter((u) => module.units.includes(u.id));
+  const texts = new Set<string>();
+  for (const u of units) for (const ids of Object.values(u.parts)) for (const id of ids ?? []) { const it = byId.get(id); if (it) texts.add(it); }
+  const readingIds = new Set([module.entry_reading, ...(module.extra_readings ?? []), ...units.flatMap((u) => u.readings ?? [])]);
+  for (const r of pack.readings ?? []) if (readingIds.has(r.id)) for (const s of r.sentences) texts.add(s.it);
+  return texts;
+}
+
+export async function moduleAudioUrls(texts: Set<string>, base: string = import.meta.env.BASE_URL ?? "/", fetcher: (u: string) => Promise<Response> = (u) => fetch(u)): Promise<string[]> {
+  const idx = await fetcher(`${base}audio/index.json`);
+  if (!idx.ok) return [];
+  return ((await idx.json()) as { id: string; text: string }[]).filter((r) => texts.has(r.text)).map((r) => `${base}audio/tts/${r.id}.mp3`);
+}
