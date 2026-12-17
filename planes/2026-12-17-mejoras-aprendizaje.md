@@ -62,7 +62,7 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 2.2 | Calcos reales: falsos amigos y género | - | parcial | 2c1bc08: «¿qué significa?» ofrece la trampa del falso amigo (25 palabras, 118 preguntas, `pipeline/vocab/trampas.json`) y la correcta ya no trae la aclaración que la delataba. «Otra palabra»: A1 72,7 → 68,9 %, A2 37,5 → 32,0 %; calco real: A1 8,2 → 10,3 %, A2 31,1 → 37,9 %. Falta: generadores de calco para los códigos sin generador y el calco de género |
 | 2.3 | Cápsulas con respuesta escrita | - | hecha, sin cambios | Ya existía y el diagnóstico contó el JSON exportado: al abrir la cápsula, 3 de sus 6 ejercicios se piden escribiendo la frase entera (`withProduction`, con prueba sobre las 107 cápsulas). Desde a9d903c uno de esos es «corrige el error» |
 | 2.4 | Distractores de otras fichas | 2.1 | hecha, sin probar | c49b02b: «¿Qué significa?» pregunta por frases de la unidad no mostradas en «Fíjate», con falsas tampoco mostradas. Pruebas web; captura a 375 px. Falta iPhone |
-| 2.5 | Tipos nuevos: corregir, transformar, emparejar | - | parcial, sin probar | a9d903c: «corrige el error» (la frase con el error típico tachada; se escribe bien) en las cápsulas de gramática. Pruebas web; captura a 375 px. No hechos: transformar y emparejar. Falta iPhone |
+| 2.5 | Tipos nuevos: corregir, transformar, emparejar | parcial | a9d903c «corrige el error» en cápsulas; 1558aff «empareja» (4 palabras con su significado) al inicio de la práctica de vocabulario. No hecho: «transformar» |
 | 2.6 | Alineación ficha–ítem (11 unidades) | - | hecha | 0731f78: sonidos sin «ordenar palabras»; la palabra falsa de vocabulario sale de la lista de la unidad (fuera de lista 261 → 14 de 3.510) y cabe tras el apóstrofo (ya no «l'francese»). Regla automática: `tests/py/test_alineacion.py`. No revisadas una a una u23, u33, u57, u29 |
 | 2.7 | Prerrequisitos (stare, imperfetto, imperativo de Lei) | - | hecha | Partida 501c05e. La ficha de u72 da el presente de stare; la de u57 declara «giri / vada» como fórmula de usted (A2); fuera de u01 dos frases en imperfetto. Prueba `tests/py/test_prerrequisitos.py`. u76 no tenía imperfetto en sus frases (medido). No hecho: adelantar el passato prossimo (D-3, opinión IA). 7eb224a |
 | 2.8 | Espiral de repaso | 2.7 | hecha, sin cambios | Comprobado en código: el repaso espaciado crea una tarjeta por punto (`closeCapsule`, `reviewQueue` en `web/src/state/session.ts`) y lo trae cada día; el cierre mezcla 4 frases de los dos módulos anteriores (b1619e0). El diagnóstico no lo contaba. No se añaden ítems de repaso dentro de las unidades |
@@ -76,7 +76,7 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 2.16 | Corrección de fichas (14 imprecisiones) | - | hecha | fc109dd. Comprobado el 2026-12-17 leyendo cada ficha: E-3 a E-16 ya no están. No hecho: reescribir las fichas de vocabulario como contraste (E-2) ni revisar «Buongiorno, tu sei Ana?» (E-18). Sin nativo |
 | 2.17 | Cierre con 20 frases y mezcla de módulos | - | hecha | b1619e0 y 6877579: 20 frases en 16 de 22 módulos (también el primero de cada nivel); 19 en los de 3 cápsulas y 14 en los de 2, porque el Cierre no usa frases ya escritas en la prueba de la cápsula |
 | 2.18 | Entrada con una pregunta de escribir | - | hecha, sin probar | 3a2351e y 5362575: la última pregunta que el texto responde con una frase se contesta escribiendo; se compara con esa frase, con avisos del detector, y el alumno marca si dijo lo mismo. Se cambió una pregunta, no dos. Captura a 375 px. Falta iPhone |
-| 2.19 | Condicional y escritura de A2 | - | parcial | eeecf0b: las 7 unidades de «solo reconocer» ya no piden escribir (ni la frase, ni el hueco, ni en la cápsula). No hecho: tarea de escritura con un mensaje que responder (I-5) ni condicional productivo |
+| 2.19 | Condicional y escritura de A2 | hecha, sin probar | eeecf0b (solo reconocer ya no pide escribir) y f24ddc5: las 10 escrituras de A2 contestan un mensaje en italiano con lista de comprobación (PLIDA parte 2); dos revisores IA, sin nativo. No hecho: condicional productivo en u97 (contradice «solo reconocer») |
 
 ## Fases 3 a 5: tareas (dividida el 2026-12-17 según el mapa)
 | # | Tarea | Estado | Nota |
@@ -86,7 +86,7 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 3.3 | Recuerdo oral (decir la frase antes de oír la respuesta) | hecha | Ya existía en los juegos de rol («Tu turno: di en italiano» con el español a la vista); desde fe6b5c6 el modelo aparece solo después de grabar. No hecho: prueba diferida oral a 3–7 días |
 | 3.4 | Rúbrica de 3 criterios | hecha, sin probar | d061ffd: rúbrica de 3 criterios (sabía qué decir, en italiano, me entenderían) en la tarea oral |
 | 3.5 | Interlocutor con respuestas variables (PLIDA parte 2) | pendiente | maqueta; contenido nuevo |
-| 3.6 | Escucha larga de 2–4 min con 6–10 preguntas | pendiente | contenido; audio sin escuchar |
+| 3.6 | Escucha larga de 2–4 min con 6–10 preguntas | hecha, sin probar | 11a6b55: 4 escuchas de 2–3 min con dos voces y 8 preguntas (m06, m12, a2m05, a2m10); la app pide oírlas dos veces. Dos revisores IA; audio sin escuchar |
 | 3.7 | Fluidez con una pregunta por pasada | hecha | 380e136: pregunta de comprensión al terminar cada pasada; la siguiente espera la respuesta; sin audio se avanza leyendo |
 | 3.8 | Dictado parcial (una de cada tres palabras en blanco) | hecha, sin probar | 349a5fc: en la práctica, uno de cada dos dictados deja en blanco una de cada tres palabras; en pruebas, completo. Falta medir aciertos frente al completo |
 | 3.9 | Escucha con distractores de sonido | hecha | 5a6dc80: en escucha de vocabulario, la tercera opción es la misma palabra mal escrita según suena (265 A1, 68 A2). Pares mínimos de «Entrena el oído» siguen con 2 opciones |
@@ -97,14 +97,14 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 3.14 | Guardar la grabación en el dispositivo, con permiso | hecha, sin probar | 439c5a2: «Guardar mi grabación» descarga el audio al teléfono con la fecha, en la tarea oral y en el 4/3/2 |
 | 4.1 | Libros abiertos A2 como lecturas reales (licencia leída) | pendiente | hay que leer cada licencia antes de enlazar |
 | 4.2 | Wikinotizie y Wikipedia A2–B1 con cobertura medida | pendiente | licencias CC BY-SA a verificar |
-| 4.3 | Revisión IA de las 109 lecturas de IA (correcto, natural, nivel) | pendiente | muestra para que la revises tú |
-| 4.4 | Revisar 2.968 traducciones de A2 y 91 frases con pronombre de más | pendiente | muestra de 50 para tu revisión |
-| 4.5 | Italiano hablado y errores típicos de los creadores (fichas) | pendiente | no copiar guiones de vídeos |
-| 4.6 | Vocabulario por lema con KELLY | pendiente |  |
-| 4.7 | Vocabulario como contraste con el español (12 cápsulas) | pendiente |  |
+| 4.3 | Revisión IA de las 109 lecturas de IA (correcto, natural, nivel) | hecha | aa6db3a: 113 lecturas de IA revisadas por 4 agentes: 0 errores de italiano confirmados, 7 traducciones arregladas (docs/revision-lecturas-ia-2026-12-17.md). Falta tu muestra |
+| 4.4 | Revisar 2.968 traducciones de A2 y 91 frases con pronombre de más | hecha | 26970f1: muestra de 80 de 1.024 traducciones A2: 3 corregidas (3,8 %). B-7 (pronombre sujeto): decisión de diseño, el «Él» indica la persona y el corrector acepta con o sin lui. B-8 decidida (ustedes) |
+| 4.5 | Italiano hablado y errores típicos de los creadores (fichas) | parcial | 362b982: ficha de italiano hablado (12 muletillas) en «Fichas útiles». No hecho: errores típicos de los creadores de vídeos |
+| 4.6 | Vocabulario por lema con KELLY | hecha | 2d1e32a: medido con KELLY y descartado como meta de A1 (prensa y administración); 12 palabras diarias anotadas para A2/B1 |
+| 4.7 | Vocabulario como contraste con el español (12 cápsulas) | hecha | 35ac961: toda ficha de vocabulario dice en qué se diferencia del español; prueba automática |
 | 4.8 | Series cerradas y temas repetidos | pendiente | cambia A1 si se hace allí |
-| 4.9 | Idioma de explicación en la Biblioteca | pendiente | maqueta |
-| 4.10 | Fichas de cognados y muletillas | pendiente |  |
+| 4.9 | Idioma de explicación en la Biblioteca | hecha | 4f521ce: el idioma ya se mostraba; ahora la lista pone primero lo que explica en español |
+| 4.10 | Fichas de cognados y muletillas | hecha | 362b982: ficha de la regla de género de los cognados en «Fichas útiles» |
 | 5.1 | Corrección con IA con protocolo | hecha | 80aee18 y de30d69: «La IA ve N posibles errores» con aviso de que se equivoca (1 de cada 3 correctas en la medición). La autocorrección previa y el tope de 3 ya existían |
 | 5.2 | Reglas de género y ortografía en el detector | hecha | 9f11055: «uno amico» y palabras españolas (cansato…); 3 de los 4 errores de R1 detectados; «Qual'è» sin código en el catálogo. Mensaje sin avisos: «Revisión limitada: no te puedo decir si está bien» |
 | 5.3 | Escritura con frase concreta | hecha, sin cambios | Comprobado: las 22 consignas de escritura piden un texto concreto (pedido, mensaje, e-mail…). Corregir con IA ya disponible. La tarea de responder a un mensaje (I-5) sigue en 2.19 |
@@ -132,3 +132,4 @@ Fase 6 (B1) tiene plan propio y no se empieza en este encargo.
 - 2026-12-17 · Pasada de tareas sin bloqueo: 5.8 hecha (eb15d62). Quedan pendientes las demás de las fases 3 a 5 sin bloqueo.
 - 2026-12-17 · Decisiones del usuario: Whisper sí, publicar el Worker sí, acento «lo mejor para aprender». Hechas 3.2, 3.8, 3.10, 3.11, 5.1, 5.2, 5.4, 5.5, 5.6, 5.11, 5.13. Se instaló wrangler 4.171.0 con npx para publicar.
 - 2026-12-17 · Hechas 3.1, 3.3, 3.4, 3.7, 3.9, 3.12, 3.13, 3.14, 5.3 y 5.10. Quedan de la fase 3: 3.5 y 3.6 (contenido nuevo).
+- 2026-12-17 · Hechas 2.19, 3.6, 4.3, 4.4, 4.6, 4.7, 4.9, 4.10; parciales 2.5 y 4.5. Quedan: 2.2 (generadores), 2.9 (contenidos nuevos), 3.5 (interlocutor), 4.1 y 4.2 (textos reales con licencia), 4.8 (series cerradas) y 5.12 (examen, tuyo).

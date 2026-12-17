@@ -4,6 +4,14 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (71) — Fases 3, 4 y 5 del plan de mejoras: casi todo hecho
+**Pedido del usuario:** «termina las fases»; sí a Whisper (medido antes), sí a volver a publicar el Worker, y para el acento «lo mejor para aprender».
+**Hecho:** Whisper medido con criterios fijados antes (humana 93 %, sintética 96,7 %, conserva errores 22/30; no distingue «a le»/«alle») y activado como opción apagada, «Ver lo que dije» en los juegos de rol; Worker publicado (transcripción, corrección completa, límite 20/min, registro sin texto). Hablar: no se puede saltar sin hablar, medidor de pausas, rúbrica de 3 criterios, guardar la grabación, sombreo, pregunta por pasada de Fluidez, dictado parcial, acento en mayúsculas, audio por módulo sin conexión, 4 escuchas largas de 2–3 min. Repaso: nota por tipo, escritura 1 de cada 2, primero lo fallado, refuerzo con producción, cognados neutros, total de vencidas oculto, ts-fsrs 6.0.1. Detector: «uno amico» y palabras españolas; sin avisos ya no parece un «sí». Progreso cuenta solo lo comprobado. Contenido: fichas de vocabulario con contraste, fichas útiles (cognados y muletillas), escritura A2 que responde a un mensaje, ejercicio «empareja», Biblioteca con prioridad al español. Revisión: 113 lecturas de IA (0 errores de italiano) y muestra de 80 traducciones A2 (3 corregidas). KELLY medido y descartado como meta.
+**Comprobado:** pytest 1.615; web 115 archivos, 2.157 pruebas; typecheck; Worker 401 sin clave y 403 de otro origen.
+**No comprobado:** iPhone (todo lo de voz y pantallas nuevas); audio nuevo sin escuchar (escuchas largas, 129 clips); nada revisado por un nativo; Whisper con tu voz.
+**Pendiente:** 2.2 (generadores de calco), 2.9 (partitivo, ci/ne con producción, neanche/nemmeno, combinados, discurso indirecto), 3.5 (interlocutor), 4.1 y 4.2 (textos reales con licencia), 4.8 (series cerradas); 5.12 lo haces tú.
+**Siguiente paso:** las tareas de contenido que quedan, empezando por 2.9.
+
 ## 2026-12-17 (70) — Fase 2 del plan de mejoras: ejercicios que enseñan (casi toda)
 **Pedido del usuario:** «Haz todo, avísame cuando termines». Decisiones: solo la fase 2; las pantallas las decide Claude y muestra capturas al final; A1 y A2 se reabren.
 **Hecho (plan `planes/2026-12-17-mejoras-aprendizaje.md`, sección «Fase 2: tareas»):**
