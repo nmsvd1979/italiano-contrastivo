@@ -4,6 +4,23 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (67) — Fases 0 y 1 del plan de mejoras: ejercicios que no delatan la respuesta
+**Pedido del usuario:** armar el plan con todo y ejecutarlo; incluir recursos externos; puede hablar italiano con su pareja, pero de forma ocasional y no medible.
+**Hecho (plan `planes/2026-12-17-mejoras-aprendizaje.md`):**
+- Medición: `scripts/medir_ejercicios.py` da las cifras de «antes» y «después».
+- Huecos: se descartan los 269 que traían la respuesta en la pista en español; aceptan respuestas atestiguadas en otra traducción o en otro hueco igual (Ciao/Salve); en la práctica, el primer fallo da una pista y un segundo intento.
+- Ordenar: fichas sin mayúscula inicial ni signo final (resoluble por forma: 91,5 % → 0 % en A1); acepta órdenes que existen en el corpus.
+- Lecturas: opciones barajadas (correcta en 1.ª posición 46 % → 36 %).
+- Elegir: consigna «¿Cuál dice esto en italiano?» cuando las dos frases son correctas; la explicación ya no dice «esa forma no existe» de formas que sí existen.
+- Registro de respuestas por ejercicio (`DayProgress.answers`), que viaja en la copia de seguridad.
+- pytest bloquea la publicación; notas internas fuera de las fichas; texto roto de Hoy; contador «Repaso 1 / n»; etapas cerradas con su motivo; «Leer más» por nivel.
+**Decisiones:** descartar (no enmascarar) el hueco con la respuesta en la pista, porque con la palabra tapada quedaba sin respuesta posible. No se cambió el orden de la práctica: medido, solo el 0,8 % de las frases se repite en una tanda.
+**Dos hallazgos del diagnóstico resultaron falsos al comprobarlos:** las «67 preguntas sobre personas ausentes» (son los hablantes del diálogo) y la repetición del 25 % de frases en una sesión.
+**Comprobado:** pytest 1589, web 1879, typecheck; capturas a 375 px (Chrome sin cabeza) de hueco con pista, ordenar, contador y módulo.
+**No comprobado:** iPhone; audio; nada revisado por un nativo.
+**Sigue pendiente de la fase 1:** la correcta sigue siendo la opción más larga en el 46 % de las lecturas (reescribir opciones, fase 2); 2 opciones en el 73 % de elegir de A2 (fase 2).
+**Siguiente paso:** recursos externos y conversación con la pareja en la app; luego fase 2.
+
 ## 2026-12-16 (66) — Diagnóstico completo de la app y plan de mejoras
 **Pedido del usuario:** analizar la app como desarrollador y como quien sabe cómo se aprende italiano, encontrar todo lo que está mal y mejorarla a fondo; cubrir Reddit, Instagram y TikTok.
 **Hecho:** cinco revisiones independientes con agentes IA (alumno recorriendo la app en local, profesor de italiano, generadores de ejercicios, hablar y escuchar, desarrollador; notas en `research_notes/Analisis app completa/`) y un diagnóstico único: `docs/analisis-2026-12-17-app-completa.md` (121 problemas: 4 críticos, 34 altos, 60 medios, 23 bajos; mapa de arreglos en 7 fases). Plan por tareas: `planes/2026-12-17-mejoras-aprendizaje.md` (reemplaza al «to be», que queda pausado). Instagram: 25 publicaciones vistas en el Chrome del usuario, solo mirando (`research_notes/Mejoras app italiano contrastivo/instagram_tiktok_chrome.md`). No se tocó código ni contenido.
