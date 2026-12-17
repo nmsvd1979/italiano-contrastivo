@@ -109,7 +109,8 @@ describe("«Corregir con IA» en un texto propio", () => {
     render(<OwnText store={store} />);
     fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: text } });
     fireEvent.click(screen.getByRole("button", { name: "Corregir con IA" }));
-    await screen.findByText("Hay 2 errores.");
+    await screen.findByText("La IA ve 2 posibles errores.");
+    expect(screen.getByText(/no un nativo/)).toBeTruthy();   // 5.1: la IA dice «posible error», no lo afirma
     expect(screen.getByText("Andare forma el pasado con essere.")).toBeTruthy();
     expect(screen.queryByText("sono andato")).toBeNull();   // la solución todavía no
     fireEvent.click(screen.getByText("Ver la solución"));

@@ -119,7 +119,8 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
       {result && (
         <div role="status">
           {result.errors.length === 0 ? <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
-            <p><strong>{result.errors.length === 1 ? "Hay 1 error" : `Hay ${result.errors.length} errores`}.</strong> {shown ? "Esta es la corrección:" : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}</p>
+            <p><strong>{result.errors.length === 1 ? "La IA ve 1 posible error" : `La IA ve ${result.errors.length} posibles errores`}.</strong> {shown ? "Esta es su corrección:" : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}<br />
+              <small>Es una IA, no un nativo: en la medición marcó como error 1 de cada 3 frases que estaban bien. Si crees que tu frase está bien, puede que tengas razón.</small></p>
             <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>
             <ol>
               {result.errors.map((e, i) => (
