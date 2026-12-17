@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (73) — Las dos unidades de A2 que faltaban y «Transformar frases»
+**Hecho:** u109 (colocaciones calcadas: rendersi conto, fare una passeggiata, fare attenzione; módulo 3, 63 frases) y u110 (mancare concuerda con lo que se extraña; módulo 9, 47 frases). Cada frase la aprobaron dos auditores IA independientes (`content/audits/2026-12-17-a2-mancare-colocaciones.json`). Cápsulas a2c37–a2c38 y requisitos g50–g51 con evidencia. «Transformar frases» en Practicar: 172 consignas de pares de frases validadas que solo cambian un verbo; la consigna es la traducción. Arreglo en los huecos: la regla que los descartaba comparaba letras y no palabras (manca/mancano, quel/quello); ahora hay más huecos correctos en A1 y A2.
+**Decisión:** «forse + indicativo» NO se construye. Los dos auditores rechazaron las 41 frases porque «forse sia» puede ser italiano válido; el generador queda escrito y sin registrar. «A me mi piace» sigue fuera por la decisión de A2.
+**Comprobado:** pytest 1.630; web 117 archivos, 2.186 pruebas; raíz 29; typecheck; build (precaché 13,89 MB); capturas a 375 px de «Transformar».
+**No comprobado:** iPhone; ningún nativo revisó las frases nuevas.
+**Siguiente paso:** que el usuario pruebe en el iPhone; después, el plan de B1 (fase 6).
+
 ## 2026-12-17 (72) — Cierre de las fases 2 a 5 (lo que se pudo) y publicación arreglada
 **Hecho después de la entrada 71:** «¿Qué día nos vemos?» (decidir juntos, 3.5); 3 lecturas reales de «Welcome to Italian 102!» en «Leer más» (4.1); Wikinotizie medida y descartada para A2 (4.2); ne y ci se practican escribiendo; fichas de partitivo, neanche y discurso indirecto (2.9); ejercicio «empareja» (2.5); escritura A2 que responde a un mensaje (2.19); revisión de 113 lecturas de IA y de 80 traducciones A2.
 **Problema encontrado y arreglado:** desde `69f1bb0` todas las publicaciones fallaban en GitHub por una prueba de la raíz (`tests/schemas.test.mjs`, calibración de cognados) que no se corría en local. La app publicada se había quedado en la versión de la fase 2. Arreglado en `3ae7aac`; publicación en verde y contenido nuevo comprobado en la web.
