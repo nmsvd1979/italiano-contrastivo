@@ -8,8 +8,10 @@ import { FocusHead } from "./kit/FocusHead";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
 /** La palabra con la sílaba acentuada en negrita y subrayada. */
+/** La sílaba tónica en MAYÚSCULAS y negrita: las dos opciones se distinguen a primera vista (antes solo cambiaba un subrayado y no se sabía
+ * qué sílaba se miraba hasta fallar; diagnóstico 2026-12-17, A-9). Se sigue eligiendo por el oído: la palabra no se ve escrita aparte. */
 function Stressed({ parts }: { parts: [string, string, string] }) {
-  return <span lang="it">{parts[0]}<strong style={{ textDecoration: "underline" }}>{parts[1]}</strong>{parts[2]}</span>;
+  return <span lang="it" aria-label={parts.join("")}>{parts[0]}<strong>{parts[1].toUpperCase()}</strong>{parts[2]}</span>;
 }
 
 /**
@@ -61,7 +63,8 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
       <p className="runner-meta">Entrena el acento · {i + 1} de {round.length}</p>
       <div className="item">
         <div className="ask">
-          <p className="es">¿En qué sílaba cae el acento? <small>(en español: {w.es})</small></p>
+          <p className="es">Escucha: ¿qué sílaba suena más fuerte? <small>(en español: {w.es})</small></p>
+          <p><small>Cada opción marca en mayúsculas la sílaba que llevaría el acento.</small></p>
           <p><button type="button" onClick={() => say(w)}>🔊 Oír otra vez</button></p>
         </div>
         <ul className="options">

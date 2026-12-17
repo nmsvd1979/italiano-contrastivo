@@ -39,7 +39,7 @@ describe("pantalla", () => {
     const store = memoryStore();
     render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={store} seed={7} />);
     const first = buildStressRound(words, 7)[0];
-    const right = optionButtons().find((b) => b.querySelector("strong")!.textContent === first.word.right[1] && b.textContent === first.word.it)!;
+    const right = optionButtons().find((b) => b.querySelector("strong")!.textContent === first.word.right[1].toUpperCase() && b.textContent!.toLowerCase() === first.word.it.toLowerCase())!;   // la sílaba tónica va en mayúsculas
     fireEvent.click(optionButtons()[first.rightFirst ? 0 : 1]);
     expect(right).toBeTruthy();
     expect(screen.getByText("¡Bien oído!")).toBeTruthy();
