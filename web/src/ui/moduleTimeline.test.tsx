@@ -109,3 +109,16 @@ describe("toques del módulo", () => {
     expect(Number(css.match(/\.caps a\.cap-title\s*\{[^}]*min-height:\s*(\d+)px/)?.[1] ?? 0)).toBeGreaterThanOrEqual(44);
   });
 });
+
+describe("etapas que todavía no se pueden abrir", () => {
+  it("dicen qué hay que terminar antes, en vez de parecer un botón que no responde", () => {
+    render(<ModuleScreen view={m1([])} pack={pack} />);
+    const stages = screen.getAllByRole("listitem").filter((li) => li.classList.contains("st"));
+    const cierre = stages[stages.length - 1];
+    expect(within(cierre).queryByRole("link")).toBeNull();
+    expect(within(cierre).getByText(/^Se abre cuando termines «.+»\.$/)).toBeTruthy();
+    const entrada = stages[0];
+    expect(within(entrada).getByRole("link")).toBeTruthy();
+    expect(within(entrada).queryByText(/Se abre cuando/)).toBeNull();
+  });
+});

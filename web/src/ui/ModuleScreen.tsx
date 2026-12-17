@@ -41,8 +41,9 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
       </header>
       {view.state === "locked" && <p role="status">Este módulo se abre cuando completes el anterior.</p>}
       <ol className="tl" aria-label="Etapas del módulo">
-        {view.steps.map((s) => {
+        {view.steps.map((s, k) => {
           const state = s.done ? "done" : view.next === s.id ? "current" : "todo";
+          const closed = !s.open && !s.done && view.state !== "locked" && k > 0;   // todavía no se puede abrir: se dice qué falta
           const secs = s.id === "capsulas" ? 0 : MODULE_STEP_SECONDS[s.id as ModuleStepId];
           const head = (
             <span className="h">
@@ -58,6 +59,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
                   ? <a className="row" href={`#/modulo/${module.id}/${s.id}`}>{head}</a>
                   : <div className="row">{head}</div>}
                 <small>{s.id === "capsulas" ? `${capsulesDone} de ${view.units.length} cápsulas` : formatDuration(secs)}{s.done && s.id !== "capsulas" ? " · repetir" : ""}</small>
+                {closed && <small>Se abre cuando termines «{MODULE_STEP_LABEL[view.steps[k - 1].id]}».</small>}
                 {s.id === "entrada" && entry && <small lang="it">Texto: «{entry.title}»</small>}
                 {s.id === "textos" && !s.done && <small>{(module.extra_readings ?? []).length - textosMissing(module, view.progress).length} de {(module.extra_readings ?? []).length} textos leídos</small>}
                 {s.id === "salida" && !s.done && (
