@@ -10,9 +10,11 @@ export const LEVEL_FILTERS: LevelFilter[] = ["A1", "A2", "B1", "B2", "todos"];
 /** Recursos de un nivel (o todos), los gratuitos primero y luego por tipo y título: orden estable. */
 export function pick(library: Resource[], level: LevelFilter, kind: ResourceKind | "todos" = "todos"): Resource[] {
   const cost = { gratis: 0, freemium: 1, pago: 2 } as const;
+  // Dentro de cada costo y tipo, primero lo que explica en español (diagnóstico L-5, tarea 4.9); luego italiano, varios idiomas e inglés.
+  const lang = { es: 0, it: 1, mixto: 2, en: 3 } as const;
   return library
     .filter((r) => (level === "todos" || r.levels.includes(level)) && (kind === "todos" || r.kind === kind))
-    .sort((a, b) => cost[a.cost] - cost[b.cost] || a.kind.localeCompare(b.kind) || a.title.localeCompare(b.title));
+    .sort((a, b) => cost[a.cost] - cost[b.cost] || a.kind.localeCompare(b.kind) || lang[a.lang] - lang[b.lang] || a.title.localeCompare(b.title));
 }
 export const kindsIn = (library: Resource[]): ResourceKind[] => [...new Set(library.map((r) => r.kind))].sort();
 
