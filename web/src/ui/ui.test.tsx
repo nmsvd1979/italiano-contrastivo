@@ -384,7 +384,7 @@ describe("WriteScreen", () => {
     expect(screen.getByText(/verbos de movimiento/)).toBeTruthy();
     fireEvent.change(box, { target: { value: "Sono andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
-    expect(screen.getByText(/No encontré ninguno/)).toBeTruthy();
+    expect(screen.getByText(/no te puedo decir si está bien/)).toBeTruthy();   // 5.2: sin avisos no es un «sí»
   });
   it("no deja revisar un texto vacío", () => {
     render(<WriteScreen pack={pack()} store={memoryStore()} />);

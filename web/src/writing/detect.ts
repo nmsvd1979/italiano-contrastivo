@@ -284,7 +284,26 @@ const A2_RULES: Rule[] = [
 const MASC_NOUNS = "latte|miele|sangue|fiore|mare|ponte|colore|dolore|sapore|odore|valore|naso";   // femeninos en español, masculinos en italiano
 const STATES = "stanc[oa]|stanch[ie]|content[oaie]|felic[ei]|trist[ei]|malat[oaie]|sposat[oaie]|arrabbiat[oaie]|occupat[oaie]|d['’]accordo";
 const STARE = { sto: "sono", stai: "sei", sta: "è", stiamo: "siamo", state: "siete", stanno: "sono" } as const;
+// Palabras españolas que se cuelan tal cual o italianizadas (no existen en italiano). Lista cerrada: fuera las que en italiano son otra cosa
+// («calle» es una calle de Venecia, «Silla» un nombre, «mesa» un término de geografía, «pero» se confunde con «però»).
+const LEAKS = new Map<string, string>([
+  ["cansato", "stanco"], ["cansata", "stanca"], ["cansati", "stanchi"], ["cansate", "stanche"], ["cansado", "stanco"], ["cansada", "stanca"],
+  ["pregunta", "domanda"], ["preguntas", "domande"], ["hermano", "fratello"], ["hermana", "sorella"], ["trabajo", "lavoro"], ["ventana", "finestra"],
+  ["cuchillo", "coltello"], ["queso", "formaggio"], ["llave", "chiave"], ["manzana", "mela"], ["lluvia", "pioggia"], ["hijo", "figlio"], ["hija", "figlia"],
+]);
+// Tras «uno», palabras con vocal inicial que no son un sustantivo («uno alla volta», «uno o l'altro», «uno anche»).
+const UNO_OK = new Set(["alla", "alle", "allo", "agli", "anche", "ancora", "oppure", "ogni", "entro", "invece", "almeno", "intanto"]);
 const EXTRA_RULES: Rule[] = [
+  {
+    code: "ERR_INDEFINITE_ARTICLE",   // «uno amico» → un amico: «uno» solo ante s + consonante, z, gn, ps (el resto ya lo ve ERR_ARTICLE_ALLOMORPH)
+    run: (t) => all(new RegExp(`${B}([Uu]no)\\s+([aeiouàèéìòù]${L}{3,})`, "dgu"), t).filter((m) => !UNO_OK.has(m[2].toLowerCase()))
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("un", m[1]) })),
+  },
+  {
+    code: "ERR_LEXICAL_LEAK",         // «sono cansato» → stanco
+    run: (t) => all(new RegExp(`${B}(${L}+)${E}`, "dgu"), t).filter((m) => LEAKS.has(m[1].toLowerCase()))
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(LEAKS.get(m[1].toLowerCase())!, m[1]) })),
+  },
   {
     code: "ERR_GENERE_ES",            // «la latte», «una fiore» → il latte, un fiore
     run: (t) => all(new RegExp(`${B}([Ll]a|[Uu]na)\\s+(?=(?:${MASC_NOUNS})${E})`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(m[1].toLowerCase() === "la" ? "il" : "un", m[1]) })),

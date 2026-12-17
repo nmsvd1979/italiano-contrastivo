@@ -46,7 +46,7 @@ export function OwnText({ store, prompt_es, onChecked, minWords = OWN_TEXT_MIN_W
       {checked && (
         <section aria-live="polite">
           {checked.errors.length === 0 ? (
-            <p>No encontré ninguno de los {DETECTED_KINDS} tipos de error que sé buscar. Eso no quiere decir que el texto esté bien: solo reviso algunos acentos y no reviso la gramática en general.</p>
+            <p><strong>Revisión limitada: no te puedo decir si está bien.</strong> Solo busco {DETECTED_KINDS} tipos de error y en tu texto no vi ninguno de ellos. La gramática en general no la reviso: para eso usa «Corregir con IA».</p>
           ) : (
             <ul>
               {checked.errors.map((e) => (
