@@ -341,9 +341,12 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
   const [finished, setFinished] = useState<boolean[]>(PASSES.map(() => false));
   const [peek, setPeek] = useState(false);
   const [noVoice, setNoVoice] = useState(false);
+  const [answers, setAnswers] = useState<(number | null)[]>(PASSES.map(() => null));
   const cancel = useRef(false);
   const seconds = useRef(0);
   const logged = useRef(false);
+  // Una pregunta de comprensión al terminar cada pasada (las de la lectura): escuchar sin entender no cuenta (diagnóstico H-4, tarea 3.7).
+  const question = reading.questions.length ? reading.questions[pass % reading.questions.length] : undefined;
   const run = async () => {
     cancel.current = false;
     const t0 = Date.now();
@@ -401,9 +404,21 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
           </p>
         ))}
       </div>
+      {finished[pass] && question && (
+        <section aria-label="Pregunta de comprensión">
+          <p><strong>¿Entendiste?</strong> {question.prompt_es}</p>
+          <ul className="options">
+            {question.options.map((o, k) => (
+              <li key={o}><button type="button" disabled={answers[pass] !== null} data-state={answers[pass] === null ? undefined : k === question.answer ? "correct" : k === answers[pass] ? "wrong" : undefined}
+                onClick={() => setAnswers((a) => a.map((x, j) => (j === pass ? k : x)))}>{o}</button></li>
+            ))}
+          </ul>
+          {answers[pass] !== null && <p role="status"><small>{answers[pass] === question.answer ? "Bien entendido." : "No era esa: en la próxima pasada fíjate en esa parte."}</small></p>}
+        </section>
+      )}
       <p>
         {pass > 0 && <button type="button" onClick={() => { stop(); setPeek(false); setPass(pass - 1); }}>‹ Pasada anterior</button>}{" "}
-        {pass < PASSES.length - 1 && <button type="button" disabled={!finished[pass]} onClick={() => { stop(); setPeek(false); setPass(pass + 1); }}>Siguiente pasada →</button>}
+        {pass < PASSES.length - 1 && <button type="button" disabled={!finished[pass] || (!!question && answers[pass] === null)} onClick={() => { stop(); setPeek(false); setPass(pass + 1); }}>Siguiente pasada →</button>}
       </p>
       <p><small>Se suma a «Fluidez» el tiempo que pasas escuchando.</small></p>
       <p><button type="button" className={finished.every(Boolean) ? "primary" : ""} onClick={leave}>{finished.every(Boolean) ? "Terminar" : "← Salir"}</button></p>

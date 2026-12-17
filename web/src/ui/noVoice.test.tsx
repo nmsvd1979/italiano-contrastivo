@@ -29,6 +29,18 @@ describe("sin audio la práctica no se bloquea", () => {
     expect(done).toHaveBeenCalledOnce();
   });
 
+  it("Fluidez: tras cada pasada hay una pregunta de comprensión y la siguiente pasada espera la respuesta (3.7)", async () => {
+    const withQ = { ...reading, questions: [{ prompt_es: "¿Qué pide?", options: ["Un café", "Un té", "Agua"], answer: 0 }] } as unknown as Reading;
+    render(<FluencyRun reading={withQ} store={memoryStore()} onExit={() => {}} />);
+    fireEvent.click(screen.getByText("🔊 Escuchar esta pasada"));
+    fireEvent.click(await screen.findByText("Ya la leí en voz alta"));
+    expect(screen.getByText("¿Qué pide?")).toBeTruthy();
+    expect((screen.getByText("Siguiente pasada →") as HTMLButtonElement).disabled).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: "Un té" }));
+    expect(screen.getByText(/No era esa/)).toBeTruthy();
+    expect((screen.getByText("Siguiente pasada →") as HTMLButtonElement).disabled).toBe(false);
+  });
+
   it("Preguntas por voz: si no suena, muestra la pregunta escrita", async () => {
     const qs: InterviewQuestion[] = [{ id: "a", module: "m01", it: "Come ti chiami?", es: "¿Cómo te llamas?" }];
     render(<InterviewRun questions={qs} store={memoryStore()} onExit={() => {}} />);
