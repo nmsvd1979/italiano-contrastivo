@@ -17,6 +17,9 @@ const WHY: Record<string, string> = {
   different_word: "Esa opción es otra palabra: no coincide con lo que se pregunta u oye.",
 };
 
+/** Errores que lo son por su forma: la frase falsa no es italiano, se pueda o no traducir. */
+const FORM_KINDS = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
+
 export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correct: boolean) => void }) {
   const [picked, setPicked] = useState<number | null>(null);
   const answered = picked !== null;
@@ -27,12 +30,17 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
   // mostrarlo regalaría la respuesta; y en «escucha y elige» cambiaría el ejercicio.
   const italianOptions = !sentence || right.text.trim() === sentence.it.trim();
   const es = !item.listen && italianOptions ? sentence?.es : undefined;
+  // Si todas las falsas son errores de forma («Vado a Londra» / «Vado in Londra»), la traducción no hace falta para decidir y a veces
+  // delata la respuesta («Voy a Londres»): se muestra al responder. Si alguna falsa es italiano válido con otro sentido (otra palabra,
+  // otro tiempo), el español es lo que decide y se muestra desde el principio.
+  const formOnly = item.options.every((o) => o.correct || FORM_KINDS.has(o.distractor_kind ?? ""));
+  const showEs = !!es && (!formOnly || answered);
   const chosen = answered ? item.options[picked] : null;
   return (
     <div className="item">
       <div className="ask">
-        {es
-          ? <><p className="eyebrow">{item.prompt_es}</p><p className="eyebrow">Quieres decir</p><p className="es">{es}</p></>
+        {showEs
+          ? <><p className="eyebrow">{item.prompt_es}</p><p className="eyebrow">{formOnly ? "Significa" : "Quieres decir"}</p><p className="es">{es}</p></>
           : <p className="es">{item.prompt_es}</p>}
         {item.listen && <p><SpeakButton text={right.text} /></p>}
       </div>

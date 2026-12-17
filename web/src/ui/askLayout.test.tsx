@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { AudioProvider } from "../audio/AudioContext";
 import type { Item } from "../generated/item";
@@ -15,11 +15,20 @@ const choice = (over: object = {}) => ({ ...base, id: "c1", type: "choice_l1_dis
 const ask = (c: HTMLElement) => c.querySelector(".ask") as HTMLElement;
 
 describe("frase en español al centro", () => {
-  it("Choice muestra la frase en español grande cuando la encuentra", () => {
-    const { container } = inPack(<ItemView item={choice()} onAnswer={() => undefined} />);
+  it("Choice entre dos frases válidas muestra el español grande desde el principio: es lo que decide", () => {
+    const dos = [{ text: "Tu sei Tom?", correct: true }, { text: "Tu sei Ken?", correct: false, distractor_kind: "different_word" }];
+    const { container } = inPack(<ItemView item={choice({ options: dos, prompt_es: "¿Cuál dice esto en italiano?" })} onAnswer={() => undefined} />);
     expect(ask(container).textContent).toContain("Quieres decir");
     expect(screen.getByText("¿Tú eres Tom?").closest(".ask")).not.toBeNull();
     expect(screen.getByText("¿Tú eres Tom?").classList.contains("es")).toBe(true);
+  });
+  it("Choice con errores de forma guarda la traducción hasta que respondes (podía delatar la respuesta)", () => {
+    const { container } = inPack(<ItemView item={choice()} onAnswer={() => undefined} />);
+    expect(screen.queryByText("¿Tú eres Tom?")).toBeNull();
+    expect(screen.getByText("¿Cuál es la frase correcta en italiano?").classList.contains("es")).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: "Tu siete Tom?" }));
+    expect(ask(container).textContent).toContain("Significa");
+    expect(screen.getByText("¿Tú eres Tom?").closest(".ask")).not.toBeNull();
   });
   it("Choice sin sentence_id, con frase ausente o sin proveedor se ve como hoy", () => {
     const sinId = inPack(<ItemView item={choice({ sentence_id: undefined })} onAnswer={() => undefined} />);
