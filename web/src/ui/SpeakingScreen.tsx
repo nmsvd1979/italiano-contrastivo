@@ -6,6 +6,7 @@ import { cappedSeconds, missingBefore, type Rating, ratingSummary, speakersOf, s
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
+import { WhatISaid } from "./WhatISaid";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 
@@ -164,6 +165,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
               <div>
                 <p className="head">Modelo</p>
                 <p lang="it" className="big">{t.sentence.it}</p>
+                {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} />}
                 <p><button type="button" onClick={() => void player(t.sentence.it)}>🔊 Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>🐢 Lento</button></p>
                 <p className="again">Compárate con el modelo. ¿Cómo te fue?</p>
                 <div style={{ display: "flex", gap: 8 }}>

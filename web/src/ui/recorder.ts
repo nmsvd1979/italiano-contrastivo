@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 
 export const canRecord = () => typeof navigator !== "undefined" && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== "undefined";
 
-/** Grabación local: el audio NO sale del teléfono y no se guarda; solo sirve para escucharte y compararte con el modelo. */
+/** Grabación local: el audio no se guarda y solo sale del teléfono si encendiste la transcripción en Ajustes y tocas «Ver lo que dije» (juegos de rol). */
 export function useRecorder() {
   const [phase, setPhase] = useState<"idle" | "recording" | "done">("idle");
   const [url, setUrl] = useState<string | null>(null);

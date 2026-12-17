@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AiError, loadAi, pingAi, saveAi } from "../state/ai";
+import { AiError, loadAi, pingAi, saveAi, setTranscribe, transcribeOn } from "../state/ai";
 
 /** Ajustes → «Corrección con IA»: la dirección del intermediario y la clave, guardadas solo en este teléfono. */
 export function AiSettings() {
@@ -32,6 +32,18 @@ export function AiSettings() {
       </p>
       {status && <p role={status.kind === "error" ? "alert" : "status"} className={status.kind === "error" ? "alert" : undefined}>{status.text}</p>}
       {!status && saved && <p><small>Activa en este teléfono.</small></p>}
+      {saved && <TranscribeToggle />}
     </section>
+  );
+}
+
+/** Interruptor de la transcripción de voz. Apagado por defecto: encenderlo es lo que hace que tu audio salga del teléfono. */
+function TranscribeToggle() {
+  const [on, setOn] = useState(transcribeOn());
+  return (
+    <div>
+      <label><input type="checkbox" checked={on} onChange={(e) => { setTranscribe(e.target.checked); setOn(e.target.checked); }} /> Transcribir lo que digo al hablar</label>
+      <p><small>Si lo activas, en los juegos de rol de «Hablar» aparece «Ver lo que dije»: al tocarlo, esa grabación <strong>sale de tu teléfono</strong> hacia tu intermediario de Cloudflare, que la convierte en texto con Whisper. Cloudflare declara que no guarda ese audio. Medido con 613 grabaciones: entiende bien el italiano, pero no distingue «a le» de «alle». Apagado, el audio no sale del teléfono.</small></p>
+    </div>
   );
 }

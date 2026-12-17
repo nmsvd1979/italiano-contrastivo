@@ -72,3 +72,24 @@ export function markFragments(text: string, errors: AiError1[]): { text: string;
   if (pos < text.length) out.push({ text: text.slice(pos) });
   return out;
 }
+
+/**
+ * Transcripción de tu voz con Whisper (en tu Worker). Apagada por defecto: al encenderla en Ajustes, el audio que grabas SALE del teléfono
+ * hacia tu Worker de Cloudflare, que lo transcribe y no lo guarda (Cloudflare declara «zero data retention» para este modelo).
+ * El usuario lo aceptó el 2026-12-17, tras medir la calidad (docs/whisper-medicion-2026-12-17.md).
+ */
+const TRANSCRIBE_KEY = "italiano-contrastivo.transcribe";
+export function transcribeOn(): boolean {
+  try { return localStorage.getItem(TRANSCRIBE_KEY) === "1" && loadAi() !== null; } catch { return false; }
+}
+export function setTranscribe(on: boolean): void {
+  try { if (on) localStorage.setItem(TRANSCRIBE_KEY, "1"); else localStorage.removeItem(TRANSCRIBE_KEY); } catch { /* sin almacenamiento */ }
+}
+const toBase64 = async (b: Blob): Promise<string> => {
+  const bytes = new Uint8Array(await b.arrayBuffer());
+  let s = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(s);
+};
+/** Lo que dijiste, según Whisper. */
+export const transcribeAudio = async (audio: Blob) => call<{ text: string }>("/transcribe", { audio: await toBase64(audio), mime: audio.type }, loadAi(), 45000);

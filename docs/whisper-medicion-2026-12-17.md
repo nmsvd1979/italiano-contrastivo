@@ -26,5 +26,21 @@ Medida: tasa de error por palabra (WER) entre lo transcrito y el texto, sin may�
 - Si cumple los dos: se activa, y el detector de errores de escritura puede mirar el texto transcrito.
 - En todos los casos que se active, el texto de privacidad de la app («el audio no sale de tu teléfono») se cambia **antes**.
 
-## Resultado
-(se completa al medir; ver más abajo)
+## Resultado (medido el 2026-12-17, `scripts/medir_whisper.py`; datos en `data/work/whisper/`, fuera de git)
+| Grupo | Frases | WER mediano | Frases con WER ≤ 20 % | Umbral |
+|---|---|---|---|---|
+| Voz humana (NM1, Tatoeba) | 613 | 0 % | 93,0 % | ≤ 10 % y ≥ 85 %: **pasa** |
+| Voz sintética (Piper) | 60 | 0 % | 96,7 % | ≤ 10 % y ≥ 85 %: **pasa** |
+| Frases con un error a propósito | 30 | — | conserva el error en 22 | ≥ 21: **pasa, justo** |
+
+**Lo que no ve:** las 8 frases en que «corrigió» el error son todas de preposición + artículo («a le nove» → «alle 9», «su la parete»
+→ «sulla parete»): suenan casi igual. Por eso la app no usa la transcripción para avisar de ese error. Los fallos de la voz humana
+son sobre todo frases muy cortas («Ho un'idea.» → «Only there»); los números salen en cifras («cinque» → «5»), lo que sube un poco
+el WER sin ser un error.
+
+**Decisión (según los criterios de arriba):** se activa, **apagado por defecto** y solo al tocar «Ver lo que dije» en los juegos de rol.
+La app muestra lo que entendió frente al modelo y los avisos del detector, salvo el de preposición + artículo. Los textos de
+privacidad se cambiaron antes de publicar (Ajustes, Escribir y el comentario de la grabadora).
+
+**Límites:** se midió con grabaciones limpias de una sola persona (NM1) y con la voz sintética; no con la voz del usuario, ni con ruido,
+ni con el micrófono del iPhone. No se sabe si NM1 es nativo.
