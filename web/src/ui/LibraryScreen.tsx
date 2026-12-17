@@ -51,7 +51,7 @@ export function LibraryScreen({ pack, store, focus }: { pack: ContentPack; store
   const today = focus ? library.find((r) => r.id === focus) : suggestExternal(library, own, localDate(new Date())) ?? undefined;
   return (
     <main>
-      <h1>Biblioteca</h1>
+      <h1>Más italiano real</h1>
       <p>Italiano real para oír y leer, con una tarea corta en cada recurso. La app no es dueña de ese contenido ni lo revisó un nativo.</p>
       <details className="how">
         <summary>Cómo usarla</summary>

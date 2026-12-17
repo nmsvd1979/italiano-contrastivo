@@ -53,8 +53,9 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
   const { unit, route } = plan;
   const refuerzoPending = !!blocks?.some((b) => b.href === "#/debiles" && !b.done);
   const diferidaPending = !!blocks?.some((b) => b.href === "#/diferida" && !b.done);
-  const firstPending = blocks?.find((b) => !b.done);
-  const action = firstPending ? { href: firstPending.href, label: firstPending.label } : nextAction(plan, refuerzoPending, diferidaPending);   // «Continuar» va a la primera fila sin hacer
+  // «Continuar» va a la primera fila sin hacer; el repaso solo cuenta si hay tarjetas vencidas (como antes: lo nuevo espera).
+  const firstPending = blocks?.find((b) => !b.done && !(b.label === "Repaso" && plan.review.due === 0));
+  const action = firstPending ? { href: firstPending.href, label: firstPending.label } : nextAction(plan, refuerzoPending, diferidaPending);
   const nothingToday = day.reviewsDone === 0 && plan.stepsToday === 0;
   const moduleIndex = plan.place?.view.index ?? plan.module?.view.index;
   const nowIndex = blocks ? blocks.findIndex((x) => !x.done) : -1;

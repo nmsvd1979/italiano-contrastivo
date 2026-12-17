@@ -35,7 +35,7 @@ export const sectionOf = (b: { label: string }): PlanSection => (b.label === "It
 
 export type SessionBlock = { key: BlockKey; strand: Strand; label: string; title: string; subtitle: string; seconds: number; href: string; done: boolean; step?: StepId };
 
-/** Marca en `DayProgress.stepsDone` del tiempo registrado hoy con italiano real de la Biblioteca. */
+/** Marca en `DayProgress.stepsDone` del tiempo registrado hoy con italiano real (la fila «Italiano real» de Hoy). */
 export const EXTERNA_KEY = "externa";
 /** Minutos sugeridos de italiano real fuera de la app: la exposición a italiano auténtico es lo que más falta (to be, 2026-12-15). */
 export const EXTERNA_MINUTES = 10;
@@ -129,17 +129,17 @@ export function fluidezBlocks(input: { pack: ContentPack; day: DayProgress; leve
 }
 
 /**
- * El plan de hoy (ver `planCore`) más, al final, 10 minutos de italiano real de la Biblioteca (oír o leer). Va último y no cambia
- * «Continuar»: es exposición fuera de la app, y se da por hecho al registrar el tiempo en la Biblioteca.
+ * El plan de hoy (ver `planCore`), más 10 minutos de italiano real (oír o leer) y las dos filas de «Ganar fluidez». Cada fila se marca
+ * como hecha al registrar su tiempo dentro de la app. Hablar fuera de la app no se cuenta.
  */
 export function planSession(input: Parameters<typeof planCore>[0] & { /** Ids de las lecturas fáciles ya terminadas (para elegir la siguiente). */ readIds?: Set<string> }): SessionBlock[] {
   const blocks = planCore(input);
   const level = input.plan.place?.level ?? input.plan.unit?.view.unit.level ?? "A1";
-  const pick = suggestExternal(input.pack.library ?? [], level, input.day.date);   // una propuesta concreta, no «ve a la Biblioteca»
+  const pick = suggestExternal(input.pack.library ?? [], level, input.day.date);   // una propuesta concreta del día
   blocks.push({
     key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: pick ? `#/real/${pick.id}` : "#/real",
     done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY),
-    subtitle: pick ? `Hoy: ${pick.title} · ${EXTERNA_MINUTES} min (${LANG_LABEL[pick.lang]})` : `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
+    subtitle: pick ? `Hoy: ${pick.title} · ${EXTERNA_MINUTES} min (${LANG_LABEL[pick.lang]})` : `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad`,
   });
   const moduleId = input.plan.place?.view.module.id ?? input.plan.module?.view.module.id ?? moduleOf(input.pack.course, input.plan.unit?.view.unit.id);
   blocks.push(...fluidezBlocks({ pack: input.pack, day: input.day, level, moduleId, readSet: input.readIds ?? new Set() }));

@@ -16,7 +16,7 @@ const bumpDay = (store: Store, key: string, now: Date): Promise<void> =>
 /** Anota que hoy se hizo la tanda de «Lo que más te cuesta» (el Refuerzo del plan de hoy). */
 export const finishRefuerzo = (store: Store, now: Date): Promise<void> => bumpDay(store, REFUERZO_KEY, now);
 
-/** Anota que hoy se registró tiempo con italiano real de la Biblioteca (la fila «Italiano real» de Hoy). */
+/** Anota que hoy se registró tiempo con italiano real (la fila «Italiano real» de Hoy). */
 export const finishExterna = (store: Store, now: Date): Promise<void> => bumpDay(store, EXTERNA_KEY, now);
 
 /** Anota que hoy hiciste «Hablar» del plan (los segundos ya se sumaron a «Fluidez» en TalkRun). */

@@ -38,7 +38,7 @@ export function OidoScreen({ pack, store, seed = Date.now() }: { pack: ContentPa
         <h1>Tanda terminada</h1>
         <p>Distinguiste {ok} de {results.length}.</p>
         {weak.length > 0 && <p>Fíjate en: {weak.map((k) => KIND_HINT[k] ?? k).join("; ")}.</p>}
-        <p><small>Las voces son sintéticas: solo se usan los pares en que la voz alarga de verdad la consonante doble (lo medimos). Con italiano real (Biblioteca) el oído se afina más.</small></p>
+        <p><small>Las voces son sintéticas: solo se usan los pares en que la voz alarga de verdad la consonante doble (lo medimos). Con italiano real (en Práctica extra › Más italiano real) el oído se afina más.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
           <a className="button" style={{ flex: 1 }} href="#/practicar">Volver</a>
