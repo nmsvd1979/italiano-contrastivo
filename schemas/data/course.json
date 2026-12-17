@@ -2525,8 +2525,7 @@
         "ERR_CLITIC_NE"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).\n\nError típico: *Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre.",
-      "productive": false
+      "ficha_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).\n\nError típico: *Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre."
     },
     {
       "id": "u89",
@@ -2694,8 +2693,7 @@
         "ERR_CLITIC_CI"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
-      "productive": false
+      "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso)."
     },
     {
       "id": "u104",
