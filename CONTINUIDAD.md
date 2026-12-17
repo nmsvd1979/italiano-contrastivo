@@ -4,6 +4,25 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-17 (70) — Fase 2 del plan de mejoras: ejercicios que enseñan (casi toda)
+**Pedido del usuario:** «Haz todo, avísame cuando termines». Decisiones: solo la fase 2; las pantallas las decide Claude y muestra capturas al final; A1 y A2 se reabren.
+**Hecho (plan `planes/2026-12-17-mejoras-aprendizaje.md`, sección «Fase 2: tareas»):**
+- **A1 reabierto a propósito** (huella nueva con la razón, `scripts/huella_a1.py`): fuera el presente de subjuntivo (5 frases) y dos frases en imperfetto; Tom y Mary de 139 a 30 frases (4,8 % → 1,1 %); u01 recibió 8 frases de Tatoeba auditadas por IA.
+- **Orden por carga gramatical**, no por largo (`pipeline/exercises/difficulty.py`): correlación posición-largo A1 0,92 → 0,70; A2 0,89 → 0,60.
+- **Prerrequisitos:** la ficha de «sto mangiando» da el presente de stare; «giri a destra / vada dritto» se declaran fórmulas de usted (A2).
+- **Elegir:** tercera opción en sonidos y frases cortas (con 2 opciones: A1 28,2 → 12,0 %; A2 73,1 → 38,0 %); la consigna dice dónde fijarse; la traducción aparece al responder cuando solo se juzga la forma; el falso amigo ofrece su trampa («burro» → «el burro», 118 preguntas).
+- **Alineación:** sonidos sin «ordenar palabras»; la palabra falsa de vocabulario es de la lista de la unidad (fuera de lista 261 → 14) y cabe tras el apóstrofo.
+- **Lecturas:** 111 preguntas con las opciones falsas reescritas; la correcta es la más larga en 30,5 % (A1) y 27,4 % (A2), antes 46,2 % y 43,2 %.
+- **Producción:** «Corrige el error» en las cápsulas; una pregunta de la Entrada se responde escribiendo; «¿Qué significa?» pregunta por frases no mostradas; las 7 unidades de «solo reconocer» ya no piden escribir.
+- **Cierre:** 20 frases también en el primer módulo de cada nivel.
+- Herramientas: `scripts/regenerar.sh` (todo el contenido en un comando) y `scripts/huella_a1.py`. Se instaló `lame` con Homebrew (lo pide el audio).
+**Hallazgos del diagnóstico que resultaron falsos o ya resueltos:** requisitos «covered» sin unidad (se apoyan en lecturas, juegos de rol y tareas obligatorias); «los puntos se ven una vez» (el repaso espaciado los trae a diario); «0 ítems de cápsula piden escribir» (3 de 6 se escriben al abrirla); u76 no tenía imperfetto; las 14 imprecisiones de fichas ya estaban corregidas.
+**Comprobado:** pytest sin `realdata` 1.613; web 107 archivos, 2.127 pruebas; typecheck; build con precaché 13,49 MB; capturas a 375 px (Chrome sin cabeza) de las cinco pantallas nuevas en `data/work/capturas/fase2-*.png`.
+**No comprobado:** iPhone; los 12 audios nuevos o regenerados no se escucharon; nada revisado por un nativo (las opciones de lectura y las trampas de falsos amigos las escribió y revisó la IA); el azar en el examen de hito no se midió.
+**No hecho de la fase 2:** 2.9 (partitivo, ci/ne con producción, neanche/nemmeno, combinados, discurso indirecto); generadores de calco para los códigos sin generador (2.2); «transformar» y «emparejar» (2.5); tarea de escritura con mensaje que responder (2.19); adelantar el passato prossimo (D-3); reestimar el nivel de cada frase con criterio gramatical (D-6).
+**Pendiente del usuario:** revisar las 12 preguntas de lectura con la respuesta dudosa (`docs/dudas-lecturas-2026-12-17.md`); probar en el iPhone; decidir si se publica (no se hizo `git push`: la fase no está cerrada).
+**Siguiente paso:** 2.9 empezando por neanche/nemmeno (273 candidatas de Tatoeba sin revisar), o cerrar la fase con lo hecho y pasar a la fase 3.
+
 ## 2026-12-17 (69) — Detector de «la latte» y «sto stanco»; fase 2 dividida en tareas
 **Pedido del usuario:** «dale con todo» (retomar el plan de mejoras).
 **Hecho:**
