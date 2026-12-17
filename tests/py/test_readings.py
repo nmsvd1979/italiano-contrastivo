@@ -68,3 +68,19 @@ def test_las_lecturas_de_examen_no_las_usa_ninguna_unidad_y_el_documento_exige_t
     assert not exam & used, "una lectura de examen ya no sería «no vista»"
     d = dict(rs["rd_orario"], table={"head": ["a", "b"], "rows": [["x"]]})
     assert any("table" in e for e in readings.validate(d))
+
+
+def test_el_paquete_baraja_las_opciones_y_conserva_la_correcta(tmp_path):
+    """En la fuente la correcta suele escribirse primero (46 % en la posición 1 y 11 % en la 3): el paquete las baraja con semilla."""
+    src = {r["id"]: r for r in readings.load_readings(SRC)}
+    pack = readings.build_pack(SRC, tmp_path)
+    pos, total = [0, 0, 0], 0
+    for r in pack:
+        for q, q0 in zip(r["questions"], src[r["id"]]["questions"]):
+            assert sorted(q["options"]) == sorted(q0["options"])
+            assert q["options"][q["answer"]] == q0["options"][q0["answer"]]      # la misma respuesta, en su nuevo lugar
+            assert q.get("evidence") == q0.get("evidence")
+            pos[q["answer"]] += 1
+            total += 1
+    assert all(0.27 <= p / total <= 0.40 for p in pos), pos
+    assert readings.build_pack(SRC, tmp_path) == pack                                # determinista: reconstruir no cambia el orden

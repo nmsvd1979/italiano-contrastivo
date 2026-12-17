@@ -24,38 +24,38 @@
       {
         "prompt_es": "¿Con quién tomó un café el martes?",
         "options": [
+          "Con Chiara",
           "Con Paolo",
-          "Con Sara",
-          "Con Chiara"
-        ],
-        "answer": 1
-      },
-      {
-        "prompt_es": "¿Hasta qué hora se quedó en la oficina el miércoles?",
-        "options": [
-          "Hasta las seis",
-          "Hasta las siete",
-          "Hasta las ocho"
+          "Con Sara"
         ],
         "answer": 2
       },
       {
-        "prompt_es": "¿Qué le pasó al regalo de Paolo?",
+        "prompt_es": "¿Hasta qué hora se quedó en la oficina el miércoles?",
         "options": [
-          "Le gustó mucho",
-          "Lo perdió",
-          "Lo cambió por otro"
+          "Hasta las ocho",
+          "Hasta las seis",
+          "Hasta las siete"
         ],
         "answer": 0
       },
       {
-        "prompt_es": "¿Qué hizo Elena el domingo?",
+        "prompt_es": "¿Qué le pasó al regalo de Paolo?",
         "options": [
-          "Salió con amigos",
-          "Descansó en casa",
-          "Fue al mercado"
+          "Lo perdió",
+          "Le gustó mucho",
+          "Lo cambió por otro"
         ],
         "answer": 1
+      },
+      {
+        "prompt_es": "¿Qué hizo Elena el domingo?",
+        "options": [
+          "Descansó en casa",
+          "Fue al mercado",
+          "Salió con amigos"
+        ],
+        "answer": 0
       }
     ],
     "authored": true,
@@ -113,11 +113,11 @@
       {
         "prompt_es": "¿Cómo era el centro antes?",
         "options": [
+          "Silencioso y oscuro",
           "Pequeño y tranquilo",
-          "Grande y lleno de gente",
-          "Silencioso y oscuro"
+          "Grande y lleno de gente"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuántos cines había antes?",
@@ -131,29 +131,29 @@
       {
         "prompt_es": "¿Cómo iba antes al mercado el abuelo?",
         "options": [
-          "En auto",
           "En autobús",
-          "En bicicleta"
+          "En bicicleta",
+          "En auto"
         ],
-        "answer": 2
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué usan ahora los chicos?",
         "options": [
-          "El teléfono",
           "La pelota",
-          "La bicicleta"
+          "La bicicleta",
+          "El teléfono"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Cómo son hoy las calles?",
         "options": [
-          "Estrechas y sin autos",
           "Anchas y con mucho tráfico",
-          "Pequeñas y silenciosas"
+          "Pequeñas y silenciosas",
+          "Estrechas y sin autos"
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "authored": true,
@@ -211,56 +211,56 @@
       {
         "prompt_es": "¿A qué hora salieron de casa?",
         "options": [
-          "A las siete en punto.",
           "A las nueve.",
+          "A las siete en punto.",
           "A las diez."
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué comieron a mediodía?",
         "options": [
+          "Focaccia.",
           "Pizza.",
-          "Pasta.",
-          "Focaccia."
-        ],
-        "answer": 2
-      },
-      {
-        "prompt_es": "¿Qué pasó a las tres?",
-        "options": [
-          "Llegaron al mar.",
-          "Empezó a llover.",
-          "Visitaron el acuario."
-        ],
-        "answer": 1
-      },
-      {
-        "prompt_es": "¿Cómo estaba el tren a la vuelta?",
-        "options": [
-          "Vacío.",
-          "Lleno.",
-          "Con retraso."
-        ],
-        "answer": 1
-      },
-      {
-        "prompt_es": "¿Qué hacían ellas en el tren?",
-        "options": [
-          "Dormían.",
-          "Leían.",
-          "Comían."
+          "Pasta."
         ],
         "answer": 0
       },
       {
+        "prompt_es": "¿Qué pasó a las tres?",
+        "options": [
+          "Visitaron el acuario.",
+          "Llegaron al mar.",
+          "Empezó a llover."
+        ],
+        "answer": 2
+      },
+      {
+        "prompt_es": "¿Cómo estaba el tren a la vuelta?",
+        "options": [
+          "Lleno.",
+          "Vacío.",
+          "Con retraso."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt_es": "¿Qué hacían ellas en el tren?",
+        "options": [
+          "Comían.",
+          "Leían.",
+          "Dormían."
+        ],
+        "answer": 2
+      },
+      {
         "prompt_es": "¿Quiénes había en el acuario?",
         "options": [
-          "Pocos turistas.",
           "Muchos niños.",
+          "Pocos turistas.",
           "Nadie."
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "authored": true,
@@ -321,11 +321,11 @@
       {
         "prompt_es": "¿Dónde está el pan?",
         "options": [
+          "En la bolsa",
           "En el refrigerador",
-          "Sobre la mesa",
-          "En la bolsa"
+          "Sobre la mesa"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
@@ -341,31 +341,31 @@
       {
         "prompt_es": "¿Quién tiene el libro de Anna?",
         "options": [
-          "Quien escribe la nota",
           "Marco",
-          "Luca"
+          "Luca",
+          "Quien escribe la nota"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué no puede hacer hoy quien escribe?",
         "options": [
           "Preparar la cena",
-          "Lavar la ropa sucia",
-          "Comprar el pan"
+          "Comprar el pan",
+          "Lavar la ropa sucia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué cosa no encuentra quien escribe?",
         "options": [
-          "Las llaves",
           "El pan",
+          "Las llaves",
           "Las manzanas"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       }
     ],
@@ -450,10 +450,10 @@
         "prompt_es": "¿Cuál es el artículo más barato?",
         "options": [
           "Zaino",
-          "Borsa",
-          "Maglione di cotone"
+          "Maglione di cotone",
+          "Borsa"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué cuesta más, la giacca o el giubbotto?",
@@ -467,29 +467,29 @@
       {
         "prompt_es": "¿Cuánto cuesta el maglione di lana?",
         "options": [
-          "29 €",
+          "49 €",
           "39 €",
-          "49 €"
+          "29 €"
         ],
-        "answer": 2
+        "answer": 0
       },
       {
         "prompt_es": "¿Cuál es el artículo más caro?",
         "options": [
-          "Scarpe di pelle",
           "Giacca",
+          "Scarpe di pelle",
           "Scarpe da ginnastica"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué artículo es blanco y liviano?",
         "options": [
-          "Maglione di cotone",
+          "Borsa",
           "Maglione di lana",
-          "Borsa"
+          "Maglione di cotone"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "authored": true,
@@ -569,20 +569,20 @@
       {
         "prompt_es": "¿Qué producto tiene una oferta solo por hoy?",
         "options": [
-          "Le mele",
           "Il pane",
+          "Le mele",
           "Il latte"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuántos paquetes de pasta compras por 1,50 €?",
         "options": [
           "Uno",
-          "Dos",
-          "Tres"
+          "Tres",
+          "Dos"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué producto es el más barato de la tabla?",
@@ -596,11 +596,11 @@
       {
         "prompt_es": "¿Qué descuento tiene el latte?",
         "options": [
+          "50 %",
           "10 %",
-          "20 %",
-          "50 %"
+          "20 %"
         ],
-        "answer": 1
+        "answer": 2
       }
     ],
     "authored": true,
@@ -667,37 +667,37 @@
         "prompt_es": "¿Qué se escribe en «Data»?",
         "options": [
           "La fecha, por ejemplo 3 maggio 2024",
-          "El precio",
-          "El número de ventanilla"
+          "El número de ventanilla",
+          "El precio"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿Dónde va la firma?",
         "options": [
+          "En el sobre",
           "Al final del formulario",
-          "Arriba, junto al nombre",
-          "En el sobre"
+          "Arriba, junto al nombre"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Con qué no hay que firmar?",
         "options": [
-          "Con lápiz",
+          "Con tinta azul",
           "Con tinta negra",
-          "Con tinta azul"
+          "Con lápiz"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué se escribe en «Destinatario»?",
         "options": [
-          "El nombre de quien recibe la carta",
           "El nombre de quien envía",
-          "El nombre del empleado"
+          "El nombre del empleado",
+          "El nombre de quien recibe la carta"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "authored": true,
@@ -755,29 +755,29 @@
       {
         "prompt_es": "¿Hasta qué hora está abierto de lunes a viernes?",
         "options": [
-          "Hasta las 12.30",
           "Hasta las 14.00",
-          "Hasta las 13.00"
+          "Hasta las 13.00",
+          "Hasta las 12.30"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué día está cerrado?",
         "options": [
-          "El sábado",
           "El viernes",
-          "El domingo"
+          "El domingo",
+          "El sábado"
         ],
-        "answer": 2
+        "answer": 1
       },
       {
         "prompt_es": "¿Dónde se retiran los paquetes?",
         "options": [
-          "Ventanilla 3, primer piso",
           "Ventanilla 1, planta baja",
+          "Ventanilla 3, primer piso",
           "Ventanilla 5"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuántas ventanillas atienden el sábado?",
@@ -837,28 +837,28 @@
       {
         "prompt_es": "¿Qué está prohibido hacer delante del portón?",
         "options": [
+          "Esperar a un amigo",
           "Dejar las bicicletas",
-          "Hablar",
-          "Esperar a un amigo"
+          "Hablar"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Hasta qué hora se puede usar la lavadora?",
         "options": [
+          "Hasta las siete",
           "Hasta las diez",
-          "Hasta las veinte",
-          "Hasta las siete"
+          "Hasta las veinte"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Dónde se puede tender la ropa?",
         "options": [
-          "En la escalera",
           "En el patio",
+          "En la escalera",
           "En el balcón"
         ],
         "answer": 2,
@@ -867,21 +867,21 @@
       {
         "prompt_es": "¿Cuándo es la reunión?",
         "options": [
-          "El primer martes del mes",
           "El último viernes",
-          "Cada lunes"
+          "Cada lunes",
+          "El primer martes del mes"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿Dónde está el portero?",
         "options": [
-          "En el patio",
           "En la entrada, junto al ascensor",
-          "En el primer piso"
+          "En el primer piso",
+          "En el patio"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       }
     ],
@@ -965,11 +965,11 @@
       {
         "prompt_es": "¿A qué hora empieza «Due amici al mare»?",
         "options": [
-          "Alle 20.00",
           "Alle 18.30",
-          "Alle 21.15"
+          "Alle 21.15",
+          "Alle 20.00"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuál es la última película del día?",
@@ -983,29 +983,29 @@
       {
         "prompt_es": "¿En qué sala dan «Il gatto e la luna»?",
         "options": [
+          "Sala 3",
           "Sala 1",
-          "Sala 2",
-          "Sala 3"
-        ],
-        "answer": 2
-      },
-      {
-        "prompt_es": "¿Qué película empieza a las 16.00?",
-        "options": [
-          "Il gatto e la luna",
-          "Due amici al mare",
-          "Il viaggio di Anna"
+          "Sala 2"
         ],
         "answer": 0
       },
       {
-        "prompt_es": "¿Cuántas películas hay en la sala 1?",
+        "prompt_es": "¿Qué película empieza a las 16.00?",
         "options": [
-          "Una",
-          "Dos",
-          "Tres"
+          "Due amici al mare",
+          "Il gatto e la luna",
+          "Il viaggio di Anna"
         ],
         "answer": 1
+      },
+      {
+        "prompt_es": "¿Cuántas películas hay en la sala 1?",
+        "options": [
+          "Tres",
+          "Una",
+          "Dos"
+        ],
+        "answer": 2
       }
     ],
     "authored": true,
@@ -1061,39 +1061,39 @@
       {
         "prompt_es": "¿Qué responde Sara a la invitación?",
         "options": [
-          "Que no puede ir",
           "Que irá",
-          "Que llegará tarde"
+          "Que llegará tarde",
+          "Que no puede ir"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Dónde estará Sara el sábado en la noche?",
         "options": [
+          "En su casa",
           "En Roma",
-          "En Florencia",
-          "En su casa"
+          "En Florencia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué hará si vuelve temprano?",
         "options": [
+          "Pasará a saludar",
           "Se quedará en casa",
-          "Llamará por teléfono",
-          "Pasará a saludar"
+          "Llamará por teléfono"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Qué propone Sara?",
         "options": [
           "Una cena la próxima semana",
-          "Un viaje",
-          "Un cine el sábado"
+          "Un cine el sábado",
+          "Un viaje"
         ],
         "answer": 0,
         "evidence": 7
@@ -1101,11 +1101,11 @@
       {
         "prompt_es": "¿Qué días está libre?",
         "options": [
+          "Sábado o domingo",
           "Martes o miércoles",
-          "Jueves o viernes",
-          "Sábado o domingo"
+          "Jueves o viernes"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -1189,11 +1189,11 @@
       {
         "prompt_es": "¿Qué tiempo hay el sábado?",
         "options": [
+          "Nublado",
           "Lluvia y viento",
-          "Sol",
-          "Nublado"
+          "Sol"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué día hará más calor?",
@@ -1207,20 +1207,20 @@
       {
         "prompt_es": "¿Qué día hay sol y 12–18 grados?",
         "options": [
-          "Viernes",
           "Domingo",
-          "Lunes"
+          "Lunes",
+          "Viernes"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué tiempo hay el lunes?",
         "options": [
-          "Nublado",
+          "Lluvia",
           "Sol",
-          "Lluvia"
+          "Nublado"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "authored": true,
@@ -1286,21 +1286,21 @@
       {
         "prompt_es": "¿Qué hizo Anna?",
         "options": [
-          "Preparó veinte tortas",
           "Tocó música",
-          "Compró libros"
+          "Compró libros",
+          "Preparó veinte tortas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Cuánto costaba una torta?",
         "options": [
-          "Un euro",
           "Diez euros",
+          "Un euro",
           "Era gratis"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
@@ -1317,10 +1317,10 @@
         "prompt_es": "¿A qué hora terminó la fiesta?",
         "options": [
           "A las cuatro",
-          "A las nueve de la noche",
-          "A las diez de la mañana"
+          "A las diez de la mañana",
+          "A las nueve de la noche"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -1404,47 +1404,47 @@
       {
         "prompt_es": "¿Qué debes hacer si el ascensor está fuera de servicio?",
         "options": [
-          "Esperar un rato",
           "Usar las escaleras",
-          "Llamar al conserje"
+          "Llamar al conserje",
+          "Esperar un rato"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué pide el cartel «Prendere il numero»?",
         "options": [
-          "Pagar en la caja",
           "Sacar un número y esperar el turno",
+          "Pagar en la caja",
           "Dar el número de teléfono"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué hay que hacer con una puerta con el cartel «Tirare»?",
         "options": [
           "Empujarla",
-          "Tirar de ella",
-          "Cerrarla con llave"
+          "Cerrarla con llave",
+          "Tirar de ella"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué cartel avisa que no se debe correr?",
         "options": [
-          "Pavimento bagnato",
           "Silenzio",
-          "Vietato fumare"
+          "Vietato fumare",
+          "Pavimento bagnato"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué piden en el cartel «Silenzio»?",
         "options": [
-          "Que hablen bajo",
           "Que salgan",
-          "Que apaguen la luz"
+          "Que apaguen la luz",
+          "Que hablen bajo"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "authored": true,
@@ -1507,50 +1507,50 @@
         "prompt_es": "¿Con qué hay que llenar el depósito?",
         "options": [
           "Con café",
-          "Con agua fresca",
-          "Con agua caliente"
+          "Con agua caliente",
+          "Con agua fresca"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Dónde se pone la cápsula?",
         "options": [
+          "En el depósito",
           "En el cajón",
-          "Bajo la taza",
-          "En el depósito"
+          "Bajo la taza"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuándo está listo el café?",
         "options": [
           "Cuando suena una alarma",
-          "Cuando la luz se pone verde",
-          "A los diez minutos"
+          "A los diez minutos",
+          "Cuando la luz se pone verde"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué hay que hacer si la luz es roja?",
         "options": [
-          "Seguir esperando",
           "Apagar la máquina y encenderla otra vez",
+          "Seguir esperando",
           "Llamar al técnico"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       },
       {
         "prompt_es": "¿Con qué se limpia el surtidor?",
         "options": [
+          "Con agua caliente",
           "Con un paño",
-          "Con una esponja",
-          "Con agua caliente"
+          "Con una esponja"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       }
     ],
@@ -1643,20 +1643,20 @@
       {
         "prompt_es": "¿Qué número de vagón tiene?",
         "options": [
-          "Vagón 3",
           "Vagón 6",
+          "Vagón 3",
           "Vagón 23"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿En qué clase viaja el pasajero?",
         "options": [
+          "Ejecutiva",
           "Primera",
-          "Segunda",
-          "Ejecutiva"
+          "Segunda"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Dónde está su asiento?",
@@ -1671,10 +1671,10 @@
         "prompt_es": "¿A qué hora llega a destino?",
         "options": [
           "A las 8:10",
-          "A las 10:10",
-          "A las 12:00"
+          "A las 12:00",
+          "A las 10:10"
         ],
-        "answer": 1
+        "answer": 2
       }
     ],
     "authored": true,
@@ -1759,20 +1759,20 @@
         "prompt_es": "¿Hasta qué hora está abierto el museo?",
         "options": [
           "Hasta las 16",
-          "Hasta las 18",
-          "Hasta las 9"
+          "Hasta las 9",
+          "Hasta las 18"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuánto cuesta entrar a la torre?",
         "options": [
-          "Ocho euros",
           "Diez euros",
+          "Ocho euros",
           "Es gratis"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
@@ -1788,11 +1788,11 @@
       {
         "prompt_es": "¿Qué hay cerca de la plaza?",
         "options": [
-          "Restaurantes y tiendas",
           "Un aeropuerto",
-          "Un parque grande"
+          "Un parque grande",
+          "Restaurantes y tiendas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -1876,9 +1876,9 @@
       {
         "prompt_es": "¿Cuántas noches ha reservado el señor Bianchi?",
         "options": [
-          "Tres",
+          "Una",
           "Dos",
-          "Una"
+          "Tres"
         ],
         "answer": 1,
         "evidence": 2
@@ -1886,9 +1886,9 @@
       {
         "prompt_es": "¿Qué incluye el precio?",
         "options": [
-          "El estacionamiento",
+          "La cena",
           "El desayuno",
-          "La cena"
+          "El estacionamiento"
         ],
         "answer": 1,
         "evidence": 3
@@ -1896,29 +1896,29 @@
       {
         "prompt_es": "¿Cuánto se demora a pie desde la estación?",
         "options": [
+          "Cinco minutos",
           "Diez minutos",
-          "Veinte minutos",
-          "Cinco minutos"
+          "Veinte minutos"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué problema hay en el hotel?",
         "options": [
-          "No hay ascensor",
           "El estacionamiento está lleno",
-          "La habitación no está lista"
+          "La habitación no está lista",
+          "No hay ascensor"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué esperan los del hotel?",
         "options": [
-          "Una llamada",
+          "Un pago",
           "Su confirmación",
-          "Un pago"
+          "Una llamada"
         ],
         "answer": 1,
         "evidence": 9
@@ -2004,11 +2004,11 @@
       {
         "prompt_es": "¿De qué andén sale el tren de las 8:10?",
         "options": [
-          "Del 2",
           "Del 4",
-          "Del 7"
+          "Del 7",
+          "Del 2"
         ],
-        "answer": 2
+        "answer": 1
       },
       {
         "prompt_es": "¿A qué hora llega el regional que sale a las 7:40?",
@@ -2022,29 +2022,29 @@
       {
         "prompt_es": "¿Qué tren llega a las 13:55?",
         "options": [
-          "Intercity 598",
+          "Regionale 2237",
           "Intercity 592",
-          "Regionale 2237"
+          "Intercity 598"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué tren sale del andén 5?",
         "options": [
-          "Regionale 2231",
           "Frecciarossa 9614",
+          "Regionale 2231",
           "Intercity 598"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Cuántos trenes regionales hay en el horario?",
         "options": [
-          "Uno",
           "Dos",
+          "Uno",
           "Tres"
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "authored": true,
@@ -2121,11 +2121,11 @@
       {
         "prompt_es": "¿En qué piso está el apartamento?",
         "options": [
-          "En el tercero, con ascensor",
           "En el primero, sin ascensor",
+          "En el tercero, con ascensor",
           "En la planta baja"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuántos metros cuadrados tiene?",
@@ -2149,8 +2149,8 @@
         "prompt_es": "¿Desde cuándo está disponible?",
         "options": [
           "Desde el 1 de marzo",
-          "Desde el 1 de mayo",
-          "Desde hoy"
+          "Desde hoy",
+          "Desde el 1 de mayo"
         ],
         "answer": 0
       }
@@ -2223,28 +2223,28 @@
         "prompt_es": "¿Cuál es la profesión de la persona?",
         "options": [
           "Architetta",
-          "Insegnante",
-          "Medica"
+          "Medica",
+          "Insegnante"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿En qué calle está el estudio?",
         "options": [
-          "Via Verdi",
           "Via Roma",
+          "Via Verdi",
           "Via Dante"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿A qué hora cierra por la tarde?",
         "options": [
+          "A las 13",
           "A las 17",
-          "A las 19",
-          "A las 13"
+          "A las 19"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué día está cerrado?",
@@ -2311,38 +2311,38 @@
       {
         "prompt_es": "¿Qué se arrienda?",
         "options": [
+          "Una casa",
           "Un departamento entero",
-          "Una habitación individual",
-          "Una casa"
+          "Una habitación individual"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuánto cuesta al mes?",
         "options": [
           "350 euros",
-          "530 euros",
-          "250 euros"
+          "250 euros",
+          "530 euros"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿Dónde está?",
         "options": [
+          "En las afueras",
           "En el centro, cerca del metro",
-          "Cerca del mar",
-          "En las afueras"
+          "Cerca del mar"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Desde cuándo está disponible?",
         "options": [
+          "Ya",
           "Desde el 1 de marzo",
-          "Desde el 1 de mayo",
-          "Ya"
+          "Desde el 1 de mayo"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "authored": true,
@@ -2393,8 +2393,8 @@
         "prompt_es": "¿De dónde sale el tren?",
         "options": [
           "De Florencia",
-          "De Bolonia",
-          "De Roma"
+          "De Roma",
+          "De Bolonia"
         ],
         "answer": 0
       },
@@ -2402,28 +2402,28 @@
         "prompt_es": "¿A qué hora llega?",
         "options": [
           "A las 10:20",
-          "A las 11:20",
-          "A las 12:00"
+          "A las 12:00",
+          "A las 11:20"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿En qué andén está?",
         "options": [
+          "En el 20",
           "En el 3",
-          "En el 12",
-          "En el 20"
+          "En el 12"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuánto cuesta el boleto?",
         "options": [
-          "12 euros",
           "20 euros",
+          "12 euros",
           "15 euros"
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "authored": true,
@@ -2489,20 +2489,20 @@
       {
         "prompt_es": "¿Qué hay que hacer con «Spingere»?",
         "options": [
-          "Empujar la puerta",
           "Tirar de la puerta",
+          "Empujar la puerta",
           "Pagar"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Qué significa «Vietato fumare»?",
         "options": [
-          "Prohibido fumar",
+          "Salida",
           "Se vende tabaco",
-          "Salida"
+          "Prohibido fumar"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué significa «Chiuso»?",
@@ -2516,9 +2516,9 @@
       {
         "prompt_es": "¿Dónde hay que pagar según el último cartel?",
         "options": [
-          "En la puerta",
+          "En la salida",
           "En la caja",
-          "En la salida"
+          "En la puerta"
         ],
         "answer": 1
       }
@@ -2573,11 +2573,11 @@
       {
         "prompt_es": "¿Qué talla es?",
         "options": [
-          "S",
           "M",
+          "S",
           "L"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿De qué es la camisa?",
@@ -2591,20 +2591,20 @@
       {
         "prompt_es": "¿A cuántos grados se lava?",
         "options": [
-          "30 grados",
           "60 grados",
+          "30 grados",
           "90 grados"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿De qué color es?",
         "options": [
+          "Negra",
           "Celeste",
-          "Blanca",
-          "Negra"
+          "Blanca"
         ],
-        "answer": 0
+        "answer": 1
       }
     ],
     "authored": true,
@@ -2658,38 +2658,38 @@
       {
         "prompt_es": "¿Cuántas cosas hay que comprar?",
         "options": [
-          "Ocho",
+          "Diez",
           "Seis",
-          "Diez"
+          "Ocho"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué fruta hay en la lista?",
         "options": [
-          "Manzanas",
           "Naranjas",
-          "Plátanos"
+          "Plátanos",
+          "Manzanas"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuál NO es una bebida?",
         "options": [
           "Latte",
-          "Pane",
-          "Acqua"
+          "Acqua",
+          "Pane"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuál es lo último de la lista?",
         "options": [
-          "Pan",
           "Café",
+          "Pan",
           "Manzanas"
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "authored": true,
@@ -2742,45 +2742,45 @@
       {
         "prompt_es": "¿Cuánto cuesta la lasaña?",
         "options": [
-          "8 euros",
+          "12 euros",
           "10 euros",
-          "12 euros"
+          "8 euros"
         ],
         "answer": 1
       },
       {
         "prompt_es": "¿Cuál es el primer plato más barato?",
         "options": [
-          "Spaghetti al pomodoro",
           "Lasagne",
-          "Risotto ai funghi"
+          "Risotto ai funghi",
+          "Spaghetti al pomodoro"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuánto cuesta el cubierto (coperto)?",
         "options": [
-          "1 euro",
           "2 euros",
-          "4 euros"
+          "4 euros",
+          "1 euro"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué postres hay?",
         "options": [
           "Tiramisù y gelato",
-          "Bruschetta y gelato",
-          "Tiramisù y caffè"
+          "Tiramisù y caffè",
+          "Bruschetta y gelato"
         ],
         "answer": 0
       },
       {
         "prompt_es": "Pedro pide pollo asado y agua. ¿Cuánto es, sin el cubierto?",
         "options": [
-          "12 euros",
+          "17 euros",
           "14 euros",
-          "17 euros"
+          "12 euros"
         ],
         "answer": 1
       }
@@ -2896,35 +2896,35 @@
       {
         "prompt_es": "¿Cómo se llama la persona?",
         "options": [
+          "Anna Milano",
           "Anna Rossi",
-          "Rossi Anna Torino",
-          "Anna Milano"
-        ],
-        "answer": 0
-      },
-      {
-        "prompt_es": "¿Dónde nació?",
-        "options": [
-          "En Milán",
-          "En Turín",
-          "En Roma"
+          "Rossi Anna Torino"
         ],
         "answer": 1
       },
       {
+        "prompt_es": "¿Dónde nació?",
+        "options": [
+          "En Roma",
+          "En Milán",
+          "En Turín"
+        ],
+        "answer": 2
+      },
+      {
         "prompt_es": "¿Cuál es su nacionalidad?",
         "options": [
-          "Italiana",
+          "Española",
           "Francesa",
-          "Española"
+          "Italiana"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿En qué ciudad vive?",
         "options": [
-          "Turín",
           "Roma",
+          "Turín",
           "Milán"
         ],
         "answer": 2
@@ -2999,26 +2999,26 @@
         "prompt_es": "¿A qué hora abre el martes?",
         "options": [
           "A las 9:00",
-          "A las 15:00",
-          "A las 13:00"
+          "A las 13:00",
+          "A las 15:00"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿Hasta qué hora está abierto el sábado?",
         "options": [
-          "Hasta las 19:00",
           "Hasta las 13:00",
-          "Hasta las 15:00"
+          "Hasta las 15:00",
+          "Hasta las 19:00"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Se puede comprar el jueves a las 14:00?",
         "options": [
-          "Sí",
+          "Solo con reserva",
           "No: está cerrado a esa hora",
-          "Solo con reserva"
+          "Sí"
         ],
         "answer": 1
       }
@@ -3078,41 +3078,41 @@
       {
         "prompt_es": "¿Cuántos dormitorios hay?",
         "options": [
-          "Uno",
           "Dos",
-          "Tres"
+          "Tres",
+          "Uno"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hay sobre la mesa?",
         "options": [
-          "Los libros",
           "Un café",
+          "Los libros",
           "Una silla"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué ve por la ventana?",
         "options": [
           "Una calle",
-          "Un parque",
-          "Una plaza"
+          "Una plaza",
+          "Un parque"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿Dónde toma el café por la mañana?",
         "options": [
-          "En la cocina",
+          "En su habitación",
           "En el baño",
-          "En su habitación"
+          "En la cocina"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       }
     ],
@@ -3184,31 +3184,31 @@
       {
         "prompt_es": "¿Cuántos amigos vienen?",
         "options": [
+          "Cinco",
           "Tres",
-          "Cuatro",
-          "Cinco"
+          "Cuatro"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué lleva Paolo?",
         "options": [
           "El postre",
-          "El vino",
-          "La pasta"
+          "La pasta",
+          "El vino"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué prepara quien cuenta?",
         "options": [
-          "Pizza y vino",
           "Pasta y una ensalada",
+          "Pizza y vino",
           "Pescado"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 2
       },
       {
@@ -3290,41 +3290,41 @@
       {
         "prompt_es": "¿Cómo es la ciudad?",
         "options": [
-          "Grande",
           "Pequeña",
-          "Muy ruidosa"
+          "Muy ruidosa",
+          "Grande"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué hay en el centro?",
         "options": [
-          "Una plaza con un bar",
           "Un parque",
-          "Una playa"
+          "Una playa",
+          "Una plaza con un bar"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué día hay mucha gente en la plaza?",
         "options": [
-          "El lunes",
           "El domingo",
-          "El sábado"
+          "El sábado",
+          "El lunes"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Con quién camina por el centro?",
         "options": [
-          "Con su familia",
           "Con sus amigos",
-          "Solo"
+          "Solo",
+          "Con su familia"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       }
     ],
@@ -3390,29 +3390,29 @@
       {
         "prompt_es": "¿Cuántos años tiene Anna?",
         "options": [
+          "Seis",
           "Quince",
-          "Veinte",
-          "Seis"
+          "Veinte"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Dónde trabaja el padre de Anna?",
         "options": [
           "En una escuela",
-          "En un banco",
-          "En casa"
+          "En casa",
+          "En un banco"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Cuántos años tiene Sara?",
         "options": [
           "Seis",
-          "Quince",
-          "Veinte"
+          "Veinte",
+          "Quince"
         ],
         "answer": 0,
         "evidence": 6
@@ -3420,11 +3420,11 @@
       {
         "prompt_es": "¿Dónde comen juntos los domingos?",
         "options": [
-          "En un restaurante",
           "En casa de los abuelos",
+          "En un restaurante",
           "En casa de Anna"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       }
     ],
@@ -3508,21 +3508,21 @@
       {
         "prompt_es": "¿Qué no le gusta?",
         "options": [
-          "El café",
           "La leche",
+          "El café",
           "Las manzanas"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué le gusta hacer los sábados?",
         "options": [
-          "Trabajar",
           "Dormir y leer un libro",
+          "Trabajar",
           "Cocinar"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
@@ -3538,11 +3538,11 @@
       {
         "prompt_es": "¿Qué frutas le gustan?",
         "options": [
-          "Manzanas y naranjas",
           "Uvas",
-          "Peras"
+          "Peras",
+          "Manzanas y naranjas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       }
     ],
@@ -3608,19 +3608,19 @@
       {
         "prompt_es": "¿Trabaja Marco los sábados?",
         "options": [
-          "Sí",
           "No",
+          "Sí",
           "Solo por la mañana"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué compra en el mercado?",
         "options": [
-          "Pan",
+          "Pescado",
           "Fruta y verdura",
-          "Pescado"
+          "Pan"
         ],
         "answer": 1,
         "evidence": 2
@@ -3628,21 +3628,21 @@
       {
         "prompt_es": "¿Con quién come al mediodía?",
         "options": [
+          "Solo",
           "Con sus amigos",
-          "Con su novia",
-          "Solo"
+          "Con su novia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿A qué juega por la tarde?",
         "options": [
           "Al tenis",
-          "Al fútbol",
-          "A las cartas"
+          "A las cartas",
+          "Al fútbol"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       }
     ],
@@ -3708,9 +3708,9 @@
       {
         "prompt_es": "¿Cuánto tiempo se queda en casa de su abuela?",
         "options": [
-          "Un mes",
+          "Un fin de semana",
           "Una semana",
-          "Un fin de semana"
+          "Un mes"
         ],
         "answer": 1,
         "evidence": 0
@@ -3718,29 +3718,29 @@
       {
         "prompt_es": "¿Dónde vive la abuela?",
         "options": [
-          "En una ciudad grande",
           "En un pueblo cerca del mar",
-          "En la montaña"
+          "En la montaña",
+          "En una ciudad grande"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hacen por la tarde?",
         "options": [
-          "Van a la playa",
           "Se quedan en casa",
+          "Van a la playa",
           "Van al mercado"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Por qué vuelve con dos kilos de más?",
         "options": [
           "Porque come demasiado",
-          "Porque no camina",
-          "Porque está enfermo"
+          "Porque está enfermo",
+          "Porque no camina"
         ],
         "answer": 0,
         "evidence": 5
@@ -3820,9 +3820,9 @@
       {
         "prompt_es": "¿Hasta qué hora estudió la noche anterior?",
         "options": [
-          "Hasta las diez",
+          "Hasta las dos",
           "Hasta medianoche",
-          "Hasta las dos"
+          "Hasta las diez"
         ],
         "answer": 1,
         "evidence": 1
@@ -3830,31 +3830,31 @@
       {
         "prompt_es": "¿Cómo fue el examen?",
         "options": [
-          "Muy difícil",
           "No era difícil",
+          "Muy difícil",
           "No lo terminó"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Adónde fue después del examen?",
         "options": [
-          "A su casa",
           "Al bar con sus compañeros",
-          "A la biblioteca"
+          "A la biblioteca",
+          "A su casa"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué tiene que hacer ahora?",
         "options": [
-          "Estudiar más",
           "Esperar el resultado",
-          "Repetir el examen"
+          "Repetir el examen",
+          "Estudiar más"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       }
     ],
@@ -3926,19 +3926,19 @@
       {
         "prompt_es": "¿Cuánto retraso tenía el tren?",
         "options": [
-          "Media hora",
           "Una hora",
-          "Dos horas"
+          "Dos horas",
+          "Media hora"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hizo mientras esperaba?",
         "options": [
-          "Durmió",
+          "Comió",
           "Leyó un libro",
-          "Comió"
+          "Durmió"
         ],
         "answer": 1,
         "evidence": 3
@@ -3946,9 +3946,9 @@
       {
         "prompt_es": "¿A quién llamó?",
         "options": [
-          "A su madre",
+          "A un amigo",
           "A su hermana",
-          "A un amigo"
+          "A su madre"
         ],
         "answer": 1,
         "evidence": 5
@@ -3956,11 +3956,11 @@
       {
         "prompt_es": "¿A qué hora llegó a Roma?",
         "options": [
-          "A las nueve",
+          "A las doce",
           "A las diez",
-          "A las doce"
+          "A las nueve"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 6
       }
     ],
@@ -4038,29 +4038,29 @@
       {
         "prompt_es": "¿Adónde quiere viajar Marco?",
         "options": [
-          "A Roma",
           "A Florencia",
-          "A Venecia"
+          "A Venecia",
+          "A Roma"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 2
       },
       {
         "prompt_es": "¿Por qué Sara no puede salir el viernes?",
         "options": [
+          "Ya fue a Florencia",
           "Está enferma",
-          "Trabaja hasta las seis",
-          "Ya fue a Florencia"
+          "Trabaja hasta las seis"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cuándo saldrá el tren elegido?",
         "options": [
           "El sábado a las nueve",
-          "El viernes a las siete y diez",
-          "El domingo a las ocho"
+          "El domingo a las ocho",
+          "El viernes a las siete y diez"
         ],
         "answer": 0,
         "evidence": 8
@@ -4068,21 +4068,21 @@
       {
         "prompt_es": "¿Cuánto cuesta el hotel?",
         "options": [
-          "Treinta euros",
           "Ochenta euros por dos noches",
-          "Ochenta euros por noche"
+          "Ochenta euros por noche",
+          "Treinta euros"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 11
       },
       {
         "prompt_es": "¿Dónde se encontrarán el sábado?",
         "options": [
           "En el hotel",
-          "En el museo",
-          "En la estación"
+          "En la estación",
+          "En el museo"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 14
       }
     ],
@@ -4229,8 +4229,8 @@
         "prompt_es": "¿Cuándo compró Giulia la chaqueta?",
         "options": [
           "Ayer",
-          "Hoy",
-          "El mes pasado"
+          "El mes pasado",
+          "Hoy"
         ],
         "answer": 0,
         "evidence": 1
@@ -4239,10 +4239,10 @@
         "prompt_es": "¿Por qué quiere cambiarla?",
         "options": [
           "Es muy cara",
-          "Es muy pequeña",
-          "No le gusta el color"
+          "No le gusta el color",
+          "Es muy pequeña"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
@@ -4258,21 +4258,21 @@
       {
         "prompt_es": "¿Hasta cuándo guardará la chaqueta la vendedora?",
         "options": [
-          "Hasta el jueves",
           "Hasta el viernes",
+          "Hasta el jueves",
           "Hasta el sábado"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       },
       {
         "prompt_es": "¿Qué hará la vendedora cuando llegue la chaqueta?",
         "options": [
-          "La llamará",
           "La mandará a su casa",
+          "La llamará",
           "Le escribirá un correo"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 14
       }
     ],
@@ -4433,51 +4433,51 @@
       {
         "prompt_es": "¿Qué hizo Giulia después del trabajo?",
         "options": [
+          "Estudió con Marco",
           "Salió con Anna",
-          "Se quedó en casa",
-          "Estudió con Marco"
+          "Se quedó en casa"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué comieron Giulia y Anna?",
         "options": [
-          "Pasta",
           "Un sándwich",
-          "Pizza"
+          "Pizza",
+          "Pasta"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué hizo Marco el lunes?",
         "options": [
-          "Fue al cine",
           "Se quedó en casa",
-          "Salió con Luca"
+          "Salió con Luca",
+          "Fue al cine"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 6
       },
       {
         "prompt_es": "¿Marco terminó el libro?",
         "options": [
-          "Sí, ayer",
           "No, todavía no",
+          "Sí, ayer",
           "No, lo dejó"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 10
       },
       {
         "prompt_es": "¿Qué acaba de comprar Giulia?",
         "options": [
           "Una entrada de cine",
-          "Un libro nuevo para Marco",
-          "El mismo libro que lee Marco"
+          "El mismo libro que lee Marco",
+          "Un libro nuevo para Marco"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 11
       }
     ],
@@ -4607,9 +4607,9 @@
       {
         "prompt_es": "¿Qué no había en el barrio cuando el abuelo era joven?",
         "options": [
-          "Campos",
+          "Una plaza",
           "Autos",
-          "Una plaza"
+          "Campos"
         ],
         "answer": 1,
         "evidence": 3
@@ -4617,31 +4617,31 @@
       {
         "prompt_es": "¿Cómo era el dueño de la única tienda?",
         "options": [
-          "Muy simpático",
           "Muy tímido",
-          "Muy celoso"
+          "Muy celoso",
+          "Muy simpático"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cuándo llegó el supermercado?",
         "options": [
           "Hace dos años",
-          "Hace veinte años",
-          "Hace diez años"
+          "Hace diez años",
+          "Hace veinte años"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       },
       {
         "prompt_es": "¿Por qué le gustaba más el barrio de antes?",
         "options": [
           "Había más tiendas",
-          "Había más tiempo",
-          "Había más parques"
+          "Había más parques",
+          "Había más tiempo"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 11
       },
       {
@@ -4782,50 +4782,50 @@
         "prompt_es": "¿Por qué Marco perdió el tren?",
         "options": [
           "Había mucha gente en la estación.",
-          "Se despertó tarde.",
-          "Su colega llegó tarde."
+          "Su colega llegó tarde.",
+          "Se despertó tarde."
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué le pasó mientras iba a la estación?",
         "options": [
           "Perdió el teléfono.",
-          "Se le cayó la bolsa.",
-          "Vio un accidente."
+          "Vio un accidente.",
+          "Se le cayó la bolsa."
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿A quién vio Marco de repente?",
         "options": [
-          "A un colega, Paolo.",
           "A Anna.",
+          "A un colega, Paolo.",
           "A un taxista."
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       },
       {
         "prompt_es": "¿A qué hora llegó Marco a la oficina?",
         "options": [
+          "A las tres.",
           "A las ocho.",
-          "A las nueve y cuarto.",
-          "A las tres."
+          "A las nueve y cuarto."
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 12
       },
       {
         "prompt_es": "¿Qué propone Marco al final?",
         "options": [
-          "Ir a la oficina juntos.",
+          "Encontrarse en el bar a las tres.",
           "Llamar a Paolo.",
-          "Encontrarse en el bar a las tres."
+          "Ir a la oficina juntos."
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 14
       }
     ],
@@ -4963,30 +4963,30 @@
         "prompt_es": "¿Cuánto compra Anna de tomates?",
         "options": [
           "Medio kilo",
-          "Un kilo",
-          "Dos kilos"
+          "Dos kilos",
+          "Un kilo"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto compra Anna de calabacines?",
         "options": [
-          "Dos kilos",
           "Un kilo",
-          "Medio kilo"
+          "Medio kilo",
+          "Dos kilos"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Cuánto cuesta la lechuga?",
         "options": [
-          "Dos euros",
+          "Un euro",
           "Diez euros",
-          "Un euro"
+          "Dos euros"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
@@ -5002,11 +5002,11 @@
       {
         "prompt_es": "¿Cuánto paga Anna en total?",
         "options": [
-          "Dos euros",
+          "Diez euros",
           "Quince euros",
-          "Diez euros"
+          "Dos euros"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 14
       }
     ],
@@ -5161,11 +5161,11 @@
       {
         "prompt_es": "¿Cuánto cuesta la bufanda roja?",
         "options": [
-          "Diez euros",
           "Treinta euros",
-          "Veinte euros"
+          "Veinte euros",
+          "Diez euros"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 6
       },
       {
@@ -5192,10 +5192,10 @@
         "prompt_es": "¿Qué compran al final?",
         "options": [
           "Solo la cartera",
-          "La bufanda y los bombones",
-          "Un par de zapatos"
+          "Un par de zapatos",
+          "La bufanda y los bombones"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 11
       }
     ],
@@ -5332,9 +5332,9 @@
       {
         "prompt_es": "¿Cuánto cuesta una chaqueta?",
         "options": [
-          "Treinta euros",
+          "Doce euros",
           "Cuarenta euros",
-          "Doce euros"
+          "Treinta euros"
         ],
         "answer": 1,
         "evidence": 2
@@ -5342,11 +5342,11 @@
       {
         "prompt_es": "¿Qué pasa si compras dos camisetas?",
         "options": [
-          "La tercera es gratis",
           "Pagas la mitad",
+          "La tercera es gratis",
           "Te regalan zapatos"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
@@ -5372,11 +5372,11 @@
       {
         "prompt_es": "¿Dónde está la tienda?",
         "options": [
+          "En la plaza",
           "En la calle Roma",
-          "En el centro comercial",
-          "En la plaza"
+          "En el centro comercial"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -5472,18 +5472,18 @@
         "prompt_es": "¿A qué hora cierran los sábados?",
         "options": [
           "A las dos",
-          "A las doce y media",
-          "A las ocho y media"
+          "A las ocho y media",
+          "A las doce y media"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿Qué documento hay que llevar?",
         "options": [
           "Un documento de identidad y el aviso",
-          "Solo una fotocopia",
-          "El contrato de arriendo"
+          "El contrato de arriendo",
+          "Solo una fotocopia"
         ],
         "answer": 0,
         "evidence": 6
@@ -5502,10 +5502,10 @@
         "prompt_es": "¿En qué ventanilla está el paquete?",
         "options": [
           "La uno",
-          "La dos",
-          "La tres"
+          "La tres",
+          "La dos"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 12
       },
       {
@@ -5652,51 +5652,51 @@
       {
         "prompt_es": "¿Qué días está abierto el estudio?",
         "options": [
-          "De lunes a viernes",
           "De lunes a sábado",
-          "Todos los días"
+          "Todos los días",
+          "De lunes a viernes"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Hasta qué hora está abierto por la tarde?",
         "options": [
-          "Hasta las 13",
+          "Hasta las 18",
           "Hasta las 15",
-          "Hasta las 18"
+          "Hasta las 13"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué debe hacer la persona después de la señal?",
         "options": [
-          "Dejar un mensaje",
           "Llamar mañana",
-          "Ir a la oficina"
+          "Ir a la oficina",
+          "Dejar un mensaje"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué día llamará el estudio a la persona?",
         "options": [
           "Hoy por la tarde",
-          "Mañana por la mañana",
-          "El sábado"
+          "El sábado",
+          "Mañana por la mañana"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 10
       },
       {
         "prompt_es": "¿Qué más puede hacer la persona?",
         "options": [
-          "Escribir un correo",
           "Ir el domingo",
+          "Escribir un correo",
           "Pagar por teléfono"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -5805,18 +5805,18 @@
       {
         "prompt_es": "¿Qué tiempo hará el sábado?",
         "options": [
+          "Viento",
           "Sol",
-          "Lluvia todo el día",
-          "Viento"
+          "Lluvia todo el día"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Adónde irán el domingo?",
         "options": [
-          "Al cine",
           "A la montaña",
+          "Al cine",
           "Al lago"
         ],
         "answer": 2,
@@ -5826,8 +5826,8 @@
         "prompt_es": "¿Qué hará Luca el sábado?",
         "options": [
           "Irá a casa de Giulia a las seis",
-          "Cocinará en su casa",
-          "Irá al lago"
+          "Irá al lago",
+          "Cocinará en su casa"
         ],
         "answer": 0,
         "evidence": 7
@@ -5835,21 +5835,21 @@
       {
         "prompt_es": "¿A qué hora saldrán el domingo?",
         "options": [
-          "A las seis",
           "A las ocho",
-          "A las doce"
+          "A las doce",
+          "A las seis"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       },
       {
         "prompt_es": "¿Qué temperatura habrá en la mañana?",
         "options": [
+          "Veinte grados",
           "Dieciocho grados",
-          "Doce grados",
-          "Veinte grados"
+          "Doce grados"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 11
       }
     ],
@@ -5986,31 +5986,31 @@
       {
         "prompt_es": "¿Qué tiempo hará el sábado?",
         "options": [
-          "Habrá sol",
+          "Hará frío",
           "Lloverá",
-          "Hará frío"
+          "Habrá sol"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuándo lloverá?",
         "options": [
           "El sábado por la noche",
-          "El domingo por la mañana",
-          "El domingo por la tarde"
+          "El domingo por la tarde",
+          "El domingo por la mañana"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cómo será el concierto?",
         "options": [
+          "Será en el parque",
           "Será gratis",
-          "Costará ocho euros",
-          "Será en el parque"
+          "Costará ocho euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       },
       {
@@ -6026,11 +6026,11 @@
       {
         "prompt_es": "¿A qué hora empezará el concierto?",
         "options": [
+          "A las diez",
           "A las seis",
-          "A las ocho",
-          "A las diez"
+          "A las ocho"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       }
     ],
@@ -6132,47 +6132,47 @@
       {
         "prompt_es": "¿Qué hay que sacar de los platos antes de ponerlos?",
         "options": [
-          "Los restos de comida",
           "Las etiquetas",
+          "Los restos de comida",
           "El agua"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cómo se ponen los vasos?",
         "options": [
+          "De lado, en el centro",
           "Boca arriba, abajo",
-          "Con la boca hacia abajo, arriba",
-          "De lado, en el centro"
+          "Con la boca hacia abajo, arriba"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Dónde se pone el detergente?",
         "options": [
           "En el cajón de la izquierda",
-          "En el cajón de la derecha",
-          "Sobre los platos"
+          "Sobre los platos",
+          "En el cajón de la derecha"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿Cuánto dura el programa eco?",
         "options": [
+          "Tres horas",
           "Una hora",
-          "Dos horas",
-          "Tres horas"
+          "Dos horas"
         ],
-        "answer": 2
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué botón hay que apretar?",
         "options": [
-          "El rojo",
           "El verde",
-          "El azul"
+          "El azul",
+          "El rojo"
         ],
-        "answer": 1
+        "answer": 0
       }
     ],
     "listen": true,
@@ -6308,36 +6308,36 @@
       {
         "prompt_es": "¿Qué tipo de habitación tiene reservada Davide?",
         "options": [
+          "Familiar",
           "Individual",
-          "Doble",
-          "Familiar"
+          "Doble"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuánto atraso tiene el tren?",
         "options": [
-          "Diez minutos",
           "Veinte minutos",
-          "Una hora"
+          "Una hora",
+          "Diez minutos"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Cómo irá Davide al hotel?",
         "options": [
+          "A pie",
           "En taxi",
-          "En autobús",
-          "A pie"
+          "En autobús"
         ],
-        "answer": 2
+        "answer": 0
       },
       {
         "prompt_es": "¿En qué piso está la habitación?",
         "options": [
           "En el segundo",
-          "En el primero",
-          "En la planta baja"
+          "En la planta baja",
+          "En el primero"
         ],
         "answer": 0
       },
@@ -6345,10 +6345,10 @@
         "prompt_es": "¿Hasta qué hora hay desayuno?",
         "options": [
           "Hasta las nueve",
-          "Hasta las diez",
-          "Hasta las once"
+          "Hasta las once",
+          "Hasta las diez"
         ],
-        "answer": 1
+        "answer": 2
       }
     ],
     "listen": true,
@@ -6484,19 +6484,19 @@
       {
         "prompt_es": "¿Cuánto se retrasa el tren a Florencia?",
         "options": [
-          "Diez minutos",
           "Veinte minutos",
+          "Diez minutos",
           "Cuarenta minutos"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿De qué andén sale el tren regional?",
         "options": [
           "Del cuatro",
-          "Del siete",
-          "Del doce"
+          "Del doce",
+          "Del siete"
         ],
         "answer": 0,
         "evidence": 2
@@ -6505,8 +6505,8 @@
         "prompt_es": "¿Adónde va el tren Frecciarossa?",
         "options": [
           "A Roma",
-          "A Florencia",
-          "A Madrid"
+          "A Madrid",
+          "A Florencia"
         ],
         "answer": 0,
         "evidence": 4
@@ -6524,11 +6524,11 @@
       {
         "prompt_es": "¿Qué deben preparar los pasajeros del vuelo?",
         "options": [
+          "Solo el pasaporte",
           "Tarjeta de embarque y pasaporte",
-          "El billete de tren",
-          "Solo el pasaporte"
+          "El billete de tren"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       }
     ],
@@ -6623,47 +6623,47 @@
       {
         "prompt_es": "¿Qué problemas tiene Paolo?",
         "options": [
+          "Solo tos",
           "Resfriado y dolor de garganta",
-          "Dolor de cabeza y de estómago",
-          "Solo tos"
+          "Dolor de cabeza y de estómago"
         ],
-        "answer": 0
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuándo tose más Paolo?",
         "options": [
           "En la mañana",
-          "En la noche",
-          "Todo el día"
+          "Todo el día",
+          "En la noche"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuándo debe tomar las pastillas?",
         "options": [
+          "Solo al acostarse",
           "Antes de comer",
-          "Después de las comidas",
-          "Solo al acostarse"
+          "Después de las comidas"
         ],
-        "answer": 1
+        "answer": 2
       },
       {
         "prompt_es": "¿Cuándo debe ir al médico?",
         "options": [
           "Si la fiebre sube",
-          "Mañana mismo",
-          "Nunca"
+          "Nunca",
+          "Mañana mismo"
         ],
         "answer": 0
       },
       {
         "prompt_es": "¿Cuánto cuesta todo?",
         "options": [
-          "7,50 euros",
+          "17,50 euros",
           "5,70 euros",
-          "17,50 euros"
+          "7,50 euros"
         ],
-        "answer": 0
+        "answer": 2
       }
     ],
     "listen": true,
@@ -6800,18 +6800,18 @@
         "prompt_es": "¿Cómo se llama el chico?",
         "options": [
           "Marta",
-          "Paolo",
-          "Bianchi"
+          "Bianchi",
+          "Paolo"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Cómo está Marta?",
         "options": [
-          "Muy mal",
+          "Muy bien y con hambre",
           "Bastante bien, pero con sueño",
-          "Muy bien y con hambre"
+          "Muy mal"
         ],
         "answer": 1,
         "evidence": 5
@@ -6820,20 +6820,20 @@
         "prompt_es": "¿Cómo trata la profesora a Marta?",
         "options": [
           "De tú («tu»)",
-          "De usted («Lei»)",
-          "No le habla"
+          "No le habla",
+          "De usted («Lei»)"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué apellido tiene Marta?",
         "options": [
           "Bianchi",
-          "Rossi",
-          "Paolo"
+          "Paolo",
+          "Rossi"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -6932,41 +6932,41 @@
       {
         "prompt_es": "¿De dónde es Diego?",
         "options": [
-          "De Chile",
           "De España",
-          "De Argentina"
+          "De Argentina",
+          "De Chile"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuántos años tiene?",
         "options": [
-          "Dieciocho",
           "Veintiocho",
-          "Treinta y ocho"
+          "Treinta y ocho",
+          "Dieciocho"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué idiomas habla, además del italiano que estudia?",
         "options": [
-          "Inglés y español",
           "Solo español",
+          "Inglés y español",
           "Francés y español"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cómo se escribe su apellido?",
         "options": [
-          "Fuentes",
+          "Fuentez",
           "Fontes",
-          "Fuentez"
+          "Fuentes"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -7081,11 +7081,11 @@
       {
         "prompt_es": "¿Qué le pide Anna a Luca primero?",
         "options": [
-          "Un bolígrafo",
           "Un cuaderno",
+          "Un bolígrafo",
           "Un libro"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
@@ -7102,17 +7102,17 @@
         "prompt_es": "¿Cómo se dice «borrador» en italiano?",
         "options": [
           "Penna",
-          "Matita",
-          "Gomma"
+          "Gomma",
+          "Matita"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿De quién son los libros?",
         "options": [
-          "De Anna",
           "De Marco",
+          "De Anna",
           "De Giulia"
         ],
         "answer": 2,
@@ -7217,11 +7217,11 @@
       {
         "prompt_es": "¿En qué trabaja la madre?",
         "options": [
+          "Es estudiante",
           "Es médica",
-          "Es profesora",
-          "Es estudiante"
+          "Es profesora"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
@@ -7333,41 +7333,41 @@
       {
         "prompt_es": "¿Qué está haciendo Luca?",
         "options": [
+          "Durmiendo",
           "Cocinando",
-          "Leyendo un libro",
-          "Durmiendo"
+          "Leyendo un libro"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Por qué no puede verse el martes?",
         "options": [
-          "Trabaja hasta las seis",
           "Está enfermo",
+          "Trabaja hasta las seis",
           "Tiene clase"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿A qué hora se ven el miércoles?",
         "options": [
-          "A las tres y media",
           "A las cuatro y media",
+          "A las tres y media",
           "A las seis"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 6
       },
       {
         "prompt_es": "¿Qué está haciendo Chiara?",
         "options": [
-          "Preparando la cena",
           "Leyendo",
+          "Preparando la cena",
           "Trabajando"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       }
     ],
@@ -7459,9 +7459,9 @@
       {
         "prompt_es": "¿Adónde invita Giulia a Marco?",
         "options": [
-          "Al cine",
+          "A un concierto",
           "A una fiesta en casa de Paola",
-          "A un concierto"
+          "Al cine"
         ],
         "answer": 1,
         "evidence": 2
@@ -7479,21 +7479,21 @@
       {
         "prompt_es": "¿Por qué Marco llega un poco tarde?",
         "options": [
-          "Trabaja hasta las ocho",
           "Está cansado",
-          "Va antes al cine"
+          "Va antes al cine",
+          "Trabaja hasta las ocho"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Por qué Sara quizás no va?",
         "options": [
-          "Está cansada porque estudia mucho",
+          "Está enferma",
           "Tiene que trabajar",
-          "Está enferma"
+          "Está cansada porque estudia mucho"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       }
     ],
@@ -7586,18 +7586,18 @@
         "prompt_es": "¿Cómo quiere ir el turista?",
         "options": [
           "En bus",
-          "A pie",
-          "En taxi"
+          "En taxi",
+          "A pie"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué tiene que hacer en la plaza?",
         "options": [
           "Doblar a la derecha",
-          "Doblar a la izquierda",
-          "Tomar el bus"
+          "Tomar el bus",
+          "Doblar a la izquierda"
         ],
         "answer": 0,
         "evidence": 4
@@ -7605,19 +7605,19 @@
       {
         "prompt_es": "¿Dónde está la farmacia?",
         "options": [
-          "En la plaza, a la izquierda",
           "Al lado de la estación",
+          "En la plaza, a la izquierda",
           "Después del puente"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Dónde está la estación?",
         "options": [
           "Después del puente, cerca del supermercado",
-          "En la plaza",
-          "Al lado de la farmacia"
+          "Al lado de la farmacia",
+          "En la plaza"
         ],
         "answer": 0,
         "evidence": 5
@@ -7721,30 +7721,30 @@
         "prompt_es": "¿Qué piden para tomar?",
         "options": [
           "Vino tinto",
-          "Agua sin gas",
-          "Cerveza"
+          "Cerveza",
+          "Agua sin gas"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué pide el cliente para comer?",
         "options": [
-          "Espaguetis con tomate",
+          "Pizza",
           "Pescado con papas",
-          "Pizza"
+          "Espaguetis con tomate"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Por qué la amiga cambia su pedido?",
         "options": [
+          "El pescado es muy caro",
           "No le gusta el pescado",
-          "Hoy no hay pescado",
-          "El pescado es muy caro"
+          "Hoy no hay pescado"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       },
       {
@@ -7852,9 +7852,9 @@
       {
         "prompt_es": "¿Qué problema tiene la primera camiseta?",
         "options": [
-          "Es muy cara",
+          "No le gusta el color",
           "Es demasiado grande",
-          "No le gusta el color"
+          "Es muy cara"
         ],
         "answer": 1,
         "evidence": 1
@@ -7872,21 +7872,21 @@
       {
         "prompt_es": "¿Cómo paga al final?",
         "options": [
-          "Con tarjeta",
           "En efectivo",
-          "No compra nada"
+          "No compra nada",
+          "Con tarjeta"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cuánto paga el cliente?",
         "options": [
+          "Treinta y cinco euros",
           "Diez euros",
-          "Veinticinco euros",
-          "Treinta y cinco euros"
+          "Veinticinco euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       }
     ],
@@ -7986,19 +7986,19 @@
       {
         "prompt_es": "¿Qué le duele a la paciente?",
         "options": [
-          "La cabeza y la garganta",
           "El estómago",
+          "La cabeza y la garganta",
           "La espalda"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Desde cuándo está enferma?",
         "options": [
-          "Desde ayer",
+          "Desde hace una semana",
           "Desde hace dos días",
-          "Desde hace una semana"
+          "Desde ayer"
         ],
         "answer": 1,
         "evidence": 3
@@ -8006,21 +8006,21 @@
       {
         "prompt_es": "¿Qué le dice el médico?",
         "options": [
+          "Que salga a caminar",
           "Que vaya a trabajar",
-          "Que se quede en casa tres días",
-          "Que salga a caminar"
+          "Que se quede en casa tres días"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿En qué trabaja la paciente?",
         "options": [
+          "Es vendedora",
           "Es médica",
-          "Es profesora",
-          "Es vendedora"
+          "Es profesora"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       }
     ],
@@ -8112,31 +8112,31 @@
       {
         "prompt_es": "¿Adónde fue Matteo el sábado?",
         "options": [
-          "A la montaña",
           "A la playa",
+          "A la montaña",
           "Al cine"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hizo Elena el fin de semana?",
         "options": [
+          "Trabajó",
           "Fue a la playa",
-          "Se quedó en casa y estudió",
-          "Trabajó"
+          "Se quedó en casa y estudió"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué propone Matteo para esta noche?",
         "options": [
+          "Comer pescado",
           "Ir al cine",
-          "Estudiar juntos",
-          "Comer pescado"
+          "Estudiar juntos"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
@@ -8259,9 +8259,9 @@
       {
         "prompt_es": "¿Cuánto cuesta un día de atraso?",
         "options": [
-          "Tres euros",
+          "Treinta euros",
           "Un euro",
-          "Treinta euros"
+          "Tres euros"
         ],
         "answer": 1,
         "evidence": 5
@@ -8269,9 +8269,9 @@
       {
         "prompt_es": "¿Qué está prohibido en la sala de lectura?",
         "options": [
-          "Leer",
+          "Entrar con niños",
           "Hablar fuerte",
-          "Entrar con niños"
+          "Leer"
         ],
         "answer": 1,
         "evidence": 6
@@ -8280,8 +8280,8 @@
         "prompt_es": "¿Cuándo hay lecturas para niños?",
         "options": [
           "El sábado en la mañana",
-          "El domingo",
-          "El lunes en la tarde"
+          "El lunes en la tarde",
+          "El domingo"
         ],
         "answer": 0,
         "evidence": 8
@@ -8368,8 +8368,8 @@
       {
         "prompt_es": "¿Con quién habló Luca el sábado pasado?",
         "options": [
-          "Con Chiara",
           "Con Paolo",
+          "Con Chiara",
           "Con Matteo"
         ],
         "answer": 2,
@@ -8378,19 +8378,19 @@
       {
         "prompt_es": "¿Qué novedad tiene Paolo?",
         "options": [
-          "Un trabajo nuevo",
           "Una casa nueva",
+          "Un trabajo nuevo",
           "Un viaje"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué harán el próximo fin de semana?",
         "options": [
-          "Una fiesta",
+          "Una cena en casa",
           "Una excursión a la montaña",
-          "Una cena en casa"
+          "Una fiesta"
         ],
         "answer": 1,
         "evidence": 3
@@ -8398,11 +8398,11 @@
       {
         "prompt_es": "¿Cuándo volverán?",
         "options": [
+          "El lunes en la mañana",
           "El sábado en la noche",
-          "El domingo en la noche",
-          "El lunes en la mañana"
+          "El domingo en la noche"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
@@ -8504,50 +8504,50 @@
         "prompt_es": "¿Con quién fue Giulia al mar?",
         "options": [
           "Con Anna",
-          "Con Luca",
-          "Con una amiga"
+          "Con una amiga",
+          "Con Luca"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué hacía Giulia mientras Luca nadaba?",
         "options": [
+          "Hablaba con Anna",
           "Leía un libro",
-          "Comía un sándwich",
-          "Hablaba con Anna"
+          "Comía un sándwich"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué comieron al mediodía?",
         "options": [
+          "Un sándwich",
           "Un helado",
-          "Una pizza",
-          "Un sándwich"
+          "Una pizza"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Dónde vivía Anna de pequeña?",
         "options": [
+          "En el mar",
           "En ese pueblo",
-          "En otra ciudad",
-          "En el mar"
+          "En otra ciudad"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
         "prompt_es": "¿Por qué volvieron a casa a las cinco?",
         "options": [
-          "Llovía",
           "Estaban cansados",
-          "Era tarde para Anna"
+          "Era tarde para Anna",
+          "Llovía"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 8
       }
     ],
@@ -8654,9 +8654,9 @@
       {
         "prompt_es": "¿Dónde almorzó Paolo?",
         "options": [
-          "En un restaurante",
+          "En el gimnasio",
           "En casa",
-          "En el gimnasio"
+          "En un restaurante"
         ],
         "answer": 1,
         "evidence": 5
@@ -8664,11 +8664,11 @@
       {
         "prompt_es": "¿Qué hizo Paolo en la tarde?",
         "options": [
-          "Salió con Luca",
+          "Estudió y escribió correos",
           "Corrió una hora",
-          "Estudió y escribió correos"
+          "Salió con Luca"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 7
       },
       {
@@ -8777,28 +8777,28 @@
       {
         "prompt_es": "¿Adónde fue Matteo el sábado?",
         "options": [
-          "A un lago",
+          "A la montaña",
           "Al mar",
-          "A la montaña"
+          "A un lago"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto caminaron Matteo y Chiara?",
         "options": [
-          "Una hora",
           "Dos horas",
-          "Todo el día"
+          "Todo el día",
+          "Una hora"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué hizo Matteo el domingo?",
         "options": [
-          "Fue al cine",
           "Cocinó para amigos",
+          "Fue al cine",
           "Se quedó en casa descansando"
         ],
         "answer": 2,
@@ -8807,21 +8807,21 @@
       {
         "prompt_es": "¿Qué le pasó a Matteo con la película?",
         "options": [
-          "No le gustó mucho",
           "Le gustó mucho",
-          "No la terminó"
+          "No la terminó",
+          "No le gustó mucho"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué hizo Elena con sus amigos?",
         "options": [
-          "Cocinó para ellos",
           "Fue al lago",
+          "Cocinó para ellos",
           "Vio una película"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       }
     ],
@@ -8927,11 +8927,11 @@
       {
         "prompt_es": "¿Cómo era Luca de niño?",
         "options": [
-          "Muy simpático",
           "Muy tímido",
+          "Muy simpático",
           "Muy celoso"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
@@ -8957,9 +8957,9 @@
       {
         "prompt_es": "¿Cómo era la casa de Luca?",
         "options": [
-          "Grande, con piscina",
+          "Pequeña, sin jardín",
           "Pequeña, con un lindo jardín",
-          "Pequeña, sin jardín"
+          "Grande, con piscina"
         ],
         "answer": 1,
         "evidence": 7
@@ -9060,31 +9060,31 @@
       {
         "prompt_es": "¿Cuánto tiempo hace que Marco y Anna no se ven?",
         "options": [
-          "Un año",
           "Tres años",
-          "Una semana"
+          "Una semana",
+          "Un año"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cómo era Davide según Anna?",
         "options": [
           "Tímido y tranquilo",
-          "Celoso pero simpático",
-          "Antipático"
+          "Antipático",
+          "Celoso pero simpático"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuándo salían Anna y Davide?",
         "options": [
-          "Todos los sábados",
           "Todos los domingos",
+          "Todos los sábados",
           "Todas las noches"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 4
       },
       {
@@ -9204,50 +9204,50 @@
         "prompt_es": "¿Por qué llega tarde Marco?",
         "options": [
           "Perdió el autobús.",
-          "Se cayó de la bicicleta.",
-          "Se quedó dormido."
+          "Se quedó dormido.",
+          "Se cayó de la bicicleta."
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hacía Marco cuando se cayó?",
         "options": [
-          "Miraba el teléfono.",
           "Escuchaba música.",
+          "Miraba el teléfono.",
           "Hablaba con Giulia."
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Con qué tropezó?",
         "options": [
+          "Con un hoyo.",
           "Con una piedra.",
-          "Con un perro.",
-          "Con un hoyo."
+          "Con un perro."
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Cómo está Marco?",
         "options": [
-          "Muy mal.",
           "Solo tiene un rasguño.",
-          "Fue al hospital."
+          "Fue al hospital.",
+          "Muy mal."
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué propone Giulia?",
         "options": [
-          "Ir al bar.",
           "Volver a casa.",
-          "Llamar a un médico."
+          "Llamar a un médico.",
+          "Ir al bar."
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -9346,8 +9346,8 @@
       {
         "prompt_es": "¿Dónde estaba Davide anoche?",
         "options": [
-          "En casa.",
           "En el trabajo.",
+          "En casa.",
           "En el cine."
         ],
         "answer": 2,
@@ -9356,19 +9356,19 @@
       {
         "prompt_es": "¿Por qué no contestó Davide?",
         "options": [
-          "Había silencio en la sala.",
           "No tenía batería.",
+          "Había silencio en la sala.",
           "No oyó nada."
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué hizo Davide al salir?",
         "options": [
-          "Se fue a dormir.",
+          "Escribió un mensaje a Luca.",
           "Volvió a llamar a Sara.",
-          "Escribió un mensaje a Luca."
+          "Se fue a dormir."
         ],
         "answer": 1,
         "evidence": 7
@@ -9376,19 +9376,19 @@
       {
         "prompt_es": "¿Dónde estaba Sara cuando él llamó?",
         "options": [
-          "En el auto.",
+          "En la oficina.",
           "En el cine.",
-          "En la oficina."
+          "En el auto."
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué deciden al final?",
         "options": [
           "Verse y hablar mañana.",
-          "Ir al cine juntos.",
-          "Llamarse esta noche."
+          "Llamarse esta noche.",
+          "Ir al cine juntos."
         ],
         "answer": 0,
         "evidence": 9
@@ -9490,8 +9490,8 @@
         "prompt_es": "¿Qué busca Giulia?",
         "options": [
           "Su libro",
-          "Sus llaves",
-          "Su teléfono"
+          "Su teléfono",
+          "Sus llaves"
         ],
         "answer": 0,
         "evidence": 0
@@ -9499,31 +9499,31 @@
       {
         "prompt_es": "¿Dónde dejó el libro?",
         "options": [
-          "En la cocina",
           "En el cuarto",
-          "Sobre la mesa"
+          "Sobre la mesa",
+          "En la cocina"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿Quién pudo haberlo tomado?",
         "options": [
-          "Elena",
           "Anna",
-          "Luca"
+          "Luca",
+          "Elena"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Dónde están las llaves de Marco?",
         "options": [
           "En el cuarto",
-          "En la mesa",
-          "En la cocina"
+          "En la cocina",
+          "En la mesa"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 8
       }
     ],
@@ -9622,19 +9622,19 @@
       {
         "prompt_es": "¿Quién compró el pan?",
         "options": [
-          "Elena",
           "Davide",
+          "Elena",
           "Luca"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Dónde está la bolsa?",
         "options": [
           "Sobre el sofá",
-          "En la cocina",
-          "En el auto"
+          "En el auto",
+          "En la cocina"
         ],
         "answer": 0,
         "evidence": 3
@@ -9642,21 +9642,21 @@
       {
         "prompt_es": "¿Para quién compró las galletas?",
         "options": [
+          "Para Luca",
           "Para Sara",
-          "Para Elena",
-          "Para Luca"
+          "Para Elena"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿A qué hora llega Sara?",
         "options": [
           "A las siete",
-          "A las ocho",
-          "A las nueve"
+          "A las nueve",
+          "A las ocho"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 10
       }
     ],
@@ -9762,39 +9762,39 @@
       {
         "prompt_es": "¿Cuál de las dos es más cómoda?",
         "options": [
-          "Esta",
           "Aquella",
-          "Ninguna"
+          "Ninguna",
+          "Esta"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto cuesta la primera opción?",
         "options": [
+          "Cincuenta euros",
           "Cuarenta euros",
-          "Treinta euros",
-          "Cincuenta euros"
+          "Treinta euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cómo es la mochila que ya tiene Davide?",
         "options": [
-          "Muy grande",
+          "Muy pequeña",
           "Muy vieja",
-          "Muy pequeña"
+          "Muy grande"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿De qué color es la mochila que elige?",
         "options": [
-          "Roja",
+          "Verde",
           "Gris",
-          "Verde"
+          "Roja"
         ],
         "answer": 1,
         "evidence": 8
@@ -9895,41 +9895,41 @@
       {
         "prompt_es": "¿Qué busca Paolo?",
         "options": [
+          "Unas sandalias",
           "Zapatos cómodos",
-          "Una chaqueta",
-          "Unas sandalias"
+          "Una chaqueta"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto cuestan los zapatos que le muestran?",
         "options": [
-          "Ochenta euros",
           "Sesenta euros",
-          "Setenta euros"
+          "Setenta euros",
+          "Ochenta euros"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 4
       },
       {
         "prompt_es": "¿Qué número prueba Paolo?",
         "options": [
-          "El cuarenta y cuatro",
           "El cuarenta y tres",
-          "El cuarenta y dos"
+          "El cuarenta y dos",
+          "El cuarenta y cuatro"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué dice Paolo de los zapatos al final?",
         "options": [
           "Que son muy caros",
-          "Que son muy pequeños",
-          "Que son muy cómodos"
+          "Que son muy cómodos",
+          "Que son muy pequeños"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -10028,41 +10028,41 @@
       {
         "prompt_es": "¿Qué quiere hacer Marco primero?",
         "options": [
-          "Retirar dinero",
           "Depositar doscientos euros",
+          "Retirar dinero",
           "Pedir un préstamo"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Dónde debe firmar?",
         "options": [
-          "Al final del formulario",
           "En el sobre",
-          "En el recibo"
+          "En el recibo",
+          "Al final del formulario"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿Cuánto retira?",
         "options": [
           "Cien euros",
-          "Doscientos euros",
-          "Cincuenta euros"
+          "Cincuenta euros",
+          "Doscientos euros"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Dónde está el cajero automático?",
         "options": [
-          "Junto a la puerta, frente al bar",
           "Al fondo del pasillo",
+          "Junto a la puerta, frente al bar",
           "En el segundo piso"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       },
       {
@@ -10178,51 +10178,51 @@
       {
         "prompt_es": "¿Qué oficina busca Marco?",
         "options": [
+          "El banco",
           "La del Comune (municipalidad)",
-          "El correo",
-          "El banco"
+          "El correo"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Frente a qué está la oficina?",
         "options": [
+          "Frente al semáforo",
           "Frente a la biblioteca",
-          "Frente al banco",
-          "Frente al semáforo"
+          "Frente al banco"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto tarda a pie?",
         "options": [
           "Cinco minutos",
-          "Diez minutos",
-          "Veinte minutos"
+          "Veinte minutos",
+          "Diez minutos"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué hay que hacer en el semáforo?",
         "options": [
-          "Seguir derecho",
           "Girar a la izquierda",
-          "Girar a la derecha"
+          "Girar a la derecha",
+          "Seguir derecho"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿En qué piso está la oficina?",
         "options": [
+          "En el tercero",
           "En el segundo",
-          "En el primero",
-          "En el tercero"
+          "En el primero"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -10328,49 +10328,49 @@
       {
         "prompt_es": "¿Qué curso le interesa a Marco?",
         "options": [
+          "Español",
           "Inglés",
-          "Italiano",
-          "Español"
+          "Italiano"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuándo comienza el curso?",
         "options": [
-          "El 5 de octubre",
           "El 15 de octubre",
+          "El 5 de octubre",
           "El 5 de noviembre"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto cuesta el curso?",
         "options": [
-          "100 euros",
           "200 euros",
-          "300 euros"
+          "300 euros",
+          "100 euros"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué documentos se necesitan?",
         "options": [
-          "Un documento y dos fotos",
           "Solo una foto",
-          "Un certificado médico"
+          "Un certificado médico",
+          "Un documento y dos fotos"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿En qué horario son las clases?",
         "options": [
           "De 6 a 8 de la tarde",
-          "De 8 a 10 de la mañana",
-          "De 2 a 4 de la tarde"
+          "De 2 a 4 de la tarde",
+          "De 8 a 10 de la mañana"
         ],
         "answer": 0,
         "evidence": 7
@@ -10488,41 +10488,41 @@
       {
         "prompt_es": "¿Cuánto cuesta el envío?",
         "options": [
+          "12 euros",
           "5,20 euros",
-          "4 euros",
-          "12 euros"
+          "4 euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Dónde se paga?",
         "options": [
-          "En la ventanilla uno",
           "En el bar",
-          "En la ventanilla dos"
+          "En la ventanilla dos",
+          "En la ventanilla uno"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cuánto tarda la carta, por lo general?",
         "options": [
-          "Una semana",
           "Tres días",
+          "Una semana",
           "Un día"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 11
       },
       {
         "prompt_es": "¿Dónde está la ventanilla dos?",
         "options": [
-          "Al fondo, junto a la puerta",
           "Frente a la entrada",
-          "En el primer piso"
+          "En el primer piso",
+          "Al fondo, junto a la puerta"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -10651,19 +10651,19 @@
       {
         "prompt_es": "¿De qué depende el plan de Laura?",
         "options": [
+          "De Paolo",
           "Del tiempo",
-          "Del dinero",
-          "De Paolo"
+          "Del dinero"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué harán si hace buen tiempo?",
         "options": [
-          "Irán al cine",
+          "Se quedarán en casa",
           "Irán en bicicleta",
-          "Se quedarán en casa"
+          "Irán al cine"
         ],
         "answer": 1,
         "evidence": 2
@@ -10672,30 +10672,30 @@
         "prompt_es": "¿Qué propone Matteo si llueve?",
         "options": [
           "Cenar en casa",
-          "Ir al lago",
-          "Ir al cine"
+          "Ir al cine",
+          "Ir al lago"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 4
       },
       {
         "prompt_es": "¿A qué hora dejará de trabajar Laura?",
         "options": [
+          "A las siete",
           "A las cinco",
-          "A las seis",
-          "A las siete"
+          "A las seis"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿A quién quiere llamar Matteo?",
         "options": [
-          "A Sara",
           "A Paolo",
-          "A Luca"
+          "A Luca",
+          "A Sara"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 8
       }
     ],
@@ -10801,19 +10801,19 @@
       {
         "prompt_es": "¿Para qué día invita Elena?",
         "options": [
-          "Para el sábado",
           "Para el viernes",
+          "Para el sábado",
           "Para el jueves"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Quiénes más estarán?",
         "options": [
           "Marco y Anna",
-          "Sara y Luca",
-          "Nadie más"
+          "Nadie más",
+          "Sara y Luca"
         ],
         "answer": 0,
         "evidence": 2
@@ -10821,8 +10821,8 @@
       {
         "prompt_es": "¿Qué cocinará Elena?",
         "options": [
-          "Pizza",
           "Carne",
+          "Pizza",
           "Pasta"
         ],
         "answer": 2,
@@ -10831,21 +10831,21 @@
       {
         "prompt_es": "¿Qué le pide Elena a Davide que lleve?",
         "options": [
-          "El postre",
           "El vino",
+          "El postre",
           "El pan"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿En qué piso vive Elena?",
         "options": [
-          "En el tercero",
+          "En el primero",
           "En el segundo",
-          "En el primero"
+          "En el tercero"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       }
     ],
@@ -10951,19 +10951,19 @@
       {
         "prompt_es": "¿Qué sabe hacer Luca?",
         "options": [
-          "Nadar y cocinar",
+          "Correr y dibujar",
           "Bailar y pintar",
-          "Correr y dibujar"
+          "Nadar y cocinar"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué instrumento toca Luca?",
         "options": [
           "Ninguno, pero canta un poco",
-          "La guitarra",
-          "El piano"
+          "El piano",
+          "La guitarra"
         ],
         "answer": 0,
         "evidence": 3
@@ -10972,8 +10972,8 @@
         "prompt_es": "¿Qué no logra hacer Luca en inglés?",
         "options": [
           "Hablar rápido",
-          "Escribir",
-          "Leer"
+          "Leer",
+          "Escribir"
         ],
         "answer": 0,
         "evidence": 5
@@ -10982,8 +10982,8 @@
         "prompt_es": "¿Cuándo puede venir Luca?",
         "options": [
           "Los sábados en la mañana",
-          "Los domingos",
-          "Todas las tardes"
+          "Todas las tardes",
+          "Los domingos"
         ],
         "answer": 0,
         "evidence": 7
@@ -10991,11 +10991,11 @@
       {
         "prompt_es": "¿Qué problema tiene Luca para conducir?",
         "options": [
-          "No tiene auto",
           "No sabe conducir",
-          "No tiene licencia"
+          "No tiene licencia",
+          "No tiene auto"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -11102,8 +11102,8 @@
         "prompt_es": "¿Qué busca Chiara?",
         "options": [
           "Un libro",
-          "Un diario",
-          "Una revista"
+          "Una revista",
+          "Un diario"
         ],
         "answer": 0,
         "evidence": 0
@@ -11111,41 +11111,41 @@
       {
         "prompt_es": "¿Qué debe llenar para tener el carnet?",
         "options": [
-          "Un formulario",
           "Una carta",
-          "Una encuesta"
+          "Una encuesta",
+          "Un formulario"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Adónde debe ir para los libros de cocina?",
         "options": [
+          "Al sótano",
           "Al segundo piso",
-          "Al primer piso",
-          "Al sótano"
+          "Al primer piso"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué no puede hacer Chiara con las páginas?",
         "options": [
           "Fotocopiarlas",
-          "Fotografiarlas",
-          "Leerlas"
+          "Leerlas",
+          "Fotografiarlas"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       },
       {
         "prompt_es": "¿Cuánto cuesta cada fotocopia?",
         "options": [
-          "Diez céntimos",
           "Un euro",
-          "Cincuenta céntimos"
+          "Cincuenta céntimos",
+          "Diez céntimos"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 11
       }
     ],
@@ -11259,51 +11259,51 @@
       {
         "prompt_es": "¿Qué problema tiene Sara?",
         "options": [
-          "Duerme poco",
           "Come demasiado",
-          "Trabaja mucho"
+          "Trabaja mucho",
+          "Duerme poco"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Por qué se acuesta tarde?",
         "options": [
+          "Estudia",
           "Mira televisión",
-          "Usa el teléfono",
-          "Estudia"
+          "Usa el teléfono"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué le aconseja Luca tomar en la noche?",
         "options": [
-          "Café",
           "Una infusión",
-          "Leche fría"
+          "Leche fría",
+          "Café"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Dónde quedan para esperar a Sara el sábado?",
         "options": [
-          "Frente al cine",
           "En la estación",
+          "Frente al cine",
           "En su casa"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué debe hacer antes, según Luca?",
         "options": [
-          "Comprar las entradas",
           "Llamar a Elena",
-          "Preparar la cena"
+          "Preparar la cena",
+          "Comprar las entradas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -11409,29 +11409,29 @@
       {
         "prompt_es": "¿Qué debe hacer Marco con las plantas?",
         "options": [
-          "Regarlas",
+          "Cambiarlas de lugar",
           "Venderlas",
-          "Cambiarlas de lugar"
+          "Regarlas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Cuándo debe pasar Marco?",
         "options": [
-          "Mañana en la tarde",
+          "El lunes",
           "Hoy en la mañana",
-          "El lunes"
+          "Mañana en la tarde"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿Dónde debe poner Marco la correspondencia?",
         "options": [
-          "En el balcón",
+          "En el buzón",
           "Sobre la mesa",
-          "En el buzón"
+          "En el balcón"
         ],
         "answer": 1,
         "evidence": 8
@@ -11439,11 +11439,11 @@
       {
         "prompt_es": "¿Qué cuenta debe pagar Marco?",
         "options": [
-          "La del agua",
+          "La de la luz",
           "La del teléfono",
-          "La de la luz"
+          "La del agua"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 9
       },
       {
@@ -11583,8 +11583,8 @@
         "prompt_es": "¿A nombre de quién está la reserva?",
         "options": [
           "Neri",
-          "Rossi",
-          "Bianchi"
+          "Bianchi",
+          "Rossi"
         ],
         "answer": 0,
         "evidence": 1
@@ -11602,21 +11602,21 @@
       {
         "prompt_es": "¿En qué piso está la habitación de Laura?",
         "options": [
+          "En el primero",
           "En el tercero",
-          "En el segundo",
-          "En el primero"
+          "En el segundo"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
         "prompt_es": "¿Cuánto se demora al aeropuerto en taxi?",
         "options": [
-          "Media hora",
+          "Diez minutos",
           "Una hora",
-          "Diez minutos"
+          "Media hora"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
@@ -11732,51 +11732,51 @@
       {
         "prompt_es": "¿Cuánto atraso tiene el tren a Bolonia?",
         "options": [
-          "Diez minutos",
           "Veinte minutos",
-          "Una hora"
+          "Una hora",
+          "Diez minutos"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿A qué hora sale el tren de la combinación?",
         "options": [
+          "A las doce",
           "A las once",
-          "A las once y diez",
-          "A las doce"
+          "A las once y diez"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué debe mirar Matteo para saber el andén?",
         "options": [
-          "El tablero",
           "El boleto",
+          "El tablero",
           "Su teléfono"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Cuánto se demora entre los andenes dos y cinco?",
         "options": [
           "Dos minutos",
-          "Cinco minutos",
-          "Diez minutos"
+          "Diez minutos",
+          "Cinco minutos"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Dónde debe esperar Matteo?",
         "options": [
-          "Cerca del andén dos",
           "En el bar",
+          "Cerca del andén dos",
           "Frente a la boletería"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -11891,8 +11891,8 @@
         "prompt_es": "¿Dónde está la parada del autobús?",
         "options": [
           "Frente al bar",
-          "Frente a la estación",
-          "Al lado del banco"
+          "Al lado del banco",
+          "Frente a la estación"
         ],
         "answer": 0,
         "evidence": 1
@@ -11900,41 +11900,41 @@
       {
         "prompt_es": "¿Cuánto cuesta el boleto de autobús?",
         "options": [
-          "Dos euros",
+          "Doce euros",
           "Cinco euros",
-          "Doce euros"
+          "Dos euros"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuánto se demora en autobús a la estación?",
         "options": [
+          "Una hora",
           "Veinte minutos",
-          "Diez minutos",
-          "Una hora"
+          "Diez minutos"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué le pide Marco a Paolo?",
         "options": [
-          "Que lo lleve a la estación",
+          "Que le diga la hora",
           "Que le venda un boleto",
-          "Que le diga la hora"
+          "Que lo lleve a la estación"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 6
       },
       {
         "prompt_es": "¿Cuánto cuesta aproximadamente el taxi?",
         "options": [
+          "Veinte euros",
           "Doce euros",
-          "Dos euros",
-          "Veinte euros"
+          "Dos euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -12040,19 +12040,19 @@
       {
         "prompt_es": "¿Adónde quiere ir Marco?",
         "options": [
+          "A Roma",
           "A Bolonia",
-          "A Florencia",
-          "A Roma"
+          "A Florencia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuánto se demora el tren rápido?",
         "options": [
           "Dos horas",
-          "Tres horas y media",
-          "Una hora"
+          "Una hora",
+          "Tres horas y media"
         ],
         "answer": 0,
         "evidence": 3
@@ -12060,19 +12060,19 @@
       {
         "prompt_es": "¿Qué pasa con el tren regional?",
         "options": [
-          "No hace paradas",
           "Se detiene en cada estación",
+          "No hace paradas",
           "Sale de otro andén"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿De qué andén sale el tren de Marco?",
         "options": [
-          "Del cuatro",
+          "Del diez",
           "Del siete",
-          "Del diez"
+          "Del cuatro"
         ],
         "answer": 1,
         "evidence": 7
@@ -12213,9 +12213,9 @@
       {
         "prompt_es": "¿Qué le duele a Elena, además de la cabeza?",
         "options": [
-          "El estómago",
+          "La espalda",
           "La garganta",
-          "La espalda"
+          "El estómago"
         ],
         "answer": 1,
         "evidence": 1
@@ -12223,31 +12223,31 @@
       {
         "prompt_es": "¿Desde cuándo tiene el problema?",
         "options": [
-          "Desde hace tres días",
           "Desde ayer",
+          "Desde hace tres días",
           "Desde hace una semana"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué temperatura tenía anoche?",
         "options": [
-          "37",
           "38",
-          "39"
+          "39",
+          "37"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué tiene Elena, según el médico?",
         "options": [
-          "Un resfriado fuerte",
           "Algo grave",
+          "Un resfriado fuerte",
           "Una alergia"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
@@ -12373,19 +12373,19 @@
       {
         "prompt_es": "¿Por qué cree Marco que no hará frío?",
         "options": [
-          "Dicen que habrá sol",
+          "Irán al sur",
           "Ya hace calor",
-          "Irán al sur"
+          "Dicen que habrá sol"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué medio de transporte prefiere finalmente?",
         "options": [
-          "El auto",
+          "La bicicleta",
           "El tren",
-          "La bicicleta"
+          "El auto"
         ],
         "answer": 1,
         "evidence": 5
@@ -12393,21 +12393,21 @@
       {
         "prompt_es": "¿A qué hora salen?",
         "options": [
-          "A las nueve",
           "A las ocho",
-          "A las diez"
+          "A las diez",
+          "A las nueve"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿A qué hora vuelven?",
         "options": [
           "A las cinco",
-          "A las seis",
-          "A las siete"
+          "A las siete",
+          "A las seis"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -12513,11 +12513,11 @@
       {
         "prompt_es": "¿A qué hora termina Elena?",
         "options": [
-          "A las cinco",
           "A las seis",
+          "A las cinco",
           "A las siete"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
@@ -12543,21 +12543,21 @@
       {
         "prompt_es": "¿Cómo lo soluciona?",
         "options": [
-          "Cerrando y abriendo el programa",
+          "Reiniciando el computador",
           "Llamando a un técnico",
-          "Reiniciando el computador"
+          "Cerrando y abriendo el programa"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Dónde está la impresora?",
         "options": [
-          "Al fondo del pasillo",
           "En la oficina de Marco",
+          "Al fondo del pasillo",
           "En el piso de arriba"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -12663,11 +12663,11 @@
       {
         "prompt_es": "¿Qué pide Giuditta en la recepción?",
         "options": [
-          "Las llaves de la habitación 211",
           "Una habitación nueva",
-          "El desayuno"
+          "El desayuno",
+          "Las llaves de la habitación 211"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
@@ -12694,8 +12694,8 @@
         "prompt_es": "¿Qué necesita comprar Artemisia?",
         "options": [
           "Leche, pan y fruta",
-          "Ropa y zapatos",
-          "Libros"
+          "Libros",
+          "Ropa y zapatos"
         ],
         "answer": 0,
         "evidence": 8
@@ -12703,11 +12703,11 @@
       {
         "prompt_es": "¿Dónde compra el pan?",
         "options": [
-          "En el supermercado",
           "En la panadería",
-          "En el hotel"
+          "En el hotel",
+          "En el supermercado"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 11
       }
     ],
@@ -12822,19 +12822,19 @@
       {
         "prompt_es": "¿En qué museo están?",
         "options": [
-          "En el de la Academia",
+          "En el Bargello",
           "En los Uffizi",
-          "En el Bargello"
+          "En el de la Academia"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿Frente a qué estatua están?",
         "options": [
-          "La de Perseo",
+          "La de Marzocco",
           "La de David",
-          "La de Marzocco"
+          "La de Perseo"
         ],
         "answer": 1,
         "evidence": 3
@@ -12842,21 +12842,21 @@
       {
         "prompt_es": "¿Cómo es Michelangelo?",
         "options": [
-          "Bajo y delgado",
           "Mayor y bajo",
-          "Joven, alto, guapo y musculoso"
+          "Joven, alto, guapo y musculoso",
+          "Bajo y delgado"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 6
       },
       {
         "prompt_es": "¿Cómo es Artemisia?",
         "options": [
+          "Mayor y alta",
           "Joven, baja y bonita; no es delgada",
-          "Alta y delgada",
-          "Mayor y alta"
+          "Alta y delgada"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       }
     ],
@@ -12957,41 +12957,41 @@
       {
         "prompt_es": "¿Qué pasa con el tren a Roma?",
         "options": [
-          "Sale antes",
           "Va con retraso",
-          "Está cancelado"
+          "Está cancelado",
+          "Sale antes"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuánto falta para que cierre la tienda?",
         "options": [
-          "Diez minutos",
+          "Cinco minutos",
           "Una hora",
-          "Cinco minutos"
+          "Diez minutos"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué piden hacer en el contestador?",
         "options": [
+          "Colgar",
           "Llamar mañana",
-          "Dejar un mensaje después de la señal",
-          "Colgar"
+          "Dejar un mensaje después de la señal"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuál es el horario de la oficina?",
         "options": [
-          "De lunes a viernes, de nueve a trece",
           "Todos los días",
+          "De lunes a viernes, de nueve a trece",
           "Solo los sábados"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 4
       }
     ],
@@ -13046,29 +13046,29 @@
       {
         "prompt_es": "¿Qué pide el cliente?",
         "options": [
-          "Un café solo",
           "Un capuchino y una brioche",
-          "Un té y un cuerno"
+          "Un té y un cuerno",
+          "Un café solo"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cuánto paga?",
         "options": [
+          "Dos euros",
           "Tres euros con cincuenta",
-          "Cuatro euros",
-          "Dos euros"
+          "Cuatro euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿Dónde paga el cliente?",
         "options": [
-          "En la barra",
+          "En la mesa",
           "En la caja, y recibe el comprobante",
-          "En la mesa"
+          "En la barra"
         ],
         "answer": 1,
         "evidence": 4
@@ -13086,11 +13086,11 @@
       {
         "prompt_es": "¿Dónde está el baño?",
         "options": [
+          "A la izquierda de la caja",
           "Al fondo a la derecha",
-          "Afuera",
-          "A la izquierda de la caja"
+          "Afuera"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 10
       }
     ],
@@ -13212,8 +13212,8 @@
         "prompt_es": "¿A qué hora llegan Artemisia y Giuditta a la plaza?",
         "options": [
           "A las 9:55",
-          "A las 11:30",
-          "A las 10:15"
+          "A las 10:15",
+          "A las 11:30"
         ],
         "answer": 0,
         "evidence": 0
@@ -13221,18 +13221,18 @@
       {
         "prompt_es": "¿A qué está dedicado el museo del Bargello?",
         "options": [
-          "A la pintura",
           "A la escultura",
+          "A la pintura",
           "A la música"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 10
       },
       {
         "prompt_es": "¿De qué año es el palacio?",
         "options": [
-          "De 1943",
           "De 2012",
+          "De 1943",
           "De 1255"
         ],
         "answer": 2,
@@ -13241,19 +13241,19 @@
       {
         "prompt_es": "¿Cuánto cuesta la entrada para los estudiantes?",
         "options": [
+          "Cinco euros",
           "Dos euros",
-          "Veinte euros",
-          "Cinco euros"
+          "Veinte euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 17
       },
       {
         "prompt_es": "¿Cuánto cuesta la entrada de Tommaso?",
         "options": [
-          "Dos euros",
+          "Doce euros",
           "Veinte euros",
-          "Doce euros"
+          "Dos euros"
         ],
         "answer": 1,
         "evidence": 18
@@ -13413,19 +13413,19 @@
       {
         "prompt_es": "¿En qué ciudad busca casa Marta?",
         "options": [
-          "Florencia",
           "Siena",
+          "Florencia",
           "Roma"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuánto cuesta el alquiler al mes?",
         "options": [
           "Tres mil euros",
-          "Mil euros",
-          "Trescientos euros"
+          "Trescientos euros",
+          "Mil euros"
         ],
         "answer": 0,
         "evidence": 3
@@ -13444,8 +13444,8 @@
         "prompt_es": "¿Tiene ascensor el edificio?",
         "options": [
           "No",
-          "Sí",
-          "No se dice"
+          "No se dice",
+          "Sí"
         ],
         "answer": 0,
         "evidence": 11
@@ -13453,11 +13453,11 @@
       {
         "prompt_es": "¿Qué tiene además el apartamento?",
         "options": [
+          "Piscina",
           "Aire acondicionado, balcón y vista al Duomo",
-          "Jardín y garaje",
-          "Piscina"
+          "Jardín y garaje"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 17
       }
     ],
@@ -13646,19 +13646,19 @@
       {
         "prompt_es": "¿Qué más pide el estudiante?",
         "options": [
+          "Más fuerte",
           "Más rápido",
-          "Más despacio",
-          "Más fuerte"
+          "Más despacio"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Qué quiere saber sobre «pagina»?",
         "options": [
           "Qué significa",
-          "Dónde está",
-          "Cuánto cuesta"
+          "Cuánto cuesta",
+          "Dónde está"
         ],
         "answer": 0,
         "evidence": 5
@@ -13667,8 +13667,8 @@
         "prompt_es": "¿Cómo se escribe «pagina»?",
         "options": [
           "pi, a, gi, i, enne, a",
-          "pi, a, ci, i, emme, a",
-          "bi, a, gi, i, enne, a"
+          "bi, a, gi, i, enne, a",
+          "pi, a, ci, i, emme, a"
         ],
         "answer": 0,
         "evidence": 8
@@ -13786,31 +13786,31 @@
       {
         "prompt_es": "¿Cómo se llama quien responde?",
         "options": [
+          "Francesca",
           "Cosimo",
-          "Valeria",
-          "Francesca"
+          "Valeria"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Cómo está el primero?",
         "options": [
+          "Muy bien",
           "Mal",
-          "Más o menos",
-          "Muy bien"
+          "Más o menos"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué ciudades se mencionan como lugar de origen?",
         "options": [
-          "Roma y Florencia",
           "Milán y Nápoles",
-          "Solo Roma"
+          "Solo Roma",
+          "Roma y Florencia"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 6
       },
       {
@@ -13901,18 +13901,18 @@
       {
         "prompt_es": "¿Cuántos años tiene Tommaso?",
         "options": [
-          "Quince",
           "Veintiocho",
-          "Treinta"
+          "Treinta",
+          "Quince"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 12
       },
       {
         "prompt_es": "¿Dónde vive Tommaso?",
         "options": [
-          "En Florencia",
           "En Siria",
+          "En Florencia",
           "En Roma"
         ],
         "answer": 2,
@@ -13922,8 +13922,8 @@
         "prompt_es": "¿Cómo es el pelo de Giuditta?",
         "options": [
           "Largo y rubio",
-          "Corto y rizado",
-          "Castaño"
+          "Castaño",
+          "Corto y rizado"
         ],
         "answer": 0,
         "evidence": 20
@@ -13932,10 +13932,10 @@
         "prompt_es": "¿Por qué vive Artemisia en Florencia?",
         "options": [
           "Porque trabaja allí",
-          "Porque estudia allí",
-          "Porque su novio vive allí"
+          "Porque su novio vive allí",
+          "Porque estudia allí"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 26
       }
     ],
@@ -14168,9 +14168,9 @@
       {
         "prompt_es": "¿Cuál es el apellido de Michelangelo?",
         "options": [
-          "Mattarella",
+          "Medici",
           "Merisi",
-          "Medici"
+          "Mattarella"
         ],
         "answer": 1,
         "evidence": 4
@@ -14179,20 +14179,20 @@
         "prompt_es": "¿Qué documento le pide la señora?",
         "options": [
           "El pasaporte",
-          "Una tarjeta de crédito",
-          "La cédula de identidad"
+          "La cédula de identidad",
+          "Una tarjeta de crédito"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Michelangelo necesita un guía?",
         "options": [
-          "No",
+          "No se dice",
           "Sí",
-          "No se dice"
+          "No"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 10
       }
     ],
@@ -14294,19 +14294,19 @@
       {
         "prompt_es": "¿Dónde están Michelangelo y Artemisia?",
         "options": [
-          "En el museo de la Academia",
           "En los Uffizi",
+          "En el museo de la Academia",
           "En el Bargello"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cómo es David según Michelangelo?",
         "options": [
-          "Viejo y débil",
+          "Bajo y gordo",
           "Joven, guapo, fuerte y valiente",
-          "Bajo y gordo"
+          "Viejo y débil"
         ],
         "answer": 1,
         "evidence": 3
@@ -14314,21 +14314,21 @@
       {
         "prompt_es": "¿Cómo se apellida el escultor?",
         "options": [
-          "Merisi",
+          "Buonarroti",
           "Mattarella",
-          "Buonarroti"
+          "Merisi"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Entre qué años hizo la obra?",
         "options": [
-          "Entre 1501 y 1504",
           "Entre 1265 y 1300",
+          "Entre 1501 y 1504",
           "Entre 1943 y 2012"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       }
     ],
@@ -14400,31 +14400,31 @@
       {
         "prompt_es": "¿De dónde es Guido?",
         "options": [
-          "De Bari, en Italia",
           "De Roma",
+          "De Bari, en Italia",
           "De Suecia"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué nacionalidad tienen Anita y Sven?",
         "options": [
-          "Italianos",
           "Suecos",
+          "Italianos",
           "Irlandeses"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Cómo es el pelo de Rita?",
         "options": [
-          "Negro",
+          "Blanco",
           "Rojo",
-          "Blanco"
+          "Negro"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 7
       },
       {
@@ -14440,11 +14440,11 @@
       {
         "prompt_es": "¿Cómo es el pelo de Nina?",
         "options": [
-          "Rubio",
           "Largo y negro",
-          "Castaño"
+          "Castaño",
+          "Rubio"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       }
     ],
@@ -14592,10 +14592,10 @@
         "prompt_es": "¿De dónde es Michelangelo?",
         "options": [
           "De Alepo",
-          "De Florencia",
-          "De Siena"
+          "De Siena",
+          "De Florencia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
@@ -14706,19 +14706,19 @@
       {
         "prompt_es": "¿Con quién fue Giulia al festival?",
         "options": [
-          "Con su hermana",
           "Con Marco",
+          "Con su hermana",
           "Con una amiga"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hacía Giulia mientras los demás miraban los stands?",
         "options": [
-          "Sacaba fotos",
+          "Compraba bombones",
           "Probaba un chocolate caliente",
-          "Compraba bombones"
+          "Sacaba fotos"
         ],
         "answer": 1,
         "evidence": 5
@@ -14726,19 +14726,19 @@
       {
         "prompt_es": "¿Cómo estaba el tiempo?",
         "options": [
-          "Llovía",
           "Había niebla",
-          "Había un lindo sol"
+          "Había un lindo sol",
+          "Llovía"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué pasó de repente?",
         "options": [
           "Se cayó una torre de chocolate",
-          "Se apagó la luz",
-          "Se perdió su hermana"
+          "Se perdió su hermana",
+          "Se apagó la luz"
         ],
         "answer": 0,
         "evidence": 9
@@ -14747,10 +14747,10 @@
         "prompt_es": "¿Cómo reaccionó Giulia?",
         "options": [
           "Gritó",
-          "Se rio",
-          "Se fue"
+          "Se fue",
+          "Se rio"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 11
       },
       {
@@ -14904,41 +14904,41 @@
       {
         "prompt_es": "¿Quién hace las compras en casa de Giuditta?",
         "options": [
-          "Su madre",
           "Giuditta",
-          "Tommaso"
+          "Tommaso",
+          "Su madre"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Quién hace el aseo en casa de Tommaso?",
         "options": [
           "Él mismo",
-          "Una señora que viene a limpiar",
-          "Su madre"
+          "Su madre",
+          "Una señora que viene a limpiar"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 6
       },
       {
         "prompt_es": "¿Qué necesitan limpiar hoy en casa de Michelangelo?",
         "options": [
-          "El baño",
+          "La cocina",
           "El garaje",
-          "La cocina"
+          "El baño"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué proponen hacer esta noche?",
         "options": [
-          "Tomar un helado",
           "Ir al cine",
+          "Tomar un helado",
           "Estudiar"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 11
       }
     ],
@@ -15087,9 +15087,9 @@
       {
         "prompt_es": "¿Con quiénes sale Luca?",
         "options": [
-          "Con Marco",
+          "Solo",
           "Con Filippo y Alessio",
-          "Solo"
+          "Con Marco"
         ],
         "answer": 1,
         "evidence": 1
@@ -15097,8 +15097,8 @@
       {
         "prompt_es": "¿Adónde van?",
         "options": [
-          "Al cine",
           "A la playa",
+          "Al cine",
           "A una fiesta"
         ],
         "answer": 2,
@@ -15107,11 +15107,11 @@
       {
         "prompt_es": "¿Qué le propone Luca a Marco?",
         "options": [
+          "Llamar a Filippo",
           "Ir con ellos",
-          "Quedarse en casa",
-          "Llamar a Filippo"
+          "Quedarse en casa"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       }
     ],
@@ -15165,51 +15165,51 @@
       {
         "prompt_es": "¿En qué región está Florencia?",
         "options": [
+          "Véneto",
           "Toscana",
-          "Lacio",
-          "Véneto"
+          "Lacio"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuántas estaciones de tren hay en Florencia?",
         "options": [
-          "Cuatro",
           "Una",
+          "Cuatro",
           "Diez"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué obra famosa está en el Museo de la Academia?",
         "options": [
+          "La Venus",
           "El David de Miguel Ángel",
-          "La Mona Lisa",
-          "La Venus"
+          "La Mona Lisa"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 11
       },
       {
         "prompt_es": "¿Cuál es el museo más famoso de la ciudad?",
         "options": [
-          "Los Uffizi",
           "La Academia",
-          "El Duomo"
+          "El Duomo",
+          "Los Uffizi"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 8
       },
       {
         "prompt_es": "¿Cuántos escalones hay hasta la cúpula del Duomo?",
         "options": [
-          "463",
           "146",
+          "463",
           "1.000"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 15
       }
     ],
@@ -15345,8 +15345,8 @@
         "prompt_es": "¿Con quién come Francesco a las 12:30?",
         "options": [
           "Con sus amigos",
-          "Solo",
-          "Con Elena"
+          "Con Elena",
+          "Solo"
         ],
         "answer": 0,
         "evidence": 3
@@ -15354,21 +15354,21 @@
       {
         "prompt_es": "¿Dónde estudia con Elena?",
         "options": [
-          "En la biblioteca",
+          "En el gimnasio",
           "En casa",
-          "En el gimnasio"
+          "En la biblioteca"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué hace en el gimnasio?",
         "options": [
-          "Corre y levanta pesas",
+          "Nada",
           "Juega al fútbol",
-          "Nada"
+          "Corre y levanta pesas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 6
       },
       {
@@ -15467,11 +15467,11 @@
       {
         "prompt_es": "¿Qué se le perdió por la mañana?",
         "options": [
-          "Un lente de contacto",
           "Las llaves",
-          "El teléfono"
+          "El teléfono",
+          "Un lente de contacto"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 2
       },
       {
@@ -15488,30 +15488,30 @@
         "prompt_es": "¿Qué le empezó a doler?",
         "options": [
           "La espalda",
-          "Las piernas",
-          "La cabeza y el estómago"
+          "La cabeza y el estómago",
+          "Las piernas"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 11
       },
       {
         "prompt_es": "¿Cuántas horas durmió?",
         "options": [
+          "Diez",
           "Dieciséis",
-          "Seis",
-          "Diez"
+          "Seis"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 14
       },
       {
         "prompt_es": "¿Qué compró en el bar?",
         "options": [
           "Un sándwich",
-          "Un pastel y un capuchino",
-          "Solo agua"
+          "Solo agua",
+          "Un pastel y un capuchino"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -15624,21 +15624,21 @@
       {
         "prompt_es": "¿Qué compró Giuditta?",
         "options": [
-          "Una falda",
           "Una chaqueta",
+          "Una falda",
           "Unos zapatos"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 4
       },
       {
         "prompt_es": "¿Cuándo la compró?",
         "options": [
+          "Mañana",
           "Hoy",
-          "Ayer",
-          "Mañana"
+          "Ayer"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
@@ -15654,21 +15654,21 @@
       {
         "prompt_es": "¿Cuánto cuestan las faldas en rebaja?",
         "options": [
+          "42 euros",
           "10 euros",
-          "20 euros",
-          "42 euros"
+          "20 euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       },
       {
         "prompt_es": "¿Dónde se probó la falda?",
         "options": [
-          "En su casa",
           "En el probador",
+          "En su casa",
           "En la calle"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 10
       }
     ],
@@ -15787,11 +15787,11 @@
       {
         "prompt_es": "¿De dónde es Francesco?",
         "options": [
+          "De Roma",
           "De Florencia",
-          "De Siena",
-          "De Roma"
+          "De Siena"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       },
       {
@@ -15817,31 +15817,31 @@
       {
         "prompt_es": "¿Cuántas hermanas tiene Francesco?",
         "options": [
-          "Una",
           "Dos",
-          "Tres"
+          "Tres",
+          "Una"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 11
       },
       {
         "prompt_es": "¿Dónde viven los abuelos de Elena?",
         "options": [
+          "En Florencia",
           "Fuera de la ciudad",
-          "En el centro",
-          "En Florencia"
+          "En el centro"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 15
       },
       {
         "prompt_es": "¿Con quién alquila Francesco su apartamento?",
         "options": [
-          "Con un amigo",
+          "Con Elena",
           "Con su familia",
-          "Con Elena"
+          "Con un amigo"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 17
       }
     ],
@@ -16019,61 +16019,61 @@
       {
         "prompt_es": "¿Cómo era el carácter del narrador de niño?",
         "options": [
-          "Era tímido",
           "Era curioso",
+          "Era tímido",
           "Era muy hablador"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 6
       },
       {
         "prompt_es": "¿Qué había en la casa?",
         "options": [
           "Una piscina",
-          "Un gran jardín",
-          "Una biblioteca"
+          "Una biblioteca",
+          "Un gran jardín"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué hacía la abuela cada domingo?",
         "options": [
-          "Pasta",
           "Pizza",
-          "Pan"
+          "Pan",
+          "Pasta"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 4
       },
       {
         "prompt_es": "¿Cuántos niños había en la clase?",
         "options": [
-          "Diez",
           "Veinte",
-          "Treinta"
+          "Treinta",
+          "Diez"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cómo era el hermano?",
         "options": [
-          "Curioso",
           "Tímido",
-          "Muy callado"
+          "Muy callado",
+          "Curioso"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué hacían después de la escuela?",
         "options": [
           "Hacían las tareas",
-          "Veían televisión",
-          "Jugaban en la calle"
+          "Jugaban en la calle",
+          "Veían televisión"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 9
       }
     ],
@@ -16176,8 +16176,8 @@
         "prompt_es": "¿Qué tipo de trabajo quiere Laura?",
         "options": [
           "Jornada completa con buen sueldo",
-          "Media jornada",
-          "Una práctica"
+          "Una práctica",
+          "Media jornada"
         ],
         "answer": 0,
         "evidence": 3
@@ -16195,21 +16195,21 @@
       {
         "prompt_es": "¿Qué idioma sabe Laura solo a nivel básico?",
         "options": [
+          "Español",
           "Inglés",
-          "Francés",
-          "Español"
+          "Francés"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué estudió Marco?",
         "options": [
-          "Enfermería",
+          "Medicina",
           "Economía",
-          "Medicina"
+          "Enfermería"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 9
       }
     ],
@@ -16296,11 +16296,11 @@
       {
         "prompt_es": "¿Qué estudia Michelangelo?",
         "options": [
-          "Medicina",
+          "Derecho",
           "Historia del Arte",
-          "Derecho"
+          "Medicina"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 6
       },
       {
@@ -16316,8 +16316,8 @@
       {
         "prompt_es": "¿Qué día es hoy?",
         "options": [
-          "Lunes",
           "Viernes",
+          "Lunes",
           "Sábado"
         ],
         "answer": 2,
@@ -16336,11 +16336,11 @@
       {
         "prompt_es": "¿En qué estación cae el cumpleaños de Artemisia?",
         "options": [
-          "En primavera",
           "En verano",
+          "En primavera",
           "En invierno"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 15
       }
     ],
@@ -16491,41 +16491,41 @@
       {
         "prompt_es": "¿Cómo se llama el marido de Clarice Orsini?",
         "options": [
+          "Alessandro",
           "Carlo",
-          "Lorenzo",
-          "Alessandro"
+          "Lorenzo"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Quiénes son los hermanos de Giovanni?",
         "options": [
+          "Piero y Carlo",
           "Lorenzo y Cosimo",
-          "Caterina y Alessandro",
-          "Piero y Carlo"
+          "Caterina y Alessandro"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 2
       },
       {
         "prompt_es": "¿Cuántas hermanas tiene Carlo?",
         "options": [
-          "Ninguna",
+          "Dos",
           "Una",
-          "Dos"
+          "Ninguna"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Quién es el abuelo de Pietro il Fatuo?",
         "options": [
+          "Giovanni di Bicci",
           "Cosimo il Vecchio",
-          "Pietro il Gottoso",
-          "Giovanni di Bicci"
+          "Pietro il Gottoso"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -16630,9 +16630,9 @@
       {
         "prompt_es": "¿Qué tiempo hace en Milán hoy?",
         "options": [
-          "Hace sol",
+          "Hay niebla",
           "Llueve y hace frío",
-          "Hay niebla"
+          "Hace sol"
         ],
         "answer": 1,
         "evidence": 3
@@ -16640,29 +16640,29 @@
       {
         "prompt_es": "¿Cuántos grados hay en Milán?",
         "options": [
-          "Diez",
           "Veinte",
-          "Cinco"
+          "Cinco",
+          "Diez"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué tiempo habrá mañana en Milán?",
         "options": [
+          "Nieve",
           "Lluvia",
-          "Sol y un poco de viento",
-          "Nieve"
+          "Sol y un poco de viento"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cómo llega Luca a Roma?",
         "options": [
-          "En avión",
+          "En auto",
           "En tren",
-          "En auto"
+          "En avión"
         ],
         "answer": 1,
         "evidence": 9
@@ -16789,20 +16789,20 @@
         "prompt_es": "¿Qué piensa hacer en el futuro?",
         "options": [
           "Estudiar medicina",
-          "Trabajar en un banco",
-          "Abrir una librería"
+          "Abrir una librería",
+          "Trabajar en un banco"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué opina Marco del inglés?",
         "options": [
+          "Que es inútil",
           "Que es más útil que el italiano",
-          "Que es una lengua difícil",
-          "Que es inútil"
+          "Que es una lengua difícil"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 9
       },
       {
@@ -16818,21 +16818,21 @@
       {
         "prompt_es": "¿Para qué bebe un té caliente?",
         "options": [
+          "Para estudiar",
           "Para sanar pronto",
-          "Para trabajar",
-          "Para estudiar"
+          "Para trabajar"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 12
       },
       {
         "prompt_es": "¿Dónde trabaja los sábados?",
         "options": [
           "En un banco",
-          "En una librería",
-          "En la universidad"
+          "En la universidad",
+          "En una librería"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       }
     ],
@@ -16941,8 +16941,8 @@
         "prompt_es": "¿A qué hora salen del museo?",
         "options": [
           "A las dieciséis",
-          "A las diez",
-          "A las veintiuna"
+          "A las veintiuna",
+          "A las diez"
         ],
         "answer": 0,
         "evidence": 0
@@ -16950,11 +16950,11 @@
       {
         "prompt_es": "¿Qué le gusta hacer a la hija del señor Mattarella?",
         "options": [
-          "Cocinar",
           "Ir de compras",
+          "Cocinar",
           "Estudiar"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
@@ -16970,21 +16970,21 @@
       {
         "prompt_es": "¿Adónde puede ir la señora Winfrey con el señor Mattarella?",
         "options": [
-          "A la via de' Tornabuoni, con tiendas",
           "Al museo",
-          "A la estación"
+          "A la estación",
+          "A la via de' Tornabuoni, con tiendas"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 11
       },
       {
         "prompt_es": "¿Puede la señora Winfrey ir hoy a las tiendas?",
         "options": [
-          "Sí, de inmediato",
           "No, hoy no puede",
-          "No se dice"
+          "No se dice",
+          "Sí, de inmediato"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 12
       }
     ],
@@ -17127,51 +17127,51 @@
       {
         "prompt_es": "¿Qué busca el cliente?",
         "options": [
-          "Una chaqueta negra",
           "Una camisa blanca",
-          "Un pantalón azul"
+          "Un pantalón azul",
+          "Una chaqueta negra"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué talla usa?",
         "options": [
-          "La pequeña",
           "La mediana",
+          "La pequeña",
           "La grande"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuánto cuesta la camisa?",
         "options": [
+          "Cincuenta euros",
           "Treinta y cinco euros",
-          "Quince euros",
-          "Cincuenta euros"
+          "Quince euros"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué descuento hay hoy?",
         "options": [
-          "Cinco por ciento",
+          "Diez por ciento",
           "Veinte por ciento",
-          "Diez por ciento"
+          "Cinco por ciento"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 10
       },
       {
         "prompt_es": "¿Cómo quiere pagar?",
         "options": [
           "En efectivo",
-          "Con tarjeta",
-          "No quiere pagar"
+          "No quiere pagar",
+          "Con tarjeta"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 11
       }
     ],
@@ -17292,45 +17292,45 @@
       {
         "prompt_es": "Según el horario, ¿a qué hora es el encuentro con el profesor de inglés?",
         "options": [
-          "A las 2:30 pm",
+          "A las 6 pm",
           "A las 4 pm",
-          "A las 6 pm"
+          "A las 2:30 pm"
         ],
         "answer": 1
       },
       {
         "prompt_es": "¿Qué día tiene el examen de biología?",
         "options": [
-          "El jueves",
+          "El viernes",
           "El lunes",
-          "El viernes"
+          "El jueves"
         ],
-        "answer": 0
+        "answer": 2
       },
       {
         "prompt_es": "¿Qué hace Valentina el miércoles por la noche (8 pm)?",
         "options": [
           "Cena en casa de Fede",
-          "Juega voleibol",
-          "Va al cine con Fede"
+          "Va al cine con Fede",
+          "Juega voleibol"
         ],
-        "answer": 2
+        "answer": 1
       },
       {
         "prompt_es": "¿Cuándo es el partido de voleibol?",
         "options": [
-          "El martes a las 6 pm",
           "El jueves a las 6 pm",
-          "El lunes a las 6 pm"
+          "El lunes a las 6 pm",
+          "El martes a las 6 pm"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
         "prompt_es": "¿Qué día toma un café con Francesca y a qué hora?",
         "options": [
           "El lunes a las 2:30 pm",
-          "El viernes a las 2:30 pm",
-          "El lunes a las 12:00 pm"
+          "El lunes a las 12:00 pm",
+          "El viernes a las 2:30 pm"
         ],
         "answer": 0
       }
@@ -17424,41 +17424,41 @@
       {
         "prompt_es": "¿Cuántos italianos ven televisión todos los días?",
         "options": [
-          "El 50 %",
           "El 86 %",
+          "El 50 %",
           "El 20 %"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿A quiénes les gusta sobre todo ir al cine?",
         "options": [
+          "A los jóvenes de 18 a 25 años",
           "A los niños",
-          "A los mayores de 60",
-          "A los jóvenes de 18 a 25 años"
+          "A los mayores de 60"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 11
       },
       {
         "prompt_es": "¿Qué porcentaje va regularmente al teatro?",
         "options": [
-          "El 20 %",
           "El 50 %",
+          "El 20 %",
           "El 86 %"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 12
       },
       {
         "prompt_es": "¿De qué es famosa la cocina italiana?",
         "options": [
+          "Es poco popular",
           "Es solo para fiestas",
-          "Es conocida en todo el mundo",
-          "Es poco popular"
+          "Es conocida en todo el mundo"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 14
       }
     ],
@@ -17578,8 +17578,8 @@
         "prompt_es": "¿Cómo se llama la pastelería?",
         "options": [
           "Dolci di Firenze",
-          "Il Duomo",
-          "Caffè Roma"
+          "Caffè Roma",
+          "Il Duomo"
         ],
         "answer": 0,
         "evidence": 0
@@ -17588,10 +17588,10 @@
         "prompt_es": "¿Cuántos vendedores hay en el mostrador?",
         "options": [
           "Uno",
-          "Dos",
-          "Cinco"
+          "Cinco",
+          "Dos"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
@@ -17607,11 +17607,11 @@
       {
         "prompt_es": "¿Qué piden?",
         "options": [
+          "Una pizza",
           "Un café, dos capuchinos y pasteles",
-          "Solo agua",
-          "Una pizza"
+          "Solo agua"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       }
     ],
@@ -17682,11 +17682,11 @@
       {
         "prompt_es": "¿Qué quiere mandar a España?",
         "options": [
-          "Una postal",
           "Una carta",
+          "Una postal",
           "Un regalo"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 0
       },
       {
@@ -17703,10 +17703,10 @@
         "prompt_es": "¿Cuánto paga en total?",
         "options": [
           "Doce euros",
-          "Catorce euros",
-          "Dos euros"
+          "Dos euros",
+          "Catorce euros"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 5
       },
       {
@@ -17815,19 +17815,19 @@
       {
         "prompt_es": "¿Qué lugar busca la señora Winfrey?",
         "options": [
-          "La oficina de correos",
+          "Un museo",
           "Un banco",
-          "Un museo"
+          "La oficina de correos"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuánto se tarda a pie hasta el correo?",
         "options": [
-          "Una hora",
+          "Dos minutos",
           "Diez minutos",
-          "Dos minutos"
+          "Una hora"
         ],
         "answer": 1,
         "evidence": 7
@@ -17835,21 +17835,21 @@
       {
         "prompt_es": "¿Hacia dónde debe doblar en el semáforo?",
         "options": [
-          "A la derecha",
+          "A la izquierda",
           "Debe seguir derecho",
-          "A la izquierda"
+          "A la derecha"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 8
       },
       {
         "prompt_es": "¿A qué hora es el concierto?",
         "options": [
-          "A las 21",
           "A las 20",
-          "A las 22"
+          "A las 22",
+          "A las 21"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 17
       },
       {
@@ -18019,8 +18019,8 @@
         "prompt_es": "¿Qué les pide el profesor a todos?",
         "options": [
           "Atención y que no hablen",
-          "Que salgan",
-          "Que abran el libro"
+          "Que abran el libro",
+          "Que salgan"
         ],
         "answer": 0,
         "evidence": 0
@@ -18039,18 +18039,18 @@
         "prompt_es": "¿Qué debe hacer Sara?",
         "options": [
           "Leer un párrafo",
-          "Escuchar",
-          "Responder una pregunta"
+          "Responder una pregunta",
+          "Escuchar"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué no debe hacer Leonardo?",
         "options": [
           "Mirar el teléfono",
-          "Escuchar",
-          "Hablar"
+          "Hablar",
+          "Escuchar"
         ],
         "answer": 0,
         "evidence": 2
@@ -18096,49 +18096,49 @@
       {
         "prompt_es": "¿Con quién irá Marco al lago?",
         "options": [
-          "Con Paolo",
           "Con Luca",
+          "Con Paolo",
           "Con Elena"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
         "prompt_es": "¿A qué hora quisiera salir Marco?",
         "options": [
-          "A las ocho",
           "A las nueve",
-          "A las diez"
+          "A las diez",
+          "A las ocho"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Por qué Marco no irá el domingo en la noche?",
         "options": [
           "Está de viaje",
-          "Estará cansado",
-          "Tendrá un examen el lunes"
+          "Tendrá un examen el lunes",
+          "Estará cansado"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 6
       },
       {
         "prompt_es": "¿Qué ofrece cocinar Marco?",
         "options": [
-          "Pizza",
           "Pasta",
-          "Carne"
+          "Carne",
+          "Pizza"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 9
       },
       {
         "prompt_es": "¿Cuándo estará libre Marco?",
         "options": [
           "El sábado en la noche",
-          "El domingo",
-          "El lunes"
+          "El lunes",
+          "El domingo"
         ],
         "answer": 0,
         "evidence": 8
@@ -18246,39 +18246,39 @@
       {
         "prompt_es": "¿Adónde va Elisa esta noche?",
         "options": [
-          "Al cine",
           "A una fiesta",
-          "Al restaurante"
+          "Al restaurante",
+          "Al cine"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué le propone Elisa a Monica?",
         "options": [
-          "Quedarse en casa",
           "Ir con ella",
+          "Quedarse en casa",
           "Cenar fuera"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 1
       },
       {
         "prompt_es": "¿Qué responde Monica?",
         "options": [
           "Que no",
-          "Que lo piensa",
-          "Que sí"
+          "Que sí",
+          "Que lo piensa"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿Para quién es el regalo?",
         "options": [
           "Para ti",
-          "Para mí",
-          "Para ellos"
+          "Para ellos",
+          "Para mí"
         ],
         "answer": 0,
         "evidence": 4
@@ -18343,11 +18343,11 @@
       {
         "prompt_es": "¿Quién ofrece pagar la cuenta?",
         "options": [
-          "Elena",
           "Francesco",
-          "El camarero"
+          "El camarero",
+          "Elena"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
@@ -18363,11 +18363,11 @@
       {
         "prompt_es": "¿Por qué Francesco pide solo una ensalada?",
         "options": [
-          "No tiene mucha hambre",
           "No le gusta la pasta",
+          "No tiene mucha hambre",
           "No tiene dinero"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 15
       },
       {
@@ -18383,11 +18383,11 @@
       {
         "prompt_es": "¿Qué agua prefiere Elena?",
         "options": [
+          "Ninguna",
           "Natural",
-          "Con gas",
-          "Ninguna"
+          "Con gas"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 25
       }
     ],
@@ -18629,31 +18629,31 @@
       {
         "prompt_es": "¿Adónde fueron Angela y Luca?",
         "options": [
-          "A un restaurante nuevo",
+          "A casa de Francesca",
           "Al cine",
-          "A casa de Francesca"
+          "A un restaurante nuevo"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cuándo fueron?",
         "options": [
+          "Mañana",
           "Esta mañana",
-          "Ayer por la noche",
-          "Mañana"
+          "Ayer por la noche"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 0
       },
       {
         "prompt_es": "¿Qué les gustó?",
         "options": [
-          "El postre",
+          "Los ravioles y el bistec",
           "El vino",
-          "Los ravioles y el bistec"
+          "El postre"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 3
       },
       {
@@ -18732,31 +18732,31 @@
       {
         "prompt_es": "¿Qué hace Tommaso apenas se despierta?",
         "options": [
+          "Sale a correr",
           "Toma desayuno",
-          "Va al baño y se lava la cara",
-          "Sale a correr"
+          "Va al baño y se lava la cara"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       },
       {
         "prompt_es": "¿Artemisia se maquilla todos los días?",
         "options": [
+          "No, nunca",
           "Sí, siempre",
-          "A veces",
-          "No, nunca"
+          "A veces"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 14
       },
       {
         "prompt_es": "¿Por qué Michelangelo no se afeita seguido?",
         "options": [
-          "Porque tiene barba",
           "Porque no tiene tiempo",
+          "Porque tiene barba",
           "Porque no le gusta"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 17
       },
       {
@@ -18922,51 +18922,51 @@
       {
         "prompt_es": "¿Cómo se tratan los dos profesores?",
         "options": [
+          "No se saludan",
           "De usted (Lei)",
-          "De tú",
-          "No se saludan"
+          "De tú"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 0
       },
       {
         "prompt_es": "¿Cómo se llama la chica?",
         "options": [
-          "Stefano",
           "Francesca",
+          "Stefano",
           "Bianchi"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cómo está Stefano?",
         "options": [
-          "Mal",
+          "Bien",
           "Más o menos",
-          "Bien"
+          "Mal"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 6
       },
       {
         "prompt_es": "¿Cómo está Francesca?",
         "options": [
-          "Bastante bien",
+          "Cansada",
           "Muy mal",
-          "Cansada"
+          "Bastante bien"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Cómo se despiden Francesca y Stefano?",
         "options": [
+          "Con «arrivederci»",
           "Con «buonanotte»",
-          "Con «a presto»",
-          "Con «arrivederci»"
+          "Con «a presto»"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 8
       }
     ],
@@ -19056,21 +19056,21 @@
       {
         "prompt_es": "¿Cómo se llama el león de la plaza?",
         "options": [
-          "Marzocco",
           "Donatello",
+          "Marzocco",
           "Perseo"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 5
       },
       {
         "prompt_es": "¿Quién es el escultor del león?",
         "options": [
-          "Cellini",
           "Donatello",
+          "Cellini",
           "Vasari"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
@@ -19086,21 +19086,21 @@
       {
         "prompt_es": "¿De quién es la estatua del Perseo?",
         "options": [
-          "De Benvenuto Cellini",
           "De Michelangelo",
+          "De Benvenuto Cellini",
           "De Vasari"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 11
       },
       {
         "prompt_es": "¿Quién es Giorgio Vasari?",
         "options": [
-          "Un escultor",
           "El primer crítico de arte",
+          "Un escultor",
           "Un cocinero"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 16
       }
     ],
@@ -19242,21 +19242,21 @@
       {
         "prompt_es": "¿A dónde va Sara esta noche?",
         "options": [
+          "Al restaurante",
           "Al cine",
-          "A una fiesta",
-          "Al restaurante"
+          "A una fiesta"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿A qué hora empieza?",
         "options": [
           "A las siete y media",
-          "A las ocho",
-          "A las nueve"
+          "A las nueve",
+          "A las ocho"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
@@ -19272,11 +19272,11 @@
       {
         "prompt_es": "¿A qué hora se encuentran?",
         "options": [
+          "A las siete",
           "A las ocho",
-          "A las siete y media",
-          "A las siete"
+          "A las siete y media"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 4
       },
       {
@@ -19370,19 +19370,19 @@
       {
         "prompt_es": "¿Por qué Paolo se disculpa?",
         "options": [
-          "Está atrasado",
+          "Perdió el tren",
           "No puede ir",
-          "Perdió el tren"
+          "Está atrasado"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 1
       },
       {
         "prompt_es": "¿Dónde está Giulia?",
         "options": [
-          "En su casa",
+          "En el autobús",
           "En un bar cerca de la estación",
-          "En el autobús"
+          "En su casa"
         ],
         "answer": 1,
         "evidence": 2
@@ -19390,18 +19390,18 @@
       {
         "prompt_es": "¿Cómo llega Paolo?",
         "options": [
-          "En autobús",
           "En taxi",
+          "En autobús",
           "A pie"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cómo quiere el café Paolo?",
         "options": [
-          "Con azúcar",
           "Con leche",
+          "Con azúcar",
           "Sin azúcar"
         ],
         "answer": 2,
@@ -19481,39 +19481,39 @@
       {
         "prompt_es": "¿Cuándo llegan los vendedores ambulantes a la plaza?",
         "options": [
+          "Una vez al mes",
           "Un día a la semana",
-          "Todos los días",
-          "Una vez al mes"
+          "Todos los días"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 3
       },
       {
         "prompt_es": "¿Por qué son populares los mercados al aire libre?",
         "options": [
+          "Porque abren de noche",
           "Porque son más modernos",
-          "Porque los precios son más bajos",
-          "Porque abren de noche"
+          "Porque los precios son más bajos"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 5
       },
       {
         "prompt_es": "¿Qué se vende en esos mercados?",
         "options": [
+          "Un poco de todo",
           "Solo fruta",
-          "Solo ropa",
-          "Un poco de todo"
+          "Solo ropa"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Cómo son los precios de las tiendas pequeñas de alimentos comparados con el supermercado?",
         "options": [
           "Más altos",
-          "Más bajos",
-          "Iguales"
+          "Iguales",
+          "Más bajos"
         ],
         "answer": 0,
         "evidence": 8
@@ -19521,9 +19521,9 @@
       {
         "prompt_es": "¿Cada cuánto compran comida fresca muchos italianos?",
         "options": [
-          "Una vez a la semana",
+          "Una vez al mes",
           "Casi todos los días",
-          "Una vez al mes"
+          "Una vez a la semana"
         ],
         "answer": 1,
         "evidence": 9
@@ -19608,11 +19608,11 @@
       {
         "prompt_es": "¿Cómo está Vittoria?",
         "options": [
+          "Cansada",
           "Bastante bien",
-          "Muy mal",
-          "Cansada"
+          "Muy mal"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
@@ -19638,11 +19638,11 @@
       {
         "prompt_es": "¿Qué hace Sara los jueves?",
         "options": [
-          "Da clases de yoga",
           "Va al cine",
-          "Estudia"
+          "Estudia",
+          "Da clases de yoga"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 4
       }
     ],
@@ -19702,9 +19702,9 @@
       {
         "prompt_es": "¿A dónde viaja?",
         "options": [
-          "A Roma",
+          "A Milán",
           "A Florencia",
-          "A Milán"
+          "A Roma"
         ],
         "answer": 1,
         "evidence": 0
@@ -19712,9 +19712,9 @@
       {
         "prompt_es": "¿Qué tipo de boleto quiere?",
         "options": [
-          "Ida y vuelta",
+          "Para dos personas",
           "Solo ida",
-          "Para dos personas"
+          "Ida y vuelta"
         ],
         "answer": 1,
         "evidence": 2
@@ -19722,31 +19722,31 @@
       {
         "prompt_es": "¿A qué hora sale el tren?",
         "options": [
-          "A las diez y veinte",
+          "A las nueve",
           "A las once y cincuenta",
-          "A las nueve"
+          "A las diez y veinte"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 3
       },
       {
         "prompt_es": "¿Cuánto cuesta el boleto?",
         "options": [
-          "Diez euros",
           "Veinte euros",
+          "Diez euros",
           "Treinta euros"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿A qué hora llega a Florencia?",
         "options": [
           "A las diez y veinte",
-          "A las doce",
-          "A las once y cincuenta"
+          "A las once y cincuenta",
+          "A las doce"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 7
       }
     ],
@@ -19849,29 +19849,29 @@
       {
         "prompt_es": "¿Por qué obra es famoso Dante?",
         "options": [
+          "Las Vidas",
           "El David",
-          "La Divina Comedia",
-          "Las Vidas"
+          "La Divina Comedia"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 2
       },
       {
         "prompt_es": "¿De qué es famosa Florencia según Artemisia?",
         "options": [
           "De su playa",
-          "De sus montañas",
-          "De sus artesanos"
+          "De sus artesanos",
+          "De sus montañas"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 8
       },
       {
         "prompt_es": "¿Qué hacen los artesanos del arte de los cerrajeros?",
         "options": [
           "Llaves, cerraduras, clavos y ganchos",
-          "Telas",
-          "Vino"
+          "Vino",
+          "Telas"
         ],
         "answer": 0,
         "evidence": 12
@@ -19880,10 +19880,10 @@
         "prompt_es": "¿A quiénes está dedicado el arte de Calimala?",
         "options": [
           "A los herreros",
-          "A los mercaderes de telas",
-          "A los cocineros"
+          "A los cocineros",
+          "A los mercaderes de telas"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 14
       }
     ],
@@ -20019,8 +20019,8 @@
         "prompt_es": "¿Con quién quiere hablar Paolo?",
         "options": [
           "Con el doctor Bianchi",
-          "Con la secretaria",
-          "Con su jefe"
+          "Con su jefe",
+          "Con la secretaria"
         ],
         "answer": 0,
         "evidence": 1
@@ -20028,9 +20028,9 @@
       {
         "prompt_es": "¿Por qué no puede hablar con él?",
         "options": [
-          "Está en una reunión",
+          "El teléfono está roto",
           "Está hablando con un paciente",
-          "El teléfono está roto"
+          "Está en una reunión"
         ],
         "answer": 1,
         "evidence": 2
@@ -20038,19 +20038,19 @@
       {
         "prompt_es": "¿Qué le propone la secretaria?",
         "options": [
-          "Esperar",
           "Dejar un mensaje",
-          "Llamar a otro número"
+          "Llamar a otro número",
+          "Esperar"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 2
       },
       {
         "prompt_es": "¿Cuándo quiere Paolo que lo llamen?",
         "options": [
           "Mañana en la mañana",
-          "Hoy en la tarde",
-          "El lunes"
+          "El lunes",
+          "Hoy en la tarde"
         ],
         "answer": 0,
         "evidence": 4
@@ -20058,11 +20058,11 @@
       {
         "prompt_es": "¿Cómo se escribe su apellido?",
         "options": [
-          "vu, e, erre, di, i",
           "bi, e, erre, di, i",
-          "vu, i, erre, di, e"
+          "vu, i, erre, di, e",
+          "vu, e, erre, di, i"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 6
       }
     ],
@@ -20171,31 +20171,31 @@
       {
         "prompt_es": "¿Qué prefiere hacer Elena en el gimnasio?",
         "options": [
+          "Nadar",
           "Pesas o yoga",
-          "Correr",
-          "Nadar"
+          "Correr"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 7
       },
       {
         "prompt_es": "¿Adónde van normalmente Francesco y sus amigos?",
         "options": [
-          "Al cine o al pub",
           "A la biblioteca",
-          "Al gimnasio"
+          "Al gimnasio",
+          "Al cine o al pub"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 10
       },
       {
         "prompt_es": "¿Qué pub prefieren?",
         "options": [
-          "El «San Paolo»",
           "El «Duomo»",
+          "El «San Paolo»",
           "Ninguno"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 13
       }
     ],
@@ -20327,29 +20327,29 @@
       {
         "prompt_es": "¿Qué toma Madison de primero?",
         "options": [
-          "Espaguetis a la amatriciana",
           "Ñoquis con choritos",
+          "Espaguetis a la amatriciana",
           "Flores de calabacín"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 2
       },
       {
         "prompt_es": "¿Qué quiere beber Madison?",
         "options": [
-          "Vino tinto",
           "Vino blanco",
-          "Té frío"
+          "Té frío",
+          "Vino tinto"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 5
       },
       {
         "prompt_es": "¿Por qué el camarero no le trae el capuchino a Madison?",
         "options": [
-          "No tienen café",
+          "Es muy caro",
           "Después del mediodía no se toma leche",
-          "Es muy caro"
+          "No tienen café"
         ],
         "answer": 1,
         "evidence": 8
@@ -20357,29 +20357,29 @@
       {
         "prompt_es": "¿Qué pide al final Madison en vez del capuchino?",
         "options": [
+          "Agua con gas",
           "Un limoncello",
-          "Un macchiato",
-          "Agua con gas"
+          "Un macchiato"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       },
       {
         "prompt_es": "¿Qué hace Tommaso al final del diálogo?",
         "options": [
           "Paga con tarjeta",
-          "Pide la cuenta",
-          "Pide otro postre"
+          "Pide otro postre",
+          "Pide la cuenta"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 12
       },
       {
         "prompt_es": "¿Qué toma Tommaso para beber?",
         "options": [
           "Vino blanco",
-          "Vino tinto",
-          "Un cappuccino"
+          "Un cappuccino",
+          "Vino tinto"
         ],
         "answer": 0,
         "evidence": 4
@@ -20500,8 +20500,8 @@
         "prompt_es": "¿Dónde estudia Valentina?",
         "options": [
           "En la Universidad de Bolonia",
-          "En la Universidad de Parma",
-          "En una escuela de cocina"
+          "En una escuela de cocina",
+          "En la Universidad de Parma"
         ],
         "answer": 0,
         "evidence": 0
@@ -20509,51 +20509,51 @@
       {
         "prompt_es": "¿Qué hace Valentina por la mañana, antes de las clases?",
         "options": [
-          "Corre en el parque",
           "Toma un café en el bar bajo su casa",
-          "Desayuna en la biblioteca"
+          "Desayuna en la biblioteca",
+          "Corre en el parque"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 4
       },
       {
         "prompt_es": "¿Con quién vive en Bolonia?",
         "options": [
-          "Sola",
+          "Con dos amigas",
           "Con su madre",
-          "Con dos amigas"
+          "Sola"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 3
       },
       {
         "prompt_es": "¿Dónde pasa la tarde?",
         "options": [
-          "En la biblioteca",
+          "En el comedor de la universidad",
           "En casa con su familia",
-          "En el comedor de la universidad"
+          "En la biblioteca"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 7
       },
       {
         "prompt_es": "¿Qué música prefiere?",
         "options": [
-          "La clásica",
           "La estadounidense",
-          "La italiana"
+          "La italiana",
+          "La clásica"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 10
       },
       {
         "prompt_es": "¿Qué hace antes de irse a dormir?",
         "options": [
+          "Ve Netflix",
           "Lee un libro",
-          "Llama a su madre",
-          "Ve Netflix"
+          "Llama a su madre"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 12
       }
     ],
@@ -20662,8 +20662,8 @@
         "prompt_es": "¿Cómo viajó a Roma?",
         "options": [
           "En avión",
-          "En tren",
-          "En auto"
+          "En auto",
+          "En tren"
         ],
         "answer": 0,
         "evidence": 1
@@ -20671,9 +20671,9 @@
       {
         "prompt_es": "¿Cuántos días pasó en Roma?",
         "options": [
-          "Dos",
+          "Una semana",
           "Tres",
-          "Una semana"
+          "Dos"
         ],
         "answer": 1,
         "evidence": 3
@@ -20681,31 +20681,31 @@
       {
         "prompt_es": "¿Dónde se alojó en Venecia?",
         "options": [
-          "En un hotel grande",
+          "En un hostal",
           "En casa de amigos",
-          "En un hostal"
+          "En un hotel grande"
         ],
-        "answer": 2,
+        "answer": 0,
         "evidence": 7
       },
       {
         "prompt_es": "¿En qué ciudad vio el balcón de Julieta y Romeo?",
         "options": [
+          "En Venecia",
           "En Verona",
-          "En Roma",
-          "En Venecia"
+          "En Roma"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 11
       },
       {
         "prompt_es": "¿Qué hizo en la Toscana?",
         "options": [
-          "Visitó museos",
           "Pasó una semana en el mar",
+          "Visitó museos",
           "Trabajó"
         ],
-        "answer": 1,
+        "answer": 0,
         "evidence": 14
       }
     ],
@@ -20854,11 +20854,11 @@
       {
         "prompt_es": "¿En qué piso está el apartamento de Michelangelo?",
         "options": [
-          "En el tercero",
           "En el quinto",
-          "En el primero"
+          "En el primero",
+          "En el tercero"
         ],
-        "answer": 0,
+        "answer": 2,
         "evidence": 4
       },
       {
@@ -20874,11 +20874,11 @@
       {
         "prompt_es": "¿En qué piso está el apartamento de Tommaso?",
         "options": [
-          "En el tercero",
           "En el segundo",
-          "En el quinto"
+          "En el quinto",
+          "En el tercero"
         ],
-        "answer": 2,
+        "answer": 1,
         "evidence": 13
       },
       {
@@ -20894,11 +20894,11 @@
       {
         "prompt_es": "¿Qué hay en el apartamento de Giuditta?",
         "options": [
+          "Solo una cocina",
           "Tres dormitorios y una terraza",
-          "Un dormitorio, una cocina y un baño",
-          "Solo una cocina"
+          "Un dormitorio, una cocina y un baño"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 16
       }
     ],
@@ -21046,11 +21046,11 @@
       {
         "prompt_es": "¿Cuántos años tiene Elena?",
         "options": [
+          "Doce",
           "Veintiuno",
-          "Veintitrés",
-          "Doce"
+          "Veintitrés"
         ],
-        "answer": 0,
+        "answer": 1,
         "evidence": 1
       },
       {
@@ -21067,8 +21067,8 @@
         "prompt_es": "¿Cuántos cuadernos hay en la mochila?",
         "options": [
           "Tres",
-          "Dos",
-          "Cinco"
+          "Cinco",
+          "Dos"
         ],
         "answer": 0,
         "evidence": 6
@@ -21077,18 +21077,18 @@
         "prompt_es": "¿Cómo es el profesor de francés?",
         "options": [
           "Simpático",
-          "Aburrido",
-          "Inteligente"
+          "Inteligente",
+          "Aburrido"
         ],
-        "answer": 1,
+        "answer": 2,
         "evidence": 9
       },
       {
         "prompt_es": "¿Dónde está la mochila?",
         "options": [
-          "Sobre la mesa",
+          "En el suelo",
           "Sobre la silla",
-          "En el suelo"
+          "Sobre la mesa"
         ],
         "answer": 1,
         "evidence": 10

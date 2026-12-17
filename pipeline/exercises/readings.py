@@ -4,7 +4,9 @@ Fuente: `content/readings/<id>.json` (texto italiano tomado tal cual del libro, 
 No se inventa italiano: cada oración conserva el texto original y las preguntas van en español.
 """
 import json
+import random
 import re
+import zlib
 from pathlib import Path
 
 from pipeline import config
@@ -109,13 +111,22 @@ def built_only(readings: list[dict], course: dict) -> list[dict]:
     return out
 
 
+def shuffled_question(q: dict, key: str) -> dict:
+    """La misma pregunta con las opciones barajadas (semilla fija por lectura y pregunta) y el índice de la correcta recalculado. En la
+    fuente la correcta suele quedar escrita primera; barajar al construir evita que la posición la delate."""
+    order = list(range(len(q["options"])))
+    random.Random(zlib.crc32(key.encode())).shuffle(order)
+    return {**q, "options": [q["options"][i] for i in order], "answer": order.index(q["answer"])}
+
+
 def build_pack(src_dir: Path, pack_dir: Path) -> list[dict]:
     from pipeline.exercises.course import load_course
 
     readings = built_only(load_readings(src_dir), load_course())
     pack = []
     for r in readings:
-        d = {k: r[k] for k in ("id", "title", "level", "kind", "source", "translation", "questions")}
+        d = {k: r[k] for k in ("id", "title", "level", "kind", "source", "translation")}
+        d["questions"] = [shuffled_question(q, f"{r['id']}:{k}") for k, q in enumerate(r["questions"])]
         if r.get("exam"):
             d["exam"] = True   # lectura NO vista: solo para el examen de hito (ninguna unidad la usa)
         if r.get("listen"):
