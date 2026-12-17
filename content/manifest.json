@@ -1,7 +1,7 @@
 {
   "authors": {
     "AYDYL84": 9,
-    "Adelpa": 50,
+    "Adelpa": 51,
     "BEASY8": 6,
     "Balamax": 2,
     "Bethanielle": 5,
@@ -16,7 +16,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3503,
+    "Guybrush88": 3507,
     "Hachiko": 1,
     "Heracleum": 40,
     "IA (Claude)": 198,
@@ -34,7 +34,7 @@
     "Nuel": 20,
     "PazEr": 1,
     "Pepze": 1,
-    "Pharamp": 587,
+    "Pharamp": 588,
     "Prodepon": 1,
     "Ricardo14": 10,
     "Roverandom789133": 1,
@@ -79,7 +79,7 @@
     "ciampix": 3,
     "davzog": 1,
     "dif1754": 1,
-    "dnnywld": 79,
+    "dnnywld": 80,
     "dpu": 1,
     "elgranjuego": 4,
     "ema_rega": 2,
@@ -142,7 +142,7 @@
     "supercoolbeas30": 1,
     "tiguliano": 6,
     "tiramisu": 2,
-    "unforgiven95": 40,
+    "unforgiven95": 41,
     "valealb": 21,
     "ver": 15,
     "viorayli": 1,
@@ -209,7 +209,7 @@
     "ERR_PIACERE_ACCORDO": 42,
     "ERR_PLURAL_FORMA": 48,
     "ERR_PLURAL_VOWEL": 19,
-    "ERR_POSSESSIVE_ARTICLE": 49,
+    "ERR_POSSESSIVE_ARTICLE": 57,
     "ERR_POSSESSIVE_SPELLING": 47,
     "ERR_PP_AUSILIARE": 35,
     "ERR_PP_PARTICIPI_IRREG": 41,
@@ -349,17 +349,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3484,
+    "A1": 3492,
     "A2": 1972,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5592,
+    "llm-audit": 5600,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2652,
+    "direct": 2660,
     "llm": 2966
   }
 }

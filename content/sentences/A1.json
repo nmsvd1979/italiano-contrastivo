@@ -1158,6 +1158,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "¿Podemos usar nuestros apuntes?",
+    "es_author": "saverius",
+    "es_source_id": "10153947",
+    "id": "s_10150143",
+    "it": "Possiamo usare i nostri appunti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10150143",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "Soy de Moscú.",
@@ -2246,6 +2268,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "No entiendo tu pregunta.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1060632",
+    "id": "s_1060618",
+    "it": "Non capisco la tua domanda.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1060618",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "leonardo",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -2881,6 +2927,28 @@
     "source_id": "1078515",
     "tag_rules": {
       "ERR_C_G_PALATAL": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "¿Dónde está tu bicicleta?",
+    "es_author": "saverius",
+    "es_source_id": "10805465",
+    "id": "s_10790843",
+    "it": "Dov'è la tua bicicletta?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10790843",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -5703,6 +5771,28 @@
     "source_id": "11303994",
     "tag_rules": {
       "ERR_VOC_FAMILIA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "Nuestro departamento tiene cinco habitaciones.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1275824",
+    "id": "s_1132100",
+    "it": "Il nostro appartamento ha cinque stanze.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1132100",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -10269,6 +10359,28 @@
     "source_id": "1272422",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "Mis manos están frías.",
+    "es_author": "Adelpa",
+    "es_source_id": "12737579",
+    "id": "s_12737578",
+    "it": "Le mie mani sono fredde.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12737578",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "riccioberto",
@@ -15165,6 +15277,28 @@
       "ERR_VOC_ABITI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "Quiero cambiar mi vida.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1404278",
+    "id": "s_14015266",
+    "it": "Voglio cambiare la mia vita.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14015266",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -28952,6 +29086,30 @@
       "ERR_CLITIC_DOUBLING": "duplicazione_pronominale",
       "ERR_C_G_PALATAL": "c_g_palatale",
       "ERR_SC_PALATAL": "sc_palatale"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "¿Dónde está tu habitación?",
+    "es_author": "Shishir",
+    "es_source_id": "564598",
+    "id": "s_2681989",
+    "it": "Dov'è la tua camera?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2681989",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -56915,6 +57073,28 @@
       "ERR_VOC_IGIENE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
+    "es": "¿Dónde está mi libro?",
+    "es_author": "Shishir",
+    "es_source_id": "481456",
+    "id": "s_481540",
+    "it": "Dov'è il mio libro?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "481540",
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",

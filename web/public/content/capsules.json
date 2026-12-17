@@ -1109,63 +1109,61 @@
       },
       {
         "answers": [
-          "i suoi"
+          "il mio"
         ],
-        "hint_es": "Odio a sus padres.",
-        "id": "it_cloze_s_1655825_ERR_POSSESSIVE_ARTICLE",
+        "hint_es": "¿Dónde está mi libro?",
+        "id": "it_cloze_s_481540_ERR_POSSESSIVE_ARTICLE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1655825",
+        "sentence_id": "s_481540",
         "target_error_codes": [
           "ERR_POSSESSIVE_ARTICLE"
         ],
-        "text": "Odio ___ genitori.",
+        "text": "Dov'è ___ libro?",
         "type": "cloze"
       },
       {
         "answer": [
-          "il",
-          "mio",
-          "cane",
-          "non",
-          "morde"
+          "dov'è",
+          "la",
+          "tua",
+          "camera"
         ],
-        "end": ".",
-        "id": "it_reorder_s_7047758_ERR_POSSESSIVE_ARTICLE",
-        "prompt_es": "Ordena las palabras: «Mi perro no muerde.»",
+        "end": "?",
+        "id": "it_reorder_s_2681989_ERR_POSSESSIVE_ARTICLE",
+        "prompt_es": "Ordena las palabras: «¿Dónde está tu habitación?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_7047758",
+        "sentence_id": "s_2681989",
         "target_error_codes": [
           "ERR_POSSESSIVE_ARTICLE"
         ],
         "tokens": [
-          "non",
-          "cane",
-          "il",
-          "mio",
-          "morde"
+          "dov'è",
+          "camera",
+          "tua",
+          "la"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_777326_ERR_POSSESSIVE_ARTICLE",
+        "id": "it_choice_s_1655825_ERR_POSSESSIVE_ARTICLE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_POSSESSIVE_ARTICLE",
-            "text": "Dov'è mio orologio?"
+            "text": "Odio suoi genitori."
           },
           {
             "correct": true,
-            "text": "Dov'è il mio orologio?"
+            "text": "Odio i suoi genitori."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_777326",
+        "sentence_id": "s_1655825",
         "target_error_codes": [
           "ERR_POSSESSIVE_ARTICLE"
         ],
@@ -1173,42 +1171,40 @@
       },
       {
         "answers": [
-          "Il suo"
+          "Il mio"
         ],
-        "hint_es": "Su novio es turco.",
-        "id": "it_cloze_s_571371_ERR_POSSESSIVE_ARTICLE",
+        "hint_es": "Mi perro no muerde.",
+        "id": "it_cloze_s_7047758_ERR_POSSESSIVE_ARTICLE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_571371",
+        "sentence_id": "s_7047758",
         "target_error_codes": [
           "ERR_POSSESSIVE_ARTICLE"
         ],
-        "text": "___ ragazzo è turco.",
+        "text": "___ cane non morde.",
         "type": "cloze"
       },
       {
         "answer": [
-          "la",
-          "sua",
-          "bicicletta",
-          "è",
-          "blu"
+          "dov'è",
+          "il",
+          "mio",
+          "orologio"
         ],
-        "end": ".",
-        "id": "it_reorder_s_1067268_ERR_POSSESSIVE_ARTICLE",
-        "prompt_es": "Ordena las palabras: «Su bicicleta es azul.»",
+        "end": "?",
+        "id": "it_reorder_s_777326_ERR_POSSESSIVE_ARTICLE",
+        "prompt_es": "Ordena las palabras: «¿Dónde está mi reloj?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1067268",
+        "sentence_id": "s_777326",
         "target_error_codes": [
           "ERR_POSSESSIVE_ARTICLE"
         ],
         "tokens": [
-          "sua",
-          "la",
-          "blu",
-          "bicicletta",
-          "è"
+          "mio",
+          "il",
+          "orologio",
+          "dov'è"
         ],
         "type": "reorder"
       }

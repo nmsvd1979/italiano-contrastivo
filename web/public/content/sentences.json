@@ -646,6 +646,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ca3b302d2322",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Podemos usar nuestros apuntes?",
+    "es_author": "saverius",
+    "es_source_id": "10153947",
+    "id": "s_10150143",
+    "it": "Possiamo usare i nostri appunti?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10150143",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sono moscovita."
     ],
@@ -1304,6 +1317,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "204935b95524",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No entiendo tu pregunta.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1060632",
+    "id": "s_1060618",
+    "it": "Non capisco la tua domanda.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1060618",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "2171dd369de7",
     "author": "leonardo",
     "cefr_estimate": "A1",
@@ -1670,6 +1696,19 @@
     "it": "Sua zia sembra giovane.",
     "license": "CC BY 2.0 FR",
     "source_id": "1078515",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "f53f11a2d1b7",
+    "author": "dnnywld",
+    "cefr_estimate": "A1",
+    "es": "¿Dónde está tu bicicleta?",
+    "es_author": "saverius",
+    "es_source_id": "10805465",
+    "id": "s_10790843",
+    "it": "Dov'è la tua bicicletta?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10790843",
     "translation_kind": "direct"
   },
   {
@@ -3195,6 +3234,19 @@
     "it": "Maria è una donna intelligente.",
     "license": "CC BY 2.0 FR",
     "source_id": "11303994",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "45190d027170",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Nuestro departamento tiene cinco habitaciones.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1275824",
+    "id": "s_1132100",
+    "it": "Il nostro appartamento ha cinque stanze.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1132100",
     "translation_kind": "direct"
   },
   {
@@ -5927,6 +5979,19 @@
     "it": "Lui è l'autore dell'articolo.",
     "license": "CC BY 2.0 FR",
     "source_id": "1272203",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "ce3aa001b222",
+    "author": "Adelpa",
+    "cefr_estimate": "A1",
+    "es": "Mis manos están frías.",
+    "es_author": "Adelpa",
+    "es_source_id": "12737579",
+    "id": "s_12737578",
+    "it": "Le mie mani sono fredde.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12737578",
     "translation_kind": "direct"
   },
   {
@@ -8966,6 +9031,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "14008532",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "8ad47125686e",
+    "author": "unforgiven95",
+    "cefr_estimate": "A1",
+    "es": "Quiero cambiar mi vida.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1404278",
+    "id": "s_14015266",
+    "it": "Voglio cambiare la mia vita.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14015266",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -17505,6 +17583,19 @@
     "it": "Mi piace veramente il pesce.",
     "license": "CC BY 2.0 FR",
     "source_id": "2681920",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "1a247de53d59",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Dónde está tu habitación?",
+    "es_author": "Shishir",
+    "es_source_id": "564598",
+    "id": "s_2681989",
+    "it": "Dov'è la tua camera?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2681989",
     "translation_kind": "direct"
   },
   {
@@ -32399,6 +32490,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4813430",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "1012f768c455",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "¿Dónde está mi libro?",
+    "es_author": "Shishir",
+    "es_source_id": "481456",
+    "id": "s_481540",
+    "it": "Dov'è il mio libro?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "481540",
+    "translation_kind": "direct"
   },
   {
     "audio": "25f8bad21a50",

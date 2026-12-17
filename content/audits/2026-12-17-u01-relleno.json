@@ -1,0 +1,18 @@
+[
+ {"id": "s_1132100", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; sin el artículo (*nostro appartamento) es el calco del español"},
+ {"id": "s_2681989", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *Dov'è tua camera es el calco"},
+ {"id": "s_10150143", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *usare nostri appunti es el calco"},
+ {"id": "s_14015266", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *cambiare mia vita es el calco"},
+ {"id": "s_1060618", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *capisco tua domanda es el calco"},
+ {"id": "s_481540", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *Dov'è mio libro es el calco"},
+ {"id": "s_10790843", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *Dov'è tua bicicletta es el calco"},
+ {"id": "s_12737578", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "keep", "nivel": "A1", "nota": "italiano correcto y de A1; *Mie mani es el calco"},
+ {"id": "s_2719443", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "passato remoto (distruggesti), fuera de A1"},
+ {"id": "s_933011", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "imperativo de nosotros y verbo poco útil en A1"},
+ {"id": "s_10325109", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "vulgar"},
+ {"id": "s_620035", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "traducción con voseo (olvidá) e imperativo antes de enseñarlo"},
+ {"id": "s_916094", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "tema poco útil para practicar en A1"},
+ {"id": "s_1549209", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "stare + gerundio y objeto de persona: dos puntos que u01 todavía no enseñó"},
+ {"id": "s_1060619", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "la traducción dice «tu» y el italiano «sua»: no coinciden"},
+ {"id": "s_5399918", "codigo": "ERR_POSSESSIVE_ARTICLE", "veredicto": "reject", "nota": "«non mi serve» (servire con dativo) no es de A1 inicial"}
+]

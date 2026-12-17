@@ -5,7 +5,7 @@ import re
 from pathlib import Path
 
 from pipeline import config
-from pipeline.audit_rules import italian_issue, length_issue, spanish_issue
+from pipeline.audit_rules import _A2_CONGIUNTIVO, italian_issue, length_issue, spanish_issue
 from pipeline.exercises import vocab
 from pipeline.exercises.calques import find_calque
 from pipeline.exercises.capsules import usable_sentences
@@ -53,6 +53,8 @@ def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
     if level not in A1_LEVELS:
         return True
     if _ENCLITIC.search(s["it"]) or (_AUX_ESSERE_PP.search(s["it"]) and code != "ERR_AUX_ESSERE") or (code in SOUND_CODES and len(s["it"].split()) > SOUND_MAX_WORDS):  # «pensarci», «farcela»: pronombres enclíticos y ci/ne son de A2+
+        return False
+    if _A2_CONGIUNTIVO.search(s["it"]):   # presente de subjuntivo («benché sia», «prima che»): B1, el prefiltro de A1 solo veía el imperfecto
         return False
     return not (italian_issue(s["it"], "A1") or spanish_issue(s.get("es")) or length_issue(s["it"], s.get("es")))
 
@@ -139,13 +141,15 @@ def balance_by_word(usable: list[dict], code: str, cap: int = MAX_PER_WORD, floo
 
 
 A2_MIN_SENTENCES = 30
+A1_MIN_SENTENCES = 32
 
 
 def _without_repeated_names(level: str, usable: list[dict]) -> list[dict]:
-    if level != "A2":
+    if level != "A2" and level not in A1_LEVELS:
         return usable
     kept = [s for s in usable if not REPEATED_NAMES.search(s["it"])]
-    return kept if len(kept) >= A2_MIN_SENTENCES else usable
+    # En A1 la app pide 25 frases de práctica además de las 6 de la prueba: con 30 justas una unidad (u01) se quedaba en 24.
+    return kept if len(kept) >= (A2_MIN_SENTENCES if level == "A2" else A1_MIN_SENTENCES) else usable
 
 
 def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
@@ -153,8 +157,8 @@ def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     raw = load_course()
     units, planned = [], [dict(p) for p in raw["planned"]]
     for u in raw["units"]:
-        # En A2 se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica. Solo si la unidad conserva al menos
-        # A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 no cambia (su huella está congelada).
+        # Se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica de A2 y al 4,8 % de la de A1. Solo si la unidad
+        # conserva al menos A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 se reabrió a propósito el 2026-12-17 (plan de mejoras, 2.12).
         usable = {c: _without_repeated_names(u["level"], balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c)) for c in u["codes"]}
         total = sum(len(v) for v in usable.values())
         if len(u["codes"]) != 1 or total < MIN_USABLE:  # una unidad = un objetivo atómico (un código)

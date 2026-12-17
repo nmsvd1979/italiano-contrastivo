@@ -3290,6 +3290,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1012f768c455",
+    "sha1": "1012f768c455764c041327f0d35e69ed06933014",
+    "text": "Dov'è il mio libro?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "10219d010b5c",
     "sha1": "10219d010b5c7f41d0cdd029bcf370563f180857",
     "text": "Tom è in giardino.",
@@ -5411,6 +5418,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1a247de53d59",
+    "sha1": "1a247de53d598606c50c77faff4c02f66c3214c8",
+    "text": "Dov'è la tua camera?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1a257fe037a9",
     "sha1": "75cd1a5caa8f23d2d087ff299b87dc92ab148ff8",
     "text": "Sì, prendo anche il basilico.",
@@ -6807,6 +6821,13 @@
     "id": "2030abee0fb9",
     "sha1": "2030abee0fb9718bf4eee0d1d3bcd091a3265900",
     "text": "verde",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "204935b95524",
+    "sha1": "204935b95524f527a46c565a09d0abd56ee9592f",
+    "text": "Non capisco la tua domanda.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14381,6 +14402,13 @@
     "id": "4516dc6a9781",
     "sha1": "4516dc6a9781e07218786c49fa641c0425ea16f0",
     "text": "Come conosci Tom?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "45190d027170",
+    "sha1": "45190d027170c9ea00105269cc0b9847a89289b0",
+    "text": "Il nostro appartamento ha cinque stanze.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29225,6 +29253,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8ad47125686e",
+    "sha1": "8ad47125686e0efce21f0d14e64eb0e73971ce22",
+    "text": "Voglio cambiare la mia vita.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8ad6fc0440e8",
     "sha1": "8ad6fc0440e80fdc29c0e3d74d46a357cbc6fa11",
     "text": "Questo è vuoto.",
@@ -42749,6 +42784,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ca3b302d2322",
+    "sha1": "ca3b302d2322191e31841ea395358a300367eed6",
+    "text": "Possiamo usare i nostri appunti?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ca3f4e6a291f",
     "sha1": "ca3f4e6a291fa0559d31eb16a9ba2afba4ff6076",
     "text": "quei",
@@ -43543,6 +43585,13 @@
     "id": "ce31f6f2baa6",
     "sha1": "ce31f6f2baa6e6713436f5a70c99a08fbc4a8abf",
     "text": "Sul tavolo ci sono i miei libri.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ce3aa001b222",
+    "sha1": "ce3aa001b222e4d11b7d5644b2dc32d329ddd1ba",
+    "text": "Le mie mani sono fredde.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -51733,6 +51782,13 @@
     "id": "f5328027d852",
     "sha1": "f5328027d85277a07d6338c7c2298b218bc48bfa",
     "text": "Noi possiamo andare?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f53f11a2d1b7",
+    "sha1": "f53f11a2d1b731791e270c100a43f6d3a4d37c63",
+    "text": "Dov'è la tua bicicletta?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

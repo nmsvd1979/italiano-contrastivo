@@ -25,6 +25,11 @@
     "wrong": "Ci sono un ristorante qui."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Possiamo usare i nostri appunti?",
+    "wrong": "Possiamo usare nostri appunti?"
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "Nel mondo ci sono quattro oceani.",
     "wrong": "Nel mondo c'è quattro oceani."
@@ -86,6 +91,11 @@
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Non capisco la tua domanda.",
+    "wrong": "Non capisco tua domanda."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "La sua bicicletta è blu.",
     "wrong": "Sua bicicletta è blu."
   },
@@ -113,6 +123,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La pentola è sul fuoco.",
     "wrong": "La pentola è su il fuoco."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dov'è la tua bicicletta?",
+    "wrong": "Dov'è tua bicicletta?"
   },
   {
     "code": "ERR_COMPARATIVE_DI",
@@ -300,6 +315,11 @@
     "wrong": "Sono più alta che lui."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Il nostro appartamento ha cinque stanze.",
+    "wrong": "Nostro appartamento ha cinque stanze."
+  },
+  {
     "code": "ERR_PREP_PLACE",
     "correct": "Ora lavora in Francia.",
     "wrong": "Ora lavora a Francia."
@@ -463,6 +483,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Lui è l'autore dell'articolo.",
     "wrong": "Lui è l'autore di l'articolo."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Le mie mani sono fredde.",
+    "wrong": "Mie mani sono fredde."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -658,6 +683,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Cos'hai nella borsa bianca ?",
     "wrong": "Cos'hai in la borsa bianca ?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Voglio cambiare la mia vita.",
+    "wrong": "Voglio cambiare mia vita."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -1203,6 +1233,11 @@
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Sono più veloce di voi.",
     "wrong": "Sono più veloce che voi."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dov'è la tua camera?",
+    "wrong": "Dov'è tua camera?"
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -2083,6 +2118,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Non sono contento del mio lavoro.",
     "wrong": "Non sono contento di il mio lavoro."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dov'è il mio libro?",
+    "wrong": "Dov'è mio libro?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

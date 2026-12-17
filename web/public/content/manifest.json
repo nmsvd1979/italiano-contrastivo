@@ -303,7 +303,7 @@
     "ERR_POSSESSIVE_ARTICLE": {
       "capsule": true,
       "reason": null,
-      "usable": 37
+      "usable": 45
     },
     "ERR_POSSESSIVE_SPELLING": {
       "capsule": true,
@@ -657,18 +657,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3484,
+    "A1": 3492,
     "A2": 1972,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5592,
+    "llm-audit": 5600,
     "me": 26
   },
-  "sentences_used": 4942,
+  "sentences_used": 4950,
   "translation_kind": {
-    "direct": 2483,
+    "direct": 2491,
     "llm": 2459
   }
 }
