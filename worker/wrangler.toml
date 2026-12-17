@@ -13,4 +13,13 @@ ALLOWED_ORIGINS = "https://nmsvd1979.github.io"
 # Modelo de Workers AI elegido midiendo 60 casos (evaluacion/evalua_worker.py, 2026-12-16): Qwen 3.8 27B aceptó 20 de 30 traducciones buenas y detectó 9 de 10 errores; Llama 3.3 70B, 17 y 6 de 11; Mistral Small 3.1, 11 y 6; Gemma 4 no sirvió. Tarda unos 9 s por respuesta.
 MODEL = "@cf/qwen/qwen3.8-27b"
 
+# Límite contra ráfagas: 20 consultas por minuto (Workers solo admite ventanas de 10 o 60 s, no de una hora).
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1701"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60
+
 # APP_TOKEN NO va aquí: es un secreto. Se guarda con `npx wrangler secret put APP_TOKEN` (ver LEEME.md).

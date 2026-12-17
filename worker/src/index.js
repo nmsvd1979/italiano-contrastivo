@@ -10,10 +10,16 @@
  * Rutas (POST, JSON):
  *   /check   {es, refs[], answer, level?}  → {verdict: "correcta"|"incorrecta"|"dudosa", explanation, correction?}
  *   /correct {text, level?, task?}         → {errors: [{fragment, fix, rule}], corrected, comment?}
+ *   /transcribe {audio, mime?}            → {text}   (Whisper, solo si el usuario lo activa en Ajustes; plan de mejoras 3.11)
  *   /ping    {}                            → {ok: true, model}
+ *
+ * Límite: si la cuenta tiene el binding RATE_LIMITER, como mucho 20 consultas por minuto (Workers solo admite ventanas de 10 o 60 s).
+ * Registro: solo ruta, estado y milisegundos; nunca el texto ni el audio del alumno.
  */
 
 export const DEFAULT_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
+export const WHISPER_MODEL = "@cf/openai/whisper-large-v3-turbo";   // Cloudflare declara que no guarda el audio («zero data retention»)
+const MAX_AUDIO_B64 = 3_000_000;   // ≈ 2,2 MB de audio: de sobra para una respuesta oral de un minuto
 const MAX_TEXT = 1500;
 const LEVELS = ["A1", "A2", "B1", "B2"];
 
@@ -92,8 +98,17 @@ export async function correct(env, body) {
     .map((e) => ({ fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), rule: text(e?.rule, 300) }))
     .filter((e) => e.fragment && e.fix && e.fragment !== e.fix && t.includes(e.fragment))
     .slice(0, 3);
-  const corrected = errors.length ? errors.reduce((acc, e) => acc.replace(e.fragment, e.fix), t) : t;
+  // replaceAll: si el mismo error aparece dos veces, se corrige en las dos (antes solo la primera; diagnóstico I-7).
+  const corrected = errors.length ? errors.reduce((acc, e) => acc.replaceAll(e.fragment, e.fix), t) : t;
   return { errors, corrected, ...(out.comment ? { comment: text(out.comment, 300) } : {}) };
+}
+
+export async function transcribe(env, body) {
+  const audio = typeof body.audio === "string" ? body.audio.replace(/^data:[^,]*,/, "") : "";
+  if (!audio) return { error: "falta el audio" };
+  if (audio.length > MAX_AUDIO_B64) return { error: "el audio es demasiado largo (máximo un minuto)" };
+  const r = await env.AI.run(WHISPER_MODEL, { audio, language: "it", vad_filter: true });
+  return { text: text(r?.text ?? r?.transcription_info?.text ?? "", MAX_TEXT) };
 }
 
 export default {
@@ -107,13 +122,21 @@ export default {
     let body;
     try { body = await request.json(); } catch { return json({ error: "JSON inválido" }, 400, headers); }
     const path = new URL(request.url).pathname.replace(/\/+$/, "");
+    if (env.RATE_LIMITER) {
+      const { success } = await env.RATE_LIMITER.limit({ key: "app" });   // una sola persona usa la app: una sola clave
+      if (!success) return json({ error: "Demasiadas consultas seguidas. Espera un minuto." }, 429, headers);
+    }
+    const started = Date.now();
+    const log = (status) => console.log(JSON.stringify({ path, status, ms: Date.now() - started }));   // sin el texto ni el audio
     try {
       if (path === "/ping") return json({ ok: true, model: env.MODEL || DEFAULT_MODEL }, 200, headers);
-      if (path === "/check") { const r = await check(env, body ?? {}); return json(r, r.error ? 400 : 200, headers); }
-      if (path === "/correct") { const r = await correct(env, body ?? {}); return json(r, r.error ? (r.error.startsWith("La IA") ? 502 : 400) : 200, headers); }
+      if (path === "/check") { const r = await check(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }
+      if (path === "/correct") { const r = await correct(env, body ?? {}); const s = r.error ? (r.error.startsWith("La IA") ? 502 : 400) : 200; log(s); return json(r, s, headers); }
+      if (path === "/transcribe") { const r = await transcribe(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }
       return json({ error: "ruta desconocida" }, 404, headers);
     } catch (e) {
       // Al agotar la cuota gratuita del día, Workers AI lanza un error: se le dice al usuario sin detalles internos.
+      log(503);
       return json({ error: "La IA no está disponible ahora (quizá se agotó la cuota gratuita de hoy). Inténtalo más tarde." }, 503, headers);
     }
   },

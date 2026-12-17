@@ -105,3 +105,42 @@ test("entiende también la respuesta en formato de chat (choices)", async () => 
   const r = await worker.fetch(req("/check", { es: "¿Por qué?", refs: ["Perché?"], answer: "Perche?" }), env);
   assert.equal((await r.json()).verdict, "incorrecta");
 });
+
+test("correct: un error repetido se corrige en todas sus apariciones", async () => {
+  const env = envWith({ errors: [{ fragment: "in il", fix: "nel", rule: "contracción" }], corrected: "x" });
+  const r = await worker.fetch(req("/correct", { text: "Il libro è in il cassetto e la penna in il zaino." }), env);
+  assert.equal((await r.json()).corrected, "Il libro è nel cassetto e la penna nel zaino.");
+});
+
+test("transcribe: manda el audio a Whisper en italiano y devuelve el texto", async () => {
+  const env = envWith({});
+  env.AI.run = async (model, input) => { env.AI.calls.push({ model, input }); return { text: " Ciao, come stai? " }; };
+  const r = await worker.fetch(req("/transcribe", { audio: "data:audio/mp4;base64,QUJD" }), env);
+  assert.equal(r.status, 200);
+  assert.deepEqual(await r.json(), { text: "Ciao, come stai?" });
+  assert.equal(env.AI.calls[0].model, "@cf/openai/whisper-large-v3-turbo");
+  assert.deepEqual(env.AI.calls[0].input, { audio: "QUJD", language: "it", vad_filter: true });
+});
+
+test("transcribe: sin audio o demasiado largo → 400 sin llamar a la IA", async () => {
+  const env = envWith({});
+  assert.equal((await worker.fetch(req("/transcribe", {}), env)).status, 400);
+  assert.equal((await worker.fetch(req("/transcribe", { audio: "A".repeat(3_000_001) }), env)).status, 400);
+  assert.equal(env.AI.calls.length, 0);
+});
+
+test("con el límite agotado responde 429 sin llamar a la IA", async () => {
+  const env = envWith({}, { RATE_LIMITER: { async limit() { return { success: false }; } } });
+  const r = await worker.fetch(req("/check", { es: "a", refs: ["b"], answer: "c" }), env);
+  assert.equal(r.status, 429);
+  assert.equal(env.AI.calls.length, 0);
+});
+
+test("el registro no guarda el texto del alumno", async () => {
+  const logs = [];
+  const orig = console.log; console.log = (m) => logs.push(String(m));
+  try { await worker.fetch(req("/correct", { text: "Frase secreta del alumno." }), envWith({ errors: [], corrected: "Frase secreta del alumno." })); }
+  finally { console.log = orig; }
+  assert.ok(logs.length > 0);
+  assert.ok(logs.every((l) => !l.includes("secreta")));
+});
