@@ -5117,9 +5117,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_ABITI",
-            "text": "Dov'è la tua borsa?"
+            "text": "Dov'è la tua cravata?"
           },
           {
             "correct": true,
@@ -5733,6 +5733,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_ASTRATTI",
+            "text": "È un erore."
+          },
+          {
+            "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ASTRATTI",
             "text": "È un amore."
@@ -6220,9 +6226,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_CASA",
-            "text": "Tom è in divano."
+            "text": "Tom è in ghiardino."
           },
           {
             "correct": false,
@@ -7008,9 +7014,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_COLORI",
-            "text": "L'auto è rossa."
+            "text": "L'auto è giala."
           },
           {
             "correct": true,
@@ -7468,9 +7474,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_CORPO",
-            "text": "Ho mal di testa."
+            "text": "Ho mal di panchia."
           },
           {
             "correct": false,
@@ -7869,9 +7875,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_DENARO",
-            "text": "Il portafoglio è alto."
+            "text": "Il prezo è alto."
           },
           {
             "correct": true,
@@ -9709,9 +9715,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_NUMERI",
-            "text": "Ho tredici anni."
+            "text": "Ho dicioto anni."
           },
           {
             "correct": true,
@@ -9876,9 +9882,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_OGGETTI",
-            "text": "Dov'è il cuscino?"
+            "text": "Dov'è il celulare?"
           },
           {
             "correct": true,
@@ -10524,9 +10530,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_SALUTI",
-            "text": "Ciao. Come sta oggi?"
+            "text": "Buonghiorno. Come sta oggi?"
           },
           {
             "correct": true,
@@ -10567,9 +10573,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_SALUTI",
-            "text": "Prego e buona fortuna."
+            "text": "Arivederci e buona fortuna."
           },
           {
             "correct": false,
@@ -10986,9 +10992,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TEMPO",
-            "text": "Ora è lunedì."
+            "text": "Ora è ghiugno."
           },
           {
             "correct": false,
@@ -11055,9 +11061,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TEMPO",
-            "text": "Vengo a martedì."
+            "text": "Vengo a lullio."
           },
           {
             "correct": true,
@@ -11220,9 +11226,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TEMPOLIBERO",
-            "text": "Qual è la tua festa?"
+            "text": "Qual è la tua citarra?"
           },
           {
             "correct": true,
@@ -11369,9 +11375,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TRASPORTI",
-            "text": "Ha un taxi?"
+            "text": "Ha un biglieto?"
           },
           {
             "correct": true,
@@ -11412,9 +11418,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TRASPORTI",
-            "text": "Dov'è la metropolitana?"
+            "text": "Dov'è la maccina?"
           },
           {
             "correct": false,
@@ -16121,9 +16127,9 @@
           },
           {
             "correct": false,
-            "distractor_kind": "different_word",
+            "distractor_kind": "morphological",
             "error_code": "ERR_VOC_CARATTERE",
-            "text": "Tom è timido?"
+            "text": "Tom è gheloso?"
           },
           {
             "correct": false,
@@ -16829,6 +16835,12 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FALSI_CASA",
             "text": "Svuotate le calze."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_VOC_FALSI_CASA",
+            "text": "Svuotate le tasce."
           },
           {
             "correct": true,

@@ -118,6 +118,17 @@ _SPANISH_TWINS_ANYWHERE = (("io", "yo"), ("è", "es"), ("e", "y"), ("per", "por"
                            ("quando", "cuando"), ("oggi", "hoy"), ("sempre", "siempre"), ("bene", "bien"), ("questo", "este"), ("questa", "esta"))
 
 
+def sound_wrong(it: str, calque: Calque) -> str | None:
+    """La frase con la palabra del tema escrita como suena mal (doble/simple, c/ch, g/gh, gn/ñ, gli/li): nunca una palabra real."""
+    from pipeline.exercises import phonetics
+    word = it[calque.start:calque.end]
+    for code in ("ERR_CONSONANTE_DOPPIA", "ERR_C_G_PALATAL", "ERR_GN_Z_SPELLING", "ERR_GLI_PALATAL", "ERR_SC_PALATAL"):
+        hit = phonetics.find_phonetic(code, word)
+        if hit and hit[3].lower() != calque.wrong.lower():
+            return it[:calque.start] + word[:hit[0]] + hit[3] + word[hit[1]:] + it[calque.end:]
+    return None
+
+
 def same_slot_spanish(it: str, calque: Calque) -> dict | None:
     """Tercera opción en el MISMO tramo: la palabra española tal cual. «Vivo a Roma» / «Vivo in Roma» / «Vivo en Roma»."""
     if calque.code == "ERR_PREP_PLACE" and calque.correct.lower() in ("a", "in") and calque.wrong.lower() != "en":
@@ -163,7 +174,11 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
            "error_code": calque.code, "distractor_kind": calque.kind}
     options = [bad, good] if seed % 2 else [good, bad]
     extra = extra_wrong_text(it, calque)
-    if extra:
+    if calque.listen and calque.kind == "different_word" and (sound := sound_wrong(it, calque)):
+        # Escuchar y elegir: la tercera opción es la MISMA palabra mal escrita según cómo suena, no otra palabra del tema. Con dos palabras
+        # distintas se elegía por el significado sin oír bien (diagnóstico 2026-12-17, H-3; tarea 3.9).
+        options.insert((seed + 1) % 3, {"text": sound, "correct": False, "error_code": calque.code, "distractor_kind": "morphological"})
+    elif extra:
         options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": calque.kind})
     elif not calque.listen and calque.kind != "different_word":   # al oír, o entre dos palabras del tema, un error de otro tipo se descarta solo
         third = cross_wrong(it, calque) or same_slot_spanish(it, calque) or spanish_word_wrong(it, calque)

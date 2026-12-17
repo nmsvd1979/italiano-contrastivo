@@ -65,7 +65,7 @@ export const fixItemOf = (s: PackSentence, code: string | undefined, wrong: stri
 const FIXABLE = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
 /** La frase errónea de una pregunta de elegir, si su error es de forma; si no, nada. */
 export function fixableWrong(item: Item): string | undefined {
-  if (item.type !== "choice_l1_distractor") return undefined;
+  if (item.type !== "choice_l1_distractor" || (item as { listen?: boolean }).listen) return undefined;   // las de escucha son de oído, no de corregir
   const calque = (item as { target_error_codes?: string[] }).target_error_codes?.[0];
   return item.options.find((o) => !o.correct && FIXABLE.has(o.distractor_kind ?? "") && (!o.error_code || o.error_code === calque))?.text;
 }

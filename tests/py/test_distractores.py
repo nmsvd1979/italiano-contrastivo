@@ -111,3 +111,13 @@ def test_significado_de_un_falso_amigo_ofrece_la_trampa_y_no_delata_la_respuesta
     assert next(o for o in it["options"] if o["text"] == "el burro")["distractor_kind"] == "l1_calque"
     it = build_meaning({"id": "m2", "it": "Il tavolo è largo."}, "largo", "ERR_VOC_FALSI_CASA", "ancho (no es «largo»: eso es lungo)", ("la sopa (no es «menestra»)", "suave (no es «mórbido»)"), seed=0)
     assert {o["text"] for o in it["options"]} == {"ancho", "largo", "la sopa"}
+
+
+def test_escucha_de_vocabulario_con_la_misma_palabra_mal_escrita_segun_suena():
+    """«Escucha y elige»: además de otra palabra del tema, la misma palabra mal escrita (doble/simple, g/gh) para que haya que oír (3.9)."""
+    from pipeline.exercises.calques import Calque
+    s = {"id": "v1", "it": "Questo cappello è mio.", "es": "Este sombrero es mío."}
+    item = build_choice(s, Calque("ERR_VOC_ABITI", 7, 15, "cappello", "guanto", "different_word", listen=True), seed=0)
+    texts = {o["text"] for o in item["options"]}
+    assert texts == {"Questo cappello è mio.", "Questo guanto è mio.", "Questo cappelo è mio."}
+    assert item["listen"] is True and sum(o["correct"] for o in item["options"]) == 1

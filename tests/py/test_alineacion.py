@@ -36,7 +36,7 @@ def test_la_otra_palabra_de_vocabulario_es_una_que_la_unidad_ensena():
     for _u, words, it in _vocab_choices():
         good = set(_WORD.findall(next(o["text"] for o in it["options"] if o["correct"]).lower()))
         for o in it["options"]:
-            if not o["correct"]:
+            if not o["correct"] and o.get("distractor_kind") == "different_word":   # la palabra mal escrita según suena (3.9) no es «otra palabra»
                 total += 1
                 fuera += any(w not in words for w in set(_WORD.findall(o["text"].lower())) - good)
     assert total and fuera / total < 0.01, (fuera, total)
