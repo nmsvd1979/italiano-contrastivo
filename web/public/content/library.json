@@ -414,5 +414,92 @@
   "task": "Consúltalo cuando llegues a ci/ne y pronombres combinados: lee una sección y escribe 3 frases propias.",
   "verified": "2026-11-23",
   "warning": "Es un PDF largo (2,7 MB) de nivel universitario; no verifiqué su contenido completo."
+ },
+ {
+  "id": "coffee-break-italian",
+  "title": "Coffee Break Italian",
+  "url": "https://coffeebreaklanguages.com/coffeebreakitalian/",
+  "kind": "podcast",
+  "levels": [
+   "A1",
+   "A2",
+   "B1"
+  ],
+  "lang": "en",
+  "cost": "freemium",
+  "strand": "entrada",
+  "note": "Curso en podcast por temporadas. El sitio declara tres niveles (A1–A2, A2–B1 y B1–B2) y dice que cada nivel empieza con un podcast gratuito; los cursos con apuntes y ejercicios son de pago.",
+  "task": "Escucha 10 minutos de una lección de tu nivel. Cada vez que digan una frase en italiano, pausa y repítela en voz alta antes de oír la explicación.",
+  "verified": "2026-12-16",
+  "warning": "Las explicaciones son en inglés. Si el inglés te frena, usa los recursos que explican en italiano o en español."
+ },
+ {
+  "id": "language-transfer",
+  "title": "Language Transfer: Intro to Italian",
+  "url": "https://www.languagetransfer.org/italian",
+  "kind": "audio",
+  "levels": [
+   "A1",
+   "A2"
+  ],
+  "lang": "en",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Curso solo de audio en el que construyes frases en voz alta a partir de lo que ya sabes. El sitio declara que su material no tiene precio y ofrece descargar todos los audios.",
+  "task": "Escucha 10 minutos seguidos. Cuando el profesor pregunte, pausa y responde tú en voz alta antes de oír al alumno de la grabación.",
+  "verified": "2026-12-16",
+  "warning": "El sitio está en inglés y la página no declara nivel ni número de lecciones: los niveles de esta ficha son una estimación nuestra. Parte del inglés, no del español."
+ },
+ {
+  "id": "lucrezia",
+  "title": "Learn Italian with Lucrezia (YouTube)",
+  "url": "https://www.youtube.com/@lucreziaoddone",
+  "kind": "video",
+  "levels": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Canal de YouTube de una profesora italiana, muy repetido en los foros que revisamos. Comprobamos que el canal existe con ese nombre; no pudimos leer su descripción.",
+  "task": "Elige un video corto. Míralo 5 minutos sin subtítulos y otros 5 con subtítulos en italiano (no en español). Anota 3 frases que podrías usar tú.",
+  "verified": "2026-12-16",
+  "warning": "No verificamos el nivel ni el idioma de cada video: los niveles de esta ficha son una estimación nuestra. Si un video te resulta muy difícil, cambia a otro."
+ },
+ {
+  "id": "italiano-automatico",
+  "title": "Italiano Automatico (YouTube)",
+  "url": "https://www.youtube.com/@ItalianoAutomatico",
+  "kind": "video",
+  "levels": [
+   "B1",
+   "B2"
+  ],
+  "lang": "it",
+  "cost": "gratis",
+  "strand": "entrada",
+  "note": "Canal de YouTube hablado en italiano para quien ya entiende lo básico. Comprobamos que el canal existe con ese nombre; no pudimos leer su descripción.",
+  "task": "Mira 10 minutos de un video con subtítulos en italiano. Al terminar, di en voz alta en dos frases de qué trató.",
+  "verified": "2026-12-16",
+  "warning": "No verificamos el nivel de cada video: los niveles de esta ficha son una estimación nuestra. El canal también promociona cursos de pago."
+ },
+ {
+  "id": "super-easy-italian",
+  "title": "Super Easy Italian (Easy Languages)",
+  "url": "https://www.easy-languages.org/easy-italian",
+  "kind": "video",
+  "levels": [
+   "A1",
+   "A2"
+  ],
+  "lang": "it",
+  "cost": "freemium",
+  "strand": "entrada",
+  "note": "La serie para principiantes de Easy Italian: videos cortos y lentos. El sitio dice que sus entrevistas en la calle llevan subtítulos en italiano y en inglés; de la serie «Super Easy» no lo dice.",
+  "task": "Busca en la página la sección «Super Easy Italian» y mira un video dos veces: la primera solo escuchando, la segunda leyendo el italiano en pantalla. Repite en voz alta 3 frases.",
+  "verified": "2026-12-16",
+  "warning": "Hablado en italiano. Los extras (ejercicios, videos sin subtítulos) son para miembros de pago; el sitio no dice con esas palabras que los videos sean gratuitos."
  }
 ]

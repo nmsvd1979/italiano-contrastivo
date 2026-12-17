@@ -182,7 +182,7 @@ export function App() {
         : hash === "#/practicar" ? <Practice {...ready} />
         : hash === "#/progreso" ? <Progress {...ready} />
         : hash === "#/hablar" ? <SpeakingScreen pack={ready.pack} store={ready.store} />
-        : hash === "#/biblioteca" ? <LibraryScreen pack={ready.pack} store={ready.store} />
+        : hash === "#/biblioteca" || hash.startsWith("#/biblioteca/") ? <LibraryScreen pack={ready.pack} store={ready.store} focus={hash.slice("#/biblioteca/".length) || undefined} />
         : hash === "#/prueba-dictado" ? <DictationTestScreen pack={ready.pack} />
         : hash === "#/escribir" ? <WriteScreen pack={ready.pack} store={ready.store} />
         : hash === "#/ajustes" ? <SettingsScreen store={ready.store} memoryOnly={ready.storeError !== null} />

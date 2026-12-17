@@ -15,3 +15,16 @@ export function pick(library: Resource[], level: LevelFilter, kind: ResourceKind
     .sort((a, b) => cost[a.cost] - cost[b.cost] || a.kind.localeCompare(b.kind) || a.title.localeCompare(b.title));
 }
 export const kindsIn = (library: Resource[]): ResourceKind[] => [...new Set(library.map((r) => r.kind))].sort();
+
+const EXPOSURE: ResourceKind[] = ["video", "podcast", "audio", "lectura"];
+/**
+ * La propuesta de «Italiano real» de un día: un recurso para oír o leer, de tu nivel y gratuito (o con parte gratuita). Cambia cada día
+ * y es la misma durante todo el día. Null si no hay ninguno para ese nivel.
+ */
+export function suggestExternal(library: Resource[], level: string, date: string): Resource | null {
+  const lv = level.replace("+", "");
+  const list = library.filter((r) => r.strand === "entrada" && r.cost !== "pago" && EXPOSURE.includes(r.kind) && (r.levels as string[]).includes(lv)).sort((a, b) => a.id.localeCompare(b.id));
+  if (!list.length) return null;
+  const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
+  return list[((day % list.length) + list.length) % list.length];
+}

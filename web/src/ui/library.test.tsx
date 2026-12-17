@@ -27,6 +27,10 @@ describe("datos de la Biblioteca", () => {
       expect(r.verified, r.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     }
   });
+  it("están los recursos que más repite la investigación, con el idioma en que explican", () => {
+    for (const id of ["coffee-break-italian", "language-transfer", "lucrezia", "italiano-automatico", "easy-italian", "podcast-italiano"]) expect(library.find((r) => r.id === id), id).toBeTruthy();
+    expect(library.find((r) => r.id === "coffee-break-italian")).toMatchObject({ lang: "en", cost: "freemium" });
+  });
   it("hay recursos para cada nivel y de entrada (la hebra que la app no cubre)", () => {
     for (const l of ["A1", "A2", "B1", "B2"] as const) expect(pick(library, l).length, l).toBeGreaterThan(2);
     expect(library.filter((r) => r.strand === "entrada").length).toBeGreaterThan(3);
@@ -41,6 +45,25 @@ describe("datos de la Biblioteca", () => {
 });
 
 describe("pantalla Biblioteca", () => {
+  it("al llegar desde Hoy muestra arriba la propuesta del día, con su tarea y el registro de tiempo abierto", () => {
+    render(<LibraryScreen pack={pack} store={memoryStore()} focus="language-transfer" />);
+    const box = screen.getByRole("region", { name: "Propuesta de hoy" });
+    expect(box.textContent).toContain("Language Transfer");
+    expect(box.textContent).toContain("10 minutos:");
+    expect(box.querySelector("details")?.hasAttribute("open")).toBe(true);
+    expect(box.querySelector("a")?.getAttribute("href")).toBe("https://www.languagetransfer.org/italian");
+  });
+  it("al entrar por la pestaña también muestra la propuesta del día, de tu nivel", () => {
+    render(<LibraryScreen pack={pack} store={memoryStore()} />);
+    const box = screen.getByRole("region", { name: "Propuesta de hoy" });
+    const r = library.find((x) => box.textContent!.includes(x.title))!;
+    expect(r.levels).toContain("A1");
+    expect(r.strand).toBe("entrada");
+  });
+  it("con una propuesta que no existe no hay recuadro", () => {
+    render(<LibraryScreen pack={pack} store={memoryStore()} focus="no-existe" />);
+    expect(screen.queryByRole("region", { name: "Propuesta de hoy" })).toBeNull();
+  });
   it("abre los enlaces fuera de la app de forma segura, filtra por nivel y avisa de las advertencias", () => {
     render(<LibraryScreen pack={pack} store={memoryStore()} />);
     const link = screen.getAllByRole("link").find((a) => a.getAttribute("href") === "https://www.wordreference.com/ites/")!;

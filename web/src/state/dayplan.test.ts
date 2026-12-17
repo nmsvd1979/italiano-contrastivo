@@ -84,4 +84,25 @@ describe("sesión de hoy", () => {
     expect(b.at(-1)).toMatchObject({ label: "Italiano real", href: "#/biblioteca", strand: "entrada", done: false, seconds: 600 });
     expect(sessionFor([], { ...day, stepsDone: [EXTERNA_KEY] }).at(-1)).toMatchObject({ done: true });
   });
+  it("«Italiano real» propone un recurso concreto de tu nivel, gratuito o con parte gratuita, y lo cambia de un día a otro", () => {
+    const library = read("library.json") as NonNullable<ContentPack["library"]>;
+    const withLib = { ...pack, library } as ContentPack;
+    const on = (date: string) => planSession({ plan: planToday({ pack: withLib, cards: [], day: { ...day, date }, now: NOW, units: [] }), day: { ...day, date }, pack: withLib }).at(-1)!;
+    const names = new Set<string>();
+    for (let d = 1; d <= 14; d++) {
+      const b = on(`2026-12-${String(d).padStart(2, "0")}`);
+      const r = library.find((x) => b.subtitle.includes(x.title))!;
+      expect(r, b.subtitle).toBeTruthy();
+      expect(r.levels).toContain("A1");
+      expect(r.strand).toBe("entrada");
+      expect(r.cost).not.toBe("pago");
+      expect(b.href).toBe(`#/biblioteca/${r.id}`);
+      names.add(r.id);
+    }
+    expect(names.size).toBeGreaterThan(2);
+    expect(on("2026-12-01").subtitle).toBe(on("2026-12-01").subtitle);   // el mismo día, la misma propuesta
+  });
+  it("sin biblioteca cargada, «Italiano real» sigue llevando a la Biblioteca", () => {
+    expect(sessionFor([]).at(-1)!.href).toBe("#/biblioteca");
+  });
 });

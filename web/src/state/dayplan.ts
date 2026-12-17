@@ -7,6 +7,7 @@ import { stepSeconds } from "./steps";
 import type { ContentPack } from "../content/load";
 import { estimateSeconds, type Samples } from "./timing";
 import type { WeakSpot } from "./weak";
+import { LANG_LABEL, suggestExternal } from "./library";
 import { DEFERRED_AFTER_DAYS, DIFERIDA_KEY, DEFERRED_SIZE } from "./deferred";
 
 export type BlockKey = "repaso" | "lectura" | "gimnasio" | "voz";
@@ -96,9 +97,12 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
  */
 export function planSession(input: Parameters<typeof planCore>[0]): SessionBlock[] {
   const blocks = planCore(input);
+  const level = input.plan.place?.level ?? input.plan.unit?.view.unit.level ?? "A1";
+  const pick = suggestExternal(input.pack.library ?? [], level, input.day.date);   // una propuesta concreta, no «ve a la Biblioteca»
   blocks.push({
-    key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: "#/biblioteca",
-    done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY), subtitle: `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
+    key: "lectura", strand: "entrada", label: "Italiano real", title: BLOCKS.lectura.title, seconds: EXTERNA_MINUTES * 60, href: pick ? `#/biblioteca/${pick.id}` : "#/biblioteca",
+    done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY),
+    subtitle: pick ? `Hoy: ${pick.title} · ${EXTERNA_MINUTES} min (${LANG_LABEL[pick.lang]})` : `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
   });
   return blocks;
 }

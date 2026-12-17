@@ -633,3 +633,7 @@ input[type="file"] { min-height: 44px; }
 
 /* 4/3/2: el tiempo que queda es lo único que importa mientras hablas. */
 .talk-timer { font-family: var(--serif); font-size: 72px; line-height: 1.1; text-align: center; margin: var(--sp6, 32px) 0 var(--sp3); font-variant-numeric: tabular-nums; }
+
+/* Biblioteca: la propuesta del día, arriba */
+.library-today { border: 1px solid var(--accent); border-radius: 16px; padding: var(--sp3) var(--sp4); margin: var(--sp4) 0; background: var(--accent-soft); }
+.library-today h2 { margin-top: 0; }
