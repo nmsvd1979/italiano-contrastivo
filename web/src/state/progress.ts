@@ -6,7 +6,7 @@ import { newCard, review } from "./srs";
 import { localDate, type Store, type StepId, type UnitProgress } from "./store";
 import { normalizeDay } from "./session";
 import { updateDayStrict } from "./attempts";
-import { EXTERNA_KEY, REFUERZO_KEY } from "./dayplan";
+import { EXTERNA_KEY, HABLA_KEY, REFUERZO_KEY } from "./dayplan";
 import { DIFERIDA_KEY } from "./deferred";
 
 // Todas las escrituras del día pasan por la misma cola que los intentos y el tiempo medido: si no, dos que leen a la vez se pisan.
@@ -18,6 +18,9 @@ export const finishRefuerzo = (store: Store, now: Date): Promise<void> => bumpDa
 
 /** Anota que hoy se registró tiempo con italiano real de la Biblioteca (la fila «Italiano real» de Hoy). */
 export const finishExterna = (store: Store, now: Date): Promise<void> => bumpDay(store, EXTERNA_KEY, now);
+
+/** Anota que hoy hiciste «Hablar» del plan (los segundos ya se sumaron a «Fluidez» en TalkRun). */
+export const finishHablaDiaria = (store: Store, now: Date): Promise<void> => bumpDay(store, HABLA_KEY, now);
 
 /** Anota la prueba diferida de hoy: el resultado (se suma al de hoy si se hizo más de una vez) y la marca para el plan de Hoy. */
 export const finishDeferred = (store: Store, correct: number, total: number, now: Date): Promise<void> =>

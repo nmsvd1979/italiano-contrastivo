@@ -38,9 +38,11 @@ import { FreeReadingScreen, LeerMasScreen } from "./ui/LeerMasScreen";
 import { OidoScreen } from "./ui/OidoScreen";
 import { TransformScreen } from "./ui/TransformScreen";
 import { RealScreen } from "./ui/RealScreen";
+import { HablaDiariaScreen } from "./ui/HablaDiariaScreen";
 import { AcentoScreen } from "./ui/AcentoScreen";
 import { deferredDue } from "./state/deferred";
 import { weakSpots } from "./state/weak";
+import { readSummary } from "./state/leerMas";
 import { paceSummary } from "./state/pace";
 import { PracticeScreen } from "./ui/PracticeScreen";
 import { ProgressScreen } from "./ui/ProgressScreen";
@@ -93,7 +95,7 @@ function Today({ pack, store, storeError }: Ready) {
   if (!data) return <Loading />;
   const samples = loadSamples();
   const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples });
-  return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), localDate(new Date())) })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
+  return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), localDate(new Date())), readIds: readSummary(data.days).ids })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
     backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
 
@@ -180,6 +182,7 @@ export function App() {
         : hash === "#/diferida" ? <DeferredScreen pack={ready.pack} store={ready.store} />
         : hash === "#/oido" ? <OidoScreen pack={ready.pack} store={ready.store} />
         : hash === "#/transformar" ? <TransformScreen pack={ready.pack} store={ready.store} />
+        : hash.startsWith("#/habla/") ? <HablaDiariaScreen pack={ready.pack} store={ready.store} moduleId={hash.slice("#/habla/".length)} />
         : hash === "#/real" || hash.startsWith("#/real/") ? <RealScreen pack={ready.pack} store={ready.store} id={hash.slice("#/real/".length) || undefined} />
         : hash === "#/acento" ? <AcentoScreen pack={ready.pack} store={ready.store} />
         : hash === "#/leer" ? <LeerMasScreen pack={ready.pack} store={ready.store} />

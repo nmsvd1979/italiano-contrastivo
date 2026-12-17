@@ -9,6 +9,7 @@ import { estimateSeconds, type Samples } from "./timing";
 import type { WeakSpot } from "./weak";
 import { LANG_LABEL, suggestExternal } from "./library";
 import { DEFERRED_AFTER_DAYS, DIFERIDA_KEY, DEFERRED_SIZE } from "./deferred";
+import { freeReadings, readingWordCount } from "./leerMas";
 
 export type BlockKey = "repaso" | "lectura" | "gimnasio" | "voz";
 export const BLOCKS: Record<BlockKey, { n: string; title: string; color: string }> = {
@@ -32,6 +33,9 @@ export type SessionBlock = { key: BlockKey; strand: Strand; label: string; title
 export const EXTERNA_KEY = "externa";
 /** Minutos sugeridos de italiano real fuera de la app: la exposición a italiano auténtico es lo que más falta (to be, 2026-12-15). */
 export const EXTERNA_MINUTES = 10;
+
+/** Marca en `DayProgress.stepsDone` de «Hablar» de hoy (TalkRun con el tema de tu módulo). Sus segundos suman a «Fluidez» como siempre. */
+export const HABLA_KEY = "habla-diaria";
 
 /** Marca en `DayProgress.stepsDone` de la tanda de «Lo que más te cuesta» (el Refuerzo del plan de hoy). */
 export const REFUERZO_KEY = "refuerzo";
@@ -91,11 +95,38 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
   return blocks;
 }
 
+/** Módulo que contiene una unidad (para el tema de «Hablar» de hoy). */
+const moduleOf = (course: { modules?: { id: string; units: string[] }[] }, unitId?: string) => (unitId ? course.modules?.find((m) => m.units.includes(unitId))?.id : undefined);
+
+/**
+ * «Ganar fluidez» de cada día (plan de Hoy, 2026-12-17): una lectura fácil de tu nivel (la siguiente que no hayas leído; si ya las leíste
+ * todas, vuelves a una) y «Hablar» con el tema de tu módulo. Solo lo que se mide dentro de la app; hablar fuera no se cuenta aquí.
+ */
+export function fluidezBlocks(input: { pack: ContentPack; day: DayProgress; level: string; moduleId?: string; readSet: Set<string> }): SessionBlock[] {
+  const { pack, day, level, moduleId, readSet } = input;
+  const free = freeReadings(pack).filter((r) => r.level === level.replace("+", ""));
+  const todayRead = new Set((day.freeRead ?? []).map((x) => x.id));
+  const pool = free.length ? free : freeReadings(pack);
+  // La de hoy es la que ya leíste hoy (queda hecha) o, si no, la siguiente que no has leído; si ya leíste todas, vuelves a una.
+  const readToday = pool.find((r) => todayRead.has(r.id));
+  const next = readToday ?? pool.find((r) => !readSet.has(r.id)) ?? pool[0];
+  const out: SessionBlock[] = [];
+  if (next) {
+    out.push({ key: "lectura", strand: "fluidez", label: "Lectura fácil", title: BLOCKS.lectura.title, seconds: Math.round(readingWordCount(next) / 100 * 60), href: `#/leer/${next.id}`,
+      done: todayRead.has(next.id), subtitle: `«${next.title}» · ${readingWordCount(next)} palabras que ya conoces` });
+  }
+  if (moduleId) {
+    out.push({ key: "voz", strand: "fluidez", label: "Habla", title: BLOCKS.voz.title, seconds: 3 * 60, href: `#/habla/${moduleId}`,
+      done: (day.stepsDone ?? []).includes(HABLA_KEY), subtitle: "Cuenta en voz alta el tema de tu módulo: se graba y se mide" });
+  }
+  return out;
+}
+
 /**
  * El plan de hoy (ver `planCore`) más, al final, 10 minutos de italiano real de la Biblioteca (oír o leer). Va último y no cambia
  * «Continuar»: es exposición fuera de la app, y se da por hecho al registrar el tiempo en la Biblioteca.
  */
-export function planSession(input: Parameters<typeof planCore>[0]): SessionBlock[] {
+export function planSession(input: Parameters<typeof planCore>[0] & { /** Ids de las lecturas fáciles ya terminadas (para elegir la siguiente). */ readIds?: Set<string> }): SessionBlock[] {
   const blocks = planCore(input);
   const level = input.plan.place?.level ?? input.plan.unit?.view.unit.level ?? "A1";
   const pick = suggestExternal(input.pack.library ?? [], level, input.day.date);   // una propuesta concreta, no «ve a la Biblioteca»
@@ -104,5 +135,7 @@ export function planSession(input: Parameters<typeof planCore>[0]): SessionBlock
     done: (input.day.stepsDone ?? []).includes(EXTERNA_KEY),
     subtitle: pick ? `Hoy: ${pick.title} · ${EXTERNA_MINUTES} min (${LANG_LABEL[pick.lang]})` : `${EXTERNA_MINUTES} minutos de oír o leer italiano de verdad (Biblioteca)`,
   });
+  const moduleId = input.plan.place?.view.module.id ?? input.plan.module?.view.module.id ?? moduleOf(input.pack.course, input.plan.unit?.view.unit.id);
+  blocks.push(...fluidezBlocks({ pack: input.pack, day: input.day, level, moduleId, readSet: input.readIds ?? new Set() }));
   return blocks;
 }
