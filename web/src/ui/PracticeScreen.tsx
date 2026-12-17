@@ -25,6 +25,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section aria-label="Escribir">
         <div className="top"><h2>Escribir</h2><Tag strand="salida" /></div>
         <p><a className="button block" href="#/escribir">Reconstruir un texto y escribir el tuyo</a></p>
+        <p><a className="button block" href="#/transformar">Transformar frases: otra persona, otro tiempo</a></p>
       </section>
       <section aria-label="Entrena el oído">
         <div className="top"><h2>Entrena el oído</h2><Tag strand="foco" /></div>

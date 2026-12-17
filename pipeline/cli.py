@@ -152,6 +152,9 @@ def main(argv: list[str] | None = None) -> int:
                 for code, info in m["codes"].items():
                     print(f"  {code}: {info['usable']} utilizables → {'cápsula' if info['capsule'] else 'sin cápsula (' + info['reason'] + ')'}")
                 print(f"  cápsulas: {len(m['capsules'])}, oraciones usadas: {m['sentences_used']}")
+                from pipeline.exercises import transform
+
+                print(f"  transformar: {transform.write_pack(Path(args.pack_dir))} consignas")
             elif st == "readings":
                 from pipeline.exercises import readings
 
