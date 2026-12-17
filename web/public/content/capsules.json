@@ -19,6 +19,12 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
+            "text": "L'uomo ha rayione."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
             "text": "L'uomo ha raghione."
           }
         ],
@@ -79,6 +85,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
             "text": "Domani vado a Parighi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Domani vado a Pariyi."
           },
           {
             "correct": true,
@@ -174,6 +186,12 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
+            "text": "È suo fiyo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GLI_PALATAL",
             "text": "È suo fillio."
           }
         ],
@@ -232,6 +250,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
             "text": "Ha un fillio."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GLI_PALATAL",
+            "text": "Ha un fiyo."
           },
           {
             "correct": true,
@@ -390,6 +414,12 @@
             "text": "È uno scerzo?"
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_SC_PALATAL",
+            "text": "È uno squerzo?"
+          },
+          {
             "correct": true,
             "text": "È uno scherzo?"
           }
@@ -545,6 +575,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_POSSESSIVE_SPELLING",
             "text": "È la su casa?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Es la sua casa?"
           },
           {
             "correct": true,
@@ -2525,6 +2561,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Amo los libri."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Amo i libros."
@@ -2584,6 +2626,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Amo i gattos."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Amo los gatti."
           },
           {
             "correct": true,
@@ -2671,6 +2719,12 @@
           {
             "correct": true,
             "text": "La colpa è del governo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "La colpa es del governo."
           },
           {
             "correct": false,
@@ -2840,6 +2894,12 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Vive en Roma."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
             "error_code": "ERR_PREP_PLACE",
             "text": "Vive in Roma."
           }
@@ -2900,6 +2960,12 @@
             "text": "Vive in Londra."
           },
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Vive en Londra."
+          },
+          {
             "correct": true,
             "text": "Vive a Londra."
           }
@@ -2941,6 +3007,12 @@
           {
             "correct": true,
             "text": "Siamo a Parigi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Siamo en Parigi."
           },
           {
             "correct": false,
@@ -3057,6 +3129,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CHIAMARSI",
             "text": "Io me chiamo John."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo mi chiamo John."
           },
           {
             "correct": true,
@@ -3224,6 +3302,12 @@
             "text": "Qual è il tuo sopranome?"
           },
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "Qual è il tuo sopranomme?"
+          },
+          {
             "correct": true,
             "text": "Qual è il tuo soprannome?"
           }
@@ -3310,6 +3394,12 @@
           {
             "correct": true,
             "text": "Io odio il latte."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo odio il latte."
           },
           {
             "correct": false,
@@ -3477,6 +3567,12 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
+            "text": "È solo un sonyo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
             "text": "È solo un soño."
           }
         ],
@@ -3537,6 +3633,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
             "text": "Fai colacione a casa?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "Fai colasione a casa?"
           },
           {
             "correct": true,
@@ -3832,6 +3934,12 @@
             "text": "Questa è un ombra."
           },
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Questa es un'ombra."
+          },
+          {
             "correct": true,
             "text": "Questa è un'ombra."
           }
@@ -3891,6 +3999,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tom es uno straniero."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_INDEFINITE_ARTICLE",
             "text": "Tom è un straniero."
@@ -3939,6 +4053,12 @@
           {
             "correct": true,
             "text": "Sono le otto e mezza."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Sono le otto y mezza."
           },
           {
             "correct": false,
@@ -4564,6 +4684,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "También a me piace ballare."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRONOME_TONICO",
             "text": "Anche a io piace ballare."
@@ -4676,6 +4802,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_RIFLESSIVO_PRONOME",
             "text": "Io capisco come te senti."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo capisco come ti senti."
           },
           {
             "correct": true,
@@ -12328,6 +12460,12 @@
             "text": "Io gli conosco?"
           },
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo lo conosco?"
+          },
+          {
             "correct": true,
             "text": "Io lo conosco?"
           }
@@ -12680,6 +12818,12 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_COMPARATIVO_IRREG",
             "text": "Tom è giovanisimo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tom es giovanissimo."
           },
           {
             "correct": true,
@@ -13303,6 +13447,12 @@
             "text": "Io era deluso."
           },
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo ero deluso."
+          },
+          {
             "correct": true,
             "text": "Io ero deluso."
           }
@@ -13852,6 +14002,12 @@
           },
           {
             "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Las ho chiesto consiglio."
+          },
+          {
+            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
             "text": "Le ho chieduto consiglio."
@@ -14179,6 +14335,12 @@
           {
             "correct": true,
             "text": "È libera dopo la scuola?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Es libera dopo la scuola?"
           },
           {
             "correct": false,
@@ -15503,6 +15665,12 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PERSONAL_A",
             "text": "Tom conosce a Mary molto bene."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tom conosce Mary molto bien."
           },
           {
             "correct": true,
@@ -17282,6 +17450,12 @@
           {
             "correct": true,
             "text": "Le ho viste."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Las ho viste."
           },
           {
             "correct": false,

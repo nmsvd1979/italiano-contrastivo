@@ -111,17 +111,37 @@ def cross_wrong(it: str, calque: Calque) -> dict | None:
 # Palabritas que el hispanohablante escribe «a la española» sin darse cuenta. Ninguna de las formas españolas existe en italiano
 # con ese uso; «no» solo vale como respuesta («No, grazie»), por eso no se toca al inicio de la frase.
 _SPANISH_TWINS = (("non", "no"), ("di", "de"), ("in", "en"), ("il", "el"), ("che", "que"))
+# Segunda tanda (2026-12-17): estas sí pueden abrir o cerrar la frase («Io sto venendo» → «Yo sto venendo»). Ninguna gemela es palabra
+# italiana; quedan fuera «ma → pero» (pero es el peral), «dove → donde» (donde existe, literario), «sono → son» (son es apócope válida)
+# y «mio → mi» (mi es el pronombre, y ese error tiene su propia unidad).
+_SPANISH_TWINS_ANYWHERE = (("io", "yo"), ("è", "es"), ("e", "y"), ("per", "por"), ("anche", "también"), ("i", "los"), ("le", "las"),
+                           ("quando", "cuando"), ("oggi", "hoy"), ("sempre", "siempre"), ("bene", "bien"), ("questo", "este"), ("questa", "esta"))
+
+
+def same_slot_spanish(it: str, calque: Calque) -> dict | None:
+    """Tercera opción en el MISMO tramo: la palabra española tal cual. «Vivo a Roma» / «Vivo in Roma» / «Vivo en Roma»."""
+    if calque.code == "ERR_PREP_PLACE" and calque.correct.lower() in ("a", "in") and calque.wrong.lower() != "en":
+        twin = "En" if calque.correct[:1].isupper() else "en"
+        return {"text": it[:calque.start] + twin + it[calque.end:], "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
+    return None
 
 
 def spanish_word_wrong(it: str, calque: Calque) -> dict | None:
     """Último recurso de tercera opción: la misma frase con una sola palabrita cambiada por su gemela española, fuera del tramo del error."""
+    def option(m: re.Match, twin: str) -> dict | None:
+        if not (m.end() <= calque.start or m.start() >= calque.end):
+            return None
+        twin = twin.capitalize() if m.group(0)[:1].isupper() else twin
+        return {"text": it[:m.start()] + twin + it[m.end():], "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
+
     for word, twin in _SPANISH_TWINS:
         found = list(re.finditer(rf"(?<= ){word}(?= )", it))
-        if len(found) != 1 or re.search(rf"\b{twin}\b", it, re.IGNORECASE):
-            continue
-        m = found[0]
-        if m.end() <= calque.start or m.start() >= calque.end:
-            return {"text": it[:m.start()] + twin + it[m.end():], "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
+        if len(found) == 1 and not re.search(rf"\b{twin}\b", it, re.IGNORECASE) and (opt := option(found[0], twin)):
+            return opt
+    for word, twin in _SPANISH_TWINS_ANYWHERE:
+        found = list(re.finditer(rf"(?<![\w'’]){word}(?![\w'’])", it, re.IGNORECASE))
+        if len(found) == 1 and not re.search(rf"(?<!\w){twin}(?!\w)", it, re.IGNORECASE) and (opt := option(found[0], twin)):
+            return opt
     return None
 
 
@@ -142,7 +162,7 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
     if extra:
         options.insert((seed + 1) % 3, {"text": extra, "correct": False, "error_code": calque.code, "distractor_kind": calque.kind})
     elif not calque.listen and calque.kind != "different_word":   # al oír, o entre dos palabras del tema, un error de otro tipo se descarta solo
-        third = cross_wrong(it, calque) or spanish_word_wrong(it, calque)
+        third = cross_wrong(it, calque) or same_slot_spanish(it, calque) or spanish_word_wrong(it, calque)
         if third:
             options.insert((seed + 1) % 3, third)
     item = {**_base("choice", sentence, calque.code), "type": "choice_l1_distractor",

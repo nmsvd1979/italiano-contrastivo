@@ -60,4 +60,30 @@ def second_wrong(code: str, it: str, first_wrong: str) -> str | None:
             text = it[:m.start()] + wrong + it[m.end():]
             if text != it[:start] + first_wrong + it[end:]:
                 return text
+    # Sin otra regla ni otra palabra: el MISMO sonido escrito de otra forma imposible, casi siempre «a la española»
+    # (chi → qui, sci → shi, gn → ni, z → s). Sin esto, 8 de cada 10 preguntas de sonidos tenían dos opciones.
+    word = first[2]
+    for wrong in _alternatives(code, word):
+        if wrong != word and wrong.lower() != first_wrong.lower() and not is_word(wrong):
+            return it[:start] + (wrong[0].upper() + wrong[1:] if word[0].isupper() else wrong) + it[end:]
     return None
+
+
+ALT_RULES = {
+    "ERR_C_G_PALATAL": [(r"ch(?=[ei])", "qu"), (r"gh(?=[ei])", "gu"), (r"(?<![g])g(?=[ei])", "y"), (r"(?<![scg])c(?=[ei])", "tch")],
+    "ERR_SC_PALATAL": [(r"sch(?=[ei])", "squ"), (r"sc(?=[ei])", "sh")],
+    "ERR_GLI_PALATAL": [(r"gli(?=[aeiou])", "ll"), (r"gli(?=[aeiou])", "y")],
+    "ERR_GN_Z_SPELLING": [(r"gn", "ni"), (r"gn", "ny"), (r"zz", "ts"), (r"z(?=i[aeou])", "s"), (r"z(?=e)", "s")],
+}
+_GEMINATE = re.compile(r"([bcdglmnprt])\1", re.I)
+_SINGLE = re.compile(r"(?<=[aeiou])([bcdglmnprt])(?=[aeiou])", re.I)
+
+
+def _alternatives(code: str, word: str) -> list[str]:
+    if code == "ERR_CONSONANTE_DOPPIA":   # la doble en el lugar equivocado: «correre» → «corerre»
+        g = _GEMINATE.search(word)
+        if not g:
+            return []
+        flat = word[:g.start()] + g.group(1) + word[g.end():]
+        return [flat[:m.start()] + m.group(1) * 2 + flat[m.end():] for m in _SINGLE.finditer(flat) if m.start() != g.start()]
+    return [re.sub(pattern, repl, word, count=1, flags=re.I) for pattern, repl in ALT_RULES.get(code, [])]

@@ -33,7 +33,7 @@ def test_codigos_sin_generador_de_segundo_error_siguen_con_dos_opciones():
 def test_la_mayoria_de_las_elecciones_del_paquete_tienen_tres_opciones_sin_repetidas_ni_dos_correctas():
     items = [i for v in load_items(PACK).values() for i in v if i.get("type") == "choice_l1_distractor"]
     three = [i for i in items if len(i["options"]) == 3]
-    assert len(three) / len(items) > 0.55, "con dos opciones se acierta por azar la mitad de las veces"   # 0,60 en A1; las cápsulas de A2 con variante a mano (cambio de tiempo, fechas, «si») solo tienen una errónea posible: umbral 0,55 (2026-11-26)
+    assert len(three) / len(items) > 0.75, "con dos opciones se acierta por azar la mitad de las veces"   # 0,81 el 2026-12-17 (A1 88 %, A2 64 %); las cápsulas de A2 con variante a mano (cambio de tiempo, fechas, «si») solo tienen una errónea posible
     for i in items:
         texts = [o["text"] for o in i["options"]]
         assert len(set(texts)) == len(texts) and sum(o["correct"] for o in i["options"]) == 1, i["id"]
@@ -78,5 +78,26 @@ def test_ultimo_recurso_de_tercera_opcion_una_palabra_escrita_a_la_espanola():
     c = find_calque("ERR_PERSONAL_A", it)
     assert spanish_word_wrong(it, c) == {"text": "Io vedo Maria e no parlo.", "correct": False, "error_code": "ERR_PAROLA_SPAGNOLA", "distractor_kind": "l1_calque"}
     assert spanish_word_wrong("Non vedo Maria.", find_calque("ERR_PERSONAL_A", "Non vedo Maria.")) is None      # al inicio «No vedo» se confunde con «No, vedo»
-    two = "Io vedo Maria che dice che no."
+    two = "Vedo Maria che dice che no."
     assert spanish_word_wrong(two, find_calque("ERR_PERSONAL_A", two)) is None                                  # la palabra aparece dos veces: no se toca
+    # Segunda tanda: palabritas que sí pueden abrir la frase (io → yo, è → es, e → y, i → los…), con su mayúscula.
+    it = "Io vedo Maria."
+    assert spanish_word_wrong(it, find_calque("ERR_PERSONAL_A", it))["text"] == "Yo vedo Maria."
+
+
+def test_tercera_opcion_en_el_mismo_tramo_con_la_preposicion_espanola():
+    from pipeline.exercises.calques import find_calque
+    s = {"id": "x2", "it": "Vivo a Roma.", "es": "Vivo en Roma."}
+    texts = [o["text"] for o in build_choice(s, find_calque("ERR_PREP_PLACE", s["it"]), seed=0)["options"]]
+    assert sorted(texts) == ["Vivo a Roma.", "Vivo en Roma.", "Vivo in Roma."]
+
+
+def test_sonidos_tercera_grafia_imposible_del_mismo_sonido():
+    """Cuando no hay otra regla ni otra palabra, el mismo sonido escrito a la española: nunca una palabra real."""
+    from pipeline.exercises import phonetics
+    for code, it in (("ERR_C_G_PALATAL", "Io abito a Parigi."), ("ERR_SC_PALATAL", "Ha tre scelte."), ("ERR_GN_Z_SPELLING", "Io ho un sogno."), ("ERR_CONSONANTE_DOPPIA", "A me piace correre.")):
+        first = phonetics.find_phonetic(code, it)
+        second = phonetics.second_wrong(code, it, first[3])
+        assert second and second not in (it, it[:first[0]] + first[3] + it[first[1]:]), code
+        word = next(w for w, o in zip(second.split(), it.split()) if w != o).strip(".")
+        assert not phonetics.is_word(word), word
