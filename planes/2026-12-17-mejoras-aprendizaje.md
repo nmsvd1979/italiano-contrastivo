@@ -1,6 +1,6 @@
 # Plan: mejoras de aprendizaje (que la app enseñe y compruebe)
 Estado: activo
-Última actualización: 2026-12-17 02:00
+Última actualización: 2026-12-17 (fase 2 en curso)
 Objetivo: aplicar por fases los arreglos del diagnóstico para que la app enseñe a hablar, entender y escribir italiano y compruebe lo aprendido.
 Terminado cuando: las fases 0 a 5 están «hecha» o «hecha, sin probar» con su comprobación y su commit; `pytest` (sin `realdata`), `npm --prefix web test`, typecheck y build pasan; cada fase tiene su entrada en CONTINUIDAD.md. La fase 6 (B1) tendrá plan propio.
 Plan detallado de referencia: docs/analisis-2026-12-17-app-completa.md (sección 6, «Mapa de arreglos»; los números 0.1, 1.3… son los de ese mapa). Investigación previa: reports/Mejoras app italiano contrastivo.md.
@@ -27,7 +27,7 @@ Las fases 2 a 5 se dividen en tareas propias al empezarlas, siguiendo el mapa de
 | 0.2 | Pruebas que no dependan de conteos exactos del contenido | web/src/**/ruta.test.ts, hitoA2.test.ts, tests/py/test_cobertura_a2.py, test_course.py, test_calque_pairs.py | - | sí | las suites pasan; un cambio de contenido que respeta la regla no las rompe | pendiente | se hace al empezar la fase 2: el contenido de la fase 1 no rompió ninguna prueba |
 | 0.3 | Que las pruebas de Python bloqueen la publicación | .github/workflows/pages.yml | - | sí | el trabajo de publicación declara `needs` del de pruebas | hecha | `deploy` necesita `build` y `pytest`; pytest ya pasaba en GitHub; 0aa4430. Se confirma en el primer push |
 | 0.4 | Validar el contenido con el esquema al cargar en modo desarrollo | web/src/content/load.ts | - | sí | `npm --prefix web test` | pendiente |  |
-| 0.5 | Documentar qué congela la huella de A1 y regenerarla con un comando | tests/py/test_a1_congelado.py, scripts/ | - | sí | `pytest tests/py/test_a1_congelado.py` | pendiente | se hace con la fase 2 (la fase 1 no tocó la huella) |
+| 0.5 | Documentar qué congela la huella de A1 y regenerarla con un comando | tests/py/test_a1_congelado.py, scripts/ | - | sí | `pytest tests/py/test_a1_congelado.py` | hecha | `scripts/huella_a1.py "razón"` (dice qué congela y exige la razón) y `scripts/regenerar.sh` (export, capsules, readings, tts, pares); 918e19a |
 | 0.6 | Línea base medida: script que reporta todas las cifras del diagnóstico | scripts/medir_ejercicios.py, docs/ | - | sí | el script reproduce: 28,2 % y 73,1 % (2 opciones), 6 % y 26 % (calcos), 89 % (ordenar), 99,1 % (huecos), 46/42/11 (lecturas) | hecha | `scripts/medir_ejercicios.py` reproduce 28,2/73,1, calcos, 99 % huecos, ~89 % ordenar y 46/42/11; 0aa4430 |
 | 1.1 | Pistas de hueco sin la respuesta | pipeline/exercises/items.py (`build_cloze`), tests/py/test_items.py | 0.6 | no | pistas con la respuesta: de 359 a 0 | hecha | se descartan (no se enmascara la pista: quedaría sin respuesta posible); 269 → 0; 1ff9ab2 |
 | 1.2 | Huecos aceptan variantes revisadas (par «Ciao»/«Salve») | pipeline/exercises/items.py, web/src/ui/items/Cloze.tsx | 1.1 | no | % con una sola respuesta baja de 99,1 %; el par acepta ambas | hecha | una sola respuesta: A1 99,8 → 90,6 %, A2 97,7 → 81,8 %; Ciao/Salve se aceptan; 1ff9ab2 |
@@ -64,12 +64,12 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 | 2.4 | Distractores de otras fichas | 2.1 | pendiente | |
 | 2.5 | Tipos nuevos: corregir, transformar, emparejar | - | pendiente | maqueta |
 | 2.6 | Alineación ficha–ítem (11 unidades) | - | pendiente | |
-| 2.7 | Prerrequisitos (stare, imperfetto, imperativo de Lei) | - | pendiente | cambia huella A1 y A2: escribir la razón |
-| 2.8 | Espiral de repaso | 2.7 | pendiente | |
-| 2.9 | Contenidos ausentes (partitivo, ci/ne, neanche…) | 2.7 | pendiente | unidad nueva: decisión de estructura |
-| 2.10 | Sílabo con unidad (requisitos «covered» sin unidad) | 2.9 | pendiente | |
-| 2.11 | Progresión por gramática (no por longitud) | - | pendiente | cambia huella A1 y A2 |
-| 2.12 | Filtro B1 en A1 y nombres | - | pendiente | cambia huella |
+| 2.7 | Prerrequisitos (stare, imperfetto, imperativo de Lei) | - | hecha | Partida 501c05e. La ficha de u72 da el presente de stare; la de u57 declara «giri / vada» como fórmula de usted (A2); fuera de u01 dos frases en imperfetto. Prueba `tests/py/test_prerrequisitos.py`. u76 no tenía imperfetto en sus frases (medido). No hecho: adelantar el passato prossimo (D-3, opinión IA). 7eb224a |
+| 2.8 | Espiral de repaso | 2.7 | hecha, sin cambios | Comprobado en código: el repaso espaciado crea una tarjeta por punto (`closeCapsule`, `reviewQueue` en `web/src/state/session.ts`) y lo trae cada día; el cierre mezcla 4 frases de los dos módulos anteriores (b1619e0). El diagnóstico no lo contaba. No se añaden ítems de repaso dentro de las unidades |
+| 2.9 | Contenidos ausentes (partitivo, ci/ne, neanche…) | 2.7 | pendiente | Se deja para el final de la fase. El partitivo no está en el programa oficial de A1 ni A2; neanche/nemmeno (g45) tiene 273 candidatas de Tatoeba sin revisar |
+| 2.10 | Sílabo con unidad (requisitos «covered» sin unidad) | 2.9 | hecha, sin cambios | Falso positivo del diagnóstico: los 18 (A1) y 39 (A2) requisitos sin unidad se apoyan en lecturas, juegos de rol y tareas obligatorias; ninguno queda sin referencia y `test_lo_cubierto_se_apoya_en_algo_obligatorio_de_la_ruta` lo exige |
+| 2.11 | Progresión por gramática (no por longitud) | - | hecha | Partida 64460b6. `pipeline/exercises/difficulty.py` (carga gramatical). Correlación posición-largo en la práctica, media por unidad: A1 0,92 → 0,70; A2 0,89 → 0,60. No hecho: reestimar el nivel de cada frase con criterio gramatical (D-6). 501c05e |
+| 2.12 | Filtro B1 en A1 y nombres | - | hecha | Partida b4eecb2. A1: presente de subjuntivo 5 frases → 0; Tom/Mary 139 → 30 frases (4,8 % → 1,1 %). u01 recibió 8 frases de Tatoeba auditadas por IA (`content/audits/2026-12-17-u01-relleno.json`) con audio. 64460b6 |
 | 2.13 | Consigna de elegir con el punto gramatical | - | pendiente | maqueta |
 | 2.14 | Lecturas: opciones de la misma longitud (705 preguntas) | - | pendiente | revisión llm-audit, sin nativo |
 | 2.15 | Traducción solo después de responder | - | pendiente | maqueta |
@@ -83,3 +83,4 @@ Medición de referencia: `scripts/medir_ejercicios.py`. Las tareas con «maqueta
 - 2026-12-17 00:30 · Fases 0 y 1 hechas salvo 0.2, 0.4, 0.5 y 1.13 (pendientes, no bloquean). pytest 1589, web 1879, typecheck en verde. Decisión del usuario: ejecutar todo el plan e integrar recursos externos y la conversación con su pareja (opcional, no medible) en la app.
 - 2026-12-17 02:00 · Parte F: propuesta diaria de «Italiano real» y misiones de conversación con la pareja, hechas y sin probar en el iPhone. Language Transfer se enlaza en /italian (la dirección «complete-italian» no existe).
 - 2026-12-17 · Retomado. Commit c2dce1b (detector: género y estar con estado) con pruebas en verde. Los commits 021f0d8, b1619e0, fc109dd y 44df40c, que no estaban aquí, se registran como parciales de la fase 2 (2.1, 2.16, 2.17). Fase 2 dividida en tareas (sección «Fase 2: tareas»). Pendiente: maquetas de 2.3, 2.5, 2.13 y 2.15; decisión sobre 2.7, 2.11 y 2.12.
+- 2026-12-17 · Plan de la fase 2 aprobado por el usuario: solo la fase 2; las pantallas las decide Claude y muestra capturas al final; A1 y A2 se reabren. Bloque 1 (contenido y orden): 2.12, 2.11, 2.7 hechas; 2.10 y 2.8 comprobadas sin cambios; 2.9 al final. Se instaló `lame` con Homebrew (lo pide el audio). Respaldo de la base: `data/work/authoring.pre-fase2.db`.
