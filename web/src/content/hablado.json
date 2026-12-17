@@ -84,6 +84,82 @@
     ]
    ],
    "consejo": "Úsalas con moderación: una o dos por conversación suenan naturales; muchas seguidas suenan forzadas."
+  },
+  {
+   "id": "partitivo",
+   "titulo": "Del pane, dei libri: el partitivo",
+   "intro": "Para hablar de una cantidad que no dices exactamente («un poco de», «unos»), el italiano puede usar di + artículo: del, della, dei, delle… En español no hay nada parecido.",
+   "puntos": [
+    [
+     "del, dello, della, dell'",
+     "«un poco de»: Vorrei del pane (quisiera pan). Ho comprato della frutta (compré fruta)."
+    ],
+    [
+     "dei, degli, delle",
+     "«unos, unas»: Ho visto dei ragazzi (vi a unos chicos). Ci sono delle sedie (hay unas sillas)."
+    ],
+    [
+     "Sin partitivo",
+     "También es correcto no ponerlo: Vorrei pane, Compro frutta. En las negaciones casi nunca se pone (Non ho amici qui); en las preguntas, sí es frecuente (Vuoi del caffè?)."
+    ],
+    [
+     "Con cantidad exacta",
+     "No se usa: tre mele, un chilo di pane, molti libri."
+    ]
+   ],
+   "consejo": "No es obligatorio: si dudas, dilo sin partitivo. Pero oirás del pane y dei ragazzi todo el tiempo: reconócelo."
+  },
+  {
+   "id": "neanche",
+   "titulo": "Neanche, nemmeno: «tampoco» y «ni siquiera»",
+   "intro": "Neanche y nemmeno (también neppure) son el «tampoco» y el «ni siquiera» del español, y se usan casi igual.",
+   "puntos": [
+    [
+     "Neanche io",
+     "«Yo tampoco»: Non mi piace. —Neanche a me. (No me gusta. —A mí tampoco.)"
+    ],
+    [
+     "Antes del verbo",
+     "Sin «non», como en español: Neanche io lo so (yo tampoco lo sé)."
+    ],
+    [
+     "Después del verbo",
+     "Con «non»: Non lo so neanche io (no lo sé yo tampoco)."
+    ],
+    [
+     "«Ni siquiera»",
+     "Non ho nemmeno un euro (no tengo ni siquiera un euro)."
+    ],
+    [
+     "Ojo",
+     "«Anche io» es «yo también» (afirmativo). Para una negación no se dice «anche io no»: se dice neanche io."
+    ]
+   ],
+   "consejo": "Regla rápida: si en español dirías «tampoco», en italiano casi siempre es neanche o nemmeno."
+  },
+  {
+   "id": "indiretto",
+   "titulo": "Contar lo que alguien dijo: dice che…, ha detto che…",
+   "intro": "Para repetir lo que dijo otra persona se usa dire che + la frase, como en español «dice que…».",
+   "puntos": [
+    [
+     "Dice che…",
+     "En presente, el verbo no cambia: Marco dice che è stanco (Marco dice que está cansado)."
+    ],
+    [
+     "Ha detto che…",
+     "En pasado, lo que ocurría a la vez va en imperfetto: Ha detto che era stanco (dijo que estaba cansado)."
+    ],
+    [
+     "Las personas cambian",
+     "«Sono stanco», dice Marco → Marco dice che è stanco (io → lui)."
+    ],
+    [
+     "Preguntas",
+     "Mi ha chiesto se venivo (me preguntó si venía). Mi ha chiesto dove abitavo (me preguntó dónde vivía)."
+    ]
+   ],
+   "consejo": "En A2 basta con dice che y ha detto che + imperfetto; los cambios más finos de tiempos se ven en B1."
   }
  ]
 }
