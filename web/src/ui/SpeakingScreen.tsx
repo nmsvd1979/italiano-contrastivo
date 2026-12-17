@@ -7,6 +7,7 @@ import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
 import { WhatISaid } from "./WhatISaid";
+import { SaveRecording } from "./SaveRecording";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 
@@ -224,6 +225,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       {phase === "check" && (
         <>
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
+          {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
           <h2>Autoevaluación</h2>
           <Rubric3 />
           <p><small>Escúchate y marca lo que sí cumpliste. No hay nota automática: sirve para ver qué repetir.</small></p>

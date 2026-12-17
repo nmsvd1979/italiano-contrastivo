@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { SaveRecording } from "./SaveRecording";
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { FocusHead } from "./kit/FocusHead";
@@ -98,6 +99,7 @@ export function TalkRun({ topics, rounds, store, exitHref, onComplete }: { topic
         <>
           <p role="status">Ronda {round + 1} lista.</p>
           {rec.url ? <p><audio controls src={rec.url} aria-label="Tu grabación" /></p> : rec.problem ? <p><small>{rec.problem}</small></p> : null}
+          {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={`4-3-2 ronda ${round + 1}`} />}
           <div className="actions-bottom">
             <button type="button" className="primary block" onClick={() => { rec.reset(); setPhase("ready"); setRound(round + 1); }}>
               {round + 1 < rounds.length ? `Siguiente ronda (${label(rounds[round + 1])})` : "Terminar"}
