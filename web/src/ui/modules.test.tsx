@@ -52,7 +52,14 @@ describe("pantallas de módulo", () => {
     render(<ModuleStepScreen moduleId={mods[0].id} step="entrada" pack={pack} store={store} />);
     fireEvent.click(await screen.findByText("Ya lo leí: preguntas"));
     const reading = pack.readings!.find((r) => r.id === mods[0].entry_reading)!;
-    for (const q of reading.questions) {
+    const written = reading.questions.reduce((last, q, i) => (q.evidence !== undefined ? i : last), -1);   // la última con frase de respaldo se escribe
+    for (const [i, q] of reading.questions.entries()) {
+      if (i === written) {
+        fireEvent.change(await screen.findByLabelText("Tu respuesta en italiano"), { target: { value: "Ciao." } });
+        fireEvent.click(screen.getByText("Ver la frase del texto"));
+        fireEvent.click(await screen.findByText("Dije lo mismo"));
+        continue;
+      }
       fireEvent.click(await screen.findByText(q.options[q.answer]));
       fireEvent.click(await screen.findByText("Continuar"));
     }
