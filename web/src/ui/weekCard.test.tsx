@@ -9,12 +9,18 @@ afterEach(() => { cleanup(); vi.useRealTimers(); });
 function Probe({ store }: { store: ReturnType<typeof memoryStore> }) { useStrandTimer(store, "salida"); return <p>probe</p>; }
 
 describe("Tu semana", () => {
-  it("sin datos explica qué verás; con datos muestra minutos por hebra y la que menos trabajas", () => {
+  it("sin datos explica qué verás; con datos muestra minutos por hebra frente a la guía de la semana", () => {
     const { rerender } = render(<WeekCard week={{}} />);
     expect(screen.getByText(/aquí verás cuánto tiempo real/)).toBeTruthy();
-    rerender(<WeekCard week={{ foco: 25 * 60, entrada: 5 * 60, salida: 60 }} />);
-    expect(screen.getByText("Estudiar la lengua").closest("li")!.textContent).toContain("25 min");
-    expect(screen.getByText(/la que menos trabajas esta semana es «Fluidez»/)).toBeTruthy();
+    rerender(<WeekCard week={{ foco: 95 * 60, entrada: 18 * 60, salida: 22 * 60, fluidez: 10 * 60 }} />);
+    expect(screen.getByText(/145 de 210 min de guía/)).toBeTruthy();
+    const row = (label: string) => screen.getByText(label).closest("li")!;
+    expect(row("Estudiar la lengua").textContent).toContain("95 min ✓");
+    expect(row("Entender").textContent).toContain("18 de ~50 min");
+    expect(row("Entender").querySelector("a")!.getAttribute("href")).toBe("#/real");
+    expect(row("Entender").textContent).toContain("Te faltan ~30 min");
+    expect(row("Fluidez").textContent).toContain("Te faltan ~40 min");
+    expect(row("Escribir y hablar").querySelector("a")!.getAttribute("href")).toBe("#/hablar");
   });
   it("el cronómetro cuenta solo tiempo activo: con toques suma, sin toques en 2 min deja de contar", async () => {
     vi.useFakeTimers();

@@ -1,28 +1,48 @@
-import { type Seconds, STRAND_HELP, STRAND_LABEL, STRANDS, totalSeconds } from "../state/strands";
+import { type Seconds, type Strand, STRAND_HELP, STRAND_LABEL, STRANDS, totalSeconds } from "../state/strands";
+import { DAILY_MIN_SECONDS } from "../state/targets";
 
 const mins = (s: number) => (s < 60 ? (s > 0 ? "<1" : "0") : String(Math.round(s / 60)));
 
-/** «Tu semana»: tiempo ACTIVO real por hebra en los últimos 7 días. Medido, no estimado. */
+/** Guía de la semana: los minutos diarios de referencia × 7. */
+export const WEEK_GUIDE_MIN = (DAILY_MIN_SECONDS / 60) * 7;
+/** Parte de la guía por hebra: partes parecidas (Nation), redondeada a 5 min hacia abajo (210 / 4 = 52,5 → 50). */
+export const STRAND_GUIDE_MIN = Math.floor(WEEK_GUIDE_MIN / STRANDS.length / 5) * 5;
+
+/** Dónde se completa cada hebra cuando va corta (plan de mejoras F.3). */
+const WHERE: Record<Strand, { href: string; label: string }> = {
+  entrada: { href: "#/real", label: "Italiano real de hoy" },
+  foco: { href: "#/", label: "la ruta de Hoy" },
+  salida: { href: "#/hablar", label: "Hablar o Escribir" },
+  fluidez: { href: "#/", label: "Lectura fácil y Habla, en Hoy" },
+};
+
+/** «Tu semana»: tiempo ACTIVO real por hebra en los últimos 7 días, frente a una guía de partes parecidas. Medido, no estimado. */
 export function WeekCard({ week }: { week: Seconds }) {
   const total = totalSeconds(week);
   if (total === 0) {
-    return <section aria-label="Tu semana"><h2>Tu semana</h2><p><small>Cuando estudies, aquí verás cuánto tiempo real dedicas a cada tipo de práctica: entender, estudiar la lengua, escribir y hablar, y fluidez. Para entender y ganar fluidez, la <a href="#/biblioteca">Biblioteca</a> tiene recursos externos.</small></p></section>;
+    return <section aria-label="Tu semana"><h2>Tu semana</h2><p><small>Cuando estudies, aquí verás cuánto tiempo real dedicas a cada tipo de práctica: entender, estudiar la lengua, escribir y hablar, y fluidez, frente a una guía de {WEEK_GUIDE_MIN} min a la semana. Para entender y ganar fluidez, la <a href="#/biblioteca">Biblioteca</a> tiene recursos externos.</small></p></section>;
   }
-  const low = total >= 20 * 60 ? [...STRANDS].sort((a, b) => (week[a] ?? 0) - (week[b] ?? 0))[0] : null;
   return (
     <section aria-label="Tu semana">
       <h2>Tu semana</h2>
-      <p><small>{mins(total)} min de estudio activo en 7 días (se deja de contar tras 2 min sin tocar la pantalla).</small></p>
+      <p><small>{mins(total)} de {WEEK_GUIDE_MIN} min de guía ({DAILY_MIN_SECONDS / 60} min al día), contando solo el tiempo activo de 7 días. Cada barra va hasta su parte de la guía: ~{STRAND_GUIDE_MIN} min por tipo, en partes parecidas como propone Nation (una guía, no una meta demostrada).</small></p>
       <ul className="week">
-        {STRANDS.map((s) => (
-          <li key={s} data-strand={s}>
-            <span className="t"><b>{STRAND_LABEL[s]}</b> <span>{mins(week[s] ?? 0)} min</span></span>
-            <span className="bar" aria-hidden="true"><i style={{ width: `${Math.round(((week[s] ?? 0) / total) * 100)}%` }} /></span>
-            <small>{STRAND_HELP[s]}</small>
-          </li>
-        ))}
+        {STRANDS.map((s) => {
+          const m = (week[s] ?? 0) / 60;
+          const met = m >= STRAND_GUIDE_MIN;
+          const missing = Math.max(5, Math.round((STRAND_GUIDE_MIN - m) / 5) * 5);
+          return (
+            <li key={s} data-strand={s} data-met={met}>
+              <span className="t"><b>{STRAND_LABEL[s]}</b> <span>{met ? `${mins(week[s] ?? 0)} min ✓` : `${mins(week[s] ?? 0)} de ~${STRAND_GUIDE_MIN} min`}</span></span>
+              <span className="bar" aria-hidden="true"><i style={{ width: `${Math.min(100, Math.round((m / STRAND_GUIDE_MIN) * 100))}%` }} /></span>
+              {met
+                ? <small>{s === "foco" ? "Cubierto: la ruta de Hoy se encarga." : "Cubierto esta semana."}</small>
+                : <small><a href={WHERE[s].href}>Te faltan ~{missing} min · {WHERE[s].label}</a> · {STRAND_HELP[s]}</small>}
+            </li>
+          );
+        })}
       </ul>
-      {low && <p><small>Esto es una guía para ver qué falta, no una meta que cumplir: la que menos trabajas esta semana es «{STRAND_LABEL[low]}». Nation propone repartir el tiempo en partes parecidas, pero no es una proporción demostrada. La app cubre sobre todo «Estudiar la lengua»: entender y fluidez se completan con exposición fuera de ella: mira la <a href="#/biblioteca">Biblioteca</a>. Para «Escribir y hablar», practica la voz en <a href="#/hablar">Hablar</a> y escribe en <a href="#/escribir">Escribir</a>.</small></p>}
+      <p><small>Se mide solo lo que haces dentro de la app (y lo que registras en Italiano real); se deja de contar tras 2 min sin tocar la pantalla. Hablar con tu pareja no se cuenta.</small></p>
     </section>
   );
 }
