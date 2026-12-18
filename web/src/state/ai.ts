@@ -44,7 +44,9 @@ async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 
   return data as T;
 }
 
-export type CheckVerdict = { verdict: "correcta" | "incorrecta" | "dudosa"; explanation: string; correction?: string };
+/** Una parte de la respuesta según la IA: lo que está mal, sobra o dice otra cosa (citado de la respuesta) o lo que falta. */
+export type CheckIssue = { kind: "error" | "sobra" | "cambia el sentido" | "falta"; fragment: string; fix: string; note: string };
+export type CheckVerdict = { verdict: "correcta" | "incorrecta" | "dudosa"; explanation: string; correction?: string; ok?: string; issues?: CheckIssue[] };
 /** ¿Tu traducción también es correcta? La IA compara con el español y con las respuestas guardadas. */
 export const checkAnswer = (es: string, refs: string[], answer: string) => call<CheckVerdict>("/check", { es, refs, answer });
 
@@ -55,10 +57,17 @@ export const correctText = (text: string, level: string, task?: string) => call<
 
 export const pingAi = (cfg: AiConfig) => call<{ ok: boolean; model: string }>("/ping", {}, cfg, 15000);
 
+/** Dónde está el fragmento como palabras completas («a» no se marca dentro de «Roma»); si no aparece así, donde aparezca. */
+function wordIndex(text: string, fragment: string): number {
+  if (!fragment) return -1;
+  const m = new RegExp(`(?<![\\p{L}'’])${fragment.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}])`, "u").exec(text);
+  return m ? m.index : text.indexOf(fragment);
+}
+
 /** Partes del texto con los fragmentos señalados por la IA marcados (para pedir autocorrección antes de mostrar la solución). */
 export function markFragments(text: string, errors: AiError1[]): { text: string; error?: number }[] {
   const spans = errors
-    .map((e, i) => ({ i, start: text.indexOf(e.fragment), len: e.fragment.length }))
+    .map((e, i) => ({ i, start: wordIndex(text, e.fragment), len: e.fragment.length }))
     .filter((s) => s.start >= 0)
     .sort((a, b) => a.start - b.start);
   const out: { text: string; error?: number }[] = [];
