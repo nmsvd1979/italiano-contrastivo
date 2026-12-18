@@ -127,4 +127,13 @@ describe("Hoy: el plan en tres secciones", () => {
     expect(screen.getAllByRole("link").find((a) => a.textContent?.startsWith("Habla"))!.getAttribute("href")).toBe("#/habla/m01");
     expect(screen.getAllByRole("link").find((a) => a.textContent?.startsWith("Descubre"))!.getAttribute("href")).toBe("#/unidad/u01/descubre");
   });
+  it("cada sección tiene su «toca ahora»: Italiano real y Lectura fácil no parecen cerradas", () => {
+    const { container } = render(<TodayScreen plan={plan()} day={day()} blocks={rows} />);
+    const state = (label: string) => [...container.querySelectorAll(".pathlist li")].find((li) => li.textContent?.startsWith(label))!.getAttribute("data-state");
+    expect(state("Descubre")).toBe("now");
+    expect(state("Italiano real")).toBe("now");
+    expect(state("Lectura fácil")).toBe("now");
+    expect(state("Habla")).toBe("todo");
+    expect(screen.getAllByText(/en cualquier orden/).length).toBe(2);   // bajo «Entender italiano real» y «Ganar fluidez»
+  });
 });

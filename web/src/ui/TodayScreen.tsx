@@ -58,7 +58,6 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
   const action = firstPending ? { href: firstPending.href, label: firstPending.label } : nextAction(plan, refuerzoPending, diferidaPending);
   const nothingToday = day.reviewsDone === 0 && plan.stepsToday === 0;
   const moduleIndex = plan.place?.view.index ?? plan.module?.view.index;
-  const nowIndex = blocks ? blocks.findIndex((x) => !x.done) : -1;
   const pendingBlocks = blocks?.filter((x) => !x.done) ?? [];
   const pendingMin = Math.round(pendingBlocks.reduce((n, x) => n + x.seconds, 0) / 60);
   const sections = (blocks ? (['aprender', 'entender', 'fluidez'] as PlanSection[]) : []).map((s) => ({ s, items: blocks!.map((b, i) => ({ b, i })).filter((x) => sectionOf(x.b) === s) })).filter((sec) => sec.items.length > 0);
@@ -114,12 +113,17 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
       </div>
       <DailyMinimum day={day} />
       {blocks && <p className="tally"><b>Plan de hoy:</b> {plural(pendingBlocks.length, "tarea", "tareas")} por hacer{pendingMin > 0 ? ` · unos ${pendingMin} min` : ""}</p>}
-      {sections.map((sec) => (
-        <section key={sec.s} aria-label={SECTION_LABEL[sec.s]}>
-          <p className="eyebrow" style={{ margin: "12px 0 4px" }}>{SECTION_LABEL[sec.s]}</p>
-          <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
-        </section>
-      ))}
+      {sections.map((sec) => {
+        // Un «toca ahora» por sección: las secciones 2 y 3 se hacen cuando quieras, no esperan a que termines la primera.
+        const nowIndex = sec.items.find(({ b }) => !b.done)?.i;
+        return (
+          <section key={sec.s} aria-label={SECTION_LABEL[sec.s]}>
+            <p className="eyebrow" style={{ margin: "12px 0 4px" }}>{SECTION_LABEL[sec.s]}</p>
+            {sec.s !== "aprender" && <p className="note" style={{ margin: "0 0 4px" }}><small>Puedes hacerlo cuando quieras, en cualquier orden.</small></p>}
+            <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
+          </section>
+        );
+      })}
       <p className="tally"><small>Hoy llevas {plural(plan.stepsToday, "paso", "pasos")} y {plural(day.reviewsDone, "repaso", "repasos")}.</small></p>
       {week && <WeekBar week={week} />}
       <div className="actions-bottom above-tabs">
