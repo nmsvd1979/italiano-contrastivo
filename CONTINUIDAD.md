@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-18 (74) — Hoy marca todo lo hecho; guía de la semana; pruebas sin conteos fijos
+**Hecho:** el usuario reportó que en «Hoy» no sabía si lo terminado quedaba con ✓ y que «Italiano real» y «Lectura fácil» parecían cerradas. Causas: `planCore` solo mostraba como hechos los pasos de la cápsula actual (la Entrada y las cápsulas terminadas desaparecían sin ✓) y había un solo «toca ahora» para toda la pantalla. Ahora todo paso de cápsula o módulo hecho hoy queda con ✓ (una fila «Cápsula terminada» por cápsula ya atrás; lo que salta la ubicación no cuenta) y cada sección tiene su «toca ahora», con «Puedes hacerlo cuando quieras, en cualquier orden». «Tu semana» en Progreso compara cada hebra con ~50 min (30 min/día en partes parecidas) y dice cuánto falta y dónde hacerlo (F.3). En desarrollo el contenido se valida con el esquema al cargar (0.4). Cuatro pruebas dejaron de contar unidades o cápsulas exactas (0.2).
+**Decisión:** 1.13 no se hace: todos los ejercicios exportados se usan en el repaso; solo los de frases de reserva no llegan, y esas se eligen al cargar (ahorro ~8 % a cambio de duplicar la regla en Python).
+**Comprobado:** pruebas nuevas que fallaban con el código anterior; web 2.203, pytest 1.633, raíz 29; typecheck; build (precaché 13,90 MB); capturas a 375 px antes y después, aprobadas.
+**No comprobado:** iPhone.
+**Siguiente paso:** que el usuario pruebe Hoy y Progreso en el iPhone y haga el examen de muestra CILS A1 (5.12); después, el plan de B1.
+
 ## 2026-12-17 (73) — Las dos unidades de A2 que faltaban y «Transformar frases»
 **Hecho:** u109 (colocaciones calcadas: rendersi conto, fare una passeggiata, fare attenzione; módulo 3, 63 frases) y u110 (mancare concuerda con lo que se extraña; módulo 9, 47 frases). Cada frase la aprobaron dos auditores IA independientes (`content/audits/2026-12-17-a2-mancare-colocaciones.json`). Cápsulas a2c37–a2c38 y requisitos g50–g51 con evidencia. «Transformar frases» en Practicar: 172 consignas de pares de frases validadas que solo cambian un verbo; la consigna es la traducción. Arreglo en los huecos: la regla que los descartaba comparaba letras y no palabras (manca/mancano, quel/quello); ahora hay más huecos correctos en A1 y A2.
 **Decisión:** «forse + indicativo» NO se construye. Los dos auditores rechazaron las 41 frases porque «forse sia» puede ser italiano válido; el generador queda escrito y sin registrar. «A me mi piace» sigue fuera por la decisión de A2.
