@@ -106,9 +106,9 @@ def test_ningun_requisito_pide_nada_que_plida_clasifique_como_b1():
     assert "rp_albergo2" in texto   # el alojamiento sí, sin reclamo detallado
 
 
-def test_hay_38_capsulas_bien_formadas_y_sus_codigos_no_se_pisan():
+def test_las_capsulas_van_seguidas_bien_formadas_y_sus_codigos_no_se_pisan():
     caps = _capsulas()
-    assert len(caps) == 38 and sorted(caps) == [f"a2c{i:02d}" for i in range(1, 39)]   # a2c37 y a2c38: plan de mejoras 2.2
+    assert len(caps) >= 38 and sorted(caps) == [f"a2c{i:02d}" for i in range(1, len(caps) + 1)]   # numeradas sin huecos; sumar una no rompe la prueba (plan de mejoras 0.2)
     codes = [c["code"] for c in caps.values()]
     assert len(codes) == len(set(codes)), [c for c, n in Counter(codes).items() if n > 1]
     course = json.loads((PACK / "course.json").read_text(encoding="utf8"))

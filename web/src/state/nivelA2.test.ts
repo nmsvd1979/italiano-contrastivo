@@ -63,7 +63,7 @@ describe("cápsulas de solo reconocer (productive: false)", () => {
 describe("examen de hito por nivel", () => {
   const pack = readPack();
   it("las unidades de un nivel son las de sus módulos", () => {
-    expect(levelUnits(pack, "A1")).toHaveLength(71);
+    expect(levelUnits(pack, "A1")).toHaveLength(pack.course.units.filter((u) => u.level === "A1").length);   // todas, sin contar un número fijo (plan de mejoras 0.2)
     expect(levelUnits(pack, "A1").every((u) => u.level === "A1")).toBe(true);
   });
   it("se abre con todas las unidades del nivel completas", () => {
