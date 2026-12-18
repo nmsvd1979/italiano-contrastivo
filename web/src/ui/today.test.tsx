@@ -121,5 +121,10 @@ describe("Hoy: el plan en tres secciones", () => {
     render(<TodayScreen plan={plan()} day={day({ stepsDone: ["x"] })} blocks={rows} />);
     expect(screen.getByText(/^(Empezar|Continuar) · Descubre/).closest("a")?.getAttribute("href")).toBe("#/unidad/u01/descubre");
   });
+  it("cada fila sin hacer se puede abrir, en el orden que quieras (sin pasar por Continuar)", () => {
+    render(<TodayScreen plan={plan()} day={day()} blocks={rows} />);
+    expect(screen.getAllByRole("link").find((a) => a.textContent?.startsWith("Italiano real"))!.getAttribute("href")).toBe("#/real/lf_x");
+    expect(screen.getAllByRole("link").find((a) => a.textContent?.startsWith("Habla"))!.getAttribute("href")).toBe("#/habla/m01");
+    expect(screen.getAllByRole("link").find((a) => a.textContent?.startsWith("Descubre"))!.getAttribute("href")).toBe("#/unidad/u01/descubre");
+  });
 });
-

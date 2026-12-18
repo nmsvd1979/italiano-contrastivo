@@ -117,7 +117,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
       {sections.map((sec) => (
         <section key={sec.s} aria-label={SECTION_LABEL[sec.s]}>
           <p className="eyebrow" style={{ margin: "12px 0 4px" }}>{SECTION_LABEL[sec.s]}</p>
-          <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} /> }))} />
+          <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
         </section>
       ))}
       <p className="tally"><small>Hoy llevas {plural(plan.stepsToday, "paso", "pasos")} y {plural(day.reviewsDone, "repaso", "repasos")}.</small></p>
