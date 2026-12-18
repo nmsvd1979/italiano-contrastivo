@@ -95,7 +95,7 @@ function Today({ pack, store, storeError }: Ready) {
   if (!data) return <Loading />;
   const samples = loadSamples();
   const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples });
-  return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), localDate(new Date())), readIds: readSummary(data.days).ids })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
+  return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), localDate(new Date())), readIds: readSummary(data.days).ids, units: data.units })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
     backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
 

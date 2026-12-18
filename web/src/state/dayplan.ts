@@ -1,8 +1,8 @@
 import { STEP_LABEL, stepsFor } from "./course";
 import { STRAND_OF_STEP, type Strand } from "./strands";
-import { MODULE_STEP_LABEL, type ModuleStepId } from "./modules";
+import { MODULE_STEP_LABEL, moduleProgressId, type ModuleStepId } from "./modules";
 import { NEW_WORDS_PER_DAY, type TodayPlan } from "./session";
-import type { DayProgress, StepId } from "./store";
+import { localDate, type DayProgress, type StepId, type UnitProgress } from "./store";
 import { stepSeconds } from "./steps";
 import type { ContentPack } from "../content/load";
 import { estimateSeconds, type Samples } from "./timing";
@@ -56,7 +56,7 @@ export const STEP_HINT: Record<StepId, string> = {
  * (o el paso propio del módulo). Los pasos ya hechos hoy se muestran como hechos. El orden respeta el ciclo de la unidad
  * (descubrir → practicar → escuchar → probar). El tiempo no recorta nada: los minutos son solo una referencia.
  */
-function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; /** Toca la prueba diferida (hay unidades con 14 días o más y no se hizo una en 14 días). */ deferredDue?: boolean }): SessionBlock[] {
+function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; weak?: WeakSpot[]; /** Toca la prueba diferida (hay unidades con 14 días o más y no se hizo una en 14 días). */ deferredDue?: boolean; /** Progreso guardado de unidades y módulos: para marcar con ✓ todo lo hecho hoy. */ units?: UnitProgress[] }): SessionBlock[] {
   const { plan, day, pack, samples = {}, weak = [], deferredDue = false } = input;
   const pending = plan.review.due + plan.review.newAvailable;
   const work = pending + plan.review.filler;
@@ -76,6 +76,7 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
       done: (day.stepsDone ?? []).includes(DIFERIDA_KEY), subtitle: `${DEFERRED_SIZE} frases de unidades que terminaste hace ${DEFERRED_AFTER_DAYS} días o más`,
     });
   }
+  blocks.push(...doneTodayBlocks(input));
   const unit = plan.unit?.view.unit;
   if (!unit && plan.module) {   // la sesión del día es un paso propio del módulo (Entrada, Salida, Fluidez o Cierre)
     const { view, step, seconds } = plan.module;
@@ -87,11 +88,6 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
     return blocks;
   }
   if (!unit || !plan.unit) return blocks;
-  const doneToday = new Set(day.stepsDone ?? []);
-  const doneSteps = stepsFor(unit).filter((s) => doneToday.has(`${unit.id}:${s}`) && plan.unit!.view.progress.done[s]);
-  for (const step of doneSteps) {
-    blocks.push({ key: BLOCK_OF_STEP[step], strand: STRAND_OF_STEP[step], label: STEP_LABEL[step], step, title: BLOCKS[BLOCK_OF_STEP[step]].title, subtitle: "Hecho hoy", seconds: stepSeconds(unit, step, pack, samples), href: `#/unidad/${unit.id}/${step}`, done: true });
-  }
   const steps = stepsFor(unit);
   const start = steps.indexOf(plan.unit.step);
   for (const step of steps.slice(start)) {
@@ -99,6 +95,49 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
     blocks.push({ key: BLOCK_OF_STEP[step], strand: STRAND_OF_STEP[step], label: STEP_LABEL[step], step, title: BLOCKS[BLOCK_OF_STEP[step]].title, subtitle: STEP_HINT[step], seconds: stepSeconds(unit, step, pack, samples), href: `#/unidad/${unit.id}/${step}`, done: false });
   }
   return blocks;
+}
+
+const MODULE_STEPS: ModuleStepId[] = ["entrada", "textos", "salida", "fluidez", "cierre"];
+
+/**
+ * Todo paso de cápsula o de módulo terminado hoy, con ✓ y en el orden en que se hizo (también los de una cápsula o un módulo que ya
+ * quedó atrás: antes desaparecían de Hoy al pasar al siguiente). Cuenta como de hoy si se registró hoy en `stepsDone` (`unidad:paso`,
+ * también al repetirlo) o si su fecha es de hoy y hoy se trabajó en esa unidad o módulo (así no salen las que salta la ubicación).
+ */
+function doneTodayBlocks(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack; samples?: Samples; units?: UnitProgress[] }): SessionBlock[] {
+  const { plan, day, pack, samples = {} } = input;
+  const progs = new Map((input.units ?? []).map((p) => [p.unitId, p] as const));
+  if (plan.unit) progs.set(plan.unit.view.unit.id, plan.unit.view.progress);
+  if (plan.module) progs.set(moduleProgressId(plan.module.view.module), plan.module.view.progress);
+  const keys = new Set(day.stepsDone ?? []);
+  const touched = (id: string) => [...keys].some((k) => k.startsWith(`${id}:`));
+  const today = (iso?: string) => !!iso && localDate(new Date(iso)) === day.date;
+  const isDone = (id: string, step: string, p: UnitProgress) => !!p.done[step] && (keys.has(`${id}:${step}`) || (today(p.done[step]) && touched(id)));
+  const rows: { at: string; b: SessionBlock }[] = [];
+  for (const [id, p] of progs) {
+    if (id.startsWith("mod:")) {
+      const m = pack.course.modules?.find((x) => moduleProgressId(x) === id);
+      if (!m) continue;
+      for (const step of MODULE_STEPS) {
+        if (!isDone(id, step, p)) continue;
+        const key = BLOCK_OF_MODULE_STEP[step];
+        rows.push({ at: p.done[step]!, b: { key, strand: STRAND_OF_MODULE_STEP[step], label: MODULE_STEP_LABEL[step], title: BLOCKS[key].title, subtitle: `Hecho hoy · ${m.title}`, seconds: 0, href: `#/modulo/${m.id}/${step}`, done: true } });
+      }
+      continue;
+    }
+    const u = pack.course.units.find((x) => x.id === id);
+    if (!u) continue;
+    const doneSteps = stepsFor(u).filter((s) => isDone(id, s, p));
+    if (p.completed && u.id !== plan.unit?.view.unit.id && doneSteps.length > 0) {   // cápsula terminada que ya quedó atrás: una sola fila, no una por paso
+      const at = doneSteps.map((s) => p.done[s]!).sort().at(-1)!;
+      rows.push({ at, b: { key: "gimnasio", strand: "salida", label: "Cápsula terminada", title: BLOCKS.gimnasio.title, subtitle: `Hecho hoy · ${u.title}`, seconds: 0, href: `#/unidad/${u.id}/prueba`, done: true } });
+      continue;
+    }
+    for (const step of doneSteps) {
+      rows.push({ at: p.done[step]!, b: { key: BLOCK_OF_STEP[step], strand: STRAND_OF_STEP[step], label: STEP_LABEL[step], step, title: BLOCKS[BLOCK_OF_STEP[step]].title, subtitle: u.id === plan.unit?.view.unit.id ? "Hecho hoy" : `Hecho hoy · ${u.title}`, seconds: stepSeconds(u, step, pack, samples), href: `#/unidad/${u.id}/${step}`, done: true } });
+    }
+  }
+  return rows.sort((a, b) => a.at.localeCompare(b.at)).map((r) => r.b);
 }
 
 /** Módulo que contiene una unidad (para el tema de «Hablar» de hoy). */

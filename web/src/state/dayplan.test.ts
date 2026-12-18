@@ -18,7 +18,7 @@ const M1 = pack.course.modules![0].id;
 // Con la Entrada del primer módulo hecha, la primera cápsula es la actual; si no, «Hoy» propone la Entrada.
 const entradaHecha = { ...emptyProgress(`mod:${M1}`), done: { entrada: NOW.toISOString() } };
 const sessionFor = (units = [entradaHecha] as ReturnType<typeof emptyProgress>[], d: DayProgress = day, weak: WeakSpot[] = []) =>
-  planSession({ plan: planToday({ pack, cards: [], day: d, now: NOW, units }), day: d, pack, weak });
+  planSession({ plan: planToday({ pack, cards: [], day: d, now: NOW, units }), day: d, pack, weak, units });
 const WEAK: WeakSpot[] = [{ code: pack.course.units[0].codes[0], unitId: U1, title: "Tema débil", ok: 2, n: 8, accuracy: 0.25 }];
 
 /** El plan sin las dos filas de «Ganar fluidez» (que van al final, después de Italiano real). */
@@ -65,6 +65,27 @@ describe("sesión de hoy", () => {
     const b = sessionFor([u], d);
     expect(b.find((x) => x.step === "descubre")).toMatchObject({ done: true });
     expect(b.find((x) => x.step === "capsula")).toMatchObject({ done: false });
+  });
+  it("la Entrada terminada hoy queda con ✓ aunque el plan ya esté en la primera cápsula", () => {
+    const b = sessionFor([entradaHecha], { ...day, stepsDone: [`mod:${M1}:entrada`] });
+    expect(b.find((x) => x.label === "Entrada")).toMatchObject({ done: true, href: `#/modulo/${M1}/entrada` });
+    expect(b.find((x) => x.step === "descubre")).toMatchObject({ done: false });
+  });
+  it("una cápsula terminada hoy queda con ✓ (una sola fila) cuando el plan pasa a la siguiente", () => {
+    const unit = pack.course.units[0];
+    const full = { ...stepsFor(unit).reduce((p, s) => markStep(p, s, NOW), emptyProgress(U1)), completed: true };
+    const d = { ...day, stepsDone: [`mod:${M1}:entrada`, ...stepsFor(unit).map((s) => `${U1}:${s}`)] };
+    const b = sessionFor([entradaHecha, full], d);
+    const hechos = b.filter((x) => x.done && x.href.startsWith(`#/unidad/${U1}/`));
+    expect(hechos).toHaveLength(1);
+    expect(hechos[0]).toMatchObject({ label: "Cápsula terminada", subtitle: `Hecho hoy · ${unit.title}` });
+    expect(b.some((x) => !x.done && x.href.startsWith("#/unidad/") && !x.href.startsWith(`#/unidad/${U1}/`))).toBe(true);   // y sigue la siguiente cápsula
+  });
+  it("lo que salta la prueba de ubicación no sale como hecho hoy", () => {
+    const unit = pack.course.units[0];
+    const placed = { ...stepsFor(unit).reduce((p, s) => markStep(p, s, NOW), emptyProgress(U1)), completed: true };
+    const b = sessionFor([entradaHecha, placed], day);   // sin registro de hoy en esa unidad
+    expect(b.some((x) => x.done && x.href.startsWith(`#/unidad/${U1}/`))).toBe(false);
   });
   it("con todos los módulos hechos Hoy ofrece el hito y, aprobado, solo el repaso", () => {
     const all = pack.course.units.map((u: { id: string }) => STEPS.reduce((p, s) => markStep({ ...p, completed: true }, s, NOW), emptyProgress(u.id)));
