@@ -144,3 +144,26 @@ test("el registro no guarda el texto del alumno", async () => {
   assert.ok(logs.length > 0);
   assert.ok(logs.every((l) => !l.includes("secreta")));
 });
+
+test("check: analiza por partes; descarta citas inventadas y tipos raros; «falta» no tiene que estar en la respuesta", async () => {
+  const reply = { verdict: "incorrecta", explanation: "Hay un calco.", ok: "«Roma» está bien.", correction: "Abito a Roma.",
+    issues: [
+      { kind: "error", fragment: "Vivo en", fix: "Abito a", note: "En italiano «in» no va con ciudades." },
+      { kind: "sobra", fragment: "no está en la respuesta", fix: "", note: "" },
+      { kind: "falta", fragment: "anche", fix: "anche", note: "Falta «también»." },
+      { kind: "raro", fragment: "Roma", fix: "", note: "" },
+      { kind: "cambia el sentido", fragment: "Roma", fix: "Milano", note: "x" },
+      { kind: "error", fragment: "Roma", fix: "x", note: "cuarto válido: se corta en 3" },
+    ] };
+  const r = await (await worker.fetch(req("/check", { es: "También vivo en Roma.", refs: ["Anch'io abito a Roma."], answer: "Vivo en Roma." }), envWith(reply))).json();
+  assert.deepEqual(r.issues.map((e) => [e.kind, e.fragment]), [["error", "Vivo en"], ["falta", "anche"], ["cambia el sentido", "Roma"]]);
+  assert.equal(r.ok, "«Roma» está bien.");
+});
+
+test("check: si es correcta no viajan partes marcadas", async () => {
+  const reply = { verdict: "correcta", explanation: "Bien.", ok: "todo", issues: [{ kind: "error", fragment: "Ciao", fix: "x", note: "" }] };
+  const r = await (await worker.fetch(req("/check", { es: "Hola.", refs: ["Ciao."], answer: "Ciao." }), envWith(reply))).json();
+  assert.equal(r.issues, undefined);
+  assert.equal(r.ok, undefined);
+});
+

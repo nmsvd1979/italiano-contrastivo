@@ -8,7 +8,7 @@
  * En el plan gratuito, al agotar la cuota diaria Workers AI devuelve error y no cobra: no hay riesgo de gasto.
  *
  * Rutas (POST, JSON):
- *   /check   {es, refs[], answer, level?}  → {verdict: "correcta"|"incorrecta"|"dudosa", explanation, correction?}
+ *   /check   {es, refs[], answer, level?}  → {verdict: "correcta"|"incorrecta"|"dudosa", explanation, correction?, ok?, issues?[{kind, fragment, fix, note}]}
  *   /correct {text, level?, task?}         → {errors: [{fragment, fix, rule}], corrected, comment?}
  *   /transcribe {audio, mime?}            → {text}   (Whisper, solo si el usuario lo activa en Ajustes; plan de mejoras 3.11)
  *   /ping    {}                            → {ok: true, model}
@@ -31,8 +31,16 @@ const CHECK_SYSTEM = [
   "Las REFERENCIAS son traducciones correctas, pero no las únicas: otra forma natural de decir lo mismo también es correcta.",
   "No importan las mayúsculas ni la puntuación final.",
   "Si no estás seguro, responde «dudosa». Nunca digas «correcta» si ves un error, por pequeño que sea.",
-  'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
+  "Si no es correcta, analiza por partes (como máximo 3 problemas, los más importantes) y di qué parte sí está bien:",
+  "- «error»: palabras de la respuesta que están mal escritas o mal usadas; «fragment» copia EXACTAMENTE esas palabras de la respuesta.",
+  "- «sobra»: palabras de la respuesta que no deberían estar; «fragment» las copia EXACTAMENTE de la respuesta.",
+  "- «cambia el sentido»: palabras de la respuesta que dicen otra cosa que el español; «fragment» las copia EXACTAMENTE de la respuesta.",
+  "- «falta»: algo del español que la respuesta no dice; «fragment» es lo que falta, en italiano.",
+  "«fix» es cómo queda bien esa parte (en italiano) y «note» una pista breve en español neutro, tuteando.",
+  'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","ok":"qué parte de la respuesta sí está bien, una frase (vacío si nada)","issues":[{"kind":"error|sobra|cambia el sentido|falta","fragment":"...","fix":"...","note":"..."}],"correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
 ].join("\n");
+
+const KINDS = ["error", "sobra", "cambia el sentido", "falta"];
 
 const correctSystem = (level) => [
   `Eres un corrector de italiano para una persona hispanohablante que estudia nivel ${level}.`,
@@ -83,7 +91,17 @@ export async function check(env, body) {
   if (!es || !answer || !refs.length) return { error: "faltan datos" };
   const out = await ask(env, CHECK_SYSTEM, `FRASE EN ESPAÑOL: ${es}\nREFERENCIAS: ${refs.map((r) => `«${r}»`).join(" / ")}\nRESPUESTA DEL ALUMNO: «${answer}»`);
   if (!out || !["correcta", "incorrecta", "dudosa"].includes(out.verdict)) return { verdict: "dudosa", explanation: "La IA no dio una respuesta clara." };
-  return { verdict: out.verdict, explanation: text(out.explanation, 500), ...(out.verdict === "incorrecta" && out.correction ? { correction: text(out.correction, 400) } : {}) };
+  // Las partes marcadas deben estar de verdad en la respuesta (salvo «falta», que es lo que no está): si la IA inventa una cita, se descarta.
+  const issues = out.verdict === "correcta" ? [] : (Array.isArray(out.issues) ? out.issues : [])
+    .map((e) => ({ kind: e?.kind, fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), note: text(e?.note, 300) }))
+    .filter((e) => KINDS.includes(e.kind) && e.fragment && (e.kind === "falta" || answer.includes(e.fragment)))
+    .slice(0, 3);
+  const ok = out.verdict === "correcta" ? "" : text(out.ok, 300);
+  return {
+    verdict: out.verdict, explanation: text(out.explanation, 500),
+    ...(out.verdict === "incorrecta" && out.correction ? { correction: text(out.correction, 400) } : {}),
+    ...(issues.length ? { issues } : {}), ...(ok ? { ok } : {}),
+  };
 }
 
 export async function correct(env, body) {
