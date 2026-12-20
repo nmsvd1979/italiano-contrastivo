@@ -1568,7 +1568,7 @@
       "id": "u25",
       "level": "A1",
       "title": "Vocabulario: días, meses y estaciones",
-      "goal_es": "Giorno, settimana, mese, anno, lunedì…domenica, estate, inverno.",
+      "goal_es": "Giorno, settimana, mese, anno, lunedì…domenica, estate, inverno; la fecha (il primo maggio, il 3 ottobre) y los ordinales.",
       "codes": [
         "ERR_VOC_TEMPO"
       ],
@@ -1576,7 +1576,7 @@
       "readings": [
         "rd_materie"
       ],
-      "ficha_es": "Los días van sin mayúscula: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Los meses también: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre. Las estaciones: primavera, estate, autunno, inverno.\n\n«Il lunedì» (con artículo) es «los lunes» (todos); «lunedì» solo es «este lunes». «In estate / d'estate» es «en verano». Los meses se usan con «a» o «in»: a marzo, in marzo."
+      "ficha_es": "Los días van sin mayúscula: lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica. Los meses también: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre. Las estaciones: primavera, estate, autunno, inverno.\n\n«Il lunedì» (con artículo) es «los lunes» (todos); «lunedì» solo es «este lunes». «In estate / d'estate» es «en verano». Los meses se usan con «a» o «in»: a marzo, in marzo.\n\nLa fecha: artículo + número + mes, normalmente sin «di»: il 3 ottobre, il venticinque dicembre (también existe «il 3 di ottobre», pero es menos frecuente). Oggi è il due gennaio (hoy es 2 de enero). El único día que usa ordinal es el primero: il primo maggio (no «il uno maggio»). Para el año: nel 2024 (en 2024). Para preguntar: Quanti ne abbiamo oggi? o Che giorno è oggi?\n\nLos ordinales (como adjetivos, cambian en -o, -a, -i, -e): primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo. Desde el 11 se agrega -esimo al número: undicesimo, ventesimo. Il secondo piano (el segundo piso), la prima volta (la primera vez)."
     },
     {
       "id": "u59",
