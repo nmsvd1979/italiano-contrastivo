@@ -6,8 +6,7 @@ Terminado cuando: la compuerta de la tarea 9 se cumple (cobertura sin parciales 
 Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-20)
 
 ## Preguntas para el usuario
-- T4 · ¿Apruebas la sección B del informe de auditoría (B1–B16), o cuáles sí y cuáles no? · son cambios que se ven (nombres de secciones, plan del día, Ruta) y por regla van con tu visto bueno.
-- T7 · ¿Apruebas las 13 piezas nuevas de `docs/comparacion-cursos-a1-a2.md`? · agregan contenido en italiano a A1 (que estaba congelado) y a A2.
+- (vacío)
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
@@ -19,6 +18,11 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 | 5 | Referencias verificadas: perfil oficial, CILS/PLIDA, índices de manuales, Busuu y Duolingo | docs/referencias-cursos.md | - | sí | cada fuente con enlace comprobado y qué se leyó | hecha | ee6852f: docs/referencias-cursos.md. Leídos los índices completos de Nuovo Espresso 1–3 y Dieci A1–A2, CILS, PLIDA y CELI; no leídos: Profilo (de pago), Al dente; Nuovissimo Progetto solo 3 unidades |
 | 6 | Tabla de comparación A1 y A2: lo tenemos, a medias, falta | docs/comparacion-cursos-a1-a2.md | 5 | no | cada fila con su fuente | hecha | ee6852f: docs/comparacion-cursos-a1-a2.md, con 13 piezas propuestas (4 de A1, 9 de A2). El conteo de frases es por patrones de texto, no frase a frase |
 | 7 | Cerrar huecos de A1 y A2 (22 parciales, 2 huecos y lo que revele la tabla) | schemas/data, scripts/autorales.py, pipeline, content | 6 | no | test_cobertura_a1/a2, test_cierre_a2, ruta_obligatoria; tres suites | pendiente | |
+| 4b | Corrección que explica tu error concreto en todo ejercicio (B1) | web/src/state, web/src/ui/kit/Feedback.tsx, items | 3 | no | pruebas con errores reales de conjugación, artículo, preposición, acento, doble, palabra que falta o sobra | pendiente | |
+| 4c | Meta del día: total del plan y lo recomendado (B2) | TodayScreen, state/today | 3 | no | prueba + captura | pendiente | |
+| 4d | Resto de la sección B (B3–B12, B14–B16) y fallas A13–A19 | web/src/ui, styles.css | 3 | no | pruebas + capturas antes/después | pendiente | |
+| 7a | A1: irregulares (uscire, dare, dire, bere, sapere), ordinales y fecha, imperativo de voi, entonación | schemas, pipeline, content, autorales | 6 | no | test_cobertura_a1 sin parciales ni huecos | pendiente | |
+| 7b | A2: condicional propio, imperativo de Lei, modales en pasado, sapere/conoscere + bisogna + stare per, cui, se + presente / exclamaciones / -mente, 4 juegos de rol, vocabulario, resumen del módulo | schemas, pipeline, content, autorales, web | 6 | no | test_cobertura_a2 y test_cierre_a2 sin parciales ni huecos | pendiente | |
 | 8 | Auditoría de contenido A1–A2 por dos IA independientes | content/audits, docs/dudas-italiano.md | 7 | no | informe con cuánto revisó y rechazó cada una | pendiente | |
 | 9 | Compuerta para B1 | docs, planes | 4, 8 | no | las tres condiciones de «Terminado cuando» | pendiente | necesita la prueba del usuario en el iPhone |
 | 10 | Plan propio de B1 (programa, fuentes, módulos) | planes/, schemas/data/syllabus-b1.json | 9 | no | plan aprobado por el usuario | pendiente | |
@@ -29,3 +33,4 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 - 2026-12-20 18:00 · Tarea 1 hecha. Hallazgo funcional arreglado de inmediato: en la práctica de Verbos la barra de pestañas tapaba «Comprobar» (ahora todo botón fijo queda sobre la barra). Tareas 2 y 5 en curso.
 
 - 2026-12-20 20:30 · Tareas 2, 3, 5 y 6 hechas; la 4 en curso (12 fallas arregladas). Preguntas T4 y T7 abiertas para el usuario.
+- 2026-12-20 21:00 · El usuario aprueba toda la sección B y las 13 piezas de contenido («dale con todo»). Pide que la corrección explique siempre el error concreto y que la meta del día diga el total y lo recomendado. B1 queda para cuando A1 y A2 estén cerrados.
