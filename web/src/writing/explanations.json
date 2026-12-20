@@ -20,6 +20,6 @@
   "ERR_PREP_PLACE": "Con ciudades se usa a (vivo a Roma, arrivo a Roma); con países y regiones, in (vado in Italia). El español usa 'en' para vivir y 'a' para ir sin distinguir ciudad de país.",
   "ERR_REFLEXIVE_AUX": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).",
   "ERR_RELATIVO_CHE": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.",
-  "ERR_SUBORDINATE": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).",
+  "ERR_SUBORDINATE": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.",
   "ERR_TENERE_AVERE": "'Tener' del español corresponde a avere (hai ragione), no a tenere (sostener, mantener)."
 }

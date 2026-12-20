@@ -27,6 +27,7 @@ A2_B1_MAX_WORDS = 10   # una frase que el estimador marca B1 solo entra a una un
 # Lo que el filtro rechaza siempre (condicional, imperativo formal, combinados) pero que una cápsula concreta de A2 sí enseña.
 ALLOW_BY_CODE = {
     "ERR_FUTURO_RADICE": {"condizionale"},
+    "ERR_CONDIZIONALE_PERSONA": {"condizionale"},
     "ERR_IMPERATIVO_LEI": {"imperativo_formale"},
     "ERR_CLITIC_CI": {"combinati"},
 }

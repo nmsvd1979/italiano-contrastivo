@@ -327,6 +327,46 @@ def subordinate(it: str):
     return m and _mk("ERR_SUBORDINATE", m, 1, "per che", "l1_calque")
 
 
+# ── ERR_QUANDO_FUTURO: quando sarò grande → *quando sia grande (calco de «cuando sea grande») ──────────────────────────────────
+# El español pone subjuntivo después de «cuando» para el futuro; el italiano, futuro (o presente). La tabla futuro → congiuntivo viene de
+# Morph-it! (scripts/futuro_tabla.py) y ya descarta el congiuntivo que coincide con un indicativo («arrivi», «torni»: válidos). Se excluye la
+# 3.ª persona de essere y avere («quando sia necessario», «quando abbia finito» existen en registro formal).
+_FUT_SUB: dict[str, str] | None = None
+_QUANDO_FUT = re.compile(r"(?:^|(?<=\w )|(?<=\w, ))(?:quando)\s+(?:(?:non|ci|ti|mi|si|vi|lo|la|li|le|ne|io|tu|lui|lei|noi|voi|loro)\s+){0,2}([a-zàèéìòù]+)\b", re.I)
+_FUT_FORMAL = {"sarà", "saranno", "avrà", "avranno"}
+
+
+def quando_futuro(it: str):
+    global _FUT_SUB
+    if it.rstrip().endswith("?"):
+        return None   # «Quando tornerai?» es una pregunta: ahí el futuro también es futuro en español
+    if _FUT_SUB is None:
+        from pathlib import Path
+        import json
+        _FUT_SUB = json.loads((Path(__file__).resolve().parents[1] / "vocab" / "futuro_congiuntivo.json").read_text(encoding="utf8"))
+    found = [m for m in _QUANDO_FUT.finditer(it) if m.group(1).lower() in _FUT_SUB and m.group(1).lower() not in _FUT_FORMAL
+             and not re.search(r"\b(so|sai|sa|sappiamo|sapete|sanno|sicur[oaie] di|idea di|chiedo|chiede|domando|dimmi|dica)\s+$", it[: m.start()], re.I)]   # «Non so quando verrà»: en español también futuro («no sé cuándo vendrá»)
+    if len(found) != 1:
+        return None
+    m = found[0]
+    return _mk("ERR_QUANDO_FUTURO", m, 1, _FUT_SUB[m.group(1).lower()], "l1_calque")
+
+
+# ── ERR_CONDIZIONALE_PERSONA: io vorrei → *io vorrebbe ───────────────────────────────────────────────────────────────────────
+# En español el condicional de «yo» y de «él» es la misma forma (yo querría, él querría); en italiano no: io vorrei, lui vorrebbe. Solo con
+# «io» delante: sin sujeto, «Vorrebbe un caffè?» es italiano correcto (Lei).
+_COND_IO = re.compile(r"\bio\s+(?:non\s+)?(?:(?:mi|ti|ci|vi|lo|la|li|le|ne|gli|glielo|gliela|ce|te|me)\s+){0,2}([a-zàèéìòù]{2,}rei)\b", re.I)
+_NOT_COND = {"ebrei"}
+
+
+def condizionale_persona(it: str):
+    found = [m for m in _COND_IO.finditer(it) if m.group(1).lower() not in _NOT_COND]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    return _mk("ERR_CONDIZIONALE_PERSONA", m, 1, m.group(1)[:-2] + "ebbe", "morphological")
+
+
 # ── ERR_SPAZIO_PREP ──────────────────────────────────────────────────────────────────────────────────────────────────────────
 _SPAZIO = re.compile(r"\b(?:di fronte|accanto|in fondo|davanti|di fianco|in mezzo|intorno|attorno|dirimpetto) (a)\b", re.I)
 
@@ -446,6 +486,8 @@ GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_ACCENT_TRANSFER": accent_transfer,
     "ERR_OPINIONE": opinione,
     "ERR_SUBORDINATE": subordinate,
+    "ERR_QUANDO_FUTURO": quando_futuro,
+    "ERR_CONDIZIONALE_PERSONA": condizionale_persona,
     "ERR_SPAZIO_PREP": spazio_prep,
     "ERR_DATE_ORARI": date_orari,
     "ERR_SI_IMPERSONALE": si_impersonale,

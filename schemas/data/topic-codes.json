@@ -1068,13 +1068,41 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).",
+    "explanation_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.",
     "example_wrong": "Studio per che voglio imparare.",
     "example_right": "Studio perché voglio imparare.",
     "detectors": [
       "autocheck"
     ],
     "source": "Proyecto italiano-contrastivo, plan de A2 (docs/specs/2026-11-26-plan-a2.md y schemas/data/syllabus-a2.json); errores contrastivos con cita en el cuaderno NotebookLM «App para aprender italiano».",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_QUANDO_FUTURO",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.",
+    "example_wrong": "Quando sia grande voglio fare il medico.",
+    "example_right": "Quando sarò grande voglio fare il medico.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g38 del programa A2 (subordinadas temporales). Formas: Morph-it! (CC BY-SA 2.0).",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_CONDIZIONALE_PERSONA",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.",
+    "example_wrong": "Io vorrebbe un caffè.",
+    "example_right": "Io vorrei un caffè.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g31 del programa A2 (condicional de cortesía y consejo) y la comparación con Nuovo Espresso 2 y Dieci A2.",
     "review_status": "needs_review"
   },
   {

@@ -68,6 +68,11 @@ POSITIVOS = [
     ("ERR_OPINIONE", "Secondo me è giusto.", "Secondo me", "Secondo io"),
     ("ERR_OPINIONE", "Sono d'accordo con voi.", "d'accordo", "di accordo"),
     ("ERR_SUBORDINATE", "Studio perché voglio imparare.", "perché", "per che"),
+    ("ERR_QUANDO_FUTURO", "Quando sarò grande voglio fare il medico.", "sarò", "sia"),
+    ("ERR_QUANDO_FUTURO", "Ti chiamo quando avrò finito.", "avrò", "abbia"),
+    ("ERR_QUANDO_FUTURO", "Quando andrete in Italia, visitate Roma.", "andrete", "andiate"),
+    ("ERR_CONDIZIONALE_PERSONA", "Io vorrei un caffè.", "vorrei", "vorrebbe"),
+    ("ERR_CONDIZIONALE_PERSONA", "Io non lo farei mai.", "farei", "farebbe"),
     ("ERR_SPAZIO_PREP", "La banca è di fronte a la stazione.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Abito accanto a mia sorella.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Il bar è di fianco a casa mia.", "a", "di"),
@@ -109,6 +114,11 @@ VALIDAS = [
     ("ERR_CLITICO_POSIZIONE", "Lo posso fare domani."),         # las dos posiciones valen
     ("ERR_CLITICO_POSIZIONE", "Non lo fare più."),
     ("ERR_FUTURO_RADICE", "Quando arrivi ti chiamo."),          # presente de «tu», válido
+    ("ERR_QUANDO_FUTURO", "Quando arriverò ti chiamo."),        # «arrivi» (congiuntivo) también es indicativo de «tu»: no se puede mostrar como error
+    ("ERR_QUANDO_FUTURO", "Quando sarà pronto, mangiamo."),     # «quando sia pronto» existe en registro formal
+    ("ERR_QUANDO_FUTURO", "Quando tornerai?"),                  # pregunta: el español también usa futuro
+    ("ERR_QUANDO_FUTURO", "Non so quando verrà."),
+    ("ERR_CONDIZIONALE_PERSONA", "Vorrebbe un caffè?"),             # sin «io»: forma de cortesía (Lei), válida              # pregunta indirecta: «no sé cuándo vendrá», también futuro
     ("ERR_FUTURO_RADICE", "Vorrei un caffè."),                  # volerei sería válido (de volare)
     ("ERR_FUTURO_RADICE", "Vado a mangiare a casa."),           # ir a + infinitivo con movimiento
     ("ERR_FUTURO_RADICE", "Se pioverà resto a casa."),
