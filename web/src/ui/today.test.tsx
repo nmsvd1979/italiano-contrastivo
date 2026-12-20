@@ -52,21 +52,19 @@ describe("Hoy: referencia diaria y plan por contenido", () => {
   });
   it("muestra los minutos de hoy frente a los 30 de referencia", () => {
     render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 5 * 60, fluidez: 4 * 60 + 30 } })} />);
-    expect(screen.getByText("Hoy llevas 9 de 30 min")).toBeTruthy();
+    expect(screen.getByText("Hoy llevas 9 de 30 min recomendados")).toBeTruthy();
     expect(screen.getByRole("progressbar").getAttribute("aria-valuenow")).toBe("9");
   });
-  it("al llegar a 30 min dice que el mínimo está cumplido y que puede seguir", () => {
+  it("al llegar a 30 min dice que cumpliste lo recomendado", () => {
     render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 31 * 60 } })} />);
-    expect(screen.getByText("Hoy llevas 31 min")).toBeTruthy();
-    expect(screen.getByText(/Mínimo de hoy cumplido/)).toBeTruthy();
+    expect(screen.getByText("Hoy llevas 31 min: cumpliste los 30 recomendados")).toBeTruthy();
   });
   it("sin tiempo medido muestra 0 de 30", () => {
     render(<TodayScreen plan={plan()} day={day()} />);
-    expect(screen.getByText("Hoy llevas 0 de 30 min")).toBeTruthy();
+    expect(screen.getByText("Hoy llevas 0 de 30 min recomendados")).toBeTruthy();
   });
-  it("la nota de la guía dice los minutos y no muestra código sin procesar", () => {
+  it("la meta no muestra código sin procesar", () => {
     render(<TodayScreen plan={plan()} day={day()} />);
-    expect(screen.getByText("Es solo una guía: el plan sigue aunque pases de 30 min.")).toBeTruthy();
     expect(document.body.textContent).not.toMatch(/[{}]/);
   });
   it("el botón principal pasa al Refuerzo cuando toca y no hay repaso vencido", () => {
@@ -115,7 +113,19 @@ describe("Hoy: el plan en tres secciones", () => {
     render(<TodayScreen plan={plan()} day={day()} blocks={rows} />);
     expect(screen.getByRole("region", { name: "Entender italiano real" })).toBeTruthy();
     expect(screen.getByRole("region", { name: "Ganar fluidez" })).toBeTruthy();
-    expect(screen.getByText(/4 tareas por hacer · unos 18 min/)).toBeTruthy();
+    expect(screen.getByText("Plan completo de hoy: 4 tareas, unos 18 min.")).toBeTruthy();
+    expect(screen.getByText("Todo cabe en lo recomendado.")).toBeTruthy();
+  });
+  it("dice cuánto es el total y cuánto lo recomendado, y marca «Extra» lo que pasa de los 30 min", () => {
+    render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 25 * 60 } })} blocks={rows} />);
+    expect(screen.getByText("Plan completo de hoy: 4 tareas, unos 18 min.")).toBeTruthy();
+    expect(screen.getByText(/Recomendado: las 2 primeras \(unos 13 min\)\. 2 tareas marcadas «Extra» si te sobra tiempo\./)).toBeTruthy();
+    const extras = [...document.querySelectorAll("ol.pathlist small")].filter((x) => x.textContent?.startsWith("Extra"));
+    expect(extras.length).toBe(2);
+  });
+  it("con los 30 min cumplidos, lo que queda es extra", () => {
+    render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 31 * 60 } })} blocks={rows} />);
+    expect(screen.getByText(/Todo lo que hagas ahora es extra/)).toBeTruthy();
   });
   it("«Continuar» va a la primera fila que falta, no a la sección del repaso", () => {
     render(<TodayScreen plan={plan()} day={day({ stepsDone: ["x"] })} blocks={rows} />);

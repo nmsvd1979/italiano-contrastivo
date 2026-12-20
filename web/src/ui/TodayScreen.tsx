@@ -31,17 +31,32 @@ export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPen
   return { href: "#/ruta", label: "Ver la ruta" };
 }
 
-/** Referencia diaria: los minutos de estudio activo de hoy frente a los 15 de guía, en un anillo. No bloquea nada. */
-function DailyMinimum({ day }: { day: DayProgress }) {
+/**
+ * Meta del día: cuánto es el plan completo de hoy y cuánto se recomienda (30 min de estudio activo).
+ * `recommended`: cuántas de las tareas pendientes caben en lo que falta para los 30 min; las demás son extra.
+ */
+function DayGoal({ day, pending, recommended }: { day: DayProgress; pending?: SessionBlock[]; recommended: number }) {
   const total = totalSeconds(day.seconds ?? {});
   const mins = Math.floor(total / 60);
+  const rec = DAILY_MIN_SECONDS / 60;
   const met = total >= DAILY_MIN_SECONDS;
+  const minOf = (bs: SessionBlock[]) => Math.max(1, Math.round(bs.reduce((n, x) => n + x.seconds, 0) / 60));
+  const extra = (pending?.length ?? 0) - recommended;
   return (
-    <div className="dayrow" role="group" aria-label="Referencia diaria">
+    <div className="dayrow" role="group" aria-label="Meta de hoy">
       <DayRing seconds={total} goalSeconds={DAILY_MIN_SECONDS} />
       <div className="t">
-        <b>{met ? `Hoy llevas ${mins} min` : `Hoy llevas ${mins} de ${DAILY_MIN_SECONDS / 60} min`}</b>
-        <small>{met ? "Mínimo de hoy cumplido. Puedes seguir." : `Es solo una guía: el plan sigue aunque pases de ${DAILY_MIN_SECONDS / 60} min.`}</small>
+        <b>{met ? `Hoy llevas ${mins} min: cumpliste los ${rec} recomendados` : `Hoy llevas ${mins} de ${rec} min recomendados`}</b>
+        {!pending ? null : pending.length > 0 ? (
+          <>
+            <small>Plan completo de hoy: {plural(pending.length, "tarea", "tareas")}, unos {minOf(pending)} min.</small>
+            <small>{met
+              ? "Todo lo que hagas ahora es extra: suma, pero no es obligatorio."
+              : extra > 0
+                ? `Recomendado: ${recommended === pending.length ? "todas" : recommended === 1 ? "la primera" : `las ${recommended} primeras`} (unos ${minOf(pending.slice(0, recommended))} min). ${plural(extra, "tarea marcada", "tareas marcadas")} «Extra» si te sobra tiempo.`
+                : "Todo cabe en lo recomendado."}</small>
+          </>
+        ) : <small>No quedan tareas en el plan de hoy.</small>}
       </div>
     </div>
   );
@@ -59,7 +74,12 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
   const nothingToday = day.reviewsDone === 0 && plan.stepsToday === 0;
   const moduleIndex = plan.place?.view.index ?? plan.module?.view.index;
   const pendingBlocks = blocks?.filter((x) => !x.done) ?? [];
-  const pendingMin = Math.round(pendingBlocks.reduce((n, x) => n + x.seconds, 0) / 60);
+  // Lo recomendado: las tareas pendientes, en el orden en que se ven, hasta completar los 30 min de hoy (la que cruza el límite cuenta).
+  const left = Math.max(0, DAILY_MIN_SECONDS - totalSeconds(day.seconds ?? {}));
+  let acc = 0, recommended = 0;
+  const ordered = (['aprender', 'entender', 'fluidez'] as PlanSection[]).flatMap((s) => pendingBlocks.filter((b) => sectionOf(b) === s));
+  for (const b of ordered) { if (acc >= left) break; acc += b.seconds; recommended++; }
+  const extraSet = new Set(ordered.slice(recommended));
   const sections = (blocks ? (['aprender', 'entender', 'fluidez'] as PlanSection[]) : []).map((s) => ({ s, items: blocks!.map((b, i) => ({ b, i })).filter((x) => sectionOf(x.b) === s) })).filter((sec) => sec.items.length > 0);
   return (
     <main className="today" data-tone={moduleIndex === undefined ? undefined : toneOf(moduleIndex)}>
@@ -111,8 +131,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
         )}
         {plan.place && <ModuleStrip view={plan.place.view} />}
       </div>
-      <DailyMinimum day={day} />
-      {blocks && <p className="tally"><b>Plan de hoy:</b> {plural(pendingBlocks.length, "tarea", "tareas")} por hacer{pendingMin > 0 ? ` · unos ${pendingMin} min` : ""}</p>}
+      <DayGoal day={day} pending={blocks ? pendingBlocks : undefined} recommended={recommended} />
       {sections.map((sec) => {
         // Un «toca ahora» por sección: las secciones 2 y 3 se hacen cuando quieras, no esperan a que termines la primera.
         const nowIndex = sec.items.find(({ b }) => !b.done)?.i;
@@ -120,7 +139,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
           <section key={sec.s} aria-label={SECTION_LABEL[sec.s]}>
             <p className="eyebrow" style={{ margin: "12px 0 4px" }}>{SECTION_LABEL[sec.s]}</p>
             {sec.s !== "aprender" && <p className="note" style={{ margin: "0 0 4px" }}><small>Puedes hacerlo cuando quieras, en cualquier orden.</small></p>}
-            <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
+            <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: extraSet.has(b) ? `Extra, si te sobra tiempo${b.subtitle ? ` · ${b.subtitle}` : ""}` : b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
           </section>
         );
       })}
