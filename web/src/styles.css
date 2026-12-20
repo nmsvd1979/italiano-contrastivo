@@ -661,6 +661,10 @@ ul.pareja button { flex: none; min-height: 44px; }
 .feedback .fb-listen .speak { display: flex; flex-wrap: wrap; gap: var(--sp2); align-items: center; }
 .feedback .fb-listen .speak button { min-height: 44px; }
 .feedback .fb-rule { margin: 0 0 var(--sp2); padding: var(--sp3); border-radius: 12px; border-left: 4px solid var(--bad); background: color-mix(in srgb, var(--bad) 6%, var(--card)); }
+.feedback .fb-why { margin: 0 0 var(--sp2); padding: var(--sp3); border-radius: 12px; background: color-mix(in srgb, var(--bad) 9%, var(--card)); }
+.feedback .fb-why h3 { margin: 0 0 var(--sp1); font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--bad); }
+.feedback .fb-why p, .feedback .fb-why li { margin: 0; font-size: var(--t-sm); line-height: 1.45; }
+.feedback .fb-why ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
 .feedback .fb-rule h3 { margin: 0 0 var(--sp1); font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--bad); }
 .feedback .fb-rule p { margin: 0; font-size: var(--t-sm); line-height: 1.45; }
 

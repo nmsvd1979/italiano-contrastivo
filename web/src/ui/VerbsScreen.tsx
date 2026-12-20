@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameForm, sameVerbForm, TENSE_LABEL, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
 import { playCue } from "../state/sound";
+import { diagnose } from "../state/diagnose";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
@@ -94,6 +95,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc:
               <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
               {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
               <p className="answer" lang="it">{doc.persons[p.person]} {p.answer}</p>
+              {!checked && <VerbWhy given={value} answer={p.answer} doc={doc} />}
               <p className="fb-listen"><SpeakButton text={p.answer} autoPlay /></p>
               {!checked && <VerbTable verb={p.verb} tense={tense} doc={doc} />}
               <button type="button" className="primary" onClick={() => { setI(i + 1); setValue(""); setChecked(null); }}>Continuar</button>
@@ -126,6 +128,7 @@ export function VerbRecall({ doc, verb, tense, person, onRate }: { doc: VerbsDoc
             <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
             {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
             <p className="answer" lang="it">{doc.persons[person]} {answer}</p>
+            {!checked && <VerbWhy given={value} answer={answer} doc={doc} />}
             <p className="fb-listen"><SpeakButton text={answer} autoPlay /></p>
             {!checked && <VerbTable verb={verb} tense={tense} doc={doc} />}
             <button type="button" className="primary" onClick={() => onRate(checked ? 3 : 1)}>Continuar</button>
@@ -134,4 +137,10 @@ export function VerbRecall({ doc, verb, tense, person, onRate }: { doc: VerbsDoc
       )}
     </div>
   );
+}
+
+/** «Tu error» en las prácticas de conjugar: qué persona o qué verbo es la forma que escribiste. */
+function VerbWhy({ given, answer, doc }: { given: string; answer: string; doc: VerbsDoc }) {
+  const causes = diagnose(given, answer.replace(/([oi])\/[ae]$/, "$1"), { verbs: doc });
+  return causes.length ? <section className="fb-why" aria-label="Tu error"><h3>Tu error</h3><p>{causes[0]}</p></section> : null;
 }

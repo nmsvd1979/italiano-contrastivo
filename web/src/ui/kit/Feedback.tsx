@@ -2,7 +2,8 @@ import { type ReactNode, useEffect } from "react";
 import { useRun } from "./RunContext";
 import { playCue } from "../../state/sound";
 import { SpeakButton } from "../SpeakButton";
-import { useRuleFor } from "./RulesContext";
+import { useDiagnoseCtx, useRuleFor } from "./RulesContext";
+import { diagnose } from "../../state/diagnose";
 import type { Seg } from "./diff";
 import { AiExplain } from "../AiExplain";
 
@@ -18,9 +19,12 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * Al fallar un ejercicio en italiano con respuesta tuya y traducción, la IA explica el error (`noAi`: el ejercicio lo hace por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, answer, said, right, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
   const rule = useRuleFor(codes) ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
+  const diag = useDiagnoseCtx();
+  const target = right ?? speak;
+  const causes = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
@@ -37,6 +41,12 @@ export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es,
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}
         {es && <p className="fb-es"><span>Significa</span> {es}</p>}
         {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
+        {causes.length > 0 && (
+          <section className="fb-why" aria-label="Tu error">
+            <h3>Tu error</h3>
+            {causes.length === 1 ? <p>{causes[0]}</p> : <ul>{causes.map((c) => <li key={c}>{c}</li>)}</ul>}
+          </section>
+        )}
         {!ok && why && <p className="why">{why}</p>}
         {extra}
         {!ok && !noAi && lang === "it" && es && speak && typeof said === "string" && said.trim() && <AiExplain es={es} refs={[speak]} answer={said} />}

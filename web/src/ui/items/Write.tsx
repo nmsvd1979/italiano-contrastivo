@@ -68,7 +68,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       ) : (
         <Feedback ok={ok}
           answer={ok && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
-          said={ok ? undefined : value}
+          said={ok ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
           extra={<>

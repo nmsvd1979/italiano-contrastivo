@@ -26,7 +26,7 @@ export function WordRecall({ lexeme, onRate }: { lexeme: Lexeme & { gdiv?: boole
       {graded === null ? (
         <div className="actions-bottom"><button type="button" className="primary block" disabled={!value.trim()} onClick={() => setGraded(gradeWord(value, lexeme.form, lexeme.art))}>Comprobar</button></div>
       ) : (
-        <Feedback ok={rating === 3} answer={<span>{graded.expected}</span>} said={rating === 3 ? undefined : value}
+        <Feedback ok={rating === 3} answer={<span>{graded.expected}</span>} said={rating === 3 ? undefined : value} right={graded.expected}
           why={override ? undefined : MESSAGE[graded.result] || undefined}
           speak={lexeme.form} es={lexeme.gloss_es}
           extra={<>
