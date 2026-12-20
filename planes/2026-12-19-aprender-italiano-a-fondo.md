@@ -1,0 +1,32 @@
+# Plan: aprender italiano a fondo (no solo el contraste)
+Estado: activo
+Última actualización: 2026-12-19 23:30
+Objetivo: que la app enseñe el idioma en sí (palabras, frases, verbos) además de lo contrastivo, con IA siempre activa y los pendientes de la revisión de uso real cerrados.
+Terminado cuando: las 16 tareas están hechas con su comprobación y commit, las tres suites pasan y el usuario probó en el iPhone lo que solo él puede probar.
+Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-19); hereda los pendientes de `planes/terminados/2026-12-19-revision-uso-real.md`.
+
+## Preguntas para el usuario
+- T1 · Publicar el Worker (`cd worker && npx wrangler deploy`) · sin eso, la IA sin clave responde «clave incorrecta» en dispositivos donde no pegaste la clave (en tu iPhone sigue funcionando con la clave guardada).
+
+## Tareas
+| # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
+|---|-------|-------------------|------------|----------|--------------|--------|------|
+| 1 | IA sin configurar: dirección por defecto, Worker sin clave para corregir | web/src/state/ai.ts, AiSettings.tsx, worker/ | - | sí | pruebas web y del Worker | pendiente | |
+| 2 | La IA explica cada error en todos los ejercicios (con caché) | web/src/ui/kit/Feedback.tsx, items/ | 1 | no | pruebas web | pendiente | |
+| 3 | Preguntar solo lo enseñado: palabras nuevas con glosa (R8) | pipeline (export), schemas, Write.tsx, Cloze.tsx | - | sí | medición antes/después + pruebas | pendiente | |
+| 4 | Escucha sin respuesta obvia (R4) | pipeline/exercises/items.py, calques.py | - | sí | medición de opciones + pytest | pendiente | |
+| 5 | Menos repetición: un formato por oración y tanda; casi duplicadas fuera (R5) | web/src/state/steps.ts, items.py | - | no | medición de apariciones + pruebas | pendiente | |
+| 6 | Mini clase antes de cada cápsula (R9) | StepScreen.tsx, CapsuleScreen.tsx | - | sí | prueba + captura 375 px | pendiente | |
+| 7 | Tareas de habla alineadas con lo enseñado (R11) | speaking (datos), tests/py | - | sí | prueba nueva | pendiente | |
+| 8 | Tarjeta de palabra con ejemplo y emoji | schemas, export, pipeline/vocab | - | sí | pytest + conteo de cobertura | pendiente | |
+| 9 | Palabras de a 4–5: presentar y practicar | WordsStep.tsx, state/ | 8 | no | pruebas + captura | pendiente | |
+| 10 | Repaso de palabras variado (reconocer antes de escribir) | ReviewScreen.tsx, WordRecall.tsx | 9 | no | pruebas | pendiente | |
+| 11 | Paso «Frases clave» obligatorio por módulo | modules.ts, ModuleStepScreen.tsx, PhrasesPanel.tsx, datos | - | sí | pruebas + ruta_obligatoria + captura | pendiente | |
+| 12 | Ejercicios solo en italiano: completa el diálogo, pregunta→respuesta | pipeline/exercises, schemas, ui/items | 11 | no | pruebas + captura | pendiente | |
+| 13 | Tablas de conjugación desde fuente abierta (`verbs.json`) | pipeline, schemas, content | - | sí | prueba contra la fuente; licencia verificada | pendiente | |
+| 14 | Pantalla «Verbos», tabla en fichas y ejercicio «conjuga» | web/src/ui, state | 13 | no | pruebas + captura | pendiente | |
+| 15 | Ruta y Progreso muestran el equilibrio (palabras, frases, verbos) | RutaScreen, Progreso | 9, 11, 14 | no | pruebas + captura | pendiente | |
+| 16 | Registro: CONTINUIDAD.md, CLAUDE.md, dudas; tres suites | docs | todas | no | `npm test` en la raíz | pendiente | |
+
+## Registro
+- 2026-12-19 23:30 · Plan creado y aprobado por el usuario. Decisiones: seguir con la app (no artifact); IA integrada sin configurar (el usuario acepta que la corrección no pida clave); quiere palabras por temas, frases, verbos y lecciones variadas. Medición de partida: A1 tiene 931 palabras en 44 unidades, 93 diálogos, 69 frases y 177 preguntas; faltan ejemplo e imagen por palabra, tablas de verbos, frases obligatorias y control de vocabulario.

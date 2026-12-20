@@ -1,5 +1,5 @@
 # Plan: revisión de uso real (voz, corrección, repetición, lectura)
-Estado: activo
+Estado: terminado (pendientes R4, R5, R8, R9, R11 pasan a planes/2026-12-19-aprender-italiano-a-fondo.md)
 Última actualización: 2026-12-19
 Objetivo: arreglar lo que el usuario encontró al usar la app en el iPhone el 2026-12-19: audio que se salta frases, corrección pobre, ejercicios obvios o repetidos, evaluación de vocabulario no enseñado, lectura fea.
 Terminado cuando: cada tarea está «hecha» o «hecha, sin probar» con su comprobación y su commit; las tres suites (raíz, web, pytest), typecheck y build pasan.
