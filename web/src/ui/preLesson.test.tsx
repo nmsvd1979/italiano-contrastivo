@@ -39,3 +39,15 @@ describe("antes de empezar", () => {
     expect(introSeen("repaso", "2026-12-20")).toBe(false);
   });
 });
+
+describe("la regla no se repite entera en cada paso", () => {
+  it("con foldRule la regla queda plegada en «Repasar la regla»; sin él, a la vista", () => {
+    const topics = [{ code: "X", title: "Tema", goal: "Meta del tema", rule: "Regla del tema" }];
+    const { unmount } = render(<PreLesson heading="Antes de practicar" topics={topics} howto={["x"]} foldRule onStart={() => undefined} />);
+    expect(screen.getByText("Repasar la regla").closest("details")?.open).toBe(false);
+    expect(screen.getByText("Regla del tema").closest("details")).not.toBeNull();
+    unmount();
+    render(<PreLesson heading="Antes de la regla" topics={topics} howto={["x"]} onStart={() => undefined} />);
+    expect(screen.getByText("Regla del tema").closest("details")).toBeNull();
+  });
+});

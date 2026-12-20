@@ -19,7 +19,7 @@ export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
  * «Antes de empezar»: una mini clase de lo que viene (el tema, sus ejemplos y la regla en pocas líneas) y cómo funciona la tanda, para
  * saber qué se pide, cuándo y cómo antes de responder y no ir descubriéndolo con cada error.
  */
-export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/" }: { heading: string; topics: Topic[]; howto: string[]; onStart: () => void; exitHref?: string }) {
+export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/", foldRule }: { heading: string; topics: Topic[]; howto: string[]; onStart: () => void; exitHref?: string; /** La regla ya se vio completa en este tema: queda plegada («Repasar la regla»). */ foldRule?: boolean }) {
   return (
     <main className="focus">
       <FocusHead progress={0} exitHref={exitHref} />
@@ -27,8 +27,18 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/" }: 
       {topics.map((t) => (
         <section key={t.code} className="prelesson" aria-label={t.title}>
           <h3>{t.title}</h3>
-          <p className="goal">{t.goal}</p>
-          <p>{t.rule}</p>
+          {foldRule ? (
+            <details className="fold-rule">
+              <summary>Repasar la regla</summary>
+              <p className="goal">{t.goal}</p>
+              <p>{t.rule}</p>
+            </details>
+          ) : (
+            <>
+              <p className="goal">{t.goal}</p>
+              <p>{t.rule}</p>
+            </>
+          )}
           {t.examples?.length ? <ul className="examples">{t.examples.map((e) => <li key={e.it}><span lang="it">{e.it}</span><small>{e.es}</small><SpeakButton text={e.it} /></li>)}</ul> : null}
         </section>
       ))}

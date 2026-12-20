@@ -74,7 +74,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   if (intro) {
     const byId = new Map(pack.sentences.map((x) => [x.id, x]));
     const examples = unit.parts.descubre.slice(0, 2).map((id) => byId.get(id)).filter((x) => !!x).map((x) => ({ it: x!.it, es: x!.es }));
-    return <PreLesson heading={HEADING[step]!} exitHref={exit} topics={[{ code: unit.codes[0], title: unit.title, goal: unit.goal_es, rule: unit.explanation_es, examples }]} howto={HOWTO[step]!}
+    return <PreLesson heading={HEADING[step]!} exitHref={exit} topics={[{ code: unit.codes[0], title: unit.title, goal: unit.goal_es, rule: unit.explanation_es, examples }]} howto={HOWTO[step]!} foldRule={step !== "capsula"}
       onStart={() => { markIntroSeen(`paso:${unitId}:${step}`, today); setIntro(false); }} />;
   }
   return (
