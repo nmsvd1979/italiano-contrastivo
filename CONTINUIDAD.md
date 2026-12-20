@@ -4,6 +4,24 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-20 (77) — Español neutro, «conjuga» en el repaso, calentamiento del Cierre y nota sobre Duolingo
+**Pedido del usuario:** «Dale con los 3 al tiro y con todo lo que faltaba» (con Opus fijo).
+**Hecho:**
+- Español neutro (`9f413cf`, `b616876`): se reemplazaron chilenismos (computador → computadora, seguido → a menudo, atrasado → con retraso / llego tarde, demorar → tardar, volante → folleto, combinación → conexión, flojo → perezoso). Son 81 reemplazos en textos, habla y vocabulario, más 10 oraciones de la base corregidas solo en su español (`content/audits/2026-12-20-espanol-neutro.json`). «¿Lo necesitas pronto?» pasó a «enseguida» (traduce *subito*).
+- Respuestas modelo trasladadas a `scripts/autorales.py` (`RESPUESTAS_HABLA`; orden `python scripts/autorales.py respuestas`), como pide la regla, y añadidas a `regenerar.sh`, donde faltaban (`2879586`). La salida queda idéntica.
+- Concordancia (`97f6a05`): las respuestas que dependen de quien habla van con barra (*stanco/a*, *cileno/a*, *stato/a*), y la voz lee solo la primera forma (`forVoice`). Se añadieron las dudas 37–41 a `docs/dudas-italiano.md`.
+- Verbos (`367c917`): tabla de conjugación en la ficha de 14 unidades de verbos (`UNIT_VERBS`) y tarjetas «conjuga» en el repaso. Entran al terminar un paso de esas unidades y vuelven al día siguiente; cada vuelta pide otra persona; el passato con *essere* acepta *andato* y *andata*. No gastan el cupo de palabras nuevas.
+- Cierre (`c3d4799`): calentamiento opcional de pregunta → respuesta con preguntas que la Entrada no mostró. **No entra en la nota**, porque el Cierre mide la escritura sin opciones y las respuestas no las revisó un nativo.
+- Tarea 5 cerrada sin más cambios. La tercera opción se mantiene, porque quitarla deja un 50 % de acierto al azar. La repetición de oraciones (3,1 por unidad) baja solo con oraciones nuevas, no con código.
+- Nota `docs/nota-2026-12-20-duolingo-evidencia.md` (Loewen 2019 y Rachels 2018, leídos solo en su resumen; Jiang 2024, texto completo). La práctica diaria corta está respaldada; que la app enseñe a hablar y escribir, no. Por eso la Salida sigue siendo obligatoria. No hay cambios de código.
+- Capturas a 375 px en `data/work/capturas/f5-*.png` (`bfebd9f`): calentamiento, pregunta → respuesta, ficha con conjugación y «Tus palabras».
+**Comprobado:** web 129 archivos, 2.278 pruebas; tsc; pytest 1.639 (1 omitida); raíz 29; Worker 20.
+**No comprobado:**
+- Faltan capturas de las frases clave de la Entrada y de la tarjeta «conjuga» dentro del repaso (es la misma interfaz que la práctica de Verbos).
+- Nada de esto se probó en el iPhone.
+- Ningún nativo revisó el español ni las respuestas.
+**Siguiente paso:** que el usuario pruebe en el iPhone una unidad de verbos (ficha y repaso al día siguiente) y el calentamiento de un Cierre.
+
 ## 2026-12-20 (76) — Investigación gratuita, respuestas modelo de «pregunta → respuesta» y auditoría
 **Pedido del usuario:** investigar cómo enseñar italiano desde cero (no solo el contraste), auditar lo construido y publicar. Perplexity descartado: cobra por consulta. Plan: `~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md` (aprobado).
 **Evidencia (Consensus y OpenAlex, gratis):** la instrucción explícita supera a la implícita (Li et al. 2023, d ≈ 0.8–1.1; Norris & Ortega 2000); el repaso espaciado mejora la retención (Kim et al. 2022); tras practicar palabras, a las pruebas diferidas el significado baja de 60 % a 39 % (Webb et al. 2020); recuperar gana a releer (Karpicke & Roediger 2008); leer solo enseña poco (Webb et al. 2023: 9–18 %); los dibujos no enseñan más que la traducción (Carpenter & Olson 2012). Duolingo: Loewen et al. 2019 y Rachels et al. 2017 existen, pero **no leí sus resultados completos**; Jiang et al. 2024 es de Duolingo (conflicto de interés). Lo contrastivo no quedó respaldado: la búsqueda se quedó sin respuesta por límite de consultas.
@@ -14,7 +32,7 @@ Registro de avances. Lo más reciente arriba.
 **Comprobado:** web 127 archivos, 2.266 pruebas; pytest 1.639 (1 omitida); raíz 29; Worker 20; tsc.
 **No comprobado:** captura a 375 px del paso nuevo (el guion de captura se atascó en una pantalla de lectura; sin captura, sin iPhone); audio de las preguntas nuevas; ningún nativo revisó las 177 respuestas.
 **Después (mismo día):** Worker desplegado con la sesión de Cloudflare del usuario (versión e667fe49); `/ping` responde con Qwen, `/check` corrige sin clave (probado con «Io ho stanco oggi» → marca «ho» y propone «sono»), `/transcribe` sigue pidiendo clave. Las 177 respuestas las auditaron dos modelos más fuertes que el que las escribió (Opus 11 cambios, Fable 14): se aplicaron las 10 en que coinciden y 3 de un solo auditor con motivo objetivo; quedaron sin cambiar 2 de estilo («arrivo tardi», orden de «alle otto ieri sera»). Registro: `content/audits/2026-12-20-respuestas-habla.json`. Sigue `needs_review`: no es revisión de un nativo. Pendiente: la pregunta `iq_ht_a2m05_4` dice «¿Lo necesitas pronto?» (debería ser «enseguida») y varias traducciones usan chilenismos («seguido», «me demoro»).
-**Desviación:** la regla dice que `authored: true` se escribe solo en `scripts/autorales.py`; las respuestas están en `scripts/respuestas_habla.py`. Se pasan a `autorales.py` si el usuario lo pide.
+**Desviación (resuelta en la 77):** las respuestas estaban en `scripts/respuestas_habla.py`; ya están en `scripts/autorales.py`.
 **Pendiente del plan:** «conjuga» en el repaso y tabla de verbos en las fichas (tarea 14); alternar la tercera opción y bajar repeticiones (tarea 5); leer Loewen 2019 y Rachels 2017 y dejar la nota en `docs/` (tarea 11).
 **Siguiente paso:** publicar la web (`git push origin main`); que el usuario publique el Worker con `npx wrangler deploy` en `worker/` y pruebe la pregunta → respuesta en el iPhone.
 
