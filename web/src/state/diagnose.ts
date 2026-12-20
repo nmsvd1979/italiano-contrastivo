@@ -9,7 +9,7 @@ import { formsOf, type AnyTense } from "./verbs";
 export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined };
 
 const PERSON_ES = ["yo (io)", "tú (tu)", "él o ella (lui / lei)", "nosotros (noi)", "ustedes / vosotros (voi)", "ellos (loro)"];
-const TENSE_ES: Record<AnyTense, string> = { presente: "presente", imperfetto: "imperfetto", futuro: "futuro", passato: "passato prossimo" };
+const TENSE_ES: Record<AnyTense, string> = { presente: "presente", imperfetto: "imperfetto", futuro: "futuro", condizionale: "condicional", passato: "passato prossimo" };
 const ARTICLES = new Set(["il", "lo", "la", "l'", "i", "gli", "le", "un", "uno", "una", "un'"]);
 const PREPS = new Set(["a", "di", "da", "in", "con", "su", "per", "tra", "fra",
   "al", "allo", "alla", "all'", "ai", "agli", "alle", "del", "dello", "della", "dell'", "dei", "degli", "delle",
@@ -43,7 +43,7 @@ function verbIndex(doc: VerbsDoc): Map<string, VerbHit[]> {
   const hit = indexCache.get(doc);
   if (hit) return hit;
   const m = new Map<string, VerbHit[]>();
-  for (const v of doc.verbs) for (const tense of ["presente", "imperfetto", "futuro"] as const) {
+  for (const v of doc.verbs) for (const tense of ["presente", "imperfetto", "futuro", "condizionale"] as const) {
     formsOf(v, tense, doc.verbs).forEach((f, person) => {
       const k = key(f);
       m.set(k, [...(m.get(k) ?? []), { inf: v.inf, es: v.es, tense, person }]);

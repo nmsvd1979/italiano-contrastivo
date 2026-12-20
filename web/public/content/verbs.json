@@ -46,6 +46,14 @@
      "saremo",
      "sarete",
      "saranno"
+    ],
+    "condizionale": [
+     "sarei",
+     "saresti",
+     "sarebbe",
+     "saremmo",
+     "sareste",
+     "sarebbero"
     ]
    },
    "irregular": [
@@ -88,6 +96,14 @@
      "avremo",
      "avrete",
      "avranno"
+    ],
+    "condizionale": [
+     "avrei",
+     "avresti",
+     "avrebbe",
+     "avremmo",
+     "avreste",
+     "avrebbero"
     ]
    },
    "irregular": [
@@ -129,6 +145,14 @@
      "faremo",
      "farete",
      "faranno"
+    ],
+    "condizionale": [
+     "farei",
+     "faresti",
+     "farebbe",
+     "faremmo",
+     "fareste",
+     "farebbero"
     ]
    },
    "irregular": [
@@ -169,6 +193,14 @@
      "andremo",
      "andrete",
      "andranno"
+    ],
+    "condizionale": [
+     "andrei",
+     "andresti",
+     "andrebbe",
+     "andremmo",
+     "andreste",
+     "andrebbero"
     ]
    },
    "irregular": [
@@ -209,6 +241,14 @@
      "staremo",
      "starete",
      "staranno"
+    ],
+    "condizionale": [
+     "starei",
+     "staresti",
+     "starebbe",
+     "staremmo",
+     "stareste",
+     "starebbero"
     ]
    },
    "irregular": [
@@ -247,6 +287,14 @@
      "verremo",
      "verrete",
      "verranno"
+    ],
+    "condizionale": [
+     "verrei",
+     "verresti",
+     "verrebbe",
+     "verremmo",
+     "verreste",
+     "verrebbero"
     ]
    },
    "irregular": [
@@ -287,6 +335,14 @@
      "potremo",
      "potrete",
      "potranno"
+    ],
+    "condizionale": [
+     "potrei",
+     "potresti",
+     "potrebbe",
+     "potremmo",
+     "potreste",
+     "potrebbero"
     ]
    },
    "irregular": [
@@ -328,6 +384,14 @@
      "vorremo",
      "vorrete",
      "vorranno"
+    ],
+    "condizionale": [
+     "vorrei",
+     "vorresti",
+     "vorrebbe",
+     "vorremmo",
+     "vorreste",
+     "vorrebbero"
     ]
    },
    "irregular": [
@@ -369,6 +433,14 @@
      "dovremo",
      "dovrete",
      "dovranno"
+    ],
+    "condizionale": [
+     "dovrei",
+     "dovresti",
+     "dovrebbe",
+     "dovremmo",
+     "dovreste",
+     "dovrebbero"
     ]
    },
    "irregular": [
@@ -410,6 +482,14 @@
      "sapremo",
      "saprete",
      "sapranno"
+    ],
+    "condizionale": [
+     "saprei",
+     "sapresti",
+     "saprebbe",
+     "sapremmo",
+     "sapreste",
+     "saprebbero"
     ]
    },
    "irregular": [
@@ -451,6 +531,14 @@
      "diremo",
      "direte",
      "diranno"
+    ],
+    "condizionale": [
+     "direi",
+     "diresti",
+     "direbbe",
+     "diremmo",
+     "direste",
+     "direbbero"
     ]
    },
    "irregular": [
@@ -492,6 +580,14 @@
      "daremo",
      "darete",
      "daranno"
+    ],
+    "condizionale": [
+     "darei",
+     "daresti",
+     "darebbe",
+     "daremmo",
+     "dareste",
+     "darebbero"
     ]
    },
    "irregular": [
@@ -531,6 +627,14 @@
      "usciremo",
      "uscirete",
      "usciranno"
+    ],
+    "condizionale": [
+     "uscirei",
+     "usciresti",
+     "uscirebbe",
+     "usciremmo",
+     "uscireste",
+     "uscirebbero"
     ]
    },
    "irregular": [
@@ -571,6 +675,14 @@
      "berremo",
      "berrete",
      "berranno"
+    ],
+    "condizionale": [
+     "berrei",
+     "berresti",
+     "berrebbe",
+     "berremmo",
+     "berreste",
+     "berrebbero"
     ]
    },
    "irregular": [
@@ -613,6 +725,14 @@
      "piaceremo",
      "piacerete",
      "piaceranno"
+    ],
+    "condizionale": [
+     "piacerei",
+     "piaceresti",
+     "piacerebbe",
+     "piaceremmo",
+     "piacereste",
+     "piacerebbero"
     ]
    },
    "irregular": [
@@ -652,6 +772,14 @@
      "parleremo",
      "parlerete",
      "parleranno"
+    ],
+    "condizionale": [
+     "parlerei",
+     "parleresti",
+     "parlerebbe",
+     "parleremmo",
+     "parlereste",
+     "parlerebbero"
     ]
    }
   },
@@ -686,6 +814,14 @@
      "abiteremo",
      "abiterete",
      "abiteranno"
+    ],
+    "condizionale": [
+     "abiterei",
+     "abiteresti",
+     "abiterebbe",
+     "abiteremmo",
+     "abitereste",
+     "abiterebbero"
     ]
    }
   },
@@ -720,6 +856,14 @@
      "lavoreremo",
      "lavorerete",
      "lavoreranno"
+    ],
+    "condizionale": [
+     "lavorerei",
+     "lavoreresti",
+     "lavorerebbe",
+     "lavoreremmo",
+     "lavorereste",
+     "lavorerebbero"
     ]
    }
   },
@@ -754,6 +898,14 @@
      "mangeremo",
      "mangerete",
      "mangeranno"
+    ],
+    "condizionale": [
+     "mangerei",
+     "mangeresti",
+     "mangerebbe",
+     "mangeremmo",
+     "mangereste",
+     "mangerebbero"
     ]
    }
   },
@@ -788,6 +940,14 @@
      "studieremo",
      "studierete",
      "studieranno"
+    ],
+    "condizionale": [
+     "studierei",
+     "studieresti",
+     "studierebbe",
+     "studieremmo",
+     "studiereste",
+     "studierebbero"
     ]
    }
   },
@@ -822,6 +982,14 @@
      "compreremo",
      "comprerete",
      "compreranno"
+    ],
+    "condizionale": [
+     "comprerei",
+     "compreresti",
+     "comprerebbe",
+     "compreremmo",
+     "comprereste",
+     "comprerebbero"
     ]
    }
   },
@@ -856,6 +1024,14 @@
      "guarderemo",
      "guarderete",
      "guarderanno"
+    ],
+    "condizionale": [
+     "guarderei",
+     "guarderesti",
+     "guarderebbe",
+     "guarderemmo",
+     "guardereste",
+     "guarderebbero"
     ]
    }
   },
@@ -890,6 +1066,14 @@
      "ascolteremo",
      "ascolterete",
      "ascolteranno"
+    ],
+    "condizionale": [
+     "ascolterei",
+     "ascolteresti",
+     "ascolterebbe",
+     "ascolteremmo",
+     "ascoltereste",
+     "ascolterebbero"
     ]
    }
   },
@@ -924,6 +1108,14 @@
      "giocheremo",
      "giocherete",
      "giocheranno"
+    ],
+    "condizionale": [
+     "giocherei",
+     "giocheresti",
+     "giocherebbe",
+     "giocheremmo",
+     "giochereste",
+     "giocherebbero"
     ]
    }
   },
@@ -958,6 +1150,14 @@
      "pagheremo",
      "pagherete",
      "pagheranno"
+    ],
+    "condizionale": [
+     "pagherei",
+     "pagheresti",
+     "pagherebbe",
+     "pagheremmo",
+     "paghereste",
+     "pagherebbero"
     ]
    }
   },
@@ -992,6 +1192,14 @@
      "cercheremo",
      "cercherete",
      "cercheranno"
+    ],
+    "condizionale": [
+     "cercherei",
+     "cercheresti",
+     "cercherebbe",
+     "cercheremmo",
+     "cerchereste",
+     "cercherebbero"
     ]
    }
   },
@@ -1026,6 +1234,14 @@
      "arriveremo",
      "arriverete",
      "arriveranno"
+    ],
+    "condizionale": [
+     "arriverei",
+     "arriveresti",
+     "arriverebbe",
+     "arriveremmo",
+     "arrivereste",
+     "arriverebbero"
     ]
    }
   },
@@ -1060,6 +1276,14 @@
      "torneremo",
      "tornerete",
      "torneranno"
+    ],
+    "condizionale": [
+     "tornerei",
+     "torneresti",
+     "tornerebbe",
+     "torneremmo",
+     "tornereste",
+     "tornerebbero"
     ]
    }
   },
@@ -1094,6 +1318,14 @@
      "ameremo",
      "amerete",
      "ameranno"
+    ],
+    "condizionale": [
+     "amerei",
+     "ameresti",
+     "amerebbe",
+     "ameremmo",
+     "amereste",
+     "amerebbero"
     ]
    }
   },
@@ -1128,6 +1360,14 @@
      "aspetteremo",
      "aspetterete",
      "aspetteranno"
+    ],
+    "condizionale": [
+     "aspetterei",
+     "aspetteresti",
+     "aspetterebbe",
+     "aspetteremmo",
+     "aspettereste",
+     "aspetterebbero"
     ]
    }
   },
@@ -1162,6 +1402,14 @@
      "prenderemo",
      "prenderete",
      "prenderanno"
+    ],
+    "condizionale": [
+     "prenderei",
+     "prenderesti",
+     "prenderebbe",
+     "prenderemmo",
+     "prendereste",
+     "prenderebbero"
     ]
    }
   },
@@ -1196,6 +1444,14 @@
      "leggeremo",
      "leggerete",
      "leggeranno"
+    ],
+    "condizionale": [
+     "leggerei",
+     "leggeresti",
+     "leggerebbe",
+     "leggeremmo",
+     "leggereste",
+     "leggerebbero"
     ]
    }
   },
@@ -1230,6 +1486,14 @@
      "scriveremo",
      "scriverete",
      "scriveranno"
+    ],
+    "condizionale": [
+     "scriverei",
+     "scriveresti",
+     "scriverebbe",
+     "scriveremmo",
+     "scrivereste",
+     "scriverebbero"
     ]
    }
   },
@@ -1264,6 +1528,14 @@
      "vedremo",
      "vedrete",
      "vedranno"
+    ],
+    "condizionale": [
+     "vedrei",
+     "vedresti",
+     "vedrebbe",
+     "vedremmo",
+     "vedreste",
+     "vedrebbero"
     ]
    }
   },
@@ -1298,6 +1570,14 @@
      "vivremo",
      "vivrete",
      "vivranno"
+    ],
+    "condizionale": [
+     "vivrei",
+     "vivresti",
+     "vivrebbe",
+     "vivremmo",
+     "vivreste",
+     "vivrebbero"
     ]
    }
   },
@@ -1332,6 +1612,14 @@
      "chiederemo",
      "chiederete",
      "chiederanno"
+    ],
+    "condizionale": [
+     "chiederei",
+     "chiederesti",
+     "chiederebbe",
+     "chiederemmo",
+     "chiedereste",
+     "chiederebbero"
     ]
    }
   },
@@ -1366,6 +1654,14 @@
      "metteremo",
      "metterete",
      "metteranno"
+    ],
+    "condizionale": [
+     "metterei",
+     "metteresti",
+     "metterebbe",
+     "metteremmo",
+     "mettereste",
+     "metterebbero"
     ]
    }
   },
@@ -1400,6 +1696,14 @@
      "conosceremo",
      "conoscerete",
      "conosceranno"
+    ],
+    "condizionale": [
+     "conoscerei",
+     "conosceresti",
+     "conoscerebbe",
+     "conosceremmo",
+     "conoscereste",
+     "conoscerebbero"
     ]
    }
   },
@@ -1434,6 +1738,14 @@
      "venderemo",
      "venderete",
      "venderanno"
+    ],
+    "condizionale": [
+     "venderei",
+     "venderesti",
+     "venderebbe",
+     "venderemmo",
+     "vendereste",
+     "venderebbero"
     ]
    }
   },
@@ -1468,6 +1780,14 @@
      "risponderemo",
      "risponderete",
      "risponderanno"
+    ],
+    "condizionale": [
+     "risponderei",
+     "risponderesti",
+     "risponderebbe",
+     "risponderemmo",
+     "rispondereste",
+     "risponderebbero"
     ]
    }
   },
@@ -1502,6 +1822,14 @@
      "dormiremo",
      "dormirete",
      "dormiranno"
+    ],
+    "condizionale": [
+     "dormirei",
+     "dormiresti",
+     "dormirebbe",
+     "dormiremmo",
+     "dormireste",
+     "dormirebbero"
     ]
    }
   },
@@ -1536,6 +1864,14 @@
      "partiremo",
      "partirete",
      "partiranno"
+    ],
+    "condizionale": [
+     "partirei",
+     "partiresti",
+     "partirebbe",
+     "partiremmo",
+     "partireste",
+     "partirebbero"
     ]
    }
   },
@@ -1570,6 +1906,14 @@
      "sentiremo",
      "sentirete",
      "sentiranno"
+    ],
+    "condizionale": [
+     "sentirei",
+     "sentiresti",
+     "sentirebbe",
+     "sentiremmo",
+     "sentireste",
+     "sentirebbero"
     ]
    }
   },
@@ -1604,6 +1948,14 @@
      "apriremo",
      "aprirete",
      "apriranno"
+    ],
+    "condizionale": [
+     "aprirei",
+     "apriresti",
+     "aprirebbe",
+     "apriremmo",
+     "aprireste",
+     "aprirebbero"
     ]
    }
   },
@@ -1638,6 +1990,14 @@
      "capiremo",
      "capirete",
      "capiranno"
+    ],
+    "condizionale": [
+     "capirei",
+     "capiresti",
+     "capirebbe",
+     "capiremmo",
+     "capireste",
+     "capirebbero"
     ]
    }
   },
@@ -1672,6 +2032,14 @@
      "finiremo",
      "finirete",
      "finiranno"
+    ],
+    "condizionale": [
+     "finirei",
+     "finiresti",
+     "finirebbe",
+     "finiremmo",
+     "finireste",
+     "finirebbero"
     ]
    }
   },
@@ -1706,6 +2074,14 @@
      "preferiremo",
      "preferirete",
      "preferiranno"
+    ],
+    "condizionale": [
+     "preferirei",
+     "preferiresti",
+     "preferirebbe",
+     "preferiremmo",
+     "preferireste",
+     "preferirebbero"
     ]
    }
   },
@@ -1740,6 +2116,14 @@
      "puliremo",
      "pulirete",
      "puliranno"
+    ],
+    "condizionale": [
+     "pulirei",
+     "puliresti",
+     "pulirebbe",
+     "puliremmo",
+     "pulireste",
+     "pulirebbero"
     ]
    }
   },
@@ -1774,6 +2158,14 @@
      "rimarremo",
      "rimarrete",
      "rimarranno"
+    ],
+    "condizionale": [
+     "rimarrei",
+     "rimarresti",
+     "rimarrebbe",
+     "rimarremmo",
+     "rimarreste",
+     "rimarrebbero"
     ]
    },
    "irregular": [
@@ -1812,6 +2204,14 @@
      "terremo",
      "terrete",
      "terranno"
+    ],
+    "condizionale": [
+     "terrei",
+     "terresti",
+     "terrebbe",
+     "terremmo",
+     "terreste",
+     "terrebbero"
     ]
    },
    "irregular": [
@@ -1852,6 +2252,14 @@
      "sceglieremo",
      "sceglierete",
      "sceglieranno"
+    ],
+    "condizionale": [
+     "sceglierei",
+     "sceglieresti",
+     "sceglierebbe",
+     "sceglieremmo",
+     "scegliereste",
+     "sceglierebbero"
     ]
    },
    "irregular": [
@@ -1890,6 +2298,14 @@
      "saliremo",
      "salirete",
      "saliranno"
+    ],
+    "condizionale": [
+     "salirei",
+     "saliresti",
+     "salirebbe",
+     "saliremmo",
+     "salireste",
+     "salirebbero"
     ]
    },
    "irregular": [
@@ -1928,6 +2344,14 @@
      "nasceremo",
      "nascerete",
      "nasceranno"
+    ],
+    "condizionale": [
+     "nascerei",
+     "nasceresti",
+     "nascerebbe",
+     "nasceremmo",
+     "nascereste",
+     "nascerebbero"
     ]
    }
   },
@@ -1962,6 +2386,14 @@
      "perderemo",
      "perderete",
      "perderanno"
+    ],
+    "condizionale": [
+     "perderei",
+     "perderesti",
+     "perderebbe",
+     "perderemmo",
+     "perdereste",
+     "perderebbero"
     ]
    }
   },
@@ -1996,6 +2428,14 @@
      "chiuderemo",
      "chiuderete",
      "chiuderanno"
+    ],
+    "condizionale": [
+     "chiuderei",
+     "chiuderesti",
+     "chiuderebbe",
+     "chiuderemmo",
+     "chiudereste",
+     "chiuderebbero"
     ]
    }
   },
@@ -2030,6 +2470,14 @@
      "spenderemo",
      "spenderete",
      "spenderanno"
+    ],
+    "condizionale": [
+     "spenderei",
+     "spenderesti",
+     "spenderebbe",
+     "spenderemmo",
+     "spendereste",
+     "spenderebbero"
     ]
    }
   },
@@ -2064,6 +2512,14 @@
      "decideremo",
      "deciderete",
      "decideranno"
+    ],
+    "condizionale": [
+     "deciderei",
+     "decideresti",
+     "deciderebbe",
+     "decideremmo",
+     "decidereste",
+     "deciderebbero"
     ]
    }
   },
@@ -2098,6 +2554,4108 @@
      "succederemo",
      "succederete",
      "succederanno"
+    ],
+    "condizionale": [
+     "succederei",
+     "succederesti",
+     "succederebbe",
+     "succederemmo",
+     "succedereste",
+     "succederebbero"
+    ]
+   }
+  },
+  {
+   "inf": "chiamare",
+   "es": "llamar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "chiamato",
+   "tenses": {
+    "presente": [
+     "chiamo",
+     "chiami",
+     "chiama",
+     "chiamiamo",
+     "chiamate",
+     "chiamano"
+    ],
+    "imperfetto": [
+     "chiamavo",
+     "chiamavi",
+     "chiamava",
+     "chiamavamo",
+     "chiamavate",
+     "chiamavano"
+    ],
+    "futuro": [
+     "chiamerò",
+     "chiamerai",
+     "chiamerà",
+     "chiameremo",
+     "chiamerete",
+     "chiameranno"
+    ],
+    "condizionale": [
+     "chiamerei",
+     "chiameresti",
+     "chiamerebbe",
+     "chiameremmo",
+     "chiamereste",
+     "chiamerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "pensare",
+   "es": "pensar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "pensato",
+   "tenses": {
+    "presente": [
+     "penso",
+     "pensi",
+     "pensa",
+     "pensiamo",
+     "pensate",
+     "pensano"
+    ],
+    "imperfetto": [
+     "pensavo",
+     "pensavi",
+     "pensava",
+     "pensavamo",
+     "pensavate",
+     "pensavano"
+    ],
+    "futuro": [
+     "penserò",
+     "penserai",
+     "penserà",
+     "penseremo",
+     "penserete",
+     "penseranno"
+    ],
+    "condizionale": [
+     "penserei",
+     "penseresti",
+     "penserebbe",
+     "penseremmo",
+     "pensereste",
+     "penserebbero"
+    ]
+   }
+  },
+  {
+   "inf": "aiutare",
+   "es": "ayudar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "aiutato",
+   "tenses": {
+    "presente": [
+     "aiuto",
+     "aiuti",
+     "aiuta",
+     "aiutiamo",
+     "aiutate",
+     "aiutano"
+    ],
+    "imperfetto": [
+     "aiutavo",
+     "aiutavi",
+     "aiutava",
+     "aiutavamo",
+     "aiutavate",
+     "aiutavano"
+    ],
+    "futuro": [
+     "aiuterò",
+     "aiuterai",
+     "aiuterà",
+     "aiuteremo",
+     "aiuterete",
+     "aiuteranno"
+    ],
+    "condizionale": [
+     "aiuterei",
+     "aiuteresti",
+     "aiuterebbe",
+     "aiuteremmo",
+     "aiutereste",
+     "aiuterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "trovare",
+   "es": "encontrar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "trovato",
+   "tenses": {
+    "presente": [
+     "trovo",
+     "trovi",
+     "trova",
+     "troviamo",
+     "trovate",
+     "trovano"
+    ],
+    "imperfetto": [
+     "trovavo",
+     "trovavi",
+     "trovava",
+     "trovavamo",
+     "trovavate",
+     "trovavano"
+    ],
+    "futuro": [
+     "troverò",
+     "troverai",
+     "troverà",
+     "troveremo",
+     "troverete",
+     "troveranno"
+    ],
+    "condizionale": [
+     "troverei",
+     "troveresti",
+     "troverebbe",
+     "troveremmo",
+     "trovereste",
+     "troverebbero"
+    ]
+   }
+  },
+  {
+   "inf": "imparare",
+   "es": "aprender",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "imparato",
+   "tenses": {
+    "presente": [
+     "imparo",
+     "impari",
+     "impara",
+     "impariamo",
+     "imparate",
+     "imparano"
+    ],
+    "imperfetto": [
+     "imparavo",
+     "imparavi",
+     "imparava",
+     "imparavamo",
+     "imparavate",
+     "imparavano"
+    ],
+    "futuro": [
+     "imparerò",
+     "imparerai",
+     "imparerà",
+     "impareremo",
+     "imparerete",
+     "impareranno"
+    ],
+    "condizionale": [
+     "imparerei",
+     "impareresti",
+     "imparerebbe",
+     "impareremmo",
+     "imparereste",
+     "imparerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "credere",
+   "es": "creer",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "creduto",
+   "tenses": {
+    "presente": [
+     "credo",
+     "credi",
+     "crede",
+     "crediamo",
+     "credete",
+     "credono"
+    ],
+    "imperfetto": [
+     "credevo",
+     "credevi",
+     "credeva",
+     "credevamo",
+     "credevate",
+     "credevano"
+    ],
+    "futuro": [
+     "crederò",
+     "crederai",
+     "crederà",
+     "crederemo",
+     "crederete",
+     "crederanno"
+    ],
+    "condizionale": [
+     "crederei",
+     "crederesti",
+     "crederebbe",
+     "crederemmo",
+     "credereste",
+     "crederebbero"
+    ]
+   }
+  },
+  {
+   "inf": "correre",
+   "es": "correr",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "corso",
+   "tenses": {
+    "presente": [
+     "corro",
+     "corri",
+     "corre",
+     "corriamo",
+     "correte",
+     "corrono"
+    ],
+    "imperfetto": [
+     "correvo",
+     "correvi",
+     "correva",
+     "correvamo",
+     "correvate",
+     "correvano"
+    ],
+    "futuro": [
+     "correrò",
+     "correrai",
+     "correrà",
+     "correremo",
+     "correrete",
+     "correranno"
+    ],
+    "condizionale": [
+     "correrei",
+     "correresti",
+     "correrebbe",
+     "correremmo",
+     "correreste",
+     "correrebbero"
+    ]
+   }
+  },
+  {
+   "inf": "nuotare",
+   "es": "nadar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "nuotato",
+   "tenses": {
+    "presente": [
+     "nuoto",
+     "nuoti",
+     "nuota",
+     "nuotiamo",
+     "nuotate",
+     "nuotano"
+    ],
+    "imperfetto": [
+     "nuotavo",
+     "nuotavi",
+     "nuotava",
+     "nuotavamo",
+     "nuotavate",
+     "nuotavano"
+    ],
+    "futuro": [
+     "nuoterò",
+     "nuoterai",
+     "nuoterà",
+     "nuoteremo",
+     "nuoterete",
+     "nuoteranno"
+    ],
+    "condizionale": [
+     "nuoterei",
+     "nuoteresti",
+     "nuoterebbe",
+     "nuoteremmo",
+     "nuotereste",
+     "nuoterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "lavare",
+   "es": "lavar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "lavato",
+   "tenses": {
+    "presente": [
+     "lavo",
+     "lavi",
+     "lava",
+     "laviamo",
+     "lavate",
+     "lavano"
+    ],
+    "imperfetto": [
+     "lavavo",
+     "lavavi",
+     "lavava",
+     "lavavamo",
+     "lavavate",
+     "lavavano"
+    ],
+    "futuro": [
+     "laverò",
+     "laverai",
+     "laverà",
+     "laveremo",
+     "laverete",
+     "laveranno"
+    ],
+    "condizionale": [
+     "laverei",
+     "laveresti",
+     "laverebbe",
+     "laveremmo",
+     "lavereste",
+     "laverebbero"
+    ]
+   }
+  },
+  {
+   "inf": "smettere",
+   "es": "dejar de",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "smesso",
+   "tenses": {
+    "presente": [
+     "smetto",
+     "smetti",
+     "smette",
+     "smettiamo",
+     "smettete",
+     "smettono"
+    ],
+    "imperfetto": [
+     "smettevo",
+     "smettevi",
+     "smetteva",
+     "smettevamo",
+     "smettevate",
+     "smettevano"
+    ],
+    "futuro": [
+     "smetterò",
+     "smetterai",
+     "smetterà",
+     "smetteremo",
+     "smetterete",
+     "smetteranno"
+    ],
+    "condizionale": [
+     "smetterei",
+     "smetteresti",
+     "smetterebbe",
+     "smetteremmo",
+     "smettereste",
+     "smetterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cominciare",
+   "es": "empezar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cominciato",
+   "tenses": {
+    "presente": [
+     "comincio",
+     "cominci",
+     "comincia",
+     "cominciamo",
+     "cominciate",
+     "cominciano"
+    ],
+    "imperfetto": [
+     "cominciavo",
+     "cominciavi",
+     "cominciava",
+     "cominciavamo",
+     "cominciavate",
+     "cominciavano"
+    ],
+    "futuro": [
+     "comincerò",
+     "comincerai",
+     "comincerà",
+     "cominceremo",
+     "comincerete",
+     "cominceranno"
+    ],
+    "condizionale": [
+     "comincerei",
+     "cominceresti",
+     "comincerebbe",
+     "cominceremmo",
+     "comincereste",
+     "comincerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "alzare",
+   "es": "levantar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "alzato",
+   "tenses": {
+    "presente": [
+     "alzo",
+     "alzi",
+     "alza",
+     "alziamo",
+     "alzate",
+     "alzano"
+    ],
+    "imperfetto": [
+     "alzavo",
+     "alzavi",
+     "alzava",
+     "alzavamo",
+     "alzavate",
+     "alzavano"
+    ],
+    "futuro": [
+     "alzerò",
+     "alzerai",
+     "alzerà",
+     "alzeremo",
+     "alzerete",
+     "alzeranno"
+    ],
+    "condizionale": [
+     "alzerei",
+     "alzeresti",
+     "alzerebbe",
+     "alzeremmo",
+     "alzereste",
+     "alzerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "suonare",
+   "es": "tocar (un instrumento) / sonar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "suonato",
+   "tenses": {
+    "presente": [
+     "suono",
+     "suoni",
+     "suona",
+     "suoniamo",
+     "suonate",
+     "suonano"
+    ],
+    "imperfetto": [
+     "suonavo",
+     "suonavi",
+     "suonava",
+     "suonavamo",
+     "suonavate",
+     "suonavano"
+    ],
+    "futuro": [
+     "suonerò",
+     "suonerai",
+     "suonerà",
+     "suoneremo",
+     "suonerete",
+     "suoneranno"
+    ],
+    "condizionale": [
+     "suonerei",
+     "suoneresti",
+     "suonerebbe",
+     "suoneremmo",
+     "suonereste",
+     "suonerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "riuscire",
+   "es": "lograr",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "riuscito",
+   "tenses": {
+    "presente": [
+     "riesco",
+     "riesci",
+     "riesce",
+     "riusciamo",
+     "riuscite",
+     "riescono"
+    ],
+    "imperfetto": [
+     "riuscivo",
+     "riuscivi",
+     "riusciva",
+     "riuscivamo",
+     "riuscivate",
+     "riuscivano"
+    ],
+    "futuro": [
+     "riuscirò",
+     "riuscirai",
+     "riuscirà",
+     "riusciremo",
+     "riuscirete",
+     "riusciranno"
+    ],
+    "condizionale": [
+     "riuscirei",
+     "riusciresti",
+     "riuscirebbe",
+     "riusciremmo",
+     "riuscireste",
+     "riuscirebbero"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "sembrare",
+   "es": "parecer",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "sembrato",
+   "tenses": {
+    "presente": [
+     "sembro",
+     "sembri",
+     "sembra",
+     "sembriamo",
+     "sembrate",
+     "sembrano"
+    ],
+    "imperfetto": [
+     "sembravo",
+     "sembravi",
+     "sembrava",
+     "sembravamo",
+     "sembravate",
+     "sembravano"
+    ],
+    "futuro": [
+     "sembrerò",
+     "sembrerai",
+     "sembrerà",
+     "sembreremo",
+     "sembrerete",
+     "sembreranno"
+    ],
+    "condizionale": [
+     "sembrerei",
+     "sembreresti",
+     "sembrerebbe",
+     "sembreremmo",
+     "sembrereste",
+     "sembrerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cantare",
+   "es": "cantar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cantato",
+   "tenses": {
+    "presente": [
+     "canto",
+     "canti",
+     "canta",
+     "cantiamo",
+     "cantate",
+     "cantano"
+    ],
+    "imperfetto": [
+     "cantavo",
+     "cantavi",
+     "cantava",
+     "cantavamo",
+     "cantavate",
+     "cantavano"
+    ],
+    "futuro": [
+     "canterò",
+     "canterai",
+     "canterà",
+     "canteremo",
+     "canterete",
+     "canteranno"
+    ],
+    "condizionale": [
+     "canterei",
+     "canteresti",
+     "canterebbe",
+     "canteremmo",
+     "cantereste",
+     "canterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "entrare",
+   "es": "entrar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "entrato",
+   "tenses": {
+    "presente": [
+     "entro",
+     "entri",
+     "entra",
+     "entriamo",
+     "entrate",
+     "entrano"
+    ],
+    "imperfetto": [
+     "entravo",
+     "entravi",
+     "entrava",
+     "entravamo",
+     "entravate",
+     "entravano"
+    ],
+    "futuro": [
+     "entrerò",
+     "entrerai",
+     "entrerà",
+     "entreremo",
+     "entrerete",
+     "entreranno"
+    ],
+    "condizionale": [
+     "entrerei",
+     "entreresti",
+     "entrerebbe",
+     "entreremmo",
+     "entrereste",
+     "entrerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ballare",
+   "es": "bailar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "ballato",
+   "tenses": {
+    "presente": [
+     "ballo",
+     "balli",
+     "balla",
+     "balliamo",
+     "ballate",
+     "ballano"
+    ],
+    "imperfetto": [
+     "ballavo",
+     "ballavi",
+     "ballava",
+     "ballavamo",
+     "ballavate",
+     "ballavano"
+    ],
+    "futuro": [
+     "ballerò",
+     "ballerai",
+     "ballerà",
+     "balleremo",
+     "ballerete",
+     "balleranno"
+    ],
+    "condizionale": [
+     "ballerei",
+     "balleresti",
+     "ballerebbe",
+     "balleremmo",
+     "ballereste",
+     "ballerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "fumare",
+   "es": "fumar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "fumato",
+   "tenses": {
+    "presente": [
+     "fumo",
+     "fumi",
+     "fuma",
+     "fumiamo",
+     "fumate",
+     "fumano"
+    ],
+    "imperfetto": [
+     "fumavo",
+     "fumavi",
+     "fumava",
+     "fumavamo",
+     "fumavate",
+     "fumavano"
+    ],
+    "futuro": [
+     "fumerò",
+     "fumerai",
+     "fumerà",
+     "fumeremo",
+     "fumerete",
+     "fumeranno"
+    ],
+    "condizionale": [
+     "fumerei",
+     "fumeresti",
+     "fumerebbe",
+     "fumeremmo",
+     "fumereste",
+     "fumerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "camminare",
+   "es": "caminar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "camminato",
+   "tenses": {
+    "presente": [
+     "cammino",
+     "cammini",
+     "cammina",
+     "camminiamo",
+     "camminate",
+     "camminano"
+    ],
+    "imperfetto": [
+     "camminavo",
+     "camminavi",
+     "camminava",
+     "camminavamo",
+     "camminavate",
+     "camminavano"
+    ],
+    "futuro": [
+     "camminerò",
+     "camminerai",
+     "camminerà",
+     "cammineremo",
+     "camminerete",
+     "cammineranno"
+    ],
+    "condizionale": [
+     "camminerei",
+     "cammineresti",
+     "camminerebbe",
+     "cammineremmo",
+     "camminereste",
+     "camminerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "servire",
+   "es": "servir",
+   "level": "A2",
+   "group": "-ire",
+   "aux": "essere",
+   "participio": "servito",
+   "tenses": {
+    "presente": [
+     "servo",
+     "servi",
+     "serve",
+     "serviamo",
+     "servite",
+     "servono"
+    ],
+    "imperfetto": [
+     "servivo",
+     "servivi",
+     "serviva",
+     "servivamo",
+     "servivate",
+     "servivano"
+    ],
+    "futuro": [
+     "servirò",
+     "servirai",
+     "servirà",
+     "serviremo",
+     "servirete",
+     "serviranno"
+    ],
+    "condizionale": [
+     "servirei",
+     "serviresti",
+     "servirebbe",
+     "serviremmo",
+     "servireste",
+     "servirebbero"
+    ]
+   }
+  },
+  {
+   "inf": "mancare",
+   "es": "faltar / extrañar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "mancato",
+   "tenses": {
+    "presente": [
+     "manco",
+     "manchi",
+     "manca",
+     "manchiamo",
+     "mancate",
+     "mancano"
+    ],
+    "imperfetto": [
+     "mancavo",
+     "mancavi",
+     "mancava",
+     "mancavamo",
+     "mancavate",
+     "mancavano"
+    ],
+    "futuro": [
+     "mancherò",
+     "mancherai",
+     "mancherà",
+     "mancheremo",
+     "mancherete",
+     "mancheranno"
+    ],
+    "condizionale": [
+     "mancherei",
+     "mancheresti",
+     "mancherebbe",
+     "mancheremmo",
+     "manchereste",
+     "mancherebbero"
+    ]
+   }
+  },
+  {
+   "inf": "iniziare",
+   "es": "iniciar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "iniziato",
+   "tenses": {
+    "presente": [
+     "inizio",
+     "inizi",
+     "inizia",
+     "iniziamo",
+     "iniziate",
+     "iniziano"
+    ],
+    "imperfetto": [
+     "iniziavo",
+     "iniziavi",
+     "iniziava",
+     "iniziavamo",
+     "iniziavate",
+     "iniziavano"
+    ],
+    "futuro": [
+     "inizierò",
+     "inizierai",
+     "inizierà",
+     "inizieremo",
+     "inizierete",
+     "inizieranno"
+    ],
+    "condizionale": [
+     "inizierei",
+     "inizieresti",
+     "inizierebbe",
+     "inizieremmo",
+     "iniziereste",
+     "inizierebbero"
+    ]
+   }
+  },
+  {
+   "inf": "restare",
+   "es": "quedarse",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "restato",
+   "tenses": {
+    "presente": [
+     "resto",
+     "resti",
+     "resta",
+     "restiamo",
+     "restate",
+     "restano"
+    ],
+    "imperfetto": [
+     "restavo",
+     "restavi",
+     "restava",
+     "restavamo",
+     "restavate",
+     "restavano"
+    ],
+    "futuro": [
+     "resterò",
+     "resterai",
+     "resterà",
+     "resteremo",
+     "resterete",
+     "resteranno"
+    ],
+    "condizionale": [
+     "resterei",
+     "resteresti",
+     "resterebbe",
+     "resteremmo",
+     "restereste",
+     "resterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "portare",
+   "es": "llevar / traer",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "portato",
+   "tenses": {
+    "presente": [
+     "porto",
+     "porti",
+     "porta",
+     "portiamo",
+     "portate",
+     "portano"
+    ],
+    "imperfetto": [
+     "portavo",
+     "portavi",
+     "portava",
+     "portavamo",
+     "portavate",
+     "portavano"
+    ],
+    "futuro": [
+     "porterò",
+     "porterai",
+     "porterà",
+     "porteremo",
+     "porterete",
+     "porteranno"
+    ],
+    "condizionale": [
+     "porterei",
+     "porteresti",
+     "porterebbe",
+     "porteremmo",
+     "portereste",
+     "porterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cenare",
+   "es": "cenar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cenato",
+   "tenses": {
+    "presente": [
+     "ceno",
+     "ceni",
+     "cena",
+     "ceniamo",
+     "cenate",
+     "cenano"
+    ],
+    "imperfetto": [
+     "cenavo",
+     "cenavi",
+     "cenava",
+     "cenavamo",
+     "cenavate",
+     "cenavano"
+    ],
+    "futuro": [
+     "cenerò",
+     "cenerai",
+     "cenerà",
+     "ceneremo",
+     "cenerete",
+     "ceneranno"
+    ],
+    "condizionale": [
+     "cenerei",
+     "ceneresti",
+     "cenerebbe",
+     "ceneremmo",
+     "cenereste",
+     "cenerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "incontrare",
+   "es": "encontrarse con",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "incontrato",
+   "tenses": {
+    "presente": [
+     "incontro",
+     "incontri",
+     "incontra",
+     "incontriamo",
+     "incontrate",
+     "incontrano"
+    ],
+    "imperfetto": [
+     "incontravo",
+     "incontravi",
+     "incontrava",
+     "incontravamo",
+     "incontravate",
+     "incontravano"
+    ],
+    "futuro": [
+     "incontrerò",
+     "incontrerai",
+     "incontrerà",
+     "incontreremo",
+     "incontrerete",
+     "incontreranno"
+    ],
+    "condizionale": [
+     "incontrerei",
+     "incontreresti",
+     "incontrerebbe",
+     "incontreremmo",
+     "incontrereste",
+     "incontrerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "preparare",
+   "es": "preparar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "preparato",
+   "tenses": {
+    "presente": [
+     "preparo",
+     "prepari",
+     "prepara",
+     "prepariamo",
+     "preparate",
+     "preparano"
+    ],
+    "imperfetto": [
+     "preparavo",
+     "preparavi",
+     "preparava",
+     "preparavamo",
+     "preparavate",
+     "preparavano"
+    ],
+    "futuro": [
+     "preparerò",
+     "preparerai",
+     "preparerà",
+     "prepareremo",
+     "preparerete",
+     "prepareranno"
+    ],
+    "condizionale": [
+     "preparerei",
+     "prepareresti",
+     "preparerebbe",
+     "prepareremmo",
+     "preparereste",
+     "preparerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "lasciare",
+   "es": "dejar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "lasciato",
+   "tenses": {
+    "presente": [
+     "lascio",
+     "lasci",
+     "lascia",
+     "lasciamo",
+     "lasciate",
+     "lasciano"
+    ],
+    "imperfetto": [
+     "lasciavo",
+     "lasciavi",
+     "lasciava",
+     "lasciavamo",
+     "lasciavate",
+     "lasciavano"
+    ],
+    "futuro": [
+     "lascerò",
+     "lascerai",
+     "lascerà",
+     "lasceremo",
+     "lascerete",
+     "lasceranno"
+    ],
+    "condizionale": [
+     "lascerei",
+     "lasceresti",
+     "lascerebbe",
+     "lasceremmo",
+     "lascereste",
+     "lascerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cambiare",
+   "es": "cambiar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cambiato",
+   "tenses": {
+    "presente": [
+     "cambio",
+     "cambi",
+     "cambia",
+     "cambiamo",
+     "cambiate",
+     "cambiano"
+    ],
+    "imperfetto": [
+     "cambiavo",
+     "cambiavi",
+     "cambiava",
+     "cambiavamo",
+     "cambiavate",
+     "cambiavano"
+    ],
+    "futuro": [
+     "cambierò",
+     "cambierai",
+     "cambierà",
+     "cambieremo",
+     "cambierete",
+     "cambieranno"
+    ],
+    "condizionale": [
+     "cambierei",
+     "cambieresti",
+     "cambierebbe",
+     "cambieremmo",
+     "cambiereste",
+     "cambierebbero"
+    ]
+   }
+  },
+  {
+   "inf": "indossare",
+   "es": "llevar puesto",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "indossato",
+   "tenses": {
+    "presente": [
+     "indosso",
+     "indossi",
+     "indossa",
+     "indossiamo",
+     "indossate",
+     "indossano"
+    ],
+    "imperfetto": [
+     "indossavo",
+     "indossavi",
+     "indossava",
+     "indossavamo",
+     "indossavate",
+     "indossavano"
+    ],
+    "futuro": [
+     "indosserò",
+     "indosserai",
+     "indosserà",
+     "indosseremo",
+     "indosserete",
+     "indosseranno"
+    ],
+    "condizionale": [
+     "indosserei",
+     "indosseresti",
+     "indosserebbe",
+     "indosseremmo",
+     "indossereste",
+     "indosserebbero"
+    ]
+   }
+  },
+  {
+   "inf": "pranzare",
+   "es": "almorzar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "pranzato",
+   "tenses": {
+    "presente": [
+     "pranzo",
+     "pranzi",
+     "pranza",
+     "pranziamo",
+     "pranzate",
+     "pranzano"
+    ],
+    "imperfetto": [
+     "pranzavo",
+     "pranzavi",
+     "pranzava",
+     "pranzavamo",
+     "pranzavate",
+     "pranzavano"
+    ],
+    "futuro": [
+     "pranzerò",
+     "pranzerai",
+     "pranzerà",
+     "pranzeremo",
+     "pranzerete",
+     "pranzeranno"
+    ],
+    "condizionale": [
+     "pranzerei",
+     "pranzeresti",
+     "pranzerebbe",
+     "pranzeremmo",
+     "pranzereste",
+     "pranzerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "insegnare",
+   "es": "enseñar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "insegnato",
+   "tenses": {
+    "presente": [
+     "insegno",
+     "insegni",
+     "insegna",
+     "insegniamo",
+     "insegnate",
+     "insegnano"
+    ],
+    "imperfetto": [
+     "insegnavo",
+     "insegnavi",
+     "insegnava",
+     "insegnavamo",
+     "insegnavate",
+     "insegnavano"
+    ],
+    "futuro": [
+     "insegnerò",
+     "insegnerai",
+     "insegnerà",
+     "insegneremo",
+     "insegnerete",
+     "insegneranno"
+    ],
+    "condizionale": [
+     "insegnerei",
+     "insegneresti",
+     "insegnerebbe",
+     "insegneremmo",
+     "insegnereste",
+     "insegnerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "funzionare",
+   "es": "funcionar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "funzionato",
+   "tenses": {
+    "presente": [
+     "funziono",
+     "funzioni",
+     "funziona",
+     "funzioniamo",
+     "funzionate",
+     "funzionano"
+    ],
+    "imperfetto": [
+     "funzionavo",
+     "funzionavi",
+     "funzionava",
+     "funzionavamo",
+     "funzionavate",
+     "funzionavano"
+    ],
+    "futuro": [
+     "funzionerò",
+     "funzionerai",
+     "funzionerà",
+     "funzioneremo",
+     "funzionerete",
+     "funzioneranno"
+    ],
+    "condizionale": [
+     "funzionerei",
+     "funzioneresti",
+     "funzionerebbe",
+     "funzioneremmo",
+     "funzionereste",
+     "funzionerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "togliere",
+   "es": "quitar",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "tolto",
+   "tenses": {
+    "presente": [
+     "tolgo",
+     "togli",
+     "toglie",
+     "togliamo",
+     "togliete",
+     "tolgono"
+    ],
+    "imperfetto": [
+     "toglievo",
+     "toglievi",
+     "toglieva",
+     "toglievamo",
+     "toglievate",
+     "toglievano"
+    ],
+    "futuro": [
+     "toglierò",
+     "toglierai",
+     "toglierà",
+     "toglieremo",
+     "toglierete",
+     "toglieranno"
+    ],
+    "condizionale": [
+     "toglierei",
+     "toglieresti",
+     "toglierebbe",
+     "toglieremmo",
+     "togliereste",
+     "toglierebbero"
+    ]
+   },
+   "irregular": [
+    0,
+    5
+   ]
+  },
+  {
+   "inf": "diventare",
+   "es": "llegar a ser / volverse",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "diventato",
+   "tenses": {
+    "presente": [
+     "divento",
+     "diventi",
+     "diventa",
+     "diventiamo",
+     "diventate",
+     "diventano"
+    ],
+    "imperfetto": [
+     "diventavo",
+     "diventavi",
+     "diventava",
+     "diventavamo",
+     "diventavate",
+     "diventavano"
+    ],
+    "futuro": [
+     "diventerò",
+     "diventerai",
+     "diventerà",
+     "diventeremo",
+     "diventerete",
+     "diventeranno"
+    ],
+    "condizionale": [
+     "diventerei",
+     "diventeresti",
+     "diventerebbe",
+     "diventeremmo",
+     "diventereste",
+     "diventerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ricevere",
+   "es": "recibir",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "ricevuto",
+   "tenses": {
+    "presente": [
+     "ricevo",
+     "ricevi",
+     "riceve",
+     "riceviamo",
+     "ricevete",
+     "ricevono"
+    ],
+    "imperfetto": [
+     "ricevevo",
+     "ricevevi",
+     "riceveva",
+     "ricevevamo",
+     "ricevevate",
+     "ricevevano"
+    ],
+    "futuro": [
+     "riceverò",
+     "riceverai",
+     "riceverà",
+     "riceveremo",
+     "riceverete",
+     "riceveranno"
+    ],
+    "condizionale": [
+     "riceverei",
+     "riceveresti",
+     "riceverebbe",
+     "riceveremmo",
+     "ricevereste",
+     "riceverebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ridere",
+   "es": "reír",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "riso",
+   "tenses": {
+    "presente": [
+     "rido",
+     "ridi",
+     "ride",
+     "ridiamo",
+     "ridete",
+     "ridono"
+    ],
+    "imperfetto": [
+     "ridevo",
+     "ridevi",
+     "rideva",
+     "ridevamo",
+     "ridevate",
+     "ridevano"
+    ],
+    "futuro": [
+     "riderò",
+     "riderai",
+     "riderà",
+     "rideremo",
+     "riderete",
+     "rideranno"
+    ],
+    "condizionale": [
+     "riderei",
+     "rideresti",
+     "riderebbe",
+     "rideremmo",
+     "ridereste",
+     "riderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "seguire",
+   "es": "seguir",
+   "level": "A2",
+   "group": "-ire",
+   "aux": "avere",
+   "participio": "seguito",
+   "tenses": {
+    "presente": [
+     "seguo",
+     "segui",
+     "segue",
+     "seguiamo",
+     "seguite",
+     "seguono"
+    ],
+    "imperfetto": [
+     "seguivo",
+     "seguivi",
+     "seguiva",
+     "seguivamo",
+     "seguivate",
+     "seguivano"
+    ],
+    "futuro": [
+     "seguirò",
+     "seguirai",
+     "seguirà",
+     "seguiremo",
+     "seguirete",
+     "seguiranno"
+    ],
+    "condizionale": [
+     "seguirei",
+     "seguiresti",
+     "seguirebbe",
+     "seguiremmo",
+     "seguireste",
+     "seguirebbero"
+    ]
+   }
+  },
+  {
+   "inf": "usare",
+   "es": "usar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "usato",
+   "tenses": {
+    "presente": [
+     "uso",
+     "usi",
+     "usa",
+     "usiamo",
+     "usate",
+     "usano"
+    ],
+    "imperfetto": [
+     "usavo",
+     "usavi",
+     "usava",
+     "usavamo",
+     "usavate",
+     "usavano"
+    ],
+    "futuro": [
+     "userò",
+     "userai",
+     "userà",
+     "useremo",
+     "userete",
+     "useranno"
+    ],
+    "condizionale": [
+     "userei",
+     "useresti",
+     "userebbe",
+     "useremmo",
+     "usereste",
+     "userebbero"
+    ]
+   }
+  },
+  {
+   "inf": "guidare",
+   "es": "manejar (un auto)",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "guidato",
+   "tenses": {
+    "presente": [
+     "guido",
+     "guidi",
+     "guida",
+     "guidiamo",
+     "guidate",
+     "guidano"
+    ],
+    "imperfetto": [
+     "guidavo",
+     "guidavi",
+     "guidava",
+     "guidavamo",
+     "guidavate",
+     "guidavano"
+    ],
+    "futuro": [
+     "guiderò",
+     "guiderai",
+     "guiderà",
+     "guideremo",
+     "guiderete",
+     "guideranno"
+    ],
+    "condizionale": [
+     "guiderei",
+     "guideresti",
+     "guiderebbe",
+     "guideremmo",
+     "guidereste",
+     "guiderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "sperare",
+   "es": "esperar (desear)",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "sperato",
+   "tenses": {
+    "presente": [
+     "spero",
+     "speri",
+     "spera",
+     "speriamo",
+     "sperate",
+     "sperano"
+    ],
+    "imperfetto": [
+     "speravo",
+     "speravi",
+     "sperava",
+     "speravamo",
+     "speravate",
+     "speravano"
+    ],
+    "futuro": [
+     "spererò",
+     "spererai",
+     "spererà",
+     "spereremo",
+     "spererete",
+     "spereranno"
+    ],
+    "condizionale": [
+     "spererei",
+     "spereresti",
+     "spererebbe",
+     "spereremmo",
+     "sperereste",
+     "spererebbero"
+    ]
+   }
+  },
+  {
+   "inf": "scendere",
+   "es": "bajar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "sceso",
+   "tenses": {
+    "presente": [
+     "scendo",
+     "scendi",
+     "scende",
+     "scendiamo",
+     "scendete",
+     "scendono"
+    ],
+    "imperfetto": [
+     "scendevo",
+     "scendevi",
+     "scendeva",
+     "scendevamo",
+     "scendevate",
+     "scendevano"
+    ],
+    "futuro": [
+     "scenderò",
+     "scenderai",
+     "scenderà",
+     "scenderemo",
+     "scenderete",
+     "scenderanno"
+    ],
+    "condizionale": [
+     "scenderei",
+     "scenderesti",
+     "scenderebbe",
+     "scenderemmo",
+     "scendereste",
+     "scenderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cadere",
+   "es": "caer",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "caduto",
+   "tenses": {
+    "presente": [
+     "cado",
+     "cadi",
+     "cade",
+     "cadiamo",
+     "cadete",
+     "cadono"
+    ],
+    "imperfetto": [
+     "cadevo",
+     "cadevi",
+     "cadeva",
+     "cadevamo",
+     "cadevate",
+     "cadevano"
+    ],
+    "futuro": [
+     "cadrò",
+     "cadrai",
+     "cadrà",
+     "cadremo",
+     "cadrete",
+     "cadranno"
+    ],
+    "condizionale": [
+     "cadrei",
+     "cadresti",
+     "cadrebbe",
+     "cadremmo",
+     "cadreste",
+     "cadrebbero"
+    ]
+   }
+  },
+  {
+   "inf": "continuare",
+   "es": "continuar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "continuato",
+   "tenses": {
+    "presente": [
+     "continuo",
+     "continui",
+     "continua",
+     "continuiamo",
+     "continuate",
+     "continuano"
+    ],
+    "imperfetto": [
+     "continuavo",
+     "continuavi",
+     "continuava",
+     "continuavamo",
+     "continuavate",
+     "continuavano"
+    ],
+    "futuro": [
+     "continuerò",
+     "continuerai",
+     "continuerà",
+     "continueremo",
+     "continuerete",
+     "continueranno"
+    ],
+    "condizionale": [
+     "continuerei",
+     "continueresti",
+     "continuerebbe",
+     "continueremmo",
+     "continuereste",
+     "continuerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "svegliare",
+   "es": "despertar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "svegliato",
+   "tenses": {
+    "presente": [
+     "sveglio",
+     "svegli",
+     "sveglia",
+     "svegliamo",
+     "svegliate",
+     "svegliano"
+    ],
+    "imperfetto": [
+     "svegliavo",
+     "svegliavi",
+     "svegliava",
+     "svegliavamo",
+     "svegliavate",
+     "svegliavano"
+    ],
+    "futuro": [
+     "sveglierò",
+     "sveglierai",
+     "sveglierà",
+     "sveglieremo",
+     "sveglierete",
+     "sveglieranno"
+    ],
+    "condizionale": [
+     "sveglierei",
+     "sveglieresti",
+     "sveglierebbe",
+     "sveglieremmo",
+     "svegliereste",
+     "sveglierebbero"
+    ]
+   }
+  },
+  {
+   "inf": "risolvere",
+   "es": "resolver",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "risolto",
+   "tenses": {
+    "presente": [
+     "risolvo",
+     "risolvi",
+     "risolve",
+     "risolviamo",
+     "risolvete",
+     "risolvono"
+    ],
+    "imperfetto": [
+     "risolvevo",
+     "risolvevi",
+     "risolveva",
+     "risolvevamo",
+     "risolvevate",
+     "risolvevano"
+    ],
+    "futuro": [
+     "risolverò",
+     "risolverai",
+     "risolverà",
+     "risolveremo",
+     "risolverete",
+     "risolveranno"
+    ],
+    "condizionale": [
+     "risolverei",
+     "risolveresti",
+     "risolverebbe",
+     "risolveremmo",
+     "risolvereste",
+     "risolverebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ripetere",
+   "es": "repetir",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "ripetuto",
+   "tenses": {
+    "presente": [
+     "ripeto",
+     "ripeti",
+     "ripete",
+     "ripetiamo",
+     "ripetete",
+     "ripetono"
+    ],
+    "imperfetto": [
+     "ripetevo",
+     "ripetevi",
+     "ripeteva",
+     "ripetevamo",
+     "ripetevate",
+     "ripetevano"
+    ],
+    "futuro": [
+     "ripeterò",
+     "ripeterai",
+     "ripeterà",
+     "ripeteremo",
+     "ripeterete",
+     "ripeteranno"
+    ],
+    "condizionale": [
+     "ripeterei",
+     "ripeteresti",
+     "ripeterebbe",
+     "ripeteremmo",
+     "ripetereste",
+     "ripeterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "cucinare",
+   "es": "cocinar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cucinato",
+   "tenses": {
+    "presente": [
+     "cucino",
+     "cucini",
+     "cucina",
+     "cuciniamo",
+     "cucinate",
+     "cucinano"
+    ],
+    "imperfetto": [
+     "cucinavo",
+     "cucinavi",
+     "cucinava",
+     "cucinavamo",
+     "cucinavate",
+     "cucinavano"
+    ],
+    "futuro": [
+     "cucinerò",
+     "cucinerai",
+     "cucinerà",
+     "cucineremo",
+     "cucinerete",
+     "cucineranno"
+    ],
+    "condizionale": [
+     "cucinerei",
+     "cucineresti",
+     "cucinerebbe",
+     "cucineremmo",
+     "cucinereste",
+     "cucinerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "firmare",
+   "es": "firmar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "firmato",
+   "tenses": {
+    "presente": [
+     "firmo",
+     "firmi",
+     "firma",
+     "firmiamo",
+     "firmate",
+     "firmano"
+    ],
+    "imperfetto": [
+     "firmavo",
+     "firmavi",
+     "firmava",
+     "firmavamo",
+     "firmavate",
+     "firmavano"
+    ],
+    "futuro": [
+     "firmerò",
+     "firmerai",
+     "firmerà",
+     "firmeremo",
+     "firmerete",
+     "firmeranno"
+    ],
+    "condizionale": [
+     "firmerei",
+     "firmeresti",
+     "firmerebbe",
+     "firmeremmo",
+     "firmereste",
+     "firmerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "attraversare",
+   "es": "cruzar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "attraversato",
+   "tenses": {
+    "presente": [
+     "attraverso",
+     "attraversi",
+     "attraversa",
+     "attraversiamo",
+     "attraversate",
+     "attraversano"
+    ],
+    "imperfetto": [
+     "attraversavo",
+     "attraversavi",
+     "attraversava",
+     "attraversavamo",
+     "attraversavate",
+     "attraversavano"
+    ],
+    "futuro": [
+     "attraverserò",
+     "attraverserai",
+     "attraverserà",
+     "attraverseremo",
+     "attraverserete",
+     "attraverseranno"
+    ],
+    "condizionale": [
+     "attraverserei",
+     "attraverseresti",
+     "attraverserebbe",
+     "attraverseremmo",
+     "attraversereste",
+     "attraverserebbero"
+    ]
+   }
+  },
+  {
+   "inf": "provare",
+   "es": "probar / intentar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "provato",
+   "tenses": {
+    "presente": [
+     "provo",
+     "provi",
+     "prova",
+     "proviamo",
+     "provate",
+     "provano"
+    ],
+    "imperfetto": [
+     "provavo",
+     "provavi",
+     "provava",
+     "provavamo",
+     "provavate",
+     "provavano"
+    ],
+    "futuro": [
+     "proverò",
+     "proverai",
+     "proverà",
+     "proveremo",
+     "proverete",
+     "proveranno"
+    ],
+    "condizionale": [
+     "proverei",
+     "proveresti",
+     "proverebbe",
+     "proveremmo",
+     "provereste",
+     "proverebbero"
+    ]
+   }
+  },
+  {
+   "inf": "piangere",
+   "es": "llorar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "pianto",
+   "tenses": {
+    "presente": [
+     "piango",
+     "piangi",
+     "piange",
+     "piangiamo",
+     "piangete",
+     "piangono"
+    ],
+    "imperfetto": [
+     "piangevo",
+     "piangevi",
+     "piangeva",
+     "piangevamo",
+     "piangevate",
+     "piangevano"
+    ],
+    "futuro": [
+     "piangerò",
+     "piangerai",
+     "piangerà",
+     "piangeremo",
+     "piangerete",
+     "piangeranno"
+    ],
+    "condizionale": [
+     "piangerei",
+     "piangeresti",
+     "piangerebbe",
+     "piangeremmo",
+     "piangereste",
+     "piangerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "visitare",
+   "es": "visitar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "visitato",
+   "tenses": {
+    "presente": [
+     "visito",
+     "visiti",
+     "visita",
+     "visitiamo",
+     "visitate",
+     "visitano"
+    ],
+    "imperfetto": [
+     "visitavo",
+     "visitavi",
+     "visitava",
+     "visitavamo",
+     "visitavate",
+     "visitavano"
+    ],
+    "futuro": [
+     "visiterò",
+     "visiterai",
+     "visiterà",
+     "visiteremo",
+     "visiterete",
+     "visiteranno"
+    ],
+    "condizionale": [
+     "visiterei",
+     "visiteresti",
+     "visiterebbe",
+     "visiteremmo",
+     "visitereste",
+     "visiterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "mostrare",
+   "es": "mostrar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "mostrato",
+   "tenses": {
+    "presente": [
+     "mostro",
+     "mostri",
+     "mostra",
+     "mostriamo",
+     "mostrate",
+     "mostrano"
+    ],
+    "imperfetto": [
+     "mostravo",
+     "mostravi",
+     "mostrava",
+     "mostravamo",
+     "mostravate",
+     "mostravano"
+    ],
+    "futuro": [
+     "mostrerò",
+     "mostrerai",
+     "mostrerà",
+     "mostreremo",
+     "mostrerete",
+     "mostreranno"
+    ],
+    "condizionale": [
+     "mostrerei",
+     "mostreresti",
+     "mostrerebbe",
+     "mostreremmo",
+     "mostrereste",
+     "mostrerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "aggiungere",
+   "es": "agregar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "aggiunto",
+   "tenses": {
+    "presente": [
+     "aggiungo",
+     "aggiungi",
+     "aggiunge",
+     "aggiungiamo",
+     "aggiungete",
+     "aggiungono"
+    ],
+    "imperfetto": [
+     "aggiungevo",
+     "aggiungevi",
+     "aggiungeva",
+     "aggiungevamo",
+     "aggiungevate",
+     "aggiungevano"
+    ],
+    "futuro": [
+     "aggiungerò",
+     "aggiungerai",
+     "aggiungerà",
+     "aggiungeremo",
+     "aggiungerete",
+     "aggiungeranno"
+    ],
+    "condizionale": [
+     "aggiungerei",
+     "aggiungeresti",
+     "aggiungerebbe",
+     "aggiungeremmo",
+     "aggiungereste",
+     "aggiungerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "girare",
+   "es": "girar / doblar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "girato",
+   "tenses": {
+    "presente": [
+     "giro",
+     "giri",
+     "gira",
+     "giriamo",
+     "girate",
+     "girano"
+    ],
+    "imperfetto": [
+     "giravo",
+     "giravi",
+     "girava",
+     "giravamo",
+     "giravate",
+     "giravano"
+    ],
+    "futuro": [
+     "girerò",
+     "girerai",
+     "girerà",
+     "gireremo",
+     "girerete",
+     "gireranno"
+    ],
+    "condizionale": [
+     "girerei",
+     "gireresti",
+     "girerebbe",
+     "gireremmo",
+     "girereste",
+     "girerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "mandare",
+   "es": "enviar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "mandato",
+   "tenses": {
+    "presente": [
+     "mando",
+     "mandi",
+     "manda",
+     "mandiamo",
+     "mandate",
+     "mandano"
+    ],
+    "imperfetto": [
+     "mandavo",
+     "mandavi",
+     "mandava",
+     "mandavamo",
+     "mandavate",
+     "mandavano"
+    ],
+    "futuro": [
+     "manderò",
+     "manderai",
+     "manderà",
+     "manderemo",
+     "manderete",
+     "manderanno"
+    ],
+    "condizionale": [
+     "manderei",
+     "manderesti",
+     "manderebbe",
+     "manderemmo",
+     "mandereste",
+     "manderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "morire",
+   "es": "morir",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "morto",
+   "tenses": {
+    "presente": [
+     "muoio",
+     "muori",
+     "muore",
+     "moriamo",
+     "morite",
+     "muoiono"
+    ],
+    "imperfetto": [
+     "morivo",
+     "morivi",
+     "moriva",
+     "morivamo",
+     "morivate",
+     "morivano"
+    ],
+    "futuro": [
+     "morirò",
+     "morirai",
+     "morirà",
+     "moriremo",
+     "morirete",
+     "moriranno"
+    ],
+    "condizionale": [
+     "morirei",
+     "moriresti",
+     "morirebbe",
+     "moriremmo",
+     "morireste",
+     "morirebbero"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "viaggiare",
+   "es": "viajar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "viaggiato",
+   "tenses": {
+    "presente": [
+     "viaggio",
+     "viaggi",
+     "viaggia",
+     "viaggiamo",
+     "viaggiate",
+     "viaggiano"
+    ],
+    "imperfetto": [
+     "viaggiavo",
+     "viaggiavi",
+     "viaggiava",
+     "viaggiavamo",
+     "viaggiavate",
+     "viaggiavano"
+    ],
+    "futuro": [
+     "viaggerò",
+     "viaggerai",
+     "viaggerà",
+     "viaggeremo",
+     "viaggerete",
+     "viaggeranno"
+    ],
+    "condizionale": [
+     "viaggerei",
+     "viaggeresti",
+     "viaggerebbe",
+     "viaggeremmo",
+     "viaggereste",
+     "viaggerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "controllare",
+   "es": "revisar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "controllato",
+   "tenses": {
+    "presente": [
+     "controllo",
+     "controlli",
+     "controlla",
+     "controlliamo",
+     "controllate",
+     "controllano"
+    ],
+    "imperfetto": [
+     "controllavo",
+     "controllavi",
+     "controllava",
+     "controllavamo",
+     "controllavate",
+     "controllavano"
+    ],
+    "futuro": [
+     "controllerò",
+     "controllerai",
+     "controllerà",
+     "controlleremo",
+     "controllerete",
+     "controlleranno"
+    ],
+    "condizionale": [
+     "controllerei",
+     "controlleresti",
+     "controllerebbe",
+     "controlleremmo",
+     "controllereste",
+     "controllerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "tradurre",
+   "es": "traducir",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "tradotto",
+   "tenses": {
+    "presente": [
+     "traduco",
+     "traduci",
+     "traduce",
+     "traduciamo",
+     "traducete",
+     "traducono"
+    ],
+    "imperfetto": [
+     "traducevo",
+     "traducevi",
+     "traduceva",
+     "traducevamo",
+     "traducevate",
+     "traducevano"
+    ],
+    "futuro": [
+     "tradurrò",
+     "tradurrai",
+     "tradurrà",
+     "tradurremo",
+     "tradurrete",
+     "tradurranno"
+    ],
+    "condizionale": [
+     "tradurrei",
+     "tradurresti",
+     "tradurrebbe",
+     "tradurremmo",
+     "tradurreste",
+     "tradurrebbero"
+    ]
+   }
+  },
+  {
+   "inf": "vincere",
+   "es": "ganar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "vinto",
+   "tenses": {
+    "presente": [
+     "vinco",
+     "vinci",
+     "vince",
+     "vinciamo",
+     "vincete",
+     "vincono"
+    ],
+    "imperfetto": [
+     "vincevo",
+     "vincevi",
+     "vinceva",
+     "vincevamo",
+     "vincevate",
+     "vincevano"
+    ],
+    "futuro": [
+     "vincerò",
+     "vincerai",
+     "vincerà",
+     "vinceremo",
+     "vincerete",
+     "vinceranno"
+    ],
+    "condizionale": [
+     "vincerei",
+     "vinceresti",
+     "vincerebbe",
+     "vinceremmo",
+     "vincereste",
+     "vincerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "costruire",
+   "es": "construir",
+   "level": "A2",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "costruito",
+   "tenses": {
+    "presente": [
+     "costruisco",
+     "costruisci",
+     "costruisce",
+     "costruiamo",
+     "costruite",
+     "costruiscono"
+    ],
+    "imperfetto": [
+     "costruivo",
+     "costruivi",
+     "costruiva",
+     "costruivamo",
+     "costruivate",
+     "costruivano"
+    ],
+    "futuro": [
+     "costruirò",
+     "costruirai",
+     "costruirà",
+     "costruiremo",
+     "costruirete",
+     "costruiranno"
+    ],
+    "condizionale": [
+     "costruirei",
+     "costruiresti",
+     "costruirebbe",
+     "costruiremmo",
+     "costruireste",
+     "costruirebbero"
+    ]
+   }
+  },
+  {
+   "inf": "affittare",
+   "es": "arrendar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "affittato",
+   "tenses": {
+    "presente": [
+     "affitto",
+     "affitti",
+     "affitta",
+     "affittiamo",
+     "affittate",
+     "affittano"
+    ],
+    "imperfetto": [
+     "affittavo",
+     "affittavi",
+     "affittava",
+     "affittavamo",
+     "affittavate",
+     "affittavano"
+    ],
+    "futuro": [
+     "affitterò",
+     "affitterai",
+     "affitterà",
+     "affitteremo",
+     "affitterete",
+     "affitteranno"
+    ],
+    "condizionale": [
+     "affitterei",
+     "affitteresti",
+     "affitterebbe",
+     "affitteremmo",
+     "affittereste",
+     "affitterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "parcheggiare",
+   "es": "estacionar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "parcheggiato",
+   "tenses": {
+    "presente": [
+     "parcheggio",
+     "parcheggi",
+     "parcheggia",
+     "parcheggiamo",
+     "parcheggiate",
+     "parcheggiano"
+    ],
+    "imperfetto": [
+     "parcheggiavo",
+     "parcheggiavi",
+     "parcheggiava",
+     "parcheggiavamo",
+     "parcheggiavate",
+     "parcheggiavano"
+    ],
+    "futuro": [
+     "parcheggerò",
+     "parcheggerai",
+     "parcheggerà",
+     "parcheggeremo",
+     "parcheggerete",
+     "parcheggeranno"
+    ],
+    "condizionale": [
+     "parcheggerei",
+     "parcheggeresti",
+     "parcheggerebbe",
+     "parcheggeremmo",
+     "parcheggereste",
+     "parcheggerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "fermare",
+   "es": "detener",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "fermato",
+   "tenses": {
+    "presente": [
+     "fermo",
+     "fermi",
+     "ferma",
+     "fermiamo",
+     "fermate",
+     "fermano"
+    ],
+    "imperfetto": [
+     "fermavo",
+     "fermavi",
+     "fermava",
+     "fermavamo",
+     "fermavate",
+     "fermavano"
+    ],
+    "futuro": [
+     "fermerò",
+     "fermerai",
+     "fermerà",
+     "fermeremo",
+     "fermerete",
+     "fermeranno"
+    ],
+    "condizionale": [
+     "fermerei",
+     "fermeresti",
+     "fermerebbe",
+     "fermeremmo",
+     "fermereste",
+     "fermerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "regalare",
+   "es": "regalar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "regalato",
+   "tenses": {
+    "presente": [
+     "regalo",
+     "regali",
+     "regala",
+     "regaliamo",
+     "regalate",
+     "regalano"
+    ],
+    "imperfetto": [
+     "regalavo",
+     "regalavi",
+     "regalava",
+     "regalavamo",
+     "regalavate",
+     "regalavano"
+    ],
+    "futuro": [
+     "regalerò",
+     "regalerai",
+     "regalerà",
+     "regaleremo",
+     "regalerete",
+     "regaleranno"
+    ],
+    "condizionale": [
+     "regalerei",
+     "regaleresti",
+     "regalerebbe",
+     "regaleremmo",
+     "regalereste",
+     "regalerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "spegnere",
+   "es": "apagar",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "spento",
+   "tenses": {
+    "presente": [
+     "spengo",
+     "spegni",
+     "spegne",
+     "spegniamo",
+     "spegnete",
+     "spengono"
+    ],
+    "imperfetto": [
+     "spegnevo",
+     "spegnevi",
+     "spegneva",
+     "spegnevamo",
+     "spegnevate",
+     "spegnevano"
+    ],
+    "futuro": [
+     "spegnerò",
+     "spegnerai",
+     "spegnerà",
+     "spegneremo",
+     "spegnerete",
+     "spegneranno"
+    ],
+    "condizionale": [
+     "spegnerei",
+     "spegneresti",
+     "spegnerebbe",
+     "spegneremmo",
+     "spegnereste",
+     "spegnerebbero"
+    ]
+   },
+   "irregular": [
+    0,
+    5
+   ]
+  },
+  {
+   "inf": "accendere",
+   "es": "encender",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "acceso",
+   "tenses": {
+    "presente": [
+     "accendo",
+     "accendi",
+     "accende",
+     "accendiamo",
+     "accendete",
+     "accendono"
+    ],
+    "imperfetto": [
+     "accendevo",
+     "accendevi",
+     "accendeva",
+     "accendevamo",
+     "accendevate",
+     "accendevano"
+    ],
+    "futuro": [
+     "accenderò",
+     "accenderai",
+     "accenderà",
+     "accenderemo",
+     "accenderete",
+     "accenderanno"
+    ],
+    "condizionale": [
+     "accenderei",
+     "accenderesti",
+     "accenderebbe",
+     "accenderemmo",
+     "accendereste",
+     "accenderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "accettare",
+   "es": "aceptar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "accettato",
+   "tenses": {
+    "presente": [
+     "accetto",
+     "accetti",
+     "accetta",
+     "accettiamo",
+     "accettate",
+     "accettano"
+    ],
+    "imperfetto": [
+     "accettavo",
+     "accettavi",
+     "accettava",
+     "accettavamo",
+     "accettavate",
+     "accettavano"
+    ],
+    "futuro": [
+     "accetterò",
+     "accetterai",
+     "accetterà",
+     "accetteremo",
+     "accetterete",
+     "accetteranno"
+    ],
+    "condizionale": [
+     "accetterei",
+     "accetteresti",
+     "accetterebbe",
+     "accetteremmo",
+     "accettereste",
+     "accetterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "riposare",
+   "es": "descansar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "riposato",
+   "tenses": {
+    "presente": [
+     "riposo",
+     "riposi",
+     "riposa",
+     "riposiamo",
+     "riposate",
+     "riposano"
+    ],
+    "imperfetto": [
+     "riposavo",
+     "riposavi",
+     "riposava",
+     "riposavamo",
+     "riposavate",
+     "riposavano"
+    ],
+    "futuro": [
+     "riposerò",
+     "riposerai",
+     "riposerà",
+     "riposeremo",
+     "riposerete",
+     "riposeranno"
+    ],
+    "condizionale": [
+     "riposerei",
+     "riposeresti",
+     "riposerebbe",
+     "riposeremmo",
+     "riposereste",
+     "riposerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "spiegare",
+   "es": "explicar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "spiegato",
+   "tenses": {
+    "presente": [
+     "spiego",
+     "spieghi",
+     "spiega",
+     "spieghiamo",
+     "spiegate",
+     "spiegano"
+    ],
+    "imperfetto": [
+     "spiegavo",
+     "spiegavi",
+     "spiegava",
+     "spiegavamo",
+     "spiegavate",
+     "spiegavano"
+    ],
+    "futuro": [
+     "spiegherò",
+     "spiegherai",
+     "spiegherà",
+     "spiegheremo",
+     "spiegherete",
+     "spiegheranno"
+    ],
+    "condizionale": [
+     "spiegherei",
+     "spiegheresti",
+     "spiegherebbe",
+     "spiegheremmo",
+     "spieghereste",
+     "spiegherebbero"
+    ]
+   }
+  },
+  {
+   "inf": "sorridere",
+   "es": "sonreír",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "sorriso",
+   "tenses": {
+    "presente": [
+     "sorrido",
+     "sorridi",
+     "sorride",
+     "sorridiamo",
+     "sorridete",
+     "sorridono"
+    ],
+    "imperfetto": [
+     "sorridevo",
+     "sorridevi",
+     "sorrideva",
+     "sorridevamo",
+     "sorridevate",
+     "sorridevano"
+    ],
+    "futuro": [
+     "sorriderò",
+     "sorriderai",
+     "sorriderà",
+     "sorrideremo",
+     "sorriderete",
+     "sorrideranno"
+    ],
+    "condizionale": [
+     "sorriderei",
+     "sorrideresti",
+     "sorriderebbe",
+     "sorrideremmo",
+     "sorridereste",
+     "sorriderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "disturbare",
+   "es": "molestar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "disturbato",
+   "tenses": {
+    "presente": [
+     "disturbo",
+     "disturbi",
+     "disturba",
+     "disturbiamo",
+     "disturbate",
+     "disturbano"
+    ],
+    "imperfetto": [
+     "disturbavo",
+     "disturbavi",
+     "disturbava",
+     "disturbavamo",
+     "disturbavate",
+     "disturbavano"
+    ],
+    "futuro": [
+     "disturberò",
+     "disturberai",
+     "disturberà",
+     "disturberemo",
+     "disturberete",
+     "disturberanno"
+    ],
+    "condizionale": [
+     "disturberei",
+     "disturberesti",
+     "disturberebbe",
+     "disturberemmo",
+     "disturbereste",
+     "disturberebbero"
+    ]
+   }
+  },
+  {
+   "inf": "dimenticare",
+   "es": "olvidar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "dimenticato",
+   "tenses": {
+    "presente": [
+     "dimentico",
+     "dimentichi",
+     "dimentica",
+     "dimentichiamo",
+     "dimenticate",
+     "dimenticano"
+    ],
+    "imperfetto": [
+     "dimenticavo",
+     "dimenticavi",
+     "dimenticava",
+     "dimenticavamo",
+     "dimenticavate",
+     "dimenticavano"
+    ],
+    "futuro": [
+     "dimenticherò",
+     "dimenticherai",
+     "dimenticherà",
+     "dimenticheremo",
+     "dimenticherete",
+     "dimenticheranno"
+    ],
+    "condizionale": [
+     "dimenticherei",
+     "dimenticheresti",
+     "dimenticherebbe",
+     "dimenticheremmo",
+     "dimentichereste",
+     "dimenticherebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ricordare",
+   "es": "recordar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "ricordato",
+   "tenses": {
+    "presente": [
+     "ricordo",
+     "ricordi",
+     "ricorda",
+     "ricordiamo",
+     "ricordate",
+     "ricordano"
+    ],
+    "imperfetto": [
+     "ricordavo",
+     "ricordavi",
+     "ricordava",
+     "ricordavamo",
+     "ricordavate",
+     "ricordavano"
+    ],
+    "futuro": [
+     "ricorderò",
+     "ricorderai",
+     "ricorderà",
+     "ricorderemo",
+     "ricorderete",
+     "ricorderanno"
+    ],
+    "condizionale": [
+     "ricorderei",
+     "ricorderesti",
+     "ricorderebbe",
+     "ricorderemmo",
+     "ricordereste",
+     "ricorderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "costare",
+   "es": "costar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "costato",
+   "tenses": {
+    "presente": [
+     "costo",
+     "costi",
+     "costa",
+     "costiamo",
+     "costate",
+     "costano"
+    ],
+    "imperfetto": [
+     "costavo",
+     "costavi",
+     "costava",
+     "costavamo",
+     "costavate",
+     "costavano"
+    ],
+    "futuro": [
+     "costerò",
+     "costerai",
+     "costerà",
+     "costeremo",
+     "costerete",
+     "costeranno"
+    ],
+    "condizionale": [
+     "costerei",
+     "costeresti",
+     "costerebbe",
+     "costeremmo",
+     "costereste",
+     "costerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "bastare",
+   "es": "bastar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "bastato",
+   "tenses": {
+    "presente": [
+     "basto",
+     "basti",
+     "basta",
+     "bastiamo",
+     "bastate",
+     "bastano"
+    ],
+    "imperfetto": [
+     "bastavo",
+     "bastavi",
+     "bastava",
+     "bastavamo",
+     "bastavate",
+     "bastavano"
+    ],
+    "futuro": [
+     "basterò",
+     "basterai",
+     "basterà",
+     "basteremo",
+     "basterete",
+     "basteranno"
+    ],
+    "condizionale": [
+     "basterei",
+     "basteresti",
+     "basterebbe",
+     "basteremmo",
+     "bastereste",
+     "basterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "noleggiare",
+   "es": "alquilar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "noleggiato",
+   "tenses": {
+    "presente": [
+     "noleggio",
+     "noleggi",
+     "noleggia",
+     "noleggiamo",
+     "noleggiate",
+     "noleggiano"
+    ],
+    "imperfetto": [
+     "noleggiavo",
+     "noleggiavi",
+     "noleggiava",
+     "noleggiavamo",
+     "noleggiavate",
+     "noleggiavano"
+    ],
+    "futuro": [
+     "noleggerò",
+     "noleggerai",
+     "noleggerà",
+     "noleggeremo",
+     "noleggerete",
+     "noleggeranno"
+    ],
+    "condizionale": [
+     "noleggerei",
+     "noleggeresti",
+     "noleggerebbe",
+     "noleggeremmo",
+     "noleggereste",
+     "noleggerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "prenotare",
+   "es": "reservar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "prenotato",
+   "tenses": {
+    "presente": [
+     "prenoto",
+     "prenoti",
+     "prenota",
+     "prenotiamo",
+     "prenotate",
+     "prenotano"
+    ],
+    "imperfetto": [
+     "prenotavo",
+     "prenotavi",
+     "prenotava",
+     "prenotavamo",
+     "prenotavate",
+     "prenotavano"
+    ],
+    "futuro": [
+     "prenoterò",
+     "prenoterai",
+     "prenoterà",
+     "prenoteremo",
+     "prenoterete",
+     "prenoteranno"
+    ],
+    "condizionale": [
+     "prenoterei",
+     "prenoteresti",
+     "prenoterebbe",
+     "prenoteremmo",
+     "prenotereste",
+     "prenoterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "spedire",
+   "es": "enviar (por correo)",
+   "level": "A2",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "spedito",
+   "tenses": {
+    "presente": [
+     "spedisco",
+     "spedisci",
+     "spedisce",
+     "spediamo",
+     "spedite",
+     "spediscono"
+    ],
+    "imperfetto": [
+     "spedivo",
+     "spedivi",
+     "spediva",
+     "spedivamo",
+     "spedivate",
+     "spedivano"
+    ],
+    "futuro": [
+     "spedirò",
+     "spedirai",
+     "spedirà",
+     "spediremo",
+     "spedirete",
+     "spediranno"
+    ],
+    "condizionale": [
+     "spedirei",
+     "spediresti",
+     "spedirebbe",
+     "spediremmo",
+     "spedireste",
+     "spedirebbero"
+    ]
+   }
+  },
+  {
+   "inf": "raccontare",
+   "es": "contar (una historia)",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "raccontato",
+   "tenses": {
+    "presente": [
+     "racconto",
+     "racconti",
+     "racconta",
+     "raccontiamo",
+     "raccontate",
+     "raccontano"
+    ],
+    "imperfetto": [
+     "raccontavo",
+     "raccontavi",
+     "raccontava",
+     "raccontavamo",
+     "raccontavate",
+     "raccontavano"
+    ],
+    "futuro": [
+     "racconterò",
+     "racconterai",
+     "racconterà",
+     "racconteremo",
+     "racconterete",
+     "racconteranno"
+    ],
+    "condizionale": [
+     "racconterei",
+     "racconteresti",
+     "racconterebbe",
+     "racconteremmo",
+     "raccontereste",
+     "racconterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "volare",
+   "es": "volar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "volato",
+   "tenses": {
+    "presente": [
+     "volo",
+     "voli",
+     "vola",
+     "voliamo",
+     "volate",
+     "volano"
+    ],
+    "imperfetto": [
+     "volavo",
+     "volavi",
+     "volava",
+     "volavamo",
+     "volavate",
+     "volavano"
+    ],
+    "futuro": [
+     "volerò",
+     "volerai",
+     "volerà",
+     "voleremo",
+     "volerete",
+     "voleranno"
+    ],
+    "condizionale": [
+     "volerei",
+     "voleresti",
+     "volerebbe",
+     "voleremmo",
+     "volereste",
+     "volerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "rompere",
+   "es": "romper",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "rotto",
+   "tenses": {
+    "presente": [
+     "rompo",
+     "rompi",
+     "rompe",
+     "rompiamo",
+     "rompete",
+     "rompono"
+    ],
+    "imperfetto": [
+     "rompevo",
+     "rompevi",
+     "rompeva",
+     "rompevamo",
+     "rompevate",
+     "rompevano"
+    ],
+    "futuro": [
+     "romperò",
+     "romperai",
+     "romperà",
+     "romperemo",
+     "romperete",
+     "romperanno"
+    ],
+    "condizionale": [
+     "romperei",
+     "romperesti",
+     "romperebbe",
+     "romperemmo",
+     "rompereste",
+     "romperebbero"
+    ]
+   }
+  },
+  {
+   "inf": "offrire",
+   "es": "ofrecer",
+   "level": "A2",
+   "group": "-ire",
+   "aux": "avere",
+   "participio": "offerto",
+   "tenses": {
+    "presente": [
+     "offro",
+     "offri",
+     "offre",
+     "offriamo",
+     "offrite",
+     "offrono"
+    ],
+    "imperfetto": [
+     "offrivo",
+     "offrivi",
+     "offriva",
+     "offrivamo",
+     "offrivate",
+     "offrivano"
+    ],
+    "futuro": [
+     "offrirò",
+     "offrirai",
+     "offrirà",
+     "offriremo",
+     "offrirete",
+     "offriranno"
+    ],
+    "condizionale": [
+     "offrirei",
+     "offriresti",
+     "offrirebbe",
+     "offriremmo",
+     "offrireste",
+     "offrirebbero"
+    ]
+   }
+  },
+  {
+   "inf": "accompagnare",
+   "es": "acompañar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "accompagnato",
+   "tenses": {
+    "presente": [
+     "accompagno",
+     "accompagni",
+     "accompagna",
+     "accompagniamo",
+     "accompagnate",
+     "accompagnano"
+    ],
+    "imperfetto": [
+     "accompagnavo",
+     "accompagnavi",
+     "accompagnava",
+     "accompagnavamo",
+     "accompagnavate",
+     "accompagnavano"
+    ],
+    "futuro": [
+     "accompagnerò",
+     "accompagnerai",
+     "accompagnerà",
+     "accompagneremo",
+     "accompagnerete",
+     "accompagneranno"
+    ],
+    "condizionale": [
+     "accompagnerei",
+     "accompagneresti",
+     "accompagnerebbe",
+     "accompagneremmo",
+     "accompagnereste",
+     "accompagnerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ordinare",
+   "es": "pedir (en un restaurante) / ordenar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "ordinato",
+   "tenses": {
+    "presente": [
+     "ordino",
+     "ordini",
+     "ordina",
+     "ordiniamo",
+     "ordinate",
+     "ordinano"
+    ],
+    "imperfetto": [
+     "ordinavo",
+     "ordinavi",
+     "ordinava",
+     "ordinavamo",
+     "ordinavate",
+     "ordinavano"
+    ],
+    "futuro": [
+     "ordinerò",
+     "ordinerai",
+     "ordinerà",
+     "ordineremo",
+     "ordinerete",
+     "ordineranno"
+    ],
+    "condizionale": [
+     "ordinerei",
+     "ordineresti",
+     "ordinerebbe",
+     "ordineremmo",
+     "ordinereste",
+     "ordinerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "festeggiare",
+   "es": "celebrar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "festeggiato",
+   "tenses": {
+    "presente": [
+     "festeggio",
+     "festeggi",
+     "festeggia",
+     "festeggiamo",
+     "festeggiate",
+     "festeggiano"
+    ],
+    "imperfetto": [
+     "festeggiavo",
+     "festeggiavi",
+     "festeggiava",
+     "festeggiavamo",
+     "festeggiavate",
+     "festeggiavano"
+    ],
+    "futuro": [
+     "festeggerò",
+     "festeggerai",
+     "festeggerà",
+     "festeggeremo",
+     "festeggerete",
+     "festeggeranno"
+    ],
+    "condizionale": [
+     "festeggerei",
+     "festeggeresti",
+     "festeggerebbe",
+     "festeggeremmo",
+     "festeggereste",
+     "festeggerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "salutare",
+   "es": "saludar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "salutato",
+   "tenses": {
+    "presente": [
+     "saluto",
+     "saluti",
+     "saluta",
+     "salutiamo",
+     "salutate",
+     "salutano"
+    ],
+    "imperfetto": [
+     "salutavo",
+     "salutavi",
+     "salutava",
+     "salutavamo",
+     "salutavate",
+     "salutavano"
+    ],
+    "futuro": [
+     "saluterò",
+     "saluterai",
+     "saluterà",
+     "saluteremo",
+     "saluterete",
+     "saluteranno"
+    ],
+    "condizionale": [
+     "saluterei",
+     "saluteresti",
+     "saluterebbe",
+     "saluteremmo",
+     "salutereste",
+     "saluterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "telefonare",
+   "es": "llamar por teléfono",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "telefonato",
+   "tenses": {
+    "presente": [
+     "telefono",
+     "telefoni",
+     "telefona",
+     "telefoniamo",
+     "telefonate",
+     "telefonano"
+    ],
+    "imperfetto": [
+     "telefonavo",
+     "telefonavi",
+     "telefonava",
+     "telefonavamo",
+     "telefonavate",
+     "telefonavano"
+    ],
+    "futuro": [
+     "telefonerò",
+     "telefonerai",
+     "telefonerà",
+     "telefoneremo",
+     "telefonerete",
+     "telefoneranno"
+    ],
+    "condizionale": [
+     "telefonerei",
+     "telefoneresti",
+     "telefonerebbe",
+     "telefoneremmo",
+     "telefonereste",
+     "telefonerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ringraziare",
+   "es": "agradecer",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "ringraziato",
+   "tenses": {
+    "presente": [
+     "ringrazio",
+     "ringrazi",
+     "ringrazia",
+     "ringraziamo",
+     "ringraziate",
+     "ringraziano"
+    ],
+    "imperfetto": [
+     "ringraziavo",
+     "ringraziavi",
+     "ringraziava",
+     "ringraziavamo",
+     "ringraziavate",
+     "ringraziavano"
+    ],
+    "futuro": [
+     "ringrazierò",
+     "ringrazierai",
+     "ringrazierà",
+     "ringrazieremo",
+     "ringrazierete",
+     "ringrazieranno"
+    ],
+    "condizionale": [
+     "ringrazierei",
+     "ringrazieresti",
+     "ringrazierebbe",
+     "ringrazieremmo",
+     "ringraziereste",
+     "ringrazierebbero"
+    ]
+   }
+  },
+  {
+   "inf": "invitare",
+   "es": "invitar",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "invitato",
+   "tenses": {
+    "presente": [
+     "invito",
+     "inviti",
+     "invita",
+     "invitiamo",
+     "invitate",
+     "invitano"
+    ],
+    "imperfetto": [
+     "invitavo",
+     "invitavi",
+     "invitava",
+     "invitavamo",
+     "invitavate",
+     "invitavano"
+    ],
+    "futuro": [
+     "inviterò",
+     "inviterai",
+     "inviterà",
+     "inviteremo",
+     "inviterete",
+     "inviteranno"
+    ],
+    "condizionale": [
+     "inviterei",
+     "inviteresti",
+     "inviterebbe",
+     "inviteremmo",
+     "invitereste",
+     "inviterebbero"
+    ]
+   }
+  },
+  {
+   "inf": "crescere",
+   "es": "crecer",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "cresciuto",
+   "tenses": {
+    "presente": [
+     "cresco",
+     "cresci",
+     "cresce",
+     "cresciamo",
+     "crescete",
+     "crescono"
+    ],
+    "imperfetto": [
+     "crescevo",
+     "crescevi",
+     "cresceva",
+     "crescevamo",
+     "crescevate",
+     "crescevano"
+    ],
+    "futuro": [
+     "crescerò",
+     "crescerai",
+     "crescerà",
+     "cresceremo",
+     "crescerete",
+     "cresceranno"
+    ],
+    "condizionale": [
+     "crescerei",
+     "cresceresti",
+     "crescerebbe",
+     "cresceremmo",
+     "crescereste",
+     "crescerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "ritornare",
+   "es": "volver",
+   "level": "A2",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "ritornato",
+   "tenses": {
+    "presente": [
+     "ritorno",
+     "ritorni",
+     "ritorna",
+     "ritorniamo",
+     "ritornate",
+     "ritornano"
+    ],
+    "imperfetto": [
+     "ritornavo",
+     "ritornavi",
+     "ritornava",
+     "ritornavamo",
+     "ritornavate",
+     "ritornavano"
+    ],
+    "futuro": [
+     "ritornerò",
+     "ritornerai",
+     "ritornerà",
+     "ritorneremo",
+     "ritornerete",
+     "ritorneranno"
+    ],
+    "condizionale": [
+     "ritornerei",
+     "ritorneresti",
+     "ritornerebbe",
+     "ritorneremmo",
+     "ritornereste",
+     "ritornerebbero"
+    ]
+   }
+  },
+  {
+   "inf": "dipendere",
+   "es": "depender",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "dipeso",
+   "tenses": {
+    "presente": [
+     "dipendo",
+     "dipendi",
+     "dipende",
+     "dipendiamo",
+     "dipendete",
+     "dipendono"
+    ],
+    "imperfetto": [
+     "dipendevo",
+     "dipendevi",
+     "dipendeva",
+     "dipendevamo",
+     "dipendevate",
+     "dipendevano"
+    ],
+    "futuro": [
+     "dipenderò",
+     "dipenderai",
+     "dipenderà",
+     "dipenderemo",
+     "dipenderete",
+     "dipenderanno"
+    ],
+    "condizionale": [
+     "dipenderei",
+     "dipenderesti",
+     "dipenderebbe",
+     "dipenderemmo",
+     "dipendereste",
+     "dipenderebbero"
+    ]
+   }
+  },
+  {
+   "inf": "spostare",
+   "es": "mover",
+   "level": "A2",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "spostato",
+   "tenses": {
+    "presente": [
+     "sposto",
+     "sposti",
+     "sposta",
+     "spostiamo",
+     "spostate",
+     "spostano"
+    ],
+    "imperfetto": [
+     "spostavo",
+     "spostavi",
+     "spostava",
+     "spostavamo",
+     "spostavate",
+     "spostavano"
+    ],
+    "futuro": [
+     "sposterò",
+     "sposterai",
+     "sposterà",
+     "sposteremo",
+     "sposterete",
+     "sposteranno"
+    ],
+    "condizionale": [
+     "sposterei",
+     "sposteresti",
+     "sposterebbe",
+     "sposteremmo",
+     "spostereste",
+     "sposterebbero"
     ]
    }
   }

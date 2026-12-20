@@ -2,10 +2,10 @@
  * Verbos: tablas de conjugación (formas de Morph-it!, `scripts/verbos.py`) y el ejercicio «conjuga» (pronombre + infinitivo → forma).
  * Es italiano «en sí»: no parte de un error del español.
  */
-export type Tense = "presente" | "imperfetto" | "futuro";
+export type Tense = "presente" | "imperfetto" | "futuro" | "condizionale";
 export type Verb = { inf: string; es: string; level: string; group: string; aux: "essere" | "avere"; participio: string; tenses: Record<Tense, string[]>; irregular?: number[] };
 export type VerbsDoc = { source: { name: string; authors: string; license: string; url: string; note_es: string }; persons: string[]; verbs: Verb[] };
-export const TENSE_LABEL: Record<Tense, string> = { presente: "Presente", imperfetto: "Imperfetto", futuro: "Futuro" };
+export const TENSE_LABEL: Record<Tense, string> = { presente: "Presente", imperfetto: "Imperfetto", futuro: "Futuro", condizionale: "Condizionale" };
 export const GROUP_ORDER = ["irregular", "-are", "-ere", "-ire", "-ire (-isc-)"];
 export const GROUP_LABEL: Record<string, string> = { irregular: "Irregulares de uso diario", "-are": "Regulares en -are", "-ere": "En -ere (participio a menudo irregular)", "-ire": "Regulares en -ire", "-ire (-isc-)": "En -ire con -isc- (capisco)" };
 
@@ -60,6 +60,7 @@ export const UNIT_VERBS: Record<string, { verbs: string[]; tense: AnyTense }> = 
   u76: { verbs: ["dormire", "andare"], tense: "passato" },
   u79: { verbs: ["essere", "avere", "fare", "parlare"], tense: "imperfetto" },
   u97: { verbs: ["parlare", "essere", "andare", "fare"], tense: "futuro" },
+  u115: { verbs: ["volere", "potere", "dovere", "essere"], tense: "condizionale" },
 };
 
 /** Tarjeta de repaso «conjuga»: referencia `v:<infinitivo>:<tiempo>`; cada vuelta pide otra persona. */

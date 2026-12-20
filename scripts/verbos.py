@@ -18,7 +18,7 @@ CONTENT = ROOT / "web/public/content"
 OUT = CONTENT / "verbs.json"
 LEXICON = ROOT / "data/raw/morph-it/current_version/morph-it_048.txt"
 PERSONS = [("1", "s"), ("2", "s"), ("3", "s"), ("1", "p"), ("2", "p"), ("3", "p")]
-TENSES = {"presente": "ind+pres", "imperfetto": "ind+impf", "futuro": "ind+fut"}
+TENSES = {"presente": "ind+pres", "imperfetto": "ind+impf", "futuro": "ind+fut", "condizionale": "cond+pres"}
 ENDINGS = {"are": ["o", "i", "a", "iamo", "ate", "ano"], "ere": ["o", "i", "e", "iamo", "ete", "ono"], "ire": ["o", "i", "e", "iamo", "ite", "ono"]}
 
 # infinitivo, español, nivel en que se presenta. Elegidos por uso diario y porque aparecen en las unidades de A1 y A2.
@@ -35,9 +35,32 @@ VERBS = [
     ("capire", "entender", "A1"), ("finire", "terminar", "A1"), ("preferire", "preferir", "A1"), ("pulire", "limpiar", "A1"),
     ("rimanere", "quedarse", "A2"), ("tenere", "tener / sostener", "A2"), ("scegliere", "elegir", "A2"), ("salire", "subir", "A2"), ("nascere", "nacer", "A2"),
     ("perdere", "perder", "A2"), ("chiudere", "cerrar", "A2"), ("spendere", "gastar", "A2"), ("decidere", "decidir", "A2"), ("succedere", "suceder", "A2"),
+    # Ampliación 2026-12-21 (plan A2): los verbos más frecuentes de las frases de la app que aún no tenían tabla.
+    ("chiamare", "llamar", "A2"), ("pensare", "pensar", "A2"), ("aiutare", "ayudar", "A2"), ("trovare", "encontrar", "A2"), ("imparare", "aprender", "A2"),
+    ("credere", "creer", "A2"), ("correre", "correr", "A2"), ("nuotare", "nadar", "A2"), ("lavare", "lavar", "A2"), ("smettere", "dejar de", "A2"),
+    ("cominciare", "empezar", "A2"), ("alzare", "levantar", "A2"), ("suonare", "tocar (un instrumento) / sonar", "A2"), ("riuscire", "lograr", "A2"), ("sembrare", "parecer", "A2"),
+    ("cantare", "cantar", "A2"), ("entrare", "entrar", "A2"), ("ballare", "bailar", "A2"), ("fumare", "fumar", "A2"), ("camminare", "caminar", "A2"),
+    ("servire", "servir", "A2"), ("mancare", "faltar / extrañar", "A2"), ("iniziare", "iniciar", "A2"), ("restare", "quedarse", "A2"), ("portare", "llevar / traer", "A2"),
+    ("cenare", "cenar", "A2"), ("incontrare", "encontrarse con", "A2"), ("preparare", "preparar", "A2"), ("lasciare", "dejar", "A2"), ("cambiare", "cambiar", "A2"),
+    ("indossare", "llevar puesto", "A2"), ("pranzare", "almorzar", "A2"), ("insegnare", "enseñar", "A2"), ("funzionare", "funcionar", "A2"), ("togliere", "quitar", "A2"),
+    ("diventare", "llegar a ser / volverse", "A2"), ("ricevere", "recibir", "A2"), ("ridere", "reír", "A2"), ("seguire", "seguir", "A2"), ("usare", "usar", "A2"),
+    ("guidare", "manejar (un auto)", "A2"), ("sperare", "esperar (desear)", "A2"), ("scendere", "bajar", "A2"), ("cadere", "caer", "A2"), ("continuare", "continuar", "A2"),
+    ("svegliare", "despertar", "A2"), ("risolvere", "resolver", "A2"), ("ripetere", "repetir", "A2"), ("cucinare", "cocinar", "A2"), ("firmare", "firmar", "A2"),
+    ("attraversare", "cruzar", "A2"), ("provare", "probar / intentar", "A2"), ("piangere", "llorar", "A2"), ("visitare", "visitar", "A2"), ("mostrare", "mostrar", "A2"),
+    ("aggiungere", "agregar", "A2"), ("girare", "girar / doblar", "A2"), ("mandare", "enviar", "A2"), ("morire", "morir", "A2"), ("viaggiare", "viajar", "A2"),
+    ("controllare", "revisar", "A2"), ("tradurre", "traducir", "A2"), ("vincere", "ganar", "A2"), ("costruire", "construir", "A2"), ("affittare", "arrendar", "A2"),
+    ("parcheggiare", "estacionar", "A2"), ("fermare", "detener", "A2"), ("regalare", "regalar", "A2"), ("spegnere", "apagar", "A2"), ("accendere", "encender", "A2"),
+    ("accettare", "aceptar", "A2"), ("riposare", "descansar", "A2"), ("spiegare", "explicar", "A2"), ("sorridere", "sonreír", "A2"), ("disturbare", "molestar", "A2"),
+    ("dimenticare", "olvidar", "A2"), ("ricordare", "recordar", "A2"), ("costare", "costar", "A2"), ("bastare", "bastar", "A2"), ("noleggiare", "alquilar", "A2"),
+    ("prenotare", "reservar", "A2"), ("spedire", "enviar (por correo)", "A2"), ("raccontare", "contar (una historia)", "A2"), ("volare", "volar", "A2"), ("rompere", "romper", "A2"),
+    ("offrire", "ofrecer", "A2"), ("accompagnare", "acompañar", "A2"), ("ordinare", "pedir (en un restaurante) / ordenar", "A2"), ("festeggiare", "celebrar", "A2"), ("salutare", "saludar", "A2"),
+    ("telefonare", "llamar por teléfono", "A2"), ("ringraziare", "agradecer", "A2"), ("invitare", "invitar", "A2"), ("crescere", "crecer", "A2"), ("ritornare", "volver", "A2"),
+    ("dipendere", "depender", "A2"), ("spostare", "mover", "A2"),
 ]
 # Passato prossimo con «essere»: movimiento, cambio de estado y permanencia. El resto de la lista va con «avere». (Regla de gramática, no de Morph-it!.)
-ESSERE = {"essere", "stare", "andare", "venire", "uscire", "arrivare", "tornare", "partire", "rimanere", "salire", "nascere", "piacere", "succedere"}
+ESSERE = {"essere", "stare", "andare", "venire", "uscire", "arrivare", "tornare", "partire", "rimanere", "salire", "nascere", "piacere", "succedere",
+          "riuscire", "sembrare", "entrare", "servire", "mancare", "restare", "diventare", "scendere", "cadere", "morire", "costare", "bastare",
+          "crescere", "ritornare", "dipendere"}
 
 
 # Correcciones a mano, donde Morph-it! 0.48 trae un hueco o una etiqueta equivocada (anotadas en docs/dudas-italiano.md):

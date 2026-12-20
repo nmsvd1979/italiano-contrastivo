@@ -5,7 +5,7 @@ import { diagnose } from "../state/diagnose";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
-const TENSES: Tense[] = ["presente", "imperfetto", "futuro"];
+const TENSES: Tense[] = ["presente", "imperfetto", "futuro", "condizionale"];
 
 /** La tabla de un verbo: seis personas en el tiempo elegido; las formas irregulares del presente van marcadas. */
 export function VerbTable({ verb, tense, doc }: { verb: Verb; tense: Tense | "passato"; doc: VerbsDoc }) {

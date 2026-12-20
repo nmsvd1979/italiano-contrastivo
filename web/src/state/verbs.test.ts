@@ -9,10 +9,12 @@ describe("verbos", () => {
   it("cada verbo trae seis personas en presente, imperfetto y futuro, y su participio", () => {
     expect(doc.verbs.length).toBeGreaterThanOrEqual(50);
     for (const v of doc.verbs) {
-      for (const t of ["presente", "imperfetto", "futuro"] as const) { expect(v.tenses[t]).toHaveLength(6); expect(v.tenses[t].every((f) => /^[a-zàèéìòù]+$/.test(f))).toBe(true); }
+      for (const t of ["presente", "imperfetto", "futuro", "condizionale"] as const) { expect(v.tenses[t]).toHaveLength(6); expect(v.tenses[t].every((f) => /^[a-zàèéìòù]+$/.test(f))).toBe(true); }
       expect(v.tenses.futuro[0].endsWith("ò")).toBe(true);
       expect(v.tenses.futuro[2].endsWith("à")).toBe(true);
       expect(v.participio).toBeTruthy();
+      expect(v.tenses.condizionale[0].endsWith("ei")).toBe(true);   // io vorrei, parlerei
+      expect(v.tenses.condizionale[2].endsWith("ebbe")).toBe(true);
     }
   });
   it("las formas de los verbos básicos son las esperadas", () => {
@@ -23,6 +25,8 @@ describe("verbos", () => {
     expect(verb("parlare").group).toBe("-are");
     expect(verb("giocare").group).toBe("-are");   // giochi, giochiamo: ajuste de escritura, no irregularidad
     expect(verb("andare").irregular).toEqual([0, 1, 2, 5]);
+    expect(verb("volere").tenses.condizionale).toEqual(["vorrei", "vorresti", "vorrebbe", "vorremmo", "vorreste", "vorrebbero"]);
+    expect(verb("dimenticare").tenses.presente[1]).toBe("dimentichi");   // ajuste de escritura de los verbos nuevos (2026-12-21)
   });
   it("el passato prossimo usa avere o essere; con essere el participio concuerda", () => {
     expect(passato(verb("parlare"), doc.verbs)).toEqual(["ho parlato", "hai parlato", "ha parlato", "abbiamo parlato", "avete parlato", "hanno parlato"]);
