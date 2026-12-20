@@ -1,6 +1,6 @@
 # Plan: auditar A1–A2, compararlo con cursos reales y luego B1
 Estado: activo
-Última actualización: 2026-12-21 01:00
+Última actualización: 2026-12-21 03:30
 Objetivo: dejar A1 y A2 confirmados de punta a punta (diseño, uso y contenido frente a cursos reales) y recién entonces construir B1.
 Terminado cuando: la compuerta de la tarea 9 se cumple (cobertura sin parciales ni huecos sin justificar, tabla de comparación sin temas pendientes, prueba del usuario en el iPhone sin fallas abiertas) y existe el plan propio de B1.
 Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-20)
@@ -23,6 +23,9 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 | 4d | Resto de la sección B (B3–B12, B14–B16) y fallas A13–A19 | web/src/ui, styles.css | 3 | no | pruebas + capturas antes/después | hecha | B3 72a1b48, B4 8d6ba5a, B5 1a8f55e, B6/B7 dfce85e y 8d83dba, B8 0b87db9, B9 5a7fb2d, B10 b6b1bc6, B11 de86ef7, B12 efda835/85a0d26, B14 1c479f1, B15 8d83dba, B16 cbecd4c; A13–A19 146cdb8. B13 depende de 7. Suite web 2.299 en verde |
 | 7a | A1: irregulares (uscire, dare, dire, bere, sapere), ordinales y fecha, imperativo de voi, entonación | schemas, pipeline, content, autorales | 6 | no | test_cobertura_a1 sin parciales ni huecos | hecha | partida cbecd4c. aa77f71/18c30df (u111, u112), 30a3f72 (fecha y ordinales en u25), 684c5f3 (entonación, p02), d884d3d/35487f2 (u113, g16). A1 74 unidades, sin parciales ni huecos; pytest 1.674, web 2.336, raíz 29, Worker 20 |
 | 7b | A2: condicional propio, imperativo de Lei, modales en pasado, sapere/conoscere + bisogna + stare per, cui, se + presente / exclamaciones / -mente, 4 juegos de rol, vocabulario, resumen del módulo | schemas, pipeline, content, autorales, web | 6 | no | test_cobertura_a2 y test_cierre_a2 sin parciales ni huecos | pendiente | |
+| 7c | Separar u113 (A1) y u107 (A2): A1 la unión básica; A2 quando + futuro, siccome, per questo; sin frases compartidas | schemas, pipeline, content | 7a | no | prueba de que no comparten frases; pytest | hecha | dc328bf/1b81cbd: u107 queda en «perché escrito» (sus frases nunca practicaron quando ni per); u114 quando + futuro en a2m10 (34 frases); 0 frases compartidas con u113 |
+| 7d | Vocabulario de A2 como lección: 400–500 palabras (frecuencia × áreas PLIDA) en tarjetas de 5 | pipeline/vocab, scripts, course.json | 6 | no | conteo de palabras enseñadas A2 ≥ 450; pruebas | pendiente | |
+| 7e | Lectura de A2 con fuente real: ≥ 7.000 palabras, ≥ 1/3 no IA (Wikinotizie, Vikidia, libros abiertos verificados) | content/readings, scripts | 6 | no | conteo de palabras de lectura A2; licencias verificadas | pendiente | |
 | 8 | Auditoría de contenido A1–A2 por dos IA independientes | content/audits, docs/dudas-italiano.md | 7 | no | informe con cuánto revisó y rechazó cada una | pendiente | |
 | 9 | Compuerta para B1 | docs, planes | 4, 8 | no | las tres condiciones de «Terminado cuando» | pendiente | necesita la prueba del usuario en el iPhone |
 | 10 | Plan propio de B1 (programa, fuentes, módulos) | planes/, schemas/data/syllabus-b1.json | 9 | no | plan aprobado por el usuario | pendiente | |
@@ -36,3 +39,5 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 - 2026-12-20 21:00 · El usuario aprueba toda la sección B y las 13 piezas de contenido («dale con todo»). Pide que la corrección explique siempre el error concreto y que la meta del día diga el total y lo recomendado. B1 queda para cuando A1 y A2 estén cerrados.
 - 2026-12-20 23:30 · Hechas 4b, 4c y 4d (sección B completa salvo B13, que depende del contenido nuevo; fallas A13–A19). Publicado. Empieza 7a.
 - 2026-12-21 01:00 · 7a hecha: A1 sin parciales ni huecos (l19 diferido a B1). Sigue 7b.
+- 2026-12-21 01:30 · El usuario pregunta si alcanza el italiano para A1 y A2. Medición: A1 sí; A2 corto en vocabulario enseñado (63 palabras), lectura propia (3.500 palabras, 45 de 47 textos de la IA) y 20 parciales. Aprueba el plan ampliado: 7c, 7d y 7e nuevas; auditoría con medir_whisper en la 8.
+- 2026-12-21 03:30 · 7c hecha. De 7b: u115 condicional (g31 cubierto). Tatoeba no alcanzaba para quando + futuro: se completó con frases escritas por la IA (marcadas authored) que pasaron los dos auditores. Siguen: imperativo de Lei, modales en pasado, sapere/conoscere…
