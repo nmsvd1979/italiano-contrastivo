@@ -4,7 +4,8 @@ import data from "../content/hablado.json";
 export function FichasExtraScreen() {
   return (
     <main>
-      <div className="top"><h1>Fichas útiles</h1><a className="tap" href="#/practicar">Volver</a></div>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <h1>Fichas útiles</h1>
       {data.fichas.map((f) => (
         <section key={f.id} aria-label={f.titulo}>
           <h2>{f.titulo}</h2>

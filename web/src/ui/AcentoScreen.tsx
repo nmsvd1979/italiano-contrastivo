@@ -30,7 +30,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
   const say = (w: StressWord) => void play(w.it, w.audio);
   useEffect(() => { if (trial) say(trial.word); }, [i]);   // eslint-disable-line react-hooks/exhaustive-deps
 
-  if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver</a></p></main>;
+  if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (done) {
     const ok = results.filter((r) => r.ok).length;
     const missed = [...new Set(results.filter((r) => !r.ok).map((r) => r.trial.word.it))];
@@ -42,7 +42,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
         <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. La voz es sintética.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
-          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver</a>
+          <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>
         </div>
       </main>
     );

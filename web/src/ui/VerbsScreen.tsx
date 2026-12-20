@@ -26,13 +26,14 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
   const [open, setOpen] = useState<string | null>(null);
   const [tense, setTense] = useState<Tense | "passato">("presente");
   const [practice, setPractice] = useState<{ verbs: Verb[]; tense: Tense; seed: number } | null>(null);
-  if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver</a></p></main>;
+  if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (practice) return <VerbDrill doc={doc} {...practice} onExit={() => setPractice(null)} />;
   const verb = doc.verbs.find((v) => v.inf === open);
   const drillTense: Tense = tense === "passato" ? "presente" : tense;
   return (
     <main>
-      <div className="top"><h1>Verbos</h1><a className="tap" href="#/practicar">Volver</a></div>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
+      <h1>Verbos</h1>
       <p>Los {doc.verbs.length} verbos más usados, conjugados. Toca uno para ver su tabla; después practica conjugando.</p>
       <p className="chips" role="group" aria-label="Tiempo">
         {([...TENSES, "passato"] as const).map((t) => <button key={t} type="button" aria-pressed={tense === t} onClick={() => setTense(t)}>{t === "passato" ? "Passato prossimo" : TENSE_LABEL[t]}</button>)}
