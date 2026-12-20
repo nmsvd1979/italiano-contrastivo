@@ -1,6 +1,6 @@
 #!/bin/sh
 # Reconstruye todo el contenido publicado desde la base de autoría, en el orden que pide docs/plan-a2.md:
-# export → capsules → readings → palabras nuevas por oración → tts (Piper, necesita `lame`) → pares de calcos del detector.
+# export → capsules → readings → respuestas modelo → palabras nuevas por oración → tts (Piper, necesita `lame`) → pares de calcos del detector.
 # Uso: sh scripts/regenerar.sh        (desde la raíz del proyecto)
 set -e
 cd "$(dirname "$0")/.."
@@ -8,6 +8,7 @@ PY=.venv/bin/python
 $PY -m pipeline export | tail -1
 $PY -m pipeline capsules | tail -1
 $PY -m pipeline readings | tail -1
+$PY scripts/autorales.py respuestas
 $PY scripts/palabras_nuevas.py | tail -1
 $PY scripts/tarjetas_palabras.py | tail -1
 ESPEAK_DATA_PATH="$PWD/$(find .venv -type d -name espeak-ng-data | head -1)" $PY -m pipeline tts | tail -1
