@@ -167,7 +167,8 @@ details.how[open] { padding-bottom: var(--sp4); }
 /* barra de acción fija: fondo liso, sin degradado */
 .actions-bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); z-index: 4; }
 .actions-bottom > * { max-width: 520px; margin: 0 auto; display: flex; }
-.actions-bottom.above-tabs { bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 94%, transparent); border-top: 1px solid var(--line); padding: 10px 20px; }
+/* Con la barra de pestañas a la vista, ningún botón fijo queda debajo de ella (antes dependía de acordarse de «above-tabs» en cada pantalla). */
+.actions-bottom.above-tabs, body:has(nav.tabbar) .actions-bottom { bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 94%, transparent); border-top: 1px solid var(--line); padding: 10px 20px; }
 
 /* voz */
 .speak { display: flex; align-items: center; gap: var(--sp2); flex-wrap: wrap; }
