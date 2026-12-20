@@ -42,6 +42,6 @@ describe("tarjeta de contraste", () => {
     render(<ContrastCard data={data} />);
     expect(screen.getByText(/no es un error sino otra palabra/)).toBeTruthy();
     expect(screen.queryByText(/Error típico/)).toBeNull();
-    expect(screen.getByText("Tu siete Tom?").tagName).not.toBe("DEL");
+    expect(document.querySelector(".contrast del")).toBeNull();   // otra palabra no se tacha como error
   });
 });
