@@ -83,6 +83,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const secs = exam.run.reduce((s, i) => s + estimateSeconds(i.kind, loadSamples()), 0);
     return (
       <main>
+        <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
         <h1>Examen de hito {level}</h1>
         <p>{exam.recognition} preguntas de reconocimiento ({Math.round(hitoOf(level).lex * 100)} % léxico y {100 - Math.round(hitoOf(level).lex * 100)} % gramática y sonidos), {exam.write} frases para <strong>escribir en italiano desde el español</strong> y {exam.listen} dictados{readings.length ? `, ${readings.length} textos que no has visto (${readings.filter((x) => x.listenOnly).length} para escuchar, sin ver el texto; ${readings.filter((x) => !x.listenOnly).length} para leer, sin traducción)` : ""} ({formatDuration(secs)} sin contar la lectura){textPrompt ? ", un texto tuyo" : ""}{task ? ", y al final una tarea oral que te autoevalúas con una rúbrica" : ""}.</p>
         <p>Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte{textPrompt ? `, con un texto propio de ${hitoOf(level).text!.min} a ${hitoOf(level).text!.max} palabras` : ""}{task ? "; en la parte oral, cumpliendo la mitad de la rúbrica" : ""}. Las preguntas mezclan elegir, completar y ordenar: adivinar no alcanza. No hay pistas, ni repetición de lo fallado, ni «mi versión también es correcta».</p>

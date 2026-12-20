@@ -20,7 +20,7 @@ function total(seconds: number): string {
 }
 
 /** «Progreso»: lo que ya sabes hacer (probado o marcado por ti), tu constancia de cuatro semanas y el tiempo real por tipo de práctica. */
-export function ProgressScreen({ week, days, today, modules, weak, pace, words }: { week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number }; pace?: Pace; words?: WordStats }) {
+export function ProgressScreen({ week, days, today, modules, weak, pace, words, children }: { children?: import("react").ReactNode; week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number }; pace?: Pace; words?: WordStats }) {
   const can = canDoSummary(modules);
   const cal = fourWeeks(days, today);
   const trend = deferredTrend(days);
@@ -118,6 +118,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words }
       <WeekCard week={week} />
       <p><a className="tap" href="#/practicar">Práctica extra (opcional): hablar, escribir y repasar más</a></p>
       <p><a className="tap" href="#/acerca">Acerca de la app, licencias y revisión del contenido</a></p>
+      {children}
     </main>
   );
 }

@@ -118,8 +118,9 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       )}
       <p><button type="button" className="primary" onClick={save}>Guardar copia</button></p>
       <p><small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
-      <label htmlFor="restore-file">Restaurar desde una copia</label>
-      <input id="restore-file" type="file" accept="application/json,.json" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
+      {/* Botón propio en español: el campo de archivo del navegador muestra su texto en el idioma del sistema («Choose File»). */}
+      <p><label htmlFor="restore-file" className="button file-button">Restaurar desde una copia…</label></p>
+      <input id="restore-file" className="sr" type="file" accept="application/json,.json" aria-label="Restaurar desde una copia" onChange={(e) => { void restore(e.target.files?.[0]); e.target.value = ""; }} />
       <AiSettings />
       <h2>Audio sin conexión</h2>
       {audio ? (

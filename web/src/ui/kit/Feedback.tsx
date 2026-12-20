@@ -1,4 +1,4 @@
-import { type ReactNode, useEffect } from "react";
+import { type ReactNode, useEffect, useRef } from "react";
 import { useRun } from "./RunContext";
 import { playCue } from "../../state/sound";
 import { SpeakButton } from "../SpeakButton";
@@ -27,10 +27,13 @@ export function Feedback({ ok, answer, said, right, why, extra, lang = "it", spe
   const causes = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  // El foco pasa al resultado: el lector de pantalla lo lee al aparecer y el foco no se queda en un botón que ya no está.
+  const head = useRef<HTMLParagraphElement>(null);
+  useEffect(() => { head.current?.focus({ preventScroll: true }); }, []);
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head"><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
+        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
         {ok && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">

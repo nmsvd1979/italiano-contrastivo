@@ -115,7 +115,7 @@ function Progress({ pack, store }: Ready) {
   const today = localDate(new Date());
   const modules = moduleViews(pack.course, data.units).modules;
   const current = modules.find((m) => m.state !== "completed")?.module.level ?? "A1";   // el nivel que estás cursando: el del primer módulo sin completar
-  return <><ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} words={wordStats(data.cards, pack.course.units)} /><MiNivel store={store} /></>;
+  return <><ProgressScreen week={weekTotals(data.days, today)} days={data.days} today={today} modules={modules} weak={weakSpots(data.days, pack.course, today)} pace={paceSummary(data.days, today, pack.course.levels, current)} words={wordStats(data.cards, pack.course.units)}><MiNivel store={store} /></ProgressScreen></>;
 }
 
 function useViews(ready: Ready, hash: string) {
