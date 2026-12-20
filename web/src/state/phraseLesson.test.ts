@@ -73,6 +73,16 @@ describe("pregunta → respuesta", () => {
     }
     expect(checked).toBeGreaterThan(20);
   });
+  it("el calentamiento del Cierre trae 3 preguntas y empieza por las que la Entrada no mostró", () => {
+    for (const m of course.modules!) {
+      const entrada = answerSteps(m, speaking, answers).map((s) => (s.kind === "answer" ? s.question.it : ""));
+      const warm = answerSteps(m, speaking, answers, 3).map((s) => (s.kind === "answer" ? s.question.it : ""));
+      if (!entrada.length) continue;
+      expect(warm, m.id).toHaveLength(3);
+      expect(entrada.includes(warm[0]), m.id).toBe(false);
+      expect(new Set(warm).size, m.id).toBe(3);
+    }
+  });
   it("sin respuestas cargadas no hay pasos (la lección sigue sin ellas)", () => {
     expect(answerSteps(mod("a2m01"), speaking, undefined)).toEqual([]);
   });

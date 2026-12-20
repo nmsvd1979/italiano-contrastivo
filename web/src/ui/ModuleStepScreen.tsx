@@ -16,7 +16,7 @@ import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
 import { PhraseLesson } from "./PhraseLesson";
-import { answerSteps, keyPhrases, phraseSteps, type PhraseStep } from "../state/phraseLesson";
+import { ANSWERS_MAX, answerSteps, keyPhrases, phraseSteps, type PhraseStep } from "../state/phraseLesson";
 import { TalkRun } from "./TalkRun";
 import { talkRounds, talkTopics } from "../state/fluency";
 import { InterviewRun } from "./InterviewRun";
@@ -163,7 +163,9 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
 
 function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const { module } = view;
-  const [phase, setPhase] = useState<"checklist" | "test" | "result">("checklist");
+  const [phase, setPhase] = useState<"checklist" | "warmup" | "test" | "result">("checklist");
+  const [warmed, setWarmed] = useState(false);
+  const warmup = useMemo(() => answerSteps(module, pack.speaking, pack.speakingAnswers, ANSWERS_MAX), [module, pack.speaking, pack.speakingAnswers]);
   const [checks, setChecks] = useState<boolean[]>(() => module.can_do_es.map((c) => !!view.progress.done[canDoKey(c)]));
   const saving = useRef<Promise<void>>(Promise.resolve());   // las marcas se guardan una tras otra: dos seguidas no se pisan
   const toggle = (i: number, on: boolean) => {
@@ -178,11 +180,19 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
   const items = useMemo(() => moduleTestItems(view, pack, view.progress.tries ?? 0), [pack, view.module.id, view.progress.tries]);
   useStrandTimer(store, "salida", phase === "test");
   const lib = (pack.library ?? []).find((r) => r.id === module.library);
+  if (phase === "warmup") return <main className="focus"><PhraseLesson steps={warmup} exitHref={exit} onFinish={() => { setWarmed(true); setPhase("checklist"); }} /></main>;
   if (phase === "checklist") {
     return (
       <main>
         <p><a className="tap" href={exit}>‹ {module.title}</a></p>
         <h1>Cierre del módulo</h1>
+        {warmup.length > 0 && (
+          <section aria-label="Calentamiento">
+            <h2>Calentamiento</h2>
+            <p><small>{warmed ? "Hecho. " : ""}{warmup.length} preguntas del tema: oyes la pregunta y eliges la respuesta en italiano. No cuenta para la nota. Las respuestas las escribió la IA y no las revisó un hablante nativo.</small></p>
+            <p><button type="button" onClick={() => setPhase("warmup")}>{warmed ? "Repetir el calentamiento" : "Hacer el calentamiento"}</button></p>
+          </section>
+        )}
         <h2>¿Qué sabes hacer ya?</h2>
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>

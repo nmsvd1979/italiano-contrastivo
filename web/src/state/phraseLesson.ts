@@ -48,8 +48,12 @@ export function dialogueSteps(reading: Reading | undefined): PhraseStep[] {
   return out;
 }
 
-/** «Pregunta → respuesta»: hasta tres preguntas por voz del módulo (las del banco de la Salida) con su respuesta modelo; las opciones son respuestas de las otras preguntas del mismo módulo. */
-export function answerSteps(module: CourseModule, speaking: Speaking | null | undefined, answers: ContentPack["speakingAnswers"]): PhraseStep[] {
+/**
+ * «Pregunta → respuesta»: hasta tres preguntas por voz del módulo (las del banco de la Salida) con su respuesta modelo; las opciones son respuestas
+ * de las otras preguntas del mismo módulo. `from` elige desde qué pregunta: la Entrada usa las primeras y el calentamiento del Cierre las siguientes
+ * (si el módulo no tiene tantas, se completa con las primeras: también sirve, días después).
+ */
+export function answerSteps(module: CourseModule, speaking: Speaking | null | undefined, answers: ContentPack["speakingAnswers"], from = 0): PhraseStep[] {
   if (!answers) return [];
   const qs = (speaking?.interview?.questions ?? []).filter((q) => q.module === module.id && answers[q.id]);
   // Una distractora no puede responder también a la pregunta: si comparte una palabra de contenido con ella («casa», «fronte»), se descarta.
@@ -61,7 +65,8 @@ export function answerSteps(module: CourseModule, speaking: Speaking | null | un
     const own = safe(qs);
     return own.length >= 2 ? own : safe(bank);   // si el módulo tiene pocas preguntas «seguras», se toman del banco entero
   };
-  return qs.slice(0, ANSWERS_MAX).map((q, i) => ({ kind: "answer", question: { it: q.it, es: q.es }, right: { it: answers[q.id].it, es: answers[q.id].es }, options: options(answers[q.id].it, distractors(q), i + 1) }));
+  const picked = [...qs.slice(from), ...qs.slice(0, from)].slice(0, ANSWERS_MAX);   // primero las que aún no salieron; se completa con las primeras
+  return picked.map((q, i) => ({ kind: "answer", question: { it: q.it, es: q.es }, right: { it: answers[q.id].it, es: answers[q.id].es }, options: options(answers[q.id].it, distractors(q), from + i + 1) }));
 }
 
 export function phraseSteps(phrases: Phrase[], reading?: Reading, answers: PhraseStep[] = []): PhraseStep[] {

@@ -67,3 +67,19 @@ describe("el Cierre guarda lo que marcas que sabes hacer", () => {
     expect(await screen.findByText(/marcado por ti/)).toBeTruthy();
   });
 });
+
+describe("calentamiento del Cierre (pregunta → respuesta)", () => {
+  it("con respuestas cargadas ofrece el calentamiento, que no cuenta para la nota, y vuelve al Cierre", async () => {
+    const store = memoryStore();
+    const withAnswers = { ...pack, speakingAnswers: read("speaking_answers.json") } as ContentPack;
+    render(<ModuleStepScreen moduleId={m.id} step="cierre" pack={withAnswers} store={store} />);
+    expect(await screen.findByText(/No cuenta para la nota/)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Hacer el calentamiento" }));
+    expect(await screen.findByText("Responde a la pregunta, en italiano")).toBeTruthy();
+  });
+  it("sin respuestas no aparece", async () => {
+    render(<ModuleStepScreen moduleId={m.id} step="cierre" pack={pack} store={memoryStore()} />);
+    await box();
+    expect(screen.queryByText("Calentamiento")).toBeNull();
+  });
+});
