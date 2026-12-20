@@ -172,7 +172,7 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
             if code == "ERR_ESSERE_STARE":  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no
                 phrase = (c.wrong + d["it"][c.end:c.end + len(calques._ESSERE_STATE.match(d["it"], c.start).group(0)) - len(c.correct)]).lower()
             if code in NEW_CODES:  # su calco solo es error dentro de su contexto («siamo stato», «che è», «il mi»): se busca con la palabra anterior
-                n = 2 if code.startswith("ERR_PRESENT_") or code == "ERR_CONGIUNTIVO_OPINION" else 1  # presente: pronombre + (non) + verbo; «che è successo» es válido tras «quello» (se mira también el verbo de opinión)
+                n = 2 if code.startswith("ERR_PRESENT_") or code in ("ERR_CONGIUNTIVO_OPINION", "ERR_IMPERFETTO_FORMA") else 1  # presente e imperfetto: pronombre + (non) + verbo («io non sapeva» es error; «lui non sapeva», no); «che è successo» es válido tras «quello» (se mira también el verbo de opinión)
                 before = re.search(r"((?:\S+\s+){0,%d}\S+)\s*$" % (n - 1), d["it"][:c.start])
                 phrase = (before.group(0).strip() + " " if before else "").lower() + phrase
             if code in ("ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI"):  # «aprano la» (congiuntivo) también es válido en medio de la frase; «apre la» / «non parli» solo son error como mandato al comienzo de la frase; en medio son «él abre» / «tú no hablas»

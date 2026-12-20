@@ -80,6 +80,13 @@ POSITIVOS = [
     ("ERR_DOVERE_PASSATO", "Sono dovuta andare in America.", "Sono dovuta", "Ho avuto che"),
     ("ERR_DOVERE_PASSATO", "Siamo dovuti andare a piedi.", "Siamo dovuti", "Abbiamo avuto che"),
     ("ERR_DOVERE_PASSATO", "Non dovevi venire così presto.", "dovevi", "avevi che"),
+    ("ERR_SE_SI", "Se vuoi, vieni con noi.", "Se", "Si"),
+    ("ERR_SE_SI", "Non esco se piove.", "se", "si"),
+    ("ERR_BISOGNA", "Bisogna studiare molto.", "Bisogna", "C'è che"),
+    ("ERR_BISOGNA", "Bisognava partire presto.", "Bisognava", "C'era che"),
+    ("ERR_STARE_PER", "Il treno sta per partire.", "per", "a punto di"),
+    ("ERR_SAPERE_CONOSCERE", "So nuotare.", "So", "Conosco"),
+    ("ERR_SAPERE_CONOSCERE", "Sai dov'è la stazione?", "Sai", "Conosci"),
     ("ERR_SPAZIO_PREP", "La banca è di fronte a la stazione.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Abito accanto a mia sorella.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Il bar è di fianco a casa mia.", "a", "di"),
@@ -125,6 +132,16 @@ VALIDAS = [
     ("ERR_QUANDO_FUTURO", "Quando sarà pronto, mangiamo."),     # «quando sia pronto» existe en registro formal
     ("ERR_QUANDO_FUTURO", "Quando tornerai?"),                  # pregunta: el español también usa futuro
     ("ERR_QUANDO_FUTURO", "Non so quando verrà."),
+    ("ERR_SE_SI", "Se è vero, dimmelo."),                    # «si è» existe (reflexivo): la variante sería italiano válido
+    ("ERR_SE_SI", "Non so se posso venire."),                # pregunta indirecta, no hipótesis
+    ("ERR_SE_SI", "Vengo anche se piove."),                  # «anche se» = aunque (concesiva)
+    ("ERR_SE_SI", "Non mi importa se vai o no."),
+    ("ERR_STARE_PER", "Non ti sto per tradire."),            # «no voy a»: intención, no inminencia
+    ("ERR_BISOGNA", "Non bisogna dire niente."),             # «non c'è che dire» es frase hecha válida
+    ("ERR_BISOGNA", "Bisogna che tu venga."),
+    ("ERR_STARE_PER", "Sto per strada."),
+    ("ERR_SAPERE_CONOSCERE", "Conosco Roma."),
+    ("ERR_SAPERE_CONOSCERE", "So la risposta."),
     ("ERR_DOVERE_PASSATO", "Ho dovuto fare tutto io."),            # «avere che fare» existe (variante de «avere a che fare»)
     ("ERR_DOVERE_PASSATO", "L'ho dovuto fare ieri."),
     ("ERR_DOVERE_PASSATO", "Sono dovuto alzarmi presto."),       # incorrecto en sí: con «-mi» pegado el auxiliar es avere             # con pronombre delante la variante saldría rara

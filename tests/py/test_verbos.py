@@ -8,9 +8,10 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import verbos  # noqa: E402
 
 
-def lexicon_of(inf, present, impf, fut, part):
+def lexicon_of(inf, present, impf, fut, part, cond=None):
     slots = {}
-    for tag, forms in (("ind+pres", present), ("ind+impf", impf), ("ind+fut", fut)):
+    cond = cond or [f"{inf[:-3]}e{e}" for e in ("rei", "resti", "rebbe", "remmo", "reste", "rebbero")]   # el condicional no es lo que se prueba aquí
+    for tag, forms in (("ind+pres", present), ("ind+impf", impf), ("ind+fut", fut), ("cond+pres", cond)):
         for (p, n), f in zip(verbos.PERSONS, forms):
             slots[f"{tag}+{p}+{n}"] = set(f) if isinstance(f, (set, list)) else {f}
     slots["part+past+s+m"] = {part}

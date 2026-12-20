@@ -68,4 +68,8 @@ FOCUS = {
     "ERR_QUANDO_FUTURO": "el tiempo del verbo",
     "ERR_CONDIZIONALE_PERSONA": "la persona del verbo",
     "ERR_DOVERE_PASSATO": "cómo se dice «tener que»",
+    "ERR_SE_SI": "el «si» del español",
+    "ERR_BISOGNA": "cómo se dice «hay que»",
+    "ERR_STARE_PER": "cómo se dice «estar a punto de»",
+    "ERR_SAPERE_CONOSCERE": "saber o conocer",
 }

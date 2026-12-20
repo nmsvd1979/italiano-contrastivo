@@ -407,6 +407,63 @@ def dovere_passato(it: str):
     return _mk("ERR_DOVERE_PASSATO", m, 1, wrong, "l1_calque")
 
 
+# ── ERR_SE_SI: se vuoi → *si vuoi (en español «si» es condicional; en italiano «si» es pronombre) ─────────────────────────────
+# Solo ante formas de 1.ª y 2.ª persona (y piove/nevica): «si + vuoi/posso/hai…» nunca es italiano. Fuera la 3.ª persona y «sono»:
+# «si è», «si fa», «si va», «si sono» son válidos (reflexivo o impersonal).
+_SE_V = ("vuoi|puoi|hai|sei|vieni|vai|vengo|vado|posso|ho|voglio|devo|devi|sai|so|fai|faccio|dici|dico|conosci|capisci|preferisci|esci|esco|"
+         "riesci|riesco|trovi|stai|sto|finisci|piove|nevica|volete|potete|avete|siete|venite|andate|abbiamo|possiamo|vogliamo|dobbiamo")
+_SE_SI = re.compile(r"(?<![\w'’])(se) (?:non )?(?:" + _SE_V + r")\b", re.I)
+
+
+def se_si(it: str):
+    m = _only(_SE_SI, it)
+    if m and re.search(r"\b(?:so|sai|sa|sapere|sapete|sappiamo|chiedo|chiedi|chiede|domando|vedere|vediamo|dimmi|capire|decidere|importa|anche|è)\s+$", it[: m.start()], re.I):
+        return None   # «non so se posso», «non mi importa se»: pregunta indirecta; «anche se» = aunque. La unidad enseña «se piove, non vengo»
+    return m and _mk("ERR_SE_SI", m, 1, "si", "l1_calque")
+
+
+# ── ERR_BISOGNA: bisogna studiare → *c'è che studiare (calco de «hay que») ─────────────────────────────────────────────────────
+# Sin «non» delante: «non c'è che dire» es una frase hecha válida. Fuera «dire» por lo mismo.
+_BISOGNA_ERR = {"bisogna": "c'è che", "bisognava": "c'era che", "bisognerà": "ci sarà che"}
+_BISOGNA = re.compile(r"(?<![\w'’])(bisogna|bisognava|bisognerà)\s+(\w+(?:are|ere|ire|arsi|ersi|irsi|arlo|erlo|irlo|arla|erla|irla|arne|erne|irne))\b", re.I)
+
+
+def bisogna(it: str):
+    found = [m for m in _BISOGNA.finditer(it) if m.group(2).lower() != "dire" and not re.search(r"\bnon\s+$", it[: m.start()], re.I)]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    return _mk("ERR_BISOGNA", m, 1, _BISOGNA_ERR[m.group(1).lower()], "l1_calque")
+
+
+# ── ERR_STARE_PER: sto per uscire → *sto a punto di uscire (calco de «estoy a punto de») ────────────────────────────────────────
+# «essere sul punto di» sí existe; «stare a punto di» no.
+_STARE_PER = re.compile(r"\b(?:sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava|stavamo|stavate|stavano) (per) (?:\w+(?:are|ere|ire|arsi|ersi|irsi|armi|ermi|irmi|arti|erti|irti|arci|erci|irci))\b", re.I)
+
+
+def stare_per(it: str):
+    m = _only(_STARE_PER, it)
+    if m and re.search(r"\bnon\b", it[: m.start()], re.I):
+        return None   # «non ti sto per tradire» = no voy a (intención), no inminencia
+    return m and _mk("ERR_STARE_PER", m, 1, "a punto di", "l1_calque")
+
+
+# ── ERR_SAPERE_CONOSCERE: so nuotare / sai dov'è → *conosco nuotare / *conosci dov'è ────────────────────────────────────────────
+# Solo donde conoscere es imposible: ante infinitivo o pregunta indirecta. «Conosco Roma» / «so la risposta» no se tocan.
+_SAP_CON = {"so": "conosco", "sai": "conosci", "sa": "conosce", "sappiamo": "conosciamo", "sapete": "conoscete", "sanno": "conoscono",
+            "sapevo": "conoscevo", "sapevi": "conoscevi", "sapeva": "conosceva", "sapevamo": "conoscevamo", "sapevate": "conoscevate", "sapevano": "conoscevano"}
+_NOT_INF_SAP = {"mare", "piacere", "carattere", "potere", "dovere", "sapere", "volere", "essere", "avere", "favore", "amore", "ore", "sere", "padre", "madre"}
+_SAPERE = re.compile(r"(?<![\w'’])(" + "|".join(_SAP_CON) + r")\s+(?:(dov['’]|dove|come|quando|chi|cosa|perché|quanto|quanta|quanti|quante|quale|quali)\b|(\w+(?:are|ere|ire|arsi|ersi|irsi))\b)", re.I)
+
+
+def sapere_conoscere(it: str):
+    found = [m for m in _SAPERE.finditer(it) if not (m.group(3) and m.group(3).lower() in _NOT_INF_SAP)]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    return _mk("ERR_SAPERE_CONOSCERE", m, 1, _SAP_CON[m.group(1).lower()], "different_word")
+
+
 # ── ERR_SPAZIO_PREP ──────────────────────────────────────────────────────────────────────────────────────────────────────────
 _SPAZIO = re.compile(r"\b(?:di fronte|accanto|in fondo|davanti|di fianco|in mezzo|intorno|attorno|dirimpetto) (a)\b", re.I)
 
@@ -529,6 +586,10 @@ GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_QUANDO_FUTURO": quando_futuro,
     "ERR_CONDIZIONALE_PERSONA": condizionale_persona,
     "ERR_DOVERE_PASSATO": dovere_passato,
+    "ERR_SE_SI": se_si,
+    "ERR_BISOGNA": bisogna,
+    "ERR_STARE_PER": stare_per,
+    "ERR_SAPERE_CONOSCERE": sapere_conoscere,
     "ERR_SPAZIO_PREP": spazio_prep,
     "ERR_DATE_ORARI": date_orari,
     "ERR_SI_IMPERSONALE": si_impersonale,
