@@ -20,8 +20,8 @@ export function ContrastCard({ data }: { data: ContrastData }) {
       <span className="l">ES</span><span className="es">{es}</span>
       <span className="l">IT</span><span className="itx" lang="it">{before}<mark>{changed}</mark>{after}</span>
       {vocab
-        ? <span className="rule">No es lo mismo: <span lang="it">{before + wrong + after}</span></span>
-        : <span className="rule">{soundOnly ? "Así no se escribe (no sonaría igual)" : "Error típico de hispanohablantes"}: <del lang="it">{before + wrong + after}</del></span>}
+        ? <span className="rule">Ojo, no es un error sino otra palabra: con «<span lang="it">{wrong.trim()}</span>» la frase significa otra cosa. Para decir esto va «<span lang="it">{changed.trim()}</span>».</span>
+        : <span className="rule">{soundOnly ? "Mal escrito (no sonaría igual)" : "Error típico de hispanohablantes, está mal"}: <del lang="it">{before + wrong + after}</del></span>}
     </div>
   );
 }

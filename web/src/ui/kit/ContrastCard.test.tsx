@@ -28,11 +28,11 @@ describe("tarjeta de contraste", () => {
     expect(screen.getByText("Tu siete Tom?").tagName).toBe("DEL");
     expect(screen.getByText("¿Tú eres Tom?")).toBeTruthy();
   });
-  it("en unidades de sonidos dice «Así no se escribe»", () => {
+  it("en unidades de sonidos dice «Mal escrito»", () => {
     const u = unit({ codes: ["ERR_C_G_PALATAL"] });
     expect(contrastCards(u, pack, 1)[0].soundOnly).toBe(true);
     render(<ContrastCard data={{ ...contrastCards(u, pack, 1)[0] }} />);
-    expect(screen.getByText(/Así no se escribe/)).toBeTruthy();
+    expect(screen.getByText(/Mal escrito \(no sonaría igual\)/)).toBeTruthy();
     expect(screen.queryByText(/Error típico de hispanohablantes/)).toBeNull();
   });
   it("en unidades de vocabulario no llama «error típico» a otra palabra", () => {
@@ -40,7 +40,7 @@ describe("tarjeta de contraste", () => {
     const data = contrastCards(u, pack, 1)[0];
     expect(data.vocab).toBe(true);
     render(<ContrastCard data={data} />);
-    expect(screen.getByText(/No es lo mismo/)).toBeTruthy();
+    expect(screen.getByText(/no es un error sino otra palabra/)).toBeTruthy();
     expect(screen.queryByText(/Error típico/)).toBeNull();
     expect(screen.getByText("Tu siete Tom?").tagName).not.toBe("DEL");
   });
