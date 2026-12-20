@@ -1,6 +1,6 @@
 # Plan: aprender italiano a fondo (no solo el contraste)
 Estado: activo
-Última actualización: 2026-12-20 08:00
+Última actualización: 2026-12-20 12:00
 Objetivo: que la app enseñe el idioma en sí (palabras, frases, verbos) además de lo contrastivo, con IA siempre activa y los pendientes de la revisión de uso real cerrados.
 Terminado cuando: las 16 tareas están hechas con su comprobación y commit, las tres suites pasan y el usuario probó en el iPhone lo que solo él puede probar.
 Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-19); hereda los pendientes de `planes/terminados/2026-12-19-revision-uso-real.md`.
@@ -34,3 +34,4 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 - 2026-12-20 01:30 · Fase 1 y fase 2 hechas (tareas 1–10; la 5 parcial). Pendiente del usuario: publicar el Worker y probar en el iPhone.
 - 2026-12-20 06:00 · Fases 3 y 4 en parte: frases clave en la Entrada (4342575) y verbos (ddf1b68). Suite web completa 2.257 pruebas, tsc sin errores. El Mac se suspendía y hacía fallar pruebas por tiempo: se corrió con `--maxWorkers=4` y tiempos amplios.
 - 2026-12-20 08:00 · Tareas 15 y 16. Quedan abiertas la 5, la 12 y la 14 (ver sus notas); la 12 necesita decisión: «pregunta → respuesta» exige escribir respuestas en italiano.
+- 2026-12-20 12:00 · Auditoría y publicación (`git push`, commits hasta cac24c7 y fc1469a). Tarea 12 queda «hecha, sin probar» solo en la parte «pregunta → respuesta» (177 respuestas, paso en la lección); «pregunta → respuesta» con producción escrita no se hizo. Repaso diferido de palabras: `1117432`. Pendientes: 5 (tercera opción y repeticiones), 14 (conjuga en repaso y tabla en las fichas), 11 de la investigación (leer Loewen 2019 y Rachels 2017). El Worker en producción sigue con la versión anterior: lo despliega el usuario.
