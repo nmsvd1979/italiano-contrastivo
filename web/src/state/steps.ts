@@ -30,6 +30,11 @@ const unitItems = (unit: Unit, pack: ContentPack, sentenceIds: string[]): Map<st
   }
   return map;
 };
+/** Mínimo de ejercicios de una tanda de práctica aunque haya que repetir oración (unidades con muy pocas frases). */
+export const PRACTICE_MIN = 10;
+/** Clave para reconocer oraciones casi iguales: sin el pronombre sujeto inicial, sin mayúsculas ni puntuación. */
+export const sameSentenceKey = (it: string): string =>
+  it.toLowerCase().replace(/[^\p{L}\p{N}'’\s]/gu, "").trim().replace(/^(io|tu|lui|lei|noi|voi|loro)\s+/, "").replace(/\s+/g, " ");
 const ORDER: Record<string, number> = { choice_l1_distractor: 0, cloze: 1, reorder: 2, translate_es_it: 3 };
 
 /**
@@ -37,8 +42,14 @@ const ORDER: Record<string, number> = { choice_l1_distractor: 0, cloze: 1, reord
  * (elección → hueco → orden) hasta llegar al tiempo objetivo. Sin repetir ítems.
  */
 export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = {}, targetSeconds = PRACTICE_TARGET_SECONDS, part: 1 | 2 = 1): Item[] {
-  const bySentence = unitItems(unit, pack, unit.parts.practica);
   const sentences = sentenceIndex(pack);
+  // Dos oraciones casi iguales («Io ho uno zio ricco» / «Ho uno zio ricco») cuentan como una: se practica solo la primera.
+  const seenText = new Set<string>();
+  const distinct = unit.parts.practica.filter((id) => { const k = sameSentenceKey(sentences.get(id)?.it ?? id); if (seenText.has(k)) return false; seenText.add(k); return true; });
+  // Las oraciones de «Descubre» ya se vieron dos veces (leerlas y reconstruirlas): en la práctica van al final de cada vuelta, para que la tanda empiece por frases nuevas.
+  const seen = new Set(unit.parts.descubre);
+  const practica = [...distinct.filter((id) => !seen.has(id)), ...distinct.filter((id) => seen.has(id))];
+  const bySentence = unitItems(unit, pack, practica);
   if (unit.productive === false) {
     // Lo que solo se reconoce (futuro, «ne», «ci», fórmulas de Lei) no se pide escribir: ni la frase entera ni la forma en un hueco.
     // Antes la ficha decía «solo reconocer» y la práctica hacía producir (diagnóstico 2026-12-17, C-3). Quedan elegir y ordenar.
@@ -50,7 +61,7 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
   // Secuencia completa: en cada vuelta cada oración aporta un tipo distinto (elección → hueco → orden), sin repetir ítems.
   const seq: Item[] = [];
   for (let round = 0; round < 3; round++) {
-    for (const [i, id] of unit.parts.practica.entries()) {
+    for (const [i, id] of practica.entries()) {
       const list = bySentence.get(id) ?? [];
       const it = list[(i + round) % Math.max(1, list.length)];
       if (it && !seq.includes(it)) seq.push(it);
@@ -65,10 +76,17 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
   // Se intercalan (uno cada ≈12 ejercicios, desde el 8.º) para que salgan en las tandas y no queden al final de la secuencia.
   (pack.readingItems?.[`${unit.id}:relatos`] ?? []).forEach((it, k) => { if (!seq.includes(it)) seq.splice(Math.min(seq.length, 8 + k * 12), 0, it); });
   // La tanda 1 toma ítems hasta el tiempo objetivo; la tanda 2 sigue donde terminó la 1 (otras frases u otros tipos).
+  // Una tanda no repite oración: se corta cuando la siguiente ya salió en ella (con un mínimo, para unidades con pocas frases). La misma
+  // oración vuelve en la tanda siguiente con OTRO tipo de ejercicio. Antes una tanda de 40 traía cada frase dos o tres veces seguidas.
+  const sid = (it: Item) => (it as Item & { sentence_id?: string }).sentence_id;
   const take = (from: number): Item[] => {
     const out: Item[] = [];
+    const used = new Set<string>();
     let seconds = 0;
     for (let i = from; i < seq.length && seconds < targetSeconds && out.length < PRACTICE_MAX; i++) {
+      const id = sid(seq[i]);
+      if (id && used.has(id) && out.length >= PRACTICE_MIN) break;
+      if (id) used.add(id);
       out.push(seq[i]);
       seconds += estimateSeconds(kindOf(seq[i]), samples);
     }

@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
-import { dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
+import { PRACTICE_MIN, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
 import { readItems } from "../test/realPack";
@@ -18,7 +18,11 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     const a = practiceItems(unit, pack), b = practiceItems(unit, pack, {}, undefined, 2);
     const secs = (xs: typeof a) => xs.reduce((s, i) => s + estimateSeconds(kindOf(i)), 0);
     expect(new Set(a.map((i) => i.id)).size).toBe(a.length);
-    expect(secs(a)).toBeGreaterThanOrEqual((unit.productive === false ? 6.5 : 9.5) * 60);   // lo que solo se reconoce no trae huecos ni escritura: su práctica es más corta
+    // Una tanda no repite oración (salvo el mínimo de las unidades con muy pocas frases): si usó todas las de la unidad, dura lo que el contenido da.
+    const ids = a.map(sid).filter(Boolean);
+    if (a.length > PRACTICE_MIN) expect(new Set(ids).size).toBe(ids.length);
+    const all = new Set(unit.parts.practica.map((id) => sameSentenceKey(pack.sentences.find((x) => x.id === id)!.it))).size;
+    if (new Set(ids).size < all) expect(secs(a)).toBeGreaterThanOrEqual((unit.productive === false ? 6.5 : 9.5) * 60);   // lo que solo se reconoce no trae huecos ni escritura: su práctica es más corta
     if (unit.productive === false) expect([...a, ...b].some((i) => i.type === "cloze" || i.type === "translate_es_it")).toBe(false);
     expect(secs(a)).toBeLessThanOrEqual(11.5 * 60);
     expect(a.some((i) => b.some((j) => j.id === i.id))).toBe(false);
@@ -103,5 +107,17 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     const cards = noticeCards(unit, pack);
     const qs = meaningQuestions(cards, []);
     expect(qs.map((q) => q.sentence.it)).toEqual(cards.slice(0, 2).map((c) => c.sentence.it));
+  });
+});
+
+describe("práctica sin repetir oración", () => {
+  it("dos oraciones que solo cambian el pronombre inicial cuentan como una", () => {
+    expect(sameSentenceKey("Io ho uno zio ricco.")).toBe(sameSentenceKey("Ho uno zio ricco."));
+    expect(sameSentenceKey("Ho uno zio ricco.")).not.toBe(sameSentenceKey("Ho uno zio povero."));
+  });
+  it("la tanda empieza por oraciones que no salieron en «Descubre»", () => {
+    const unit = pack.course.units.find((u) => u.id === "u55")!;
+    const first = practiceItems(unit, pack)[0];
+    expect(unit.parts.descubre).not.toContain(sid(first));
   });
 });
