@@ -38,12 +38,17 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const [playing, setPlaying] = useState<number | null>(null);   // frase que suena en «Escuchar todo»
   const [noVoice, setNoVoice] = useState(false);
   const cancel = useRef(false);
+  const [slow, setSlow] = useState(false);
+  // Un diálogo se ve como un chat: cada hablante en un lado (el primero a la izquierda, el segundo a la derecha), según su primera aparición.
+  const speakers = [...new Set(reading.sentences.map((x) => x.speaker).filter(Boolean))] as string[];
+  const chat = reading.kind === "dialogo" && speakers.length >= 2;
+  const sideOf = (name: string) => (speakers.indexOf(name) % 2 === 0 ? "l" : "r");
   const listenAll = async () => {
     cancel.current = false;
     setNoVoice(false);
     for (let i = 0; i < reading.sentences.length && !cancel.current; i++) {
       setPlaying(i);
-      const r = await player(reading.sentences[i].it);
+      const r = await player(reading.sentences[i].it, slow ? 0.7 : 1);
       if (r === "no_voice") setNoVoice(true);
       if (r === "superseded" || r === "no_voice") break;
       await waitCurrentEnd();
@@ -81,12 +86,13 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
             </table>
           </div>
         )}
-        {!reading.table && <p>
+        {!reading.table && <p className="listenbar">
           {playing === null
-            ? <button type="button" onClick={() => void listenAll()}>🔊 Escuchar todo el texto</button>
-            : <button type="button" onClick={stopAll}>⏹ Detener</button>}{" "}
-          {!hideTranslation && <small>Escúchalo primero sin mirar la traducción: es mejor para entrenar el oído.</small>}
+            ? <button type="button" className="primary" onClick={() => void listenAll()}>🔊 Escuchar todo el texto</button>
+            : <button type="button" onClick={stopAll}>⏹ Detener · frase {playing + 1} de {reading.sentences.length}</button>}{" "}
+          <label className="check"><input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} /> Más lento</label>{" "}
         </p>}
+        {!reading.table && !hideTranslation && <p><small>Escúchalo primero sin mirar la traducción: es mejor para entrenar el oído.</small></p>}
         {listenOnly && reading.sentences.length >= 20 && <p className="note"><small>Escucha larga, como en el examen: óyela entera <strong>dos veces</strong> antes de pasar a las preguntas. La primera para la idea general; la segunda para los detalles.</small></p>}
         {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
         {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca 🔊 para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
@@ -94,11 +100,12 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
           <p><label><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> Ver qué palabras se parecen al español</label></p>
         )}
         {layer && <p><small>Se colorea cada palabra según cuánto se parece a su equivalente en español: <span className="tok" data-k="transparente">verde</span> se parece al español · <span className="tok" data-k="regular">punteada</span> cambio regular · <span className="tok" data-k="opaca">sombreada</span> opaca (hay que aprenderla). Clasificado por IA, sin revisar por un nativo.</small></p>}
-        <div className="reading">
+        <div className={chat ? "reading chat" : "reading"}>
           {reading.sentences.map((s, i) => (
-            <p key={s.id} data-playing={playing === i ? "true" : undefined}>
+            <div key={s.id} className="line" data-side={chat && s.speaker ? sideOf(s.speaker) : undefined} data-playing={playing === i ? "true" : undefined}>
               {s.speaker && <strong className="speaker">{s.speaker}: </strong>}
-              <button type="button" className="mini" aria-label={`Escuchar la frase ${i + 1}`} onClick={() => void player(s.it)}>🔊</button>{" "}
+              <div className="bubble">
+              <button type="button" className="mini" aria-label={`Escuchar la frase ${i + 1}`} onClick={() => void player(s.it, slow ? 0.7 : 1)}>🔊</button>{" "}
               {layer ? (
                 <>
                   <span className="sentence-tokens" lang="it">
@@ -125,8 +132,9 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               ) : (
                 <button type="button" className="sentence" lang="it" aria-expanded={shown.has(i)} onClick={() => (hideTranslation ? void player(s.it).then((r) => { if (r === "no_voice") setNoVoice(true); }) : toggle(i))}>{listenOnly && !noVoice ? `Frase ${i + 1} (sin texto)` : s.it}</button>
               )}
-              {shown.has(i) && <span className="gloss"><small>{s.es}</small> <SpeakButton text={s.it} /></span>}
-            </p>
+              {shown.has(i) && <span className="gloss"><small>{s.es}</small>{!chat && <> <SpeakButton text={s.it} /></>}</span>}
+              </div>
+            </div>
           ))}
         </div>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={() => setPhase("ask")}>{listenOnly ? "Ya lo escuché: preguntas" : "Ya lo leí: preguntas"}</button></div>

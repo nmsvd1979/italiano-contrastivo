@@ -269,7 +269,6 @@ section > h2 + .contrast { border-top: 0; padding-top: var(--sp1); }
 
 /* lectura y palabras */
 .reading p { margin: 0 0 var(--sp2); }
-.reading p[data-playing="true"] { background: var(--accent-soft); border-radius: 8px; }
 .sentence { display: inline; text-align: left; min-height: 0; padding: 4px 6px; border: none; background: transparent; font-family: var(--serif); font-size: 20px; line-height: 1.5; font-weight: 400; border-radius: 8px; }
 .sentence[aria-expanded="true"] { background: var(--accent-soft); }
 .gloss { display: block; margin: 2px 6px 8px; color: var(--muted); font-size: var(--t-sm); }
@@ -661,3 +660,25 @@ ul.pareja button { flex: none; min-height: 44px; }
 .feedback .fb-rule { margin: 0 0 var(--sp2); padding: var(--sp3); border-radius: 12px; border-left: 4px solid var(--bad); background: color-mix(in srgb, var(--bad) 6%, var(--card)); }
 .feedback .fb-rule h3 { margin: 0 0 var(--sp1); font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--bad); }
 .feedback .fb-rule p { margin: 0; font-size: var(--t-sm); line-height: 1.45; }
+
+/* ───────── Lectura: los diálogos se ven como un chat (quién habla, a izquierda o derecha) ───────── */
+.reading .line { margin: 0 0 var(--sp2); }
+.reading.chat { display: flex; flex-direction: column; gap: 10px; padding: var(--sp3) 0; }
+.reading.chat .line { display: flex; flex-direction: column; max-width: 88%; margin: 0; }
+.reading.chat .line[data-side="l"] { align-self: flex-start; align-items: flex-start; }
+.reading.chat .line[data-side="r"] { align-self: flex-end; align-items: flex-end; }
+.reading.chat .speaker { margin: 0 10px 2px; font-size: 12px; letter-spacing: .02em; }
+.reading .bubble { padding: 10px 14px; border-radius: 18px; background: var(--card); border: 1px solid var(--line); transition: box-shadow var(--dur) var(--ease-out), transform var(--dur) var(--ease-out); }
+.reading.chat .line[data-side="l"] .bubble { border-radius: 18px 18px 18px 4px; }
+.reading.chat .line[data-side="r"] .bubble { border-radius: 18px 18px 4px 18px; background: var(--accent-soft); border-color: transparent; }
+.reading .line[data-playing="true"] .bubble { box-shadow: 0 0 0 2px var(--accent); transform: scale(1.015); }
+.reading .bubble .sentence { padding: 2px 4px; flex: 1 1 0; min-width: 0; display: block; }
+.reading:not(.chat) .bubble .sentence { display: inline; flex: none; }
+.reading .bubble { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+.reading .bubble .mini { flex: none; order: -1; }
+.reading .bubble .gloss { flex-basis: 100%; }
+.reading:not(.chat) .bubble { display: block; }
+.listenbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp3); }
+.listenbar .check { margin: 0; }
+.reading .bubble .gloss { margin: 4px 0 0; }
+.reading:not(.chat) .bubble { background: transparent; border-color: transparent; padding: 4px 0; }
