@@ -15,6 +15,8 @@ import { ScoreRing } from "./kit/SessionSummary";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
+import { PhraseLesson } from "./PhraseLesson";
+import { keyPhrases, phraseSteps, type PhraseStep } from "../state/phraseLesson";
 import { TalkRun } from "./TalkRun";
 import { talkRounds, talkTopics } from "../state/fluency";
 import { InterviewRun } from "./InterviewRun";
@@ -55,11 +57,15 @@ const Done = ({ title, text, exit, next }: { title: string; text: string; exit: 
 
 function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const [done, setDone] = useState(false);
+  const [phrases, setPhrases] = useState<PhraseStep[] | null>(null);
   useStrandTimer(store, "entrada", !done);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de entrada de este módulo.</p></main>;
-  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real. Ahora vienen las cápsulas: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={{ href: exit, label: "Seguir con las cápsulas" }} />;
-  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} learnerLevel={view.module.level} writeAnswer onFinish={() => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); }} /></main>;
+  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las cápsulas: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={{ href: exit, label: "Seguir con las cápsulas" }} />;
+  const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
+  // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
+  if (phrases) return <main className="focus"><PhraseLesson steps={phrases} exitHref={exit} onFinish={finish} /></main>;
+  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} learnerLevel={view.module.level} writeAnswer onFinish={() => { const steps = phraseSteps(keyPhrases(view.module, reading, pack.speaking), reading); if (steps.length) setPhrases(steps); else finish(); }} /></main>;
 }
 
 /** Los textos reales del módulo (carteles, menús, horarios…): cada uno se lee sin traducción; con todos leídos se sigue con la Salida. */
@@ -223,6 +229,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
 /** Un texto real del módulo (documento, mensajes): se lee sin traducción y se responde; al terminar queda marcado como leído. */
 export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: string; textId: string; pack: ContentPack; store: Store }) {
   const [done, setDone] = useState(false);
+  const [phrases, setPhrases] = useState<PhraseStep[] | null>(null);
   useStrandTimer(store, "entrada", !done);
   const reading = (pack.readings ?? []).find((r) => r.id === textId);
   const module = pack.course.modules?.find((m) => m.id === moduleId);

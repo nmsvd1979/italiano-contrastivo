@@ -711,3 +711,4 @@ ul.pareja button { flex: none; min-height: 44px; }
 .wordcard .example p[lang="it"] { font-family: var(--serif); font-size: 19px; }
 .wordcard > p > .speak { justify-content: center; }
 .wordcard .example .speak { font-family: var(--sans, inherit); margin-bottom: var(--sp1); }
+.wordcard .form.phrase { font-size: 26px; }

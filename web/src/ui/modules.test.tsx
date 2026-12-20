@@ -1,4 +1,5 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { keyPhrases, phraseSteps } from "../state/phraseLesson";
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
@@ -61,6 +62,16 @@ describe("pantallas de módulo", () => {
         continue;
       }
       fireEvent.click(await screen.findByText(q.options[q.answer]));
+      fireEvent.click(await screen.findByText("Continuar"));
+    }
+    // Después del texto: las frases clave de la situación (presentar y practicar) y «completa el diálogo».
+    const steps = phraseSteps(keyPhrases(mods[0], reading, pack.speaking), reading);
+    expect(steps.length).toBeGreaterThan(0);
+    expect(await screen.findByText(/Frases clave de esta situación/)).toBeTruthy();
+    for (const st of steps) {
+      if (st.kind === "card") { fireEvent.click(screen.getByText("Siguiente")); continue; }
+      const right = st.kind === "meaning" ? st.phrase.es : st.kind === "say" ? st.phrase.it : st.right.it;
+      fireEvent.click(screen.getAllByRole("button").find((b) => b.textContent === right && b.closest("ul.options"))!);
       fireEvent.click(await screen.findByText("Continuar"));
     }
     expect(await screen.findByText("Entrada completada ✓")).toBeTruthy();

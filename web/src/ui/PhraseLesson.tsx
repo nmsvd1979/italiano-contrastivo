@@ -1,0 +1,70 @@
+import { useState } from "react";
+import type { PhraseStep } from "../state/phraseLesson";
+import { playCue } from "../state/sound";
+import { FocusHead } from "./kit/FocusHead";
+import { SpeakButton } from "./SpeakButton";
+
+/**
+ * «Frases clave»: cada frase se presenta (suena sola, con su significado) y se practica enseguida: qué significa, cómo se dice y, con el
+ * diálogo del módulo, qué se responde. Son frases para usar tal cual; no se califican para la nota del módulo.
+ */
+export function PhraseLesson({ steps, exitHref, onFinish }: { steps: PhraseStep[]; exitHref: string; onFinish: () => void }) {
+  const [i, setI] = useState(0);
+  const next = () => (i + 1 < steps.length ? setI(i + 1) : onFinish());
+  const step = steps[i];
+  return (
+    <div className="wordlesson">
+      <FocusHead progress={i / steps.length} exitHref={exitHref} />
+      {step.kind === "card" ? (
+        <div className="item" key={i}>
+          {i === 0 && <p className="eyebrow">Frases clave de esta situación: escúchalas, repítelas en voz alta y luego las practicas.</p>}
+          <section className="wordcard" aria-label="Frase clave">
+            <p className="form phrase" lang="it">{step.phrase.it}</p>
+            <p><SpeakButton text={step.phrase.it} autoPlayAlways /></p>
+            <p className="gloss">{step.phrase.es}</p>
+          </section>
+          <div className="actions-bottom"><button type="button" className="primary block" onClick={next}>Siguiente</button></div>
+        </div>
+      ) : <Pick key={i} step={step} onNext={next} />}
+    </div>
+  );
+}
+
+function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; onNext: () => void }) {
+  const [picked, setPicked] = useState<string | null>(null);
+  const phrase = step.kind === "dialogue" ? step.right : step.phrase;
+  const right = step.kind === "meaning" ? phrase.es : phrase.it;
+  const italian = step.kind !== "meaning";
+  const pick = (o: string) => { if (picked) return; setPicked(o); playCue(o === right ? "ok" : "bad"); };
+  return (
+    <div className="item">
+      {step.kind === "meaning" && <div className="ask"><p className="eyebrow">¿Qué significa?</p><p className="es" lang="it">{phrase.it}</p><p><SpeakButton text={phrase.it} autoPlayAlways /></p></div>}
+      {step.kind === "say" && <div className="ask"><p className="eyebrow">¿Cómo se dice en italiano?</p><p className="es">{phrase.es}</p></div>}
+      {step.kind === "dialogue" && (
+        <div className="ask">
+          <p className="eyebrow">Completa el diálogo: ¿qué responde {step.speaker ?? "la otra persona"}?</p>
+          <div className="reading chat">
+            {step.context.map((c, k) => <p key={k} className="line" data-side="l"><span className="bubble"><small className="speaker">{c.speaker}</small> <span lang="it">{c.it}</span></span></p>)}
+            <p className="line" data-side="r"><span className="bubble"><small className="speaker">{step.speaker}</small> <span lang="it">{picked ? right : "…"}</span></span></p>
+          </div>
+        </div>
+      )}
+      <ul className="options">
+        {step.options.map((o) => (
+          <li key={o}><button type="button" lang={italian ? "it" : undefined} disabled={picked !== null} data-state={!picked ? "idle" : o === right ? "correct" : o === picked ? "wrong" : "idle"} onClick={() => pick(o)}>{o}</button></li>
+        ))}
+      </ul>
+      {picked && (
+        <div className="feedback" role="status" data-state={picked === right ? "correct" : "wrong"}>
+          <div>
+            <p className="head"><span className="fb-icon" aria-hidden="true">{picked === right ? "✓" : "✕"}</span>{picked === right ? "¡Correcto!" : "No es así"}</p>
+            <p className="answer" lang="it">{phrase.it}</p>
+            <p className="fb-es"><span>Significa</span> {phrase.es}</p>
+            <p className="fb-listen"><SpeakButton text={phrase.it} autoPlay /></p>
+            <button type="button" className="primary" onClick={onNext}>Continuar</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
