@@ -40,13 +40,17 @@ IRREGULAR = {
     "dire": ("dico", "dici", "dice", "diciamo", "dite", "dicono"),
     "sapere": ("so", "sai", "sa", "sappiamo", "sapete", "sanno"),
     "uscire": ("esco", "esci", "esce", "usciamo", "uscite", "escono"),
+    "bere": ("bevo", "bevi", "beve", "beviamo", "bevete", "bevono"),
     "volere": ("voglio", "vuoi", "vuole", "vogliamo", "volete", "vogliono"),
     "potere": ("posso", "puoi", "può", "possiamo", "potete", "possono"),
     "dovere": ("devo", "devi", "deve", "dobbiamo", "dovete", "devono"),
 }
 GROUP_OF_IRREGULAR = {"essere": "ERR_PRESENT_ESSERE_AVERE", "avere": "ERR_PRESENT_ESSERE_AVERE", "volere": "ERR_PRESENT_MODAL",
-                      "potere": "ERR_PRESENT_MODAL", "dovere": "ERR_PRESENT_MODAL"}
-PRESENT_CODES = ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_MODAL")
+                      "potere": "ERR_PRESENT_MODAL", "dovere": "ERR_PRESENT_MODAL",
+                      # u111: la segunda tanda de irregulares (u16 se queda con andare, fare, stare y venire)
+                      "dare": "ERR_PRESENT_IRREGULAR_2", "dire": "ERR_PRESENT_IRREGULAR_2", "sapere": "ERR_PRESENT_IRREGULAR_2",
+                      "uscire": "ERR_PRESENT_IRREGULAR_2", "bere": "ERR_PRESENT_IRREGULAR_2"}
+PRESENT_CODES = ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL")
 
 
 @dataclass(frozen=True)

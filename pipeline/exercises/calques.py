@@ -369,6 +369,32 @@ def _imperativo(it: str):
     return Calque("ERR_IMPERATIVO_FORMA", m.start(1), m.end(1), w, _cap(IMPER_3SG[w.lower()], w), "l1_calque")   # «beve» existe (él bebe): es el calco de «bebe (tú)», no una forma inexistente
 
 
+# Imperativo de «voi» = forma de voi del presente (Aprite la porta!). El «ustedes» de América usa el subjuntivo («¡Abran la puerta!»)
+# y su calco es la 3.ª plural del congiuntivo: «Aprano la porta!» (que en italiano es el mandato formal de «Loro», raro y no lo que se pide).
+IMPER_VOI = {"parlate": "parlino", "guardate": "guardino", "ascoltate": "ascoltino", "aspettate": "aspettino", "mangiate": "mangino", "portate": "portino",
+             "chiamate": "chiamino", "lasciate": "lascino", "provate": "provino", "entrate": "entrino", "girate": "girino", "cercate": "cerchino",
+             "continuate": "continuino", "restate": "restino", "studiate": "studino", "lavorate": "lavorino", "pensate": "pensino", "giocate": "giochino",
+             "pagate": "paghino", "tornate": "tornino", "prendete": "prendano", "mettete": "mettano", "aprite": "aprano", "chiudete": "chiudano",
+             "leggete": "leggano", "scrivete": "scrivano", "bevete": "bevano", "rispondete": "rispondano", "ripetete": "ripetano", "spegnete": "spengano",
+             "scegliete": "scelgano", "seguite": "seguano", "dormite": "dormano", "sentite": "sentano", "venite": "vengano", "andate": "vadano",
+             "fate": "facciano", "dite": "dicano", "state": "stiano", "date": "diano", "tenete": "tengano", "rimanete": "rimangano", "chiedete": "chiedano",
+             "aggiungete": "aggiungano"}
+_IMPER_VOI = re.compile(r"^\s*(?:(?:Per favore|Su|Dai|Ragazzi|Bambini),\s*)?(" + "|".join(IMPER_VOI) + r")\b", re.I)
+
+
+def _imperativo_voi(it: str):
+    """Mandato de «voi»: «Aprite la porta!» (no «Aprano», calco de «¡Abran!»). Solo si es claramente un mandato: termina en «!» o lleva «per favore»."""
+    m = _IMPER_VOI.match(it)
+    if not m or len(re.findall(r"\w+", it)) > 9 or re.search(r"\b(io|tu|lui|lei|noi|voi|loro)\b", it, re.I):
+        return None
+    if not (it.rstrip().endswith("!") or re.search(r"per favore", it, re.I)):
+        return None
+    if re.match(r"\s+\w+(?:ando|endo)\b", it[m.end(1):]):   # «State scherzando!» es stare + gerundio (afirmación), no un mandato
+        return None
+    w = m.group(1)
+    return Calque("ERR_IMPERATIVO_VOI", m.start(1), m.end(1), w, _cap(IMPER_VOI[w.lower()], w), "l1_calque")
+
+
 _PLURAL_ART = r"(?:i|gli|le|dei|degli|delle|questi|queste|quei|quelle)"
 _POSS_PL = r"(?:miei|tuoi|suoi|nostri|vostri|loro|mie|tue|sue|nostre|vostre)"
 _PLURAL_RX = re.compile(rf"\b({_PLURAL_ART})\s+(?:{_POSS_PL}\s+)?([a-zàèéìòù]{{3,}})([ie])\b", re.I)
@@ -510,9 +536,10 @@ _GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_ESSERE_STARE": _essere_stare,
     "ERR_CLITICO_MI_TI": _mi_ti,
     "ERR_IMPERATIVO_NEG": _imperativo_neg,
+    "ERR_IMPERATIVO_VOI": _imperativo_voi,
     **{c: _vocab_for(c) for c in _vocab_codes()},
     **{c: _phonetic_for(c) for c in ("ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA")},
-    **{c: _present_for(c) for c in ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_MODAL")},
+    **{c: _present_for(c) for c in ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL")},
 }
 # ── A2: generadores de calques_a2.py (importado aquí al final porque ese módulo usa Calque y helpers de este) ──────────────────
 from pipeline.exercises import calques_a2 as _a2  # noqa: E402

@@ -121,7 +121,7 @@ def test_los_codigos_cubiertos():
         "ERR_AUX_ESSERE", "ERR_PREP_PLACE", "ERR_CE_AGREEMENT", "ERR_PERSONAL_A",
         "ERR_POSSESSIVE_ARTICLE", "ERR_PREP_ARTICLE_CONTRACTION", "ERR_COMPARATIVE_DI", "ERR_TENERE_AVERE",
         "ERR_ARTICLE_ALLOMORPH", "ERR_PARTICIPLE_AGREEMENT", "ERR_POSSESSIVE_SPELLING", "ERR_CONGIUNTIVO_OPINION",
-        "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_MODAL",
+        "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL",
         "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL",
         "ERR_VOC_FAMILIA", "ERR_VOC_CIBO", "ERR_VOC_CASA", "ERR_VOC_CITTA", "ERR_VOC_TEMPO", "ERR_VOC_CORPO", "ERR_VOC_ANIMALI", "ERR_VOC_LAVORO", "ERR_VOC_NUMERI", "ERR_VOC_INTERROG",
         "ERR_VOC_ABITI", "ERR_VOC_COLORI", "ERR_VOC_CLIMA", "ERR_VOC_TRASPORTI", "ERR_VOC_BAR", "ERR_VOC_TEMPOLIBERO",
@@ -130,12 +130,12 @@ def test_los_codigos_cubiertos():
         "ERR_VOC_ASTRATTI", "ERR_VOC_NATURA", "ERR_VOC_CUCINA", "ERR_VOC_SCUOLA",
         "ERR_GENERE_ES", "ERR_INDEFINITE_ARTICLE", "ERR_RIFLESSIVO_PRONOME", "ERR_PARTICIPIO_ES", "ERR_VOC_DIREZIONI",
         "ERR_ORA_ES", "ERR_CHIAMARSI", "ERR_PRONOME_TONICO", "ERR_IMPERATIVO_FORMA", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA", "ERR_VOC_VORREI",
-        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_STARE_GERUNDIO", "ERR_ESSERE_STARE", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
+        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_STARE_GERUNDIO", "ERR_ESSERE_STARE", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
     assert find_calque("ERR_NO_EXISTE", "Ho fame.") is None
 
 
 NEW_CODES = set(calques_a2.GENERATORS) | {"ERR_ARTICLE_ALLOMORPH", "ERR_POSSESSIVE_ARTICLE", "ERR_PERSONAL_A", "ERR_PARTICIPLE_AGREEMENT", "ERR_POSSESSIVE_SPELLING", "ERR_CONGIUNTIVO_OPINION",
-             "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_MODAL",
+             "ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL",
              "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_PIACERE_ACCORDO",
              "ERR_GENERE_ES", "ERR_INDEFINITE_ARTICLE", "ERR_RIFLESSIVO_PRONOME", "ERR_PARTICIPIO_ES", "ERR_ORA_ES", "ERR_CHIAMARSI", "ERR_PRONOME_TONICO"}
 
@@ -175,7 +175,7 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
                 n = 2 if code.startswith("ERR_PRESENT_") or code == "ERR_CONGIUNTIVO_OPINION" else 1  # presente: pronombre + (non) + verbo; «che è successo» es válido tras «quello» (se mira también el verbo de opinión)
                 before = re.search(r"((?:\S+\s+){0,%d}\S+)\s*$" % (n - 1), d["it"][:c.start])
                 phrase = (before.group(0).strip() + " " if before else "").lower() + phrase
-            if code in ("ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG"):  # «apre la» / «non parli» solo son error como mandato al comienzo de la frase; en medio son «él abre» / «tú no hablas»
+            if code in ("ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI"):  # «aprano la» (congiuntivo) también es válido en medio de la frase; «apre la» / «non parli» solo son error como mandato al comienzo de la frase; en medio son «él abre» / «tú no hablas»
                 full = ("non " if code == "ERR_IMPERATIVO_NEG" else "") + phrase
                 assert not re.search(r"(?:^|[.!?]\s)" + re.escape(full) + r"[^.!?]*!", corpus.lower()), (code, full)   # solo cuenta como mandato (con «!»): «corre più veloce di me.» es declarativo válido
                 continue
@@ -217,3 +217,22 @@ def test_contraccion_ignora_palabras_que_empiezan_igual_y_encuentra_la_real():
 def test_posesivo_con_copula_cercana_no_genera_calco(it):
     # «è sempre mio amico», «è diventato mio amico»: el predicativo sin artículo es válido aunque la cópula no esté pegada.
     assert find_calque("ERR_POSSESSIVE_ARTICLE", it) is None
+
+
+@pytest.mark.parametrize("it,ok", [
+    ("Aprite la porta, per favore.", "Aprano"), ("Bambini, ascoltate!", "ascoltino"), ("Venite qui!", "Vengano"), ("Fate attenzione!", "Facciano"),
+])
+def test_imperativo_voi(it, ok):
+    c = find_calque("ERR_IMPERATIVO_VOI", it)
+    assert c and c.wrong == ok
+
+
+@pytest.mark.parametrize("it", ["Andate a scuola.", "Voi parlate italiano!", "Parlate italiano?", "State scherzando!"])
+def test_imperativo_voi_solo_si_es_mandato(it):
+    assert find_calque("ERR_IMPERATIVO_VOI", it) is None   # sin «!» ni «per favore», con sujeto o en pregunta no es un mandato claro
+
+
+@pytest.mark.parametrize("it,ok", [("Io so nuotare.", "so"), ("Lui beve il caffè.", "beve"), ("Loro escono stasera.", "escono")])
+def test_segunda_tanda_de_irregulares(it, ok):
+    c = find_calque("ERR_PRESENT_IRREGULAR_2", it)
+    assert c and c.correct == ok and find_calque("ERR_PRESENT_IRREGULAR", it) is None

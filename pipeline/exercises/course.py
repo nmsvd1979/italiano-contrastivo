@@ -148,16 +148,28 @@ def _with_spanish_contrast(ficha: str, code: str, words: list[dict]) -> str:
 MAX_PER_WORD = 12  # una palabra del tema no debe dominar la unidad (u42 tenía 28 de 35 oraciones con «soldi»)
 
 
+# Irregulares del presente: el tope va por verbo (u16 tenía 32 de 72 frases con sapere y 27 con stare, y una sola con fare).
+IRREGULAR_BY_VERB = ("ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2")
+
+
+def _verb_of(code: str, it: str) -> str:
+    from pipeline.exercises.present import FORMS, find_present
+    hit = find_present(code, it)
+    if not hit:
+        return ""
+    lemmas = [f.lemma for f in FORMS.get(it[hit[0]:hit[1]].lower(), []) if f.code == code]
+    return lemmas[0] if lemmas else ""
+
+
 def balance_by_word(usable: list[dict], code: str, cap: int = MAX_PER_WORD, floor: int = MIN_USABLE) -> list[dict]:
-    """En unidades de vocabulario, como mucho `cap` oraciones por palabra del tema (las más fáciles). Si así quedan menos de `floor`,
+    """En unidades de vocabulario (y en las de irregulares, por verbo), como mucho `cap` oraciones por palabra del tema (las más fáciles). Si así quedan menos de `floor`,
     se reponen las descartadas hasta llegar a `floor`: mejor una unidad algo desbalanceada que ninguna."""
-    if code not in vocab.VOCAB_CODES:
+    if code not in vocab.VOCAB_CODES and code not in IRREGULAR_BY_VERB:
         return usable
     seen: dict[str, int] = {}
     keep, spare = [], []
     for s in usable:
-        hit = vocab.find_vocab(code, s["it"])
-        w = hit[2].lower() if hit else ""
+        w = _verb_of(code, s["it"]) if code in IRREGULAR_BY_VERB else ((hit := vocab.find_vocab(code, s["it"])) and hit[2].lower()) or ""
         seen[w] = seen.get(w, 0) + 1
         (keep if seen[w] <= cap else spare).append(s)
     keep += spare[: max(0, floor - len(keep))]

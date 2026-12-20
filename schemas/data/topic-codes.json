@@ -46,13 +46,27 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Andare, fare, stare, venire, dare, dire, sapere y uscire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto.",
+    "explanation_es": "Andare, fare, stare y venire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto.",
     "example_wrong": "io vai",
     "example_right": "io vado",
     "detectors": [
       "autocheck"
     ],
     "source": "Proyecto italiano-contrastivo, unidades de presente A1 (el cuaderno de fuentes incluye andare, fare y stare en A1).",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_PRESENT_IRREGULAR_2",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "explanation_es": "Dare, dire, sapere, uscire y bere también son irregulares: do, dai, dà; dico, dici, dice; so, sai, sa; esco, esci, esce; bevo, bevi, beve. Uscire cambia la raíz (esco, pero usciamo) y bere usa la raíz antigua bev-. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar).",
+    "example_wrong": "io sapo",
+    "example_right": "io so",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo, comparación con manuales A1 (docs/comparacion-cursos-a1-a2.md): Nuovo Espresso 1 y Dieci A1 enseñan estos verbos en A1.",
     "review_status": "needs_review"
   },
   {
@@ -768,6 +782,20 @@
     "review_status": "needs_review",
     "explanation_es": "El mandato negativo con «tu» es non + infinitivo: non parlare!, non mangiare!, non dormire!. El español usa otra forma del verbo («no hables»), pero en italiano «non parli» es «tú no hablas», no una orden.",
     "source": "Piacere! (Univ. de Iowa), «Imperativo (tu, noi, voi)»; programa A1 de CILS: imperativo afirmativo y negativo."
+  },
+  {
+    "code": "ERR_IMPERATIVO_VOI",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "explanation_es": "Para dar una orden a varias personas (voi) se usa la misma forma del presente: Aprite la porta! (¡Abran la puerta!), Parlate piano! (¡Hablen despacio!). En español de América «ustedes» usa el subjuntivo (abran, hablen); copiarlo da «Aprano» o «Parlino», que en italiano no es lo que se pide.",
+    "example_wrong": "Aprano la porta!",
+    "example_right": "Aprite la porta!",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g13 del programa A1 (CILS: imperativo de tu y voi).",
+    "review_status": "needs_review"
   },
   {
     "code": "ERR_STARE_GERUNDIO",
