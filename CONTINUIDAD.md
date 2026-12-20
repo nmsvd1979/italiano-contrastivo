@@ -4,6 +4,26 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-20 (78) — Auditoría de diseño y uso aplicada; A1 cerrado en código frente a los manuales
+**Pedido del usuario:** «Apruebo todos… dale con todo… Agrega a 1 y a 2… y cuando esté cerrado a 1 y a 2 le damos con B1». Plan: `planes/2026-12-20-auditoria-cursos-reales-b1.md`.
+**Hecho:**
+- Auditoría (`docs/auditoria-2026-12-20-diseno-uso.md`): fallas A1–A20 y decisiones B1–B16 aplicadas (salvo B13, variedad, que depende de más frases). Destacan «Tu error» en la corrección (`ce16012`) y la meta del día con total y recomendado (`78c76a2`).
+- Comparación con manuales (`docs/comparacion-cursos-a1-a2.md`): las 4 piezas de A1, más g16:
+  - u111 dare, dire, sapere, uscire, bere (`aa77f71`, `18c30df`); u16 reparte sus 4 verbos (máx. 12 frases por verbo).
+  - u112 imperativo de voi (cierra g13).
+  - Fecha y ordinales en la ficha de u25 (`30a3f72`).
+  - «¿Pregunta, afirmación u orden?» en Textos reales de m06 (`684c5f3`, cierra p02): 52 grabaciones de Tatoeba (NM1) con el tono medido; preguntas ≥ 2 semitonos de subida, el resto sin subida (`scripts/entonacion.py`).
+  - u113 perché / quando / per + infinitivo en m12 (`35487f2`, cierra g16).
+  - u50 pasó de m06 a m04 (m06 no puede pasar de 8 unidades).
+- Cada unidad nueva: frases aprobadas por dos IA independientes (`content/audits/2026-12-20-a1-*.json`) y un diálogo escrito por la IA (rd_esci_stasera, rd_in_classe_ragazzi, rd_ti_chiamo_perche; marcados IA*).
+**Estado A1:** 74 unidades; programa sin parciales ni huecos (l19 sigue diferido a B1, como marca PLIDA). Huella nueva en `tests/py/test_a1_congelado.py`.
+**Comprobado:** pytest 1.674 (1 omitida), web 2.336, tsc, raíz 29, Worker 20; captura de la actividad de entonación.
+**No comprobado:**
+- Nada se probó en el iPhone.
+- No se escuchó el audio nuevo (clips de Piper de las frases nuevas).
+- Los diálogos y frases nuevos no tienen revisión de un nativo.
+**Siguiente paso:** 7b (las 9 piezas de A2), luego la auditoría de contenido (8) y la compuerta (9), que necesita tu prueba en el iPhone.
+
 ## 2026-12-20 (77) — Español neutro, «conjuga» en el repaso, calentamiento del Cierre y nota sobre Duolingo
 **Pedido del usuario:** «Dale con los 3 al tiro y con todo lo que faltaba» (con Opus fijo).
 **Hecho:**
