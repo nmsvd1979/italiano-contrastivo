@@ -70,8 +70,13 @@ export function LibraryScreen({ pack, store, focus }: { pack: ContentPack; store
       {library.length === 0 && <p role="status">Todavía no hay recursos cargados.</p>}
       {library.length > 0 && items.length === 0 && <p role="status">No hay recursos de ese tipo para ese nivel.</p>}
       <ul className="library">
-        {items.map((r) => <li key={r.id}>{card(r)}</li>)}
+        {items.slice(0, 5).map((r) => <li key={r.id}>{card(r)}</li>)}
       </ul>
+      {items.length > 5 && (
+        <details className="how"><summary>Ver {items.length - 5} más</summary>
+          <ul className="library">{items.slice(5).map((r) => <li key={r.id}>{card(r)}</li>)}</ul>
+        </details>
+      )}
     </main>
   );
 }

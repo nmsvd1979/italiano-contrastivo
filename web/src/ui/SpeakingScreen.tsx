@@ -34,6 +34,13 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   if (view.kind === "agenda" && sp.agenda) return <AgendaRun agenda={sp.agenda} onExit={back} />;
   const fluent = fluencyReadings(pack, done);
   const titleOf = (id: string) => pack.course.units.find((u) => u.id === id)?.title ?? id;
+  // Lista corta: lo que ya puedes hacer (las 4 más recientes) o, al empezar, las 3 primeras; el resto, plegado.
+  const shortList = <T extends { id: string; after: string[] }>(xs: T[]) => {
+    const ready = xs.filter((x) => missingBefore(x.after, done).length === 0);
+    const shown = ready.length ? ready.slice(-4) : xs.slice(0, 3);
+    return { shown, rest: xs.filter((x) => !shown.includes(x)) };
+  };
+  const rps = shortList(sp.roleplays), tks = shortList(sp.tasks);
   const hint = (after: string[]) => { const m = missingBefore(after, done); return m.length ? `Mejor después de: ${m.map(titleOf).join("; ")}.` : "Ya viste lo que necesita."; };
   return (
     <main>
@@ -53,27 +60,35 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
       )}
       <h2>Juegos de roles</h2>
       <p><small>Un diálogo real: la app dice una voz y tú respondes la otra, mirando solo el español.</small></p>
-      <ul className="library">
-        {sp.roleplays.map((rp) => (
+      {(() => {
+        const row = (rp: (typeof sp.roleplays)[number]) => (
           <li key={rp.id}>
             <h3>{rp.title}</h3>
             <p><small>{rp.function_es} · {hint(rp.after)}</small></p>
             <p>{rp.goal_es}</p>
             <button type="button" onClick={() => setView({ kind: "roleplay", rp })}>Practicar</button>
           </li>
-        ))}
-      </ul>
+        );
+        return <>
+          <ul className="library">{rps.shown.map(row)}</ul>
+          {rps.rest.length > 0 && <details className="how"><summary>Ver todos los juegos de roles ({sp.roleplays.length})</summary><ul className="library">{rps.rest.map(row)}</ul></details>}
+        </>;
+      })()}
       <h2>Tareas orales</h2>
       <p><small>Hablar sin leer, de corrido, respondiendo preguntas del libro. Cuenta tu propio texto, no el de otro.</small></p>
-      <ul className="library">
-        {sp.tasks.map((t) => (
+      {(() => {
+        const row = (t: (typeof sp.tasks)[number]) => (
           <li key={t.id}>
             <h3>{t.title}</h3>
             <p><small>{t.function_es} · ~{t.minutes} min · {hint(t.after)}</small></p>
             <button type="button" onClick={() => setView({ kind: "task", task: t })}>Empezar</button>
           </li>
-        ))}
-      </ul>
+        );
+        return <>
+          <ul className="library">{tks.shown.map(row)}</ul>
+          {tks.rest.length > 0 && <details className="how"><summary>Ver todas las tareas orales ({sp.tasks.length})</summary><ul className="library">{tks.rest.map(row)}</ul></details>}
+        </>;
+      })()}
       {sp.phrases && (
         <>
           <h2>{sp.phrases.title}</h2>
@@ -85,7 +100,13 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
       {fluent.length === 0
         ? <p><small>Aparecen aquí las lecturas de las unidades que completes. La fluidez se entrena con lo que ya entiendes.</small></p>
         : <><p><small>Tres pasadas de una lectura que ya conoces: despacio, normal y rápido, con cada vez menos apoyo.</small></p>
-          <ul className="library">{fluent.map((r) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => setView({ kind: "fluency", reading: r })}>Empezar</button></li>)}</ul></>}
+          {(() => {
+            const row = (r: (typeof fluent)[number]) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => setView({ kind: "fluency", reading: r })}>Empezar</button></li>;
+            return <>
+              <ul className="library">{fluent.slice(-4).map(row)}</ul>
+              {fluent.length > 4 && <details className="how"><summary>Ver todas las lecturas ({fluent.length})</summary><ul className="library">{fluent.slice(0, -4).map(row)}</ul></details>}
+            </>;
+          })()}</>}
       <h2>Alfabeto y deletreo</h2>
       <p>Para decir «Come si scrive?» y que te entiendan al deletrear tu nombre.</p>
       <p><button type="button" onClick={() => setView({ kind: "alphabet" })}>Abrir</button></p>

@@ -12,9 +12,11 @@ export function pick(library: Resource[], level: LevelFilter, kind: ResourceKind
   const cost = { gratis: 0, freemium: 1, pago: 2 } as const;
   // Dentro de cada costo y tipo, primero lo que explica en español (diagnóstico L-5, tarea 4.9); luego italiano, varios idiomas e inglés.
   const lang = { es: 0, it: 1, mixto: 2, en: 3 } as const;
+  // Primero lo pensado para empezar en ese nivel (su nivel más bajo es el elegido); luego lo que sirve desde antes.
+  const starts = (r: Resource) => (level !== "todos" && r.levels[0] === level ? 0 : 1);
   return library
     .filter((r) => (level === "todos" || r.levels.includes(level)) && (kind === "todos" || r.kind === kind))
-    .sort((a, b) => cost[a.cost] - cost[b.cost] || a.kind.localeCompare(b.kind) || lang[a.lang] - lang[b.lang] || a.title.localeCompare(b.title));
+    .sort((a, b) => starts(a) - starts(b) || cost[a.cost] - cost[b.cost] || a.kind.localeCompare(b.kind) || lang[a.lang] - lang[b.lang] || a.title.localeCompare(b.title));
 }
 export const kindsIn = (library: Resource[]): ResourceKind[] => [...new Set(library.map((r) => r.kind))].sort();
 
@@ -25,7 +27,10 @@ const EXPOSURE: ResourceKind[] = ["video", "podcast", "audio", "lectura"];
  */
 export function suggestExternal(library: Resource[], level: string, date: string): Resource | null {
   const lv = level.replace("+", "");
-  const list = library.filter((r) => r.strand === "entrada" && r.cost !== "pago" && EXPOSURE.includes(r.kind) && (r.levels as string[]).includes(lv)).sort((a, b) => a.id.localeCompare(b.id));
+  const all = library.filter((r) => r.strand === "entrada" && r.cost !== "pago" && EXPOSURE.includes(r.kind) && (r.levels as string[]).includes(lv)).sort((a, b) => a.id.localeCompare(b.id));
+  // Si hay recursos pensados para empezar en tu nivel, la propuesta sale de ellos (no un canal de nivel más alto el primer día).
+  const forLevel = all.filter((r) => r.levels[0] === lv);
+  const list = forLevel.length ? forLevel : all;
   if (!list.length) return null;
   const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
   return list[((day % list.length) + list.length) % list.length];

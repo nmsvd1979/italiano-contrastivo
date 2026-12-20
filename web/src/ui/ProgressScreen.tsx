@@ -36,7 +36,10 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
           <ul className="sealgrid" aria-label="Sellos de los módulos">
             {modules.map((m) => <li key={m.module.id}><Stamp index={m.index} number={m.number} earned={m.state === "completed"} size="sm" label={m.module.level === "A1" ? undefined : `Sello del módulo ${m.number} de ${m.module.level}, ${m.state === "completed" ? "ganado" : "pendiente"}`} /><small>{m.module.level === "A1" ? m.number : `${m.module.level}·${m.number}`}</small></li>)}
           </ul>
-          {can.groups.map((g) => {
+          {(() => {
+            // Solo el nivel en curso a la vista; los demás niveles, plegados en una fila.
+            const curLevel = can.groups.find((g) => g.state === "current")?.level ?? can.groups.find((g) => g.items.some((i) => i.state === "pendiente"))?.level ?? can.groups[0]?.level;
+            const group = (g: (typeof can.groups)[number]) => {
             const known = g.items.filter((i) => i.state !== "pendiente").length;
             return (
               <details key={g.moduleId} className="cando-group" open={g.state === "current"}>
@@ -51,7 +54,13 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
                 </ul>
               </details>
             );
-          })}
+            };
+            const mine = can.groups.filter((g) => g.level === curLevel), others = can.groups.filter((g) => g.level !== curLevel);
+            return <>
+              {mine.map(group)}
+              {others.length > 0 && <details className="how"><summary>Otros niveles ({[...new Set(others.map((g) => g.level))].join(", ")})</summary>{others.map(group)}</details>}
+            </>;
+          })()}
           <p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba de cierre: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p>
         </section>
       )}
