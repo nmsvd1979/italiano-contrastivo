@@ -15,7 +15,7 @@ export function Translate({ item, onDone }: { item: TranslateItem; onDone: () =>
   const target = item.accepted_it[0];
   return (
     <div className="item">
-      <p>Traduce al italiano: «{item.source_es}» {personHint(item.source_es, item.accepted_it)}</p>
+      <div className="ask"><p className="eyebrow">Intenta traducirla al italiano</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>
       <textarea lang="it" aria-label="Tu traducción" value={attempt} rows={2} disabled={shown} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setAttempt(e.target.value)} />
       {!shown ? (
         <p><button type="button" className="primary block" onClick={() => setShown(true)}>Ver la respuesta</button></p>

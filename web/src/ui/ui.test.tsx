@@ -168,7 +168,7 @@ describe("CapsuleScreen", () => {
   it("recorre las 4 fases, guarda la tarjeta del código y suma al día", async () => {
     const store = memoryStore();
     render(<CapsuleScreen capsule={cap()} store={store} now={NOW} />);
-    await screen.findByText(/Traduce al italiano/);
+    await screen.findByText(/Intenta traducirla al italiano/);
     fireEvent.click(screen.getByText("Ver la respuesta"));
     fireEvent.click(screen.getByText("Continuar"));
     expect(screen.getByText(/el italiano usa avere/)).toBeTruthy();
@@ -414,7 +414,7 @@ describe("recuperación ante errores de guardado", () => {
     const putDay = store.putDay;
     store.putDay = vi.fn().mockRejectedValueOnce(new Error("fallo")).mockImplementation(putDay);
     render(<CapsuleScreen capsule={cap()} store={store} now={NOW} />);
-    await screen.findByText(/Traduce al italiano/);
+    await screen.findByText(/Intenta traducirla al italiano/);
     fireEvent.click(screen.getByText("Ver la respuesta"));
     fireEvent.click(screen.getByText("Continuar"));
     fireEvent.click(screen.getByText("Entendido"));

@@ -58,11 +58,13 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
   const written = parts.map((p, i) => { const k = blanks.indexOf(i); return k < 0 ? p : p.replace(bare(p), vals[k].trim()); }).join("");
   return (
     <section className="item">
-      <p>Escucha la frase y escribe las palabras que faltan.</p>
-      <p className="speak">
-        <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
-        <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
-      </p>
+      <div className="ask">
+        <p className="eyebrow">Escucha la frase y escribe las palabras que faltan.</p>
+        <p className="speak">
+          <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
+          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
+        </p>
+      </div>
       <p className="big" lang="it">
         {parts.map((p, i) => {
           const k = blanks.indexOf(i);
@@ -94,11 +96,13 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
   return (
     <section className="item">
-      <p>Escucha la frase y escríbela en italiano.</p>
-      <p className="speak">
-        <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
-        <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
-      </p>
+      <div className="ask">
+        <p className="eyebrow">Escucha la frase y escríbela en italiano.</p>
+        <p className="speak">
+          <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
+          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
+        </p>
+      </div>
       <textarea lang="it" rows={2} aria-label="Lo que escuchaste" value={value} disabled={verdict !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {verdict === null ? (

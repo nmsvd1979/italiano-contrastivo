@@ -70,7 +70,7 @@ export function TransformScreen({ pack, store, seed = Date.now() }: { pack: Cont
         </div>
         <textarea lang="it" aria-label="Tu frase en italiano" rows={2} value={answer} disabled={!!graded} autoCapitalize="off" autoCorrect="off" spellCheck={false}
           onChange={(e) => setAnswer(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); check(); } }} />
-        {!graded && <button type="button" className="primary block" disabled={!answer.trim()} onClick={check}>Comprobar</button>}
+        {!graded && <div className="actions-bottom"><button type="button" className="primary block" disabled={!answer.trim()} onClick={check}>Comprobar</button></div>}
         {graded && (
           <div className="feedback" role="status" data-state={graded.result === "ok" ? "correct" : "wrong"}>
             <div>
