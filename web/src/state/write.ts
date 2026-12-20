@@ -116,3 +116,13 @@ export function gradeWord(answer: string, form: string, art?: string): WordGrade
   if (art && fold(mine.replace(/^(il|lo|la|l'|i|gli|le)\s*/, "")) === fold(clean(form))) return { rating: 1, result: "articulo", expected };
   return { rating: 1, result: "wrong", expected };
 }
+
+/**
+ * Pista de persona cuando el español no la deja clara para el italiano: «ustedes» se dice con voi (o, formal, con Loro)
+ * y «usted» con Lei. Sale de la respuesta guardada, así no contradice lo que se corrige. Vacía si no hace falta.
+ */
+export function personHint(es: string, it: readonly string[]): string {
+  if (/\bustedes\b/i.test(es)) return it.some((x) => /\bvoi\b|\b\p{L}+(?:ate|ete|ite|avate|evate|ivate)\b/u.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
+  if (/\busted\b/i.test(es)) return "(usted = Lei)";
+  return "";
+}

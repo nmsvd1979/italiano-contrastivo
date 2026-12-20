@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gradeWrite, writeItemOf } from "./write";
+import { gradeWrite, personHint, writeItemOf } from "./write";
 
 const OK = ["Io ho fame."];
 describe("gradeWrite", () => {
@@ -92,5 +92,14 @@ describe("palabras que aún no se enseñaron", () => {
     const s = { id: "s1", it: "Uno struzzo non vola.", es: "Un avestruz no vuela.", cefr_estimate: "A1" };
     expect(writeItemOf({ ...s, new_words: [["struzzo", null], ["volare", "volar"]] }).new_words).toEqual([["struzzo", null], ["volare", "volar"]]);
     expect("new_words" in writeItemOf(s)).toBe(false);
+  });
+});
+
+describe("pista de persona", () => {
+  it("ustedes → voi o loro según la respuesta guardada; usted → Lei; si no hace falta, nada", () => {
+    expect(personHint("¿Ustedes hablan italiano?", ["Parlate italiano?"])).toBe("(ustedes = voi)");
+    expect(personHint("Ustedes son muy amables.", ["Loro sono molto gentili."])).toBe("(ustedes = loro)");
+    expect(personHint("¿Usted es italiano?", ["Lei è italiano?"])).toBe("(usted = Lei)");
+    expect(personHint("Tengo hambre.", ["Ho fame."])).toBe("");
   });
 });

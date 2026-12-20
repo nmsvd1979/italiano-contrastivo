@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { gradeWrite, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { gradeWrite, personHint, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
@@ -59,7 +59,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     <div className="item">
       {fix
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="es" lang="it"><del>{fix}</del></p><p className="es-line">Quiere decir: {item.source_es}</p></div>
-        : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p></div>}
+        : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${es}`}</span>)}</p>
       )}
