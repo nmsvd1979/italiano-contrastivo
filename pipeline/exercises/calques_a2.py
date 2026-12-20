@@ -279,7 +279,15 @@ def imperativo_pronomi(it: str):
 
 # ── ERR_IMPERATIVO_LEI: error de registro (tu en lugar de Lei) con un vocativo formal ────────────────────────────────────────────
 LEI_TU = {"scusi": "scusa", "senta": "senti", "prenda": "prendi", "venga": "vieni", "guardi": "guarda", "aspetti": "aspetta",
-          "ascolti": "ascolta", "legga": "leggi", "scriva": "scrivi", "apra": "apri", "chiuda": "chiudi"}
+          "ascolti": "ascolta", "legga": "leggi", "scriva": "scrivi", "apra": "apri", "chiuda": "chiudi",
+          # paradigma completo (g49): -ere/-ire e irregulares en -a; -are en -i
+          "vada": "vai", "faccia": "fai", "metta": "metti", "scenda": "scendi", "salga": "sali", "dia": "dai", "stia": "stai",
+          "chieda": "chiedi", "risponda": "rispondi", "beva": "bevi", "esca": "esci", "dorma": "dormi", "segua": "segui",
+          "entri": "entra", "giri": "gira", "continui": "continua", "attraversi": "attraversa", "firmi": "firma", "compili": "compila",
+          "chiami": "chiama", "porti": "porta", "mostri": "mostra", "parli": "parla", "provi": "prova", "lasci": "lascia", "torni": "torna"}
+# Formas en -a que solo pueden ser Lei (o congiuntivo): al comienzo de una orden no necesitan «signora» para leerse como mandato formal.
+LEI_SOLO = {k for k, v in LEI_TU.items() if k.endswith("a") and k not in {"scusa", "senta", "dia", "stia"}}
+_LEI_START = re.compile(r"^(?:(?:per favore|scusi|senta|prego),?\s+)?(" + "|".join(sorted(LEI_SOLO, key=len, reverse=True)) + r")\b", re.I)
 _LEI = re.compile(r"\b(" + "|".join(LEI_TU) + r")\b", re.I)
 _FORMAL = re.compile(r"\b(signor[ei]?|signora|dottor\w*|professor\w*|avvocato)\b", re.I)
 
@@ -290,8 +298,13 @@ _LEI_FORMULA = re.compile(r"\b(?:si accomodi|mi dica|prego|le dispiace|la ringra
 def imperativo_lei(it: str):
     """Hace falta un vocativo formal o una fórmula de cortesía (scusi, senta…): sin ellos «scusa» sería válido con «tu». La consigna en español debe decir «(usted)»."""
     if not (_FORMAL.search(it) or _LEI_FORMULA.search(it)):
-        return None
+        m = _LEI_START.match(it)   # «Prenda la seconda a destra.»: mandato formal sin vocativo
+        if not m or it.rstrip().endswith("?") or len(_LEI.findall(it)) != 1:
+            return None
+        return _mk("ERR_IMPERATIVO_LEI", m, 1, LEI_TU[m.group(1).lower()], "different_word")
     m = _only(_LEI, it)
+    if m and re.search(r"\bche\s+(?:\w+\s+){0,2}$", it[:m.start(1)], re.I):   # «voglio che lei venga»: congiuntivo, no imperativo
+        return None
     return m and _mk("ERR_IMPERATIVO_LEI", m, 1, LEI_TU[m.group(1).lower()], "different_word")
 
 

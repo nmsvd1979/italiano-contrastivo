@@ -62,7 +62,10 @@ POSITIVOS = [
     ("ERR_IMPERATIVO_PRONOMI", "Dammi il libro!", "Dammi", "Dami"),
     ("ERR_IMPERATIVO_PRONOMI", "Fallo subito.", "Fallo", "Falo"),
     ("ERR_IMPERATIVO_LEI", "Scusi, signore, dov'è la posta?", "Scusi", "Scusa"),
-    ("ERR_IMPERATIVO_LEI", "Aspetti, signora, il bus è in ritardo.", "Aspetti", "Aspetta"),   # (la frase «Scusi, signora, dov'è la stazione?» ahora es una variante a mano de a2m08)
+    ("ERR_IMPERATIVO_LEI", "Aspetti, signora, il bus è in ritardo.", "Aspetti", "Aspetta"),
+    ("ERR_IMPERATIVO_LEI", "Vada sempre dritto.", "Vada", "Vai"),
+    ("ERR_IMPERATIVO_LEI", "Prenda la prima strada a destra.", "Prenda", "Prendi"),
+    ("ERR_IMPERATIVO_LEI", "Per favore, chiuda la finestra.", "chiuda", "chiudi"),   # (la frase «Scusi, signora, dov'è la stazione?» ahora es una variante a mano de a2m08)
     ("ERR_ACCENT_TRANSFER", "Non vengo perché sono stanco.", "perché", "perchè"),
     ("ERR_ACCENT_TRANSFER", "Questa città è bella.", "città", "citta"),
     ("ERR_OPINIONE", "Secondo me è giusto.", "Secondo me", "Secondo io"),
@@ -170,6 +173,14 @@ def test_scusi_solo_no_es_error_de_registro():
     from pipeline.exercises.calques import find_calque
     assert find_calque("ERR_IMPERATIVO_LEI", "Scusi il ritardo.") is None
     assert find_calque("ERR_IMPERATIVO_LEI", "Scusi, dov'è il bar?") is None
+
+
+def test_lei_sin_marca_solo_al_inicio_y_sin_pregunta():
+    """Sin «signore/signora», el imperativo de Lei se reconoce solo al empezar la frase y fuera de preguntas (congiuntivo: «vuole che venga?»)."""
+    from pipeline.exercises.calques import find_calque
+    assert find_calque("ERR_IMPERATIVO_LEI", "Venga domani?") is None
+    assert find_calque("ERR_IMPERATIVO_LEI", "Voglio che lei venga.") is None
+    assert find_calque("ERR_IMPERATIVO_LEI", "Entri pure.") is None
 
 
 def test_si_deve_no_es_si_impersonal():
