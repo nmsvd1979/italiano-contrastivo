@@ -76,6 +76,10 @@ POSITIVOS = [
     ("ERR_QUANDO_FUTURO", "Quando andrete in Italia, visitate Roma.", "andrete", "andiate"),
     ("ERR_CONDIZIONALE_PERSONA", "Io vorrei un caffè.", "vorrei", "vorrebbe"),
     ("ERR_CONDIZIONALE_PERSONA", "Io non lo farei mai.", "farei", "farebbe"),
+    ("ERR_DOVERE_PASSATO", "Ho dovuto correre per prendere il treno.", "Ho dovuto", "Ho avuto che"),
+    ("ERR_DOVERE_PASSATO", "Sono dovuta andare in America.", "Sono dovuta", "Ho avuto che"),
+    ("ERR_DOVERE_PASSATO", "Siamo dovuti andare a piedi.", "Siamo dovuti", "Abbiamo avuto che"),
+    ("ERR_DOVERE_PASSATO", "Non dovevi venire così presto.", "dovevi", "avevi che"),
     ("ERR_SPAZIO_PREP", "La banca è di fronte a la stazione.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Abito accanto a mia sorella.", "a", "di"),
     ("ERR_SPAZIO_PREP", "Il bar è di fianco a casa mia.", "a", "di"),
@@ -121,6 +125,10 @@ VALIDAS = [
     ("ERR_QUANDO_FUTURO", "Quando sarà pronto, mangiamo."),     # «quando sia pronto» existe en registro formal
     ("ERR_QUANDO_FUTURO", "Quando tornerai?"),                  # pregunta: el español también usa futuro
     ("ERR_QUANDO_FUTURO", "Non so quando verrà."),
+    ("ERR_DOVERE_PASSATO", "Ho dovuto fare tutto io."),            # «avere che fare» existe (variante de «avere a che fare»)
+    ("ERR_DOVERE_PASSATO", "L'ho dovuto fare ieri."),
+    ("ERR_DOVERE_PASSATO", "Sono dovuto alzarmi presto."),       # incorrecto en sí: con «-mi» pegado el auxiliar es avere             # con pronombre delante la variante saldría rara
+    ("ERR_DOVERE_PASSATO", "Gli ho dato il dovuto rispetto."),    # «dovuto» adjetivo, sin infinitivo
     ("ERR_CONDIZIONALE_PERSONA", "Vorrebbe un caffè?"),             # sin «io»: forma de cortesía (Lei), válida              # pregunta indirecta: «no sé cuándo vendrá», también futuro
     ("ERR_FUTURO_RADICE", "Vorrei un caffè."),                  # volerei sería válido (de volare)
     ("ERR_FUTURO_RADICE", "Vado a mangiare a casa."),           # ir a + infinitivo con movimiento

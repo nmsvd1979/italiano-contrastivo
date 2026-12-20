@@ -67,4 +67,5 @@ FOCUS = {
     "ERR_SUBORDINATE": "cómo se unen las frases",
     "ERR_QUANDO_FUTURO": "el tiempo del verbo",
     "ERR_CONDIZIONALE_PERSONA": "la persona del verbo",
+    "ERR_DOVERE_PASSATO": "cómo se dice «tener que»",
 }

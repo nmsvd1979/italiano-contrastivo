@@ -380,6 +380,33 @@ def condizionale_persona(it: str):
     return _mk("ERR_CONDIZIONALE_PERSONA", m, 1, m.group(1)[:-2] + "ebbe", "morphological")
 
 
+# ── ERR_DOVERE_PASSATO: ho dovuto / dovevo + infinitivo → *ho avuto che / *avevo che (calco de «tuve que / tenía que») ───────────
+# En italiano la obligación va con «dovere», nunca con «avere che». Solo con el modal seguido de infinitivo y sin pronombre delante
+# («l'ho dovuto fare» daría una variante rara). Fuera «fare»: «avere che fare» existe como variante de «avere a che fare».
+_AVERE_DI = {"sono": "ho", "sei": "hai", "è": "ha", "siamo": "abbiamo", "siete": "avete",
+             "ho": "ho", "hai": "hai", "ha": "ha", "abbiamo": "abbiamo", "avete": "avete", "hanno": "hanno"}
+_ESSERE_AUX = {"sono", "sei", "è", "siamo", "siete"}
+_DOVEVO = {"dovevo": "avevo", "dovevi": "avevi", "doveva": "aveva", "dovevamo": "avevamo", "dovevate": "avevate", "dovevano": "avevano"}
+_DOV_PASS = re.compile(r"(?<![\w'’])((ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete) (dovut[oaie])|(dovev(?:o|i|a|amo|ate|ano)))\s+(\w+(?:are|ere|ire|rsi|rmi|rti|rci|rvi|rlo|rla|rli|rle|rne))\b", re.I)
+_CLITIC_BEFORE = re.compile(r"(?:\b(?:mi|ti|ci|vi|si|lo|la|li|le|ne|gli|me|te|ce|ve|se)\s+|\b[lmtcsv]['’])$", re.I)
+
+
+def dovere_passato(it: str):
+    found = [m for m in _DOV_PASS.finditer(it) if m.group(5).lower() != "fare" and not _CLITIC_BEFORE.search(it[: m.start()])
+             # «*sono dovuto alzarmi»: con el pronombre pegado al infinitivo el auxiliar es avere (ho dovuto alzarmi / mi sono dovuto alzare)
+             and not (m.group(2) and m.group(2).lower() in _ESSERE_AUX and re.search(r"r[mtscv]i$", m.group(5), re.I))]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    if m.group(4):
+        wrong = _DOVEVO[m.group(4).lower()] + " che"
+    else:
+        aux = m.group(2).lower()
+        aux = "hanno" if aux == "sono" and m.group(3).lower()[-1] in "ie" else _AVERE_DI[aux]
+        wrong = aux + " avuto che"
+    return _mk("ERR_DOVERE_PASSATO", m, 1, wrong, "l1_calque")
+
+
 # ── ERR_SPAZIO_PREP ──────────────────────────────────────────────────────────────────────────────────────────────────────────
 _SPAZIO = re.compile(r"\b(?:di fronte|accanto|in fondo|davanti|di fianco|in mezzo|intorno|attorno|dirimpetto) (a)\b", re.I)
 
@@ -501,6 +528,7 @@ GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_SUBORDINATE": subordinate,
     "ERR_QUANDO_FUTURO": quando_futuro,
     "ERR_CONDIZIONALE_PERSONA": condizionale_persona,
+    "ERR_DOVERE_PASSATO": dovere_passato,
     "ERR_SPAZIO_PREP": spazio_prep,
     "ERR_DATE_ORARI": date_orari,
     "ERR_SI_IMPERSONALE": si_impersonale,
