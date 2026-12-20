@@ -11,8 +11,8 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 1 | IA sin configurar: dirección por defecto, Worker sin clave para corregir | web/src/state/ai.ts, AiSettings.tsx, worker/ | - | sí | pruebas web y del Worker | pendiente | |
-| 2 | La IA explica cada error en todos los ejercicios (con caché) | web/src/ui/kit/Feedback.tsx, items/ | 1 | no | pruebas web | pendiente | |
+| 1 | IA sin configurar: dirección por defecto, Worker sin clave para corregir | web/src/state/ai.ts, AiSettings.tsx, worker/ | - | sí | pruebas web y del Worker | hecha, sin probar | f6e69ef; 20 pruebas del Worker y suite web; falta publicar el Worker y probar en iPhone |
+| 2 | La IA explica cada error en todos los ejercicios (con caché) | web/src/ui/kit/Feedback.tsx, items/ | 1 | no | pruebas web | hecha, sin probar | f169b47; suite web 2236; solo explica (no cambia la nota) fuera de «Escribe»; no cubre dictado ni emparejar |
 | 3 | Preguntar solo lo enseñado: palabras nuevas con glosa (R8) | pipeline (export), schemas, Write.tsx, Cloze.tsx | - | sí | medición antes/después + pruebas | pendiente | |
 | 4 | Escucha sin respuesta obvia (R4) | pipeline/exercises/items.py, calques.py | - | sí | medición de opciones + pytest | pendiente | |
 | 5 | Menos repetición: un formato por oración y tanda; casi duplicadas fuera (R5) | web/src/state/steps.ts, items.py | - | no | medición de apariciones + pruebas | pendiente | |
