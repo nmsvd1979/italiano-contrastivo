@@ -3,6 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { AiError, checkAnswer, DEFAULT_AI_URL, loadAi, markFragments, saveAi, savedAi, setAiOff } from "../state/ai";
 import { memoryStore } from "../state/store";
 import { Write } from "./items/Write";
+import { RunProvider } from "./kit/RunContext";
 import { OwnText } from "./WriteScreen";
 import { AiSettings } from "./AiSettings";
 import type { WriteItem } from "../state/write";
@@ -165,5 +166,26 @@ describe("«Corregir con IA» en un texto propio", () => {
     fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: "Ciao." } });
     expect(screen.queryByRole("button", { name: "Corregir con IA" })).toBeNull();
     expect(screen.getByText("Pedir una corrección más completa")).toBeTruthy();
+  });
+});
+
+describe("un solo comodín", () => {
+  it("si tu frase no se parece a la guardada, no aparece", () => {
+    render(<Write item={item} onAnswer={() => undefined} />);
+    answerWrong("Buongiorno.");
+    expect(screen.queryByText(/también es correcta/)).toBeNull();
+  });
+  it("con la IA encendida en una prueba, el comodín pregunta primero a la IA; si dice «incorrecta», puedes aceptarla igual", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", reply({ verdict: "incorrecta", explanation: "Con ciudades se usa «a»." }));
+    const onAnswer = vi.fn();
+    render(<RunProvider value={{ overrides: { left: 1, use: () => undefined } }}><Write item={item} onAnswer={onAnswer} /></RunProvider>);
+    answerWrong("Vivo in Roma.");
+    expect(screen.queryByText(/ve un posible error/)).toBeNull();   // en la prueba no analiza solo
+    fireEvent.click(screen.getByText("Mi versión también es correcta"));
+    await screen.findByText(/ve un posible error/);
+    fireEvent.click(screen.getByText("Aceptarla igual: mi versión también es correcta"));
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onAnswer).toHaveBeenCalledWith(true);
   });
 });

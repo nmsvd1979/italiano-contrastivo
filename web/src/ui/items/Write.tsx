@@ -12,6 +12,14 @@ import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
  * es distinta pero también correcta, lo declaras tú («también es válida») y cuenta como acierto. No hay IA ni servidor: es una
  * comparación, y por eso se dice con franqueza cuando puede equivocarse.
  */
+/** Tu frase se parece a la guardada (comparte al menos un tercio de las palabras): solo entonces tiene sentido el comodín. */
+export function looksSimilar(said: string, right: string): boolean {
+  const words = (t: string) => t.toLowerCase().normalize("NFC").split(/[^\p{L}']+/u).filter(Boolean);
+  const a = words(said), b = new Set(words(right));
+  const common = new Set(a.filter((w) => b.has(w))).size;
+  return common > 0 && common * 3 >= Math.max(a.length, b.size);
+}
+
 export function Write({ item, onAnswer, allowOverride = true }: { item: WriteItem; onAnswer: (correct: boolean) => void; allowOverride?: boolean }) {
   const [value, setValue] = useState("");
   const [graded, setGraded] = useState<WriteResult | null>(null);
@@ -80,11 +88,16 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {graded.result === "wrong" && allowOverride && !override && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
               : <>
-                {loadAi()
-                  ? !(ai && "verdict" in ai) && <p><button type="button" disabled={ai !== null && "busy" in ai} onClick={() => void askAi()}>{ai && "busy" in ai ? "La IA está revisando…" : "¿Está bien igual? Que lo revise la IA"}</button></p>
-                  : <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
-                <p><button type="button" onClick={accept}>Mi versión también es correcta</button><br />
-                <small>Solo hay una respuesta guardada y a veces el italiano admite otra: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
+                {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
+                {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
+                {looksSimilar(value, graded.best) && (
+                  <p>{loadAi() && ai === null
+                    ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
+                    : ai && "busy" in ai
+                      ? <button type="button" disabled>La IA está revisando…</button>
+                      : <button type="button" onClick={accept}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
+                  <br /><small>Solo hay una respuesta guardada y a veces el italiano admite otra{loadAi() && ai === null ? ": la IA la revisa primero" : ": tú decides"}.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
+                )}
               </>)}
           </>}
           onContinue={() => onAnswer(retried ? override : ok)} />
