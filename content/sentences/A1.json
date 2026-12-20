@@ -22173,7 +22173,7 @@
     "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
-    "es": "Tengo un computador.",
+    "es": "Tengo una computadora.",
     "es_author": "IA (Claude)",
     "id": "s_1984303",
     "it": "Io ho un computer.",
@@ -46067,7 +46067,7 @@
     "error_codes": [
       "ERR_VOC_AGGETTIVI"
     ],
-    "es": "El computador es nuevo.",
+    "es": "La computadora es nueva.",
     "es_author": "IA (Claude)",
     "id": "s_376577",
     "it": "Il computer è nuovo.",
@@ -49808,7 +49808,7 @@
     "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
-    "es": "Necesito un computador nuevo.",
+    "es": "Necesito una computadora nueva.",
     "es_author": "IA (Claude)",
     "id": "s_388801",
     "it": "Ho bisogno di un nuovo computer.",
@@ -64668,7 +64668,7 @@
     "error_codes": [
       "ERR_VOC_LAVORO"
     ],
-    "es": "Un computador es muy útil.",
+    "es": "Una computadora es muy útil.",
     "es_author": "IA (Claude)",
     "id": "s_5973709",
     "it": "Un computer è molto utile.",

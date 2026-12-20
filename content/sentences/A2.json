@@ -1259,14 +1259,14 @@
     "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
-    "es": "El tren está atrasado: todavía no ha llegado.",
+    "es": "El tren lleva retraso: todavía no ha llegado.",
     "es_author": "IA (Claude)",
     "id": "a_46b4037e",
     "it": "Il treno è in ritardo: non è ancora arrivato.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "qa_flags": [
-      "llm",
-      "authored"
+      "authored",
+      "llm"
     ],
     "review_status": "validated",
     "source": "authored",
@@ -3723,14 +3723,14 @@
     "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
-    "es": "Perdóneme, señora, estoy atrasado. (usted)",
+    "es": "Perdóneme, señora, llego tarde. (usted)",
     "es_author": "IA (Claude)",
     "id": "a_e63b95aa",
     "it": "Mi scusi, signora, sono in ritardo.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "qa_flags": [
-      "llm",
-      "authored"
+      "authored",
+      "llm"
     ],
     "review_status": "validated",
     "source": "authored",
@@ -27619,7 +27619,7 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "¿Lo ves seguido?",
+    "es": "¿Lo ves a menudo?",
     "es_author": "IA (Claude)",
     "id": "s_3758615",
     "it": "Lo vedi spesso?",
@@ -27642,7 +27642,7 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "¿Lo ve seguido?",
+    "es": "¿Lo ve a menudo?",
     "es_author": "IA (Claude)",
     "id": "s_3758616",
     "it": "Lo vede spesso?",
@@ -42872,7 +42872,7 @@
     "error_codes": [
       "ERR_CLITIC_CI"
     ],
-    "es": "¿Por qué demora tanto en comer?",
+    "es": "¿Por qué tarda tanto en comer?",
     "es_author": "IA (Claude)",
     "id": "s_8015040",
     "it": "Perché ci mette così tanto a mangiare?",
@@ -43646,7 +43646,7 @@
     "error_codes": [
       "ERR_CLITIC_CI"
     ],
-    "es": "Siempre demora horas en prepararse.",
+    "es": "Siempre tarda horas en prepararse.",
     "es_author": "IA (Claude)",
     "id": "s_8668373",
     "it": "Ci mette sempre delle ore per prepararsi.",
