@@ -4,6 +4,7 @@ import { playCue } from "../../state/sound";
 import { SpeakButton } from "../SpeakButton";
 import { useRuleFor } from "./RulesContext";
 import type { Seg } from "./diff";
+import { AiExplain } from "../AiExplain";
 
 /** `glue`: lo que se pone entre segmentos (un espacio para palabras; nada para una frase con el hueco rellenado). */
 export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => (
@@ -14,9 +15,10 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * Hoja inferior de corrección. Al acertar, confirmación breve. Al fallar: «Dijiste» (tachado) frente a «Se dice» (con lo que cambia
  * resaltado), la traducción al español, la respuesta en voz alta (suena sola; se repite o se oye lenta), el porqué y LA REGLA a la
  * vista (no plegada), «Ver ficha» si hay ficha y el aviso de que volverá.
+ * Al fallar un ejercicio en italiano con respuesta tuya y traducción, la IA explica el error (`noAi`: el ejercicio lo hace por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es, codes, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; onContinue: () => void }) {
+export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
   const rule = useRuleFor(codes) ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
@@ -37,6 +39,7 @@ export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es,
         {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
         {!ok && why && <p className="why">{why}</p>}
         {extra}
+        {!ok && !noAi && lang === "it" && es && speak && typeof said === "string" && said.trim() && <AiExplain es={es} refs={[speak]} answer={said} />}
         {!ok && rule && (
           <section className="fb-rule" aria-label="La regla">
             <h3>La regla</h3>

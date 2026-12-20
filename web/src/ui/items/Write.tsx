@@ -3,7 +3,8 @@ import { gradeWrite, SPELLING_CODES, writeHint, type WriteItem, type WriteResult
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
-import { AiError, checkAnswer, loadAi, markFragments, type CheckIssue, type CheckVerdict } from "../../state/ai";
+import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
+import { AiAnalysis, checkCached } from "../AiExplain";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -30,7 +31,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const askAi = async () => {
     setAi({ busy: true });
     try {
-      const verdict = await checkAnswer(item.source_es, item.accepted_it, value);
+      const verdict = await checkCached(item.source_es, item.accepted_it, value);
       setAi({ verdict });
       if (verdict.verdict === "correcta") { rememberAiAccepted(item.source_es, value); accept(); }
     } catch (e) {
@@ -66,7 +67,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={ok && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={ok ? undefined : value}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
-          speak={graded.best} es={item.source_es} codes={item.target_error_codes}
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
@@ -78,7 +79,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
               : <>
                 {loadAi()
                   ? !(ai && "verdict" in ai) && <p><button type="button" disabled={ai !== null && "busy" in ai} onClick={() => void askAi()}>{ai && "busy" in ai ? "La IA está revisando…" : "¿Está bien igual? Que lo revise la IA"}</button></p>
-                  : <p><small>Puedes pedir que una IA revise tu respuesta y te diga si vale o qué le falta: actívala en Progreso › Ajustes.</small></p>}
+                  : <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
                 <p><button type="button" onClick={accept}>Mi versión también es correcta</button><br />
                 <small>Solo hay una respuesta guardada y a veces el italiano admite otra: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
               </>)}
@@ -88,33 +89,3 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     </div>
   );
 }
-
-const KIND_LABEL: Record<CheckIssue["kind"], string> = { error: "Error", sobra: "Sobra", "cambia el sentido": "Cambia el sentido", falta: "Falta" };
-
-/** El análisis de la IA: tu frase con las partes marcadas, qué está bien y, por cada problema, cómo queda bien. */
-function AiAnalysis({ verdict: v, answer }: { verdict: CheckVerdict; answer: string }) {
-  const issues = v.issues ?? [];
-  const inAnswer = issues.filter((e) => e.kind !== "falta");
-  const marks = new Map(inAnswer.map((e, i) => [i, issues.indexOf(e)]));
-  return (
-    <div className="note" role="status">
-      <p><strong>La IA dice: {v.verdict === "correcta" ? "tu versión es correcta" : v.verdict === "incorrecta" ? "ve un posible error" : "no está segura"}.</strong> {v.explanation}</p>
-      {inAnswer.length > 0 && (
-        <p className="big" lang="it">{markFragments(answer, inAnswer.map((e) => ({ fragment: e.fragment, fix: e.fix, rule: e.note }))).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{marks.get(p.error)! + 1}</sup></mark>)}</p>
-      )}
-      {v.ok && <p><small>Bien: {v.ok}</small></p>}
-      {issues.length > 0 && (
-        <ol>
-          {issues.map((e, i) => (
-            <li key={i}><strong>{KIND_LABEL[e.kind]}:</strong>{" "}
-              {e.kind === "falta" ? <span lang="it">«{e.fix || e.fragment}»</span> : <><span lang="it">«{e.fragment}»</span>{e.fix && <> → <span lang="it">«{e.fix}»</span></>}</>}
-              {e.note && <><br /><small>{e.note}</small></>}</li>
-          ))}
-        </ol>
-      )}
-      {v.correction && <p>Así quedaría: <span lang="it">«{v.correction}»</span></p>}
-      <p><small>Es una IA, no un nativo: puede equivocarse{v.verdict !== "correcta" ? ". Si crees que está bien, usa «Mi versión también es correcta»" : ""}.</small></p>
-    </div>
-  );
-}
-

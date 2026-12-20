@@ -12,12 +12,12 @@ const KEY = "italiano-contrastivo.ai";
 export const DEFAULT_AI_URL = "https://italiano-corrector.nmsvd1979.workers.dev";
 const OFF_KEY = "italiano-contrastivo.ai.off";
 
-/** ¿Apagó el usuario la IA en Ajustes? (Las pruebas también la apagan, para no llamar a la red.) */
+/** ¿Está apagada la IA? En la app, solo si el usuario la apagó en Ajustes. En las pruebas empieza apagada (para no llamar a la red) y se enciende a propósito. */
 export function aiOff(): boolean {
-  try { return localStorage.getItem(OFF_KEY) === "1"; } catch { return false; }
+  try { const v = localStorage.getItem(OFF_KEY); return v === "1" || (v === null && import.meta.env?.MODE === "test"); } catch { return false; }
 }
 export function setAiOff(off: boolean): void {
-  try { if (off) localStorage.setItem(OFF_KEY, "1"); else localStorage.removeItem(OFF_KEY); } catch { /* sin almacenamiento */ }
+  try { localStorage.setItem(OFF_KEY, off ? "1" : "0"); } catch { /* sin almacenamiento */ }
 }
 
 /** Lo que el usuario pegó en Ajustes (otra dirección, o la clave que pide la transcripción de voz), si pegó algo. */
@@ -36,7 +36,7 @@ export function loadAi(): AiConfig | null {
 }
 export function saveAi(cfg: AiConfig | null): void {
   try {
-    if (cfg) { localStorage.setItem(KEY, JSON.stringify({ url: cfg.url.trim().replace(/\/+$/, ""), token: cfg.token.trim() })); localStorage.removeItem(OFF_KEY); }
+    if (cfg) { localStorage.setItem(KEY, JSON.stringify({ url: cfg.url.trim().replace(/\/+$/, ""), token: cfg.token.trim() })); localStorage.setItem(OFF_KEY, "0"); }
     else localStorage.removeItem(KEY);
   } catch { /* sin almacenamiento: no se recordará */ }
 }

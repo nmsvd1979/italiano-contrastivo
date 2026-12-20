@@ -10,7 +10,7 @@ import type { WriteItem } from "../state/write";
 const CFG = { url: "https://corrector.example.workers.dev", token: "clave-larga-123" };
 const reply = (body: unknown, status = 200) => vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } }));
 
-beforeEach(() => { localStorage.clear(); setAiOff(true); });
+beforeEach(() => localStorage.clear());
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 describe("configuración de la IA", () => {
@@ -71,11 +71,11 @@ const answerWrong = (text: string) => {
 };
 
 describe("«Escribe en italiano» con la IA", () => {
-  it("sin IA configurada no aparece el botón", () => {
+  it("con la IA apagada no aparece el botón", () => {
     render(<Write item={item} onAnswer={() => undefined} />);
     answerWrong("Vivo a Roma.");
     expect(screen.queryByText(/Que lo revise la IA/)).toBeNull();
-    expect(screen.getByText(/actívala en Progreso › Ajustes/)).toBeTruthy();   // dice que existe y dónde se activa
+    expect(screen.getByText(/enciéndela en Progreso › Ajustes/)).toBeTruthy();   // dice que existe y dónde se enciende
     expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
   });
   it("al fallar, la IA analiza sola; si dice «correcta», cuenta como acierto", async () => {
