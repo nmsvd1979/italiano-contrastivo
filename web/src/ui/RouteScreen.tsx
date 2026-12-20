@@ -32,8 +32,12 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       </li>
     );
   };
+  // Un solo botón grande en la ruta: el del primer módulo en curso (en modo de prueba todos están abiertos).
+  const mainId = modules.find((m) => m.state === "current")?.module.id;
+  // El nivel en curso se ve abierto; los demás, plegados.
+  const openLevel = modules.find((m) => m.state === "current")?.module.level ?? modules.find((m) => m.state !== "completed")?.module.level;
   const moduleRow = (m: ModuleView) => {
-    if (m.state === "current") {
+    if (m.state === "current" && m.module.id === mainId) {
       const title = `${m.number}. ${m.module.title}`;
       const t = moduleTeaches(m.module, pack);
       const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "lección" : "lecciones"}`].filter(Boolean).join(" · ");
@@ -53,7 +57,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
         <Stamp index={m.index} earned={m.state === "completed"} size="sm" />
         <span className="label">
           {m.state === "locked" ? <strong>{m.module.title}</strong> : <a href={`#/modulo/${m.module.id}`}><strong>{m.module.title}</strong></a>}
-          <small>{m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.module.can_do_es[0]}</small>
+          <small>{m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.state === "current" ? `En curso · ${m.module.can_do_es[0]}` : m.module.can_do_es[0]}</small>
         </span>
       </li>
     );
@@ -102,12 +106,23 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
           const mine = modules.filter((m) => m.module.level === level.id);
           return (
             <section key={level.id} className="route-level">
-              <h2>{level.title}</h2>
-              <ul className="mod-list">
-                {mine.length > 0 ? mine.map(moduleRow) : units.map(unitRow)}
-                {mine.length > 0 && level.milestone === true && hitoRow(level.id)}
-                {plannedRows}
-              </ul>
+              {(() => {
+                const list = (
+                  <ul className="mod-list">
+                    {mine.length > 0 ? mine.map(moduleRow) : units.map(unitRow)}
+                    {mine.length > 0 && level.milestone === true && hitoRow(level.id)}
+                    {plannedRows}
+                  </ul>
+                );
+                if (!openLevel || level.id === openLevel) return <><h2>{level.title}</h2>{list}</>;
+                const doneHere = mine.filter((m) => m.state === "completed").length;
+                return (
+                  <details className="level-fold">
+                    <summary><h2>{level.title}</h2><small>{mine.length ? `${doneHere} de ${mine.length} módulos` : units.length ? `${units.length} ${units.length === 1 ? "unidad" : "unidades"}` : "Próximamente"}</small></summary>
+                    {list}
+                  </details>
+                );
+              })()}
             </section>
           );
         }

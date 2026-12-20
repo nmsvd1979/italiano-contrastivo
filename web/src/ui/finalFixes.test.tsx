@@ -65,6 +65,6 @@ describe("ruta: todos los niveles con el diseño nuevo", () => {
     expect(container.textContent).not.toMatch(/🔒/);
     const loose = [...container.querySelectorAll("small")].filter((s) => /Referencia para llegar al nivel/.test(s.textContent ?? "") && !s.closest("details"));
     expect(loose).toHaveLength(0);
-    expect(container.querySelector("details")?.textContent).toMatch(/Referencia para llegar al nivel/);
+    expect([...container.querySelectorAll("details")].some((d) => /Referencia para llegar al nivel/.test(d.textContent ?? ""))).toBe(true);
   });
 });

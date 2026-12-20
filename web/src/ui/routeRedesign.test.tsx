@@ -66,3 +66,19 @@ describe("ruta rediseñada", () => {
     expect(screen.queryByText("Práctica libre")).toBeNull();
   });
 });
+
+describe("ruta: un solo botón y niveles plegados", () => {
+  it("con todos los módulos abiertos solo el primero trae botón grande; los otros dicen «En curso»", () => {
+    const v = moduleViews(pack.course, [], true);
+    render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
+    expect(document.querySelectorAll("main a.button.primary").length).toBe(1);
+    expect(screen.getAllByText(/^En curso · /).length).toBeGreaterThan(0);
+  });
+  it("al empezar, A1 se ve abierto y A2 queda plegado con su conteo", () => {
+    const v = moduleViews(pack.course, [], false);
+    const { container } = render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
+    const folds = [...container.querySelectorAll("details.level-fold")];
+    expect(folds.some((d) => /A2/.test(d.querySelector("summary")?.textContent ?? "") && !(d as HTMLDetailsElement).open)).toBe(true);
+    expect(folds.some((d) => /A1/.test(d.querySelector("summary")?.textContent ?? ""))).toBe(false);
+  });
+});
