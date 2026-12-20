@@ -1,11 +1,12 @@
 # Plan: aprender italiano a fondo (no solo el contraste)
 Estado: activo
-Última actualización: 2026-12-20 06:00
+Última actualización: 2026-12-20 08:00
 Objetivo: que la app enseñe el idioma en sí (palabras, frases, verbos) además de lo contrastivo, con IA siempre activa y los pendientes de la revisión de uso real cerrados.
 Terminado cuando: las 16 tareas están hechas con su comprobación y commit, las tres suites pasan y el usuario probó en el iPhone lo que solo él puede probar.
 Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-19); hereda los pendientes de `planes/terminados/2026-12-19-revision-uso-real.md`.
 
 ## Preguntas para el usuario
+- T12 · ¿Autorizas que la IA escriba las respuestas modelo de «pregunta → respuesta» (marcadas `authored`)? El banco de 177 preguntas no trae respuestas; sin ellas ese ejercicio no se puede construir.
 - T1 · Publicar el Worker (`cd worker && npx wrangler deploy`) · sin eso, la IA sin clave responde «clave incorrecta» en dispositivos donde no pegaste la clave (en tu iPhone sigue funcionando con la clave guardada).
 
 ## Tareas
@@ -25,10 +26,11 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 | 12 | Ejercicios solo en italiano: completa el diálogo, pregunta→respuesta | pipeline/exercises, schemas, ui/items | 11 | no | pruebas + captura | en curso | 4342575 incluye «completa el diálogo» dentro de la lección de frases. Falta «pregunta → respuesta» y llevarlos a la práctica y al cierre |
 | 13 | Tablas de conjugación desde fuente abierta (`verbs.json`) | pipeline, schemas, content | - | sí | prueba contra la fuente; licencia verificada | hecha | ddf1b68. 58 verbos desde Morph-it! 0.48 (CC BY-SA 2.0 / LGPL, atribuida en la pantalla); test_verbos.py pasa. Correcciones manuales documentadas en scripts/verbos.py (participio de vedere, 1.ª persona del futuro) |
 | 14 | Pantalla «Verbos», tabla en fichas y ejercicio «conjuga» | web/src/ui, state | 13 | no | pruebas + captura | en curso | ddf1b68: pantalla «Verbos» en Práctica extra con tabla y ejercicio «conjuga». Falta la tabla dentro de las fichas de unidad y «conjuga» en el repaso; sin probar en el iPhone |
-| 15 | Ruta y Progreso muestran el equilibrio (palabras, frases, verbos) | RutaScreen, Progreso | 9, 11, 14 | no | pruebas + captura | pendiente | |
-| 16 | Registro: CONTINUIDAD.md, CLAUDE.md, dudas; tres suites | docs | todas | no | `npm test` en la raíz | pendiente | |
+| 15 | Ruta y Progreso muestran el equilibrio (palabras, frases, verbos) | RutaScreen, Progreso | 9, 11, 14 | no | pruebas + captura | hecha, sin probar | 4e7c691. Ruta: «Aquí aprendes: N palabras · N frases clave · N cápsulas» en el módulo en curso; Progreso: «Tus palabras» con enlace a Verbos. Pruebas nuevas; sin captura ni iPhone |
+| 16 | Registro: CONTINUIDAD.md, CLAUDE.md, dudas; tres suites | docs | todas | no | `npm test` en la raíz | hecha | CONTINUIDAD (75) y CLAUDE.md actualizados. Web 2.261, pytest 1.639, raíz 29, Worker 20, tsc. No hubo texto italiano nuevo: nada que agregar a dudas-italiano.md |
 
 ## Registro
 - 2026-12-19 23:30 · Plan creado y aprobado por el usuario. Decisiones: seguir con la app (no artifact); IA integrada sin configurar (el usuario acepta que la corrección no pida clave); quiere palabras por temas, frases, verbos y lecciones variadas. Medición de partida: A1 tiene 931 palabras en 44 unidades, 93 diálogos, 69 frases y 177 preguntas; faltan ejemplo e imagen por palabra, tablas de verbos, frases obligatorias y control de vocabulario.
 - 2026-12-20 01:30 · Fase 1 y fase 2 hechas (tareas 1–10; la 5 parcial). Pendiente del usuario: publicar el Worker y probar en el iPhone.
 - 2026-12-20 06:00 · Fases 3 y 4 en parte: frases clave en la Entrada (4342575) y verbos (ddf1b68). Suite web completa 2.257 pruebas, tsc sin errores. El Mac se suspendía y hacía fallar pruebas por tiempo: se corrió con `--maxWorkers=4` y tiempos amplios.
+- 2026-12-20 08:00 · Tareas 15 y 16. Quedan abiertas la 5, la 12 y la 14 (ver sus notas); la 12 necesita decisión: «pregunta → respuesta» exige escribir respuestas en italiano.
