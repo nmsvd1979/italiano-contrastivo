@@ -31,7 +31,7 @@ describe("pantalla de la prueba de dictado", () => {
     expect(writeText.mock.calls[0][0]).toContain("Prueba de dictado");
     expect(writeText.mock.calls[0][0]).toContain("confundido");
   });
-  it("si el navegador ofrece reconocimiento de voz, un botón 🎙 lo prueba aparte (y un error también es dato)", async () => {
+  it("si el navegador ofrece reconocimiento de voz, un botón lo prueba aparte (y un error también es dato)", async () => {
     class Fake { lang = ""; interimResults = false; maxAlternatives = 1; onresult: ((e: unknown) => void) | null = null; onerror: ((e: { error: string }) => void) | null = null; onend: (() => void) | null = null;
       start() { setTimeout(() => this.onerror?.({ error: "service-not-allowed" }), 0); } stop() {} }
     (window as unknown as Record<string, unknown>).webkitSpeechRecognition = Fake;

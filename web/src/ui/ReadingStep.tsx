@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { Reading, ReadingWord } from "../content/load";
@@ -88,14 +89,14 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
         )}
         {!reading.table && <p className="listenbar">
           {playing === null
-            ? <button type="button" className="primary" onClick={() => void listenAll()}>🔊 Escuchar todo el texto</button>
+            ? <button type="button" className="primary" onClick={() => void listenAll()}><Icon name="voz" /> Escuchar todo el texto</button>
             : <button type="button" onClick={stopAll}>⏹ Detener · frase {playing + 1} de {reading.sentences.length}</button>}{" "}
           <label className="check"><input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} /> Más lento</label>{" "}
         </p>}
         {!reading.table && !hideTranslation && <p><small>Escúchalo primero sin mirar la traducción: es mejor para entrenar el oído.</small></p>}
         {listenOnly && reading.sentences.length >= 20 && <p className="note"><small>Escucha larga, como en el examen: óyela entera <strong>dos veces</strong> antes de pasar a las preguntas. La primera para la idea general; la segunda para los detalles.</small></p>}
         {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
-        {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca 🔊 para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
+        {!reading.table && <p>{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca el altavoz para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : "Toca una frase para oírla y ver su traducción."}</p>}
         {Object.keys(words).length > 0 && !hideTranslation && (
           <p><label><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> Ver qué palabras se parecen al español</label></p>
         )}
@@ -105,7 +106,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
             <div key={s.id} className="line" data-side={chat && s.speaker ? sideOf(s.speaker) : undefined} data-playing={playing === i ? "true" : undefined}>
               {s.speaker && <strong className="speaker">{s.speaker}: </strong>}
               <div className="bubble">
-              <button type="button" className="mini" aria-label={`Escuchar la frase ${i + 1}`} onClick={() => void player(s.it, slow ? 0.7 : 1)}>🔊</button>{" "}
+              <button type="button" className="mini" aria-label={`Escuchar la frase ${i + 1}`} onClick={() => void player(s.it, slow ? 0.7 : 1)}><Icon name="voz" /></button>{" "}
               {layer ? (
                 <>
                   <span className="sentence-tokens" lang="it">

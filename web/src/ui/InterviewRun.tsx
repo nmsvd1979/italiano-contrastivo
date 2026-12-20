@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { InterviewQuestion } from "../content/load";
@@ -44,7 +45,7 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
         <h1>Preguntas por voz</h1>
         <p>Vas a oír {questions.length} preguntas en italiano, <strong>sin verlas escritas</strong> y en orden al azar. Responde en voz alta con una frase completa, como en una conversación. Te puedes grabar para escucharte después.</p>
         <p><small>Si no entiendes, dilo en italiano —«Può ripetere, per favore?»— y vuelve a oírla. La app no escucha tu respuesta: al final tú decides cómo te fue.</small></p>
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); ask(queue[0]); }}>🎧 Empezar</button></div>
+        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); ask(queue[0]); }}><Icon name="oido" /> Empezar</button></div>
         <p><button type="button" onClick={onExit}>‹ Volver</button></p>
       </main>
     );
@@ -62,14 +63,14 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
   }
   return (
     <main>
-      <p role="status">🎧 Pregunta {i + 1} de {queue.length}</p>
-      <p><button type="button" onClick={() => play(q.it)}>🔊 Oír otra vez</button></p>
+      <p role="status"><Icon name="oido" /> Pregunta {i + 1} de {queue.length}</p>
+      <p><button type="button" onClick={() => play(q.it)}><Icon name="voz" /> Oír otra vez</button></p>
       {phase === "ask" && (
         <>
           {noVoice
             ? <><NoVoiceNote>Mientras tanto, lee la pregunta y responde en voz alta.</NoVoiceNote><p lang="it" style={{ fontSize: "1.25em" }}>«{q.it}»</p></>
             : <p><small>La pregunta no se muestra: escúchala y responde.</small></p>}
-          {rec.phase === "idle" && <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => void rec.start()}>🎙 Grabar mi respuesta</button></div>}
+          {rec.phase === "idle" && <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => void rec.start()}><Icon name="mic" /> Grabar mi respuesta</button></div>}
           {rec.phase === "recording" && <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { rec.stop(); setPhase("check"); }}>⏹ Terminé de responder</button></div>}
           {rec.phase === "done" && (
             <>

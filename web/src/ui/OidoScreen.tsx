@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { useClipPlayer } from "../audio/AudioContext";
 import type { ContentPack } from "../content/load";
@@ -61,7 +62,7 @@ export function OidoScreen({ pack, store, seed = Date.now() }: { pack: ContentPa
       <div className="item">
         <div className="ask">
           <p className="es">¿Cuál de las dos oíste?</p>
-          <p><button type="button" onClick={() => void play(wordOf(trial), clipOf(trial))}>🔊 Oír otra vez</button></p>
+          <p><button type="button" onClick={() => void play(wordOf(trial), clipOf(trial))}><Icon name="voz" /> Oír otra vez</button></p>
         </div>
         <ul className="options">
           {(["a", "b"] as const).map((w) => (
@@ -78,8 +79,8 @@ export function OidoScreen({ pack, store, seed = Date.now() }: { pack: ContentPa
               <p className="head">{picked === trial.play ? "¡Bien oído!" : `Era «${wordOf(trial)}»`}</p>
               <p>Escucha las dos, una tras otra:</p>
               <p className="speak">
-                <button type="button" lang="it" onClick={() => void play(trial.pair.a, clipOf(trial, "a"))}>🔊 {trial.pair.a}</button>{" "}
-                <button type="button" lang="it" onClick={() => void play(trial.pair.b, clipOf(trial, "b"))}>🔊 {trial.pair.b}</button>
+                <button type="button" lang="it" onClick={() => void play(trial.pair.a, clipOf(trial, "a"))}><Icon name="voz" /> {trial.pair.a}</button>{" "}
+                <button type="button" lang="it" onClick={() => void play(trial.pair.b, clipOf(trial, "b"))}><Icon name="voz" /> {trial.pair.b}</button>
               </p>
               {picked !== trial.play && <p className="why">La diferencia: {KIND_HINT[trial.pair.kind] ?? "la doble dura más"}.</p>}
               <button type="button" className="primary" onClick={() => { setPicked(null); setI(i + 1); }}>Continuar</button>

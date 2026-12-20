@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useEffect, useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, Reading, RolePlay, Speaking, SpeakingTask } from "../content/load";
@@ -171,7 +172,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
       {!mine ? (
         <>
           <h2>{t.speaker} dice…</h2>
-          <p><button type="button" onClick={() => void player(t.sentence.it)}>🔊 Escuchar otra vez</button></p>
+          <p><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Escuchar otra vez</button></p>
           <details><summary>Ver el texto</summary><p lang="it" className="big">{t.sentence.it}</p><p><small>{t.sentence.es}</small></p></details>
           <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={next}>Continuar</button></div>
         </>
@@ -182,7 +183,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
           {!reveal && (
             <>
               <p>
-                {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}>🎙 Grabarme</button>}
+                {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}><Icon name="mic" /> Grabarme</button>}
                 {rec.phase === "recording" && <button type="button" onClick={rec.stop}>⏹ Terminar</button>}
                 {rec.phase === "done" && <span>{rec.problem ?? "Grabado."} {rec.url && <audio controls src={rec.url} aria-label="Tu grabación" />}</span>}
               </p>
@@ -197,7 +198,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
                 <p className="head">Modelo</p>
                 <p lang="it" className="big">{t.sentence.it}</p>
                 {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} />}
-                <p><button type="button" onClick={() => void player(t.sentence.it)}>🔊 Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>🐢 Lento</button></p>
+                <p><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
                 <p className="again">Compárate con el modelo. ¿Cómo te fue?</p>
                 <div style={{ display: "flex", gap: 8 }}>
                   {(["bien", "casi", "otra"] as const).map((r) => <button key={r} type="button" className={r === "bien" ? "primary" : ""} style={{ flex: 1 }} onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
@@ -236,14 +237,14 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       <ul className="library">
         {task.questions.map((q) => (
           <li key={q.it}>
-            <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}>🔊</button> <span lang="it">{q.it}</span><br /><small>{q.es}</small>
+            <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}><Icon name="voz" /></button> <span lang="it">{q.it}</span><br /><small>{q.es}</small>
           </li>
         ))}
       </ul>
       {phase === "prep" && (
         <>
           <p>Mira las preguntas, <strong>tápalas</strong> y habla sin leer. Puedes grabarte para escucharte después.</p>
-          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); setPhase("speak"); void rec.start(); }}>🎙 Empezar a hablar</button></div>
+          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); setPhase("speak"); void rec.start(); }}><Icon name="mic" /> Empezar a hablar</button></div>
         </>
       )}
       {phase === "speak" && (
@@ -328,7 +329,7 @@ function AlphabetPanel({ speaking, onExit }: { speaking: Speaking; onExit: () =>
       {letters.length > 0 && (
         <>
           <p lang="it" className="big" aria-label="Nombres de las letras">{letters.map((l) => l.name ?? `(${l.ch}: sin nombre en la tabla)`).join(" – ")}</p>
-          <p>{playing ? <button type="button" onClick={() => { cancel.current = true; stopSay(); setPlaying(false); }}>⏹ Detener</button> : <button type="button" onClick={() => void playSpelling()}>🔊 Escuchar el deletreo</button>}</p>
+          <p>{playing ? <button type="button" onClick={() => { cancel.current = true; stopSay(); setPlaying(false); }}>⏹ Detener</button> : <button type="button" onClick={() => void playSpelling()}><Icon name="voz" /> Escuchar el deletreo</button>}</p>
           <p><small>Ahora dilo tú en voz alta sin mirar, y comprueba.</small></p>
         </>
       )}
@@ -353,7 +354,7 @@ export function PhrasesPanel({ phrases, onExit, only }: { phrases: NonNullable<S
               <li key={p.it}>
                 <p className="big">{p.es}</p>
                 <button type="button" aria-expanded={shown.has(p.it)} onClick={() => { toggle(p.it); if (!shown.has(p.it)) void player(p.it); }}>{shown.has(p.it) ? "Ocultar" : "Ver cómo se dice"}</button>
-                {shown.has(p.it) && <p lang="it" className="big">{p.it} <button type="button" className="mini" aria-label={`Escuchar: ${p.it}`} onClick={() => void player(p.it)}>🔊</button></p>}
+                {shown.has(p.it) && <p lang="it" className="big">{p.it} <button type="button" className="mini" aria-label={`Escuchar: ${p.it}`} onClick={() => void player(p.it)}><Icon name="voz" /></button></p>}
               </li>
             ))}
           </ul>
@@ -421,7 +422,7 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
       <h1 lang="it">{reading.title}</h1>
       <p className="runner-meta">Pasada {pass + 1} de {PASSES.length}: {p.label} (×{p.rate})</p>
       <p>{p.help}</p>
-      <p>{playing === null ? <button type="button" className="primary" onClick={() => void run()}>🔊 Escuchar esta pasada</button> : <button type="button" onClick={stop}>⏹ Detener</button>}</p>
+      <p>{playing === null ? <button type="button" className="primary" onClick={() => void run()}><Icon name="voz" /> Escuchar esta pasada</button> : <button type="button" onClick={stop}>⏹ Detener</button>}</p>
       {noVoice && (
         <NoVoiceNote>Haz esta pasada leyendo el texto en voz alta{p.rate > 1 ? ", un poco más rápido que la anterior" : ""}.{" "}
           <button type="button" disabled={finished[pass]} onClick={readAloud}>{finished[pass] ? "Pasada hecha" : "Ya la leí en voz alta"}</button>

@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useMemo, useRef, useState } from "react";
 import type { ContentPack } from "../content/load";
 import { type Attempt, buildDictationItems, classify, type DictItem, type Method, reportText, summarize, verdict } from "../state/dictationTest";
@@ -70,7 +71,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
           <li>Di cada frase <strong>con naturalidad</strong>. En los pares «nono / nonno» di exactamente lo que se pide: si pronuncias bien la consonante doble, es justo lo que se quiere medir.</li>
           <li>Si el dictado pide internet, hazlo con conexión.</li>
         </ol>
-        <p><small>{items.length} ejercicios. {SR ? "Este navegador ofrece además reconocimiento de voz propio: se probará aparte, con un botón 🎙." : "Este navegador NO ofrece reconocimiento de voz propio; solo se probará el dictado del teclado."}</small></p>
+        <p><small>{items.length} ejercicios. {SR ? "Este navegador ofrece además reconocimiento de voz propio: se probará aparte, con un botón de micrófono." : "Este navegador NO ofrece reconocimiento de voz propio; solo se probará el dictado del teclado."}</small></p>
         <div className="actions-bottom above-tabs"><button type="button" className="primary block" onClick={() => setStage("run")}>Empezar</button></div>
       </main>
     );
@@ -114,7 +115,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
       {last === null ? (
         <div className="actions-bottom above-tabs" style={{ display: "grid", gap: 8 }}>
           <button type="button" className="primary block" disabled={!typed.trim()} onClick={() => record(item, typed, "teclado")}>Comprobar</button>
-          {SR && <button type="button" className="block" disabled={listening} onClick={() => listen(item)}>{listening ? "Escuchando…" : "🎙 Probar con el reconocimiento del navegador"}</button>}
+          {SR && <button type="button" className="block" disabled={listening} onClick={() => listen(item)}>{listening ? "Escuchando…" : "Probar con el reconocimiento del navegador"}</button>}
         </div>
       ) : (
         <div role="status">
@@ -122,7 +123,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
           <p><small>Escribió: <span lang="it">{last.heard || "—"}</span></small></p>
           <div className="actions-bottom above-tabs" style={{ display: "grid", gap: 8 }}>
             <button type="button" className="primary block" onClick={next}>{idx + 1 >= items.length ? "Ver resultado" : "Siguiente"}</button>
-            {SR && last.method === "teclado" && <button type="button" className="block" disabled={listening} onClick={() => listen(item)}>🎙 Probar también con el navegador</button>}
+            {SR && last.method === "teclado" && <button type="button" className="block" disabled={listening} onClick={() => listen(item)}><Icon name="mic" /> Probar también con el navegador</button>}
           </div>
         </div>
       )}

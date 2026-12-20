@@ -42,7 +42,7 @@ describe("TalkRun (4/3/2)", () => {
     fireEvent.click(screen.getByText("Empezar"));
     for (const [i, total] of [3, 2, 1].entries()) {
       expect(screen.getByText(`Ronda ${i + 1} de 3 · ${total} s`)).toBeTruthy();
-      fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
+      fireEvent.click(screen.getByText("Empezar a hablar"));
       await act(async () => { await vi.advanceTimersByTimeAsync(total * 1000 + 500); });      // se acaba el tiempo solo
       expect(await screen.findByText(`Ronda ${i + 1} lista.`)).toBeTruthy();
       fireEvent.click(screen.getByText(i < 2 ? /Siguiente ronda/ : "Terminar"));
@@ -58,7 +58,7 @@ describe("TalkRun (4/3/2)", () => {
     const store = memoryStore();
     render(<TalkRun topics={["Saludar"]} rounds={[60, 45, 30]} store={store} exitHref="#/" onComplete={() => {}} />);
     fireEvent.click(screen.getByText("Empezar"));
-    fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
+    fireEvent.click(screen.getByText("Empezar a hablar"));
     await act(async () => { await vi.advanceTimersByTimeAsync(10_000); });
     expect(screen.getByRole("timer").textContent).toBe("0:50");
     expect((screen.getByText("Terminé") as HTMLButtonElement).disabled).toBe(true);   // a los 10 s de 60 no se puede cerrar
@@ -72,7 +72,7 @@ describe("TalkRun (4/3/2)", () => {
   it("sin micrófono sigue funcionando: avisa y deja hablar igual", async () => {
     render(<TalkRun topics={["Saludar"]} rounds={[2, 1]} store={memoryStore()} exitHref="#/" onComplete={() => {}} />);   // jsdom no tiene MediaRecorder
     fireEvent.click(screen.getByText("Empezar"));
-    fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
+    fireEvent.click(screen.getByText("Empezar a hablar"));
     await act(async () => { await vi.advanceTimersByTimeAsync(2500); });
     expect(await screen.findByText("Ronda 1 lista.")).toBeTruthy();
     expect(screen.getByText(/no puede grabar/)).toBeTruthy();

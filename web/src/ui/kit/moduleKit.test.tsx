@@ -9,8 +9,8 @@ import { Stamp } from "./Stamp";
 afterEach(cleanup);
 
 describe("tono y dibujo por módulo", () => {
-  it("hay un dibujo por cada uno de los 12 módulos de A1", () => {
-    expect(MOTIF_COUNT).toBe(12);
+  it("hay un dibujo propio por cada uno de los 22 módulos de A1 y A2", () => {
+    expect(MOTIF_COUNT).toBe(22);
   });
   it("los seis tonos rotan: el módulo 7 repite el tono del 1", () => {
     expect([0, 1, 2, 3, 4, 5, 6, 11].map(toneOf)).toEqual(["1", "2", "3", "4", "5", "6", "1", "6"]);

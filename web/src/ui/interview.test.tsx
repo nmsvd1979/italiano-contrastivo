@@ -14,16 +14,16 @@ describe("InterviewRun", () => {
   it("no muestra la pregunta hasta responder; «Otra vez» la repite una vez al final; al terminar avisa", async () => {
     const done = vi.fn();
     render(<InterviewRun questions={qs} store={memoryStore()} onExit={() => {}} onComplete={done} />);
-    fireEvent.click(screen.getByText("🎧 Empezar"));
-    expect(screen.getByText("🎧 Pregunta 1 de 2")).toBeTruthy();
+    fireEvent.click(screen.getByText("Empezar"));
+    expect(screen.getByText("Pregunta 1 de 2")).toBeTruthy();
     expect(screen.queryByText(/Come ti chiami/)).toBeNull();                       // solo audio
-    fireEvent.click(screen.getByText("🎙 Grabar mi respuesta"));                    // en jsdom no hay micrófono: avisa y deja seguir
+    fireEvent.click(screen.getByText("Grabar mi respuesta"));                    // en jsdom no hay micrófono: avisa y deja seguir
     fireEvent.click(await screen.findByText("Ya respondí"));
     expect(screen.getByText("«Come ti chiami?»")).toBeTruthy();
     fireEvent.click(screen.getByText("Otra vez"));
-    expect(screen.getByText("🎧 Pregunta 2 de 3")).toBeTruthy();                   // la repetida va al final
+    expect(screen.getByText("Pregunta 2 de 3")).toBeTruthy();                   // la repetida va al final
     for (const m of ["Bien", "Casi"]) {
-      fireEvent.click(screen.getByText("🎙 Grabar mi respuesta"));
+      fireEvent.click(screen.getByText("Grabar mi respuesta"));
       fireEvent.click(await screen.findByText("Ya respondí"));
       fireEvent.click(screen.getByText(m));
     }

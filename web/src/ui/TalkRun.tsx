@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useEffect, useRef, useState } from "react";
 import { SaveRecording } from "./SaveRecording";
 import { PauseMeter } from "./PauseMeter";
@@ -83,7 +84,7 @@ export function TalkRun({ topics, rounds, store, exitHref, onComplete }: { topic
       {phase === "ready" && (
         <>
           <p>{round === 0 ? "Cuenta todo lo que puedas." : `Lo mismo otra vez, ahora en ${label(total)}.`} Cuando estés listo, pulsa el botón y habla.</p>
-          <div className="actions-bottom"><button type="button" className="primary block" onClick={begin}>🎙 Empezar a hablar</button></div>
+          <div className="actions-bottom"><button type="button" className="primary block" onClick={begin}><Icon name="mic" /> Empezar a hablar</button></div>
         </>
       )}
       {phase === "talking" && (

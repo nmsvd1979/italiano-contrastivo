@@ -51,7 +51,7 @@ describe("pantalla", () => {
     const first = buildRound(pairs, 42)[0];
     fireEvent.click(screen.getByText(first.pair[first.play]));
     expect(screen.getByText("¡Bien oído!")).toBeTruthy();
-    expect(screen.getByRole("button", { name: `🔊 ${first.pair.a}` })).toBeTruthy();
+    expect(screen.getByRole("button", { name: `${first.pair.a}` })).toBeTruthy();
     await waitFor(async () => expect((await store.getDay(localDate(new Date())))?.attempts?.[OIDO_CODE]).toEqual({ ok: 1, n: 1 }));
     fireEvent.click(screen.getByText("Continuar"));
     expect(screen.getByText(`Entrena el oído · 2 de ${ROUND_SIZE}`)).toBeTruthy();

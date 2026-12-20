@@ -46,7 +46,7 @@ describe("Fluidez del módulo en dos partes", () => {
     fireEvent.click(await screen.findByText("Empezar"));
     vi.useFakeTimers({ toFake: ["setInterval", "clearInterval", "Date"] });
     for (let i = 0; i < 3; i++) {
-      fireEvent.click(screen.getByText("🎙 Empezar a hablar"));
+      fireEvent.click(screen.getByText("Empezar a hablar"));
       // «Terminé» se habilita a la mitad de la ronda: se avanza el reloj hasta entonces (sin llegar al final, que la cerraría sola).
       for (let k = 0; k < 120 && (screen.getByText("Terminé") as HTMLButtonElement).disabled; k++) await act(async () => { await vi.advanceTimersByTimeAsync(1000); });
       fireEvent.click(await screen.findByText("Terminé"));

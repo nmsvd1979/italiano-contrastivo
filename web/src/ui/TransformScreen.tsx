@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { useClipPlayer } from "../audio/AudioContext";
 import type { ContentPack } from "../content/load";
@@ -76,7 +77,7 @@ export function TransformScreen({ pack, store, seed = Date.now() }: { pack: Cont
             <div>
               <p className="head">{graded.result === "ok" ? "¡Bien!" : graded.result === "accent" ? "Casi: revisa los acentos" : "La frase guardada es otra"}</p>
               <p lang="it">{graded.result === "ok" ? t.to.it : <Marked segs={diffWords(t.to.it, answer)} />}</p>
-              {t.to.audio && <p><button type="button" lang="it" onClick={() => void play(t.to.it, t.to.audio!)}>🔊 Oírla</button></p>}
+              {t.to.audio && <p><button type="button" lang="it" onClick={() => void play(t.to.it, t.to.audio!)}><Icon name="voz" /> Oírla</button></p>}
               {graded.result === "ok"
                 ? <button type="button" className="primary" onClick={() => next(false)}>Continuar</button>
                 : <>

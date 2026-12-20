@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { useClipPlayer } from "../audio/AudioContext";
 import type { ContentPack, StressWord } from "../content/load";
@@ -65,7 +66,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
         <div className="ask">
           <p className="es">Escucha: ¿qué sílaba suena más fuerte? <small>(en español: {w.es})</small></p>
           <p><small>Cada opción marca en mayúsculas la sílaba que llevaría el acento.</small></p>
-          <p><button type="button" onClick={() => say(w)}>🔊 Oír otra vez</button></p>
+          <p><button type="button" onClick={() => say(w)}><Icon name="voz" /> Oír otra vez</button></p>
         </div>
         <ul className="options">
           {order.map((k) => (
@@ -82,7 +83,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
               <p className="head">{picked === "right" ? "¡Bien oído!" : "El acento va en otra sílaba"}</p>
               <p>En italiano: <Stressed parts={w.right} />. En español ({w.es}) el acento va en «{w.wrong[1]}».</p>
               {w.note_es && <p className="why">Ojo con el significado: {w.note_es}.</p>}
-              <p className="speak"><button type="button" lang="it" onClick={() => say(w)}>🔊 {w.it}</button></p>
+              <p className="speak"><button type="button" lang="it" onClick={() => say(w)}><Icon name="voz" /> {w.it}</button></p>
               <button type="button" className="primary" onClick={() => { setPicked(null); setI(i + 1); }}>Continuar</button>
             </div>
           </div>

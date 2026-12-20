@@ -20,7 +20,7 @@ describe("¿Qué día nos vemos? (3.5)", () => {
   it("proponer el día correcto da la respuesta y el diálogo modelo; sin micrófono también se puede seguir", () => {
     const seed = 5, r = agendaRound(seed);
     render(<AgendaRun agenda={agenda} seed={seed} onExit={() => undefined} />);
-    fireEvent.click(screen.getByText("🎙 Grabar mi propuesta"));                       // jsdom no graba: avisa y deja seguir
+    fireEvent.click(screen.getByText("Grabar mi propuesta"));                       // jsdom no graba: avisa y deja seguir
     fireEvent.click(screen.getAllByRole("button", { name: agenda.days[r.meet].it })[0]);
     expect(screen.getByText("¡Bien! Es el único día en que pueden verse.")).toBeTruthy();
   });

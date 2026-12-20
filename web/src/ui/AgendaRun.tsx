@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useMemo, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { Speaking } from "../content/load";
@@ -19,12 +20,12 @@ export function AgendaRun({ agenda, onExit, seed = Date.now() }: { agenda: NonNu
     <main>
       <h1>¿Qué día nos vemos?</h1>
       <p>Tu amiga quiere verte esta semana. Escucha qué días puede (sin leer), mira tu agenda y <strong>propón en voz alta, en italiano,</strong> el único día en que pueden verse: «Ci vediamo…?».</p>
-      <p><button type="button" className="primary" onClick={() => void listen()}>🔊 Escuchar a tu amiga</button></p>
+      <p><button type="button" className="primary" onClick={() => void listen()}><Icon name="voz" /> Escuchar a tu amiga</button></p>
       <details><summary>Ver lo que dice (si no lo entendiste)</summary><ul>{partnerLines.map((l) => <li key={l} lang="it">{l}</li>)}</ul></details>
       <h2>Tu agenda</h2>
       <ul>{agenda.days.map((d, i) => <li key={d.it}><span lang="it">{d.it}</span>: {round.mineFree.includes(i) ? "libre" : "ocupado"}</li>)}</ul>
       <p>
-        {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}>🎙 Grabar mi propuesta</button>}
+        {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}><Icon name="mic" /> Grabar mi propuesta</button>}
         {rec.phase === "recording" && <button type="button" onClick={rec.stop}>⏹ Terminar</button>}
         {rec.phase === "done" && (rec.url ? <audio controls src={rec.url} aria-label="Tu propuesta" /> : <small>{rec.problem}</small>)}
       </p>

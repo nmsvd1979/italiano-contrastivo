@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import { useState } from "react";
 import { useSay } from "../audio/AudioContext";
 import { Feedback, Marked } from "./kit/Feedback";
@@ -61,8 +62,8 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
       <div className="ask">
         <p className="eyebrow">Escucha la frase y escribe las palabras que faltan.</p>
         <p className="speak">
-          <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
-          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
+          <button type="button" onClick={() => void play(1)}><Icon name="voz" /> Escuchar</button>
+          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>Lento</button>
         </p>
       </div>
       <p className="big" lang="it">
@@ -99,8 +100,8 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
       <div className="ask">
         <p className="eyebrow">Escucha la frase y escríbela en italiano.</p>
         <p className="speak">
-          <button type="button" onClick={() => void play(1)}>🔊 Escuchar</button>
-          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>🐢 Lento</button>
+          <button type="button" onClick={() => void play(1)}><Icon name="voz" /> Escuchar</button>
+          <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>Lento</button>
         </p>
       </div>
       <textarea lang="it" rows={2} aria-label="Lo que escuchaste" value={value} disabled={verdict !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}

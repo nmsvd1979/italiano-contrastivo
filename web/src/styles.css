@@ -737,3 +737,4 @@ details.level-fold > summary { display: flex; justify-content: space-between; al
 details.level-fold > summary h2 { margin: 0; font-size: var(--t-cap); font-weight: 600; color: var(--muted); }
 details.level-fold > summary small { color: var(--muted); }
 details.level-fold[open] > summary { margin-bottom: var(--sp2); }
+p > .icon, small > .icon, li > .icon { vertical-align: -4px; width: 18px; height: 18px; }

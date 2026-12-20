@@ -1,3 +1,4 @@
+import { Icon } from "./kit/Icon";
 import type { ContentPack } from "../content/load";
 import { isOptional, STEP_LABEL, stepsFor, summary, type UnitView } from "../state/course";
 import { stepSeconds } from "../state/steps";
@@ -10,7 +11,7 @@ import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
 import { ModuleStrip } from "./kit/ModuleStrip";
 import { Stamp } from "./kit/Stamp";
 
-const ICON = { completed: "✓", current: "▶", locked: "🔒" } as const;
+const ICON = { completed: "✓", current: "▶", locked: <Icon name="candado" /> } as const;
 
 export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitView[]; pack: ContentPack; hito?: Record<string, { completed: boolean; best: number | null }>; modules?: ModuleView[] }) {
   const { done, total } = summary(views);
@@ -150,7 +151,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                 const h = hito?.[hitoId("A1")];
                 return (
                   <li data-state={h?.completed ? "completed" : open ? "current" : "locked"}>
-                    <span className="node" aria-hidden="true">{h?.completed ? "★" : open ? "★" : "🔒"}</span>
+                    <span className="node" aria-hidden="true">{h?.completed || open ? "★" : <Icon name="candado" />}</span>
                     <span className="label">
                       {open ? <a href="#/hito/A1"><strong>Examen de nivel A1</strong></a> : <strong>Examen de nivel A1</strong>}
                       <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? "Listo: 40 preguntas de todo A1" : "Se abre al completar todos los módulos de A1"}</small>
