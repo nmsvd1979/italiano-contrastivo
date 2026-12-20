@@ -125,7 +125,6 @@
       ],
       "entry_reading": "rd_zaino",
       "roleplays": [
-        "rp_studi",
         "rp_chiarire"
       ],
       "tasks": [],
@@ -195,7 +194,9 @@
         "u72"
       ],
       "entry_reading": "rd_routine",
-      "roleplays": [],
+      "roleplays": [
+        "rp_studi"
+      ],
       "tasks": [
         "ht_settimana"
       ],

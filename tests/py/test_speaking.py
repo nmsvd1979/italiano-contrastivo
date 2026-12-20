@@ -73,3 +73,23 @@ def test_preguntas_por_voz_del_paquete():
     for q in bank:
         assert q["audio"] in audio and " / " not in q["it"], q["id"]
         assert q.get("authored") or q.get("task"), q["id"]          # o es de la IA (declarado) o viene de una tarea del libro
+
+
+def test_ninguna_tarea_de_habla_pide_unidades_de_un_modulo_posterior():
+    """Una tarea o juego de rol de la Salida de un módulo no puede apoyarse (`after`) en una unidad que la ruta enseña después."""
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[2]
+    course = json.loads((root / "schemas/data/course.json").read_text(encoding="utf8"))
+    speaking = json.loads((root / "schemas/data/speaking.json").read_text(encoding="utf8"))
+    order = [u for m in course["modules"] for u in m["units"]]
+    pos = {u: i for i, u in enumerate(order)}
+    late = []
+    for kind in ("roleplays", "tasks"):
+        for x in speaking[kind]:
+            module = next((m for m in course["modules"] if x["id"] in m.get(kind, [])), None)
+            if module is None:
+                continue
+            last = max(pos[u] for u in module["units"])
+            late += [(x["id"], module["id"], u) for u in x.get("after", []) if pos.get(u, -1) > last]
+    assert late == []

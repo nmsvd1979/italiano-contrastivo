@@ -721,10 +721,7 @@
    "function_es": "Hablar de tu familia y tu casa",
    "level": "A1",
    "minutes": 4,
-   "after": [
-    "u21",
-    "u23"
-   ],
+   "after": ["u21"],
    "source": {
     "book": "Piacere! Elementary Italian",
     "authors": "Lucia Gemmani, Irene Lottini y Claudia Sartini-Rideout",
@@ -732,7 +729,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/conversazione-la-famiglia-e-la-casa/",
     "chapter": "Conversazione: La famiglia e la casa"
    },
-   "intro_es": "Habla 2–3 minutos de tu familia y de tu casa. Si prefieres no hablar de lo personal, usa una familia inventada o de una serie.",
+   "intro_es": "Habla 2–3 minutos de tu familia y de tu casa. Si prefieres no hablar de lo personal, usa una familia inventada o de una serie. El vocabulario de la casa llega en el módulo 7: por ahora describe la casa con lo que ya sabes (grande, piccola, bella).",
    "questions": [
     {
      "it": "Quante persone ci sono nella tua famiglia?",
@@ -765,11 +762,7 @@
    "function_es": "Hablar de tu rutina",
    "level": "A1",
    "minutes": 5,
-   "after": [
-    "u59",
-    "u25",
-    "u36"
-   ],
+   "after": ["u59", "u25"],
    "source": {
     "book": "Piacere! Elementary Italian",
     "authors": "Lucia Gemmani, Irene Lottini y Claudia Sartini-Rideout",
@@ -777,7 +770,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/conversazione-la-mia-settimana/",
     "chapter": "Conversazione: La mia settimana"
    },
-   "intro_es": "Habla 2–3 minutos de tu semana: qué haces, a qué hora y en tu tiempo libre.",
+   "intro_es": "Habla 2–3 minutos de tu semana: qué haces, a qué hora y en tu tiempo libre. El vocabulario de tiempo libre llega en el módulo siguiente: por ahora responde esa pregunta con los verbos que ya sabes.",
    "questions": [
     {
      "it": "Che cosa fai durante la settimana?",
