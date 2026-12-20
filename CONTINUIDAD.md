@@ -4,6 +4,19 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-20 (76) — Investigación gratuita, respuestas modelo de «pregunta → respuesta» y auditoría
+**Pedido del usuario:** investigar cómo enseñar italiano desde cero (no solo el contraste), auditar lo construido y publicar. Perplexity descartado: cobra por consulta. Plan: `~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md` (aprobado).
+**Evidencia (Consensus y OpenAlex, gratis):** la instrucción explícita supera a la implícita (Li et al. 2023, d ≈ 0.8–1.1; Norris & Ortega 2000); el repaso espaciado mejora la retención (Kim et al. 2022); tras practicar palabras, a las pruebas diferidas el significado baja de 60 % a 39 % (Webb et al. 2020); recuperar gana a releer (Karpicke & Roediger 2008); leer solo enseña poco (Webb et al. 2023: 9–18 %); los dibujos no enseñan más que la traducción (Carpenter & Olson 2012). Duolingo: Loewen et al. 2019 y Rachels et al. 2017 existen, pero **no leí sus resultados completos**; Jiang et al. 2024 es de Duolingo (conflicto de interés). Lo contrastivo no quedó respaldado: la búsqueda se quedó sin respuesta por límite de consultas.
+**Hecho:**
+- Auditoría de datos: 731 tarjetas de palabra (la cifra de 885 de la entrada 75 era de palabras con repetición entre unidades); 620 ejemplos contienen la palabra; 397 emoji; el emoji no aparece en ninguna pregunta de reconocimiento.
+- Repaso diferido (`1117432`): la primera vuelta de una palabra nueva es al día siguiente.
+- Pregunta → respuesta (`cac24c7`): 177 respuestas modelo en italiano simple (`scripts/respuestas_habla.py` → `web/public/content/speaking_answers.json`, `authored: true`, `needs_review`). Paso nuevo al final de la lección de frases de cada módulo: hasta 3 preguntas por voz, tres opciones. Las opciones erradas no pueden responder la pregunta (filtro por palabras de contenido); la auditoría encontró distractoras que sí respondían («Di fronte a casa mia c'è un parco» a «¿Qué hay frente a tu casa?») y se corrigió.
+**Comprobado:** web 127 archivos, 2.266 pruebas; pytest 1.639 (1 omitida); raíz 29; Worker 20; tsc.
+**No comprobado:** captura a 375 px del paso nuevo (el guion de captura se atascó en una pantalla de lectura; sin captura, sin iPhone); audio de las preguntas nuevas; ningún nativo revisó las 177 respuestas.
+**Desviación:** la regla dice que `authored: true` se escribe solo en `scripts/autorales.py`; las respuestas están en `scripts/respuestas_habla.py`. Se pasan a `autorales.py` si el usuario lo pide.
+**Pendiente del plan:** «conjuga» en el repaso y tabla de verbos en las fichas (tarea 14); alternar la tercera opción y bajar repeticiones (tarea 5); leer Loewen 2019 y Rachels 2017 y dejar la nota en `docs/` (tarea 11).
+**Siguiente paso:** publicar la web (`git push origin main`); que el usuario publique el Worker con `npx wrangler deploy` en `worker/` y pruebe la pregunta → respuesta en el iPhone.
+
 ## 2026-12-20 (75) — Aprender italiano «en sí»: IA siempre activa, palabras como lección, frases clave y verbos
 **Pedido del usuario (tras usar la app en el iPhone):** terminar los pendientes de la revisión, que la IA analice siempre sin configurar nada, y que la app enseñe el idioma (palabras, temas, frases, verbos) como Duolingo o Busuu, no solo el contraste con el español. Plan: `planes/2026-12-19-aprender-italiano-a-fondo.md`.
 **Hecho:**
