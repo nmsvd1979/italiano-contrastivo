@@ -82,6 +82,7 @@
     "cap_err_comparative_di",
     "cap_err_comparativo_irreg",
     "cap_err_condizionale_persona",
+    "cap_err_dovere_passato",
     "cap_err_futuro_radice",
     "cap_err_imperativo_lei",
     "cap_err_imperativo_pronomi",
@@ -216,6 +217,11 @@
       "capsule": true,
       "reason": null,
       "usable": 74
+    },
+    "ERR_DOVERE_PASSATO": {
+      "capsule": true,
+      "reason": null,
+      "usable": 68
     },
     "ERR_ESSERE_STARE": {
       "capsule": true,
@@ -700,17 +706,17 @@
   },
   "levels": {
     "A1": 3686,
-    "A2": 2221,
-    "B1": 175,
+    "A2": 2284,
+    "B1": 180,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6063,
+    "llm-audit": 6131,
     "me": 26
   },
-  "sentences_used": 5418,
+  "sentences_used": 5486,
   "translation_kind": {
-    "direct": 2511,
-    "llm": 2907
+    "direct": 2514,
+    "llm": 2972
   }
 }

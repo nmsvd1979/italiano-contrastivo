@@ -6510,6 +6510,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvo que limpiar su habitación.",
+    "es_author": "IA (Claude)",
+    "id": "s_10782338",
+    "it": "Ha dovuto pulire la sua stanza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10782338",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "leonardo",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -7483,6 +7506,52 @@
     "source": "tatoeba",
     "source_id": "1111919",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que ir a casa a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113277",
+    "it": "Sono dovuto andare a casa a piedi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1113277",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que ir a Estados Unidos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113285",
+    "it": "Sono dovuto andare in America.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1113285",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -9651,6 +9720,29 @@
     "source_id": "12019645",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvo que usar su diccionario muchas veces.",
+    "es_author": "IA (Claude)",
+    "id": "s_12024360",
+    "it": "Ha dovuto utilizzare il suo dizionario molte volte.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12024360",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -13097,6 +13189,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que terminar el trabajo ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_13546444",
+    "it": "Dovevo finire il lavoro ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13546444",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -13212,6 +13327,28 @@
       "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Mary tenía que ir a la escuela.",
+    "es_author": "Shishir",
+    "es_source_id": "1328316",
+    "id": "s_1364135",
+    "it": "Mary doveva andare a scuola.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1364135",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Nuel",
@@ -13578,6 +13715,29 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que dejarla ir.",
+    "es_author": "IA (Claude)",
+    "id": "s_13979776",
+    "it": "Abbiamo dovuto lasciarla andare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13979776",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -16088,6 +16248,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Nosotros tuvimos que aprender el poema de memoria.",
+    "es_author": "IA (Claude)",
+    "id": "s_1566086",
+    "it": "Noi abbiamo dovuto imparare la poesia a memoria.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1566086",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -16296,6 +16479,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tuvo que tomar un taxi.",
+    "es_author": "IA (Claude)",
+    "id": "s_1616356",
+    "it": "Tom ha dovuto prendere un taxi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1616356",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "hitori37",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -16384,6 +16590,29 @@
     "source_id": "1623185",
     "tag_rules": {
       "ERR_TEMPO_FA_DA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que ver a un médico ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1626744",
+    "it": "Dovevo vedere un dottore ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1626744",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -17478,6 +17707,52 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenías que comprar el libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_1761088",
+    "it": "Non dovevi comprare il libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1761088",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenía que comprar el libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_1761089",
+    "it": "Non doveva comprare il libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1761089",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -17651,6 +17926,29 @@
     "source": "tatoeba",
     "source_id": "1794752",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "hitori37",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que elegir entre A y B.",
+    "es_author": "IA (Claude)",
+    "id": "s_1794800",
+    "it": "Ho dovuto scegliere tra A e B.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1794800",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -18249,6 +18547,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "al_ex_an_der",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que cerrar la ventana por los mosquitos.",
+    "es_author": "lukaszpp",
+    "es_source_id": "464387",
+    "id": "s_1878265",
+    "it": "Abbiamo dovuto chiudere la finestra a causa delle zanzare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1878265",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "sixtynine",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -18356,6 +18676,29 @@
     "source": "tatoeba",
     "source_id": "1926248",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenías que llevar paraguas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1934263",
+    "it": "Non dovevi portare un ombrello con te.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1934263",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -19480,6 +19823,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo tenía que ir a Estados Unidos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2056513",
+    "it": "Io dovevo andare in America.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2056513",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -20050,6 +20416,52 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que decir la verdad.",
+    "es_author": "IA (Claude)",
+    "id": "s_2168474",
+    "it": "Dovevo dire la verità.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2168474",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que decir la verdad.",
+    "es_author": "IA (Claude)",
+    "id": "s_2168476",
+    "it": "Ho dovuto dire la verità.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2168476",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -20472,6 +20884,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "hitori37",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que caminar porque no había taxis.",
+    "es_author": "IA (Claude)",
+    "id": "s_2217319",
+    "it": "Ho dovuto camminare perché non c'erano taxi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2217319",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -20654,6 +21089,29 @@
       "ERR_IMPERATIVO_FORMA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Nosotros no teníamos que darnos prisa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2234998",
+    "it": "Noi non dovevamo sbrigarci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2234998",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -20972,6 +21430,29 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que ir a casa a cambiarme.",
+    "es_author": "IA (Claude)",
+    "id": "s_2365376",
+    "it": "Dovevo andare a casa a cambiarmi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2365376",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21871,6 +22352,52 @@
     "source_id": "2477604",
     "tag_rules": {
       "ERR_SI_IMPERSONALE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que volver a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2478258",
+    "it": "Dovevo tornare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2478258",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo tenía que volver a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2478259",
+    "it": "Io dovevo tornare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2478259",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -22956,6 +23483,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que ir a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2596277",
+    "it": "Dovevo andare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2596277",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -23365,6 +23915,52 @@
     "source_id": "2704712",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tuvo que ir solo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2706434",
+    "it": "Tom ha dovuto andarci da solo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2706434",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tenía que ir solo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2706443",
+    "it": "Tom doveva andarci da solo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2706443",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -25303,6 +25899,52 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenías que venir tan temprano.",
+    "es_author": "IA (Claude)",
+    "id": "s_3035658",
+    "it": "Non dovevi venire così presto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3035658",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenía que venir tan temprano.",
+    "es_author": "IA (Claude)",
+    "id": "s_3035659",
+    "it": "Non doveva venire così presto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3035659",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT"
     ],
     "es": "Nosotras llegamos.",
@@ -25875,6 +26517,29 @@
     "source_id": "3154286",
     "tag_rules": {
       "ERR_DATE_ORARI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "El presidente Truman tuvo que tomar una decisión difícil.",
+    "es_author": "IA (Claude)",
+    "id": "s_3154984",
+    "it": "Il Presidente Truman ha dovuto prendere una decisione difficile.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3154984",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -26471,6 +27136,29 @@
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que ir a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_3305201",
+    "it": "Siamo dovuti andare a piedi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3305201",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -27447,6 +28135,29 @@
     "source_id": "3477328",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Mary tuvo que ir a la escuela.",
+    "es_author": "IA (Claude)",
+    "id": "s_3486017",
+    "it": "Mary è dovuta andare a scuola.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3486017",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -28530,6 +29241,75 @@
     "source_id": "3538984",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tenía que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542020",
+    "it": "Non dovevo studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3542020",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo no tenía que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542021",
+    "it": "Io non dovevo studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3542021",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Ella tenía que compartir un dormitorio con su hermana.",
+    "es_author": "IA (Claude)",
+    "id": "s_3543267",
+    "it": "Lei doveva condividere una camera da letto con sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3543267",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30439,6 +31219,29 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que quedarse en cama.",
+    "es_author": "IA (Claude)",
+    "id": "s_3760081",
+    "it": "Doveva restare a letto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3760081",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
     "es": "No se levantó temprano.",
@@ -31100,6 +31903,29 @@
       "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que hablar con Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_3783819",
+    "it": "Dovevo parlare con Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3783819",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "valealb",
@@ -34474,6 +35300,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvo que compartir su habitación con su hermana.",
+    "es_author": "IA (Claude)",
+    "id": "s_4236908",
+    "it": "Ha dovuto condividere la sua camera con sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4236908",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -37026,6 +37875,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom y Mary tenían que correr.",
+    "es_author": "IA (Claude)",
+    "id": "s_4865519",
+    "it": "Tom e Mary dovevano correre.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4865519",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -37098,6 +37970,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo tenía que decir algo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4910378",
+    "it": "Io dovevo dire qualcosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4910378",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -37146,6 +38041,75 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953459",
+    "it": "Sono dovuto andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4953459",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953460",
+    "it": "Io sono dovuto andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4953460",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953465",
+    "it": "Io sono dovuta andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4953465",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PRIMA_DI"
     ],
     "es": "A menudo juego al tenis después de la escuela.",
@@ -37162,6 +38126,29 @@
       "ERR_PRIMA_DI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvo que salvar a la princesa.",
+    "es_author": "IA (Claude)",
+    "id": "s_4974127",
+    "it": "Ha dovuto salvare la principessa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4974127",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -37341,6 +38328,29 @@
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que ayudar a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_5084375",
+    "it": "Ho dovuto aiutare Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5084375",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -37909,6 +38919,29 @@
     "source": "tatoeba",
     "source_id": "5223860",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Yo no tuve que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_5227899",
+    "it": "Io non ho dovuto studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5227899",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -38925,6 +39958,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No tuve que pagar el precio completo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5391986",
+    "it": "Non ho dovuto pagare il prezzo pieno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5391986",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
     "es": "A él le gusta la ensalada de papas.",
@@ -38984,6 +40040,29 @@
     "source_id": "5403124",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tuvo que esperar.",
+    "es_author": "IA (Claude)",
+    "id": "s_5403443",
+    "it": "Tom ha dovuto aspettare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5403443",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -39640,6 +40719,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que ir a urgencias.",
+    "es_author": "IA (Claude)",
+    "id": "s_5580079",
+    "it": "Sono dovuto andare al pronto soccorso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5580079",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_MANCARE"
     ],
     "es": "A Tom le falta motivación.",
@@ -39655,6 +40757,29 @@
     "source_id": "5582263",
     "tag_rules": {
       "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tenía que ir al trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5584394",
+    "it": "Tom doveva andare al lavoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5584394",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -41119,6 +42244,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tuvo que volver de Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_5981556",
+    "it": "Tom è dovuto tornare da Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5981556",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -41188,6 +42336,29 @@
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom tuvo que irse.",
+    "es_author": "IA (Claude)",
+    "id": "s_5997168",
+    "it": "Tom è dovuto partire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5997168",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -41325,6 +42496,28 @@
       "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que correr mucho para tomar el tren.",
+    "es_author": "hayastan",
+    "es_source_id": "1361755",
+    "id": "s_606796",
+    "it": "Ho dovuto correre molto per prendere il treno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "606796",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "rado",
@@ -41618,6 +42811,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvo que llevar el bolso.",
+    "es_author": "IA (Claude)",
+    "id": "s_612672",
+    "it": "Ha dovuto portare la borsa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "612672",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -41639,6 +42855,29 @@
       "ERR_IMPERATIVO_PRONOMI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Como tenía prisa, tuve que tomar un taxi.",
+    "es_author": "IA (Claude)",
+    "id": "s_612793",
+    "it": "Siccome ero di fretta, ho dovuto prendere un taxi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "612793",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -42332,6 +43571,29 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que trabajar también los domingos.",
+    "es_author": "IA (Claude)",
+    "id": "s_629456",
+    "it": "Doveva lavorare anche alla domenica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "629456",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -43598,6 +44860,53 @@
     "source_id": "6724446",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que abandonar nuestro plan.",
+    "es_author": "IA (Claude)",
+    "id": "s_6726611",
+    "it": "Abbiamo dovuto abbandonare il nostro piano.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6726611",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que alquilar un auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_6727406",
+    "it": "Ho dovuto noleggiare un'automobile.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6727406",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -44895,6 +46204,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que mostrarle algo a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_7152013",
+    "it": "Dovevo mostrare qualcosa a Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7152013",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -45837,6 +47169,29 @@
     "source_id": "7633795",
     "tag_rules": {
       "ERR_DATE_ORARI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que aprender el poema de memoria.",
+    "es_author": "IA (Claude)",
+    "id": "s_763681",
+    "it": "Abbiamo dovuto imparare la poesia a memoria.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "763681",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -47121,6 +48476,52 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "¿Por qué no tuviste que hacerlo?",
+    "es_author": "IA (Claude)",
+    "id": "s_8085427",
+    "it": "Perché non hai dovuto farlo?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8085427",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "¿Por qué no tuvo que hacerlo?",
+    "es_author": "IA (Claude)",
+    "id": "s_8085428",
+    "it": "Perché non ha dovuto farlo?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8085428",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "shoras",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -47550,6 +48951,29 @@
       "ERR_PARTICIPIO_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía que estudiar inglés.",
+    "es_author": "IA (Claude)",
+    "id": "s_839329",
+    "it": "Dovevo studiare l'inglese.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "839329",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -49656,6 +51080,29 @@
     "source_id": "9709996",
     "tag_rules": {
       "ERR_VOC_FALSI_CITTA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_9710033",
+    "it": "Ho dovuto studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9710033",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },

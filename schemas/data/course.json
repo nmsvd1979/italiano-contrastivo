@@ -522,6 +522,7 @@
       ],
       "units": [
         "u79",
+        "u116",
         "u80",
         "u81",
         "u82"
@@ -2689,6 +2690,17 @@
       ],
       "why_here": "Para invitar, pedir un favor y aconsejar necesitas el condicional; la raíz (vorr-, potr-, dovr-) ya la viste con el futuro.",
       "ficha_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.\n\nError típico: *io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría).\n\nTambién es correcto: Vorrebbe un caffè? (Lei)."
+    },
+    {
+      "id": "u116",
+      "level": "A2",
+      "title": "Tuve que, tenía que: ho dovuto, dovevo",
+      "goal_es": "Contar lo que tuviste que hacer, pudiste o quisiste con los modales en pasado (ho dovuto, sono dovuta, dovevo, potevo, volevo), sin calcar «tener que».",
+      "codes": [
+        "ERR_DOVERE_PASSATO"
+      ],
+      "why_here": "Para contar cómo eran las cosas y qué pasó necesitas decir lo que tenías que hacer (dovevo) y lo que tuviste que hacer (ho dovuto); el imperfetto lo acabas de ver.",
+      "ficha_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.\n\nError típico: *ho avuto che correre → ho dovuto correre; *avevo che studiare → dovevo studiare (calco de «tuve que / tenía que»).\n\nTambién es correcto: ho dovuto andare / sono dovuto andare (las dos valen); ho potuto, potevo; ho voluto, volevo."
     },
     {
       "id": "u98",

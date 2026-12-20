@@ -16,7 +16,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3899,
+    "Guybrush88": 3960,
     "Hachiko": 1,
     "Heracleum": 41,
     "IA (Claude)": 229,
@@ -34,7 +34,7 @@
     "Nuel": 20,
     "PazEr": 2,
     "Pepze": 1,
-    "Pharamp": 592,
+    "Pharamp": 593,
     "Prodepon": 1,
     "Ricardo14": 10,
     "Roverandom789133": 1,
@@ -42,7 +42,7 @@
     "Safari": 2,
     "Shadd": 17,
     "Shishir": 6,
-    "Sirio60": 24,
+    "Sirio60": 25,
     "Sofia1789": 6,
     "Solalwliet": 1,
     "Tajador": 1,
@@ -61,7 +61,7 @@
     "Zaghawa": 4,
     "_Martina_": 1,
     "acbarbosa": 1,
-    "al_ex_an_der": 19,
+    "al_ex_an_der": 20,
     "alberto": 2,
     "alesimpa": 2,
     "alexmarcelo": 50,
@@ -96,7 +96,7 @@
     "glossboss": 10,
     "gltapps": 1,
     "graphite": 5,
-    "hitori37": 34,
+    "hitori37": 36,
     "hundo": 8,
     "hwarang": 1,
     "ianna": 10,
@@ -131,7 +131,7 @@
     "rado": 78,
     "radu107": 1,
     "remod": 6,
-    "riccioberto": 187,
+    "riccioberto": 189,
     "rul": 4,
     "samir_t": 1,
     "saverius": 2,
@@ -180,6 +180,7 @@
     "ERR_CONSONANTE_DOPPIA": 61,
     "ERR_C_G_PALATAL": 127,
     "ERR_DATE_ORARI": 74,
+    "ERR_DOVERE_PASSATO": 68,
     "ERR_ESSERE_STARE": 35,
     "ERR_FALSE_FRIEND": 5,
     "ERR_FUTURO_RADICE": 72,
@@ -353,16 +354,16 @@
   ],
   "levels": {
     "A1": 3686,
-    "A2": 2221,
-    "B1": 175,
+    "A2": 2284,
+    "B1": 180,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6063,
+    "llm-audit": 6131,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2680,
-    "llm": 3409
+    "direct": 2683,
+    "llm": 3474
   }
 }

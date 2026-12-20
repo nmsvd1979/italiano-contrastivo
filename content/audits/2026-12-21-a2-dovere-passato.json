@@ -1,0 +1,1041 @@
+[
+ {
+  "id": "s_6727406",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que alquilar un auto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2168476",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que decir la verdad.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5084375",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que ayudar a Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5227899",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo no tuve que estudiar ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13291779",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Contenido violento (disparar al caballo). / auditor 2: Contenido violento (disparar al caballo)."
+ },
+ {
+  "id": "s_5310256",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «un interesse alto» suena forzado; lo habitual es «interessi alti»; léxico financiero. / auditor 2: «un interesse alto» poco idiomático (lo normal es «interessi alti»); léxico financiero por encima de A2."
+ },
+ {
+  "id": "s_6727402",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_6727406 (macchina/automobile). / auditor 2: Casi duplicado de s_6727406. / casi duplicada"
+ },
+ {
+  "id": "s_5084376",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5084375 (solo añade «io»). / auditor 2: Casi duplicado de s_5084375. / casi duplicada"
+ },
+ {
+  "id": "s_2168478",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2168476 (solo añade «io»). / auditor 2: Casi duplicado de s_2168476. / casi duplicada"
+ },
+ {
+  "id": "s_5987292",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Poco natural: pronombre tónico «a lui» sin contraste; lo natural es «Gli ho dovuto mentire» u «Ho dovuto mentirgli». / auditor 2: «mentire a lui» forzado: lo natural es «mentirgli» salvo énfasis contrastivo."
+ },
+ {
+  "id": "s_5227898",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto y natural. / auditor 2: Casi duplicado de s_5227899. / casi duplicada"
+ },
+ {
+  "id": "s_9710033",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que estudiar ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6727404",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_6727406 (auto/automobile). / auditor 2: Casi duplicado de s_6727406. / casi duplicada"
+ },
+ {
+  "id": "s_2217319",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que caminar porque no había taxis.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2217327",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Gerundio «non essendoci» es B1; casi duplicado de s_2217319. / auditor 2: Gerundio absoluto «non essendoci» es B1; casi duplicado de s_2217319. / casi duplicada"
+ },
+ {
+  "id": "s_857396",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía tan poco tiempo que tuve que almorzar a toda prisa.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_612793",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Como tenía prisa, tuve que tomar un taxi.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13122887",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que competir con él por el ascenso.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_606796",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que correr mucho para tomar el tren.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1794800",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que elegir entre A y B.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2217325",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: «Dal momento che» B1; casi duplicado de s_2217319. / auditor 2: Casi duplicado de s_2217319 y s_2217327. / casi duplicada"
+ },
+ {
+  "id": "s_1534932",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Correcto; «a metà del concerto» sería más usual. / auditor 2: «nel mezzo del concerto» menos natural que «a metà del concerto»; teatro/concierto algo incoherente."
+ },
+ {
+  "id": "s_5391986",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tuve que pagar el precio completo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_620643",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Correcto; «afferrare», «impedire» son B1. / auditor 2: «afferrarla per impedirle di cadere»: dos clíticos y léxico por encima de A2."
+ },
+ {
+  "id": "s_3525780",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que renunciar.",
+  "nivel": "B1",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_5403443",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tuvo que esperar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_612672",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvo que llevar el bolso.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4974127",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvo que salvar a la princesa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8085428",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "¿Por qué no tuvo que hacerlo?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2706434",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tuvo que ir solo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5867689",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que tomar un desvío.",
+  "nivel": "B1",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_1616356",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tuvo que tomar un taxi.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10782338",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvo que limpiar su habitación.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3154984",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "El presidente Truman tuvo que tomar una decisión difícil.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2970977",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que explicarle el chiste a Mary.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_2706433",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2706434 (andarci/andare lì). / auditor 2: Casi duplicado de s_2706434. / casi duplicada"
+ },
+ {
+  "id": "s_7874223",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom no tuvo que hacer fila.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_12024360",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvo que usar su diccionario muchas veces.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4236908",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvo que compartir su habitación con su hermana.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2823166",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que renunciar a su sueño.",
+  "nivel": "B1",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_4236907",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4236905 (añade «lui»). / auditor 2: Casi duplicado de s_4236908. / casi duplicada"
+ },
+ {
+  "id": "s_8278075",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Mary tuvo que cambiar su plan.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_2970976",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2970977 (barzelletta/battuta). / auditor 2: Casi duplicado de s_2970977. / casi duplicada"
+ },
+ {
+  "id": "s_4236909",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4236905 (añade «lui», camera). / auditor 2: Casi duplicado de s_4236908. / casi duplicada"
+ },
+ {
+  "id": "s_2706437",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que ir a Boston con Mary.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_4236905",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto y natural. / auditor 2: Casi duplicado de s_4236908. / casi duplicada"
+ },
+ {
+  "id": "s_12024359",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto y natural. / auditor 2: Casi duplicado de s_12024360. / casi duplicada"
+ },
+ {
+  "id": "s_5480333",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Contenido cruento (amputación) y pasiva con dovere forzada. / auditor 2: Contenido de amputación y pasiva con modal (no A2)."
+ },
+ {
+  "id": "s_5584394",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tenía que ir al trabajo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1934265",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto; «con lei» se omite en español. / auditor 2: Calco del inglés «with her»: con sujeto «lei» lo correcto es «con sé»."
+ },
+ {
+  "id": "s_3760081",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que quedarse en cama.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7874225",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto y natural. / auditor 2: Correcta; casi duplicado de s_7874223 (otro tiempo). / casi duplicada"
+ },
+ {
+  "id": "s_1090891",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Dovere de probabilidad: «debía de ser rica», no obligación. / auditor 2: Dovere epistémico: «debía de ser rica»."
+ },
+ {
+  "id": "s_12281060",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3760082 (rimanere/restare). / auditor 2: Casi duplicado de s_3760081. / casi duplicada"
+ },
+ {
+  "id": "s_1761089",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenía que comprar el libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7308090",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto; «andare» sin destino = irse. / auditor 2: «doveva andare» sin destino: ambiguo (irse / tener que ir / estaba previsto)."
+ },
+ {
+  "id": "s_13106243",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto incomprensible sin más información (cambiar el futuro); puede ser destino, no obligación. / auditor 2: Sin contexto no se entiende (ciencia ficción)."
+ },
+ {
+  "id": "s_3035659",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenía que venir tan temprano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1135563",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto; ambiguo entre obligación y plan, igual que «tenía que» en español. Casi duplicado de s_2706437 (otro tiempo). / auditor 2: Correcta; admite también lectura de plan («iba a ir»). / casi duplicada"
+ },
+ {
+  "id": "s_7152022",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3035659 (añade «Tom»). / auditor 2: Casi duplicado de s_3035659. / casi duplicada"
+ },
+ {
+  "id": "s_3543266",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto y natural. / auditor 2: Casi duplicado de s_4236908 (imperfecto). / casi duplicada"
+ },
+ {
+  "id": "s_1840022",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tenía que tomar una decisión difícil.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_2706443",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tenía que ir solo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4537616",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Expectativa, no obligación: «esto no debía pasar / no tendría que haber pasado». / auditor 2: Sujeto «questo»: expectativa, no obligación de una persona; no encaja con el contraste *avere che."
+ },
+ {
+  "id": "s_3543267",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Ella tenía que compartir un dormitorio con su hermana.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5584393",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5584394 (al lavoro/a lavorare). / auditor 2: Casi duplicado de s_5584394. / casi duplicada"
+ },
+ {
+  "id": "s_3760082",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3760081 (añade «lui»). / auditor 2: Casi duplicado de s_3760081. / casi duplicada"
+ },
+ {
+  "id": "s_1364135",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Mary tenía que ir a la escuela.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2706442",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2706443 (andarci/andare lì). / auditor 2: Casi duplicado de s_2706443. / casi duplicada"
+ },
+ {
+  "id": "s_12281059",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3760081 (rimanere/restare). / auditor 2: Casi duplicado de s_3760081. / casi duplicada"
+ },
+ {
+  "id": "s_4576754",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tenía que empezar de nuevo.",
+  "nivel": "B1",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_629456",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que trabajar también los domingos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13979776",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que dejarla ir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6726611",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que abandonar nuestro plan.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10284110",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que contratar a un abogado.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1566086",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Nosotros tuvimos que aprender el poema de memoria.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1878265",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que cerrar la ventana por los mosquitos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2029110",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que posponer la reunión por la lluvia.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_763681",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que aprender el poema de memoria.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3488028",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto poco claro y orden raro («Abbiamo dovuto farlo tutti»; más natural «Abbiamo dovuto farlo tutti quanti / Tutti abbiamo dovuto farlo»). / auditor 2: Fragmento que depende de contexto previo; «farlo tutti» poco claro."
+ },
+ {
+  "id": "s_2487476",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Léxico por encima de A2 («steccato») y contexto (Tom Sawyer) poco claro. / auditor 2: «steccato» y «pitturare» (coloquial frente a «dipingere/verniciare») por encima de A2."
+ },
+ {
+  "id": "s_10967263",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Al final Tom me dijo algo que tenía que saber.",
+  "nivel": "B1",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_2056513",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo tenía que ir a Estados Unidos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2168474",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que decir la verdad.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2168475",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2168474 (añade «io»). / auditor 2: Casi duplicado de s_2168474. / casi duplicada"
+ },
+ {
+  "id": "s_2365376",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que ir a casa a cambiarme.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2478259",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo tenía que volver a Boston.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1626744",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que ver a un médico ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2596277",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que ir a Boston.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_839329",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que estudiar inglés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2487477",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_2487476 (añade «io»); léxico «steccato» por encima de A2. / auditor 2: Casi duplicado de s_2487476; mismo léxico por encima de A2."
+ },
+ {
+  "id": "s_2365377",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2365376 (añade «io»). / auditor 2: Casi duplicado de s_2365376. / casi duplicada"
+ },
+ {
+  "id": "s_3783819",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que hablar con Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2596280",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2596277 (añade «io»). / auditor 2: Casi duplicado de s_2596277. / casi duplicada"
+ },
+ {
+  "id": "s_2478258",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que volver a Boston.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4910378",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo tenía que decir algo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7152013",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que mostrarle algo a Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3542021",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo no tenía que estudiar ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1626745",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1626744 (medico/dottore). / auditor 2: Casi duplicado de s_1626744. / casi duplicada"
+ },
+ {
+  "id": "s_13546444",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tenía que terminar el trabajo ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3542020",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenía que estudiar ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2056511",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcto; «America» = Estados Unidos. / auditor 2: Casi duplicado de s_2056513. / casi duplicada"
+ },
+ {
+  "id": "s_4953460",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo tuve que ir allí ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4953459",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que ir allí ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5580079",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que ir a urgencias.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1013042",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Incorrecto: con el pronombre tras el infinitivo el auxiliar es avere («Ho dovuto alzarmi presto» o «Mi sono dovuto alzare presto»). / auditor 2: Error: con el clítico tras el infinitivo el auxiliar es avere («Ho dovuto alzarmi» o «Mi sono dovuto alzare»)."
+ },
+ {
+  "id": "s_1113285",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que ir a Estados Unidos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7286071",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tuve que ir a Boston con Tom.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_3557710",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Como no había taxis, tuve que ir a pie.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1113277",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuve que ir a casa a pie.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6018204",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Femenino (dovuta) no visible en español; casi duplicado de s_1113277. / auditor 2: Femenino; casi duplicado de s_1113277. / casi duplicada"
+ },
+ {
+  "id": "s_5580082",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Femenino (dovuta) no visible en español; casi duplicado de s_5580079. / auditor 2: Femenino; casi duplicado de s_5580079. / casi duplicada"
+ },
+ {
+  "id": "s_1113287",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Femenino (dovuta) no visible en español; casi duplicado de s_1113285. / auditor 2: Femenino; casi duplicado de s_1113285. / casi duplicada"
+ },
+ {
+  "id": "s_4953462",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Femenino (dovuta) no visible en español; casi duplicado de s_4953459. / auditor 2: Femenino; casi duplicado de s_4953459. / casi duplicada"
+ },
+ {
+  "id": "s_3557711",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Femenino; casi duplicado de s_3557710. / auditor 2: Femenino; casi duplicado de s_3557710. / casi duplicada"
+ },
+ {
+  "id": "s_4953465",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Yo tuve que ir allí ayer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2234998",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Nosotros no teníamos que darnos prisa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1308267",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Sentido contrafactual (= «deberíamos haberla avisado») y «prima del fatto» poco natural; nivel B1+. / auditor 2: «prima del fatto» es calco del inglés «before the fact»; frase poco natural."
+ },
+ {
+  "id": "s_1934263",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenías que llevar paraguas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13035674",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Expectativa más que obligación («se suponía que no estabas aquí»); el español con «tener que» es ambiguo. / auditor 2: Lectura de expectativa («se suponía que no estabas aquí»), no obligación clara."
+ },
+ {
+  "id": "s_1761088",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenías que comprar el libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4489619",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Plan, no obligación: «¿No ibas a salir?»; en español no se diría «tener que». / auditor 2: Dovere de plan: «¿No ibas a salir?»; el español no usaría «tener que»."
+ },
+ {
+  "id": "s_3035658",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "No tenías que venir tan temprano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13035676",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_13035674 (voi); mismo problema de expectativa. / auditor 2: Lectura de expectativa («se suponía que no estaban aquí»); casi duplicado de s_13035674."
+ },
+ {
+  "id": "s_1761090",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1761088 (voi). / auditor 2: Casi duplicado de s_1761088 (plural). / casi duplicada"
+ },
+ {
+  "id": "s_3035660",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3035658 (voi). / auditor 2: Casi duplicado de s_3035658 (plural). / casi duplicada"
+ },
+ {
+  "id": "s_1934267",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1934263 (voi). / auditor 2: Casi duplicado de s_1934263 (plural). / casi duplicada"
+ },
+ {
+  "id": "s_3305201",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tuvimos que ir a pie.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3305202",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Femenino (dovute) no visible en español; casi duplicado de s_3305201. / auditor 2: Femenino plural; casi duplicado de s_3305201. / casi duplicada"
+ },
+ {
+  "id": "s_3486017",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Mary tuvo que ir a la escuela.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4865519",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom y Mary tenían que correr.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4706256",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Pasiva abstracta con sentido de destino/expectativa («al final sus derechos debían ser reconocidos»), no obligación de una persona; por encima de A2. / auditor 2: Pasiva abstracta con modal, léxico jurídico por encima de A2; sin contexto."
+ },
+ {
+  "id": "s_5981554",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "espanol": "Tom tuvo que volver de Boston.",
+  "nivel": "A2",
+  "nota": "aprobada por los dos auditores, pero se deja fuera para que la unidad no pase del 20 % de frases con nombres propios"
+ },
+ {
+  "id": "s_5997168",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tuvo que irse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5981556",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "Tom tuvo que volver de Boston.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8085427",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "keep",
+  "espanol": "¿Por qué no tuviste que hacerlo?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8085429",
+  "codigo": "ERR_DOVERE_PASSATO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_8085427 (voi). / auditor 2: Correcta. / casi duplicada"
+ }
+]

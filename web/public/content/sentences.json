@@ -51856,6 +51856,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "cd390bd57246",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvo que limpiar su habitación.",
+    "es_author": "IA (Claude)",
+    "id": "s_10782338",
+    "it": "Ha dovuto pulire la sua stanza.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10782338",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "1724774236f5",
     "author": "leonardo",
     "cefr_estimate": "A2",
@@ -52408,6 +52420,30 @@
     "it": "Ho incontrato Tom mentre andavo a scuola.",
     "license": "CC BY 2.0 FR",
     "source_id": "1109755",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7f78367b89db",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que ir a casa a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113277",
+    "it": "Sono dovuto andare a casa a piedi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1113277",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "57fbd0d2e9c9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que ir a Estados Unidos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113285",
+    "it": "Sono dovuto andare in America.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1113285",
     "translation_kind": "llm"
   },
   {
@@ -53716,6 +53752,18 @@
     "it": "La partenza è adesso.",
     "license": "CC BY 2.0 FR",
     "source_id": "12019645",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "46697262b574",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvo que usar su diccionario muchas veces.",
+    "es_author": "IA (Claude)",
+    "id": "s_12024360",
+    "it": "Ha dovuto utilizzare il suo dizionario molte volte.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12024360",
     "translation_kind": "llm"
   },
   {
@@ -55624,6 +55672,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2be7e9e6a034",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que terminar el trabajo ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_13546444",
+    "it": "Dovevo finire il lavoro ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13546444",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Qualcuno sa la password del portatile?"
     ],
@@ -55695,6 +55755,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1362615",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "510c6927e09e",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "Mary tenía que ir a la escuela.",
+    "es_author": "Shishir",
+    "es_source_id": "1328316",
+    "id": "s_1364135",
+    "it": "Mary doveva andare a scuola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1364135",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -55910,6 +55983,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "13976557",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "768fb6e5b1f7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que dejarla ir.",
+    "es_author": "IA (Claude)",
+    "id": "s_13979776",
+    "it": "Abbiamo dovuto lasciarla andare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13979776",
+    "translation_kind": "llm"
   },
   {
     "audio": "6b96e9810721",
@@ -57420,6 +57505,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f0268b880060",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nosotros tuvimos que aprender el poema de memoria.",
+    "es_author": "IA (Claude)",
+    "id": "s_1566086",
+    "it": "Noi abbiamo dovuto imparare la poesia a memoria.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1566086",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "bf29e55d6d35",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57550,6 +57647,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "064d95e17596",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tuvo que tomar un taxi.",
+    "es_author": "IA (Claude)",
+    "id": "s_1616356",
+    "it": "Tom ha dovuto prendere un taxi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1616356",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Gli piace cucinare per la sua famiglia.",
       "Le piace cucinare per la loro famiglia."
@@ -57607,6 +57716,18 @@
     "it": "Tom è partito tre giorni fa.",
     "license": "CC BY 2.0 FR",
     "source_id": "1623185",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d5203e79cbdf",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que ver a un médico ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1626744",
+    "it": "Dovevo vedere un dottore ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1626744",
     "translation_kind": "llm"
   },
   {
@@ -58265,6 +58386,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "650caf32bae5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenías que comprar el libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_1761088",
+    "it": "Non dovevi comprare il libro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1761088",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3a59cc194340",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenía que comprar el libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_1761089",
+    "it": "Non doveva comprare il libro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1761089",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "597d6fc2377f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -58364,6 +58509,18 @@
     "it": "L'ho vista una settimana fa.",
     "license": "CC BY 2.0 FR",
     "source_id": "1794215",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5da0663a7240",
+    "author": "hitori37",
+    "cefr_estimate": "A2",
+    "es": "Tuve que elegir entre A y B.",
+    "es_author": "IA (Claude)",
+    "id": "s_1794800",
+    "it": "Ho dovuto scegliere tra A e B.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1794800",
     "translation_kind": "llm"
   },
   {
@@ -58683,6 +58840,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "0e3a68bc46cd",
+    "author": "al_ex_an_der",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que cerrar la ventana por los mosquitos.",
+    "es_author": "lukaszpp",
+    "es_source_id": "464387",
+    "id": "s_1878265",
+    "it": "Abbiamo dovuto chiudere la finestra a causa delle zanzare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1878265",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "2ee88d7743cb",
     "author": "sixtynine",
     "cefr_estimate": "A2",
@@ -58741,6 +58911,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1923128",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "7253e82f6eba",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenías que llevar paraguas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1934263",
+    "it": "Non dovevi portare un ombrello con te.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1934263",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -59399,6 +59581,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "883cf7dd0d00",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo tenía que ir a Estados Unidos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2056513",
+    "it": "Io dovevo andare in America.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2056513",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "04fca414045e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -59722,6 +59916,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e91aa9778239",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que decir la verdad.",
+    "es_author": "IA (Claude)",
+    "id": "s_2168474",
+    "it": "Dovevo dire la verità.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2168474",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "830659c920a9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que decir la verdad.",
+    "es_author": "IA (Claude)",
+    "id": "s_2168476",
+    "it": "Ho dovuto dire la verità.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2168476",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8d82cfa3012a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -59971,6 +60189,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9127cb52f615",
+    "author": "hitori37",
+    "cefr_estimate": "A2",
+    "es": "Tuve que caminar porque no había taxis.",
+    "es_author": "IA (Claude)",
+    "id": "s_2217319",
+    "it": "Ho dovuto camminare perché non c'erano taxi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2217319",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Lei ha evitato di rispondere alle mie domande."
     ],
@@ -60081,6 +60311,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2233939",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e5885c992311",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Nosotros no teníamos que darnos prisa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2234998",
+    "it": "Noi non dovevamo sbrigarci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2234998",
+    "translation_kind": "llm"
   },
   {
     "audio": "518ae2388903",
@@ -60282,6 +60524,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2352902",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cee8a7aa92fd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que ir a casa a cambiarme.",
+    "es_author": "IA (Claude)",
+    "id": "s_2365376",
+    "it": "Dovevo andare a casa a cambiarmi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2365376",
+    "translation_kind": "llm"
   },
   {
     "audio": "59d0d14d99d7",
@@ -60863,6 +61117,30 @@
     "it": "Si possono tenere le uova fuori dal frigo?",
     "license": "CC BY 2.0 FR",
     "source_id": "2477604",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a3dcd67b489f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que volver a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2478258",
+    "it": "Dovevo tornare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2478258",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "21aaf5165eba",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo tenía que volver a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2478259",
+    "it": "Io dovevo tornare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2478259",
     "translation_kind": "llm"
   },
   {
@@ -61495,6 +61773,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f6cf30d9ee21",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que ir a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2596277",
+    "it": "Dovevo andare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2596277",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dammi un'opportunità."
     ],
@@ -61737,6 +62027,30 @@
     "it": "Tom va in campeggio ogni estate.",
     "license": "CC BY 2.0 FR",
     "source_id": "2704712",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0ecbd4d20af4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tuvo que ir solo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2706434",
+    "it": "Tom ha dovuto andarci da solo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2706434",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e1d501b7fb22",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tenía que ir solo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2706443",
+    "it": "Tom doveva andarci da solo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2706443",
     "translation_kind": "llm"
   },
   {
@@ -62846,6 +63160,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "22f973d60f65",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenías que venir tan temprano.",
+    "es_author": "IA (Claude)",
+    "id": "s_3035658",
+    "it": "Non dovevi venire così presto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3035658",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5c72458e039c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenía que venir tan temprano.",
+    "es_author": "IA (Claude)",
+    "id": "s_3035659",
+    "it": "Non doveva venire così presto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3035659",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "432640ef9fcc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -63177,6 +63515,18 @@
     "it": "Riesco a venire alle tre.",
     "license": "CC BY 2.0 FR",
     "source_id": "3154286",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "33c8f94f9c5b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "El presidente Truman tuvo que tomar una decisión difícil.",
+    "es_author": "IA (Claude)",
+    "id": "s_3154984",
+    "it": "Il Presidente Truman ha dovuto prendere una decisione difficile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3154984",
     "translation_kind": "llm"
   },
   {
@@ -63568,6 +63918,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3299288",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0b80c4518a92",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que ir a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_3305201",
+    "it": "Siamo dovuti andare a piedi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3305201",
+    "translation_kind": "llm"
   },
   {
     "audio": "cd2f5fcfb0c3",
@@ -64128,6 +64490,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "38415138c41f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Mary tuvo que ir a la escuela.",
+    "es_author": "IA (Claude)",
+    "id": "s_3486017",
+    "it": "Mary è dovuta andare a scuola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3486017",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "C'era un ballo nel nostro club."
     ],
@@ -64566,6 +64940,42 @@
     "it": "Mangiate della frutta!",
     "license": "CC BY 2.0 FR",
     "source_id": "3538984",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "523ce76f5a00",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenía que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542020",
+    "it": "Non dovevo studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3542020",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "57cee15fb690",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo no tenía que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542021",
+    "it": "Io non dovevo studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3542021",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "be0edeb153d4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella tenía que compartir un dormitorio con su hermana.",
+    "es_author": "IA (Claude)",
+    "id": "s_3543267",
+    "it": "Lei doveva condividere una camera da letto con sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3543267",
     "translation_kind": "llm"
   },
   {
@@ -65573,6 +65983,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2609667d40f2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que quedarse en cama.",
+    "es_author": "IA (Claude)",
+    "id": "s_3760081",
+    "it": "Doveva restare a letto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3760081",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non si è alzata presto."
     ],
@@ -65883,6 +66305,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3783743",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "ec0d2b53f90c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que hablar con Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_3783819",
+    "it": "Dovevo parlare con Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3783819",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -67744,6 +68178,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2d5c225005e9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvo que compartir su habitación con su hermana.",
+    "es_author": "IA (Claude)",
+    "id": "s_4236908",
+    "it": "Ha dovuto condividere la sua camera con sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4236908",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "f757be3465f8",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69230,6 +69676,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8ca7d74f19c6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom y Mary tenían que correr.",
+    "es_author": "IA (Claude)",
+    "id": "s_4865519",
+    "it": "Tom e Mary dovevano correre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4865519",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Che cosa coltivi nella tua fattoria?"
     ],
@@ -69276,6 +69734,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "aa633f685ff5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo tenía que decir algo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4910378",
+    "it": "Io dovevo dire qualcosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4910378",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Domani comprerò quello che mi serve."
     ],
@@ -69304,6 +69774,42 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7a327b2028c0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953459",
+    "it": "Sono dovuto andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4953459",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "aaee0a371bd5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953460",
+    "it": "Io sono dovuto andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4953460",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6a14297af8c8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo tuve que ir allí ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_4953465",
+    "it": "Io sono dovuta andare lì ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4953465",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Spesso gioco a tennis dopo la scuola."
     ],
@@ -69318,6 +69824,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4961522",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "6e7a71f85bd9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvo que salvar a la princesa.",
+    "es_author": "IA (Claude)",
+    "id": "s_4974127",
+    "it": "Ha dovuto salvare la principessa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4974127",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -69437,6 +69955,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5065969",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "ec7c308c47fc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que ayudar a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_5084375",
+    "it": "Ho dovuto aiutare Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5084375",
+    "translation_kind": "llm"
   },
   {
     "audio": "0516ede9f6f3",
@@ -69779,6 +70309,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "521379",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cbabd6d072e9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo no tuve que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_5227899",
+    "it": "Io non ho dovuto studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5227899",
+    "translation_kind": "llm"
   },
   {
     "audio": "a5d4ab5018bf",
@@ -70392,6 +70934,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "59799f232c07",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tuve que pagar el precio completo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5391986",
+    "it": "Non ho dovuto pagare il prezzo pieno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5391986",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "A lui piace l'insalata di patate."
     ],
@@ -70433,6 +70987,18 @@
     "it": "Non dire troppo.",
     "license": "CC BY 2.0 FR",
     "source_id": "5403124",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "41e1baad3979",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tuvo que esperar.",
+    "es_author": "IA (Claude)",
+    "id": "s_5403443",
+    "it": "Tom ha dovuto aspettare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5403443",
     "translation_kind": "llm"
   },
   {
@@ -70790,6 +71356,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "66e8817f2185",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que ir a urgencias.",
+    "es_author": "IA (Claude)",
+    "id": "s_5580079",
+    "it": "Sono dovuto andare al pronto soccorso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5580079",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "d957bf166fca",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70799,6 +71377,18 @@
     "it": "A Tom manca la motivazione.",
     "license": "CC BY 2.0 FR",
     "source_id": "5582263",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cb38721fd0a9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tenía que ir al trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5584394",
+    "it": "Tom doveva andare al lavoro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5584394",
     "translation_kind": "llm"
   },
   {
@@ -71703,6 +72293,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "481c4234a80b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tuvo que volver de Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_5981556",
+    "it": "Tom è dovuto tornare da Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5981556",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "46c688c880bf",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71744,6 +72346,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5994527",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "d44771c5f3d1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tuvo que irse.",
+    "es_author": "IA (Claude)",
+    "id": "s_5997168",
+    "it": "Tom è dovuto partire.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5997168",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -71833,6 +72447,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "606237",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "5be41ca0925f",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Tuve que correr mucho para tomar el tren.",
+    "es_author": "hayastan",
+    "es_source_id": "1361755",
+    "id": "s_606796",
+    "it": "Ho dovuto correre molto per prendere il treno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "606796",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -71992,6 +72619,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "abb67d5771f1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvo que llevar el bolso.",
+    "es_author": "IA (Claude)",
+    "id": "s_612672",
+    "it": "Ha dovuto portare la borsa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "612672",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dimmi cosa è successo.",
       "Dimmi che cosa è successo."
@@ -72007,6 +72646,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "612680",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cfa6aa99550a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Como tenía prisa, tuve que tomar un taxi.",
+    "es_author": "IA (Claude)",
+    "id": "s_612793",
+    "it": "Siccome ero di fretta, ho dovuto prendere un taxi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "612793",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -72416,6 +73067,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "627271",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e771826f3947",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que trabajar también los domingos.",
+    "es_author": "IA (Claude)",
+    "id": "s_629456",
+    "it": "Doveva lavorare anche alla domenica.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "629456",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -73211,6 +73874,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3a417cdc5531",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que abandonar nuestro plan.",
+    "es_author": "IA (Claude)",
+    "id": "s_6726611",
+    "it": "Abbiamo dovuto abbandonare il nostro piano.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6726611",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "57f3d471b888",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que alquilar un auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_6727406",
+    "it": "Ho dovuto noleggiare un'automobile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6727406",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "So per quale motivo Tom ha lasciato Boston."
     ],
@@ -73983,6 +74670,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9ebbe9eb4f0b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que mostrarle algo a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_7152013",
+    "it": "Dovevo mostrare qualcosa a Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7152013",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "cb6824cf330b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -74589,6 +75288,18 @@
     "it": "Ci sono anche degli uffici al secondo piano.",
     "license": "CC BY 2.0 FR",
     "source_id": "7633795",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ee0d0f8e367a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que aprender el poema de memoria.",
+    "es_author": "IA (Claude)",
+    "id": "s_763681",
+    "it": "Abbiamo dovuto imparare la poesia a memoria.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "763681",
     "translation_kind": "llm"
   },
   {
@@ -75438,6 +76149,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5eec76bc9f69",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Por qué no tuviste que hacerlo?",
+    "es_author": "IA (Claude)",
+    "id": "s_8085427",
+    "it": "Perché non hai dovuto farlo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8085427",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d94f76c3cbef",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Por qué no tuvo que hacerlo?",
+    "es_author": "IA (Claude)",
+    "id": "s_8085428",
+    "it": "Perché non ha dovuto farlo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8085428",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Domani andrò a Tokyo."
     ],
@@ -75660,6 +76395,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "838753",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "610ac926a05e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tenía que estudiar inglés.",
+    "es_author": "IA (Claude)",
+    "id": "s_839329",
+    "it": "Dovevo studiare l'inglese.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "839329",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -76943,6 +77690,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "513a213493b4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tuve que estudiar ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_9710033",
+    "it": "Ho dovuto studiare ieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9710033",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non bere troppo prima di andare a dormire."
     ],
@@ -77474,6 +78233,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "d4a3273edf43",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Tuvimos que contratar a un abogado.",
+    "es_author": "IA (Claude)",
+    "id": "s_10284110",
+    "it": "Abbiamo dovuto assumere un avvocato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10284110",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non credo che sia andato via.",
       "Non credo che se ne sia andato.",
@@ -77701,6 +78472,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4292e7b99fc2",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Tuve que competir con él por el ascenso.",
+    "es_author": "IA (Claude)",
+    "id": "s_13122887",
+    "it": "Ho dovuto competere con lui per la promozione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13122887",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Per me sono finite tutte le feste, il mio corpo malato non ce la fa più."
     ],
@@ -77829,6 +78612,18 @@
     "it": "Segua l'esempio di sua sorella.",
     "license": "CC BY 2.0 FR",
     "source_id": "2017968",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ef9bdac0d0b3",
+    "author": "Sirio60",
+    "cefr_estimate": "B1",
+    "es": "Tuvimos que posponer la reunión por la lluvia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2029110",
+    "it": "Abbiamo dovuto rimandare l'incontro a causa della pioggia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2029110",
     "translation_kind": "llm"
   },
   {
@@ -78244,6 +79039,18 @@
     "it": "Tom pensa che io ami Mary.",
     "license": "CC BY 2.0 FR",
     "source_id": "3547954",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3f245f144ef3",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Como no había taxis, tuve que ir a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_3557710",
+    "it": "Non essendoci taxi, sono dovuto andare a piedi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3557710",
     "translation_kind": "llm"
   },
   {
@@ -78971,6 +79778,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "850864",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "f89763a875c9",
+    "author": "riccioberto",
+    "cefr_estimate": "B1",
+    "es": "Tenía tan poco tiempo que tuve que almorzar a toda prisa.",
+    "es_author": "IA (Claude)",
+    "id": "s_857396",
+    "it": "Avevo così poco tempo che ho dovuto pranzare di corsa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "857396",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [

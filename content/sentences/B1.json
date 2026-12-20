@@ -170,6 +170,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que contratar a un abogado.",
+    "es_author": "IA (Claude)",
+    "id": "s_10284110",
+    "it": "Abbiamo dovuto assumere un avvocato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10284110",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "elgranjuego",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -792,6 +815,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuve que competir con él por el ascenso.",
+    "es_author": "IA (Claude)",
+    "id": "s_13122887",
+    "it": "Ho dovuto competere con lui per la promozione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13122887",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -1168,6 +1214,29 @@
       "ERR_MAGARI_TENSE": "magari_con_congiuntivo"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Sirio60",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que posponer la reunión por la lluvia.",
+    "es_author": "IA (Claude)",
+    "id": "s_2029110",
+    "it": "Abbiamo dovuto rimandare l'incontro a causa della pioggia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2029110",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -2334,6 +2403,29 @@
     "source_id": "3547954",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Como no había taxis, tuve que ir a pie.",
+    "es_author": "IA (Claude)",
+    "id": "s_3557710",
+    "it": "Non essendoci taxi, sono dovuto andare a piedi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3557710",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -4201,6 +4293,29 @@
       "ERR_CONGIUNTIVO_OPINION": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tenía tan poco tiempo que tuve que almorzar a toda prisa.",
+    "es_author": "IA (Claude)",
+    "id": "s_857396",
+    "it": "Avevo così poco tempo che ho dovuto pranzare di corsa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "857396",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "dpu",

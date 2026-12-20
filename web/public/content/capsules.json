@@ -3795,7 +3795,7 @@
       },
       {
         "answer": [
-          "a",
+          "A",
           "Mary",
           "piace",
           "il",
@@ -3812,7 +3812,7 @@
         ],
         "tokens": [
           "Mary",
-          "a",
+          "A",
           "latte",
           "il",
           "piace"
@@ -13503,6 +13503,158 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo."
+    },
+    "id": "cap_err_dovere_passato",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2168474_ERR_DOVERE_PASSATO",
+        "options": [
+          {
+            "correct": true,
+            "text": "Dovevo dire la verità."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_DOVERE_PASSATO",
+            "text": "Avevo che dire la verità."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «tener que».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2168474",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Ho dovuto"
+        ],
+        "hint_es": "Tuve que ayudar a Tom.",
+        "id": "it_cloze_s_5084375_ERR_DOVERE_PASSATO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5084375",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "text": "___ aiutare Tom.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "dovevo",
+          "andare",
+          "a",
+          "Boston"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2596277_ERR_DOVERE_PASSATO",
+        "prompt_es": "Ordena las palabras: «Tenía que ir a Boston.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2596277",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "tokens": [
+          "a",
+          "dovevo",
+          "Boston",
+          "andare"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_3760081_ERR_DOVERE_PASSATO",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_DOVERE_PASSATO",
+            "text": "Aveva che restare a letto."
+          },
+          {
+            "correct": true,
+            "text": "Doveva restare a letto."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «tener que».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3760081",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Dovevo"
+        ],
+        "hint_es": "Tenía que hablar con Tom.",
+        "id": "it_cloze_s_3783819_ERR_DOVERE_PASSATO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3783819",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "text": "___ parlare con Tom.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "dovevo",
+          "tornare",
+          "a",
+          "Boston"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2478258_ERR_DOVERE_PASSATO",
+        "prompt_es": "Ordena las palabras: «Tenía que volver a Boston.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2478258",
+        "target_error_codes": [
+          "ERR_DOVERE_PASSATO"
+        ],
+        "tokens": [
+          "Boston",
+          "tornare",
+          "a",
+          "dovevo"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Tom è dovuto partire."
+      ],
+      "id": "it_translate_s_5997168_ERR_DOVERE_PASSATO",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_5997168",
+      "source_es": "Tom tuvo que irse.",
+      "target_error_codes": [
+        "ERR_DOVERE_PASSATO"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò."
     },
     "id": "cap_err_futuro_radice",
@@ -17106,7 +17258,7 @@
       },
       {
         "answer": [
-          "a",
+          "A",
           "questo",
           "libro",
           "mancano",
@@ -17128,7 +17280,7 @@
           "mancano",
           "due",
           "questo",
-          "a"
+          "A"
         ],
         "type": "reorder"
       },

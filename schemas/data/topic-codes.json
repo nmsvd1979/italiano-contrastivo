@@ -1106,6 +1106,20 @@
     "review_status": "needs_review"
   },
   {
+    "code": "ERR_DOVERE_PASSATO",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.",
+    "example_wrong": "Ho avuto che correre per prendere il treno.",
+    "example_right": "Ho dovuto correre per prendere il treno.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g44 del programa A2 (CILS A2: modales en passato prossimo e imperfetto). El calco «tener que» → «avere che» es contrastivo ES→IT.",
+    "review_status": "needs_review"
+  },
+  {
     "code": "ERR_SPAZIO_PREP",
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,

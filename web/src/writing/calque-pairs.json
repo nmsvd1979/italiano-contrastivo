@@ -3500,6 +3500,11 @@
     "wrong": "Quando era qui, nuotava a il mattino."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ha dovuto pulire la sua stanza.",
+    "wrong": "Ha dovuto pulire sua stanza."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Ho visto Tom mentre nuotava.",
     "wrong": "Ho visto a Tom mentre nuotava."
@@ -3668,6 +3673,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il pranzo inizia alle dodici.",
     "wrong": "Il pranzo inizia a le dodici."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ha dovuto utilizzare il suo dizionario molte volte.",
+    "wrong": "Ha dovuto utilizzare suo dizionario molte volte."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4283,6 +4293,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Risponda alla mia domanda.",
     "wrong": "Risponda a la mia domanda."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo dovuto chiudere la finestra a causa delle zanzare.",
+    "wrong": "Abbiamo dovuto chiudere la finestra a causa di le zanzare."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5205,6 +5220,11 @@
     "wrong": "Il mio appartamento è a il quarto piano."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ha dovuto condividere la sua camera con sua sorella.",
+    "wrong": "Ha dovuto condividere sua camera con sua sorella."
+  },
+  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Lui è più bravo di me a insegnare.",
     "wrong": "Lui è più bravo che me a insegnare."
@@ -5471,6 +5491,16 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sono dovuto andare al pronto soccorso.",
+    "wrong": "Sono dovuto andare a il pronto soccorso."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Tom doveva andare al lavoro.",
+    "wrong": "Tom doveva andare a il lavoro."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Vieni a casa mia alle otto.",
     "wrong": "Vieni a casa mia a le otto."
   },
@@ -5605,6 +5635,11 @@
     "wrong": "Lei è molto più alta che me."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Doveva lavorare anche alla domenica.",
+    "wrong": "Doveva lavorare anche a la domenica."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "In agosto vado in Giappone con la mia ragazza.",
     "wrong": "In agosto vado in Giappone con mia ragazza."
@@ -5723,6 +5758,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il negozio chiude alle undici.",
     "wrong": "Il negozio chiude a le undici."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Abbiamo dovuto abbandonare il nostro piano.",
+    "wrong": "Abbiamo dovuto abbandonare nostro piano."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6148,6 +6188,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "L'Africa del Nord adotta il monofisismo in segno di protesta.",
     "wrong": "L'Africa di il Nord adotta il monofisismo in segno di protesta."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo dovuto rimandare l'incontro a causa della pioggia.",
+    "wrong": "Abbiamo dovuto rimandare l'incontro a causa di la pioggia."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
