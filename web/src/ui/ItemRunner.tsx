@@ -102,7 +102,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
         ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
-          : <ItemView key={`${idx}-${pos}`} item={asListenCloze(current.item!, idx, !!requeueWrong)} onAnswer={answer} />}
+          : <ItemView key={`${idx}-${pos}`} item={asListenCloze(current.item!, idx, !!requeueWrong)} exam={overrideBudget === 0} onAnswer={answer} />}
     </RunProvider>
   );
 }
