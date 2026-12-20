@@ -235,7 +235,7 @@
  },
  "iq_m08_3": {
   "it": "Prendo un caffè e un cornetto.",
-  "es": "Pido un café y un cornetto.",
+  "es": "Pido un café y un cruasán.",
   "authored": true,
   "review": "needs_review"
  },
@@ -540,7 +540,7 @@
   "review": "needs_review"
  },
  "iq_ht_a2m03_3": {
-  "it": "All'improvviso è caduta la luce.",
+  "it": "All'improvviso è andata via la luce.",
   "es": "De repente se fue la luz.",
   "authored": true,
   "review": "needs_review"
@@ -570,7 +570,7 @@
   "review": "needs_review"
  },
  "iq_a2m03_3": {
-  "it": "Il viaggio era bello: c'era il sole, ma il treno è arrivato in ritardo.",
+  "it": "Il viaggio è stato bello: c'era il sole, ma il treno è arrivato in ritardo.",
   "es": "El viaje fue bueno: hacía sol, pero el tren llegó atrasado.",
   "authored": true,
   "review": "needs_review"
@@ -655,7 +655,7 @@
  },
  "iq_a2m04_6": {
   "it": "Le tengo nella borsa. Sì, le trovo sempre.",
-  "es": "Las guardo en la bolsa. Sí, siempre las encuentro.",
+  "es": "Las guardo en el bolso. Sí, siempre las encuentro.",
   "authored": true,
   "review": "needs_review"
  },
@@ -679,7 +679,7 @@
  },
  "iq_ht_a2m05_4": {
   "it": "È la scelta migliore perché dura molto. Sì, ne ho bisogno subito.",
-  "es": "Es la mejor elección porque dura mucho. Sí, lo necesito pronto.",
+  "es": "Es la mejor elección porque dura mucho. Sí, lo necesito enseguida.",
   "authored": true,
   "review": "needs_review"
  },
@@ -738,8 +738,8 @@
   "review": "needs_review"
  },
  "iq_a2m05_5": {
-  "it": "Sì, ho un vaso con fiori. Ne ho pochi.",
-  "es": "Sí, tengo un florero con flores. Tengo pocos.",
+  "it": "Sì, ho un vaso con fiori. Ne ho solo uno.",
+  "es": "Sí, tengo un florero con flores. Solo tengo uno.",
   "authored": true,
   "review": "needs_review"
  },
@@ -900,8 +900,8 @@
   "review": "needs_review"
  },
  "iq_a2m08_1": {
-  "it": "Gli chiedo di portarmi un libro, per favore.",
-  "es": "Le pido a un amigo que me traiga un libro, por favor.",
+  "it": "Gli chiedo di portarmi un libro. Gli dico: «Mi puoi portare un libro, per favore?»",
+  "es": "Le pido que me traiga un libro. Le digo: «¿Me puedes traer un libro, por favor?»",
   "authored": true,
   "review": "needs_review"
  },
@@ -954,8 +954,8 @@
   "review": "needs_review"
  },
  "iq_ht_a2m09_4": {
-  "it": "Se perdo la coincidenza, chiedo al personale un altro treno.",
-  "es": "Si pierdo la combinación, le pido al personal otro tren.",
+  "it": "Se perdo la coincidenza, chiedo al personale quando parte il prossimo treno.",
+  "es": "Si pierdo la conexión, le pregunto al personal cuándo sale el próximo tren.",
   "authored": true,
   "review": "needs_review"
  },
@@ -966,7 +966,7 @@
   "review": "needs_review"
  },
  "iq_a2m09_1": {
-  "it": "Vado in centro in autobus. Ci vogliono venti minuti.",
+  "it": "Di solito vado in centro in autobus. Ci vogliono venti minuti.",
   "es": "Normalmente voy al centro en autobús. Se tarda veinte minutos.",
   "authored": true,
   "review": "needs_review"
@@ -1009,13 +1009,13 @@
  },
  "iq_ht_a2m10_2": {
   "it": "Ho il raffreddore. Mi può consigliare uno sciroppo?",
-  "es": "Tengo resfriado. ¿Me puede recomendar un jarabe?",
+  "es": "Estoy resfriado/a. ¿Me puede recomendar un jarabe?",
   "authored": true,
   "review": "needs_review"
  },
  "iq_ht_a2m10_3": {
-  "it": "Penso che sia una buona idea.",
-  "es": "Creo que es una buena idea.",
+  "it": "Secondo me è una buona idea.",
+  "es": "En mi opinión, es una buena idea.",
   "authored": true,
   "review": "needs_review"
  },
@@ -1033,7 +1033,7 @@
  },
  "iq_a2m10_2": {
   "it": "Quando ho il raffreddore bevo tè caldo e riposo.",
-  "es": "Cuando tengo resfriado tomo té caliente y descanso.",
+  "es": "Cuando estoy resfriado/a tomo té caliente y descanso.",
   "authored": true,
   "review": "needs_review"
  },
@@ -1044,8 +1044,8 @@
   "review": "needs_review"
  },
  "iq_a2m10_4": {
-  "it": "Non sono d'accordo: con un caffè al giorno non fa male.",
-  "es": "No estoy de acuerdo: con un café al día no hace mal.",
+  "it": "Non sono d'accordo: un caffè al giorno non fa male.",
+  "es": "No estoy de acuerdo: un café al día no hace mal.",
   "authored": true,
   "review": "needs_review"
  },
