@@ -23,13 +23,18 @@ async function voicesReady(synth: SpeechSynthesis): Promise<SpeechSynthesisVoice
 
 let systemEnd: Promise<void> | null = null;   // termina cuando la voz del sistema acaba de hablar
 
+/** La voz no lee «cileno/a» bien («cileno barra a»): de una forma con barra de género se dice solo la primera (cileno, stato). */
+export function forVoice(text: string): string {
+  return text.replace(/(\p{L}+[oe])\/[aei](?!\p{L})/gu, "$1");
+}
+
 /** Lee un texto en italiano con la voz del sistema (iPhone: voz it-IT instalada; se prefiere la Premium o Mejorada). */
 export async function speakItalian(text: string, rate = 1): Promise<"ok" | "no_voice"> {
   const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
   if (!synth) return "no_voice";
   const voice = pickVoice(await voicesReady(synth));
   if (!voice) return "no_voice";
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(forVoice(text));
   u.voice = voice;
   u.lang = "it-IT";
   u.rate = rate;

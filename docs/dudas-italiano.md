@@ -55,3 +55,13 @@ Una sesión de Claude propuso otras traducciones válidas para las 4.935 oracion
 34. **«Il tuo vestito piegato in forma di soffietto» (s_4347087)**: perífrasis rara; lo habitual sería *plissettato* o *plissé*. **Resuelto 2026-12-16:** rechazada.
 35. **«Vorrei avere un caffè» (s_2443442)**: correcto pero poco natural; lo habitual es *vorrei un caffè*. **Resuelto 2026-12-16:** se deja (correcta).
 36. **Pasado remoto en frases de nivel bajo (s_1107219, s_2728604, s_376163)**: *mangiò, chiamarono, accompagnò* son correctos, pero en el habla del centro y el norte se usaría el *passato prossimo*. Se dejaron (el español con pretérito es su traducción fiel). **Resuelto 2026-12-16:** se dejan (no se usan en unidades).
+
+## Respuestas modelo de las preguntas por voz (2026-12-20)
+
+177 respuestas escritas por la IA (`RESPUESTAS_HABLA` en `scripts/autorales.py`), auditadas por dos modelos de IA independientes (Opus y Fable; registro en `content/audits/2026-12-20-respuestas-habla.json`). Se corrigieron 13. Quedan estas dudas, sin confirmar por un hablante nativo:
+
+37. **«Arrivo tardi» (iq_ht_lavoro_4)**: un auditor dijo que «llegar tarde» (con retraso respecto a una hora) es *arrivare in ritardo* y que *tardi* es calco del español; el otro la aprobó. Ambas formas parecen usarse (*arrivo tardi* = llego a una hora avanzada; *sono in ritardo* = llego después de lo acordado). Se dejó; si un nativo confirma el matiz, cambiar a *arrivo in ritardo*.
+38. **«Alle otto ieri sera… con la famiglia» (iq_a2m03_1)**: un auditor propuso el orden *Ieri sera alle otto* y *con la mia famiglia*. El otro la aprobó. Se dejó: es estilo, no error.
+39. **«Vai spesso al cinema?» → «Sì, una volta al mese» (iq_m06_2)**: ambos auditores la aprobaron, pero una vez al mes quizá no es «a menudo». Respuesta posible; revisar si un nativo diría *Sì* aquí.
+40. **«Giocavo a calcio e uscivamo il sabato» (iq_ht_a2m02_3)**: mezcla «yo» y «nosotros» en la misma frase; ambos auditores la aprobaron (la pregunta es «¿qué hacías con tus amigos?»). Natural en el habla, pero puede confundir al aprender el imperfecto.
+41. **Género del hablante**: las respuestas que concuerdan con quien habla van con barra (*cileno/a, stanco/a, stato/a*); la voz lee solo la primera forma (`forVoice` en `web/src/ui/speech.ts`). Si el usuario prefiere una sola forma, se puede fijar en ajustes.

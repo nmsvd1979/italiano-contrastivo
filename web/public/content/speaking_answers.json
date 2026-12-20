@@ -18,8 +18,8 @@
   "review": "needs_review"
  },
  "iq_m01_4": {
-  "it": "No, non sono italiano. Sono cileno.",
-  "es": "No, no soy italiano. Soy chileno.",
+  "it": "No, non sono italiano/a. Sono cileno/a.",
+  "es": "No, no soy italiano/a. Soy chileno/a.",
   "authored": true,
   "review": "needs_review"
  },
@@ -30,8 +30,8 @@
   "review": "needs_review"
  },
  "iq_m01_6": {
-  "it": "Sì, sono stanco oggi.",
-  "es": "Sí, estoy cansado hoy.",
+  "it": "Sì, sono stanco/a oggi.",
+  "es": "Sí, estoy cansado/a hoy.",
   "authored": true,
   "review": "needs_review"
  },
@@ -978,7 +978,7 @@
   "review": "needs_review"
  },
  "iq_a2m09_3": {
-  "it": "Sì, sono stato a Valparaíso. Sì, ci voglio tornare.",
+  "it": "Sì, sono stato/a a Valparaíso. Sì, ci voglio tornare.",
   "es": "Sí, estuve en Valparaíso. Sí, quiero volver.",
   "authored": true,
   "review": "needs_review"
