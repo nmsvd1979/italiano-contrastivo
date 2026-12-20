@@ -1,8 +1,9 @@
 import type { ContentPack, Lexeme, Unit } from "../content/load";
 import { newCard } from "./srs";
+import type { Store } from "./store";
+import { UNIT_VERBS, verbRef, type VerbsDoc } from "./verbs";
 
 const DAY_MS = 86_400_000;
-import type { Store } from "./store";
 
 /** Las palabras de las unidades de vocabulario entran al repaso espaciado con referencia `w:<palabra>` (los falsos amigos usan su id propio). */
 export const WORD_PREFIX = "w:";
@@ -26,6 +27,23 @@ export async function addWordCards(store: Store, unit: Unit, now: Date): Promise
     const card = newCard({ kind: "lexeme", ref: `${WORD_PREFIX}${w.form}` }, lexicalTypeOf(w), now);
     if (have.has(card.id)) continue;
     // Primera vuelta al día siguiente: el olvido de palabras recién practicadas es rápido (Webb et al. 2020), así que no se repite el mismo día.
+    card.fsrs.due = new Date(now.getTime() + DAY_MS).toISOString();
+    await store.putCard(card);
+    added++;
+  }
+  return added;
+}
+
+/** Los verbos de una unidad de verbos (`UNIT_VERBS`) entran al repaso como «conjuga», también desde el día siguiente. */
+export async function addVerbCards(store: Store, unitId: string, doc: VerbsDoc | undefined, now: Date): Promise<number> {
+  const spec = UNIT_VERBS[unitId];
+  if (!spec || !doc) return 0;
+  const have = new Set((await store.allCards()).map((c) => c.id));
+  let added = 0;
+  for (const inf of spec.verbs) {
+    if (!doc.verbs.some((v) => v.inf === inf)) continue;
+    const card = newCard({ kind: "lexeme", ref: verbRef(inf, spec.tense) }, "neutral", now);
+    if (have.has(card.id)) continue;
     card.fsrs.due = new Date(now.getTime() + DAY_MS).toISOString();
     await store.putCard(card);
     added++;

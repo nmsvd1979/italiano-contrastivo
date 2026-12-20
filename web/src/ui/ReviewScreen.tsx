@@ -13,6 +13,8 @@ import { localDate, type Store } from "../state/store";
 import { loadSamples } from "../state/timing";
 import { SpeakButton } from "./SpeakButton";
 import { WordRecall } from "./items/WordRecall";
+import { VerbRecall } from "./VerbsScreen";
+import { parseVerbRef, verbPerson, VERB_PREFIX } from "../state/verbs";
 import { ItemView } from "./items/ItemView";
 import { FocusHead } from "./kit/FocusHead";
 import { Ring } from "./kit/Ring";
@@ -49,11 +51,13 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     const codes = queue.flatMap((e) => ("card" in e && e.card.subject.kind === "error_code" ? [e.card.subject.ref] : "filler" in e ? (e.filler as { target_error_codes?: string[] }).target_error_codes?.slice(0, 1) ?? [] : []));
     const topics = topicsOf(codes, pack.course);
     if (topics.length) {
-      const words = queue.filter((e) => "lexeme" in e || ("card" in e && e.card.subject.kind === "lexeme")).length;
+      const words = queue.filter((e) => "lexeme" in e || ("card" in e && e.card.subject.kind === "lexeme" && !e.card.subject.ref.startsWith(VERB_PREFIX))).length;
+      const verbs = queue.filter((e) => "card" in e && e.card.subject.ref.startsWith(VERB_PREFIX)).length;
       return <PreLesson heading="Antes de repasar" topics={topics}
         howto={[
           "Son ejercicios de lo que ya practicaste: vuelve lo que está por olvidarse.",
           ...(words ? [`También hay ${words} ${words === 1 ? "palabra" : "palabras"} para recordar: escribes la palabra en italiano con su artículo.`] : []),
+          ...(verbs ? [`Y ${verbs} ${verbs === 1 ? "verbo" : "verbos"} para conjugar: escribes la forma que pide la persona.`] : []),
           "Si fallas un «completar» o «escribir», te damos una pista y un segundo intento; la nota cuenta solo el primero. Lo que falles no se repite en esta tanda: vuelve en los próximos días.",
           "Al corregir, la frase suena sola, ves qué significa y la regla del tema. Puedes repetirla o oírla lenta.",
         ]}
@@ -107,6 +111,19 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     setRevealed(false);
     setI(i + 1);
   };
+
+  const verbRefd = card ? parseVerbRef(card.subject.ref) : undefined;
+  const verb = verbRefd && pack.verbs?.verbs.find((v) => v.inf === verbRefd.inf);
+  if (card && verbRefd && verb && pack.verbs) {
+    return (
+      <main className="focus">
+        <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
+        <p className="runner-meta">Repaso {i + 1} de {queue.length} · un verbo</p>
+        {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
+        <VerbRecall key={`${card.id}-${i}`} doc={pack.verbs} verb={verb} tense={verbRefd.tense} person={verbPerson(card.subject.ref, card.fsrs.reps)} onRate={(r) => void grade(r)} />
+      </main>
+    );
+  }
 
   const fixItem = card ? fixItemOf(card) : undefined;
   if (fixItem) {

@@ -5,6 +5,8 @@ import { formatDuration, loadSamples } from "../state/timing";
 import { ContrastCard, contrastCards } from "./kit/ContrastCard";
 import { toneOf } from "./kit/ModuleMotif";
 import { UnitStrip } from "./kit/UnitStrip";
+import { UNIT_VERBS } from "../state/verbs";
+import { tenseName, VerbTable } from "./VerbsScreen";
 
 /** La ficha de una cápsula: sus pasos como tira, el contraste con el español y un solo botón al paso que toca. */
 export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }) {
@@ -35,6 +37,22 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
           {unit.ficha_es.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
         </details>
       )}
+      {(() => {
+        const spec = UNIT_VERBS[unit.id];
+        const verbs = spec && pack.verbs ? spec.verbs.map((inf) => pack.verbs!.verbs.find((v) => v.inf === inf)).filter((v) => !!v) : [];
+        return spec && pack.verbs && verbs.length ? (
+          <details className="ficha">
+            <summary><strong>Conjugación: {tenseName(spec.tense)}</strong></summary>
+            {verbs.map((v) => (
+              <div key={v!.inf}>
+                <h3 lang="it">{v!.inf} <small>· {v!.es}{spec.tense === "passato" && <> · con «{v!.aux}»</>}</small></h3>
+                <VerbTable verb={v!} tense={spec.tense} doc={pack.verbs!} />
+              </div>
+            ))}
+            <p><small>Estos verbos vuelven en el repaso para conjugarlos. <a href="#/verbos">Todos los verbos</a> · Formas: {pack.verbs.source.name}.</small></p>
+          </details>
+        ) : null;
+      })()}
       <p><small>Por qué aquí: {unit.why_here} Unidad completa: {formatDuration(total)} repartidos en {stepsFor(unit).length} pasos que puedes hacer en días distintos.</small></p>
       {progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
       {next && (

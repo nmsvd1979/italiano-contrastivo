@@ -6,7 +6,7 @@ import type { ContentPack } from "../content/load";
 import { canDoStep, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
 import { moduleViews } from "../state/modules";
 import { finishStep, finishTest } from "../state/progress";
-import { addWordCards } from "../state/words";
+import { addVerbCards, addWordCards } from "../state/words";
 import { practiceItems, readingOf, reconstructionItems, stepSeconds, testItems, voiceItems } from "../state/steps";
 import type { StepId, Store } from "../state/store";
 import { formatDuration, loadSamples } from "../state/timing";
@@ -63,6 +63,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
     } else {
       await finishStep(store, unitId, step, now());
       if (step === "palabras") await addWordCards(store, unit, now()); // las palabras estudiadas pasan al repaso espaciado
+      await addVerbCards(store, unitId, pack.verbs, now()); // los verbos de una unidad de verbos pasan al repaso («conjuga»); no se duplican
       setDone(r ? { correct: r.correct, total: r.total } : {});
     }
   };
