@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { audioUrls, cachedCount, cacheSupported, downloadAudio } from "../audio/offline";
 import { isPreview, setPreview } from "../state/preview";
 import { loadSound, saveSound } from "../state/sound";
+import { loadReadAloud, saveReadAloud } from "../state/voice";
 import { applyTheme, loadTheme, saveTheme, type Theme } from "../state/theme";
 import { buildInfo, checkForUpdate, repairApp } from "../pwa";
 import { BackupError, exportBackup, lastBackup, markBackup, parseBackup, restoreBackup } from "../state/backup";
@@ -17,6 +18,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
   const [theme, setTheme] = useState<Theme>(loadTheme);
   const pick = (t: Theme) => { setTheme(t); saveTheme(t); applyTheme(t); };
   const [sound, setSound] = useState(loadSound);
+  const [readAloud, setReadAloud] = useState(loadReadAloud);
   const toggleSound = (on: boolean) => { setSound(on); saveSound(on); };
   const [protectedStorage, setProtectedStorage] = useState<boolean | null>(null);
   useEffect(() => {
@@ -91,6 +93,8 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
           <button key={t} type="button" aria-pressed={theme === t} onClick={() => pick(t)}>{label}</button>
         ))}
       </p>
+      <h2>Voz</h2>
+      <p><label className="check"><input type="checkbox" checked={readAloud} onChange={(e) => { setReadAloud(e.target.checked); saveReadAloud(e.target.checked); }} /> Leer en voz alta la respuesta al corregir</label><br /><small>Encendido por defecto: oyes la frase correcta justo al verla. Siempre puedes repetirla o oírla más lenta.</small></p>
       <h2>Sonido</h2>
       <p><label className="check"><input type="checkbox" checked={sound} onChange={(e) => toggleSound(e.target.checked)} /> Sonido breve al acertar o fallar</label><br /><small>Apagado por defecto. Solo suena si el teléfono no está en silencio.</small></p>
       <ul className="rows">

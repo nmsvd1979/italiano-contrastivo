@@ -74,7 +74,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
           <button type="button" className="primary block" disabled={vals.some((v) => !v.trim())} onClick={check}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} answer={sentence.it} extra={<p><small>{NOTE[verdict]} {sentence.es}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} answer={sentence.it} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );
@@ -103,7 +103,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
           <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} answer={sentence.it} extra={<p><small>{NOTE[verdict]} {sentence.es}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} answer={sentence.it} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );

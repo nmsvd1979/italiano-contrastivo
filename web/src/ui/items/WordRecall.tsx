@@ -2,7 +2,6 @@ import { useState } from "react";
 import type { Lexeme } from "../../content/load";
 import { falseFriendNote, GENDER_NOTE, withArticle } from "../../state/words";
 import { gradeWord, type WordGrade } from "../../state/write";
-import { SpeakButton } from "../SpeakButton";
 import { Feedback } from "../kit/Feedback";
 
 const MESSAGE: Record<WordGrade["result"], string> = {
@@ -29,8 +28,8 @@ export function WordRecall({ lexeme, onRate }: { lexeme: Lexeme & { gdiv?: boole
       ) : (
         <Feedback ok={rating === 3} answer={<span>{graded.expected}</span>} said={rating === 3 ? undefined : value}
           why={override ? undefined : MESSAGE[graded.result] || undefined}
+          speak={lexeme.form} es={lexeme.gloss_es}
           extra={<>
-            <SpeakButton text={lexeme.form} />
             {lexeme.gdiv && <p><small>{GENDER_NOTE}</small></p>}
             {lexeme.ff && <p><small>{falseFriendNote(lexeme.form, lexeme.gloss_es)}</small></p>}
             {graded.result === "wrong" && !override && (

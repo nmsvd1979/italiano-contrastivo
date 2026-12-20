@@ -1,6 +1,5 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { gradeWrite, writeHint, type WriteItem, type WriteResult } from "../../state/write";
-import { SpeakButton } from "../SpeakButton";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
@@ -37,6 +36,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." });
     }
   };
+  // Al fallar en la práctica, la IA (si está configurada) analiza sola tu frase: si es válida o qué falla y por qué. En las pruebas con comodín
+  // sigue siendo un botón, porque aceptar tu versión gasta el comodín.
+  useEffect(() => { if (graded?.result === "wrong" && !budget && !override && loadAi() && ai === null) void askAi(); }, [graded]);   // eslint-disable-line react-hooks/exhaustive-deps
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento. El primer intento ya queda anotado como fallo.
   const check = () => {
     const g = grade();
@@ -63,9 +65,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={ok && !override ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={ok ? undefined : value}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes}
           extra={<>
-            <SpeakButton text={graded.best} />
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
+            {ai && "busy" in ai && !budget && <p className="note" role="status">La IA está analizando tu frase…</p>}
             {ai && "verdict" in ai && <AiAnalysis verdict={ai.verdict} answer={value} />}
             {ai && "error" in ai && <p role="alert" className="alert">{ai.error}</p>}
             {graded.result === "wrong" && allowOverride && !override && (budget && budget.left <= 0

@@ -46,5 +46,5 @@ export default defineConfig({
   ],
   server: { fs: { allow: [".."] } },
   // 20 s por prueba: con el equipo cargado, las que montan pantallas enteras pasaban de los 5 s por defecto y fallaban sin motivo.
-  test: { environment: "jsdom", include: ["src/**/*.test.{ts,tsx}"], testTimeout: 20_000 },
+  test: { environment: "jsdom", setupFiles: ["src/test/setup.ts"], include: ["src/**/*.test.{ts,tsx}"], testTimeout: 20_000 },
 });

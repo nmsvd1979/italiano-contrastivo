@@ -54,7 +54,7 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
       {chosen && (
         <Feedback ok={chosen.correct} answer={chosen.correct ? undefined : <Marked segs={diffWords(right.text, chosen.text)} />} said={chosen.correct ? undefined : chosen.text} lang={italianOptions ? "it" : "es"}
           why={chosen.correct ? undefined : WHY[chosen.distractor_kind ?? ""] ?? "Esa opción es un error típico."}
-          extra={item.listen ? undefined : <SpeakButton text={right.text} />} onContinue={() => onAnswer(chosen.correct)} />
+          speak={sentence?.it ?? (italianOptions ? right.text : undefined)} es={sentence?.es} codes={chosen.correct ? undefined : [chosen.error_code, ...(item.target_error_codes ?? [])].filter(Boolean) as string[]} onContinue={() => onAnswer(chosen.correct)} />
       )}
     </div>
   );

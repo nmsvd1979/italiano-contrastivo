@@ -2,6 +2,7 @@ import { createEmptyCard, fsrs, type Grade, type State } from "ts-fsrs";
 import calibration from "../../../schemas/data/calibration.json";
 import type { Card } from "../generated/card";
 import type { ReviewLog } from "../generated/review-log";
+import { localDate } from "./store";
 
 const scheduler = fsrs({ enable_fuzz: false }); // retención por defecto 0,9: el intervalo en días es igual a la estabilidad
 const DAY_MS = 86_400_000;
@@ -73,10 +74,15 @@ export function review(card: Card, rating: 1 | 2 | 3 | 4, now: Date, opts: Revie
   return { card: updated, log };
 }
 
-/** Tarjetas vencidas, las más atrasadas primero; las que vencen en el futuro no entran. */
+/**
+ * Tarjetas vencidas, las más atrasadas primero; las que vencen en el futuro no entran. Una tarjeta que ya repasaste HOY no vuelve hoy,
+ * aunque FSRS la deje vencer en minutos (los pasos de aprendizaje): si no, al terminar la tanda «seguía quedando repaso» y Hoy nunca
+ * mostraba el ✓. Lo que fallaste vuelve en el Refuerzo y en los repasos de los días siguientes.
+ */
 export function dueCards(cards: Card[], now: Date, limit: number): Card[] {
+  const today = localDate(now);
   return cards
-    .filter((c) => new Date(c.fsrs.due).getTime() <= now.getTime())
+    .filter((c) => new Date(c.fsrs.due).getTime() <= now.getTime() && !(c.fsrs.last_review && localDate(new Date(c.fsrs.last_review)) === today))
     .sort((a, b) => new Date(a.fsrs.due).getTime() - new Date(b.fsrs.due).getTime())
     .slice(0, limit);
 }

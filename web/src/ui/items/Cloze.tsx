@@ -50,6 +50,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       ) : (
         <Feedback ok={result} answer={result ? undefined : <Marked segs={fillSegments(item.text, item.answers[0])} glue="" />}
           said={result ? undefined : `${before}${value.trim()}${after}`}
+          speak={fillSegments(item.text, item.answers[0]).map((x) => x.text).join("")} es={item.hint_es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}
           onContinue={() => onAnswer(retried ? false : result)} />
       )}

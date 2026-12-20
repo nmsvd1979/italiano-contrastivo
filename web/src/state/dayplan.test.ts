@@ -5,6 +5,7 @@ import { BLOCK_OF_STEP, EXTERNA_KEY, HABLA_KEY, planSession, REFUERZO_KEY } from
 import type { WeakSpot } from "./weak";
 import { emptyProgress, markStep, STEPS, stepsFor } from "./course";
 import { planToday } from "./session";
+import { newCard } from "./srs";
 import type { DayProgress } from "./store";
 
 import { readItems } from "../test/realPack";
@@ -155,5 +156,18 @@ describe("sesión de hoy", () => {
     const b = planSession({ plan: planToday({ pack: withReads, cards: [], day: d, now: NOW, units: [entradaHecha] }), day: d, pack: withReads, readIds: new Set([lectura.id]) });
     expect(b.find((x) => x.label === "Lectura fácil")).toMatchObject({ done: true });
     expect(b.find((x) => x.label === "Habla")).toMatchObject({ done: true });
+  });
+});
+
+describe("Repaso en Hoy", () => {
+  const cards = Array.from({ length: 15 }, (_, i) => newCard({ kind: "error_code", ref: `ERR_T${i}` }, "not_applicable", new Date("2026-11-17T12:00:00.000Z")));
+  const repaso = (reviewsDone: number) => {
+    const d: DayProgress = { ...day, reviewsDone };
+    return planSession({ plan: planToday({ pack, cards, day: d, now: NOW, units: [entradaHecha] }), day: d, pack, weak: [], units: [entradaHecha] })[0];
+  };
+  it("sin repasar nada, el repaso está pendiente", () => expect(repaso(0).done).toBe(false));
+  it("a mitad de la tanda sigue pendiente; con una tanda completa (12) queda con ✓ aunque sobren vencidas", () => {
+    expect(repaso(5).done).toBe(false);
+    expect(repaso(12).done).toBe(true);
   });
 });

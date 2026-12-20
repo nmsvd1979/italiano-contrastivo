@@ -1,7 +1,7 @@
 import { STEP_LABEL, stepsFor } from "./course";
 import { STRAND_OF_STEP, type Strand } from "./strands";
 import { MODULE_STEP_LABEL, moduleProgressId, type ModuleStepId } from "./modules";
-import { NEW_WORDS_PER_DAY, type TodayPlan } from "./session";
+import { NEW_WORDS_PER_DAY, REVIEW_CAP, type TodayPlan } from "./session";
 import { localDate, type DayProgress, type StepId, type UnitProgress } from "./store";
 import { stepSeconds } from "./steps";
 import type { ContentPack } from "../content/load";
@@ -61,7 +61,7 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
   const pending = plan.review.due + plan.review.newAvailable;
   const work = pending + plan.review.filler;
   const blocks: SessionBlock[] = [{
-    key: "repaso", strand: "foco", label: "Repaso", title: BLOCKS.repaso.title, seconds: plan.review.seconds, href: "#/repaso", done: work === 0 || (day.reviewsDone > 0 && pending === 0),
+    key: "repaso", strand: "foco", label: "Repaso", title: BLOCKS.repaso.title, seconds: plan.review.seconds, href: "#/repaso", done: work === 0 || (day.reviewsDone > 0 && (pending === 0 || day.reviewsDone >= REVIEW_CAP)),   // una tanda completa (12) cierra el bloque aunque queden más vencidas: vuelven mañana
     subtitle: pending > 0 ? `Hay repaso pendiente${plan.review.filler ? " + práctica de unidades anteriores" : ""}${plan.review.waitingWords ? ` · ${plan.review.waitingWords} palabras nuevas esperan a los próximos días${plan.review.newWordsCap && plan.review.newWordsCap > NEW_WORDS_PER_DAY ? ` (hoy se abren hasta ${plan.review.newWordsCap}, porque tienes muchas esperando)` : ""}` : ""}` : plan.review.filler ? "Práctica de recuperación de unidades anteriores" : "No tienes repasos pendientes ahora.",
   }];
   if (weak.length > 0) {

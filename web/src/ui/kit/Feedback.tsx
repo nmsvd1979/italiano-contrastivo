@@ -1,6 +1,8 @@
 import { type ReactNode, useEffect } from "react";
 import { useRun } from "./RunContext";
 import { playCue } from "../../state/sound";
+import { SpeakButton } from "../SpeakButton";
+import { useRuleFor } from "./RulesContext";
 import type { Seg } from "./diff";
 
 /** `glue`: lo que se pone entre segmentos (un espacio para palabras; nada para una frase con el hueco rellenado). */
@@ -10,16 +12,19 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
 
 /**
  * Hoja inferior de corrección. Al acertar, confirmación breve. Al fallar: «Dijiste» (tachado) frente a «Se dice» (con lo que cambia
- * resaltado), el porqué del ejercicio a la vista, la regla de la unidad plegada, «Ver ficha» si hay ficha y el aviso de que volverá.
+ * resaltado), la traducción al español, la respuesta en voz alta (suena sola; se repite o se oye lenta), el porqué y LA REGLA a la
+ * vista (no plegada), «Ver ficha» si hay ficha y el aviso de que volverá.
+ * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, answer, said, why, extra, lang = "it", onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; why?: string; extra?: ReactNode; lang?: "it" | "es"; onContinue: () => void }) {
+export function Feedback({ ok, answer, said, why, extra, lang = "it", speak, es, codes, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; onContinue: () => void }) {
   const run = useRun();
+  const rule = useRuleFor(codes) ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head">{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
+        <p className="head"><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
         {ok && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
@@ -28,19 +33,17 @@ export function Feedback({ ok, answer, said, why, extra, lang = "it", onContinue
           </dl>
         )}
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}
+        {es && <p className="fb-es"><span>Significa</span> {es}</p>}
+        {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
         {!ok && why && <p className="why">{why}</p>}
         {extra}
-        {!ok && (run.why || run.fichaHref) && (
-          <div className="acts">
-            {run.why && (
-              <details>
-                <summary>Ver la regla</summary>
-                <p>{run.why}</p>
-              </details>
-            )}
-            {run.fichaHref && <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a>}
-          </div>
+        {!ok && rule && (
+          <section className="fb-rule" aria-label="La regla">
+            <h3>La regla</h3>
+            <p>{rule}</p>
+          </section>
         )}
+        {!ok && run.fichaHref && <div className="acts"><a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a></div>}
         {!ok && run.requeue && <p className="again">Este ejercicio volverá al final para que lo repases.</p>}
         <button type="button" className="primary" onClick={onContinue}>Continuar</button>
       </div>

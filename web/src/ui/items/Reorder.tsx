@@ -46,7 +46,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
         </div>
       ) : (
         <Feedback ok={result || override} answer={result ? undefined : <Marked segs={diffWords(written(item.answer), written(built))} />}
-          said={result || override ? undefined : written(built)}
+          said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
           extra={!result && !override ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setOverride(true); }}>Mi orden también es correcto</button><br />

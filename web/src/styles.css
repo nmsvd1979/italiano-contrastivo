@@ -645,3 +645,19 @@ ul.pareja { list-style: none; padding: 0; margin: var(--sp3) 0; display: flex; f
 ul.pareja li { display: flex; align-items: center; justify-content: space-between; gap: var(--sp3); }
 ul.pareja li span { flex: 1; }
 ul.pareja button { flex: none; min-height: 44px; }
+
+/* ───────── Hoja de corrección: icono, traducción, voz y regla a la vista ───────── */
+.feedback .head { display: flex; align-items: center; gap: var(--sp2); }
+.feedback .fb-icon { flex: none; width: 28px; height: 28px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 16px; font-weight: 800; line-height: 1; color: #fff; }
+.feedback[data-state="wrong"] .fb-icon { background: var(--bad); }
+.feedback[data-state="correct"] .fb-icon { background: var(--ok); color: var(--bg); }
+.feedback dl.cmp { padding: var(--sp3); border-radius: var(--r-s, 12px); background: color-mix(in srgb, var(--bad) 7%, var(--card)); }
+.feedback dl.cmp dd.answer { color: var(--ink); }
+.feedback .fb-es { display: flex; gap: var(--sp2); align-items: baseline; padding: var(--sp2) var(--sp3); border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); font-size: var(--t-sm); line-height: 1.4; }
+.feedback .fb-es span { flex: none; font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+.feedback .fb-listen { margin: 0 0 var(--sp2); }
+.feedback .fb-listen .speak { display: flex; flex-wrap: wrap; gap: var(--sp2); align-items: center; }
+.feedback .fb-listen .speak button { min-height: 44px; }
+.feedback .fb-rule { margin: 0 0 var(--sp2); padding: var(--sp3); border-radius: 12px; border-left: 4px solid var(--bad); background: color-mix(in srgb, var(--bad) 6%, var(--card)); }
+.feedback .fb-rule h3 { margin: 0 0 var(--sp1); font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--bad); }
+.feedback .fb-rule p { margin: 0; font-size: var(--t-sm); line-height: 1.45; }

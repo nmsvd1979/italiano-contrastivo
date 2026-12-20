@@ -13,6 +13,7 @@ import { buildInfo } from "./pwa";
 import { MODULE_ID, moduleViews, type ModuleStepId } from "./state/modules";
 import { UpdateBanner } from "./ui/UpdateBanner";
 import { AttemptsProvider } from "./ui/kit/AttemptsContext";
+import { RulesProvider } from "./ui/kit/RulesContext";
 import { AboutScreen } from "./ui/AboutScreen";
 import { CapsuleScreen } from "./ui/CapsuleScreen";
 import { SettingsScreen } from "./ui/SettingsScreen";
@@ -170,6 +171,7 @@ export function App() {
   return (
     <AudioProvider pack={ready.pack} index={ready.audio} words={ready.words}>
     <AttemptsProvider store={ready.store}>
+    <RulesProvider capsules={ready.pack.capsules}>
       <UpdateBanner />
       {isPreview() && (
         <p role="status" className="banner">
@@ -201,6 +203,7 @@ export function App() {
         : <Today {...ready} />}
     {!isFocusRoute(hash) && <footer className="version"><small>Versión {buildInfo().id}</small></footer>}
     {!isFocusRoute(hash) && <TabBar hash={hash} />}
+    </RulesProvider>
     </AttemptsProvider>
     </AudioProvider>
   );

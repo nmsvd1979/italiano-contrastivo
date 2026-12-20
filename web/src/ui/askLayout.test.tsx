@@ -28,7 +28,7 @@ describe("frase en español al centro", () => {
     expect(screen.getByText("¿Cuál es la frase correcta en italiano?").classList.contains("es")).toBe(true);
     fireEvent.click(screen.getByRole("button", { name: "Tu siete Tom?" }));
     expect(ask(container).textContent).toContain("Significa");
-    expect(screen.getByText("¿Tú eres Tom?").closest(".ask")).not.toBeNull();
+    expect(screen.getAllByText("¿Tú eres Tom?").some((e) => e.closest(".ask"))).toBe(true);   // en la pregunta y, abajo, en «Significa» de la hoja
   });
   it("Choice sin sentence_id, con frase ausente o sin proveedor se ve como hoy", () => {
     const sinId = inPack(<ItemView item={choice({ sentence_id: undefined })} onAnswer={() => undefined} />);

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { useSay } from "../audio/AudioContext";
 import { Icon } from "./kit/Icon";
 import { stopSay } from "./speech";
+import { loadReadAloud } from "../state/voice";
 
 // «comunitaria» no es «nativo»: son voluntarios que no están verificados como hablantes nativos.
 const LABEL: Record<"native" | "comunitaria" | "clip" | "system", string> = {
@@ -11,7 +12,7 @@ const LABEL: Record<"native" | "comunitaria" | "clip" | "system", string> = {
   system: "voz del sistema",
 };
 
-export function SpeakButton({ text }: { text: string }) {
+export function SpeakButton({ text, autoPlay = false }: { text: string; autoPlay?: boolean }) {
   const { source, play } = useSay(text);
   const [noVoice, setNoVoice] = useState(false);
   const started = useRef(false);
@@ -23,6 +24,8 @@ export function SpeakButton({ text }: { text: string }) {
     setNoVoice(r === "no_voice");
     setHeard(r === "no_voice" ? null : r);
   };
+  // En la hoja de corrección la respuesta suena sola (si el ajuste está encendido); los botones sirven para repetirla o oírla lenta.
+  useEffect(() => { if (autoPlay && loadReadAloud()) { const t = setTimeout(() => void go(1), 250); return () => clearTimeout(t); } }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [heard, setHeard] = useState<"native" | "comunitaria" | "clip" | "system" | null>(null); // lo que sonó de verdad, no lo previsto
   return (
     <span className="speak">

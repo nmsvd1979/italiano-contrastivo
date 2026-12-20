@@ -43,13 +43,13 @@ describe("hoja de corrección", () => {
     expect(sheet.textContent).toContain("¡Correcto!");
     expect(within(sheet).queryByText("Dijiste")).toBeNull();
     expect(screen.queryByRole("link", { name: "Ver ficha" })).toBeNull();
-    expect(screen.queryByText("Ver la regla")).toBeNull();
+    expect(screen.queryByLabelText("La regla")).toBeNull();
   });
-  it("la regla de la unidad queda plegada", () => {
+  it("la regla de la unidad se ve sin tocar nada (no queda plegada)", () => {
     show({ why: "El español usa tener; el italiano avere." });
     fail();
-    const summary = screen.getByText("Ver la regla");
-    expect(summary.tagName).toBe("SUMMARY");
-    expect(summary.closest("details")?.textContent).toContain("El español usa tener");
+    const rule = screen.getByLabelText("La regla");
+    expect(rule.closest("details")).toBeNull();
+    expect(rule.textContent).toContain("El español usa tener");
   });
 });

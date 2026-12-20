@@ -36,26 +36,26 @@ describe("hoja de retroalimentación", () => {
     expect(sheet.textContent).toContain("No es así");
     expect(sheet.textContent).toContain("Se dice");
     expect(sheet.querySelector("mark")?.textContent).toBe("ho");
-    expect(screen.getByText("Ver la regla")).toBeTruthy();
+    expect(screen.getByLabelText("La regla").textContent).toContain("El español usa tener")
     expect(sheet.textContent).toContain("El español usa tener; el italiano avere.");
     expect(sheet.textContent).toContain("volverá al final");
   });
-  it("al acertar es breve y no ofrece «Ver la regla»", () => {
+  it("al acertar es breve y no muestra la regla", () => {
     render(<ItemRunner items={fromItems([choice(1)])} why="x" onFinish={() => undefined} />);
     fireEvent.click(screen.getByText("Io ho fame."));
     expect(screen.getByRole("status").textContent).toContain("¡Correcto!");
-    expect(screen.queryByText("Ver la regla")).toBeNull();
+    expect(screen.queryByLabelText("La regla")).toBeNull();
   });
 });
 
 describe("escucha y elige", () => {
   const listen = { ...base, id: "l1", type: "choice_l1_distractor", listen: true, prompt_es: "Escucha la frase y elige cómo se escribe.", options: [
     { text: "Questo non è mio figlio.", correct: true }, { text: "Questo non è mio fillio.", correct: false, error_code: "ERR_GLI_PALATAL", distractor_kind: "morphological" }] } as unknown as Item;
-  it("ofrece el audio antes de responder y no lo duplica en la hoja de respuesta", () => {
+  it("ofrece el audio antes de responder y, en la hoja de respuesta, otro para repetirlo", () => {
     render(<ItemRunner items={fromItems([listen])} onFinish={() => undefined} />);
     expect(screen.getAllByText(/Escuchar/)).toHaveLength(1);
     fireEvent.click(screen.getByText("Questo non è mio fillio."));
-    expect(screen.getAllByText(/Escuchar/)).toHaveLength(1);
+    expect(screen.getAllByText(/Escuchar/)).toHaveLength(2);   // el de la pregunta y el de la hoja (suena solo y se puede repetir)
     expect(screen.getByRole("status").querySelector("mark")?.textContent).toBe("figlio.");
   });
 });
