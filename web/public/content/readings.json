@@ -22656,6 +22656,156 @@
     ]
   },
   {
+    "id": "rd_ti_chiamo_perche",
+    "title": "Ti chiamo perché…",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Por qué llama Giulia?",
+        "options": [
+          "Porque está enferma",
+          "Porque perdió el bus",
+          "Porque tiene una pregunta"
+        ],
+        "answer": 2,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿Para qué va Giulia al centro?",
+        "options": [
+          "Para trabajar",
+          "Para comprar un regalo",
+          "Para ver a su mamá"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Por qué Marco no puede en la mañana?",
+        "options": [
+          "Porque estudia",
+          "Porque trabaja",
+          "Porque duerme"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Cuándo le escribe Marco?",
+        "options": [
+          "En la mañana",
+          "Cuando sale de la oficina",
+          "El sábado"
+        ],
+        "answer": 1,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿Qué hace Giulia cuando llega?",
+        "options": [
+          "Llama a Marco",
+          "Compra el regalo sola",
+          "Toma un café"
+        ],
+        "answer": 0,
+        "evidence": 9
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_ti_chiamo_perche_00",
+        "it": "Pronto, Marco? Sono Giulia. Ti chiamo perché ho una domanda.",
+        "es": "¿Aló, Marco? Soy Giulia. Te llamo porque tengo una pregunta.",
+        "speaker": "Giulia",
+        "audio": "cee244370a0f"
+      },
+      {
+        "id": "rd_ti_chiamo_perche_01",
+        "it": "Ciao Giulia! Dimmi.",
+        "es": "¡Hola, Giulia! Dime.",
+        "speaker": "Marco",
+        "audio": "7bddd338a4a5",
+        "voice": 2
+      },
+      {
+        "id": "rd_ti_chiamo_perche_02",
+        "it": "Domani vado in centro per comprare un regalo per mia madre.",
+        "es": "Mañana voy al centro para comprar un regalo para mi mamá.",
+        "speaker": "Giulia",
+        "audio": "4a9ffb7ccca2"
+      },
+      {
+        "id": "rd_ti_chiamo_perche_03",
+        "it": "Bello! Quando è il suo compleanno?",
+        "es": "¡Qué bien! ¿Cuándo es su cumpleaños?",
+        "speaker": "Marco",
+        "audio": "1316361deb8d",
+        "voice": 2
+      },
+      {
+        "id": "rd_ti_chiamo_perche_04",
+        "it": "Sabato. Vieni con me? Tu conosci bene i negozi.",
+        "es": "El sábado. ¿Vienes conmigo? Tú conoces bien las tiendas.",
+        "speaker": "Giulia",
+        "audio": "990f98d8baf4"
+      },
+      {
+        "id": "rd_ti_chiamo_perche_05",
+        "it": "Domani mattina non posso, perché lavoro.",
+        "es": "Mañana en la mañana no puedo, porque trabajo.",
+        "speaker": "Marco",
+        "audio": "e5e2bb57e77b",
+        "voice": 2
+      },
+      {
+        "id": "rd_ti_chiamo_perche_06",
+        "it": "E il pomeriggio?",
+        "es": "¿Y en la tarde?",
+        "speaker": "Giulia",
+        "audio": "3d123d993f75"
+      },
+      {
+        "id": "rd_ti_chiamo_perche_07",
+        "it": "Il pomeriggio sì. Ti scrivo quando esco dall'ufficio.",
+        "es": "En la tarde sí. Te escribo cuando salga de la oficina.",
+        "speaker": "Marco",
+        "audio": "47188ea0aaca",
+        "voice": 2
+      },
+      {
+        "id": "rd_ti_chiamo_perche_08",
+        "it": "Perfetto. Prendo l'autobus per arrivare in centro alle cinque.",
+        "es": "Perfecto. Tomo el bus para llegar al centro a las cinco.",
+        "speaker": "Giulia",
+        "audio": "9b46bc6e5ec5"
+      },
+      {
+        "id": "rd_ti_chiamo_perche_09",
+        "it": "Va bene. Quando arrivi, chiamami.",
+        "es": "Está bien. Cuando llegues, llámame.",
+        "speaker": "Marco",
+        "audio": "29e45bec293b",
+        "voice": 2
+      },
+      {
+        "id": "rd_ti_chiamo_perche_10",
+        "it": "Grazie, Marco! A domani.",
+        "es": "¡Gracias, Marco! Hasta mañana.",
+        "speaker": "Giulia",
+        "audio": "48e86a3f4a85"
+      }
+    ]
+  },
+  {
     "id": "rd_trattoria",
     "title": "Alla trattoria",
     "level": "A1",

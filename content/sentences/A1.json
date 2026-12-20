@@ -1706,6 +1706,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No tengo tiempo para comer ahora.",
+    "es_author": "IA (Claude)",
+    "id": "s_10267428",
+    "it": "Non ho tempo per mangiare adesso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10267428",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -5593,6 +5616,29 @@
       "ERR_CE_AGREEMENT": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Me gusta cuando me besas.",
+    "es_author": "IA (Claude)",
+    "id": "s_11240325",
+    "it": "Mi piace quando mi baci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11240325",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11916,6 +11962,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Mary lo hace porque quiere.",
+    "es_author": "IA (Claude)",
+    "id": "s_12984328",
+    "it": "Mary lo fa perché vuole.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12984328",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -14352,6 +14422,29 @@
     "source_id": "1332784",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Yo canto cuando cocino.",
+    "es_author": "IA (Claude)",
+    "id": "s_13333758",
+    "it": "Io canto quando cucino.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13333758",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -18432,6 +18525,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Como fruta porque tengo hambre.",
+    "es_author": "IA (Claude)",
+    "id": "s_1544956",
+    "it": "Mangio frutta perché ho fame.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1544956",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_UFFICI"
     ],
     "es": "Necesito tu firma aquí.",
@@ -19024,6 +19140,54 @@
     "source_id": "1561717",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando estoy con ella, soy feliz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1561999",
+    "it": "Quando sono con lei sono felice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1561999",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando estoy con ustedes, soy feliz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1562000",
+    "it": "Quando sono con voi sono felice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1562000",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -25249,6 +25413,29 @@
       "ERR_PRESENT_ARE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Empezamos la fiesta cuando llegue él.",
+    "es_author": "IA (Claude)",
+    "id": "s_2188844",
+    "it": "Cominciamo la festa quando arriva lui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2188844",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -32052,6 +32239,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Odio cuando hay mucha gente.",
+    "es_author": "IA (Claude)",
+    "id": "s_2733907",
+    "it": "Odio quando ci sono molte persone.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2733907",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
     "es": "Él te ama mucho.",
@@ -35864,6 +36075,29 @@
     "source_id": "3028365",
     "tag_rules": {
       "ERR_VOC_CUCINA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando llueve se siente triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_3040356",
+    "it": "Quando piove si sente triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3040356",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -40011,6 +40245,29 @@
       "ERR_PRONOME_TONICO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Me cae bien Tom porque es honesto.",
+    "es_author": "IA (Claude)",
+    "id": "s_3429294",
+    "it": "Mi piace Tom perché è onesto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3429294",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -58994,6 +59251,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No tenemos tiempo para esperar.",
+    "es_author": "IA (Claude)",
+    "id": "s_4612569",
+    "it": "Noi non abbiamo tempo per aspettare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4612569",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
     "es": "Ellos quieren esto.",
@@ -62527,6 +62807,51 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No me molestes cuando estoy estudiando.",
+    "es_author": "Shishir",
+    "es_source_id": "521193",
+    "id": "s_521196",
+    "it": "Non mi disturbare quando sto studiando.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "521196",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No me molesten cuando estoy estudiando.",
+    "es_author": "IA (Claude)",
+    "id": "s_521200",
+    "it": "Non mi disturbate quando sto studiando.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "521200",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_ACCENT_TRANSFER"
     ],
     "es": "Ya no lo amo.",
@@ -64936,6 +65261,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Llámenme cuando estén listas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5467521",
+    "it": "Chiamatemi quando siete pronte.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5467521",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -65135,6 +65484,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Tenemos suficiente tiempo para comer.",
+    "es_author": "IA (Claude)",
+    "id": "s_5495136",
+    "it": "Noi abbiamo abbastanza tempo per mangiare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5495136",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_ANIMALI"
     ],
     "es": "¿Cuántos gatos tiene Tom?",
@@ -65243,6 +65615,75 @@
     "source_id": "5511429",
     "tag_rules": {
       "ERR_VOC_TEMPO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy feliz porque estás aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511478",
+    "it": "Sono felice perché sei qui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5511478",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy feliz porque ustedes están aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511480",
+    "it": "Sono felice perché siete qui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5511480",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy feliz porque está aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511482",
+    "it": "Sono felice perché è qui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5511482",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -69432,6 +69873,29 @@
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Los niños lloran cuando tienen hambre.",
+    "es_author": "IA (Claude)",
+    "id": "s_632288",
+    "it": "I bambini piangono quando hanno fame.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "632288",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -76937,6 +77401,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Lo hace cuando está triste.",
+    "es_author": "Seael",
+    "es_source_id": "7997704",
+    "id": "s_7997698",
+    "it": "Lo fa quando è triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7997698",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NATURA"
     ],
     "es": "¿Por qué la hierba es verde?",
@@ -77935,6 +78421,52 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Odio cuando pasa esto.",
+    "es_author": "IA (Claude)",
+    "id": "s_8378752",
+    "it": "Odio quando succede questo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8378752",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Odio cuando Tom lo hace.",
+    "es_author": "IA (Claude)",
+    "id": "s_8379353",
+    "it": "Odio quando Tom lo fa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8379353",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "jacopofar",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -78685,6 +79217,29 @@
     "source_id": "861971",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Tomo agua porque tengo sed.",
+    "es_author": "IA (Claude)",
+    "id": "s_866131",
+    "it": "Bevo acqua perché ho sete.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "866131",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -80291,6 +80846,29 @@
     "source_id": "914298",
     "tag_rules": {},
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando duermo, todo está bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_9155885",
+    "it": "Quando dormo, va tutto bene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9155885",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",

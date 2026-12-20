@@ -5180,6 +5180,164 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "Para unir dos frases: perché (porque) da la causa, quando (cuando) el momento y per + infinitivo (para + infinitivo) la finalidad: Studio perché voglio lavorare in Italia; Quando piove resto a casa; Vado a Roma per studiare. Las palabras se parecen tanto al español que se escapan «porque», «cuando» o «para». Ojo: «perché» también es «por qué» en las preguntas (Perché non vieni?), y después de «quando» va el indicativo (quando arrivi, no el subjuntivo del español «cuando llegues»)."
+    },
+    "id": "cap_err_subordinata_es",
+    "retrieval": [
+      {
+        "id": "it_choice_s_1562000_ERR_SUBORDINATA_ES",
+        "options": [
+          {
+            "correct": true,
+            "text": "Quando sono con voi sono felice."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SUBORDINATA_ES",
+            "text": "Cuando sono con voi sono felice."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la palabra que une las frases.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1562000",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "per"
+        ],
+        "hint_es": "Tenemos suficiente tiempo para comer.",
+        "id": "it_cloze_s_5495136_ERR_SUBORDINATA_ES",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5495136",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "text": "Noi abbiamo abbastanza tempo ___ mangiare.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "quando",
+          "dormo,",
+          "va",
+          "tutto",
+          "bene"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_9155885_ERR_SUBORDINATA_ES",
+        "prompt_es": "Ordena las palabras: «Cuando duermo, todo está bien.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_9155885",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "tokens": [
+          "tutto",
+          "va",
+          "bene",
+          "quando",
+          "dormo,"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_3040356_ERR_SUBORDINATA_ES",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SUBORDINATA_ES",
+            "text": "Cuando piove si sente triste."
+          },
+          {
+            "correct": true,
+            "text": "Quando piove si sente triste."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la palabra que une las frases.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3040356",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "per"
+        ],
+        "hint_es": "No tengo tiempo para comer ahora.",
+        "id": "it_cloze_s_10267428_ERR_SUBORDINATA_ES",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_10267428",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "text": "Non ho tempo ___ mangiare adesso.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "noi",
+          "non",
+          "abbiamo",
+          "tempo",
+          "per",
+          "aspettare"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_4612569_ERR_SUBORDINATA_ES",
+        "prompt_es": "Ordena las palabras: «No tenemos tiempo para esperar.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4612569",
+        "target_error_codes": [
+          "ERR_SUBORDINATA_ES"
+        ],
+        "tokens": [
+          "non",
+          "noi",
+          "tempo",
+          "aspettare",
+          "per",
+          "abbiamo"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Quando sono con lei sono felice."
+      ],
+      "id": "it_translate_s_1561999_ERR_SUBORDINATA_ES",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1561999",
+      "source_es": "Cuando estoy con ella, soy feliz.",
+      "target_error_codes": [
+        "ERR_SUBORDINATA_ES"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A1",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "'Tener' del español corresponde a avere (hai ragione), no a tenere (sostener, mantener)."
     },
     "id": "cap_err_tenere_avere",

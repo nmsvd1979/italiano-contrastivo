@@ -32,6 +32,7 @@
     "cap_err_piacere_accordo",
     "cap_err_pronome_tonico",
     "cap_err_riflessivo_pronome",
+    "cap_err_subordinata_es",
     "cap_err_tenere_avere",
     "cap_err_voc_abiti",
     "cap_err_voc_accordo",
@@ -434,6 +435,11 @@
       "reason": null,
       "usable": 39
     },
+    "ERR_SUBORDINATA_ES": {
+      "capsule": true,
+      "reason": null,
+      "usable": 54
+    },
     "ERR_SUBORDINATE": {
       "capsule": true,
       "reason": null,
@@ -681,18 +687,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3661,
-    "A2": 2071,
+    "A1": 3686,
+    "A2": 2100,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5868,
+    "llm-audit": 5922,
     "me": 26
   },
-  "sentences_used": 5223,
+  "sentences_used": 5277,
   "translation_kind": {
-    "direct": 2505,
-    "llm": 2718
+    "direct": 2507,
+    "llm": 2770
   }
 }

@@ -965,6 +965,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "02ef08e0f041",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "No tengo tiempo para comer ahora.",
+    "es_author": "IA (Claude)",
+    "id": "s_10267428",
+    "it": "Non ho tempo per mangiare adesso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10267428",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dammi un panino."
     ],
@@ -3108,6 +3120,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1123788",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0a65dca4849c",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Me gusta cuando me besas.",
+    "es_author": "IA (Claude)",
+    "id": "s_11240325",
+    "it": "Mi piace quando mi baci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11240325",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -6885,6 +6909,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b5e3d00b37f3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Mary lo hace porque quiere.",
+    "es_author": "IA (Claude)",
+    "id": "s_12984328",
+    "it": "Mary lo fa perché vuole.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12984328",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Non gli piace il caffè."
     ],
@@ -8405,6 +8441,18 @@
     "it": "Parla con me?",
     "license": "CC BY 2.0 FR",
     "source_id": "1332784",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fc64d458132a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Yo canto cuando cocino.",
+    "es_author": "IA (Claude)",
+    "id": "s_13333758",
+    "it": "Io canto quando cucino.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13333758",
     "translation_kind": "llm"
   },
   {
@@ -10979,6 +11027,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d2a4a5a04d11",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Como fruta porque tengo hambre.",
+    "es_author": "IA (Claude)",
+    "id": "s_1544956",
+    "it": "Mangio frutta perché ho fame.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1544956",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi serve la tua firma qui."
     ],
@@ -11314,6 +11374,30 @@
     "it": "Non c'è nessun altro.",
     "license": "CC BY 2.0 FR",
     "source_id": "1561717",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bcabae49bc2f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Cuando estoy con ella, soy feliz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1561999",
+    "it": "Quando sono con lei sono felice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1561999",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4bc5148bd77d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Cuando estoy con ustedes, soy feliz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1562000",
+    "it": "Quando sono con voi sono felice.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1562000",
     "translation_kind": "llm"
   },
   {
@@ -15266,6 +15350,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2187361",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "747b760950ea",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Empezamos la fiesta cuando llegue él.",
+    "es_author": "IA (Claude)",
+    "id": "s_2188844",
+    "it": "Cominciamo la festa quando arriva lui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2188844",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -19257,6 +19353,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9fca786e195c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Odio cuando hay mucha gente.",
+    "es_author": "IA (Claude)",
+    "id": "s_2733907",
+    "it": "Odio quando ci sono molte persone.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2733907",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ti ama tanto."
     ],
@@ -21611,6 +21719,18 @@
     "it": "C'è del latte in frigorifero.",
     "license": "CC BY 2.0 FR",
     "source_id": "3028365",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "f0ca51423fbe",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Cuando llueve se siente triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_3040356",
+    "it": "Quando piove si sente triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3040356",
     "translation_kind": "llm"
   },
   {
@@ -24073,6 +24193,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3424763",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e049f00cc5f0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Me cae bien Tom porque es honesto.",
+    "es_author": "IA (Claude)",
+    "id": "s_3429294",
+    "it": "Mi piace Tom perché è onesto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3429294",
+    "translation_kind": "llm"
   },
   {
     "audio": "6f2205101b46",
@@ -33380,6 +33512,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1e3235f08787",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No tenemos tiempo para esperar.",
+    "es_author": "IA (Claude)",
+    "id": "s_4612569",
+    "it": "Noi non abbiamo tempo per aspettare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4612569",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Vogliono questo."
     ],
@@ -35404,6 +35548,31 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "75e96ed38872",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "No me molestes cuando estoy estudiando.",
+    "es_author": "Shishir",
+    "es_source_id": "521193",
+    "id": "s_521196",
+    "it": "Non mi disturbare quando sto studiando.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "521196",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "b3fa700a8406",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "No me molesten cuando estoy estudiando.",
+    "es_author": "IA (Claude)",
+    "id": "s_521200",
+    "it": "Non mi disturbate quando sto studiando.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "521200",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "035488c904ac",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -36691,6 +36860,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2c963a366e01",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Llámenme cuando estén listas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5467521",
+    "it": "Chiamatemi quando siete pronte.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5467521",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Che ragazzo simpatico è Luis!"
     ],
@@ -36777,6 +36958,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8f7d97ca1d3b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tenemos suficiente tiempo para comer.",
+    "es_author": "IA (Claude)",
+    "id": "s_5495136",
+    "it": "Noi abbiamo abbastanza tempo per mangiare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5495136",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "ca6d91b216e9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -36846,6 +37039,42 @@
     "it": "Io vengo a luglio.",
     "license": "CC BY 2.0 FR",
     "source_id": "5511429",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "51caeed9aa13",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy feliz porque estás aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511478",
+    "it": "Sono felice perché sei qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5511478",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c7e0dd65c5f4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy feliz porque ustedes están aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511480",
+    "it": "Sono felice perché siete qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5511480",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "141b6a957a99",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Estoy feliz porque está aquí.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511482",
+    "it": "Sono felice perché è qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5511482",
     "translation_kind": "llm"
   },
   {
@@ -39145,6 +39374,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "632220",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "68722662eab2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Los niños lloran cuando tienen hambre.",
+    "es_author": "IA (Claude)",
+    "id": "s_632288",
+    "it": "I bambini piangono quando hanno fame.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "632288",
+    "translation_kind": "llm"
   },
   {
     "audio": "68fa8cbfcfc2",
@@ -43849,6 +44090,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "e40106d72674",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Lo hace cuando está triste.",
+    "es_author": "Seael",
+    "es_source_id": "7997704",
+    "id": "s_7997698",
+    "it": "Lo fa quando è triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7997698",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Perché è verde l'erba?"
     ],
@@ -44481,6 +44735,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "da179b3b090e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Odio cuando pasa esto.",
+    "es_author": "IA (Claude)",
+    "id": "s_8378752",
+    "it": "Odio quando succede questo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8378752",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "90b7feb65f56",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Odio cuando Tom lo hace.",
+    "es_author": "IA (Claude)",
+    "id": "s_8379353",
+    "it": "Odio quando Tom lo fa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8379353",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Naturalmente è lei."
     ],
@@ -44977,6 +45255,18 @@
     "it": "Vive da solo.",
     "license": "CC BY 2.0 FR",
     "source_id": "861971",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a94540130e9c",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "Tomo agua porque tengo sed.",
+    "es_author": "IA (Claude)",
+    "id": "s_866131",
+    "it": "Bevo acqua perché ho sete.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "866131",
     "translation_kind": "llm"
   },
   {
@@ -45968,6 +46258,18 @@
     "it": "Il mio album è qua.",
     "license": "CC BY 2.0 FR",
     "source_id": "9115360",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b8e28eb4d3d9",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Cuando duermo, todo está bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_9155885",
+    "it": "Quando dormo, va tutto bene.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9155885",
     "translation_kind": "llm"
   },
   {
@@ -50415,6 +50717,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ad33e5985c10",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy bostezando porque estoy cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_10149271",
+    "it": "Sto sbadigliando perché sono stanco.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10149271",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lavora dalle nove alle cinque e trenta."
     ],
@@ -51419,6 +51733,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "49ec8e79e464",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Necesito los lentes para leer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1090120",
+    "it": "Mi servono gli occhiali per leggere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1090120",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ha iniziato a imparare l'esperanto."
     ],
@@ -51466,6 +51792,18 @@
     "it": "Le piace il tè?",
     "license": "CC BY 2.0 FR",
     "source_id": "1098236",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "869b78619095",
+    "author": "ml_tatoeba",
+    "cefr_estimate": "A2",
+    "es": "Guarden silencio cuando hablo.",
+    "es_author": "IA (Claude)",
+    "id": "s_10989232",
+    "it": "State in silenzio quando parlo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10989232",
     "translation_kind": "llm"
   },
   {
@@ -54395,6 +54733,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "db98a3e27b3b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me da vergüenza porque actué de forma estúpida.",
+    "es_author": "IA (Claude)",
+    "id": "s_13189181",
+    "it": "Mi vergogno perché ho agito in modo stupido.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13189181",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "f83b508f4470",
     "author": "Rovo",
     "cefr_estimate": "A2",
@@ -54404,6 +54754,18 @@
     "it": "Non leggere questo!",
     "license": "CC BY 2.0 FR",
     "source_id": "13227835",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "70cf11bb7f38",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cuando lo llamo, nadie contesta.",
+    "es_author": "IA (Claude)",
+    "id": "s_1327069",
+    "it": "Quando gli telefono non risponde nessuno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1327069",
     "translation_kind": "llm"
   },
   {
@@ -54483,6 +54845,18 @@
     "it": "Giocherà a tennis dopo la scuola?",
     "license": "CC BY 2.0 FR",
     "source_id": "13302375",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c8bbb76d663f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Uso internet para hacer negocios.",
+    "es_author": "IA (Claude)",
+    "id": "s_13302707",
+    "it": "Utilizzo Internet per fare affari.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13302707",
     "translation_kind": "llm"
   },
   {
@@ -59026,6 +59400,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "eb5a0544097d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Está ausente porque está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2221457",
+    "it": "È assente perché è ammalata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2221457",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5e57cd415293",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella está ausente porque está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2221458",
+    "it": "Lei è assente perché è ammalata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2221458",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi sono alzata un'ora fa."
     ],
@@ -59164,6 +59562,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2282212",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "390730578be0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No interrumpan cuando alguien está hablando.",
+    "es_author": "IA (Claude)",
+    "id": "s_2336382",
+    "it": "Non interrompete quando qualcuno sta parlando.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2336382",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -59689,6 +60099,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "63b85aed6a76",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No fumen cuando estén de servicio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2458148",
+    "it": "Non fumate quando siete in servizio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2458148",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e25a230b9df9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No fume cuando esté de servicio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2458149",
+    "it": "Non fumi quando è in servizio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2458149",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Perché lui non può venire?"
     ],
@@ -59922,6 +60356,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2520355",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b3cb18be4cc2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy engordando porque como muchos dulces.",
+    "es_author": "IA (Claude)",
+    "id": "s_2523989",
+    "it": "Sto ingrassando perché mangio molti dolci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2523989",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -61625,6 +62071,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "03925c4a8f74",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy enojada porque alguien me robó la bicicleta.",
+    "es_author": "IA (Claude)",
+    "id": "s_3074771",
+    "it": "Sono arrabbiata perché qualcuno mi ha rubato la bicicletta.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3074771",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Arriva sempre in orario.",
       "Arriva sempre puntuale."
@@ -61638,6 +62096,18 @@
     "it": "Lui è sempre in orario.",
     "license": "CC BY 2.0 FR",
     "source_id": "3075000",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "32c5ecead85d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cenemos fuera para variar un poco.",
+    "es_author": "IA (Claude)",
+    "id": "s_3075683",
+    "it": "Ceniamo fuori per cambiare un po'.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3075683",
     "translation_kind": "llm"
   },
   {
@@ -63492,6 +63962,66 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8a74d9bf0b7c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hazlo cuando tengas tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640876",
+    "it": "Fallo quando hai tempo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640876",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "31dd34f2ea82",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hazla cuando tengas tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640877",
+    "it": "Falla quando hai tempo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640877",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b98ba98e9164",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hágala cuando tenga tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640880",
+    "it": "La faccia quando ha tempo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640880",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3048eb3aacf6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Háganlo cuando tengan tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640881",
+    "it": "Fatelo quando avete tempo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640881",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "557144ed0b87",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Háganla cuando tengan tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640882",
+    "it": "Fatela quando avete tempo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3640882",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Per me hai torto.",
       "A mio parere ti sbagli."
@@ -65308,6 +65838,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2b6b391cc999",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Dale esta carta cuando venga.",
+    "es_author": "IA (Claude)",
+    "id": "s_3961214",
+    "it": "Dalle questa lettera quando viene.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3961214",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "ea292f17491d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -65827,6 +66369,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4ca7aec5a563",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom se está preparando para salir.",
+    "es_author": "IA (Claude)",
+    "id": "s_4106579",
+    "it": "Tom si sta preparando per uscire.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4106579",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Siete tutti pronti per l'escursione?"
     ],
@@ -66216,6 +66770,18 @@
     "it": "Voi siete rimaste.",
     "license": "CC BY 2.0 FR",
     "source_id": "4260531",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9284581c7d67",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy aquí para disculparme.",
+    "es_author": "IA (Claude)",
+    "id": "s_4268949",
+    "it": "Io sono qui per scusarmi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4268949",
     "translation_kind": "llm"
   },
   {
@@ -69585,6 +70151,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ffd58009bd47",
+    "author": "dnnywld",
+    "cefr_estimate": "A2",
+    "es": "Quítate el sombrero cuando entres.",
+    "es_author": "IA (Claude)",
+    "id": "s_5846822",
+    "it": "Togliti il cappello quando entri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5846822",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "850a883df52d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69594,6 +70172,18 @@
     "it": "Non andare a Boston.",
     "license": "CC BY 2.0 FR",
     "source_id": "5869696",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d23b1c5dc110",
+    "author": "WM3DAS",
+    "cefr_estimate": "A2",
+    "es": "Te envidio porque tienes un buen jefe.",
+    "es_author": "IA (Claude)",
+    "id": "s_5873696",
+    "it": "Ti invidio perché hai un buon capo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5873696",
     "translation_kind": "llm"
   },
   {
@@ -69887,6 +70477,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8ec819eeed4f",
+    "author": "bruno_b",
+    "cefr_estimate": "A2",
+    "es": "Cuando hablo japonés, parezco un niño.",
+    "es_author": "IA (Claude)",
+    "id": "s_606237",
+    "it": "Quando parlo giapponese, sembro un bambino.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "606237",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il programma inizia alle nove."
     ],
@@ -70170,6 +70772,18 @@
     "it": "All'improvviso ho sentito un urlo.",
     "license": "CC BY 2.0 FR",
     "source_id": "616997",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "01dcac399b48",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Está ahorrando para irse al extranjero.",
+    "es_author": "IA (Claude)",
+    "id": "s_617605",
+    "it": "Sta risparmiando per andare all'estero.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "617605",
     "translation_kind": "llm"
   },
   {
@@ -71555,6 +72169,18 @@
     "it": "Faccio i miei compiti dopo la scuola.",
     "license": "CC BY 2.0 FR",
     "source_id": "6988910",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "f920a3fe5f8c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Qué linda mañana para pescar!",
+    "es_author": "IA (Claude)",
+    "id": "s_7003857",
+    "it": "Che bella mattina per pescare!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7003857",
     "translation_kind": "llm"
   },
   {
@@ -73573,6 +74199,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3885b64b7b5f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Odio cuando pasa esto.",
+    "es_author": "IA (Claude)",
+    "id": "s_8378753",
+    "it": "Odio quando capita questo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8378753",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Odia i turisti, non è vero?",
       "Odia i turisti, no?"
@@ -73758,6 +74396,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "850517",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "201c6343edb3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Le debo mucho porque me salvó la vida.",
+    "es_author": "IA (Claude)",
+    "id": "s_853744",
+    "it": "Gli devo molto perché mi ha salvato la vita.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "853744",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [

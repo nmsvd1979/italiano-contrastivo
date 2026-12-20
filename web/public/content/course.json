@@ -442,7 +442,8 @@
       ],
       "units": [
         "u73",
-        "u74"
+        "u74",
+        "u113"
       ],
       "entry_reading": "rd_telefono",
       "roleplays": [
@@ -16488,6 +16489,120 @@
           "start": 11,
           "end": 16,
           "wrong": "dogana"
+        }
+      ]
+    },
+    {
+      "id": "u113",
+      "level": "A1",
+      "title": "Unir frases: perché, quando, per + infinitivo",
+      "goal_es": "Dar la causa (perché), el momento (quando) y la finalidad (per + infinitivo) sin pasar al español: porque, cuando, para.",
+      "codes": [
+        "ERR_SUBORDINATA_ES"
+      ],
+      "why_here": "En llamadas y mensajes explicas por qué llamas, cuándo vuelves y para qué haces algo: es el momento de unir frases.",
+      "ficha_es": "Tres palabras para unir dos frases:\n\n• perché = porque (causa): Non vengo perché lavoro. En una pregunta, la misma palabra es «por qué»: Perché non vieni? — Perché lavoro.\n• quando = cuando (tiempo): Quando piove, resto a casa. Ojo: después de «quando» va el indicativo, no el subjuntivo del español: Ti chiamo quando arrivo (te llamo cuando llegue). Para el futuro también sirve el futuro: quando arriverò.\n• per + infinitivo = para + infinitivo (finalidad): Vado in centro per comprare un regalo. Studio l'italiano per lavorare in Italia.\n\nSe parecen tanto al español que se escapan «porque», «cuando» y «para»: en italiano no existen así.",
+      "readings": [
+        "rd_ti_chiamo_perche"
+      ],
+      "status": "active",
+      "explanation_es": "Para unir dos frases: perché (porque) da la causa, quando (cuando) el momento y per + infinitivo (para + infinitivo) la finalidad: Studio perché voglio lavorare in Italia; Quando piove resto a casa; Vado a Roma per studiare. Las palabras se parecen tanto al español que se escapan «porque», «cuando» o «para». Ojo: «perché» también es «por qué» en las preguntas (Perché non vieni?), y después de «quando» va el indicativo (quando arrivi, no el subjuntivo del español «cuando llegues»).",
+      "parts": {
+        "descubre": [
+          "s_1561999",
+          "s_1562000",
+          "s_5495136",
+          "s_9155885"
+        ],
+        "practica": [
+          "s_1561999",
+          "s_1562000",
+          "s_5495136",
+          "s_9155885",
+          "s_3040356",
+          "s_4612569",
+          "s_13333758",
+          "s_866131",
+          "s_8378752",
+          "s_1544956",
+          "s_5467521",
+          "s_2188844",
+          "s_11240325",
+          "s_521200",
+          "s_4268949",
+          "s_7003857",
+          "s_13302707",
+          "s_3075683",
+          "s_617605",
+          "s_606237",
+          "s_3640876",
+          "s_3640877",
+          "s_3640880",
+          "s_3640881",
+          "s_3640882",
+          "s_8378753",
+          "s_10989232",
+          "s_5846822",
+          "s_10149271",
+          "s_1090120",
+          "s_1327069",
+          "s_2523989",
+          "s_2458149",
+          "s_3961214",
+          "s_5873696",
+          "s_2458148",
+          "s_2336382",
+          "s_2221457",
+          "s_2221458",
+          "s_13189181",
+          "s_3074771",
+          "s_853744"
+        ],
+        "escucha": [
+          "s_1561999",
+          "s_4612569",
+          "s_5467521",
+          "s_7003857",
+          "s_3640876",
+          "s_8378753",
+          "s_1327069",
+          "s_2458148"
+        ],
+        "prueba": [
+          "s_10267428",
+          "s_7997698",
+          "s_5511482",
+          "s_5511478",
+          "s_5511480",
+          "s_632288",
+          "s_2733907",
+          "s_521196"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1561999",
+          "start": 0,
+          "end": 6,
+          "wrong": "Cuando"
+        },
+        {
+          "id": "s_1562000",
+          "start": 0,
+          "end": 6,
+          "wrong": "Cuando"
+        },
+        {
+          "id": "s_5495136",
+          "start": 29,
+          "end": 32,
+          "wrong": "para"
+        },
+        {
+          "id": "s_9155885",
+          "start": 0,
+          "end": 6,
+          "wrong": "Cuando"
         }
       ]
     },

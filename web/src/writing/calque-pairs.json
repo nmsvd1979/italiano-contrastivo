@@ -795,6 +795,11 @@
     "wrong": "Mi piace il suono di il pianoforte."
   },
   {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Mangio frutta perché ho fame.",
+    "wrong": "Mangio frutta perché tengo fame."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ho bisogno della tua firma qui.",
     "wrong": "Ho bisogno di la tua firma qui."
@@ -1338,6 +1343,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Solitamente mi sveglio alle sei.",
     "wrong": "Solitamente mi sveglio a le sei."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Odio quando ci sono molte persone.",
+    "wrong": "Odio quando c'è molte persone."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -2420,6 +2430,11 @@
     "wrong": "Tom sta andando in la direzione sbagliata."
   },
   {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "I bambini piangono quando hanno fame.",
+    "wrong": "I bambini piangono quando tengono fame."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Lei ha bisogno del nostro aiuto.",
     "wrong": "Lei ha bisogno di il nostro aiuto."
@@ -2853,6 +2868,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Mi piace la sua musica.",
     "wrong": "Mi piace sua musica."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Bevo acqua perché ho sete.",
+    "wrong": "Bevo acqua perché tengo sete."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4975,6 +4995,11 @@
     "wrong": "Sei già stato in Parigi?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Dalle questa lettera quando viene.",
+    "wrong": "Da le questa lettera quando viene."
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Dopo un'ora di macchina, siamo arrivati all'aeroporto.",
     "wrong": "Dopo un'ora di macchina, abbiamo arrivati all'aeroporto."
@@ -5428,6 +5453,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "All'improvviso ho sentito un urlo.",
     "wrong": "A l'improvviso ho sentito un urlo."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sta risparmiando per andare all'estero.",
+    "wrong": "Sta risparmiando per andare a l'estero."
   },
   {
     "code": "ERR_COMPARATIVE_DI",

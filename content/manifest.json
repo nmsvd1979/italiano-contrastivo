@@ -16,7 +16,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3749,
+    "Guybrush88": 3793,
     "Hachiko": 1,
     "Heracleum": 41,
     "IA (Claude)": 198,
@@ -34,7 +34,7 @@
     "Nuel": 20,
     "PazEr": 1,
     "Pepze": 1,
-    "Pharamp": 590,
+    "Pharamp": 592,
     "Prodepon": 1,
     "Ricardo14": 10,
     "Roverandom789133": 1,
@@ -57,7 +57,7 @@
     "Virgilia": 2,
     "Viscio": 1,
     "Vy": 1,
-    "WM3DAS": 9,
+    "WM3DAS": 10,
     "Zaghawa": 4,
     "_Martina_": 1,
     "acbarbosa": 1,
@@ -72,14 +72,14 @@
     "axcutul": 1,
     "bailujia": 18,
     "bjoky": 1,
-    "bruno_b": 12,
+    "bruno_b": 13,
     "capiceddhra": 2,
-    "carlosalberto": 116,
+    "carlosalberto": 119,
     "chinro": 2,
     "ciampix": 3,
     "davzog": 1,
     "dif1754": 1,
-    "dnnywld": 81,
+    "dnnywld": 82,
     "dpu": 1,
     "elgranjuego": 5,
     "ema_rega": 2,
@@ -118,6 +118,7 @@
     "miccap": 6,
     "mimline": 1,
     "miravalles": 1,
+    "ml_tatoeba": 1,
     "mraz": 4,
     "nancy": 9,
     "ninefi": 1,
@@ -130,7 +131,7 @@
     "rado": 78,
     "radu107": 1,
     "remod": 6,
-    "riccioberto": 186,
+    "riccioberto": 187,
     "rul": 4,
     "samir_t": 1,
     "saverius": 2,
@@ -235,6 +236,7 @@
     "ERR_SI_IMPERSONALE": 47,
     "ERR_SPAZIO_PREP": 41,
     "ERR_STARE_GERUNDIO": 39,
+    "ERR_SUBORDINATA_ES": 54,
     "ERR_SUBORDINATE": 53,
     "ERR_TEMPO_FA_DA": 47,
     "ERR_TENERE_AVERE": 47,
@@ -348,17 +350,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3661,
-    "A2": 2071,
+    "A1": 3686,
+    "A2": 2100,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5868,
+    "llm-audit": 5922,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2674,
-    "llm": 3220
+    "direct": 2676,
+    "llm": 3272
   }
 }

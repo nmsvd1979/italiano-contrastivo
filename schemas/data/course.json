@@ -443,7 +443,8 @@
       ],
       "units": [
         "u73",
-        "u74"
+        "u74",
+        "u113"
       ],
       "entry_reading": "rd_telefono",
       "roleplays": [
@@ -2307,6 +2308,20 @@
       "ficha_es": "El imperativo de voi es igual al presente de voi: parlate (hablen), aprite (abran), leggete (lean), venite (vengan), fate (hagan), andate (vayan), dite (digan).\n\nEl «ustedes» de América usa el subjuntivo: «¡Abran!», «¡Vengan!». Copiarlo da «Aprano!», «Vengano!», que en italiano es otra cosa (el mandato formal a varias personas, muy raro hoy). Con amigos, en familia o en clase va la forma de voi.\n\nNegativo: non + forma de voi: Non parlate! (¡No hablen!), Non toccate! (¡No toquen!).",
       "readings": [
         "rd_in_classe_ragazzi"
+      ]
+    },
+    {
+      "id": "u113",
+      "level": "A1",
+      "title": "Unir frases: perché, quando, per + infinitivo",
+      "goal_es": "Dar la causa (perché), el momento (quando) y la finalidad (per + infinitivo) sin pasar al español: porque, cuando, para.",
+      "codes": [
+        "ERR_SUBORDINATA_ES"
+      ],
+      "why_here": "En llamadas y mensajes explicas por qué llamas, cuándo vuelves y para qué haces algo: es el momento de unir frases.",
+      "ficha_es": "Tres palabras para unir dos frases:\n\n• perché = porque (causa): Non vengo perché lavoro. En una pregunta, la misma palabra es «por qué»: Perché non vieni? — Perché lavoro.\n• quando = cuando (tiempo): Quando piove, resto a casa. Ojo: después de «quando» va el indicativo, no el subjuntivo del español: Ti chiamo quando arrivo (te llamo cuando llegue). Para el futuro también sirve el futuro: quando arriverò.\n• per + infinitivo = para + infinitivo (finalidad): Vado in centro per comprare un regalo. Studio l'italiano per lavorare in Italia.\n\nSe parecen tanto al español que se escapan «porque», «cuando» y «para»: en italiano no existen así.",
+      "readings": [
+        "rd_ti_chiamo_perche"
       ]
     },
     {

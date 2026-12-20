@@ -1,0 +1,721 @@
+[
+ {
+  "id": "s_1512425",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: «Ecco perché» = «por eso»: no es «porque» causal. / auditor 2: «ecco perché» = por eso; no es causal subordinante / el detector ya no la toma"
+ },
+ {
+  "id": "s_8251023",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Pregunta indirecta («por qué»), no causa. / auditor 2: pregunta indirecta (por qué) / el detector ya no la toma"
+ },
+ {
+  "id": "s_866131",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Tomo agua porque tengo sed.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1544956",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Como fruta porque tengo hambre.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4766541",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta, pero contenido rebuscado y poco útil. / auditor 2: raro, tono poético"
+ },
+ {
+  "id": "s_11798849",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Causa clara. / auditor 2: gramatical pero algo artificial"
+ },
+ {
+  "id": "s_3429294",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Me cae bien Tom porque es honesto.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5511478",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy feliz porque estás aquí.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4766535",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta, pero contenido rebuscado. / auditor 2: raro, tono poético"
+ },
+ {
+  "id": "s_2221457",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Está ausente porque está enferma.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1544958",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Casi duplicado de s_1544956. / auditor 2: casi duplicado de s_1544956 / casi duplicada de otra frase"
+ },
+ {
+  "id": "s_12984328",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Mary lo hace porque quiere.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3756016",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: «Ecco perché» = «por eso»: no es «porque» causal. / auditor 2: «ecco perché» = por eso; no es causal subordinante / el detector ya no la toma"
+ },
+ {
+  "id": "s_10149271",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy bostezando porque estoy cansado.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2523989",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy engordando porque como muchos dulces.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5511480",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy feliz porque ustedes están aquí.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5511482",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy feliz porque está aquí.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8251020",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Pregunta indirecta («por qué»), no causa. / auditor 2: pregunta indirecta (por qué) / el detector ya no la toma"
+ },
+ {
+  "id": "s_2812449",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Causal correcto, aunque sin contexto. / auditor 2: «È perché…» suelto, depende de contexto"
+ },
+ {
+  "id": "s_568702",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Causal correcto. / auditor 2: «È perché…» suelto, depende de contexto"
+ },
+ {
+  "id": "s_2147782",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Quello è perché» poco natural y matiz sexista. / auditor 2: «Quello è perché» calca el inglés, poco natural"
+ },
+ {
+  "id": "s_2221458",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Ella está ausente porque está enferma.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2812450",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Causal correcto. / auditor 2: «È perché…» suelto, depende de contexto"
+ },
+ {
+  "id": "s_12039818",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Cita bíblica; «perdonale» atípico (lo usual es «perdonali»). / auditor 2: cita religiosa; «perdonale» en femenino resulta raro"
+ },
+ {
+  "id": "s_5873696",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Te envidio porque tienes un buen jefe.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3074771",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy enojada porque alguien me robó la bicicleta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13189181",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Me da vergüenza porque actué de forma estúpida.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_853744",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Le debo mucho porque me salvó la vida.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2350476",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Pregunta indirecta («por qué»), no causa. / auditor 2: pregunta indirecta (por qué) / el detector ya no la toma"
+ },
+ {
+  "id": "s_2377686",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Femenino sin referente claro (¿el agua, la cerveza?). / auditor 2: «fredda» sin referente femenino; confuso fuera de contexto"
+ },
+ {
+  "id": "s_9155885",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando duermo, todo está bien.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11240325",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Me gusta cuando me besas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5846822",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Quítate el sombrero cuando entres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640880",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Hágala cuando tenga tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640882",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Háganla cuando tengan tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_521196",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No me molestes cuando estoy estudiando.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_521200",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No me molesten cuando estoy estudiando.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5003386",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Temporal claro; «fa così» sería más idiomático. / auditor 2: «fa questo» suena algo forzado (mejor «fa così»/«lo fa»)"
+ },
+ {
+  "id": "s_3040356",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando llueve se siente triste.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8378753",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Odio cuando pasa esto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640877",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Hazla cuando tengas tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7997698",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Lo hace cuando está triste.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640876",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Hazlo cuando tengas tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3961214",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Dale esta carta cuando venga.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2336382",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No interrumpan cuando alguien está hablando.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_632288",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Los niños lloran cuando tienen hambre.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8379353",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Odio cuando Tom lo hace.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2188844",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Empezamos la fiesta cuando llegue él.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2733907",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Odio cuando hay mucha gente.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2458148",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No fumen cuando estén de servicio.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1561999",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando estoy con ella, soy feliz.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1562000",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando estoy con ustedes, soy feliz.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8378752",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Odio cuando pasa esto.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3640881",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Háganlo cuando tengan tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2458149",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No fume cuando esté de servicio.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5467521",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Llámenme cuando estén listas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13333758",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Yo canto cuando cocino.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_606237",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando hablo japonés, parezco un niño.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1327069",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cuando lo llamo, nadie contesta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_842746",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Da quando» = desde que (otro conector) y el tiempo debería ser «eravamo». / auditor 2: «da quando» = desde que, y el tiempo debería ser «eravamo» / el detector ya no la toma"
+ },
+ {
+  "id": "s_10989232",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Guarden silencio cuando hablo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2377682",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Temporal claro. / auditor 2: «è freddo» ambiguo: para el clima es «fa freddo»"
+ },
+ {
+  "id": "s_3414434",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Troppo… per» es consecutivo, no finalidad; contenido raro. / auditor 2: raro/poético; además consecutivo"
+ },
+ {
+  "id": "s_5495136",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Tenemos suficiente tiempo para comer.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4106579",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Tom se está preparando para salir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13302707",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Uso internet para hacer negocios.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7003857",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "¡Qué linda mañana para pescar!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5225447",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ },
+ {
+  "id": "s_8631743",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Insulto («stupido») y tema de vivir/morir. / auditor 2: insultante"
+ },
+ {
+  "id": "s_4612569",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No tenemos tiempo para esperar.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_419404",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ },
+ {
+  "id": "s_2850477",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta, pero idiomática y con tono religioso/ominoso. / auditor 2: tema religioso/raro; consecutivo"
+ },
+ {
+  "id": "s_1090120",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Necesito los lentes para leer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1267928",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Calco del inglés; lo natural sería «non ha intenzione di andare». / auditor 2: calco del inglés, poco natural"
+ },
+ {
+  "id": "s_8667441",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Pietrificata» es vocabulario raro. / auditor 2: léxico raro («pietrificata»); consecutivo"
+ },
+ {
+  "id": "s_2018322",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ },
+ {
+  "id": "s_3564685",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Finalidad correcta pero sin contexto y registro coloquial. / auditor 2: final, pero sin contexto resulta extraña"
+ },
+ {
+  "id": "s_11626418",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final; algo forzada"
+ },
+ {
+  "id": "s_1699883",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Tema de la muerte; poco adecuado. / auditor 2: tema de muerte; consecutivo"
+ },
+ {
+  "id": "s_617605",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Está ahorrando para irse al extranjero.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1752720",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Vulgar y es «stare per» (estar a punto de), no finalidad. / auditor 2: vulgar y «stare per» / el detector ya no la toma"
+ },
+ {
+  "id": "s_10269919",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Mensaje técnico sin verbo; no es frase de uso cotidiano. / auditor 2: mensaje técnico sin verbo, no es frase de conversación"
+ },
+ {
+  "id": "s_3577626",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Contenido desagradable. / auditor 2: tema desagradable"
+ },
+ {
+  "id": "s_5495112",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Abbastanza… per»; en español «para». / auditor 2: «tempo per» + infinitivo / casi duplicada de otra frase"
+ },
+ {
+  "id": "s_11752536",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ },
+ {
+  "id": "s_2388792",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Frase extraña (texto de interfaz). / auditor 2: texto de interfaz, raro"
+ },
+ {
+  "id": "s_13302706",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Finalidad clara. / auditor 2: final claro / casi duplicada de otra frase"
+ },
+ {
+  "id": "s_13278888",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ },
+ {
+  "id": "s_3075683",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Cenemos fuera para variar un poco.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4747605",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Consecutivo con «para»; algo formal. / auditor 2: «sufficientemente … per» consecutivo y pesado"
+ },
+ {
+  "id": "s_4612568",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Equivale a «para» + infinitivo. / auditor 2: «tempo per» + infinitivo / casi duplicada de otra frase"
+ },
+ {
+  "id": "s_7003858",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Duplicado de s_7003857 con «mattinata». / auditor 2: finalidad nominal; variante de s_7003857 / casi duplicada de otra frase"
+ },
+ {
+  "id": "s_4268949",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "Estoy aquí para disculparme.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10267428",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "keep",
+  "espanol": "No tengo tiempo para comer ahora.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4405285",
+  "codigo": "ERR_SUBORDINATA_ES",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Troppo… per»; en español «para». / auditor 2: «troppo/abbastanza … per» es consecutivo, no final"
+ }
+]

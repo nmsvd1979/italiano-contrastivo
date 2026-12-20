@@ -4523,6 +4523,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy bostezando porque estoy cansado.",
+    "es_author": "IA (Claude)",
+    "id": "s_10149271",
+    "it": "Sto sbadigliando perché sono stanco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10149271",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_ORA_ES"
     ],
     "es": "Trabaja desde las nueve hasta las cinco y media.",
@@ -6199,6 +6222,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Necesito los lentes para leer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1090120",
+    "it": "Mi servono gli occhiali per leggere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1090120",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "leonardo",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -6284,6 +6330,29 @@
     "source_id": "1098236",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "ml_tatoeba",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Guarden silencio cuando hablo.",
+    "es_author": "IA (Claude)",
+    "id": "s_10989232",
+    "it": "State in silenzio quando parlo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10989232",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -11323,6 +11392,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Me da vergüenza porque actué de forma estúpida.",
+    "es_author": "IA (Claude)",
+    "id": "s_13189181",
+    "it": "Mi vergogno perché ho agito in modo stupido.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13189181",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Rovo",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -11342,6 +11434,29 @@
     "source_id": "13227835",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando lo llamo, nadie contesta.",
+    "es_author": "IA (Claude)",
+    "id": "s_1327069",
+    "it": "Quando gli telefono non risponde nessuno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1327069",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -11483,6 +11598,29 @@
     "source_id": "13302375",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Uso internet para hacer negocios.",
+    "es_author": "IA (Claude)",
+    "id": "s_13302707",
+    "it": "Utilizzo Internet per fare affari.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13302707",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -19256,6 +19394,52 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Está ausente porque está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2221457",
+    "it": "È assente perché è ammalata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2221457",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Ella está ausente porque está enferma.",
+    "es_author": "IA (Claude)",
+    "id": "s_2221458",
+    "it": "Lei è assente perché è ammalata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2221458",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -19483,6 +19667,29 @@
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No interrumpan cuando alguien está hablando.",
+    "es_author": "IA (Claude)",
+    "id": "s_2336382",
+    "it": "Non interrompete quando qualcuno sta parlando.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2336382",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -20272,6 +20479,54 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No fumen cuando estén de servicio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2458148",
+    "it": "Non fumate quando siete in servizio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2458148",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "No fume cuando esté de servicio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2458149",
+    "it": "Non fumi quando è in servizio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2458149",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SUBORDINATE"
     ],
     "es": "¿Por qué él no puede venir?",
@@ -20637,6 +20892,29 @@
       "ERR_VOC_CULTURA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy engordando porque como muchos dulces.",
+    "es_author": "IA (Claude)",
+    "id": "s_2523989",
+    "it": "Sto ingrassando perché mangio molti dolci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2523989",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23553,6 +23831,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy enojada porque alguien me robó la bicicleta.",
+    "es_author": "IA (Claude)",
+    "id": "s_3074771",
+    "it": "Sono arrabbiata perché qualcuno mi ha rubato la bicicletta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3074771",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -23571,6 +23872,29 @@
     "source_id": "3075000",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cenemos fuera para variar un poco.",
+    "es_author": "IA (Claude)",
+    "id": "s_3075683",
+    "it": "Ceniamo fuori per cambiare un po'.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3075683",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -26960,6 +27284,121 @@
     "source_id": "3637831",
     "tag_rules": {
       "ERR_DATE_ORARI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Hazlo cuando tengas tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640876",
+    "it": "Fallo quando hai tempo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640876",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Hazla cuando tengas tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640877",
+    "it": "Falla quando hai tempo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640877",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Hágala cuando tenga tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640880",
+    "it": "La faccia quando ha tempo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640880",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Háganlo cuando tengan tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640881",
+    "it": "Fatelo quando avete tempo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640881",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Háganla cuando tengan tiempo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3640882",
+    "it": "Fatela quando avete tempo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3640882",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30491,6 +30930,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Dale esta carta cuando venga.",
+    "es_author": "IA (Claude)",
+    "id": "s_3961214",
+    "it": "Dalle questa lettera quando viene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3961214",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -31360,6 +31822,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Tom se está preparando para salir.",
+    "es_author": "IA (Claude)",
+    "id": "s_4106579",
+    "it": "Tom si sta preparando per uscire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4106579",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "tiramisu",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -32153,6 +32638,29 @@
     "source": "tatoeba",
     "source_id": "4261235",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Estoy aquí para disculparme.",
+    "es_author": "IA (Claude)",
+    "id": "s_4268949",
+    "it": "Io sono qui per scusarmi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4268949",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -37709,6 +38217,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Quítate el sombrero cuando entres.",
+    "es_author": "IA (Claude)",
+    "id": "s_5846822",
+    "it": "Togliti il cappello quando entri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5846822",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -37728,6 +38259,29 @@
     "source_id": "5869696",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "WM3DAS",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Te envidio porque tienes un buen jefe.",
+    "es_author": "IA (Claude)",
+    "id": "s_5873696",
+    "it": "Ti invidio perché hai un buon capo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5873696",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -38182,6 +38736,29 @@
       "ERR_PREP_FIXED_GOV": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "bruno_b",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Cuando hablo japonés, parezco un niño.",
+    "es_author": "IA (Claude)",
+    "id": "s_606237",
+    "it": "Quando parlo giapponese, sembro un bambino.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "606237",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -38654,6 +39231,29 @@
     "source_id": "616997",
     "tag_rules": {
       "ERR_PP_VS_IMPERFETTO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Está ahorrando para irse al extranjero.",
+    "es_author": "IA (Claude)",
+    "id": "s_617605",
+    "it": "Sta risparmiando per andare all'estero.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "617605",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -40963,6 +41563,29 @@
     "source": "tatoeba",
     "source_id": "699598",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "¡Qué linda mañana para pescar!",
+    "es_author": "IA (Claude)",
+    "id": "s_7003857",
+    "it": "Che bella mattina per pescare!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7003857",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -44136,6 +44759,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Odio cuando pasa esto.",
+    "es_author": "IA (Claude)",
+    "id": "s_8378753",
+    "it": "Odio quando capita questo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8378753",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -44429,6 +45075,29 @@
       "ERR_SUBORDINATE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATA_ES"
+    ],
+    "es": "Le debo mucho porque me salvó la vida.",
+    "es_author": "IA (Claude)",
+    "id": "s_853744",
+    "it": "Gli devo molto perché mi ha salvato la vita.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "853744",
+    "tag_rules": {
+      "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
