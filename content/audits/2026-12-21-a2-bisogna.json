@@ -1,0 +1,183 @@
+[
+ {
+  "id": "s_1689782",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que seguir las reglas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2809700",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que elegir el propio destino.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_538859",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que ir a la escuela.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2969947",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «fare denaro» es menos natural que «fare soldi»; sentido algo críptico. / auditor 2: «fare denaro» menos natural que «fare soldi»; sentido sentencioso"
+ },
+ {
+  "id": "s_3289708",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que darle tiempo al tiempo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4381",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para hacerlo, hay que correr riesgos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8869336",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "¿Qué partes de la ciudad hay que visitar?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1000552",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «estirpare il male» léxico muy por encima de A2; tono grandilocuente. / auditor 2: léxico alto («estirpare») y tono retórico"
+ },
+ {
+  "id": "s_884162",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Registro académico y sin complemento directo; poco útil en A2. / auditor 2: registro académico y sin complemento"
+ },
+ {
+  "id": "s_3423137",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Cita de Rimbaud; corta. En italiano el plural genérico «moderni» se rinde con singular impersonal en español. / auditor 2: cita literaria (Rimbaud), sin contexto"
+ },
+ {
+  "id": "s_3179997",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto incomprensible (¿a quién?) y «come un traditore» poco natural; tema de juicio/traición. / auditor 2: «giudicarlo come un traditore» poco natural; contenido sin contexto"
+ },
+ {
+  "id": "s_3528006",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que respetar la ley.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13023355",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «raccogliere il raccolto» es redundante; léxico (olivi) por encima de A2. / auditor 2: redundancia «raccogliere il raccolto»; léxico rural"
+ },
+ {
+  "id": "s_957453",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Poco natural («avere del lavoro cooperativo») y tema de economía política, fuera de A2. / auditor 2: poco natural («avere del lavoro cooperativo»), jerga económica"
+ },
+ {
+  "id": "s_3215911",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Puntuación rara (dos oraciones); casi duplicado de s_1714812, que es mejor. / auditor 2: casi duplicado de s_1714812 (mejor esa)"
+ },
+ {
+  "id": "s_398175",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que lavarse las manos antes de las comidas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_884170",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Registro académico («tesi compilativa»), muy por encima de A2. / auditor 2: registro académico; contiene interrogativa indirecta con «se»"
+ },
+ {
+  "id": "s_3106134",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Sentido ambiguo («stare attenti a fare qualsiasi cosa»). / auditor 2: «stare attenti a fare qualsiasi cosa» ambiguo y poco natural"
+ },
+ {
+  "id": "s_1714812",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que comer para vivir y no vivir para comer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4612889",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Construcción poco natural («quanto bisogna pagare la multa») y léxico B1 («eccesso di velocità»). / auditor 2: construcción algo forzada («quanto bisogna pagare la multa»); léxico B1"
+ },
+ {
+  "id": "s_418297",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que golpear el hierro mientras está caliente.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12946238",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para moldear la arcilla, hay que ablandarla antes con agua.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2516984",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Había que tomar una decisión.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3753718",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Habrá que esperar al menos una hora para conseguir un boleto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

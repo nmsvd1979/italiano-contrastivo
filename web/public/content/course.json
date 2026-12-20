@@ -568,7 +568,8 @@
       "units": [
         "u83",
         "u84",
-        "u109"
+        "u109",
+        "u119"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -756,6 +757,7 @@
       "units": [
         "u97",
         "u115",
+        "u117",
         "u98",
         "u99"
       ],
@@ -851,7 +853,8 @@
         "u103",
         "u104",
         "u105",
-        "u110"
+        "u110",
+        "u118"
       ],
       "entry_reading": "rd_a2m09_entrada",
       "roleplays": [
@@ -901,6 +904,7 @@
       "units": [
         "u106",
         "u107",
+        "u120",
         "u114"
       ],
       "entry_reading": "rd_miastoria",
@@ -18087,6 +18091,117 @@
       ]
     },
     {
+      "id": "u119",
+      "level": "A2",
+      "title": "Estar a punto de: sto per partire",
+      "goal_es": "Decir que algo va a pasar ya con «stare per» + infinitivo (il treno sta per partire), no con *«stare a punto di».",
+      "codes": [
+        "ERR_STARE_PER"
+      ],
+      "why_here": "Al contar en pasado: «stavo per uscire quando è arrivato Marco». Y en la estación: il treno sta per partire.",
+      "ficha_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».\n\nError típico: *Il treno sta a punto di partire → Il treno sta per partire.\n\nTambién es correcto: Sono sul punto di partire.",
+      "status": "active",
+      "explanation_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».",
+      "parts": {
+        "descubre": [
+          "s_7247215",
+          "s_2711123",
+          "s_3797194",
+          "s_2848998"
+        ],
+        "practica": [
+          "s_7247215",
+          "s_2711123",
+          "s_3797194",
+          "s_2848998",
+          "s_3590778",
+          "s_4237873",
+          "s_4961434",
+          "s_6885143",
+          "s_4716811",
+          "s_4072571",
+          "s_4868275",
+          "s_10274089",
+          "s_13355101",
+          "s_11896822",
+          "s_1587874",
+          "s_2514965",
+          "s_4868279",
+          "s_2824954",
+          "s_896986",
+          "s_8355159",
+          "s_7037665",
+          "s_7738755",
+          "s_6098827",
+          "s_2447944",
+          "s_1609836",
+          "s_947569",
+          "s_8782534",
+          "s_2790813",
+          "s_1828241",
+          "s_2790807",
+          "s_2735691",
+          "s_11071012",
+          "s_384473",
+          "s_2806058",
+          "s_2513343",
+          "s_876674",
+          "s_905707",
+          "s_623373",
+          "s_617610",
+          "s_935302",
+          "s_876673",
+          "s_419169"
+        ],
+        "escucha": [
+          "s_7247215",
+          "s_4237873",
+          "s_4868275",
+          "s_2514965",
+          "s_7037665",
+          "s_947569",
+          "s_2735691",
+          "s_876674"
+        ],
+        "prueba": [
+          "s_1552029",
+          "s_992799",
+          "s_2575241",
+          "s_1828244",
+          "s_3550325",
+          "s_1510972",
+          "s_2795421",
+          "s_714585"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_7247215",
+          "start": 7,
+          "end": 10,
+          "wrong": "a punto di"
+        },
+        {
+          "id": "s_2711123",
+          "start": 7,
+          "end": 10,
+          "wrong": "a punto di"
+        },
+        {
+          "id": "s_3797194",
+          "start": 9,
+          "end": 12,
+          "wrong": "a punto di"
+        },
+        {
+          "id": "s_2848998",
+          "start": 8,
+          "end": 11,
+          "wrong": "a punto di"
+        }
+      ]
+    },
+    {
       "id": "u85",
       "level": "A2",
       "title": "Lo/la/li/le o gli/le: el verbo decide",
@@ -20017,6 +20132,125 @@
       ]
     },
     {
+      "id": "u117",
+      "level": "A2",
+      "title": "«Se» y no «si»: se vuoi, vieni",
+      "goal_es": "Poner condiciones reales con «se» + presente (se piove, non esco; se vuoi, vieni) sin usar el «si» del español.",
+      "codes": [
+        "ERR_SE_SI"
+      ],
+      "why_here": "Para invitar y proponer planes necesitas condiciones: «se hai tempo, vieni». En italiano «si» es otra palabra (si chiama).",
+      "ficha_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.\n\nError típico: *Si vuoi, vieni → Se vuoi, vieni; *Si piove, non esco → Se piove, non esco.\n\nTambién es correcto: si chiama, si mangia (pronombre: otra palabra); anche se piove (aunque).",
+      "status": "active",
+      "explanation_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.",
+      "parts": {
+        "descubre": [
+          "s_1647204",
+          "s_2524456",
+          "s_11721518",
+          "s_2757921"
+        ],
+        "practica": [
+          "s_1647204",
+          "s_2524456",
+          "s_11721518",
+          "s_2757921",
+          "s_2524458",
+          "s_2757926",
+          "s_1417143",
+          "s_1238394",
+          "s_10696940",
+          "s_662878",
+          "s_6467689",
+          "s_11798674",
+          "s_1837109",
+          "s_3274178",
+          "s_814053",
+          "s_2576396",
+          "s_1547473",
+          "s_3787089",
+          "s_11722020",
+          "s_3274180",
+          "s_4783329",
+          "s_1837108",
+          "s_11721543",
+          "s_4001656",
+          "s_3508837",
+          "s_4001657",
+          "s_4001658",
+          "s_1255349",
+          "s_704108",
+          "s_3537785",
+          "s_9706606",
+          "s_3537786",
+          "s_3508831",
+          "s_4404194",
+          "s_3508836",
+          "s_4001660",
+          "s_5230500",
+          "s_1299280",
+          "s_1222391",
+          "s_3296498",
+          "s_1688596",
+          "s_713963",
+          "s_11966971",
+          "s_5702581",
+          "s_3537787",
+          "s_2512416",
+          "s_703615",
+          "s_380236",
+          "s_2473292",
+          "s_14036525"
+        ],
+        "escucha": [
+          "s_1647204",
+          "s_1417143",
+          "s_1837109",
+          "s_11722020",
+          "s_3508837",
+          "s_9706606",
+          "s_5230500",
+          "s_11966971"
+        ],
+        "prueba": [
+          "s_12938744",
+          "s_5314199",
+          "s_4653443",
+          "s_12921682",
+          "s_3531811",
+          "s_3405000",
+          "s_11248547",
+          "s_703614"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1647204",
+          "start": 0,
+          "end": 2,
+          "wrong": "Si"
+        },
+        {
+          "id": "s_2524456",
+          "start": 0,
+          "end": 2,
+          "wrong": "Si"
+        },
+        {
+          "id": "s_11721518",
+          "start": 0,
+          "end": 2,
+          "wrong": "Si"
+        },
+        {
+          "id": "s_2757921",
+          "start": 0,
+          "end": 2,
+          "wrong": "Si"
+        }
+      ]
+    },
+    {
       "id": "u98",
       "level": "A2",
       "title": "Verbos con preposición: smettere di, cercare di, pensare a",
@@ -21350,6 +21584,111 @@
       ]
     },
     {
+      "id": "u118",
+      "level": "A2",
+      "title": "Hay que: bisogna + infinitivo",
+      "goal_es": "Decir lo que hay que hacer con «bisogna» (bisogna prenotare, bisognava aspettare), no con *«c'è che».",
+      "codes": [
+        "ERR_BISOGNA"
+      ],
+      "why_here": "En viajes y trámites hay reglas: bisogna prenotare, bisogna timbrare il biglietto.",
+      "ficha_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.\n\nError típico: *C'è che prenotare → Bisogna prenotare; *c'era che → bisognava.\n\nTambién es correcto: Si deve prenotare; Non c'è che dire (frase hecha).",
+      "status": "active",
+      "explanation_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.",
+      "parts": {
+        "descubre": [
+          "s_538859",
+          "s_1689782",
+          "s_3528006",
+          "a_c8dca406"
+        ],
+        "practica": [
+          "s_538859",
+          "s_1689782",
+          "s_3528006",
+          "a_c8dca406",
+          "a_53d193bd",
+          "a_87bba2d3",
+          "s_2809700",
+          "a_6c619718",
+          "a_246b1bd4",
+          "a_1cff5de7",
+          "a_ac11a1be",
+          "a_8393450c",
+          "a_481feeaf",
+          "a_fe02d71f",
+          "a_66929f60",
+          "s_3289708",
+          "a_fc4e301d",
+          "s_8869336",
+          "a_159577f4",
+          "a_6be88e47",
+          "a_1602d86f",
+          "s_1714812",
+          "a_57412954",
+          "a_721c1f4c",
+          "a_e8a46e08",
+          "s_4381",
+          "s_418297",
+          "a_a114a63f",
+          "a_c003d349",
+          "a_64b34f1a",
+          "s_3753718",
+          "a_530ca7a6",
+          "a_4c2f7e23",
+          "a_8b45e0ba",
+          "a_e51576ee",
+          "s_12946238"
+        ],
+        "escucha": [
+          "s_538859",
+          "a_53d193bd",
+          "a_246b1bd4",
+          "a_481feeaf",
+          "a_fc4e301d",
+          "a_1602d86f",
+          "a_e8a46e08",
+          "a_c003d349"
+        ],
+        "prueba": [
+          "a_bf7e5438",
+          "a_e6c278ba",
+          "a_8da082e7",
+          "s_398175",
+          "a_106f3318",
+          "s_2516984",
+          "a_160e8cef",
+          "a_3b4a0152"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_538859",
+          "start": 0,
+          "end": 7,
+          "wrong": "C'è che"
+        },
+        {
+          "id": "s_1689782",
+          "start": 0,
+          "end": 7,
+          "wrong": "C'è che"
+        },
+        {
+          "id": "s_3528006",
+          "start": 0,
+          "end": 7,
+          "wrong": "C'è che"
+        },
+        {
+          "id": "a_c8dca406",
+          "start": 4,
+          "end": 11,
+          "wrong": "c'è che"
+        }
+      ]
+    },
+    {
       "id": "u106",
       "level": "A2",
       "title": "Opinar sin congiuntivo: secondo me, penso di sì",
@@ -21573,6 +21912,145 @@
           "start": 0,
           "end": 6,
           "wrong": "Per che"
+        }
+      ]
+    },
+    {
+      "id": "u120",
+      "level": "A2",
+      "title": "Saber o conocer: so nuotare, conosco Roma",
+      "goal_es": "Usar sapere para datos y habilidades (so nuotare, sai dov'è?) y conoscere para personas y lugares (conosco Maria, sin «a»).",
+      "codes": [
+        "ERR_SAPERE_CONOSCERE"
+      ],
+      "why_here": "Para contar lo que sabes y lo que te dijeron («so che…», «non so dove…») necesitas sapere; conoscere va con personas y lugares («conosco Maria», sin «a»).",
+      "ficha_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).\n\nError típico: *Conosco nuotare → So nuotare; *Conosci dov'è? → Sai dov'è?.\n\nTambién es correcto: Conosco Maria (sin «a»); Ho conosciuto Maria = conocí a Maria.",
+      "status": "active",
+      "explanation_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).",
+      "parts": {
+        "descubre": [
+          "s_1514831",
+          "s_3671790",
+          "s_6060330",
+          "s_10014986"
+        ],
+        "practica": [
+          "s_1514831",
+          "s_3671790",
+          "s_6060330",
+          "s_10014986",
+          "s_10058714",
+          "s_7702392",
+          "s_3891798",
+          "s_4463769",
+          "s_3998951",
+          "s_4463773",
+          "s_1428514",
+          "s_2790673",
+          "s_387007",
+          "s_13318060",
+          "s_13982608",
+          "s_3371501",
+          "s_1106873",
+          "s_5946834",
+          "s_730460",
+          "s_4411740",
+          "s_8827878",
+          "s_4973948",
+          "s_2605057",
+          "s_7947590",
+          "s_13754881",
+          "s_5829740",
+          "s_4251893",
+          "s_5837498",
+          "s_12018444",
+          "s_5837120",
+          "s_7947586",
+          "s_8005408",
+          "s_3816292",
+          "s_11725246",
+          "s_10151686",
+          "s_3299313",
+          "s_3663234",
+          "s_5708842",
+          "s_1900595",
+          "s_5959550",
+          "s_5389883",
+          "s_2519787",
+          "s_4841208",
+          "s_2352921",
+          "s_5704176",
+          "s_13941182",
+          "s_3110564",
+          "s_2897650",
+          "s_645854",
+          "s_376592",
+          "s_1083291",
+          "s_1529219",
+          "s_11988001",
+          "s_2594457",
+          "s_2065875",
+          "s_2180765",
+          "s_6147060",
+          "s_2180759",
+          "s_7804711",
+          "s_10802387",
+          "s_375429",
+          "s_3899600",
+          "s_997732",
+          "s_9922165",
+          "s_409538",
+          "s_7049521",
+          "s_10490612",
+          "s_1269451",
+          "s_2565804",
+          "s_894715"
+        ],
+        "escucha": [
+          "s_1514831",
+          "s_3998951",
+          "s_1106873",
+          "s_13754881",
+          "s_3816292",
+          "s_5389883",
+          "s_645854",
+          "s_6147060"
+        ],
+        "prueba": [
+          "s_1649855",
+          "s_4251900",
+          "s_3800046",
+          "s_611047",
+          "s_5227967",
+          "s_5829752",
+          "s_11494026",
+          "s_6545843"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1514831",
+          "start": 3,
+          "end": 5,
+          "wrong": "conosco"
+        },
+        {
+          "id": "s_3671790",
+          "start": 0,
+          "end": 2,
+          "wrong": "Conosco"
+        },
+        {
+          "id": "s_6060330",
+          "start": 0,
+          "end": 3,
+          "wrong": "Conosci"
+        },
+        {
+          "id": "s_10014986",
+          "start": 0,
+          "end": 3,
+          "wrong": "Conosci"
         }
       ]
     },

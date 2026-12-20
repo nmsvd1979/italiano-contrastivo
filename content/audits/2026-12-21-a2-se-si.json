@@ -1,0 +1,832 @@
+[
+ {
+  "id": "s_4001658",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si llueve, llámenme, por favor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3274180",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieren hablar, hablen.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11722020",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Llámame si encuentras algo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11966971",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Cambia de idea, si quieres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2524458",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si tienen hambre, entonces coman.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4404194",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres calidad, ¡págala!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2757926",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si están libres, échenme una mano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_409425",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Pregunta indirecta («voglio sapere se…»). / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición: «quiero saber si estás libre»"
+ },
+ {
+  "id": "s_3508831",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¿Te molesta si hago esto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_704108",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Puedes quedarte aquí si quieres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8223817",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Puedo llamar a Tom si quieres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11721518",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si me necesitas, llama.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5314199",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¡Come si tienes hambre!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10696940",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si están en peligro, griten «¡AUXILIO!».",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1238394",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si necesitas algo, pídemelo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_383924",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «anche se» es concesivo (= aunque), no condición; en español tampoco es «si», así que el contraste se/si no aplica. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error"
+ },
+ {
+  "id": "s_3787089",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres hablar, hablemos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11721978",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Ambigua: «mi chiami» puede ser presente (tú) o imperativo de Lei; traducida como presente. / auditor 2: ambiguo: «mi chiami» puede ser presente de tu (me llamas) o imperativo de Lei (llámeme); casi duplicado de s_4001660"
+ },
+ {
+  "id": "s_3787091",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3787089. / auditor 2: casi duplicado de s_3787089 / casi duplicada"
+ },
+ {
+  "id": "s_1547473",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieren, pueden irse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3463888",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «anche se» es concesivo (= aunque), no condición; en español tampoco es «si», así que el contraste se/si no aplica. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error"
+ },
+ {
+  "id": "s_9706606",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Pregúntame si no entiendes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12938744",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si lo necesitan, llámenlo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4001657",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si llueve, llámame, por favor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11721543",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Despiértame si me necesitas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3531811",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Puedo venir si quieres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1837108",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si no llueve, salimos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11721520",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_11721518. / auditor 2: casi duplicado de s_11721518 / casi duplicada"
+ },
+ {
+  "id": "s_8223820",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_8223817. / auditor 2: casi duplicado de s_8223817 / casi duplicada"
+ },
+ {
+  "id": "s_10696938",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_10696940. / auditor 2: casi duplicado de s_10696940 / casi duplicada"
+ },
+ {
+  "id": "s_612055",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Orden poco natural y sin coma («mangia allora»); casi duplicado de s_2524456, que es mejor. / auditor 2: falta coma y «allora» al final suena forzado; casi duplicado de s_2524456"
+ },
+ {
+  "id": "s_4001660",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si llueve, llámeme, por favor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1510530",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_704108. / auditor 2: casi duplicado de s_704108 / casi duplicada"
+ },
+ {
+  "id": "s_3463889",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «anche se» es concesivo (= aunque), no condición; en español tampoco es «si», así que el contraste se/si no aplica; casi duplicado de s_3463888. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error"
+ },
+ {
+  "id": "s_5230500",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Tienes que salir si quieres fumar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5230503",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5230500. / auditor 2: casi duplicado de s_5230500 / casi duplicada"
+ },
+ {
+  "id": "s_3531813",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3531811. / auditor 2: casi duplicado de s_3531811 / casi duplicada"
+ },
+ {
+  "id": "s_4001659",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4001658. / auditor 2: casi duplicado de s_4001658 / casi duplicada"
+ },
+ {
+  "id": "s_703614",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Puedes irte, si quieres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3508832",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3508831. / auditor 2: casi duplicado de s_3508831 / casi duplicada"
+ },
+ {
+  "id": "s_2757921",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si estás libre, échame una mano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11182005",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Elíptica pero natural en el habla. / auditor 2: elíptica (si llueve, tengo paraguas): consecuencia no es acción condicionada; poco ejemplar"
+ },
+ {
+  "id": "s_3873584",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «Non mi importa se…» = «whether»: interrogativa indirecta, no condición. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición («no me importa si nieva» = si acaso)"
+ },
+ {
+  "id": "s_2524456",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si tienes hambre, entonces come.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11966973",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_11966971. / auditor 2: casi duplicado de s_11966971 / casi duplicada"
+ },
+ {
+  "id": "s_3508833",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Lei → usted. Casi duplicado de s_3508831. / auditor 2: Lei; casi duplicado de s_3508831 / casi duplicada"
+ },
+ {
+  "id": "s_4001661",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4001660. / auditor 2: Lei; casi duplicado de s_4001660 / casi duplicada"
+ },
+ {
+  "id": "s_2563072",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_703614. / auditor 2: casi duplicado de s_1547473 / casi duplicada"
+ },
+ {
+  "id": "s_814053",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si puedes, ven con nosotros.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4001656",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si llueve, llámame, por favor.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5314201",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5314199. / auditor 2: casi duplicado de s_5314199 / casi duplicada"
+ },
+ {
+  "id": "s_1475645",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «piove pesantemente» es calco del inglés (lo natural: «piove forte / a dirotto») y además es «anche se» concesivo. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error; además «piove pesantemente» es calco del inglés (piove forte)"
+ },
+ {
+  "id": "s_2757925",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2757926. / auditor 2: voi masculino/mixto; casi duplicado de s_2757926 / casi duplicada"
+ },
+ {
+  "id": "s_3274178",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres hablar, habla.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1647204",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si tienen algún problema, pídanme ayuda.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12938742",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_12938744. / auditor 2:  / casi duplicada"
+ },
+ {
+  "id": "s_13732601",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Sentido poco claro («se stai andando bene, va bene»); sin contexto. / auditor 2: calco del inglés («if you are doing fine...»), sentido poco claro y no natural"
+ },
+ {
+  "id": "s_4653443",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres llorar, llora.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1837109",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si no llueve, salimos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4783329",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¿Qué pasa si digo que no?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1299280",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si tienes un certificado médico, tráelo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3508836",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¿Les molesta si hago esto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11721545",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_11721543. / auditor 2: casi duplicado de s_11721543 / casi duplicada"
+ },
+ {
+  "id": "s_12921682",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres irte, vete ahora.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3508837",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¿Le molesta si hago esto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3463890",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «anche se» es concesivo (= aunque), no condición; en español tampoco es «si», así que el contraste se/si no aplica; casi duplicado de s_3463888. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error"
+ },
+ {
+  "id": "s_4653446",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4653443. / auditor 2: casi duplicado de s_4653443 / casi duplicada"
+ },
+ {
+  "id": "s_3508834",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3508831. / auditor 2: casi duplicado de s_3508831 / casi duplicada"
+ },
+ {
+  "id": "s_3537786",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "No me esperen si llueve.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4404195",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4404194. / auditor 2: casi duplicado de s_4404194 / casi duplicada"
+ },
+ {
+  "id": "s_2757919",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Condición + imperativo. / auditor 2: casi duplicado de s_2757921 / casi duplicada"
+ },
+ {
+  "id": "s_3537787",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "No me espere si llueve.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6467689",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si necesitas un amigo, cómprate un perro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_703586",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «chiedere a me» es poco natural sin énfasis (lo normal: «chiedermi»); falta coma. / auditor 2: «chiedere a me» poco natural (lo normal: «chiedermelo»); falta coma"
+ },
+ {
+  "id": "s_1104453",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto abstracto y poco claro («catturato l'essenza»); léxico por encima de A2. / auditor 2: sentido vago y léxico («catturato l'essenza») poco natural para A2"
+ },
+ {
+  "id": "s_5702581",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieren, volveré aquí.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_662878",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres ser feliz, entonces sé feliz.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1539500",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «anche se» es concesivo (= aunque), no condición; en español tampoco es «si», así que el contraste se/si no aplica; casi duplicado de s_383924. / auditor 2: «anche se» es concesivo (aunque), no condición; en español no hay «si», no ilustra el error; casi duplicado de s_383924"
+ },
+ {
+  "id": "s_5430534",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «Non mi importa se vai o no» = interrogativa indirecta (si… o no). / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición («se vai o no»)"
+ },
+ {
+  "id": "s_1536624",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «mi si congeleranno» es B1+ y «vado dentro» suena calcado («entro»). / auditor 2: «mi si congeleranno» es B1+; «andare dentro» menos natural que «entrare»"
+ },
+ {
+  "id": "s_5430537",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Interrogativa indirecta; casi duplicado de s_5430534. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición («se andate o no»)"
+ },
+ {
+  "id": "s_703615",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres un lápiz, te puedo prestar uno.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11248547",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Despierta si quieres cumplir tus sueños.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3405000",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¿Dónde vives si no tienes casa?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1255349",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieres tener éxito, tienes que trabajar más.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2473292",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si están aquí, quiere decir que les importa.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_713962",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1255349. / auditor 2:  / casi duplicada"
+ },
+ {
+  "id": "s_3405005",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3405000. / auditor 2: casi duplicado de s_3405000 / casi duplicada"
+ },
+ {
+  "id": "s_11798674",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si todavía tienes hambre, cómete otra hamburguesa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9068843",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: «è se sei felice» = si eres feliz o no: interrogativa indirecta. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición («lo que importa es si eres feliz»)"
+ },
+ {
+  "id": "s_7741848",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si mañana llueve, Tom no vendrá.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2512416",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si no quieren ir, entonces no iremos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5430541",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Interrogativa indirecta; casi duplicado de s_5430534. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición"
+ },
+ {
+  "id": "s_3296498",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si no tienen este libro, pueden comprarlo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1417143",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "¡Si no estás en Facebook, no existes!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5430539",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Interrogativa indirecta; casi duplicado de s_5430534. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición"
+ },
+ {
+  "id": "s_14070044",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Punto y coma incorrecto y «dì» con acento (lo correcto es «di'»); tono sarcástico. / auditor 2: punto y coma erróneo y «dì» mal acentuado (imperativo: «di'»)"
+ },
+ {
+  "id": "s_713963",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si quieren tener éxito en la vida, tienen que trabajar duro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3869386",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Pregunta indirecta («devo sapere se…»). / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición («saber si vas a venir»)"
+ },
+ {
+  "id": "s_3869388",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Pregunta indirecta; casi duplicado de s_3869386. / auditor 2: «se» introduce interrogativa indirecta/completiva («si acaso»), no condición"
+ },
+ {
+  "id": "s_3139533",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Congiuntivo («che indossi») por encima de A2 y repetición torpe. / auditor 2: repetitiva y con congiuntivo («che indossi»), por encima de A2"
+ },
+ {
+  "id": "s_2395379",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Correcta pero metarreferencia a Tatoeba, sin sentido para el usuario de la app. / auditor 2: referencia meta a Tatoeba, poco útil fuera del sitio"
+ },
+ {
+  "id": "s_1222391",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Puedo prestarles algo de dinero si quieren.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2576396",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si llueve, él no vendrá.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1688596",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si dices la verdad, no tienes que recordar nada.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_380236",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si no puedes tener hijos, siempre puedes adoptar.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_14036525",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "Si sales tan desabrigada, te vas a resfriar.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5702578",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5702581. / auditor 2: casi duplicado de s_5702581 / casi duplicada"
+ },
+ {
+  "id": "s_10366179",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Jerga del juego Go («le scale» = escaleras/ladder): incomprensible sin contexto. / auditor 2: «le scale» en el Go es tecnicismo (escaleras/«ladders»); opaco"
+ },
+ {
+  "id": "s_3537785",
+  "codigo": "ERR_SE_SI",
+  "veredicto": "keep",
+  "espanol": "No me esperes si llueve.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

@@ -721,12 +721,25 @@
       "fare un giro (dar una vuelta)"
      ],
      "nota_es": "Plan de mejoras 2.2 (2026-12-17). Frases aprobadas por dos auditores IA independientes; sin revisión de un nativo."
+    },
+    {
+     "id": "a2c45",
+     "code": "ERR_STARE_PER",
+     "title_es": "Estar a punto de: sto per partire",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "*Il treno sta a punto di partire → Il treno sta per partire",
+     "formas_validas_es": [
+      "Sono sul punto di partire"
+     ]
     }
    ],
    "codes": [
     "ERR_PP_VS_IMPERFETTO",
     "ERR_PRIMA_DI",
-    "ERR_COLLOCATION_CALQUE"
+    "ERR_COLLOCATION_CALQUE",
+    "ERR_STARE_PER"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1149,6 +1162,19 @@
      ]
     },
     {
+     "id": "a2c42",
+     "code": "ERR_SE_SI",
+     "title_es": "«Se» y no «si»: se vuoi, vieni",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "*Si vuoi, vieni → Se vuoi, vieni; *Si piove, non esco → Se piove, non esco",
+     "formas_validas_es": [
+      "si chiama, si mangia (pronombre: otra palabra)",
+      "anche se piove (aunque)"
+     ]
+    },
+    {
      "id": "a2c27",
      "code": "ERR_PREP_FIXED_GOV",
      "title_es": "Verbos con preposición: smettere di, cercare di, pensare a",
@@ -1174,6 +1200,7 @@
    "codes": [
     "ERR_FUTURO_RADICE",
     "ERR_CONDIZIONALE_PERSONA",
+    "ERR_SE_SI",
     "ERR_PREP_FIXED_GOV",
     "ERR_VOC_CULTURA"
    ],
@@ -1362,13 +1389,27 @@
       "a me manca… (con «a me» delante, para insistir)"
      ],
      "nota_es": "Plan de mejoras 2.2 (2026-12-17). Frases aprobadas por dos auditores IA independientes; sin revisión de un nativo."
+    },
+    {
+     "id": "a2c44",
+     "code": "ERR_BISOGNA",
+     "title_es": "Hay que: bisogna + infinitivo",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA y frases escritas por la IA (authored) con la misma auditoría",
+     "calco_es": "*C'è che prenotare → Bisogna prenotare; *c'era che → bisognava",
+     "formas_validas_es": [
+      "Si deve prenotare",
+      "Non c'è che dire (frase hecha)"
+     ]
     }
    ],
    "codes": [
     "ERR_CLITIC_CI",
     "ERR_VOC_FALSI_CITTA",
     "ERR_VOC_VIAGGIO",
-    "ERR_MANCARE"
+    "ERR_MANCARE",
+    "ERR_BISOGNA"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1448,6 +1489,19 @@
      ]
     },
     {
+     "id": "a2c43",
+     "code": "ERR_SAPERE_CONOSCERE",
+     "title_es": "Saber o conocer: so nuotare, conosco Roma",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "*Conosco nuotare → So nuotare; *Conosci dov'è? → Sai dov'è?",
+     "formas_validas_es": [
+      "Conosco Maria (sin «a»)",
+      "Ho conosciuto Maria = conocí a Maria"
+     ]
+    },
+    {
      "id": "a2c39",
      "code": "ERR_QUANDO_FUTURO",
      "title_es": "Quando + futuro: quando sarò grande",
@@ -1464,6 +1518,7 @@
    "codes": [
     "ERR_OPINIONE",
     "ERR_SUBORDINATE",
+    "ERR_SAPERE_CONOSCERE",
     "ERR_QUANDO_FUTURO"
    ],
    "unidades_existentes": [],
@@ -2341,16 +2396,17 @@
    "text_es": "Hipótesis simples con «se» + presente (se piove non vengo)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m07",
    "refs": {
     "units": [
-     "u97"
+     "u97",
+     "u117"
     ]
    },
    "evidence": {
     "regex": "\\bse (piove|nevica|vuoi|vuole|puoi|può|hai|ha|ho|sei|è|siamo|c'è|fa|andiamo|vai|va|vieni|viene|torni|arrivi|mangi|bevi|esci|studi|parli|sono|vengo|vado|posso|devo)\\b|\\b\\w+ se (piove|vuoi|puoi|hai|ho)\\b",
-    "min": 15,
+    "min": 25,
     "in": "sentences",
     "si": [
      "Se piove, non vengo.",
@@ -2370,8 +2426,10 @@
      "ht_programmi"
     ]
    },
-   "gap_es": "Evidencia 1 de 15 frases en las unidades de A2: se ejercita poco.",
-   "how_es": "Ficha de a2c26 y juegos de rol; el corpus tiene ~180 frases útiles."
+   "how_es": "u117 (a2c42): 60 frases de Tatoeba con «se» + presente frente al calco *«si», aprobadas por dos auditores IA (content/audits/2026-12-21-a2-se-si.json). Se excluyen «anche se» y las preguntas indirectas.",
+   "capsulas": [
+    "a2c42"
+   ]
   },
   {
    "id": "g26",
@@ -5096,6 +5154,103 @@
      "Mi piace la pasta."
     ]
    }
+  },
+  {
+   "id": "g52",
+   "area": "gramatica",
+   "source": "Ampliado: manuales de A2 (docs/referencias-cursos.md, docs/comparacion-cursos-a1-a2.md)",
+   "text_es": "Sapere frente a conoscere (so nuotare, sai dov'è?; conosco Maria, conosci Roma?)",
+   "scope": "O",
+   "origen": "proyecto",
+   "status": "covered",
+   "module": "a2m10",
+   "refs": {
+    "units": [
+     "u120"
+    ]
+   },
+   "capsulas": [
+    "a2c43"
+   ],
+   "evidence": {
+    "regex": "\\b(so|sai|sa|sappiamo|sapete|sanno|sapevo|sapevi|sapeva)\\s+(\\w+(are|ere|ire)\\b|dove\\b|dov['’]|come\\b|quando\\b|chi\\b|cosa\\b|perché\\b)|\\b(conosco|conosci|conosce|conosciamo|conoscete|conoscono|ho conosciuto)\\b",
+    "min": 40,
+    "in": "sentences",
+    "si": [
+     "So nuotare.",
+     "Sai dov'è la stazione?",
+     "Conosco Maria."
+    ],
+    "no": [
+     "La conoscenza è utile.",
+     "Vado a casa."
+    ]
+   },
+   "how_es": "u120 (a2c43): 87 frases de Tatoeba con sapere + infinitivo o pregunta, aprobadas por dos auditores IA (content/audits/2026-12-21-a2-sapere-conoscere.json); la ficha explica conoscere."
+  },
+  {
+   "id": "g53",
+   "area": "gramatica",
+   "source": "Ampliado: manuales de A2 (docs/referencias-cursos.md, docs/comparacion-cursos-a1-a2.md)",
+   "text_es": "Bisogna + infinitivo («hay que»)",
+   "scope": "O",
+   "origen": "proyecto",
+   "status": "covered",
+   "module": "a2m09",
+   "refs": {
+    "units": [
+     "u118"
+    ]
+   },
+   "capsulas": [
+    "a2c44"
+   ],
+   "evidence": {
+    "regex": "\\bbisogn(a|ava|erà)\\s+\\w+(are|ere|ire|rsi)\\b",
+    "min": 25,
+    "in": "sentences",
+    "si": [
+     "Bisogna prenotare.",
+     "Bisognava aspettare."
+    ],
+    "no": [
+     "Ho bisogno di aiuto.",
+     "C'è un bar."
+    ]
+   },
+   "how_es": "u118 (a2c44): 13 frases de Tatoeba y 31 escritas por la IA (authored), todas aprobadas por dos auditores IA (content/audits/2026-12-21-a2-bisogna*.json)."
+  },
+  {
+   "id": "g54",
+   "area": "gramatica",
+   "source": "Ampliado: manuales de A2 (docs/referencias-cursos.md, docs/comparacion-cursos-a1-a2.md)",
+   "text_es": "Stare per + infinitivo («estar a punto de»)",
+   "scope": "O",
+   "origen": "proyecto",
+   "status": "covered",
+   "module": "a2m03",
+   "refs": {
+    "units": [
+     "u119"
+    ]
+   },
+   "capsulas": [
+    "a2c45"
+   ],
+   "evidence": {
+    "regex": "\\b(sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava|stavamo|stavate|stavano) per \\w+(are|ere|ire|rsi|rmi|rti)\\b",
+    "min": 25,
+    "in": "sentences",
+    "si": [
+     "Il treno sta per partire.",
+     "Stavo per chiamarti."
+    ],
+    "no": [
+     "Sto bene.",
+     "Grazie per tutto."
+    ]
+   },
+   "how_es": "u119 (a2c45): 54 frases de Tatoeba aprobadas por dos auditores IA (content/audits/2026-12-21-a2-stare-per.json)."
   }
  ]
 }

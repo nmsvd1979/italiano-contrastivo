@@ -76,6 +76,7 @@
     "cap_err_accent_transfer",
     "cap_err_aux_essere",
     "cap_err_avverbi_passato",
+    "cap_err_bisogna",
     "cap_err_ce_imperfetto",
     "cap_err_clitico_posizione",
     "cap_err_clitic_direct_indirect",
@@ -96,7 +97,9 @@
     "cap_err_quando_futuro",
     "cap_err_reflexive_aux",
     "cap_err_relativo_che",
+    "cap_err_se_si",
     "cap_err_si_impersonale",
+    "cap_err_stare_per",
     "cap_err_subordinate",
     "cap_err_tempo_fa_da",
     "cap_err_participle_agreement",
@@ -106,6 +109,7 @@
     "cap_err_spazio_prep",
     "cap_err_collocation_calque",
     "cap_err_mancare",
+    "cap_err_sapere_conoscere",
     "cap_err_voc_carattere",
     "cap_err_voc_cultura",
     "cap_err_voc_uffici",
@@ -137,6 +141,11 @@
       "capsule": true,
       "reason": null,
       "usable": 38
+    },
+    "ERR_BISOGNA": {
+      "capsule": true,
+      "reason": null,
+      "usable": 44
     },
     "ERR_CE_AGREEMENT": {
       "capsule": true,
@@ -433,10 +442,20 @@
       "reason": null,
       "usable": 41
     },
+    "ERR_SAPERE_CONOSCERE": {
+      "capsule": true,
+      "reason": null,
+      "usable": 87
+    },
     "ERR_SC_PALATAL": {
       "capsule": true,
       "reason": null,
       "usable": 47
+    },
+    "ERR_SE_SI": {
+      "capsule": true,
+      "reason": null,
+      "usable": 60
     },
     "ERR_SI_IMPERSONALE": {
       "capsule": true,
@@ -452,6 +471,11 @@
       "capsule": true,
       "reason": null,
       "usable": 39
+    },
+    "ERR_STARE_PER": {
+      "capsule": true,
+      "reason": null,
+      "usable": 54
     },
     "ERR_SUBORDINATA_ES": {
       "capsule": true,
@@ -706,17 +730,17 @@
   },
   "levels": {
     "A1": 3686,
-    "A2": 2284,
-    "B1": 180,
+    "A2": 2507,
+    "B1": 202,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6131,
+    "llm-audit": 6376,
     "me": 26
   },
-  "sentences_used": 5486,
+  "sentences_used": 5731,
   "translation_kind": {
-    "direct": 2514,
-    "llm": 2972
+    "direct": 2532,
+    "llm": 3199
   }
 }

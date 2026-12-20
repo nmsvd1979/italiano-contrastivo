@@ -3101,8 +3101,18 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "In ufficio bisogna arrivare alle otto e mezza.",
+    "wrong": "In ufficio bisogna arrivare a le otto e mezza."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanto ci vuole per arrivare al mare?",
     "wrong": "Quanto ci vuole per arrivare a il mare?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Bisogna pagare l'affitto entro il cinque del mese.",
+    "wrong": "Bisogna pagare l'affitto entro il cinque di il mese."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -3160,6 +3170,11 @@
     "wrong": "Ho conosciuto a Piero a una festa."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Domani bisognerà alzarsi alle sei.",
+    "wrong": "Domani bisognerà alzarsi a le sei."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "Senta, signore, c'è una farmacia qui vicino?",
     "wrong": "Senta, signore, ci sono una farmacia qui vicino?"
@@ -3178,6 +3193,21 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Il mio gatto è molto curioso.",
     "wrong": "Mio gatto è molto curioso."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Alla stazione bisogna convalidare il biglietto prima di salire.",
+    "wrong": "A la stazione bisogna convalidare il biglietto prima di salire."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Nel vecchio lavoro bisognava indossare la divisa.",
+    "wrong": "In il vecchio lavoro bisognava indossare la divisa."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "All'ufficio postale bisogna portare un documento d'identità.",
+    "wrong": "A l'ufficio postale bisogna portare un documento d'identità."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -3233,6 +3263,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Io conosco Luca da molti anni.",
     "wrong": "Io conosco a Luca da molti anni."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Per cambiare la data bisogna scrivere un'email alla segreteria.",
+    "wrong": "Per cambiare la data bisogna scrivere un'email a la segreteria."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3411,6 +3446,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Allo sportello bisogna fare la fila.",
+    "wrong": "A lo sportello bisogna fare la fila."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Camminate sul marciapiede.",
     "wrong": "Camminate su il marciapiede."
   },
@@ -3560,6 +3600,11 @@
     "wrong": "La biblioteca è a il secondo piano."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Sai dov'è il mio orologio?",
+    "wrong": "Sai dov'è mio orologio?"
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Ho incontrato Tom mentre andavo a scuola.",
     "wrong": "Ho incontrato a Tom mentre andavo a scuola."
@@ -3568,6 +3613,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "L'aeroporto si trova a nord della città.",
     "wrong": "L'aeroporto si trova a nord di la città."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Svegliati se vuoi realizzare i tuoi sogni.",
+    "wrong": "Svegliati se vuoi realizzare tuoi sogni."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -3883,6 +3933,11 @@
     "code": "ERR_CE_AGREEMENT",
     "correct": "Dopo il sabato c'è la domenica.",
     "wrong": "Dopo il sabato ci sono la domenica."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Tom stava per partire quando Mary è arrivata.",
+    "wrong": "Tom stava per partire quando Mary ha arrivata."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4516,8 +4571,23 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Noi sappiamo fare delle scarpe.",
+    "wrong": "Noi sappiamo fare di le scarpe."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Qual è il tuo personaggio della Disney preferito?",
     "wrong": "Qual è il tuo personaggio di la Disney preferito?"
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Se hai fame, allora mangia.",
+    "wrong": "Se tieni fame, allora mangia."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Se avete fame, allora mangiate.",
+    "wrong": "Se tenete fame, allora mangiate."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4583,6 +4653,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanto ci vuole ad arrivare alla stazione?",
     "wrong": "Quanto ci vuole ad arrivare a la stazione?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Tom non sapeva dove parcheggiare la sua macchina.",
+    "wrong": "Tom non sapeva dove parcheggiare sua macchina."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io sto per preparare degli hamburger.",
+    "wrong": "Io sto per preparare di gli hamburger."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -4753,6 +4833,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Mi manca davvero la mia fidanzata.",
     "wrong": "Mi manca davvero mia fidanzata."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Bisogna dare tempo al tempo.",
+    "wrong": "Bisogna dare tempo a il tempo."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5255,6 +5340,11 @@
     "wrong": "È andato in Parigi due anni fa."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Se vuoi della qualità, pagala!",
+    "wrong": "Se vuoi di la qualità, pagala!"
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un ostello della gioventù qui vicino?",
     "wrong": "Ci sono un ostello della gioventù qui vicino?"
@@ -5413,6 +5503,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "In che anno siete nati?",
     "wrong": "In che anno avete nati?"
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Mangia se hai fame!",
+    "wrong": "Mangia se tieni fame!"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5821,6 +5916,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Se volete avere successo nella vita, dovete lavorare duramente.",
+    "wrong": "Se volete avere successo in la vita, dovete lavorare duramente."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Mi sono alzato presto come al solito.",
     "wrong": "Mi sono alzato presto come a il solito."
   },
@@ -6035,6 +6135,16 @@
     "wrong": "Tengo fame perché non ho fatto colazione."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Stai per scaricare il suo nuovo album?",
+    "wrong": "Stai per scaricare suo nuovo album?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Quali parti della città bisogna visitare?",
+    "wrong": "Quali parti di la città bisogna visitare?"
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "C'è un cagnolino marrone sotto quel tavolo.",
     "wrong": "Ci sono un cagnolino marrone sotto quel tavolo."
@@ -6153,6 +6263,11 @@
     "code": "ERR_PREP_PLACE",
     "correct": "La polizia lo seguì a Parigi.",
     "wrong": "La polizia lo seguì in Parigi."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Sapete quanto apprezzo la nostra amicizia.",
+    "wrong": "Sapete quanto apprezzo nostra amicizia."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6316,6 +6431,11 @@
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "La loro pazienza stava per finire.",
+    "wrong": "Loro pazienza stava per finire."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Il suo inglese è migliorato molto.",
     "wrong": "Suo inglese è migliorato molto."
   },
@@ -6343,6 +6463,11 @@
     "code": "ERR_PREP_PLACE",
     "correct": "Non solo siamo andati a Parigi, ma abbiamo anche visitato Roma.",
     "wrong": "Non solo siamo andati in Parigi, ma abbiamo anche visitato Roma."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "L'economia del paese sta per collassare.",
+    "wrong": "L'economia di il paese sta per collassare."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",

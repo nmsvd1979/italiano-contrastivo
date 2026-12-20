@@ -3,6 +3,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "B1",
     "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "Para el pasaporte hay que ir a la jefatura de policía.",
+    "es_author": "IA (Claude)",
+    "id": "a_8b45e0ba",
+    "it": "Per il passaporto bisogna andare in questura.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_BISOGNA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "B1",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando haya terminado los exámenes, haré una fiesta.",
@@ -40,6 +62,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "Hay que llenar este formulario con letra de imprenta.",
+    "es_author": "IA (Claude)",
+    "id": "a_e51576ee",
+    "it": "Bisogna compilare questo modulo in stampatello.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_BISOGNA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -235,6 +279,29 @@
       "ERR_CONGIUNTIVO_OPINION": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Ustedes saben cuánto aprecio nuestra amistad.",
+    "es_author": "IA (Claude)",
+    "id": "s_10490612",
+    "it": "Sapete quanto apprezzo la nostra amicizia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10490612",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",
@@ -664,6 +731,30 @@
   },
   {
     "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "No sabemos cómo agradecerles lo suficiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_1269451",
+    "it": "Non sappiamo come ringraziarvi abbastanza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1269451",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -761,6 +852,28 @@
       "ERR_GEMINATE_SPELLING": "geminata_ortografia"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "saverius",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "Para moldear la arcilla hay que ablandarla antes con agua.",
+    "es_author": "saverius",
+    "es_source_id": "10185591",
+    "id": "s_12946238",
+    "it": "Per modellare l'argilla, bisogna ammorbidirla prima con l'acqua.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12946238",
+    "tag_rules": {
+      "ERR_BISOGNA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -931,6 +1044,28 @@
     "source_id": "14000522",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Si sale tan desabrigada, se va a resfriar.",
+    "es_author": "umano",
+    "es_source_id": "4353360",
+    "id": "s_14036525",
+    "it": "Se esci vestita così leggera, ti prenderai il raffreddore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14036525",
+    "tag_rules": {
+      "ERR_SE_SI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -1398,6 +1533,53 @@
     "translation_kind": "direct"
   },
   {
+    "author": "al_ex_an_der",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Tom me dijo que sabía dónde vivía Maria.",
+    "es_author": "IA (Claude)",
+    "id": "s_2418874",
+    "it": "Tom mi ha detto che sapeva dove abitava Maria.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2418874",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Si están aquí, quiere decir que les importa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2473292",
+    "it": "Se siete qui, vuol dire che vi importa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2473292",
+    "tag_rules": {
+      "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -1421,6 +1603,52 @@
       "ERR_CONGIUNTIVO_SUPERLATIVE": "congiuntivo_superlativo",
       "ERR_GEMINATE_SPELLING": "geminata_ortografia",
       "ERR_PLURAL_VOWEL": "plurale_vocale"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "¡El barco está a punto de hundirse!",
+    "es_author": "IA (Claude)",
+    "id": "s_2513343",
+    "it": "La nave sta per affondare!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2513343",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "No saben lo que se están perdiendo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565804",
+    "it": "Non sapete cosa vi state perdendo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2565804",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1521,6 +1749,29 @@
       "ERR_Z_AFFRICATE": "z_africata"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "El sol está a punto de ponerse.",
+    "es_author": "IA (Claude)",
+    "id": "s_2806058",
+    "it": "Il sole sta per calare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2806058",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -2592,6 +2843,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Si no puedes tener hijos, siempre puedes adoptar.",
+    "es_author": "IA (Claude)",
+    "id": "s_380236",
+    "it": "Se non puoi avere bambini, puoi sempre adottarne.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "380236",
+    "tag_rules": {
+      "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "B1",
@@ -2876,6 +3151,30 @@
       "ERR_ARTICLE_ALLOMORPH": "articolo_lo_gli_l",
       "ERR_CONGIUNTIVO_SUPERLATIVE": "congiuntivo_superlativo",
       "ERR_GEMINATE_SPELLING": "geminata_ortografia"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "meursault",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Por favor, anota lo que estoy a punto de decir.",
+    "es_author": "IA (Claude)",
+    "id": "s_419169",
+    "it": "Per favore, annota quello che sto per dire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "419169",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3378,6 +3677,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "dnnywld",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Tom sabía lo que Mary tenía en mente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5647232",
+    "it": "Tom sapeva cosa aveva in mente Mary.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5647232",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -3820,6 +4143,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "B1",
     "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Están a punto de derribar ese monumento.",
+    "es_author": "IA (Claude)",
+    "id": "s_617610",
+    "it": "Stanno per abbattere quel monumento.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "617610",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Su paciencia estaba a punto de agotarse.",
+    "es_author": "IA (Claude)",
+    "id": "s_623373",
+    "it": "La loro pazienza stava per finire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "623373",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Pídales que se unan a nosotros. (usted)",
@@ -4009,6 +4378,29 @@
       "ERR_PRONOMINAL_VERB": "verbo_pronominale"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Heracleum",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Si quieres un lápiz, te puedo prestar uno.",
+    "es_author": "IA (Claude)",
+    "id": "s_703615",
+    "it": "Se vuoi una matita posso prestartene una.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "703615",
+    "tag_rules": {
+      "ERR_SE_SI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -4341,6 +4733,53 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "La economía del país está a punto de colapsar.",
+    "es_author": "IA (Claude)",
+    "id": "s_876673",
+    "it": "L'economia del paese sta per collassare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "876673",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "El águila está a punto de aterrizar.",
+    "es_author": "IA (Claude)",
+    "id": "s_876674",
+    "it": "L'aquila sta per atterrare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "876674",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -4361,6 +4800,75 @@
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "accento_finale",
       "ERR_PRONOMINAL_VERB": "verbo_pronominale"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "es": "Jane se saltó las preguntas que no sabía responder.",
+    "es_author": "IA (Claude)",
+    "id": "s_894715",
+    "it": "Jane ha saltato le domande a cui non sapeva rispondere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "894715",
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Los cerezos están a punto de florecer.",
+    "es_author": "IA (Claude)",
+    "id": "s_905707",
+    "it": "I ciliegi stanno per fiorire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "905707",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Estoy a punto de hacer un truco con solo cuatro cartas.",
+    "es_author": "IA (Claude)",
+    "id": "s_935302",
+    "it": "Sto per fare un trucco con solo quattro carte.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "935302",
+    "tag_rules": {
+      "ERR_STARE_PER": "capsule_calque"
     },
     "translation_kind": "llm"
   },

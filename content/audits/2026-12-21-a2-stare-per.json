@@ -1,0 +1,756 @@
+[
+ {
+  "id": "s_10274089",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¿Estás a punto de ser padre?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4072571",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estamos a punto de comer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2790807",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de preparar unas hamburguesas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4237873",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Pua está a punto de cantar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3519687",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Están a punto de encontrar a Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1828241",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de lavarme los dientes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_876674",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El águila está a punto de aterrizar.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_622683",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Sta per venire freddo» suena poco idiomático; lo natural es «sta per arrivare il freddo» o «sta per fare freddo». / auditor 2: «venire freddo» es coloquial/regional; lo natural sería «Sta per fare freddo»."
+ },
+ {
+  "id": "s_896986",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de dejar la escuela.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2716269",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto poco claro y léxico técnico (velocizzare il video). / auditor 2: Léxico «velocizzare» algo alto."
+ },
+ {
+  "id": "s_4644338",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Non la sto per tradire» calca el inglés «I'm not about to betray her» (= no tengo intención); no es inminencia y suena forzado. / auditor 2: «stare per» negado no expresa bien inminencia (equivale a «no voy a»); tema de infidelidad."
+ },
+ {
+  "id": "s_1508554",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto médico raro (¿un cirujano?); «rimuovere l'appendice» es léxico especializado. / auditor 2: Sin contexto (¿quién extirpa el apéndice?); léxico médico."
+ },
+ {
+  "id": "s_7037665",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de irme de vacaciones.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4233706",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «State per imparare molto» = «van a aprender mucho»: futuro próximo, no inminencia clara; calco del inglés «you're about to learn». / auditor 2: «state per imparare molto» se acerca a futuro próximo más que a inminencia; casi duplicado de s_4233707 y s_4233698."
+ },
+ {
+  "id": "s_7247215",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de salir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1828243",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1828241. / auditor 2: Casi duplicado de s_1828241. / casi duplicada"
+ },
+ {
+  "id": "s_947569",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de decirte algo importante.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7738755",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estamos a punto de ir a casa de ellos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8355159",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estamos a punto de ir a nadar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2575241",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Ellos están a punto de empezar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4644339",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_4644338; mismo problema (negación + stare per = no tener intención). / auditor 2: Igual que s_4644338 (negación + traición); casi duplicado."
+ },
+ {
+  "id": "s_10274088",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_10274089 y s_4716811 (él o usted). / auditor 2: Casi duplicado de s_10274089; sujeto él o usted. / casi duplicada"
+ },
+ {
+  "id": "s_6098826",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Partire» con sentido de «empezar» es coloquial y confunde en A2 (partire = irse); casi duplicado de s_6098825. / auditor 2: «partire» para un concierto es coloquial; mejor «iniziare/cominciare» (ver s_6098827, s_6098825)."
+ },
+ {
+  "id": "s_3590778",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Ella está a punto de irse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2711123",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de irme.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2513343",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¡El barco está a punto de hundirse!",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2447944",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Este auto está a punto de romperse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11222102",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Le cose stanno per diventare brutte» calca el inglés «things are about to get ugly»; en italiano se diría «mettersi male». / auditor 2: Calco del inglés «things are about to get ugly»; en italiano sería más natural «le cose si stanno per mettere male»."
+ },
+ {
+  "id": "s_1723278",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Contenido violento (disparar a alguien). / auditor 2: Contenido violento (disparar a alguien)."
+ },
+ {
+  "id": "s_3665190",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4072571 (otra persona). / auditor 2: Casi duplicado de s_4072571 (persona distinta). / casi duplicada"
+ },
+ {
+  "id": "s_4716811",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¿Está a punto de ser papá?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1016983",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_4644338; negación + stare per = no tener intención, no inminencia. / auditor 2: Negación de «stare per» (≈ no voy a); tema de infidelidad; casi duplicado de s_1016981."
+ },
+ {
+  "id": "s_6098827",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El concierto está a punto de empezar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2735094",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_1508554; contexto médico raro. / auditor 2: Casi duplicado de s_1508554; sin contexto, léxico médico."
+ },
+ {
+  "id": "s_896987",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_896986. / auditor 2: Casi duplicado de s_896986. / casi duplicada"
+ },
+ {
+  "id": "s_2022470",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Provare» ambiguo (intentar / ensayar / probarse) y sin objeto; frase incompleta fuera de contexto. / auditor 2: «provare» sin objeto es ambiguo (probar/intentar/ensayar)."
+ },
+ {
+  "id": "s_2447947",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2447944. / auditor 2: Casi duplicado de s_2447944. / casi duplicada"
+ },
+ {
+  "id": "s_2848998",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Él está a punto de irse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2790806",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2790807. / auditor 2: Casi duplicado de s_2790807. / casi duplicada"
+ },
+ {
+  "id": "s_13355101",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de comerme la manzana.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2703973",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Registro vulgar (pisciare). / auditor 2: Registro vulgar («pisciare»)."
+ },
+ {
+  "id": "s_4961434",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estamos a punto de cenar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11896822",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El juego está a punto de empezar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2792778",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Contenido algo desagradable pero apto. / auditor 2: Contenido poco agradable (vomitar); italiano correcto."
+ },
+ {
+  "id": "s_2617543",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Tom está a punto de ganar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1016981",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_1016983; negación + stare per = no tener intención. / auditor 2: Negación de «stare per»; tema de infidelidad; casi duplicado de s_1016983."
+ },
+ {
+  "id": "s_2447946",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2447944. / auditor 2: Casi duplicado de s_2447944. / casi duplicada"
+ },
+ {
+  "id": "s_2824954",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de darme una ducha.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_992799",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de ver una película.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_617610",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Están a punto de derribar ese monumento.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2790812",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2790807. / auditor 2: Casi duplicado de s_2790807. / casi duplicada"
+ },
+ {
+  "id": "s_1828244",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de lavarme los dientes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12748994",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Tom está a punto de dormirse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2806058",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El sol está a punto de ponerse.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3519688",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3519687. / auditor 2: Casi duplicado de s_3519687. / casi duplicada"
+ },
+ {
+  "id": "s_2703975",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contenido infantil/escatológico (fare pipì); poco útil. / auditor 2: Registro infantil/corporal; correcto pero poco apto."
+ },
+ {
+  "id": "s_2790813",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de preparar algunas hamburguesas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2514965",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El tren está a punto de llegar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1587874",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de decirte la respuesta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_905707",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Los cerezos están a punto de florecer.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6098825",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_6098827. / auditor 2: Casi duplicado de s_6098827. / casi duplicada"
+ },
+ {
+  "id": "s_4868275",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¿Estabas a punto de decir algo?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2703974",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_2703975; contenido escatológico. / auditor 2: Casi duplicado de s_2703975; registro infantil/corporal."
+ },
+ {
+  "id": "s_5753894",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Sentido figurado ambiguo (¿enojo? ¿explosión?). / auditor 2: Sin contexto; sentido figurado (enojo) poco claro."
+ },
+ {
+  "id": "s_992802",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_992799. / auditor 2: Casi duplicado de s_992799. / casi duplicada"
+ },
+ {
+  "id": "s_12748993",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_12748994. / auditor 2: Casi duplicado de s_12748994. / casi duplicada"
+ },
+ {
+  "id": "s_7037664",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_7037665. / auditor 2: Casi duplicado de s_7037665. / casi duplicada"
+ },
+ {
+  "id": "s_1016985",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_1016983; negación + stare per = no tener intención. / auditor 2: Negación de «stare per»; tema de infidelidad."
+ },
+ {
+  "id": "s_2716268",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_2716269; contexto poco claro. / auditor 2: Casi duplicado de s_2716269."
+ },
+ {
+  "id": "s_1218125",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Comentario sobre el cuerpo («non è grassa»); contenido poco apto aunque el italiano es correcto. / auditor 2: Comentario sobre el cuerpo («non è grassa»); italiano correcto, contenido poco apto."
+ },
+ {
+  "id": "s_714585",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estaba a punto de escribirte, pero estaba demasiado ocupado.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1828242",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1828241. / auditor 2: Casi duplicado de s_1828241. / casi duplicada"
+ },
+ {
+  "id": "s_4868278",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_4868275 (él, ella o usted). / auditor 2: Sujeto usted (o él/ella). / casi duplicada"
+ },
+ {
+  "id": "s_4233707",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_4233706; futuro próximo, no inminencia. / auditor 2: Futuro próximo más que inminencia; casi duplicado de s_4233706."
+ },
+ {
+  "id": "s_1510972",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Está a punto de terminar de leer el libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_935302",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de hacer un truco con solo cuatro cartas.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_419169",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Por favor, anota lo que estoy a punto de decir.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2735691",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Olvidé lo que estaba a punto de decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1292207",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Contexto mínimo pero se entiende. / auditor 2: Falta contexto («Stavo per dire un anno»)."
+ },
+ {
+  "id": "s_1552029",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Ella estaba a punto de salir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2795421",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estoy a punto de enseñarte un poco de karate.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_384473",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estaba a punto de salir cuando sonó el teléfono.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6885143",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Él estaba a punto de hablar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_714584",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_714585 (però por ma). / auditor 2: Casi duplicado de s_714585. / casi duplicada"
+ },
+ {
+  "id": "s_11071012",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Cuando estábamos a punto de salir de Roma, empezó a llover.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_876673",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "La economía del país está a punto de colapsar.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4868279",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes estaban a punto de decir algo?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4233698",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_4233706; futuro próximo, no inminencia. / auditor 2: Futuro próximo más que inminencia; casi duplicado de s_4233706."
+ },
+ {
+  "id": "s_3115977",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Un regalo dal suo fidanzato» calca el inglés «from»; lo natural es «da parte del suo fidanzato» o «del suo fidanzato». Nombre propio (Mary). / auditor 2: «un regalo dal suo fidanzato» suena a calco de «from»; mejor «del suo fidanzato» o «da parte del suo fidanzato»."
+ },
+ {
+  "id": "s_8782534",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "¿Estás a punto de descargar su nuevo álbum?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_723685",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_384473. / auditor 2: Casi duplicado de s_384473. / casi duplicada"
+ },
+ {
+  "id": "s_623373",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Su paciencia estaba a punto de agotarse.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1743003",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Nombre propio (Jane). / auditor 2: «lasciare la casa» ambiguo (mudarse / salir); lo natural para salir es «uscire di casa»."
+ },
+ {
+  "id": "s_2837373",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "reject",
+  "nivel": null,
+  "nota": "auditor 1: Contenido violento (disparar a Tom). / auditor 2: Contenido violento (dispararle a Tom)."
+ },
+ {
+  "id": "s_1609836",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El avión está a punto de despegar hacia París.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13699537",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Tom estaba a punto de irse cuando llegó Mary.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1609837",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_1609836. / auditor 2: Casi duplicado de s_1609836. / casi duplicada"
+ },
+ {
+  "id": "s_3550325",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "El sol estaba a punto de ponerse.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3797194",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "keep",
+  "espanol": "Estaba a punto de usarlo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2564407",
+  "codigo": "ERR_STARE_PER",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Stavo per andare» sin destino suena incompleto; lo natural es «stavo per andarmene». / auditor 2: «andare» sin destino suena incompleto; más natural «stavo per andarmene»."
+ }
+]

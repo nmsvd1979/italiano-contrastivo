@@ -1,0 +1,789 @@
+[
+ {
+  "id": "s_7947590",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Ella sabe jugar bien al básquetbol?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13941182",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sé que él sabe dibujar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3816292",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Ella sabe lo que quiere.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8005408",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabe qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5837498",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Él también sabe hablar francés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4867706",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom no sabe andar en bicicleta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5837120",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Alguien aquí sabe hablar francés?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3800046",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Él sabe tocar el piano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4841208",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabe escribir su propio nombre.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8405798",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Léxico muy por encima de A2 (spennare). / auditor 2: Léxico alto («spennare»)."
+ },
+ {
+  "id": "s_1752058",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Contexto raro (interrogatorio) y léxico B1+ (interrogare). / auditor 2: Sin contexto; «interrogare» sugiere interrogatorio."
+ },
+ {
+  "id": "s_2605057",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Él sabe hablar japonés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10014986",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes dónde está su padre?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1106873",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes dónde está mi reloj?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8827878",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes cómo decirlo en francés?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13982608",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tú sabes dónde está el problema.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3663234",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿No sabes andar en bicicleta?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4973948",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes qué odio? Odio las arañas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4251900",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Tú sabes guardar un secreto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6545843",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tú no sabes lo preocupado que estoy.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_387007",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes contar en italiano?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_730460",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes manejar un auto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6060330",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Sabes andar en bicicleta?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3663235",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3663234. / auditor 2: Casi duplicado de s_3663234. / casi duplicada"
+ },
+ {
+  "id": "s_6799398",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom no sabía leer música.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3054325",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom no sabía qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2751173",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom no sabía dónde estacionar su auto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2180759",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Ella no sabía qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5829752",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sabía hablar francés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_894715",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Jane se saltó las preguntas que no sabía responder.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2418874",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom me dijo que sabía dónde vivía Maria.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7804711",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "María no sabía qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1529219",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5647232",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Tom sabía lo que Mary tenía en mente.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10802387",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía cómo darle las gracias.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3110564",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nadie sabía qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3899600",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nosotros no sabíamos qué hacer después.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3899599",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3899600. / auditor 2: Casi duplicado de s_3899600. / casi duplicada"
+ },
+ {
+  "id": "s_375429",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabíamos qué bus tomar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_997732",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabíamos qué auto comprar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_672867",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Aforismo poco natural fuera de contexto; «sapere come essere anziani» suena traducido. / auditor 2: Frase sentenciosa (cita) poco natural para el nivel; casi duplicado de s_672866."
+ },
+ {
+  "id": "s_5227967",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Los cerdos no saben volar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5946834",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Saben hablar español.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10058714",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Saben cuánto los quiero.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3891798",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Ellos saben quiénes somos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_376592",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No todas las aves saben volar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_672866",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: Casi duplicado de s_672867; aforismo poco natural. / auditor 2: Frase sentenciosa poco natural; casi duplicado de s_672867."
+ },
+ {
+  "id": "s_13754881",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Todos saben dónde está Australia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2790673",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Los conejos saben nadar?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5704176",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Los holandeses saben hablar muchos idiomas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_611047",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Pocos estudiantes saben leer en latín.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5946836",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5946834. / auditor 2: Casi duplicado de s_5946834. / casi duplicada"
+ },
+ {
+  "id": "s_11725246",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sé qué estudiar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1209695",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Lo» pleonástico (lo so chi sono): coloquial y confuso como modelo en A2. / auditor 2: «Lo so chi sono» con clítico redundante: coloquial, no modelo para el nivel."
+ },
+ {
+  "id": "s_2041866",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo sé cuántos años tiene Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2987027",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sé dónde trabaja Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3671790",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sé hacer pan.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2352921",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Simplemente no sé qué decir...",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1649855",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo sé lo que estoy haciendo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1083291",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sé dónde vive.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7702392",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sé lo que estoy diciendo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5585869",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Lo» pleonástico (lo so perché...): coloquial; además «perché» ambiguo para A2. / auditor 2: «Lo so perché…» con clítico redundante: coloquial, no modelo."
+ },
+ {
+  "id": "s_1514831",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo sé qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5708842",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo sé qué no comer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10490612",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Ustedes saben cuánto aprecio nuestra amistad.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13318060",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Saben tocar la flauta?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_645854",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No saben hablar inglés, ¿verdad?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1900595",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes saben lo que quieren?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3371501",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Saben usar una computadora?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6160142",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Saben dónde vive Tom?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4411740",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Saben leer en francés?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7947586",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes saben tocar bien el piano?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5829740",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes saben hablar francés?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1428514",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Saben andar a caballo?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2565804",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No saben lo que se están perdiendo.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4251893",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes saben guardar un secreto?",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11494026",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía qué pensar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4609395",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Io sapevo cosa stavo pensando» resulta extraña (obvia) fuera de contexto. / auditor 2: Contenido extraño sin contexto («sabía lo que estaba pensando»)."
+ },
+ {
+  "id": "s_9922165",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sabía nadar muy bien cuando era niño.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2897650",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo sabía lo que estaba haciendo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_409538",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía dónde tomar el autobús.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11988001",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía lo que quería.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2594457",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabía qué decirle.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2065875",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo no sabía qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2180765",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Yo no sabía qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1331132",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Dislocación con «lo» y «pure» coloquial: B1. / auditor 2: Necesita contexto; «pure» coloquial y dislocación."
+ },
+ {
+  "id": "s_7049521",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No dije nada porque no sabía qué decir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7049523",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_7049521 (nulla por niente). / auditor 2: Casi duplicado de s_7049521. / casi duplicada"
+ },
+ {
+  "id": "s_6147060",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabemos dónde estamos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5959550",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabemos cómo encontrarlo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12018444",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Sabemos quiénes son nuestros enemigos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1269451",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabemos cómo agradecerles lo suficiente.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5389883",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Ahora no sabemos qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3299313",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabemos qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2519787",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nosotros sabemos hacer zapatos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3998951",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nosotros sabemos qué hacer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4463773",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nosotros sabemos quiénes son ustedes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4463769",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "Nosotros sabemos quién eres.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3299314",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3299313. / auditor 2: Casi duplicado de s_3299313. / casi duplicada"
+ },
+ {
+  "id": "s_10151686",
+  "codigo": "ERR_SAPERE_CONOSCERE",
+  "veredicto": "keep",
+  "espanol": "No sabemos quiénes son.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

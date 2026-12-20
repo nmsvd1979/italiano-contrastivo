@@ -1,0 +1,264 @@
+[
+ {
+  "id": "a_87bba2d3",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Después de cenar hay que limpiar la cocina.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_8da082e7",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Durante la clase hay que apagar el teléfono.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_8b45e0ba",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para el pasaporte hay que ir a la jefatura de policía.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_57412954",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para ir a correos hay que llevar un documento de identidad.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_ac11a1be",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que reservar una mesa para el sábado por la noche.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_66929f60",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para esta receta hay que cortar las cebollas en trocitos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_8fa32ea6",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": null,
+  "nota": "auditor 1: «Vestirsi bene» suele entenderse como 'vestirse elegante'; con frío lo idiomático es «coprirsi bene». Sugerencia: «Con questo freddo bisogna coprirsi bene.» / auditor 2: Correcta; «coprirsi bene» sería algo más idiomático, pero «vestirsi bene» se usa."
+ },
+ {
+  "id": "a_fc4e301d",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En la ventanilla hay que hacer fila.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_721c1f4c",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para cambiar la fecha hay que escribirle un correo a la secretaría.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_6c619718",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para entrar hay que mostrar la entrada.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_c8dca406",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Aquí hay que quitarse los zapatos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_53d193bd",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que leer bien las instrucciones.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_bf7e5438",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que comprar pan para la cena.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_481feeaf",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que pedir una cita con el médico.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_106f3318",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En el museo hay que dejar la mochila en la entrada.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_6be88e47",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Cuando el agua hierve, hay que echar la pasta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_8393450c",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Antes de salir hay que cerrar las ventanas.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_e51576ee",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que llenar este formulario con letra de imprenta.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_4c2f7e23",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En la estación hay que validar el boleto antes de subir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_fe02d71f",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para ir a Roma hay que cambiar de tren en Florencia.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_a114a63f",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que lavarse las manos antes de comer.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_246b1bd4",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En la biblioteca hay que hablar en voz baja.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_159577f4",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En la oficina hay que llegar a las ocho y media.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_e6c278ba",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para estar bien hay que comer menos dulces.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_1cff5de7",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para el examen hay que repasar todos los verbos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_1602d86f",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Hay que pagar el alquiler a más tardar el día cinco del mes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_875b2b60",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta y natural. / auditor 2: «per vedere il medico» suena a calco; lo natural sería «Per farsi visitare dal medico» o «Dal medico bisognava aspettare due ore»."
+ },
+ {
+  "id": "a_e8a46e08",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Ayer había que salir muy temprano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_530ca7a6",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "En el trabajo anterior había que usar uniforme.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_160e8cef",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Antes había que escribir las cartas a mano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_64b34f1a",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "El próximo año habrá que buscar una casa más grande.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_c003d349",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Para arreglar el lavamanos habrá que llamar al plomero.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_3b4a0152",
+  "codigo": "ERR_BISOGNA",
+  "veredicto": "keep",
+  "espanol": "Mañana habrá que levantarse a las seis.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

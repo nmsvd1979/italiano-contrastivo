@@ -1120,6 +1120,62 @@
     "review_status": "needs_review"
   },
   {
+    "code": "ERR_SE_SI",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.",
+    "example_wrong": "Si vuoi, vieni con noi.",
+    "example_right": "Se vuoi, vieni con noi.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g25 del programa A2 (CILS A2: hipótesis con «se» + presente).",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_BISOGNA",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.",
+    "example_wrong": "C'è che studiare molto.",
+    "example_right": "Bisogna studiare molto.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g53 del programa A2 (ampliado: manuales de A2).",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_STARE_PER",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».",
+    "example_wrong": "Il treno sta a punto di partire.",
+    "example_right": "Il treno sta per partire.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g54 del programa A2 (ampliado: manuales de A2).",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_SAPERE_CONOSCERE",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).",
+    "example_wrong": "Conosco nuotare.",
+    "example_right": "So nuotare.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g52 del programa A2 (ampliado: manuales de A2).",
+    "review_status": "needs_review"
+  },
+  {
     "code": "ERR_SPAZIO_PREP",
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,

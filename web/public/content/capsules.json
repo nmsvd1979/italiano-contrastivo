@@ -12536,6 +12536,178 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está."
+    },
+    "id": "cap_err_bisogna",
+    "retrieval": [
+      {
+        "id": "it_choice_s_1689782_ERR_BISOGNA",
+        "options": [
+          {
+            "correct": true,
+            "text": "Bisogna seguire le regole."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Bisogna seguire le regolas."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_BISOGNA",
+            "text": "C'è che seguire le regole."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay que».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1689782",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Bisogna"
+        ],
+        "hint_es": "Hay que respetar la ley.",
+        "id": "it_cloze_s_3528006_ERR_BISOGNA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3528006",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "text": "___ rispettare la legge.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "qui",
+          "bisogna",
+          "togliersi",
+          "le",
+          "scarpe"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_c8dca406_ERR_BISOGNA",
+        "prompt_es": "Ordena las palabras: «Aquí hay que quitarse los zapatos.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_c8dca406",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "tokens": [
+          "togliersi",
+          "scarpe",
+          "le",
+          "bisogna",
+          "qui"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_a_53d193bd_ERR_BISOGNA",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_BISOGNA",
+            "text": "C'è che leggere bene le istruzioni."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Bisogna leggere bene las istruzioni."
+          },
+          {
+            "correct": true,
+            "text": "Bisogna leggere bene le istruzioni."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay que».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_53d193bd",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "bisogna"
+        ],
+        "hint_es": "Después de cenar hay que limpiar la cocina.",
+        "id": "it_cloze_a_87bba2d3_ERR_BISOGNA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_87bba2d3",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "text": "Dopo cena ___ pulire la cucina.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "bisogna",
+          "comprare",
+          "il",
+          "pane",
+          "per",
+          "la",
+          "cena"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_bf7e5438_ERR_BISOGNA",
+        "prompt_es": "Ordena las palabras: «Hay que comprar pan para la cena.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_bf7e5438",
+        "target_error_codes": [
+          "ERR_BISOGNA"
+        ],
+        "tokens": [
+          "per",
+          "comprare",
+          "la",
+          "cena",
+          "pane",
+          "bisogna",
+          "il"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Bisogna andare a scuola."
+      ],
+      "id": "it_translate_s_538859_ERR_BISOGNA",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_538859",
+      "source_es": "Hay que ir al colegio.",
+      "target_error_codes": [
+        "ERR_BISOGNA"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone."
     },
     "id": "cap_err_ce_imperfetto",
@@ -15739,6 +15911,168 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami."
+    },
+    "id": "cap_err_se_si",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2524456_ERR_SE_SI",
+        "options": [
+          {
+            "correct": true,
+            "text": "Se hai fame, allora mangia."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SE_SI",
+            "text": "Si hai fame, allora mangia."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2524456",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Se"
+        ],
+        "hint_es": "Si me necesitas, llama.",
+        "id": "it_cloze_s_11721518_ERR_SE_SI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_11721518",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "text": "___ hai bisogno di me, chiama.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "se",
+          "sei",
+          "libera,",
+          "dammi",
+          "una",
+          "mano"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2757921_ERR_SE_SI",
+        "prompt_es": "Ordena las palabras: «Si estás libre, échame una mano.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2757921",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "tokens": [
+          "mano",
+          "libera,",
+          "sei",
+          "se",
+          "una",
+          "dammi"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2524458_ERR_SE_SI",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SE_SI",
+            "text": "Si avete fame, allora mangiate."
+          },
+          {
+            "correct": true,
+            "text": "Se avete fame, allora mangiate."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2524458",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Se"
+        ],
+        "hint_es": "Si están libres, échenme una mano.",
+        "id": "it_cloze_s_2757926_ERR_SE_SI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2757926",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "text": "___ siete libere, datemi una mano.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "se",
+          "non",
+          "sei",
+          "su",
+          "Facebook",
+          "non",
+          "esisti"
+        ],
+        "end": "!",
+        "id": "it_reorder_s_1417143_ERR_SE_SI",
+        "prompt_es": "Ordena las palabras: «¡Si no estás en Facebook, no existes!»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1417143",
+        "target_error_codes": [
+          "ERR_SE_SI"
+        ],
+        "tokens": [
+          "sei",
+          "non",
+          "se",
+          "su",
+          "esisti",
+          "non",
+          "Facebook"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_SE_SI"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Se avete qualche problema chiedetemi aiuto."
+      ],
+      "id": "it_translate_s_1647204_ERR_SE_SI",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1647204",
+      "source_es": "Si tienen algún problema, pídanme ayuda.",
+      "target_error_codes": [
+        "ERR_SE_SI"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case."
     },
     "id": "cap_err_si_impersonale",
@@ -15888,6 +16222,164 @@
       "source_es": "Se habla griego.",
       "target_error_codes": [
         "ERR_SI_IMPERSONALE"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di»."
+    },
+    "id": "cap_err_stare_per",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2711123_ERR_STARE_PER",
+        "options": [
+          {
+            "correct": true,
+            "text": "Io sto per partire."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo sto per partire."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_STARE_PER",
+            "text": "Io sto a punto di partire."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «estar a punto de».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2711123",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "per"
+        ],
+        "hint_es": "Estaba a punto de usarlo.",
+        "id": "it_cloze_s_3797194_ERR_STARE_PER",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3797194",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "text": "Lo stavo ___ usare.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Tom",
+          "sta",
+          "per",
+          "vincere"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2617543_ERR_STARE_PER",
+        "prompt_es": "Ordena las palabras: «Tom está a punto de ganar.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2617543",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "tokens": [
+          "vincere",
+          "Tom",
+          "sta",
+          "per"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2848998_ERR_STARE_PER",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_STARE_PER",
+            "text": "Lui sta a punto di partire."
+          },
+          {
+            "correct": true,
+            "text": "Lui sta per partire."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «estar a punto de».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2848998",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "per"
+        ],
+        "hint_es": "Ella está a punto de irse.",
+        "id": "it_cloze_s_3590778_ERR_STARE_PER",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3590778",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "text": "Lei sta ___ partire.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "pua",
+          "sta",
+          "per",
+          "cantare"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_4237873_ERR_STARE_PER",
+        "prompt_es": "Ordena las palabras: «Pua está a punto de cantar.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4237873",
+        "target_error_codes": [
+          "ERR_STARE_PER"
+        ],
+        "tokens": [
+          "per",
+          "cantare",
+          "pua",
+          "sta"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Io sto per uscire."
+      ],
+      "id": "it_translate_s_7247215_ERR_STARE_PER",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_7247215",
+      "source_es": "Estoy a punto de salir.",
+      "target_error_codes": [
+        "ERR_STARE_PER"
       ],
       "type": "translate_es_it"
     }
@@ -17364,6 +17856,158 @@
       "source_es": "Ella echa de menos a su ex.",
       "target_error_codes": [
         "ERR_MANCARE"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez)."
+    },
+    "id": "cap_err_sapere_conoscere",
+    "retrieval": [
+      {
+        "id": "it_choice_s_3671790_ERR_SAPERE_CONOSCERE",
+        "options": [
+          {
+            "correct": true,
+            "text": "So fare il pane."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_SAPERE_CONOSCERE",
+            "text": "Conosco fare il pane."
+          }
+        ],
+        "prompt_es": "¿Cuál dice esto en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3671790",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Sai"
+        ],
+        "hint_es": "¿Sabes andar en bicicleta?",
+        "id": "it_cloze_s_6060330_ERR_SAPERE_CONOSCERE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_6060330",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "text": "___ andare in bici?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "sai",
+          "dov'è",
+          "suo",
+          "padre"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_10014986_ERR_SAPERE_CONOSCERE",
+        "prompt_es": "Ordena las palabras: «¿Sabes dónde está su padre?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_10014986",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "tokens": [
+          "suo",
+          "dov'è",
+          "padre",
+          "sai"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_10058714_ERR_SAPERE_CONOSCERE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_SAPERE_CONOSCERE",
+            "text": "Conoscono quanto li amo."
+          },
+          {
+            "correct": true,
+            "text": "Sanno quanto li amo."
+          }
+        ],
+        "prompt_es": "¿Cuál dice esto en italiano?",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_10058714",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "So"
+        ],
+        "hint_es": "Sé lo que estoy diciendo.",
+        "id": "it_cloze_s_7702392_ERR_SAPERE_CONOSCERE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_7702392",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "text": "___ cosa sto dicendo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "loro",
+          "sanno",
+          "chi",
+          "siamo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_3891798_ERR_SAPERE_CONOSCERE",
+        "prompt_es": "Ordena las palabras: «Ellos saben quiénes somos.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3891798",
+        "target_error_codes": [
+          "ERR_SAPERE_CONOSCERE"
+        ],
+        "tokens": [
+          "loro",
+          "sanno",
+          "siamo",
+          "chi"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Io so cosa fare."
+      ],
+      "id": "it_translate_s_1514831_ERR_SAPERE_CONOSCERE",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1514831",
+      "source_es": "Yo sé qué hacer.",
+      "target_error_codes": [
+        "ERR_SAPERE_CONOSCERE"
       ],
       "type": "translate_es_it"
     }

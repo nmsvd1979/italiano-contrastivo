@@ -569,7 +569,8 @@
       "units": [
         "u83",
         "u84",
-        "u109"
+        "u109",
+        "u119"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -757,6 +758,7 @@
       "units": [
         "u97",
         "u115",
+        "u117",
         "u98",
         "u99"
       ],
@@ -852,7 +854,8 @@
         "u103",
         "u104",
         "u105",
-        "u110"
+        "u110",
+        "u118"
       ],
       "entry_reading": "rd_a2m09_entrada",
       "roleplays": [
@@ -902,6 +905,7 @@
       "units": [
         "u106",
         "u107",
+        "u120",
         "u114"
       ],
       "entry_reading": "rd_miastoria",
@@ -2558,6 +2562,17 @@
       "ficha_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.\n\nError típico: *farelo, *fare lo, *vederela → farlo, vederla (se quita la -e); *lo cerco di fare → cercare di farlo (no sube con estos verbos).\n\nTambién es correcto: lo posso fare / posso farlo; lo vado a prendere (con andare a, venire a y los modales el pronombre sí puede subir); non lo fare / non farlo."
     },
     {
+      "id": "u120",
+      "level": "A2",
+      "title": "Saber o conocer: so nuotare, conosco Roma",
+      "goal_es": "Usar sapere para datos y habilidades (so nuotare, sai dov'è?) y conoscere para personas y lugares (conosco Maria, sin «a»).",
+      "codes": [
+        "ERR_SAPERE_CONOSCERE"
+      ],
+      "why_here": "Para contar lo que sabes y lo que te dijeron («so che…», «non so dove…») necesitas sapere; conoscere va con personas y lugares («conosco Maria», sin «a»).",
+      "ficha_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).\n\nError típico: *Conosco nuotare → So nuotare; *Conosci dov'è? → Sai dov'è?.\n\nTambién es correcto: Conosco Maria (sin «a»); Ho conosciuto Maria = conocí a Maria."
+    },
+    {
       "id": "u87",
       "level": "A2",
       "title": "L'ho vista, li ho comprati",
@@ -2690,6 +2705,17 @@
       ],
       "why_here": "Para invitar, pedir un favor y aconsejar necesitas el condicional; la raíz (vorr-, potr-, dovr-) ya la viste con el futuro.",
       "ficha_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.\n\nError típico: *io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría).\n\nTambién es correcto: Vorrebbe un caffè? (Lei)."
+    },
+    {
+      "id": "u117",
+      "level": "A2",
+      "title": "«Se» y no «si»: se vuoi, vieni",
+      "goal_es": "Poner condiciones reales con «se» + presente (se piove, non esco; se vuoi, vieni) sin usar el «si» del español.",
+      "codes": [
+        "ERR_SE_SI"
+      ],
+      "why_here": "Para invitar y proponer planes necesitas condiciones: «se hai tempo, vieni». En italiano «si» es otra palabra (si chiama).",
+      "ficha_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.\n\nError típico: *Si vuoi, vieni → Se vuoi, vieni; *Si piove, non esco → Se piove, non esco.\n\nTambién es correcto: si chiama, si mangia (pronombre: otra palabra); anche se piove (aunque)."
     },
     {
       "id": "u116",
@@ -2844,6 +2870,28 @@
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).\n\nError típico: *mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi.\n\nTambién es correcto: a me manca… (con «a me» delante, para insistir)."
+    },
+    {
+      "id": "u118",
+      "level": "A2",
+      "title": "Hay que: bisogna + infinitivo",
+      "goal_es": "Decir lo que hay que hacer con «bisogna» (bisogna prenotare, bisognava aspettare), no con *«c'è che».",
+      "codes": [
+        "ERR_BISOGNA"
+      ],
+      "why_here": "En viajes y trámites hay reglas: bisogna prenotare, bisogna timbrare il biglietto.",
+      "ficha_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.\n\nError típico: *C'è che prenotare → Bisogna prenotare; *c'era che → bisognava.\n\nTambién es correcto: Si deve prenotare; Non c'è che dire (frase hecha)."
+    },
+    {
+      "id": "u119",
+      "level": "A2",
+      "title": "Estar a punto de: sto per partire",
+      "goal_es": "Decir que algo va a pasar ya con «stare per» + infinitivo (il treno sta per partire), no con *«stare a punto di».",
+      "codes": [
+        "ERR_STARE_PER"
+      ],
+      "why_here": "Al contar en pasado: «stavo per uscire quando è arrivato Marco». Y en la estación: il treno sta per partire.",
+      "ficha_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».\n\nError típico: *Il treno sta a punto di partire → Il treno sta per partire.\n\nTambién es correcto: Sono sul punto di partire."
     }
   ],
   "planned": [
