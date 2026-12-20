@@ -108,6 +108,8 @@ def test_ningun_requisito_pide_nada_que_plida_clasifique_como_b1():
 
 def test_las_capsulas_van_seguidas_bien_formadas_y_sus_codigos_no_se_pisan():
     caps = _capsulas()
+    ids = [c["id"] for m in DOC["modulos_planificados"] for c in m["capsulas"]]
+    assert len(ids) == len(set(ids)), f"números de cápsula repetidos: {[i for i, n in Counter(ids).items() if n > 1]}"   # el dict de _capsulas() los ocultaba (a2c37 y a2c38 dobles, 2026-12-21)
     assert len(caps) >= 38 and sorted(caps) == [f"a2c{i:02d}" for i in range(1, len(caps) + 1)]   # numeradas sin huecos; sumar una no rompe la prueba (plan de mejoras 0.2)
     codes = [c["code"] for c in caps.values()]
     assert len(codes) == len(set(codes)), [c for c, n in Counter(codes).items() if n > 1]

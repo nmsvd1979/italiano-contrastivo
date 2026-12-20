@@ -1123,7 +1123,7 @@
      "nota_es": "La cápsula es solo reconocer (A). Lo que sí se exige producir (vorrei, potrei, dovresti; «se/quando + presente») se practica en rp_favore, rp_invito y en la escritura del módulo (g26, g32)."
     },
     {
-     "id": "a2c38",
+     "id": "a2c40",
      "code": "ERR_CONDIZIONALE_PERSONA",
      "title_es": "El condicional: vorrei, vorresti, vorrebbe",
      "scope": "O",
@@ -1434,7 +1434,7 @@
      ]
     },
     {
-     "id": "a2c37",
+     "id": "a2c39",
      "code": "ERR_QUANDO_FUTURO",
      "title_es": "Quando + futuro: quando sarò grande",
      "scope": "O",
@@ -2546,7 +2546,8 @@
     ]
    },
    "capsulas": [
-    "a2c26"
+    "a2c26",
+    "a2c40"
    ],
    "evidence": {
     "regex": "\\b(vorrei|vorresti|vorrebbe|vorremmo|potrei|potresti|potrebbe|potremmo|dovrei|dovresti|dovrebbe|mi piacerebbe|ti piacerebbe)\\b",
@@ -2846,7 +2847,8 @@
     ]
    },
    "capsulas": [
-    "a2c36"
+    "a2c36",
+    "a2c39"
    ],
    "evidence": {
     "regex": "\\bperché\\b|\\bquando \\w+|\\bper \\w+(are|ere|ire)\\b",
