@@ -1,0 +1,2105 @@
+{
+ "source": {
+  "name": "Morph-it! (v. 0.48)",
+  "authors": "Eros Zanchetta y Marco Baroni, Universidad de Bolonia",
+  "license": "CC BY-SA 2.0 / LGPL",
+  "url": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+  "note_es": "Las formas vienen de Morph-it!. La lista de verbos, las traducciones y el auxiliar (essere/avere) son del proyecto, sin revisar por un hablante nativo."
+ },
+ "persons": [
+  "io",
+  "tu",
+  "lui / lei",
+  "noi",
+  "voi",
+  "loro"
+ ],
+ "verbs": [
+  {
+   "inf": "essere",
+   "es": "ser / estar",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "stato",
+   "tenses": {
+    "presente": [
+     "sono",
+     "sei",
+     "è",
+     "siamo",
+     "siete",
+     "sono"
+    ],
+    "imperfetto": [
+     "ero",
+     "eri",
+     "era",
+     "eravamo",
+     "eravate",
+     "erano"
+    ],
+    "futuro": [
+     "sarò",
+     "sarai",
+     "sarà",
+     "saremo",
+     "sarete",
+     "saranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "inf": "avere",
+   "es": "tener / haber",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "avuto",
+   "tenses": {
+    "presente": [
+     "ho",
+     "hai",
+     "ha",
+     "abbiamo",
+     "avete",
+     "hanno"
+    ],
+    "imperfetto": [
+     "avevo",
+     "avevi",
+     "aveva",
+     "avevamo",
+     "avevate",
+     "avevano"
+    ],
+    "futuro": [
+     "avrò",
+     "avrai",
+     "avrà",
+     "avremo",
+     "avrete",
+     "avranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "fare",
+   "es": "hacer",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "fatto",
+   "tenses": {
+    "presente": [
+     "faccio",
+     "fai",
+     "fa",
+     "facciamo",
+     "fate",
+     "fanno"
+    ],
+    "imperfetto": [
+     "facevo",
+     "facevi",
+     "faceva",
+     "facevamo",
+     "facevate",
+     "facevano"
+    ],
+    "futuro": [
+     "farò",
+     "farai",
+     "farà",
+     "faremo",
+     "farete",
+     "faranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "andare",
+   "es": "ir",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "andato",
+   "tenses": {
+    "presente": [
+     "vado",
+     "vai",
+     "va",
+     "andiamo",
+     "andate",
+     "vanno"
+    ],
+    "imperfetto": [
+     "andavo",
+     "andavi",
+     "andava",
+     "andavamo",
+     "andavate",
+     "andavano"
+    ],
+    "futuro": [
+     "andrò",
+     "andrai",
+     "andrà",
+     "andremo",
+     "andrete",
+     "andranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "stare",
+   "es": "estar / quedarse",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "stato",
+   "tenses": {
+    "presente": [
+     "sto",
+     "stai",
+     "sta",
+     "stiamo",
+     "state",
+     "stanno"
+    ],
+    "imperfetto": [
+     "stavo",
+     "stavi",
+     "stava",
+     "stavamo",
+     "stavate",
+     "stavano"
+    ],
+    "futuro": [
+     "starò",
+     "starai",
+     "starà",
+     "staremo",
+     "starete",
+     "staranno"
+    ]
+   },
+   "irregular": [
+    1,
+    5
+   ]
+  },
+  {
+   "inf": "venire",
+   "es": "venir",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "venuto",
+   "tenses": {
+    "presente": [
+     "vengo",
+     "vieni",
+     "viene",
+     "veniamo",
+     "venite",
+     "vengono"
+    ],
+    "imperfetto": [
+     "venivo",
+     "venivi",
+     "veniva",
+     "venivamo",
+     "venivate",
+     "venivano"
+    ],
+    "futuro": [
+     "verrò",
+     "verrai",
+     "verrà",
+     "verremo",
+     "verrete",
+     "verranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "potere",
+   "es": "poder",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "potuto",
+   "tenses": {
+    "presente": [
+     "posso",
+     "puoi",
+     "può",
+     "possiamo",
+     "potete",
+     "possono"
+    ],
+    "imperfetto": [
+     "potevo",
+     "potevi",
+     "poteva",
+     "potevamo",
+     "potevate",
+     "potevano"
+    ],
+    "futuro": [
+     "potrò",
+     "potrai",
+     "potrà",
+     "potremo",
+     "potrete",
+     "potranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "volere",
+   "es": "querer",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "voluto",
+   "tenses": {
+    "presente": [
+     "voglio",
+     "vuoi",
+     "vuole",
+     "vogliamo",
+     "volete",
+     "vogliono"
+    ],
+    "imperfetto": [
+     "volevo",
+     "volevi",
+     "voleva",
+     "volevamo",
+     "volevate",
+     "volevano"
+    ],
+    "futuro": [
+     "vorrò",
+     "vorrai",
+     "vorrà",
+     "vorremo",
+     "vorrete",
+     "vorranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "dovere",
+   "es": "deber / tener que",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "dovuto",
+   "tenses": {
+    "presente": [
+     "devo",
+     "devi",
+     "deve",
+     "dobbiamo",
+     "dovete",
+     "devono"
+    ],
+    "imperfetto": [
+     "dovevo",
+     "dovevi",
+     "doveva",
+     "dovevamo",
+     "dovevate",
+     "dovevano"
+    ],
+    "futuro": [
+     "dovrò",
+     "dovrai",
+     "dovrà",
+     "dovremo",
+     "dovrete",
+     "dovranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "sapere",
+   "es": "saber",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "saputo",
+   "tenses": {
+    "presente": [
+     "so",
+     "sai",
+     "sa",
+     "sappiamo",
+     "sapete",
+     "sanno"
+    ],
+    "imperfetto": [
+     "sapevo",
+     "sapevi",
+     "sapeva",
+     "sapevamo",
+     "sapevate",
+     "sapevano"
+    ],
+    "futuro": [
+     "saprò",
+     "saprai",
+     "saprà",
+     "sapremo",
+     "saprete",
+     "sapranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "dire",
+   "es": "decir",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "detto",
+   "tenses": {
+    "presente": [
+     "dico",
+     "dici",
+     "dice",
+     "diciamo",
+     "dite",
+     "dicono"
+    ],
+    "imperfetto": [
+     "dicevo",
+     "dicevi",
+     "diceva",
+     "dicevamo",
+     "dicevate",
+     "dicevano"
+    ],
+    "futuro": [
+     "dirò",
+     "dirai",
+     "dirà",
+     "diremo",
+     "direte",
+     "diranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "dare",
+   "es": "dar",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "dato",
+   "tenses": {
+    "presente": [
+     "do",
+     "dai",
+     "dà",
+     "diamo",
+     "date",
+     "danno"
+    ],
+    "imperfetto": [
+     "davo",
+     "davi",
+     "dava",
+     "davamo",
+     "davate",
+     "davano"
+    ],
+    "futuro": [
+     "darò",
+     "darai",
+     "darà",
+     "daremo",
+     "darete",
+     "daranno"
+    ]
+   },
+   "irregular": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "uscire",
+   "es": "salir",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "uscito",
+   "tenses": {
+    "presente": [
+     "esco",
+     "esci",
+     "esce",
+     "usciamo",
+     "uscite",
+     "escono"
+    ],
+    "imperfetto": [
+     "uscivo",
+     "uscivi",
+     "usciva",
+     "uscivamo",
+     "uscivate",
+     "uscivano"
+    ],
+    "futuro": [
+     "uscirò",
+     "uscirai",
+     "uscirà",
+     "usciremo",
+     "uscirete",
+     "usciranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "bere",
+   "es": "beber",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "bevuto",
+   "tenses": {
+    "presente": [
+     "bevo",
+     "bevi",
+     "beve",
+     "beviamo",
+     "bevete",
+     "bevono"
+    ],
+    "imperfetto": [
+     "bevevo",
+     "bevevi",
+     "beveva",
+     "bevevamo",
+     "bevevate",
+     "bevevano"
+    ],
+    "futuro": [
+     "berrò",
+     "berrai",
+     "berrà",
+     "berremo",
+     "berrete",
+     "berranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "inf": "piacere",
+   "es": "gustar",
+   "level": "A1",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "piaciuto",
+   "tenses": {
+    "presente": [
+     "piaccio",
+     "piaci",
+     "piace",
+     "piacciamo",
+     "piacete",
+     "piacciono"
+    ],
+    "imperfetto": [
+     "piacevo",
+     "piacevi",
+     "piaceva",
+     "piacevamo",
+     "piacevate",
+     "piacevano"
+    ],
+    "futuro": [
+     "piacerò",
+     "piacerai",
+     "piacerà",
+     "piaceremo",
+     "piacerete",
+     "piaceranno"
+    ]
+   },
+   "irregular": [
+    0,
+    3,
+    5
+   ]
+  },
+  {
+   "inf": "parlare",
+   "es": "hablar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "parlato",
+   "tenses": {
+    "presente": [
+     "parlo",
+     "parli",
+     "parla",
+     "parliamo",
+     "parlate",
+     "parlano"
+    ],
+    "imperfetto": [
+     "parlavo",
+     "parlavi",
+     "parlava",
+     "parlavamo",
+     "parlavate",
+     "parlavano"
+    ],
+    "futuro": [
+     "parlerò",
+     "parlerai",
+     "parlerà",
+     "parleremo",
+     "parlerete",
+     "parleranno"
+    ]
+   }
+  },
+  {
+   "inf": "abitare",
+   "es": "vivir (en un lugar)",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "abitato",
+   "tenses": {
+    "presente": [
+     "abito",
+     "abiti",
+     "abita",
+     "abitiamo",
+     "abitate",
+     "abitano"
+    ],
+    "imperfetto": [
+     "abitavo",
+     "abitavi",
+     "abitava",
+     "abitavamo",
+     "abitavate",
+     "abitavano"
+    ],
+    "futuro": [
+     "abiterò",
+     "abiterai",
+     "abiterà",
+     "abiteremo",
+     "abiterete",
+     "abiteranno"
+    ]
+   }
+  },
+  {
+   "inf": "lavorare",
+   "es": "trabajar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "lavorato",
+   "tenses": {
+    "presente": [
+     "lavoro",
+     "lavori",
+     "lavora",
+     "lavoriamo",
+     "lavorate",
+     "lavorano"
+    ],
+    "imperfetto": [
+     "lavoravo",
+     "lavoravi",
+     "lavorava",
+     "lavoravamo",
+     "lavoravate",
+     "lavoravano"
+    ],
+    "futuro": [
+     "lavorerò",
+     "lavorerai",
+     "lavorerà",
+     "lavoreremo",
+     "lavorerete",
+     "lavoreranno"
+    ]
+   }
+  },
+  {
+   "inf": "mangiare",
+   "es": "comer",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "mangiato",
+   "tenses": {
+    "presente": [
+     "mangio",
+     "mangi",
+     "mangia",
+     "mangiamo",
+     "mangiate",
+     "mangiano"
+    ],
+    "imperfetto": [
+     "mangiavo",
+     "mangiavi",
+     "mangiava",
+     "mangiavamo",
+     "mangiavate",
+     "mangiavano"
+    ],
+    "futuro": [
+     "mangerò",
+     "mangerai",
+     "mangerà",
+     "mangeremo",
+     "mangerete",
+     "mangeranno"
+    ]
+   }
+  },
+  {
+   "inf": "studiare",
+   "es": "estudiar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "studiato",
+   "tenses": {
+    "presente": [
+     "studio",
+     "studi",
+     "studia",
+     "studiamo",
+     "studiate",
+     "studiano"
+    ],
+    "imperfetto": [
+     "studiavo",
+     "studiavi",
+     "studiava",
+     "studiavamo",
+     "studiavate",
+     "studiavano"
+    ],
+    "futuro": [
+     "studierò",
+     "studierai",
+     "studierà",
+     "studieremo",
+     "studierete",
+     "studieranno"
+    ]
+   }
+  },
+  {
+   "inf": "comprare",
+   "es": "comprar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "comprato",
+   "tenses": {
+    "presente": [
+     "compro",
+     "compri",
+     "compra",
+     "compriamo",
+     "comprate",
+     "comprano"
+    ],
+    "imperfetto": [
+     "compravo",
+     "compravi",
+     "comprava",
+     "compravamo",
+     "compravate",
+     "compravano"
+    ],
+    "futuro": [
+     "comprerò",
+     "comprerai",
+     "comprerà",
+     "compreremo",
+     "comprerete",
+     "compreranno"
+    ]
+   }
+  },
+  {
+   "inf": "guardare",
+   "es": "mirar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "guardato",
+   "tenses": {
+    "presente": [
+     "guardo",
+     "guardi",
+     "guarda",
+     "guardiamo",
+     "guardate",
+     "guardano"
+    ],
+    "imperfetto": [
+     "guardavo",
+     "guardavi",
+     "guardava",
+     "guardavamo",
+     "guardavate",
+     "guardavano"
+    ],
+    "futuro": [
+     "guarderò",
+     "guarderai",
+     "guarderà",
+     "guarderemo",
+     "guarderete",
+     "guarderanno"
+    ]
+   }
+  },
+  {
+   "inf": "ascoltare",
+   "es": "escuchar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "ascoltato",
+   "tenses": {
+    "presente": [
+     "ascolto",
+     "ascolti",
+     "ascolta",
+     "ascoltiamo",
+     "ascoltate",
+     "ascoltano"
+    ],
+    "imperfetto": [
+     "ascoltavo",
+     "ascoltavi",
+     "ascoltava",
+     "ascoltavamo",
+     "ascoltavate",
+     "ascoltavano"
+    ],
+    "futuro": [
+     "ascolterò",
+     "ascolterai",
+     "ascolterà",
+     "ascolteremo",
+     "ascolterete",
+     "ascolteranno"
+    ]
+   }
+  },
+  {
+   "inf": "giocare",
+   "es": "jugar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "giocato",
+   "tenses": {
+    "presente": [
+     "gioco",
+     "giochi",
+     "gioca",
+     "giochiamo",
+     "giocate",
+     "giocano"
+    ],
+    "imperfetto": [
+     "giocavo",
+     "giocavi",
+     "giocava",
+     "giocavamo",
+     "giocavate",
+     "giocavano"
+    ],
+    "futuro": [
+     "giocherò",
+     "giocherai",
+     "giocherà",
+     "giocheremo",
+     "giocherete",
+     "giocheranno"
+    ]
+   }
+  },
+  {
+   "inf": "pagare",
+   "es": "pagar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "pagato",
+   "tenses": {
+    "presente": [
+     "pago",
+     "paghi",
+     "paga",
+     "paghiamo",
+     "pagate",
+     "pagano"
+    ],
+    "imperfetto": [
+     "pagavo",
+     "pagavi",
+     "pagava",
+     "pagavamo",
+     "pagavate",
+     "pagavano"
+    ],
+    "futuro": [
+     "pagherò",
+     "pagherai",
+     "pagherà",
+     "pagheremo",
+     "pagherete",
+     "pagheranno"
+    ]
+   }
+  },
+  {
+   "inf": "cercare",
+   "es": "buscar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "cercato",
+   "tenses": {
+    "presente": [
+     "cerco",
+     "cerchi",
+     "cerca",
+     "cerchiamo",
+     "cercate",
+     "cercano"
+    ],
+    "imperfetto": [
+     "cercavo",
+     "cercavi",
+     "cercava",
+     "cercavamo",
+     "cercavate",
+     "cercavano"
+    ],
+    "futuro": [
+     "cercherò",
+     "cercherai",
+     "cercherà",
+     "cercheremo",
+     "cercherete",
+     "cercheranno"
+    ]
+   }
+  },
+  {
+   "inf": "arrivare",
+   "es": "llegar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "arrivato",
+   "tenses": {
+    "presente": [
+     "arrivo",
+     "arrivi",
+     "arriva",
+     "arriviamo",
+     "arrivate",
+     "arrivano"
+    ],
+    "imperfetto": [
+     "arrivavo",
+     "arrivavi",
+     "arrivava",
+     "arrivavamo",
+     "arrivavate",
+     "arrivavano"
+    ],
+    "futuro": [
+     "arriverò",
+     "arriverai",
+     "arriverà",
+     "arriveremo",
+     "arriverete",
+     "arriveranno"
+    ]
+   }
+  },
+  {
+   "inf": "tornare",
+   "es": "volver",
+   "level": "A1",
+   "group": "-are",
+   "aux": "essere",
+   "participio": "tornato",
+   "tenses": {
+    "presente": [
+     "torno",
+     "torni",
+     "torna",
+     "torniamo",
+     "tornate",
+     "tornano"
+    ],
+    "imperfetto": [
+     "tornavo",
+     "tornavi",
+     "tornava",
+     "tornavamo",
+     "tornavate",
+     "tornavano"
+    ],
+    "futuro": [
+     "tornerò",
+     "tornerai",
+     "tornerà",
+     "torneremo",
+     "tornerete",
+     "torneranno"
+    ]
+   }
+  },
+  {
+   "inf": "amare",
+   "es": "amar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "amato",
+   "tenses": {
+    "presente": [
+     "amo",
+     "ami",
+     "ama",
+     "amiamo",
+     "amate",
+     "amano"
+    ],
+    "imperfetto": [
+     "amavo",
+     "amavi",
+     "amava",
+     "amavamo",
+     "amavate",
+     "amavano"
+    ],
+    "futuro": [
+     "amerò",
+     "amerai",
+     "amerà",
+     "ameremo",
+     "amerete",
+     "ameranno"
+    ]
+   }
+  },
+  {
+   "inf": "aspettare",
+   "es": "esperar",
+   "level": "A1",
+   "group": "-are",
+   "aux": "avere",
+   "participio": "aspettato",
+   "tenses": {
+    "presente": [
+     "aspetto",
+     "aspetti",
+     "aspetta",
+     "aspettiamo",
+     "aspettate",
+     "aspettano"
+    ],
+    "imperfetto": [
+     "aspettavo",
+     "aspettavi",
+     "aspettava",
+     "aspettavamo",
+     "aspettavate",
+     "aspettavano"
+    ],
+    "futuro": [
+     "aspetterò",
+     "aspetterai",
+     "aspetterà",
+     "aspetteremo",
+     "aspetterete",
+     "aspetteranno"
+    ]
+   }
+  },
+  {
+   "inf": "prendere",
+   "es": "tomar / pedir",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "preso",
+   "tenses": {
+    "presente": [
+     "prendo",
+     "prendi",
+     "prende",
+     "prendiamo",
+     "prendete",
+     "prendono"
+    ],
+    "imperfetto": [
+     "prendevo",
+     "prendevi",
+     "prendeva",
+     "prendevamo",
+     "prendevate",
+     "prendevano"
+    ],
+    "futuro": [
+     "prenderò",
+     "prenderai",
+     "prenderà",
+     "prenderemo",
+     "prenderete",
+     "prenderanno"
+    ]
+   }
+  },
+  {
+   "inf": "leggere",
+   "es": "leer",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "letto",
+   "tenses": {
+    "presente": [
+     "leggo",
+     "leggi",
+     "legge",
+     "leggiamo",
+     "leggete",
+     "leggono"
+    ],
+    "imperfetto": [
+     "leggevo",
+     "leggevi",
+     "leggeva",
+     "leggevamo",
+     "leggevate",
+     "leggevano"
+    ],
+    "futuro": [
+     "leggerò",
+     "leggerai",
+     "leggerà",
+     "leggeremo",
+     "leggerete",
+     "leggeranno"
+    ]
+   }
+  },
+  {
+   "inf": "scrivere",
+   "es": "escribir",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "scritto",
+   "tenses": {
+    "presente": [
+     "scrivo",
+     "scrivi",
+     "scrive",
+     "scriviamo",
+     "scrivete",
+     "scrivono"
+    ],
+    "imperfetto": [
+     "scrivevo",
+     "scrivevi",
+     "scriveva",
+     "scrivevamo",
+     "scrivevate",
+     "scrivevano"
+    ],
+    "futuro": [
+     "scriverò",
+     "scriverai",
+     "scriverà",
+     "scriveremo",
+     "scriverete",
+     "scriveranno"
+    ]
+   }
+  },
+  {
+   "inf": "vedere",
+   "es": "ver",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "visto",
+   "tenses": {
+    "presente": [
+     "vedo",
+     "vedi",
+     "vede",
+     "vediamo",
+     "vedete",
+     "vedono"
+    ],
+    "imperfetto": [
+     "vedevo",
+     "vedevi",
+     "vedeva",
+     "vedevamo",
+     "vedevate",
+     "vedevano"
+    ],
+    "futuro": [
+     "vedrò",
+     "vedrai",
+     "vedrà",
+     "vedremo",
+     "vedrete",
+     "vedranno"
+    ]
+   }
+  },
+  {
+   "inf": "vivere",
+   "es": "vivir",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "vissuto",
+   "tenses": {
+    "presente": [
+     "vivo",
+     "vivi",
+     "vive",
+     "viviamo",
+     "vivete",
+     "vivono"
+    ],
+    "imperfetto": [
+     "vivevo",
+     "vivevi",
+     "viveva",
+     "vivevamo",
+     "vivevate",
+     "vivevano"
+    ],
+    "futuro": [
+     "vivrò",
+     "vivrai",
+     "vivrà",
+     "vivremo",
+     "vivrete",
+     "vivranno"
+    ]
+   }
+  },
+  {
+   "inf": "chiedere",
+   "es": "preguntar / pedir",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "chiesto",
+   "tenses": {
+    "presente": [
+     "chiedo",
+     "chiedi",
+     "chiede",
+     "chiediamo",
+     "chiedete",
+     "chiedono"
+    ],
+    "imperfetto": [
+     "chiedevo",
+     "chiedevi",
+     "chiedeva",
+     "chiedevamo",
+     "chiedevate",
+     "chiedevano"
+    ],
+    "futuro": [
+     "chiederò",
+     "chiederai",
+     "chiederà",
+     "chiederemo",
+     "chiederete",
+     "chiederanno"
+    ]
+   }
+  },
+  {
+   "inf": "mettere",
+   "es": "poner",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "messo",
+   "tenses": {
+    "presente": [
+     "metto",
+     "metti",
+     "mette",
+     "mettiamo",
+     "mettete",
+     "mettono"
+    ],
+    "imperfetto": [
+     "mettevo",
+     "mettevi",
+     "metteva",
+     "mettevamo",
+     "mettevate",
+     "mettevano"
+    ],
+    "futuro": [
+     "metterò",
+     "metterai",
+     "metterà",
+     "metteremo",
+     "metterete",
+     "metteranno"
+    ]
+   }
+  },
+  {
+   "inf": "conoscere",
+   "es": "conocer",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "conosciuto",
+   "tenses": {
+    "presente": [
+     "conosco",
+     "conosci",
+     "conosce",
+     "conosciamo",
+     "conoscete",
+     "conoscono"
+    ],
+    "imperfetto": [
+     "conoscevo",
+     "conoscevi",
+     "conosceva",
+     "conoscevamo",
+     "conoscevate",
+     "conoscevano"
+    ],
+    "futuro": [
+     "conoscerò",
+     "conoscerai",
+     "conoscerà",
+     "conosceremo",
+     "conoscerete",
+     "conosceranno"
+    ]
+   }
+  },
+  {
+   "inf": "vendere",
+   "es": "vender",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "venduto",
+   "tenses": {
+    "presente": [
+     "vendo",
+     "vendi",
+     "vende",
+     "vendiamo",
+     "vendete",
+     "vendono"
+    ],
+    "imperfetto": [
+     "vendevo",
+     "vendevi",
+     "vendeva",
+     "vendevamo",
+     "vendevate",
+     "vendevano"
+    ],
+    "futuro": [
+     "venderò",
+     "venderai",
+     "venderà",
+     "venderemo",
+     "venderete",
+     "venderanno"
+    ]
+   }
+  },
+  {
+   "inf": "rispondere",
+   "es": "responder",
+   "level": "A1",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "risposto",
+   "tenses": {
+    "presente": [
+     "rispondo",
+     "rispondi",
+     "risponde",
+     "rispondiamo",
+     "rispondete",
+     "rispondono"
+    ],
+    "imperfetto": [
+     "rispondevo",
+     "rispondevi",
+     "rispondeva",
+     "rispondevamo",
+     "rispondevate",
+     "rispondevano"
+    ],
+    "futuro": [
+     "risponderò",
+     "risponderai",
+     "risponderà",
+     "risponderemo",
+     "risponderete",
+     "risponderanno"
+    ]
+   }
+  },
+  {
+   "inf": "dormire",
+   "es": "dormir",
+   "level": "A1",
+   "group": "-ire",
+   "aux": "avere",
+   "participio": "dormito",
+   "tenses": {
+    "presente": [
+     "dormo",
+     "dormi",
+     "dorme",
+     "dormiamo",
+     "dormite",
+     "dormono"
+    ],
+    "imperfetto": [
+     "dormivo",
+     "dormivi",
+     "dormiva",
+     "dormivamo",
+     "dormivate",
+     "dormivano"
+    ],
+    "futuro": [
+     "dormirò",
+     "dormirai",
+     "dormirà",
+     "dormiremo",
+     "dormirete",
+     "dormiranno"
+    ]
+   }
+  },
+  {
+   "inf": "partire",
+   "es": "partir / salir de viaje",
+   "level": "A1",
+   "group": "-ire",
+   "aux": "essere",
+   "participio": "partito",
+   "tenses": {
+    "presente": [
+     "parto",
+     "parti",
+     "parte",
+     "partiamo",
+     "partite",
+     "partono"
+    ],
+    "imperfetto": [
+     "partivo",
+     "partivi",
+     "partiva",
+     "partivamo",
+     "partivate",
+     "partivano"
+    ],
+    "futuro": [
+     "partirò",
+     "partirai",
+     "partirà",
+     "partiremo",
+     "partirete",
+     "partiranno"
+    ]
+   }
+  },
+  {
+   "inf": "sentire",
+   "es": "oír / sentir",
+   "level": "A1",
+   "group": "-ire",
+   "aux": "avere",
+   "participio": "sentito",
+   "tenses": {
+    "presente": [
+     "sento",
+     "senti",
+     "sente",
+     "sentiamo",
+     "sentite",
+     "sentono"
+    ],
+    "imperfetto": [
+     "sentivo",
+     "sentivi",
+     "sentiva",
+     "sentivamo",
+     "sentivate",
+     "sentivano"
+    ],
+    "futuro": [
+     "sentirò",
+     "sentirai",
+     "sentirà",
+     "sentiremo",
+     "sentirete",
+     "sentiranno"
+    ]
+   }
+  },
+  {
+   "inf": "aprire",
+   "es": "abrir",
+   "level": "A1",
+   "group": "-ire",
+   "aux": "avere",
+   "participio": "aperto",
+   "tenses": {
+    "presente": [
+     "apro",
+     "apri",
+     "apre",
+     "apriamo",
+     "aprite",
+     "aprono"
+    ],
+    "imperfetto": [
+     "aprivo",
+     "aprivi",
+     "apriva",
+     "aprivamo",
+     "aprivate",
+     "aprivano"
+    ],
+    "futuro": [
+     "aprirò",
+     "aprirai",
+     "aprirà",
+     "apriremo",
+     "aprirete",
+     "apriranno"
+    ]
+   }
+  },
+  {
+   "inf": "capire",
+   "es": "entender",
+   "level": "A1",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "capito",
+   "tenses": {
+    "presente": [
+     "capisco",
+     "capisci",
+     "capisce",
+     "capiamo",
+     "capite",
+     "capiscono"
+    ],
+    "imperfetto": [
+     "capivo",
+     "capivi",
+     "capiva",
+     "capivamo",
+     "capivate",
+     "capivano"
+    ],
+    "futuro": [
+     "capirò",
+     "capirai",
+     "capirà",
+     "capiremo",
+     "capirete",
+     "capiranno"
+    ]
+   }
+  },
+  {
+   "inf": "finire",
+   "es": "terminar",
+   "level": "A1",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "finito",
+   "tenses": {
+    "presente": [
+     "finisco",
+     "finisci",
+     "finisce",
+     "finiamo",
+     "finite",
+     "finiscono"
+    ],
+    "imperfetto": [
+     "finivo",
+     "finivi",
+     "finiva",
+     "finivamo",
+     "finivate",
+     "finivano"
+    ],
+    "futuro": [
+     "finirò",
+     "finirai",
+     "finirà",
+     "finiremo",
+     "finirete",
+     "finiranno"
+    ]
+   }
+  },
+  {
+   "inf": "preferire",
+   "es": "preferir",
+   "level": "A1",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "preferito",
+   "tenses": {
+    "presente": [
+     "preferisco",
+     "preferisci",
+     "preferisce",
+     "preferiamo",
+     "preferite",
+     "preferiscono"
+    ],
+    "imperfetto": [
+     "preferivo",
+     "preferivi",
+     "preferiva",
+     "preferivamo",
+     "preferivate",
+     "preferivano"
+    ],
+    "futuro": [
+     "preferirò",
+     "preferirai",
+     "preferirà",
+     "preferiremo",
+     "preferirete",
+     "preferiranno"
+    ]
+   }
+  },
+  {
+   "inf": "pulire",
+   "es": "limpiar",
+   "level": "A1",
+   "group": "-ire (-isc-)",
+   "aux": "avere",
+   "participio": "pulito",
+   "tenses": {
+    "presente": [
+     "pulisco",
+     "pulisci",
+     "pulisce",
+     "puliamo",
+     "pulite",
+     "puliscono"
+    ],
+    "imperfetto": [
+     "pulivo",
+     "pulivi",
+     "puliva",
+     "pulivamo",
+     "pulivate",
+     "pulivano"
+    ],
+    "futuro": [
+     "pulirò",
+     "pulirai",
+     "pulirà",
+     "puliremo",
+     "pulirete",
+     "puliranno"
+    ]
+   }
+  },
+  {
+   "inf": "rimanere",
+   "es": "quedarse",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "rimasto",
+   "tenses": {
+    "presente": [
+     "rimango",
+     "rimani",
+     "rimane",
+     "rimaniamo",
+     "rimanete",
+     "rimangono"
+    ],
+    "imperfetto": [
+     "rimanevo",
+     "rimanevi",
+     "rimaneva",
+     "rimanevamo",
+     "rimanevate",
+     "rimanevano"
+    ],
+    "futuro": [
+     "rimarrò",
+     "rimarrai",
+     "rimarrà",
+     "rimarremo",
+     "rimarrete",
+     "rimarranno"
+    ]
+   },
+   "irregular": [
+    0,
+    5
+   ]
+  },
+  {
+   "inf": "tenere",
+   "es": "tener / sostener",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "tenuto",
+   "tenses": {
+    "presente": [
+     "tengo",
+     "tieni",
+     "tiene",
+     "teniamo",
+     "tenete",
+     "tengono"
+    ],
+    "imperfetto": [
+     "tenevo",
+     "tenevi",
+     "teneva",
+     "tenevamo",
+     "tenevate",
+     "tenevano"
+    ],
+    "futuro": [
+     "terrò",
+     "terrai",
+     "terrà",
+     "terremo",
+     "terrete",
+     "terranno"
+    ]
+   },
+   "irregular": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "inf": "scegliere",
+   "es": "elegir",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "avere",
+   "participio": "scelto",
+   "tenses": {
+    "presente": [
+     "scelgo",
+     "scegli",
+     "sceglie",
+     "scegliamo",
+     "scegliete",
+     "scelgono"
+    ],
+    "imperfetto": [
+     "sceglievo",
+     "sceglievi",
+     "sceglieva",
+     "sceglievamo",
+     "sceglievate",
+     "sceglievano"
+    ],
+    "futuro": [
+     "sceglierò",
+     "sceglierai",
+     "sceglierà",
+     "sceglieremo",
+     "sceglierete",
+     "sceglieranno"
+    ]
+   },
+   "irregular": [
+    0,
+    5
+   ]
+  },
+  {
+   "inf": "salire",
+   "es": "subir",
+   "level": "A2",
+   "group": "irregular",
+   "aux": "essere",
+   "participio": "salito",
+   "tenses": {
+    "presente": [
+     "salgo",
+     "sali",
+     "sale",
+     "saliamo",
+     "salite",
+     "salgono"
+    ],
+    "imperfetto": [
+     "salivo",
+     "salivi",
+     "saliva",
+     "salivamo",
+     "salivate",
+     "salivano"
+    ],
+    "futuro": [
+     "salirò",
+     "salirai",
+     "salirà",
+     "saliremo",
+     "salirete",
+     "saliranno"
+    ]
+   },
+   "irregular": [
+    0,
+    5
+   ]
+  },
+  {
+   "inf": "nascere",
+   "es": "nacer",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "nato",
+   "tenses": {
+    "presente": [
+     "nasco",
+     "nasci",
+     "nasce",
+     "nasciamo",
+     "nascete",
+     "nascono"
+    ],
+    "imperfetto": [
+     "nascevo",
+     "nascevi",
+     "nasceva",
+     "nascevamo",
+     "nascevate",
+     "nascevano"
+    ],
+    "futuro": [
+     "nascerò",
+     "nascerai",
+     "nascerà",
+     "nasceremo",
+     "nascerete",
+     "nasceranno"
+    ]
+   }
+  },
+  {
+   "inf": "perdere",
+   "es": "perder",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "perso",
+   "tenses": {
+    "presente": [
+     "perdo",
+     "perdi",
+     "perde",
+     "perdiamo",
+     "perdete",
+     "perdono"
+    ],
+    "imperfetto": [
+     "perdevo",
+     "perdevi",
+     "perdeva",
+     "perdevamo",
+     "perdevate",
+     "perdevano"
+    ],
+    "futuro": [
+     "perderò",
+     "perderai",
+     "perderà",
+     "perderemo",
+     "perderete",
+     "perderanno"
+    ]
+   }
+  },
+  {
+   "inf": "chiudere",
+   "es": "cerrar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "chiuso",
+   "tenses": {
+    "presente": [
+     "chiudo",
+     "chiudi",
+     "chiude",
+     "chiudiamo",
+     "chiudete",
+     "chiudono"
+    ],
+    "imperfetto": [
+     "chiudevo",
+     "chiudevi",
+     "chiudeva",
+     "chiudevamo",
+     "chiudevate",
+     "chiudevano"
+    ],
+    "futuro": [
+     "chiuderò",
+     "chiuderai",
+     "chiuderà",
+     "chiuderemo",
+     "chiuderete",
+     "chiuderanno"
+    ]
+   }
+  },
+  {
+   "inf": "spendere",
+   "es": "gastar",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "speso",
+   "tenses": {
+    "presente": [
+     "spendo",
+     "spendi",
+     "spende",
+     "spendiamo",
+     "spendete",
+     "spendono"
+    ],
+    "imperfetto": [
+     "spendevo",
+     "spendevi",
+     "spendeva",
+     "spendevamo",
+     "spendevate",
+     "spendevano"
+    ],
+    "futuro": [
+     "spenderò",
+     "spenderai",
+     "spenderà",
+     "spenderemo",
+     "spenderete",
+     "spenderanno"
+    ]
+   }
+  },
+  {
+   "inf": "decidere",
+   "es": "decidir",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "avere",
+   "participio": "deciso",
+   "tenses": {
+    "presente": [
+     "decido",
+     "decidi",
+     "decide",
+     "decidiamo",
+     "decidete",
+     "decidono"
+    ],
+    "imperfetto": [
+     "decidevo",
+     "decidevi",
+     "decideva",
+     "decidevamo",
+     "decidevate",
+     "decidevano"
+    ],
+    "futuro": [
+     "deciderò",
+     "deciderai",
+     "deciderà",
+     "decideremo",
+     "deciderete",
+     "decideranno"
+    ]
+   }
+  },
+  {
+   "inf": "succedere",
+   "es": "suceder",
+   "level": "A2",
+   "group": "-ere",
+   "aux": "essere",
+   "participio": "successo",
+   "tenses": {
+    "presente": [
+     "succedo",
+     "succedi",
+     "succede",
+     "succediamo",
+     "succedete",
+     "succedono"
+    ],
+    "imperfetto": [
+     "succedevo",
+     "succedevi",
+     "succedeva",
+     "succedevamo",
+     "succedevate",
+     "succedevano"
+    ],
+    "futuro": [
+     "succederò",
+     "succederai",
+     "succederà",
+     "succederemo",
+     "succederete",
+     "succederanno"
+    ]
+   }
+  }
+ ]
+}
