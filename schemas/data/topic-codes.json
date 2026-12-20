@@ -798,6 +798,20 @@
     "review_status": "needs_review"
   },
   {
+    "code": "ERR_SUBORDINATA_ES",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "explanation_es": "Para unir dos frases: perché (porque) da la causa, quando (cuando) el momento y per + infinitivo (para + infinitivo) la finalidad: Studio perché voglio lavorare in Italia; Quando piove resto a casa; Vado a Roma per studiare. Las palabras se parecen tanto al español que se escapan «porque», «cuando» o «para». Ojo: «perché» también es «por qué» en las preguntas (Perché non vieni?), y después de «quando» va el indicativo (quando arrivi, no el subjuntivo del español «cuando llegues»).",
+    "example_wrong": "Vado a Roma para studiare.",
+    "example_right": "Vado a Roma per studiare.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g16 del programa A1 (CILS A1: subordinadas con perché, quando y per + infinitivo).",
+    "review_status": "needs_review"
+  },
+  {
     "code": "ERR_STARE_GERUNDIO",
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,

@@ -130,7 +130,7 @@ def test_los_codigos_cubiertos():
         "ERR_VOC_ASTRATTI", "ERR_VOC_NATURA", "ERR_VOC_CUCINA", "ERR_VOC_SCUOLA",
         "ERR_GENERE_ES", "ERR_INDEFINITE_ARTICLE", "ERR_RIFLESSIVO_PRONOME", "ERR_PARTICIPIO_ES", "ERR_VOC_DIREZIONI",
         "ERR_ORA_ES", "ERR_CHIAMARSI", "ERR_PRONOME_TONICO", "ERR_IMPERATIVO_FORMA", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA", "ERR_VOC_VORREI",
-        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_STARE_GERUNDIO", "ERR_ESSERE_STARE", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
+        "ERR_VOC_CONNETTIVI", "ERR_VOC_ACCORDO", "ERR_VOC_PREPOSIZIONI", "ERR_PLURAL_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_SUBORDINATA_ES", "ERR_STARE_GERUNDIO", "ERR_ESSERE_STARE", "ERR_CLITICO_MI_TI", "ERR_VOC_COMUNICAZIONE", "ERR_VOC_SERVIZI"}
     assert find_calque("ERR_NO_EXISTE", "Ho fame.") is None
 
 
@@ -236,3 +236,17 @@ def test_imperativo_voi_solo_si_es_mandato(it):
 def test_segunda_tanda_de_irregulares(it, ok):
     c = find_calque("ERR_PRESENT_IRREGULAR_2", it)
     assert c and c.correct == ok and find_calque("ERR_PRESENT_IRREGULAR", it) is None
+
+
+@pytest.mark.parametrize("it,ok", [("Studio perché voglio lavorare.", "porque"), ("Esco, perché ho fame.", "porque"), ("Quando piove resto a casa.", "Cuando"),
+                                   ("Ti chiamo quando arrivo.", "cuando"), ("Vado a Roma per studiare.", "para"), ("Bevo per rilassarmi.", "para")])
+def test_subordinata(it, ok):
+    c = find_calque("ERR_SUBORDINATA_ES", it)
+    assert c and c.wrong == ok
+
+
+@pytest.mark.parametrize("it", ["Perché non vieni?", "Perché piove.", "Non so perché.", "So perché Tom è qui.", "Dimmi quando arrivi.", "Sto per uscire.",
+                                "Per favore, entra.", "Grazie per restare.", "Grazie per avermi aiutato.", "Lavoro per vivere e vivo per lavorare."])
+def test_subordinata_solo_si_une_dos_frases(it):
+    # pregunta, respuesta suelta, pregunta indirecta (sé por qué, dime cuándo), «stare per», «per favore», «grazie per» (causa) y dos uniones
+    assert find_calque("ERR_SUBORDINATA_ES", it) is None

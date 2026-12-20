@@ -395,6 +395,34 @@ def _imperativo_voi(it: str):
     return Calque("ERR_IMPERATIVO_VOI", m.start(1), m.end(1), w, _cap(IMPER_VOI[w.lower()], w), "l1_calque")
 
 
+_SUB_RX = re.compile(r"(?:(?<=\w )|(?<=\w, )|^)(perché|quando)(?=\s+\w)|(?<=\w )(per)(?=\s+([a-zàèéìòù]+(?:are|ere|ire|arlo|erlo|irlo|arla|erla|irla|armi|ermi|irmi|arti|erti|irti|arsi|ersi|irsi|arci|erci|irci))\b)", re.I)
+_SUB_ES = {"perché": "porque", "quando": "cuando", "per": "para"}
+_NOT_INF = {"mare", "piacere", "carattere", "potere", "dovere", "sapere", "volere", "essere", "avere", "favore", "amore", "ore"}
+
+
+def _subordinata(it: str):
+    """Unir dos frases: perché (causa), quando (tiempo), per + infinitivo (finalidad). El calco es la palabra española: «porque», «cuando»,
+    «para studiare». Solo una unión por frase, en medio de la frase y no en preguntas (ahí «perché» es «por qué»)."""
+    if it.rstrip().endswith("?"):
+        return None
+    found = [m for m in _SUB_RX.finditer(it) if not (m.group(2) and m.group(3).lower() in _NOT_INF)]
+    if len(found) != 1:
+        return None
+    m = found[0]
+    if m.group(1) and m.start() == 0 and m.group(1).lower() == "perché":
+        return None   # «Perché…» al comienzo responde a una pregunta: la unión va en medio («Studio perché…»)
+    if m.group(1) and re.search(r"\b(so|sai|sa|sappiamo|sapete|sanno|sapevo|capisco|capisci|capisce|chiedo|chiede|dimmi|ditemi|dica|dimmelo|spiega|spieghi|spiegami|spiegatemi|domanda|sapere|capire|chiedere|detto|ecco|da)\b(\s+\w+)?[ ,]*$", it[: m.start()], re.I):
+        return None   # «So perché…», «Dimmi quando…»: pregunta indirecta (por qué, cuándo), no causa ni tiempo
+    if m.group(2) and re.search(r"\b(grazie|scusa|scusi|scusate|ringrazio|ringraziamo)\b", it[: m.start()], re.I):
+        return None   # «Grazie per restare»: «per» de causa (gracias por), no de finalidad
+    if m.group(2) and re.match(r"(aver|esser)", m.group(3), re.I):
+        return None   # «Grazie per avermi aiutato»: causa con infinitivo compuesto, no finalidad
+    w = m.group(1) or m.group(2)
+    if m.group(2) and re.search(r"\b(sto|stai|sta|stiamo|state|stanno|stavo|stava|stavano|stavamo|stare)\s+$", it[: m.start(2)], re.I):
+        return None   # «sto per uscire» es «estar a punto de», no finalidad
+    return Calque("ERR_SUBORDINATA_ES", m.start(), m.end(), w, _cap(_SUB_ES[w.lower()], w), "l1_calque")
+
+
 _PLURAL_ART = r"(?:i|gli|le|dei|degli|delle|questi|queste|quei|quelle)"
 _POSS_PL = r"(?:miei|tuoi|suoi|nostri|vostri|loro|mie|tue|sue|nostre|vostre)"
 _PLURAL_RX = re.compile(rf"\b({_PLURAL_ART})\s+(?:{_POSS_PL}\s+)?([a-zàèéìòù]{{3,}})([ie])\b", re.I)
@@ -537,6 +565,7 @@ _GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_CLITICO_MI_TI": _mi_ti,
     "ERR_IMPERATIVO_NEG": _imperativo_neg,
     "ERR_IMPERATIVO_VOI": _imperativo_voi,
+    "ERR_SUBORDINATA_ES": _subordinata,
     **{c: _vocab_for(c) for c in _vocab_codes()},
     **{c: _phonetic_for(c) for c in ("ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_GN_Z_SPELLING", "ERR_CONSONANTE_DOPPIA")},
     **{c: _present_for(c) for c in ("ERR_PRESENT_ARE", "ERR_PRESENT_ERE_IRE", "ERR_PRESENT_ESSERE_AVERE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_PRESENT_MODAL")},
