@@ -15,7 +15,7 @@
     {
       "id": "rd_sms_esame_00",
       "it": "Ciao Paolo, sei in ritardo?",
-      "es": "Hola Paolo, ¿vas atrasado?",
+      "es": "Hola Paolo, ¿llegas tarde?",
       "speaker": "Giulia"
     },
     {
@@ -59,7 +59,7 @@
     {
       "prompt_es": "¿Por qué Paolo se disculpa?",
       "options": [
-        "Está atrasado",
+        "Llega tarde",
         "No puede ir",
         "Perdió el tren"
       ],

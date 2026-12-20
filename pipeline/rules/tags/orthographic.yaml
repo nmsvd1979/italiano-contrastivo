@@ -226,7 +226,7 @@
   examples:
     positive:
     - text: Il suo computer si riavvierà più volte durante l'installazione.
-      es: Su computador se reiniciará varias veces durante la instalación.
+      es: Su computadora se reiniciará varias veces durante la instalación.
       source: tatoeba:12039785
     - text: Il suo posto è al mio fianco.
       es: Su puesto es a mi lado.

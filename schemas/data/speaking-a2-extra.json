@@ -47,7 +47,7 @@
    "reading": "rd_a2m09_d",
    "from": 0,
    "to": 10,
-   "goal_es": "Preguntar dónde está la parada, dónde comprar un boleto, cuánto se demora y pedir que te lleven a la estación en taxi.",
+   "goal_es": "Preguntar dónde está la parada, dónde comprar un boleto, cuánto se tarda y pedir que te lleven a la estación en taxi.",
    "module": "a2m09"
   },
   {
@@ -57,7 +57,7 @@
    "reading": "rd_a2m10_c",
    "from": 0,
    "to": 10,
-   "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con el computador, aceptar su ayuda y preguntar por la impresora.",
+   "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con la computadora, aceptar su ayuda y preguntar por la impresora.",
    "module": "a2m10"
   }
  ],
@@ -102,7 +102,7 @@
   {
    "id": "ht_a2m05_volantino",
    "title": "Il volantino del supermercato",
-   "function_es": "Referir la información de un volante de ofertas (productos, precios, descuentos)",
+   "function_es": "Referir la información de un folleto de ofertas (productos, precios, descuentos)",
    "level": "A2",
    "minutes": 2,
    "source": {
@@ -111,11 +111,11 @@
     "url": "https://github.com/nmsvd1979/italiano-contrastivo",
     "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
    },
-   "intro_es": "Monólogo de 2 minutos. Imagina un volante de ofertas de un supermercado y cuenta qué hay: productos, precios y descuentos. Usa «c'è», «ci sono», «costa», «costano» y «sconto».",
+   "intro_es": "Monólogo de 2 minutos. Imagina un folleto de ofertas de un supermercado y cuenta qué hay: productos, precios y descuentos. Usa «c'è», «ci sono», «costa», «costano» y «sconto».",
    "questions": [
     {
      "it": "Cosa c'è nel volantino?",
-     "es": "¿Qué hay en el volante?"
+     "es": "¿Qué hay en el folleto?"
     },
     {
      "it": "Quali prodotti ci sono in offerta?",

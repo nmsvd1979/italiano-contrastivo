@@ -1894,7 +1894,7 @@
         "evidence": 3
       },
       {
-        "prompt_es": "¿Cuánto se demora a pie desde la estación?",
+        "prompt_es": "¿Cuánto se tarda a pie desde la estación?",
         "options": [
           "Cinco minutos",
           "Diez minutos",
@@ -1959,7 +1959,7 @@
       {
         "id": "doc_a2m09_email_05",
         "it": "Dalla stazione ci vogliono dieci minuti a piedi.",
-        "es": "Desde la estación se demora diez minutos a pie.",
+        "es": "Desde la estación se tarda diez minutos a pie.",
         "audio": "f4a2e4e0c510"
       },
       {
@@ -4216,7 +4216,7 @@
       {
         "id": "lf_libro_palomar_routine_18",
         "it": "Parli spesso con tua sorella?",
-        "es": "¿Hablas seguido con tu hermana?",
+        "es": "¿Hablas a menudo con tu hermana?",
         "speaker": "Scott",
         "audio": "53877d3c06d0"
       },
@@ -7385,7 +7385,7 @@
       {
         "id": "ls_a2m09_03",
         "it": "Sono in stazione, ma il treno è in ritardo.",
-        "es": "Estoy en la estación, pero el tren viene atrasado.",
+        "es": "Estoy en la estación, pero el tren viene con retraso.",
         "speaker": "Davide",
         "audio": "5bdd91642615",
         "voice": 2
@@ -7415,7 +7415,7 @@
       {
         "id": "ls_a2m09_07",
         "it": "Ci vengo a piedi. Quanto tempo ci vuole?",
-        "es": "Voy a pie. ¿Cuánto tiempo se demora?",
+        "es": "Voy a pie. ¿Cuánto tiempo se tarda?",
         "speaker": "Davide",
         "audio": "68106696aab2",
         "voice": 2
@@ -7423,7 +7423,7 @@
       {
         "id": "ls_a2m09_08",
         "it": "Ci vogliono dieci minuti. Esca e vada a destra.",
-        "es": "Se demora diez minutos. Salga y vaya a la derecha.",
+        "es": "Se tarda diez minutos. Salga y vaya a la derecha.",
         "speaker": "Elena",
         "audio": "3a488fb746b9"
       },
@@ -7544,7 +7544,7 @@
       {
         "id": "ls_a2m09_avvisi_00",
         "it": "Attenzione! Il treno regionale per Firenze è in ritardo.",
-        "es": "¡Atención! El tren regional a Florencia viene atrasado.",
+        "es": "¡Atención! El tren regional a Florencia viene con retraso.",
         "speaker": "Speaker",
         "audio": "171fec0a3b4c"
       },
@@ -13640,7 +13640,7 @@
         "evidence": 6
       },
       {
-        "prompt_es": "¿Cuánto se demora al aeropuerto en taxi?",
+        "prompt_es": "¿Cuánto se tarda al aeropuerto en taxi?",
         "options": [
           "Diez minutos",
           "Una hora",
@@ -13717,7 +13717,7 @@
       {
         "id": "rd_a2m09_a_07",
         "it": "Domani vado all'aeroporto. Quanto tempo ci vuole?",
-        "es": "Mañana voy al aeropuerto. ¿Cuánto se demora?",
+        "es": "Mañana voy al aeropuerto. ¿Cuánto se tarda?",
         "speaker": "Laura",
         "audio": "abc7e0d65831",
         "voice": 2
@@ -13725,7 +13725,7 @@
       {
         "id": "rd_a2m09_a_08",
         "it": "Ci vuole mezz'ora in taxi. Posso chiamare un taxi.",
-        "es": "Se demora media hora en taxi. Puedo llamar un taxi.",
+        "es": "Se tarda media hora en taxi. Puedo llamar un taxi.",
         "speaker": "Receptionist",
         "audio": "18118fbabc8a"
       },
@@ -13770,7 +13770,7 @@
         "evidence": 1
       },
       {
-        "prompt_es": "¿A qué hora sale el tren de la combinación?",
+        "prompt_es": "¿A qué hora sale el tren de la conexión?",
         "options": [
           "A las doce",
           "A las once",
@@ -13790,7 +13790,7 @@
         "evidence": 5
       },
       {
-        "prompt_es": "¿Cuánto se demora entre los andenes dos y cinco?",
+        "prompt_es": "¿Cuánto se tarda entre los andenes dos y cinco?",
         "options": [
           "Dos minutos",
           "Diez minutos",
@@ -13815,7 +13815,7 @@
       {
         "id": "rd_a2m09_b_00",
         "it": "Scusi, il treno per Bologna è in ritardo?",
-        "es": "Disculpe, ¿el tren a Bolonia viene atrasado?",
+        "es": "Disculpe, ¿el tren a Bolonia viene con retraso?",
         "speaker": "Matteo",
         "audio": "109aab0cb95f"
       },
@@ -13830,7 +13830,7 @@
       {
         "id": "rd_a2m09_b_02",
         "it": "Ho una coincidenza a Bologna alle undici. La perdo?",
-        "es": "Tengo una combinación en Bolonia a las once. ¿La pierdo?",
+        "es": "Tengo una conexión en Bolonia a las once. ¿La pierdo?",
         "speaker": "Matteo",
         "audio": "34f5a226a376"
       },
@@ -13860,14 +13860,14 @@
       {
         "id": "rd_a2m09_b_06",
         "it": "Quanto tempo ci vuole dal binario due al cinque?",
-        "es": "¿Cuánto se demora del andén dos al cinco?",
+        "es": "¿Cuánto se tarda del andén dos al cinco?",
         "speaker": "Matteo",
         "audio": "c1896ce76b0e"
       },
       {
         "id": "rd_a2m09_b_07",
         "it": "Ci vogliono cinque minuti.",
-        "es": "Se demora cinco minutos.",
+        "es": "Se tarda cinco minutos.",
         "speaker": "Impiegata",
         "audio": "cafcf68e96cb",
         "voice": 2
@@ -13938,7 +13938,7 @@
         "evidence": 3
       },
       {
-        "prompt_es": "¿Cuánto se demora en autobús a la estación?",
+        "prompt_es": "¿Cuánto se tarda en autobús a la estación?",
         "options": [
           "Una hora",
           "Veinte minutos",
@@ -14003,14 +14003,14 @@
       {
         "id": "rd_a2m09_d_04",
         "it": "Quanto ci vuole per andare in stazione?",
-        "es": "¿Cuánto se demora en llegar a la estación?",
+        "es": "¿Cuánto se tarda en llegar a la estación?",
         "speaker": "Marco",
         "audio": "85bf1c95a673"
       },
       {
         "id": "rd_a2m09_d_05",
         "it": "In autobus ci vogliono venti minuti.",
-        "es": "En autobús se demora veinte minutos.",
+        "es": "En autobús se tarda veinte minutos.",
         "speaker": "Paolo",
         "audio": "da0267093931",
         "voice": 2
@@ -14033,14 +14033,14 @@
       {
         "id": "rd_a2m09_d_08",
         "it": "Quanto ci vuole in taxi?",
-        "es": "¿Cuánto se demora en taxi?",
+        "es": "¿Cuánto se tarda en taxi?",
         "speaker": "Marco",
         "audio": "574d0c4ba913"
       },
       {
         "id": "rd_a2m09_d_09",
         "it": "Ci vogliono dieci minuti. Costa circa dodici euro.",
-        "es": "Se demora diez minutos. Cuesta unos doce euros.",
+        "es": "Se tarda diez minutos. Cuesta unos doce euros.",
         "speaker": "Paolo",
         "audio": "eed5f2c38f93",
         "voice": 2
@@ -14078,7 +14078,7 @@
         "evidence": 0
       },
       {
-        "prompt_es": "¿Cuánto se demora el tren rápido?",
+        "prompt_es": "¿Cuánto tarda el tren rápido?",
         "options": [
           "Dos horas",
           "Una hora",
@@ -14138,14 +14138,14 @@
       {
         "id": "rd_a2m09_entrada_02",
         "it": "Sì, per domani mattina. Quanto tempo ci vuole?",
-        "es": "Sí, para mañana en la mañana. ¿Cuánto tiempo se demora?",
+        "es": "Sí, para mañana en la mañana. ¿Cuánto tiempo se tarda?",
         "speaker": "Marco",
         "audio": "55e7200dbd78"
       },
       {
         "id": "rd_a2m09_entrada_03",
         "it": "Ci vogliono due ore con il treno veloce.",
-        "es": "Se demora dos horas con el tren rápido.",
+        "es": "Se tarda dos horas con el tren rápido.",
         "speaker": "Impiegato",
         "audio": "7c584a002e68",
         "voice": 2
@@ -14153,14 +14153,14 @@
       {
         "id": "rd_a2m09_entrada_04",
         "it": "E con il regionale? Ci metto di più?",
-        "es": "¿Y con el regional? ¿Me demoro más?",
+        "es": "¿Y con el regional? ¿Tardo más?",
         "speaker": "Marco",
         "audio": "3b28fe8ee133"
       },
       {
         "id": "rd_a2m09_entrada_05",
         "it": "Sì, ci mette tre ore e mezza. Si ferma in ogni stazione.",
-        "es": "Sí, se demora tres horas y media. Se detiene en cada estación.",
+        "es": "Sí, se tarda tres horas y media. Se detiene en cada estación.",
         "speaker": "Impiegato",
         "audio": "228000dcf422",
         "voice": 2
@@ -14198,7 +14198,7 @@
       {
         "id": "rd_a2m09_entrada_10",
         "it": "Ottimo. Sono già stato a Firenze: ci vado spesso.",
-        "es": "Excelente. Ya he estado en Florencia: voy seguido.",
+        "es": "Excelente. Ya he estado en Florencia: voy a menudo.",
         "speaker": "Marco",
         "audio": "57236caf70e4"
       },
@@ -14561,7 +14561,7 @@
         "evidence": 2
       },
       {
-        "prompt_es": "¿Qué problema tiene Luca con el computador?",
+        "prompt_es": "¿Qué problema tiene Luca con la computadora?",
         "options": [
           "No logra abrir un archivo",
           "No se enciende",
@@ -14611,7 +14611,7 @@
       {
         "id": "rd_a2m10_c_02",
         "it": "Io finisco alle sei. Il mio computer non funziona.",
-        "es": "Yo termino a las seis. Mi computador no funciona.",
+        "es": "Yo termino a las seis. Mi computadora no funciona.",
         "speaker": "Luca",
         "audio": "f84f323bc5d3"
       },
@@ -18172,7 +18172,7 @@
       {
         "id": "rd_infanzia_10",
         "it": "Avevamo una bicicletta e andavamo spesso al parco.",
-        "es": "Teníamos una bicicleta y íbamos seguido al parque.",
+        "es": "Teníamos una bicicleta y íbamos a menudo al parque.",
         "audio": "4821a8fb4515"
       },
       {
@@ -20780,7 +20780,7 @@
         "evidence": 14
       },
       {
-        "prompt_es": "¿Por qué Michelangelo no se afeita seguido?",
+        "prompt_es": "¿Por qué Michelangelo no se afeita a menudo?",
         "options": [
           "Porque no tiene tiempo",
           "Porque tiene barba",
@@ -20914,14 +20914,14 @@
       {
         "id": "rd_routine_16",
         "it": "Michelangelo, ti radi spesso? Chi si alza per primo a casa tua?",
-        "es": "Michelangelo, ¿te afeitas seguido? ¿Quién se levanta primero en tu casa?",
+        "es": "Michelangelo, ¿te afeitas a menudo? ¿Quién se levanta primero en tu casa?",
         "speaker": "Giuditta",
         "audio": "96162ab4b9ab"
       },
       {
         "id": "rd_routine_17",
         "it": "Non mi rado spesso, infatti ho la barba.",
-        "es": "No me afeito seguido, de hecho tengo barba.",
+        "es": "No me afeito a menudo, de hecho tengo barba.",
         "speaker": "Michelangelo",
         "audio": "abe14f1a0aa7",
         "voice": 2
@@ -21402,7 +21402,7 @@
         "options": [
           "Perdió el tren",
           "No puede ir",
-          "Está atrasado"
+          "Llega tarde"
         ],
         "answer": 2,
         "evidence": 1
@@ -21444,7 +21444,7 @@
       {
         "id": "rd_sms_esame_00",
         "it": "Ciao Paolo, sei in ritardo?",
-        "es": "Hola Paolo, ¿vas atrasado?",
+        "es": "Hola Paolo, ¿llegas tarde?",
         "speaker": "Giulia",
         "audio": "616c15335a77"
       },

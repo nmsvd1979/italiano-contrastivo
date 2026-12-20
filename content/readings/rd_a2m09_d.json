@@ -40,13 +40,13 @@
   {
    "id": "rd_a2m09_d_04",
    "it": "Quanto ci vuole per andare in stazione?",
-   "es": "¿Cuánto se demora en llegar a la estación?",
+   "es": "¿Cuánto se tarda en llegar a la estación?",
    "speaker": "Marco"
   },
   {
    "id": "rd_a2m09_d_05",
    "it": "In autobus ci vogliono venti minuti.",
-   "es": "En autobús se demora veinte minutos.",
+   "es": "En autobús se tarda veinte minutos.",
    "speaker": "Paolo"
   },
   {
@@ -64,13 +64,13 @@
   {
    "id": "rd_a2m09_d_08",
    "it": "Quanto ci vuole in taxi?",
-   "es": "¿Cuánto se demora en taxi?",
+   "es": "¿Cuánto se tarda en taxi?",
    "speaker": "Marco"
   },
   {
    "id": "rd_a2m09_d_09",
    "it": "Ci vogliono dieci minuti. Costa circa dodici euro.",
-   "es": "Se demora diez minutos. Cuesta unos doce euros.",
+   "es": "Se tarda diez minutos. Cuesta unos doce euros.",
    "speaker": "Paolo"
   },
   {
@@ -102,7 +102,7 @@
    "evidence": 3
   },
   {
-   "prompt_es": "¿Cuánto se demora en autobús a la estación?",
+   "prompt_es": "¿Cuánto se tarda en autobús a la estación?",
    "options": [
     "Veinte minutos",
     "Diez minutos",

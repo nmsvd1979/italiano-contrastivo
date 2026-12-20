@@ -34,7 +34,7 @@
     {
       "id": "ls_a2m09_03",
       "it": "Sono in stazione, ma il treno è in ritardo.",
-      "es": "Estoy en la estación, pero el tren viene atrasado.",
+      "es": "Estoy en la estación, pero el tren viene con retraso.",
       "speaker": "Davide"
     },
     {
@@ -58,13 +58,13 @@
     {
       "id": "ls_a2m09_07",
       "it": "Ci vengo a piedi. Quanto tempo ci vuole?",
-      "es": "Voy a pie. ¿Cuánto tiempo se demora?",
+      "es": "Voy a pie. ¿Cuánto tiempo se tarda?",
       "speaker": "Davide"
     },
     {
       "id": "ls_a2m09_08",
       "it": "Ci vogliono dieci minuti. Esca e vada a destra.",
-      "es": "Se demora diez minutos. Salga y vaya a la derecha.",
+      "es": "Se tarda diez minutos. Salga y vaya a la derecha.",
       "speaker": "Elena"
     },
     {

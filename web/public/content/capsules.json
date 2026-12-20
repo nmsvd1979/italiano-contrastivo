@@ -12506,7 +12506,7 @@
         ],
         "end": "?",
         "id": "it_reorder_s_3758615_ERR_CLITIC_DIRECT_INDIRECT",
-        "prompt_es": "Ordena las palabras: «¿Lo ves seguido?»",
+        "prompt_es": "Ordena las palabras: «¿Lo ves a menudo?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3758615",

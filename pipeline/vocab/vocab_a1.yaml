@@ -245,7 +245,7 @@ topics:
     - "contadino|m|s|el campesino"
     - "direttore|m|s|el director"
     - "stipendio|m|s|el sueldo"
-    - "computer|m|s|el computador"
+    - "computer|m|s|la computadora"
   ERR_VOC_NUMERI:
     - "due|-|-|dos"
     - "tre|-|-|tres"
@@ -557,7 +557,7 @@ topics:
     - "simpatica|f|s|simpática"
     - "antipatico|m|s|antipático"
     - "antipatica|f|s|antipática"
-    - "pigro|m|s|flojo"
+    - "pigro|m|s|perezoso"
     - "pigra|f|s|floja"
     - "magro|m|s|delgado"
     - "magra|f|s|delgada"

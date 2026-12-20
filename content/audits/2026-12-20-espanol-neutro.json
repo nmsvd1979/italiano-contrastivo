@@ -1,0 +1,64 @@
+{
+  "veredictos": [
+    {
+      "id": "s_1984303",
+      "it": "Io ho un computer.",
+      "es": "Tengo una computadora.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_376577",
+      "it": "Il computer è nuovo.",
+      "es": "La computadora es nueva.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_388801",
+      "it": "Ho bisogno di un nuovo computer.",
+      "es": "Necesito una computadora nueva.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_5973709",
+      "it": "Un computer è molto utile.",
+      "es": "Una computadora es muy útil.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "a_46b4037e",
+      "it": "Il treno è in ritardo: non è ancora arrivato.",
+      "es": "El tren lleva retraso: todavía no ha llegado.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "a_e63b95aa",
+      "it": "Mi scusi, signora, sono in ritardo.",
+      "es": "Perdóneme, señora, llego tarde. (usted)",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_3758615",
+      "it": "Lo vedi spesso?",
+      "es": "¿Lo ves a menudo?",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_3758616",
+      "it": "Lo vede spesso?",
+      "es": "¿Lo ve a menudo?",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_8015040",
+      "it": "Perché ci mette così tanto a mangiare?",
+      "es": "¿Por qué tarda tanto en comer?",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    },
+    {
+      "id": "s_8668373",
+      "it": "Ci mette sempre delle ore per prepararsi.",
+      "es": "Siempre tarda horas en prepararse.",
+      "nota": "Español neutro: se reemplaza un chilenismo (computador/seguido/atrasado/demorar)."
+    }
+  ]
+}

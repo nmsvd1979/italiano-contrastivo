@@ -106,13 +106,13 @@
     {
       "id": "rd_routine_16",
       "it": "Michelangelo, ti radi spesso? Chi si alza per primo a casa tua?",
-      "es": "Michelangelo, ¿te afeitas seguido? ¿Quién se levanta primero en tu casa?",
+      "es": "Michelangelo, ¿te afeitas a menudo? ¿Quién se levanta primero en tu casa?",
       "speaker": "Giuditta"
     },
     {
       "id": "rd_routine_17",
       "it": "Non mi rado spesso, infatti ho la barba.",
-      "es": "No me afeito seguido, de hecho tengo barba.",
+      "es": "No me afeito a menudo, de hecho tengo barba.",
       "speaker": "Michelangelo"
     },
     {
@@ -154,7 +154,7 @@
       "evidence": 14
     },
     {
-      "prompt_es": "¿Por qué Michelangelo no se afeita seguido?",
+      "prompt_es": "¿Por qué Michelangelo no se afeita a menudo?",
       "options": [
         "Porque tiene barba",
         "Porque no tiene tiempo",

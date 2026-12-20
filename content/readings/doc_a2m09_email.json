@@ -41,7 +41,7 @@
     {
       "id": "doc_a2m09_email_05",
       "it": "Dalla stazione ci vogliono dieci minuti a piedi.",
-      "es": "Desde la estación se demora diez minutos a pie."
+      "es": "Desde la estación se tarda diez minutos a pie."
     },
     {
       "id": "doc_a2m09_email_06",
@@ -86,7 +86,7 @@
       "evidence": 3
     },
     {
-      "prompt_es": "¿Cuánto se demora a pie desde la estación?",
+      "prompt_es": "¿Cuánto se tarda a pie desde la estación?",
       "options": [
         "Diez minutos",
         "Veinte minutos",

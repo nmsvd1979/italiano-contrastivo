@@ -981,7 +981,7 @@
    "autorales_es": [
     "ls_a2m05: en la tienda de ropa (con un anuncio publicitario simple)",
     "doc_catalogo: catálogo con precios",
-    "doc_volantino: volante de oferta",
+    "doc_volantino: folleto de ofertas",
     "rp_confronto",
     "rp_camerino"
    ],
@@ -3994,7 +3994,7 @@
    "id": "f16",
    "area": "funcion",
    "source": "PLIDA A2 · competencias comunicativas (p. 15–16)",
-   "text_es": "Referir información de un volante, de un sitio web (p. ej. un hotel) o de un chat",
+   "text_es": "Referir información de un folleto, de un sitio web (p. ej. un hotel) o de un chat",
    "scope": "O",
    "origen": "oficial",
    "status": "covered",

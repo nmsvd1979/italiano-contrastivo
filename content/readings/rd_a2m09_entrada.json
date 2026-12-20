@@ -28,25 +28,25 @@
     {
       "id": "rd_a2m09_entrada_02",
       "it": "Sì, per domani mattina. Quanto tempo ci vuole?",
-      "es": "Sí, para mañana en la mañana. ¿Cuánto tiempo se demora?",
+      "es": "Sí, para mañana en la mañana. ¿Cuánto tiempo se tarda?",
       "speaker": "Marco"
     },
     {
       "id": "rd_a2m09_entrada_03",
       "it": "Ci vogliono due ore con il treno veloce.",
-      "es": "Se demora dos horas con el tren rápido.",
+      "es": "Se tarda dos horas con el tren rápido.",
       "speaker": "Impiegato"
     },
     {
       "id": "rd_a2m09_entrada_04",
       "it": "E con il regionale? Ci metto di più?",
-      "es": "¿Y con el regional? ¿Me demoro más?",
+      "es": "¿Y con el regional? ¿Tardo más?",
       "speaker": "Marco"
     },
     {
       "id": "rd_a2m09_entrada_05",
       "it": "Sì, ci mette tre ore e mezza. Si ferma in ogni stazione.",
-      "es": "Sí, se demora tres horas y media. Se detiene en cada estación.",
+      "es": "Sí, se tarda tres horas y media. Se detiene en cada estación.",
       "speaker": "Impiegato"
     },
     {
@@ -76,7 +76,7 @@
     {
       "id": "rd_a2m09_entrada_10",
       "it": "Ottimo. Sono già stato a Firenze: ci vado spesso.",
-      "es": "Excelente. Ya he estado en Florencia: voy seguido.",
+      "es": "Excelente. Ya he estado en Florencia: voy a menudo.",
       "speaker": "Marco"
     },
     {
@@ -110,7 +110,7 @@
       "evidence": 0
     },
     {
-      "prompt_es": "¿Cuánto se demora el tren rápido?",
+      "prompt_es": "¿Cuánto tarda el tren rápido?",
       "options": [
         "Dos horas",
         "Tres horas y media",

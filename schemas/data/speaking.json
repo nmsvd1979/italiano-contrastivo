@@ -571,7 +571,7 @@
    "after": [
     "u107"
    ],
-   "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con el computador, aceptar su ayuda y preguntar por la impresora."
+   "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con la computadora, aceptar su ayuda y preguntar por la impresora."
   },
   {
    "id": "rp_a2m09_a",
@@ -583,7 +583,7 @@
    "after": [
     "u105"
    ],
-   "goal_es": "Decir a nombre de quién está la reserva, preguntar por el desayuno y por cuánto se demora al aeropuerto, y pedir un taxi."
+   "goal_es": "Decir a nombre de quién está la reserva, preguntar por el desayuno y por cuánto se tarda al aeropuerto, y pedir un taxi."
   },
   {
    "id": "rp_a2m09_b",
@@ -595,12 +595,12 @@
    "after": [
     "u105"
    ],
-   "goal_es": "Preguntar por el retraso, la combinación y el andén, y confirmar dónde esperar y si el tren se detiene."
+   "goal_es": "Preguntar por el retraso, la conexión y el andén, y confirmar dónde esperar y si el tren se detiene."
   },
   {
    "id": "rp_a2m09_c",
    "title": "Comprar un boleto de tren",
-   "function_es": "Comprar un boleto y preguntar cuánto se demora",
+   "function_es": "Comprar un boleto y preguntar cuánto se tarda",
    "reading": "rd_a2m09_entrada",
    "from": 0,
    "to": 13,
@@ -619,7 +619,7 @@
    "after": [
     "u105"
    ],
-   "goal_es": "Preguntar dónde está la parada, dónde comprar un boleto, cuánto se demora y pedir que te lleven a la estación en taxi."
+   "goal_es": "Preguntar dónde está la parada, dónde comprar un boleto, cuánto se tarda y pedir que te lleven a la estación en taxi."
   }
  ],
  "tasks": [
@@ -1326,7 +1326,7 @@
     },
     {
      "it": "Perché è la scelta migliore? Ne hai bisogno subito?",
-     "es": "¿Por qué es la mejor elección? ¿Lo necesitas pronto?"
+     "es": "¿Por qué es la mejor elección? ¿Lo necesitas enseguida?"
     }
    ],
    "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
@@ -1340,7 +1340,7 @@
   {
    "id": "ht_a2m05_volantino",
    "title": "Il volantino del supermercato",
-   "function_es": "Referir la información de un volante de ofertas (productos, precios, descuentos)",
+   "function_es": "Referir la información de un folleto de ofertas (productos, precios, descuentos)",
    "level": "A2",
    "minutes": 2,
    "after": [
@@ -1352,11 +1352,11 @@
     "url": "https://github.com/nmsvd1979/italiano-contrastivo",
     "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
    },
-   "intro_es": "Monólogo de 2 minutos. Imagina un volante de ofertas de un supermercado y cuenta qué hay: productos, precios y descuentos. Usa «c'è», «ci sono», «costa», «costano» y «sconto».",
+   "intro_es": "Monólogo de 2 minutos. Imagina un folleto de ofertas de un supermercado y cuenta qué hay: productos, precios y descuentos. Usa «c'è», «ci sono», «costa», «costano» y «sconto».",
    "questions": [
     {
      "it": "Cosa c'è nel volantino?",
-     "es": "¿Qué hay en el volante?"
+     "es": "¿Qué hay en el folleto?"
     },
     {
      "it": "Quali prodotti ci sono in offerta?",
@@ -1540,7 +1540,7 @@
     },
     {
      "it": "Quanto tempo ci vuole per arrivarci?",
-     "es": "¿Cuánto tiempo se demora en llegar?"
+     "es": "¿Cuánto tiempo se tarda en llegar?"
     },
     {
      "it": "Che cosa dici alla reception quando arrivi in albergo?",
@@ -1548,7 +1548,7 @@
     },
     {
      "it": "Che cosa fai se perdi una coincidenza?",
-     "es": "¿Qué haces si pierdes una combinación?"
+     "es": "¿Qué haces si pierdes una conexión?"
     },
     {
      "it": "Che cosa dici quando rispondi al telefono?",
@@ -2308,7 +2308,7 @@
     "id": "iq_a2m04_4",
     "module": "a2m04",
     "it": "Scrivi spesso ai tuoi amici? Che cosa gli scrivi?",
-    "es": "¿Les escribes seguido a tus amigos? ¿Qué les escribes?",
+    "es": "¿Les escribes a menudo a tus amigos? ¿Qué les escribes?",
     "authored": true
    },
    {
@@ -2581,14 +2581,14 @@
     "id": "iq_a2m09_1",
     "module": "a2m09",
     "it": "Come vai di solito in centro? Quanto tempo ci vuole?",
-    "es": "¿Cómo vas normalmente al centro? ¿Cuánto tiempo se demora?",
+    "es": "¿Cómo vas normalmente al centro? ¿Cuánto tiempo se tarda?",
     "authored": true
    },
    {
     "id": "iq_a2m09_2",
     "module": "a2m09",
     "it": "Quanto tempo ci metti per andare all'università o al lavoro?",
-    "es": "¿Cuánto te demoras en ir a la universidad o al trabajo?",
+    "es": "¿Cuánto tardas en ir a la universidad o al trabajo?",
     "authored": true
    },
    {
@@ -2609,7 +2609,7 @@
     "id": "iq_a2m09_5",
     "module": "a2m09",
     "it": "Che cosa fai se il treno è in ritardo?",
-    "es": "¿Qué haces si el tren viene atrasado?",
+    "es": "¿Qué haces si el tren viene con retraso?",
     "authored": true
    },
    {

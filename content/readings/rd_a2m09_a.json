@@ -58,13 +58,13 @@
     {
       "id": "rd_a2m09_a_07",
       "it": "Domani vado all'aeroporto. Quanto tempo ci vuole?",
-      "es": "Mañana voy al aeropuerto. ¿Cuánto se demora?",
+      "es": "Mañana voy al aeropuerto. ¿Cuánto se tarda?",
       "speaker": "Laura"
     },
     {
       "id": "rd_a2m09_a_08",
       "it": "Ci vuole mezz'ora in taxi. Posso chiamare un taxi.",
-      "es": "Se demora media hora en taxi. Puedo llamar un taxi.",
+      "es": "Se tarda media hora en taxi. Puedo llamar un taxi.",
       "speaker": "Receptionist"
     },
     {
@@ -112,7 +112,7 @@
       "evidence": 6
     },
     {
-      "prompt_es": "¿Cuánto se demora al aeropuerto en taxi?",
+      "prompt_es": "¿Cuánto se tarda al aeropuerto en taxi?",
       "options": [
         "Media hora",
         "Una hora",

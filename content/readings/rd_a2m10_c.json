@@ -10,7 +10,7 @@
   "url": "https://github.com/nmsvd1979/italiano-contrastivo",
   "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
  },
- "adaptation": "Diálogo propio de A2: entre colegas, horarios y ayuda con el computador.",
+ "adaptation": "Diálogo propio de A2: entre colegas, horarios y ayuda con la computadora.",
  "translation": "IA (Claude), sin revisar por un hablante nativo",
  "sentences": [
   {
@@ -28,7 +28,7 @@
   {
    "id": "rd_a2m10_c_02",
    "it": "Io finisco alle sei. Il mio computer non funziona.",
-   "es": "Yo termino a las seis. Mi computador no funciona.",
+   "es": "Yo termino a las seis. Mi computadora no funciona.",
    "speaker": "Luca"
   },
   {
@@ -102,7 +102,7 @@
    "evidence": 2
   },
   {
-   "prompt_es": "¿Qué problema tiene Luca con el computador?",
+   "prompt_es": "¿Qué problema tiene Luca con la computadora?",
    "options": [
     "No logra abrir un archivo",
     "No se enciende",
@@ -116,7 +116,7 @@
    "options": [
     "Cerrando y abriendo el programa",
     "Llamando a un técnico",
-    "Reiniciando el computador"
+    "Reiniciando la computadora"
    ],
    "answer": 0,
    "evidence": 5

@@ -571,7 +571,7 @@
  },
  "iq_a2m03_3": {
   "it": "Il viaggio è stato bello: c'era il sole, ma il treno è arrivato in ritardo.",
-  "es": "El viaje fue bueno: hacía sol, pero el tren llegó atrasado.",
+  "es": "El viaje fue bueno: hacía sol, pero el tren llegó con retraso.",
   "authored": true,
   "review": "needs_review"
  },
@@ -643,7 +643,7 @@
  },
  "iq_a2m04_4": {
   "it": "Sì, scrivo spesso ai miei amici. Gli scrivo messaggi con le novità.",
-  "es": "Sí, les escribo seguido a mis amigos. Les escribo mensajes con las novedades.",
+  "es": "Sí, les escribo a menudo a mis amigos. Les escribo mensajes con las novedades.",
   "authored": true,
   "review": "needs_review"
  },
@@ -685,7 +685,7 @@
  },
  "iq_ht_a2m05_volantino_1": {
   "it": "Nel volantino ci sono frutta, pane e carne.",
-  "es": "En el volante hay fruta, pan y carne.",
+  "es": "En el folleto hay fruta, pan y carne.",
   "authored": true,
   "review": "needs_review"
  },
@@ -973,7 +973,7 @@
  },
  "iq_a2m09_2": {
   "it": "Ci metto mezz'ora.",
-  "es": "Me demoro media hora.",
+  "es": "Tardo media hora.",
   "authored": true,
   "review": "needs_review"
  },
@@ -991,7 +991,7 @@
  },
  "iq_a2m09_5": {
   "it": "Se il treno è in ritardo, aspetto e chiedo informazioni.",
-  "es": "Si el tren viene atrasado, espero y pregunto.",
+  "es": "Si el tren viene con retraso, espero y pregunto.",
   "authored": true,
   "review": "needs_review"
  },

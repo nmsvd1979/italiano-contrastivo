@@ -4859,7 +4859,7 @@
           "form": "pigro",
           "gender": "m",
           "num": "s",
-          "gloss": "flojo",
+          "gloss": "perezoso",
           "audio": "ddca9ad4093d",
           "sieve": "opaca"
         },
@@ -14776,9 +14776,10 @@
           "form": "computer",
           "gender": "m",
           "num": "s",
-          "gloss": "el computador",
+          "gloss": "la computadora",
           "audio": "c60266a8adad",
           "art": "il",
+          "gdiv": true,
           "sieve": "transparente"
         }
       ],
