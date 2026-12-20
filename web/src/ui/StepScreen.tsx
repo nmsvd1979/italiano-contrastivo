@@ -23,6 +23,18 @@ import { NoticeStep } from "./NoticeStep";
 import { ReadingStep } from "./ReadingStep";
 import { resultTitle } from "../state/resultTitle";
 import { WordsStep } from "./WordsStep";
+import { PreLesson } from "./PreLesson";
+import { introSeen, markIntroSeen } from "../state/intro";
+
+/** Qué se pide en cada paso, dicho antes de empezar (mini clase): así no se descubre con cada error. */
+const HOWTO: Partial<Record<StepId, string[]>> = {
+  capsula: ["Primero traduces una frase tú solo, para ver qué harías sin ayuda.", "Después lees la regla y la practicas con unos pocos ejercicios.", "Al corregir, la frase suena sola y ves qué significa."],
+  practica: ["Vas de menos a más: elegir, completar un hueco, ordenar las palabras y, al final, escribir la frase entera.", "Cada frase sale una sola vez en esta tanda.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final.", "Si una palabra aún no la viste, aparece como ayuda bajo la frase."],
+  practica2: ["Son las mismas frases de la unidad con otro tipo de ejercicio: ahora te toca producir más.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
+  escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
+  prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad. Tienes un comodín si tu versión también es correcta.", "Las palabras que aún no viste aparecen como ayuda: lo que se mide es el tema de la unidad."],
+};
+const HEADING: Partial<Record<StepId, string>> = { capsula: "Antes de la cápsula", practica: "Antes de practicar", practica2: "Antes de la segunda práctica", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
 
 type Done = { passed?: boolean; correct?: number; total?: number };
 
@@ -30,6 +42,8 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   const [views, setViews] = useState<UnitView[] | null>(null);
   const [done, setDone] = useState<Done | null>(null);
   const [phase, setPhase] = useState<"notice" | "rebuild">("notice");
+  const today = localDate(new Date());
+  const [intro, setIntro] = useState(() => !!HOWTO[step] && !introSeen(`paso:${unitId}:${step}`, today));
   useStrandTimer(store, STRAND_OF_STEP[step], done === null);
   useEffect(() => {
     store.allUnits().then((all) => setViews(moduleViews(pack.course, all).units));
@@ -56,6 +70,12 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   const exit = `#/unidad/${unitId}`;
   const moduleIndex = (pack.course.modules ?? []).findIndex((m) => m.units.includes(unitId));
   const run = { exitHref: exit, why: unit.explanation_es, fichaHref: exit };
+  if (intro) {
+    const byId = new Map(pack.sentences.map((x) => [x.id, x]));
+    const examples = unit.parts.descubre.slice(0, 2).map((id) => byId.get(id)).filter((x) => !!x).map((x) => ({ it: x!.it, es: x!.es }));
+    return <PreLesson heading={HEADING[step]!} exitHref={exit} topics={[{ code: unit.codes[0], title: unit.title, goal: unit.goal_es, rule: unit.explanation_es, examples }]} howto={HOWTO[step]!}
+      onStart={() => { markIntroSeen(`paso:${unitId}:${step}`, today); setIntro(false); }} />;
+  }
   return (
     <main className="focus" data-tone={moduleIndex >= 0 ? toneOf(moduleIndex) : undefined}>
       {step === "descubre" && phase === "notice" && (

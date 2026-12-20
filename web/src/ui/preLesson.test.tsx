@@ -3,9 +3,10 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import type { Course } from "../content/load";
 import { PreLesson, topicsOf } from "./PreLesson";
 import { introSeen, markIntroSeen } from "../state/intro";
+import { AudioProvider } from "../audio/AudioContext";
 
 const course = { units: [{ id: "u55", title: "Un, uno, una, un'", codes: ["ERR_INDEFINITE_ARTICLE"], goal_es: "Un amico, uno zio.", explanation_es: "Uno ante z y s+consonante." }, { id: "u1", title: "Essere", codes: ["ERR_B"], goal_es: "g", explanation_es: "r" }] } as unknown as Course;
-beforeEach(() => localStorage.removeItem("italiano-contrastivo.intro.off"));
+beforeEach(() => localStorage.setItem("italiano-contrastivo.intro.off", "0"));
 afterEach(cleanup);
 
 describe("antes de empezar", () => {
@@ -22,6 +23,13 @@ describe("antes de empezar", () => {
     expect(screen.getByText("Una sola oportunidad.")).toBeTruthy();
     fireEvent.click(screen.getByText("Empezar"));
     expect(started).toBe(true);
+  });
+  it("con frases de muestra, cada una trae su audio y su traducción", () => {
+    const topics = [{ ...topicsOf(["ERR_INDEFINITE_ARTICLE"], course)[0], examples: [{ it: "Ho uno zio ricco.", es: "Tengo un tío rico." }] }];
+    render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><PreLesson heading="Antes de practicar" topics={topics} howto={["x"]} onStart={() => undefined} /></AudioProvider>);
+    expect(screen.getByText("Ho uno zio ricco.")).toBeTruthy();
+    expect(screen.getByText("Tengo un tío rico.")).toBeTruthy();
+    expect(screen.getAllByRole("button", { name: /Escuchar/ }).length).toBeGreaterThan(0);
   });
   it("se muestra una vez por día y por tipo de tanda", () => {
     expect(introSeen("repaso", "2026-12-19")).toBe(false);

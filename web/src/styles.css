@@ -694,3 +694,6 @@ ul.pareja button { flex: none; min-height: 44px; }
 /* Ayuda de vocabulario al escribir: palabras de la respuesta que la ruta aún no enseñó. */
 .item .newwords { margin: 0 0 .75rem; padding: .5rem .75rem; border-radius: .75rem; background: var(--card); border: 1px dashed var(--line); font-size: .95rem; line-height: 1.5; }
 .item .newwords > span:first-child { display: block; font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.prelesson .examples { list-style: none; margin: var(--sp2) 0 0; padding: 0; }
+.prelesson .examples li { display: grid; grid-template-columns: auto 1fr; column-gap: var(--sp2); align-items: center; padding: var(--sp2) 0; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 17px; }
+.prelesson .examples small { grid-column: 2; font-family: var(--sans, inherit); color: var(--muted); }

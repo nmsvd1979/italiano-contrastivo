@@ -1,7 +1,8 @@
 import type { Course } from "../content/load";
 import { FocusHead } from "./kit/FocusHead";
+import { SpeakButton } from "./SpeakButton";
 
-export type Topic = { code: string; title: string; goal: string; rule: string };
+export type Topic = { code: string; title: string; goal: string; rule: string; /** Dos o tres frases de muestra, con audio. */ examples?: { it: string; es: string }[] };
 
 /** Los temas (códigos de error) que se van a practicar, con su título, los ejemplos y la regla de su unidad. Máximo `max`; sin repetir. */
 export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
@@ -28,6 +29,7 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/" }: 
           <h3>{t.title}</h3>
           <p className="goal" lang="it">{t.goal}</p>
           <p>{t.rule}</p>
+          {t.examples?.length ? <ul className="examples">{t.examples.map((e) => <li key={e.it}><SpeakButton text={e.it} /> <span lang="it">{e.it}</span><small>{e.es}</small></li>)}</ul> : null}
         </section>
       ))}
       <section className="prelesson how" aria-label="Cómo funciona">
