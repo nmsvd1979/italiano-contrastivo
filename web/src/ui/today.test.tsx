@@ -48,7 +48,7 @@ describe("Hoy: referencia diaria y plan por contenido", () => {
     expect(screen.queryByText(/Solo \d+ min/)).toBeNull();
     expect(screen.queryByText("Elegir otra cosa")).toBeNull();
     expect(screen.queryByText(/≈|<1 min/)).toBeNull();
-    expect(document.querySelector('a[href="#/practicar"]')).toBeNull();
+    expect(document.querySelectorAll(`a[href="#/practicar"]`).length).toBe(1);   // un solo acceso a Práctica extra, debajo del plan
   });
   it("muestra los minutos de hoy frente a los 30 de referencia", () => {
     render(<TodayScreen plan={plan()} day={day({ seconds: { foco: 5 * 60, fluidez: 4 * 60 + 30 } })} />);

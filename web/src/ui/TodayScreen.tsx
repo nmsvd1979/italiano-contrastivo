@@ -143,6 +143,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
           </section>
         );
       })}
+      <p><a className="button block" href="#/practicar">Práctica extra: hablar, escribir, repasar y más italiano real</a></p>
       <p className="tally"><small>Hoy llevas {plural(plan.stepsToday, "paso", "pasos")} y {plural(day.reviewsDone, "repaso", "repasos")}.</small></p>
       {week && <WeekBar week={week} />}
       <div className="actions-bottom above-tabs">

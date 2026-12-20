@@ -17,7 +17,7 @@ export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store
   const done = readSummary(days);
   return (
     <main>
-      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Practicar</a></p>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
       <h1>Leer más</h1>
       <p>Lecturas cortas en italiano sencillo, hechas con palabras que ya viste en la app. Léelas sin traducir de entrada: la traducción de cada frase está si la necesitas.</p>
       <p><b>{plural(done.ids.size, "lectura terminada", "lecturas terminadas")} · {done.words.toLocaleString("es")} palabras leídas.</b></p>

@@ -14,7 +14,11 @@ describe("barra de pestañas", () => {
     const links = screen.getByRole("navigation").querySelectorAll("a");
     expect([...links].map((a) => a.textContent)).toEqual(["Hoy", "Ruta", "Progreso"]);
   });
-  it.each(["#/progreso", "#/ajustes", "#/acerca", "#/practicar", "#/hablar", "#/escribir", "#/biblioteca"])("Progreso está activa en %s", (hash) => {
+  it.each(["#/practicar", "#/hablar", "#/escribir", "#/biblioteca"])("Hoy está activa en la práctica extra (%s), que se abre desde Hoy", (hash) => {
+    render(<TabBar hash={hash} />);
+    expect(screen.getByText("Hoy").closest("a")?.getAttribute("aria-current")).toBe("page");
+  });
+  it.each(["#/progreso", "#/ajustes", "#/acerca"])("Progreso está activa en %s", (hash) => {
     render(<TabBar hash={hash} />);
     expect(screen.getByText("Progreso").closest("a")?.getAttribute("aria-current")).toBe("page");
   });

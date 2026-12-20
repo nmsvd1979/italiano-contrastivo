@@ -9,7 +9,8 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
   const available = pending + review.filler; // sin tarjetas vencidas aún hay práctica de recuperación en el repaso
   return (
     <main>
-      <h1>Practicar</h1>
+      <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
+      <h1>Práctica extra</h1>
       <section aria-label="Repaso">
         <div className="top"><h2>Repaso</h2><Tag strand="foco" /></div>
         {pending > 0

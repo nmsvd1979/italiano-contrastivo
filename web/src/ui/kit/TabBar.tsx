@@ -1,9 +1,12 @@
 import { Icon, type IconName } from "./Icon";
 
+/** Práctica extra (practicar, hablar, escribir, biblioteca, leer más) se abre desde Hoy: es su pestaña. */
+const PRACTICE = ["#/practicar", "#/hablar", "#/escribir", "#/biblioteca"];
+
 const TABS: { href: string; ico: IconName; label: string; match: (h: string) => boolean }[] = [
-  { href: "#/", ico: "hoy", label: "Hoy", match: (h) => h === "#/" || h === "" || h === "#" },
+  { href: "#/", ico: "hoy", label: "Hoy", match: (h) => h === "#/" || h === "" || h === "#" || PRACTICE.some((p) => h.startsWith(p)) || h === "#/leer" },
   { href: "#/ruta", ico: "ruta", label: "Ruta", match: (h) => h.startsWith("#/ruta") || h.startsWith("#/unidad") || h.startsWith("#/modulo") },
-  { href: "#/progreso", ico: "progreso", label: "Progreso", match: (h) => h.startsWith("#/progreso") || h.startsWith("#/biblioteca") || h.startsWith("#/ajustes") || h.startsWith("#/acerca") || h.startsWith("#/practicar") || h.startsWith("#/hablar") || h.startsWith("#/escribir") },
+  { href: "#/progreso", ico: "progreso", label: "Progreso", match: (h) => h.startsWith("#/progreso") || h.startsWith("#/ajustes") || h.startsWith("#/acerca") },
 ];
 
 export function TabBar({ hash }: { hash: string }) {
