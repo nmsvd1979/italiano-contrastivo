@@ -682,3 +682,11 @@ ul.pareja button { flex: none; min-height: 44px; }
 .listenbar .check { margin: 0; }
 .reading .bubble .gloss { margin: 4px 0 0; }
 .reading:not(.chat) .bubble { background: transparent; border-color: transparent; padding: 4px 0; }
+
+/* «Antes de empezar»: la mini clase previa a una tanda */
+.prelesson { margin: 0 0 var(--sp3); padding: var(--sp4); background: var(--card); border: 1px solid var(--line); border-radius: var(--r-l, 18px); }
+.prelesson h3 { margin: 0 0 var(--sp1); font-size: 17px; }
+.prelesson p { margin: 0 0 var(--sp2); font-size: var(--t-sm); line-height: 1.5; }
+.prelesson .goal { font-family: var(--serif); font-size: 18px; color: var(--ink); }
+.prelesson.how ul { margin: 0; padding-left: 20px; font-size: var(--t-sm); line-height: 1.5; }
+.prelesson.how li { margin: 0 0 var(--sp1); }

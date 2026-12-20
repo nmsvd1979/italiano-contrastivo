@@ -1,0 +1,40 @@
+import type { Course } from "../content/load";
+import { FocusHead } from "./kit/FocusHead";
+
+export type Topic = { code: string; title: string; goal: string; rule: string };
+
+/** Los temas (códigos de error) que se van a practicar, con su título, los ejemplos y la regla de su unidad. Máximo `max`; sin repetir. */
+export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
+  const out: Topic[] = [];
+  for (const code of codes) {
+    if (out.some((t) => t.code === code) || out.length >= max) continue;
+    const u = course.units.find((x) => x.codes[0] === code);
+    if (u) out.push({ code, title: u.title, goal: u.goal_es, rule: u.explanation_es });
+  }
+  return out;
+}
+
+/**
+ * «Antes de empezar»: una mini clase de lo que viene (el tema, sus ejemplos y la regla en pocas líneas) y cómo funciona la tanda, para
+ * saber qué se pide, cuándo y cómo antes de responder y no ir descubriéndolo con cada error.
+ */
+export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/" }: { heading: string; topics: Topic[]; howto: string[]; onStart: () => void; exitHref?: string }) {
+  return (
+    <main className="focus">
+      <FocusHead progress={0} exitHref={exitHref} />
+      <h2>{heading}</h2>
+      {topics.map((t) => (
+        <section key={t.code} className="prelesson" aria-label={t.title}>
+          <h3>{t.title}</h3>
+          <p className="goal" lang="it">{t.goal}</p>
+          <p>{t.rule}</p>
+        </section>
+      ))}
+      <section className="prelesson how" aria-label="Cómo funciona">
+        <h3>Cómo funciona</h3>
+        <ul>{howto.map((h) => <li key={h}>{h}</li>)}</ul>
+      </section>
+      <div className="actions-bottom"><button type="button" className="primary block" onClick={onStart}>Empezar</button></div>
+    </main>
+  );
+}

@@ -19,12 +19,15 @@ import { withoutReserve } from "../state/steps";
 import { asProduction, fillerShown } from "../state/capsuleProduction";
 import { RunProvider } from "./kit/RunContext";
 import { useStrandTimer } from "./kit/useStrandTimer";
+import { PreLesson, topicsOf } from "./PreLesson";
+import { introSeen, markIntroSeen } from "../state/intro";
 
 export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: Store; now?: Date }) {
   const [queue, setQueue] = useState<ReviewEntry[] | null>(null);
   const [i, setI] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  const [intro, setIntro] = useState(true);   // «Antes de empezar»: una vez por día
   useStrandTimer(store, "foco");
   const busy = useRef(false); // un segundo toque mientras se guarda no debe calificar dos veces
   const [missed, setMissed] = useState<Set<string>>(new Set());
@@ -39,6 +42,22 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={{ href: "#/", label: "Volver a Hoy" }} />;
   if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2><div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
 
+  const today = localDate(now ?? new Date());
+  if (intro && i === 0 && !introSeen("repaso", today)) {
+    const codes = queue.flatMap((e) => ("card" in e && e.card.subject.kind === "error_code" ? [e.card.subject.ref] : "filler" in e ? (e.filler as { target_error_codes?: string[] }).target_error_codes?.slice(0, 1) ?? [] : []));
+    const topics = topicsOf(codes, pack.course);
+    if (topics.length) {
+      const words = queue.filter((e) => "lexeme" in e || ("card" in e && e.card.subject.kind === "lexeme")).length;
+      return <PreLesson heading="Antes de repasar" topics={topics}
+        howto={[
+          "Son ejercicios de lo que ya practicaste: vuelve lo que está por olvidarse.",
+          ...(words ? [`También hay ${words} ${words === 1 ? "palabra" : "palabras"} para recordar: escribes la palabra en italiano con su artículo.`] : []),
+          "Si fallas un «completar» o «escribir», te damos una pista y un segundo intento; la nota cuenta solo el primero. Lo que falles no se repite en esta tanda: vuelve en los próximos días.",
+          "Al corregir, la frase suena sola, ves qué significa y la regla del tema. Puedes repetirla o oírla lenta.",
+        ]}
+        onStart={() => { markIntroSeen("repaso", today); setIntro(false); }} />;
+    }
+  }
   const entry = queue[i];
   const card: Card | null = "card" in entry ? entry.card : null;
   const lexeme: Lexeme | undefined = "lexeme" in entry ? entry.lexeme : card?.subject.kind === "lexeme" ? pack.lexemes.find((l) => l.id === card.subject.ref) ?? wordLexeme(pack, card.subject.ref) : undefined;
