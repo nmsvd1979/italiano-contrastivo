@@ -1,6 +1,6 @@
 # Plan: auditar A1–A2, compararlo con cursos reales y luego B1
 Estado: activo
-Última actualización: 2026-12-21 07:00
+Última actualización: 2026-12-21 08:00
 Objetivo: dejar A1 y A2 confirmados de punta a punta (diseño, uso y contenido frente a cursos reales) y recién entonces construir B1.
 Terminado cuando: la compuerta de la tarea 9 se cumple (cobertura sin parciales ni huecos sin justificar, tabla de comparación sin temas pendientes, prueba del usuario en el iPhone sin fallas abiertas) y existe el plan propio de B1.
 Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md (aprobado el 2026-12-20)
@@ -43,3 +43,4 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 - 2026-12-21 03:30 · 7c hecha. De 7b: u115 condicional (g31 cubierto). Tatoeba no alcanzaba para quando + futuro: se completó con frases escritas por la IA (marcadas authored) que pasaron los dos auditores. Siguen: imperativo de Lei, modales en pasado, sapere/conoscere…
 - 2026-12-21 05:00 · De 7b: u101 pasa a «El imperativo de usted (Lei)» con 61 frases de Tatoeba (dos auditores; uno se cortó por límite de uso pero dejó su archivo completo). g49 y g33 cubiertos. Se corrigieron 2 traducciones corridas del auditor 1 y un falso positivo del corrector («a casa mia»). Sigue: modales en pasado (g44).
 - 2026-12-21 07:00 · De 7b: u116 «Tuve que, tenía que» (a2m02, 68 frases; g44 cubierto). Arreglo: las cápsulas a2c37/a2c38 estaban repetidas (pasan a a2c39/a2c40) y la prueba ya lo detecta. Sigue: sapere/conoscere + bisogna + stare per.
+- 2026-12-21 08:00 · Siguiente pieza de 7b, medida y pausada. (1) sapere/conoscere, bisogna y stare per no son requisitos de schemas/data/syllabus-a2.json: hay que decidir a qué requisito del programa pertenecen antes de hacer contenido. (2) g25 («se» + presente) tiene 4 frases de 15 en a2m07. Para una cápsula de error hace falta un detector ERR_SE_FUTURO («se pioverà» → «se piove»), que necesita una tabla futuro→presente; hoy verbs.json tiene solo 58 verbos. Decidir: ampliar la tabla o usar otra construcción. A1 queda en espera de las pruebas del usuario.
