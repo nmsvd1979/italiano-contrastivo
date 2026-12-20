@@ -45,7 +45,7 @@ describe("detectErrors: no marca italiano correcto", () => {
     "Sono andato a casa.", "Vado a Roma.", "Vivo in Italia.", "C'è un gatto.", "Ci sono due libri.",
     "Vedo Marco.", "La mia casa è grande.", "Mio fratello è alto.", "Questo è mio.", "Vado alla scuola.",
     "Il libro è nel cassetto.", "Sono più alto di lui.", "Ho fame.", "Ho mangiato la pizza.", "Ha salito le scale.",
-    "È più bello che utile.", "Casa mia è grande.", "Tutti i miei amici sono qui.", "Ho due miei amici a casa.", "Ho un amico mio che vive a Roma.", "Mamma mia che bello.", "Dio mio!", "Di là c'è un bar.", "Ho un amico.", "È uno studente.", "Un sogno bello.", "Il latte è freddo.", "La sera esco.", "Sto bene.", "Uno alla volta.", "Ne ho uno.", "Uno studente.", "Abito in calle Larga.", "Ne ho preso uno anche io.", "Sto mangiando.", "Stai tranquillo.", "Sono stanco.", "Sta attento.",
+    "È più bello che utile.", "Casa mia è grande.", "Tutti i miei amici sono qui.", "Ho due miei amici a casa.", "Ho un amico mio che vive a Roma.", "Mamma mia che bello.", "Dio mio!", "Venga a casa mia questo pomeriggio.", "È colpa mia questa volta.", "Di là c'è un bar.", "Ho un amico.", "È uno studente.", "Un sogno bello.", "Il latte è freddo.", "La sera esco.", "Sto bene.", "Uno alla volta.", "Ne ho uno.", "Uno studente.", "Abito in calle Larga.", "Ne ho preso uno anche io.", "Sto mangiando.", "Stai tranquillo.", "Sono stanco.", "Sta attento.",
   ])("%s", (t) => expect(detectErrors(t)).toEqual([]));
 
   it("ninguna oración validada del paquete sale marcada", () => {

@@ -30,6 +30,8 @@ const PEOPLE_VERBS = "[Vv]edo|[Vv]edi|[Vv]ede|[Cc]onosco|[Cc]onosci|[Cc]onosce|[
 const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
 // Tras «casa mia», «amico mio»… el posesivo va pospuesto y sin artículo: si lo que sigue es verbo, pronombre, adverbio o nexo, no es un error.
 const AFTER_POSTPOSED = new Set(["a", "al", "alla", "alle", "ai", "agli", "allo", "in", "nel", "nella", "di", "del", "per", "con", "da", "dal", "dalla", "su", "sul", "tra", "fra", "verso", "dopo", "prima", "è", "era", "sono", "ha", "hanno", "e", "ed", "o", "ma", "che", "non", "mi", "ti", "si", "ci", "lo", "la", "li", "le", "ne", "ieri", "oggi", "domani", "ora", "adesso", "molto", "tanto", "sempre", "ancora", "anche", "già", "subito", "qui", "là", "lì", "stamattina", "stasera", "stanotte", "per", "con", "a", "di", "in", "da", "su", "tra", "fra", "se", "come", "quando", "dove", "poi", "però", "perché", "mai", "più", "meno", "vive", "abita", "sta", "va", "viene", "fa", "dice", "vuole", "può", "deve"]);
+// Sustantivos que llevan el posesivo detrás en frases hechas («a casa mia», «colpa tua», «mamma mia»): ahí el posesivo no pide artículo.
+const POSTNOUN = new Set(["casa", "colpa", "mamma", "dio", "cara", "caro", "amore", "affari", "fatti", "parte", "conto"]);
 const NUM_WORDS = "due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|venti|ventuno|ventidue|ventitré|trenta|trentuno|quaranta|cinquanta|sessanta|settanta|ottanta|novanta|cento";
 const COPULA = new Set(["è", "era", "sia", "sono", "siano", "fu", "sarà", "sarebbe", "fosse", "essere", "stato", "stata", "siamo", "siete", "sei", "ero", "eri", "eravamo", "erano", "diventa", "diventato", "sembra", "resta", "rimane"]);
 
@@ -122,6 +124,7 @@ const RULES: Rule[] = [
       if (afterCopula(t.slice(0, s))) return false;
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
+      if (p !== undefined && POSTNOUN.has(p)) return false;   // «a casa mia questo pomeriggio», «colpa mia»: posesivo pospuesto
       return !AFTER_POSTPOSED.has(m[2].toLowerCase());
     }).map((m) => {
       const [s, e] = span(m, 1);
