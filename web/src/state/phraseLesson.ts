@@ -1,4 +1,4 @@
-import type { ContentPack, CourseModule, Reading, Speaking } from "../content/load";
+import type { ContentPack, CourseModule, InterviewQuestion, Reading, Speaking } from "../content/load";
 
 /**
  * «Frases clave» del módulo (plan «aprender italiano a fondo», tareas 11–12): después de leer el texto de entrada se aprenden las frases
@@ -11,9 +11,10 @@ export type PhraseStep =
   | { kind: "card"; phrase: Phrase }
   | { kind: "meaning"; phrase: Phrase; options: string[] }   // oyes y lees la frase: eliges qué significa
   | { kind: "say"; phrase: Phrase; options: string[] }       // ves lo que quieres decir: eliges cómo se dice
-  | { kind: "dialogue"; context: { speaker?: string; it: string }[]; speaker?: string; right: Phrase; options: string[] };   // qué se responde
+  | { kind: "dialogue"; context: { speaker?: string; it: string }[]; speaker?: string; right: Phrase; options: string[] }   // qué se responde
+  | { kind: "answer"; question: Phrase; right: Phrase; options: string[] };   // pregunta por voz: eliges cómo se responde en italiano
 
-export const PHRASES_MAX = 8, CHUNK = 4, LINE_MAX_WORDS = 7, DIALOGUE_MAX = 4;
+export const PHRASES_MAX = 8, CHUNK = 4, LINE_MAX_WORDS = 7, DIALOGUE_MAX = 4, ANSWERS_MAX = 3;
 const words = (it: string) => it.trim().split(/\s+/).length;
 const norm = (it: string) => it.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").trim();
 
@@ -47,7 +48,23 @@ export function dialogueSteps(reading: Reading | undefined): PhraseStep[] {
   return out;
 }
 
-export function phraseSteps(phrases: Phrase[], reading?: Reading): PhraseStep[] {
+/** «Pregunta → respuesta»: hasta tres preguntas por voz del módulo (las del banco de la Salida) con su respuesta modelo; las opciones son respuestas de las otras preguntas del mismo módulo. */
+export function answerSteps(module: CourseModule, speaking: Speaking | null | undefined, answers: ContentPack["speakingAnswers"]): PhraseStep[] {
+  if (!answers) return [];
+  const qs = (speaking?.interview?.questions ?? []).filter((q) => q.module === module.id && answers[q.id]);
+  // Una distractora no puede responder también a la pregunta: si comparte una palabra de contenido con ella («casa», «fronte»), se descarta.
+  const content = (t: string) => new Set(t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().match(/[a-z]{4,}/g) ?? []);
+  const bank = (speaking?.interview?.questions ?? []).filter((q) => answers[q.id]);
+  const distractors = (q: InterviewQuestion) => {
+    const words = content(q.it);
+    const safe = (from: InterviewQuestion[]) => from.filter((o) => o.id !== q.id && ![...content(answers[o.id].it)].some((w) => words.has(w))).map((o) => answers[o.id].it);
+    const own = safe(qs);
+    return own.length >= 2 ? own : safe(bank);   // si el módulo tiene pocas preguntas «seguras», se toman del banco entero
+  };
+  return qs.slice(0, ANSWERS_MAX).map((q, i) => ({ kind: "answer", question: { it: q.it, es: q.es }, right: { it: answers[q.id].it, es: answers[q.id].es }, options: options(answers[q.id].it, distractors(q), i + 1) }));
+}
+
+export function phraseSteps(phrases: Phrase[], reading?: Reading, answers: PhraseStep[] = []): PhraseStep[] {
   const out: PhraseStep[] = [];
   if (phrases.length >= 3) {
     for (let at = 0; at < phrases.length; at += CHUNK) {
@@ -58,7 +75,7 @@ export function phraseSteps(phrases: Phrase[], reading?: Reading): PhraseStep[] 
         : { kind: "say", phrase, options: options(phrase.it, phrases.map((p) => p.it), at + i + 1) }));
     }
   }
-  return [...out, ...dialogueSteps(reading)];
+  return [...out, ...dialogueSteps(reading), ...answers];
 }
 
 /** Qué enseña un módulo, en cifras: palabras nuevas, frases clave de la situación y cápsulas (unidades de vocabulario, gramática o contraste). */

@@ -16,7 +16,7 @@ import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
 import { PhraseLesson } from "./PhraseLesson";
-import { keyPhrases, phraseSteps, type PhraseStep } from "../state/phraseLesson";
+import { answerSteps, keyPhrases, phraseSteps, type PhraseStep } from "../state/phraseLesson";
 import { TalkRun } from "./TalkRun";
 import { talkRounds, talkTopics } from "../state/fluency";
 import { InterviewRun } from "./InterviewRun";
@@ -65,7 +65,7 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
   // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
   if (phrases) return <main className="focus"><PhraseLesson steps={phrases} exitHref={exit} onFinish={finish} /></main>;
-  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} learnerLevel={view.module.level} writeAnswer onFinish={() => { const steps = phraseSteps(keyPhrases(view.module, reading, pack.speaking), reading); if (steps.length) setPhrases(steps); else finish(); }} /></main>;
+  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} learnerLevel={view.module.level} writeAnswer onFinish={() => { const steps = phraseSteps(keyPhrases(view.module, reading, pack.speaking), reading, answerSteps(view.module, pack.speaking, pack.speakingAnswers)); if (steps.length) setPhrases(steps); else finish(); }} /></main>;
 }
 
 /** Los textos reales del módulo (carteles, menús, horarios…): cada uno se lee sin traducción; con todos leídos se sigue con la Salida. */

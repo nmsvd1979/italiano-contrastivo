@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { Course, Reading, Speaking } from "../content/load";
-import { dialogueSteps, keyPhrases, phraseSteps, PHRASES_MAX } from "./phraseLesson";
+import { answerSteps, dialogueSteps, keyPhrases, phraseSteps, PHRASES_MAX } from "./phraseLesson";
 
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const course: Course = read("course.json"), readings: Reading[] = read("readings.json"), speaking: Speaking = read("speaking.json");
@@ -39,5 +39,46 @@ describe("frases clave del módulo", () => {
     const withLesson = course.modules!.filter((m) => phraseSteps(keyPhrases(m, entry(m.id), speaking), entry(m.id)).length > 0);
     console.log(`módulos con frases clave: ${withLesson.length} de ${course.modules!.length}; sin: ${course.modules!.filter((m) => !withLesson.includes(m)).map((m) => m.id).join(", ")}`);
     expect(withLesson.length).toBeGreaterThanOrEqual(12);
+  });
+});
+
+describe("pregunta → respuesta", () => {
+  const answers: Record<string, { it: string; es: string; authored: boolean; review: string }> = JSON.parse(readFileSync("public/content/speaking_answers.json", "utf8"));
+  it("cada pregunta del banco tiene su respuesta marcada como texto propio y pendiente de revisión", () => {
+    const ids = speaking.interview!.questions.map((q) => q.id);
+    expect(ids.every((id) => answers[id])).toBe(true);
+    expect(Object.values(answers).every((a) => a.authored && a.review === "needs_review")).toBe(true);
+  });
+  it("cada módulo con preguntas ofrece hasta 3 pasos: la respuesta correcta entre tres opciones, todas del banco de respuestas", () => {
+    for (const m of course.modules!) {
+      const steps = answerSteps(m, speaking, answers);
+      const bank = new Set(speaking.interview!.questions.map((q) => answers[q.id].it));
+      expect(steps.length).toBeLessThanOrEqual(3);
+      for (const st of steps) {
+        if (st.kind !== "answer") throw new Error("paso inesperado");
+        expect(st.options).toHaveLength(3);
+        expect(st.options).toContain(st.right.it);
+        expect(st.options.every((o) => bank.has(o))).toBe(true);
+      }
+    }
+  });
+  it("ninguna opción incorrecta comparte una palabra de contenido con la pregunta (no puede responderla también)", () => {
+    const norm = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const words = (t: string) => new Set(norm(t).match(/[a-z]{4,}/g) ?? []);
+    let checked = 0;
+    for (const m of course.modules!) for (const st of answerSteps(m, speaking, answers)) {
+      if (st.kind !== "answer") continue;
+      const q = words(st.question.it);
+      for (const o of st.options.filter((x) => x !== st.right.it)) { checked++; expect([...words(o)].some((w) => q.has(w)), o).toBe(false); }
+    }
+    expect(checked).toBeGreaterThan(20);
+  });
+  it("sin respuestas cargadas no hay pasos (la lección sigue sin ellas)", () => {
+    expect(answerSteps(mod("a2m01"), speaking, undefined)).toEqual([]);
+  });
+  it("se añaden al final de las frases clave", () => {
+    const m = mod("m01");
+    const steps = phraseSteps(keyPhrases(m, entry("m01"), speaking), entry("m01"), answerSteps(m, speaking, answers));
+    expect(steps[steps.length - 1].kind).toBe("answer");
   });
 });

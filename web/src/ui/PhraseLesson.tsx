@@ -32,7 +32,7 @@ export function PhraseLesson({ steps, exitHref, onFinish }: { steps: PhraseStep[
 
 function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; onNext: () => void }) {
   const [picked, setPicked] = useState<string | null>(null);
-  const phrase = step.kind === "dialogue" ? step.right : step.phrase;
+  const phrase = step.kind === "meaning" || step.kind === "say" ? step.phrase : step.right;
   const right = step.kind === "meaning" ? phrase.es : phrase.it;
   const italian = step.kind !== "meaning";
   const pick = (o: string) => { if (picked) return; setPicked(o); playCue(o === right ? "ok" : "bad"); };
@@ -40,6 +40,14 @@ function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; o
     <div className="item">
       {step.kind === "meaning" && <div className="ask"><p className="eyebrow">¿Qué significa?</p><p className="es" lang="it">{phrase.it}</p><p><SpeakButton text={phrase.it} autoPlayAlways /></p></div>}
       {step.kind === "say" && <div className="ask"><p className="eyebrow">¿Cómo se dice en italiano?</p><p className="es">{phrase.es}</p></div>}
+      {step.kind === "answer" && (
+        <div className="ask">
+          <p className="eyebrow">Responde a la pregunta, en italiano</p>
+          <p className="es" lang="it">{step.question.it}</p>
+          <p><SpeakButton text={step.question.it} autoPlayAlways /></p>
+          <p><small>{step.question.es}</small></p>
+        </div>
+      )}
       {step.kind === "dialogue" && (
         <div className="ask">
           <p className="eyebrow">Completa el diálogo: ¿qué responde {step.speaker ?? "la otra persona"}?</p>
