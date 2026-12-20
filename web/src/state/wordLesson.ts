@@ -1,0 +1,55 @@
+import type { Unit } from "../content/load";
+
+/**
+ * «Palabras» como lección (plan «aprender italiano a fondo», tareas 8–9): en vez de una lista de 20–30 palabras, se aprenden de a pocas.
+ * Cada grupo se PRESENTA (imagen, palabra, audio, significado y una frase de ejemplo) y se practica enseguida: emparejar, reconocer el
+ * significado y reconocer la palabra de oído. Escribirla se pide después, en el repaso espaciado. Todo sale de la lista de la unidad.
+ */
+export type Word = NonNullable<Unit["words"]>[number];
+export type WordCard = { e?: string; ex?: string };
+export const GROUP_SIZE = 5;
+
+export type LessonStep =
+  | { kind: "card"; word: Word }
+  | { kind: "match"; pairs: [string, string][] }
+  | { kind: "meaning"; word: Word; options: string[] }   // ves y oyes la palabra: eliges qué significa
+  | { kind: "listen"; word: Word; options: string[] };   // solo la oyes: eliges cuál es
+
+/** Sin la aclaración entre paréntesis («largo = ancho (no es «largo»…)»): para opciones cortas. */
+export const shortGloss = (g: string): string => g.replace(/\s*\((?:no |eso ).*\)$/, "");
+
+/** Grupos de hasta `size` palabras; el último no queda con una o dos sueltas (se reparten). */
+export function lessonGroups(words: Word[], size = GROUP_SIZE): Word[][] {
+  const n = Math.max(1, Math.ceil(words.length / size));
+  const base = Math.floor(words.length / n), extra = words.length % n;
+  const out: Word[][] = [];
+  for (let i = 0, at = 0; i < n; i++) { const len = base + (i < extra ? 1 : 0); if (len) out.push(words.slice(at, at + len)); at += len; }
+  return out;
+}
+
+const rotate = <T,>(xs: T[], k: number): T[] => xs.map((_, i) => xs[(i + k) % xs.length]);
+/** Tres opciones: la buena y dos del propio grupo (o del resto de la unidad), en un orden que depende de la posición. */
+function options(right: string, pool: string[], k: number): string[] {
+  const others = rotate([...new Set(pool)].filter((x) => x !== right), k).slice(0, 2);
+  return rotate([right, ...others], k % (others.length + 1));
+}
+
+export function groupSteps(group: Word[], all: Word[]): LessonStep[] {
+  const cards: LessonStep[] = group.map((word) => ({ kind: "card", word }));
+  const distinct = group.filter((w, i) => group.findIndex((x) => shortGloss(x.gloss) === shortGloss(w.gloss)) === i);
+  const match: LessonStep[] = distinct.length >= 3 ? [{ kind: "match", pairs: distinct.map((w) => [w.form, shortGloss(w.gloss)]) }] : [];
+  const glosses = [...group, ...all].map((w) => shortGloss(w.gloss)), forms = [...group, ...all].map((w) => w.form);
+  const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0
+    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1) }
+    : { kind: "listen", word, options: options(word.form, forms, i + 1) }));
+  return [...cards, ...match, ...quiz];
+}
+
+/** Hasta qué grupo llegaste en esta unidad (para seguir otro día). Solo en este dispositivo. */
+const key = (unitId: string) => `italiano-contrastivo.words.${unitId}`;
+export function savedGroup(unitId: string): number {
+  try { return Math.max(0, Number(localStorage.getItem(key(unitId)) ?? 0) || 0); } catch { return 0; }
+}
+export function saveGroup(unitId: string, group: number): void {
+  try { localStorage.setItem(key(unitId), String(group)); } catch { /* sin almacenamiento: se empieza de nuevo */ }
+}

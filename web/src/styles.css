@@ -697,3 +697,17 @@ ul.pareja button { flex: none; min-height: 44px; }
 .prelesson .examples { list-style: none; margin: var(--sp2) 0 0; padding: 0; }
 .prelesson .examples li { display: grid; grid-template-columns: auto 1fr; column-gap: var(--sp2); align-items: center; padding: var(--sp2) 0; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 17px; }
 .prelesson .examples small { grid-column: 2; font-family: var(--sans, inherit); color: var(--muted); }
+
+/* Lección de palabras: una tarjeta por palabra (imagen, palabra, audio, significado, ejemplo). */
+.wordcard { text-align: center; padding: var(--sp5) var(--sp4); }
+.wordcard .pic { font-size: 72px; line-height: 1.1; margin: 0 0 var(--sp2); }
+.wordcard .form { font-family: var(--serif); font-size: 34px; line-height: 1.15; margin: 0 0 var(--sp2); }
+.wordcard .gloss { font-size: 19px; margin: var(--sp2) 0; }
+.wordcard .gloss small { color: var(--muted); }
+.wordcard .warn { color: var(--bad); font-size: var(--t-sm); margin: var(--sp1) 0; }
+.wordcard .hint { color: var(--muted); margin: var(--sp1) 0; }
+.wordcard .example { text-align: left; margin-top: var(--sp4); padding-top: var(--sp3); border-top: 1px solid var(--line); }
+.wordcard .example p { margin: 0 0 var(--sp1); }
+.wordcard .example p[lang="it"] { font-family: var(--serif); font-size: 19px; }
+.wordcard > p > .speak { justify-content: center; }
+.wordcard .example .speak { font-family: var(--sans, inherit); margin-bottom: var(--sp1); }

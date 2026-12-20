@@ -133,6 +133,8 @@ export type ContentPack = {
   stressWords?: StressWord[];
   /** «Transformar»: pares de frases validadas que solo cambian una forma del mismo verbo (pipeline/exercises/transform.py). */
   transforms?: TransformPair[];
+  /** Tarjeta de cada palabra del vocabulario: imagen (emoji) e id de una oración de ejemplo (`scripts/tarjetas_palabras.py`). */
+  wordCards?: Record<string, { e?: string; ex?: string }>;
   speaking?: Speaking | null;
   /** Frases A1 grabadas por una persona (Tatoeba, NM1): el dictado con voz humana de cada módulo. */
   listeningHuman?: HumanSentence[];
@@ -195,7 +197,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -211,6 +213,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<StressWord[]>(fetcher, base, "stress_words.json").catch((): StressWord[] => []),
     getJson<TransformPair[]>(fetcher, base, "transform.json").catch((): TransformPair[] => []),
     getJson<Record<string, [string, string | null][]>>(fetcher, base, "new_words.json").catch((): Record<string, [string, string | null][]> => ({})),
+    getJson<Record<string, { e?: string; ex?: string }>>(fetcher, base, "word_cards.json").catch((): Record<string, { e?: string; ex?: string }> => ({})),
   ]);
   for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
@@ -224,7 +227,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
-  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms };
+  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);
   return pack;

@@ -5,7 +5,9 @@ import type { Course } from "../content/load";
 import { isOptional, stepsFor, unitViews } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import type { ContentPack } from "../content/load";
-import { WordsStep } from "./WordsStep";
+import { WordList, WordsStep } from "./WordsStep";
+import { groupSteps, lessonGroups, savedGroup } from "../state/wordLesson";
+import { AudioProvider } from "../audio/AudioContext";
 
 import { readItems } from "../test/realPack";
 afterEach(cleanup);
@@ -20,9 +22,8 @@ describe("paso «Palabras»", () => {
     const grammar = course.units.find((u) => !u.words?.length)!;
     expect(stepsFor(grammar)).not.toContain("palabras");
   });
-  it("muestra cada palabra con su significado, y se pueden tapar para comprobar de memoria", () => {
-    const onFinish = vi.fn();
-    render(<WordsStep unit={vocab} onFinish={onFinish} />);
+  it("la lista completa muestra cada palabra con su significado, y se pueden tapar para comprobar de memoria", () => {
+    render(<WordList words={vocab.words!} />);
     const w = vocab.words![0];
     expect(screen.getByText(w.form)).toBeTruthy();
     expect(screen.getAllByText(new RegExp(w.gloss.replace(/[()]/g, "\\$&"))).length).toBeGreaterThan(0);
@@ -30,8 +31,6 @@ describe("paso «Palabras»", () => {
     expect(screen.getAllByText("Ver significado").length).toBe(vocab.words!.length);
     fireEvent.click(screen.getAllByText("Ver significado")[0]);
     expect(screen.getAllByText("Ver significado").length).toBe(vocab.words!.length - 1);
-    fireEvent.click(screen.getByText("Ya las repasé"));
-    expect(onFinish).toHaveBeenCalled();
   });
   it("el sustantivo se muestra con su artículo italiano y avisa del género distinto y de los falsos amigos", () => {
     const food = course.units.find((u) => u.words?.some((w) => w.form === "latte"))!;
@@ -40,12 +39,54 @@ describe("paso «Palabras»", () => {
     const adjectives = course.units.find((u) => u.words?.some((w) => w.form === "alto"))!;
     expect(adjectives.words!.every((w) => !w.art)).toBe(true); // adjetivos: sin artículo
     const body = course.units.find((u) => u.words?.some((w) => w.form === "burro"))!;
-    render(<WordsStep unit={body} onFinish={() => undefined} />);
+    render(<WordList words={body.words!} />);
     expect(screen.getByText("il burro")).toBeTruthy();
     expect(screen.getAllByText(/Falso amigo: Parece 'burro' \(animal\) pero significa mantequilla/).length).toBe(1);
   });
   it("el paso tiene duración estimada por palabra", () => {
     expect(stepSeconds(vocab, "palabras", pack)).toBe(vocab.words!.length * 15);
+  });
+});
+
+describe("«Palabras» como lección por grupos", () => {
+  const food = course.units.find((u) => u.words?.some((w) => w.form === "latte"))!;
+  const inAudio = (ui: React.ReactElement) => render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}>{ui}</AudioProvider>);
+  it("reparte las palabras en grupos de hasta 5 sin dejar una suelta", () => {
+    for (const u of course.units.filter((x) => x.words?.length)) {
+      const g = lessonGroups(u.words!);
+      expect(g.flat()).toEqual(u.words);
+      expect(g.every((x) => x.length <= 5)).toBe(true);
+      if (u.words!.length >= 4) expect(g.every((x) => x.length >= 2)).toBe(true);
+    }
+  });
+  it("cada grupo se presenta, se empareja y se pregunta: significado y de oído, con la respuesta entre tres opciones", () => {
+    const steps = groupSteps(lessonGroups(food.words!)[0], food.words!);
+    expect(steps.slice(0, 5).every((s) => s.kind === "card")).toBe(true);
+    expect(steps[5].kind).toBe("match");
+    const quiz = steps.slice(6);
+    expect(quiz.map((s) => s.kind)).toEqual(["meaning", "listen", "meaning", "listen", "meaning"]);
+    for (const s of quiz) if (s.kind === "meaning" || s.kind === "listen") { expect(s.options).toHaveLength(3); expect(new Set(s.options).size).toBe(3); expect(s.options).toContain(s.kind === "listen" ? s.word.form : s.word.gloss.replace(/\s*\(.*\)$/, "")); }
+  });
+  it("la tarjeta trae imagen, significado y la frase de ejemplo; al terminar un grupo se guarda el avance", () => {
+    localStorage.clear();
+    const first = food.words![0];
+    const cards = { [first.form]: { e: "🍞", ex: "sx" } };
+    const sentences = [{ id: "sx", it: "Frase di esempio.", es: "Frase de ejemplo.", cefr_estimate: "A1" }];
+    inAudio(<WordsStep unit={food} cards={cards} sentences={sentences} onFinish={() => undefined} />);
+    expect(screen.getByText("🍞")).toBeTruthy();
+    expect(screen.getByText(/Frase di esempio\./)).toBeTruthy();
+    expect(screen.getByText("Frase de ejemplo.")).toBeTruthy();
+    for (let i = 0; i < 5; i++) fireEvent.click(screen.getByText("Siguiente"));
+    expect(screen.getByText("Empareja cada palabra con su significado")).toBeTruthy();
+    expect(savedGroup(food.id)).toBe(0);
+  });
+  it("con todos los grupos hechos muestra la lista y deja terminar", () => {
+    localStorage.setItem(`italiano-contrastivo.words.${food.id}`, "99");
+    const onFinish = vi.fn();
+    inAudio(<WordsStep unit={food} onFinish={onFinish} />);
+    fireEvent.click(screen.getByText("Terminar"));
+    expect(onFinish).toHaveBeenCalled();
+    localStorage.clear();
   });
 });
 
@@ -113,7 +154,7 @@ describe("tamices: parentesco con el español", () => {
   });
   it("el paso Palabras dice qué tan reconocible es cada palabra", () => {
     const unit = course.units.find((u) => u.words?.some((w) => w.form === "notte"))!;
-    render(<WordsStep unit={unit} onFinish={() => undefined} />);
+    render(<WordList words={unit.words!} />);
     expect(screen.getAllByText(/cambio regular: ch → tt \(noche → notte\)/).length).toBeGreaterThan(0);
   });
   it("calibra el repaso: parecidas = cognado (intervalos largos), opacas = neutral, falsos amigos = falso amigo", async () => {
