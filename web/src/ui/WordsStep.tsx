@@ -75,7 +75,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
       <FocusHead progress={(done + (step / steps.length) * groups[group].length) / words.length} exitHref={exitHref} count={`${group + 1}/${groups.length}`} />
       {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "")} first={group === 0 && step === 0} total={words.length} onNext={next} onList={() => setList(true)} />}
       {current.kind === "match" && <MatchItem key={`m${group}`} set={{ pairs: current.pairs }} onAnswer={next} />}
-      {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${current.kind}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={next} />}
+      {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${current.kind}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={() => next()} />}
     </div>
   );
 }
@@ -108,7 +108,8 @@ function Card({ word: w, card, example, first, total, onNext, onList }: { word: 
   );
 }
 
-function Quiz({ step, card, onNext }: { step: { kind: "meaning" | "listen"; word: Word; options: string[] }; card?: WordCard; onNext: () => void }) {
+/** Reconocer una palabra: «¿qué significa?» (la ves y la oyes) o «escucha y elige» (solo la oyes). También se usa en el repaso de palabras recientes. */
+export function Quiz({ step, card, onNext }: { step: { kind: "meaning" | "listen"; word: Word; options: string[] }; card?: WordCard; onNext: (ok: boolean) => void }) {
   const [picked, setPicked] = useState<string | null>(null);
   const w = step.word, right = step.kind === "meaning" ? shortGloss(w.gloss) : w.form;
   const pick = (o: string) => { if (picked) return; setPicked(o); playCue(o === right ? "ok" : "bad"); };
@@ -130,7 +131,7 @@ function Quiz({ step, card, onNext }: { step: { kind: "meaning" | "listen"; word
           <div>
             <p className="head"><span className="fb-icon" aria-hidden="true">{picked === right ? "✓" : "✕"}</span>{picked === right ? "¡Correcto!" : "No es así"}</p>
             <p className="answer">{card?.e && <span aria-hidden="true">{card.e} </span>}<span lang="it">{withArticle(w.form, w.art)}</span> = {shortGloss(w.gloss)}</p>
-            <button type="button" className="primary" onClick={onNext}>Continuar</button>
+            <button type="button" className="primary" onClick={() => onNext(picked === right)}>Continuar</button>
           </div>
         </div>
       )}

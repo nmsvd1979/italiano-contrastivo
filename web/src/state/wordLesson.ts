@@ -53,3 +53,18 @@ export function savedGroup(unitId: string): number {
 export function saveGroup(unitId: string, group: number): void {
   try { localStorage.setItem(key(unitId), String(group)); } catch { /* sin almacenamiento: se empieza de nuevo */ }
 }
+
+/**
+ * Repaso de una palabra reciente: las dos primeras veces se RECONOCE (primero su significado, después de oído) y solo desde la tercera se
+ * pide escribirla. Recordar escribiendo fija más, pero pedirlo el primer día con 12 palabras nuevas era puro fallo. `null` = ya toca escribir.
+ */
+export function recognitionStep(form: string, reps: number, units: Unit[]): Extract<LessonStep, { kind: "meaning" | "listen" }> | null {
+  if (reps >= 2) return null;
+  const unit = units.find((u) => u.words?.some((w) => w.form === form));
+  const word = unit?.words?.find((w) => w.form === form);
+  if (!unit || !word || (unit.words?.length ?? 0) < 3) return null;
+  const at = unit.words!.indexOf(word), near = [...unit.words!.slice(at + 1), ...unit.words!.slice(0, at)];
+  return reps === 0
+    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), near.map((w) => shortGloss(w.gloss)), at + 1) }
+    : { kind: "listen", word, options: options(word.form, near.map((w) => w.form), at + 1) };
+}

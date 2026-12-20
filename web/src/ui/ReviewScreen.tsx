@@ -3,6 +3,8 @@ import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
 import type { ContentPack, Lexeme } from "../content/load";
 import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
+import { recognitionStep } from "../state/wordLesson";
+import { Quiz } from "./WordsStep";
 import type { Card } from "../generated/card";
 import { afterReview, normalizeDay, pendingMisses, pickItem, ratingFor, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
 import { fixItemOf } from "../state/fixes";
@@ -128,7 +130,13 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
       <p className="runner-meta">Repaso {i + 1} de {queue.length}</p>
       {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
       {lexeme && lexeme.id.startsWith("w:") ? (
-        <WordRecall key={`${lexeme.id}-${i}`} lexeme={lexeme} onRate={(r) => void grade(r)} />
+        (() => {
+          // Palabra reciente: las dos primeras veces se reconoce (significado, luego de oído); desde la tercera se escribe.
+          const rec = recognitionStep(lexeme.form, card?.fsrs.reps ?? 0, pack.course.units);
+          return rec
+            ? <Quiz key={`${lexeme.id}-${i}`} step={rec} card={pack.wordCards?.[lexeme.form]} onNext={(ok) => void grade(ok ? 2 : 1)} />
+            : <WordRecall key={`${lexeme.id}-${i}`} lexeme={lexeme} onRate={(r) => void grade(r)} />;
+        })()
       ) : lexeme ? (
         <section>
           <h2 lang="it">{withArticle(lexeme.form, lexeme.art)}</h2>

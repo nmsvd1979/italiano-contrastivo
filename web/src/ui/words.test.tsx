@@ -6,7 +6,7 @@ import { isOptional, stepsFor, unitViews } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import type { ContentPack } from "../content/load";
 import { WordList, WordsStep } from "./WordsStep";
-import { groupSteps, lessonGroups, savedGroup } from "../state/wordLesson";
+import { groupSteps, lessonGroups, recognitionStep, savedGroup } from "../state/wordLesson";
 import { AudioProvider } from "../audio/AudioContext";
 
 import { readItems } from "../test/realPack";
@@ -87,6 +87,16 @@ describe("«Palabras» como lección por grupos", () => {
     fireEvent.click(screen.getByText("Terminar"));
     expect(onFinish).toHaveBeenCalled();
     localStorage.clear();
+  });
+});
+
+describe("repaso de palabras: reconocer antes de escribir", () => {
+  it("la primera vez pregunta el significado, la segunda de oído y desde la tercera se escribe", () => {
+    const a = recognitionStep("latte", 0, course.units)!, b = recognitionStep("latte", 1, course.units)!;
+    expect(a.kind).toBe("meaning"); expect(a.options).toContain("la leche"); expect(new Set(a.options).size).toBe(3);
+    expect(b.kind).toBe("listen"); expect(b.options).toContain("latte");
+    expect(recognitionStep("latte", 2, course.units)).toBeNull();
+    expect(recognitionStep("palabra-que-no-existe", 0, course.units)).toBeNull();
   });
 });
 
@@ -181,22 +191,33 @@ describe("tamices: parentesco con el español", () => {
 });
 
 describe("pantalla de repaso con una palabra", () => {
-  it("pide escribir la palabra en italiano (con su artículo) desde la glosa, y la corrige", async () => {
+  it("una palabra recién aprendida se reconoce primero (qué significa); ya vista dos veces, se escribe con su artículo", async () => {
     const { memoryStore } = await import("../state/store");
     const { addWordCards, withArticle } = await import("../state/words");
     const { ReviewScreen } = await import("./ReviewScreen");
+    const { AudioProvider } = await import("../audio/AudioContext");
     const store = memoryStore();
     const now = new Date("2026-11-20T10:00:00Z");
     await addWordCards(store, vocab, now);
-    render(<ReviewScreen pack={pack} store={store} now={new Date(now.getTime() + 60_000)} />);
     const w = vocab.words![0];
-    expect(await screen.findByText(w.gloss)).toBeTruthy(); // se ve la glosa en español, NO la palabra italiana
+    const view = () => render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store} now={new Date(now.getTime() + 60_000)} /></AudioProvider>);
+    view();
+    expect(await screen.findByText("¿Qué significa?")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: w.gloss.replace(/\s*\((?:no |eso ).*\)$/, "") }));
+    expect(await screen.findByText("¡Correcto!")).toBeTruthy();
+    fireEvent.click(screen.getByText("Continuar"));
+    await waitFor(async () => expect((await store.allCards()).some((c) => c.fsrs.reps === 1)).toBe(true));
+    cleanup();
+    // Con dos repasos hechos, la misma palabra se pide escribiendo desde la glosa, sin mostrar la palabra italiana.
+    const store2 = memoryStore();
+    await addWordCards(store2, vocab, now);
+    for (const c of await store2.allCards()) await store2.putCard({ ...c, fsrs: { ...c.fsrs, reps: 2 } });
+    render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store2} now={new Date(now.getTime() + 60_000)} /></AudioProvider>);
+    expect(await screen.findByText(w.gloss)).toBeTruthy();
     expect(screen.queryByText(w.form)).toBeNull();
     fireEvent.change(screen.getByLabelText("Tu respuesta"), { target: { value: withArticle(w.form, w.art) } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(await screen.findByText("¡Correcto!")).toBeTruthy();
-    fireEvent.click(screen.getByText("Continuar"));
-    await waitFor(async () => expect((await store.allCards()).some((c) => c.fsrs.reps === 1)).toBe(true));
   });
 });
 
