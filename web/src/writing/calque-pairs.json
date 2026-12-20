@@ -675,6 +675,16 @@
     "wrong": "Devo prelevare a il bancomat."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Spegnete la luce della cucina, per favore.",
+    "wrong": "Spegnete la luce di la cucina, per favore."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ripetete il vostro nome!",
+    "wrong": "Ripetete vostro nome!"
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Non mi piace il mio aspetto.",
     "wrong": "Non mi piace mio aspetto."
@@ -3410,6 +3420,16 @@
     "wrong": "Ha andato là?"
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Per favore, aggiungete il mio nome alla lista.",
+    "wrong": "Per favore, aggiungete mio nome alla lista."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Per favore, aggiungete il mio nome alla lista.",
+    "wrong": "Per favore, aggiungete il mio nome a la lista."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quando era qui, nuotava al mattino.",
     "wrong": "Quando era qui, nuotava a il mattino."
@@ -3603,6 +3623,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Ho conosciuto Mattias in Spagna.",
     "wrong": "Ho conosciuto a Mattias in Spagna."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Per favore, date da mangiare al cane ogni giorno.",
+    "wrong": "Per favore, date da mangiare a il cane ogni giorno."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3968,6 +3993,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Manca un quarto alle due.",
     "wrong": "Manca un quarto a le due."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Lui dice sempre delle cose brutte su sua moglie.",
+    "wrong": "Lui dice sempre di le cose brutte su sua moglie."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -4710,6 +4740,11 @@
     "wrong": "La popolazione di l'Uganda è in rapida crescita."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Mangiate della frutta!",
+    "wrong": "Mangiate di la frutta!"
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Lui è arrivato dall'Australia un anno fa.",
     "wrong": "Lui ha arrivato dall'Australia un anno fa."
@@ -4718,6 +4753,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Lui è arrivato dall'Australia un anno fa.",
     "wrong": "Lui è arrivato da l'Australia un anno fa."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Lui fa il suo dovere.",
+    "wrong": "Lui fa suo dovere."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4978,6 +5018,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Mary ha messo alcuni fiori nel vaso.",
     "wrong": "Mary ha messo alcuni fiori in il vaso."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Provate a dimostrare che avete ragione!",
+    "wrong": "Provate a dimostrare che tenete ragione!"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5440,6 +5485,11 @@
     "wrong": "Sei già stato a Italia prima?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Scrivete delle frasi brevi!",
+    "wrong": "Scrivete di le frasi brevi!"
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Qualcuno ha rubato il mio orologio.",
     "wrong": "Qualcuno ha rubato mio orologio."
@@ -5863,6 +5913,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Mantieni la tua promessa!",
     "wrong": "Mantieni tua promessa!"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Bevete almeno due bicchieri di latte al giorno!",
+    "wrong": "Bevete almeno due bicchieri di latte a il giorno!"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

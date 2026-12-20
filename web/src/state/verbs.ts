@@ -50,6 +50,7 @@ export const UNIT_VERBS: Record<string, { verbs: string[]; tense: AnyTense }> = 
   u14: { verbs: ["parlare", "studiare", "lavorare", "mangiare"], tense: "presente" },
   u15: { verbs: ["leggere", "dormire", "capire", "finire"], tense: "presente" },
   u16: { verbs: ["andare", "fare", "stare", "venire"], tense: "presente" },
+  u111: { verbs: ["dare", "dire", "sapere", "uscire", "bere"], tense: "presente" },
   u17: { verbs: ["volere", "potere", "dovere"], tense: "presente" },
   u108: { verbs: ["essere", "stare"], tense: "presente" },
   u58: { verbs: ["mangiare", "parlare", "fare"], tense: "passato" },

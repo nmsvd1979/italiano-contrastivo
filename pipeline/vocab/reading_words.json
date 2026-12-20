@@ -203,6 +203,10 @@
 "g": "árboles",
 "k": "opaca"
 },
+"alcol": {
+"g": "alcohol",
+"k": "transparente"
+},
 "alcune": {
 "g": "algunas",
 "k": "opaca"
@@ -648,6 +652,10 @@
 "g": "escucha",
 "k": "opaca"
 },
+"ascoltate": {
+"g": "escuchen (ustedes)",
+"k": "opaca"
+},
 "ascolto": {
 "g": "escucho",
 "k": "opaca"
@@ -815,6 +823,16 @@
 "g": "balcón",
 "k": "transparente"
 },
+"ballare": {
+"g": "bailar",
+"k": "regular",
+"r": "otro"
+},
+"balliamo": {
+"g": "bailamos",
+"k": "regular",
+"r": "otro"
+},
 "bambini": {
 "g": "niños",
 "k": "opaca"
@@ -968,6 +986,11 @@
 "g": "bebe / se toma",
 "k": "opaca"
 },
+"beviamo": {
+"g": "bebemos",
+"k": "regular",
+"r": "otro"
+},
 "bevo": {
 "g": "bebo",
 "k": "opaca"
@@ -1103,6 +1126,10 @@
 },
 "brava": {
 "g": "hábil, ¡bien hecho!",
+"k": "opaca"
+},
+"bravi": {
+"g": "muy bien (bravos)",
 "k": "opaca"
 },
 "bravissima": {
@@ -1649,6 +1676,10 @@
 "g": "cerrar",
 "k": "opaca"
 },
+"chiudete": {
+"g": "cierren (ustedes)",
+"k": "opaca"
+},
 "chiudi": {
 "g": "cierra (tú)",
 "k": "opaca"
@@ -1872,6 +1903,11 @@
 "k": "regular",
 "r": "n-gn"
 },
+"compagno": {
+"g": "compañero",
+"k": "regular",
+"r": "n-gn"
+},
 "compilare": {
 "g": "llenar (un formulario)",
 "k": "opaca"
@@ -2070,6 +2106,11 @@
 "convinta": {
 "g": "convencida",
 "k": "opaca"
+},
+"coppia": {
+"g": "pareja",
+"k": "regular",
+"r": "doble"
 },
 "coprirò": {
 "g": "me cubriré",
@@ -2419,6 +2460,10 @@
 "g": "Diabolik (cómic italiano)",
 "k": "opaca"
 },
+"dialogo": {
+"g": "diálogo",
+"k": "transparente"
+},
 "dica": {
 "g": "diga",
 "k": "transparente"
@@ -2445,6 +2490,11 @@
 "g": "dieciocho",
 "k": "regular",
 "r": "ch-tt"
+},
+"dico": {
+"g": "digo",
+"k": "regular",
+"r": "otro"
 },
 "dicono": {
 "g": "dicen",
@@ -2752,6 +2802,10 @@
 },
 "entrata": {
 "g": "entrada",
+"k": "transparente"
+},
+"entrate": {
+"g": "entren (ustedes)",
 "k": "transparente"
 },
 "entro": {
@@ -4014,6 +4068,10 @@
 "g": "trabajar",
 "k": "opaca"
 },
+"lavorate": {
+"g": "trabajen (ustedes)",
+"k": "opaca"
+},
 "lavorato": {
 "g": "trabajado",
 "k": "opaca"
@@ -5033,6 +5091,11 @@
 "k": "regular",
 "r": "ue-uo"
 },
+"nuove": {
+"g": "nuevas",
+"k": "regular",
+"r": "ue-uo"
+},
 "nuovo": {
 "g": "nuevo",
 "k": "regular",
@@ -5434,6 +5497,11 @@
 },
 "parmigiano": {
 "g": "parmesano",
+"k": "regular",
+"r": "otro"
+},
+"parole": {
+"g": "palabras",
 "k": "regular",
 "r": "otro"
 },
@@ -6754,6 +6822,10 @@
 "g": "repetir",
 "k": "transparente"
 },
+"ripetete": {
+"g": "repitan (ustedes)",
+"k": "transparente"
+},
 "riposare": {
 "g": "descansar",
 "k": "opaca"
@@ -7052,6 +7124,11 @@
 "scrivere": {
 "g": "escribir",
 "k": "opaca"
+},
+"scrivete": {
+"g": "escriban (ustedes)",
+"k": "regular",
+"r": "otro"
 },
 "scrivimi": {
 "g": "escríbeme",
@@ -7765,6 +7842,10 @@
 "n": "e- protética (st-/sp- → est-/esp-)",
 "r": "otro"
 },
+"studiate": {
+"g": "estudien (ustedes)",
+"k": "transparente"
+},
 "studiato": {
 "g": "estudiado / estudiamos",
 "k": "regular",
@@ -7792,6 +7873,11 @@
 "successo": {
 "g": "ocurrido",
 "k": "opaca"
+},
+"succo": {
+"g": "jugo / zumo",
+"k": "regular",
+"r": "doble"
 },
 "sud": {
 "g": "sur",
@@ -8345,12 +8431,24 @@
 "k": "regular",
 "r": "inf-e"
 },
+"usate": {
+"g": "usen (ustedes)",
+"k": "transparente"
+},
+"usciamo": {
+"g": "salimos",
+"k": "opaca"
+},
 "uscire": {
 "g": "salir",
 "k": "opaca"
 },
 "uscita": {
 "g": "salida",
+"k": "opaca"
+},
+"uscite": {
+"g": "salen / salgan (ustedes)",
 "k": "opaca"
 },
 "uscito": {

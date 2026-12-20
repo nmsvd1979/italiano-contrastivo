@@ -153,6 +153,7 @@
         "u01",
         "u02",
         "u41",
+        "u50",
         "u108",
         "u20",
         "u71"
@@ -222,11 +223,11 @@
       ],
       "units": [
         "u16",
+        "u111",
         "u17",
         "u36",
         "u30",
         "u63",
-        "u50",
         "u68",
         "u69"
       ],
@@ -411,7 +412,8 @@
         "u58",
         "u08",
         "u62",
-        "u67"
+        "u67",
+        "u112"
       ],
       "entry_reading": "rd_viaggio",
       "roleplays": [],
@@ -5211,6 +5213,290 @@
       ]
     },
     {
+      "id": "u50",
+      "level": "A1",
+      "title": "Vocabulario: ideas y sentimientos",
+      "goal_es": "Amore, amicizia, idea, problema, verità, libertà… y su género (la verità, il problema).",
+      "codes": [
+        "ERR_VOC_ASTRATTI"
+      ],
+      "why_here": "Hablar de lo que piensas y sientes con las palabras más comunes.",
+      "ficha_es": "Ideas y sentimientos: amore, amicizia, idea, problema, storia, notizia, verità, sogno, gioia, vita, morte, pace, guerra, libertà, speranza, segreto, successo, errore. Las palabras terminadas en -ia, -tà, -zione son femeninas (la amicizia, la libertà); «problema» y «sistema» son masculinos aunque terminen en -a.\n\n«Storia» es historia y también cuento. «Sogno» es el sueño al dormir (no el sueño de dormir, que es «sonno»).",
+      "words": [
+        {
+          "form": "amore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el amor",
+          "audio": "4e5823152492",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "amicizia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la amistad",
+          "audio": "82ad1b6ac3b8",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "amistad/amicizia: -istad ↔ -icizia"
+        },
+        {
+          "form": "idea",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la idea",
+          "audio": "766250612b00",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "problema",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el problema",
+          "audio": "c98484f0d20d",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "storia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la historia",
+          "audio": "dd843b25d2b5",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "notizia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la noticia",
+          "audio": "4015188a7003",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "verità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la verdad",
+          "audio": "b7626e95baf2",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "sogno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el sueño (al soñar)",
+          "audio": "cac145c1b3fd",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "sueño→sogno: ue→o y n→gn"
+        },
+        {
+          "form": "gioia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la alegría",
+          "audio": "47fef1598a29",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "vita",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la vida",
+          "audio": "4f5c3486072c",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "morte",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la muerte",
+          "audio": "93eb97eb694d",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "pace",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la paz",
+          "audio": "4c1e65d64348",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "guerra",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la guerra",
+          "audio": "5128e013dd2c",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "libertà",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la libertad",
+          "audio": "6555093e3b5e",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "speranza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la esperanza",
+          "audio": "66d80b58c92d",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "segreto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el secreto",
+          "audio": "eaf5a7f88ef0",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "successo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el éxito",
+          "audio": "e05eb57fb832",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "errore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el error",
+          "audio": "00ea95d6d1ad",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sorpresa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la sorpresa",
+          "audio": "661104f7f835",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "bugia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la mentira",
+          "audio": "71fd79edd828",
+          "art": "la",
+          "sieve": "opaca",
+          "note": "Parece 'bujía' pero significa mentira",
+          "ff": true
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Amore, amicizia, idea, problema, storia, verità, libertà… Las palabras en -ia y -tà son femeninas (la amicizia, la libertà, la verità); «problema» y «sistema» son masculinos aunque terminen en -a: il problema.",
+      "parts": {
+        "descubre": [
+          "s_377559",
+          "s_2480549",
+          "s_2702315",
+          "s_373736"
+        ],
+        "practica": [
+          "s_377559",
+          "s_2480549",
+          "s_2702315",
+          "s_373736",
+          "s_707930",
+          "s_4485",
+          "s_1697390",
+          "s_1136232",
+          "s_1124849",
+          "s_4387316",
+          "s_1653528",
+          "s_2395267",
+          "s_5403465",
+          "s_521401",
+          "s_386190",
+          "s_4711126",
+          "s_666750",
+          "s_3778730",
+          "s_890913",
+          "s_1610237",
+          "s_707236",
+          "s_3883769",
+          "s_2577045",
+          "s_3518897",
+          "s_569259",
+          "s_13108587"
+        ],
+        "escucha": [
+          "s_377559",
+          "s_373736",
+          "s_1697390",
+          "s_4387316",
+          "s_5403465",
+          "s_4711126",
+          "s_890913",
+          "s_3883769"
+        ],
+        "prueba": [
+          "s_4513254",
+          "s_7610911",
+          "s_2217351",
+          "s_2437315",
+          "s_1279006",
+          "s_634680"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_377559",
+          "start": 6,
+          "end": 10,
+          "wrong": "amicizia"
+        },
+        {
+          "id": "s_2480549",
+          "start": 5,
+          "end": 11,
+          "wrong": "amore"
+        },
+        {
+          "id": "s_2702315",
+          "start": 5,
+          "end": 11,
+          "wrong": "morte"
+        },
+        {
+          "id": "s_373736",
+          "start": 6,
+          "end": 11,
+          "wrong": "successo"
+        }
+      ]
+    },
+    {
       "id": "u108",
       "level": "A1",
       "title": "Cómo estás: sono stanco (no «sto stanco»)",
@@ -7049,7 +7335,7 @@
       "id": "u16",
       "level": "A1",
       "title": "Andare, fare, stare, venire: vado, faccio",
-      "goal_es": "Las formas irregulares más usadas: vado, faccio, sto, vengo, do, dico, so, esco.",
+      "goal_es": "Las formas irregulares más usadas: vado, faccio, sto, vengo.",
       "codes": [
         "ERR_PRESENT_IRREGULAR"
       ],
@@ -7059,99 +7345,73 @@
         "rd_stasera"
       ],
       "status": "active",
-      "explanation_es": "Andare, fare, stare, venire, dare, dire, sapere y uscire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto.",
+      "explanation_es": "Andare, fare, stare y venire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto.",
       "parts": {
         "descubre": [
           "s_2584087",
-          "s_1682738",
           "s_2584089",
-          "s_2942743"
+          "s_5285160",
+          "s_3353575"
         ],
         "practica": [
           "s_2584087",
-          "s_1682738",
           "s_2584089",
-          "s_2942743",
-          "s_3781189",
-          "s_417523",
-          "s_4242600",
-          "s_4360144",
-          "s_1343726",
-          "s_2477445",
+          "s_5285160",
           "s_3353575",
           "s_373717",
-          "s_1682740",
+          "s_4892109",
+          "s_10735603",
+          "s_1169484",
+          "s_1916691",
           "s_2191601",
-          "s_2477431",
-          "s_2942745",
-          "s_3781195",
-          "s_4208546",
+          "s_2394512",
+          "s_2394545",
           "s_2400902",
-          "s_2748485",
           "s_2968348",
-          "s_395876",
-          "s_4366655",
-          "s_2486027",
-          "s_3854144",
-          "s_4242606",
-          "s_4242613",
-          "s_4360146",
-          "s_4765836",
+          "s_3340812",
+          "s_10148782",
+          "s_2559977",
+          "s_4611040",
           "s_5066252",
-          "s_1343728",
-          "s_2422766",
-          "s_2477447",
+          "s_1082483",
+          "s_1992551",
+          "s_2394502",
           "s_2529607",
-          "s_781731",
           "s_1258226",
-          "s_4611045",
-          "s_1484065",
-          "s_3473741",
-          "s_7730518",
-          "s_1341750",
+          "s_3068756",
+          "s_4504940",
+          "s_409819",
+          "s_5187969",
+          "s_520740",
+          "s_1838959",
+          "s_4150314",
+          "s_4150316",
+          "s_5020654",
           "s_1554589",
-          "s_5692682",
-          "s_2016164",
-          "s_7017593",
-          "s_3306088",
-          "s_4420703",
-          "s_10820356",
-          "s_4196837",
-          "s_1740706",
-          "s_3297612",
-          "s_1584459",
-          "s_3647103",
-          "s_4204662",
-          "s_3075600",
-          "s_5432019",
-          "s_717772",
-          "s_836586",
-          "s_3133978",
-          "s_758758",
-          "s_7017591",
-          "s_1687759",
-          "s_2411939",
-          "s_1504380"
+          "s_4542079",
+          "s_3862716",
+          "s_1655831",
+          "s_2055950"
         ],
         "escucha": [
           "s_2584087",
-          "s_1343726",
-          "s_3781195",
-          "s_3854144",
-          "s_2477447",
-          "s_1341750",
-          "s_4196837",
-          "s_717772"
+          "s_373717",
+          "s_1916691",
+          "s_2400902",
+          "s_2559977",
+          "s_1992551",
+          "s_3068756",
+          "s_520740"
         ],
         "prueba": [
-          "s_5285160",
-          "s_2564677",
-          "s_7531590",
+          "s_8552799",
+          "s_3441837",
+          "s_4366655",
           "s_5815604",
-          "s_520740",
-          "s_1689003",
-          "s_3432242",
-          "s_1647793"
+          "s_781731",
+          "s_10768746",
+          "s_5020653",
+          "s_4150318"
         ]
       },
       "divergences": [
@@ -7162,25 +7422,136 @@
           "wrong": "state"
         },
         {
-          "id": "s_1682738",
-          "start": 3,
-          "end": 6,
-          "wrong": "sapete"
-        },
-        {
           "id": "s_2584089",
           "start": 4,
           "end": 9,
           "wrong": "stai"
         },
         {
+          "id": "s_5285160",
+          "start": 4,
+          "end": 9,
+          "wrong": "stai"
+        },
+        {
+          "id": "s_3353575",
+          "start": 4,
+          "end": 10,
+          "wrong": "sto"
+        }
+      ],
+      "reading_is_entry": true
+    },
+    {
+      "id": "u111",
+      "level": "A1",
+      "title": "Dare, dire, sapere, uscire, bere: do, dico, so",
+      "goal_es": "Otros cinco irregulares de todos los días: do, dico, so, esco, bevo; y «so + infinitivo» (so nuotare).",
+      "codes": [
+        "ERR_PRESENT_IRREGULAR_2"
+      ],
+      "why_here": "Después de andare, fare, stare y venire: completan los irregulares del presente que los manuales enseñan en A1.",
+      "ficha_es": "Cinco verbos irregulares más: dare (do, dai, dà, diamo, date, danno), dire (dico, dici, dice, diciamo, dite, dicono), sapere (so, sai, sa, sappiamo, sapete, sanno), uscire (esco, esci, esce, usciamo, uscite, escono), bere (bevo, bevi, beve, beviamo, bevete, bevono).\n\nUscire cambia la raíz: esco y escono, pero usciamo y uscite. Bere toma la raíz bev- en todas las personas. «Dà» (él da) lleva tilde para no confundirse con «da» (desde).\n\nSapere + infinitivo es «saber hacer algo», como en español: so nuotare (sé nadar), non so cucinare (no sé cocinar). Para «conocer» a una persona o un lugar se usa conoscere.",
+      "readings": [
+        "rd_esci_stasera"
+      ],
+      "status": "active",
+      "explanation_es": "Dare, dire, sapere, uscire y bere también son irregulares: do, dai, dà; dico, dici, dice; so, sai, sa; esco, esci, esce; bevo, bevi, beve. Uscire cambia la raíz (esco, pero usciamo) y bere usa la raíz antigua bev-. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar).",
+      "parts": {
+        "descubre": [
+          "s_1682738",
+          "s_2942743",
+          "s_3781189",
+          "s_417523"
+        ],
+        "practica": [
+          "s_1682738",
+          "s_2942743",
+          "s_3781189",
+          "s_417523",
+          "s_5867461",
+          "s_1966537",
+          "s_2534768",
+          "s_2551053",
+          "s_2748481",
+          "s_3782348",
+          "s_5723791",
+          "s_6041763",
+          "s_2768817",
+          "s_3782350",
+          "s_4242600",
+          "s_4242604",
+          "s_1129774",
+          "s_2534772",
+          "s_3782349",
+          "s_11229584",
+          "s_2969467",
+          "s_2969468",
+          "s_2845401",
+          "s_934441",
+          "s_3758946",
+          "s_5502487",
+          "s_5055809",
+          "s_5055807",
+          "s_3068314",
+          "s_4430520",
+          "s_4430523",
+          "s_5243730",
+          "s_7161408",
+          "s_5528080",
+          "s_5528082",
+          "s_3349880",
+          "s_5025188",
+          "s_1550279",
+          "s_2060755"
+        ],
+        "escucha": [
+          "s_1682738",
+          "s_5867461",
+          "s_2748481",
+          "s_2768817",
+          "s_1129774",
+          "s_2969467",
+          "s_3758946",
+          "s_3068314"
+        ],
+        "prueba": [
+          "s_2283870",
+          "s_2748483",
+          "s_2534770",
+          "s_4360143",
+          "s_3782355",
+          "s_3473741",
+          "s_3531866",
+          "s_2920349"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1682738",
+          "start": 3,
+          "end": 6,
+          "wrong": "sapete"
+        },
+        {
           "id": "s_2942743",
           "start": 3,
           "end": 6,
           "wrong": "sapete"
+        },
+        {
+          "id": "s_3781189",
+          "start": 3,
+          "end": 6,
+          "wrong": "sapete"
+        },
+        {
+          "id": "s_417523",
+          "start": 3,
+          "end": 6,
+          "wrong": "sapete"
         }
-      ],
-      "reading_is_entry": true
+      ]
     },
     {
       "id": "u17",
@@ -8058,290 +8429,6 @@
           "start": 4,
           "end": 13,
           "wrong": "colacione"
-        }
-      ]
-    },
-    {
-      "id": "u50",
-      "level": "A1",
-      "title": "Vocabulario: ideas y sentimientos",
-      "goal_es": "Amore, amicizia, idea, problema, verità, libertà… y su género (la verità, il problema).",
-      "codes": [
-        "ERR_VOC_ASTRATTI"
-      ],
-      "why_here": "Hablar de lo que piensas y sientes con las palabras más comunes.",
-      "ficha_es": "Ideas y sentimientos: amore, amicizia, idea, problema, storia, notizia, verità, sogno, gioia, vita, morte, pace, guerra, libertà, speranza, segreto, successo, errore. Las palabras terminadas en -ia, -tà, -zione son femeninas (la amicizia, la libertà); «problema» y «sistema» son masculinos aunque terminen en -a.\n\n«Storia» es historia y también cuento. «Sogno» es el sueño al dormir (no el sueño de dormir, que es «sonno»).",
-      "words": [
-        {
-          "form": "amore",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el amor",
-          "audio": "4e5823152492",
-          "art": "l'",
-          "sieve": "transparente"
-        },
-        {
-          "form": "amicizia",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la amistad",
-          "audio": "82ad1b6ac3b8",
-          "art": "l'",
-          "sieve": "regular",
-          "rule": "otro",
-          "note": "amistad/amicizia: -istad ↔ -icizia"
-        },
-        {
-          "form": "idea",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la idea",
-          "audio": "766250612b00",
-          "art": "l'",
-          "sieve": "transparente"
-        },
-        {
-          "form": "problema",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el problema",
-          "audio": "c98484f0d20d",
-          "art": "il",
-          "sieve": "transparente"
-        },
-        {
-          "form": "storia",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la historia",
-          "audio": "dd843b25d2b5",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "notizia",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la noticia",
-          "audio": "4015188a7003",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "verità",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la verdad",
-          "audio": "b7626e95baf2",
-          "art": "la",
-          "sieve": "regular",
-          "rule": "dad-ta"
-        },
-        {
-          "form": "sogno",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el sueño (al soñar)",
-          "audio": "cac145c1b3fd",
-          "art": "il",
-          "sieve": "regular",
-          "rule": "otro",
-          "note": "sueño→sogno: ue→o y n→gn"
-        },
-        {
-          "form": "gioia",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la alegría",
-          "audio": "47fef1598a29",
-          "art": "la",
-          "sieve": "opaca"
-        },
-        {
-          "form": "vita",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la vida",
-          "audio": "4f5c3486072c",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "morte",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la muerte",
-          "audio": "93eb97eb694d",
-          "art": "la",
-          "sieve": "regular",
-          "rule": "ue-o"
-        },
-        {
-          "form": "pace",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la paz",
-          "audio": "4c1e65d64348",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "guerra",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la guerra",
-          "audio": "5128e013dd2c",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "libertà",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la libertad",
-          "audio": "6555093e3b5e",
-          "art": "la",
-          "sieve": "regular",
-          "rule": "dad-ta"
-        },
-        {
-          "form": "speranza",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la esperanza",
-          "audio": "66d80b58c92d",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "segreto",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el secreto",
-          "audio": "eaf5a7f88ef0",
-          "art": "il",
-          "sieve": "transparente"
-        },
-        {
-          "form": "successo",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el éxito",
-          "audio": "e05eb57fb832",
-          "art": "il",
-          "sieve": "opaca"
-        },
-        {
-          "form": "errore",
-          "gender": "m",
-          "num": "s",
-          "gloss": "el error",
-          "audio": "00ea95d6d1ad",
-          "art": "l'",
-          "sieve": "transparente"
-        },
-        {
-          "form": "sorpresa",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la sorpresa",
-          "audio": "661104f7f835",
-          "art": "la",
-          "sieve": "transparente"
-        },
-        {
-          "form": "bugia",
-          "gender": "f",
-          "num": "s",
-          "gloss": "la mentira",
-          "audio": "71fd79edd828",
-          "art": "la",
-          "sieve": "opaca",
-          "note": "Parece 'bujía' pero significa mentira",
-          "ff": true
-        }
-      ],
-      "status": "active",
-      "explanation_es": "Amore, amicizia, idea, problema, storia, verità, libertà… Las palabras en -ia y -tà son femeninas (la amicizia, la libertà, la verità); «problema» y «sistema» son masculinos aunque terminen en -a: il problema.",
-      "parts": {
-        "descubre": [
-          "s_377559",
-          "s_2480549",
-          "s_2702315",
-          "s_373736"
-        ],
-        "practica": [
-          "s_377559",
-          "s_2480549",
-          "s_2702315",
-          "s_373736",
-          "s_707930",
-          "s_4485",
-          "s_1697390",
-          "s_1136232",
-          "s_1124849",
-          "s_4387316",
-          "s_1653528",
-          "s_2395267",
-          "s_5403465",
-          "s_521401",
-          "s_386190",
-          "s_4711126",
-          "s_666750",
-          "s_3778730",
-          "s_890913",
-          "s_1610237",
-          "s_707236",
-          "s_3883769",
-          "s_2577045",
-          "s_3518897",
-          "s_569259",
-          "s_13108587"
-        ],
-        "escucha": [
-          "s_377559",
-          "s_373736",
-          "s_1697390",
-          "s_4387316",
-          "s_5403465",
-          "s_4711126",
-          "s_890913",
-          "s_3883769"
-        ],
-        "prueba": [
-          "s_4513254",
-          "s_7610911",
-          "s_2217351",
-          "s_2437315",
-          "s_1279006",
-          "s_634680"
-        ]
-      },
-      "divergences": [
-        {
-          "id": "s_377559",
-          "start": 6,
-          "end": 10,
-          "wrong": "amicizia"
-        },
-        {
-          "id": "s_2480549",
-          "start": 5,
-          "end": 11,
-          "wrong": "amore"
-        },
-        {
-          "id": "s_2702315",
-          "start": 5,
-          "end": 11,
-          "wrong": "morte"
-        },
-        {
-          "id": "s_373736",
-          "start": 6,
-          "end": 11,
-          "wrong": "successo"
         }
       ]
     },
@@ -15798,6 +15885,143 @@
           "start": 4,
           "end": 10,
           "wrong": "sei"
+        }
+      ]
+    },
+    {
+      "id": "u112",
+      "level": "A1",
+      "title": "Órdenes a varios: aprite, parlate",
+      "goal_es": "Dar una orden a varias personas (voi): Aprite la porta!, Venite qui!, no «Aprano» ni «Vengano».",
+      "codes": [
+        "ERR_IMPERATIVO_VOI"
+      ],
+      "why_here": "Después del imperativo de tú: en clase, en casa o con amigos se habla a varios a la vez.",
+      "ficha_es": "El imperativo de voi es igual al presente de voi: parlate (hablen), aprite (abran), leggete (lean), venite (vengan), fate (hagan), andate (vayan), dite (digan).\n\nEl «ustedes» de América usa el subjuntivo: «¡Abran!», «¡Vengan!». Copiarlo da «Aprano!», «Vengano!», que en italiano es otra cosa (el mandato formal a varias personas, muy raro hoy). Con amigos, en familia o en clase va la forma de voi.\n\nNegativo: non + forma de voi: Non parlate! (¡No hablen!), Non toccate! (¡No toquen!).",
+      "readings": [
+        "rd_in_classe_ragazzi"
+      ],
+      "status": "active",
+      "explanation_es": "Para dar una orden a varias personas (voi) se usa la misma forma del presente: Aprite la porta! (¡Abran la puerta!), Parlate piano! (¡Hablen despacio!). En español de América «ustedes» usa el subjuntivo (abran, hablen); copiarlo da «Aprano» o «Parlino», que en italiano no es lo que se pide.",
+      "parts": {
+        "descubre": [
+          "s_1275478",
+          "s_4560476",
+          "s_4209344",
+          "s_4564774"
+        ],
+        "practica": [
+          "s_1275478",
+          "s_4560476",
+          "s_4209344",
+          "s_4564774",
+          "s_4390187",
+          "s_1231788",
+          "s_1520657",
+          "s_3863278",
+          "s_4244048",
+          "s_4390199",
+          "s_4390200",
+          "s_998814",
+          "s_4582808",
+          "s_14040782",
+          "s_3693314",
+          "s_14040766",
+          "s_3487634",
+          "s_3139566",
+          "s_10451292",
+          "s_1128745",
+          "s_13962022",
+          "s_698745",
+          "s_1192890",
+          "s_4564339",
+          "s_3159035",
+          "s_4567097",
+          "s_4561906",
+          "s_2427225",
+          "s_13719078",
+          "s_1543232",
+          "s_5446741",
+          "s_5597361",
+          "s_710683",
+          "s_12253669",
+          "s_1246717",
+          "s_2754427",
+          "s_3503455",
+          "s_350407",
+          "s_3351490",
+          "s_4483194",
+          "s_11546740",
+          "s_3778851",
+          "s_4939186",
+          "s_3595449",
+          "s_4626861",
+          "s_13922764",
+          "s_5332514",
+          "s_11737408",
+          "s_5184515",
+          "s_13832367",
+          "s_2001421",
+          "s_11538943",
+          "s_622688",
+          "s_4517672",
+          "s_9948353",
+          "s_2874865",
+          "s_3538984",
+          "s_10157579",
+          "s_6468074",
+          "s_14022563",
+          "s_9730487",
+          "s_886422",
+          "s_4179094",
+          "s_1073965",
+          "s_12256594"
+        ],
+        "escucha": [
+          "s_1275478",
+          "s_4244048",
+          "s_3487634",
+          "s_3159035",
+          "s_710683",
+          "s_11546740",
+          "s_5184515",
+          "s_3538984"
+        ],
+        "prueba": [
+          "s_2620476",
+          "s_11082293",
+          "s_4454",
+          "s_11862095",
+          "s_5282992",
+          "s_1574197",
+          "s_2511999",
+          "s_4473759"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1275478",
+          "start": 0,
+          "end": 6,
+          "wrong": "Vengano"
+        },
+        {
+          "id": "s_4560476",
+          "start": 0,
+          "end": 6,
+          "wrong": "Vengano"
+        },
+        {
+          "id": "s_4209344",
+          "start": 0,
+          "end": 4,
+          "wrong": "Facciano"
+        },
+        {
+          "id": "s_4564774",
+          "start": 0,
+          "end": 4,
+          "wrong": "Dicano"
         }
       ]
     },

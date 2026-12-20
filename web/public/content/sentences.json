@@ -597,6 +597,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "3f6f65223f60",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Madrid.",
+    "es_author": "IA (Claude)",
+    "id": "s_10148782",
+    "it": "Io vengo da Madrid.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10148782",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il pacco è qua."
     ],
@@ -1028,6 +1040,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1038861",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "02e83122becb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Sigan las instrucciones!",
+    "es_author": "IA (Claude)",
+    "id": "s_10451292",
+    "it": "Seguite le istruzioni!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10451292",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -1576,6 +1600,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8b875d376527",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Ella viene conmigo.",
+    "es_author": "IA (Claude)",
+    "id": "s_10735603",
+    "it": "Lei viene con me.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10735603",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Abita vicino a casa mia."
     ],
@@ -1666,6 +1702,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "10766213",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "d7b121d372e2",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Ella siempre está haciendo algo.",
+    "es_author": "IA (Claude)",
+    "id": "s_10768746",
+    "it": "Lei fa sempre qualcosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10768746",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -1832,6 +1880,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1082386",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0f183e5bd0c9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él es de París.",
+    "es_author": "IA (Claude)",
+    "id": "s_1082483",
+    "it": "Lui viene da Parigi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1082483",
+    "translation_kind": "llm"
   },
   {
     "audio": "4613b40f6971",
@@ -2631,6 +2691,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "69cce61e7bd0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Coman el pan!",
+    "es_author": "IA (Claude)",
+    "id": "s_11082293",
+    "it": "Mangiate il pane!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11082293",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "5e1666a3c169",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -3009,6 +3081,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "df6194000b8c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Nosotros bebemos agua.",
+    "es_author": "IA (Claude)",
+    "id": "s_11229584",
+    "it": "Noi beviamo acqua.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11229584",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ci sono tanti topi sulla nave.",
       "Ci sono molti topi sulla barca."
@@ -3144,6 +3228,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b6e679b17192",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Traigan pizza y cerveza!",
+    "es_author": "IA (Claude)",
+    "id": "s_1128745",
+    "it": "Portate pizza e birra!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1128745",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "33348b6e3d58",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -3183,6 +3279,18 @@
     "it": "Nessun lavoro è semplice.",
     "license": "CC BY 2.0 FR",
     "source_id": "11296401",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c6cfa2b34a51",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él bebe demasiado.",
+    "es_author": "IA (Claude)",
+    "id": "s_1129774",
+    "it": "Lui beve troppo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1129774",
     "translation_kind": "llm"
   },
   {
@@ -3720,6 +3828,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "377e70eb33d8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, repitan después de mí.",
+    "es_author": "IA (Claude)",
+    "id": "s_11546740",
+    "it": "Per favore, ripetete dopo di me.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11546740",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "È soltanto un consiglio."
     ],
@@ -3763,6 +3883,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1157761",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "6c2e70d188a0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él bebe demasiado alcohol.",
+    "es_author": "IA (Claude)",
+    "id": "s_1158608",
+    "it": "Lui beve troppo alcol.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1158608",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -3869,6 +4001,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "03dfff5fc8a2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy a la escuela.",
+    "es_author": "IA (Claude)",
+    "id": "s_1169484",
+    "it": "Io vado a scuola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1169484",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Vendono libri di testo in libreria."
     ],
@@ -3881,6 +4025,30 @@
     "it": "Vendono libri di testo alla libreria.",
     "license": "CC BY 2.0 FR",
     "source_id": "11706699",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "539819cc947b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Bebes cerveza o vino?",
+    "es_author": "IA (Claude)",
+    "id": "s_11710180",
+    "it": "Tu bevi birra o vino?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11710180",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4a47d3c9535b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella bebe cerveza o vino?",
+    "es_author": "IA (Claude)",
+    "id": "s_11710183",
+    "it": "Lei beve birra o vino?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11710183",
     "translation_kind": "llm"
   },
   {
@@ -4215,6 +4383,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a3c064f9d3f2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Tomen la miel y la mantequilla!",
+    "es_author": "IA (Claude)",
+    "id": "s_11862095",
+    "it": "Prendete il miele e il burro!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11862095",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il mio compleanno è in novembre."
     ],
@@ -4412,6 +4592,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1191467",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0ad13d5db91f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Niños, escuchen!",
+    "es_author": "IA (Claude)",
+    "id": "s_1192890",
+    "it": "Bambini, ascoltate!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1192890",
+    "translation_kind": "llm"
   },
   {
     "audio": "d66a94e7c97f",
@@ -4863,6 +5055,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c97a17c06090",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Apaguen la radio, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_12253669",
+    "it": "Spegnete la radio, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12253669",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "bf3d2a7bae76",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -4952,6 +5156,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "12311936",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "57308b817781",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Tengan cuidado!",
+    "es_author": "IA (Claude)",
+    "id": "s_1231788",
+    "it": "Fate attenzione!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1231788",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -5225,6 +5441,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1246550",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "ea445ba83502",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hablen más fuerte, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_1246717",
+    "it": "Parlate più forte, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1246717",
+    "translation_kind": "llm"
   },
   {
     "audio": "65c573d3aad5",
@@ -6123,6 +6351,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1275229",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c47e9e7abab4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Vengan aquí!",
+    "es_author": "IA (Claude)",
+    "id": "s_1275478",
+    "it": "Venite qui!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1275478",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -8771,6 +9011,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "bfdf52baea52",
+    "author": "carlosalberto",
+    "cefr_estimate": "A1",
+    "es": "Quédense en casa. ¡No salgan!",
+    "es_author": "IA (Claude)",
+    "id": "s_13719078",
+    "it": "Restate a casa. Non uscite!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13719078",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Odio le menzogne."
     ],
@@ -8904,6 +9156,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c15c89ebc550",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Apaguen la luz de la cocina, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_13922764",
+    "it": "Spegnete la luce della cucina, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13922764",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non ho più tempo per niente."
     ],
@@ -8918,6 +9182,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1395772",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "7ad4e2e46ea1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Repitan su nombre!",
+    "es_author": "IA (Claude)",
+    "id": "s_13962022",
+    "it": "Ripetete il vostro nome!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13962022",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -9246,6 +9522,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "14037442",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "2ddc4eefed23",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Coman despacio!",
+    "es_author": "IA (Claude)",
+    "id": "s_14040766",
+    "it": "Mangiate lentamente!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14040766",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "582fba2cac6f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Vengan a comer!",
+    "es_author": "IA (Claude)",
+    "id": "s_14040782",
+    "it": "Venite a mangiare!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14040782",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -10403,6 +10703,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "7bff2e5a0418",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Sigan así!",
+    "es_author": "IA (Claude)",
+    "id": "s_1520657",
+    "it": "Continuate così!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1520657",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "È la sola spiegazione."
     ],
@@ -10653,6 +10965,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1541307",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "ff2a93c1d488",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, quédense sentados.",
+    "es_author": "IA (Claude)",
+    "id": "s_1543232",
+    "it": "Per favore, restate seduti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1543232",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -11084,6 +11408,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "1846e896b461",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Den vuelta la página, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_1574197",
+    "it": "Girate la pagina, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1574197",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Non ha paura."
     ],
@@ -11505,6 +11841,18 @@
     "it": "Fa la doccia ogni giorno?",
     "license": "CC BY 2.0 FR",
     "source_id": "1655830",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0e86d246fd36",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella se ducha todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_1655831",
+    "it": "Lei fa la doccia ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1655831",
     "translation_kind": "llm"
   },
   {
@@ -12940,6 +13288,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "fba9fcaea169",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Yo hago todo el trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1838959",
+    "it": "Io faccio tutto il lavoro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1838959",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non voglio lasciare questo impiego."
     ],
@@ -13180,6 +13540,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "86f5b232d548",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy al teatro.",
+    "es_author": "IA (Claude)",
+    "id": "s_1916691",
+    "it": "Io vado a teatro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1916691",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Io voglio andare sulla luna."
     ],
@@ -13322,6 +13694,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1966458",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1116d822dbb2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Sé nadar.",
+    "es_author": "IA (Claude)",
+    "id": "s_1966537",
+    "it": "Io so nuotare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1966537",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -13480,6 +13864,18 @@
     "it": "Dov'è il treno?",
     "license": "CC BY 2.0 FR",
     "source_id": "1990123",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3eb3a89baebe",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Vienes seguido por aquí?",
+    "es_author": "IA (Claude)",
+    "id": "s_1992551",
+    "it": "Tu vieni qui spesso?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1992551",
     "translation_kind": "llm"
   },
   {
@@ -13951,6 +14347,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "564ea2c5947a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy con Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2020813",
+    "it": "Io vado con Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2020813",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Fammi parlare con Tom."
     ],
@@ -14277,6 +14685,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "0b3cf3430c02",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Yo le digo todo a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2041888",
+    "it": "Io dico tutto a Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2041888",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sono molto impegnato in questi giorni."
     ],
@@ -14321,6 +14741,18 @@
     "it": "È troppo cara!",
     "license": "CC BY 2.0 FR",
     "source_id": "2052944",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "274ad75f890e",
+    "author": "Sirio60",
+    "cefr_estimate": "A1",
+    "es": "Él se baña todas las mañanas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2055950",
+    "it": "Lui fa il bagno ogni mattina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2055950",
     "translation_kind": "llm"
   },
   {
@@ -15328,6 +15760,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "12412fb95a9c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Yo bebo alcohol.",
+    "es_author": "hayastan",
+    "es_source_id": "1388947",
+    "id": "s_2283870",
+    "it": "Io bevo alcol.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2283870",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "3107f93a2eec",
     "author": "hitori37",
     "cefr_estimate": "A1",
@@ -15590,6 +16035,42 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "35d35ac48339",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Sapporo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2394502",
+    "it": "Io vengo da Sapporo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2394502",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c9baf9240c61",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Tokio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2394512",
+    "it": "Io vengo da Tokyo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2394512",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "322921de4ec3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Malta.",
+    "es_author": "IA (Claude)",
+    "id": "s_2394545",
+    "it": "Io vengo da Malta.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2394545",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7c9b7a82654f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -15722,6 +16203,18 @@
     "it": "Gli studenti sono pigri.",
     "license": "CC BY 2.0 FR",
     "source_id": "2423241",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b35d02be9d0c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Quédense aquí, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_2427225",
+    "it": "Restate qui, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2427225",
     "translation_kind": "llm"
   },
   {
@@ -16434,6 +16927,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f25896c64b49",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, esperen media hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2511999",
+    "it": "Per favore, aspettate mezz'ora.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2511999",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Potete riposare."
     ],
@@ -16844,6 +17349,54 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "460d1e944ad4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Bebes cerveza?",
+    "es_author": "IA (Claude)",
+    "id": "s_2534768",
+    "it": "Tu bevi birra?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2534768",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "f74531e649f9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella bebe cerveza?",
+    "es_author": "IA (Claude)",
+    "id": "s_2534770",
+    "it": "Lei beve birra?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2534770",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "257e4e18600f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ustedes beben cerveza?",
+    "es_author": "IA (Claude)",
+    "id": "s_2534772",
+    "it": "Voi bevete birra?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2534772",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "252d802e9ce6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Sé cantar.",
+    "es_author": "IA (Claude)",
+    "id": "s_2551053",
+    "it": "Io so cantare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2551053",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "6dcb8f5a1251",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -17078,6 +17631,18 @@
     "it": "Io prendo delle vitamine.",
     "license": "CC BY 2.0 FR",
     "source_id": "2559224",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ee61c03f46fb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_2559977",
+    "it": "Io vengo da Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2559977",
     "translation_kind": "llm"
   },
   {
@@ -17707,6 +18272,19 @@
     "it": "Tom è molto vecchio.",
     "license": "CC BY 2.0 FR",
     "source_id": "2620386",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "ae34d61c534d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Todo el mundo, escuchad!",
+    "es_author": "teskmon",
+    "es_source_id": "2620471",
+    "id": "s_2620476",
+    "it": "Ascoltate tutti!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2620476",
     "translation_kind": "direct"
   },
   {
@@ -18706,6 +19284,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c0ed0c7f298c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Sabes esquiar?",
+    "es_author": "IA (Claude)",
+    "id": "s_2748481",
+    "it": "Tu sai sciare?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2748481",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cfe615609f0b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella sabe esquiar?",
+    "es_author": "IA (Claude)",
+    "id": "s_2748483",
+    "it": "Lei sa sciare?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2748483",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "01168b613880",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -18742,6 +19344,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2750322",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "318e1dada424",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, hablen más fuerte.",
+    "es_author": "IA (Claude)",
+    "id": "s_2754427",
+    "it": "Per favore, parlate più forte.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2754427",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -18829,6 +19443,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2763728",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "f827650a4d39",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él bebe mucho.",
+    "es_author": "Shishir",
+    "es_source_id": "10204300",
+    "id": "s_2768817",
+    "it": "Lui beve molto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2768817",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -19497,6 +20124,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "51bf38f4b3c9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella siempre dice que no.",
+    "es_author": "IA (Claude)",
+    "id": "s_2845401",
+    "it": "Lei dice sempre di no.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2845401",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dove vive il tuo miglior amico?",
       "Dove abita il tuo migliore amico?"
@@ -20133,6 +20772,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5fd1cee51319",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tú nunca dices que me amas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2920349",
+    "it": "Tu non dici mai che mi ami.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2920349",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "È vicino alla sua casa?",
       "È vicino a casa loro?"
@@ -20454,6 +21105,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2968348",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c99892c2e73c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Salgo en una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2969467",
+    "it": "Io esco tra un'ora.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2969467",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5e18a3c50552",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Salgo en una hora.",
+    "es_author": "IA (Claude)",
+    "id": "s_2969468",
+    "it": "Io esco fra un'ora.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2969468",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -20951,6 +21626,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e8ebfe632a88",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Solo bebo agua.",
+    "es_author": "IA (Claude)",
+    "id": "s_3043109",
+    "it": "Io bevo solo acqua.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3043109",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lei è più alta di lui."
     ],
@@ -21020,6 +21707,30 @@
     "it": "Ritorna in Cile!",
     "license": "CC BY 2.0 FR",
     "source_id": "3067574",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "45fa4392fd7e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella dice que le gustan las flores.",
+    "es_author": "IA (Claude)",
+    "id": "s_3068314",
+    "it": "Lei dice che le piacciono i fiori.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3068314",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "25413a436058",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Vamos a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_3068756",
+    "it": "Noi andiamo a Boston.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3068756",
     "translation_kind": "llm"
   },
   {
@@ -21382,6 +22093,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "852d8c0b0c7a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Que tengan un buen viaje!",
+    "es_author": "IA (Claude)",
+    "id": "s_3139566",
+    "it": "Fate un buon viaggio!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3139566",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il loro libro è rosso."
     ],
@@ -21470,6 +22193,18 @@
     "it": "Lavora per una grande società.",
     "license": "CC BY 2.0 FR",
     "source_id": "3156538",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e777f26f0fa6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, escuchen.",
+    "es_author": "IA (Claude)",
+    "id": "s_3159035",
+    "it": "Per favore, ascoltate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3159035",
     "translation_kind": "llm"
   },
   {
@@ -22530,6 +23265,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4860107a7da7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Soy de Kioto.",
+    "es_author": "IA (Claude)",
+    "id": "s_3340812",
+    "it": "Io vengo da Kyoto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3340812",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Abita in questo quartiere."
     ],
@@ -22644,6 +23391,18 @@
     "it": "Il tè è caldo.",
     "license": "CC BY 2.0 FR",
     "source_id": "3350600",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "752d036f81e5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, abran la ventana.",
+    "es_author": "IA (Claude)",
+    "id": "s_3351490",
+    "it": "Per favore, aprite la finestra.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3351490",
     "translation_kind": "llm"
   },
   {
@@ -23435,6 +24194,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2e96dcfe3309",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Vengo el viernes.",
+    "es_author": "carlosalberto",
+    "es_source_id": "3442033",
+    "id": "s_3441837",
+    "it": "Io vengo venerdì.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3441837",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "3eb397a36563",
     "author": "davzog",
     "cefr_estimate": "A1",
@@ -23652,6 +24424,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "acacea13ef83",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Llamen al doctor!",
+    "es_author": "IA (Claude)",
+    "id": "s_3487634",
+    "it": "Chiamate il dottore!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3487634",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Paga in cassa."
     ],
@@ -23752,6 +24536,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "350296",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "0e2504c297c9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Cierren la puerta, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_3503455",
+    "it": "Chiudete la porta, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3503455",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "18c5f6eeee1d",
+    "author": "martin",
+    "cefr_estimate": "A1",
+    "es": "Quédense de pie, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_350407",
+    "it": "Rimanete in piedi, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "350407",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -24078,6 +24886,18 @@
     "it": "C'è un messaggio per te.",
     "license": "CC BY 2.0 FR",
     "source_id": "3530683",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e34e4b8eeec8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "No salgo mucho.",
+    "es_author": "IA (Claude)",
+    "id": "s_3531866",
+    "it": "Io non esco molto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3531866",
     "translation_kind": "llm"
   },
   {
@@ -24758,6 +25578,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b1ac1f47eda9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, escriban con un bolígrafo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3595449",
+    "it": "Per favore, scrivete con una penna.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3595449",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sei ammalato!"
     ],
@@ -25389,6 +26221,18 @@
     "it": "Io odio il latte.",
     "license": "CC BY 2.0 FR",
     "source_id": "3681983",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1800d82feefd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Llamen al médico!",
+    "es_author": "IA (Claude)",
+    "id": "s_3693314",
+    "it": "Chiamate il medico!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3693314",
     "translation_kind": "llm"
   },
   {
@@ -26541,6 +27385,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "24b51f3fbc9b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él siempre dice lo mismo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3758946",
+    "it": "Lui dice sempre la stessa cosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3758946",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dice sempre lo stesso."
     ],
@@ -26935,6 +27791,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "b8fd9dff3984",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Cierren la ventana, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_3778851",
+    "it": "Chiudete la finestra, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3778851",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sei venuta in treno?"
     ],
@@ -27041,6 +27909,78 @@
     "license": "CC BY 2.0 FR",
     "source_id": "378176",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "8304cffe9efb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Bebes café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782348",
+    "it": "Tu bevi caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782348",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a93b28ecc604",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Bebes café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782349",
+    "it": "Tu bevi il caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782349",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e1fa4a1fb8c0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella bebe café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782350",
+    "it": "Lei beve caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782350",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1baf30984732",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella bebe café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782352",
+    "it": "Lei beve il caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782352",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a41e06624588",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ustedes beben café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782355",
+    "it": "Voi bevete caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782355",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4fe9cb7e3d57",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ustedes beben café?",
+    "es_author": "IA (Claude)",
+    "id": "s_3782357",
+    "it": "Voi bevete il caffè?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3782357",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -28154,6 +29094,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5fef11b4d23d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él hace preguntas sobre su padre.",
+    "es_author": "IA (Claude)",
+    "id": "s_3862716",
+    "it": "Lui fa domande su suo padre.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3862716",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ho alcuni amici."
     ],
@@ -28166,6 +29118,18 @@
     "it": "Ho qualche amico.",
     "license": "CC BY 2.0 FR",
     "source_id": "386325",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4a7d73affdfa",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Llamen a casa!",
+    "es_author": "IA (Claude)",
+    "id": "s_3863278",
+    "it": "Chiamate a casa!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3863278",
     "translation_kind": "llm"
   },
   {
@@ -29457,6 +30421,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3b1949ce3170",
+    "author": "shoras",
+    "cefr_estimate": "A1",
+    "es": "Él va allá todos los días.",
+    "es_author": "IA (Claude)",
+    "id": "s_409819",
+    "it": "Lui va là ogni giorno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "409819",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Che bello stare con te!"
     ],
@@ -29654,6 +30630,42 @@
     "it": "Non ti capisce.",
     "license": "CC BY 2.0 FR",
     "source_id": "4146480",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4640f1947727",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Haces esto todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_4150314",
+    "it": "Tu fai questo ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4150314",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "becae0838f6f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella hace esto todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_4150316",
+    "it": "Lei fa questo ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4150316",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "16262e6fe878",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ustedes hacen esto todos los días?",
+    "es_author": "IA (Claude)",
+    "id": "s_4150318",
+    "it": "Voi fate questo ogni giorno?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4150318",
     "translation_kind": "llm"
   },
   {
@@ -29978,6 +30990,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "f3de35908378",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Hagan algo!",
+    "es_author": "IA (Claude)",
+    "id": "s_4209344",
+    "it": "Fate qualcosa!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4209344",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e8c17dc499b3",
     "author": "phiz",
     "cefr_estimate": "A1",
@@ -30183,6 +31207,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ae182d13bd72",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella sabe bailar?",
+    "es_author": "IA (Claude)",
+    "id": "s_4242604",
+    "it": "Lei sa ballare?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4242604",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "464d8ade5e53",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -30239,6 +31275,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4243177",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "234e906491fd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Abran la puerta!",
+    "es_author": "IA (Claude)",
+    "id": "s_4244048",
+    "it": "Aprite la porta!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4244048",
+    "translation_kind": "llm"
   },
   {
     "audio": "ae29de32420c",
@@ -30620,6 +31668,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "27ac8a297179",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella sabe nadar?",
+    "es_author": "IA (Claude)",
+    "id": "s_4360143",
+    "it": "Lei sa nuotare?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4360143",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "992e613c7cb2",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -30795,6 +31855,42 @@
     "license": "CC BY 2.0 FR",
     "source_id": "438936",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b52fa3d1c094",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Quédense sentados!",
+    "es_author": "IA (Claude)",
+    "id": "s_4390187",
+    "it": "Restate seduti!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4390187",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b19b644c4062",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Quédense sentados!",
+    "es_author": "IA (Claude)",
+    "id": "s_4390199",
+    "it": "Rimanete seduti!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4390199",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6c1e600b089b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Quédense sentadas!",
+    "es_author": "IA (Claude)",
+    "id": "s_4390200",
+    "it": "Rimanete sedute!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4390200",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -31057,6 +32153,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "414c6772e83e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella nunca dice que me ama.",
+    "es_author": "IA (Claude)",
+    "id": "s_4430520",
+    "it": "Lei non dice mai che mi ama.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4430520",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e0fb43e58a8f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ustedes nunca dicen que me aman.",
+    "es_author": "IA (Claude)",
+    "id": "s_4430523",
+    "it": "Voi non dite mai che mi amate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4430523",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "39ee0cdcbf7b",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -31099,6 +32219,19 @@
     "it": "Mi fa male la testa.",
     "license": "CC BY 2.0 FR",
     "source_id": "4448",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "d62dd3b6265f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Llama a la policía!",
+    "es_author": "Shishir",
+    "es_source_id": "2884",
+    "id": "s_4454",
+    "it": "Chiamate la polizia!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4454",
     "translation_kind": "direct"
   },
   {
@@ -31320,6 +32453,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "3fc059688808",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, lean las instrucciones.",
+    "es_author": "IA (Claude)",
+    "id": "s_4473759",
+    "it": "Per favore, leggete le istruzioni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4473759",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Amo gli animali."
     ],
@@ -31414,6 +32559,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4483",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "9285a127916c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hablen despacio, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_4483194",
+    "it": "Parlate lentamente, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4483194",
+    "translation_kind": "llm"
   },
   {
     "audio": "939103ca59c9",
@@ -31521,6 +32678,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4504233",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e7a67616191f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy ahí todos los años.",
+    "es_author": "IA (Claude)",
+    "id": "s_4504940",
+    "it": "Io vado lì ogni anno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4504940",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -31819,6 +32988,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "e32fdae884f0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él desayuna allí a menudo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4542079",
+    "it": "Lui fa spesso colazione lì.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4542079",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "La bambina ha paura dell'oscurità."
     ],
@@ -31860,6 +33041,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "0c56bc40218e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Bajen!",
+    "es_author": "IA (Claude)",
+    "id": "s_4560476",
+    "it": "Venite giù!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4560476",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "17f0405be724",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, continúen.",
+    "es_author": "IA (Claude)",
+    "id": "s_4561906",
+    "it": "Per favore, continuate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4561906",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "a835c8f4e021",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -31871,6 +33076,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4562309",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "40e7c1e3dd25",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, vengan.",
+    "es_author": "IA (Claude)",
+    "id": "s_4564339",
+    "it": "Per favore, venite.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4564339",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0aa847109eb8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Digan algo!",
+    "es_author": "IA (Claude)",
+    "id": "s_4564774",
+    "it": "Dite qualcosa!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4564774",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -31887,6 +33116,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4565946",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "896e183fe972",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, esperen.",
+    "es_author": "IA (Claude)",
+    "id": "s_4567097",
+    "it": "Per favore, aspettate.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4567097",
+    "translation_kind": "llm"
   },
   {
     "audio": "888cc010285a",
@@ -32017,6 +33258,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4e4d64f9072d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Escuchen esto!",
+    "es_author": "IA (Claude)",
+    "id": "s_4582808",
+    "it": "Ascoltate questo!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4582808",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Loro vivono al piano di sotto."
     ],
@@ -32103,6 +33356,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ab3cdd7d5f7d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Eres de Boston?",
+    "es_author": "IA (Claude)",
+    "id": "s_4611040",
+    "it": "Tu vieni da Boston?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4611040",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4a1c73ab8657",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -32175,6 +33440,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4624931",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "de8748464e6d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, esperen cinco minutos.",
+    "es_author": "IA (Claude)",
+    "id": "s_4626861",
+    "it": "Per favore, aspettate cinque minuti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4626861",
+    "translation_kind": "llm"
   },
   {
     "audio": "5cf33529aa1b",
@@ -33062,6 +34339,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f92e210838f5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Voy a Kioto.",
+    "es_author": "IA (Claude)",
+    "id": "s_4892109",
+    "it": "Io vado a Kyoto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4892109",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sono alla stazione di Tokyo ora."
     ],
@@ -33159,6 +34448,18 @@
     "it": "Come si chiama sua moglie?",
     "license": "CC BY 2.0 FR",
     "source_id": "4939115",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b9dfa54fd67e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, lean este libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_4939186",
+    "it": "Per favore, leggete questo libro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4939186",
     "translation_kind": "llm"
   },
   {
@@ -33340,6 +34641,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "0d18cb87b7cc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Todos cometemos errores.",
+    "es_author": "IA (Claude)",
+    "id": "s_5020653",
+    "it": "Tutti noi facciamo errori.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5020653",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1ffb99b1e25d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Todas nosotras cometemos errores.",
+    "es_author": "IA (Claude)",
+    "id": "s_5020654",
+    "it": "Tutte noi facciamo errori.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5020654",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "ddb048cdb4d7",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -33396,6 +34721,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "53d394bcfe66",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él se da un baño todas las mañanas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5036332",
+    "it": "Lui fa un bagno ogni mattina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5036332",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "27c1ed69a9ea",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -33423,6 +34760,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5042815",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "a601d850476d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ellos no dan nada.",
+    "es_author": "IA (Claude)",
+    "id": "s_5055807",
+    "it": "Loro non danno niente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5055807",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0ee2a9d24167",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ellos no dan nada.",
+    "es_author": "IA (Claude)",
+    "id": "s_5055809",
+    "it": "Loro non danno nulla.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5055809",
+    "translation_kind": "llm"
   },
   {
     "audio": "3087138cd486",
@@ -33978,6 +35339,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4bd1da9a9321",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hago muchas preguntas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5187969",
+    "it": "Io faccio molte domande.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5187969",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e88c7fab92c7",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -34200,6 +35573,18 @@
     "it": "Io sono nervosa.",
     "license": "CC BY 2.0 FR",
     "source_id": "5282775",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "86b739c3c9fa",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, digan algo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5282992",
+    "it": "Per favore, dite qualcosa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5282992",
     "translation_kind": "llm"
   },
   {
@@ -35222,6 +36607,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "493a27cf6460",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Por favor, vuelvan a casa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5446741",
+    "it": "Per favore, tornate a casa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5446741",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "12 è un numero pari."
     ],
@@ -35391,6 +36788,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5495932",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "035399d74a0a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Nunca salgo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5502487",
+    "it": "Io non esco mai.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5502487",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -35653,6 +37062,19 @@
     "it": "Tom è già dentro.",
     "license": "CC BY 2.0 FR",
     "source_id": "5596853",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "c76580fe6f4f",
+    "author": "dnnywld",
+    "cefr_estimate": "A1",
+    "es": "Hablad conmigo, por favor.",
+    "es_author": "Seael",
+    "es_source_id": "10323450",
+    "id": "s_5597361",
+    "it": "Parlate con me, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5597361",
     "translation_kind": "direct"
   },
   {
@@ -36126,6 +37548,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "757a466e7a92",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Bebo café.",
+    "es_author": "IA (Claude)",
+    "id": "s_5723791",
+    "it": "Io bevo caffè.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5723791",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Vivono con te?"
     ],
@@ -36496,6 +37930,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "4a235d7c9880",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Hoy salgo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5867461",
+    "it": "Io esco oggi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5867461",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "11d3122036d9",
     "author": "dnnywld",
     "cefr_estimate": "A1",
@@ -36521,6 +37967,30 @@
     "it": "Sei andato al mercato ieri?",
     "license": "CC BY 2.0 FR",
     "source_id": "5888418",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "df1535389a78",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Bebes demasiado café.",
+    "es_author": "IA (Claude)",
+    "id": "s_5898582",
+    "it": "Tu bevi troppo caffè.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5898582",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c621ea9b7429",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella bebe demasiado café.",
+    "es_author": "IA (Claude)",
+    "id": "s_5898584",
+    "it": "Lei beve troppo caffè.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5898584",
     "translation_kind": "llm"
   },
   {
@@ -36923,6 +38393,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "6039237",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "606c101252e5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Sé leer.",
+    "es_author": "IA (Claude)",
+    "id": "s_6041763",
+    "it": "Io so leggere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6041763",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -39650,6 +41132,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4d2cc879b45d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Pregúntenle a un policía!",
+    "es_author": "IA (Claude)",
+    "id": "s_698745",
+    "it": "Chiedete a un poliziotto!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "698745",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "29ab81fe4cd8",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -40161,6 +41655,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "7104179",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "c970648bf97c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Abran la puerta, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "s_710683",
+    "it": "Aprite la porta, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "710683",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -43323,6 +44829,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "84560c4936f9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Ella también viene?",
+    "es_author": "IA (Claude)",
+    "id": "s_8552799",
+    "it": "Anche lei viene?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8552799",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sta piovendo qui."
     ],
@@ -44682,6 +46200,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "04e1da513c29",
+    "author": "zhou24",
+    "cefr_estimate": "A1",
+    "es": "Él siempre dice la verdad.",
+    "es_author": "IA (Claude)",
+    "id": "s_934441",
+    "it": "Lui dice sempre la verità.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "934441",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Perché non vieni a farci visita?",
       "Perché non vieni a visitarci?"
@@ -45891,6 +47421,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "997835",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "d9e5b76046a0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¡Escriban pronto!",
+    "es_author": "IA (Claude)",
+    "id": "s_998814",
+    "it": "Scrivete presto!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "998814",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -48937,6 +50479,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8f5691cb49ed",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Lean buenos libros!",
+    "es_author": "IA (Claude)",
+    "id": "s_10157579",
+    "it": "Leggete dei buoni libri!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10157579",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Dovresti darglielo."
     ],
@@ -49455,6 +51009,18 @@
     "it": "È andato là?",
     "license": "CC BY 2.0 FR",
     "source_id": "1073182",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0f076b6bdf95",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, agreguen mi nombre a la lista.",
+    "es_author": "IA (Claude)",
+    "id": "s_1073965",
+    "it": "Per favore, aggiungete il mio nome alla lista.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1073965",
     "translation_kind": "llm"
   },
   {
@@ -50654,6 +52220,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "b1592366a27a",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "¡Tomen una decisión!",
+    "es_author": "IA (Claude)",
+    "id": "s_11538943",
+    "it": "Prendete una decisione!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11538943",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Giocavo al calcio.",
       "Giocava a calcio."
@@ -50853,6 +52431,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "11726364",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "0dcf26180011",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Pensad a lo grande!",
+    "es_author": "Seael",
+    "es_source_id": "11737418",
+    "id": "s_11737408",
+    "it": "Pensate in grande!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11737408",
+    "translation_kind": "direct"
   },
   {
     "audio": "0ab5a98bdee5",
@@ -51489,6 +53080,18 @@
     "it": "È un brutto edificio, secondo me.",
     "license": "CC BY 2.0 FR",
     "source_id": "12255253",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0224bf43f3ca",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, denle de comer al perro todos los días.",
+    "es_author": "IA (Claude)",
+    "id": "s_12256594",
+    "it": "Per favore, date da mangiare al cane ogni giorno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "12256594",
     "translation_kind": "llm"
   },
   {
@@ -52447,6 +54050,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8b3b79a7cea0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ando a caballo.",
+    "es_author": "IA (Claude)",
+    "id": "s_13044759",
+    "it": "Io vado a cavallo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13044759",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Questo è tutto ciò che so di lui."
     ],
@@ -53295,6 +54910,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "55f6ba3d7bbe",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Sigan aprendiendo!",
+    "es_author": "IA (Claude)",
+    "id": "s_13832367",
+    "it": "Continuate a imparare!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13832367",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "b26c21a895b5",
     "author": "Nuel",
     "cefr_estimate": "A2",
@@ -53563,6 +55190,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "14015269",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "e40663c7c6f5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, elijan una contraseña más segura.",
+    "es_author": "IA (Claude)",
+    "id": "s_14022563",
+    "it": "Per favore, scegliete una password più forte.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14022563",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -54815,6 +56454,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1548597",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "96b8538dea2e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él siempre dice cosas feas de su esposa.",
+    "es_author": "IA (Claude)",
+    "id": "s_1550279",
+    "it": "Lui dice sempre delle cose brutte su sua moglie.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1550279",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -56355,6 +58006,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c07b3b3a7d36",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Miren cómo corren!",
+    "es_author": "IA (Claude)",
+    "id": "s_2001421",
+    "it": "Guardate come corrono!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2001421",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Io ho visto Tom oggi."
     ],
@@ -56761,6 +58424,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "04fca414045e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él nunca sale cuando está oscuro.",
+    "es_author": "IA (Claude)",
+    "id": "s_2060755",
+    "it": "Lui non esce mai quando c'è buio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2060755",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Provo a non pensarci."
     ],
@@ -57069,6 +58744,18 @@
     "it": "Napoli attira numerosi turisti.",
     "license": "CC BY 2.0 FR",
     "source_id": "2159523",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8d82cfa3012a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él dice que la verdura cruda es más sana.",
+    "es_author": "IA (Claude)",
+    "id": "s_2169462",
+    "it": "Lui dice che la verdura cruda è più salutare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2169462",
     "translation_kind": "llm"
   },
   {
@@ -58697,6 +60384,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c4b2fb2b51b4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él dice que tiene que ir a Viena pasado mañana.",
+    "es_author": "IA (Claude)",
+    "id": "s_2611933",
+    "it": "Lui dice che deve andare a Vienna dopodomani.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2611933",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tom va meglio."
     ],
@@ -59506,6 +61205,18 @@
     "it": "Quanto ci vuole ad andare a piedi alla stazione?",
     "license": "CC BY 2.0 FR",
     "source_id": "2870003",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "701e9f41cd99",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Tomen un libro y léanlo!",
+    "es_author": "IA (Claude)",
+    "id": "s_2874865",
+    "it": "Prendete un libro e leggetelo!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2874865",
     "translation_kind": "llm"
   },
   {
@@ -60639,6 +62350,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7b273d0ed1f6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cada día él dice algo distinto.",
+    "es_author": "IA (Claude)",
+    "id": "s_3349880",
+    "it": "Ogni giorno lui dice qualcosa di diverso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3349880",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c83732bafe8d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -61450,6 +63173,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "aa3f49090919",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Coman fruta!",
+    "es_author": "IA (Claude)",
+    "id": "s_3538984",
+    "it": "Mangiate della frutta!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3538984",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tanto tempo fa c'era un ponte lì."
     ],
@@ -61524,6 +63259,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3565314",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b3e4c1f46d4f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él cumple con su deber.",
+    "es_author": "IA (Claude)",
+    "id": "s_3566139",
+    "it": "Lui fa il suo dovere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3566139",
+    "translation_kind": "llm"
   },
   {
     "audio": "e988c3d2ad30",
@@ -61955,6 +63702,30 @@
     "it": "Come posso aiutarvi esattamente?",
     "license": "CC BY 2.0 FR",
     "source_id": "3690389",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5af20ce3e9de",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Estoy loco por él!",
+    "es_author": "IA (Claude)",
+    "id": "s_3700280",
+    "it": "Io vado pazzo per lui!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3700280",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1022ba0a981f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Estoy loca por él!",
+    "es_author": "IA (Claude)",
+    "id": "s_3700282",
+    "it": "Io vado pazza per lui!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3700282",
     "translation_kind": "llm"
   },
   {
@@ -63361,6 +65132,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c59243b1860d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Estoy loco por ella!",
+    "es_author": "IA (Claude)",
+    "id": "s_3891707",
+    "it": "Io vado pazzo per lei!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3891707",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "4072e4a630ce",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -64102,6 +65885,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4166831",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "05dc12abc39c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Intenten demostrar que tienen razón!",
+    "es_author": "IA (Claude)",
+    "id": "s_4179094",
+    "it": "Provate a dimostrare che avete ragione!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4179094",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -64938,6 +66733,18 @@
     "it": "Sono d'accordo al cento percento.",
     "license": "CC BY 2.0 FR",
     "source_id": "4513634",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ebfef11d2e27",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Miren a la mujer de allá!",
+    "es_author": "IA (Claude)",
+    "id": "s_4517672",
+    "it": "Guardate la donna laggiù!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4517672",
     "translation_kind": "llm"
   },
   {
@@ -65834,6 +67641,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "7621b35cae18",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo siempre les doy algo a los mendigos.",
+    "es_author": "IA (Claude)",
+    "id": "s_5025188",
+    "it": "Io do sempre qualcosa ai mendicanti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5025188",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Perché sei andata via?",
       "Perché te ne sei andato?"
@@ -66048,6 +67867,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "eecd8190888a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Intenten nadar!",
+    "es_author": "IA (Claude)",
+    "id": "s_5184515",
+    "it": "Provate a nuotare!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5184515",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Provate a nuotare!"
     ],
@@ -66215,6 +68046,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "524265",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "fb7541ebe8d1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él rara vez sale los domingos.",
+    "es_author": "IA (Claude)",
+    "id": "s_5243730",
+    "it": "Lui esce raramente la domenica.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5243730",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -66387,6 +68230,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d3071e45e921",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Yo hago las cosas a mi manera.",
+    "es_author": "IA (Claude)",
+    "id": "s_5284795",
+    "it": "Io faccio le cose a modo mio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5284795",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Noi siamo diventati tutti comunisti."
     ],
@@ -66479,6 +68334,18 @@
     "it": "Io vado a letto alle dieci e mezza.",
     "license": "CC BY 2.0 FR",
     "source_id": "5330590",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "150530b0bc2c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Vayan, adelante!",
+    "es_author": "IA (Claude)",
+    "id": "s_5332514",
+    "it": "Andate pure!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5332514",
     "translation_kind": "llm"
   },
   {
@@ -66753,6 +68620,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "6caef604a698",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, díganle a Tom que espere.",
+    "es_author": "IA (Claude)",
+    "id": "s_5403591",
+    "it": "Per favore, dite a Tom di aspettare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5403591",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8946ac5bf350",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -66915,6 +68794,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5521789",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "9613e6f79f26",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella siempre dice cosas lindas de él.",
+    "es_author": "IA (Claude)",
+    "id": "s_5528080",
+    "it": "Lei dice sempre cose belle su di lui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5528080",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9c15e5c761dd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella siempre dice cosas lindas de él.",
+    "es_author": "IA (Claude)",
+    "id": "s_5528082",
+    "it": "Lei dice sempre belle cose su di lui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5528082",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -68399,6 +70302,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "50f47a1208e7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Abran un poco la puerta!",
+    "es_author": "IA (Claude)",
+    "id": "s_622688",
+    "it": "Aprite un po' la porta!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "622688",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quel giorno c'era molto vento.",
       "C'era molto vento quel giorno."
@@ -68799,6 +70714,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f1e40805a3f5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Escriban frases cortas!",
+    "es_author": "IA (Claude)",
+    "id": "s_6468074",
+    "it": "Scrivete delle frasi brevi!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6468074",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Le manca la disciplina.",
       "Gli manca disciplina.",
@@ -69163,6 +71090,30 @@
     "license": "CC BY 2.0 FR",
     "source_id": "6632040",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b5a5d9fedbef",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella siempre dice lo que piensa.",
+    "es_author": "IA (Claude)",
+    "id": "s_6688207",
+    "it": "Lei dice sempre quello che pensa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6688207",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cecd62fbaf20",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella siempre dice lo que piensa.",
+    "es_author": "IA (Claude)",
+    "id": "s_6688210",
+    "it": "Lei dice sempre ciò che pensa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6688210",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -69737,6 +71688,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "cc54cd13407e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella rara vez desayuna.",
+    "es_author": "IA (Claude)",
+    "id": "s_7072353",
+    "it": "Lei fa raramente colazione.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7072353",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ti posso chiedere un favore?"
     ],
@@ -69986,6 +71949,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "715180",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cb6824cf330b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ella rara vez sale los domingos.",
+    "es_author": "IA (Claude)",
+    "id": "s_7161408",
+    "it": "Lei esce raramente la domenica.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7161408",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -72060,6 +74035,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "b3c446903b33",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Quédense tranquilos y pórtense bien!",
+    "es_author": "IA (Claude)",
+    "id": "s_886422",
+    "it": "State calmi e comportatevi bene!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "886422",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Si è sposato dieci anni fa."
     ],
@@ -72906,6 +74893,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "404de3c892fc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Tomen al menos dos vasos de leche al día!",
+    "es_author": "IA (Claude)",
+    "id": "s_9730487",
+    "it": "Bevete almeno due bicchieri di latte al giorno!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9730487",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "005dea1cb774",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -73102,6 +75101,18 @@
     "it": "Salve, vorrei un'aranciata fresca.",
     "license": "CC BY 2.0 FR",
     "source_id": "993082",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cc10c824d7c7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Vuelvan aquí de inmediato!",
+    "es_author": "IA (Claude)",
+    "id": "s_9948353",
+    "it": "Tornate qui immediatamente!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "9948353",
     "translation_kind": "llm"
   },
   {

@@ -1099,6 +1099,148 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "Para dar una orden a varias personas (voi) se usa la misma forma del presente: Aprite la porta! (¡Abran la puerta!), Parlate piano! (¡Hablen despacio!). En español de América «ustedes» usa el subjuntivo (abran, hablen); copiarlo da «Aprano» o «Parlino», que en italiano no es lo que se pide."
+    },
+    "id": "cap_err_imperativo_voi",
+    "retrieval": [
+      {
+        "id": "it_choice_s_4560476_ERR_IMPERATIVO_VOI",
+        "options": [
+          {
+            "correct": true,
+            "text": "Venite giù!"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_IMPERATIVO_VOI",
+            "text": "Vengano giù!"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4560476",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Fate"
+        ],
+        "hint_es": "¡Hagan algo!",
+        "id": "it_cloze_s_4209344_ERR_IMPERATIVO_VOI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4209344",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "text": "___ qualcosa!",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_4390187_ERR_IMPERATIVO_VOI",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_IMPERATIVO_VOI",
+            "text": "Restino seduti!"
+          },
+          {
+            "correct": true,
+            "text": "Restate seduti!"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4390187",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Fate"
+        ],
+        "hint_es": "¡Tengan cuidado!",
+        "id": "it_cloze_s_1231788_ERR_IMPERATIVO_VOI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1231788",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "text": "___ attenzione!",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_s_2620476_ERR_IMPERATIVO_VOI",
+        "options": [
+          {
+            "correct": true,
+            "text": "Ascoltate tutti!"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_IMPERATIVO_VOI",
+            "text": "Ascoltino tutti!"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2620476",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Chiamate"
+        ],
+        "hint_es": "¡Llamen a casa!",
+        "id": "it_cloze_s_3863278_ERR_IMPERATIVO_VOI",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3863278",
+        "target_error_codes": [
+          "ERR_IMPERATIVO_VOI"
+        ],
+        "text": "___ a casa!",
+        "type": "cloze"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_IMPERATIVO_VOI"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Venite qui!"
+      ],
+      "id": "it_translate_s_1275478_ERR_IMPERATIVO_VOI",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1275478",
+      "source_es": "¡Vengan aquí!",
+      "target_error_codes": [
+        "ERR_IMPERATIVO_VOI"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A1",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "En italiano el posesivo lleva artículo (il mio libro), salvo con parentesco singular (mio fratello). El español 'mi libro' no lo lleva, y 'mi hermano' tampoco, lo que induce a omitirlo o a sobreusarlo."
     },
     "id": "cap_err_possessive_article",
@@ -1762,34 +1904,34 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Andare, fare, stare, venire, dare, dire, sapere y uscire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto."
+      "text_es": "Andare, fare, stare y venire son irregulares y no siguen la regla: vado, vai, va, andiamo, andate, vanno. Hay que aprender cada forma; la persona la marca la terminación, no solo el sujeto."
     },
     "id": "cap_err_present_irregular",
     "retrieval": [
       {
-        "id": "it_choice_s_1682738_ERR_PRESENT_IRREGULAR",
+        "id": "it_choice_s_2584089_ERR_PRESENT_IRREGULAR",
         "options": [
           {
             "correct": true,
-            "text": "Tu sai com'è."
+            "text": "Voi state lì."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Tu sa com'è."
+            "text": "Voi stanno lì."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Tu sapete com'è."
+            "text": "Voi stai lì."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1682738",
+        "sentence_id": "s_2584089",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
@@ -1799,63 +1941,65 @@
         "answers": [
           "state"
         ],
-        "hint_es": "Ustedes están ahí.",
-        "id": "it_cloze_s_2584089_ERR_PRESENT_IRREGULAR",
+        "hint_es": "Ustedes están bien.",
+        "id": "it_cloze_s_5285160_ERR_PRESENT_IRREGULAR",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2584089",
+        "sentence_id": "s_5285160",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
-        "text": "Voi ___ lì.",
+        "text": "Voi ___ bene.",
         "type": "cloze"
       },
       {
         "answer": [
-          "tu",
-          "sai",
-          "cos'è"
+          "io",
+          "vado",
+          "con",
+          "Tom"
         ],
-        "end": "?",
-        "id": "it_reorder_s_2942743_ERR_PRESENT_IRREGULAR",
-        "prompt_es": "Ordena las palabras: «¿Tú sabes qué es?»",
+        "end": ".",
+        "id": "it_reorder_s_2020813_ERR_PRESENT_IRREGULAR",
+        "prompt_es": "Ordena las palabras: «Voy con Tom.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2942743",
+        "sentence_id": "s_2020813",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
         "tokens": [
-          "sai",
-          "tu",
-          "cos'è"
+          "vado",
+          "io",
+          "Tom",
+          "con"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_3781189_ERR_PRESENT_IRREGULAR",
+        "id": "it_choice_s_3353575_ERR_PRESENT_IRREGULAR",
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Tu sapete tutto."
+            "text": "Noi sto bene."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Tu sa tutto."
+            "text": "Noi state bene."
           },
           {
             "correct": true,
-            "text": "Tu sai tutto."
+            "text": "Noi stiamo bene."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3781189",
+        "sentence_id": "s_3353575",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
@@ -1863,38 +2007,40 @@
       },
       {
         "answers": [
-          "sai"
+          "vai"
         ],
-        "hint_es": "Tú sabes quién es.",
-        "id": "it_cloze_s_417523_ERR_PRESENT_IRREGULAR",
+        "hint_es": "Tú vas a la escuela.",
+        "id": "it_cloze_s_373717_ERR_PRESENT_IRREGULAR",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_417523",
+        "sentence_id": "s_373717",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
-        "text": "Tu ___ chi è.",
+        "text": "Tu ___ a scuola.",
         "type": "cloze"
       },
       {
         "answer": [
-          "tu",
-          "sai",
-          "ballare"
+          "io",
+          "vado",
+          "a",
+          "Kyoto"
         ],
-        "end": "?",
-        "id": "it_reorder_s_4242600_ERR_PRESENT_IRREGULAR",
-        "prompt_es": "Ordena las palabras: «¿Tú sabes bailar?»",
+        "end": ".",
+        "id": "it_reorder_s_4892109_ERR_PRESENT_IRREGULAR",
+        "prompt_es": "Ordena las palabras: «Voy a Kioto.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4242600",
+        "sentence_id": "s_4892109",
         "target_error_codes": [
           "ERR_PRESENT_IRREGULAR"
         ],
         "tokens": [
-          "sai",
-          "tu",
-          "ballare"
+          "io",
+          "a",
+          "Kyoto",
+          "vado"
         ],
         "type": "reorder"
       }
@@ -1915,6 +2061,168 @@
       "source_es": "Tú estás ahí.",
       "target_error_codes": [
         "ERR_PRESENT_IRREGULAR"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A1",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "Dare, dire, sapere, uscire y bere también son irregulares: do, dai, dà; dico, dici, dice; so, sai, sa; esco, esci, esce; bevo, bevi, beve. Uscire cambia la raíz (esco, pero usciamo) y bere usa la raíz antigua bev-. Sapere + infinitivo es «saber hacer algo»: so nuotare (sé nadar)."
+    },
+    "id": "cap_err_present_irregular_2",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2942743_ERR_PRESENT_IRREGULAR_2",
+        "options": [
+          {
+            "correct": true,
+            "text": "Tu sai cos'è?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Tu sa cos'è?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Tu sapete cos'è?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2942743",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "sai"
+        ],
+        "hint_es": "Tú sabes todo.",
+        "id": "it_cloze_s_3781189_ERR_PRESENT_IRREGULAR_2",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3781189",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "text": "Tu ___ tutto.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "tu",
+          "sai",
+          "chi",
+          "è"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_417523_ERR_PRESENT_IRREGULAR_2",
+        "prompt_es": "Ordena las palabras: «Tú sabes quién es.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_417523",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "tokens": [
+          "chi",
+          "sai",
+          "tu",
+          "è"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_5867461_ERR_PRESENT_IRREGULAR_2",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Io usciamo oggi."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Io esci oggi."
+          },
+          {
+            "correct": true,
+            "text": "Io esco oggi."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5867461",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "so"
+        ],
+        "hint_es": "Sé nadar.",
+        "id": "it_cloze_s_1966537_ERR_PRESENT_IRREGULAR_2",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1966537",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "text": "Io ___ nuotare.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "io",
+          "bevo",
+          "alcol"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2283870_ERR_PRESENT_IRREGULAR_2",
+        "prompt_es": "Ordena las palabras: «Yo bebo alcohol.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2283870",
+        "target_error_codes": [
+          "ERR_PRESENT_IRREGULAR_2"
+        ],
+        "tokens": [
+          "bevo",
+          "alcol",
+          "io"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_PRESENT_IRREGULAR_2"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Tu sai com'è."
+      ],
+      "id": "it_translate_s_1682738_ERR_PRESENT_IRREGULAR_2",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1682738",
+      "source_es": "Tú sabes cómo es.",
+      "target_error_codes": [
+        "ERR_PRESENT_IRREGULAR_2"
       ],
       "type": "translate_es_it"
     }

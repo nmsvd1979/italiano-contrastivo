@@ -260,7 +260,8 @@
     "units": [
      "u14",
      "u15",
-     "u16"
+     "u16",
+     "u111"
     ]
    },
    "evidence": {
@@ -306,13 +307,12 @@
    "area": "gramatica",
    "source": "CILS A1",
    "text_es": "Imperativo de «tu» y «voi», afirmativo y negativo",
-   "status": "partial",
-   "gap_es": "Hay práctica del imperativo de «tu» (u62), pero ninguna frase de imperativo afirmativo de «voi» y las explicaciones solo tratan «tu».",
-   "how_es": "Ampliar u62 (o una cápsula de A2) con el imperativo de «voi».",
+   "status": "covered",
    "refs": {
     "units": [
      "u62",
-     "u67"
+     "u67",
+     "u112"
     ]
    },
    "evidence": {
@@ -321,7 +321,8 @@
     "in": "sentences",
     "si": [
      "Apri la finestra!",
-     "Non parlare!"
+     "Non parlare!",
+     "Aprite la porta, per favore."
     ],
     "no": [
      "Ho aperto la finestra."

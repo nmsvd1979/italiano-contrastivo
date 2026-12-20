@@ -16721,6 +16721,164 @@
     ]
   },
   {
+    "id": "rd_esci_stasera",
+    "title": "Esci stasera?",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Con quién sale Sara?",
+        "options": [
+          "Sola",
+          "Con su hermano",
+          "Con Marta y Paolo"
+        ],
+        "answer": 2,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué toma Luca?",
+        "options": [
+          "Vino",
+          "Solo agua o jugo",
+          "Cerveza"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Qué no sabe hacer Luca?",
+        "options": [
+          "Nadar",
+          "Bailar",
+          "Cocinar"
+        ],
+        "answer": 1,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿A qué hora salen?",
+        "options": [
+          "A las nueve",
+          "A las diez",
+          "A las ocho"
+        ],
+        "answer": 0,
+        "evidence": 9
+      },
+      {
+        "prompt_es": "¿Qué le da Sara a Luca?",
+        "options": [
+          "Una entrada",
+          "El número de Marta",
+          "Dinero"
+        ],
+        "answer": 1,
+        "evidence": 9
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_esci_stasera_00",
+        "it": "Ciao Sara! Esci stasera?",
+        "es": "¡Hola, Sara! ¿Sales esta noche?",
+        "speaker": "Luca",
+        "audio": "59450aa32c0f"
+      },
+      {
+        "id": "rd_esci_stasera_01",
+        "it": "Sì, esco con Marta e Paolo. E tu?",
+        "es": "Sí, salgo con Marta y Paolo. ¿Y tú?",
+        "speaker": "Sara",
+        "audio": "90fcaec95354",
+        "voice": 2
+      },
+      {
+        "id": "rd_esci_stasera_02",
+        "it": "Non so. Cosa fate?",
+        "es": "No sé. ¿Qué hacen?",
+        "speaker": "Luca",
+        "audio": "3fbc45f040ea"
+      },
+      {
+        "id": "rd_esci_stasera_03",
+        "it": "Andiamo in un bar del centro e beviamo qualcosa.",
+        "es": "Vamos a un bar del centro y tomamos algo.",
+        "speaker": "Sara",
+        "audio": "bc2a904cdb34",
+        "voice": 2
+      },
+      {
+        "id": "rd_esci_stasera_04",
+        "it": "Io non bevo alcol. Bevo solo acqua o succo.",
+        "es": "Yo no tomo alcohol. Solo tomo agua o jugo.",
+        "speaker": "Luca",
+        "audio": "8549ef5c37c6"
+      },
+      {
+        "id": "rd_esci_stasera_05",
+        "it": "Va bene! Anche Paolo beve solo acqua.",
+        "es": "¡Está bien! Paolo también toma solo agua.",
+        "speaker": "Sara",
+        "audio": "7a3d69e95a8c",
+        "voice": 2
+      },
+      {
+        "id": "rd_esci_stasera_06",
+        "it": "C'è musica? Io non so ballare!",
+        "es": "¿Hay música? ¡Yo no sé bailar!",
+        "speaker": "Luca",
+        "audio": "d0b3a1b7accf"
+      },
+      {
+        "id": "rd_esci_stasera_07",
+        "it": "Marta dice che c'è musica dal vivo, ma non balliamo.",
+        "es": "Marta dice que hay música en vivo, pero no bailamos.",
+        "speaker": "Sara",
+        "audio": "d08252e6b91e",
+        "voice": 2
+      },
+      {
+        "id": "rd_esci_stasera_08",
+        "it": "Allora vengo. A che ora uscite?",
+        "es": "Entonces voy. ¿A qué hora salen?",
+        "speaker": "Luca",
+        "audio": "be23018a6bb4"
+      },
+      {
+        "id": "rd_esci_stasera_09",
+        "it": "Usciamo alle nove. Ti do il numero di Marta.",
+        "es": "Salimos a las nueve. Te doy el número de Marta.",
+        "speaker": "Sara",
+        "audio": "d26279ee2543",
+        "voice": 2
+      },
+      {
+        "id": "rd_esci_stasera_10",
+        "it": "Grazie! Dico a mio fratello di venire?",
+        "es": "¡Gracias! ¿Le digo a mi hermano que venga?",
+        "speaker": "Luca",
+        "audio": "60b6c7aa7f1f"
+      },
+      {
+        "id": "rd_esci_stasera_11",
+        "it": "Sì, certo! Più siamo, meglio è.",
+        "es": "¡Sí, claro! Cuantos más seamos, mejor.",
+        "speaker": "Sara",
+        "audio": "538841fd9825",
+        "voice": 2
+      }
+    ]
+  },
+  {
     "id": "rd_eurochocolate",
     "title": "Che cosa è successo a Perugia?",
     "level": "A2",
@@ -17798,6 +17956,162 @@
         "es": "¡Ah, muy bien! ¡Quizás yo también voy mañana!",
         "speaker": "Artemisia",
         "audio": "74c3a037fb9a"
+      }
+    ]
+  },
+  {
+    "id": "rd_in_classe_ragazzi",
+    "title": "Ragazzi, aprite il libro!",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué deben hacer al entrar?",
+        "options": [
+          "Cerrar la puerta",
+          "Sentarse en el suelo",
+          "Abrir la ventana"
+        ],
+        "answer": 0,
+        "evidence": 0
+      },
+      {
+        "prompt_es": "¿En qué página abren el libro?",
+        "options": [
+          "Diez",
+          "Treinta",
+          "Veinte"
+        ],
+        "answer": 2,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Qué tiene que hacer Anna?",
+        "options": [
+          "Comprar el libro",
+          "Leer con Marco",
+          "Salir de la clase"
+        ],
+        "answer": 1,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Qué no deben usar?",
+        "options": [
+          "El cuaderno",
+          "El teléfono",
+          "El libro"
+        ],
+        "answer": 1,
+        "evidence": 9
+      },
+      {
+        "prompt_es": "¿Qué estudian para mañana?",
+        "options": [
+          "Las palabras de la página veinte",
+          "Un diálogo nuevo",
+          "Los números"
+        ],
+        "answer": 0,
+        "evidence": 11
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_in_classe_ragazzi_00",
+        "it": "Buongiorno, ragazzi! Entrate e chiudete la porta, per favore.",
+        "es": "¡Buenos días, chicos! Entren y cierren la puerta, por favor.",
+        "speaker": "Professoressa",
+        "audio": "3a58047fe3e0"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_01",
+        "it": "Buongiorno, professoressa!",
+        "es": "¡Buenos días, profesora!",
+        "speaker": "Studenti",
+        "audio": "9fd9ea56b8b9",
+        "voice": 2
+      },
+      {
+        "id": "rd_in_classe_ragazzi_02",
+        "it": "Prendete il libro e aprite a pagina venti.",
+        "es": "Tomen el libro y ábranlo en la página veinte.",
+        "speaker": "Professoressa",
+        "audio": "fdd05db2e9d3"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_03",
+        "it": "Scusi, io non ho il libro.",
+        "es": "Disculpe, yo no tengo el libro.",
+        "speaker": "Anna",
+        "audio": "aa29f6bcab32",
+        "voice": 2
+      },
+      {
+        "id": "rd_in_classe_ragazzi_04",
+        "it": "Va bene, Anna. Leggi con Marco.",
+        "es": "Está bien, Anna. Lee con Marco.",
+        "speaker": "Professoressa",
+        "audio": "9b6622f3e83f"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_05",
+        "it": "Adesso ascoltate il dialogo e ripetete.",
+        "es": "Ahora escuchen el diálogo y repitan.",
+        "speaker": "Professoressa",
+        "audio": "6a4de82bc67c"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_06",
+        "it": "Possiamo scrivere le parole nuove?",
+        "es": "¿Podemos escribir las palabras nuevas?",
+        "speaker": "Marco",
+        "audio": "9a8df9c8bf92",
+        "voice": 2
+      },
+      {
+        "id": "rd_in_classe_ragazzi_07",
+        "it": "Sì, scrivete le parole nel quaderno.",
+        "es": "Sí, escriban las palabras en el cuaderno.",
+        "speaker": "Professoressa",
+        "audio": "c43f313d404a"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_08",
+        "it": "Ora lavorate in coppia: fate tre domande al compagno.",
+        "es": "Ahora trabajen en parejas: háganle tres preguntas al compañero.",
+        "speaker": "Professoressa",
+        "audio": "1b5b83e33566"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_09",
+        "it": "Parlate piano, per favore, e non usate il telefono!",
+        "es": "Hablen bajo, por favor, ¡y no usen el teléfono!",
+        "speaker": "Professoressa",
+        "audio": "c50a2cb282a2"
+      },
+      {
+        "id": "rd_in_classe_ragazzi_10",
+        "it": "Va bene!",
+        "es": "¡Está bien!",
+        "speaker": "Studenti",
+        "audio": "472e2bcedbe6",
+        "voice": 2
+      },
+      {
+        "id": "rd_in_classe_ragazzi_11",
+        "it": "Bravi! Per domani, studiate le parole della pagina venti.",
+        "es": "¡Muy bien! Para mañana, estudien las palabras de la página veinte.",
+        "speaker": "Professoressa",
+        "audio": "5c3cd808a94e"
       }
     ]
   },

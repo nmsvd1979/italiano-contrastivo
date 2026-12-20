@@ -1,0 +1,879 @@
+[
+ {
+  "id": "s_5055809",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ellos no dan nada.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5055807",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ellos no dan nada.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5025188",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Yo siempre les doy algo a los mendigos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2041888",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Yo le digo todo a Tom.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3058658",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Gramatical, pero la cita aislada «Sono John» resulta extraña sin contexto. / auditor 2: Cita sin contexto («Digo: soy John»); sentido poco claro para A1."
+ },
+ {
+  "id": "s_2845401",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella siempre dice que no.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_934441",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él siempre dice la verdad.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3758946",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él siempre dice lo mismo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5528082",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella siempre dice cosas lindas de él.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5528080",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella siempre dice cosas lindas de él.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3349880",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Cada día él dice algo distinto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3102560",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Gramatical, pero el sentido es poético y poco claro para A1. / auditor 2: Frase extraña (letra de canción), depende de contexto."
+ },
+ {
+  "id": "s_1550279",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él siempre dice cosas feas de su esposa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4930538",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: El partitivo «delle bugie» en frase negativa es menos natural que «non dice mai bugie». / auditor 2: Correcta y natural; la forma errada no cabe."
+ },
+ {
+  "id": "s_6688210",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella siempre dice lo que piensa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6688207",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella siempre dice lo que piensa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7122873",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Usa congiuntivo passato («l'abbia fatto»), muy por encima de A1. / auditor 2: Lleva congiuntivo passato (l'abbia fatto), fuera de A1."
+ },
+ {
+  "id": "s_3068314",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella dice que le gustan las flores.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7122875",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Usa congiuntivo passato («lo abbia fatto»), muy por encima de A1. / auditor 2: Lleva congiuntivo passato (lo abbia fatto), fuera de A1."
+ },
+ {
+  "id": "s_2169462",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él dice que la verdura cruda es más sana.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2611933",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él dice que tiene que ir a Viena pasado mañana.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2920349",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Tú nunca dices que me amas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4430520",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella nunca dice que me ama.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4430523",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ustedes nunca dicen que me aman.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_399293",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Qualsiasi cosa faccia» exige congiuntivo y es ambigua en persona; no es A1. / auditor 2: Congiuntivo y sujeto ambiguo (qualsiasi cosa faccia): nivel B1."
+ },
+ {
+  "id": "s_5867461",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Hoy salgo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2969468",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Salgo en una hora.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2969467",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Salgo en una hora.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5243730",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él rara vez sale los domingos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7161408",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella rara vez sale los domingos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5502487",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Nunca salgo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3531866",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "No salgo mucho.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2696715",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Coloquial («tizio») y con connotación despectiva sobre la vida amorosa de una mujer. / auditor 2: Registro coloquial (tizio) y contenido despectivo; poco útil."
+ },
+ {
+  "id": "s_2060755",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él nunca sale cuando está oscuro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2534768",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Bebes cerveza?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782348",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Bebes café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5723791",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Bebo café.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2283870",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Yo bebo alcohol.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2534770",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella bebe cerveza?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2768817",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él bebe mucho.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782350",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella bebe café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4174220",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Bevo l'acqua» aislada suena menos natural que «bevo acqua» para el sentido general. / auditor 2: Correcta; el artículo indica agua concreta, menos natural que «bevo acqua»."
+ },
+ {
+  "id": "s_1129774",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él bebe demasiado.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2534772",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes beben cerveza?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782355",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes beben café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782349",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Bebes café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11229584",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Nosotros bebemos agua.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782352",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella bebe café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_470168",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Sentido poco claro sin contexto («bebemos todo»). / auditor 2: Sentido extraño sin contexto («bebemos todo»)."
+ },
+ {
+  "id": "s_3043109",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Solo bebo agua.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3782357",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes beben café?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11710180",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Bebes cerveza o vino?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5898582",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Bebes demasiado café.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5898584",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Ella bebe demasiado café.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1158608",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Él bebe demasiado alcohol.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11710183",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella bebe cerveza o vino?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2551053",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Sé cantar.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2748483",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella sabe esquiar?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1966537",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Sé nadar.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6041763",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "Sé leer.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2748481",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Sabes esquiar?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4360143",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella sabe nadar?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4242609",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Danzare» es formal o artístico; lo natural es «Sai ballare?». / auditor 2: Correcta; «danzare» es más formal que «ballare»."
+ },
+ {
+  "id": "s_4242604",
+  "codigo": "ERR_PRESENT_IRREGULAR_2",
+  "veredicto": "keep",
+  "espanol": "¿Ella sabe bailar?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2020813",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Voy con Tom.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4892109",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Voy a Kioto.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1169484",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Voy a la escuela.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1916691",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Voy al teatro.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13044759",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Ando a caballo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5867463",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Vado fuori oggi» suena a calco; lo natural es «Esco oggi». / auditor 2: Calco del inglés «go out»; lo natural es «Oggi esco»."
+ },
+ {
+  "id": "s_4504940",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Voy ahí todos los años.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3068756",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Vamos a Boston.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3891707",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¡Estoy loco por ella!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3700280",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¡Estoy loco por él!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3700282",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¡Estoy loca por él!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_409819",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él va allá todos los días.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3416140",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «fare le regole» equivale a «poner las reglas». / auditor 2: Calco del inglés «I make the rules»; en italiano suena más natural «Le regole le faccio io»."
+ },
+ {
+  "id": "s_3566139",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él cumple con su deber.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2934036",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Insulto («fai schifo»). / auditor 2: Insulto («das asco»)."
+ },
+ {
+  "id": "s_2934038",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Insulto («fa schifo»). / auditor 2: Insulto («da asco»)."
+ },
+ {
+  "id": "s_10768746",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Ella siempre está haciendo algo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5187969",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Hago muchas preguntas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2934040",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Insulto («fate schifo»). / auditor 2: Insulto («dan asco»)."
+ },
+ {
+  "id": "s_4150316",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Ella hace esto todos los días?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5020653",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Todos cometemos errores.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4150314",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Haces esto todos los días?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3157026",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «In continuo» no es idiomático para «todo el tiempo»; lo natural es «di continuo». / auditor 2: «in continuo» es poco natural; lo normal es «continuamente»."
+ },
+ {
+  "id": "s_5020654",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Todas nosotras cometemos errores.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1838959",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Yo hago todo el trabajo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7072353",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Ella rara vez desayuna.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1668672",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: «Fare lo sbruffone» es coloquial y poco esperable en A1. / auditor 2: Correcta; «fare lo sbruffone» es A2."
+ },
+ {
+  "id": "s_4542079",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él desayuna allí a menudo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4150318",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes hacen esto todos los días?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3862716",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él hace preguntas sobre su padre.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1655831",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Ella se ducha todos los días?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5284795",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Yo hago las cosas a mi manera.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2055950",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él se baña todas las mañanas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5036332",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él se da un baño todas las mañanas.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8552799",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Ella también viene?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10735603",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Ella viene conmigo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3441837",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Vengo el viernes.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3340812",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Kioto.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2394512",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Tokio.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2394545",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Malta.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10148782",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Madrid.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2559977",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Boston.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3471659",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Topónimo oscuro (Urumqi) poco útil para A1; la pivote además cambiaba la persona. / auditor 2: Correcta; ciudad poco conocida pero sin problema."
+ },
+ {
+  "id": "s_4611040",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Eres de Boston?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1992551",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "¿Vienes seguido por aquí?",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3471661",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Topónimo oscuro (Urumqi) poco útil para A1; la pivote además cambiaba la persona. / auditor 2: Correcta; «Lei» también podría ser usted."
+ },
+ {
+  "id": "s_2394502",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Soy de Sapporo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1082483",
+  "codigo": "ERR_PRESENT_IRREGULAR",
+  "veredicto": "keep",
+  "espanol": "Él es de París.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

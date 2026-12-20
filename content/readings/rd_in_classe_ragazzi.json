@@ -1,0 +1,141 @@
+{
+  "id": "rd_in_classe_ragazzi",
+  "title": "Ragazzi, aprite il libro!",
+  "level": "A1",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Diálogo escrito por la IA para la unidad u112 (imperativo de voi), con las órdenes típicas de la clase; contrasta con el imperativo de tú («Leggi con Marco»).",
+  "sentences": [
+    {
+      "id": "rd_in_classe_ragazzi_00",
+      "it": "Buongiorno, ragazzi! Entrate e chiudete la porta, per favore.",
+      "es": "¡Buenos días, chicos! Entren y cierren la puerta, por favor.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_01",
+      "it": "Buongiorno, professoressa!",
+      "es": "¡Buenos días, profesora!",
+      "speaker": "Studenti"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_02",
+      "it": "Prendete il libro e aprite a pagina venti.",
+      "es": "Tomen el libro y ábranlo en la página veinte.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_03",
+      "it": "Scusi, io non ho il libro.",
+      "es": "Disculpe, yo no tengo el libro.",
+      "speaker": "Anna"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_04",
+      "it": "Va bene, Anna. Leggi con Marco.",
+      "es": "Está bien, Anna. Lee con Marco.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_05",
+      "it": "Adesso ascoltate il dialogo e ripetete.",
+      "es": "Ahora escuchen el diálogo y repitan.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_06",
+      "it": "Possiamo scrivere le parole nuove?",
+      "es": "¿Podemos escribir las palabras nuevas?",
+      "speaker": "Marco"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_07",
+      "it": "Sì, scrivete le parole nel quaderno.",
+      "es": "Sí, escriban las palabras en el cuaderno.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_08",
+      "it": "Ora lavorate in coppia: fate tre domande al compagno.",
+      "es": "Ahora trabajen en parejas: háganle tres preguntas al compañero.",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_09",
+      "it": "Parlate piano, per favore, e non usate il telefono!",
+      "es": "Hablen bajo, por favor, ¡y no usen el teléfono!",
+      "speaker": "Professoressa"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_10",
+      "it": "Va bene!",
+      "es": "¡Está bien!",
+      "speaker": "Studenti"
+    },
+    {
+      "id": "rd_in_classe_ragazzi_11",
+      "it": "Bravi! Per domani, studiate le parole della pagina venti.",
+      "es": "¡Muy bien! Para mañana, estudien las palabras de la página veinte.",
+      "speaker": "Professoressa"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué deben hacer al entrar?",
+      "options": [
+        "Abrir la ventana",
+        "Cerrar la puerta",
+        "Sentarse en el suelo"
+      ],
+      "answer": 1,
+      "evidence": 0
+    },
+    {
+      "prompt_es": "¿En qué página abren el libro?",
+      "options": [
+        "Diez",
+        "Veinte",
+        "Treinta"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Qué tiene que hacer Anna?",
+      "options": [
+        "Leer con Marco",
+        "Salir de la clase",
+        "Comprar el libro"
+      ],
+      "answer": 0,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Qué no deben usar?",
+      "options": [
+        "El cuaderno",
+        "El teléfono",
+        "El libro"
+      ],
+      "answer": 1,
+      "evidence": 9
+    },
+    {
+      "prompt_es": "¿Qué estudian para mañana?",
+      "options": [
+        "Las palabras de la página veinte",
+        "Un diálogo nuevo",
+        "Los números"
+      ],
+      "answer": 0,
+      "evidence": 11
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

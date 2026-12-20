@@ -154,6 +154,7 @@
         "u01",
         "u02",
         "u41",
+        "u50",
         "u108",
         "u20",
         "u71"
@@ -223,11 +224,11 @@
       ],
       "units": [
         "u16",
+        "u111",
         "u17",
         "u36",
         "u30",
         "u63",
-        "u50",
         "u68",
         "u69"
       ],
@@ -412,7 +413,8 @@
         "u58",
         "u08",
         "u62",
-        "u67"
+        "u67",
+        "u112"
       ],
       "entry_reading": "rd_viaggio",
       "roleplays": [],
@@ -1329,7 +1331,7 @@
       "id": "u16",
       "level": "A1",
       "title": "Andare, fare, stare, venire: vado, faccio",
-      "goal_es": "Las formas irregulares más usadas: vado, faccio, sto, vengo, do, dico, so, esco.",
+      "goal_es": "Las formas irregulares más usadas: vado, faccio, sto, vengo.",
       "codes": [
         "ERR_PRESENT_IRREGULAR"
       ],
@@ -1337,6 +1339,20 @@
       "ficha_es": "Cuatro verbos muy usados e irregulares: andare (vado, vai, va, andiamo, andate, vanno), fare (faccio, fai, fa, facciamo, fate, fanno), stare (sto, stai, sta, stiamo, state, stanno), venire (vengo, vieni, viene, veniamo, venite, vengono).\n\nStare sirve para «estar» en la salud y en estar + gerundio (sto mangiando), y essere para el resto. Fare entra en muchas expresiones: fare colazione (desayunar), fare una doccia, fa caldo (hace calor).",
       "readings": [
         "rd_stasera"
+      ]
+    },
+    {
+      "id": "u111",
+      "level": "A1",
+      "title": "Dare, dire, sapere, uscire, bere: do, dico, so",
+      "goal_es": "Otros cinco irregulares de todos los días: do, dico, so, esco, bevo; y «so + infinitivo» (so nuotare).",
+      "codes": [
+        "ERR_PRESENT_IRREGULAR_2"
+      ],
+      "why_here": "Después de andare, fare, stare y venire: completan los irregulares del presente que los manuales enseñan en A1.",
+      "ficha_es": "Cinco verbos irregulares más: dare (do, dai, dà, diamo, date, danno), dire (dico, dici, dice, diciamo, dite, dicono), sapere (so, sai, sa, sappiamo, sapete, sanno), uscire (esco, esci, esce, usciamo, uscite, escono), bere (bevo, bevi, beve, beviamo, bevete, bevono).\n\nUscire cambia la raíz: esco y escono, pero usciamo y uscite. Bere toma la raíz bev- en todas las personas. «Dà» (él da) lleva tilde para no confundirse con «da» (desde).\n\nSapere + infinitivo es «saber hacer algo», como en español: so nuotare (sé nadar), non so cucinare (no sé cocinar). Para «conocer» a una persona o un lugar se usa conoscere.",
+      "readings": [
+        "rd_esci_stasera"
       ]
     },
     {
@@ -2276,6 +2292,20 @@
       "ficha_es": "Para prohibir o pedir que no hagan algo se usa non + infinitivo: Non parlare! Non mangiare qui! Non dormire! (con «tu»). El español usa una forma distinta del verbo (no hables), pero en italiano «Non parli» significa «tú no hablas», no una orden.\n\nAfirmativo: Parla! Mangia! Apri! Negativo: Non parlare! Non mangiare! Non aprire!",
       "readings": [
         "rd_professore"
+      ]
+    },
+    {
+      "id": "u112",
+      "level": "A1",
+      "title": "Órdenes a varios: aprite, parlate",
+      "goal_es": "Dar una orden a varias personas (voi): Aprite la porta!, Venite qui!, no «Aprano» ni «Vengano».",
+      "codes": [
+        "ERR_IMPERATIVO_VOI"
+      ],
+      "why_here": "Después del imperativo de tú: en clase, en casa o con amigos se habla a varios a la vez.",
+      "ficha_es": "El imperativo de voi es igual al presente de voi: parlate (hablen), aprite (abran), leggete (lean), venite (vengan), fate (hagan), andate (vayan), dite (digan).\n\nEl «ustedes» de América usa el subjuntivo: «¡Abran!», «¡Vengan!». Copiarlo da «Aprano!», «Vengano!», que en italiano es otra cosa (el mandato formal a varias personas, muy raro hoy). Con amigos, en familia o en clase va la forma de voi.\n\nNegativo: non + forma de voi: Non parlate! (¡No hablen!), Non toccate! (¡No toquen!).",
+      "readings": [
+        "rd_in_classe_ragazzi"
       ]
     },
     {

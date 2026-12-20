@@ -1,0 +1,811 @@
+[
+ {
+  "id": "s_1115456",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «¡Váyanse!» es despectivo; depende del contexto. / auditor 2: Correcta y frecuente; tono algo brusco."
+ },
+ {
+  "id": "s_1275478",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Vengan aquí!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4560476",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Bajen!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5332514",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Vayan, adelante!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4209344",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Hagan algo!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4564774",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Digan algo!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4390187",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Quédense sentados!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1231788",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Tengan cuidado!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1252682",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Fate del rumore» es poco útil y algo raro fuera de contexto. / auditor 2: Correcta pero sin contexto resulta rara para un principiante."
+ },
+ {
+  "id": "s_14040760",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «quello» como pronombre depende del contexto. / auditor 2: Correcta y simple."
+ },
+ {
+  "id": "s_1520657",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Sigan así!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2620476",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Escuchen todos!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2848333",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Vulgar e insultante. / auditor 2: Vulgar (insulto)."
+ },
+ {
+  "id": "s_3863278",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Llamen a casa!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4244048",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Abran la puerta!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4390199",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Quédense sentados!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4390200",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Quédense sentadas!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5293554",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Guardate quello» suele señalar a una persona; ambiguo fuera de contexto. / auditor 2: Natural."
+ },
+ {
+  "id": "s_5332519",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Correcta, aunque «dietro di voi» sería más completo. / auditor 2: Lo natural sería «Guardate dietro (di voi)!»; suena incompleta."
+ },
+ {
+  "id": "s_5332574",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Sin comillas en «per favore» la frase es ambigua. / auditor 2: Ambigua: «digan por favor» (la palabra) o fórmula de cortesía; confusa sin comillas."
+ },
+ {
+  "id": "s_998814",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Escriban pronto!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11082293",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Coman el pan!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4381733",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Es una afirmación («están bromeando»), no un imperativo. / auditor 2: No es imperativo: «¡Están bromeando!» (afirmación)."
+ },
+ {
+  "id": "s_4582808",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Escuchen esto!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4754465",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Calco del dicho «cherchez la femme»; raro para A1. / auditor 2: Calco del francés «cherchez la femme»; extraña sin contexto."
+ },
+ {
+  "id": "s_11737408",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Piensen en grande!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_14040782",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Vengan a comer!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2723765",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Situación de delito; poco útil para A1. / auditor 2: Correcta; «prendere» = atrapar."
+ },
+ {
+  "id": "s_5184515",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Intenten nadar!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_8667357",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Grosero («cierren la boca»). / auditor 2: Se entiende como «¡cállense!» de forma grosera."
+ },
+ {
+  "id": "s_1192890",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Niños, escuchen!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3693314",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Llamen al médico!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4564339",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, vengan.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5664186",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Por favor, váyanse/vayan» depende del contexto; puede ser descortés. / auditor 2: Correcta y cortés."
+ },
+ {
+  "id": "s_13966970",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Contenido romántico raro y con subjuntivo; no es A1. / auditor 2: Rara («déjenme amarlos») y de estructura avanzada (lasciate che + subjuntivo)."
+ },
+ {
+  "id": "s_14040766",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Coman despacio!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3322980",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Mettete giù le mani» suena a orden policial o «quiten las manos»; ambiguo. / auditor 2: Correcta; «mettere giù» es locución de A2."
+ },
+ {
+  "id": "s_3487634",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Llamen al doctor!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4454",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Llamen a la policía!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3139566",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Que tengan un buen viaje!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10451292",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Sigan las instrucciones!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1128745",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Traigan pizza y cerveza!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13832367",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Sigan aprendiendo!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2001421",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Miren cómo corren!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3159035",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, escuchen.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3538984",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Coman fruta!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4567097",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, esperen.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11538943",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Tomen una decisión!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4561906",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, continúen.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_622688",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Abran un poco la puerta!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10157579",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Lean buenos libros!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13962022",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Repitan su nombre!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2427225",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Quédense aquí, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3157246",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: «Manos arriba»: contexto de asalto o policía. / auditor 2: Correcta, pero evoca un arresto o asalto («¡manos arriba!»)."
+ },
+ {
+  "id": "s_4517672",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Miren a la mujer de allá!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_698745",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Pregúntenle a un policía!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5282992",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, digan algo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6177025",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Malsonante («dannata»). / auditor 2: Lenguaje grosero («dannata»)."
+ },
+ {
+  "id": "s_13719078",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Quédense en casa. ¡No salgan!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1543232",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, quédense sentados.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5446741",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, vuelvan a casa.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5597361",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Hablen conmigo, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6468074",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Escriban frases cortas!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9948353",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Vuelvan aquí de inmediato!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9948354",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_9948353 (qua/qui). / auditor 2: Correcta; casi duplicado de s_9948353. / casi duplicada de otra frase aprobada"
+ },
+ {
+  "id": "s_2482900",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «Quédese con el vuelto» se dice a un camarero (Lei); en plural lo formal «Tengano» es plausible. / auditor 2: Se dice normalmente a una sola persona (camarero, taxista); el plural es poco natural."
+ },
+ {
+  "id": "s_710683",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Abran la puerta, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11862095",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Tomen la miel y la mantequilla!",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1574197",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Den vuelta la página, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1724576",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: «Leggete il metro» es raro y ambiguo (medidor/metro). / auditor 2: Rara y ambigua («metro» = regla/medidor); poco útil."
+ },
+ {
+  "id": "s_3413745",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «le altre» depende del contexto. / auditor 2: Depende del contexto («las otras» ¿qué?)."
+ },
+ {
+  "id": "s_12253669",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Apaguen la radio, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1246717",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Hablen más fuerte, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13323902",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Orden brusca a sirvientes; con camareros se usaría lo formal. / auditor 2: Tono de orden a sirvientes; rara para un principiante."
+ },
+ {
+  "id": "s_1871487",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Contexto de tienda: el personal podría usar el formal; no es entre amigos. / auditor 2: Situación real; útil."
+ },
+ {
+  "id": "s_2681286",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Al teléfono se habla a una persona, normalmente con «Lei». / auditor 2: Al teléfono se suele dirigir a una persona («Rimanga in linea»); plural poco natural."
+ },
+ {
+  "id": "s_2754427",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, hablen más fuerte.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2874865",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Tomen un libro y léanlo!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3413747",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «gli altri» depende del contexto. / auditor 2: Depende del contexto («los otros» ¿quiénes?)."
+ },
+ {
+  "id": "s_3503455",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Cierren la puerta, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_350407",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Quédense de pie, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11776970",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Malsonante («dannato»). / auditor 2: Lenguaje grosero («dannato»)."
+ },
+ {
+  "id": "s_2511999",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, esperen media hora.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3351490",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, abran la ventana.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4483194",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Hablen despacio, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11546740",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, repitan después de mí.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4207836",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Mirar a una mujer: matiz potencialmente inapropiado y dependiente del contexto. / auditor 2: Puede sonar a comentario indiscreto sobre una mujer; contexto dudoso."
+ },
+ {
+  "id": "s_7779423",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Rara y con «lasciate che» + subjuntivo; no es A1. / auditor 2: Rara y avanzada (lasciate che + subjuntivo con pronombre)."
+ },
+ {
+  "id": "s_886422",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Quédense tranquilos y pórtense bien!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3778851",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Cierren la ventana, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4939186",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, lean este libro.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3595450",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: «biro» es estándar pero coloquial; preferir la variante con «penna». / auditor 2: Correcta; «biro» es coloquial pero común. / casi duplicada de otra frase aprobada"
+ },
+ {
+  "id": "s_4473759",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, lean las instrucciones.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3595449",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, escriban con un bolígrafo.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4473765",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Situación de asalto. / auditor 2: Escena de robo."
+ },
+ {
+  "id": "s_4473766",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: Situación de asalto. / auditor 2: Escena de robo."
+ },
+ {
+  "id": "s_4626861",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, esperen cinco minutos.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5403591",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, díganle a Tom que espere.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1700262",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "doubt",
+  "nivel": "A1",
+  "nota": "auditor 1: Contexto alarmante (llamar a la policía al llegar a casa). / auditor 2: Dos imperativos voi; algo dramática pero aceptable."
+ },
+ {
+  "id": "s_4179094",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Intenten demostrar que tienen razón!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13922764",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Apaguen la luz de la cocina, por favor.",
+  "nivel": "A1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_14022563",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, elijan una contraseña más segura.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1073965",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, agreguen mi nombre a la lista.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9730487",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "¡Tomen al menos dos vasos de leche al día!",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_12256594",
+  "codigo": "ERR_IMPERATIVO_VOI",
+  "veredicto": "keep",
+  "espanol": "Por favor, denle de comer al perro todos los días.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

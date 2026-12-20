@@ -16,7 +16,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3591,
+    "Guybrush88": 3749,
     "Hachiko": 1,
     "Heracleum": 41,
     "IA (Claude)": 198,
@@ -42,7 +42,7 @@
     "Safari": 2,
     "Shadd": 17,
     "Shishir": 6,
-    "Sirio60": 23,
+    "Sirio60": 24,
     "Sofia1789": 6,
     "Solalwliet": 1,
     "Tajador": 1,
@@ -74,12 +74,12 @@
     "bjoky": 1,
     "bruno_b": 12,
     "capiceddhra": 2,
-    "carlosalberto": 112,
+    "carlosalberto": 116,
     "chinro": 2,
     "ciampix": 3,
     "davzog": 1,
     "dif1754": 1,
-    "dnnywld": 80,
+    "dnnywld": 81,
     "dpu": 1,
     "elgranjuego": 5,
     "ema_rega": 2,
@@ -111,7 +111,7 @@
     "manu": 1,
     "marco87": 21,
     "marcospinello": 1,
-    "martin": 47,
+    "martin": 48,
     "matsuteo": 5,
     "mervert1": 1,
     "meursault": 6,
@@ -135,7 +135,7 @@
     "samir_t": 1,
     "saverius": 2,
     "scooby": 1,
-    "shoras": 36,
+    "shoras": 37,
     "simonaio": 1,
     "sixtynine": 7,
     "skywatcher": 3,
@@ -147,7 +147,7 @@
     "ver": 15,
     "viorayli": 1,
     "wuiwie": 1,
-    "zhou24": 11
+    "zhou24": 12
   },
   "codes": {
     "ERR_ACCENT_TRANSFER": 54,
@@ -193,6 +193,7 @@
     "ERR_IMPERATIVO_LEI": 45,
     "ERR_IMPERATIVO_NEG": 49,
     "ERR_IMPERATIVO_PRONOMI": 48,
+    "ERR_IMPERATIVO_VOI": 74,
     "ERR_IMPERFETTO_FORMA": 44,
     "ERR_INDEFINITE_ARTICLE": 38,
     "ERR_INDEFINITI": 44,
@@ -221,7 +222,8 @@
     "ERR_PRESENT_ARE": 82,
     "ERR_PRESENT_ERE_IRE": 72,
     "ERR_PRESENT_ESSERE_AVERE": 78,
-    "ERR_PRESENT_IRREGULAR": 75,
+    "ERR_PRESENT_IRREGULAR": 79,
+    "ERR_PRESENT_IRREGULAR_2": 89,
     "ERR_PRESENT_MODAL": 75,
     "ERR_PRIMA_DI": 71,
     "ERR_PRONOME_TONICO": 30,
@@ -346,17 +348,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3533,
-    "A2": 2032,
+    "A1": 3661,
+    "A2": 2071,
     "B1": 155,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5701,
+    "llm-audit": 5868,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2667,
-    "llm": 3060
+    "direct": 2674,
+    "llm": 3220
   }
 }

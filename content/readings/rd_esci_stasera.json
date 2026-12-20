@@ -1,0 +1,141 @@
+{
+  "id": "rd_esci_stasera",
+  "title": "Esci stasera?",
+  "level": "A1",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Diálogo escrito por la IA para la unidad u111 (dare, dire, sapere, uscire, bere) con vocabulario de A1; no hay un texto abierto de nivel A1 con estos cinco verbos.",
+  "sentences": [
+    {
+      "id": "rd_esci_stasera_00",
+      "it": "Ciao Sara! Esci stasera?",
+      "es": "¡Hola, Sara! ¿Sales esta noche?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_01",
+      "it": "Sì, esco con Marta e Paolo. E tu?",
+      "es": "Sí, salgo con Marta y Paolo. ¿Y tú?",
+      "speaker": "Sara"
+    },
+    {
+      "id": "rd_esci_stasera_02",
+      "it": "Non so. Cosa fate?",
+      "es": "No sé. ¿Qué hacen?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_03",
+      "it": "Andiamo in un bar del centro e beviamo qualcosa.",
+      "es": "Vamos a un bar del centro y tomamos algo.",
+      "speaker": "Sara"
+    },
+    {
+      "id": "rd_esci_stasera_04",
+      "it": "Io non bevo alcol. Bevo solo acqua o succo.",
+      "es": "Yo no tomo alcohol. Solo tomo agua o jugo.",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_05",
+      "it": "Va bene! Anche Paolo beve solo acqua.",
+      "es": "¡Está bien! Paolo también toma solo agua.",
+      "speaker": "Sara"
+    },
+    {
+      "id": "rd_esci_stasera_06",
+      "it": "C'è musica? Io non so ballare!",
+      "es": "¿Hay música? ¡Yo no sé bailar!",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_07",
+      "it": "Marta dice che c'è musica dal vivo, ma non balliamo.",
+      "es": "Marta dice que hay música en vivo, pero no bailamos.",
+      "speaker": "Sara"
+    },
+    {
+      "id": "rd_esci_stasera_08",
+      "it": "Allora vengo. A che ora uscite?",
+      "es": "Entonces voy. ¿A qué hora salen?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_09",
+      "it": "Usciamo alle nove. Ti do il numero di Marta.",
+      "es": "Salimos a las nueve. Te doy el número de Marta.",
+      "speaker": "Sara"
+    },
+    {
+      "id": "rd_esci_stasera_10",
+      "it": "Grazie! Dico a mio fratello di venire?",
+      "es": "¡Gracias! ¿Le digo a mi hermano que venga?",
+      "speaker": "Luca"
+    },
+    {
+      "id": "rd_esci_stasera_11",
+      "it": "Sì, certo! Più siamo, meglio è.",
+      "es": "¡Sí, claro! Cuantos más seamos, mejor.",
+      "speaker": "Sara"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Con quién sale Sara?",
+      "options": [
+        "Con Marta y Paolo",
+        "Con su hermano",
+        "Sola"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué toma Luca?",
+      "options": [
+        "Vino",
+        "Solo agua o jugo",
+        "Cerveza"
+      ],
+      "answer": 1,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Qué no sabe hacer Luca?",
+      "options": [
+        "Cocinar",
+        "Bailar",
+        "Nadar"
+      ],
+      "answer": 1,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿A qué hora salen?",
+      "options": [
+        "A las ocho",
+        "A las nueve",
+        "A las diez"
+      ],
+      "answer": 1,
+      "evidence": 9
+    },
+    {
+      "prompt_es": "¿Qué le da Sara a Luca?",
+      "options": [
+        "El número de Marta",
+        "Una entrada",
+        "Dinero"
+      ],
+      "answer": 0,
+      "evidence": 9
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}
