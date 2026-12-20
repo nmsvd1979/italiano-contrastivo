@@ -3,7 +3,7 @@ import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
 import { finishRefuerzo } from "../state/progress";
 import { localDate, type Store } from "../state/store";
-import { weakItems, weakSpots, withWriting } from "../state/weak";
+import { recentlyRight, weakItems, weakSpots, withWriting } from "../state/weak";
 import { fromItems, ItemRunner, type RunResult } from "./ItemRunner";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
@@ -15,7 +15,7 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
   useEffect(() => {
     store.allDays().then((days) => {
       const today = localDate(new Date());
-      setItems(withWriting(weakItems(weakSpots(days, pack.course, today).spots.slice(0, 2), pack, today), new Map(pack.sentences.map((s) => [s.id, s]))));   // los 2 temas más flojos, con producción (5.5)
+      setItems(withWriting(weakItems(weakSpots(days, pack.course, today).spots.slice(0, 2), pack, `${today}:${Date.now()}`, 10, recentlyRight(days, today)), new Map(pack.sentences.map((s) => [s.id, s]))));   // los 2 temas más flojos, con producción (5.5)
     });
   }, [store, pack]);
   if (!items) return <p>Cargando…</p>;

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { ContentPack, Course } from "../content/load";
 import type { Item } from "../generated/item";
 import type { DayProgress } from "./store";
-import { WEAK_ACCURACY, WEAK_MIN_ATTEMPTS, weakItems, weakSpots } from "./weak";
+import { recentlyRight, WEAK_ACCURACY, WEAK_MIN_ATTEMPTS, weakItems, weakSpots } from "./weak";
 
 const TODAY = "2026-11-24";
 const course = { units: [{ id: "u1", title: "Essere y avere", codes: ["ERR_A"] }, { id: "u2", title: "Il, lo, l'", codes: ["ERR_B"] }, { id: "u3", title: "Tener", codes: ["ERR_C"] }] } as unknown as Course;
@@ -93,5 +93,33 @@ describe("refuerzo con producción (5.5)", () => {
     expect(out[0]).toBe((items as unknown[])[0]);
     expect(out[1].type).toBe("translate_es_it");
     expect((out[1] as unknown as { source_es: string }).source_es).toBe("Tengo sed.");
+  });
+});
+
+describe("lo que más te cuesta: curarse, no repetir", () => {
+  it("un tema sale de la lista cuando esta semana ya va bien (≥5 intentos y ≥80 %), aunque las 3 semanas sigan bajas", () => {
+    const days = [day("2026-11-05", { ERR_A: { ok: 0, n: 20 } }), day(TODAY, { ERR_A: { ok: 5, n: 5 } })];
+    expect(weakSpots(days, course, TODAY).spots).toEqual([]);
+    const poco = [day("2026-11-05", { ERR_A: { ok: 0, n: 20 } }), day(TODAY, { ERR_A: { ok: 3, n: 3 } })];   // solo 3 intentos esta semana: aún no se puede decir
+    expect(weakSpots(poco, course, TODAY).spots).toHaveLength(1);
+  });
+  const mk = (id: string, sentence: string): Item => ({ id, type: "cloze", sentence_id: sentence, text: "a ___ b", answers: ["x"], requires_server: false, review_status: "validated" }) as unknown as Item;
+  const pack = { itemsByCode: { ERR_A: [mk("a1", "s1"), mk("a2", "s1"), mk("a3", "s2"), mk("a4", "s3"), mk("a5", "s4")] } } as unknown as ContentPack;
+  const spot = { code: "ERR_A", unitId: "u1", title: "t", ok: 1, n: 10, accuracy: 0.1 };
+  it("una oración aparece una sola vez por tanda, aunque tenga varios formatos", () => {
+    const out = weakItems([spot], pack, "x", 10);
+    expect(out.map((i) => (i as unknown as { sentence_id: string }).sentence_id).sort()).toEqual(["s1", "s2", "s3", "s4"]);
+  });
+  it("las oraciones que acertaste esta semana descansan mientras haya otras", () => {
+    const days = [{ ...day(TODAY, {}), answers: [{ id: "a3", ok: true }, { id: "a4", ok: true }, { id: "a5", ok: false }] }] as DayProgress[];
+    const rested = recentlyRight(days, TODAY);
+    expect([...rested].sort()).toEqual(["a3", "a4"]);
+    const out = weakItems([spot], pack, "x", 10, rested);
+    expect(out.map((i) => (i as unknown as { sentence_id: string }).sentence_id)).not.toContain("s2");
+  });
+  it("otra semilla da otra tanda (no es siempre la misma)", () => {
+    const many = { itemsByCode: { ERR_A: Array.from({ length: 30 }, (_, i) => mk(`b${i}`, `s${i}`)) } } as unknown as ContentPack;
+    const ids = (seed: string) => weakItems([spot], many, seed, 5).map((i) => i.id).join();
+    expect(new Set([ids("a"), ids("b"), ids("c"), ids("d")]).size).toBeGreaterThan(1);
   });
 });
