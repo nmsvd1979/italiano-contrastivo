@@ -7,7 +7,7 @@ export type Verb = { inf: string; es: string; level: string; group: string; aux:
 export type VerbsDoc = { source: { name: string; authors: string; license: string; url: string; note_es: string }; persons: string[]; verbs: Verb[] };
 export const TENSE_LABEL: Record<Tense, string> = { presente: "Presente", imperfetto: "Imperfetto", futuro: "Futuro" };
 export const GROUP_ORDER = ["irregular", "-are", "-ere", "-ire", "-ire (-isc-)"];
-export const GROUP_LABEL: Record<string, string> = { irregular: "Irregulares de uso diario", "-are": "Regulares en -are", "-ere": "Regulares en -ere", "-ire": "Regulares en -ire", "-ire (-isc-)": "En -ire con -isc- (capisco)" };
+export const GROUP_LABEL: Record<string, string> = { irregular: "Irregulares de uso diario", "-are": "Regulares en -are", "-ere": "En -ere (participio a menudo irregular)", "-ire": "Regulares en -ire", "-ire (-isc-)": "En -ire con -isc- (capisco)" };
 
 /** Passato prossimo: auxiliar conjugado + participio. Con «essere» el participio concuerda (andato/a, andati/e). */
 export function passato(v: Verb, all: Verb[]): string[] {
