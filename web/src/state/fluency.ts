@@ -22,5 +22,16 @@ export function fluencyReadings(pack: ContentPack, done: Set<string>): Reading[]
 export const TALK_ROUNDS: Record<string, number[]> = { A1: [60, 45, 30], A2: [120, 90, 60], B1: [240, 180, 120], B2: [240, 180, 120] };
 export const talkRounds = (level: string): number[] => TALK_ROUNDS[level] ?? TALK_ROUNDS.A2;
 
-/** De qué hablar: lo que el módulo dice que sabrás hacer (hasta tres cosas). */
-export const talkTopics = (module: { can_do_es: string[] }): string[] => module.can_do_es.slice(0, 3);
+/**
+ * Cuántos de los (hasta tres) temas del módulo ya se pueden pedir: sin saber qué cápsula enseña cada «sé hacer», se abren de a poco según
+ * las cápsulas terminadas (la primera, con al menos una; todos, con todas). Antes se pedía desde el primer día «usa los verbos en -are y
+ * los números» cuando solo se habían visto los artículos. `doneUnits` ausente = el módulo está completo.
+ */
+export function unlockedTopics(module: { can_do_es: string[]; units?: string[] }, doneUnits?: number): number {
+  const n = Math.min(3, module.can_do_es.length);
+  const total = module.units?.length ?? 0;
+  if (doneUnits === undefined || total === 0) return n;
+  return Math.min(n, Math.max(1, Math.ceil((n * doneUnits) / total)));
+}
+/** De qué hablar: lo que el módulo dice que sabrás hacer (hasta tres cosas), solo lo que ya se fue enseñando. */
+export const talkTopics = (module: { can_do_es: string[]; units?: string[] }, doneUnits?: number): string[] => module.can_do_es.slice(0, unlockedTopics(module, doneUnits));

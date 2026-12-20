@@ -1,3 +1,4 @@
+import { unlockedTopics } from "./fluency";
 import { INTERVIEW_ID } from "./interview";
 import type { Course, CourseModule, Unit } from "../content/load";
 import { emptyProgress, isOptional, unitViews, type UnitView } from "./course";
@@ -191,4 +192,4 @@ export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0
  * Son opcionales: no abren ni cierran nada y no se miden en minutos. Se marcan en el progreso del módulo con `pareja:<n>`.
  */
 export const parejaKey = (k: number) => `pareja:${k}`;
-export const parejaMissions = (m: CourseModule): string[] => m.can_do_es.slice(0, 3);
+export const parejaMissions = (m: CourseModule, doneUnits?: number): string[] => m.can_do_es.slice(0, unlockedTopics(m, doneUnits));

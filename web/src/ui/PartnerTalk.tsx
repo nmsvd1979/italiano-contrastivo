@@ -9,8 +9,8 @@ import type { Store, UnitProgress } from "../state/store";
  * «Para hablar con tu pareja»: misiones cortas de conversación con lo que enseña el módulo. Opcional: no abre ni cierra nada y no se mide
  * en minutos. Si te corrigen algo, lo anotas y entra al repaso (como las correcciones de escritura).
  */
-export function PartnerTalk({ module, store, done }: { module: CourseModule; store: Store; done: UnitProgress["done"] }) {
-  const missions = parejaMissions(module);
+export function PartnerTalk({ module, store, done, doneUnits }: { module: CourseModule; store: Store; done: UnitProgress["done"]; /** Cápsulas del módulo ya terminadas: solo se proponen las misiones de lo que ya se enseñó. */ doneUnits?: number }) {
+  const missions = parejaMissions(module, doneUnits);
   const [marked, setMarked] = useState<Set<number>>(() => new Set(missions.map((_, k) => k).filter((k) => done[parejaKey(k)])));
   const [wrong, setWrong] = useState("");
   const [right, setRight] = useState("");
