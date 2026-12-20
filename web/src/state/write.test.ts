@@ -86,3 +86,11 @@ describe("descuidos de ortografía (no es no saber la frase)", () => {
     expect(gradeWrite("Ha un'esperienza proffesionale.", acc, undefined, true).result).toBe("wrong");
   });
 });
+
+describe("palabras que aún no se enseñaron", () => {
+  it("la oración las lleva al ejercicio de escribir; sin ellas no hay campo", () => {
+    const s = { id: "s1", it: "Uno struzzo non vola.", es: "Un avestruz no vuela.", cefr_estimate: "A1" };
+    expect(writeItemOf({ ...s, new_words: [["struzzo", null], ["volare", "volar"]] }).new_words).toEqual([["struzzo", null], ["volare", "volar"]]);
+    expect("new_words" in writeItemOf(s)).toBe(false);
+  });
+});

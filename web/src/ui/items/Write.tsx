@@ -52,6 +52,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       {fix
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="es" lang="it"><del>{fix}</del></p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p></div>}
+      {item.new_words && graded === null && (
+        <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${es}`}</span>)}</p>
+      )}
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (

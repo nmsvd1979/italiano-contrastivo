@@ -81,10 +81,10 @@ export function writeHint(first: WriteResult): string {
   return `Pista: «${[head, ...blanks].join(" ")}».`;
 }
 
-export type WriteItem = Extract<Item, { type?: "translate_es_it" }>;
+export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][] };
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
 export const writeItemOf = (s: PackSentence, code?: string): WriteItem =>
-  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}) }) as WriteItem;
+  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}) }) as WriteItem;
 
 /**
  * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir

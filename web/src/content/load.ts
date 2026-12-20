@@ -25,6 +25,8 @@ export type PackSentence = {
   alt?: string[];
   /** Otras traducciones propuestas por una IA y aprobadas por otra (sin nativo): solo para aceptar respuestas. */
   alt_ia?: string[];
+  /** Palabras de la oración que la ruta aún no enseñó cuando aparece, con su glosa si la hay (`scripts/palabras_nuevas.py`): se muestran como ayuda al escribir. */
+  new_words?: [string, string | null][];
   /** "authored" = escrita por la IA para la app (no es de Tatoeba ni de un libro); la interfaz lo declara. */
   source?: "authored";
 };
@@ -193,7 +195,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -208,7 +210,9 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<MinimalPair[]>(fetcher, base, "minimal_pairs.json").catch((): MinimalPair[] => []),
     getJson<StressWord[]>(fetcher, base, "stress_words.json").catch((): StressWord[] => []),
     getJson<TransformPair[]>(fetcher, base, "transform.json").catch((): TransformPair[] => []),
+    getJson<Record<string, [string, string | null][]>>(fetcher, base, "new_words.json").catch((): Record<string, [string, string | null][]> => ({})),
   ]);
+  for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
   if (!Array.isArray(manifest.capsules)) throw new ContentError("El manifiesto del contenido está incompleto.");
   if (!Array.isArray(course.units) || !Array.isArray(course.levels)) throw new ContentError("La ruta del curso está incompleta.");
