@@ -1,5 +1,5 @@
 # Plan: aprender italiano a fondo (no solo el contraste)
-Estado: activo
+Estado: pausado
 Última actualización: 2026-12-20 16:00
 Objetivo: que la app enseñe el idioma en sí (palabras, frases, verbos) además de lo contrastivo, con IA siempre activa y los pendientes de la revisión de uso real cerrados.
 Terminado cuando: las 16 tareas están hechas con su comprobación y commit, las tres suites pasan y el usuario probó en el iPhone lo que solo él puede probar.
@@ -36,3 +36,4 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 - 2026-12-20 08:00 · Tareas 15 y 16. Quedan abiertas la 5, la 12 y la 14 (ver sus notas); la 12 necesita decisión: «pregunta → respuesta» exige escribir respuestas en italiano.
 - 2026-12-20 12:00 · Auditoría y publicación (`git push`, commits hasta cac24c7 y fc1469a). Tarea 12 queda «hecha, sin probar» solo en la parte «pregunta → respuesta» (177 respuestas, paso en la lección); «pregunta → respuesta» con producción escrita no se hizo. Repaso diferido de palabras: `1117432`. Pendientes: 5 (tercera opción y repeticiones), 14 (conjuga en repaso y tabla en las fichas), 11 de la investigación (leer Loewen 2019 y Rachels 2017). El Worker en producción sigue con la versión anterior: lo despliega el usuario.
 - 2026-12-20 16:00 · Con Opus: español neutro (9f413cf, b616876), respuestas en autorales.py (2879586), o/a y dudas (97f6a05), tarea 14 (367c917), calentamiento del Cierre (c3d4799), capturas (bfebd9f) y nota de Duolingo. Web 2.278 y raíz 29. Las 16 tareas están hechas o «hechas, sin probar»: falta que el usuario pruebe en el iPhone.
+- 2026-12-20 17:00 · Pausado: las 16 tareas están hechas o «hechas, sin probar»; solo falta la prueba del usuario en el iPhone. El trabajo sigue en `planes/2026-12-20-auditoria-cursos-reales-b1.md`.
