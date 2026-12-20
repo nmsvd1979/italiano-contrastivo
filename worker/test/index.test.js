@@ -10,13 +10,21 @@ const envWith = (reply, extra = {}) => ({
   ...extra,
 });
 const req = (path, body, { origin = ORIGIN, token = "secreto", method = "POST" } = {}) =>
-  new Request(`https://corrector.example.workers.dev${path}`, { method, headers: { Origin: origin, "Content-Type": "application/json", "X-App-Token": token }, ...(method === "POST" ? { body: JSON.stringify(body) } : {}) });
+  new Request(`https://corrector.example.workers.dev${path}`, { method, headers: { Origin: origin, "Content-Type": "application/json", ...(token === null ? {} : { "X-App-Token": token }) }, ...(method === "POST" ? { body: JSON.stringify(body) } : {}) });
 
 test("rechaza otro origen y una clave equivocada", async () => {
   const env = envWith({});
   assert.equal((await worker.fetch(req("/ping", {}, { origin: "https://otro.com" }), env)).status, 403);
   assert.equal((await worker.fetch(req("/ping", {}, { token: "mala" }), env)).status, 401);
   assert.equal(env.AI.calls.length, 0);
+});
+
+test("sin clave, la app publicada puede corregir; la voz sigue pidiendo clave", async () => {
+  const env = envWith({ verdict: "correcta", explanation: "ok" });
+  assert.equal((await worker.fetch(req("/ping", {}, { token: null }), env)).status, 200);
+  assert.equal((await worker.fetch(req("/check", { es: "Hola", refs: ["Ciao"], answer: "Ciao" }, { token: null }), env)).status, 200);
+  assert.equal((await worker.fetch(req("/ping", {}, { token: null, origin: "https://otro.com" }), env)).status, 403);
+  assert.equal((await worker.fetch(req("/transcribe", { audio: "AAAA" }, { token: null }), env)).status, 401);
 });
 
 test("responde la consulta previa del navegador (CORS) solo al origen permitido", async () => {

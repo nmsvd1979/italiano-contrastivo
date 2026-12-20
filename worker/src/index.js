@@ -2,8 +2,8 @@
  * Intermediario de corrección con IA para la app (Cloudflare Worker, plan gratuito).
  *
  * La app es una web estática y pública: no puede guardar una llave. Este Worker vive en la cuenta de Cloudflare del usuario, usa el
- * modelo gratuito de Workers AI (sin llave: el permiso es el «binding» AI de la cuenta) y solo atiende a quien trae la clave de la app
- * (secreto APP_TOKEN, que el usuario escribe una vez en Ajustes; no está en el código publicado) desde el origen permitido.
+ * modelo gratuito de Workers AI (sin llave: el permiso es el «binding» AI de la cuenta) y solo atiende al origen permitido (la app publicada).
+ * La corrección no pide clave desde el 2026-12-19; la transcripción de voz exige el secreto APP_TOKEN, que el usuario pega en Ajustes.
  *
  * En el plan gratuito, al agotar la cuota diaria Workers AI devuelve error y no cobra: no hay riesgo de gasto.
  *
@@ -136,10 +136,14 @@ export default {
     if (!headers) return json({ error: "origen no permitido" }, 403, {});
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
     if (request.method !== "POST") return json({ error: "solo POST" }, 405, headers);
-    if (!env.APP_TOKEN || request.headers.get("X-App-Token") !== env.APP_TOKEN) return json({ error: "clave incorrecta" }, 401, headers);
+    const path = new URL(request.url).pathname.replace(/\/+$/, "");
+    // Desde el 2026-12-19 la app publicada usa la corrección sin clave (el usuario pidió que funcione sin configurar nada): basta el origen
+    // permitido y el límite por minuto. Una clave enviada debe coincidir, y la transcripción de voz (audio) la sigue exigiendo.
+    const token = request.headers.get("X-App-Token");
+    const tokenOk = !!env.APP_TOKEN && token === env.APP_TOKEN;
+    if (path === "/transcribe" ? !tokenOk : !!token && !tokenOk) return json({ error: "clave incorrecta" }, 401, headers);
     let body;
     try { body = await request.json(); } catch { return json({ error: "JSON inválido" }, 400, headers); }
-    const path = new URL(request.url).pathname.replace(/\/+$/, "");
     if (env.RATE_LIMITER) {
       const { success } = await env.RATE_LIMITER.limit({ key: "app" });   // una sola persona usa la app: una sola clave
       if (!success) return json({ error: "Demasiadas consultas seguidas. Espera un minuto." }, 429, headers);

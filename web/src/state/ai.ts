@@ -1,14 +1,27 @@
 /**
- * Corrección con IA en vivo, opcional. La app es pública y no guarda llaves: llama al intermediario del usuario (un Cloudflare Worker
- * con el modelo gratuito de Workers AI, ver worker/LEEME.md) con la dirección y la clave que el usuario escribe una vez en Ajustes.
- * Ambas se guardan solo en este dispositivo. Sin configurar, o sin conexión, la app sigue igual que antes.
+ * Corrección con IA en vivo. La app es pública y no guarda llaves: llama al intermediario del usuario (un Cloudflare Worker con el
+ * modelo gratuito de Workers AI, ver worker/LEEME.md). Funciona sin configurar nada; en Ajustes se puede apagar, o pegar otra dirección
+ * y la clave que pide la transcripción de voz (se guardan solo en este dispositivo). Sin conexión, la app sigue igual que antes.
  *
  * La IA no es un nativo y puede equivocarse: por eso solo se usa como segunda opinión, y la interfaz lo dice.
  */
 export type AiConfig = { url: string; token: string };
 const KEY = "italiano-contrastivo.ai";
 
-export function loadAi(): AiConfig | null {
+/** El intermediario del usuario. Desde el 2026-12-19 la corrección funciona sin configurar nada: la dirección no es secreta y el Worker solo atiende a la app publicada. */
+export const DEFAULT_AI_URL = "https://italiano-corrector.nmsvd1979.workers.dev";
+const OFF_KEY = "italiano-contrastivo.ai.off";
+
+/** ¿Apagó el usuario la IA en Ajustes? (Las pruebas también la apagan, para no llamar a la red.) */
+export function aiOff(): boolean {
+  try { return localStorage.getItem(OFF_KEY) === "1"; } catch { return false; }
+}
+export function setAiOff(off: boolean): void {
+  try { if (off) localStorage.setItem(OFF_KEY, "1"); else localStorage.removeItem(OFF_KEY); } catch { /* sin almacenamiento */ }
+}
+
+/** Lo que el usuario pegó en Ajustes (otra dirección, o la clave que pide la transcripción de voz), si pegó algo. */
+export function savedAi(): AiConfig | null {
   try {
     const v = JSON.parse(localStorage.getItem(KEY) ?? "null");
     return v && typeof v.url === "string" && typeof v.token === "string" && v.url && v.token ? { url: v.url, token: v.token } : null;
@@ -16,9 +29,14 @@ export function loadAi(): AiConfig | null {
     return null;
   }
 }
+/** La IA que se usa: la de Ajustes si existe; si no, la dirección por defecto sin clave. `null` solo si el usuario la apagó. */
+export function loadAi(): AiConfig | null {
+  if (aiOff()) return null;
+  return savedAi() ?? { url: DEFAULT_AI_URL, token: "" };
+}
 export function saveAi(cfg: AiConfig | null): void {
   try {
-    if (cfg) localStorage.setItem(KEY, JSON.stringify({ url: cfg.url.trim().replace(/\/+$/, ""), token: cfg.token.trim() }));
+    if (cfg) { localStorage.setItem(KEY, JSON.stringify({ url: cfg.url.trim().replace(/\/+$/, ""), token: cfg.token.trim() })); localStorage.removeItem(OFF_KEY); }
     else localStorage.removeItem(KEY);
   } catch { /* sin almacenamiento: no se recordará */ }
 }
@@ -26,13 +44,13 @@ export function saveAi(cfg: AiConfig | null): void {
 export class AiError extends Error {}
 
 async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 25000): Promise<T> {
-  if (!cfg) throw new AiError("La corrección con IA no está configurada (Ajustes).");
+  if (!cfg) throw new AiError("La corrección con IA está apagada (Ajustes).");
   if (typeof navigator !== "undefined" && navigator.onLine === false) throw new AiError("Sin conexión: la IA necesita internet.");
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   let r: Response;
   try {
-    r = await fetch(`${cfg.url}${path}`, { method: "POST", headers: { "Content-Type": "application/json", "X-App-Token": cfg.token }, body: JSON.stringify(body), signal: ctrl.signal });
+    r = await fetch(`${cfg.url}${path}`, { method: "POST", headers: { "Content-Type": "application/json", ...(cfg.token ? { "X-App-Token": cfg.token } : {}) }, body: JSON.stringify(body), signal: ctrl.signal });
   } catch {
     throw new AiError("No pude conectar con la IA. Revisa tu conexión o la dirección en Ajustes.");
   } finally {
@@ -89,7 +107,7 @@ export function markFragments(text: string, errors: AiError1[]): { text: string;
  */
 const TRANSCRIBE_KEY = "italiano-contrastivo.transcribe";
 export function transcribeOn(): boolean {
-  try { return localStorage.getItem(TRANSCRIBE_KEY) === "1" && loadAi() !== null; } catch { return false; }
+  try { return localStorage.getItem(TRANSCRIBE_KEY) === "1" && !aiOff() && savedAi() !== null; } catch { return false; }
 }
 export function setTranscribe(on: boolean): void {
   try { if (on) localStorage.setItem(TRANSCRIBE_KEY, "1"); else localStorage.removeItem(TRANSCRIBE_KEY); } catch { /* sin almacenamiento */ }

@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { AiError, loadAi, pingAi, saveAi, setTranscribe, transcribeOn } from "../state/ai";
+import { AiError, aiOff, pingAi, saveAi, savedAi, setAiOff, setTranscribe, transcribeOn } from "../state/ai";
 
-/** Ajustes → «Corrección con IA»: la dirección del intermediario y la clave, guardadas solo en este teléfono. */
+/** Ajustes → «Corrección con IA»: encendida sin configurar nada; aquí se apaga, o se pega otra dirección y la clave (para la voz). */
 export function AiSettings() {
-  const saved = loadAi();
+  const saved = savedAi();
+  const [off, setOff] = useState(aiOff());
   const [url, setUrl] = useState(saved?.url ?? "");
   const [token, setToken] = useState(saved?.token ?? "");
   const [status, setStatus] = useState<{ kind: "ok" | "error" | "busy"; text: string } | null>(null);
@@ -21,17 +22,19 @@ export function AiSettings() {
   return (
     <section aria-label="Corrección con IA">
       <h2>Corrección con IA</h2>
-      <p><small>Opcional. Usa tu intermediario gratuito de Cloudflare (instrucciones en <code>worker/LEEME.md</code> del proyecto). La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que pides corregir.</small></p>
+      <label><input type="checkbox" checked={!off} onChange={(e) => { setAiOff(!e.target.checked); setOff(!e.target.checked); setStatus(null); }} /> Explicar mis errores con IA</label>
+      <p><small>Viene encendida y no hay que configurar nada: al fallar, la app manda tu respuesta a tu intermediario gratuito de Cloudflare y la IA te explica el error. La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que se corrige. Necesita internet.</small></p>
+      <p><small>Opcional: pega tu clave para poder transcribir tu voz (o usa otro intermediario).</small></p>
       <label htmlFor="ai-url">Dirección del intermediario</label>
       <input id="ai-url" inputMode="url" autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder="https://italiano-corrector….workers.dev" value={url} onChange={(e) => { setUrl(e.target.value); setStatus(null); }} style={{ width: "100%" }} />
       <label htmlFor="ai-token">Clave</label>
       <input id="ai-token" type="password" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={token} onChange={(e) => { setToken(e.target.value); setStatus(null); }} style={{ width: "100%" }} />
       <p>
         <button type="button" className="primary" disabled={!valid || status?.kind === "busy"} onClick={() => void test()}>Probar conexión</button>{" "}
-        {saved && <button type="button" onClick={() => { saveAi(null); setUrl(""); setToken(""); setStatus({ kind: "ok", text: "Corrección con IA desactivada." }); }}>Desactivar</button>}
+        {saved && <button type="button" onClick={() => { saveAi(null); setUrl(""); setToken(""); setStatus({ kind: "ok", text: "Clave borrada. La corrección sigue activa sin clave." }); }}>Borrar la clave</button>}
       </p>
       {status && <p role={status.kind === "error" ? "alert" : "status"} className={status.kind === "error" ? "alert" : undefined}>{status.text}</p>}
-      {!status && saved && <p><small>Activa en este teléfono.</small></p>}
+      {!status && saved && <p><small>Clave guardada en este teléfono.</small></p>}
       {saved && <TranscribeToggle />}
     </section>
   );

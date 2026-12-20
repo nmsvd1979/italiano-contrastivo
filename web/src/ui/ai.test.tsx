@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { AiError, checkAnswer, loadAi, markFragments, saveAi } from "../state/ai";
+import { AiError, checkAnswer, DEFAULT_AI_URL, loadAi, markFragments, saveAi, savedAi, setAiOff } from "../state/ai";
 import { memoryStore } from "../state/store";
 import { Write } from "./items/Write";
 import { OwnText } from "./WriteScreen";
@@ -10,7 +10,7 @@ import type { WriteItem } from "../state/write";
 const CFG = { url: "https://corrector.example.workers.dev", token: "clave-larga-123" };
 const reply = (body: unknown, status = 200) => vi.fn().mockResolvedValue(new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } }));
 
-beforeEach(() => localStorage.clear());
+beforeEach(() => { localStorage.clear(); setAiOff(true); });
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
 describe("configuración de la IA", () => {
@@ -19,9 +19,19 @@ describe("configuración de la IA", () => {
     saveAi({ url: "https://x.workers.dev/", token: " k1234567 " });
     expect(loadAi()).toEqual({ url: "https://x.workers.dev", token: "k1234567" });
     saveAi(null);
-    expect(loadAi()).toBeNull();
+    expect(savedAi()).toBeNull();
   });
-  it("sin configurar no llama a nadie", async () => {
+  it("sin configurar nada usa el intermediario por defecto y no manda clave", async () => {
+    setAiOff(false);
+    expect(loadAi()).toEqual({ url: DEFAULT_AI_URL, token: "" });
+    const f = vi.fn(async () => new Response(JSON.stringify({ verdict: "correcta", explanation: "ok" }), { status: 200 }));
+    vi.stubGlobal("fetch", f);
+    await checkAnswer("Hola.", ["Ciao."], "Ciao.");
+    const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit];
+    expect(url).toBe(`${DEFAULT_AI_URL}/check`);
+    expect(init.headers).not.toHaveProperty("X-App-Token");
+  });
+  it("apagada en Ajustes no llama a nadie", async () => {
     const f = vi.fn(); vi.stubGlobal("fetch", f);
     await expect(checkAnswer("Hola.", ["Ciao."], "Ciao.")).rejects.toBeInstanceOf(AiError);
     expect(f).not.toHaveBeenCalled();

@@ -5,7 +5,7 @@ La app es una página pública: no puede guardar una llave de IA sin que cualqui
 
 - **Costo:** cero. El plan gratuito da una cuota diaria; cuántas correcciones caben con este modelo no está medido (el modelo anterior, Llama 3.3, se calculaba en unas 130 al día, sin verificar). Al agotarla, la IA deja de responder hasta el día siguiente (00:00 UTC, las 21:00 o 22:00 en Chile). **No cobra nada**.
 - **Privacidad:** Cloudflare declara que no usa lo que se envía a Workers AI para entrenar modelos. Solo se envía la frase o el texto que pides corregir.
-- **Quién puede usarlo:** solo la app publicada (o tu Mac), y solo con tu clave. La clave la inventas tú y no está en el código público.
+- **Quién puede usarlo:** solo la app publicada (o tu Mac). Desde el 2026-12-19 la corrección no pide clave, para que funcione sin configurar nada; alguien que imite a la app podría gastar tu cuota gratuita del día (no hay cobro, y hay un límite de 20 consultas por minuto). La transcripción de voz sí exige tu clave, que inventas tú y no está en el código público.
 - **Límite honesto:** es una IA, no un nativo. Puede equivocarse, y nadie midió todavía qué tan bien corrige italiano (ver «Medir la calidad» abajo).
 
 ## Pasos
@@ -35,7 +35,7 @@ Se hacen en la Terminal del Mac, dentro de la carpeta del proyecto. Necesitas co
    npx wrangler deploy
    ```
    Al final muestra una dirección como `https://italiano-corrector.TU-NOMBRE.workers.dev`. Cópiala.
-6. **En la app** (iPhone): Progreso → Ajustes → «Corrección con IA». Pega la dirección y la clave, y toca «Probar conexión». Debe decir «Conectado».
+6. **En la app** no hay que hacer nada: la dirección ya está en el código (`DEFAULT_AI_URL` en `web/src/state/ai.ts`; cámbiala si tu Worker tiene otra). Solo para transcribir tu voz: Progreso → Ajustes → «Corrección con IA», pega la dirección y la clave, y toca «Probar conexión».
 
 Guarda la clave en tus notas: si cambias de teléfono, la vuelves a pegar en Ajustes.
 
