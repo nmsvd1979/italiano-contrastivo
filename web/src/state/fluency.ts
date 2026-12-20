@@ -23,8 +23,8 @@ export const TALK_ROUNDS: Record<string, number[]> = { A1: [60, 45, 30], A2: [12
 export const talkRounds = (level: string): number[] => TALK_ROUNDS[level] ?? TALK_ROUNDS.A2;
 
 /**
- * Cuántos de los (hasta tres) temas del módulo ya se pueden pedir: sin saber qué cápsula enseña cada «sé hacer», se abren de a poco según
- * las cápsulas terminadas (la primera, con al menos una; todos, con todas). Antes se pedía desde el primer día «usa los verbos en -are y
+ * Cuántos de los (hasta tres) temas del módulo ya se pueden pedir: sin saber qué lección enseña cada «sé hacer», se abren de a poco según
+ * las lecciones terminadas (la primera, con al menos una; todos, con todas). Antes se pedía desde el primer día «usa los verbos en -are y
  * los números» cuando solo se habían visto los artículos. `doneUnits` ausente = el módulo está completo.
  */
 export function unlockedTopics(module: { can_do_es: string[]; units?: string[] }, doneUnits?: number): number {

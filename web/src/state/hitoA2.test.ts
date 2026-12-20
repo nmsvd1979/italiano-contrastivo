@@ -4,7 +4,7 @@ import type { ContentPack } from "../content/load";
 import { hitoOf, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOralTask, milestoneReadings, milestoneWriteItems, scoreMilestone, type Part } from "./milestone";
 import { readPack } from "../test/realPack";
 
-/** Examen de hito de A2 con el contenido real: lo que pide el plan (reconocimiento 40 + relato, 14 escritas, dictados + 2 escuchas de examen, 3 lecturas no vistas, tarea oral). */
+/** Examen de nivel de A2 con el contenido real: lo que pide el plan (reconocimiento 40 + relato, 14 escritas, dictados + 2 escuchas de examen, 3 lecturas no vistas, tarea oral). */
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { ...readPack(), readings: read("readings.json"), readingItems: read("reading_items.json"), speaking: read("speaking.json") } as ContentPack;
 

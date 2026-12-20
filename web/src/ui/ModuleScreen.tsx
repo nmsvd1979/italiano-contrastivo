@@ -13,7 +13,7 @@ import type { Store } from "../state/store";
 const STRAND_OF: Record<ModuleNext, Strand> = { entrada: "entrada", capsulas: "foco", textos: "entrada", salida: "salida", fluidez: "fluidez", cierre: "salida" };
 const STATE_TEXT = { done: "hecho", current: "toca ahora", todo: "pendiente" } as const;
 
-/** Qué hace el botón fijo del módulo: ir directo al paso que toca (el de la cápsula en curso, o el propio del módulo). Null si no hay nada que hacer ahora. */
+/** Qué hace el botón fijo del módulo: ir directo al paso que toca (el de la lección en curso, o el propio del módulo). Null si no hay nada que hacer ahora. */
 export function moduleAction(view: ModuleView, pack: ContentPack, samples: Samples = {}): { href: string; label: string } | null {
   if (view.state !== "current" || !view.next) return null;
   if (view.next === "capsulas") {
@@ -24,7 +24,7 @@ export function moduleAction(view: ModuleView, pack: ContentPack, samples: Sampl
   return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]} · ${formatDuration(MODULE_STEP_SECONDS[view.next as ModuleStepId])}` };
 }
 
-/** Un módulo: lo que sabrás hacer y sus etapas (Entrada, Cápsulas, Textos reales si los tiene, Salida, Fluidez, Cierre) como línea de tiempo. */
+/** Un módulo: lo que sabrás hacer y sus etapas (Entrada, Lecciones, Textos reales si los tiene, Salida, Fluidez, Cierre) como línea de tiempo. */
 export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: ContentPack; store?: Store }) {
   const { module } = view;
   const samples = loadSamples();
@@ -32,7 +32,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
   const action = moduleAction(view, pack, samples);
   const part = (k: "habla" | "escritura") => !!view.progress.done[salidaKey(k)];
   const capsulesDone = view.units.filter((u) => u.progress.completed).length;
-  const capsulesOpen = !!view.steps.find((x) => x.id === "capsulas")?.open; // sin la Entrada hecha (o con el módulo bloqueado) las cápsulas aún no se pueden abrir
+  const capsulesOpen = !!view.steps.find((x) => x.id === "capsulas")?.open; // sin la Entrada hecha (o con el módulo bloqueado) las lecciones aún no se pueden abrir
   return (
     <main className="module" data-tone={toneOf(view.index)}>
       <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
@@ -61,7 +61,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
                 {s.id !== "capsulas" && s.open
                   ? <a className="row" href={`#/modulo/${module.id}/${s.id}`}>{head}</a>
                   : <div className="row">{head}</div>}
-                <small>{s.id === "capsulas" ? `${capsulesDone} de ${view.units.length} cápsulas` : formatDuration(secs)}{s.done && s.id !== "capsulas" ? " · repetir" : ""}</small>
+                <small>{s.id === "capsulas" ? `${capsulesDone} de ${view.units.length} lecciones` : formatDuration(secs)}{s.done && s.id !== "capsulas" ? " · repetir" : ""}</small>
                 {closed && <small>Se abre cuando termines «{MODULE_STEP_LABEL[view.steps[k - 1].id]}».</small>}
                 {s.id === "entrada" && entry && <small lang="it">Texto: «{entry.title}»</small>}
                 {s.id === "textos" && !s.done && <small>{(module.extra_readings ?? []).length - textosMissing(module, view.progress).length} de {(module.extra_readings ?? []).length} textos leídos</small>}

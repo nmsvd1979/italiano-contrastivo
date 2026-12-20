@@ -15,26 +15,26 @@ const modDone = (id: string, done: Record<string, string> = {}, completedFlag = 
 const at = NOW.toISOString();
 
 describe("módulos: estado y bloqueos", () => {
-  it("sin progreso: el primer módulo pide su Entrada, sus cápsulas quedan bloqueadas y el siguiente módulo también", () => {
+  it("sin progreso: el primer módulo pide su Entrada, sus lecciones quedan bloqueadas y el siguiente módulo también", () => {
     const v = moduleViews(pack.course, [], false);
     expect(v.modules.map((m) => m.state)).toEqual(["current", ...Array(pack.course.modules!.length - 1).fill("locked")]);
     expect(v.modules[0].next).toBe("entrada");
     expect(v.units.filter((u) => M1.units.includes(u.unit.id)).every((u) => u.state === "locked")).toBe(true);
-    expect(currentView(v.units.filter((u) => !u.unit.level.endsWith("+")))).toBeUndefined();       // ninguna cápsula del camino principal toca todavía: «Hoy» propone la Entrada
+    expect(currentView(v.units.filter((u) => !u.unit.level.endsWith("+")))).toBeUndefined();       // ninguna lección del camino principal toca todavía: «Hoy» propone la Entrada
   });
-  it("con la Entrada hecha, la primera cápsula es la actual; el resto del módulo sigue en cadena", () => {
+  it("con la Entrada hecha, la primera lección es la actual; el resto del módulo sigue en cadena", () => {
     const v = moduleViews(pack.course, [modDone(M1.id, { entrada: at })], false);
     expect(v.modules[0].next).toBe("capsulas");
     expect(currentView(v.units)!.unit.id).toBe(M1.units[0]);
     expect(v.units.filter((u) => M1.units.includes(u.unit.id) && u.state === "locked").length).toBe(M1.units.length - 1);
   });
-  it("si ya empezaste una cápsula del módulo (progreso anterior), la Entrada no bloquea", () => {
+  it("si ya empezaste una lección del módulo (progreso anterior), la Entrada no bloquea", () => {
     const v = moduleViews(pack.course, [{ ...emptyProgress(M1.units[0]), done: { descubre: at } }], false);
     expect(v.modules[0].next).toBe("capsulas");
     expect(currentView(v.units)!.unit.id).toBe(M1.units[0]);
     expect(v.modules[0].steps.find((s) => s.id === "entrada")!.open).toBe(true);
   });
-  it("con todas las cápsulas hechas tocan los Textos reales (la escucha); luego la Salida; Fluidez y Cierre esperan a la anterior", () => {
+  it("con todas las lecciones hechas tocan los Textos reales (la escucha); luego la Salida; Fluidez y Cierre esperan a la anterior", () => {
     const v = moduleViews(pack.course, M1.units.map((u) => completed(u)), false).modules[0];
     expect(v.next).toBe("textos");
     expect(v.steps.map((s) => [s.id, s.open])).toEqual([["entrada", true], ["capsulas", true], ["textos", true], ["salida", false], ["fluidez", false], ["cierre", false]]);
@@ -88,7 +88,7 @@ describe("módulos: salida y prueba de cierre", () => {
     expect(no.passed).toBe(false);
     expect(no.progress).toMatchObject({ completed: false, testBest: 0.75 });
   });
-  it("la prueba mezcla frases de todas las cápsulas del módulo, sin repetir, escritas desde el español", () => {
+  it("la prueba mezcla frases de todas las lecciones del módulo, sin repetir, escritas desde el español", () => {
     for (const m of pack.course.modules!) {
       const view = moduleViews(pack.course, [], true).modules.find((x) => x.module.id === m.id)!;
       const all = moduleTestItems(view, pack);
@@ -98,7 +98,7 @@ describe("módulos: salida y prueba de cierre", () => {
       expect(new Set(all.map((i) => i.id)).size, m.id).toBe(all.length);
       const k = pack.course.modules!.indexOf(m);
       const around = [m, ...pack.course.modules!.slice(Math.max(0, k - 12), k)].flatMap((x) => x.units);   // el Cierre repasa módulos anteriores
-      const recognition = around.some((u) => pack.course.units.find((x) => x.id === u)?.productive === false);   // las cápsulas [A] se prueban eligiendo
+      const recognition = around.some((u) => pack.course.units.find((x) => x.id === u)?.productive === false);   // las lecciones [A] se prueban eligiendo
       expect(items.every((i) => i.type === "translate_es_it" || (recognition && (i.type === "choice_l1_distractor" || i.type === "cloze"))), m.id).toBe(true);
     }
   });
@@ -107,7 +107,7 @@ describe("módulos: salida y prueba de cierre", () => {
     const unitOf = new Map(views.flatMap((v) => v.units.map((u) => [u.unit.codes[0], v.module.id] as const)));
     views.forEach((view, k) => {
       const items = moduleTestItems(view, pack).filter((i) => i.type !== "cloze_text");
-      expect(items.length, view.module.id).toBeGreaterThanOrEqual(view.units.length >= 3 ? 19 : 14);   // 20 en casi todos; con 2 cápsulas, 5 de reserva cada una y 4 de repaso
+      expect(items.length, view.module.id).toBeGreaterThanOrEqual(view.units.length >= 3 ? 19 : 14);   // 20 en casi todos; con 2 lecciones, 5 de reserva cada una y 4 de repaso
       const from = items.map((i) => unitOf.get((i as { target_error_codes?: string[] }).target_error_codes?.[0] ?? ""));
       const review = from.filter((m) => m !== view.module.id);
       const sameLevelBefore = views.slice(0, k).filter((v) => v.module.level === view.module.level);

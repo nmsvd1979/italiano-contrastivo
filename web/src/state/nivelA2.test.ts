@@ -33,7 +33,7 @@ describe("reserveParts por nivel", () => {
   });
 });
 
-describe("cápsulas de solo reconocer (productive: false)", () => {
+describe("lecciones de solo reconocer (productive: false)", () => {
   const pack: ContentPack = readPack();
   const mods = pack.course.modules!;
   const view = (productive: boolean) => {

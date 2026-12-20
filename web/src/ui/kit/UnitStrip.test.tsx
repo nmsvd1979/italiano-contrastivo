@@ -24,13 +24,13 @@ describe("tira de pasos de la unidad", () => {
   it("los pasos abiertos son enlaces al paso y los cerrados no", () => {
     render(<UnitStrip view={view()} />);
     expect(screen.getByRole("link", { name: /^Descubre/ }).getAttribute("href")).toBe("#/unidad/u01/descubre");
-    expect(screen.getByRole("link", { name: /^Cápsula/ }).getAttribute("href")).toBe("#/unidad/u01/capsula");
+    expect(screen.getByRole("link", { name: /^Regla/ }).getAttribute("href")).toBe("#/unidad/u01/capsula");
     expect(screen.queryByRole("link", { name: /^Práctica/ })).toBeNull();
   });
   it("cada paso dice su estado además del color", () => {
     render(<UnitStrip view={view()} />);
     expect(screen.getByRole("link", { name: /^Descubre.*hecho/ })).toBeTruthy();
-    expect(screen.getByRole("link", { name: /^Cápsula.*toca ahora/ })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /^Regla.*toca ahora/ })).toBeTruthy();
     expect(screen.getByText("Escucha").closest("li")?.textContent).toMatch(/pendiente/);
   });
   it("una unidad completada deja repetir todos sus pasos", () => {

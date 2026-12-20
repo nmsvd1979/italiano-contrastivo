@@ -20,7 +20,7 @@ const placed = (id: string): UnitProgress => ({ ...emptyProgress(id), completed:
 const m1 = (all: UnitProgress[]) => moduleViews(pack.course, all, false).modules[0];
 
 describe("acción del módulo", () => {
-  it("apunta al paso siguiente de la cápsula en curso, no a la pantalla de la unidad", () => {
+  it("apunta al paso siguiente de la lección en curso, no a la pantalla de la unidad", () => {
     const v = m1([entradaHecha]);
     const u = v.units[0];
     expect(v.next).toBe("capsulas");
@@ -45,11 +45,11 @@ describe("módulo como línea de tiempo", () => {
     const items = container.querySelectorAll("ol.tl > li");
     expect(items).toHaveLength(6);
     expect(items[0].textContent).toMatch(/Entrada.*hecho/);
-    expect(items[1].textContent).toMatch(/Cápsulas.*toca ahora/);
+    expect(items[1].textContent).toMatch(/Lecciones.*toca ahora/);
     expect(items[2].textContent).toMatch(/Textos reales.*pendiente/);
-    expect(items[3].textContent).toMatch(/Salida.*pendiente/);
+    expect(items[3].textContent).toMatch(/Hablar y escribir.*pendiente/);
   });
-  it("la cápsula en curso enlaza directo a su paso y tiene un enlace «Ficha»", () => {
+  it("la lección en curso enlaza directo a su paso y tiene un enlace «Ficha»", () => {
     const v = m1([entradaHecha]);
     const u = v.units[0];
     render(<ModuleScreen view={v} pack={pack} />);
@@ -57,7 +57,7 @@ describe("módulo como línea de tiempo", () => {
     expect(direct.getAttribute("href")).toBe(`#/unidad/${u.unit.id}/${u.next}`);
     expect(within(direct.closest("li")!).getByRole("link", { name: "Ficha" }).getAttribute("href")).toBe(`#/unidad/${u.unit.id}`);
   });
-  it("una cápsula bloqueada no es un enlace", () => {
+  it("una lección bloqueada no es un enlace", () => {
     const v = m1([entradaHecha]);
     render(<ModuleScreen view={v} pack={pack} />);
     expect(screen.queryByRole("link", { name: new RegExp(`^${v.units[1].unit.title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`) })).toBeNull();
@@ -79,23 +79,23 @@ describe("módulo como línea de tiempo", () => {
   });
   const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const capLinks = (v: ReturnType<typeof m1>) => v.units.map((u) => screen.queryByRole("link", { name: new RegExp(`^${esc(u.unit.title)}`) }));
-  it("con la Entrada sin hacer ninguna cápsula es un enlace (aún no se puede entrar)", () => {
+  it("con la Entrada sin hacer ninguna lección es un enlace (aún no se puede entrar)", () => {
     const v = m1([]);
     render(<ModuleScreen view={v} pack={pack} />);
     expect(capLinks(v).every((l) => l === null)).toBe(true);
     expect(screen.queryByRole("link", { name: "Ficha" })).toBeNull();
   });
-  it("en un módulo bloqueado ninguna cápsula es un enlace", () => {
+  it("en un módulo bloqueado ninguna lección es un enlace", () => {
     const v = moduleViews(pack.course, [], false).modules[1];
     render(<ModuleScreen view={v} pack={pack} />);
     expect(capLinks(v).every((l) => l === null)).toBe(true);
   });
-  it("en el modo de prueba (todo abierto) las cápsulas sí son enlaces", () => {
+  it("en el modo de prueba (todo abierto) las lecciones sí son enlaces", () => {
     const v = moduleViews(pack.course, [], true).modules[0];
     render(<ModuleScreen view={v} pack={pack} />);
     expect(capLinks(v).every((l) => l !== null)).toBe(true);
   });
-  it("una cápsula bloqueada lo dice en texto, no solo en color", () => {
+  it("una lección bloqueada lo dice en texto, no solo en color", () => {
     const v = m1([entradaHecha]);
     const { container } = render(<ModuleScreen view={v} pack={pack} />);
     const locked = container.querySelectorAll('.caps li[data-state="locked"]');
@@ -105,7 +105,7 @@ describe("módulo como línea de tiempo", () => {
 });
 describe("toques del módulo", () => {
   const css = readFileSync(`${process.cwd()}/src/styles.css`, "utf8");
-  it("el título de la cápsula mide al menos 44 px", () => {
+  it("el título de la lección mide al menos 44 px", () => {
     expect(Number(css.match(/\.caps a\.cap-title\s*\{[^}]*min-height:\s*(\d+)px/)?.[1] ?? 0)).toBeGreaterThanOrEqual(44);
   });
 });

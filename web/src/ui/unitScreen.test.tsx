@@ -13,7 +13,7 @@ const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexeme
 const first = () => unitViews(pack.course, [], false)[0];
 const iso = "2026-11-24T10:00:00.000Z";
 
-describe("ficha de la cápsula", () => {
+describe("ficha de la lección", () => {
   it("muestra la tira de pasos y un solo botón «Empezar» al paso siguiente", () => {
     const v = first();
     const { container } = render(<UnitScreen view={v} pack={pack} />);

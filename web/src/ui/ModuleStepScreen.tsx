@@ -25,7 +25,7 @@ import { OwnText } from "./WriteScreen";
 
 type Mode = { kind: "menu" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "interview" } | { kind: "write" } | { kind: "phrases" };
 
-/** Pasos propios de un módulo: Entrada, Textos reales, Salida, Fluidez y Cierre (las cápsulas son las unidades de siempre). */
+/** Pasos propios de un módulo: Entrada, Textos reales, Salida, Fluidez y Cierre (las lecciones son las unidades de siempre). */
 export function ModuleStepScreen({ moduleId, step, pack, store }: { moduleId: string; step: ModuleStepId; pack: ContentPack; store: Store }) {
   const [view, setView] = useState<ModuleView | null>(null);
   const [tick, setTick] = useState(0);
@@ -61,7 +61,7 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   useStrandTimer(store, "entrada", !done);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de entrada de este módulo.</p></main>;
-  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las cápsulas: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={{ href: exit, label: "Seguir con las cápsulas" }} />;
+  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las lecciones: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={{ href: exit, label: "Seguir con las lecciones" }} />;
   const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
   // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
   if (phrases) return <main className="focus"><PhraseLesson steps={phrases} exitHref={exit} onFinish={finish} /></main>;
@@ -77,7 +77,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
     <main>
       <p><a className="tap" href={exit}>‹ {module.title}</a></p>
       <h1>Textos reales</h1>
-      <p>Documentos, mensajes y conversaciones como los que verás y oirás de verdad. Léelos o escúchalos sin traducción y responde las preguntas. {all ? "Ya hiciste todos." : "Para pasar a la Salida hace falta hacerlos todos."}</p>
+      <p>Documentos, mensajes y conversaciones como los que verás y oirás de verdad. Léelos o escúchalos sin traducción y responde las preguntas. {all ? "Ya hiciste todos." : "Para pasar a «Hablar y escribir» hace falta hacerlos todos."}</p>
       <ul className="library">
         {ids.map((id) => {
           const r = (pack.readings ?? []).find((x) => x.id === id);
@@ -86,7 +86,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
           return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "🎧 Escucha sin ver el texto" : "Para leer"}{r.authored ? " · Escrito por la IA" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
         })}
       </ul>
-      {all && <p><a className="button primary block" href={`#/modulo/${module.id}/salida`}>Seguir con la Salida</a></p>}
+      {all && <p><a className="button primary block" href={`#/modulo/${module.id}/salida`}>Seguir con «Hablar y escribir»</a></p>}
     </main>
   );
 }
@@ -97,7 +97,7 @@ function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const [listened, setListened] = useState(!!view.progress.done[fluidezKey("escucha")]);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de este módulo.</p></main>;
-  if (done) return <Done title="Fluidez completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es el cierre del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir al cierre" }} />;
+  if (done) return <Done title="Soltura completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es el cierre del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir al cierre" }} />;
   const leave = () => { window.location.hash = exit; };
   if (!listened) return <FluencyRun reading={reading} store={store} onExit={leave} onComplete={() => { void finishFluidezEscucha(store, view.module.id, new Date()).then(() => setListened(true)); }} />;
   return <TalkRun topics={talkTopics(view.module)} rounds={talkRounds(view.module.level)} store={store} exitHref={exit}
@@ -112,7 +112,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   const mark = async (part: "habla" | "escritura", itemId?: string) => { await finishSalidaPart(store, module, part, new Date(), itemId); onChange(); };
   const back = () => setMode({ kind: "menu" });
   const readingOf = (id: string) => (pack.readings ?? []).find((r) => r.id === id);
-  if (mode.kind === "roleplay") { const r = readingOf(mode.rp.reading); return r ? <RolePlayRun rp={mode.rp} reading={r} store={store} onExit={back} exitLabel="Volver a la Salida" onComplete={() => void mark("habla", mode.rp.id)} /> : <p>Falta el diálogo.</p>; }
+  if (mode.kind === "roleplay") { const r = readingOf(mode.rp.reading); return r ? <RolePlayRun rp={mode.rp} reading={r} store={store} onExit={back} exitLabel="Volver a «Hablar y escribir»" onComplete={() => void mark("habla", mode.rp.id)} /> : <p>Falta el diálogo.</p>; }
   if (mode.kind === "interview") return <InterviewRun questions={interviewRound(sp, pack.course, module.id, Math.floor(Date.now() / 86_400_000))   /* cambia cada día */} store={store} onExit={back} onComplete={() => { void mark("habla", INTERVIEW_ID); back(); }} />;
   if (mode.kind === "task") return <TaskRun task={mode.task} store={store} onExit={back} onComplete={() => { void mark("habla", mode.task.id); back(); }} />;
   if (mode.kind === "write") {
@@ -120,7 +120,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
       <main>
         <h1>Tu mensaje escrito</h1>
         <OwnText store={store} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} checklist={module.writing_check_es} onChecked={() => void mark("escritura")} />
-        <p><button type="button" onClick={back}>‹ Volver a la Salida</button></p>
+        <p><button type="button" onClick={back}>‹ Volver a «Hablar y escribir»</button></p>
       </main>
     );
   }
@@ -134,8 +134,8 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   return (
     <main>
       <p><a className="tap" href={exit}>‹ {module.title}</a></p>
-      <h1>Salida</h1>
-      <p>Aquí pasas de reconocer a <strong>producir</strong>. Para completar la Salida necesitas {hablaItems(module).length > 0 ? `${hablaItems(module).length === 1 ? "la práctica hablada" : `las ${hablaItems(module).length} prácticas habladas`} (${speakMissing === 0 ? "ya están" : `te falta${speakMissing === 1 ? "" : "n"} ${speakMissing}`}) y ` : ""}un mensaje escrito tuyo. {missing.length === 0 ? "Ya cumpliste lo que se pide." : ""}</p>
+      <h1>Hablar y escribir</h1>
+      <p>Aquí pasas de reconocer a <strong>producir</strong>. Para completar este paso necesitas {hablaItems(module).length > 0 ? `${hablaItems(module).length === 1 ? "la práctica hablada" : `las ${hablaItems(module).length} prácticas habladas`} (${speakMissing === 0 ? "ya están" : `te falta${speakMissing === 1 ? "" : "n"} ${speakMissing}`}) y ` : ""}un mensaje escrito tuyo. {missing.length === 0 ? "Ya cumpliste lo que se pide." : ""}</p>
       {module.gap_es && <p className="note"><small>⚠ {module.gap_es}</small></p>}
       {hablaItems(module).length > 0 && (
         <>
@@ -156,7 +156,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
           <p><button type="button" onClick={() => setMode({ kind: "phrases" })}>Ver las frases de este tema</button></p>
         </>
       )}
-      {missing.length === 0 && view.steps.find((s) => s.id === "salida")?.done && <p><a className="button primary" href={`#/modulo/${module.id}/fluidez`}>Seguir con la Fluidez</a></p>}
+      {missing.length === 0 && view.steps.find((s) => s.id === "salida")?.done && <p><a className="button primary" href={`#/modulo/${module.id}/fluidez`}>Seguir con la Soltura</a></p>}
     </main>
   );
 }
@@ -185,7 +185,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
     return (
       <main>
         <p><a className="tap" href={exit}>‹ {module.title}</a></p>
-        <h1>Cierre del módulo</h1>
+        <h1>Prueba final del módulo</h1>
         {warmup.length > 0 && (
           <section aria-label="Calentamiento">
             <h2>Calentamiento</h2>
@@ -196,7 +196,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         <h2>¿Qué sabes hacer ya?</h2>
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>
-        <p>La prueba son {items.length} frases mezcladas de todas las cápsulas, que escribes en italiano desde el español. Sin opciones ni «mi versión también es correcta». Con 80 % o más completas el módulo.</p>
+        <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Sin opciones ni «mi versión también es correcta». Con 80 % o más completas el módulo.</p>
         <div style={{ marginTop: 16 }}><button type="button" className="primary block" disabled={items.length === 0} onClick={() => setPhase("test")}>Empezar la prueba</button></div>
       </main>
     );
@@ -219,7 +219,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       {res && !res.passed && <ScoreRing correct={res.correct} total={res.total} />}
       {res?.passed && <div className="award"><Stamp index={view.index} earned size="lg" fresh label={`Sello del módulo ${view.number}${view.module.level === "A1" ? "" : ` de ${view.module.level}`}, ganado`} /></div>}
       <h1>{resultTitle(res?.correct ?? 0, res?.total ?? 0, !!res?.passed, "¡Módulo completado!")}</h1>
-      <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa las cápsulas que más te costaron y reintenta cuando quieras."}</p>
+      <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa las lecciones que más te costaron y reintenta cuando quieras."}</p>
       {res?.passed && (
         <section className="cando-done" aria-label="Ya sabes hacer">
           <h2>Ya sabes hacer</h2>

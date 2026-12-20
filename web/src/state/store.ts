@@ -13,7 +13,7 @@ export type UnitProgress = {
   testBest: number | null;
   completed: boolean;
   completedAt?: string;
-  /** Veces que se rindió la prueba (de la cápsula, del Cierre o del hito): rota las frases para no repetir siempre las mismas. */
+  /** Veces que se rindió la prueba (de la lección, del Cierre o del hito): rota las frases para no repetir siempre las mismas. */
   tries?: number;
   mastery?: "prueba" | "ubicacion";
 };
@@ -36,7 +36,7 @@ export interface Store {
   allLogs(): Promise<ReviewLog[]>;
   getDay(date: string): Promise<DayProgress>;
   allDays(): Promise<DayProgress[]>;
-  /** Borra tarjetas, registros, días y progreso de cápsulas (solo para restaurar una copia de seguridad). */
+  /** Borra tarjetas, registros, días y progreso de lecciones (solo para restaurar una copia de seguridad). */
   clearAll(): Promise<void>;
   putDay(d: DayProgress): Promise<void>;
   getUnit(id: string): Promise<UnitProgress | undefined>;

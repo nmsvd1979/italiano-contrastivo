@@ -10,13 +10,13 @@ import type { UnitProgress } from "./store";
 import { reserveChoiceItems, reserveItems, rotate, testItems } from "./steps";
 
 /**
- * Módulos temáticos: una situación comunicativa (qué sabrás hacer) hecha de pasos propios y de cápsulas (las unidades).
- * Orden dentro del módulo: Entrada → Cápsulas → Salida → Fluidez → Cierre. El progreso de los pasos del módulo se guarda
+ * Módulos temáticos: una situación comunicativa (qué sabrás hacer) hecha de pasos propios y de lecciones (las unidades).
+ * Orden dentro del módulo: Entrada → Lecciones → Salida → Fluidez → Cierre. El progreso de los pasos del módulo se guarda
  * en el mismo almacén de unidades con el id `mod:<id>` (como `hito:A1`).
  */
 export type ModuleStepId = "entrada" | "textos" | "salida" | "fluidez" | "cierre";
 export type ModuleNext = ModuleStepId | "capsulas";
-export const MODULE_STEP_LABEL: Record<ModuleNext, string> = { entrada: "Entrada", capsulas: "Cápsulas", textos: "Textos reales", salida: "Salida", fluidez: "Fluidez", cierre: "Cierre" };
+export const MODULE_STEP_LABEL: Record<ModuleNext, string> = { entrada: "Entrada", capsulas: "Lecciones", textos: "Textos reales", salida: "Hablar y escribir", fluidez: "Soltura", cierre: "Prueba final" };
 export const MODULE_PASS_RATIO = 0.8;
 /** Forma de un id de módulo en las direcciones de la app: `m01` (A1), `a2m01` (A2)… */
 export const MODULE_ID = String.raw`(?:[ab][12]m\d+|m\d+)`;
@@ -71,7 +71,7 @@ export function moduleViews(course: Course, all: UnitProgress[], unlockAll: bool
     const byPlacement = units.length > 0 && units.every((v) => v.progress.mastery === "ubicacion");
     const capsulasDone = units.every((v) => v.progress.completed);
     const started = units.some((v) => hasProgress(v.progress));
-    const entradaGates = !started && !progress.done.entrada;       // sin progreso previo, la Entrada abre las cápsulas
+    const entradaGates = !started && !progress.done.entrada;       // sin progreso previo, la Entrada abre las lecciones
     const completed = (byPlacement || progress.completed) && levelGate;   // un módulo de un nivel aún cerrado no cuenta como hecho aunque sus unidades se hayan saltado
     const unlocked = unlockAll || (previousDone && levelGate);
     const done = (id: ModuleNext) => (id === "capsulas" ? capsulasDone : !!progress.done[id as ModuleStepId]) || completed;
@@ -148,16 +148,16 @@ export const MODULE_TEST_PER_UNIT = 2;
 export const MODULE_TEST_OWN = 16;
 export const MODULE_TEST_REVIEW = 4;
 /**
- * Prueba de cierre: de cada cápsula, frases de su reserva (que no viste practicando ni escribiste en la prueba de la cápsula), mezcladas entre
+ * Prueba de cierre: de cada lección, frases de su reserva (que no viste practicando ni escribiste en la prueba de la lección), mezcladas entre
  * unidades; se escribe desde el español. Son 20 en total (con 8 frases, una sola falla ya decidía el 80 %): hasta 16 del módulo y, desde el segundo módulo
  * del nivel, hasta 4 de los dos módulos anteriores: lo visto vuelve. Solo si la reserva no alcanza se completa con frases de la prueba de la
- * cápsula. Cada reintento (`attempt`) empieza en otra frase.
+ * lección. Cada reintento (`attempt`) empieza en otra frase.
  */
 export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0): Item[] {
   const mods = pack.course.modules ?? [], at = mods.findIndex((m) => m.id === view.module.id);
   const before = mods.slice(0, Math.max(0, at)).filter((m) => m.level === view.module.level).slice(-2);
-  // El primer módulo de un nivel no tiene qué repasar: sus 20 frases son propias. Un módulo de 2 o 3 cápsulas necesita más de 4 por cápsula
-  // para acercarse a 16 (antes se quedaba en 12): toma la reserva entera (5), sin tocar las frases ya escritas en la prueba de la cápsula.
+  // El primer módulo de un nivel no tiene qué repasar: sus 20 frases son propias. Un módulo de 2 o 3 lecciones necesita más de 4 por lección
+  // para acercarse a 16 (antes se quedaba en 12): toma la reserva entera (5), sin tocar las frases ya escritas en la prueba de la lección.
   const own = MODULE_TEST_OWN + (before.length ? 0 : MODULE_TEST_REVIEW);
   const perUnit = Math.min(5, Math.max(MODULE_TEST_PER_UNIT, Math.ceil(own / Math.max(1, view.units.length))));
   const reserveOf = (unit: Unit) => (unit.productive === false ? reserveChoiceItems(unit, pack) : reserveItems(unit, pack));
@@ -166,7 +166,7 @@ export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0
   for (let round = 0; round < perUnit && out.length < own; round++) {
     for (const pool of pools) if (pool[round] && out.length < own) out.push(pool[round]);
   }
-  // Repaso: una frase de la reserva de cada una de las últimas cápsulas de los dos módulos anteriores del mismo nivel (la que el Cierre de ese
+  // Repaso: una frase de la reserva de cada una de las últimas lecciones de los dos módulos anteriores del mismo nivel (la que el Cierre de ese
   // módulo no trajo en su primer intento).
   const units = new Map(pack.course.units.map((u) => [u.id, u]));
   const used = new Set(out.map((i) => i.id));

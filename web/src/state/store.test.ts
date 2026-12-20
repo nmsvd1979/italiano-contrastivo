@@ -48,7 +48,7 @@ describe("store", () => {
     expect((await s.getDay("2026-11-17")).reviewsDone).toBe(0);
   });
 
-  it("guarda, recupera y borra el progreso de una cápsula", async () => {
+  it("guarda, recupera y borra el progreso de una lección", async () => {
     const s = await openStore(fresh());
     const p = { capsuleId: "cap_x", phase: "retrieval" as const, answers: { i1: true } };
     await s.putCapsuleProgress(p);

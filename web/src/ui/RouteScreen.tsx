@@ -26,7 +26,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <li key={`hito-${levelId}`} className="mod-row" data-state={state}>
         <span className="n" aria-hidden="true">★</span>
         <span className="label">
-          {open ? <a href={`#/hito/${levelId}`}><strong>Examen de hito {levelId}</strong></a> : <strong>Examen de hito {levelId}</strong>}
+          {open ? <a href={`#/hito/${levelId}`}><strong>Examen de nivel {levelId}</strong></a> : <strong>Examen de nivel {levelId}</strong>}
           <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? `Listo: ${hitoOf(levelId).total} preguntas de todo ${levelId}` : `Se abre al completar todos los módulos de ${levelId}`}</small>
         </span>
       </li>
@@ -36,7 +36,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
     if (m.state === "current") {
       const title = `${m.number}. ${m.module.title}`;
       const t = moduleTeaches(m.module, pack);
-      const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "cápsula" : "cápsulas"}`].filter(Boolean).join(" · ");
+      const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "lección" : "lecciones"}`].filter(Boolean).join(" · ");
       return (
         <li key={m.module.id} className="mod-card" data-state="current" data-tone={toneOf(m.index)}>
           <ModuleMotif index={m.index} className="motif motif-bg" />
@@ -77,7 +77,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <h1>Ruta</h1>
       <div className="route-head">
         {byModules
-          ? <p><b>{ms.done} de {ms.total} módulos completados</b> <small>({done} de {total} cápsulas)</small></p>
+          ? <p><b>{ms.done} de {ms.total} módulos completados</b> <small>({done} de {total} lecciones)</small></p>
           : <p>{done} de {total} unidades completadas. Cada unidad tiene varios pasos; la siguiente se abre cuando apruebas la prueba (80 % o más).</p>}
         <progress max={byModules ? ms.total : total} value={byModules ? ms.done : done} aria-label={byModules ? "Módulos completados" : "Unidades completadas"} />
       </div>
@@ -137,7 +137,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                   <li data-state={h?.completed ? "completed" : open ? "current" : "locked"}>
                     <span className="node" aria-hidden="true">{h?.completed ? "★" : open ? "★" : "🔒"}</span>
                     <span className="label">
-                      {open ? <a href="#/hito/A1"><strong>Examen de hito A1</strong></a> : <strong>Examen de hito A1</strong>}
+                      {open ? <a href="#/hito/A1"><strong>Examen de nivel A1</strong></a> : <strong>Examen de nivel A1</strong>}
                       <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? "Listo: 40 preguntas de todo A1" : "Se abre al completar todos los módulos de A1"}</small>
                     </span>
                   </li>
@@ -156,7 +156,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       {byModules && (
         <details className="how">
           <summary>Cómo funciona</summary>
-          <p>Cada módulo es una situación: entras con un texto real, estudias sus cápsulas, produces tú (hablas y escribes), ganas fluidez y cierras con una prueba (80 % o más).</p>
+          <p>Cada módulo es una situación: entras con un texto real, estudias sus lecciones, produces tú (hablas y escribes), ganas fluidez y cierras con una prueba (80 % o más).</p>
           {pack.course.levels.map((level) => {
             const units = views.filter((v) => v.unit.level === level.id);
             if (!units.length && !pack.course.planned.some((p) => p.level === level.id)) return null;

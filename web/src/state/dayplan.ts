@@ -47,12 +47,12 @@ export const HABLA_KEY = "habla-diaria";
 export const REFUERZO_KEY = "refuerzo";
 /** Qué se hace en cada paso de la unidad, en pocas palabras (la fila de Hoy). */
 export const STEP_HINT: Record<StepId, string> = {
-  descubre: "Ejemplos reales y el punto clave", palabras: "El vocabulario de la cápsula", lectura: "Un texto corto para entender", capsula: "La regla en pocos minutos",
-  practica: "Ejercicios de la cápsula", escucha: "Dictado y repetir en voz alta", practica2: "Más ejercicios, con otras frases", prueba: "Escribe las frases desde el español",
+  descubre: "Ejemplos reales y el punto clave", palabras: "El vocabulario de la lección", lectura: "Un texto corto para entender", capsula: "La regla en pocos minutos",
+  practica: "Ejercicios de la lección", escucha: "Dictado y repetir en voz alta", practica2: "Más ejercicios, con otras frases", prueba: "Escribe las frases desde el español",
 };
 
 /**
- * El plan de hoy, por contenido y no por tiempo: el repaso, el refuerzo (si hay temas débiles) y TODOS los pasos que faltan de tu cápsula
+ * El plan de hoy, por contenido y no por tiempo: el repaso, el refuerzo (si hay temas débiles) y TODOS los pasos que faltan de tu lección
  * (o el paso propio del módulo). Los pasos ya hechos hoy se muestran como hechos. El orden respeta el ciclo de la unidad
  * (descubrir → practicar → escuchar → probar). El tiempo no recorta nada: los minutos son solo una referencia.
  */
@@ -84,7 +84,7 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
     return blocks;
   }
   if (!unit && plan.milestone && !plan.milestone.passed) {   // todos los módulos hechos: el siguiente tramo del camino es el examen de hito
-    blocks.push({ key: "gimnasio", strand: "salida", label: `Examen de hito ${plan.milestone.level}`, title: BLOCKS.gimnasio.title, subtitle: "La prueba de todo el nivel", seconds: 30 * 60, href: `#/hito/${plan.milestone.level}`, done: false });
+    blocks.push({ key: "gimnasio", strand: "salida", label: `Examen de nivel ${plan.milestone.level}`, title: BLOCKS.gimnasio.title, subtitle: "La prueba de todo el nivel", seconds: 30 * 60, href: `#/hito/${plan.milestone.level}`, done: false });
     return blocks;
   }
   if (!unit || !plan.unit) return blocks;
@@ -100,7 +100,7 @@ function planCore(input: { plan: TodayPlan; day: DayProgress; pack: ContentPack;
 const MODULE_STEPS: ModuleStepId[] = ["entrada", "textos", "salida", "fluidez", "cierre"];
 
 /**
- * Todo paso de cápsula o de módulo terminado hoy, con ✓ y en el orden en que se hizo (también los de una cápsula o un módulo que ya
+ * Todo paso de lección o de módulo terminado hoy, con ✓ y en el orden en que se hizo (también los de una lección o un módulo que ya
  * quedó atrás: antes desaparecían de Hoy al pasar al siguiente). Cuenta como de hoy si se registró hoy en `stepsDone` (`unidad:paso`,
  * también al repetirlo) o si su fecha es de hoy y hoy se trabajó en esa unidad o módulo (así no salen las que salta la ubicación).
  */
@@ -128,9 +128,9 @@ function doneTodayBlocks(input: { plan: TodayPlan; day: DayProgress; pack: Conte
     const u = pack.course.units.find((x) => x.id === id);
     if (!u) continue;
     const doneSteps = stepsFor(u).filter((s) => isDone(id, s, p));
-    if (p.completed && u.id !== plan.unit?.view.unit.id && doneSteps.length > 0) {   // cápsula terminada que ya quedó atrás: una sola fila, no una por paso
+    if (p.completed && u.id !== plan.unit?.view.unit.id && doneSteps.length > 0) {   // lección terminada que ya quedó atrás: una sola fila, no una por paso
       const at = doneSteps.map((s) => p.done[s]!).sort().at(-1)!;
-      rows.push({ at, b: { key: "gimnasio", strand: "salida", label: "Cápsula terminada", title: BLOCKS.gimnasio.title, subtitle: `Hecho hoy · ${u.title}`, seconds: 0, href: `#/unidad/${u.id}/prueba`, done: true } });
+      rows.push({ at, b: { key: "gimnasio", strand: "salida", label: "Lección terminada", title: BLOCKS.gimnasio.title, subtitle: `Hecho hoy · ${u.title}`, seconds: 0, href: `#/unidad/${u.id}/prueba`, done: true } });
       continue;
     }
     for (const step of doneSteps) {

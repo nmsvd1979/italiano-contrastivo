@@ -28,7 +28,7 @@ describe("InterviewRun", () => {
       fireEvent.click(screen.getByText(m));
     }
     expect(screen.getByText("Bien: 1 · Casi: 1 · Otra vez: 1.")).toBeTruthy();
-    fireEvent.click(screen.getByText("Volver a la Salida"));
+    fireEvent.click(screen.getByText("Volver a «Hablar y escribir»"));
     expect(done).toHaveBeenCalledOnce();
   });
 });

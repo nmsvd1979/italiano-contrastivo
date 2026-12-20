@@ -22,7 +22,7 @@ describe("tira de etapas", () => {
       { id: "entrada", done: true, open: true }, { id: "capsulas", done: false, open: true }, { id: "salida", done: false, open: false },
       { id: "fluidez", done: false, open: false }, { id: "cierre", done: false, open: false }] } as unknown as ModuleView;
     expect(stageStates(view).map((s) => s.state)).toEqual(["done", "current", "todo", "todo", "todo"]);
-    expect(stageStates(view).map((s) => s.label)).toEqual(["Entrada", "Cápsulas", "Salida", "Fluidez", "Cierre"]);
+    expect(stageStates(view).map((s) => s.label)).toEqual(["Entrada", "Lecciones", "Hablar y escribir", "Soltura", "Prueba final"]);
   });
 });
 
@@ -30,15 +30,15 @@ describe("ruta rediseñada", () => {
   it("solo el módulo en curso trae tira de etapas y botón", () => {
     const v = moduleViews(pack.course, [], false);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
-    expect(screen.getAllByText("Cápsulas")).toHaveLength(1);
+    expect(screen.getAllByText("Lecciones")).toHaveLength(1);
     const go = screen.getByText(/^Continuar · Entrada/) as HTMLAnchorElement;
     expect(go.getAttribute("href")).toBe(`#/modulo/${mods[0].id}/entrada`);
   });
-  it("el módulo en curso dice qué enseña: palabras, frases clave y cápsulas", () => {
+  it("el módulo en curso dice qué enseña: palabras, frases clave y lecciones", () => {
     const v = moduleViews(pack.course, [], false);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
     const line = screen.getByText(/^Aquí aprendes:/).textContent!;
-    expect(line).toMatch(/\d+ palabras · \d+ frases clave · \d+ cápsulas?/);
+    expect(line).toMatch(/\d+ palabras · \d+ frases clave · \d+ lecciones?/);
   });
   it("un módulo bloqueado no es un enlace pero muestra lo que sabrás hacer", () => {
     const v = moduleViews(pack.course, [], false);
@@ -51,7 +51,7 @@ describe("ruta rediseñada", () => {
     expect(v.modules.filter((m) => m.module.level === "A1").every((m) => m.state === "completed")).toBe(true);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
     expect(screen.queryByText(/^Continuar ·/)).toBeNull();
-    expect(screen.getByText("Examen de hito A1").closest("a")?.getAttribute("href")).toBe("#/hito/A1");
+    expect(screen.getByText("Examen de nivel A1").closest("a")?.getAttribute("href")).toBe("#/hito/A1");
   });
   it("el método y las horas de referencia siguen disponibles, plegados", () => {
     const v = moduleViews(pack.course, [], false);

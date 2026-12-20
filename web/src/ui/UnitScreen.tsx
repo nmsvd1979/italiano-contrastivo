@@ -8,7 +8,7 @@ import { UnitStrip } from "./kit/UnitStrip";
 import { UNIT_VERBS } from "../state/verbs";
 import { tenseName, VerbTable } from "./VerbsScreen";
 
-/** La ficha de una cápsula: sus pasos como tira, el contraste con el español y un solo botón al paso que toca. */
+/** La ficha de una lección: sus pasos como tira, el contraste con el español y un solo botón al paso que toca. */
 export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }) {
   const { unit, progress } = view;
   const samples = loadSamples();

@@ -16,7 +16,7 @@ function withA2Shell(pack: ContentPack): ContentPack {
   return { ...pack, course: { ...c, levels: c.levels.map((l) => (l.id === "A1" ? { ...l, milestone: true } : l.id === "A2" ? { ...l, milestone: false } : l)), modules: [...c.modules!, a2] } } as ContentPack;
 }
 
-/** Progreso como el de un usuario real a medias: m01–m04 completos, m05 con la Entrada y una cápsula, u09 completada por la prueba de ubicación. */
+/** Progreso como el de un usuario real a medias: m01–m04 completos, m05 con la Entrada y una lección, u09 completada por la prueba de ubicación. */
 function midProgress(pack: ContentPack): UnitProgress[] {
   const mods = pack.course.modules!;
   const out: UnitProgress[] = [];

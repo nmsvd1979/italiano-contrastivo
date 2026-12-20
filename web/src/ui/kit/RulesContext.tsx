@@ -6,7 +6,7 @@ import type { VerbsDoc } from "../../state/verbs";
 const Ctx = createContext<Map<string, string>>(new Map());
 const DiagCtx = createContext<DiagnoseCtx>({});
 
-/** Da a la hoja de corrección la regla de cada código de error (el texto de su cápsula), para mostrarla donde el ejercicio no la trae. */
+/** Da a la hoja de corrección la regla de cada código de error (el texto de su lección), para mostrarla donde el ejercicio no la trae. */
 export function RulesProvider({ capsules, verbs, glosses, children }: { capsules: Capsule[]; verbs?: VerbsDoc; glosses?: Map<string, string>; children: ReactNode }) {
   const rules = useMemo(() => new Map(capsules.map((c) => [c.target_error_codes[0], c.explanation.text_es])), [capsules]);
   const diag = useMemo<DiagnoseCtx>(() => ({ verbs, gloss: (w) => glosses?.get(w) }), [verbs, glosses]);
@@ -16,7 +16,7 @@ export function RulesProvider({ capsules, verbs, glosses, children }: { capsules
 /** Tablas de verbos y glosas para explicar el error concreto («Tu error»). */
 export const useDiagnoseCtx = (): DiagnoseCtx => useContext(DiagCtx);
 
-/** La regla del primer código que tenga cápsula; `undefined` si no hay proveedor o ninguno la tiene. */
+/** La regla del primer código que tenga lección; `undefined` si no hay proveedor o ninguno la tiene. */
 export function useRuleFor(codes?: readonly string[]): string | undefined {
   const rules = useContext(Ctx);
   for (const c of codes ?? []) { const r = rules.get(c); if (r) return r; }

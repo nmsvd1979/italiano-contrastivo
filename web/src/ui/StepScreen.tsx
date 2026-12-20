@@ -34,7 +34,7 @@ const HOWTO: Partial<Record<StepId, string[]>> = {
   escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
   prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad. Tienes un comodín si tu versión también es correcta.", "Las palabras que aún no viste aparecen como ayuda: lo que se mide es el tema de la unidad."],
 };
-const HEADING: Partial<Record<StepId, string>> = { capsula: "Antes de la cápsula", practica: "Antes de practicar", practica2: "Antes de la segunda práctica", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
+const HEADING: Partial<Record<StepId, string>> = { capsula: "Antes de la regla", practica: "Antes de practicar", practica2: "Antes de la segunda práctica", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
 
 type Done = { passed?: boolean; correct?: number; total?: number };
 

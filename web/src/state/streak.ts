@@ -1,6 +1,6 @@
 import type { DayProgress } from "./store";
 
-/** Un día cuenta si se hizo al menos un bloque: un repaso, una cápsula o un paso de unidad. */
+/** Un día cuenta si se hizo al menos un bloque: un repaso, una lección o un paso de unidad. */
 export const isActive = (d: DayProgress | undefined): boolean =>
   !!d && (d.reviewsDone > 0 || d.capsulesDone.length > 0 || (d.stepsDone?.length ?? 0) > 0);
 

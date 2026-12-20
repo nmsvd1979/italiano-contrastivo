@@ -77,10 +77,10 @@ describe("Hoy: referencia diaria y plan por contenido", () => {
     expect(nextAction(plan(), true)).toEqual({ href: "#/debiles", label: "Refuerzo" });
     expect(nextAction(plan(), false)).toEqual({ href: "#/ruta", label: "Ver la ruta" });
   });
-  it("el encabezado dice módulo y cápsula i de k", () => {
+  it("el encabezado dice módulo y lección i de k", () => {
     const unit = { view: { unit: { id: "u02", level: "A1", title: "Ser y estar" }, index: 1 }, step: "practica", seconds: 600 } as unknown as TodayPlan["unit"];
     render(<TodayScreen plan={plan({ unit, place: { level: "A1", module: 3, modules: 12, title: "Presentarte", capsule: 2, capsules: 5, view: moduleView } })} day={day()} />);
-    expect(screen.getByText("A1 · Módulo 3 de 12 · Cápsula 2 de 5")).toBeTruthy();
+    expect(screen.getByText("A1 · Módulo 3 de 12 · Lección 2 de 5")).toBeTruthy();
     expect(screen.getByRole("list", { name: "Etapas del módulo" })).toBeTruthy();
   });
 });

@@ -16,7 +16,7 @@ const U1 = pack.course.units[0].id;
 const NOW = new Date("2026-11-18T12:00:00.000Z");
 const day: DayProgress = { date: "2026-11-18", reviewsDone: 0, capsulesDone: [] };
 const M1 = pack.course.modules![0].id;
-// Con la Entrada del primer módulo hecha, la primera cápsula es la actual; si no, «Hoy» propone la Entrada.
+// Con la Entrada del primer módulo hecha, la primera lección es la actual; si no, «Hoy» propone la Entrada.
 const entradaHecha = { ...emptyProgress(`mod:${M1}`), done: { entrada: NOW.toISOString() } };
 const sessionFor = (units = [entradaHecha] as ReturnType<typeof emptyProgress>[], d: DayProgress = day, weak: WeakSpot[] = []) =>
   planSession({ plan: planToday({ pack, cards: [], day: d, now: NOW, units }), day: d, pack, weak, units });
@@ -35,7 +35,7 @@ describe("sesión de hoy", () => {
     expect(b[1]).toMatchObject({ key: "lectura", step: "descubre", done: false });
     expect(b.map((x) => x.step)).toContain("capsula"); // las unidades de vocabulario y de sonidos intercalan «Palabras» antes
   });
-  it("no se corta por tiempo: trae todos los pasos que faltan de la cápsula, en orden", () => {
+  it("no se corta por tiempo: trae todos los pasos que faltan de la lección, en orden", () => {
     const b = sessionFor();
     const unit = pack.course.units[0];
     expect(b.filter((x) => x.step).map((x) => x.step)).toEqual(stepsFor(unit));
@@ -67,20 +67,20 @@ describe("sesión de hoy", () => {
     expect(b.find((x) => x.step === "descubre")).toMatchObject({ done: true });
     expect(b.find((x) => x.step === "capsula")).toMatchObject({ done: false });
   });
-  it("la Entrada terminada hoy queda con ✓ aunque el plan ya esté en la primera cápsula", () => {
+  it("la Entrada terminada hoy queda con ✓ aunque el plan ya esté en la primera lección", () => {
     const b = sessionFor([entradaHecha], { ...day, stepsDone: [`mod:${M1}:entrada`] });
     expect(b.find((x) => x.label === "Entrada")).toMatchObject({ done: true, href: `#/modulo/${M1}/entrada` });
     expect(b.find((x) => x.step === "descubre")).toMatchObject({ done: false });
   });
-  it("una cápsula terminada hoy queda con ✓ (una sola fila) cuando el plan pasa a la siguiente", () => {
+  it("una lección terminada hoy queda con ✓ (una sola fila) cuando el plan pasa a la siguiente", () => {
     const unit = pack.course.units[0];
     const full = { ...stepsFor(unit).reduce((p, s) => markStep(p, s, NOW), emptyProgress(U1)), completed: true };
     const d = { ...day, stepsDone: [`mod:${M1}:entrada`, ...stepsFor(unit).map((s) => `${U1}:${s}`)] };
     const b = sessionFor([entradaHecha, full], d);
     const hechos = b.filter((x) => x.done && x.href.startsWith(`#/unidad/${U1}/`));
     expect(hechos).toHaveLength(1);
-    expect(hechos[0]).toMatchObject({ label: "Cápsula terminada", subtitle: `Hecho hoy · ${unit.title}` });
-    expect(b.some((x) => !x.done && x.href.startsWith("#/unidad/") && !x.href.startsWith(`#/unidad/${U1}/`))).toBe(true);   // y sigue la siguiente cápsula
+    expect(hechos[0]).toMatchObject({ label: "Lección terminada", subtitle: `Hecho hoy · ${unit.title}` });
+    expect(b.some((x) => !x.done && x.href.startsWith("#/unidad/") && !x.href.startsWith(`#/unidad/${U1}/`))).toBe(true);   // y sigue la siguiente lección
   });
   it("lo que salta la prueba de ubicación no sale como hecho hoy", () => {
     const unit = pack.course.units[0];

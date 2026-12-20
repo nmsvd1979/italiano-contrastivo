@@ -49,7 +49,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     ...milestoneReadings(pack, level).map((r) => ({ r, part: "read" as Part, listenOnly: false })),
   ], [pack, level]);
   if (open === null) return <p>Cargando…</p>;
-  if (!open) return <main><h1>Examen de hito {level}</h1><p>Se abre cuando completes todos los módulos de {level} (cápsulas, salida, fluidez y cierre).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
+  if (!open) return <main><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
 
   const save = async (s: ReturnType<typeof scoreMilestone>, oral: Oral | null) => {
     const text = textRes.current;
@@ -84,7 +84,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     return (
       <main>
         <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
-        <h1>Examen de hito {level}</h1>
+        <h1>Examen de nivel {level}</h1>
         <p>{exam.recognition} preguntas de reconocimiento ({Math.round(hitoOf(level).lex * 100)} % léxico y {100 - Math.round(hitoOf(level).lex * 100)} % gramática y sonidos), {exam.write} frases para <strong>escribir en italiano desde el español</strong> y {exam.listen} dictados{readings.length ? `, ${readings.length} textos que no has visto (${readings.filter((x) => x.listenOnly).length} para escuchar, sin ver el texto; ${readings.filter((x) => !x.listenOnly).length} para leer, sin traducción)` : ""} ({formatDuration(secs)} sin contar la lectura){textPrompt ? ", un texto tuyo" : ""}{task ? ", y al final una tarea oral que te autoevalúas con una rúbrica" : ""}.</p>
         <p>Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte{textPrompt ? `, con un texto propio de ${hitoOf(level).text!.min} a ${hitoOf(level).text!.max} palabras` : ""}{task ? "; en la parte oral, cumpliendo la mitad de la rúbrica" : ""}. Las preguntas mezclan elegir, completar y ordenar: adivinar no alcanza. No hay pistas, ni repetición de lo fallado, ni «mi versión también es correcta».</p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={() => setPhase("run")}>Empezar</button></div>

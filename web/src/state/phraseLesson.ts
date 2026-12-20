@@ -83,7 +83,7 @@ export function phraseSteps(phrases: Phrase[], reading?: Reading, answers: Phras
   return [...out, ...dialogueSteps(reading), ...answers];
 }
 
-/** Qué enseña un módulo, en cifras: palabras nuevas, frases clave de la situación y cápsulas (unidades de vocabulario, gramática o contraste). */
+/** Qué enseña un módulo, en cifras: palabras nuevas, frases clave de la situación y lecciones (unidades de vocabulario, gramática o contraste). */
 export function moduleTeaches(module: CourseModule, pack: Pick<ContentPack, "course" | "readings" | "speaking">): { words: number; phrases: number; capsules: number } {
   const units = pack.course.units.filter((u) => module.units.includes(u.id));
   const reading = (pack.readings ?? []).find((r) => r.id === module.entry_reading);

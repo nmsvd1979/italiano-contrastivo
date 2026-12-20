@@ -32,14 +32,14 @@ describe("pantallas de módulo", () => {
     expect(screen.getAllByRole("link", { name: /^\d+\. / }).length).toBe(1);           // un solo módulo con enlace
     expect(screen.getByText(mods[0].can_do_es[0])).toBeTruthy();
   });
-  it("el módulo muestra qué sabrás hacer, sus cinco pasos y las cápsulas bloqueadas", () => {
+  it("el módulo muestra qué sabrás hacer, sus cinco pasos y las lecciones bloqueadas", () => {
     const view = moduleViews(pack.course, [], false).modules[0];
     render(<ModuleScreen view={view} pack={pack} />);
     for (const c of mods[0].can_do_es) expect(screen.getByText(c)).toBeTruthy();
-    for (const label of ["Entrada", "Cápsulas", "Salida", "Fluidez", "Cierre"]) expect(screen.getAllByText(new RegExp(`${label}$`)).length).toBeGreaterThan(0);
+    for (const label of ["Entrada", "Lecciones", "Hablar y escribir", "Soltura", "Prueba final"]) expect(screen.getAllByText(new RegExp(`${label}$`)).length).toBeGreaterThan(0);
     expect(screen.getByRole("link", { name: /^Continuar · Entrada/ }).getAttribute("href")).toBe(`#/modulo/${mods[0].id}/entrada`);
   });
-  it("«Hoy» propone la Entrada al empezar, la escucha (Textos reales) al terminar las cápsulas y luego la Salida", () => {
+  it("«Hoy» propone la Entrada al empezar, la escucha (Textos reales) al terminar las lecciones y luego la Salida", () => {
     const base = { pack, cards: [], day: { date: "2026-11-24", reviewsDone: 0, capsulesDone: [] }, now: NOW };
     const a = nextAction(planToday({ ...base, units: [] }));
     expect(a.href).toBe(`#/modulo/${mods[0].id}/entrada`);
@@ -48,7 +48,7 @@ describe("pantallas de módulo", () => {
     const c = nextAction(planToday({ ...base, units: [...mods[0].units.map(doneUnit), { ...emptyProgress(moduleProgressId(mods[0].id)), done: { textos: at } }] }));
     expect(c.href).toBe(`#/modulo/${mods[0].id}/salida`);
   });
-  it("Entrada: leer el texto y responder marca el paso y abre las cápsulas", async () => {
+  it("Entrada: leer el texto y responder marca el paso y abre las lecciones", async () => {
     const store = memoryStore();
     render(<ModuleStepScreen moduleId={mods[0].id} step="entrada" pack={pack} store={store} />);
     fireEvent.click(await screen.findByText("Ya lo leí: preguntas"));
@@ -78,7 +78,7 @@ describe("pantallas de módulo", () => {
     await waitFor(async () => expect((await store.getUnit(moduleProgressId(mods[0].id)))?.done.entrada).toBeTruthy());
     expect(moduleViews(pack.course, await store.allUnits(), false).modules[0].next).toBe("capsulas");
   });
-  it("un paso bloqueado no se puede hacer: la Salida espera a las cápsulas", async () => {
+  it("un paso bloqueado no se puede hacer: la Salida espera a las lecciones", async () => {
     render(<ModuleStepScreen moduleId={mods[0].id} step="salida" pack={pack} store={memoryStore()} />);
     expect(await screen.findByText(/Todavía no puedes hacer este paso/)).toBeTruthy();
   });

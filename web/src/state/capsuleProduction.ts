@@ -4,8 +4,8 @@ import type { PackSentence } from "../content/load";
 import { fixableWrong, fixItemOf, writeItemOf } from "./write";
 
 /**
- * Producir fija más que reconocer. Las cápsulas traen 6 ejercicios de reconocimiento (elegir, completar, ordenar): al abrirlas, la 2.ª, 4.ª y 6.ª
- * práctica se piden escribiendo la misma frase desde el español (o, si tocaba elegir, corrigiendo la frase con el error típico). Se arma al vuelo, sin tocar el contenido publicado: es una función de la cápsula
+ * Producir fija más que reconocer. Las lecciones traen 6 ejercicios de reconocimiento (elegir, completar, ordenar): al abrirlas, la 2.ª, 4.ª y 6.ª
+ * práctica se piden escribiendo la misma frase desde el español (o, si tocaba elegir, corrigiendo la frase con el error típico). Se arma al vuelo, sin tocar el contenido publicado: es una función de la lección
  * y de las oraciones, así que siempre sale igual y un avance a medias se puede retomar. Una frase sin traducción se deja como estaba.
  */
 export function withProduction(c: Capsule, sentences: Map<string, PackSentence>): Capsule {

@@ -43,7 +43,7 @@ export function misspell(word: string, avoid: ReadonlySet<string>): string | nul
  * «Escucha y elige» solo vale si el oído no basta. Con opciones que son OTRAS palabras («cinese» / «francese») se acierta sin esfuerzo:
  * - si todas las falsas son otra palabra, se pide escribir la palabra que se oyó;
  * - si hay alguna falsa que suena igual (la misma palabra mal escrita), se quitan las otras palabras y se agrega otra forma mal escrita.
- * Vale en toda la app (práctica, repaso, cápsulas y pruebas). No cambia el contenido publicado.
+ * Vale en toda la app (práctica, repaso, lecciones y pruebas). No cambia el contenido publicado.
  */
 export function fairListen(item: Item): Item {
   if (item.type !== "choice_l1_distractor" || !(item as { listen?: boolean }).listen) return item;

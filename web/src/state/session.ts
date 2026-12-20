@@ -49,11 +49,11 @@ export type TodayPlan = {
   review: { due: number; newAvailable: number; /** Palabras nuevas que esperan a los próximos días por el cupo diario. */ waitingWords?: number; /** Cupo de palabras nuevas de hoy (12, o 18 si la fila es larga). */ newWordsCap?: number; doneToday: number; cap: number; seconds: number; filler: number };
   /** Unidad actual y su siguiente paso (null si no queda ninguna unidad por hacer). */
   unit: { view: UnitView; step: StepId; seconds: number } | null;
-  /** Paso propio del módulo actual (Entrada, Salida, Fluidez o Cierre) cuando no toca una cápsula. */
+  /** Paso propio del módulo actual (Entrada, Salida, Fluidez o Cierre) cuando no toca una lección. */
   module: { view: ModuleView; step: ModuleStepId; seconds: number } | null;
   route: { done: number; total: number };
   stepsToday: number;
-  /** Dónde vas en el contenido: módulo actual y, si toca una cápsula, cuál es (i de k). */
+  /** Dónde vas en el contenido: módulo actual y, si toca una lección, cuál es (i de k). */
   /** Todos los módulos del nivel están completos: toca el examen de hito (o ya está aprobado). */
   milestone?: { level: string; passed: boolean } | null;
   place?: { level: string; module: number; modules: number; title: string; capsule: number | null; capsules: number; view: ModuleView };
@@ -182,7 +182,7 @@ const PRODUCTION = new Set(["translate_es_it", "cloze", "cloze_text"]);
  */
 export const ratingFor = (item: { type?: string }, correct: boolean): 1 | 2 | 3 => (!correct ? 1 : PRODUCTION.has(item.type ?? "") ? 3 : 2);
 
-/** Al cerrar una cápsula nace la tarjeta de su código, con un primer repaso según el acierto (≥80% Bien, ≥50% Difícil). */
+/** Al cerrar una lección nace la tarjeta de su código, con un primer repaso según el acierto (≥80% Bien, ≥50% Difícil). */
 export function closeCapsule(c: Capsule, state: CapsuleState, cards: Card[], now: Date): { card: Card; log: ReviewLog } | null {
   const code = c.target_error_codes[0];
   if (cards.some((x) => x.id === `error_code:${code}`)) return null;

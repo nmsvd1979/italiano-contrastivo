@@ -6,7 +6,7 @@ import { recognitionItems, reserveAllItems, rotate } from "./steps";
 import { writeItemOf } from "./write";
 
 /**
- * Examen de hito (fuentes): A1 pondera 35 % léxico / 65 % gramática en las 40 preguntas de reconocimiento. Desde 2026-11-23 suma
+ * Examen de nivel (fuentes): A1 pondera 35 % léxico / 65 % gramática en las 40 preguntas de reconocimiento. Desde 2026-11-23 suma
  * producción (12 frases escritas desde el español, sin «mi versión también es correcta»), escucha (6 dictados), lectura de textos NO vistos
  * (una lectura y un horario, sin traducción) y una tarea oral
  * autoevaluada con rúbrica. Se aprueba con ≥65 % global y ≥60 % en cada parte (con 2 opciones, adivinar da 50 %: por eso el reconocimiento

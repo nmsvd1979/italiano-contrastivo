@@ -58,7 +58,7 @@ describe("la ruta es el único camino para completar A1", () => {
     expect(plan.unit).toBeNull();
     expect(plan.module).toBeNull();
     expect(plan.milestone).toEqual({ level: "A1", passed: false });
-    expect(nextAction(plan)).toEqual({ href: "#/hito/A1", label: "Examen de hito A1" });
+    expect(nextAction(plan)).toEqual({ href: "#/hito/A1", label: "Examen de nivel A1" });
     for (const u of pack.course.units.filter((x) => x.level !== "A1")) {
       expect(moduleViews(pack.course, units).units.find((v) => v.unit.id === u.id)?.state, u.id).toBe("locked");
     }

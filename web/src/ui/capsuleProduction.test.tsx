@@ -16,7 +16,7 @@ const sentences: PackSentence[] = JSON.parse(readFileSync(join(dir, "sentences.j
 const NOW = new Date("2026-12-15T10:00:00");
 
 describe("CapsuleScreen con producción", () => {
-  it("la 2.ª práctica de una cápsula real se pide escribiendo, con pista al fallar; la nota cuenta el primer intento", async () => {
+  it("la 2.ª práctica de una lección real se pide escribiendo, con pista al fallar; la nota cuenta el primer intento", async () => {
     const c = capsules[0];
     const store = memoryStore();
     // Ya con la fase de práctica: se salta el disparador y la explicación.

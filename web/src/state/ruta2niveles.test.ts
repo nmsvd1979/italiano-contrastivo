@@ -57,7 +57,7 @@ describe("la ruta entre dos niveles (A1 → hito A1 → A2)", () => {
     expect(plan.unit).toBeNull();
     expect(plan.module).toBeNull();
     expect(plan.milestone).toEqual({ level: "A1", passed: false });
-    expect(nextAction(plan)).toEqual({ href: "#/hito/A1", label: "Examen de hito A1" });
+    expect(nextAction(plan)).toEqual({ href: "#/hito/A1", label: "Examen de nivel A1" });
   }, 120_000);
 
   it("al aprobar el hito A1 se abre el primer módulo A2, que se numera dentro de su nivel", async () => {
@@ -95,7 +95,7 @@ describe("la ruta entre dos niveles (A1 → hito A1 → A2)", () => {
     await walk(open, storeB);
     const planB = await planOf(open, storeB);
     expect(planB.milestone).toEqual({ level: "A2", passed: false });
-    expect(nextAction(planB)).toEqual({ href: "#/hito/A2", label: "Examen de hito A2" });
+    expect(nextAction(planB)).toEqual({ href: "#/hito/A2", label: "Examen de nivel A2" });
   }, 180_000);
 
   it("saltar un módulo A2 con la ubicación no abre el siguiente nivel sin el hito", () => {

@@ -7,7 +7,7 @@ import { TalkRun } from "./TalkRun";
 
 /**
  * «Habla» del plan de Hoy: el tema de tu módulo, tres rondas con grabación (TalkRun). Sus segundos suman a «Fluidez» y al terminar la fila
- * queda hecha. Los temas se abren a medida que terminas las cápsulas del módulo: no te pide hablar de lo que aún no viste.
+ * queda hecha. Los temas se abren a medida que terminas las lecciones del módulo: no te pide hablar de lo que aún no viste.
  * Hablar fuera de la app (con una persona o con una IA) no se mide aquí.
  */
 export function HablaDiariaScreen({ pack, store, moduleId }: { pack: ContentPack; store: Store; moduleId: string }) {

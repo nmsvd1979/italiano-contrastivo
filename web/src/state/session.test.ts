@@ -129,7 +129,7 @@ describe("pickItem y calificación", () => {
 describe("closeCapsule", () => {
   const c = cap("ERR_A");
   const answers = (n: number) => Object.fromEntries(c.retrieval.map((it, i) => [it.id, i < n]));
-  it("crea y repasa la tarjeta del código con origen cápsula; la nota sale del acierto", () => {
+  it("crea y repasa la tarjeta del código con origen lección; la nota sale del acierto", () => {
     const hi = closeCapsule(c, { phase: "closing", index: 0, answers: answers(4) }, [], NOW)!;
     expect(hi.card.id).toBe("error_code:ERR_A");
     expect(hi.card.fsrs.reps).toBe(1);

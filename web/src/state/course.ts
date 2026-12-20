@@ -6,7 +6,7 @@ export const STEPS: StepId[] = ["descubre", "palabras", "lectura", "capsula", "p
 /** Los pasos de una unidad: «Lectura» solo si tiene un texto asignado y «Palabras» solo si es de vocabulario (lista de palabras del tema). */
 export const stepsFor = (unit?: Unit): StepId[] => (unit ? STEPS.filter((s) => (s !== "lectura" || (!!unit.readings?.length && !unit.reading_is_entry)) && (s !== "palabras" || !!unit.words?.length)) : STEPS);
 export const STEP_LABEL: Record<StepId, string> = {
-  descubre: "Descubre", palabras: "Palabras", lectura: "Lectura", capsula: "Cápsula", practica: "Práctica", escucha: "Escucha", practica2: "Práctica 2", prueba: "Prueba de la unidad",
+  descubre: "Descubre", palabras: "Palabras", lectura: "Lectura", capsula: "Regla", practica: "Práctica", escucha: "Escucha", practica2: "Práctica 2", prueba: "Prueba de la unidad",
 };
 export const PASS_RATIO = 0.8;
 

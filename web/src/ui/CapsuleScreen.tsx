@@ -35,7 +35,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       setSaveError(false);
       onComplete?.();
     } catch {
-      setSaveError(true); // el progreso de la cápsula sigue guardado: se puede volver a pulsar «Terminar»
+      setSaveError(true); // el progreso de la lección sigue guardado: se puede volver a pulsar «Terminar»
     } finally {
       busy.current = false;
     }
@@ -87,7 +87,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       )}
       {state.phase === "done" && (
         <section>
-          <h2>Cápsula completada.</h2>
+          <h2>Lección completada.</h2>
           <p><a className="button primary" href="#/">Volver a Hoy</a></p>
         </section>
       )}

@@ -15,7 +15,7 @@ const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexeme
   course: read("course.json"), readings: read("readings.json"), readingWords: read("reading_words.json"), speaking: read("speaking.json"), library: read("library.json") } as ContentPack;
 const m = pack.course.modules![0];
 const at = "2026-12-15T10:00:00.000Z";
-// Para llegar a la Fluidez el módulo debe tener hechas sus cápsulas, la Entrada, los Textos reales y la Salida.
+// Para llegar a la Fluidez el módulo debe tener hechas sus lecciones, la Entrada, los Textos reales y la Salida.
 const prog = (done: Record<string, string>): UnitProgress => ({ ...emptyProgress(moduleProgressId(m.id)), done: { entrada: at, textos: at, salida: at, ...done } });
 const doneUnit = (id: string): UnitProgress => ({ ...emptyProgress(id), completed: true, testBest: 1, mastery: "prueba" });
 const open = async (store: ReturnType<typeof memoryStore>, done: Record<string, string> = {}) => { for (const u of m.units) await store.putUnit(doneUnit(u)); await store.putUnit(prog(done)); };
@@ -53,7 +53,7 @@ describe("Fluidez del módulo en dos partes", () => {
       fireEvent.click(await screen.findByText(i < 2 ? /Siguiente ronda/ : "Terminar"));
     }
     fireEvent.click(screen.getByText("Seguir"));
-    expect(await screen.findByText("Fluidez completada ✓")).toBeTruthy();
+    expect(await screen.findByText("Soltura completada ✓")).toBeTruthy();
     await waitFor(async () => expect((await store.getUnit(moduleProgressId(m.id)))?.done.fluidez).toBeTruthy());
   });
 });

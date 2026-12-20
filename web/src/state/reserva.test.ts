@@ -38,7 +38,7 @@ describe("frases reservadas (contenido real de A1)", () => {
     expect(lists[0].some((i) => reserved.has(sid(i)))).toBe(true);
     expect(new Set(lists.map((l) => l.map((i) => i.id).join())).size).toBe(3);
   });
-  it("el Cierre de cada módulo A1 usa solo frases de la reserva (ninguna ya escrita en la prueba de la cápsula)", () => {
+  it("el Cierre de cada módulo A1 usa solo frases de la reserva (ninguna ya escrita en la prueba de la lección)", () => {
     for (const mv of moduleViews(pack.course, [], true).modules.filter((m) => m.module.level === "A1")) {
       const reserved = new Set(pack.course.units.flatMap((u) => u.parts.reserva ?? []));   // las suyas y las de repaso de los módulos anteriores
       for (const n of [0, 1, 2]) for (const i of moduleTestItems(mv, pack, n)) expect(reserved.has(sid(i)), `${mv.module.id}:${sid(i)}`).toBe(true);

@@ -26,7 +26,7 @@ export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPen
   if (diferidaPending) return { href: "#/diferida", label: "Prueba diferida" };
   if (plan.unit) return { href: `#/unidad/${plan.unit.view.unit.id}/${plan.unit.step}`, label: STEP_LABEL[plan.unit.step] };
   if (plan.module) return { href: `#/modulo/${plan.module.view.module.id}/${plan.module.step}`, label: MODULE_STEP_LABEL[plan.module.step] };
-  if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Examen de hito ${plan.milestone.level}` };
+  if (plan.milestone && !plan.milestone.passed) return { href: `#/hito/${plan.milestone.level}`, label: `Examen de nivel ${plan.milestone.level}` };
   if (pending + plan.review.filler > 0) return { href: "#/repaso", label: "Repaso" };
   return { href: "#/ruta", label: "Ver la ruta" };
 }
@@ -62,7 +62,7 @@ function DayGoal({ day, pending, recommended }: { day: DayProgress; pending?: Se
   );
 }
 
-/** `phrase`: un ejemplo real (frase de fuente abierta) de la cápsula de hoy, para abrir la pantalla con el italiano. */
+/** `phrase`: un ejemplo real (frase de fuente abierta) de la lección de hoy, para abrir la pantalla con el italiano. */
 export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, week, phrase, backupReminder }: { plan: TodayPlan; day: DayProgress; storeError?: string | null; firstTime?: boolean; streak?: Streak; blocks?: SessionBlock[]; week?: Seconds; phrase?: ContrastData; /** Hace 14 días o más que no guardas una copia de tu progreso. */ backupReminder?: boolean }) {
   const pending = plan.review.due + plan.review.newAvailable;
   const { unit, route } = plan;
@@ -96,14 +96,14 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>
-          <p>Aquí está tu plan de hoy, en orden: cada módulo es una situación (por ejemplo, presentarte): entras con un texto real, estudias sus cápsulas, hablas y escribes tú, y cierras con una prueba. Solo tienes que seguir las filas; el repaso te devuelve lo aprendido justo antes de olvidarlo. Como referencia, apunta a unos 30 minutos al día. Si ya sabes algo, la <a href="#/ubicacion">prueba de ubicación</a> te deja saltarlo.</p>
+          <p>Aquí está tu plan de hoy, en orden: cada módulo es una situación (por ejemplo, presentarte): entras con un texto real, estudias sus lecciones, hablas y escribes tú, y cierras con una prueba. Solo tienes que seguir las filas; el repaso te devuelve lo aprendido justo antes de olvidarlo. Como referencia, apunta a unos 30 minutos al día. Si ya sabes algo, la <a href="#/ubicacion">prueba de ubicación</a> te deja saltarlo.</p>
         </details>
       )}
       <div className="hero">
         {moduleIndex !== undefined && <ModuleMotif index={moduleIndex} className="motif motif-bg" />}
         {unit ? (
           <>
-            <div className="eyebrow">{plan.place ? `${plan.place.level} · Módulo ${plan.place.module} de ${plan.place.modules}${plan.place.capsule ? ` · Cápsula ${plan.place.capsule} de ${plan.place.capsules}` : ""}` : `${unit.view.unit.level} · Unidad ${unit.view.index + 1} de ${route.total}`}</div>
+            <div className="eyebrow">{plan.place ? `${plan.place.level} · Módulo ${plan.place.module} de ${plan.place.modules}${plan.place.capsule ? ` · Lección ${plan.place.capsule} de ${plan.place.capsules}` : ""}` : `${unit.view.unit.level} · Unidad ${unit.view.index + 1} de ${route.total}`}</div>
             {phrase ? (
               <>
                 <p className="phrase" lang="it" data-long={(phrase.before + phrase.changed + phrase.after).length > 26}>{phrase.before}<mark>{phrase.changed}</mark>{phrase.after}</p>
@@ -121,7 +121,7 @@ export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, 
         ) : plan.milestone && !plan.milestone.passed ? (
           <>
             <div className="eyebrow">{plan.milestone.level} · Último paso</div>
-            <div className="title">Examen de hito {plan.milestone.level}</div>
+            <div className="title">Examen de nivel {plan.milestone.level}</div>
             <p><small>Completaste los módulos. Ahora la prueba de todo el nivel.</small></p>
           </>
         ) : plan.milestone ? (

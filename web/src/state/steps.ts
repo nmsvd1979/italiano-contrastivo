@@ -100,7 +100,7 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
 
 /** Prueba de la unidad: escribir en italiano cada oración reservada (no están en la práctica), desde el español. Sin opciones: no se puede acertar adivinando. */
 export function testItems(unit: Unit, pack: ContentPack): Item[] {
-  if (unit.productive === false) return recognitionItems(unit, pack);   // lo que solo se reconoce (cápsulas [A]) se prueba eligiendo, no escribiendo
+  if (unit.productive === false) return recognitionItems(unit, pack);   // lo que solo se reconoce (lecciones [A]) se prueba eligiendo, no escribiendo
   const idx = sentenceIndex(pack);
   return unit.parts.prueba.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0]));
 }
@@ -257,7 +257,7 @@ export function readingOf(unit: Unit, pack: ContentPack) {
   return (pack.readings ?? []).find((r) => unit.readings?.includes(r.id));
 }
 
-/** Segundos estimados de cada paso de la unidad (la cápsula cuenta explicación + trigger + sus ítems). */
+/** Segundos estimados de cada paso de la unidad (la lección cuenta explicación + trigger + sus ítems). */
 export function stepSeconds(unit: Unit, step: StepId, pack: ContentPack, samples: Samples = {}): number {
   const t = (k: Kind, n = 1) => estimateSeconds(k, samples) * n;
   const sum = (items: Item[]) => items.reduce((s, it) => s + estimateSeconds(kindOf(it), samples), 0);

@@ -137,7 +137,7 @@ describe("pantallas de la ruta con el contenido real", () => {
   it("la unidad lista sus pasos en una tira y solo ofrece entrar al siguiente", async () => {
     const views = unitViews(pack.course, []);
     render(<UnitScreen view={views[0]} pack={pack} />);
-    for (const s of ["Descubre", "Cápsula", "Práctica", "Escucha", "Prueba"]) expect(screen.getAllByText(new RegExp(`^${s}`)).length).toBeGreaterThan(0);
+    for (const s of ["Descubre", "Regla", "Práctica", "Escucha", "Prueba"]) expect(screen.getAllByText(new RegExp(`^${s}`)).length).toBeGreaterThan(0);
     expect(screen.getAllByRole("link", { name: /^Empezar · / }).length).toBe(1);
   });
   it("un paso que no toca todavía no se abre", async () => {
@@ -171,7 +171,7 @@ describe("flujo completo de una unidad en la interfaz", () => {
 
   it("Descubre (bloque de lectura): tarjetas, preguntas de significado y reconstrucción llevan a «Paso completado»", async () => {
     const store = memoryStore();
-    await finishModuleStep(store, pack.course.modules![0].id, "entrada", NOW);   // la Entrada del módulo abre sus cápsulas
+    await finishModuleStep(store, pack.course.modules![0].id, "entrada", NOW);   // la Entrada del módulo abre sus lecciones
     render(<StepScreen unitId={U1} step="descubre" pack={pack} store={store} />);
     for (let i = 0; i < 4; i++) fireEvent.click(await screen.findByText("Siguiente"));
     for (let q = 0; q < 2; q++) {

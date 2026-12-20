@@ -11,8 +11,8 @@ const dir = join(__dirname, "../../public/content");
 const capsules: Capsule[] = JSON.parse(readFileSync(join(dir, "capsules.json"), "utf8"));
 const sentences = new Map((JSON.parse(readFileSync(join(dir, "sentences.json"), "utf8")) as PackSentence[]).map((s) => [s.id, s]));
 
-describe("withProduction: la mitad de la práctica de la cápsula se pide escribiendo", () => {
-  it("en las 107 cápsulas reales: posiciones 2, 4 y 6 escritas, el resto como estaba, mismo largo", () => {
+describe("withProduction: la mitad de la práctica de la lección se pide escribiendo", () => {
+  it("en las 107 lecciones reales: posiciones 2, 4 y 6 escritas, el resto como estaba, mismo largo", () => {
     for (const c of capsules) {
       const d = withProduction(c, sentences);
       expect(d.retrieval).toHaveLength(c.retrieval.length);
@@ -27,7 +27,7 @@ describe("withProduction: la mitad de la práctica de la cápsula se pide escrib
       });
     }
   });
-  it("es determinista (un avance a medias se puede retomar) y no toca la cápsula publicada", () => {
+  it("es determinista (un avance a medias se puede retomar) y no toca la lección publicada", () => {
     const c = capsules[0];
     const before = JSON.stringify(c);
     expect(JSON.stringify(withProduction(c, sentences))).toBe(JSON.stringify(withProduction(c, sentences)));
@@ -41,7 +41,7 @@ describe("withProduction: la mitad de la práctica de la cápsula se pide escrib
     expect(withProduction(c, sinEs).retrieval[1]).toBe(c.retrieval[1]);
     expect(withProduction(c, new Map()).retrieval).toEqual(c.retrieval);
   });
-  it("los ids no se repiten dentro de la cápsula", () => {
+  it("los ids no se repiten dentro de la lección", () => {
     for (const c of capsules) expect(new Set(withProduction(c, sentences).retrieval.map((i) => i.id)).size).toBe(c.retrieval.length);
   });
 });
@@ -71,9 +71,9 @@ describe("relleno del repaso: más producción", () => {
   });
 });
 
-describe("«Corrige el error» en las cápsulas", () => {
+describe("«Corrige el error» en las lecciones", () => {
   const fixes = capsules.flatMap((c) => withProduction(c, sentences).retrieval.filter((it) => "fix_wrong" in it).map((it) => ({ c, it: it as unknown as { fix_wrong: string; accepted_it: string[]; id: string } })));
-  it("muchas cápsulas de gramática traen una frase con el error típico para corregir", () => {
+  it("muchas lecciones de gramática traen una frase con el error típico para corregir", () => {
     expect(new Set(fixes.map((f) => f.c.id)).size).toBeGreaterThanOrEqual(30);
   });
   it("la frase mostrada es de verdad errónea: no coincide con ninguna respuesta aceptada, y el vocabulario no trae este ejercicio", () => {

@@ -56,7 +56,7 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
   });
   it("la prueba es escribir en italiano cada oración reservada (sin opciones), y ninguna aparece en la práctica", () => {
     const test = testItems(unit, pack);
-    if (unit.productive === false) {   // las cápsulas que solo se reconocen (A2 [A]) se prueban eligiendo, con hasta 10 ítems
+    if (unit.productive === false) {   // las lecciones que solo se reconocen (A2 [A]) se prueban eligiendo, con hasta 10 ítems
       expect(test.length).toBeGreaterThan(5);
       expect(test.every((i) => i.type === "choice_l1_distractor" || i.type === "cloze")).toBe(true);
       return;

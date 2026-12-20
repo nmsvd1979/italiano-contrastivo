@@ -180,7 +180,7 @@ describe("CapsuleScreen", () => {
     }
     expect(await screen.findByText(/Acertaste 4 de 4/)).toBeTruthy();
     fireEvent.click(screen.getByText("Terminar"));
-    await screen.findByText(/Cápsula completada/);
+    await screen.findByText(/Lección completada/);
     expect((await store.getCard("error_code:ERR_TENERE_AVERE"))?.fsrs.reps).toBe(1);
     expect((await store.getDay(localDate(NOW))).capsulesDone).toEqual(["cap_err_tenere_avere"]);
     expect(await store.getCapsuleProgress("cap_err_tenere_avere")).toBeUndefined();
@@ -195,14 +195,14 @@ describe("CapsuleScreen", () => {
 });
 
 describe("doble toque", () => {
-  it("Terminar dos veces seguidas registra una sola vez la cápsula", async () => {
+  it("Terminar dos veces seguidas registra una sola vez la lección", async () => {
     const store = memoryStore();
     await store.putCapsuleProgress({ capsuleId: "cap_err_tenere_avere", phase: "closing", answers: { r1: true, r2: true, r3: true, r4: true } });
     render(<CapsuleScreen capsule={cap()} store={store} now={NOW} />);
     const b = await screen.findByText("Terminar");
     fireEvent.click(b);
     fireEvent.click(b);
-    await screen.findByText(/Cápsula completada/);
+    await screen.findByText(/Lección completada/);
     expect(await store.allLogs()).toHaveLength(1);
     expect((await store.getDay(localDate(NOW))).capsulesDone).toEqual(["cap_err_tenere_avere"]);
   });
@@ -409,7 +409,7 @@ describe("recuperación ante errores de guardado", () => {
     await screen.findByText(/Terminaste esta tanda/);
     expect((await store.getCard(c.id))?.fsrs.reps).toBe(1);
   });
-  it("la cápsula deja reintentar «Terminar» y no duplica la tarjeta", async () => {
+  it("la lección deja reintentar «Terminar» y no duplica la tarjeta", async () => {
     const store = memoryStore();
     const putDay = store.putDay;
     store.putDay = vi.fn().mockRejectedValueOnce(new Error("fallo")).mockImplementation(putDay);
@@ -427,7 +427,7 @@ describe("recuperación ante errores de guardado", () => {
     fireEvent.click(screen.getByText("Terminar"));
     expect((await screen.findByRole("alert")).textContent).toMatch(/No se pudo guardar/);
     fireEvent.click(screen.getByText("Terminar"));
-    await screen.findByText(/Cápsula completada/);
+    await screen.findByText(/Lección completada/);
     expect((await store.allLogs()).length).toBe(1);
     expect((await store.getDay(localDate(NOW))).capsulesDone).toEqual(["cap_err_tenere_avere"]);
   });

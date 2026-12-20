@@ -56,7 +56,7 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
         <p role="status">Bien: {count("bien")} · Casi: {count("casi")} · Otra vez: {count("otra")}.</p>
         <p>{count("otra") + count("casi") > count("bien") ? "Conviene repetir la ronda otro día: las preguntas cambian de orden y algunas de tema." : "Buen trabajo: respondiste sin guion."}</p>
         <p><small>{fromBook ? "Algunas preguntas son de Piacere! (CC BY-NC-SA). " : ""}{authored ? "Otras las escribió la IA para esta app, sin revisión de un nativo. " : ""}Traducciones: IA. El tiempo se sumó a «Escribir y hablar».</small></p>
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => (onComplete ? onComplete() : onExit())}>Volver a la Salida</button></div>
+        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => (onComplete ? onComplete() : onExit())}>Volver a «Hablar y escribir»</button></div>
       </main>
     );
   }
