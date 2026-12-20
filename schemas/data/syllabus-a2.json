@@ -1228,15 +1228,15 @@
     {
      "id": "a2c30",
      "code": "ERR_IMPERATIVO_LEI",
-     "title_es": "Fórmulas con Lei: scusi, senta, si accomodi",
-     "scope": "A",
-     "productive": false,
-     "metodo": "generador con vocativo formal + variante a mano",
-     "calco_es": "*Scusa, signore → Scusi, signore; mezclar tu y Lei es un error de registro",
+     "title_es": "El imperativo de usted (Lei): prenda, vada, scusi",
+     "scope": "O",
+     "productive": true,
+     "metodo": "frases de Tatoeba con imperativo de Lei (dos auditores IA) + fórmulas con vocativo formal",
+     "calco_es": "*Prendi la prima a destra, signora → Prenda la prima a destra; *Vai sempre dritto (a usted) → Vada sempre dritto",
      "formas_validas_es": [
-      "Prenda, Senta, Mi dica"
+      "Prenda, Vada, Venga, Faccia, Scusi, Senta, Mi dica"
      ],
-     "nota_es": "Solo reconocer fórmulas; error de registro, no morfológico."
+     "nota_es": "Igual que «usted» en español (tome, vaya, venga): la vocal se cruza. El pronombre va antes: mi porti, si accomodi."
     },
     {
      "id": "a2c31",
@@ -2612,7 +2612,7 @@
    "text_es": "Fórmulas fijas de Lei en ventanilla y servicios (scusi, senta, mi dica, si accomodi)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m08",
    "refs": {
     "units": [
@@ -2644,8 +2644,7 @@
      "rp_comune"
     ]
    },
-   "gap_es": "Evidencia 18 de 20 frases en las unidades de A2: se ejercita poco.",
-   "how_es": "a2c30 las reconoce y se producen en rp_banca y rp_comune (PLIDA: «interazioni formali per usufruire di servizi»)."
+   "how_es": "a2c30 las reconoce y se producen en rp_banca y rp_comune (PLIDA: «interazioni formali per usufruire di servizi»). Desde 2026-12-21 u101 practica además el paradigma completo (g49)."
   },
   {
    "id": "g49",
@@ -2654,7 +2653,7 @@
    "text_es": "Paradigma completo del imperativo de Lei (prenda, venga, vada, entri)",
    "scope": "A",
    "origen": "proyecto",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m08",
    "refs": {
     "units": [
@@ -2664,8 +2663,22 @@
    "capsulas": [
     "a2c30"
    ],
-   "gap_es": "u101 solo reconoce fórmulas (scusi, senta, si accomodi); no se practica el paradigma completo del imperativo de Lei (prenda, venga, vada, entri).",
-   "how_es": "a2c30 (solo reconocer)."
+   "how_es": "a2c30 (producción): 61 frases de Tatoeba con el paradigma de Lei (vada, venga, faccia, metta, prenda, scriva, chieda…), aprobadas por dos auditores IA (content/audits/2026-12-21-a2-imperativo-lei.json).",
+   "evidence": {
+    "regex": "^(?:(?:per favore|scusi|senta|prego),? )?(?:mi |si )?(?:prenda|vada|venga|faccia|metta|scriva|apra|chiuda|legga|chieda|risponda|segua|beva|scenda|esca|dica|aspetti|guardi|ascolti|torni|chiami|giri|entri|porti|accomodi)\\b",
+    "min": 40,
+    "in": "sentences",
+    "si": [
+     "Vada sempre dritto.",
+     "Prenda la prima strada a destra.",
+     "Mi dica, signora."
+    ],
+    "no": [
+     "Voglio che venga domani.",
+     "Vai sempre dritto.",
+     "Prendi la prima a destra."
+    ]
+   }
   },
   {
    "id": "g34",

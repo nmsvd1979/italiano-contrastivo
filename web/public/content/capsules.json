@@ -13658,28 +13658,28 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con «lei» (trato formal) el imperativo usa la forma de lei: scusi, senta, prenda, venga, si accomodi, mi dica. Mezclar la forma de tu (scusa, senti, prendi) con un trato formal es un error de registro."
+      "text_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error."
     },
     "id": "cap_err_imperativo_lei",
     "retrieval": [
       {
-        "id": "it_choice_a_8c73c3bf_ERR_IMPERATIVO_LEI",
+        "id": "it_choice_s_11817093_ERR_IMPERATIVO_LEI",
         "options": [
           {
             "correct": true,
-            "text": "Prenda, signora, la sua borsa."
+            "text": "Scriva il suo nome."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_IMPERATIVO_LEI",
-            "text": "Prendi, signora, la sua borsa."
+            "text": "Scrivi il suo nome."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_8c73c3bf",
+        "sentence_id": "s_11817093",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
@@ -13687,61 +13687,61 @@
       },
       {
         "answers": [
-          "Guardi"
+          "Chieda"
         ],
-        "hint_es": "Mire, señor, el cielo está azul. (usted)",
-        "id": "it_cloze_a_144c4990_ERR_IMPERATIVO_LEI",
+        "hint_es": "Pregúntele a Tom dónde está. (usted)",
+        "id": "it_cloze_s_4951954_ERR_IMPERATIVO_LEI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_144c4990",
+        "sentence_id": "s_4951954",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
-        "text": "___, signore, il cielo è blu.",
+        "text": "___ a Tom dov'è.",
         "type": "cloze"
       },
       {
         "answer": [
-          "aspetti,",
-          "signora,",
-          "arrivo",
-          "subito"
+          "faccia",
+          "come",
+          "le",
+          "dico"
         ],
         "end": ".",
-        "id": "it_reorder_a_1d6dd545_ERR_IMPERATIVO_LEI",
-        "prompt_es": "Ordena las palabras: «Espere, señora, llego enseguida. (usted)»",
+        "id": "it_reorder_s_1075431_ERR_IMPERATIVO_LEI",
+        "prompt_es": "Ordena las palabras: «Haga lo que le digo. (usted)»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_1d6dd545",
+        "sentence_id": "s_1075431",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
         "tokens": [
-          "signora,",
-          "aspetti,",
-          "subito",
-          "arrivo"
+          "come",
+          "dico",
+          "le",
+          "faccia"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_a_5670ee4f_ERR_IMPERATIVO_LEI",
+        "id": "it_choice_s_3494566_ERR_IMPERATIVO_LEI",
         "options": [
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_IMPERATIVO_LEI",
-            "text": "Leggi qui, professore, la prego."
+            "text": "Vai ad aiutare Tom."
           },
           {
             "correct": true,
-            "text": "Legga qui, professore, la prego."
+            "text": "Vada ad aiutare Tom."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_5670ee4f",
+        "sentence_id": "s_3494566",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
@@ -13749,44 +13749,40 @@
       },
       {
         "answers": [
-          "Ascolti"
+          "Vada"
         ],
-        "hint_es": "Escuche, señora, esta música. (usted)",
-        "id": "it_cloze_a_59a7eaf0_ERR_IMPERATIVO_LEI",
+        "hint_es": "Vaya a ver quién es. (usted)",
+        "id": "it_cloze_s_3758270_ERR_IMPERATIVO_LEI",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_59a7eaf0",
+        "sentence_id": "s_3758270",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
-        "text": "___, signora, questa musica.",
+        "text": "___ a vedere chi è.",
         "type": "cloze"
       },
       {
         "answer": [
-          "venga,",
-          "signore,",
-          "il",
-          "tavolo",
-          "è",
-          "qui"
+          "apra",
+          "la",
+          "sua",
+          "valigia"
         ],
         "end": ".",
-        "id": "it_reorder_a_be3d0202_ERR_IMPERATIVO_LEI",
-        "prompt_es": "Ordena las palabras: «Venga, señor, la mesa está aquí. (usted)»",
+        "id": "it_reorder_s_6007454_ERR_IMPERATIVO_LEI",
+        "prompt_es": "Ordena las palabras: «Abra su maleta. (usted)»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "a_be3d0202",
+        "sentence_id": "s_6007454",
         "target_error_codes": [
           "ERR_IMPERATIVO_LEI"
         ],
         "tokens": [
-          "qui",
-          "il",
-          "signore,",
-          "è",
-          "venga,",
-          "tavolo"
+          "apra",
+          "valigia",
+          "sua",
+          "la"
         ],
         "type": "reorder"
       }
@@ -13797,14 +13793,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Legga, signora, questo avviso.",
-        "Legga questo avviso, signora."
+        "Beva un po' di tè."
       ],
-      "id": "it_translate_a_418091d2_ERR_IMPERATIVO_LEI",
+      "id": "it_translate_s_1686249_ERR_IMPERATIVO_LEI",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "a_418091d2",
-      "source_es": "Lea, señora, este aviso. (usted)",
+      "sentence_id": "s_1686249",
+      "source_es": "Tome un poco de té. (usted)",
       "target_error_codes": [
         "ERR_IMPERATIVO_LEI"
       ],

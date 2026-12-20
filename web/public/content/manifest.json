@@ -250,7 +250,7 @@
     "ERR_IMPERATIVO_LEI": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 106
     },
     "ERR_IMPERATIVO_NEG": {
       "capsule": true,
@@ -700,17 +700,17 @@
   },
   "levels": {
     "A1": 3686,
-    "A2": 2174,
-    "B1": 161,
+    "A2": 2221,
+    "B1": 175,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6002,
+    "llm-audit": 6063,
     "me": 26
   },
-  "sentences_used": 5357,
+  "sentences_used": 5418,
   "translation_kind": {
     "direct": 2511,
-    "llm": 2846
+    "llm": 2907
   }
 }

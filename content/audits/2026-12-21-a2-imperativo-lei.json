@@ -1,0 +1,798 @@
+[
+ {
+  "id": "s_3778847",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Cierre la ventana, por favor. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4260559",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_1297520 (a chiave) / auditor 2: «Chiudere a chiave» = cerrar con llave. / casi duplicada"
+ },
+ {
+  "id": "s_4692",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: gerundio uscendo; casi duplicado de s_2797481 y s_5142818 / auditor 2: Gerundio «uscendo» (B1) y casi duplicado de s_2797481."
+ },
+ {
+  "id": "s_2797481",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Cierre la puerta cuando salga. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5142818",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «prima di andare» suena incompleto; lo natural es «prima di andarsene/uscire» / auditor 2: «prima di andare» suena incompleto; lo natural es «prima di andarsene». Casi duplicado."
+ },
+ {
+  "id": "s_3778845",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_3778847 (per piacere) / auditor 2: Casi duplicado de s_3778847 (per piacere en vez de per favore); quedarse con uno. / casi duplicada"
+ },
+ {
+  "id": "s_3503454",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1:  / auditor 2: Pedido cortés básico. / casi duplicada"
+ },
+ {
+  "id": "s_1297520",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Cierre el portón con llave. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3022766",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Escriba una redacción sobre «La amistad». (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11730681",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: correcto pero situación rara para el usted / auditor 2: Gramatical pero sin contexto creíble de usted (¿a quién se le ordena escribir una canción?)."
+ },
+ {
+  "id": "s_11548602",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_11817093 / auditor 2: «a matita» = con lápiz; «suo» = su (de usted). / casi duplicada"
+ },
+ {
+  "id": "s_3595443",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Por favor, escriba con bolígrafo. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5917652",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Escriba la dirección con claridad. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11817093",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Escriba su nombre. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3587976",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Escriba su dirección aquí. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4852645",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Escriba un ensayo breve. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6287236",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Pídales que se unan a nosotros. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5719048",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «a lei» = a ella; con el Lei de cortesía confunde al alumno / auditor 2: «a lei» (a ella) junto a un imperativo de Lei confunde al alumno; además lo natural sería «Lo chieda a lei»."
+ },
+ {
+  "id": "s_4951954",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Pregúntele a Tom dónde está. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5719042",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: sin contexto; casi duplicado de s_5719048 / auditor 2: Sin objeto suena cortado; natural: «Lo chieda a loro, invece». Casi duplicado de s_5719048."
+ },
+ {
+  "id": "s_3681350",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Pídale a Tom que me llame. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2347456",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «qualsiasi cosa» poco natural aquí; sentido difuso / auditor 2: Calco de «Ask Tom anything»; poco natural sin contexto."
+ },
+ {
+  "id": "s_6059225",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Pídale a Tom que no me espere. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_698743",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "¡Pregúntele a un policía! (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13989515",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Abra otra botella de Coca-Cola. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6007454",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Abra su maleta. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11460856",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Apra la sua mente» es calco del inglés; poco natural / auditor 2: Calco de «open your mind»; en italiano se dice «apra la mente», y el sentido figurado no aporta a A2."
+ },
+ {
+  "id": "s_710686",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Abra la puerta, por favor. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4298713",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: tono brusco, impropio del usted cortés / auditor 2: «e basta» = y nada más; tono algo impaciente."
+ },
+ {
+  "id": "s_4464721",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: vano motore: vocabulario técnico ajeno a A2 / auditor 2: «vano motore» (compartimento del motor) es léxico técnico, fuera de A2."
+ },
+ {
+  "id": "s_2246118",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "¡Abra un poco la puerta! (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2983668",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Abra su libro en la página nueve. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6097241",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga a almorzar con nosotros. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2506361",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga lo antes posible. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11725257",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: «un giorno quando» poco natural; mejor «un giorno in cui» / auditor 2: «un giorno quando» es calco; lo natural es «un giorno in cui non è occupato»."
+ },
+ {
+  "id": "s_3025684",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: pronombres combinados; contexto extraño (stanza) / auditor 2: Pronombres combinados «dirmelo»."
+ },
+ {
+  "id": "s_3477328",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga a mi casa esta tarde. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2930440",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga a escribir su nombre. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3100626",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga a ayudar aquí. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4772555",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Venga a vernos tocar. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6144011",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Responda las siguientes preguntas en inglés. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_9535588",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: congiuntivo tras «è importante che», no imperativo / auditor 2: «risponda» es congiuntivo tras «è importante che», no imperativo."
+ },
+ {
+  "id": "s_1868988",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Responda mi pregunta. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11776969",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «dannato»: grosería / auditor 2: «dannato» es grosero; registro inadecuado para un ejemplo de cortesía."
+ },
+ {
+  "id": "s_1611693",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_1868988 / auditor 2: Casi duplicado de s_1868988. / casi duplicada"
+ },
+ {
+  "id": "s_4174783",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Por favor, responda en francés. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_876836",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Por favor, responda todas las preguntas. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1106818",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Tome la primera calle a la derecha. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11745859",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «le sue chiavi della macchina» algo redundante pero aceptable / auditor 2: «le sue chiavi della macchina» es ambiguo (de usted o de él/ella) y redundante; natural: «Prenda le chiavi della macchina»."
+ },
+ {
+  "id": "s_1996690",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Tome algo de beber. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1003890",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: sin contexto, pero válida en tienda / auditor 2: «Prenda questa o quella» depende de un contexto invisible; poco didáctica aislada."
+ },
+ {
+  "id": "s_4783296",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: fucile: arma / auditor 2: Contenido violento (fucile = fusil)."
+ },
+ {
+  "id": "s_1618864",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Tome este medicamento entre comidas. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5653398",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Saque un huevo del refrigerador. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3106459",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Sírvase un poquito de este pastel. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2919660",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A1",
+  "nota": "auditor 1: faccia = sustantivo (cara) / auditor 2: «faccia» es el sustantivo «cara», no un imperativo."
+ },
+ {
+  "id": "s_5770065",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: faccia = sustantivo (cara) / auditor 2: «faccia» es el sustantivo «cara», no un imperativo."
+ },
+ {
+  "id": "s_1075431",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Haga lo que le digo. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3484295",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Pase por mi casa cuando quiera. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3290896",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Tenga cuidado de no meterse en problemas. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5724840",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_1075431 / auditor 2: Casi duplicado de s_1075431. / casi duplicada"
+ },
+ {
+  "id": "s_11898064",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Faccia un po' di musica» poco natural / auditor 2: «Faccia un po' di musica» es extraño sin contexto (¿tocar? ¿poner música?)."
+ },
+ {
+  "id": "s_13121589",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Ponga a hervir un poco de leche. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2560368",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: orden típica a un niño: el usted no encaja / auditor 2: Mandar a un adulto tratado de usted a jugar con Tom es raro; registro incoherente."
+ },
+ {
+  "id": "s_4701214",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: orden típica a un niño: el usted no encaja / auditor 2: «fare i compiti» es de escolares; con usted es incoherente."
+ },
+ {
+  "id": "s_3494566",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Vaya a ayudar a Tom. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4079101",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: tono despectivo y sin contexto / auditor 2: «Vada a fare qualcosa» suena brusco y vago; poco didáctica."
+ },
+ {
+  "id": "s_3758270",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Vaya a ver quién es. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4315799",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Vaya a echar un vistazo. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2020020",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Vaya a esperar en el auto. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5336454",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Vaya a buscar café. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3662003",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: congiuntivo (vuole che), no imperativo / auditor 2: «porti» es congiuntivo de «io» tras «vuole che», no imperativo de Lei."
+ },
+ {
+  "id": "s_3662004",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: congiuntivo (volete che), no imperativo / auditor 2: Congiuntivo tras «volete che»; además va dirigido a voi."
+ },
+ {
+  "id": "s_1417727",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Lléveme con usted. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3662002",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: congiuntivo y registro tu / auditor 2: Congiuntivo tras «vuoi che»; tuteo."
+ },
+ {
+  "id": "s_3534754",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: congiuntivo (vuole che), no imperativo / auditor 2: Congiuntivo tras «vuole che», no imperativo."
+ },
+ {
+  "id": "s_1724574",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: metro ambiguo (medidor/cinta métrica); situación rara / auditor 2: «Legga il metro» es calco de «read the meter»; en italiano sería «legga il contatore»."
+ },
+ {
+  "id": "s_2068302",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: calco del inglés; lo natural es «Ripeta dopo di me» / auditor 2: Consigna de clase."
+ },
+ {
+  "id": "s_1462587",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Lea el libro en voz alta. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10247436",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: clase / auditor 2: Variante «a voce alta»; casi duplicado de s_1462587. / casi duplicada"
+ },
+ {
+  "id": "s_11225758",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Lea otro libro. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3806340",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Lea lo más posible. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3043754",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Lea lo que le guste. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4473757",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Por favor, lea las instrucciones. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13965954",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Ponga la harina en el estante. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_11727884",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Ponga el huevo en agua hirviendo. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_10458902",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Ponga esos cojines en el sofá. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2689503",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Póngale más sal a la sopa. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1517851",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: orden típica a un niño; casi duplicado de s_1517852 / auditor 2: «mettere in ordine» = ordenar."
+ },
+ {
+  "id": "s_2813827",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: duplicado casi exacto de s_1517851 (stanza/camera) / auditor 2: «da qualche parte» = en alguna parte."
+ },
+ {
+  "id": "s_5348039",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Encienda el auto. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1517852",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Ordene su cuarto. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1686249",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Tome un poco de té. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1710635",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: congiuntivo (vuole che), no imperativo / auditor 2: «aspetti» es congiuntivo tras «vuole che», no imperativo."
+ },
+ {
+  "id": "s_2017968",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Siga el ejemplo de su hermana. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4260759",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Segua i suoi sogni»: calco abstracto, ambiguo (sus = de él/de usted) / auditor 2: Frase motivacional; natural."
+ },
+ {
+  "id": "s_2586563",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: abstracto; lo natural es «il suo istinto» / auditor 2: En italiano es más natural el singular: «Segua il suo istinto»."
+ },
+ {
+  "id": "s_4782304",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Siga mi consejo. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3873724",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Siga su ejemplo. (usted)",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4252136",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Llame a un médico de inmediato. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5704102",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: casi duplicado de s_4252136 / auditor 2: Casi duplicado de s_4252136. / casi duplicada"
+ },
+ {
+  "id": "s_4422941",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «con lei» = con ella; confunde con el Lei / auditor 2: «con lei» (con ella) junto al imperativo de Lei confunde: ¿«quédese con ella» o «con usted»?"
+ },
+ {
+  "id": "s_5551515",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: dorma es congiuntivo; frase ilógica / auditor 2: «dorma» es congiuntivo tras «nel caso», no imperativo (el imperativo es «imposti»)."
+ },
+ {
+  "id": "s_5981462",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "keep",
+  "espanol": "Bájese en la próxima parada. (usted)",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7739370",
+  "codigo": "ERR_IMPERATIVO_LEI",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: congiuntivo en relativa, no imperativo / auditor 2: «parli» es congiuntivo en relativa («che parli»), no imperativo."
+ }
+]

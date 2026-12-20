@@ -2726,14 +2726,13 @@
     {
       "id": "u101",
       "level": "A2",
-      "title": "Fórmulas con Lei: scusi, senta, si accomodi",
-      "goal_es": "Fórmulas con Lei: scusi, senta, si accomodi (solo reconocer)",
+      "title": "El imperativo de usted (Lei): prenda, vada, scusi",
+      "goal_es": "Dar instrucciones y pedir cosas de usted: prenda, vada, venga, faccia, mi dica",
       "codes": [
         "ERR_IMPERATIVO_LEI"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Con «lei» (trato formal) el imperativo usa la forma de lei: scusi, senta, prenda, venga, si accomodi, mi dica. Mezclar la forma de tu (scusa, senti, prendi) con un trato formal es un error de registro.\n\nError típico: *Scusa, signore → Scusi, signore; mezclar tu y Lei es un error de registro.\n\nTambién es correcto: Prenda, Senta, Mi dica.",
-      "productive": false
+      "ficha_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error.\n\nError típico: *Prendi la prima a destra, signora → Prenda la prima a destra; *Vai sempre dritto (a usted) → Vada sempre dritto.\n\nTambién es correcto: Prenda, Vada, Venga, Faccia, Scusi, Senta, Mi dica."
     },
     {
       "id": "u102",

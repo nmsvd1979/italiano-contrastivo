@@ -51473,6 +51473,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8ac5f3f82a22",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ponga esos cojines en el sofá. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_10458902",
+    "it": "Metta quei cuscini sul divano.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10458902",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e4f23ee4e3b7",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -51728,6 +51740,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "10745801",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "9a34bc99127f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Haga lo que le digo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1075431",
+    "it": "Faccia come le dico.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1075431",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -52348,6 +52372,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9345b68f4ef6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tome la primera calle a la derecha. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1106818",
+    "it": "Prenda la prima strada a destra.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1106818",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Vorrei ancora una birra."
     ],
@@ -52479,6 +52515,18 @@
     "it": "Si può giocare ora e studiare dopo?",
     "license": "CC BY 2.0 FR",
     "source_id": "11216096",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bab0d8ce278a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Lea otro libro. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_11225758",
+    "it": "Legga un altro libro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11225758",
     "translation_kind": "llm"
   },
   {
@@ -53156,6 +53204,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c18c385ffe40",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ponga el huevo en agua hirviendo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_11727884",
+    "it": "Metta l'uovo in acqua bollente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11727884",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0dcf26180011",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -53423,6 +53483,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "11815941",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "8872ad4461a0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Escriba su nombre. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_11817093",
+    "it": "Scriva il suo nome.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11817093",
+    "translation_kind": "llm"
   },
   {
     "audio": "8e49b729bb89",
@@ -54668,6 +54740,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "0e0d331f5389",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cierre el portón con llave. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1297520",
+    "it": "Chiuda a chiave il cancello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1297520",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "08d5aac12215",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -55762,6 +55846,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "08d86a705105",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Ponga la harina en el estante. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_13965954",
+    "it": "Metta la farina sullo scaffale.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13965954",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Devi focalizzarti sul futuro."
     ],
@@ -55827,6 +55923,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "13983320",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1075d8a8236e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Abra otra botella de Coca-Cola. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_13989515",
+    "it": "Apra un'altra bottiglia di Coca-Cola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13989515",
+    "translation_kind": "llm"
   },
   {
     "audio": "a1cf270aced0",
@@ -56453,6 +56561,18 @@
     "it": "Non è imbarazzata?",
     "license": "CC BY 2.0 FR",
     "source_id": "1461917",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "20b966725be7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Lea el libro en voz alta. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1462587",
+    "it": "Legga il libro ad alta voce.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1462587",
     "translation_kind": "llm"
   },
   {
@@ -57447,6 +57567,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "87fd3993483f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tome este medicamento entre comidas. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1618864",
+    "it": "Prenda questa medicina tra i pasti.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1618864",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il loro padre lo chiama \"Tom\"."
     ],
@@ -57701,6 +57833,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1679227",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "dbfe1bc98def",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tome un poco de té. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1686249",
+    "it": "Beva un po' di tè.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1686249",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -58511,6 +58655,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2abdf32baf2a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Responda mi pregunta. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1868988",
+    "it": "Risponda alla mia domanda.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1868988",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Che album potrebbe essere?"
     ],
@@ -58676,6 +58832,18 @@
     "it": "Lui vive completamente da solo nei boschi.",
     "license": "CC BY 2.0 FR",
     "source_id": "1993864",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "25387cc79214",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tome algo de beber. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1996690",
+    "it": "Prenda qualcosa da bere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1996690",
     "translation_kind": "llm"
   },
   {
@@ -58891,6 +59059,18 @@
     "it": "Non andare lì ora.",
     "license": "CC BY 2.0 FR",
     "source_id": "2019066",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b37bb3306619",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Vaya a esperar en el auto. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2020020",
+    "it": "Vada ad aspettare in macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2020020",
     "translation_kind": "llm"
   },
   {
@@ -59927,6 +60107,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "2cb367b7329e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Abra un poco la puerta! (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2246118",
+    "it": "Apra un po' la porta!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2246118",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "3df30323ca47",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -60702,6 +60894,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "da9bfabc1326",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Venga lo antes posible. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2506361",
+    "it": "Venga il prima possibile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2506361",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "23aca68e6e29",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -61449,6 +61653,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3cb1c7588cf0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Póngale más sal a la sopa. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2689503",
+    "it": "Metta più sale nella minestra.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2689503",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Abbiamo visto un nuovo programma in TV."
     ],
@@ -61864,6 +62080,18 @@
     "it": "I lamponi sono carissimi.",
     "license": "CC BY 2.0 FR",
     "source_id": "2793115",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0d22af03fc91",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cierre la puerta cuando salga. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2797481",
+    "it": "Chiuda la porta quando esce.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2797481",
     "translation_kind": "llm"
   },
   {
@@ -62299,6 +62527,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "842ca4a2042e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Venga a escribir su nombre. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2930440",
+    "it": "Venga a scrivere il suo nome.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2930440",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ha una fattoria grande in Colorado."
     ],
@@ -62411,6 +62651,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2962965",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "248b9ec80a85",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Abra su libro en la página nueve. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2983668",
+    "it": "Apra il suo libro a pagina nove.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2983668",
+    "translation_kind": "llm"
   },
   {
     "audio": "152530ee8464",
@@ -62543,6 +62795,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "202ac3f45c4a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Escriba una redacción sobre «La amistad». (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3022766",
+    "it": "Scriva un tema su \"L'amicizia\".",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3022766",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tom sembra proprio imbarazzato."
     ],
@@ -62673,6 +62937,30 @@
     "it": "Ceniamo fuori per cambiare un po'.",
     "license": "CC BY 2.0 FR",
     "source_id": "3075683",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c464c8534fdc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Venga a ayudar aquí. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3100626",
+    "it": "Venga qui ad aiutare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3100626",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "aaedd93551b8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Sírvase un poquito de este pastel. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3106459",
+    "it": "Prenda un pochino di questa torta.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3106459",
     "translation_kind": "llm"
   },
   {
@@ -63828,6 +64116,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "62e7349d033e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Venga a mi casa esta tarde. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3477328",
+    "it": "Venga a casa mia questo pomeriggio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3477328",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "C'era un ballo nel nostro club."
     ],
@@ -63840,6 +64140,18 @@
     "it": "C'era un ballo al nostro club.",
     "license": "CC BY 2.0 FR",
     "source_id": "3488128",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d1a02562825d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Vaya a ayudar a Tom. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3494566",
+    "it": "Vada ad aiutare Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3494566",
     "translation_kind": "llm"
   },
   {
@@ -64374,6 +64686,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ae0bcc446446",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Escriba su dirección aquí. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3587976",
+    "it": "Scriva il suo indirizzo qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3587976",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "L'ho trovato mentre tornavo a casa."
     ],
@@ -64430,6 +64754,18 @@
     "it": "La scuola inizia a settembre in Europa.",
     "license": "CC BY 2.0 FR",
     "source_id": "3592339",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bd8ce40de3dc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, escriba con bolígrafo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3595443",
+    "it": "Per favore, scriva con una biro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3595443",
     "translation_kind": "llm"
   },
   {
@@ -64834,6 +65170,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c02ea97130c3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Pídale a Tom que me llame. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3681350",
+    "it": "Chieda a Tom di chiamarmi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3681350",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Come posso aiutarvi di preciso?"
     ],
@@ -65168,6 +65516,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "7e04907918d0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Vaya a ver quién es. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3758270",
+    "it": "Vada a vedere chi è.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3758270",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lo vedi di frequente?"
     ],
@@ -65376,6 +65736,18 @@
     "it": "È al primo piano di quell'edificio.",
     "license": "CC BY 2.0 FR",
     "source_id": "3776823",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9a5cf781c07e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Cierre la ventana, por favor. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3778847",
+    "it": "Chiuda la finestra, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3778847",
     "translation_kind": "llm"
   },
   {
@@ -67151,6 +67523,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ff187ab1626e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, responda en francés. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4174783",
+    "it": "Per favore, risponda in francese.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4174783",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "05dc12abc39c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -67407,6 +67791,18 @@
     "it": "Non fare domande.",
     "license": "CC BY 2.0 FR",
     "source_id": "4244280",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ea601c6c887c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Llame a un médico de inmediato. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4252136",
+    "it": "Chiami immediatamente un dottore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4252136",
     "translation_kind": "llm"
   },
   {
@@ -67897,6 +68293,18 @@
     "it": "Non voglio più giocare.",
     "license": "CC BY 2.0 FR",
     "source_id": "4472340",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "12efee425ac2",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, lea las instrucciones. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4473757",
+    "it": "Per favore, legga le istruzioni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4473757",
     "translation_kind": "llm"
   },
   {
@@ -68704,6 +69112,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ec6a62657a54",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Siga mi consejo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4782304",
+    "it": "Segua il mio consiglio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4782304",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "L'ho vista mentre attraversava la via."
     ],
@@ -68870,6 +69290,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4923746",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "b07f8d1b3376",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Pregúntele a Tom dónde está. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4951954",
+    "it": "Chieda a Tom dov'è.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4951954",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -69709,6 +70141,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3af5637cf8e6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Vaya a buscar café. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_5336454",
+    "it": "Vada a prendere del caffè.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5336454",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Tom ha chiesto un po' di soldi."
     ],
@@ -69775,6 +70219,18 @@
     "it": "Non voglio perdere il volo.",
     "license": "CC BY 2.0 FR",
     "source_id": "5347463",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b2d2725ba743",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Encienda el auto. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_5348039",
+    "it": "Metta in moto la macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5348039",
     "translation_kind": "llm"
   },
   {
@@ -70449,6 +70905,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "53c19cc47fe1",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Saque un huevo del refrigerador. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_5653398",
+    "it": "Prenda un uovo dal frigo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5653398",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Era un sogno?"
     ],
@@ -71093,6 +71561,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ffce09f5df8e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Escriba la dirección con claridad. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_5917652",
+    "it": "Scriva chiaramente l'indirizzo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5917652",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sono pronto a votare."
     ],
@@ -71211,6 +71691,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "52ce7d9d73e4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Bájese en la próxima parada. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_5981462",
+    "it": "Scenda alla prossima fermata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5981462",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "46c688c880bf",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71269,6 +71761,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "600300",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "6537102d623d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Abra su maleta. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6007454",
+    "it": "Apra la sua valigia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6007454",
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -71389,6 +71893,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "609633",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "f4b5e9915bd7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Venga a almorzar con nosotros. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6097241",
+    "it": "Venga a pranzare con noi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6097241",
+    "translation_kind": "llm"
   },
   {
     "audio": "3dd0c0596298",
@@ -71582,6 +72098,18 @@
     "it": "C'erano delle isole nel mare.",
     "license": "CC BY 2.0 FR",
     "source_id": "6143741",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "97a06fa31c2f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Responda las siguientes preguntas en inglés. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6144011",
+    "it": "Risponda alle seguenti domande in inglese.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6144011",
     "translation_kind": "llm"
   },
   {
@@ -72998,6 +73526,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "eceac69354b7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Pregúntele a un policía! (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_698743",
+    "it": "Chieda a un poliziotto!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "698743",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "b05d99c7b911",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -73221,6 +73761,18 @@
     "it": "Non voglio più parlare.",
     "license": "CC BY 2.0 FR",
     "source_id": "7097942",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3e208eb9ceef",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Abra la puerta, por favor. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_710686",
+    "it": "Apra la porta, per favore.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "710686",
     "translation_kind": "llm"
   },
   {
@@ -75438,6 +75990,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4bc9fedbc5ab",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Por favor, responda todas las preguntas. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_876836",
+    "it": "Per favore risponda a tutte le domande.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "876836",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sono d'accordo riguardo a quella questione."
     ],
@@ -77125,6 +77689,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "a4b51b385b79",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Ponga a hervir un poco de leche. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_13121589",
+    "it": "Faccia bollire del latte.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13121589",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Per me sono finite tutte le feste, il mio corpo malato non ce la fa più."
     ],
@@ -77173,6 +77749,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "59f1c24b5e29",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Lléveme con usted. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1417727",
+    "it": "Mi porti con lei.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1417727",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Lui era la persona più irascibile che ho avuto la sfortuna di conoscere!"
     ],
@@ -77187,6 +77775,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1516085",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "42bc5be81617",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Ordene su cuarto. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1517852",
+    "it": "Metta in ordine la sua camera.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1517852",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -77217,6 +77817,18 @@
     "it": "Tu sei la cosa migliore che mi sia mai capitata.",
     "license": "CC BY 2.0 FR",
     "source_id": "2006193",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3ca0b94b9408",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Siga el ejemplo de su hermana. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2017968",
+    "it": "Segua l'esempio di sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2017968",
     "translation_kind": "llm"
   },
   {
@@ -77395,6 +78007,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2985a9cd9d7e",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Lea lo que le guste. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3043754",
+    "it": "Legga qualunque cosa le piaccia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3043754",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Annibale, mentre stava per attraversare le Alpi, rafforzò il morale dei soldati."
     ],
@@ -77529,6 +78153,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f08f7373dc45",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Tenga cuidado de no meterse en problemas. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3290896",
+    "it": "Faccia attenzione a non mettersi nei guai.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3290896",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Il gazebo, o pergolato, è uno spazio, di solito rotondo, che si trova nei giardini, circondato da piante o alberi e panchine."
     ],
@@ -77584,6 +78220,18 @@
     "it": "Hai letto male ciò che ho scritto.",
     "license": "CC BY 2.0 FR",
     "source_id": "3441647",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a6b6ea70efe2",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Pase por mi casa cuando quiera. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3484295",
+    "it": "Faccia pure un salto a casa mia quando le pare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3484295",
     "translation_kind": "llm"
   },
   {
@@ -77681,6 +78329,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "697b839314ad",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Lea lo más posible. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3806340",
+    "it": "Legga il più possibile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3806340",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Penso che sia felice.",
       "Credo che lui sia felice."
@@ -77727,6 +78387,18 @@
     "it": "Pensi che voglia ancora sposarmi?",
     "license": "CC BY 2.0 FR",
     "source_id": "3865880",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "2d6364211446",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Siga su ejemplo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3873724",
+    "it": "Segua il suo esempio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3873724",
     "translation_kind": "llm"
   },
   {
@@ -77777,6 +78449,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "425792",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "116db20551be",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Vaya a echar un vistazo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4315799",
+    "it": "Vada a dare un'occhiata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4315799",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -77909,6 +78593,30 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ffe1e4a492f1",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Venga a vernos tocar. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4772555",
+    "it": "Venga a vederci suonare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4772555",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "989d1d842efb",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Escriba un ensayo breve. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4852645",
+    "it": "Scriva un saggio breve.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4852645",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "In generale, Tom ha ragione.",
       "In linea generale, Tom ha ragione."
@@ -78004,6 +78712,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ce79583a6d30",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Pídale a Tom que no me espere. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6059225",
+    "it": "Chieda a Tom di non aspettarmi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6059225",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "6fe1b6d0cf87",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
@@ -78062,6 +78782,18 @@
     "it": "Sembra che abbia vissuto in Spagna.",
     "license": "CC BY 2.0 FR",
     "source_id": "614240",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "96af45ffed8b",
+    "author": "Guybrush88",
+    "cefr_estimate": "B1",
+    "es": "Pídales que se unan a nosotros. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6287236",
+    "it": "Chieda loro di unirsi a noi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6287236",
     "translation_kind": "llm"
   },
   {

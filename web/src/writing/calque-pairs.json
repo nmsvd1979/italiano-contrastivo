@@ -3460,6 +3460,11 @@
     "wrong": "Ho cercato di conoscere mia anima."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Metta quei cuscini sul divano.",
+    "wrong": "Metta quei cuscini su il divano."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "La sua vita è stata corta.",
     "wrong": "Sua vita è stata corta."
@@ -3633,6 +3638,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Non ho notato i tuoi capelli grigi.",
     "wrong": "Non ho notato tuoi capelli grigi."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Scriva il suo nome.",
+    "wrong": "Scriva suo nome."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3878,6 +3888,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ho capito il mio errore.",
     "wrong": "Ho capito mio errore."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Metta la farina sullo scaffale.",
+    "wrong": "Metta la farina su lo scaffale."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4266,6 +4281,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Risponda alla mia domanda.",
+    "wrong": "Risponda a la mia domanda."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "È mattina qui nel mio fuso orario.",
     "wrong": "È mattina qui in il mio fuso orario."
   },
@@ -4521,6 +4541,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Metta più sale nella minestra.",
+    "wrong": "Metta più sale in la minestra."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ho installato ieri un nuovo programma nel mio computer.",
     "wrong": "Ho installato ieri un nuovo programma in il mio computer."
   },
@@ -4593,6 +4618,16 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Tom ama Mary, però lei non ama lui.",
     "wrong": "Tom ama a Mary, però lei non ama lui."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Venga a scrivere il suo nome.",
+    "wrong": "Venga a scrivere suo nome."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Apra il suo libro a pagina nove.",
+    "wrong": "Apra suo libro a pagina nove."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -4828,6 +4863,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Lui fa il suo dovere.",
     "wrong": "Lui fa suo dovere."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Scriva il suo indirizzo qui.",
+    "wrong": "Scriva suo indirizzo qui."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5275,6 +5315,11 @@
     "wrong": "Resta in casa fino a le sei."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Segua il mio consiglio.",
+    "wrong": "Segua mio consiglio."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Cosa coltivi nella tua fattoria?",
     "wrong": "Cosa coltivi in la tua fattoria?"
@@ -5355,6 +5400,11 @@
     "wrong": "Io vado a letto a le dieci e mezza."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Vada a prendere del caffè.",
+    "wrong": "Vada a prendere di il caffè."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Hai ricevuto il mio pacco?",
     "wrong": "Hai ricevuto mio pacco?"
@@ -5425,6 +5475,11 @@
     "wrong": "Vieni a casa mia a le otto."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Prenda un uovo dal frigo.",
+    "wrong": "Prenda un uovo da il frigo."
+  },
+  {
     "code": "ERR_PREP_PLACE",
     "correct": "Domani finalmente mia moglie viene in Italia!",
     "wrong": "Domani finalmente mia moglie viene a Italia!"
@@ -5475,6 +5530,11 @@
     "wrong": "Ha promesso di venire a le quattro."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Scenda alla prossima fermata.",
+    "wrong": "Scenda a la prossima fermata."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "La tua bicicletta è migliore della mia.",
     "wrong": "Tua bicicletta è migliore della mia."
@@ -5483,6 +5543,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La tua bicicletta è migliore della mia.",
     "wrong": "La tua bicicletta è migliore di la mia."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Apra la sua valigia.",
+    "wrong": "Apra sua valigia."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5503,6 +5568,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Sarò lì alle cinque.",
     "wrong": "Sarò lì a le cinque."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Risponda alle seguenti domande in inglese.",
+    "wrong": "Risponda a le seguenti domande in inglese."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -6055,6 +6125,11 @@
     "wrong": "La statua fu costruita a Francia."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Faccia bollire del latte.",
+    "wrong": "Faccia bollire di il latte."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Per me è finita con le feste, il mio corpo malato non ce la fa più.",
     "wrong": "Per me è finita con le feste, mio corpo malato non ce la fa più."
@@ -6063,6 +6138,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Siamo andati in un posto più alto per avere una vista migliore.",
     "wrong": "Abbiamo andati in un posto più alto per avere una vista migliore."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Metta in ordine la sua camera.",
+    "wrong": "Metta in ordine sua camera."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6103,6 +6183,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Tu sei drogato da quando sei nato.",
     "wrong": "Tu sei drogato da quando hai nato."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Faccia attenzione a non mettersi nei guai.",
+    "wrong": "Faccia attenzione a non mettersi in i guai."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6148,6 +6233,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Penso che questa sia la parte migliore del film.",
     "wrong": "Penso che questa sia la parte migliore di il film."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Segua il suo esempio.",
+    "wrong": "Segua suo esempio."
   },
   {
     "code": "ERR_PREP_PLACE",

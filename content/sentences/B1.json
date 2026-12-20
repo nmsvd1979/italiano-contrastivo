@@ -772,6 +772,29 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Ponga a hervir un poco de leche. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_13121589",
+    "it": "Faccia bollire del latte.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13121589",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
       "ERR_CONGIUNTIVO_SUPERLATIVE",
       "ERR_GEMINATE_SPELLING"
     ],
@@ -866,6 +889,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Lléveme con usted. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1417727",
+    "it": "Mi porti con lei.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1417727",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "marco87",
     "cefr_confidence": 0.9,
     "cefr_estimate": "B1",
@@ -890,6 +936,30 @@
       "ERR_SC_PALATAL": "sc_palatale"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Ordene su cuarto. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_1517852",
+    "it": "Metta in ordine la sua camera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1517852",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -1049,6 +1119,29 @@
     "tag_rules": {
       "ERR_CONGIUNTIVO_SUPERLATIVE": "congiuntivo_superlativo",
       "ERR_GLI_PALATAL": "gli_palatale"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Siga el ejemplo de su hermana. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_2017968",
+    "it": "Segua l'esempio di sua sorella.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2017968",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1678,6 +1771,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Lea lo que le guste. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3043754",
+    "it": "Legga qualunque cosa le piaccia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3043754",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -1923,6 +2039,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Tenga cuidado de no meterse en problemas. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3290896",
+    "it": "Faccia attenzione a non mettersi nei guai.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3290896",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -2156,6 +2296,29 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Pase por mi casa cuando quiera. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3484295",
+    "it": "Faccia pure un salto a casa mia quando le pare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3484295",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "Tom piensa que yo amo a Mary.",
@@ -2337,6 +2500,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Lea lo más posible. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3806340",
+    "it": "Legga il più possibile.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3806340",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -2402,6 +2588,30 @@
     "source_id": "3865880",
     "tag_rules": {
       "ERR_CONGIUNTIVO_OPINION": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Siga su ejemplo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_3873724",
+    "it": "Segua il suo esempio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3873724",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2600,6 +2810,29 @@
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Vaya a echar un vistazo. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4315799",
+    "it": "Vada a dare un'occhiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4315799",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -2873,6 +3106,53 @@
       "ERR_VOC_DIREZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Venga a vernos tocar. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4772555",
+    "it": "Venga a vederci suonare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4772555",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Escriba un ensayo breve. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_4852645",
+    "it": "Scriva un saggio breve.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4852645",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3280,6 +3560,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "B1",
     "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Pídale a Tom que no me espere. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6059225",
+    "it": "Chieda a Tom di non aspettarmi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6059225",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
       "ERR_PP_AUSILIARE"
     ],
     "es": "He sido la última en verlo.",
@@ -3418,6 +3722,29 @@
       "ERR_Z_AFFRICATE": "z_africata"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_IMPERATIVO_LEI"
+    ],
+    "es": "Pídales que se unan a nosotros. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "s_6287236",
+    "it": "Chieda loro di unirsi a noi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6287236",
+    "tag_rules": {
+      "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "gltapps",
