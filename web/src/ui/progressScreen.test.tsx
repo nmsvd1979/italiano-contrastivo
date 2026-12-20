@@ -99,3 +99,18 @@ describe("Progreso: colección de sellos", () => {
     expect(screen.getByRole("img", { name: "Sello del módulo 2, pendiente" })).toBeTruthy();
   });
 });
+
+describe("Progreso: tus palabras", () => {
+  afterEach(cleanup);
+  it("cuenta las palabras que ya entraron al repaso frente a las del curso y lleva a los verbos", () => {
+    render(<ProgressScreen week={{}} days={[]} today={TODAY} modules={moduleViews(course, [], false).modules} weak={{ spots: [], attempts: 0, evaluated: 0 }} words={{ started: 40, firm: 12, total: 885 }} />);
+    const box = screen.getByRole("region", { name: "Tus palabras" });
+    expect(box.textContent).toContain("40 de 885 palabras del curso");
+    expect(box.textContent).toContain("12 ya las repasaste al menos dos veces");
+    expect(box.querySelector('a[href="#/verbos"]')).toBeTruthy();
+  });
+  it("sin el dato no aparece la sección", () => {
+    render(<ProgressScreen week={{}} days={[]} today={TODAY} modules={moduleViews(course, [], false).modules} weak={{ spots: [], attempts: 0, evaluated: 0 }} />);
+    expect(screen.queryByRole("region", { name: "Tus palabras" })).toBeNull();
+  });
+});

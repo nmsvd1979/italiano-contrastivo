@@ -6,6 +6,7 @@ import type { ModuleView } from "../state/modules";
 import type { DayProgress } from "../state/store";
 import type { Seconds } from "../state/strands";
 import type { WeakSpot } from "../state/weak";
+import type { WordStats } from "../state/words";
 import { Stamp } from "./kit/Stamp";
 import { WeekCard } from "./WeekCard";
 
@@ -19,7 +20,7 @@ function total(seconds: number): string {
 }
 
 /** «Progreso»: lo que ya sabes hacer (probado o marcado por ti), tu constancia de cuatro semanas y el tiempo real por tipo de práctica. */
-export function ProgressScreen({ week, days, today, modules, weak, pace }: { week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number }; pace?: Pace }) {
+export function ProgressScreen({ week, days, today, modules, weak, pace, words }: { week: Seconds; days: DayProgress[]; today: string; modules: ModuleView[]; weak: { spots: WeakSpot[]; attempts: number; evaluated: number }; pace?: Pace; words?: WordStats }) {
   const can = canDoSummary(modules);
   const cal = fourWeeks(days, today);
   const trend = deferredTrend(days);
@@ -52,6 +53,15 @@ export function ProgressScreen({ week, days, today, modules, weak, pace }: { wee
             );
           })}
           <p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba de cierre: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p>
+        </section>
+      )}
+      {words && words.total > 0 && (
+        <section aria-label="Tus palabras">
+          <h2>Tus palabras</h2>
+          <p className="figure"><b aria-hidden="true">{words.started}</b><span aria-hidden="true">de {words.total} palabras del curso</span><span className="sr">{words.started} de {words.total} palabras del curso</span></p>
+          <progress max={words.total} value={words.started} aria-label="Palabras del curso que ya entraron a tu repaso" />
+          <p><small>{words.started === 0 ? "Entran al terminar el paso «Palabras» de cada unidad." : `${words.firm} ya las repasaste al menos dos veces. Haberlas visto no es saberlas: el repaso es el que las fija.`}</small></p>
+          <p><a className="tap" href="#/verbos">Verbos: tablas de conjugación y práctica</a></p>
         </section>
       )}
       <section aria-label="Lo que más te cuesta">

@@ -29,6 +29,14 @@ export async function addWordCards(store: Store, unit: Unit, now: Date): Promise
   return added;
 }
 
+export type WordStats = { started: number; firm: number; total: number };
+/** Cuántas palabras del curso ya entraron a tu repaso (`started`), cuántas llevas repasadas al menos dos veces (`firm`) y cuántas enseña el curso. */
+export function wordStats(cards: { subject: { kind: string; ref: string }; fsrs: { reps: number } }[], units: Unit[]): WordStats {
+  const mine = cards.filter((c) => c.subject.kind === "lexeme" && c.subject.ref.startsWith(WORD_PREFIX));
+  const total = new Set(units.flatMap((u) => (u.words ?? []).map((w) => w.form))).size;
+  return { started: mine.length, firm: mine.filter((c) => c.fsrs.reps >= 2).length, total };
+}
+
 /** La palabra con su artículo italiano («il latte», «l'acqua»); sin artículo (adjetivos, verbos) queda igual. */
 export const withArticle = (form: string, art?: string): string => (art ? (art.endsWith("'") ? art + form : `${art} ${form}`) : form);
 export const GENDER_NOTE = "En español es del otro género: no lo deduzcas.";

@@ -34,6 +34,12 @@ describe("ruta rediseñada", () => {
     const go = screen.getByText(/^Continuar · Entrada/) as HTMLAnchorElement;
     expect(go.getAttribute("href")).toBe(`#/modulo/${mods[0].id}/entrada`);
   });
+  it("el módulo en curso dice qué enseña: palabras, frases clave y cápsulas", () => {
+    const v = moduleViews(pack.course, [], false);
+    render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);
+    const line = screen.getByText(/^Aquí aprendes:/).textContent!;
+    expect(line).toMatch(/\d+ palabras · \d+ frases clave · \d+ cápsulas?/);
+  });
   it("un módulo bloqueado no es un enlace pero muestra lo que sabrás hacer", () => {
     const v = moduleViews(pack.course, [], false);
     render(<RouteScreen views={v.units} modules={v.modules} pack={pack} />);

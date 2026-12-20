@@ -3,6 +3,7 @@ import { isOptional, STEP_LABEL, stepsFor, summary, type UnitView } from "../sta
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
 import { hitoId, hitoOf, milestoneOpen } from "../state/milestone";
+import { moduleTeaches } from "../state/phraseLesson";
 import { isPreview } from "../state/preview";
 import { MODULE_STEP_LABEL, moduleSummary, type ModuleView } from "../state/modules";
 import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
@@ -34,11 +35,14 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
   const moduleRow = (m: ModuleView) => {
     if (m.state === "current") {
       const title = `${m.number}. ${m.module.title}`;
+      const t = moduleTeaches(m.module, pack);
+      const teaches = [t.words > 0 && `${t.words} palabras`, t.phrases > 0 && `${t.phrases} frases clave`, `${t.capsules} ${t.capsules === 1 ? "cápsula" : "cápsulas"}`].filter(Boolean).join(" · ");
       return (
         <li key={m.module.id} className="mod-card" data-state="current" data-tone={toneOf(m.index)}>
           <ModuleMotif index={m.index} className="motif motif-bg" />
           <a href={`#/modulo/${m.module.id}`}><strong>{title}</strong></a>
           <small>{m.module.can_do_es[0]}</small>
+          <small className="teaches">Aquí aprendes: {teaches}</small>
           <ModuleStrip view={m} />
           <a className="button primary block" href={m.next && m.next !== "capsulas" ? `#/modulo/${m.module.id}/${m.next}` : `#/modulo/${m.module.id}`}>Continuar · {m.next ? MODULE_STEP_LABEL[m.next] : "Ver el módulo"}</a>
         </li>

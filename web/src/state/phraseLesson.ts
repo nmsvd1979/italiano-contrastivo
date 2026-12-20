@@ -1,4 +1,4 @@
-import type { CourseModule, Reading, Speaking } from "../content/load";
+import type { ContentPack, CourseModule, Reading, Speaking } from "../content/load";
 
 /**
  * «Frases clave» del módulo (plan «aprender italiano a fondo», tareas 11–12): después de leer el texto de entrada se aprenden las frases
@@ -59,4 +59,11 @@ export function phraseSteps(phrases: Phrase[], reading?: Reading): PhraseStep[] 
     }
   }
   return [...out, ...dialogueSteps(reading)];
+}
+
+/** Qué enseña un módulo, en cifras: palabras nuevas, frases clave de la situación y cápsulas (unidades de vocabulario, gramática o contraste). */
+export function moduleTeaches(module: CourseModule, pack: Pick<ContentPack, "course" | "readings" | "speaking">): { words: number; phrases: number; capsules: number } {
+  const units = pack.course.units.filter((u) => module.units.includes(u.id));
+  const reading = (pack.readings ?? []).find((r) => r.id === module.entry_reading);
+  return { words: new Set(units.flatMap((u) => (u.words ?? []).map((w) => w.form))).size, phrases: keyPhrases(module, reading, pack.speaking).length, capsules: module.units.length };
 }
