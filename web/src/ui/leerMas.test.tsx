@@ -20,7 +20,8 @@ describe("«Leer más»", () => {
     expect(await screen.findByText("Leer más")).toBeTruthy();
     expect(screen.getByText(/0 lecturas terminadas · 0 palabras leídas/)).toBeTruthy();
     for (const r of list) expect(screen.getByText(r.title)).toBeTruthy();
-    expect(screen.getAllByText(/Escrito por la IA, sin revisión de un nativo/)).toHaveLength(list.filter((r) => r.authored).length);
+    expect(screen.getAllByText(/IA\*/)).toHaveLength(list.filter((r) => r.authored).length);
+    expect(screen.getAllByText(/Escritas por la IA para esta app: sin revisión de un nativo/)).toHaveLength(1);   // un solo aviso por pantalla
     expect(screen.getAllByText(/Del libro «Welcome to Italian 102!»/).length).toBeGreaterThanOrEqual(3);   // las de libros abiertos dicen de dónde salen
     expect(screen.getByText(new RegExp(`${readingWordCount(list[0])} palabras`))).toBeTruthy();
   });

@@ -83,9 +83,10 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
           const r = (pack.readings ?? []).find((x) => x.id === id);
           const read = !!view.progress.done[textoKey(id)];
           if (isHumanDictation(id)) return <li key={id}><h3>Dictado con voz humana{read ? " ✓" : ""}</h3><p><small>🎧 {HUMAN_DICTATION_SIZE} frases grabadas por una persona (Tatoeba): escucha y escribe lo que oyes</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
-          return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "🎧 Escucha sin ver el texto" : "Para leer"}{r.authored ? " · Escrito por la IA" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
+          return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "🎧 Escucha sin ver el texto" : "Para leer"}{r.authored ? " · IA*" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
         })}
       </ul>
+      {ids.some((id) => (pack.readings ?? []).find((x) => x.id === id)?.authored) && <p><small>* Textos escritos por la IA para esta app (no hay fuente abierta): sin revisión de un nativo.</small></p>}
       {all && <p><a className="button primary block" href={`#/modulo/${module.id}/salida`}>Seguir con «Hablar y escribir»</a></p>}
     </main>
   );
