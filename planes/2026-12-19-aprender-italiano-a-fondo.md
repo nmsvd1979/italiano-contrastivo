@@ -20,7 +20,7 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 | 7 | Tareas de habla alineadas con lo enseñado (R11) | speaking (datos), tests/py | - | sí | prueba nueva | hecha | 47ddaaf; prueba nueva en test_speaking.py; pytest 1636 y web 2244. De las 3 desalineadas: rp_studi pasó a m05; ht_famiglia y ht_settimana se quedan (su módulo necesita sus preguntas por voz) con «after» corregido y aviso en la consigna |
 | 8 | Tarjeta de palabra con ejemplo y emoji | schemas, export, pipeline/vocab | - | sí | pytest + conteo de cobertura | hecha | 485c93f; 885 palabras: 620 con frase de ejemplo, 397 con imagen; pytest de tarjetas |
 | 9 | Palabras de a 4–5: presentar y practicar | WordsStep.tsx, state/ | 8 | no | pruebas + captura | hecha, sin probar | 28802e6; web 2248; capturas f2-palabras-*.png a 375 px; falta probar en iPhone |
-| 10 | Repaso de palabras variado (reconocer antes de escribir) | ReviewScreen.tsx, WordRecall.tsx | 9 | no | pruebas | pendiente | |
+| 10 | Repaso de palabras variado (reconocer antes de escribir) | ReviewScreen.tsx, WordRecall.tsx | 9 | no | pruebas | hecha, sin probar | 50462f3; web 2249; reconocer puntúa «difícil» (2), fallar 1 |
 | 11 | Paso «Frases clave» obligatorio por módulo | modules.ts, ModuleStepScreen.tsx, PhrasesPanel.tsx, datos | - | sí | pruebas + ruta_obligatoria + captura | pendiente | |
 | 12 | Ejercicios solo en italiano: completa el diálogo, pregunta→respuesta | pipeline/exercises, schemas, ui/items | 11 | no | pruebas + captura | pendiente | |
 | 13 | Tablas de conjugación desde fuente abierta (`verbs.json`) | pipeline, schemas, content | - | sí | prueba contra la fuente; licencia verificada | pendiente | |
@@ -30,3 +30,4 @@ Plan detallado de referencia: ~/.claude/plans/lovely-gathering-sonnet-of-8637fb5
 
 ## Registro
 - 2026-12-19 23:30 · Plan creado y aprobado por el usuario. Decisiones: seguir con la app (no artifact); IA integrada sin configurar (el usuario acepta que la corrección no pida clave); quiere palabras por temas, frases, verbos y lecciones variadas. Medición de partida: A1 tiene 931 palabras en 44 unidades, 93 diálogos, 69 frases y 177 preguntas; faltan ejemplo e imagen por palabra, tablas de verbos, frases obligatorias y control de vocabulario.
+- 2026-12-20 01:30 · Fase 1 y fase 2 hechas (tareas 1–10; la 5 parcial). Pendiente del usuario: publicar el Worker y probar en el iPhone.
