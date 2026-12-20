@@ -6,7 +6,27 @@ import type { PackSentence } from "../content/load";
  * cambia el sentido (mayúsculas, puntuación, apóstrofo con espacio, pronombre sujeto io/tu/noi/voi, que el italiano puede omitir) y,
  * para lo demás, quien responde puede declarar que su versión también es válida. Los acentos NO se perdonan: «perche» no es «perché».
  */
-export type WriteResult = { result: "ok" | "accent" | "wrong"; best: string };
+export type WriteResult = { result: "ok" | "typo" | "accent" | "wrong"; best: string; /** Con `typo`: las palabras mal escritas (tuyas → guardadas). */ typos?: [string, string][] };
+
+/** Unidades cuyo tema ES la ortografía y el sonido: ahí una letra de más o de menos sí es el error. */
+export const SPELLING_CODES = new Set(["ERR_CONSONANTE_DOPPIA", "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_GN_Z_SPELLING"]);
+
+/** Distancia de edición con trasposición de letras vecinas (atomsfera ↔ atmosfera cuenta 1). */
+function distance(a: string, b: string): number {
+  const d: number[][] = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 0; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[a.length][b.length];
+}
+/**
+ * ¿Es un descuido de ortografía y no otra palabra? Palabra larga (6 letras o más; de 9 o más se toleran 2 letras), mismo comienzo y mismo final (las dos últimas letras:
+ * «cinese»/«cinesi» o «abito»/«abita» son gramática y NO se perdonan) y la diferencia solo en medio.
+ */
+const slip = (mine: string, want: string): boolean =>
+  mine.length >= 6 && want.length >= 6 && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
 const SUBJECT = /^(io|tu|noi|voi)\s+/;
 const clean = (s: string) =>
@@ -28,12 +48,24 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : undefined;
 };
 
-export function gradeWrite(answer: string, accepted: string[], es?: string): WriteResult {
+export function gradeWrite(answer: string, accepted: string[], es?: string, strictSpelling = false): WriteResult {
   const third = thirdPerson(es);
   const norm = (s: string) => (third ? clean(s).replace(third, "") : clean(s));
   const mine = norm(answer);
   for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
   for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };
+  if (!strictSpelling) {
+    // Un descuido de ortografía en una palabra larga no es no saber la frase: se acepta, diciendo cuál era (en los temas de ortografía, no).
+    const mw = mine.split(" ");
+    for (const a of accepted) {
+      const aw = norm(a).split(" ");
+      if (aw.length !== mw.length) continue;
+      const typos: [string, string][] = [];
+      let all = true;
+      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && slip(fold(mw[i]), fold(w))) typos.push([mw[i], w]); else all = false; } });
+      if (all && typos.length > 0 && typos.length <= 2) return { result: "typo", best: a, typos };
+    }
+  }
   const best = accepted.reduce((b, a) => (shared(answer, a) > shared(answer, b) ? a : b), accepted[0]);
   return { result: "wrong", best };
 }

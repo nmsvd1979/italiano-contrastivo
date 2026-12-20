@@ -12,7 +12,8 @@ const LABEL: Record<"native" | "comunitaria" | "clip" | "system", string> = {
   system: "voz del sistema",
 };
 
-export function SpeakButton({ text, autoPlay = false }: { text: string; autoPlay?: boolean }) {
+/** `autoPlay`: suena solo al aparecer si «Leer en voz alta» está encendido (la respuesta al corregir). `autoPlayAlways`: suena siempre (el ejercicio de escucha es el audio). */
+export function SpeakButton({ text, autoPlay = false, autoPlayAlways = false }: { text: string; autoPlay?: boolean; autoPlayAlways?: boolean }) {
   const { source, play } = useSay(text);
   const [noVoice, setNoVoice] = useState(false);
   const started = useRef(false);
@@ -25,7 +26,7 @@ export function SpeakButton({ text, autoPlay = false }: { text: string; autoPlay
     setHeard(r === "no_voice" ? null : r);
   };
   // En la hoja de corrección la respuesta suena sola (si el ajuste está encendido); los botones sirven para repetirla o oírla lenta.
-  useEffect(() => { if (autoPlay && loadReadAloud()) { const t = setTimeout(() => void go(1), 250); return () => clearTimeout(t); } }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (autoPlayAlways || (autoPlay && loadReadAloud())) { const t = setTimeout(() => void go(1), 250); return () => clearTimeout(t); } }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [heard, setHeard] = useState<"native" | "comunitaria" | "clip" | "system" | null>(null); // lo que sonó de verdad, no lo previsto
   return (
     <span className="speak">

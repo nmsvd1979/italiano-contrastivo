@@ -40,4 +40,4 @@ export function buildTransformRound(pairs: TransformPair[], sentences: PackSente
 }
 
 /** Se corrige como «Escribe en italiano»: se tolera puntuación, mayúsculas y el pronombre sujeto; el acento no. */
-export const gradeTransform = (answer: string, t: TransformTrial): WriteResult => gradeWrite(answer, [t.to.it], t.to.es);
+export const gradeTransform = (answer: string, t: TransformTrial): WriteResult => gradeWrite(answer, [t.to.it], t.to.es, true);   // transformar es gramática: sin tolerancia de ortografía

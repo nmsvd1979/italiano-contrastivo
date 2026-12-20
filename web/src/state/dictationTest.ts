@@ -34,11 +34,11 @@ export type Attempt = { id: string; kind: DictItem["kind"]; say: string; heard: 
 export function classify(item: DictItem, heard: string): { outcome: Outcome; ratio: number } {
   const ratio = alignWords(item.say, heard).ratio;
   if (item.kind === "par") {
-    if (gradeWrite(heard, [item.say]).result === "ok") return { outcome: "fiel", ratio };
-    if (item.other && gradeWrite(heard, [item.other]).result === "ok") return { outcome: "confundido", ratio };
+    if (gradeWrite(heard, [item.say], undefined, true).result === "ok") return { outcome: "fiel", ratio };
+    if (item.other && gradeWrite(heard, [item.other], undefined, true).result === "ok") return { outcome: "confundido", ratio };
     return { outcome: "otro", ratio };
   }
-  if (gradeWrite(heard, [item.say]).result === "ok") return { outcome: "exacto", ratio };
+  if (gradeWrite(heard, [item.say], undefined, true).result === "ok") return { outcome: "exacto", ratio };
   return { outcome: ratio >= 0.8 ? "cerca" : "lejos", ratio };
 }
 

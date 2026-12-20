@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { gradeWrite, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { gradeWrite, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
@@ -20,10 +20,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const run = useRun();
   const fix = (item as WriteItem & { fix_wrong?: string }).fix_wrong;   // «Corrige el error»: la frase con el error típico a la vista
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
-  const ok = graded?.result === "ok" || override;
+  const ok = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
-  const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es);
+  const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c));
+  const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es, strict);
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
   const askAi = async () => {
@@ -62,11 +63,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         </div>
       ) : (
         <Feedback ok={ok}
-          answer={ok && !override ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
+          answer={ok && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={ok ? undefined : value}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes}
           extra={<>
+            {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && !budget && <p className="note" role="status">La IA está analizando tu frase…</p>}
             {ai && "verdict" in ai && <AiAnalysis verdict={ai.verdict} answer={value} />}

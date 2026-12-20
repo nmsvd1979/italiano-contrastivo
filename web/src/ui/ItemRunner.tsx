@@ -8,6 +8,7 @@ import { kindOf } from "../state/steps";
 import { type Kind, recordSample } from "../state/timing";
 import { DictationItem } from "./DictationItem";
 import { ItemView } from "./items/ItemView";
+import { asListenCloze } from "../state/listenCloze";
 import { SpeakItem } from "./SpeakItem";
 import { FocusHead } from "./kit/FocusHead";
 import { useTrackAttempt } from "./kit/AttemptsContext";
@@ -101,7 +102,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
         ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
-          : <ItemView key={`${idx}-${pos}`} item={current.item!} onAnswer={answer} />}
+          : <ItemView key={`${idx}-${pos}`} item={asListenCloze(current.item!, idx, !!requeueWrong)} onAnswer={answer} />}
     </RunProvider>
   );
 }

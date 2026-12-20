@@ -42,7 +42,7 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
         {showEs
           ? <><p className="eyebrow">{item.prompt_es}</p><p className="eyebrow">{formOnly ? "Significa" : "Quieres decir"}</p><p className="es">{es}</p></>
           : <p className="es">{item.prompt_es}</p>}
-        {item.listen && <p><SpeakButton text={right.text} /></p>}
+        {item.listen && <p><SpeakButton text={right.text} autoPlayAlways /></p>}
       </div>
       <ul className="options">
         {item.options.map((o, i) => (

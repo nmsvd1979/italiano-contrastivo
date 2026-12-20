@@ -1,6 +1,8 @@
 import { useState } from "react";
 import type { Item } from "../../generated/item";
 import { fillSegments } from "../kit/diff";
+import { SpeakButton } from "../SpeakButton";
+import { useSentenceOf } from "../../audio/AudioContext";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
 
@@ -20,6 +22,8 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [result, setResult] = useState<boolean | null>(null);
   const [retried, setRetried] = useState(false);
   const run = useRun();
+  const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
+  const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
   const [before, after] = item.text.split("___");
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
@@ -31,6 +35,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   return (
     <div className="item">
       <div className="ask">
+        {listen && <><p className="eyebrow">Escucha la frase y escribe la palabra que falta</p><p><SpeakButton text={listen} autoPlayAlways /></p></>}
         {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p></>}
         <p className="big" lang="it">
           {before}
@@ -50,7 +55,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       ) : (
         <Feedback ok={result} answer={result ? undefined : <Marked segs={fillSegments(item.text, item.answers[0])} glue="" />}
           said={result ? undefined : `${before}${value.trim()}${after}`}
-          speak={fillSegments(item.text, item.answers[0]).map((x) => x.text).join("")} es={item.hint_es} codes={item.target_error_codes}
+          speak={listen ?? fillSegments(item.text, item.answers[0]).map((x) => x.text).join("")} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}
           onContinue={() => onAnswer(retried ? false : result)} />
       )}

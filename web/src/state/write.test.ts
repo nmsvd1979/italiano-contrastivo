@@ -61,3 +61,28 @@ describe("writeItemOf: traducciones alternativas de Tatoeba", () => {
     expect(writeItemOf({ id: "s_2", it: "Ciao.", es: "Hola.", cefr_estimate: "A1" }).accepted_it).toEqual(["Ciao."]);
   });
 });
+
+describe("descuidos de ortografía (no es no saber la frase)", () => {
+  const acc = ["Ha un'esperienza professionale."];
+  it("una letra de más o de menos en una palabra larga se acepta y dice cuál era", () => {
+    const r = gradeWrite("Ha un'esperienza proffesionale.", acc, undefined);
+    expect(r.result).toBe("typo");
+    expect(r.typos).toEqual([["proffesionale", "professionale"]]);
+    expect(gradeWrite("Ha un'esperienza profesionale", acc).result).toBe("typo");
+  });
+  it("una letra cambiada entre vecinas (atomsfera) también", () => {
+    expect(gradeWrite("L'hotel ha un'atomsfera gradevole.", ["L'hotel ha un'atmosfera gradevole."]).result).toBe("typo");
+  });
+  it("el género, el número o la persona NO se perdonan: cambian el final de la palabra", () => {
+    expect(gradeWrite("Mia moglie è cinesi.", ["Mia moglie è cinese."]).result).toBe("wrong");
+    expect(gradeWrite("Lui abita a Roma.", ["Lui abito a Roma."]).result).toBe("wrong");
+    expect(gradeWrite("Ho una amico simpatico.", ["Ho un amico simpatico."]).result).toBe("wrong");
+  });
+  it("las palabras cortas (un/uno/una, gli/li) no se tocan, ni otra palabra distinta", () => {
+    expect(gradeWrite("Ho un zio ricco.", ["Ho uno zio ricco."]).result).toBe("wrong");
+    expect(gradeWrite("Lavoro come obrero.", ["Lavoro come operaio."]).result).toBe("wrong");
+  });
+  it("en los temas de ortografía y sonido no hay tolerancia", () => {
+    expect(gradeWrite("Ha un'esperienza proffesionale.", acc, undefined, true).result).toBe("wrong");
+  });
+});
