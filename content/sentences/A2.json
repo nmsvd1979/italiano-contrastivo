@@ -113,6 +113,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando tengan que elegir, piénsenlo bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_05950e96",
+    "it": "Quando dovrete scegliere, pensateci bene.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Tome, señor, este es su boleto. (usted)",
@@ -443,6 +465,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando estén en Florencia, coman la bistec.",
+    "es_author": "IA (Claude)",
+    "id": "a_17a6e0f2",
+    "it": "Quando sarete a Firenze, mangiate la bistecca.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "Tardo media hora en llegar al trabajo.",
@@ -524,6 +568,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando estés en Roma, visita el Coliseo.",
+    "es_author": "IA (Claude)",
+    "id": "a_1f5f04f9",
+    "it": "Quando sarai a Roma, visita il Colosseo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -751,6 +817,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando conozcas a Luca, te va a caer bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_289e3626",
+    "it": "Quando conoscerai Luca, ti piacerà.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "¿Viste a Giulia esta mañana?",
@@ -766,6 +854,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando tenga una casa propia, invitaré a todos los amigos.",
+    "es_author": "IA (Claude)",
+    "id": "a_2bd1e889",
+    "it": "Quando avrò una casa mia, inviterò tutti gli amici.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -817,6 +927,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando lo sepas, dímelo de inmediato.",
+    "es_author": "IA (Claude)",
+    "id": "a_2ec2ad3b",
+    "it": "Quando lo saprai, dimmelo subito.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya terminé el trabajo.",
@@ -832,6 +964,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando esté en Italia, hablaré solo italiano.",
+    "es_author": "IA (Claude)",
+    "id": "a_2f431d7f",
+    "it": "Quando sarò in Italia, parlerò solo italiano.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -964,6 +1118,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando sean grandes, entenderán.",
+    "es_author": "IA (Claude)",
+    "id": "a_37c11772",
+    "it": "Quando sarete grandi, capirete.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1235,6 +1411,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando pueda, el doctor te llamará.",
+    "es_author": "IA (Claude)",
+    "id": "a_44e4ed59",
+    "it": "Quando potrà, il dottore ti chiamerà.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Mi hermana lo dejó: ya no estudia francés.",
@@ -1301,6 +1499,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vean a Paolo, díganle que me llame.",
+    "es_author": "IA (Claude)",
+    "id": "a_484f4574",
+    "it": "Quando vedrete Paolo, ditegli di chiamarmi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes cuadernos? Sí, tengo muchos.",
@@ -1345,6 +1565,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando lo veas, dile que lo espero.",
+    "es_author": "IA (Claude)",
+    "id": "a_494092b0",
+    "it": "Quando lo vedrai, digli che lo aspetto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "Estoy de acuerdo, la clase es útil.",
@@ -1382,6 +1624,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando se jubile, mi papá viajará mucho.",
+    "es_author": "IA (Claude)",
+    "id": "a_4b9b3d97",
+    "it": "Quando andrà in pensione, mio padre viaggerà molto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1917,6 +2181,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando tengas la licencia, manejarás tú.",
+    "es_author": "IA (Claude)",
+    "id": "a_6a84d3cd",
+    "it": "Quando avrai la patente, guiderai tu.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántos libros compras? Compro cuatro.",
@@ -2247,6 +2533,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vayan a Venecia, tomen el vaporetto.",
+    "es_author": "IA (Claude)",
+    "id": "a_7e17678a",
+    "it": "Quando andrete a Venezia, prendete il vaporetto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vaya a Nápoles, comeré la pizza de verdad.",
+    "es_author": "IA (Claude)",
+    "id": "a_7e4121a6",
+    "it": "Quando andrò a Napoli, mangerò la pizza vera.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántas hermanas tienes? Tengo una.",
@@ -2284,6 +2614,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando le escribas a Giulia, salúdala de mi parte.",
+    "es_author": "IA (Claude)",
+    "id": "a_80754a20",
+    "it": "Quando scriverai a Giulia, salutala da parte mia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando termine el trabajo, me iré a casa.",
+    "es_author": "IA (Claude)",
+    "id": "a_82bde673",
+    "it": "Quando finirò il lavoro, andrò a casa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2797,6 +3171,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando veas mi ciudad, te va a gustar.",
+    "es_author": "IA (Claude)",
+    "id": "a_a6c01b87",
+    "it": "Quando vedrai la mia città, ti piacerà.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "¿Están de acuerdo con el plan?",
@@ -2973,6 +3369,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando haga calor, iremos a la playa.",
+    "es_author": "IA (Claude)",
+    "id": "a_b34b2d85",
+    "it": "Quando farà caldo, andremo al mare.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "No estoy de acuerdo con esta idea.",
@@ -3032,6 +3450,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando haga las compras, compraré también leche.",
+    "es_author": "IA (Claude)",
+    "id": "a_b67cb84e",
+    "it": "Quando farò la spesa, comprerò anche il latte.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3127,6 +3567,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando venga a visitarnos, la abuela traerá los dulces.",
+    "es_author": "IA (Claude)",
+    "id": "a_bff1e406",
+    "it": "Quando verrà a trovarci, la nonna porterà i dolci.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "Estoy de acuerdo contigo.",
@@ -3186,6 +3648,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vengan a nuestra casa, traigan las fotos.",
+    "es_author": "IA (Claude)",
+    "id": "a_c8cad0be",
+    "it": "Quando verrete da noi, portate le foto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3296,6 +3780,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando llegue el verano, haremos un viaje.",
+    "es_author": "IA (Claude)",
+    "id": "a_cca8ae5f",
+    "it": "Quando verrà l'estate, faremo un viaggio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3501,6 +4007,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vea a Marta, le daré tu regalo.",
+    "es_author": "IA (Claude)",
+    "id": "a_da8d63dc",
+    "it": "Quando vedrò Marta, le darò il tuo regalo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes dinero? Tengo poco.",
@@ -3567,6 +4095,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando vean el lago, se quedarán sin palabras.",
+    "es_author": "IA (Claude)",
+    "id": "a_dcabe5e2",
+    "it": "Quando vedrete il lago, resterete senza parole.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Póngase cómodo, profesor, el café está aquí. (usted)",
@@ -3604,6 +4154,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando estés de vacaciones, por fin descansarás.",
+    "es_author": "IA (Claude)",
+    "id": "a_e1ab9228",
+    "it": "Quando sarai in vacanza, ti riposerai finalmente.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3853,6 +4425,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando sepa el resultado, te escribiré.",
+    "es_author": "IA (Claude)",
+    "id": "a_f06377f7",
+    "it": "Quando saprò il risultato, ti scriverò.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
     "es": "¿Decidieron adónde ir?",
@@ -4022,6 +4616,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando leas la carta, entenderás todo.",
+    "es_author": "IA (Claude)",
+    "id": "a_f89ad13c",
+    "it": "Quando leggerai la lettera, capirai tutto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando tenga tiempo, leeré este libro.",
+    "es_author": "IA (Claude)",
+    "id": "a_f9c38914",
+    "it": "Quando avrò tempo, leggerò questo libro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -5825,6 +6463,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "leonardo",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Vamos a ir cuando deje de llover.",
+    "es_author": "IA (Claude)",
+    "id": "s_1079440",
+    "it": "Andremo quando finirà di piovere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1079440",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -6490,6 +7151,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando termine este trabajo voy a leer un libro.",
+    "es_author": "tatoerique",
+    "es_source_id": "359001",
+    "id": "s_11030530",
+    "it": "Quando finirò questo lavoro leggerò un libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11030530",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -6578,6 +7261,29 @@
     "source_id": "11036007",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo diría la segunda.",
+    "es_author": "IA (Claude)",
+    "id": "s_1105480",
+    "it": "Io direi la seconda.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1105480",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -15130,6 +15836,52 @@
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo también quisiera oír tu voz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1566065",
+    "it": "Anche io vorrei sentire la tua voce.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1566065",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría la carne al pescado.",
+    "es_author": "IA (Claude)",
+    "id": "s_1570978",
+    "it": "Io preferirei la carne al pesce.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1570978",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CE_IMPERFETTO"
     ],
     "es": "Había bellos cuadros en aquella pared.",
@@ -16351,6 +17103,30 @@
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Podría estar equivocado.",
+    "es_author": "IA (Claude)",
+    "id": "s_1740531",
+    "it": "Io potrei avere torto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1740531",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -19041,6 +19817,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Me gustaría ir a Japón.",
+    "es_author": "IA (Claude)",
+    "id": "s_2183803",
+    "it": "Io vorrei andare in Giappone.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2183803",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "miccap",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -19802,6 +20601,29 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría no salir esta noche.",
+    "es_author": "IA (Claude)",
+    "id": "s_2378745",
+    "it": "Io preferirei non uscire stasera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2378745",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "al_ex_an_der",
@@ -21086,6 +21908,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo le preguntaría a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2551915",
+    "it": "Io chiederei a Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2551915",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -21417,6 +22262,29 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo no lo haría.",
+    "es_author": "IA (Claude)",
+    "id": "s_2561131",
+    "it": "Io non lo farei.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2561131",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_VORREI"
     ],
     "es": "Quisiera una ensalada.",
@@ -21455,6 +22323,29 @@
     "source_id": "2562974",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "No debería beber.",
+    "es_author": "IA (Claude)",
+    "id": "s_2564361",
+    "it": "Io non dovrei bere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2564361",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -21502,6 +22393,29 @@
     "source_id": "2565449",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo no lo diría.",
+    "es_author": "IA (Claude)",
+    "id": "s_2575018",
+    "it": "Io non lo direi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2575018",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -21595,6 +22509,30 @@
     "source_id": "2580208",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Podría votar por Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2580253",
+    "it": "Io potrei votare per Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2580253",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -22146,6 +23084,54 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Haría cualquier cosa por ustedes.",
+    "es_author": "IA (Claude)",
+    "id": "s_2727685",
+    "it": "Io farei qualunque cosa per voi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2727685",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Haría cualquier cosa por ti.",
+    "es_author": "IA (Claude)",
+    "id": "s_2727696",
+    "it": "Io farei qualsiasi cosa per te.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2727696",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -22358,6 +23344,29 @@
       "ERR_PREP_FIXED_GOV": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Quisiera una taza de café.",
+    "es_author": "IA (Claude)",
+    "id": "s_2772804",
+    "it": "Io vorrei una tazza di caffè.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2772804",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23047,6 +24056,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Haría cualquier cosa por conseguir un trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2900415",
+    "it": "Io farei qualsiasi cosa per ottenere un lavoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2900415",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -23393,6 +24425,29 @@
       "ERR_RELATIVO_CHE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Me gustaría aprender a tocar el banjo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2986539",
+    "it": "Io vorrei imparare a suonare il banjo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2986539",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -24585,6 +25640,28 @@
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando sea grande voy a jugar al baloncesto.",
+    "es_author": "carlosalberto",
+    "es_source_id": "3237735",
+    "id": "s_3237614",
+    "it": "Quando sarò grande giocherò a basket.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3237614",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_INDEFINITI"
     ],
     "es": "Cree en ti misma o nadie más lo hará.",
@@ -25328,6 +26405,29 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería terminar de deshacer la maleta.",
+    "es_author": "IA (Claude)",
+    "id": "s_3403839",
+    "it": "Io dovrei finire di disfare la valigia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3403839",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -26464,6 +27564,29 @@
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría vivir solo en el campo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3525747",
+    "it": "Io preferirei abitare da solo in campagna.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3525747",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Vallysing",
@@ -27722,6 +28845,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo nunca haría algo así.",
+    "es_author": "IA (Claude)",
+    "id": "s_3681277",
+    "it": "Io non farei mai una cosa del genere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3681277",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -28096,6 +29243,29 @@
     "source": "tatoeba",
     "source_id": "374301",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería estar allí para las dos y media.",
+    "es_author": "IA (Claude)",
+    "id": "s_3743109",
+    "it": "Io dovrei essere lì per le due e mezza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3743109",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -29232,6 +30402,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Podría escribir un libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_3786062",
+    "it": "Io potrei scrivere un libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3786062",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -29357,6 +30550,52 @@
     "source": "tatoeba",
     "source_id": "378887",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería estudiar francés.",
+    "es_author": "IA (Claude)",
+    "id": "s_3790392",
+    "it": "Io dovrei studiare il francese.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3790392",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Me gustaría estudiar en París.",
+    "es_author": "IA (Claude)",
+    "id": "s_3796092",
+    "it": "Io vorrei studiare a Parigi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3796092",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -29804,6 +31043,29 @@
       "ERR_VOC_DIREZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería hablar con Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_3828396",
+    "it": "Io dovrei parlare con Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3828396",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "ver",
@@ -31309,6 +32571,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría no ir.",
+    "es_author": "IA (Claude)",
+    "id": "s_4048204",
+    "it": "Io preferirei non andare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4048204",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -31685,6 +32971,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo diría que Tom está celoso.",
+    "es_author": "IA (Claude)",
+    "id": "s_4101736",
+    "it": "Io direi che Tom è geloso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4101736",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "shoras",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -31929,6 +33238,29 @@
       "ERR_GENERE_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería leer el libro.",
+    "es_author": "IA (Claude)",
+    "id": "s_4141060",
+    "it": "Io dovrei leggere il libro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4141060",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "shoras",
@@ -32687,6 +34019,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría vivir sola.",
+    "es_author": "IA (Claude)",
+    "id": "s_4273080",
+    "it": "Io preferirei vivere da sola.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4273080",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -33142,6 +34497,29 @@
     "source_id": "4420668",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Podría contarle todo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4428393",
+    "it": "Io potrei dirgli tutto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4428393",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -34105,6 +35483,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Tom me dijo que no debería nadar ahí.",
+    "es_author": "IA (Claude)",
+    "id": "s_4657209",
+    "it": "Tom mi ha detto che io non dovrei nuotare lì.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4657209",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -34484,6 +35885,29 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Me gustaría tener un millón de dólares.",
+    "es_author": "IA (Claude)",
+    "id": "s_4730856",
+    "it": "Io vorrei avere un milione di dollari.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4730856",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "mervert1",
@@ -35284,6 +36708,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería contarle todo a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_5131068",
+    "it": "Io dovrei dire tutto a Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5131068",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -35561,6 +37008,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Podría intentar hacerlo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5213768",
+    "it": "Io potrei provare a farlo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5213768",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -35599,6 +37069,30 @@
     "source": "tatoeba",
     "source_id": "5223860",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "No debería reírme.",
+    "es_author": "IA (Claude)",
+    "id": "s_5230101",
+    "it": "Io non dovrei ridere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5230101",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -36635,6 +38129,29 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Quisiera devolver un auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_5427614",
+    "it": "Io vorrei restituire un'auto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5427614",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PP_VS_IMPERFETTO"
     ],
     "es": "Tom cantaba mientras trabajaba.",
@@ -37275,6 +38792,29 @@
     "source_id": "5590577",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Me encantaría ir contigo.",
+    "es_author": "IA (Claude)",
+    "id": "s_5592644",
+    "it": "Io sarei felice di andare con te.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5592644",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -38263,6 +39803,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería ir a Boston.",
+    "es_author": "IA (Claude)",
+    "id": "s_5869700",
+    "it": "Io dovrei andare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5869700",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "WM3DAS",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -38371,6 +39934,29 @@
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Preferiría tomar un café.",
+    "es_author": "IA (Claude)",
+    "id": "s_5898774",
+    "it": "Io preferirei prendere un caffè.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5898774",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "ver",
@@ -38891,6 +40477,29 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando sea grande, quiero ser profesor de inglés.",
+    "es_author": "IA (Claude)",
+    "id": "s_610281",
+    "it": "Quando sarò grande voglio essere un insegnante di inglese.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "610281",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -43363,6 +44972,28 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Debería ser más prudente.",
+    "es_author": "arh",
+    "es_source_id": "7745750",
+    "id": "s_7727915",
+    "it": "Io dovrei essere più prudente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7727915",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -45236,6 +46867,29 @@
       "ERR_SUBORDINATE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "PazEr",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Vuelve cuando tengas algo nuevo.",
+    "es_author": "IA (Claude)",
+    "id": "s_8690517",
+    "it": "Torna quando avrai qualcosa di nuovo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8690517",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -47151,6 +48805,28 @@
     "source_id": "978867",
     "tag_rules": {
       "ERR_PARTICIPIO_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "hundo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Un vestido así, yo no lo compraría jamás.",
+    "es_author": "hundo",
+    "es_source_id": "981118",
+    "id": "s_980412",
+    "it": "Un vestito così, io non lo comprerei mai.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "980412",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "direct"
   },

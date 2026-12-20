@@ -13335,6 +13335,174 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar."
+    },
+    "id": "cap_err_condizionale_persona",
+    "retrieval": [
+      {
+        "id": "it_choice_s_1740531_ERR_CONDIZIONALE_PERSONA",
+        "options": [
+          {
+            "correct": true,
+            "text": "Io potrei avere torto."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo potrei avere torto."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONDIZIONALE_PERSONA",
+            "text": "Io potrebbe avere torto."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la persona del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1740531",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "potrei"
+        ],
+        "hint_es": "Podría contarle todo.",
+        "id": "it_cloze_s_4428393_ERR_CONDIZIONALE_PERSONA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4428393",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "text": "Io ___ dirgli tutto.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "io",
+          "potrei",
+          "votare",
+          "per",
+          "Tom"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2580253_ERR_CONDIZIONALE_PERSONA",
+        "prompt_es": "Ordena las palabras: «Podría votar por Tom.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2580253",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "tokens": [
+          "per",
+          "potrei",
+          "io",
+          "Tom",
+          "votare"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_3828396_ERR_CONDIZIONALE_PERSONA",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONDIZIONALE_PERSONA",
+            "text": "Io dovrebbe parlare con Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo dovrei parlare con Tom."
+          },
+          {
+            "correct": true,
+            "text": "Io dovrei parlare con Tom."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la persona del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3828396",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "potrei"
+        ],
+        "hint_es": "Podría intentar hacerlo.",
+        "id": "it_cloze_s_5213768_ERR_CONDIZIONALE_PERSONA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5213768",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "text": "Io ___ provare a farlo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "io",
+          "dovrei",
+          "andare",
+          "a",
+          "Boston"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_5869700_ERR_CONDIZIONALE_PERSONA",
+        "prompt_es": "Ordena las palabras: «Debería ir a Boston.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5869700",
+        "target_error_codes": [
+          "ERR_CONDIZIONALE_PERSONA"
+        ],
+        "tokens": [
+          "Boston",
+          "dovrei",
+          "io",
+          "a",
+          "andare"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Io direi la seconda."
+      ],
+      "id": "it_translate_s_1105480_ERR_CONDIZIONALE_PERSONA",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1105480",
+      "source_es": "Yo diría la segunda.",
+      "target_error_codes": [
+        "ERR_CONDIZIONALE_PERSONA"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò."
     },
     "id": "cap_err_futuro_radice",
@@ -14923,6 +15091,184 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco."
+    },
+    "id": "cap_err_quando_futuro",
+    "retrieval": [
+      {
+        "id": "it_choice_a_2ec2ad3b_ERR_QUANDO_FUTURO",
+        "options": [
+          {
+            "correct": true,
+            "text": "Quando lo saprai, dimmelo subito."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Cuando lo saprai, dimmelo subito."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_QUANDO_FUTURO",
+            "text": "Quando lo sappia, dimmelo subito."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_2ec2ad3b",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "verrete"
+        ],
+        "hint_es": "Cuando vengan a nuestra casa, traigan las fotos.",
+        "id": "it_cloze_a_c8cad0be_ERR_QUANDO_FUTURO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_c8cad0be",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "text": "Quando ___ da noi, portate le foto.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "quando",
+          "sarai",
+          "a",
+          "Roma,",
+          "visita",
+          "il",
+          "Colosseo"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_1f5f04f9_ERR_QUANDO_FUTURO",
+        "prompt_es": "Ordena las palabras: «Cuando estés en Roma, visita el Coliseo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_1f5f04f9",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "tokens": [
+          "sarai",
+          "Roma,",
+          "quando",
+          "a",
+          "Colosseo",
+          "visita",
+          "il"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_a_05950e96_ERR_QUANDO_FUTURO",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_QUANDO_FUTURO",
+            "text": "Quando dobbiate scegliere, pensateci bene."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Cuando dovrete scegliere, pensateci bene."
+          },
+          {
+            "correct": true,
+            "text": "Quando dovrete scegliere, pensateci bene."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_05950e96",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "verrà"
+        ],
+        "hint_es": "Cuando llegue el verano, haremos un viaje.",
+        "id": "it_cloze_a_cca8ae5f_ERR_QUANDO_FUTURO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_cca8ae5f",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "text": "Quando ___ l'estate, faremo un viaggio.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "quando",
+          "vedrò",
+          "Marta,",
+          "le",
+          "darò",
+          "il",
+          "tuo",
+          "regalo"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_da8d63dc_ERR_QUANDO_FUTURO",
+        "prompt_es": "Ordena las palabras: «Cuando vea a Marta, le daré tu regalo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_da8d63dc",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
+        "tokens": [
+          "Marta,",
+          "il",
+          "darò",
+          "le",
+          "tuo",
+          "vedrò",
+          "regalo",
+          "quando"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Quando sarete grandi, capirete."
+      ],
+      "id": "it_translate_a_37c11772_ERR_QUANDO_FUTURO",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "a_37c11772",
+      "source_es": "Cuando sean grandes, entenderán.",
+      "target_error_codes": [
+        "ERR_QUANDO_FUTURO"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido)."
     },
     "id": "cap_err_reflexive_aux",
@@ -15403,7 +15749,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare)."
+      "text_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1."
     },
     "id": "cap_err_subordinate",
     "retrieval": [

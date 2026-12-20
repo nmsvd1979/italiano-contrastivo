@@ -16,10 +16,10 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 3793,
+    "Guybrush88": 3838,
     "Hachiko": 1,
     "Heracleum": 41,
-    "IA (Claude)": 198,
+    "IA (Claude)": 229,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -32,7 +32,7 @@
     "Nadialene": 1,
     "Nox": 2,
     "Nuel": 20,
-    "PazEr": 1,
+    "PazEr": 2,
     "Pepze": 1,
     "Pharamp": 592,
     "Prodepon": 1,
@@ -74,7 +74,7 @@
     "bjoky": 1,
     "bruno_b": 13,
     "capiceddhra": 2,
-    "carlosalberto": 119,
+    "carlosalberto": 120,
     "chinro": 2,
     "ciampix": 3,
     "davzog": 1,
@@ -97,7 +97,7 @@
     "gltapps": 1,
     "graphite": 5,
     "hitori37": 34,
-    "hundo": 7,
+    "hundo": 8,
     "hwarang": 1,
     "ianna": 10,
     "iltrex": 1,
@@ -105,7 +105,7 @@
     "jacopofar": 3,
     "jooliaan": 2,
     "julius26": 2,
-    "leonardo": 18,
+    "leonardo": 19,
     "madriot": 3,
     "makija": 1,
     "manu": 1,
@@ -170,6 +170,7 @@
     "ERR_COLLOCATION_CALQUE": 68,
     "ERR_COMPARATIVE_DI": 57,
     "ERR_COMPARATIVO_IRREG": 45,
+    "ERR_CONDIZIONALE_PERSONA": 43,
     "ERR_CONGIUNTIVO_CONCESSIVE": 15,
     "ERR_CONGIUNTIVO_IMPERSONAL": 3,
     "ERR_CONGIUNTIVO_OPINION": 22,
@@ -229,6 +230,7 @@
     "ERR_PRIMA_DI": 71,
     "ERR_PRONOME_TONICO": 30,
     "ERR_PRONOMINAL_VERB": 18,
+    "ERR_QUANDO_FUTURO": 37,
     "ERR_REFLEXIVE_AUX": 35,
     "ERR_RELATIVO_CHE": 46,
     "ERR_RIFLESSIVO_PRONOME": 41,
@@ -351,16 +353,16 @@
   ],
   "levels": {
     "A1": 3686,
-    "A2": 2100,
-    "B1": 155,
+    "A2": 2174,
+    "B1": 161,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5922,
+    "llm-audit": 6002,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2676,
-    "llm": 3272
+    "direct": 2680,
+    "llm": 3348
   }
 }

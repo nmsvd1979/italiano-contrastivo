@@ -1,5 +1,49 @@
 [
   {
+    "author": "IA (Claude)",
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando haya terminado los exámenes, haré una fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_c918b34c",
+    "it": "Quando avrò finito gli esami, farò una festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Cuando hayan terminado, pueden salir.",
+    "es_author": "IA (Claude)",
+    "id": "a_d1b8f5d4",
+    "it": "Quando avrete finito, uscite pure.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
@@ -23,6 +67,29 @@
       "ERR_CLITIC_COMBINED": "pronomi_combinati",
       "ERR_CLITIC_DIRECT_INDIRECT": "clitico_diretto_indiretto",
       "ERR_SC_PALATAL": "sc_palatale"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_QUANDO_FUTURO"
+    ],
+    "es": "Voy a ir cuando termine la tarea.",
+    "es_author": "IA (Claude)",
+    "id": "s_1004020",
+    "it": "Verrò quando avrò finito i compiti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1004020",
+    "tag_rules": {
+      "ERR_QUANDO_FUTURO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1192,6 +1259,76 @@
       "ERR_CONGIUNTIVO_SUPERLATIVE": "congiuntivo_superlativo",
       "ERR_GEMINATE_SPELLING": "geminata_ortografia",
       "ERR_PLURAL_VOWEL": "plurale_vocale"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Yo no estaría tan segura.",
+    "es_author": "IA (Claude)",
+    "id": "s_2735663",
+    "it": "Io non ne sarei così sicura.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2735663",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "No me sorprendería.",
+    "es_author": "IA (Claude)",
+    "id": "s_2737820",
+    "it": "Io non ne sarei sorpreso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2737820",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "B1",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Mejor vuelvo al trabajo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2738144",
+    "it": "Io farei meglio a tornare al lavoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2738144",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
   },

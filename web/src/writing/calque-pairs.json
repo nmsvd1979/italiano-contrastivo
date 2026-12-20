@@ -3105,9 +3105,19 @@
     "wrong": "Quanto ci vuole per arrivare a il mare?"
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Quando sarete a Firenze, mangiate la bistecca.",
+    "wrong": "Quando sarete in Firenze, mangiate la bistecca."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ci metto mezz'ora per andare al lavoro.",
     "wrong": "Ci metto mezz'ora per andare a il lavoro."
+  },
+  {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Quando sarai a Roma, visita il Colosseo.",
+    "wrong": "Quando sarai in Roma, visita il Colosseo."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -3138,6 +3148,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Hai ringraziato Laura per il regalo?",
     "wrong": "Hai ringraziato a Laura per il regalo?"
+  },
+  {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Quando sarò in Italia, parlerò solo italiano.",
+    "wrong": "Quando sarò a Italia, parlerò solo italiano."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -3225,6 +3240,16 @@
     "wrong": "Quanto ci vuole da qui a la stazione?"
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Quando andrete a Venezia, prendete il vaporetto.",
+    "wrong": "Quando andrete in Venezia, prendete il vaporetto."
+  },
+  {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Quando andrò a Napoli, mangerò la pizza vera.",
+    "wrong": "Quando andrò in Napoli, mangerò la pizza vera."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Secondo me il treno è più comodo dell'aereo.",
     "wrong": "Secondo me il treno è più comodo di l'aereo."
@@ -3295,6 +3320,16 @@
     "wrong": "Hai di la frutta? Sì, ne ho tanta."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Quando vedrai la mia città, ti piacerà.",
+    "wrong": "Quando vedrai mia città, ti piacerà."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Quando farà caldo, andremo al mare.",
+    "wrong": "Quando farà caldo, andremo a il mare."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Oggi vedi Stefano?",
     "wrong": "Oggi vedi a Stefano?"
@@ -3328,6 +3363,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Non ho risposto alla sua email.",
     "wrong": "Non ho risposto a la sua email."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Quando vedrò Marta, le darò il tuo regalo.",
+    "wrong": "Quando vedrò Marta, le darò tuo regalo."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4033,6 +4073,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Vorrei prenotare per domani sera alle sei.",
     "wrong": "Vorrei prenotare per domani sera a le sei."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Anche io vorrei sentire la tua voce.",
+    "wrong": "Anche io vorrei sentire tua voce."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io preferirei la carne al pesce.",
+    "wrong": "Io preferirei la carne a il pesce."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -4796,6 +4846,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io non farei mai una cosa del genere.",
+    "wrong": "Io non farei mai una cosa di il genere."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ci vediamo domenica alle tre.",
     "wrong": "Ci vediamo domenica a le tre."
   },
@@ -4873,6 +4928,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "È partito un'ora fa.",
     "wrong": "Ha partito un'ora fa."
+  },
+  {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Io vorrei studiare a Parigi.",
+    "wrong": "Io vorrei studiare in Parigi."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -6013,6 +6073,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ha lavorato senza pausa per mantenere i suoi figli fino a che si sono sposati.",
     "wrong": "Ha lavorato senza pausa per mantenere suoi figli fino a che si sono sposati."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io farei meglio a tornare al lavoro.",
+    "wrong": "Io farei meglio a tornare a il lavoro."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",

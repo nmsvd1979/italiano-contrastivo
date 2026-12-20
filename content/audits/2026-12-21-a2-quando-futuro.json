@@ -1,0 +1,480 @@
+[
+ {
+  "id": "s_5637186",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Estructura correcta, pero «la vigile del fuoco» en femenino es poco habitual (se dice «il vigile del fuoco» o «fare la pompiera/il pompiere»); puede confundir. / auditor 2: Hablante femenina; «quando sarò grande voglio…» es muy natural. «la vigile del fuoco» es correcto (alternativa común: «la pompiera»)."
+ },
+ {
+  "id": "s_1856589",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Pregunta indirecta («non so quando…»), no temporal; en español tampoco lleva subjuntivo y el congiuntivo no sería el error que enseña la unidad. / auditor 2: Pregunta indirecta (non so quando…)."
+ },
+ {
+  "id": "s_610281",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando sea grande, quiero ser profesor de inglés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_2f431d7f",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando esté en Italia, voy a hablar solo italiano.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3237614",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando sea grande, voy a jugar básquetbol.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_670827",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Ambigua entre temporal («avísenme en el momento en que vuelvan») e interrogativa indirecta («díganme cuándo volverán»); no ilustra limpio el contraste. / auditor 2: Ambigua: se lee también como pregunta indirecta («avísenme cuándo vuelven»)."
+ },
+ {
+  "id": "a_f9c38914",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando tenga tiempo, voy a leer este libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1004020",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Voy a ir cuando termine la tarea.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_c918b34c",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando termine los exámenes, voy a hacer una fiesta.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1004021",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Casi duplicada de s_1004020; usar solo una de las dos. / auditor 2: Casi duplicada de s_1004020; posesivo algo redundante pero correcto. / casi duplicada"
+ },
+ {
+  "id": "s_1079440",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Vamos a ir cuando deje de llover.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5131295",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Pregunta indirecta («non so quando verrà»), no temporal. / auditor 2: Pregunta indirecta (non so quando…)."
+ },
+ {
+  "id": "s_3214587",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «verrà fuori il sole» es coloquial pero natural. / auditor 2: Léxico poco natural: «verrà fuori il sole» (mejor «uscirà») y «uscirò dal letto» (mejor «mi alzerò»)."
+ },
+ {
+  "id": "s_5131297",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Pregunta indirecta («non so quando verrà»), no temporal. / auditor 2: Pregunta indirecta (non so quando…)."
+ },
+ {
+  "id": "s_8690517",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Vuelve cuando tengas algo nuevo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_c7fb3d94",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta y natural. / auditor 2: Un nativo diría «Quando hai bisogno (di aiuto), chiamami» o «se hai bisogno»; el futuro suena forzado."
+ },
+ {
+  "id": "s_11030530",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando termine este trabajo, voy a leer un libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_82bde673",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando termine el trabajo, me voy a ir a casa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_13733301",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Gramatical, pero contenido algo antipático y modismo «fare comodo» de B1. / auditor 2: «fare comodo» es B1; congiuntivo «faccia» sería error."
+ },
+ {
+  "id": "s_13733299",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Duplicado de s_13733301 con «vi»; mismo problema de contenido y modismo. / auditor 2: Duplicado de s_13733301 con «vi»; elegir solo una. / casi duplicada"
+ },
+ {
+  "id": "a_b34b2d85",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando haga calor, vamos a ir a la playa.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_1f5f04f9",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando estés en Roma, visita el Coliseo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_982b3a62",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «riposati» imperativo reflexivo bien formado. / auditor 2: Valor casi genérico: un nativo diría «Quando sei stanco, riposati»."
+ },
+ {
+  "id": "a_f83d1a80",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Futuro + presente con valor de futuro en la principal: coloquial y natural. / auditor 2: Coordinación rara: futuro «verrai» con presente «ti preparo» en la principal."
+ },
+ {
+  "id": "a_66c8e20f",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta y natural. / auditor 2: Encargo inmediato: lo natural es «Quando vai al mercato, compra il pane»."
+ },
+ {
+  "id": "a_74861933",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta, pero un nativo diría casi siempre «quando puoi»; el futuro suena formal. / auditor 2: Fórmula fija «quando puoi»; «quando potrai» suena forzado aquí."
+ },
+ {
+  "id": "a_d5b53af7",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: «Quando vuoi» es la fórmula fija y mucho más natural; con «possiamo» en presente el futuro suena raro. / auditor 2: Futuro «vorrai» con presente «possiamo»; la fórmula natural es «quando vuoi»."
+ },
+ {
+  "id": "a_17a6e0f2",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando estén en Florencia, coman el bistec florentino.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_d1b8f5d4",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando terminen, pueden salir.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_7e17678a",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vayan a Venecia, tomen el vaporetto (el barco-bus).",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_c8cad0be",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vengan a nuestra casa, traigan las fotos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_056bd10c",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Gramatical, pero «quando potete» es mucho más natural en un pedido así. / auditor 2: Fórmula fija «quando potete»; el futuro suena forzado."
+ },
+ {
+  "id": "a_494092b0",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando lo veas, dile que lo estoy esperando.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_2ec2ad3b",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando lo sepas, dímelo enseguida.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_b67cb84e",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando haga las compras, también voy a comprar leche.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_289e3626",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando conozcas a Luca, te va a caer bien.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_63d93843",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «avrete un diploma» es aceptable aunque «riceverete un attestato» sería más idiomático. / auditor 2: Léxico: «avrete un diploma» poco natural (mejor «riceverete un attestato/diploma»)."
+ },
+ {
+  "id": "a_44e4ed59",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando pueda, el doctor te va a llamar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_3c4cb068",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «Quando volete, venite a trovarci» es la forma usual; el futuro suena forzado. / auditor 2: Fórmula fija «quando volete, venite a trovarci»; el futuro suena forzado."
+ },
+ {
+  "id": "a_4b9b3d97",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando se jubile, mi papá va a viajar mucho.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_e5b5dd8e",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Lógica torpe («cuando tomes el tren… antes»); lo natural es «Prima di prendere il treno, compra il biglietto». / auditor 2: Lógica y orden raros («quando prenderai il treno… compra il biglietto prima»)."
+ },
+ {
+  "id": "a_f89ad13c",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando leas la carta, vas a entender todo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_67e288a3",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «chiudere a chiave» bien usado. / auditor 2: Instrucción cotidiana: un nativo diría «Quando esci, chiudi la porta a chiave»."
+ },
+ {
+  "id": "a_80754a20",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando le escribas a Giulia, salúdala de mi parte.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_1bce3a4b",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: La anterioridad pide «quando avrete messo in ordine»; además «pieza» de la traducción es regional (mejor «cuarto»). / auditor 2: Correcta; «avrete messo in ordine» sería más preciso, pero el futuro simple es aceptable."
+ },
+ {
+  "id": "a_484f4574",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vean a Paolo, díganle que me llame.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_05950e96",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando tengan que elegir, piénsenlo bien.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_7e4121a6",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vaya a Nápoles, comeré la verdadera pizza.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_cca8ae5f",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando llegue el verano, haremos un viaje.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_da8d63dc",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vea a Marta, le daré tu regalo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_f06377f7",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando sepa el resultado, te escribiré.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_2bd1e889",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando tenga una casa propia, invitaré a todos mis amigos.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_0f1e07ef",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «passare dal supermercato» es idiomático (= pasar por). En el habla se oye también el presente, pero el futuro es correcto y estándar. / auditor 2: Plan cercano y rutinario (hoy, al salir de la oficina): un nativo diría casi siempre «Quando esco dall'ufficio, passo dal supermercato». El futuro es correcto pero suena menos espontáneo."
+ },
+ {
+  "id": "a_f1a0e06f",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Italiano correcto, pero la lógica es rara: leer el diario no es el momento natural de «buscar un trabajo» (haría falta «cercherò gli annunci di lavoro»). / auditor 2: Lógica temporal rara: leer el diario no es el momento/condición natural para buscar trabajo; además «cercherò un lavoro quando leggerò il giornale» suena a relación causal forzada. Mejor algo como «Quando finirò gli studi, cercherò un lavoro»."
+ },
+ {
+  "id": "a_e1ab9228",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando estés de vacaciones, por fin descansarás.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_6a84d3cd",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando tengas la licencia de conducir, manejarás tú.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_a6c01b87",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando veas mi ciudad, te va a gustar.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_0ea481bd",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Gramatical, pero el sujeto pospuesto (catáfora) suena forzado; un nativo diría «Quando mia sorella andrà a Parigi, vedrà la Torre Eiffel». Además «andrà» al inicio puede leerse como «usted» (Lei). / auditor 2: Sujeto anticipado por la principal (como en español). Correcto, aunque «Quando mia sorella andrà a Parigi, vedrà...» sería más claro para A2."
+ },
+ {
+  "id": "a_bff1e406",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando venga a visitarnos, la abuela traerá los dulces.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_37c11772",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando sean grandes, entenderán.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "a_33e22714",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Como invitación, un nativo usaría el imperativo («venite a cena da noi») o una pregunta; el futuro afirmativo suena a predicción u orden. Conviene reformular (p. ej. «...verrete a cena da noi?»). / auditor 2: Pragmática rara: una invitación con futuro («verrete a cena») suena a predicción u orden impuesta; un nativo diría «Quando avete tempo, venite a cena da noi» (imperativo, y presente en la subordinada). No modela bien el uso."
+ },
+ {
+  "id": "a_10a4f04b",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: El futuro funciona solo como orden (futuro yusivo), poco claro para A2; «le scarpe giuste» es coloquial aceptable (estándar: «adatte»). Mejor: «Quando andrete in montagna, vi serviranno le scarpe giuste». / auditor 2: Mismo problema: es un consejo y el italiano usaría imperativo («portate le scarpe giuste»); el futuro como instrucción suena autoritario/raro para A2."
+ },
+ {
+  "id": "a_dcabe5e2",
+  "codigo": "ERR_QUANDO_FUTURO",
+  "veredicto": "keep",
+  "espanol": "Cuando vean el lago, se quedarán sin palabras.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ }
+]

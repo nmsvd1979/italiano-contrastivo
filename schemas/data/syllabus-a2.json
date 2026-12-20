@@ -1123,6 +1123,18 @@
      "nota_es": "La cápsula es solo reconocer (A). Lo que sí se exige producir (vorrei, potrei, dovresti; «se/quando + presente») se practica en rp_favore, rp_invito y en la escritura del módulo (g26, g32)."
     },
     {
+     "id": "a2c38",
+     "code": "ERR_CONDIZIONALE_PERSONA",
+     "title_es": "El condicional: vorrei, vorresti, vorrebbe",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador",
+     "calco_es": "*io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría)",
+     "formas_validas_es": [
+      "Vorrebbe un caffè? (Lei)"
+     ]
+    },
+    {
      "id": "a2c27",
      "code": "ERR_PREP_FIXED_GOV",
      "title_es": "Verbos con preposición: smettere di, cercare di, pensare a",
@@ -1147,6 +1159,7 @@
    ],
    "codes": [
     "ERR_FUTURO_RADICE",
+    "ERR_CONDIZIONALE_PERSONA",
     "ERR_PREP_FIXED_GOV",
     "ERR_VOC_CULTURA"
    ],
@@ -1411,19 +1424,33 @@
     {
      "id": "a2c36",
      "code": "ERR_SUBORDINATE",
-     "title_es": "Perché, quando, per + infinitivo",
+     "title_es": "Perché: una palabra y con tilde (no «per che»)",
      "scope": "O",
      "productive": true,
      "metodo": "generador parcial",
-     "calco_es": "*perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare)",
+     "calco_es": "*per che, *perchè, *perche → perché",
      "formas_validas_es": [
-      "per questo"
+      "per questo (por eso)"
+     ]
+    },
+    {
+     "id": "a2c37",
+     "code": "ERR_QUANDO_FUTURO",
+     "title_es": "Quando + futuro: quando sarò grande",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador",
+     "calco_es": "*quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»)",
+     "formas_validas_es": [
+      "quando arrivi (presente)",
+      "quando sia necessario (formal)"
      ]
     }
    ],
    "codes": [
     "ERR_OPINIONE",
-    "ERR_SUBORDINATE"
+    "ERR_SUBORDINATE",
+    "ERR_QUANDO_FUTURO"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -2510,11 +2537,12 @@
    "text_es": "Condicional de cortesía en fórmulas para pedir un favor: vorrei, potrei (dovresti y mi piacerebbe: solo reconocer)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m07",
    "refs": {
     "units": [
-     "u97"
+     "u97",
+     "u115"
     ]
    },
    "capsulas": [
@@ -2539,8 +2567,7 @@
      "rp_invito"
     ]
    },
-   "gap_es": "Evidencia 14 de 25 frases en las unidades de A2: se ejercita poco.",
-   "how_es": "Se reconoce en a2c26 y se produce en rp_favore, rp_invito y la escritura de a2m07/a2m08.",
+   "how_es": "u115 (a2c38): condicional de 1.ª persona frente a la 3.ª (io vorrei / lui vorrebbe), cortesía, consejo y lo que harías; se produce en rp_favore, rp_invito y la escritura de a2m07.",
    "note_es": "El enti pide el condicional «en fórmulas (vorrei)»; consigliare con dovresti es B1 (PLIDA p. 25)."
   },
   {
@@ -2801,7 +2828,8 @@
      "u97",
      "u102",
      "u103",
-     "u107"
+     "u107",
+     "u114"
     ]
    },
    "capsulas": [
@@ -2821,7 +2849,7 @@
      "Dove vai?"
     ]
    },
-   "how_es": "a2c36."
+   "how_es": "a2c36 (perché escrito) y a2c37 (quando + futuro, u114); la unión básica con perché, quando y per + infinitivo se vio en A1 (u113)."
   },
   {
    "id": "g39",

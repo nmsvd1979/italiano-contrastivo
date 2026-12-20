@@ -754,6 +754,7 @@
       ],
       "units": [
         "u97",
+        "u115",
         "u98",
         "u99"
       ],
@@ -898,7 +899,8 @@
       ],
       "units": [
         "u106",
-        "u107"
+        "u107",
+        "u114"
       ],
       "entry_reading": "rd_miastoria",
       "roleplays": [
@@ -19800,6 +19802,104 @@
       ]
     },
     {
+      "id": "u115",
+      "level": "A2",
+      "title": "El condicional: vorrei, vorresti, vorrebbe",
+      "goal_es": "Pedir con cortesía, aconsejar y decir qué harías con el condicional, sin confundir «io» con «lui» (io vorrei, lui vorrebbe).",
+      "codes": [
+        "ERR_CONDIZIONALE_PERSONA"
+      ],
+      "why_here": "Para invitar, pedir un favor y aconsejar necesitas el condicional; la raíz (vorr-, potr-, dovr-) ya la viste con el futuro.",
+      "ficha_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.\n\nError típico: *io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría).\n\nTambién es correcto: Vorrebbe un caffè? (Lei).",
+      "status": "active",
+      "explanation_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.",
+      "parts": {
+        "descubre": [
+          "s_1105480",
+          "s_1740531",
+          "s_4428393",
+          "s_5213768"
+        ],
+        "practica": [
+          "s_1105480",
+          "s_1740531",
+          "s_4428393",
+          "s_5213768",
+          "s_5869700",
+          "s_3786062",
+          "s_3796092",
+          "s_2183803",
+          "s_4273080",
+          "s_5427614",
+          "s_7727915",
+          "s_3790392",
+          "s_2727685",
+          "s_5898774",
+          "s_1566065",
+          "s_2986539",
+          "s_3403839",
+          "s_3743109",
+          "s_3525747",
+          "s_2561131",
+          "s_2575018",
+          "s_2564361",
+          "s_4048204",
+          "s_1570978",
+          "s_2378745",
+          "s_980412",
+          "s_2738144",
+          "s_2737820",
+          "s_2735663"
+        ],
+        "escucha": [
+          "s_1105480",
+          "s_5213768",
+          "s_3796092",
+          "s_5427614",
+          "s_2727685",
+          "s_2986539",
+          "s_3525747",
+          "s_2564361"
+        ],
+        "prueba": [
+          "s_4141060",
+          "s_2772804",
+          "s_2727696",
+          "s_5592644",
+          "s_4730856",
+          "s_2900415",
+          "s_5230101",
+          "s_3681277"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1105480",
+          "start": 3,
+          "end": 8,
+          "wrong": "direbbe"
+        },
+        {
+          "id": "s_1740531",
+          "start": 3,
+          "end": 9,
+          "wrong": "potrebbe"
+        },
+        {
+          "id": "s_4428393",
+          "start": 3,
+          "end": 9,
+          "wrong": "potrebbe"
+        },
+        {
+          "id": "s_5213768",
+          "start": 3,
+          "end": 9,
+          "wrong": "potrebbe"
+        }
+      ]
+    },
+    {
       "id": "u98",
       "level": "A2",
       "title": "Verbos con preposición: smettere di, cercare di, pensare a",
@@ -21198,15 +21298,15 @@
     {
       "id": "u107",
       "level": "A2",
-      "title": "Perché, quando, per + infinitivo",
-      "goal_es": "Perché, quando, per + infinitivo",
+      "title": "Perché: una palabra y con tilde (no «per che»)",
+      "goal_es": "Escribir perché (porque y por qué) como una sola palabra con acento agudo, y per questo (por eso) separado.",
       "codes": [
         "ERR_SUBORDINATE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare).\n\nTambién es correcto: per questo.",
+      "ficha_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.\n\nError típico: *per che, *perchè, *perche → perché.\n\nTambién es correcto: per questo (por eso).",
       "status": "active",
-      "explanation_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).",
+      "explanation_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.",
       "parts": {
         "descubre": [
           "s_8011656",
@@ -21300,6 +21400,101 @@
           "start": 0,
           "end": 6,
           "wrong": "Per che"
+        }
+      ]
+    },
+    {
+      "id": "u114",
+      "level": "A2",
+      "title": "Quando + futuro: quando sarò grande",
+      "goal_es": "Hablar de lo que harás cuando pase algo: quando + futuro (quando avrò tempo), no el subjuntivo del español (cuando tenga).",
+      "codes": [
+        "ERR_QUANDO_FUTURO"
+      ],
+      "why_here": "Al opinar y hacer planes en el día a día adulto dices qué harás cuando termines, cuando vuelvas o cuando tengas tiempo.",
+      "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivi (presente); quando sia necessario (formal).",
+      "status": "active",
+      "explanation_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.",
+      "parts": {
+        "descubre": [
+          "a_37c11772",
+          "a_2ec2ad3b",
+          "a_c8cad0be",
+          "a_1f5f04f9"
+        ],
+        "practica": [
+          "a_37c11772",
+          "a_2ec2ad3b",
+          "a_c8cad0be",
+          "a_1f5f04f9",
+          "a_05950e96",
+          "a_484f4574",
+          "a_17a6e0f2",
+          "a_7e17678a",
+          "a_b34b2d85",
+          "s_3237614",
+          "s_11030530",
+          "a_6a84d3cd",
+          "a_494092b0",
+          "a_f9c38914",
+          "a_f89ad13c",
+          "a_7e4121a6",
+          "a_b67cb84e",
+          "a_80754a20",
+          "a_bff1e406",
+          "s_1079440",
+          "a_289e3626",
+          "a_44e4ed59",
+          "a_2bd1e889",
+          "a_d1b8f5d4",
+          "s_1004020",
+          "a_c918b34c"
+        ],
+        "escucha": [
+          "a_37c11772",
+          "a_1f5f04f9",
+          "a_17a6e0f2",
+          "s_3237614",
+          "a_494092b0",
+          "a_7e4121a6",
+          "a_bff1e406",
+          "a_44e4ed59"
+        ],
+        "prueba": [
+          "a_cca8ae5f",
+          "s_610281",
+          "s_8690517",
+          "a_82bde673",
+          "a_2f431d7f",
+          "a_dcabe5e2",
+          "a_4b9b3d97",
+          "a_e1ab9228"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "a_37c11772",
+          "start": 7,
+          "end": 13,
+          "wrong": "siate"
+        },
+        {
+          "id": "a_2ec2ad3b",
+          "start": 10,
+          "end": 16,
+          "wrong": "sappia"
+        },
+        {
+          "id": "a_c8cad0be",
+          "start": 7,
+          "end": 14,
+          "wrong": "veniate"
+        },
+        {
+          "id": "a_1f5f04f9",
+          "start": 7,
+          "end": 12,
+          "wrong": "sia"
         }
       ]
     },

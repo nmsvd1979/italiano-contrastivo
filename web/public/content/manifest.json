@@ -81,6 +81,7 @@
     "cap_err_clitic_direct_indirect",
     "cap_err_comparative_di",
     "cap_err_comparativo_irreg",
+    "cap_err_condizionale_persona",
     "cap_err_futuro_radice",
     "cap_err_imperativo_lei",
     "cap_err_imperativo_pronomi",
@@ -91,6 +92,7 @@
     "cap_err_pp_participi_irreg",
     "cap_err_pp_vs_imperfetto",
     "cap_err_prima_di",
+    "cap_err_quando_futuro",
     "cap_err_reflexive_aux",
     "cap_err_relativo_che",
     "cap_err_si_impersonale",
@@ -189,6 +191,11 @@
       "capsule": true,
       "reason": null,
       "usable": 45
+    },
+    "ERR_CONDIZIONALE_PERSONA": {
+      "capsule": true,
+      "reason": null,
+      "usable": 43
     },
     "ERR_CONGIUNTIVO_OPINION": {
       "capsule": true,
@@ -399,6 +406,11 @@
       "capsule": true,
       "reason": null,
       "usable": 30
+    },
+    "ERR_QUANDO_FUTURO": {
+      "capsule": true,
+      "reason": null,
+      "usable": 37
     },
     "ERR_REFLEXIVE_AUX": {
       "capsule": true,
@@ -688,17 +700,17 @@
   },
   "levels": {
     "A1": 3686,
-    "A2": 2100,
-    "B1": 155,
+    "A2": 2174,
+    "B1": 161,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 5922,
+    "llm-audit": 6002,
     "me": 26
   },
-  "sentences_used": 5277,
+  "sentences_used": 5357,
   "translation_kind": {
-    "direct": 2507,
-    "llm": 2770
+    "direct": 2511,
+    "llm": 2846
   }
 }

@@ -755,6 +755,7 @@
       ],
       "units": [
         "u97",
+        "u115",
         "u98",
         "u99"
       ],
@@ -899,7 +900,8 @@
       ],
       "units": [
         "u106",
-        "u107"
+        "u107",
+        "u114"
       ],
       "entry_reading": "rd_miastoria",
       "roleplays": [
@@ -2678,6 +2680,17 @@
       "productive": false
     },
     {
+      "id": "u115",
+      "level": "A2",
+      "title": "El condicional: vorrei, vorresti, vorrebbe",
+      "goal_es": "Pedir con cortesía, aconsejar y decir qué harías con el condicional, sin confundir «io» con «lui» (io vorrei, lui vorrebbe).",
+      "codes": [
+        "ERR_CONDIZIONALE_PERSONA"
+      ],
+      "why_here": "Para invitar, pedir un favor y aconsejar necesitas el condicional; la raíz (vorr-, potr-, dovr-) ya la viste con el futuro.",
+      "ficha_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.\n\nError típico: *io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría).\n\nTambién es correcto: Vorrebbe un caffè? (Lei)."
+    },
+    {
       "id": "u98",
       "level": "A2",
       "title": "Verbos con preposición: smettere di, cercare di, pensare a",
@@ -2780,13 +2793,24 @@
     {
       "id": "u107",
       "level": "A2",
-      "title": "Perché, quando, per + infinitivo",
-      "goal_es": "Perché, quando, per + infinitivo",
+      "title": "Perché: una palabra y con tilde (no «per che»)",
+      "goal_es": "Escribir perché (porque y por qué) como una sola palabra con acento agudo, y per questo (por eso) separado.",
       "codes": [
         "ERR_SUBORDINATE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "«Porque» y «por qué» se escriben perché: una sola palabra y con acento agudo (no *per che ni *perchè). Con un verbo, «para + infinitivo» es per + infinitivo (per studiare).\n\nError típico: *perchè/*perche → perché; *per che → perché; *para studiare → per studiare; a + infinitivo tras verbo de movimiento (vado a studiare).\n\nTambién es correcto: per questo."
+      "ficha_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.\n\nError típico: *per che, *perchè, *perche → perché.\n\nTambién es correcto: per questo (por eso)."
+    },
+    {
+      "id": "u114",
+      "level": "A2",
+      "title": "Quando + futuro: quando sarò grande",
+      "goal_es": "Hablar de lo que harás cuando pase algo: quando + futuro (quando avrò tempo), no el subjuntivo del español (cuando tenga).",
+      "codes": [
+        "ERR_QUANDO_FUTURO"
+      ],
+      "why_here": "Al opinar y hacer planes en el día a día adulto dices qué harás cuando termines, cuando vuelvas o cuando tengas tiempo.",
+      "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivi (presente); quando sia necessario (formal)."
     },
     {
       "id": "u109",

@@ -1,0 +1,710 @@
+[
+ {
+  "id": "s_980412",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Un vestido así, yo no lo compraría nunca.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4101736",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo diría que Tom está celoso.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1105480",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo diría la segunda.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2575018",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo no lo diría.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3796092",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Me gustaría estudiar en París.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2947344",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Calco del inglés «I would like to have»: en italiano basta «vorrei una tazza di caffè» (ver s_2772804). / auditor 2: Calco del inglés «I'd like to have a cup of coffee»: en italiano se dice «Vorrei un caffè / una tazza di caffè»."
+ },
+ {
+  "id": "s_4489843",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Contenido raro (desear ser de otra nacionalidad); poco útil. / auditor 2: Deseo raro sin contexto; poco útil."
+ },
+ {
+  "id": "s_4043166",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Contenido raro («ser una piedra»). / auditor 2: Tema raro/filosófico («quisiera ser una piedra»)."
+ },
+ {
+  "id": "s_4730856",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Me gustaría tener un millón de dólares.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5427617",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5427614; «automobile» suena más formal que «auto». / auditor 2: «automobile» formal y casi duplicado de s_5427614; quedarse con «auto». / casi duplicada"
+ },
+ {
+  "id": "s_5427614",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Quisiera devolver un auto.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1566065",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo también quisiera oír tu voz.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2772804",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Quisiera una taza de café.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2183803",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Me gustaría ir a Japón.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3787628",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Violencia (dar un puñetazo). / auditor 2: Violencia (dar un puñetazo)."
+ },
+ {
+  "id": "s_3637822",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Deseo imaginario sencillo; aceptable. / auditor 2: Deseo fantasioso clásico de Tatoeba; poco útil comunicativamente."
+ },
+ {
+  "id": "s_1525712",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «la tua sorella maggiore»: con adjetivo el artículo es opcional, pero lo habitual es «tua sorella maggiore»; puede confundir la regla de posesivos con familiares. / auditor 2: «la tua sorella maggiore»: el artículo es aceptable con adjetivo, pero choca con la regla A1 «tua sorella» sin artículo; confunde."
+ },
+ {
+  "id": "s_2986539",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Me gustaría aprender a tocar el banjo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1520693",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Sin contexto y poco natural; contenido poco útil. / auditor 2: Poco natural, calco de «I'd approve of both»."
+ },
+ {
+  "id": "s_6973583",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «preferire... che» con infinitivos, correcto. / auditor 2: «preferire X che Y» es coloquial; la norma enseñada es «piuttosto che». Estructura de nivel B1."
+ },
+ {
+  "id": "s_4048204",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría no ir.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5898774",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría tomar un café.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4273080",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría vivir sola.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4071942",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta pero sentido raro sin contexto (¿no haberlo conocido?). / auditor 2: Sentido ambiguo y algo negativo («preferiría no conocerlo»); poco útil."
+ },
+ {
+  "id": "s_3525747",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría vivir solo en el campo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1831089",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Natural. / auditor 2: «preferirei avere un gatto che un cane» es forzado; lo natural es «preferirei un gatto a un cane» o «piuttosto che»."
+ },
+ {
+  "id": "s_2378745",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría no salir esta noche.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4927073",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Natural. / auditor 2: «preferire... che...» coloquial; norma «piuttosto che». B1."
+ },
+ {
+  "id": "s_2959530",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Calco del inglés «I'd rather have ice cream»; en italiano «preferirei un gelato». / auditor 2: Calco del inglés «I'd rather have some ice cream»; en italiano «Preferirei un gelato»."
+ },
+ {
+  "id": "s_3525741",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_3525747. / auditor 2: Casi duplicado de s_3525747 (vivere/abitare). / casi duplicada"
+ },
+ {
+  "id": "s_1570978",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Preferiría la carne al pescado.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5061978",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Natural. / auditor 2: Sentido raro («quedarme en casa antes que ir solo») y «preferire... che» coloquial."
+ },
+ {
+  "id": "s_4881520",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado temático de s_5061978. / auditor 2: «preferire... che» coloquial; norma «piuttosto che». B1. / casi duplicada"
+ },
+ {
+  "id": "s_4387291",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta. / auditor 2: Tema raro (esperanto) e «io» explícito en pregunta poco natural."
+ },
+ {
+  "id": "s_3403839",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería terminar de deshacer la maleta.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3790392",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería estudiar francés.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3484101",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «diventare pittore» sin artículo también es común. / auditor 2: «Forse io dovrei» poco natural (lo normal: «Forse dovrei diventare pittore»)."
+ },
+ {
+  "id": "s_3828396",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería hablar con Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3743109",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería estar allí para las dos y media.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4657209",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Tom me dijo que no debería nadar ahí.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_4141060",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería leer el libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5869700",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería ir a Boston.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2564361",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "No debería beber.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5131068",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería contarle todo a Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_7727915",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Debería ser más prudente.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_1740288",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Metatextual (menciona Tatoeba); «però» con coma es más de registro coloquial. / auditor 2: Metarreferencia a Tatoeba; no sirve en la app."
+ },
+ {
+  "id": "s_5230101",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "No debería reírme.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3595483",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Cortesía; el «io» explícito en la pregunta es algo enfático pero correcto. / auditor 2: Calco de «Could I have another glass of beer?» con «io» en pregunta; lo natural: «Potrei avere un'altra birra?»."
+ },
+ {
+  "id": "s_2565318",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Contenido negativo y poco útil; clítico reflexivo en infinitivo. / auditor 2: Sentido negativo poco claro y verbo pronominal «laurearsi»; B1."
+ },
+ {
+  "id": "s_4428393",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Podría contarle todo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3353339",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Calco del inglés «live up to»: en italiano es «essere all'altezza delle sue aspettative». / auditor 2: Calco del inglés «live up to her expectations»; además difícil."
+ },
+ {
+  "id": "s_2580253",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Podría votar por Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5213768",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Podría intentar hacerlo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2423450",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta, algo calcada del inglés pero aceptable. / auditor 2: Calco de «I might be able to help»; lo natural: «Potrei aiutare»."
+ },
+ {
+  "id": "s_1740531",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Podría estar equivocado.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_6700017",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta; «a ottobre» también usual. / auditor 2: «il prossimo ottobre» suena calcado (mejor «a ottobre» / «ottobre prossimo»)."
+ },
+ {
+  "id": "s_3786062",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Podría escribir un libro.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5592644",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Me encantaría ir contigo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5592649",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5592644. / auditor 2: «lei» puede ser «ella» o «usted»; casi duplicado. / casi duplicada"
+ },
+ {
+  "id": "s_6851640",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Humor inocuo; hipótesis. / auditor 2: Calco de «I'd make a terrible spy»; tema raro."
+ },
+ {
+  "id": "s_5592647",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_5592644. / auditor 2: «voi» = ustedes; casi duplicado. / casi duplicada"
+ },
+ {
+  "id": "s_2735663",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo no estaría tan segura.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2737820",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "No me sorprendería.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2737822",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Femenino de s_2737820 (casi duplicado). / auditor 2: Femenino de s_2737820 (casi duplicado). / casi duplicada"
+ },
+ {
+  "id": "s_2396915",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Masculino de s_2735663 (casi duplicado). / auditor 2: Masculino de s_2735663 (casi duplicado). / casi duplicada"
+ },
+ {
+  "id": "s_4243255",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Condicional compuesto (sarei riuscita) fuera del foco; «fare questo» menos natural que «farlo». / auditor 2: Condicional compuesto (B1+) y «fare questo» poco natural (mejor «farcela»/«farlo»)."
+ },
+ {
+  "id": "s_2551915",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo le preguntaría a Tom.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_5373218",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Natural. / auditor 2: Tono despectivo («pregunta tan infantil»); poco útil."
+ },
+ {
+  "id": "s_2727685",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Haría cualquier cosa por ustedes.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2738144",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Mejor vuelvo al trabajo.",
+  "nivel": "B1",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2900415",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Haría cualquier cosa por conseguir un trabajo.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2727690",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de la serie «farei qualsiasi cosa per...». / auditor 2: Casi duplicado de la serie. / casi duplicada"
+ },
+ {
+  "id": "s_2561131",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo no lo haría.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2727693",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado (qualsiasi/qualunque per voi). / auditor 2: Duplicado casi exacto de s_2727685. / casi duplicada"
+ },
+ {
+  "id": "s_2900413",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2900415. / auditor 2: Duplicado casi exacto de s_2900415. / casi duplicada"
+ },
+ {
+  "id": "s_2561133",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2561131; referente de «la» ambiguo. / auditor 2: «la» sin referente: el alumno no sabe a qué se refiere; mejor s_2561131. / casi duplicada"
+ },
+ {
+  "id": "s_2727688",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de la serie «farei qualunque cosa per...». / auditor 2: Duplicado casi exacto de s_2727690. / casi duplicada"
+ },
+ {
+  "id": "s_2727696",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Haría cualquier cosa por ti.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_3681277",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "keep",
+  "espanol": "Yo nunca haría algo así.",
+  "nivel": "A2",
+  "nota": "dos auditores IA independientes: italiano correcto y el calco es un error real"
+ },
+ {
+  "id": "s_2566527",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «fare del male» suave; aceptable. / auditor 2: «fare del male» (hacer daño) roza la violencia."
+ },
+ {
+  "id": "s_4137766",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: «fare meglio a»; casi duplicado estructural de s_2738144. / auditor 2: Modismo «fare meglio a». / casi duplicada"
+ },
+ {
+  "id": "s_2564509",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "A2",
+  "nota": "auditor 1: Correcta pero sin contexto, sentido vago. / auditor 2: Sin contexto no se entiende qué «lo» no tomaría."
+ },
+ {
+  "id": "s_2564512",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Casi duplicado de s_2564509 y sentido vago. / auditor 2: Sin contexto; casi duplicado de s_2564509."
+ },
+ {
+  "id": "s_2587050",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Tema de traición; serie de casi duplicados. / auditor 2: Traición (tema dramático)."
+ },
+ {
+  "id": "s_2587048",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Tema de traición; casi duplicado. / auditor 2: Traición (tema dramático)."
+ },
+ {
+  "id": "s_4243608",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Tema de traición; casi duplicado. / auditor 2: Traición (tema dramático)."
+ },
+ {
+  "id": "s_2587046",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "A2",
+  "nota": "auditor 1: Tema de traición; casi duplicado. / auditor 2: Traición (tema dramático)."
+ },
+ {
+  "id": "s_2706183",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Registro formal, correcta. / auditor 2: Registro formal/escrito; poco útil para A2."
+ },
+ {
+  "id": "s_3353885",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Condicional compuesto, corta y útil; error análogo «io avrebbe». / auditor 2: Condicional compuesto con modal (B1+), además arrepentimiento dramático sin contexto."
+ },
+ {
+  "id": "s_2720983",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Infidelidad/traición (besar a la novia de Tom). / auditor 2: Traición/infidelidad («besar a la novia de Tom») y condicional compuesto."
+ },
+ {
+  "id": "s_3353886",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: Casi duplicado de s_3353885; referente de «la» ambiguo. / auditor 2: Condicional compuesto (B1+) y «la» sin referente."
+ },
+ {
+  "id": "s_3787467",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Condicional compuesto corto. / auditor 2: Condicional compuesto (B1); natural pero fuera de la cápsula A2."
+ },
+ {
+  "id": "s_2734827",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "doubt",
+  "nivel": "B1",
+  "nota": "auditor 1: Modismo útil, idéntico en español. / auditor 2: Modismo B1-B2 («no pondría las manos al fuego»); bonito pero difícil."
+ },
+ {
+  "id": "s_2734831",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: «incolpare» menos frecuente que «dare la colpa a», correcta. / auditor 2: Culpas (incolpare)."
+ },
+ {
+  "id": "s_2735669",
+  "codigo": "ERR_CONDIZIONALE_PERSONA",
+  "veredicto": "reject",
+  "nivel": "B1",
+  "nota": "auditor 1: «incolperei loro» con pronombre tónico es forzado; lo normal es «non li incolperei». / auditor 2: Culpas; además «non incolperei loro» es poco natural (lo normal: «non li incolperei»)."
+ }
+]
