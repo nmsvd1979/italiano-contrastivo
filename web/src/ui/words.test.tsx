@@ -149,7 +149,10 @@ describe("palabras en el repaso espaciado", () => {
     const store = memoryStore();
     const now = new Date("2026-11-20T10:00:00Z");
     await addWordCards(store, vocab, now);
-    const q = reviewQueue({ pack, cards: await store.allCards(), now: new Date(now.getTime() + 60_000) });
+    const DAY = 86_400_000;
+    // Ese mismo día no vuelven (primera vuelta al día siguiente); al día siguiente sí.
+    expect(reviewQueue({ pack, cards: await store.allCards(), now: new Date(now.getTime() + 60_000) }).length).toBe(0);
+    const q = reviewQueue({ pack, cards: await store.allCards(), now: new Date(now.getTime() + DAY + 60_000) });
     expect(q.length).toBeGreaterThan(0);
     expect(q.every((e) => "card" in e)).toBe(true);
   });
@@ -200,7 +203,7 @@ describe("pantalla de repaso con una palabra", () => {
     const now = new Date("2026-11-20T10:00:00Z");
     await addWordCards(store, vocab, now);
     const w = vocab.words![0];
-    const view = () => render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store} now={new Date(now.getTime() + 60_000)} /></AudioProvider>);
+    const view = () => render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store} now={new Date(now.getTime() + 86_400_000 + 60_000)} /></AudioProvider>);
     view();
     expect(await screen.findByText("¿Qué significa?")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: w.gloss.replace(/\s*\((?:no |eso ).*\)$/, "") }));
@@ -212,7 +215,7 @@ describe("pantalla de repaso con una palabra", () => {
     const store2 = memoryStore();
     await addWordCards(store2, vocab, now);
     for (const c of await store2.allCards()) await store2.putCard({ ...c, fsrs: { ...c.fsrs, reps: 2 } });
-    render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store2} now={new Date(now.getTime() + 60_000)} /></AudioProvider>);
+    render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store2} now={new Date(now.getTime() + 86_400_000 + 60_000)} /></AudioProvider>);
     expect(await screen.findByText(w.gloss)).toBeTruthy();
     expect(screen.queryByText(w.form)).toBeNull();
     fireEvent.change(screen.getByLabelText("Tu respuesta"), { target: { value: withArticle(w.form, w.art) } });

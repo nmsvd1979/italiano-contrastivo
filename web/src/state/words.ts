@@ -1,5 +1,7 @@
 import type { ContentPack, Lexeme, Unit } from "../content/load";
 import { newCard } from "./srs";
+
+const DAY_MS = 86_400_000;
 import type { Store } from "./store";
 
 /** Las palabras de las unidades de vocabulario entran al repaso espaciado con referencia `w:<palabra>` (los falsos amigos usan su id propio). */
@@ -23,6 +25,8 @@ export async function addWordCards(store: Store, unit: Unit, now: Date): Promise
   for (const w of unit.words ?? []) {
     const card = newCard({ kind: "lexeme", ref: `${WORD_PREFIX}${w.form}` }, lexicalTypeOf(w), now);
     if (have.has(card.id)) continue;
+    // Primera vuelta al día siguiente: el olvido de palabras recién practicadas es rápido (Webb et al. 2020), así que no se repite el mismo día.
+    card.fsrs.due = new Date(now.getTime() + DAY_MS).toISOString();
     await store.putCard(card);
     added++;
   }
