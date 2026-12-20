@@ -80,6 +80,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/694333"
  },
  {
+  "form": "Aiuta Tom a studiare!",
+  "file": "1000308.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "3454926",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/3454926"
+ },
+ {
   "form": "Ammetto il mio errore.",
   "file": "1003895.mp3",
   "speaker": "NM1",
@@ -158,6 +166,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "377280",
   "attribution_url": "https://tatoeba.org/en/sentences/show/377280"
+ },
+ {
+  "form": "Aprite la bocca!",
+  "file": "1001354.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "388810",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/388810"
  },
  {
   "form": "Arriva sempre in orario.",
@@ -824,6 +840,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/378689"
  },
  {
+  "form": "Fai attenzione!",
+  "file": "993475.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "1103429",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/1103429"
+ },
+ {
   "form": "Fai come ti ho detto.",
   "file": "1001410.mp3",
   "speaker": "NM1",
@@ -1054,6 +1078,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "1082386",
   "attribution_url": "https://tatoeba.org/en/sentences/show/1082386"
+ },
+ {
+  "form": "Hai una domanda?",
+  "file": "1010049.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "570488",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/570488"
  },
  {
   "form": "Hai visto la mia macchina fotografica?",
@@ -1936,6 +1968,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/3349538"
  },
  {
+  "form": "Lei fuma?",
+  "file": "993471.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "1087382",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/1087382"
+ },
+ {
   "form": "Lei gli obbedisce.",
   "file": "1000246.mp3",
   "speaker": "NM1",
@@ -2334,6 +2374,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "3533149",
   "attribution_url": "https://tatoeba.org/en/sentences/show/3533149"
+ },
+ {
+  "form": "Mi sbagliavo?",
+  "file": "993386.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "357984",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/357984"
  },
  {
   "form": "Mi sei mancato.",
@@ -3080,6 +3128,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/1926248"
  },
  {
+  "form": "Parli inglese?",
+  "file": "1006407.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "379134",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/379134"
+ },
+ {
   "form": "Pensi in francese?",
   "file": "1010155.mp3",
   "speaker": "NM1",
@@ -3168,6 +3224,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/365719"
  },
  {
+  "form": "Pioverà oggi?",
+  "file": "1004648.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "373645",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/373645"
+ },
+ {
   "form": "Possiamo cominciare ora?",
   "file": "1010136.mp3",
   "speaker": "NM1",
@@ -3240,6 +3304,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/375631"
  },
  {
+  "form": "Posso entrare ora?",
+  "file": "1006526.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "3533191",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/3533191"
+ },
+ {
   "form": "Posso lasciare un messaggio?",
   "file": "1006459.mp3",
   "speaker": "NM1",
@@ -3294,6 +3366,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "926998",
   "attribution_url": "https://tatoeba.org/en/sentences/show/926998"
+ },
+ {
+  "form": "Puoi telefonargli?",
+  "file": "1001431.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "3345475",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/3345475"
  },
  {
   "form": "Puoi usare questa penna.",
@@ -3992,12 +4072,28 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/373526"
  },
  {
+  "form": "Sono vivi?",
+  "file": "1000337.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "5446913",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/5446913"
+ },
+ {
   "form": "Sta guardando la TV.",
   "file": "1003221.mp3",
   "speaker": "NM1",
   "license": "CC BY 4.0",
   "tatoeba": "376588",
   "attribution_url": "https://tatoeba.org/en/sentences/show/376588"
+ },
+ {
+  "form": "Sta' zitto e ascolta!",
+  "file": "1003883.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "350936",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/350936"
  },
  {
   "form": "Stai zitto un momento.",
@@ -4118,6 +4214,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "4263976",
   "attribution_url": "https://tatoeba.org/en/sentences/show/4263976"
+ },
+ {
+  "form": "Tieni la porta chiusa!",
+  "file": "1006419.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "409755",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/409755"
  },
  {
   "form": "Tom andrà per primo.",
@@ -4432,6 +4536,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/2055948"
  },
  {
+  "form": "Vi sentite male?",
+  "file": "1001374.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "764457",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/764457"
+ },
+ {
   "form": "Vogliamo qualcosa di nuovo.",
   "file": "1009987.mp3",
   "speaker": "NM1",
@@ -4528,6 +4640,14 @@
   "attribution_url": "https://tatoeba.org/en/sentences/show/373852"
  },
  {
+  "form": "Vuoi partire?",
+  "file": "1003235.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "380239",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/380239"
+ },
+ {
   "form": "È andato al negozio.",
   "file": "1004740.mp3",
   "speaker": "NM1",
@@ -4558,6 +4678,14 @@
   "license": "CC BY 4.0",
   "tatoeba": "3531983",
   "attribution_url": "https://tatoeba.org/en/sentences/show/3531983"
+ },
+ {
+  "form": "È davvero egoista.",
+  "file": "1004678.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "378661",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/378661"
  },
  {
   "form": "È davvero orribile.",
@@ -4822,6 +4950,22 @@
   "license": "CC BY 4.0",
   "tatoeba": "2217351",
   "attribution_url": "https://tatoeba.org/en/sentences/show/2217351"
+ },
+ {
+  "form": "È vero.",
+  "file": "993396.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "373871",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/373871"
+ },
+ {
+  "form": "È vero?",
+  "file": "993396.mp3",
+  "speaker": "NM1",
+  "license": "CC BY 4.0",
+  "tatoeba": "373871",
+  "attribution_url": "https://tatoeba.org/en/sentences/show/373871"
  },
  {
   "form": "Fidati di me!",

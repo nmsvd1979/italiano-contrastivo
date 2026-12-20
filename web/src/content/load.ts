@@ -98,6 +98,8 @@ export type Speaking = {
   agenda?: { note: string; days: { it: string; es: string }[]; can: string; cannot: string; propose: string; agree: string };
 };
 export type HumanSentence = { id: string; module: string; it: string; es: string; tatoeba: string };
+/** Frase grabada por una persona para «¿Pregunta, afirmación u orden?» (`scripts/entonacion.py`; el tono está medido). */
+export type IntonationClip = { tatoeba: string; it: string; es: string; type: "pregunta" | "afirmacion" | "orden" };
 export type InterviewQuestion = { id: string; module: string; it: string; es: string; audio?: string; authored?: boolean; task?: string };
 export type PlannedUnit = { level: string; title: string; reason: string };
 /** Módulo temático: una situación comunicativa con su texto de entrada, sus cápsulas (unidades), su salida y su cierre. */
@@ -143,6 +145,8 @@ export type ContentPack = {
   speakingAnswers?: Record<string, { it: string; es: string; authored: boolean; review: string }>;
   /** Frases A1 grabadas por una persona (Tatoeba, NM1): el dictado con voz humana de cada módulo. */
   listeningHuman?: HumanSentence[];
+  /** «¿Pregunta, afirmación u orden?»: frases con voz humana y tono medido. */
+  intonation?: IntonationClip[];
   capsules: Capsule[];
   itemsByCode: Record<string, Item[]>;
   lexemes: Lexeme[];
@@ -202,7 +206,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -221,6 +225,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<Record<string, { e?: string; ex?: string }>>(fetcher, base, "word_cards.json").catch((): Record<string, { e?: string; ex?: string }> => ({})),
     getJson<VerbsDoc | undefined>(fetcher, base, "verbs.json").catch((): VerbsDoc | undefined => undefined),
     getJson<ContentPack["speakingAnswers"]>(fetcher, base, "speaking_answers.json").catch((): ContentPack["speakingAnswers"] => undefined),
+    getJson<IntonationClip[]>(fetcher, base, "intonation.json").catch((): IntonationClip[] => []),
   ]);
   for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
@@ -234,7 +239,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
-  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers };
+  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);
   return pack;

@@ -1,0 +1,314 @@
+[
+ {
+  "tatoeba": "4385",
+  "it": "Non è importante.",
+  "es": "No es importante.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "4393",
+  "it": "È un gioco di parole.",
+  "es": "Es un juego de palabras.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "4492",
+  "it": "Sei il mio tipo.",
+  "es": "Eres mi tipo.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "350350",
+  "it": "Non intendevo questo.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "350634",
+  "it": "Non viziare tuo figlio.",
+  "es": "No malcríes a tu hijo.",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "350931",
+  "it": "Non giocare qua.",
+  "es": "No juegues aquí.",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "350936",
+  "it": "Sta' zitto e ascolta!",
+  "es": "¡Calla y escucha!",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "351263",
+  "it": "Non sono ancora pronto.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "357984",
+  "it": "Mi sbagliavo?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "373504",
+  "it": "Non ho un gatto.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "373645",
+  "it": "Pioverà oggi?",
+  "es": "¿Lloverá hoy?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "373786",
+  "it": "C'è qualche problema?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "373819",
+  "it": "È un vecchio pianoforte.",
+  "es": "Es un viejo piano.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "373855",
+  "it": "Non abbiamo zucchero.",
+  "es": "No tenemos azúcar.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "373871",
+  "it": "È vero?",
+  "es": "¿Es verdad?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "373876",
+  "it": "È un errore comune.",
+  "es": "Es un error común.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "374688",
+  "it": "Ha otto anni.",
+  "es": "Él tiene ocho años.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "375244",
+  "it": "È vero.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "375307",
+  "it": "È per la mia famiglia.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "375625",
+  "it": "Non sono d'accordo con te.",
+  "es": "No estoy de acuerdo contigo.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "375629",
+  "it": "Puoi venire con me.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "376573",
+  "it": "Non mi piace la primavera.",
+  "es": "No me gusta la primavera.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "377100",
+  "it": "Non ci piace la pioggia.",
+  "es": "No nos gusta la lluvia.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "377251",
+  "it": "È molto onesto.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "377254",
+  "it": "È molto bella.",
+  "es": "Ella es muy bonita.",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "377563",
+  "it": "Non ne ho idea.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "378661",
+  "it": "È davvero egoista.",
+  "es": "",
+  "type": "afirmacion"
+ },
+ {
+  "tatoeba": "379134",
+  "it": "Parli inglese?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "379687",
+  "it": "Hai fame ora?",
+  "es": "¿Ahora tienes hambre?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "379723",
+  "it": "Apri la bocca!",
+  "es": "¡Abre la boca!",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "380239",
+  "it": "Vuoi partire?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "380537",
+  "it": "Chiama la polizia!",
+  "es": "¡Llama a la policía!",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "388810",
+  "it": "Aprite la bocca!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "409755",
+  "it": "Tieni la porta chiusa!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "506016",
+  "it": "C'è dello zucchero?",
+  "es": "¿Hay azúcar?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "570488",
+  "it": "Hai una domanda?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "637635",
+  "it": "Andiamo a casa!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "656309",
+  "it": "Non ridere di me.",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "704847",
+  "it": "Cominciamo la festa!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "764457",
+  "it": "Vi sentite male?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "989824",
+  "it": "Non avvicinarti al cane.",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "1082386",
+  "it": "Hai un sito web?",
+  "es": "¿Tienes una página web?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "1087382",
+  "it": "Lei fuma?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "1103429",
+  "it": "Fai attenzione!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "2105112",
+  "it": "Non andare troppo lontano.",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "2398383",
+  "it": "Non è bello?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "3345462",
+  "it": "Non guardare la televisione.",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "3345475",
+  "it": "Puoi telefonargli?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "3454926",
+  "it": "Aiuta Tom a studiare!",
+  "es": "",
+  "type": "orden"
+ },
+ {
+  "tatoeba": "3533191",
+  "it": "Posso entrare ora?",
+  "es": "",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "4278250",
+  "it": "È un fiume?",
+  "es": "¿Es esto un río?",
+  "type": "pregunta"
+ },
+ {
+  "tatoeba": "5446913",
+  "it": "Sono vivi?",
+  "es": "",
+  "type": "pregunta"
+ }
+]

@@ -67,6 +67,7 @@ def main() -> None:
     sp = json.loads((PACK / "speaking.json").read_text(encoding="utf8"))
     texts += [q["it"] for q in sp.get("interview", {}).get("questions", [])] + [q["it"] for t in sp["tasks"] for q in t["questions"]]
     texts += [b["it"] for b in bank]
+    texts += [x["it"] for x in json.loads((PACK / "intonation.json").read_text(encoding="utf8"))]   # «¿Pregunta, afirmación u orden?» (scripts/entonacion.py)
     wanted = {}
     for t in texts:
         sid = by_text.get(key(t))

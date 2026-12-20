@@ -26,6 +26,12 @@ export function useClipPlayer(): (text: string, clipId: string) => Promise<Speak
   return (text, clipId) => say(text, { clipId, index: ctx?.index });
 }
 
+/** ¿Este texto tiene grabación de una persona? (Para ejercicios en que la voz sintética no sirve, como el de entonación.) */
+export function useHasHuman(): (text: string) => boolean {
+  const ctx = useContext(Ctx);
+  return (text) => !!ctx?.words.get(text);
+}
+
 /** Cómo sonará un texto: con clip (voz sintética) o con la voz del sistema, y la función que lo reproduce. */
 export function useSay(text: string): { source: "native" | "comunitaria" | "clip" | "system"; play: (rate?: number) => Promise<SpeakResult> } {
   const ctx = useContext(Ctx);

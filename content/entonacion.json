@@ -1,0 +1,470 @@
+[
+ {
+  "tatoeba": "4385",
+  "it": "Non è importante.",
+  "es": "No es importante.",
+  "type": "afirmacion",
+  "slope_st": 0.2,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "4393",
+  "it": "È un gioco di parole.",
+  "es": "Es un juego de palabras.",
+  "type": "afirmacion",
+  "slope_st": 0.46,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "4492",
+  "it": "Sei il mio tipo.",
+  "es": "Eres mi tipo.",
+  "type": "afirmacion",
+  "slope_st": -1.95,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "350350",
+  "it": "Non intendevo questo.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": 0.21,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "350634",
+  "it": "Non viziare tuo figlio.",
+  "es": "No malcríes a tu hijo.",
+  "type": "orden",
+  "slope_st": -0.4,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "350931",
+  "it": "Non giocare qua.",
+  "es": "No juegues aquí.",
+  "type": "orden",
+  "slope_st": 0.5,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "350936",
+  "it": "Sta' zitto e ascolta!",
+  "es": "¡Calla y escucha!",
+  "type": "orden",
+  "slope_st": -0.71,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "351263",
+  "it": "Non sono ancora pronto.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": -0.46,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "357984",
+  "it": "Mi sbagliavo?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 3.81,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373504",
+  "it": "Non ho un gatto.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": -0.08,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373645",
+  "it": "Pioverà oggi?",
+  "es": "¿Lloverá hoy?",
+  "type": "pregunta",
+  "slope_st": 2.65,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373786",
+  "it": "C'è qualche problema?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.15,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373819",
+  "it": "È un vecchio pianoforte.",
+  "es": "Es un viejo piano.",
+  "type": "afirmacion",
+  "slope_st": -3.0,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373855",
+  "it": "Non abbiamo zucchero.",
+  "es": "No tenemos azúcar.",
+  "type": "afirmacion",
+  "slope_st": -11.61,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373871",
+  "it": "È vero?",
+  "es": "¿Es verdad?",
+  "type": "pregunta",
+  "slope_st": 3.29,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "373876",
+  "it": "È un errore comune.",
+  "es": "Es un error común.",
+  "type": "afirmacion",
+  "slope_st": -0.12,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "374688",
+  "it": "Ha otto anni.",
+  "es": "Él tiene ocho años.",
+  "type": "afirmacion",
+  "slope_st": -0.2,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "375244",
+  "it": "È vero.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": 0.35,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "375307",
+  "it": "È per la mia famiglia.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": -0.25,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "375625",
+  "it": "Non sono d'accordo con te.",
+  "es": "No estoy de acuerdo contigo.",
+  "type": "afirmacion",
+  "slope_st": -0.93,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "375629",
+  "it": "Puoi venire con me.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": -1.02,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "376573",
+  "it": "Non mi piace la primavera.",
+  "es": "No me gusta la primavera.",
+  "type": "afirmacion",
+  "slope_st": 0.09,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "377100",
+  "it": "Non ci piace la pioggia.",
+  "es": "No nos gusta la lluvia.",
+  "type": "afirmacion",
+  "slope_st": -0.1,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "377251",
+  "it": "È molto onesto.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": 0.05,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "377254",
+  "it": "È molto bella.",
+  "es": "Ella es muy bonita.",
+  "type": "afirmacion",
+  "slope_st": -0.77,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "377563",
+  "it": "Non ne ho idea.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": 0.31,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "378661",
+  "it": "È davvero egoista.",
+  "es": "",
+  "type": "afirmacion",
+  "slope_st": -3.48,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "379134",
+  "it": "Parli inglese?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.19,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "379687",
+  "it": "Hai fame ora?",
+  "es": "¿Ahora tienes hambre?",
+  "type": "pregunta",
+  "slope_st": 2.41,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "379723",
+  "it": "Apri la bocca!",
+  "es": "¡Abre la boca!",
+  "type": "orden",
+  "slope_st": 0.24,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "380239",
+  "it": "Vuoi partire?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.6,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "380537",
+  "it": "Chiama la polizia!",
+  "es": "¡Llama a la policía!",
+  "type": "orden",
+  "slope_st": -0.23,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "388810",
+  "it": "Aprite la bocca!",
+  "es": "",
+  "type": "orden",
+  "slope_st": -1.95,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "409755",
+  "it": "Tieni la porta chiusa!",
+  "es": "",
+  "type": "orden",
+  "slope_st": -2.75,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "506016",
+  "it": "C'è dello zucchero?",
+  "es": "¿Hay azúcar?",
+  "type": "pregunta",
+  "slope_st": 2.48,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "570488",
+  "it": "Hai una domanda?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.23,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "637635",
+  "it": "Andiamo a casa!",
+  "es": "",
+  "type": "orden",
+  "slope_st": 0.1,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "656309",
+  "it": "Non ridere di me.",
+  "es": "",
+  "type": "orden",
+  "slope_st": -0.0,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "704847",
+  "it": "Cominciamo la festa!",
+  "es": "",
+  "type": "orden",
+  "slope_st": -0.13,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "764457",
+  "it": "Vi sentite male?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.27,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "989824",
+  "it": "Non avvicinarti al cane.",
+  "es": "",
+  "type": "orden",
+  "slope_st": -0.11,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "1082386",
+  "it": "Hai un sito web?",
+  "es": "¿Tienes una página web?",
+  "type": "pregunta",
+  "slope_st": 3.67,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "1087382",
+  "it": "Lei fuma?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.6,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "1103429",
+  "it": "Fai attenzione!",
+  "es": "",
+  "type": "orden",
+  "slope_st": -0.41,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "2105112",
+  "it": "Non andare troppo lontano.",
+  "es": "",
+  "type": "orden",
+  "slope_st": -0.56,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "2398383",
+  "it": "Non è bello?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.08,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "3345462",
+  "it": "Non guardare la televisione.",
+  "es": "",
+  "type": "orden",
+  "slope_st": 0.41,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "3345475",
+  "it": "Puoi telefonargli?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.01,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "3454926",
+  "it": "Aiuta Tom a studiare!",
+  "es": "",
+  "type": "orden",
+  "slope_st": 0.32,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "3533191",
+  "it": "Posso entrare ora?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 12.22,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "4278250",
+  "it": "È un fiume?",
+  "es": "¿Es esto un río?",
+  "type": "pregunta",
+  "slope_st": 3.49,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ },
+ {
+  "tatoeba": "5446913",
+  "it": "Sono vivi?",
+  "es": "",
+  "type": "pregunta",
+  "slope_st": 2.34,
+  "speaker": "NM1",
+  "license": "CC BY 4.0"
+ }
+]

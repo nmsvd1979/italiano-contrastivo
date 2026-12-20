@@ -12,6 +12,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1003902.mp3` — «Accendi la radio.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374591
 - `human/1001425.mp3` — «Adoro le feste.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2196367
 - `human/1006443.mp3` — «Ai gatti non piace l'acqua.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/694333
+- `human/1000308.mp3` — «Aiuta Tom a studiare!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3454926
 - `human/1003895.mp3` — «Ammetto il mio errore.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373873
 - `human/1010032.mp3` — «Ammiro il tuo coraggio.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/383571
 - `human/993388.mp3` — «Amo i gatti.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373502
@@ -22,6 +23,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1006391.mp3` — «Andrai con Tom?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/375634
 - `human/1001334.mp3` — «Apri la bocca!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/379723
 - `human/1001326.mp3` — «Apri la finestra.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/377280
+- `human/1001354.mp3` — «Aprite la bocca!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/388810
 - `human/1006540.mp3` — «Arriva sempre in orario.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/4108682
 - `human/1006499.mp3` — «Avete del tonno?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2192950
 - `human/993409.mp3` — «Benvenuto a casa.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/378125
@@ -105,6 +107,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1006469.mp3` — «Eri con qualcuno?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1071813
 - `human/993497.mp3` — «Ero a casa.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1984575
 - `human/1010017.mp3` — «Ero un po' sorpreso.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/378689
+- `human/993475.mp3` — «Fai attenzione!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1103429
 - `human/1001410.mp3` — «Fai come ti ho detto.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1317029
 - `human/1001311.mp3` — «Fai i compiti.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374392
 - `human/1009990.mp3` — «Fra poco è il mio compleanno.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374049
@@ -134,6 +137,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1004637.mp3` — «Hai lasciato la mancia?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/4645
 - `human/1006418.mp3` — «Hai sentito le notizie?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/409382
 - `human/1006472.mp3` — «Hai un sito web?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1082386
+- `human/1010049.mp3` — «Hai una domanda?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/570488
 - `human/1006379.mp3` — «Hai visto la mia macchina fotografica?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374258
 - `human/1009992.mp3` — «Hanno perso il treno.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374054
 - `human/1006450.mp3` — «Hanno smesso di parlare.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/720432
@@ -244,6 +248,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1010000.mp3` — «Lei ci insegna il francese.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374546
 - `human/1004072.mp3` — «Lei continuava a piangere.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5827208
 - `human/1004766.mp3` — «Lei dove è andata?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3349538
+- `human/993471.mp3` — «Lei fuma?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1087382
 - `human/1000246.mp3` — «Lei gli obbedisce.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/977544
 - `human/1003963.mp3` — «Lei ha sette figli.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/643156
 - `human/1001306.mp3` — «Lei non è alta.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374011
@@ -294,6 +299,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1000210.mp3` — «Mi piace la storia.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/410242
 - `human/1001377.mp3` — «Mi piace la sua musica.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/860635
 - `human/1010124.mp3` — «Mi piace stare con Tom.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533149
+- `human/993386.mp3` — «Mi sbagliavo?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/357984
 - `human/994222.mp3` — «Mi sei mancato.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/381446
 - `human/994225.mp3` — «Mi sentivo solo.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/626095
 - `human/1003211.mp3` — «Mi sento bene oggi.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374473
@@ -387,6 +393,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1004695.mp3` — «Oggi è un giorno di festa.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/410803
 - `human/1003296.mp3` — «Ora sto studiando.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1317182
 - `human/1003302.mp3` — «Pagherò io il conto.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1926248
+- `human/1006407.mp3` — «Parli inglese?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/379134
 - `human/1010155.mp3` — «Pensi in francese?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5449890
 - `human/1004704.mp3` — «Penso a te.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/628787
 - `human/1010094.mp3` — «Per favore, accendi una candela.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1198608
@@ -398,6 +405,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1006553.mp3` — «Perché siete così felici?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5492129
 - `human/993402.mp3` — «Perfetto!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374569
 - `human/1003886.mp3` — «Pioverà di sicuro.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/365719
+- `human/1004648.mp3` — «Pioverà oggi?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373645
 - `human/1010136.mp3` — «Possiamo cominciare ora?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533189
 - `human/1010138.mp3` — «Possiamo spegnere la TV?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533192
 - `human/993483.mp3` — «Posso andare a casa?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1272365
@@ -407,6 +415,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1010075.mp3` — «Posso avere un sacchetto di carta?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/884238
 - `human/1004005.mp3` — «Posso contare su di te?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1516140
 - `human/1003910.mp3` — «Posso correre con te?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/375631
+- `human/1006526.mp3` — «Posso entrare ora?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533191
 - `human/1006459.mp3` — «Posso lasciare un messaggio?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/940956
 - `human/1004739.mp3` — «Posso usare il telefono?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1208593
 - `human/1004670.mp3` — «Posso usare questa bici?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/375686
@@ -414,6 +423,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1001452.mp3` — «Prendiamo un taxi.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/4007802
 - `human/1010133.mp3` — «Puoi aprire questa porta?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533181
 - `human/1004715.mp3` — «Puoi studiare qui.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/926998
+- `human/1001431.mp3` — «Puoi telefonargli?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3345475
 - `human/1006452.mp3` — «Puoi usare questa penna.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/762997
 - `human/1006390.mp3` — «Puoi venire con me.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/375629
 - `human/1004665.mp3` — «Qual è il tuo libro?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374527
@@ -501,7 +511,9 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1003311.mp3` — «Sono un uomo sposato.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2196400
 - `human/993401.mp3` — «Sono un uomo.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/374464
 - `human/1000160.mp3` — «Sono uno studente.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373526
+- `human/1000337.mp3` — «Sono vivi?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5446913
 - `human/1003221.mp3` — «Sta guardando la TV.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/376588
+- `human/1003883.mp3` — «Sta' zitto e ascolta!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/350936
 - `human/1006364.mp3` — «Stai zitto un momento.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/350545
 - `human/1004696.mp3` — «Sto mangiando una mela.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/433542
 - `human/1004018.mp3` — «Sto scrivendo un libro.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2242234
@@ -517,6 +529,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1003378.mp3` — «Ti piace la pizza?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5962402
 - `human/1004772.mp3` — «Ti sei rotto il braccio.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3532879
 - `human/1003358.mp3` — «Ti senti fortunato?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/4263976
+- `human/1006419.mp3` — «Tieni la porta chiusa!», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/409755
 - `human/1004056.mp3` — «Tom andrà per primo.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5223860
 - `human/1003372.mp3` — «Tom gioca a tennis.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/5475013
 - `human/1004751.mp3` — «Tom ha i baffi.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1652871
@@ -556,6 +569,7 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1004038.mp3` — «Verrò con Tom.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3533143
 - `human/1010036.mp3` — «Vi piacciono i gatti neri?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/399833
 - `human/1004011.mp3` — «Vi piace l'estate?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2055948
+- `human/1001374.mp3` — «Vi sentite male?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/764457
 - `human/1009987.mp3` — «Vogliamo qualcosa di nuovo.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373835
 - `human/1000191.mp3` — «Vogliamo un'auto.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/378854
 - `human/1010066.mp3` — «Voglio cantare una canzone.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/703592
@@ -568,10 +582,12 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1004651.mp3` — «Vorrei una mappa della città.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373683
 - `human/1004681.mp3` — «Vuoi del ghiaccio?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/379731
 - `human/1003201.mp3` — «Vuoi dello zucchero?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373852
+- `human/1003235.mp3` — «Vuoi partire?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/380239
 - `human/1004740.mp3` — «È andato al negozio.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1243680
 - `human/1001395.mp3` — «È andato là?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1073182
 - `human/1003240.mp3` — «È arrabbiata con me.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/388769
 - `human/1004022.mp3` — «È ciò che ho detto.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/3531983
+- `human/1004678.mp3` — «È davvero egoista.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/378661
 - `human/1006467.mp3` — «È davvero orribile.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1006734
 - `human/1003238.mp3` — «È di mio fratello.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/382052
 - `human/1004001.mp3` — «È di mio padre.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/1276454
@@ -605,6 +621,8 @@ Grabaciones hechas por personas: frases de [Tatoeba](https://tatoeba.org) y clip
 - `human/1003268.mp3` — «È una principiante.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/949664
 - `human/1001324.mp3` — «È una sorpresa.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/376618
 - `human/1006502.mp3` — «È una storia molto triste.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/2217351
+- `human/993396.mp3` — «È vero.», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373871
+- `human/993396.mp3` — «È vero?», voz de NM1 (CC BY 4.0) — https://tatoeba.org/en/sentences/show/373871
 - `human/cv_common_voice_it_24228973.mp3` — «Fidati di me!», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
 - `human/cv_common_voice_it_25864350.mp3` — «Ha tre figlie.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/
 - `human/cv_common_voice_it_19250423.mp3` — «Io non so niente.», voz de voluntario de Common Voice (CC0 1.0) — https://commonvoice.mozilla.org/

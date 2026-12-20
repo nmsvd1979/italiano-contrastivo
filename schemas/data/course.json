@@ -245,7 +245,8 @@
       "extra_readings": [
         "ls_m06",
         "vh_m06",
-        "ls_m06_largo"
+        "ls_m06_largo",
+        "en_m06"
       ]
     },
     {

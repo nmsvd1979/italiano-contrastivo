@@ -888,10 +888,13 @@
    "area": "fonologia",
    "source": "CILS A1",
    "text_es": "Reconocer la entonación interrogativa, declarativa e imperativa",
-   "status": "gap",
-   "refs": {},
-   "gap_es": "Medido con Serena: solo 7 de 10 frases suben al final como pregunta; con un audio sintético no se puede enseñar.",
-   "how_es": "Esperar audio nativo verificado (Tatoeba NM1 o Lingua Libre) y repetir scripts/medir_entonacion.py."
+   "status": "covered",
+   "refs": {
+    "modules": [
+     "m06"
+    ]
+   },
+   "how_es": "Módulo 6, «Textos reales»: «¿Pregunta, afirmación u orden?» con 52 frases grabadas por una persona (Tatoeba, NM1). Cada grabación se midió (scripts/entonacion.py): las preguntas suben ≥ 2 semitonos al final y las afirmaciones y órdenes no suben."
   },
   {
    "id": "l01",

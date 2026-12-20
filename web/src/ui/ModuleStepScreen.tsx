@@ -9,6 +9,9 @@ import { INTERVIEW_ID, INTERVIEW_SIZE, interviewRound } from "../state/interview
 import type { Store } from "../state/store";
 import { fromDictations, fromItems, ItemRunner, type RunResult } from "./ItemRunner";
 import { HUMAN_DICTATION_SIZE, humanDictationRound, isHumanDictation } from "../state/humanDictation";
+import { INTONATION_SIZE, intonationRound, isIntonation } from "../state/intonation";
+import { IntonationRun } from "./IntonationRun";
+import { useHasHuman } from "../audio/AudioContext";
 import { Ring } from "./kit/Ring";
 import { toneOf } from "./kit/ModuleMotif";
 import { Stamp } from "./kit/Stamp";
@@ -83,6 +86,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
         {ids.map((id) => {
           const r = (pack.readings ?? []).find((x) => x.id === id);
           const read = !!view.progress.done[textoKey(id)];
+          if (isIntonation(id)) return <li key={id}><h3>¿Pregunta, afirmación u orden?{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {INTONATION_SIZE} frases grabadas por una persona: reconoce cada una por el tono</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
           if (isHumanDictation(id)) return <li key={id}><h3>Dictado con voz humana{read ? " ✓" : ""}</h3><p><small><Icon name="oido" /> {HUMAN_DICTATION_SIZE} frases grabadas por una persona (Tatoeba): escucha y escribe lo que oyes</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{read ? "Volver a hacerlo" : "Empezar"}</a></li>;
           return r ? <li key={id}><h3 lang="it">{r.title}{read ? " ✓" : ""}</h3><p><small>{r.listen ? "Escucha sin ver el texto" : "Para leer"}{r.authored ? " · IA*" : ""}</small></p><a className="button" href={`#/modulo/${module.id}/texto/${id}`}>{r.listen ? (read ? "Volver a escuchar" : "Escuchar") : read ? "Volver a leer" : "Leer"}</a></li> : null;
         })}
@@ -246,7 +250,15 @@ export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: 
   const reading = (pack.readings ?? []).find((r) => r.id === textId);
   const module = pack.course.modules?.find((m) => m.id === moduleId);
   const exit = `#/modulo/${moduleId}`;
+  const [score, setScore] = useState(0);
+  const hasHuman = useHasHuman();
+  const intonation = useMemo(() => (isIntonation(textId) ? intonationRound(pack.intonation ?? [], Math.floor(Date.now() / 86_400_000), hasHuman) : []), [pack, textId]);   // eslint-disable-line react-hooks/exhaustive-deps
   const dictation = useMemo(() => (isHumanDictation(textId) ? humanDictationRound(pack, moduleId, Math.floor(Date.now() / 86_400_000)) : []), [pack, moduleId, textId]);
+  if (isIntonation(textId)) {
+    if (done) return <Done title="Entonación ✓" text={`Reconociste ${score} de ${intonation.length} por el tono. Fíjate en el final de cada frase cuando escuches italiano real: si la voz sube, te están preguntando.`} exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }} />;
+    if (intonation.length === 0) return <main><p>Faltan las grabaciones de este ejercicio (sin red o sin descargar). Vuelve a intentarlo con conexión.</p><p><a className="button" href={exit}>Ver el módulo</a></p></main>;
+    return <IntonationRun round={intonation} exitHref={exit} onFinish={(ok) => { setScore(ok); void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} />;
+  }
   if (isHumanDictation(textId)) {
     if (done) return <Done title="Dictado hecho ✓" text="Escuchaste a una persona real, no a la voz sintética. Las frases cambian cada día." exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }} />;
     if (dictation.length === 0) return <main><p>Este módulo todavía no tiene frases con voz humana.</p><p><a className="button" href={exit}>Ver el módulo</a></p></main>;
