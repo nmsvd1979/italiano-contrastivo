@@ -31,3 +31,26 @@ describe("dictado parcial (3.8)", () => {
     expect(screen.getByLabelText("Lo que escuchaste")).toBeTruthy();
   });
 });
+
+describe("el dictado muestra lo que escribiste (auditoría 2026-12-20, A6)", () => {
+  it("parcial: al fallar se ve «Dijiste» con tu frase y «Se dice» con la correcta", () => {
+    render(<DictationItem sentence={sentence} partial onAnswer={() => undefined} />);
+    for (const [k, w] of ["vado", "kon"].entries()) fireEvent.change(screen.getByLabelText(`Palabra ${k + 1}`), { target: { value: w } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText("Dijiste")).toBeTruthy();
+    expect(screen.getByText("Domani vado al mercato kon mia sorella.")).toBeTruthy();
+    expect(screen.getByText("Se dice")).toBeTruthy();
+  });
+  it("completo: al fallar se ve lo que escribiste; al acertar, no", () => {
+    const { unmount } = render(<DictationItem sentence={sentence} onAnswer={() => undefined} />);
+    fireEvent.change(screen.getByLabelText("Lo que escuchaste"), { target: { value: "Domani vado al mare" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.getByText("Dijiste")).toBeTruthy();
+    expect(document.querySelector("dl.cmp del")?.textContent).toBe("Domani vado al mare");
+    unmount();
+    render(<DictationItem sentence={sentence} onAnswer={() => undefined} />);
+    fireEvent.change(screen.getByLabelText("Lo que escuchaste"), { target: { value: "Domani vado al mercato con mia sorella" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.queryByText("Dijiste")).toBeNull();
+  });
+});

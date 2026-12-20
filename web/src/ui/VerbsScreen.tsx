@@ -92,6 +92,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc:
           <div className="feedback" role="status" data-state={checked ? "correct" : "wrong"}>
             <div>
               <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
+              {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
               <p className="answer" lang="it">{doc.persons[p.person]} {p.answer}</p>
               <p className="fb-listen"><SpeakButton text={p.answer} autoPlay /></p>
               {!checked && <VerbTable verb={p.verb} tense={tense} doc={doc} />}
@@ -123,6 +124,7 @@ export function VerbRecall({ doc, verb, tense, person, onRate }: { doc: VerbsDoc
         <div className="feedback" role="status" data-state={checked ? "correct" : "wrong"}>
           <div>
             <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
+            {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
             <p className="answer" lang="it">{doc.persons[person]} {answer}</p>
             <p className="fb-listen"><SpeakButton text={answer} autoPlay /></p>
             {!checked && <VerbTable verb={verb} tense={tense} doc={doc} />}

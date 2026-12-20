@@ -52,7 +52,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       )}
       <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>
       <label htmlFor="write-text">Tu texto en italiano</label>
-      <textarea id="write-text" lang="it" rows={5} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
+      <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
       <button type="button" disabled={!text.trim()} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords) onChecked?.(); }}>Revisar</button>
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && (

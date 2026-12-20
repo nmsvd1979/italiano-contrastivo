@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useSay } from "../audio/AudioContext";
-import { Feedback } from "./kit/Feedback";
+import { Feedback, Marked } from "./kit/Feedback";
+import { diffWords } from "./kit/diff";
 import type { PackSentence } from "../content/load";
 
 const strip = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -53,6 +54,8 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
     const each = blanks.map((i, k) => judgeDictation(vals[k], bare(parts[i])));
     setVerdict(each.every((v) => v === "exact") ? "exact" : each.every((v) => v === "exact" || v === "accent") ? "accent" : "wrong");
   };
+  // Lo que escribiste, como frase entera: tus palabras puestas en sus huecos (para mostrar «Dijiste / Se dice»).
+  const written = parts.map((p, i) => { const k = blanks.indexOf(i); return k < 0 ? p : p.replace(bare(p), vals[k].trim()); }).join("");
   return (
     <section className="item">
       <p>Escucha la frase y escribe las palabras que faltan.</p>
@@ -74,7 +77,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
           <button type="button" className="primary block" disabled={vals.some((v) => !v.trim())} onClick={check}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} answer={sentence.it} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, written)} /> : sentence.it} said={verdict === "wrong" ? written : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );
@@ -103,7 +106,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
           <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} answer={sentence.it} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );

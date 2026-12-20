@@ -27,9 +27,9 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/" }: 
       {topics.map((t) => (
         <section key={t.code} className="prelesson" aria-label={t.title}>
           <h3>{t.title}</h3>
-          <p className="goal" lang="it">{t.goal}</p>
+          <p className="goal">{t.goal}</p>
           <p>{t.rule}</p>
-          {t.examples?.length ? <ul className="examples">{t.examples.map((e) => <li key={e.it}><SpeakButton text={e.it} /> <span lang="it">{e.it}</span><small>{e.es}</small></li>)}</ul> : null}
+          {t.examples?.length ? <ul className="examples">{t.examples.map((e) => <li key={e.it}><span lang="it">{e.it}</span><small>{e.es}</small><SpeakButton text={e.it} /></li>)}</ul> : null}
         </section>
       ))}
       <section className="prelesson how" aria-label="Cómo funciona">

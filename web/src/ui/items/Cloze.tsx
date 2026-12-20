@@ -39,8 +39,8 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p></>}
         <p className="big" lang="it">
           {before}
-          <input lang="it" aria-label="Respuesta" value={value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" size={Math.max(5, value.length + 1)}
-            onChange={(e) => setValue(e.target.value)} />
+          <input lang="it" aria-label="Respuesta" value={value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" size={Math.max(5, value.length + 1)}
+            onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && result === null) check(); }} />
           {after}
         </p>
       </div>

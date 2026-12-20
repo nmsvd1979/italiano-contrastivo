@@ -55,7 +55,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
       <div>
         <FocusHead progress={1} exitHref={exitHref} />
         <h2>Palabras del tema</h2>
-        <p>{words.length} palabras. {group >= groups.length ? "Ya las viste todas: desde mañana vuelven en el repaso, de a pocas." : "Esta es la lista completa."}</p>
+        <p>{words.length} palabras. {group >= groups.length ? "Ya las viste todas: desde mañana vuelven en el repaso, unas pocas cada vez." : "Esta es la lista completa."}</p>
         <WordList words={words} />
         <div className="actions-bottom">
           {group >= groups.length
@@ -83,7 +83,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
 function Card({ word: w, card, example, first, total, onNext, onList }: { word: Word; card?: WordCard; example?: PackSentence; first: boolean; total: number; onNext: () => void; onList: () => void }) {
   return (
     <div className="item">
-      {first && <p className="eyebrow">{total} palabras nuevas, de a pocas: primero las conoces y enseguida las practicas.</p>}
+      {first && <p className="eyebrow">{total} palabras nuevas, en grupos pequeños: primero las conoces y enseguida las practicas.</p>}
       <section className="wordcard" aria-label="Palabra nueva">
         {card?.e && <p className="pic" aria-hidden="true">{card.e}</p>}
         <p className="form" lang="it">{withArticle(w.form, w.art)}</p>
