@@ -209,3 +209,15 @@ test("/ping dice qué modelo responde y nunca muestra la clave", async () => {
   assert.deepEqual(JSON.parse(body), { ok: true, model: "modelo-rapido" });
   assert.ok(!body.includes("clave-secreta"));
 });
+
+test("cada error trae por qué pasó y cómo mejorarlo, si la IA los da", async () => {
+  const env = envWith({ verdict: "incorrecta", explanation: "x", issues: [{ kind: "error", fragment: "ho che", fix: "devo", note: "n", why: "Calco de «tengo que».", tip: "Tener que = dovere." }, { kind: "error", fragment: "andare", fix: "va", note: "n" }] });
+  const r = await (await worker.fetch(req("/check", { es: "Tengo que ir", refs: ["Devo andare"], answer: "ho che andare" }), env)).json();
+  assert.equal(r.issues[0].why, "Calco de «tengo que».");
+  assert.equal(r.issues[0].tip, "Tener que = dovere.");
+  assert.ok(!("why" in r.issues[1]) && !("tip" in r.issues[1]));
+  const env2 = envWith({ errors: [{ fragment: "ho andato", fix: "sono andato", rule: "r", why: "En español siempre «he».", tip: "Verbos de movimiento: essere." }], corrected: "" });
+  const c = await (await worker.fetch(req("/correct", { text: "Ieri ho andato a scuola.", level: "A2" }), env2)).json();
+  assert.equal(c.errors[0].why, "En español siempre «he».");
+  assert.equal(c.errors[0].tip, "Verbos de movimiento: essere.");
+});

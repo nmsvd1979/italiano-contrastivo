@@ -37,10 +37,14 @@ const CHECK_SYSTEM = [
   "- «cambia el sentido»: palabras de la respuesta que dicen otra cosa que el español; «fragment» las copia EXACTAMENTE de la respuesta.",
   "- «falta»: algo del español que la respuesta no dice; «fragment» es lo que falta, en italiano.",
   "«fix» es cómo queda bien esa parte (en italiano) y «note» una pista breve en español neutro, tuteando.",
-  'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","ok":"qué parte de la respuesta sí está bien, una frase (vacío si nada)","issues":[{"kind":"error|sobra|cambia el sentido|falta","fragment":"...","fix":"...","note":"..."}],"correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
+  "«why» explica POR QUÉ pasó, en una frase: qué del español llevó al error (calco, falso amigo, preposición, essere/avere, género) o qué regla del italiano no se cumplió.",
+  "«tip» dice CÓMO NO VOLVER A FALLAR, en una frase: una regla corta, un contraste con el español o un ejemplo breve en italiano.",
+  'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","ok":"qué parte de la respuesta sí está bien, una frase (vacío si nada)","issues":[{"kind":"error|sobra|cambia el sentido|falta","fragment":"...","fix":"...","note":"...","why":"...","tip":"..."}],"correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
 ].join("\n");
 
 const KINDS = ["error", "sobra", "cambia el sentido", "falta"];
+/** «Por qué te equivocaste» y «cómo mejorarlo», solo si la IA los dio (no se envían vacíos). */
+const whyTip = (e) => { const why = text(e?.why, 300), tip = text(e?.tip, 300); return { ...(why ? { why } : {}), ...(tip ? { tip } : {}) }; };
 
 const correctSystem = (level) => [
   `Eres un corrector de italiano para una persona hispanohablante que estudia nivel ${level}.`,
@@ -51,8 +55,9 @@ const correctSystem = (level) => [
   "4. «fragment» debe copiar EXACTAMENTE las palabras del texto del alumno que contienen el error (pocas palabras).",
   "5. «rule» es una pista breve en español neutro, tuteando, que ayude a corregir sin decir la solución.",
   "6. «corrected» es el texto completo con SOLO esos errores corregidos.",
+  "6b. «why»: POR QUÉ pasó, una frase (qué del español llevó al error o qué regla no se cumplió). «tip»: CÓMO NO VOLVER A FALLAR, una frase con una regla corta o un ejemplo breve.",
   "7. Si el texto no tiene errores, devuelve errors vacío y corrected igual al texto.",
-  'Responde SOLO con JSON: {"errors":[{"fragment":"...","fix":"...","rule":"..."}],"corrected":"...","comment":"opcional, una frase"}',
+  'Responde SOLO con JSON: {"errors":[{"fragment":"...","fix":"...","rule":"...","why":"...","tip":"..."}],"corrected":"...","comment":"opcional, una frase"}',
 ].join("\n");
 
 function cors(env, origin) {
@@ -103,7 +108,7 @@ async function askExternal(env, messages, { json: wantJson, max_tokens }) {
 }
 
 /** Texto del modelo: primero el proveedor externo (si hay); si falla, Workers AI. */
-async function complete(env, messages, opts = { json: true, max_tokens: 700 }) {
+async function complete(env, messages, opts = { json: true, max_tokens: 1000 }) {
   if (externalOn(env)) {
     try { return await askExternal(env, messages, opts); }
     catch (e) { console.log(JSON.stringify({ fallback: "workers-ai", why: String(e?.message ?? e).slice(0, 80) })); }   // sin el texto del alumno
@@ -125,7 +130,7 @@ export async function check(env, body) {
   if (!out || !["correcta", "incorrecta", "dudosa"].includes(out.verdict)) return { verdict: "dudosa", explanation: "La IA no dio una respuesta clara." };
   // Las partes marcadas deben estar de verdad en la respuesta (salvo «falta», que es lo que no está): si la IA inventa una cita, se descarta.
   const issues = out.verdict === "correcta" ? [] : (Array.isArray(out.issues) ? out.issues : [])
-    .map((e) => ({ kind: e?.kind, fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), note: text(e?.note, 300) }))
+    .map((e) => ({ kind: e?.kind, fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), note: text(e?.note, 300), ...whyTip(e) }))
     .filter((e) => KINDS.includes(e.kind) && e.fragment && (e.kind === "falta" || answer.includes(e.fragment)))
     .slice(0, 3);
   const ok = out.verdict === "correcta" ? "" : text(out.ok, 300);
@@ -145,7 +150,7 @@ export async function correct(env, body) {
   if (!out) return { error: "La IA no dio una respuesta clara. Inténtalo de nuevo." };
   // Solo se muestran errores cuyo fragmento está de verdad en el texto: si la IA inventa una cita, se descarta.
   const errors = (Array.isArray(out.errors) ? out.errors : [])
-    .map((e) => ({ fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), rule: text(e?.rule, 300) }))
+    .map((e) => ({ fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), rule: text(e?.rule, 300), ...whyTip(e) }))
     .filter((e) => e.fragment && e.fix && e.fragment !== e.fix && t.includes(e.fragment))
     .slice(0, 3);
   // replaceAll: si el mismo error aparece dos veces, se corrige en las dos (antes solo la primera; diagnóstico I-7).

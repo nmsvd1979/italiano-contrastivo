@@ -25,15 +25,17 @@ export async function checkCached(es: string, refs: string[], answer: string): P
  */
 export function AiExplain({ es, refs, answer }: { es: string; refs: string[]; answer: string }) {
   const [state, setState] = useState<{ verdict: CheckVerdict } | { error: string } | null>(null);
+  const [attempt, setAttempt] = useState(0);
   useEffect(() => {
     if (!loadAi()) return;
     let alive = true;
+    setState(null);
     checkCached(es, refs, answer).then((verdict) => { if (alive) setState({ verdict }); }, (e) => { if (alive) setState({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); });
     return () => { alive = false; };
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [attempt]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!loadAi()) return null;
-  if (!state) return <p className="note">La IA está analizando tu respuesta…</p>;
-  if ("error" in state) return <p className="note"><small>La IA no pudo explicar este error: {state.error}</small></p>;
+  if (!state) return <p className="note" role="status">La IA está analizando tu respuesta: qué falló, por qué y cómo mejorarlo…</p>;
+  if ("error" in state) return <p className="note" role="alert"><small>La IA no pudo explicar este error: {state.error}</small> <button type="button" className="mini" onClick={() => setAttempt((n) => n + 1)}>Reintentar</button></p>;
   return <AiAnalysis verdict={state.verdict} answer={answer} canOverride={false} />;
 }
 
@@ -56,7 +58,9 @@ export function AiAnalysis({ verdict: v, answer, canOverride = true }: { verdict
           {issues.map((e, i) => (
             <li key={i}><strong>{KIND_LABEL[e.kind]}:</strong>{" "}
               {e.kind === "falta" ? <span lang="it">«{e.fix || e.fragment}»</span> : <><span lang="it">«{e.fragment}»</span>{e.fix && <> → <span lang="it">«{e.fix}»</span></>}</>}
-              {e.note && <><br /><small>{e.note}</small></>}</li>
+              {e.note && !e.why && <><br /><small>{e.note}</small></>}
+              {e.why && <><br /><small><strong>Por qué:</strong> {e.why}</small></>}
+              {e.tip && <><br /><small><strong>Cómo mejorarlo:</strong> {e.tip}</small></>}</li>
           ))}
         </ol>
       )}

@@ -63,12 +63,13 @@ async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 
 }
 
 /** Una parte de la respuesta según la IA: lo que está mal, sobra o dice otra cosa (citado de la respuesta) o lo que falta. */
-export type CheckIssue = { kind: "error" | "sobra" | "cambia el sentido" | "falta"; fragment: string; fix: string; note: string };
+/** `why`: por qué te equivocaste (qué del español te llevó ahí); `tip`: cómo no volver a fallar. Llegan solo si la IA los da. */
+export type CheckIssue = { kind: "error" | "sobra" | "cambia el sentido" | "falta"; fragment: string; fix: string; note: string; why?: string; tip?: string };
 export type CheckVerdict = { verdict: "correcta" | "incorrecta" | "dudosa"; explanation: string; correction?: string; ok?: string; issues?: CheckIssue[] };
 /** ¿Tu traducción también es correcta? La IA compara con el español y con las respuestas guardadas. */
 export const checkAnswer = (es: string, refs: string[], answer: string) => call<CheckVerdict>("/check", { es, refs, answer });
 
-export type AiError1 = { fragment: string; fix: string; rule: string };
+export type AiError1 = { fragment: string; fix: string; rule: string; why?: string; tip?: string };
 export type Correction = { errors: AiError1[]; corrected: string; comment?: string };
 /** Corrección de un texto libre: como máximo 3 errores, cada uno con el fragmento exacto, la forma correcta y una pista. */
 export const correctText = (text: string, level: string, task?: string) => call<Correction>("/correct", { text, level, task });

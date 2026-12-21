@@ -21,7 +21,7 @@ describe("la IA explica cada error", () => {
     vi.stubGlobal("fetch", f);
     view();
     fireEvent.click(screen.getByText("Ho un zio ricco."));
-    expect(screen.getByText("La IA está analizando tu respuesta…")).toBeTruthy();
+    expect(screen.getByText(/La IA está analizando tu respuesta/)).toBeTruthy();
     expect(await screen.findByText(/La IA dice: ve un posible error/)).toBeTruthy();
     const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit];
     expect(url).toBe(`${DEFAULT_AI_URL}/check`);
@@ -42,5 +42,19 @@ describe("la IA explica cada error", () => {
     fireEvent.click(screen.getByText("Ho un zio ricco."));
     await new Promise((r) => setTimeout(r, 50));
     expect(f).not.toHaveBeenCalled();
+  });
+  it("explica por qué te equivocaste y cómo mejorarlo; si falla, deja reintentar", async () => {
+    const full = { ...verdict, issues: [{ ...verdict.issues[0], why: "En español no cambia el artículo ante z.", tip: "Ante z, s+consonante, gn, ps: uno." }] };
+    const f = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify({ error: "La IA no está disponible ahora" }), { status: 503 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify(full), { status: 200 }));
+    vi.stubGlobal("fetch", f);
+    view();
+    fireEvent.click(screen.getByText("Ho un zio ricco."));
+    fireEvent.click(await screen.findByRole("button", { name: "Reintentar" }));
+    expect(await screen.findByText("En español no cambia el artículo ante z.")).toBeTruthy();
+    expect(screen.getByText("Ante z, s+consonante, gn, ps: uno.")).toBeTruthy();
+    expect(screen.getByText("Por qué:")).toBeTruthy();
+    expect(screen.getByText("Cómo mejorarlo:")).toBeTruthy();
+    expect(f).toHaveBeenCalledTimes(2);
   });
 });

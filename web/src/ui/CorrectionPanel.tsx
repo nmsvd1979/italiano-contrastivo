@@ -114,7 +114,7 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
       <h2>Corregir con IA</h2>
       <p><small>Marca hasta 3 errores, los más importantes. Es una IA, no un nativo: puede equivocarse.</small></p>
       <p><button type="button" className="primary" disabled={state !== null && "busy" in state} onClick={() => void run()}>{state && "busy" in state ? "Corrigiendo…" : result ? "Corregir de nuevo" : "Corregir con IA"}</button></p>
-      {state && "error" in state && <p role="alert" className="alert">{state.error}</p>}
+      {state && "error" in state && <p role="alert" className="alert">{state.error} <button type="button" className="mini" onClick={() => void run()}>Reintentar</button></p>}
       {result && of !== text && <p><small>Cambiaste el texto: toca «Corregir de nuevo» para comprobar si quedó bien.</small></p>}
       {result && (
         <div role="status">
@@ -124,7 +124,9 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
             <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>
             <ol>
               {result.errors.map((e, i) => (
-                <li key={i}><span lang="it">«{e.fragment}»</span>{shown && <> → <strong lang="it">{e.fix}</strong></>}<br /><small>{e.rule}</small></li>
+                <li key={i}><span lang="it">«{e.fragment}»</span>{shown && <> → <strong lang="it">{e.fix}</strong></>}<br /><small>{e.rule}</small>
+                  {shown && e.why && <><br /><small><strong>Por qué:</strong> {e.why}</small></>}
+                  {shown && e.tip && <><br /><small><strong>Cómo mejorarlo:</strong> {e.tip}</small></>}</li>
               ))}
             </ol>
             {!shown ? <p><button type="button" onClick={() => setShown(true)}>Ver la solución</button></p> : (
