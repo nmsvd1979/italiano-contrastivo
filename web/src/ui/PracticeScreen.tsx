@@ -22,6 +22,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section aria-label="Hablar">
         <div className="top"><h2>Hablar</h2><Tag strand="salida" /></div>
         <p><a className="button block" href="#/hablar">Juegos de roles, tareas y frases</a></p>
+        <p><a className="button block" href="#/conversar">Conversar con la IA: charla libre sobre una situación, con tus errores explicados</a></p>
       </section>
       <section aria-label="Escribir">
         <div className="top"><h2>Escribir</h2><Tag strand="salida" /></div>
