@@ -964,3 +964,10 @@ El usuario probó el botón 🎙 (reconocimiento propio de Safari) en su iPhone 
 - Las consultas con IA al cuaderno se agotan por tiempo; se lee el texto de las fuentes con `source_get_content`.
 - Los enlaces y licencias marcados «verificar» en el plan no están confirmados.
 - Las duraciones de las fases son estimaciones de trabajo, no mediciones.
+
+### 81. 2026-12-21 · Arreglos de la revisión multiperspectiva
+- Hecho (plan `planes/2026-12-21-arreglos-revision-multiperspectiva.md`): glosas y explicaciones sin IPA; intro del acento; teclado oculta la barra; filtro de principiante solo en m01; unidad u126 de partitivo (75 unidades A1, huella actualizada); examen y prueba final con la IA como juez de traducciones distintas y sin pistas; cronómetro informativo en el hito; enlace a Conversar.
+- Descartado tras comprobar: carga de 16,7 MB (son ~1,6 MB comprimidos), variedad de «Quanti X hai?», mínimo de palabras (ya existía).
+- Diferido: requisitos A2 parciales (g01, g26, g28, g29, g35, g39, g45), bloque de escucha con varias voces, oral cronometrado.
+- Suites: pytest 1726/1 omitida, tsc, web 2500, raíz 29, Worker 27 (`node --test worker/test/index.test.js`).
+- Sin probar: iPhone, teclado real, audio nuevo; nada revisado por nativo.
