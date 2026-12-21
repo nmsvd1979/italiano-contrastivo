@@ -3,8 +3,9 @@ import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { Reading, ReadingWord } from "../content/load";
 import { aboveLevel, ReadingStep } from "./ReadingStep";
+import { setAiOff } from "../state/ai";
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); setAiOff(false); });
 const readings: Reading[] = JSON.parse(readFileSync("public/content/readings.json", "utf8"));
 const reading = readings.find((r) => r.id === "rd_zaino")!;
 const words: Record<string, ReadingWord> = JSON.parse(readFileSync("public/content/reading_words.json", "utf8"));
@@ -98,6 +99,7 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     questions: [{ prompt_es: "¿Quién lee?", options: ["Marco", "Anna", "Luca"], answer: 0 }, { prompt_es: "¿Dónde está el libro?", options: ["En la mesa", "En la silla", "En el piso"], answer: 0, evidence: 0 }],
   } as unknown as Reading);
   it("la pregunta con frase de respaldo se responde escribiendo y se compara con la frase del texto", () => {
+    setAiOff(true);
     const done = vi.fn();
     render(<ReadingStep reading={mk()} writeAnswer onFinish={done} />);
     fireEvent.click(screen.getByText(/Ya lo leí: preguntas/));
@@ -112,6 +114,25 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     expect(screen.getByText(/Revisa «in il»/)).toBeTruthy();                             // el detector avisa del error típico
     fireEvent.click(screen.getByText("Dije lo mismo"));
     expect(done).toHaveBeenCalledWith(2, 2);
+  });
+  it("con la IA, tu respuesta escrita se revisa sola: qué falla, y al ver la solución, por qué y cómo mejorarlo", async () => {
+    const fetchMock = vi.fn(async (_url: string, init: RequestInit) => {
+      expect(JSON.parse(init.body as string)).toMatchObject({ text: "Il libro è in il tavolo.", task: "Responder a: ¿Dónde está el libro?" });
+      return new Response(JSON.stringify({ errors: [{ fragment: "in il", fix: "sul", rule: "«su» + «il» se une.", why: "En español «en el» no se une.", tip: "Une siempre su + il." }], corrected: "Il libro è sul tavolo." }), { status: 200 });
+    });
+    vi.stubGlobal("fetch", fetchMock);
+    render(<ReadingStep reading={mk()} writeAnswer onFinish={() => undefined} />);
+    fireEvent.click(screen.getByText(/Ya lo leí: preguntas/));
+    fireEvent.click(screen.getByRole("button", { name: "Marco" }));
+    fireEvent.click(screen.getByText("Continuar"));
+    fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
+    fireEvent.click(screen.getByText("Ver la frase del texto"));
+    expect(screen.getByText("Tu respuesta, revisada con IA")).toBeTruthy();
+    expect(await screen.findByText("«su» + «il» se une.")).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Ver la solución" }));
+    expect(screen.getByText("En español «en el» no se une.")).toBeTruthy();
+    expect(screen.queryByText("Guardar para repasar")).toBeNull();                       // aquí no hay repaso que guardar
+    expect(fetchMock).toHaveBeenCalledTimes(1);
   });
   it("fuera de la Entrada, la misma pregunta sigue siendo de elegir", () => {
     render(<ReadingStep reading={mk()} onFinish={() => undefined} />);

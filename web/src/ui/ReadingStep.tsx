@@ -9,6 +9,8 @@ import { SpeakButton } from "./SpeakButton";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
 import { detectErrors } from "../writing/detect";
+import { AiCorrection } from "./CorrectionPanel";
+import { loadAi } from "../state/ai";
 
 /**
  * «Lectura»: un texto real de un libro abierto, con audio y traducción de cada oración (marcada como traducción de IA),
@@ -165,7 +167,8 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               <p className="answer" lang="it">{model.it}</p>
               <p className="why">{model.es}</p>
               {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
-              <p className="why">La app no puede corregir una frase libre: compara tú. No hace falta que sea igual, sino que diga lo mismo.</p>
+              <p className="why">No hace falta que sea igual, sino que diga lo mismo.{loadAi() ? " Abajo, la IA revisa tu italiano." : " Compara tú."}</p>
+              {loadAi() && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} auto title="Tu respuesta, revisada con IA" />}
               <div className="acts">
                 <button type="button" className="primary" onClick={() => advance(true)}>Dije lo mismo</button>
                 <button type="button" onClick={() => advance(false)}>No lo tenía</button>
