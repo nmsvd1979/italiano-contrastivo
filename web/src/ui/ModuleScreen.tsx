@@ -24,6 +24,9 @@ export function moduleAction(view: ModuleView, pack: ContentPack, samples: Sampl
   return { href: `#/modulo/${view.module.id}/${view.next}`, label: `${MODULE_STEP_LABEL[view.next]} · ${formatDuration(MODULE_STEP_SECONDS[view.next as ModuleStepId])}` };
 }
 
+/** La primera unidad de sonidos (c y g): su módulo ofrece también la práctica de vocales y acento. */
+const FIRST_SOUND_UNIT = "u18";
+
 /** Un módulo: lo que sabrás hacer y sus etapas (Entrada, Lecciones, Textos reales si los tiene, Salida, Fluidez, Cierre) como línea de tiempo. */
 export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: ContentPack; store?: Store }) {
   const { module } = view;
@@ -102,6 +105,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
         <ul>{module.can_do_es.map((c) => <li key={c}>{c}</li>)}</ul>
       </details>
       {view.state !== "locked" && <p><a className="button block" href={`#/conversar/${module.id}`}>Conversar con la IA sobre esto (opcional)</a></p>}
+      {view.state !== "locked" && module.units.includes(FIRST_SOUND_UNIT) && <p><a className="button block" href="#/acento">Vocales y acento: dónde cae el golpe de voz (opcional)</a></p>}
       {store && view.state !== "locked" && <PartnerTalk module={module} store={store} done={view.progress.done} doneUnits={view.units.filter((u) => u.state === "completed").length} />}
       {view.state !== "locked" && <ModuleAudio module={module} pack={pack} />}
       {view.progress.testBest !== null && <p><small>Mejor nota en la prueba de cierre: {Math.round(view.progress.testBest * 100)} %.</small></p>}

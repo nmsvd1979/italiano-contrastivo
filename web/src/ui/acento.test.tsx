@@ -34,10 +34,17 @@ describe("tanda", () => {
 });
 
 describe("pantalla", () => {
+  it("antes de la primera tanda explica las vocales y la regla del acento", () => {
+    render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={memoryStore()} seed={7} />);
+    expect(screen.getByText("Vocales y acento")).toBeTruthy();
+    expect(screen.getByText(/la tilde solo se escribe cuando cae en la última/)).toBeTruthy();
+    expect(screen.queryByText("¡Bien oído!")).toBeNull();
+  });
   const optionButtons = () => screen.getAllByRole("button").filter((b) => b.querySelector("strong") && !b.textContent?.startsWith("🔊"));
   it("elegir la sílaba italiana da respuesta inmediata y anota el intento del tema del acento", async () => {
     const store = memoryStore();
     render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={store} seed={7} />);
+    fireEvent.click(screen.getByText("Empezar"));
     const first = buildStressRound(words, 7)[0];
     const right = optionButtons().find((b) => b.querySelector("strong")!.textContent === first.word.right[1].toUpperCase() && b.textContent!.toLowerCase() === first.word.it.toLowerCase())!;   // la sílaba tónica va en mayúsculas
     fireEvent.click(optionButtons()[first.rightFirst ? 0 : 1]);
@@ -49,6 +56,7 @@ describe("pantalla", () => {
   });
   it("al fallar lo dice y muestra la comparación con el español", () => {
     render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={memoryStore()} seed={7} />);
+    fireEvent.click(screen.getByText("Empezar"));
     const first = buildStressRound(words, 7)[0];
     fireEvent.click(optionButtons()[first.rightFirst ? 1 : 0]);
     expect(screen.getByText("El acento va en otra sílaba")).toBeTruthy();
