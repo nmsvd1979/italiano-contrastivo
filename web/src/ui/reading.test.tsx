@@ -14,7 +14,7 @@ describe("diálogos y audio de la lectura", () => {
   it("en un diálogo se ve quién habla (hay preguntas que lo necesitan)", () => {
     const first = poste.sentences.find((s) => s.speaker)!;
     render(<ReadingStep reading={poste} onFinish={() => undefined} />);
-    expect(screen.getAllByText(`${first.speaker}:`).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(first.speaker!).length).toBeGreaterThan(0);
   });
   it("se puede oír sin ver la traducción: «Escuchar todo» y un botón por frase, y la traducción sigue oculta", () => {
     render(<ReadingStep reading={poste} onFinish={() => undefined} />);

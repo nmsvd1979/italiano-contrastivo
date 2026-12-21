@@ -49,13 +49,14 @@ function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; o
         </div>
       )}
       {step.kind === "dialogue" && (
-        <div className="ask">
+        <>
           <p className="eyebrow">Completa el diálogo: ¿qué responde {step.speaker ?? "la otra persona"}?</p>
-          <div className="reading chat">
-            {step.context.map((c, k) => <p key={k} className="line" data-side="l"><span className="bubble"><small className="speaker">{c.speaker}</small> <span lang="it">{c.it}</span></span></p>)}
-            <p className="line" data-side="r"><span className="bubble"><small className="speaker">{step.speaker}</small> <span lang="it">{picked ? right : "…"}</span></span></p>
+          <div className="reading chat rp-thread">
+            {step.context.map((c, k) => <div key={k} className="line" data-side="l"><span className="speaker">{c.speaker}</span><div className="bubble"><span lang="it" className="it">{c.it}</span></div></div>)}
+            <div className="line" data-side="r"><span className="speaker">{step.speaker}</span>
+              <div className={picked ? "bubble" : "bubble rp-cue"}>{picked ? <span lang="it" className="it">{right}</span> : <span className="rp-label">Elige abajo la respuesta</span>}</div></div>
           </div>
-        </div>
+        </>
       )}
       <ul className="options">
         {step.options.map((o) => (

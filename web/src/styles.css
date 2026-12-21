@@ -754,3 +754,14 @@ main.rp-chat { padding-bottom: 150px; }
 .rp-note { font-size: var(--t-cap); color: var(--muted); margin: 0; text-align: center; }
 .rp-rate { display: flex; gap: var(--sp2); }
 .rp-rate button { flex: 1; min-height: 52px; }
+
+/* Lectura y «completa el diálogo» con el mismo hilo que el juego de rol (2026-12-20) */
+.listenbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp2); margin: 0 0 var(--sp2); }
+.listenbar .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); font-size: var(--t-sm); font-weight: 600; cursor: pointer; }
+.listenbar .chip:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.listenbar .chip input { margin: 0; accent-color: var(--accent); }
+.rd-hint { font-size: var(--t-cap); color: var(--muted); margin: 0 0 var(--sp2); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.reading.chat .speaker { color: var(--muted); font-weight: 600; }
+.reading.chat .bubble .mini { min-height: 36px; min-width: 36px; }
+.rp-thread + .options, .item > .rp-thread { margin-bottom: var(--sp4); }
