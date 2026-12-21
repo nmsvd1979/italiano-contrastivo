@@ -101,6 +101,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
         <summary>Al terminar sabrás</summary>
         <ul>{module.can_do_es.map((c) => <li key={c}>{c}</li>)}</ul>
       </details>
+      {view.state !== "locked" && <p><a className="button block" href={`#/conversar/${module.id}`}>Conversar con la IA sobre esto (opcional)</a></p>}
       {store && view.state !== "locked" && <PartnerTalk module={module} store={store} done={view.progress.done} doneUnits={view.units.filter((u) => u.state === "completed").length} />}
       {view.state !== "locked" && <ModuleAudio module={module} pack={pack} />}
       {view.progress.testBest !== null && <p><small>Mejor nota en la prueba de cierre: {Math.round(view.progress.testBest * 100)} %.</small></p>}

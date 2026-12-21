@@ -765,3 +765,22 @@ main.rp-chat { padding-bottom: 150px; }
 .reading.chat .speaker { color: var(--muted); font-weight: 600; }
 .reading.chat .bubble .mini { min-height: 36px; min-width: 36px; }
 .rp-thread + .options, .item > .rp-thread { margin-bottom: var(--sp4); }
+
+/* Conversar con la IA: el mismo hilo del juego de rol; tu mensaje lleva debajo la corrección */
+main.chat-ai { padding-bottom: 210px; }
+.chat-ai .note { margin: 0 0 var(--sp2); }
+.chat-tools { display: flex; gap: 6px; margin-top: 6px; }
+.chat-fix { margin-top: 6px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--card); border-radius: 4px 12px 12px 4px; max-width: 100%; text-align: left; }
+.chat-fix p { margin: 0 0 4px; font-size: 15px; line-height: 1.35; }
+.chat-fix .now span[lang] { display: block; font-family: var(--serif); font-size: 17px; }
+.chat-err s { color: var(--muted); }
+.chat-err details { font-size: 14px; }
+.chat-input { display: flex; gap: var(--sp2); align-items: stretch; }
+.chat-input textarea { flex: 1; font-size: 17px; min-height: 52px; resize: none; }
+.chat-row { display: flex; gap: var(--sp2); }
+.chat-row button { flex: 1; min-height: 48px; }
+.chat-pick { list-style: none; padding: 0; display: grid; gap: var(--sp2); }
+.chat-fixes { list-style: none; padding: 0; }
+.chat-fixes li { padding: var(--sp2) 0; border-bottom: 1px solid var(--line); }
+.chat-fixes .was { text-decoration: line-through; color: var(--muted); margin: 0; }
+.chat-fixes .now { font-family: var(--serif); font-size: 18px; margin: 2px 0 6px; }

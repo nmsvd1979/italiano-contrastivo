@@ -22,4 +22,4 @@ export function TabBar({ hash }: { hash: string }) {
 }
 
 /** Pantallas de trabajo: sin menú ni distracciones. */
-export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|repaso|debiles|diferida|real|habla\/|leer\/|capsula\/|ubicacion|hito\/)/.test(hash);
+export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|repaso|debiles|diferida|real|habla\/|leer\/|capsula\/|conversar\/|ubicacion|hito\/)/.test(hash);

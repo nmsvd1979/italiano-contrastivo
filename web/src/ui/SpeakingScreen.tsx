@@ -60,6 +60,9 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
           <p><button type="button" className="block" onClick={() => setView({ kind: "agenda" })}>¿Qué día nos vemos?</button></p>
         </>
       )}
+      <h2>Conversar con la IA</h2>
+      <p><small>Una charla libre en una situación de la ruta: la IA te contesta en italiano de tu nivel y te corrige cada mensaje. Escribes o hablas.</small></p>
+      <p><a className="button block" href="#/conversar">Elegir una situación</a></p>
       <h2>Juegos de roles</h2>
       <p><small>Un diálogo real: la app dice una voz y tú respondes la otra, mirando solo el español.</small></p>
       {(() => {

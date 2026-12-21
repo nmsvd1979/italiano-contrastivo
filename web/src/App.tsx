@@ -34,6 +34,7 @@ import { weekTotals } from "./state/strands";
 import { planSession } from "./state/dayplan";
 import { isPreview, PREVIEW_DB, REAL_DB, setPreview } from "./state/preview";
 import { WriteScreen } from "./ui/WriteScreen";
+import { ChatScreen } from "./ui/ChatScreen";
 import { WeakScreen } from "./ui/WeakScreen";
 import { DeferredScreen } from "./ui/DeferredScreen";
 import { FreeReadingScreen, LeerMasScreen } from "./ui/LeerMasScreen";
@@ -195,6 +196,7 @@ export function App() {
         : hash.startsWith("#/leer/") ? <FreeReadingScreen key={hash} pack={ready.pack} store={ready.store} id={hash.slice("#/leer/".length)} />
         : hash === "#/practicar" ? <Practice {...ready} />
         : hash === "#/progreso" ? <Progress {...ready} />
+        : hash === "#/conversar" || hash.startsWith("#/conversar/") ? <ChatScreen key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/conversar/".length) || undefined} />
         : hash === "#/hablar" ? <SpeakingScreen pack={ready.pack} store={ready.store} />
         : hash === "#/biblioteca" || hash.startsWith("#/biblioteca/") ? <LibraryScreen pack={ready.pack} store={ready.store} focus={hash.slice("#/biblioteca/".length) || undefined} />
         : hash === "#/prueba-dictado" ? <DictationTestScreen pack={ready.pack} />

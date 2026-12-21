@@ -74,6 +74,11 @@ export type Correction = { errors: AiError1[]; corrected: string; comment?: stri
 /** Corrección de un texto libre: como máximo 3 errores, cada uno con el fragmento exacto, la forma correcta y una pista. */
 export const correctText = (text: string, level: string, task?: string) => call<Correction>("/correct", { text, level, task });
 
+/** Un error de tu último mensaje en la conversación: qué falla, cómo queda, por qué y cómo mejorarlo. */
+export type ChatError = { fragment: string; fix: string; why?: string; tip?: string };
+export type ChatReply = { reply: string; reply_es: string; errors: ChatError[]; corrected?: string; done: boolean };
+export const chatTurn = (body: { level: string; situation: string; goals: string[]; history: { who: "ai" | "me"; it: string }[] }) => call<ChatReply>("/chat", body);
+
 export const pingAi = (cfg: AiConfig) => call<{ ok: boolean; model: string }>("/ping", {}, cfg, 15000);
 
 /** Dónde está el fragmento como palabras completas («a» no se marca dentro de «Roma»); si no aparece así, donde aparezca. */
