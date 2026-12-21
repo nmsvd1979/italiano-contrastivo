@@ -3167,5 +3167,725 @@
   "k": "regular",
   "r": "ue-o",
   "n": "vuelo→volo: ue→o"
+ },
+ "arrabbiato": {
+  "k": "regular",
+  "r": "doble",
+  "n": "rabia→rabbia"
+ },
+ "arrabbiata": {
+  "k": "regular",
+  "r": "doble",
+  "n": "rabia→rabbia"
+ },
+ "arrabbiati": {
+  "k": "regular",
+  "r": "doble",
+  "n": "rabia→rabbia"
+ },
+ "preoccupato": {
+  "k": "transparente"
+ },
+ "preoccupata": {
+  "k": "transparente"
+ },
+ "preoccupati": {
+  "k": "transparente"
+ },
+ "annoiato": {
+  "k": "opaca"
+ },
+ "annoiata": {
+  "k": "opaca"
+ },
+ "sorpreso": {
+  "k": "transparente"
+ },
+ "sorpresi": {
+  "k": "transparente"
+ },
+ "spaventato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "espantado→spaventato: es→s, p→v"
+ },
+ "spaventata": {
+  "k": "regular",
+  "r": "otro",
+  "n": "espantada→spaventata: es→s, p→v"
+ },
+ "nervoso": {
+  "k": "transparente"
+ },
+ "nervosa": {
+  "k": "transparente"
+ },
+ "nervosi": {
+  "k": "transparente"
+ },
+ "deluso": {
+  "k": "opaca"
+ },
+ "delusa": {
+  "k": "opaca"
+ },
+ "orgoglioso": {
+  "k": "regular",
+  "r": "otro",
+  "n": "orgullo→orgoglio: u→o, ll→gl"
+ },
+ "orgogliosa": {
+  "k": "regular",
+  "r": "otro",
+  "n": "orgullo→orgoglio: u→o, ll→gl"
+ },
+ "orgogliosi": {
+  "k": "regular",
+  "r": "otro",
+  "n": "orgullo→orgoglio: u→o, ll→gl"
+ },
+ "emozionato": {
+  "k": "regular",
+  "r": "cion-zione",
+  "n": "emoción→emozione"
+ },
+ "emozionata": {
+  "k": "regular",
+  "r": "cion-zione",
+  "n": "emoción→emozione"
+ },
+ "emozioni": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "calmo": {
+  "k": "transparente"
+ },
+ "calma": {
+  "k": "transparente"
+ },
+ "dispiaciuto": {
+  "k": "opaca"
+ },
+ "dispiaciuta": {
+  "k": "opaca"
+ },
+ "soddisfatto": {
+  "k": "regular",
+  "r": "otro",
+  "n": "satisfecho→soddisfatto: sat→sodd, ch→tt"
+ },
+ "soddisfatta": {
+  "k": "regular",
+  "r": "otro",
+  "n": "satisfecha→soddisfatta: sat→sodd, ch→tt"
+ },
+ "imbarazzo": {
+  "k": "opaca"
+ },
+ "coraggio": {
+  "k": "regular",
+  "r": "otro",
+  "n": "coraje→coraggio: j→gg"
+ },
+ "coraggioso": {
+  "k": "regular",
+  "r": "otro",
+  "n": "coraje→coraggio: j→gg"
+ },
+ "coraggiosa": {
+  "k": "regular",
+  "r": "otro",
+  "n": "coraje→coraggio: j→gg"
+ },
+ "nostalgia": {
+  "k": "transparente"
+ },
+ "solitudine": {
+  "k": "regular",
+  "r": "otro",
+  "n": "soledad→solitudine: -dad→-tudine"
+ },
+ "depresso": {
+  "k": "transparente"
+ },
+ "depressa": {
+  "k": "transparente"
+ },
+ "furioso": {
+  "k": "transparente"
+ },
+ "furiosa": {
+  "k": "transparente"
+ },
+ "offeso": {
+  "k": "regular",
+  "r": "doble",
+  "n": "ofendido→offeso"
+ },
+ "offesa": {
+  "k": "regular",
+  "r": "doble",
+  "n": "ofendida→offesa"
+ },
+ "innamorato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "enamorado→innamorato: e→i, d→t"
+ },
+ "innamorata": {
+  "k": "regular",
+  "r": "otro",
+  "n": "enamorada→innamorata: e→i, d→t"
+ },
+ "affetto": {
+  "k": "regular",
+  "r": "doble",
+  "n": "afecto→affetto: ff, ct→tt"
+ },
+ "lacrime": {
+  "k": "regular",
+  "r": "otro",
+  "n": "lágrima→lacrima: g→c"
+ },
+ "sorriso": {
+  "k": "regular",
+  "r": "otro",
+  "n": "sonrisa→sorriso: n→r"
+ },
+ "curiosità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "fortunato": {
+  "k": "transparente"
+ },
+ "fortunata": {
+  "k": "transparente"
+ },
+ "sfortunato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "des-→s-"
+ },
+ "invidiosa": {
+  "k": "regular",
+  "r": "otro",
+  "n": "envidiosa→invidiosa: e→i"
+ },
+ "rabbia": {
+  "k": "regular",
+  "r": "doble",
+  "n": "rabia→rabbia"
+ },
+ "felicità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "tristezza": {
+  "k": "regular",
+  "r": "otro",
+  "n": "tristeza→tristezza: z→zz"
+ },
+ "vergogna": {
+  "k": "regular",
+  "r": "otro",
+  "n": "vergüenza→vergogna: üe→o, nz→gn"
+ },
+ "fiducia": {
+  "k": "opaca"
+ },
+ "ansia": {
+  "k": "transparente"
+ },
+ "nipote": {
+  "k": "opaca"
+ },
+ "nipoti": {
+  "k": "opaca"
+ },
+ "cugini": {
+  "k": "regular",
+  "r": "otro",
+  "n": "primo→cugino: p→c, m→g"
+ },
+ "gemello": {
+  "k": "transparente"
+ },
+ "gemella": {
+  "k": "transparente"
+ },
+ "gemelli": {
+  "k": "transparente"
+ },
+ "gemelle": {
+  "k": "transparente"
+ },
+ "parenti": {
+  "k": "regular",
+  "r": "otro",
+  "n": "parientes→parenti: ie→e"
+ },
+ "parente": {
+  "k": "regular",
+  "r": "ie-e"
+ },
+ "cognato": {
+  "k": "opaca"
+ },
+ "suocera": {
+  "k": "opaca"
+ },
+ "genero": {
+  "k": "opaca"
+ },
+ "patrigno": {
+  "k": "opaca"
+ },
+ "sorellastra": {
+  "k": "opaca"
+ },
+ "fratellino": {
+  "k": "regular",
+  "r": "otro",
+  "n": "hermano→fratello: h→f, -ino = hermanito"
+ },
+ "sorellina": {
+  "k": "opaca"
+ },
+ "vedova": {
+  "k": "regular",
+  "r": "otro",
+  "n": "viuda→vedova: iu→ed"
+ },
+ "orfano": {
+  "k": "regular",
+  "r": "otro",
+  "n": "huérfano→orfano: ue→o"
+ },
+ "adottato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "adoptado→adottato: p→tt"
+ },
+ "coppia": {
+  "k": "opaca"
+ },
+ "matrimonio": {
+  "k": "transparente"
+ },
+ "sposa": {
+  "k": "opaca"
+ },
+ "sposi": {
+  "k": "opaca"
+ },
+ "sposato": {
+  "k": "opaca"
+ },
+ "sposata": {
+  "k": "opaca"
+ },
+ "nonni": {
+  "k": "opaca"
+ },
+ "zii": {
+  "k": "regular",
+  "r": "otro",
+  "n": "tío→zio: t→z"
+ },
+ "sorelle": {
+  "k": "opaca"
+ },
+ "figlie": {
+  "k": "regular",
+  "r": "otro",
+  "n": "hija→figlia: j→gl"
+ },
+ "ragazzi": {
+  "k": "opaca"
+ },
+ "ragazze": {
+  "k": "opaca"
+ },
+ "erede": {
+  "k": "regular",
+  "r": "otro",
+  "n": "heredero→erede: h→∅, d→∅"
+ },
+ "cerimonia": {
+  "k": "transparente"
+ },
+ "nascita": {
+  "k": "opaca"
+ },
+ "adulto": {
+  "k": "transparente"
+ },
+ "single": {
+  "k": "opaca"
+ },
+ "cognome": {
+  "k": "opaca"
+ },
+ "soprannome": {
+  "k": "regular",
+  "r": "otro",
+  "n": "sobrenombre→soprannome: sobre→sopra"
+ },
+ "compleanno": {
+  "k": "opaca"
+ },
+ "invitato": {
+  "k": "transparente"
+ },
+ "invitati": {
+  "k": "transparente"
+ },
+ "ospite": {
+  "k": "regular",
+  "r": "otro",
+  "n": "huésped→ospite: ue→o, h→∅"
+ },
+ "ospiti": {
+  "k": "regular",
+  "r": "otro",
+  "n": "huéspedes→ospiti: ue→o, h→∅"
+ },
+ "femmina": {
+  "k": "regular",
+  "r": "otro",
+  "n": "hembra→femmina: -mbra→-mmina"
+ },
+ "governo": {
+  "k": "regular",
+  "r": "otro",
+  "n": "gobierno→governo: b→v"
+ },
+ "presidente": {
+  "k": "transparente"
+ },
+ "partito": {
+  "k": "regular",
+  "r": "otro",
+  "n": "partido→partito: d→t"
+ },
+ "sindaco": {
+  "k": "opaca"
+ },
+ "parlamento": {
+  "k": "transparente"
+ },
+ "ministro": {
+  "k": "transparente"
+ },
+ "cittadino": {
+  "k": "regular",
+  "r": "otro",
+  "n": "ciudadano→cittadino: iu→itt"
+ },
+ "cittadina": {
+  "k": "regular",
+  "r": "otro",
+  "n": "ciudadana→cittadina: iu→itt"
+ },
+ "cittadini": {
+  "k": "regular",
+  "r": "otro",
+  "n": "ciudadanos→cittadini: iu→itt"
+ },
+ "cittadinanza": {
+  "k": "regular",
+  "r": "otro",
+  "n": "ciudadanía→cittadinanza"
+ },
+ "popolo": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "democrazia": {
+  "k": "regular",
+  "r": "otro",
+  "n": "democracia→democrazia: c→z"
+ },
+ "repubblica": {
+  "k": "transparente"
+ },
+ "tribunale": {
+  "k": "transparente"
+ },
+ "candidato": {
+  "k": "transparente"
+ },
+ "patria": {
+  "k": "transparente"
+ },
+ "bandiera": {
+  "k": "opaca"
+ },
+ "regione": {
+  "k": "transparente"
+ },
+ "municipio": {
+  "k": "transparente"
+ },
+ "ambasciata": {
+  "k": "regular",
+  "r": "otro",
+  "n": "embajada→ambasciata: e→a, j→sc"
+ },
+ "documenti": {
+  "k": "transparente"
+ },
+ "identità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "nazionalità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "tasse": {
+  "k": "regular",
+  "r": "doble",
+  "n": "tasa→tassa"
+ },
+ "regina": {
+  "k": "regular",
+  "r": "otro",
+  "n": "reina→regina: i→g"
+ },
+ "re": {
+  "k": "regular",
+  "r": "otro",
+  "n": "rey→re"
+ },
+ "colloquio": {
+  "k": "opaca"
+ },
+ "disoccupato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "desocupado→disoccupato: des→dis, p→cc"
+ },
+ "disoccupata": {
+  "k": "regular",
+  "r": "otro",
+  "n": "desocupada→disoccupata: des→dis"
+ },
+ "disoccupazione": {
+  "k": "regular",
+  "r": "otro",
+  "n": "desocupación→disoccupazione: des→dis"
+ },
+ "collega": {
+  "k": "transparente"
+ },
+ "colleghi": {
+  "k": "transparente"
+ },
+ "capo": {
+  "k": "opaca"
+ },
+ "impiegata": {
+  "k": "regular",
+  "r": "otro",
+  "n": "empleada→impiegata: e→i, l→g"
+ },
+ "dipendente": {
+  "k": "opaca"
+ },
+ "dipendenti": {
+  "k": "opaca"
+ },
+ "ditta": {
+  "k": "opaca"
+ },
+ "fabbrica": {
+  "k": "regular",
+  "r": "doble",
+  "n": "fábrica→fabbrica"
+ },
+ "riunione": {
+  "k": "regular",
+  "r": "otro",
+  "n": "reunión→riunione: e→i, -ón→-one"
+ },
+ "cliente": {
+  "k": "transparente"
+ },
+ "clienti": {
+  "k": "transparente"
+ },
+ "progetto": {
+  "k": "regular",
+  "r": "otro",
+  "n": "proyecto→progetto: y→g"
+ },
+ "esperienza": {
+  "k": "regular",
+  "r": "otro",
+  "n": "experiencia→esperienza: x→s"
+ },
+ "lavoratore": {
+  "k": "opaca"
+ },
+ "lavoratori": {
+  "k": "opaca"
+ },
+ "carriera": {
+  "k": "transparente"
+ },
+ "promozione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "aumento": {
+  "k": "transparente"
+ },
+ "pensione": {
+  "k": "regular",
+  "r": "otro",
+  "n": "pensión→pensione"
+ },
+ "mestiere": {
+  "k": "opaca"
+ },
+ "professione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "professionista": {
+  "k": "transparente"
+ },
+ "lavori": {
+  "k": "opaca"
+ },
+ "paga": {
+  "k": "opaca"
+ },
+ "infermiere": {
+  "k": "regular",
+  "r": "otro",
+  "n": "enfermero→infermiere: e→i"
+ },
+ "ingegnere": {
+  "k": "regular",
+  "r": "otro",
+  "n": "ingeniero→ingegnere: i→e"
+ },
+ "autista": {
+  "k": "opaca"
+ },
+ "meccanico": {
+  "k": "transparente"
+ },
+ "idraulico": {
+  "k": "opaca"
+ },
+ "elettricista": {
+  "k": "transparente"
+ },
+ "segretario": {
+  "k": "transparente"
+ },
+ "scienziato": {
+  "k": "regular",
+  "r": "otro",
+  "n": "científico→scienziato"
+ },
+ "ricerca": {
+  "k": "opaca"
+ },
+ "esperimento": {
+  "k": "regular",
+  "r": "otro",
+  "n": "experimento→esperimento: x→s"
+ },
+ "laboratorio": {
+  "k": "transparente"
+ },
+ "scoperta": {
+  "k": "opaca"
+ },
+ "invenzione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "tecnologia": {
+  "k": "transparente"
+ },
+ "software": {
+  "k": "transparente"
+ },
+ "cavo": {
+  "k": "regular",
+  "r": "otro",
+  "n": "cable→cavo: bl→v"
+ },
+ "batteria": {
+  "k": "transparente"
+ },
+ "connessione": {
+  "k": "regular",
+  "r": "otro",
+  "n": "conexión→connessione"
+ },
+ "file": {
+  "k": "opaca"
+ },
+ "energia": {
+  "k": "transparente"
+ },
+ "elettricità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "corrente": {
+  "k": "transparente"
+ },
+ "pianeta": {
+  "k": "regular",
+  "r": "pl-pi"
+ },
+ "spazio": {
+  "k": "regular",
+  "r": "otro",
+  "n": "espacio→spazio: c→zz"
+ },
+ "razzo": {
+  "k": "opaca"
+ },
+ "motore": {
+  "k": "transparente"
+ },
+ "fisica": {
+  "k": "transparente"
+ },
+ "matematica": {
+  "k": "transparente"
+ },
+ "metallo": {
+  "k": "regular",
+  "r": "doble",
+  "n": "metal→metallo"
+ },
+ "vetro": {
+  "k": "opaca"
+ },
+ "plastica": {
+  "k": "transparente"
+ },
+ "robot": {
+  "k": "transparente"
+ },
+ "biologia": {
+  "k": "transparente"
+ },
+ "smartphone": {
+  "k": "transparente"
+ },
+ "account": {
+  "k": "opaca"
  }
 }

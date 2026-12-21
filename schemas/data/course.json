@@ -569,6 +569,7 @@
       "units": [
         "u83",
         "u84",
+        "u121",
         "u109",
         "u119"
       ],
@@ -691,7 +692,8 @@
         "u93",
         "u94",
         "u95",
-        "u96"
+        "u96",
+        "u123"
       ],
       "entry_reading": "rd_a2m06_entrada",
       "roleplays": [
@@ -781,7 +783,9 @@
       "units": [
         "u100",
         "u101",
-        "u102"
+        "u102",
+        "u122",
+        "u125"
       ],
       "entry_reading": "rd_a2m08_entrada",
       "roleplays": [
@@ -878,6 +882,7 @@
       "units": [
         "u106",
         "u107",
+        "u124",
         "u120",
         "u114"
       ],
@@ -2856,6 +2861,61 @@
       ],
       "why_here": "Al contar en pasado: «stavo per uscire quando è arrivato Marco». Y en la estación: il treno sta per partire.",
       "ficha_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».\n\nError típico: *Il treno sta a punto di partire → Il treno sta per partire.\n\nTambién es correcto: Sono sul punto di partire."
+    },
+    {
+      "id": "u121",
+      "level": "A2",
+      "title": "Vocabulario: emociones y sentimientos",
+      "goal_es": "Vocabulario: emociones y sentimientos",
+      "codes": [
+        "ERR_VOC_EMOZIONI"
+      ],
+      "why_here": "Contar una anécdota es decir qué pasó y cómo te sentías: estabas nervioso, te quedaste sorprendido, estabas orgullosa.",
+      "ficha_es": "Cómo te sientes: arrabbiato (enojado), preoccupato, annoiato (aburrido), spaventato (asustado), nervoso, deluso (decepcionado, no «iluso»), orgoglioso, emozionato, dispiaciuto (apenado), soddisfatto, innamorato; y los nombres rabbia, tristezza, vergogna, fiducia (confianza), coraggio (valor), nostalgia, felicità, curiosità, ansia. Los adjetivos concuerdan y con «essere» dices cómo estás: sono arrabbiata, siamo preoccupati. Cuidado: imbarazzo no es «embarazo» (eso es gravidanza), sino el apuro de quedar mal; annoiato es el que se aburre y el que aburre es noioso.\n\nPalabras de la unidad: arrabbiato, preoccupato, annoiato, spaventato, nervoso, deluso, orgoglioso, emozionato, dispiaciuto, soddisfatto, innamorato, rabbia, tristezza, vergogna, fiducia, coraggio."
+    },
+    {
+      "id": "u122",
+      "level": "A2",
+      "title": "Vocabulario: familia y celebraciones",
+      "goal_es": "Vocabulario: familia y celebraciones",
+      "codes": [
+        "ERR_VOC_PARENTI"
+      ],
+      "why_here": "Hablar de la infancia y de tu familia: primos, gemelos, abuelos, cumpleaños, bodas.",
+      "ficha_es": "Familia y celebraciones (más allá de A1): nipote (nieto o sobrino), cugini, gemello/a, parenti (los parientes, no los padres: esos son genitori), cognato, suocera, genero (el yerno, no el «género»), patrigno, sorellastra, vedova, orfano, adottato, coppia, matrimonio, sposa, sposato/a, single (soltero), cognome (apellido), compleanno, invitato, nascita. Cuidado: nipote sirve para nieto y para sobrino; nome es el nombre de pila y cognome el apellido.\n\nPalabras de la unidad: nipote, cugini, gemelli, parenti, cognato, suocera, genero, patrigno, vedova, orfano, coppia, matrimonio, sposa, sposato, nonni, compleanno, invitato, nascita, cognome."
+    },
+    {
+      "id": "u123",
+      "level": "A2",
+      "title": "Vocabulario: instituciones y vida política",
+      "goal_es": "Vocabulario: instituciones y vida política",
+      "codes": [
+        "ERR_VOC_POLITICA"
+      ],
+      "why_here": "Los trámites con la oficina del ayuntamiento, la nacionalidad y los impuestos: quién manda y a quién preguntas.",
+      "ficha_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos, no las «tasas» de un banco.\n\nPalabras de la unidad: governo, presidente, partito, sindaco, parlamento, ministro, cittadino, popolo, democrazia, repubblica, tribunale, bandiera, ambasciata, nazionalità, identità, tasse, regina."
+    },
+    {
+      "id": "u124",
+      "level": "A2",
+      "title": "Vocabulario: trabajo y empleo",
+      "goal_es": "Vocabulario: trabajo y empleo",
+      "codes": [
+        "ERR_VOC_IMPIEGO"
+      ],
+      "why_here": "Contar tu experiencia y opinar sobre el trabajo: entrevista, jefe, colegas, sueldo, carrera.",
+      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. Cuidado: «lavori» como nombre son las obras; pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico."
+    },
+    {
+      "id": "u125",
+      "level": "A2",
+      "title": "Vocabulario: tecnología y ciencia",
+      "goal_es": "Vocabulario: tecnología y ciencia",
+      "codes": [
+        "ERR_VOC_SCIENZA"
+      ],
+      "why_here": "Planes, instrucciones y permisos con aparatos: energía, batería, conexión, descubrimientos.",
+      "ficha_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».\n\nPalabras de la unidad: scienziato, ricerca, esperimento, laboratorio, scoperta, invenzione, tecnologia, software, batteria, energia, elettricità, corrente, pianeta, spazio, razzo, motore, fisica, vetro, metallo."
     }
   ],
   "planned": [

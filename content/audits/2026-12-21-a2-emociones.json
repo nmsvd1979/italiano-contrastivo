@@ -1,0 +1,3224 @@
+[
+ {
+  "id": "s_962404",
+  "italiano": "Ha un profondo affetto per suo figlio.",
+  "palabra": "affetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene un profundo afecto por su hijo.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (offeso no concuerda con 'un profondo')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene un profundo afecto por su hijo.",
+   "nivel": "A2",
+   "nota": "sustantivo de sentimiento; sustituta rara (un profondo offeso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4702120",
+  "italiano": "Ho bisogno di affetto.",
+  "palabra": "affetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito afecto.",
+   "nivel": "A1",
+   "nota": "Correcta y natural."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito cariño.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6034164",
+  "italiano": "Tom ha un profondo affetto per Mary.",
+  "palabra": "affetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene un profundo afecto por Mary.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (orgoglioso tras 'un profondo')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene un profundo afecto por Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara (un profondo orgoglioso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2564275",
+  "italiano": "Sono già annoiata.",
+  "palabra": "annoiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ya estoy aburrida.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ya estoy aburrida.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3585217",
+  "italiano": "Tu sembri annoiata.",
+  "palabra": "annoiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Pareces aburrida.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Pareces aburrida.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3797398",
+  "italiano": "Sono così annoiata.",
+  "palabra": "annoiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan aburrida.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan aburrida.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3797396",
+  "italiano": "Sono così annoiato.",
+  "palabra": "annoiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan aburrido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan aburrido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3558758",
+  "italiano": "Lui sembra annoiato.",
+  "palabra": "annoiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él parece aburrido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él parece aburrido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10145314",
+  "italiano": "Sono stanco e annoiato.",
+  "palabra": "annoiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy cansado y aburrido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy cansado y aburrido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1292230",
+  "italiano": "Aspetto con ansia i dettagli.",
+  "palabra": "ansia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Espero los detalles con ansias.",
+   "nivel": "A2",
+   "nota": "'Aspettare con ansia' = esperar con impaciencia; sustituta rara (emozionata)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Espero los detalles con impaciencia.",
+   "nivel": "A2",
+   "nota": "«aspettare con ansia» = esperar con impaciencia, no ansiedad; sustituta rara (con emozionata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5403366",
+  "italiano": "Tom aspettava con ansia.",
+  "palabra": "ansia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom esperaba con ansias.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (invidiosa tras 'con')."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom esperaba con impaciencia.",
+   "nivel": "A2",
+   "nota": "incompleta sola: falta qué esperaba; sustituta rara"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_2470138",
+  "italiano": "È in ansia per la sua sicurezza.",
+  "palabra": "ansia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está angustiado por su seguridad.",
+   "nivel": "A2",
+   "nota": "Correcta; género del sujeto no marcado en italiano; sustituta rara ('in arrabbiata')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está angustiado por su seguridad.",
+   "nivel": "A2",
+   "nota": "sujeto ambiguo (él/ella); sustituta rara (in arrabbiata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4602106",
+  "italiano": "Jane era arrabbiata.",
+  "palabra": "arrabbiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Jane estaba enojada.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (ansia es sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Jane estaba enojada.",
+   "nivel": "A1",
+   "nota": "sustituta rara (era ansia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10253557",
+  "italiano": "È molto arrabbiata ora, vero?",
+  "palabra": "arrabbiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está muy enojada ahora, ¿verdad?",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está muy enojada ahora, ¿verdad?",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2470860",
+  "italiano": "Io sono arrabbiata.",
+  "palabra": "arrabbiata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy enojada.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy enojada.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3076000",
+  "italiano": "Siete ancora arrabbiati?",
+  "palabra": "arrabbiati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Siguen enojados?",
+   "nivel": "A1",
+   "nota": "Correcta; Tatoeba usaba vosotros, reescrita."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Siguen enojados?",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8024499",
+  "italiano": "Perché siete di nuovo arrabbiati?",
+  "palabra": "arrabbiati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Por qué están enojados otra vez?",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Por qué están enojados otra vez?",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4000933",
+  "italiano": "Non eravate arrabbiati?",
+  "palabra": "arrabbiati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿No estaban enojados?",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿No estaban enojados?",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_379256",
+  "italiano": "È molto arrabbiato.",
+  "palabra": "arrabbiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está muy enojado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está muy enojado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_741766",
+  "italiano": "Mio zio è arrabbiato.",
+  "palabra": "arrabbiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi tío está enojado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi tío está enojado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3541514",
+  "italiano": "Sono molto arrabbiato.",
+  "palabra": "arrabbiato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy enojado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy enojado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8709681",
+  "italiano": "È una persona molto calma, vero?",
+  "palabra": "calma",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es una persona muy tranquila, ¿verdad?",
+   "nivel": "A1",
+   "nota": "Calma adjetivo; sustituta rara (curiosità sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es una persona muy tranquila, ¿verdad?",
+   "nivel": "A1",
+   "nota": "sustituta rara (persona molto curiosità)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1912811",
+  "italiano": "Lei preferisce la musica calma, barocca, ad esempio.",
+  "palabra": "calma",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ella prefiere la música tranquila, barroca, por ejemplo.",
+   "nivel": "A2",
+   "nota": "Calma describe música, no emoción; puntuación torpe."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ella prefiere la música tranquila, barroca, por ejemplo.",
+   "nivel": "A2",
+   "nota": "calma describe música, no emoción"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3953810",
+  "italiano": "Io sono calma.",
+  "palabra": "calma",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tranquila.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (tristezza sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tranquila.",
+   "nivel": "A1",
+   "nota": "sustituta rara (sono tristezza)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_886420",
+  "italiano": "Stai calmo e comportati bene!",
+  "palabra": "calmo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Quédate tranquilo y pórtate bien!",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Quédate tranquilo y pórtate bien!",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3690797",
+  "italiano": "Un mare calmo non ha mai creato un abile marinaio.",
+  "palabra": "calmo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Un mar en calma nunca ha formado a un marinero hábil.",
+   "nivel": "B1",
+   "nota": "Refrán; calmo describe el mar, no emoción."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Un mar en calma nunca ha hecho un marinero hábil.",
+   "nivel": "B1",
+   "nota": "proverbio; calmo referido al mar"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2618162",
+  "italiano": "Tom è calmo.",
+  "palabra": "calmo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está tranquilo.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está tranquilo.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5273160",
+  "italiano": "Egli non ha coraggio.",
+  "palabra": "coraggio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él no tiene valor.",
+   "nivel": "A2",
+   "nota": "'Egli' es literario y poco natural en habla cotidiana."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Él no tiene valor.",
+   "nivel": "A2",
+   "nota": "«egli» literario/arcaico, poco natural para A2; sustituta rara"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1553844",
+  "italiano": "La ammiriamo per il suo coraggio.",
+  "palabra": "coraggio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La admiramos por su valentía.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (sorpreso tras 'il suo')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La admiramos por su valentía.",
+   "nivel": "A2",
+   "nota": "sustituta rara (il suo sorpreso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_833459",
+  "italiano": "Non avevo il coraggio di dirgli la verità.",
+  "palabra": "coraggio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No tenía el valor de decirle la verdad.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No tenía el valor de decirle la verdad.",
+   "nivel": "A2",
+   "nota": "sustituta rara (il dispiaciuto)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5283995",
+  "italiano": "Lei è coraggiosa.",
+  "palabra": "coraggiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella es valiente.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella es valiente.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5283993",
+  "italiano": "Tu sei coraggiosa.",
+  "palabra": "coraggiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Eres valiente.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (fiducia sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Eres valiente.",
+   "nivel": "A1",
+   "nota": "sustituta rara (sei fiducia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4394799",
+  "italiano": "È molto coraggiosa.",
+  "palabra": "coraggiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es muy valiente.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es muy valiente.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1471150",
+  "italiano": "Lui è molto coraggioso.",
+  "palabra": "coraggioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él es muy valiente.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él es muy valiente.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2477521",
+  "italiano": "Tom è coraggioso.",
+  "palabra": "coraggioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es valiente.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es valiente.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5283991",
+  "italiano": "Tu sei coraggioso.",
+  "palabra": "coraggioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Eres valiente.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Eres valiente.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1020315",
+  "italiano": "La curiosità è femmina.",
+  "palabra": "curiosità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La curiosidad es femenina.",
+   "nivel": "A2",
+   "nota": "Dicho opaco y con estereotipo de género."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La curiosidad es mujer.",
+   "nivel": "B1",
+   "nota": "proverbio con estereotipo de género"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1592980",
+  "italiano": "Lo chiedo solo per curiosità.",
+  "palabra": "curiosità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Solo lo pregunto por curiosidad.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Solo lo pregunto por curiosidad.",
+   "nivel": "A2",
+   "nota": "sustituta rara (per preoccupata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6617622",
+  "italiano": "È davvero piena di curiosità, vero?",
+  "palabra": "curiosità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está realmente llena de curiosidad, ¿verdad?",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara ('piena di depressa')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está realmente llena de curiosidad, ¿verdad?",
+   "nivel": "A2",
+   "nota": "sustituta rara (piena di depressa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10014167",
+  "italiano": "Ha detto che non era delusa.",
+  "palabra": "delusa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dijo que no estaba decepcionada.",
+   "nivel": "A2",
+   "nota": "Delusa como estado; sustituta rara (felicità)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dijo que no estaba decepcionada.",
+   "nivel": "A2",
+   "nota": "sustituta rara (era felicità)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2458964",
+  "italiano": "Mi ha delusa.",
+  "palabra": "delusa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me decepcionó.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (mi ha delusa), no adjetivo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me decepcionó.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha delusa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2458960",
+  "italiano": "Mi hai delusa.",
+  "palabra": "delusa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me decepcionaste.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (mi hai delusa)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me decepcionaste.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi hai delusa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14075979",
+  "italiano": "Il nuovo prodotto mi ha deluso.",
+  "palabra": "deluso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El nuevo producto me decepcionó.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (mi ha deluso)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El nuevo producto me decepcionó.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha deluso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6997142",
+  "italiano": "Tu sei deluso.",
+  "palabra": "deluso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estás decepcionado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estás decepcionado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3241434",
+  "italiano": "Sono così deluso.",
+  "palabra": "deluso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan decepcionado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan decepcionado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_524181",
+  "italiano": "Quando sono depressa, mi metto a cucinare per ore.",
+  "palabra": "depressa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Cuando estoy deprimida, me pongo a cocinar durante horas.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Cuando estoy deprimida, me pongo a cocinar durante horas.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1483526",
+  "italiano": "Lei è depressa.",
+  "palabra": "depressa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella está deprimida.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella está deprimida.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8021370",
+  "italiano": "Perché è così depressa?",
+  "palabra": "depressa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Por qué está tan deprimida?",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Por qué está tan deprimida?",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_499855",
+  "italiano": "È molto depresso.",
+  "palabra": "depresso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está muy deprimido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está muy deprimido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13889974",
+  "italiano": "Ero davvero depresso.",
+  "palabra": "depresso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estaba realmente deprimido.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estaba realmente deprimido.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5340877",
+  "italiano": "Brian sembra depresso.",
+  "palabra": "depresso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Brian parece deprimido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Brian parece deprimido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7582249",
+  "italiano": "Dice che è davvero dispiaciuta.",
+  "palabra": "dispiaciuta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dice que lo siente de verdad.",
+   "nivel": "A2",
+   "nota": "Tatoeba ('molesta') era incorrecta; sustituta rara (tristezza)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dice que lo siente de verdad.",
+   "nivel": "A2",
+   "nota": "Tatoeba («molesta») inexacta; sustituta rara (è davvero tristezza)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2922643",
+  "italiano": "Sono molto dispiaciuta.",
+  "palabra": "dispiaciuta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo siento mucho.",
+   "nivel": "A1",
+   "nota": "Correcta; habla una mujer (femenino no expresable en la traducción natural)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo siento mucho.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6598282",
+  "italiano": "Sono terribilmente dispiaciuta.",
+  "palabra": "dispiaciuta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo siento muchísimo.",
+   "nivel": "A2",
+   "nota": "Correcta; habla una mujer."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo siento muchísimo.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2736418",
+  "italiano": "Oh, sono dispiaciuto.",
+  "palabra": "dispiaciuto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ay, lo siento.",
+   "nivel": "A1",
+   "nota": "Correcta; habla un hombre."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ay, lo siento.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2922640",
+  "italiano": "Sono molto dispiaciuto.",
+  "palabra": "dispiaciuto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo siento mucho.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (coraggio sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo siento mucho.",
+   "nivel": "A2",
+   "nota": "sustituta rara (sono molto coraggio)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2774402",
+  "italiano": "Sono davvero dispiaciuto!",
+  "palabra": "dispiaciuto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Lo siento de verdad!",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (sorriso sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡De verdad lo siento!",
+   "nivel": "A2",
+   "nota": "sustituta rara (sono davvero sorriso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5550630",
+  "italiano": "Sono così emozionata.",
+  "palabra": "emozionata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan emocionada.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan emocionada.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5723398",
+  "italiano": "Sono molto emozionata.",
+  "palabra": "emozionata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy emocionada.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy emocionada.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4583105",
+  "italiano": "Lei sembrava emozionata.",
+  "palabra": "emozionata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella parecía emocionada.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella parecía emocionada.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5550629",
+  "italiano": "Sono così emozionato.",
+  "palabra": "emozionato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan emocionado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy tan emocionado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4207433",
+  "italiano": "Tom sembra emozionato.",
+  "palabra": "emozionato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom parece emocionado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom parece emocionado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5723396",
+  "italiano": "Sono molto emozionato.",
+  "palabra": "emozionato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy emocionado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy emocionado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2251933",
+  "italiano": "Oliver è uno che cerca l'emozione.",
+  "palabra": "emozione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Oliver es de los que buscan emociones fuertes.",
+   "nivel": "B1",
+   "nota": "Poco natural ('cerca l'emozione'); sentido de 'adrenalina', no de sentimiento."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Oliver es de los que buscan la emoción.",
+   "nivel": "B1",
+   "nota": "poco natural (lo usual es «cerca emozioni»); sustituta rara"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2919385",
+  "italiano": "Ha mostrato segni di grande emozione.",
+  "palabra": "emozione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mostró señales de gran emoción.",
+   "nivel": "A2",
+   "nota": "Correcta, algo formal; sustituta rara (innamorata)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mostró señales de gran emoción.",
+   "nivel": "B1",
+   "nota": "registro formal, por encima de A2; sustituta rara"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3846469",
+  "italiano": "Qualunque emozione, se è sincera, è involontaria.",
+  "palabra": "emozione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cualquier emoción, si es sincera, es involuntaria.",
+   "nivel": "B1",
+   "nota": "Frase filosófica."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cualquier emoción, si es sincera, es involuntaria.",
+   "nivel": "B2",
+   "nota": "aforismo abstracto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2145769",
+  "italiano": "Le emozioni sono gli inconvenienti della vita.",
+  "palabra": "emozioni",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Las emociones son los inconvenientes de la vida.",
+   "nivel": "B1",
+   "nota": "Frase filosófica."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Las emociones son los inconvenientes de la vida.",
+   "nivel": "B1",
+   "nota": "aforismo abstracto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2385506",
+  "italiano": "Non si emozioni troppo.",
+  "palabra": "emozioni",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "No se emocione demasiado.",
+   "nivel": "A2",
+   "nota": "'Emozioni' es verbo (imperativo formal), no el sustantivo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "No se emocione demasiado.",
+   "nivel": "A2",
+   "nota": "«emozioni» es forma verbal (subjuntivo de emozionarsi), no sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2593629",
+  "italiano": "Non mostra le sue emozioni.",
+  "palabra": "emozioni",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No muestra sus emociones.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No muestra sus emociones.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_409562",
+  "italiano": "Cos'è la felicità?",
+  "palabra": "felicità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Qué es la felicidad?",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (dispiaciuta adjetivo)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Qué es la felicidad?",
+   "nivel": "A1",
+   "nota": "pregunta filosófica abstracta"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_1965371",
+  "italiano": "Il denaro non compra la felicità.",
+  "palabra": "felicità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El dinero no compra la felicidad.",
+   "nivel": "A1",
+   "nota": "Refrán."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El dinero no compra la felicidad.",
+   "nivel": "A2",
+   "nota": "proverbio"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1565662",
+  "italiano": "La felicità rende fieri, la disgrazia saggi.",
+  "palabra": "felicità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La felicidad vuelve orgullosos; la desgracia, sabios.",
+   "nivel": "B1",
+   "nota": "Refrán con elipsis, opaco."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La felicidad hace orgullosos; la desgracia, sabios.",
+   "nivel": "B2",
+   "nota": "aforismo literario"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4651711",
+  "italiano": "Hai fiducia in Tom?",
+  "palabra": "fiducia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Confías en Tom?",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Confías en Tom?",
+   "nivel": "A2",
+   "nota": "sustituta rara (hai soddisfatta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4551116",
+  "italiano": "Manca di fiducia.",
+  "palabra": "fiducia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Le falta confianza.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Le falta confianza.",
+   "nivel": "A2",
+   "nota": "sujeto implícito ambiguo; sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8927771",
+  "italiano": "Ho fiducia in lui.",
+  "palabra": "fiducia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Confío en él.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Confío en él.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ho soddisfatta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8637062",
+  "italiano": "Mi sento davvero fortunata in questo momento.",
+  "palabra": "fortunata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me siento realmente afortunada en este momento.",
+   "nivel": "A2",
+   "nota": "Correcta; Tatoeba tenía errata ('siente')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Me siento realmente afortunada en este momento.",
+   "nivel": "A2",
+   "nota": "Tatoeba con error («Me siente»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6635789",
+  "italiano": "Ti senti fortunata?",
+  "palabra": "fortunata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Te sientes afortunada?",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Te sientes afortunada?",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1207346",
+  "italiano": "Chi è la fortunata?",
+  "palabra": "fortunata",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién es la afortunada?",
+   "nivel": "A2",
+   "nota": "Sustantivado; solo tiene sentido con contexto (p. ej., una boda)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Quién es la afortunada?",
+   "nivel": "A2",
+   "nota": "adjetivo sustantivado que necesita contexto (p. ej. un compromiso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2559910",
+  "italiano": "Sono un tipo fortunato.",
+  "palabra": "fortunato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy un tipo afortunado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy un tipo afortunado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5285559",
+  "italiano": "Tom è molto fortunato ad essere vivo.",
+  "palabra": "fortunato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene mucha suerte de estar vivo.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (sorriso)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene mucha suerte de estar vivo.",
+   "nivel": "A2",
+   "nota": "sustituta rara (molto sorriso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1341724",
+  "italiano": "Questo periodo fortunato non durerà per sempre.",
+  "palabra": "fortunato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Este periodo de suerte no durará para siempre.",
+   "nivel": "A2",
+   "nota": "Fortunato califica un periodo, no un estado de ánimo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Este periodo de suerte no durará para siempre.",
+   "nivel": "A2",
+   "nota": "fortunato califica un periodo, no un sentimiento"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5282759",
+  "italiano": "Io sono furiosa.",
+  "palabra": "furiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy furiosa.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (malinconia sustantivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy furiosa.",
+   "nivel": "A1",
+   "nota": "sustituta rara (sono malinconia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13273495",
+  "italiano": "Mia madre è furiosa.",
+  "palabra": "furiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi madre está furiosa.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (curiosità)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi madre está furiosa.",
+   "nivel": "A1",
+   "nota": "sustituta rara (è curiosità)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5346155",
+  "italiano": "Io ero furiosa.",
+  "palabra": "furiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estaba furiosa.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estaba furiosa.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1999776",
+  "italiano": "Tom è furioso.",
+  "palabra": "furioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está furioso.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (sorriso)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está furioso.",
+   "nivel": "A1",
+   "nota": "sustituta rara (è sorriso)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5282757",
+  "italiano": "Io sono furioso.",
+  "palabra": "furioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy furioso.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy furioso.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7889529",
+  "italiano": "Tom sembra assolutamente furioso.",
+  "palabra": "furioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom parece absolutamente furioso.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom parece absolutamente furioso.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6206877",
+  "italiano": "La metterete in imbarazzo.",
+  "palabra": "imbarazzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La van a avergonzar.",
+   "nivel": "A2",
+   "nota": "'Mettere in imbarazzo' con voi futuro; sustituta rara ('in affetto')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La van a avergonzar.",
+   "nivel": "A2",
+   "nota": "«mettere in imbarazzo»; sujeto voi → ustedes; sustituta rara (in affetto)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6206871",
+  "italiano": "Lo metterete in imbarazzo.",
+  "palabra": "imbarazzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo van a avergonzar.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara ('in annoiato')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo van a avergonzar.",
+   "nivel": "A2",
+   "nota": "sustituta rara (in annoiato)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6206870",
+  "italiano": "Lo metterà in imbarazzo.",
+  "palabra": "imbarazzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo va a avergonzar.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara ('in arrabbiato')."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo va a avergonzar.",
+   "nivel": "A2",
+   "nota": "sustituta rara (in arrabbiato)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4226701",
+  "italiano": "Non sono innamorata di lei.",
+  "palabra": "innamorata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy enamorada de ella.",
+   "nivel": "A2",
+   "nota": "Estado; sustituta rara (ansia)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy enamorada de ella.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ansia di lei)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3971898",
+  "italiano": "Lei si è innamorata del principe.",
+  "palabra": "innamorata",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ella se enamoró del príncipe.",
+   "nivel": "A2",
+   "nota": "Pasado compuesto (si è innamorata), evento, no estado."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ella se enamoró del príncipe.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (si è innamorata)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8716892",
+  "italiano": "Mi sono innamorata della persona sbagliata.",
+  "palabra": "innamorata",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de la persona equivocada.",
+   "nivel": "A2",
+   "nota": "Pasado compuesto (mi sono innamorata), evento."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de la persona equivocada.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi sono innamorata)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4226698",
+  "italiano": "Non sono innamorato di lei.",
+  "palabra": "innamorato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy enamorado de ella.",
+   "nivel": "A2",
+   "nota": "Estado."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy enamorado de ella.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_651374",
+  "italiano": "Mi sono innamorato di lei al primo sguardo.",
+  "palabra": "innamorato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de ella a primera vista.",
+   "nivel": "A2",
+   "nota": "Pasado compuesto que expresa evento ('al primo sguardo')."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de ella a primera vista.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi sono innamorato)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2424082",
+  "italiano": "Mi sono innamorato di te non sapendo che è pericoloso.",
+  "palabra": "innamorato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de ti sin saber que es peligroso.",
+   "nivel": "B1",
+   "nota": "Pasado compuesto, gerundio torpe y concordancia temporal poco natural."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me enamoré de ti sin saber que es peligroso.",
+   "nivel": "B1",
+   "nota": "participio de tiempo compuesto; gerundio poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1012945",
+  "italiano": "Era l'invidia dei suoi amici.",
+  "palabra": "invidia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Era la envidia de sus amigos.",
+   "nivel": "B1",
+   "nota": "Uso idiomático (ser la envidia de), no el sentimiento; ambigua."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Era la envidia de sus amigos.",
+   "nivel": "B1",
+   "nota": "modismo «essere l'invidia di», por encima de A2"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_13330857",
+  "italiano": "Il tuo successo suscita la mia invidia.",
+  "palabra": "invidia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tu éxito despierta mi envidia.",
+   "nivel": "B1",
+   "nota": "'Suscitare' por encima de A2; registro poco natural."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tu éxito despierta mi envidia.",
+   "nivel": "B1",
+   "nota": "registro formal («suscita»)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_898432",
+  "italiano": "L'invidia è uno dei sette peccati capitali.",
+  "palabra": "invidia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La envidia es uno de los siete pecados capitales.",
+   "nivel": "A2",
+   "nota": "Contenido religioso."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La envidia es uno de los siete pecados capitales.",
+   "nivel": "B1",
+   "nota": "contenido religioso"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8556057",
+  "italiano": "Mary non è invidiosa.",
+  "palabra": "invidiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mary no es envidiosa.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mary no es envidiosa.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10203767",
+  "italiano": "È invidiosa della mia fortuna.",
+  "palabra": "invidiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está envidiosa de mi suerte.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (ansia)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene envidia de mi suerte.",
+   "nivel": "A2",
+   "nota": "sustituta rara (è ansia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4401123",
+  "italiano": "Lei è invidiosa?",
+  "palabra": "invidiosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Ella es envidiosa?",
+   "nivel": "A1",
+   "nota": "Correcta (también podría ser usted)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Ella es envidiosa?",
+   "nivel": "A1",
+   "nota": "«Lei» puede leerse como usted"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2987355",
+  "italiano": "Nessuno vede le mie lacrime.",
+  "palabra": "lacrime",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Nadie ve mis lágrimas.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Nadie ve mis lágrimas.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_928155",
+  "italiano": "Vedo lacrime nei tuoi occhi.",
+  "palabra": "lacrime",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Veo lágrimas en tus ojos.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Veo lágrimas en tus ojos.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1429450",
+  "italiano": "Queste sono le ultime lacrime.",
+  "palabra": "lacrime",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estas son las últimas lágrimas.",
+   "nivel": "A1",
+   "nota": "Sin contexto no se entiende; tono poético."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estas son las últimas lágrimas.",
+   "nivel": "A2",
+   "nota": "no se entiende sin contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10296372",
+  "italiano": "La malinconia genera delusioni.",
+  "palabra": "malinconia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La melancolía genera desilusiones.",
+   "nivel": "B1",
+   "nota": "Frase filosófica."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La melancolía genera desilusiones.",
+   "nivel": "B1",
+   "nota": "aforismo abstracto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10296373",
+  "italiano": "La malinconia alimenta la follia.",
+  "palabra": "malinconia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La melancolía alimenta la locura.",
+   "nivel": "B1",
+   "nota": "Frase filosófica."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La melancolía alimenta la locura.",
+   "nivel": "B1",
+   "nota": "aforismo abstracto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4876743",
+  "italiano": "Indietro! Ripugnante malinconia!",
+  "palabra": "malinconia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¡Atrás! ¡Repugnante melancolía!",
+   "nivel": "B1",
+   "nota": "Literaria, léxico raro, sin contexto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¡Atrás! ¡Repugnante melancolía!",
+   "nivel": "B2",
+   "nota": "literaria, sin contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4407868",
+  "italiano": "Non sono per nulla nervosa.",
+  "palabra": "nervosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy nada nerviosa.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (felicità)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy nada nerviosa.",
+   "nivel": "A2",
+   "nota": "sustituta rara (felicità)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4407866",
+  "italiano": "Non sono per niente nervosa.",
+  "palabra": "nervosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy para nada nerviosa.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy nada nerviosa.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2672975",
+  "italiano": "Non sono nervosa.",
+  "palabra": "nervosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy nerviosa.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy nerviosa.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2191492",
+  "italiano": "Loro sono nervosi.",
+  "palabra": "nervosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ellos están nerviosos.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ellos están nerviosos.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4292095",
+  "italiano": "Non siate nervosi.",
+  "palabra": "nervosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estén nerviosos.",
+   "nivel": "A2",
+   "nota": "Imperativo negativo de voi; correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estén nerviosos.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5289200",
+  "italiano": "Voi siete nervosi.",
+  "palabra": "nervosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ustedes están nerviosos.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ustedes están nerviosos.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11800413",
+  "italiano": "Non ti rende nervoso?",
+  "palabra": "nervoso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿No te pone nervioso?",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿No te pone nervioso?",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4407872",
+  "italiano": "Non sono per nulla nervoso.",
+  "palabra": "nervoso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estoy nada nervioso.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estoy nada nervioso.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_401680",
+  "italiano": "Bill è nervoso per l'esame.",
+  "palabra": "nervoso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Bill está nervioso por el examen.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Bill está nervioso por el examen.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13014107",
+  "italiano": "Piango per la nostalgia.",
+  "palabra": "nostalgia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Lloro de nostalgia.",
+   "nivel": "A2",
+   "nota": "Poco natural ('piango per la nostalgia'); Tatoeba usa regionalismo 'morriña'."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Lloro de nostalgia.",
+   "nivel": "A2",
+   "nota": "poco natural («per la nostalgia»); sustituta rara"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1515979",
+  "italiano": "Lei ha nostalgia della sua casa.",
+  "palabra": "nostalgia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella siente nostalgia de su casa.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (spaventata)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella siente nostalgia de su casa.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ha spaventata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2713863",
+  "italiano": "Ho nostalgia di casa.",
+  "palabra": "nostalgia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Extraño mi casa.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (nervosa)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Extraño mi casa.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ho nervosa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2962407",
+  "italiano": "Spero di non averla offesa.",
+  "palabra": "offesa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberla ofendido.",
+   "nivel": "A2",
+   "nota": "Participio en infinitivo compuesto (averla offesa), no adjetivo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberla ofendido.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (averla offesa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2962405",
+  "italiano": "Spero di non averti offesa.",
+  "palabra": "offesa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberte ofendido.",
+   "nivel": "A2",
+   "nota": "Participio en infinitivo compuesto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberte ofendido.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (averti offesa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11090738",
+  "italiano": "Non mi ha mai offesa.",
+  "palabra": "offesa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nunca me ha ofendido.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nunca me ha ofendido.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha offesa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2962404",
+  "italiano": "Spero di non averti offeso.",
+  "palabra": "offeso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberte ofendido.",
+   "nivel": "A2",
+   "nota": "Participio en infinitivo compuesto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Espero no haberte ofendido.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (averti offeso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11090737",
+  "italiano": "Non mi ha mai offeso.",
+  "palabra": "offeso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nunca me ha ofendido.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nunca me ha ofendido.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha offeso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1068354",
+  "italiano": "Le sue parole mi hanno offeso.",
+  "palabra": "offeso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Sus palabras me ofendieron.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Sus palabras me ofendieron.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi hanno offeso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2455079",
+  "italiano": "Io sono sempre stata orgogliosa di Tom.",
+  "palabra": "orgogliosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Siempre he estado orgullosa de Tom.",
+   "nivel": "A2",
+   "nota": "Adjetivo de estado."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Siempre he estado orgullosa de Tom.",
+   "nivel": "A2",
+   "nota": "orgogliosa es adjetivo (sono stata + adj.)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3345166",
+  "italiano": "La mia famiglia è molto orgogliosa di me.",
+  "palabra": "orgogliosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi familia está muy orgullosa de mí.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi familia está muy orgullosa de mí.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8778204",
+  "italiano": "Dice di essere orgogliosa dei suoi figli.",
+  "palabra": "orgogliosa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dice que está orgullosa de sus hijos.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (emozione)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dice que está orgullosa de sus hijos.",
+   "nivel": "A2",
+   "nota": "sustituta rara (essere emozione)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_900768",
+  "italiano": "I lavoratori erano orgogliosi del proprio lavoro.",
+  "palabra": "orgogliosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores estaban orgullosos de su trabajo.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores estaban orgullosos de su trabajo.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13983322",
+  "italiano": "Sono sicuro che i tuoi genitori sono orgogliosi di te.",
+  "palabra": "orgogliosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy seguro de que tus padres están orgullosos de ti.",
+   "nivel": "A2",
+   "nota": "Correcta (indicativo, sin subjuntivo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy seguro de que tus padres están orgullosos de ti.",
+   "nivel": "A2",
+   "nota": "indicativo tras «sono sicuro che» aceptable"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10687824",
+  "italiano": "Siamo orgogliosi di te.",
+  "palabra": "orgogliosi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estamos orgullosos de ti.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estamos orgullosos de ti.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13114258",
+  "italiano": "È orgoglioso di Mary.",
+  "palabra": "orgoglioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está orgulloso de Mary.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está orgulloso de Mary.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5133700",
+  "italiano": "Lui è orgoglioso e arrogante.",
+  "palabra": "orgoglioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él es orgulloso y arrogante.",
+   "nivel": "A2",
+   "nota": "Orgoglioso como rasgo; aceptable."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él es orgulloso y arrogante.",
+   "nivel": "A2",
+   "nota": "orgoglioso como rasgo de carácter"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1957936",
+  "italiano": "Sono molto orgoglioso dei miei genitori.",
+  "palabra": "orgoglioso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy orgulloso de mis padres.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (affetto)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy orgulloso de mis padres.",
+   "nivel": "A2",
+   "nota": "sustituta rara (molto affetto)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_717741",
+  "italiano": "Harry, sono preoccupata.",
+  "palabra": "preoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Harry, estoy preocupada.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Harry, estoy preocupada.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3412166",
+  "italiano": "Non essere così preoccupata.",
+  "palabra": "preoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No estés tan preocupada.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No estés tan preocupada.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4473624",
+  "italiano": "Lo so che è preoccupata per Tom.",
+  "palabra": "preoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sé que está preocupada por Tom.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (vergogna)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sé que está preocupada por Tom.",
+   "nivel": "A2",
+   "nota": "sustituta rara (è vergogna)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1663105",
+  "italiano": "Siamo molto preoccupati.",
+  "palabra": "preoccupati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estamos muy preocupados.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estamos muy preocupados.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4473626",
+  "italiano": "Lo so che siete preoccupati per Tom.",
+  "palabra": "preoccupati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sé que están preocupados por Tom.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sé que ustedes están preocupados por Tom.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_896953",
+  "italiano": "I tuoi genitori saranno preoccupati.",
+  "palabra": "preoccupati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tus padres estarán preocupados.",
+   "nivel": "A2",
+   "nota": "Futuro simple, nivel A2."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tus padres estarán preocupados.",
+   "nivel": "A2",
+   "nota": "futuro de probabilidad, A2"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_717729",
+  "italiano": "Harry, sono preoccupato.",
+  "palabra": "preoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Harry, estoy preocupado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Harry, estoy preocupado.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9213018",
+  "italiano": "Dice che non è preoccupato.",
+  "palabra": "preoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dice que no está preocupado.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dice que no está preocupado.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2175165",
+  "italiano": "Tom sembra preoccupato e confuso.",
+  "palabra": "preoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom parece preocupado y confundido.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (coraggio)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom parece preocupado y confundido.",
+   "nivel": "A2",
+   "nota": "sustituta rara (sembra coraggio)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4897525",
+  "italiano": "Capisco la tua rabbia.",
+  "palabra": "rabbia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Entiendo tu enojo.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (furiosa)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Entiendo tu enojo.",
+   "nivel": "A2",
+   "nota": "sustituta rara (la tua furiosa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13471931",
+  "italiano": "La rabbia è velenosa.",
+  "palabra": "rabbia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La rabia es venenosa.",
+   "nivel": "A2",
+   "nota": "Aforismo; 'velenosa' metafórico."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La rabia es venenosa.",
+   "nivel": "B1",
+   "nota": "aforismo abstracto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8670282",
+  "italiano": "Sembri pieno di rabbia.",
+  "palabra": "rabbia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Pareces lleno de rabia.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (coraggiosa)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Pareces lleno de rabia.",
+   "nivel": "A2",
+   "nota": "sustituta rara (pieno di coraggiosa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4377907",
+  "italiano": "Tu sei sfortunato?",
+  "palabra": "sfortunato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes mala suerte?",
+   "nivel": "A1",
+   "nota": "Correcta, algo artificial."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes mala suerte?",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4412792",
+  "italiano": "Sono così sfortunato!",
+  "palabra": "sfortunato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Tengo tan mala suerte!",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Tengo tan mala suerte!",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5134584",
+  "italiano": "È stato un errore sfortunato.",
+  "palabra": "sfortunato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Fue un error desafortunado.",
+   "nivel": "A2",
+   "nota": "Sfortunato califica un error, no un estado de ánimo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Fue un error desafortunado.",
+   "nivel": "A2",
+   "nota": "sfortunato califica un error, no un sentimiento"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2917019",
+  "italiano": "Sono totalmente soddisfatta della mia nuova casa.",
+  "palabra": "soddisfatta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy totalmente satisfecha con mi nueva casa.",
+   "nivel": "A2",
+   "nota": "Tatoeba ponía masculino; sustituta rara (nostalgia)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy totalmente satisfecha con mi nueva casa.",
+   "nivel": "A2",
+   "nota": "Tatoeba con género equivocado; sustituta rara (nostalgia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3156565",
+  "italiano": "Sono abbastanza soddisfatta della risposta di Tom.",
+  "palabra": "soddisfatta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy bastante satisfecha con la respuesta de Tom.",
+   "nivel": "A2",
+   "nota": "Tatoeba ponía masculino; corregido."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy bastante satisfecha con la respuesta de Tom.",
+   "nivel": "A2",
+   "nota": "Tatoeba con género equivocado"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3340764",
+  "italiano": "È felice e soddisfatta.",
+  "palabra": "soddisfatta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está feliz y satisfecha.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (nostalgia)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está feliz y satisfecha.",
+   "nivel": "A1",
+   "nota": "sustituta rara (felice e nostalgia)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3156525",
+  "italiano": "Tom sembra soddisfatto.",
+  "palabra": "soddisfatto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom parece satisfecho.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom parece satisfecho.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1424032",
+  "italiano": "Io sono molto soddisfatto.",
+  "palabra": "soddisfatto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy satisfecho.",
+   "nivel": "A1",
+   "nota": "Tatoeba ('contento') era libre."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy satisfecho.",
+   "nivel": "A1",
+   "nota": "Tatoeba («contento») inexacta"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3156527",
+  "italiano": "Tom non è mai soddisfatto.",
+  "palabra": "soddisfatto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom nunca está satisfecho.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom nunca está satisfecho.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9707992",
+  "italiano": "La solitudine è bella.",
+  "palabra": "solitudine",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La soledad es bonita.",
+   "nivel": "A1",
+   "nota": "Opinión simple; sustituta rara (dispiaciuta)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La soledad es hermosa.",
+   "nivel": "A2",
+   "nota": "aforismo abstracto; sustituta rara"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_10829767",
+  "italiano": "Mi piace la solitudine.",
+  "palabra": "solitudine",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me gusta la soledad.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Me gusta la soledad.",
+   "nivel": "A1",
+   "nota": "sustituta rara (la dispiaciuta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10829768",
+  "italiano": "A me piace la solitudine.",
+  "palabra": "solitudine",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "A mí me gusta la soledad.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "A mí me gusta la soledad.",
+   "nivel": "A1",
+   "nota": "sustituta rara (la preoccupata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_624924",
+  "italiano": "Erano tutti sorpresi nel vedermi lì.",
+  "palabra": "sorpresi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Todos estaban sorprendidos de verme allí.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Todos estaban sorprendidos de verme ahí.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5191211",
+  "italiano": "Tutti sembravano sorpresi.",
+  "palabra": "sorpresi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Todos parecían sorprendidos.",
+   "nivel": "A2",
+   "nota": "Tatoeba tenía el tiempo mal (parecen)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Todos parecían sorprendidos.",
+   "nivel": "A2",
+   "nota": "Tatoeba con tiempo equivocado"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4242578",
+  "italiano": "Voi sembrate sorpresi.",
+  "palabra": "sorpresi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ustedes parecen sorprendidos.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ustedes parecen sorprendidos.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2190872",
+  "italiano": "Tom è sorpreso.",
+  "palabra": "sorpreso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está sorprendido.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está sorprendido.",
+   "nivel": "A1",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_946855",
+  "italiano": "Il suo silenzio mi ha sorpreso.",
+  "palabra": "sorpreso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Su silencio me sorprendió.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (mi ha sorpreso)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Su silencio me sorprendió.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha sorpreso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1311796",
+  "italiano": "Tom ha sorpreso Mary con un bacio.",
+  "palabra": "sorpreso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom sorprendió a Mary con un beso.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (ha sorpreso)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom sorprendió a Mary con un beso.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (ha sorpreso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3009380",
+  "italiano": "Hai un bel sorriso.",
+  "palabra": "sorriso",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tienes una linda sonrisa.",
+   "nivel": "A1",
+   "nota": "Sustantivo; sustituta rara (calmo)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tienes una sonrisa bonita.",
+   "nivel": "A1",
+   "nota": "sustituta rara (bel calmo)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7804221",
+  "italiano": "Lei non mi ha sorriso.",
+  "palabra": "sorriso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ella no me sonrió.",
+   "nivel": "A2",
+   "nota": "'Sorriso' es participio del verbo sorridere, no el sustantivo."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ella no me sonrió.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (mi ha sorriso)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1078337",
+  "italiano": "Il destino mi ha sorriso.",
+  "palabra": "sorriso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El destino me sonrió.",
+   "nivel": "A2",
+   "nota": "Participio verbal y sentido figurado."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El destino me sonrió.",
+   "nivel": "B1",
+   "nota": "participio de tiempo compuesto; figurado"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11790131",
+  "italiano": "È spaventata. Non so perché.",
+  "palabra": "spaventata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Está asustada. No sé por qué.",
+   "nivel": "A1",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está asustada. No sé por qué.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7810849",
+  "italiano": "Tu sei spaventata.",
+  "palabra": "spaventata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estás asustada.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (solitudine)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estás asustada.",
+   "nivel": "A1",
+   "nota": "sustituta rara (sei solitudine)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3509485",
+  "italiano": "Sono molto spaventata.",
+  "palabra": "spaventata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy asustada.",
+   "nivel": "A1",
+   "nota": "Correcta; sustituta rara (vergogna)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy muy asustada.",
+   "nivel": "A1",
+   "nota": "sustituta rara (molto vergogna)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_377259",
+  "italiano": "Ero molto spaventato.",
+  "palabra": "spaventato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estaba muy asustado.",
+   "nivel": "A2",
+   "nota": "Correcta."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estaba muy asustado.",
+   "nivel": "A2",
+   "nota": "ok"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2302217",
+  "italiano": "Il tuono ha spaventato i bambini.",
+  "palabra": "spaventato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El trueno asustó a los niños.",
+   "nivel": "A2",
+   "nota": "Participio en pasado compuesto (ha spaventato)."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El trueno asustó a los niños.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (ha spaventato)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14015270",
+  "italiano": "Si è spaventato con l'esplosione.",
+  "palabra": "spaventato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Se asustó con la explosión.",
+   "nivel": "A2",
+   "nota": "Pasado compuesto reflexivo (si è spaventato), evento."
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se asustó con la explosión.",
+   "nivel": "A2",
+   "nota": "participio de tiempo compuesto (si è spaventato); «con» poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3967730",
+  "italiano": "Che tristezza vedere certe cose...",
+  "palabra": "tristezza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Qué tristeza ver ciertas cosas...",
+   "nivel": "A2",
+   "nota": "Exclamación natural; sustituta rara (dispiaciuta)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Qué tristeza ver ciertas cosas...",
+   "nivel": "A2",
+   "nota": "sustituta rara (che dispiaciuta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13625149",
+  "italiano": "Sorrideva con tristezza.",
+  "palabra": "tristezza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sonreía con tristeza.",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara (delusa)."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sonreía con tristeza.",
+   "nivel": "A2",
+   "nota": "sustituta rara (con delusa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2697848",
+  "italiano": "Non ha vergogna?",
+  "palabra": "vergogna",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿No tiene vergüenza?",
+   "nivel": "A2",
+   "nota": "Correcta (él/ella o usted); sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿No tiene vergüenza?",
+   "nivel": "A2",
+   "nota": "sustituta rara (ha soddisfatta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2697845",
+  "italiano": "Non hai vergogna?",
+  "palabra": "vergogna",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿No tienes vergüenza?",
+   "nivel": "A2",
+   "nota": "Correcta; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿No tienes vergüenza?",
+   "nivel": "A2",
+   "nota": "sustituta rara (hai delusa)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2618018",
+  "italiano": "È senza vergogna.",
+  "palabra": "vergogna",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No tiene vergüenza.",
+   "nivel": "A2",
+   "nota": "'Essere senza vergogna' = ser un sinvergüenza; sustituta rara."
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No tiene vergüenza.",
+   "nivel": "A2",
+   "nota": "«è senza vergogna» = es un sinvergüenza; sustituta rara"
+  },
+  "final": "keep"
+ }
+]

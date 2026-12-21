@@ -1,0 +1,1514 @@
+[
+ {
+  "id": "s_2159845",
+  "italiano": "Dov'è l'ambasciata greca?",
+  "palabra": "ambasciata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está la embajada griega?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está la embajada griega?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1345908",
+  "italiano": "Lui ha accesso all'ambasciata americana.",
+  "palabra": "ambasciata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él tiene acceso a la embajada estadounidense.",
+   "nivel": "A2",
+   "nota": "sustituta rara (accesso all'identità americana)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él tiene acceso a la embajada estadounidense.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2159926",
+  "italiano": "C'è un'ambasciata svedese a Washington D.C..",
+  "palabra": "ambasciata",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Hay una embajada sueca en Washington D.C.",
+   "nivel": "A2",
+   "nota": "puntuación incorrecta: doble punto final «D.C..»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Hay una embajada sueca en Washington D.C.",
+   "nivel": "A2",
+   "nota": "Puntuación incorrecta: doble punto final «D.C..»."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_854644",
+  "italiano": "Di dov'è questa bandiera?",
+  "palabra": "bandiera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿De dónde es esta bandera?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿De dónde es esta bandera?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_708353",
+  "italiano": "Questa bandiera è molto carina.",
+  "palabra": "bandiera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Esta bandera es muy bonita.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Esta bandera es muy bonita.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1813967",
+  "italiano": "Per favore, cambia la bandiera.",
+  "palabra": "bandiera",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Por favor, cambia la bandera.",
+   "nivel": "A1",
+   "nota": "no se entiende sola: necesita contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Por favor, cambia la bandera.",
+   "nivel": "A1",
+   "nota": "Depende del contexto: no se entiende qué bandera ni por qué."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1545912",
+  "italiano": "Il candidato merita il nostro appoggio.",
+  "palabra": "candidato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El candidato merece nuestro apoyo.",
+   "nivel": "B1",
+   "nota": "tono de campaña política y «appoggio» por encima de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El candidato merece nuestro apoyo.",
+   "nivel": "B1",
+   "nota": "«appoggio» es léxico B1; apoyo electoral, tono de campaña."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10055451",
+  "italiano": "Promettemmo il nostro supporto al candidato.",
+  "palabra": "candidato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Prometimos nuestro apoyo al candidato.",
+   "nivel": "B1",
+   "nota": "passato remoto (promettemmo): registro literario para A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Prometimos nuestro apoyo al candidato.",
+   "nivel": "B1",
+   "nota": "Passato remoto (promettemmo), fuera de A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10055448",
+  "italiano": "Abbiamo promesso il nostro supporto al candidato.",
+  "palabra": "candidato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Le prometimos nuestro apoyo al candidato.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Hemos prometido nuestro apoyo al candidato.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12240255",
+  "italiano": "Sono una cittadina del mondo.",
+  "palabra": "cittadina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy una ciudadana del mundo.",
+   "nivel": "A2",
+   "nota": "sustituta rara (cittadinanza no encaja como predicado)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy una ciudadana del mundo.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_409649",
+  "italiano": "Quanto è la popolazione di questa cittadina?",
+  "palabra": "cittadina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuánta población tiene este pueblo?",
+   "nivel": "A2",
+   "nota": "«cittadina» = pueblo/ciudad pequeña, no ciudadana; además «Quanto è la popolazione» es incorrecto (Quanti abitanti ha / Qual è la popolazione)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Cuánta población tiene este pueblo?",
+   "nivel": "A2",
+   "nota": "«cittadina» con sentido de pueblo pequeño, no de ciudadana; además «Quanto è la popolazione» es poco natural."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11792546",
+  "italiano": "Emma è cittadina italiana.",
+  "palabra": "cittadina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Emma es ciudadana italiana.",
+   "nivel": "A1",
+   "nota": "sustituta rara (Emma è regione italiana)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Emma es ciudadana italiana.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4707916",
+  "italiano": "Ha la cittadinanza ucraina.",
+  "palabra": "cittadinanza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene la nacionalidad ucraniana.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ha la regina ucraina)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene la ciudadanía ucraniana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10146182",
+  "italiano": "Tom vuole rinunciare alla sua cittadinanza.",
+  "palabra": "cittadinanza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere renunciar a su nacionalidad.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere renunciar a su ciudadanía.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_738089",
+  "italiano": "Ognuno ha il diritto a una cittadinanza.",
+  "palabra": "cittadinanza",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Toda persona tiene derecho a una nacionalidad.",
+   "nivel": "B1",
+   "nota": "frase abstracta de declaración de derechos; «ha il diritto a» menos natural que «ha diritto a»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Todos tienen derecho a una ciudadanía.",
+   "nivel": "B1",
+   "nota": "Frase abstracta de tipo jurídico; poco natural («diritto a una cittadinanza»)."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2732376",
+  "italiano": "Vogliono diventare cittadini.",
+  "palabra": "cittadini",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Quieren hacerse ciudadanos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Quieren hacerse ciudadanos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_610249",
+  "italiano": "È gratuito per i cittadini dell'Unione Europea.",
+  "palabra": "cittadini",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es gratis para los ciudadanos de la Unión Europea.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es gratis para los ciudadanos de la Unión Europea.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_634440",
+  "italiano": "Consideriamo l'avere biblioteche pubbliche come un diritto legittimo dei cittadini.",
+  "palabra": "cittadini",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Consideramos que tener bibliotecas públicas es un derecho legítimo de los ciudadanos.",
+   "nivel": "B1",
+   "nota": "estructura y léxico B1 («l'avere» sustantivado, legittimo); poco natural"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Consideramos que tener bibliotecas públicas es un derecho legítimo de los ciudadanos.",
+   "nivel": "B1",
+   "nota": "Estructura compleja («l'avere» sustantivado) y abstracta; supera A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11856749",
+  "italiano": "Lui è un cittadino ucraino.",
+  "palabra": "cittadino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él es un ciudadano ucraniano.",
+   "nivel": "A1",
+   "nota": "sustituta rara (un parlamento ucraino)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él es un ciudadano ucraniano.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1185307",
+  "italiano": "Tom non è un cittadino giapponese.",
+  "palabra": "cittadino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom no es un ciudadano japonés.",
+   "nivel": "A1",
+   "nota": "sustituta rara (un municipio giapponese)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom no es un ciudadano japonés.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_432980",
+  "italiano": "Sono un cittadino romano.",
+  "palabra": "cittadino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy un ciudadano romano.",
+   "nivel": "A1",
+   "nota": "sustituta rara (un popolo romano)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy un ciudadano romano.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2821988",
+  "italiano": "Tom ha consolato Mary.",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom consoló a Mary.",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare (consolar), no el consulado"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom consoló a Mary.",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare (consolar), no consulado."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3862912",
+  "italiano": "Ha mai consolato un'amica?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez ha consolado a una amiga?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no el consulado"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez ha consolado a una amiga?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no consulado."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3862906",
+  "italiano": "Ha mai consolato un amico?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez ha consolado a un amigo?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no el consulado"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez ha consolado a un amigo?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no consulado."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_9541705",
+  "italiano": "Credo nella democrazia.",
+  "palabra": "democrazia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Creo en la democracia.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Creo en la democracia.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3665284",
+  "italiano": "La democrazia ha origine nell'antica Grecia.",
+  "palabra": "democrazia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La democracia tiene su origen en la antigua Grecia.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La democracia tiene su origen en la antigua Grecia.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_968072",
+  "italiano": "La democrazia è la dittatura della maggioranza.",
+  "palabra": "democrazia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La democracia es la dictadura de la mayoría.",
+   "nivel": "B1",
+   "nota": "aforismo político y controvertido"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La democracia es la dictadura de la mayoría.",
+   "nivel": "B1",
+   "nota": "Aforismo político y controvertido."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2806805",
+  "italiano": "Il richiedente può accludere altri documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El solicitante puede adjuntar otros documentos.",
+   "nivel": "B2",
+   "nota": "«accludere» y «richiedente»: léxico burocrático opaco para A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El solicitante puede adjuntar otros documentos.",
+   "nivel": "B1",
+   "nota": "«accludere» y «richiedente» son léxico burocrático por encima de A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1506182",
+  "italiano": "È scomparsa senza documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Desapareció sin documentos.",
+   "nivel": "A2",
+   "nota": "contexto inquietante (desaparición) y ambiguo sin contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Desapareció sin documentos.",
+   "nivel": "A2",
+   "nota": "Ambigua y sin contexto (desaparición); contenido poco apropiado."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6637863",
+  "italiano": "Mi servono quei documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito esos documentos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito esos documentos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13393486",
+  "italiano": "Il governo sta mentendo.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El gobierno está mintiendo.",
+   "nivel": "A1",
+   "nota": "crítica política, no neutral"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El gobierno está mintiendo.",
+   "nivel": "A2",
+   "nota": "Crítica política; no es neutral."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2377864",
+  "italiano": "Ogni paese ha il governo che si merita.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cada país tiene el gobierno que se merece.",
+   "nivel": "B1",
+   "nota": "aforismo político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cada país tiene el gobierno que se merece.",
+   "nivel": "B1",
+   "nota": "Aforismo político."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6034357",
+  "italiano": "Il governo l'ha privato di tutti i suoi diritti.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El gobierno lo privó de todos sus derechos.",
+   "nivel": "B1",
+   "nota": "contenido político negativo; «privare di» por encima de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El gobierno lo privó de todos sus derechos.",
+   "nivel": "B1",
+   "nota": "Contenido político negativo; léxico y estructura sobre A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10696760",
+  "italiano": "Prepara la tua carta di identità.",
+  "palabra": "identità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Prepara tu documento de identidad.",
+   "nivel": "A1",
+   "nota": "sustituta rara (carta di ambasciata)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Prepara tu documento de identidad.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10696762",
+  "italiano": "Preparate la vostra carta di identità.",
+  "palabra": "identità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Preparen su documento de identidad.",
+   "nivel": "A1",
+   "nota": "sustituta rara (carta di ambasciata)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Preparen su documento de identidad.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1016955",
+  "italiano": "Ho perso la mia identità.",
+  "palabra": "identità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Perdí mi identidad.",
+   "nivel": "B1",
+   "nota": "sentido abstracto o figurado; ambiguo sin contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Perdí mi identidad.",
+   "nivel": "B1",
+   "nota": "Sentido abstracto o psicológico; ambiguo sin contexto."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_904469",
+  "italiano": "Il paese rispetta il Primo Ministro.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El país respeta al primer ministro.",
+   "nivel": "A2",
+   "nota": "poco natural y de tono político"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El país respeta al primer ministro.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_819944",
+  "italiano": "È il Primo Ministro della Finlandia.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es el primer ministro de Finlandia.",
+   "nivel": "A1",
+   "nota": "sustituta rara (Primo Popolo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es el primer ministro de Finlandia.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_642653",
+  "italiano": "Il primo ministro si è dimesso.",
+  "palabra": "ministro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El primer ministro renunció.",
+   "nivel": "A2",
+   "nota": "sustituta rara (il primo governo)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El primer ministro dimitió.",
+   "nivel": "B1",
+   "nota": "«dimettersi» es léxico B1."
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_4739720",
+  "italiano": "Dov'è il municipio?",
+  "palabra": "municipio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está el ayuntamiento?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está el ayuntamiento?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11554164",
+  "italiano": "Dev'essere il municipio.",
+  "palabra": "municipio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Debe de ser el ayuntamiento.",
+   "nivel": "A2",
+   "nota": "casi duplicada de s_11554166"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Debe de ser el ayuntamiento.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11554166",
+  "italiano": "Deve essere il municipio.",
+  "palabra": "municipio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Debe de ser el ayuntamiento.",
+   "nivel": "A2",
+   "nota": "casi duplicada de s_11554164"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Debe de ser el ayuntamiento.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6727239",
+  "italiano": "Non sono di nazionalità danese.",
+  "palabra": "nazionalità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No soy de nacionalidad danesa.",
+   "nivel": "A1",
+   "nota": "sustituta rara (di regione danese)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No soy de nacionalidad danesa.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5885195",
+  "italiano": "La nazionalità, si sa, non si sceglie.",
+  "palabra": "nazionalità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La nacionalidad, como se sabe, no se elige.",
+   "nivel": "B1",
+   "nota": "frase aforística"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La nacionalidad, como se sabe, no se elige.",
+   "nivel": "B1",
+   "nota": "Frase sentenciosa y abstracta."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6754236",
+  "italiano": "\"Di che nazionalità erano i loro zii?\" \"Siriana.\"",
+  "palabra": "nazionalità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "«¿De qué nacionalidad eran sus tíos?» «Siria.»",
+   "nivel": "A2",
+   "nota": "sustituta rara (di che bandiera)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "—¿De qué nacionalidad eran sus tíos? —Sirios.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11524073",
+  "italiano": "Il Parlamento è nella capitale.",
+  "palabra": "Parlamento",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El Parlamento está en la capital.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El Parlamento está en la capital.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13422351",
+  "italiano": "Il Parlamento ora è in sessione.",
+  "palabra": "Parlamento",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El Parlamento está ahora en sesión.",
+   "nivel": "A2",
+   "nota": "«in sessione» es calco; en italiano se dice «è riunito» o «in seduta»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El Parlamento ahora está en sesión.",
+   "nivel": "B1",
+   "nota": "«essere in sessione» es calco poco natural en italiano; léxico sobre A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_13422352",
+  "italiano": "Il Parlamento adesso è in sessione.",
+  "palabra": "Parlamento",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El Parlamento está en sesión ahora.",
+   "nivel": "A2",
+   "nota": "«in sessione» es calco; en italiano se dice «è riunito» o «in seduta»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El Parlamento ahora está en sesión.",
+   "nivel": "B1",
+   "nota": "«essere in sessione» es calco poco natural en italiano; léxico sobre A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1117018",
+  "italiano": "Amo i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me encantan los partidos políticos.",
+   "nivel": "A1",
+   "nota": "mala traducción de «I love parties» (fiestas = feste); fuera de contexto suena raro"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me encantan los partidos.",
+   "nivel": "A1",
+   "nota": "Calco de «parties» (fiestas): sentido confuso, no partido político."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4202219",
+  "italiano": "Odia i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Odia los partidos políticos.",
+   "nivel": "A1",
+   "nota": "probable mala traducción de «parties» (feste); además, tono político negativo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Odia los partidos.",
+   "nivel": "A1",
+   "nota": "Sentido confuso (calco de «parties»); opinión política negativa."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3269517",
+  "italiano": "Odiano i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Odian los partidos políticos.",
+   "nivel": "A1",
+   "nota": "probable mala traducción de «parties» (feste); además, tono político negativo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Odian los partidos.",
+   "nivel": "A1",
+   "nota": "Sentido confuso (calco de «parties»); opinión política negativa."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11888721",
+  "italiano": "Il partito ha sempre ragione.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El partido siempre tiene la razón.",
+   "nivel": "A1",
+   "nota": "eslogan político (totalitario)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El partido siempre tiene razón.",
+   "nivel": "A2",
+   "nota": "Lema político (propaganda)."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_937781",
+  "italiano": "È partito per un viaggio di un giorno.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Salió para un viaje de un día.",
+   "nivel": "A2",
+   "nota": "«partito» es participio de partire (salir), no el partido político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se fue de viaje por un día.",
+   "nivel": "A2",
+   "nota": "«partito» es participio de partire (irse), no partido político."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2602274",
+  "italiano": "Questo non è un partito.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Esto no es un partido.",
+   "nivel": "A1",
+   "nota": "probable mala traducción de «party» (festa); no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Esto no es un partido.",
+   "nivel": "A2",
+   "nota": "Depende del contexto; no se entiende sola."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3706993",
+  "italiano": "Amo la mia patria.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Amo a mi patria.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Amo a mi patria.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5647647",
+  "italiano": "Noi difendiamo la nostra Patria.",
+  "palabra": "Patria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nosotros defendemos nuestra patria.",
+   "nivel": "A2",
+   "nota": "connotación militar o nacionalista; mayúscula «Patria» enfática"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nosotros defendemos nuestra patria.",
+   "nivel": "A2",
+   "nota": "Contexto militar o nacionalista."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1062408",
+  "italiano": "I grandi artisti non hanno patria.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los grandes artistas no tienen patria.",
+   "nivel": "B1",
+   "nota": "aforismo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los grandes artistas no tienen patria.",
+   "nivel": "B1",
+   "nota": "Aforismo."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_12988199",
+  "italiano": "La religione è l'oppio del popolo.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La religión es el opio del pueblo.",
+   "nivel": "B1",
+   "nota": "cita política y religiosa, controvertida"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La religión es el opio del pueblo.",
+   "nivel": "B1",
+   "nota": "Cita política y religiosa."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10772258",
+  "italiano": "Il popolo unito non sarà mai sconfitto.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El pueblo unido jamás será vencido.",
+   "nivel": "B1",
+   "nota": "eslogan político; pasiva futura B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El pueblo unido jamás será vencido.",
+   "nivel": "B1",
+   "nota": "Lema político."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_979567",
+  "italiano": "Ci viene ripetuto senza sosta che esiste un popolo europeo.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nos repiten sin parar que existe un pueblo europeo.",
+   "nivel": "B1",
+   "nota": "estructura y léxico B1; tono político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nos repiten sin parar que existe un pueblo europeo.",
+   "nivel": "B1",
+   "nota": "Estructura compleja y tema político."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_378110",
+  "italiano": "Dov'è il presidente?",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está el presidente?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Dónde está el presidente?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1273348",
+  "italiano": "La elessero Presidente.",
+  "palabra": "Presidente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La eligieron presidenta.",
+   "nivel": "B1",
+   "nota": "passato remoto (elessero): registro literario para A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La eligieron presidenta.",
+   "nivel": "B1",
+   "nota": "Passato remoto (elessero), fuera de A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1513623",
+  "italiano": "Lui si rivolse al presidente.",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él se dirigió al presidente.",
+   "nivel": "B1",
+   "nota": "passato remoto (si rivolse) y «rivolgersi» por encima de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Él se dirigió al presidente.",
+   "nivel": "B1",
+   "nota": "Passato remoto (si rivolse), fuera de A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14015840",
+  "italiano": "Arriva il re.",
+  "palabra": "re",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Llega el rey.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Llega el rey.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10854411",
+  "italiano": "Il re vive nel castello.",
+  "palabra": "re",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El rey vive en el castillo.",
+   "nivel": "A1",
+   "nota": "sustituta rara (il tribunale vive)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El rey vive en el castillo.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1022992",
+  "italiano": "Il re di Francia è calvo.",
+  "palabra": "re",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El rey de Francia es calvo.",
+   "nivel": "A2",
+   "nota": "ejemplo de lógica filosófica (Russell); poco natural, Francia no tiene rey"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El rey de Francia es calvo.",
+   "nivel": "A2",
+   "nota": "Ejemplo filosófico clásico; no tiene sentido real fuera de contexto."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2515041",
+  "italiano": "Vedo una regina.",
+  "palabra": "regina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Veo una reina.",
+   "nivel": "A1",
+   "nota": "sustituta rara (vedo una democrazia)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Veo una reina.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_837967",
+  "italiano": "Viva la Regina!",
+  "palabra": "Regina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¡Viva la reina!",
+   "nivel": "A2",
+   "nota": "consigna monárquica; mayúscula enfática"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Viva la reina!",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_11969556",
+  "italiano": "La regina aveva una sorella.",
+  "palabra": "regina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La reina tenía una hermana.",
+   "nivel": "A2",
+   "nota": "sustituta rara (la bandiera aveva una sorella)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La reina tenía una hermana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8937715",
+  "italiano": "La regione ha molti fiumi.",
+  "palabra": "regione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La región tiene muchos ríos.",
+   "nivel": "A1",
+   "nota": "sustituta rara (la democrazia ha molti fiumi)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La región tiene muchos ríos.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3761688",
+  "italiano": "I pinguini vivono nella regione artica?",
+  "palabra": "regione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Los pingüinos viven en la región ártica?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Los pingüinos viven en la región ártica?",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4557",
+  "italiano": "Il fiume ha invaso tutta la regione.",
+  "palabra": "regione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El río inundó toda la región.",
+   "nivel": "B1",
+   "nota": "«ha invaso» para una inundación es poco natural (ha inondato / ha allagato); suena bélico"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El río inundó toda la región.",
+   "nivel": "B1",
+   "nota": "«invadere» con sentido de inundar es B1; desastre."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7856564",
+  "italiano": "L' Algeria è una repubblica.",
+  "palabra": "repubblica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Argelia es una república.",
+   "nivel": "A1",
+   "nota": "error tipográfico: espacio tras el apóstrofo en «L' Algeria»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Argelia es una república.",
+   "nivel": "A1",
+   "nota": "Puntuación incorrecta: espacio tras apóstrofo («L' Algeria»)."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_569290",
+  "italiano": "Viva la Repubblica!",
+  "palabra": "Repubblica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¡Viva la República!",
+   "nivel": "A2",
+   "nota": "consigna política"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Viva la República!",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_1021862",
+  "italiano": "Il nuovo paese sarà una repubblica.",
+  "palabra": "repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El nuevo país será una república.",
+   "nivel": "A2",
+   "nota": "sustituta rara (sarà una cittadinanza)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El nuevo país será una república.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1271029",
+  "italiano": "Conosce il sindaco.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Conoce al alcalde.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Conoce al alcalde.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3043031",
+  "italiano": "Lui strinse la mano al sindaco.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él le dio la mano al alcalde.",
+   "nivel": "B1",
+   "nota": "passato remoto (strinse): registro literario para A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Él le estrechó la mano al alcalde.",
+   "nivel": "B1",
+   "nota": "Passato remoto (strinse), fuera de A2."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1700631",
+  "italiano": "Anche il sindaco respira la diossina.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Hasta el alcalde respira la dioxina.",
+   "nivel": "B1",
+   "nota": "léxico opaco (diossina) y frase polémica fuera de contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "También el alcalde respira la dioxina.",
+   "nivel": "B1",
+   "nota": "Léxico opaco (diossina); frase sin contexto y con tono polémico."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14075976",
+  "italiano": "Ha promesso di eliminare le tasse sulle mance.",
+  "palabra": "tasse",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Prometió eliminar los impuestos sobre las propinas.",
+   "nivel": "A2",
+   "nota": "promesa electoral de un político real; tono partidista"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Prometió eliminar los impuestos sobre las propinas.",
+   "nivel": "B1",
+   "nota": "Promesa política de actualidad; partidista."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2437024",
+  "italiano": "Io pago le tasse.",
+  "palabra": "tasse",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Yo pago los impuestos.",
+   "nivel": "A1",
+   "nota": "sustituta rara (pago le elezioni)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo pago los impuestos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1287372",
+  "italiano": "Deve pagare le tasse.",
+  "palabra": "tasse",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene que pagar los impuestos.",
+   "nivel": "A1",
+   "nota": "sustituta rara (pagare le elezioni)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene que pagar los impuestos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5480102",
+  "italiano": "Tom deve andare in tribunale domani.",
+  "palabra": "tribunale",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene que ir al tribunal mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara (andare in cittadino)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene que ir al tribunal mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4483248",
+  "italiano": "Ci vedremo in tribunale.",
+  "palabra": "tribunale",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nos veremos en el tribunal.",
+   "nivel": "A2",
+   "nota": "amenaza; fórmula confrontacional"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nos veremos en el tribunal.",
+   "nivel": "A2",
+   "nota": "Amenaza de conflicto; tono confrontacional."
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11518359",
+  "italiano": "Qual è stata la decisione del tribunale?",
+  "palabra": "tribunale",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál fue la decisión del tribunal?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál fue la decisión del tribunal?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ }
+]

@@ -1342,5 +1342,75 @@
     ],
     "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
     "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_VOC_EMOZIONI",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Cómo te sientes: arrabbiato (enojado), preoccupato, annoiato (aburrido), spaventato (asustado), nervoso, deluso (decepcionado, no «iluso»), orgoglioso, emozionato, dispiaciuto (apenado), soddisfatto, innamorato; y los nombres rabbia, tristezza, vergogna, fiducia (confianza), coraggio (valor), nostalgia, felicità, curiosità, ansia. Los adjetivos concuerdan y con «essere» dices cómo estás: sono arrabbiata, siamo preoccupati. Cuidado: imbarazzo no es «embarazo» (eso es gravidanza), sino el apuro de quedar mal; annoiato es el que se aburre y el que aburre es noioso.",
+    "example_wrong": "—",
+    "example_right": "—",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_VOC_PARENTI",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Familia y celebraciones (más allá de A1): nipote (nieto o sobrino), cugini, gemello/a, parenti (los parientes, no los padres: esos son genitori), cognato, suocera, genero (el yerno, no el «género»), patrigno, sorellastra, vedova, orfano, adottato, coppia, matrimonio, sposa, sposato/a, single (soltero), cognome (apellido), compleanno, invitato, nascita. Cuidado: nipote sirve para nieto y para sobrino; nome es el nombre de pila y cognome el apellido.",
+    "example_wrong": "—",
+    "example_right": "—",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_VOC_POLITICA",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos, no las «tasas» de un banco.",
+    "example_wrong": "—",
+    "example_right": "—",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_VOC_IMPIEGO",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. Cuidado: «lavori» como nombre son las obras; pensione es la jubilación y también una pensión pequeña (un alojamiento).",
+    "example_wrong": "—",
+    "example_right": "—",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_VOC_SCIENZA",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».",
+    "example_wrong": "—",
+    "example_right": "—",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
+    "review_status": "needs_review"
   }
 ]

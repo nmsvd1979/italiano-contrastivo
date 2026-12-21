@@ -1,0 +1,524 @@
+[
+ {
+  "id": "s_9251227",
+  "italiano": "Sono l'autista di Tom.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy el conductor de Tom.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy el chofer de Tom.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_761680",
+  "italiano": "L'autista superò l'auto.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El conductor rebasó el auto.",
+   "nivel": "B1",
+   "nota": "passato remoto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El conductor adelantó al auto.",
+   "nivel": "B1",
+   "nota": "Passato remoto; sentido ambiguo de superare"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3860719",
+  "italiano": "Sto aspettando il mio autista.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy esperando a mi conductor.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy esperando a mi chofer.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5276923",
+  "italiano": "Mio padre è un autista d'autobus.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es conductor de autobús.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es conductor de autobús.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2584485",
+  "italiano": "Mio padre è un autista di autobus.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es conductor de autobús.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es conductor de autobús.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_385814",
+  "italiano": "Riconobbe di aver commesso un errore.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Reconoció haber cometido un error.",
+   "nivel": "B1",
+   "nota": "«commesso» es participio de commettere"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Reconoció haber cometido un error.",
+   "nivel": "B1",
+   "nota": "«commesso» es participio de commettere"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3139901",
+  "italiano": "Ha commesso molti peccati in gioventù.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cometió muchos pecados en su juventud.",
+   "nivel": "B1",
+   "nota": "participio de commettere; tema religioso"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometió muchos pecados en su juventud.",
+   "nivel": "B1",
+   "nota": "Participio de commettere; tema religioso"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11913311",
+  "italiano": "Ha commesso un errore.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cometió un error.",
+   "nivel": "A2",
+   "nota": "participio de commettere"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometió un error.",
+   "nivel": "A2",
+   "nota": "«commesso» es participio de commettere"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1860943",
+  "italiano": "Ho commesso un errore.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cometí un error.",
+   "nivel": "A2",
+   "nota": "participio de commettere"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometí un error.",
+   "nivel": "A2",
+   "nota": "«commesso» es participio de commettere"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11913272",
+  "italiano": "Abbiamo commesso un errore.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cometimos un error.",
+   "nivel": "A2",
+   "nota": "participio de commettere"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometimos un error.",
+   "nivel": "A2",
+   "nota": "«commesso» es participio de commettere"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1649689",
+  "italiano": "È dipendente dal caffè di Starbucks.",
+  "palabra": "dipendente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es adicto al café de Starbucks.",
+   "nivel": "B1",
+   "nota": "«dipendente» adjetivo (adicto), no empleado; marca comercial"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Es dependiente del café de Starbucks.",
+   "nivel": "A2",
+   "nota": "«dipendente» = adicto (adjetivo), no empleado; marca comercial"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1546922",
+  "italiano": "Mi hanno chiesto di lasciare la ditta.",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me pidieron que dejara la empresa.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Me pidieron que dejara la empresa.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3009687",
+  "italiano": "Quella ditta è gestita da uno straniero.",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Esa empresa la dirige un extranjero.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Esa empresa la dirige un extranjero.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1534838",
+  "italiano": "La ditta fu costretta a licenziare parecchi impiegati.",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La empresa se vio obligada a despedir a varios empleados.",
+   "nivel": "B1",
+   "nota": "passato remoto, léxico B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La empresa se vio obligada a despedir a bastantes empleados.",
+   "nivel": "B1",
+   "nota": "Passato remoto, léxico B1 (licenziare)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4386400",
+  "italiano": "I lavoratori sono contrari al nuovo piano.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores están en contra del nuevo plan.",
+   "nivel": "A2",
+   "nota": "sustituta rara (lavori)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores están en contra del nuevo plan.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3115190",
+  "italiano": "I lavoratori si sono riuniti per risolvere il problema.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores se reunieron para resolver el problema.",
+   "nivel": "A2",
+   "nota": "sustituta rara (lavori)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores se reunieron para resolver el problema.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10592239",
+  "italiano": "I lavoratori non hanno alcun incentivo a lavorare di più.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los trabajadores no tienen ningún incentivo para trabajar más.",
+   "nivel": "B1",
+   "nota": "léxico B1 (incentivo)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los trabajadores no tienen ningún incentivo para trabajar más.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (incentivo)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3106284",
+  "italiano": "In generale, i giapponesi sono dei lavoratori molto diligenti.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "En general, los japoneses son trabajadores muy diligentes.",
+   "nivel": "B1",
+   "nota": "generalización sobre una nacionalidad"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "En general, los japoneses son trabajadores muy diligentes.",
+   "nivel": "B1",
+   "nota": "Estereotipo nacional; léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5317118",
+  "italiano": "L'azienda sfruttava i suoi lavoratori con una bassa retribuzione.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La empresa explotaba a sus trabajadores con un sueldo bajo.",
+   "nivel": "B1",
+   "nota": "léxico B1 (sfruttava, retribuzione)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La empresa explotaba a sus trabajadores con un sueldo bajo.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (sfruttava, retribuzione)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3181650",
+  "italiano": "Chi vi paga?",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién les paga?",
+   "nivel": "A1",
+   "nota": "«paga» es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Quién les paga?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2983675",
+  "italiano": "Chi ti paga?",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién te paga?",
+   "nivel": "A1",
+   "nota": "«paga» es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Quién te paga?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5339610",
+  "italiano": "La paga è buona.",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El sueldo es bueno.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El sueldo es bueno.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5980849",
+  "italiano": "Chi paga per cosa?",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién paga por qué?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Quién paga qué?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6952614",
+  "italiano": "Quanto ti paga Tom?",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuánto te paga Tom?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Cuánto te paga Tom?",
+   "nivel": "A2",
+   "nota": "«paga» es verbo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_9712753",
+  "italiano": "È il loro turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es su turno.",
+   "nivel": "A1",
+   "nota": "«turno» de juego o fila, no turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Es su turno.",
+   "nivel": "A1",
+   "nota": "«turno» = turno en una fila/juego, no turno de trabajo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1132123",
+  "italiano": "Ora è il suo turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ahora es su turno.",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ahora es su turno.",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_952279",
+  "italiano": "Attese il suo turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Esperó su turno.",
+   "nivel": "B1",
+   "nota": "passato remoto; no es turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Esperó su turno.",
+   "nivel": "A2",
+   "nota": "«turno» no es turno de trabajo; passato remoto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2798837",
+  "italiano": "E ora è il mio turno!",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¡Y ahora es mi turno!",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¡Y ahora es mi turno!",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10918961",
+  "italiano": "Aspetta il tuo turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Espera tu turno.",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Espera tu turno.",
+   "nivel": "A1",
+   "nota": "«turno» no es turno de trabajo"
+  },
+  "final": "reject"
+ }
+]

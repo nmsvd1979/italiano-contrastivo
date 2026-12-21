@@ -312,6 +312,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Él tiene dos hijas.",
+    "es_author": "hayastan",
+    "es_source_id": "1000025",
+    "id": "s_1000020",
+    "it": "Lui ha due figlie.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1000020",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CLIMA"
     ],
     "es": "Me encanta el clima estival.",
@@ -630,6 +652,29 @@
     "source_id": "1003669",
     "tag_rules": {
       "ERR_IMPERATIVO_PRONOMI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Miren a las chicas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1003787",
+    "it": "Guardate le ragazze.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1003787",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1019,6 +1064,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy cansado y aburrido.",
+    "es_author": "IA (Claude)",
+    "id": "s_10145314",
+    "it": "Sono stanco e annoiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10145314",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CUCINA"
     ],
     "es": "¡El refrigerador está vacío!",
@@ -1241,6 +1310,30 @@
     "source_id": "10151754",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿De verdad son gemelas?",
+    "es_author": "IA (Claude)",
+    "id": "s_10154084",
+    "it": "Siete veramente gemelle?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10154084",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1505,6 +1598,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Es un genio de las matemáticas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1020040",
+    "it": "È un genio della matematica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1020040",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_INTERROG"
     ],
     "es": "¿Qué quiere hacer él?",
@@ -1706,6 +1822,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Está muy enojada ahora, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_10253557",
+    "it": "È molto arrabbiata ora, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10253557",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -1748,6 +1887,29 @@
     "source_id": "10269492",
     "tag_rules": {
       "ERR_IMPERATIVO_PRONOMI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No tengo empleados.",
+    "es_author": "IA (Claude)",
+    "id": "s_10274060",
+    "it": "Non ho dipendenti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10274060",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2364,6 +2526,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Odio a mi suegra.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1060548",
+    "id": "s_1060550",
+    "it": "Odio mia suocera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1060550",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_POSSESSIVE_ARTICLE"
     ],
     "es": "No entiendo tu pregunta.",
@@ -2526,6 +2710,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "¿Tienes una cuenta de Facebook?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1455807",
+    "id": "s_1064675",
+    "it": "Hai un account di Facebook?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1064675",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SCUOLA"
     ],
     "es": "¿Tiene sentido esta frase?",
@@ -2588,6 +2794,28 @@
       "ERR_VOC_FRUTTA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom no es el jefe.",
+    "es_author": "Shishir",
+    "es_source_id": "10664640",
+    "id": "s_10662309",
+    "it": "Tom non è il capo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10662309",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -2710,6 +2938,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estamos orgullosos de ti.",
+    "es_author": "IA (Claude)",
+    "id": "s_10687824",
+    "it": "Siamo orgogliosi di te.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10687824",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
     "es": "Dame una galleta.",
@@ -2725,6 +2977,29 @@
     "source_id": "10692512",
     "tag_rules": {
       "ERR_IMPERATIVO_PRONOMI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Estos son mis abuelos.",
+    "es_author": "IA (Claude)",
+    "id": "s_10696845",
+    "it": "Questi sono i miei nonni.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10696845",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3390,6 +3665,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Me gusta la soledad.",
+    "es_author": "IA (Claude)",
+    "id": "s_10829767",
+    "it": "Mi piace la solitudine.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10829767",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "A mí me gusta la soledad.",
+    "es_author": "IA (Claude)",
+    "id": "s_10829768",
+    "it": "A me piace la solitudine.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10829768",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
     "es": "Tengo miedo a los osos.",
@@ -3521,6 +3842,28 @@
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "El rey vive en el castillo.",
+    "es_author": "carlosalberto",
+    "es_source_id": "10854405",
+    "id": "s_10854411",
+    "it": "Il re vive nel castello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10854411",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "leonardo",
@@ -4263,6 +4606,29 @@
     "source_id": "11033641",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy empleada de banco.",
+    "es_author": "IA (Claude)",
+    "id": "s_11033642",
+    "it": "Sono un'impiegata di banca.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11033642",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -5274,6 +5640,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Ese hotel es de mi cuñado.",
+    "es_author": "fgreco",
+    "es_source_id": "2444364",
+    "id": "s_1117878",
+    "it": "Quell'albergo è di mio cognato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1117878",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_BAR"
     ],
     "es": "Le gusta el té.",
@@ -5290,6 +5678,28 @@
     "source_id": "1118828",
     "tag_rules": {
       "ERR_VOC_BAR": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Mi hermana tiene tres hijas.",
+    "es_author": "carlosalberto",
+    "es_source_id": "11194097",
+    "id": "s_11194101",
+    "it": "Mia sorella ha tre figlie.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11194101",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -6675,6 +7085,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "El Parlamento está en la capital.",
+    "es_author": "IA (Claude)",
+    "id": "s_11524073",
+    "it": "Il Parlamento è nella capitale.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11524073",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "¿Conoces el himno nacional de Grecia?",
@@ -6760,6 +7193,29 @@
       "ERR_GENERE_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Hagamos un experimento científico.",
+    "es_author": "IA (Claude)",
+    "id": "s_11539815",
+    "it": "Facciamo un esperimento scientifico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11539815",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -7431,6 +7887,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Odia a su suegra.",
+    "es_author": "IA (Claude)",
+    "id": "s_11737021",
+    "it": "Odia sua suocera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11737021",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Adelpa",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -7747,6 +8226,50 @@
       "ERR_VOC_SCUOLA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "nancy",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Tom no es un ciudadano japonés.",
+    "es_author": "nancy",
+    "es_source_id": "1185305",
+    "id": "s_1185307",
+    "it": "Tom non è un cittadino giapponese.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1185307",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Él es un ciudadano ucraniano.",
+    "es_author": "saverius",
+    "es_source_id": "11857923",
+    "id": "s_11856749",
+    "it": "Lui è un cittadino ucraino.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11856749",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -8429,6 +8952,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy un trabajador.",
+    "es_author": "IA (Claude)",
+    "id": "s_12031294",
+    "it": "Sono un lavoratore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12031294",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -8547,6 +9094,30 @@
       "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Cuántas hermanas tienes?",
+    "es_author": "Juan_David",
+    "es_source_id": "670893",
+    "id": "s_1207405",
+    "it": "Quante sorelle hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1207405",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -8699,6 +9270,29 @@
     "source_id": "1217325",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom tiene dos trabajos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1217425",
+    "it": "Tom ha due lavori.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1217425",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -9026,6 +9620,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No hay clientes.",
+    "es_author": "IA (Claude)",
+    "id": "s_12288412",
+    "it": "Non ci sono clienti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12288412",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CULTURA"
     ],
     "es": "Soy un buen actor.",
@@ -9086,6 +9703,28 @@
     "source_id": "12311936",
     "tag_rules": {
       "ERR_VOC_ABITI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Rovo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom no es un fontanero.",
+    "es_author": "saverius",
+    "es_source_id": "12316121",
+    "id": "s_12313068",
+    "it": "Tom non è un idraulico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12313068",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -9647,6 +10286,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Quiero ser enfermero.",
+    "es_author": "IA (Claude)",
+    "id": "s_1246859",
+    "it": "Voglio essere un infermiere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1246859",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CIBO"
     ],
     "es": "Tengo que comprar leche.",
@@ -10110,6 +10772,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Es una gemela.",
+    "es_author": "IA (Claude)",
+    "id": "s_1255818",
+    "it": "È una gemella.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1255818",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TRASPORTI"
     ],
     "es": "Hay un bus aquí.",
@@ -10240,6 +10925,29 @@
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Es un científico.",
+    "es_author": "IA (Claude)",
+    "id": "s_1258255",
+    "it": "È uno scienziato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1258255",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -10652,6 +11360,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es nuestro invitado.",
+    "es_author": "IA (Claude)",
+    "id": "s_1267805",
+    "it": "Tom è nostro ospite.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1267805",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya no eres una niña.",
@@ -10779,6 +11510,29 @@
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Conoce al alcalde.",
+    "es_author": "IA (Claude)",
+    "id": "s_1271029",
+    "it": "Conosce il sindaco.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1271029",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11393,6 +12147,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Él trabaja en una fábrica.",
+    "es_author": "Shishir",
+    "es_source_id": "958091",
+    "id": "s_1278514",
+    "it": "Lui lavora in una fabbrica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1278514",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Shishir",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -11411,6 +12189,30 @@
     "source_id": "1278688",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No sabe cuándo es la reunión.",
+    "es_author": "Shishir",
+    "es_source_id": "12789609",
+    "id": "s_12789607",
+    "it": "Non sa quando è la riunione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12789607",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -11637,6 +12439,29 @@
     "source_id": "1285594",
     "tag_rules": {
       "ERR_PREP_PLACE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Tiene que pagar los impuestos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1287372",
+    "it": "Deve pagare le tasse.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1287372",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -13733,6 +14558,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Mi madre está furiosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_13273495",
+    "it": "Mia madre è furiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13273495",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_COMUNICAZIONE"
     ],
     "es": "No tengo una radio.",
@@ -14422,6 +15270,30 @@
     "source_id": "1332784",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Mi cuñado es policía.",
+    "es_author": "IA (Claude)",
+    "id": "s_1333022",
+    "it": "Mio cognato è poliziotto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1333022",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -15289,6 +16161,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "¿Es un robot?",
+    "es_author": "IA (Claude)",
+    "id": "s_13611840",
+    "it": "È un robot?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13611840",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Adelpa",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -15713,6 +16608,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "ACB",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Mi padre trabaja en una fábrica.",
+    "es_author": "hayastan",
+    "es_source_id": "1262753",
+    "id": "s_1393709",
+    "it": "Mio padre lavora in una fabbrica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1393709",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -16068,6 +16985,29 @@
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Llega el rey.",
+    "es_author": "IA (Claude)",
+    "id": "s_14015840",
+    "it": "Arriva il re.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14015840",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -16449,6 +17389,30 @@
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "nowtatoeba",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy satisfecho.",
+    "es_author": "IA (Claude)",
+    "id": "s_1424032",
+    "it": "Io sono molto soddisfatto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1424032",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -17049,6 +18013,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Ederra",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Él es muy valiente.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1471140",
+    "id": "s_1471150",
+    "it": "Lui è molto coraggioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1471150",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -17159,6 +18145,29 @@
       "ERR_VOC_AGGETTIVI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ella está deprimida.",
+    "es_author": "IA (Claude)",
+    "id": "s_1483526",
+    "it": "Lei è depressa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1483526",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -19776,6 +20785,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "La pareja quiere comprar una casa.",
+    "es_author": "uptonpark1973",
+    "es_source_id": "6455478",
+    "id": "s_1638243",
+    "it": "La coppia vuole comprare una casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1638243",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_STARE_GERUNDIO"
     ],
     "es": "¿Qué está haciendo?",
@@ -20090,6 +21121,28 @@
       "ERR_STARE_GERUNDIO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estamos muy preocupados.",
+    "es_author": "hayastan",
+    "es_source_id": "1666149",
+    "id": "s_1663105",
+    "it": "Siamo molto preoccupati.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1663105",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -20626,6 +21679,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "El plato es de plástico.",
+    "es_author": "IA (Claude)",
+    "id": "s_1701435",
+    "it": "Il piatto è di plastica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1701435",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "alexmarcelo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_ABITI"
     ],
     "es": "Esta camisa cuesta diez dólares.",
@@ -20752,6 +21828,28 @@
     "source_id": "1701505",
     "tag_rules": {
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "alexmarcelo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "La silla de plástico es barata.",
+    "es_author": "lukaszpp",
+    "es_source_id": "462869",
+    "id": "s_1701511",
+    "it": "La sedia di plastica è economica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1701511",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -21687,6 +22785,29 @@
     "source_id": "1760958",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom quiere ser electricista.",
+    "es_author": "IA (Claude)",
+    "id": "s_1762799",
+    "it": "Tom vuole diventare elettricista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1762799",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -23241,6 +24362,29 @@
       "ERR_VOC_INTERROG": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom está furioso.",
+    "es_author": "IA (Claude)",
+    "id": "s_1999776",
+    "it": "Tom è furioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1999776",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -25117,6 +26261,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "¿Dónde está la embajada griega?",
+    "es_author": "cueyayotl",
+    "es_source_id": "4599141",
+    "id": "s_2159845",
+    "it": "Dov'è l'ambasciata greca?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2159845",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "Pero no tengo dinero.",
@@ -25442,6 +26610,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Somos gemelos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190404",
+    "it": "Noi siamo gemelli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2190404",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Somos gemelas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2190406",
+    "it": "Noi siamo gemelle.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2190406",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_STARE_GERUNDIO"
     ],
     "es": "Tom está viniendo.",
@@ -25554,6 +26768,28 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom está sorprendido.",
+    "es_author": "hayastan",
+    "es_source_id": "2115783",
+    "id": "s_2190872",
+    "it": "Tom è sorpreso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2190872",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
@@ -25620,6 +26856,30 @@
     "source_id": "2191458",
     "tag_rules": {
       "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ellos están nerviosos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2191492",
+    "it": "Loro sono nervosi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2191492",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -25945,6 +27205,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Soy soltero.",
+    "es_author": "IA (Claude)",
+    "id": "s_2206790",
+    "it": "Io sono single.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2206790",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_VOWEL",
       "ERR_PREP_PENSARE"
     ],
@@ -25962,6 +27246,54 @@
     "tag_rules": {
       "ERR_PLURAL_VOWEL": "plurale_vocale",
       "ERR_PREP_PENSARE": "pensare_a"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy ingeniero.",
+    "es_author": "IA (Claude)",
+    "id": "s_2215604",
+    "it": "Sono un ingegnere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2215604",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy ingeniero.",
+    "es_author": "IA (Claude)",
+    "id": "s_2215607",
+    "it": "Io sono ingegnere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2215607",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -26215,6 +27547,28 @@
       "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Tienes una hermana gemela?",
+    "es_author": "Shishir",
+    "es_source_id": "2246799",
+    "id": "s_2252388",
+    "it": "Hai una sorella gemella?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2252388",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -27001,6 +28355,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Soy gemelo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2400868",
+    "it": "Sono un gemello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2400868",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Nosotros estamos mejor.",
@@ -27476,6 +28853,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Yo pago los impuestos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2437024",
+    "it": "Io pago le tasse.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2437024",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_ASTRATTI"
     ],
     "es": "Sé cómo resolver el problema.",
@@ -27912,6 +29312,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy enojada.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2707014",
+    "id": "s_2470860",
+    "it": "Io sono arrabbiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2470860",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
@@ -27978,6 +29402,29 @@
     "source_id": "2477447",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom es valiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_2477521",
+    "it": "Tom è coraggioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2477521",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -28579,6 +30026,30 @@
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Veo una reina.",
+    "es_author": "hayastan",
+    "es_source_id": "1912269",
+    "id": "s_2515041",
+    "it": "Vedo una regina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2515041",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -29279,6 +30750,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Yo soy un cliente.",
+    "es_author": "IA (Claude)",
+    "id": "s_2554669",
+    "it": "Io sono un cliente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2554669",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PIACERE_ACCORDO"
     ],
     "es": "Me gusta el póquer.",
@@ -29417,6 +30911,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Necesito un aumento.",
+    "es_author": "IA (Claude)",
+    "id": "s_2556093",
+    "it": "Mi serve un aumento.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2556093",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ESSERE_AVERE"
     ],
     "es": "¿Tú no estás de acuerdo?",
@@ -29505,6 +31022,28 @@
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Soy un tipo afortunado.",
+    "es_author": "ramonj",
+    "es_source_id": "2686421",
+    "id": "s_2559910",
+    "it": "Sono un tipo fortunato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2559910",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -29673,6 +31212,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Necesito más espacio.",
+    "es_author": "marcelostockle",
+    "es_source_id": "2856577",
+    "id": "s_2560881",
+    "it": "Ho bisogno di più spazio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2560881",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
     "es": "Necesito más espacio.",
@@ -29689,6 +31252,30 @@
     "source_id": "2560883",
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ya estoy aburrida.",
+    "es_author": "ecorralest101",
+    "es_source_id": "7034364",
+    "id": "s_2564275",
+    "it": "Sono già annoiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2564275",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -29806,6 +31393,29 @@
     "source_id": "2565200",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Conozco a la viuda de Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2565212",
+    "it": "Conosco la vedova di Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2565212",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30348,6 +31958,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es un invitado.",
+    "es_author": "IA (Claude)",
+    "id": "s_2611927",
+    "it": "Tom è un ospite.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2611927",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
     "es": "Tom es un policía.",
@@ -30366,6 +31999,53 @@
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es adulto.",
+    "es_author": "marcelostockle",
+    "es_source_id": "3098757",
+    "id": "s_2612541",
+    "it": "Tom è adulto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2612541",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom es ingeniero.",
+    "es_author": "IA (Claude)",
+    "id": "s_2612556",
+    "it": "Tom è un ingegnere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2612556",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30434,6 +32114,30 @@
       "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom está tranquilo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2618162",
+    "it": "Tom è calmo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2618162",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30669,6 +32373,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "No estoy nerviosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_2672975",
+    "it": "Non sono nervosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2672975",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_UFFICI"
     ],
     "es": "Firma abajo, por favor.",
@@ -30684,6 +32411,29 @@
     "source_id": "2676740",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "No toquen el vidrio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2678154",
+    "it": "Non toccate il vetro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2678154",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -31170,6 +32920,28 @@
       "ERR_CHIAMARSI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Mi apellido es Wang.",
+    "es_author": "El_mas_capo",
+    "es_source_id": "1338820",
+    "id": "s_2695420",
+    "it": "Il mio cognome è Wang.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2695420",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -32971,6 +34743,52 @@
     "source_id": "2800658",
     "tag_rules": {
       "ERR_VOC_DENARO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Cuántos empleados tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_2800856",
+    "it": "Quanti dipendenti hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2800856",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Cuántos empleados tiene?",
+    "es_author": "IA (Claude)",
+    "id": "s_2800857",
+    "it": "Quanti dipendenti ha?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2800857",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -35161,6 +36979,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Estoy con un cliente.",
+    "es_author": "IA (Claude)",
+    "id": "s_2950582",
+    "it": "Sono con un cliente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2950582",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_FORMA"
     ],
     "es": "Abre las puertas.",
@@ -35695,6 +37536,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tienes una linda sonrisa.",
+    "es_author": "marcelostockle",
+    "es_source_id": "3037421",
+    "id": "s_3009380",
+    "it": "Hai un bel sorriso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3009380",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
     "es": "No es un regalo.",
@@ -36013,6 +37876,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No eres un mecánico muy bueno.",
+    "es_author": "IA (Claude)",
+    "id": "s_3022739",
+    "it": "Non sei un meccanico molto bravo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3022739",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No es un mecánico muy bueno.",
+    "es_author": "IA (Claude)",
+    "id": "s_3022741",
+    "it": "Non è un meccanico molto bravo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3022741",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_FORMA"
     ],
     "es": "Escribe un ensayo sobre «La amistad».",
@@ -36121,6 +38030,30 @@
     "source_id": "3042980",
     "tag_rules": {
       "ERR_CLITICO_MI_TI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Esos son tus chicos?",
+    "es_author": "IA (Claude)",
+    "id": "s_3043052",
+    "it": "Quelli sono i tuoi ragazzi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3043052",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -36396,6 +38329,30 @@
     "source_id": "3075600",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Siguen enojados?",
+    "es_author": "IA (Claude)",
+    "id": "s_3076000",
+    "it": "Siete ancora arrabbiati?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3076000",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -37065,6 +39022,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom parece satisfecho.",
+    "es_author": "Plusquamperfekt",
+    "es_source_id": "3156536",
+    "id": "s_3156525",
+    "it": "Tom sembra soddisfatto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3156525",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_AGGETTIVI"
     ],
     "es": "Trabaja para una gran empresa.",
@@ -37333,6 +39312,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Están todos invitados.",
+    "es_author": "IA (Claude)",
+    "id": "s_3176468",
+    "it": "Siete tutti invitati.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3176468",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRONOME_TONICO"
     ],
     "es": "Lleva a Luisa contigo.",
@@ -37534,6 +39537,52 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Trabaja en el laboratorio.",
+    "es_author": "IA (Claude)",
+    "id": "s_3231653",
+    "it": "Lavora in laboratorio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3231653",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Trabaja en el laboratorio.",
+    "es_author": "IA (Claude)",
+    "id": "s_3231655",
+    "it": "Lavora nel laboratorio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3231655",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -37671,6 +39720,29 @@
       "ERR_VOC_CORPO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tan decepcionado.",
+    "es_author": "IA (Claude)",
+    "id": "s_3241434",
+    "it": "Sono così deluso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3241434",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -38235,6 +40307,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Él no es médico, sino enfermero.",
+    "es_author": "IA (Claude)",
+    "id": "s_3295739",
+    "it": "Lui non è medico, ma infermiere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3295739",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "¡Yo estoy buscando una minifalda blanca!",
@@ -38602,6 +40698,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy fotógrafo profesional.",
+    "es_author": "IA (Claude)",
+    "id": "s_3319171",
+    "it": "Sono un fotografo professionista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3319171",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy fotógrafa profesional.",
+    "es_author": "IA (Claude)",
+    "id": "s_3319173",
+    "it": "Sono una fotografa professionista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3319173",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "¿Estás seguro de que conoces a Tom?",
@@ -38823,6 +40965,29 @@
     "source_id": "3338386",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Está feliz y satisfecha.",
+    "es_author": "IA (Claude)",
+    "id": "s_3340764",
+    "it": "È felice e soddisfatta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3340764",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -39926,6 +42091,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom sigue desempleado.",
+    "es_author": "IA (Claude)",
+    "id": "s_3403534",
+    "it": "Tom è ancora disoccupato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3403534",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "hwarang",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -40313,6 +42502,54 @@
       "ERR_VOC_CITTA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Estoy desempleado.",
+    "es_author": "IA (Claude)",
+    "id": "s_3430647",
+    "it": "Io sono disoccupato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3430647",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Estoy desempleada.",
+    "es_author": "IA (Claude)",
+    "id": "s_3430651",
+    "it": "Io sono disoccupata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3430651",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41370,6 +43607,52 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy asustado.",
+    "es_author": "IA (Claude)",
+    "id": "s_3509483",
+    "it": "Sono molto spaventato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3509483",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy asustada.",
+    "es_author": "IA (Claude)",
+    "id": "s_3509485",
+    "it": "Sono molto spaventata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3509485",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "martin",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -42366,6 +44649,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy enojado.",
+    "es_author": "cueyayotl",
+    "es_source_id": "5201646",
+    "id": "s_3541514",
+    "it": "Sono molto arrabbiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3541514",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "Es alto y guapo.",
@@ -42564,6 +44871,29 @@
     "source_id": "3557698",
     "tag_rules": {
       "ERR_PLURAL_FORMA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Él parece aburrido.",
+    "es_author": "IA (Claude)",
+    "id": "s_3558758",
+    "it": "Lui sembra annoiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3558758",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -43002,6 +45332,29 @@
     "source_id": "3585112",
     "tag_rules": {
       "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Pareces aburrida.",
+    "es_author": "IA (Claude)",
+    "id": "s_3585217",
+    "it": "Tu sembri annoiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3585217",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -43941,6 +46294,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "No quiero participar en la ceremonia.",
+    "es_author": "IA (Claude)",
+    "id": "s_3642420",
+    "it": "Non voglio partecipare alla cerimonia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3642420",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Estamos haciendo todo lo posible.",
@@ -43959,6 +46335,29 @@
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Cómo están tus abuelos?",
+    "es_author": "IA (Claude)",
+    "id": "s_3647212",
+    "it": "Come stanno i tuoi nonni?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3647212",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -45995,6 +48394,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy empleado.",
+    "es_author": "IA (Claude)",
+    "id": "s_3741674",
+    "it": "Sono un dipendente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3741674",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -46159,6 +48582,29 @@
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es el yerno de Mary.",
+    "es_author": "IA (Claude)",
+    "id": "s_3742836",
+    "it": "Tom è il genero di Mary.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3742836",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -48610,6 +51056,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Tom quiere comprar un smartphone nuevo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3776793",
+    "it": "Tom vuole comprare un nuovo smartphone.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3776793",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Disculpe, ¿dónde está la playa?",
@@ -48719,6 +51188,28 @@
       "ERR_AUX_ESSERE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "¿Dónde está el presidente?",
+    "es_author": "Shishir",
+    "es_source_id": "1279714",
+    "id": "s_378110",
+    "it": "Dov'è il presidente?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "378110",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -49527,6 +52018,52 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Está muy enojado.",
+    "es_author": "cueyayotl",
+    "es_source_id": "4410091",
+    "id": "s_379256",
+    "it": "È molto arrabbiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "379256",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "La electricidad es muy útil.",
+    "es_author": "Shishir",
+    "es_source_id": "531736",
+    "id": "s_379324",
+    "it": "L'elettricità è molto utile.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "379324",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
     "error_codes": [],
     "es": "Me siento feliz.",
     "es_author": "IA (Claude)",
@@ -49715,6 +52252,75 @@
       "ERR_VOC_SALUTE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Tienes un apodo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3796950",
+    "it": "Hai un soprannome?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3796950",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Tiene un apodo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3796953",
+    "it": "Ha un soprannome?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3796953",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Tienen un apodo?",
+    "es_author": "IA (Claude)",
+    "id": "s_3796955",
+    "it": "Avete un soprannome?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3796955",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -49906,6 +52512,52 @@
     "source": "tatoeba",
     "source_id": "379738",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tan aburrido.",
+    "es_author": "IA (Claude)",
+    "id": "s_3797396",
+    "it": "Sono così annoiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3797396",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tan aburrida.",
+    "es_author": "IA (Claude)",
+    "id": "s_3797398",
+    "it": "Sono così annoiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3797398",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
     "translation_kind": "llm"
   },
   {
@@ -50402,6 +53054,30 @@
     "source_id": "381850",
     "tag_rules": {
       "ERR_INDEFINITE_ARTICLE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "ver",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Él está lleno de energía.",
+    "es_author": "Shishir",
+    "es_source_id": "534057",
+    "id": "s_381936",
+    "it": "È pieno di energia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "381936",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -50931,6 +53607,53 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tengo dos sobrinos (o dos nietos).",
+    "es_author": "IA (Claude)",
+    "id": "s_383873",
+    "it": "Ho due nipoti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "383873",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Cuál es la profesión de Tom?",
+    "es_author": "IA (Claude)",
+    "id": "s_3838761",
+    "it": "Qual è la professione di Tom?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3838761",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "Quiero hablar acerca de mi amor.",
@@ -51222,6 +53945,30 @@
     "source_id": "3857420",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "¿Eres bueno en matemáticas?",
+    "es_author": "IA (Claude)",
+    "id": "s_385833",
+    "it": "Sei bravo in matematica?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "385833",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -52043,6 +54790,74 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "No soy tu hermanita.",
+    "es_author": "hayastan",
+    "es_source_id": "3050911",
+    "id": "s_3893801",
+    "it": "Non sono la tua sorellina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3893801",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "No soy su hermanita.",
+    "es_author": "IA (Claude)",
+    "id": "s_3893803",
+    "it": "Non sono la sua sorellina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3893803",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "No soy la hermanita de ustedes.",
+    "es_author": "IA (Claude)",
+    "id": "s_3893805",
+    "it": "Non sono la vostra sorellina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3893805",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GLI_PALATAL"
     ],
     "es": "¿Ama a su esposa?",
@@ -52500,6 +55315,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tranquila.",
+    "es_author": "IA (Claude)",
+    "id": "s_3953810",
+    "it": "Io sono calma.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3953810",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -52635,6 +55473,76 @@
       "ERR_VOC_CORPO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Es mi colega.",
+    "es_author": "IA (Claude)",
+    "id": "s_396312",
+    "it": "È il mio collega.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "396312",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tengo un gemelo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3964625",
+    "it": "Ho un gemello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3964625",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom es mecánico.",
+    "es_author": "IA (Claude)",
+    "id": "s_3965722",
+    "it": "Tom è un meccanico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3965722",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -52936,6 +55844,73 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tengo tres primos.",
+    "es_author": "mrlem",
+    "es_source_id": "428825",
+    "id": "s_399820",
+    "it": "Ho tre cugini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399820",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Él y yo somos primos.",
+    "es_author": "tatoerique",
+    "es_source_id": "347396",
+    "id": "s_399826",
+    "it": "Lui e io siamo cugini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399826",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Ellos son mis primos.",
+    "es_author": "IA (Claude)",
+    "id": "s_399827",
+    "it": "Loro sono i miei cugini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399827",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
     "error_codes": [],
     "es": "¿Les gustan los gatos negros?",
     "es_author": "IA (Claude)",
@@ -53206,6 +56181,28 @@
     "source_id": "401031",
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Bill está nervioso por el examen.",
+    "es_author": "hermeneggu",
+    "es_source_id": "401578",
+    "id": "s_401680",
+    "it": "Bill è nervoso per l'esame.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "401680",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -54575,6 +57572,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tenemos invitados.",
+    "es_author": "IA (Claude)",
+    "id": "s_4179804",
+    "it": "Noi abbiamo ospiti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4179804",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tenemos invitados.",
+    "es_author": "IA (Claude)",
+    "id": "s_4179805",
+    "it": "Abbiamo degli ospiti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4179805",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_ESSERE_STARE"
     ],
     "es": "Estoy triste.",
@@ -54773,6 +57816,29 @@
       "ERR_VOC_AVVERBI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Tom parece emocionado.",
+    "es_author": "IA (Claude)",
+    "id": "s_4207433",
+    "it": "Tom sembra emozionato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4207433",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -55164,6 +58230,54 @@
     "source_id": "4240823",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Pareces sorprendido.",
+    "es_author": "IA (Claude)",
+    "id": "s_4242570",
+    "it": "Tu sembri sorpreso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4242570",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ustedes parecen sorprendidos.",
+    "es_author": "IA (Claude)",
+    "id": "s_4242578",
+    "it": "Voi sembrate sorpresi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4242578",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -55647,6 +58761,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es soltero.",
+    "es_author": "hayastan",
+    "es_source_id": "1324741",
+    "id": "s_4265830",
+    "it": "Tom è single.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4265830",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "ocirne",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -55974,6 +59110,29 @@
     "source_id": "4323125",
     "tag_rules": {
       "ERR_STARE_GERUNDIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Soy un ciudadano romano.",
+    "es_author": "IA (Claude)",
+    "id": "s_432980",
+    "it": "Sono un cittadino romano.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "432980",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -56643,6 +59802,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Es muy valiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_4394799",
+    "it": "È molto coraggiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4394799",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "valealb",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -56704,6 +59887,29 @@
       "ERR_VOC_BAR": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Ella es envidiosa?",
+    "es_author": "IA (Claude)",
+    "id": "s_4401123",
+    "it": "Lei è invidiosa?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4401123",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -56818,6 +60024,29 @@
     "source_id": "4408264",
     "tag_rules": {
       "ERR_PRESENT_MODAL": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¡Tengo tan mala suerte!",
+    "es_author": "IA (Claude)",
+    "id": "s_4412792",
+    "it": "Sono così sfortunato!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4412792",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -57247,6 +60476,28 @@
     "source_id": "4448",
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Es una reunión muy importante.",
+    "es_author": "Angfarmar",
+    "es_source_id": "855595",
+    "id": "s_445206",
+    "it": "È una riunione molto importante.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "445206",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -58538,6 +61789,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Ahora es adulto.",
+    "es_author": "IA (Claude)",
+    "id": "s_4539029",
+    "it": "Ora è adulto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4539029",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
     "es": "No es del todo exacto.",
@@ -59159,6 +62433,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Jane estaba enojada.",
+    "es_author": "IA (Claude)",
+    "id": "s_4602106",
+    "it": "Jane era arrabbiata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4602106",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SERVIZI"
     ],
     "es": "Aquí tenemos un paquete para Tom.",
@@ -59197,6 +62494,52 @@
     "source_id": "4605345",
     "tag_rules": {
       "ERR_PRESENT_MODAL": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Cuántos clientes tienes?",
+    "es_author": "IA (Claude)",
+    "id": "s_4608343",
+    "it": "Quanti clienti hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4608343",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Cuántos clientes tiene?",
+    "es_author": "IA (Claude)",
+    "id": "s_4608344",
+    "it": "Quanti clienti ha?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4608344",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -59510,6 +62853,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Entiende la física.",
+    "es_author": "IA (Claude)",
+    "id": "s_4637172",
+    "it": "Capisce la fisica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4637172",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_FORMA"
     ],
     "es": "Toma un poco de aspirina.",
@@ -59640,6 +63006,28 @@
     "source_id": "4642906",
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Las monedas son de metal.",
+    "es_author": "lukaszpp",
+    "es_source_id": "462659",
+    "id": "s_4644883",
+    "it": "Le monete sono di metallo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4644883",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -59871,6 +63259,29 @@
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "neddy",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Necesito cariño.",
+    "es_author": "IA (Claude)",
+    "id": "s_4702120",
+    "it": "Ho bisogno di affetto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4702120",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -60235,6 +63646,29 @@
       "ERR_VOC_TEMPOLIBERO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "¿Dónde está el ayuntamiento?",
+    "es_author": "IA (Claude)",
+    "id": "s_4739720",
+    "it": "Dov'è il municipio?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4739720",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "gina",
@@ -60607,6 +64041,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom tiene tres tíos.",
+    "es_author": "IA (Claude)",
+    "id": "s_4811135",
+    "it": "Tom ha tre zii.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4811135",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
     "es": "Tom tiene tres bolígrafos en el bolsillo.",
@@ -60899,6 +64356,28 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "ianna",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Cuándo es tu cumpleaños?",
+    "es_author": "Fernanto",
+    "es_source_id": "476055",
+    "id": "s_4880804",
+    "it": "Quando è il tuo compleanno?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4880804",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -61337,6 +64816,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Está muy deprimido.",
+    "es_author": "IA (Claude)",
+    "id": "s_499855",
+    "it": "È molto depresso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "499855",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
     "es": "Aquella casa me pertenece.",
@@ -61468,6 +64971,30 @@
       "ERR_VOC_SCUOLA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "ianna",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tú no eres pariente mío.",
+    "es_author": "IA (Claude)",
+    "id": "s_5022218",
+    "it": "Tu non sei mio parente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5022218",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -61852,6 +65379,29 @@
       "ERR_VOC_ABITI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¡Bienvenido a casa, hermanito!",
+    "es_author": "IA (Claude)",
+    "id": "s_5075557",
+    "it": "Benvenuto a casa, fratellino!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5075557",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -62697,6 +66247,52 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "No pareces sorprendido.",
+    "es_author": "IA (Claude)",
+    "id": "s_5198474",
+    "it": "Non sembri sorpreso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5198474",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "No parece sorprendido.",
+    "es_author": "IA (Claude)",
+    "id": "s_5198663",
+    "it": "Non sembra sorpreso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5198663",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -63149,6 +66745,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy furioso.",
+    "es_author": "IA (Claude)",
+    "id": "s_5282757",
+    "it": "Io sono furioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5282757",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy furiosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_5282759",
+    "it": "Io sono furiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5282759",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_ESSERE_STARE"
     ],
     "es": "Estoy nerviosa.",
@@ -63189,6 +66831,78 @@
     "source_id": "5282992",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Eres valiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5283991",
+    "it": "Tu sei coraggioso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5283991",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Eres valiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5283993",
+    "it": "Tu sei coraggiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5283993",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ella es valiente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5283995",
+    "it": "Lei è coraggiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5283995",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -63420,6 +67134,29 @@
     "source_id": "5289196",
     "tag_rules": {
       "ERR_ESSERE_STARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Ustedes están nerviosos.",
+    "es_author": "IA (Claude)",
+    "id": "s_5289200",
+    "it": "Voi siete nervosi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5289200",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -63915,6 +67652,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tengo una gemela.",
+    "es_author": "IA (Claude)",
+    "id": "s_5335285",
+    "it": "Ho una gemella.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5335285",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_RIFLESSIVO_PRONOME"
     ],
     "es": "¿No te sientes tonta ahora?",
@@ -63955,6 +67716,29 @@
     "source_id": "5339513",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Brian parece deprimido.",
+    "es_author": "IA (Claude)",
+    "id": "s_5340877",
+    "it": "Brian sembra depresso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5340877",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -64307,6 +68091,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom es mi invitado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5353830",
+    "it": "Tom è mio ospite.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5353830",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NUMERI"
     ],
     "es": "Tom solo tiene trece años.",
@@ -64389,6 +68196,28 @@
     "source_id": "5370137",
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Tengo un vaso de plástico.",
+    "es_author": "lukaszpp",
+    "es_source_id": "436642",
+    "id": "s_537249",
+    "it": "Ho un bicchiere di plastica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "537249",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -65692,6 +69521,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Mario es fontanero.",
+    "es_author": "IA (Claude)",
+    "id": "s_5511505",
+    "it": "Mario è un idraulico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5511505",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ERE_IRE"
     ],
     "es": "Nosotros no sentimos nada.",
@@ -65824,6 +69677,54 @@
     "source_id": "5546059",
     "tag_rules": {
       "ERR_VOC_VORREI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tan emocionado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5550629",
+    "it": "Sono così emozionato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5550629",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy tan emocionada.",
+    "es_author": "IA (Claude)",
+    "id": "s_5550630",
+    "it": "Sono così emozionata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5550630",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -66174,6 +70075,30 @@
     "source_id": "5605867",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Venus es un planeta.",
+    "es_author": "Adelpa",
+    "es_source_id": "12277047",
+    "id": "s_5616139",
+    "it": "Venere è un pianeta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5616139",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -66974,6 +70899,52 @@
     "source_id": "5715083",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy emocionado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5723396",
+    "it": "Sono molto emozionato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5723396",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estoy muy emocionada.",
+    "es_author": "IA (Claude)",
+    "id": "s_5723398",
+    "it": "Sono molto emozionata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5723398",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -67947,6 +71918,29 @@
     "source_id": "5932793",
     "tag_rules": {
       "ERR_VOC_SCUOLA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "No conozco a la novia.",
+    "es_author": "IA (Claude)",
+    "id": "s_5960479",
+    "it": "Non conosco la sposa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5960479",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -69770,6 +73764,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy enfermero.",
+    "es_author": "Dejo",
+    "es_source_id": "630736",
+    "id": "s_630713",
+    "it": "Sono un infermiere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "630713",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_CLITICO_MI_TI"
     ],
     "es": "Te amo de verdad.",
@@ -70307,6 +74325,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "No me gusta tu sonrisa.",
+    "es_author": "Shishir",
+    "es_source_id": "10000826",
+    "id": "s_6394629",
+    "it": "Non mi piace il tuo sorriso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6394629",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "rado",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -70622,6 +74662,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tom está invitado.",
+    "es_author": "IA (Claude)",
+    "id": "s_6533443",
+    "it": "Tom è invitato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6533443",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
@@ -70667,6 +74730,52 @@
       "ERR_VOC_CIBO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Uno de mis tíos es médico.",
+    "es_author": "IA (Claude)",
+    "id": "s_6547358",
+    "it": "Uno dei miei zii è dottore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6547358",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Sé que es un experimento.",
+    "es_author": "IA (Claude)",
+    "id": "s_6548667",
+    "it": "So che è un esperimento.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6548667",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -70873,6 +74982,29 @@
       "ERR_VOC_CIBO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tengo dos trabajos.",
+    "es_author": "IA (Claude)",
+    "id": "s_6571786",
+    "it": "Ho due lavori.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6571786",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -71325,6 +75457,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Te sientes afortunada?",
+    "es_author": "IA (Claude)",
+    "id": "s_6635789",
+    "it": "Ti senti fortunata?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6635789",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya no eres un niño.",
@@ -71343,6 +75498,29 @@
       "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Necesito esos documentos.",
+    "es_author": "IA (Claude)",
+    "id": "s_6637863",
+    "it": "Mi servono quei documenti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6637863",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -71549,6 +75727,29 @@
     "source_id": "6672216",
     "tag_rules": {
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Tom es conductor.",
+    "es_author": "IA (Claude)",
+    "id": "s_6672438",
+    "it": "Tom è un autista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6672438",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -73031,6 +77232,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Ustedes son gemelos?",
+    "es_author": "IA (Claude)",
+    "id": "s_6955882",
+    "it": "Voi siete gemelli?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6955882",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Ustedes son gemelas?",
+    "es_author": "IA (Claude)",
+    "id": "s_6955884",
+    "it": "Voi siete gemelle?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6955884",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_STARE_GERUNDIO"
     ],
     "es": "La estoy leyendo.",
@@ -73164,6 +77411,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estás decepcionado.",
+    "es_author": "IA (Claude)",
+    "id": "s_6997142",
+    "it": "Tu sei deluso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6997142",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Heracleum",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -73183,6 +77454,30 @@
     "source_id": "699743",
     "tag_rules": {
       "ERR_VOC_IGIENE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Ellos estudian matemáticas.",
+    "es_author": "IA (Claude)",
+    "id": "s_7000962",
+    "it": "Loro studiano matematica.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7000962",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -73706,6 +78001,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Cuál es tu fecha de nacimiento?",
+    "es_author": "MondCivitano",
+    "es_source_id": "656175",
+    "id": "s_706148",
+    "it": "Qual è la tua data di nascita?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "706148",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_FALSI_CASA"
     ],
     "es": "Tengo un par nuevo de medias.",
@@ -73846,6 +78163,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "¿Quién es el secretario?",
+    "es_author": "IA (Claude)",
+    "id": "s_7074164",
+    "it": "Chi è il segretario?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7074164",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
     "es": "Dame los detalles.",
@@ -73907,6 +78247,28 @@
     "source_id": "708295",
     "tag_rules": {
       "ERR_VOC_BAR": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Esta bandera es muy bonita.",
+    "es_author": "darinmex",
+    "es_source_id": "495244",
+    "id": "s_708353",
+    "it": "Questa bandiera è molto carina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "708353",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -74594,6 +78956,54 @@
       "ERR_VOC_CUCINA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Harry, estoy preocupado.",
+    "es_author": "Shishir",
+    "es_source_id": "977737",
+    "id": "s_717729",
+    "it": "Harry, sono preoccupato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "717729",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Harry, estoy preocupada.",
+    "es_author": "cueyayotl",
+    "es_source_id": "1660770",
+    "id": "s_717741",
+    "it": "Harry, sono preoccupata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "717741",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -75468,6 +79878,28 @@
     "source": "tatoeba",
     "source_id": "741751",
     "tag_rules": {},
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Mi tío está enojado.",
+    "es_author": "hayastan",
+    "es_source_id": "943844",
+    "id": "s_741766",
+    "it": "Mio zio è arrabbiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "741766",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
     "translation_kind": "direct"
   },
   {
@@ -76996,6 +81428,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Estás asustada.",
+    "es_author": "IA (Claude)",
+    "id": "s_7810849",
+    "it": "Tu sei spaventata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7810849",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Cocorico",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -77108,6 +81564,29 @@
     "source_id": "7831484",
     "tag_rules": {
       "ERR_CHIAMARSI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Ella es una mujer casada.",
+    "es_author": "IA (Claude)",
+    "id": "s_7841178",
+    "it": "Lei è una donna sposata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7841178",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -77669,6 +82148,52 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Por qué está tan deprimida?",
+    "es_author": "IA (Claude)",
+    "id": "s_8021370",
+    "it": "Perché è così depressa?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8021370",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Por qué están enojados otra vez?",
+    "es_author": "IA (Claude)",
+    "id": "s_8024499",
+    "it": "Perché siete di nuovo arrabbiati?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8024499",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Ricardo14",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -77987,6 +82512,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "Es el primer ministro de Finlandia.",
+    "es_author": "IA (Claude)",
+    "id": "s_819944",
+    "it": "È il Primo Ministro della Finlandia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "819944",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_CLITICO_MI_TI"
     ],
     "es": "¿Quién me ama?",
@@ -78145,6 +82693,30 @@
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "No quiero ser una electricista.",
+    "es_author": "IA (Claude)",
+    "id": "s_8257803",
+    "it": "Non voglio diventare un'elettricista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8257803",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -78536,6 +83108,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Es el nuevo secretario, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_8404879",
+    "it": "È il nuovo segretario, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8404879",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -78816,6 +83411,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Es un adulto.",
+    "es_author": "IA (Claude)",
+    "id": "s_8507921",
+    "it": "È un adulto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8507921",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PIACERE_ACCORDO"
     ],
     "es": "A Susan le gustan los gatos.",
@@ -78897,6 +83515,52 @@
     "source_id": "851744",
     "tag_rules": {
       "ERR_VOC_INTERROG": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Solo soy un cliente.",
+    "es_author": "IA (Claude)",
+    "id": "s_851793",
+    "it": "Sono solo un cliente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "851793",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "¿De dónde es esta bandera?",
+    "es_author": "Shishir",
+    "es_source_id": "854581",
+    "id": "s_854644",
+    "it": "Di dov'è questa bandiera?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "854644",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -79107,6 +83771,53 @@
       "ERR_STARE_GERUNDIO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Mary no es envidiosa.",
+    "es_author": "IA (Claude)",
+    "id": "s_8556057",
+    "it": "Mary non è invidiosa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8556057",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Las chicas están emocionadas.",
+    "es_author": "SrTortuga",
+    "es_source_id": "3642252",
+    "id": "s_8573690",
+    "it": "Le ragazze sono emozionate.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8573690",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "miravalles",
@@ -79472,6 +84183,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "Es una persona muy tranquila, ¿verdad?",
+    "es_author": "saverius",
+    "es_source_id": "10211177",
+    "id": "s_8709681",
+    "it": "È una persona molto calma, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8709681",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "PazEr",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -79672,6 +84405,30 @@
     "source_id": "876751",
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tiene tres hermanas mayores.",
+    "es_author": "Shishir",
+    "es_source_id": "903752",
+    "id": "s_876819",
+    "it": "Ha tre sorelle più grandi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "876819",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -80235,6 +84992,75 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_EMOZIONI"
+    ],
+    "es": "¿Quién está asustado?",
+    "es_author": "IA (Claude)",
+    "id": "s_8918838",
+    "it": "Chi è spaventato?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8918838",
+    "tag_rules": {
+      "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Es un buen trabajador, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_8933156",
+    "it": "È un buon lavoratore, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8933156",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Es un buen trabajador, ¿verdad?",
+    "es_author": "IA (Claude)",
+    "id": "s_8933157",
+    "it": "È un bravo lavoratore, vero?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8933157",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
@@ -80256,6 +85082,29 @@
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_POLITICA"
+    ],
+    "es": "La región tiene muchos ríos.",
+    "es_author": "IA (Claude)",
+    "id": "s_8937715",
+    "it": "La regione ha molti fiumi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8937715",
+    "tag_rules": {
+      "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",
@@ -80642,6 +85491,29 @@
     "source_id": "9049223",
     "tag_rules": {
       "ERR_VOC_BAR": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Quién es tu suegra?",
+    "es_author": "IA (Claude)",
+    "id": "s_9054673",
+    "it": "Chi è tua suocera?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9054673",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -81413,6 +86285,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_IMPIEGO"
+    ],
+    "es": "Soy empleada de oficina.",
+    "es_author": "IA (Claude)",
+    "id": "s_946128",
+    "it": "Sono un'impiegata d'ufficio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "946128",
+    "tag_rules": {
+      "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -81498,6 +86393,29 @@
     "source_id": "946942",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Tengo muchos parientes.",
+    "es_author": "IA (Claude)",
+    "id": "s_9473415",
+    "it": "Ho molti parenti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9473415",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -81751,6 +86669,54 @@
     "source_id": "954960",
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "¿Tienes una cuenta en Twitter?",
+    "es_author": "IA (Claude)",
+    "id": "s_955176",
+    "it": "Hai un account su Twitter?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "955176",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "¿Tiene una cuenta en Twitter?",
+    "es_author": "IA (Claude)",
+    "id": "s_955178",
+    "it": "Ha un account su Twitter?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "955178",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -82203,6 +87169,52 @@
     "source_id": "969841",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Apaga el motor.",
+    "es_author": "IA (Claude)",
+    "id": "s_9703983",
+    "it": "Spegni il motore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9703983",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Apaguen el motor.",
+    "es_author": "IA (Claude)",
+    "id": "s_9703985",
+    "it": "Spegnete il motore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9703985",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -82798,6 +87810,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SCIENZA"
+    ],
+    "es": "Es profesor de biología en Harvard.",
+    "es_author": "IA (Claude)",
+    "id": "s_979786",
+    "it": "È professore di biologia ad Harvard.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "979786",
+    "tag_rules": {
+      "ERR_VOC_SCIENZA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -82861,6 +87896,52 @@
     "source_id": "984709",
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "Hoy es mi cumpleaños.",
+    "es_author": "riccioberto",
+    "es_source_id": "985107",
+    "id": "s_985105",
+    "it": "Oggi è il mio compleanno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "985105",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_PARENTI"
+    ],
+    "es": "¿Cómo se pronuncia su apellido?",
+    "es_author": "hayastan",
+    "es_source_id": "987169",
+    "id": "s_987166",
+    "it": "Come si pronuncia il suo cognome?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "987166",
+    "tag_rules": {
+      "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "direct"
   },

@@ -733,13 +733,23 @@
      "formas_validas_es": [
       "Sono sul punto di partire"
      ]
+    },
+    {
+     "id": "a2c46",
+     "code": "ERR_VOC_EMOZIONI",
+     "title_es": "Vocabulario: emociones y sentimientos",
+     "scope": "O",
+     "productive": true,
+     "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "arrabbiato, preoccupato, annoiato, spaventato, nervoso, deluso, orgoglioso, emozionato, dispiaciuto, soddisfatto, innamorato, rabbia, tristezza, vergogna, fiducia, coraggio"
     }
    ],
    "codes": [
     "ERR_PP_VS_IMPERFETTO",
     "ERR_PRIMA_DI",
     "ERR_COLLOCATION_CALQUE",
-    "ERR_STARE_PER"
+    "ERR_STARE_PER",
+    "ERR_VOC_EMOZIONI"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1069,13 +1079,23 @@
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
      "calco_es": "firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1"
+    },
+    {
+     "id": "a2c48",
+     "code": "ERR_VOC_POLITICA",
+     "title_es": "Vocabulario: instituciones y vida política",
+     "scope": "O",
+     "productive": true,
+     "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "governo, presidente, partito, sindaco, parlamento, ministro, cittadino, popolo, democrazia, repubblica, tribunale, bandiera, ambasciata, nazionalità, identità, tasse, regina"
     }
    ],
    "codes": [
     "ERR_SPAZIO_PREP",
     "ERR_DATE_ORARI",
     "ERR_SI_IMPERSONALE",
-    "ERR_VOC_UFFICI"
+    "ERR_VOC_UFFICI",
+    "ERR_VOC_POLITICA"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1288,12 +1308,32 @@
      "metodo": "generador ortográfico",
      "calco_es": "*perchè, *perche → perché; *pò → po'; *qual'è → qual è; è/e; più, già, può, città; dammi, dimmi, -issimo; vorremmo/vorremo",
      "existe": "error-codes.json (A2, sin generador)"
+    },
+    {
+     "id": "a2c47",
+     "code": "ERR_VOC_PARENTI",
+     "title_es": "Vocabulario: familia y celebraciones",
+     "scope": "O",
+     "productive": true,
+     "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "nipote, cugini, gemelli, parenti, cognato, suocera, genero, patrigno, vedova, orfano, coppia, matrimonio, sposa, sposato, nonni, compleanno, invitato, nascita, cognome"
+    },
+    {
+     "id": "a2c50",
+     "code": "ERR_VOC_SCIENZA",
+     "title_es": "Vocabulario: tecnología y ciencia",
+     "scope": "O",
+     "productive": true,
+     "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "scienziato, ricerca, esperimento, laboratorio, scoperta, invenzione, tecnologia, software, batteria, energia, elettricità, corrente, pianeta, spazio, razzo, motore, fisica, vetro, metallo"
     }
    ],
    "codes": [
     "ERR_IMPERATIVO_PRONOMI",
     "ERR_IMPERATIVO_LEI",
-    "ERR_ACCENT_TRANSFER"
+    "ERR_ACCENT_TRANSFER",
+    "ERR_VOC_PARENTI",
+    "ERR_VOC_SCIENZA"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1513,13 +1553,23 @@
       "quando arrivi (presente)",
       "quando sia necessario (formal)"
      ]
+    },
+    {
+     "id": "a2c49",
+     "code": "ERR_VOC_IMPIEGO",
+     "title_es": "Vocabulario: trabajo y empleo",
+     "scope": "O",
+     "productive": true,
+     "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico"
     }
    ],
    "codes": [
     "ERR_OPINIONE",
     "ERR_SUBORDINATE",
     "ERR_SAPERE_CONOSCERE",
-    "ERR_QUANDO_FUTURO"
+    "ERR_QUANDO_FUTURO",
+    "ERR_VOC_IMPIEGO"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -3374,11 +3424,12 @@
    "text_es": "Área temática PLIDA A2: Emociones y sentimientos",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m03",
    "refs": {
     "units": [
-     "u82"
+     "u82",
+     "u121"
     ],
     "readings": [
      "rd_giornatabrutta",
@@ -3390,8 +3441,10 @@
      "rp_cosa_e_successo"
     ]
    },
-   "gap_es": "Las emociones solo aparecen en pocos textos y en carácter; falta vocabulario sistemático de emociones y sentimientos.",
-   "how_es": "Ver las cápsulas y los textos del módulo."
+   "how_es": "Ver la unidad «Vocabulario: emociones y sentimientos» y los textos del módulo.",
+   "capsulas": [
+    "a2c46"
+   ]
   },
   {
    "id": "l09",
@@ -3400,11 +3453,12 @@
    "text_es": "Área temática PLIDA A2: Familia",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
-   "module": "a2m02",
+   "status": "covered",
+   "module": "a2m08",
    "refs": {
     "units": [
-     "u82"
+     "u82",
+     "u122"
     ],
     "readings": [
      "ls_a2m02",
@@ -3412,10 +3466,10 @@
     ]
    },
    "capsulas": [
-    "a2c09"
+    "a2c09",
+    "a2c47"
    ],
-   "gap_es": "Familia se apoya en A1 y en relaciones de a2m02; no hay vocabulario nuevo de familia propio de A2.",
-   "how_es": "Ver las cápsulas y los textos del módulo."
+   "how_es": "Ver la unidad de vocabulario y los textos del módulo."
   },
   {
    "id": "l10",
@@ -3451,26 +3505,27 @@
    "text_es": "Área temática PLIDA A2: Instituciones y vida política",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m06",
    "refs": {
     "units": [
-     "u96"
+     "u96",
+     "u123"
     ],
     "readings": [
      "doc_a2m06_modulo"
     ]
    },
    "capsulas": [
-    "a2c25"
+    "a2c25",
+    "a2c48"
    ],
    "planned": {
     "roleplays": [
      "rp_comune"
     ]
    },
-   "gap_es": "Cubre oficinas e instituciones cotidianas; falta vida política (elecciones, gobierno, partidos).",
-   "how_es": "Ver las cápsulas y los textos del módulo."
+   "how_es": "Ver la unidad de vocabulario y los textos del módulo. Vida política en lo cotidiano: gobierno, partido, presidente, parlamento, ministro, democracia. «Elecciones» y «política» no tienen frases porque el filtro de A2 excluye ese tema a propósito (audit_rules); se verán en B1."
   },
   {
    "id": "l12",
@@ -3479,11 +3534,14 @@
    "text_es": "Área temática PLIDA A2: Trabajo",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m10",
    "refs": {
     "readings": [
      "rd_miastoria"
+    ],
+    "units": [
+     "u124"
     ]
    },
    "planned": {
@@ -3494,8 +3552,10 @@
      "ht_lavoro2"
     ]
    },
-   "gap_es": "Sin unidad de vocabulario de trabajo; solo aparece en la entrada de a2m10 y en pocos textos.",
-   "how_es": "Ver las cápsulas y los textos del módulo."
+   "how_es": "Ver la unidad de vocabulario y los textos del módulo.",
+   "capsulas": [
+    "a2c49"
+   ]
   },
   {
    "id": "l13",
@@ -3599,18 +3659,19 @@
    "text_es": "Área temática PLIDA A2: Tecnología y ciencia",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
-   "module": "a2m07",
+   "status": "covered",
+   "module": "a2m08",
    "refs": {
     "units": [
-     "u99"
+     "u99",
+     "u125"
     ]
    },
    "capsulas": [
-    "a2c28"
+    "a2c28",
+    "a2c50"
    ],
-   "gap_es": "u99 cubre tecnología de uso diario; falta vocabulario de ciencia y de aparatos más allá de lo doméstico.",
-   "how_es": "Ver las cápsulas y los textos del módulo."
+   "how_es": "Ver la unidad de vocabulario y los textos del módulo."
   },
   {
    "id": "l18",

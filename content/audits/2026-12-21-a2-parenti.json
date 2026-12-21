@@ -1,0 +1,2558 @@
+[
+ {
+  "id": "s_2190407",
+  "italiano": "Tom è adottato.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es adoptado.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es adoptado.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_612175",
+  "italiano": "L'inglese ha adottato molte parole dal francese.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El inglés adoptó muchas palabras del francés.",
+   "nivel": "A2",
+   "nota": "participio en pasado compuesto y otro sentido (adoptar palabras)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El inglés ha adoptado muchas palabras del francés.",
+   "nivel": "B1",
+   "nota": "participio en pasado compuesto (verbo) y otro sentido (adoptar palabras)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6471943",
+  "italiano": "Abbiamo adottato Tom.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a Tom.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Hemos adoptado a Tom.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto, no adjetivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2612541",
+  "italiano": "Tom è adulto.",
+  "palabra": "adulto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es adulto.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es adulto.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8507921",
+  "italiano": "È un adulto.",
+  "palabra": "adulto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un adulto.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un adulto.",
+   "nivel": "A1",
+   "nota": "sustituta rara («un adottato»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4539029",
+  "italiano": "Ora è adulto.",
+  "palabra": "adulto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ahora es adulto.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ahora es adulto.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6705215",
+  "italiano": "La cerimonia è stata semplice.",
+  "palabra": "cerimonia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La ceremonia fue sencilla.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La ceremonia fue sencilla.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5763883",
+  "italiano": "Prenderai parte alla cerimonia?",
+  "palabra": "cerimonia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Participarás en la ceremonia?",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Vas a participar en la ceremonia?",
+   "nivel": "A2",
+   "nota": "sustituta rara («prenderai parte alla nascita»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3642420",
+  "italiano": "Non voglio partecipare alla cerimonia.",
+  "palabra": "cerimonia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No quiero participar en la ceremonia.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No quiero participar en la ceremonia.",
+   "nivel": "A1",
+   "nota": "sustituta rara («partecipare alla sorellastra»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1333022",
+  "italiano": "Mio cognato è poliziotto.",
+  "palabra": "cognato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi cuñado es policía.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi cuñado es policía.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1117878",
+  "italiano": "Quell'albergo è di mio cognato.",
+  "palabra": "cognato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ese hotel es de mi cuñado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ese hotel es de mi cuñado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2680196",
+  "italiano": "È il marito di mia sorella. È mio cognato.",
+  "palabra": "cognato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es el marido de mi hermana. Es mi cuñado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es el marido de mi hermana. Es mi cuñado.",
+   "nivel": "A1",
+   "nota": "sustituta rara («è mio matrimonio»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2695420",
+  "italiano": "Il mio cognome è Wang.",
+  "palabra": "cognome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi apellido es Wang.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi apellido es Wang.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_987166",
+  "italiano": "Come si pronuncia il suo cognome?",
+  "palabra": "cognome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo se pronuncia su apellido?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo se pronuncia su apellido?",
+   "nivel": "A1",
+   "nota": "sustituta rara («si pronuncia il suo compleanno»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3487535",
+  "italiano": "Il cognome di Tom era Jackson.",
+  "palabra": "cognome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El apellido de Tom era Jackson.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El apellido de Tom era Jackson.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_985105",
+  "italiano": "Oggi è il mio compleanno.",
+  "palabra": "compleanno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Hoy es mi cumpleaños.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Hoy es mi cumpleaños.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4880804",
+  "italiano": "Quando è il tuo compleanno?",
+  "palabra": "compleanno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuándo es tu cumpleaños?",
+   "nivel": "A1",
+   "nota": "sustituta rara (tuo cognato sin artículo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuándo es tu cumpleaños?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_374046",
+  "italiano": "Il mio compleanno coincide con il tuo.",
+  "palabra": "compleanno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi cumpleaños coincide con el tuyo.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi cumpleaños coincide con el tuyo.",
+   "nivel": "A2",
+   "nota": "sustituta rara («il mio neonato coincide con il tuo»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1638243",
+  "italiano": "La coppia vuole comprare una casa.",
+  "palabra": "coppia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La pareja quiere comprar una casa.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La pareja quiere comprar una casa.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1588660",
+  "italiano": "La vecchia coppia non aveva figli.",
+  "palabra": "coppia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La pareja de ancianos no tenía hijos.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La pareja de ancianos no tenía hijos.",
+   "nivel": "A2",
+   "nota": "sustituta rara («la vecchia sposata»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1689038",
+  "italiano": "Peter ed Eve fanno una bella coppia.",
+  "palabra": "coppia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Peter y Eve hacen una linda pareja.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Peter y Eve hacen una bonita pareja.",
+   "nivel": "A2",
+   "nota": "sustituta rara («una bella nascita»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_399820",
+  "italiano": "Ho tre cugini.",
+  "palabra": "cugini",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo tres primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo tres primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_399826",
+  "italiano": "Lui e io siamo cugini.",
+  "palabra": "cugini",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él y yo somos primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él y yo somos primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_399827",
+  "italiano": "Loro sono i miei cugini.",
+  "palabra": "cugini",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ellos son mis primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ellos son mis primos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1268568",
+  "italiano": "La Turchia è l'erede dell'Impero Ottomano.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Turquía es la heredera del Imperio otomano.",
+   "nivel": "B1",
+   "nota": "sentido figurado, tema histórico-político, léxico fuera de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Turquía es la heredera del Imperio otomano.",
+   "nivel": "B1",
+   "nota": "frase histórica y abstracta, léxico fuera de A2"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11030225",
+  "italiano": "Mi ha reso suo erede.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me hizo su heredero.",
+   "nivel": "B1",
+   "nota": "«rendere» (reso) con complemento predicativo es B1; ya hay la versión con «fatto»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me hizo su heredero.",
+   "nivel": "B1",
+   "nota": "«rendere» con predicativo es B1; duplica s_11030213"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11030213",
+  "italiano": "Mi ha fatto suo erede.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me hizo su heredero.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Me hizo su heredero.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3473225",
+  "italiano": "Ti suona familiare?",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Te suena familiar?",
+   "nivel": "A2",
+   "nota": "«familiare» como adjetivo 'conocido', no 'el familiar' (pariente)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Te suena familiar?",
+   "nivel": "A2",
+   "nota": "«familiare» como adjetivo 'conocido', no 'el familiar'"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6556915",
+  "italiano": "Layla ha sentito un suono familiare.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Layla oyó un sonido familiar.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no 'el familiar'"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Layla oyó un sonido familiar.",
+   "nivel": "A2",
+   "nota": "otro sentido (adjetivo 'conocido'), no 'el familiar'"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2510551",
+  "italiano": "Lei sembra familiare.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ella parece conocida.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no 'el familiar'; frase poco natural"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ella parece conocida.",
+   "nivel": "A2",
+   "nota": "otro sentido (adjetivo 'conocido'), no 'el familiar'"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14022348",
+  "italiano": "Abbiamo tre figli : due maschi e una femmina.",
+  "palabra": "femmina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tenemos tres hijos: dos varones y una niña.",
+   "nivel": "A2",
+   "nota": "puntuación incorrecta: espacio antes de los dos puntos"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tenemos tres hijos: dos varones y una niña.",
+   "nivel": "A2",
+   "nota": "puntuación incorrecta: espacio antes de los dos puntos"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_12724506",
+  "italiano": "Koko è una gorilla femmina.",
+  "palabra": "femmina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Koko es una gorila hembra.",
+   "nivel": "A2",
+   "nota": "error de género: en italiano es «un gorilla femmina»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Koko es una gorila hembra.",
+   "nivel": "A2",
+   "nota": "error: «gorilla» es masculino («un gorilla femmina»)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4824487",
+  "italiano": "Una giumenta è un cavallo femmina.",
+  "palabra": "femmina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Una yegua es un caballo hembra.",
+   "nivel": "B1",
+   "nota": "«giumenta» es léxico opaco para A2; frase de definición"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Una yegua es un caballo hembra.",
+   "nivel": "B2",
+   "nota": "«giumenta» es léxico opaco para A2"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1000020",
+  "italiano": "Lui ha due figlie.",
+  "palabra": "figlie",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él tiene dos hijas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él tiene dos hijas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11194101",
+  "italiano": "Mia sorella ha tre figlie.",
+  "palabra": "figlie",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi hermana tiene tres hijas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi hermana tiene tres hijas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3350848",
+  "italiano": "Le sue figlie sono entrambe molto belle.",
+  "palabra": "figlie",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sus hijas son las dos muy guapas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sus hijas son las dos muy guapas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1337333",
+  "italiano": "Il mio fratellino sta guardando la TV.",
+  "palabra": "fratellino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi hermanito está viendo la tele.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi hermanito está viendo la tele.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2516574",
+  "italiano": "Il mio fratellino non aiuta mai a casa.",
+  "palabra": "fratellino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi hermanito nunca ayuda en casa.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi hermanito nunca ayuda en casa.",
+   "nivel": "A2",
+   "nota": "sustituta rara («il mio matrimonio non aiuta»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5075557",
+  "italiano": "Benvenuto a casa, fratellino!",
+  "palabra": "fratellino",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Bienvenido a casa, hermanito!",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Bienvenido a casa, hermanito!",
+   "nivel": "A1",
+   "nota": "sustituta rara («benvenuto, compleanno»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2252388",
+  "italiano": "Hai una sorella gemella?",
+  "palabra": "gemella",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una hermana gemela?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una hermana gemela?",
+   "nivel": "A1",
+   "nota": "sustituta rara («una sorella cerimonia»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1255818",
+  "italiano": "È una gemella.",
+  "palabra": "gemella",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es una gemela.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es gemela.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5335285",
+  "italiano": "Ho una gemella.",
+  "palabra": "gemella",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo una gemela.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo una hermana gemela.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10154084",
+  "italiano": "Siete veramente gemelle?",
+  "palabra": "gemelle",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿De verdad son gemelas?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿De verdad son gemelas?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2190406",
+  "italiano": "Noi siamo gemelle.",
+  "palabra": "gemelle",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Somos gemelas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Somos gemelas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6955884",
+  "italiano": "Voi siete gemelle?",
+  "palabra": "gemelle",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Ustedes son gemelas?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Ustedes son gemelas?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1934424",
+  "italiano": "I gemelli sono cloni.",
+  "palabra": "gemelli",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los gemelos son clones.",
+   "nivel": "B1",
+   "nota": "afirmación inexacta y léxico («cloni») fuera de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los gemelos son clones.",
+   "nivel": "A2",
+   "nota": "afirmación dudosa y poco útil para enseñar la palabra"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2190404",
+  "italiano": "Noi siamo gemelli.",
+  "palabra": "gemelli",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Somos gemelos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Somos gemelos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6955882",
+  "italiano": "Voi siete gemelli?",
+  "palabra": "gemelli",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Ustedes son gemelos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Ustedes son gemelos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2599087",
+  "italiano": "Tom è il fratello gemello di Mary.",
+  "palabra": "gemello",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es el hermano gemelo de Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es el hermano gemelo de Mary.",
+   "nivel": "A1",
+   "nota": "sustituta rara («il fratello funerale»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3964625",
+  "italiano": "Ho un gemello.",
+  "palabra": "gemello",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo un gemelo.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo un hermano gemelo.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2400868",
+  "italiano": "Sono un gemello.",
+  "palabra": "gemello",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy gemelo.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy gemelo.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12199233",
+  "italiano": "Ci piace nostro genero.",
+  "palabra": "genero",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Nos cae bien nuestro yerno.",
+   "nivel": "A2",
+   "nota": "sustituta rara (nostro matrimonio sin artículo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Nos cae bien nuestro yerno.",
+   "nivel": "A2",
+   "nota": "sustituta rara («nostro matrimonio» sin artículo)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3742836",
+  "italiano": "Tom è il genero di Mary.",
+  "palabra": "genero",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es el yerno de Mary.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es el yerno de Mary.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3007571",
+  "italiano": "Sarà mio genero.",
+  "palabra": "genero",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Será mi yerno.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Será mi yerno.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5278469",
+  "italiano": "Tutti erano invitati, tranne me.",
+  "palabra": "invitati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Todos estaban invitados, menos yo.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Todos estaban invitados, menos yo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3176468",
+  "italiano": "Siete tutti invitati.",
+  "palabra": "invitati",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Están todos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Están todos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5989667",
+  "italiano": "Non li ho invitati.",
+  "palabra": "invitati",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "No los invité.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "No los invité.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto (verbo)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2826200",
+  "italiano": "Non sono venuto, perché nessuno mi ha invitato.",
+  "palabra": "invitato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "No vine porque nadie me invitó.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "No vine porque nadie me invitó.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto (verbo)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4207926",
+  "italiano": "Io sono invitato a una festa stasera.",
+  "palabra": "invitato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy invitado a una fiesta esta noche.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy invitado a una fiesta esta noche.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6533443",
+  "italiano": "Tom è invitato.",
+  "palabra": "invitato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4849926",
+  "italiano": "Uno stallone è un maschio di cavallo.",
+  "palabra": "maschio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Un semental es un caballo macho.",
+   "nivel": "B1",
+   "nota": "«stallone» opaco para A2 y «maschio di cavallo» poco natural (lo normal es «cavallo maschio»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Un semental es un caballo macho.",
+   "nivel": "B2",
+   "nota": "«stallone» opaco para A2 y «maschio di cavallo» poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1969138",
+  "italiano": "Il pavone maschio ha le piume della coda colorate.",
+  "palabra": "maschio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El pavo real macho tiene las plumas de la cola de colores.",
+   "nivel": "B1",
+   "nota": "léxico fuera de A2 (pavone, piume); sentido de animal, no de persona"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El pavo real macho tiene las plumas de la cola de colores.",
+   "nivel": "B1",
+   "nota": "léxico fuera de A2 (pavone, piume della coda)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_741750",
+  "italiano": "Sono contro il matrimonio.",
+  "palabra": "matrimonio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estoy en contra del matrimonio.",
+   "nivel": "A2",
+   "nota": "postura ideológica abstracta, poco apropiada para un curso general"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estoy en contra del matrimonio.",
+   "nivel": "A2",
+   "nota": "postura polémica, poco útil; ante la duda"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3699980",
+  "italiano": "Lei mi ha invitata al suo matrimonio.",
+  "palabra": "matrimonio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella me invitó a su boda.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella me invitó a su boda.",
+   "nivel": "A2",
+   "nota": "sustituta rara («al suo patrigno»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_697906",
+  "italiano": "Il loro matrimonio si celebrerà domani.",
+  "palabra": "matrimonio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Su boda se celebrará mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Su boda se celebrará mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara («il loro cognome si celebrerà»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_706148",
+  "italiano": "Qual è la tua data di nascita?",
+  "palabra": "nascita",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es tu fecha de nacimiento?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es tu fecha de nacimiento?",
+   "nivel": "A1",
+   "nota": "sustituta rara («data di femmina»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12751466",
+  "italiano": "È greco di nascita.",
+  "palabra": "nascita",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es griego de nacimiento.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es griego de nacimiento.",
+   "nivel": "A2",
+   "nota": "sustituta rara («greco di sorellina»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_379750",
+  "italiano": "È tedesco di nascita.",
+  "palabra": "nascita",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es alemán de nacimiento.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es alemán de nacimiento.",
+   "nivel": "A2",
+   "nota": "sustituta rara («tedesco di sorellastra»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_382201",
+  "italiano": "Guarda il neonato dormire nella culla.",
+  "palabra": "neonato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mira al recién nacido dormir en la cuna.",
+   "nivel": "A2",
+   "nota": "«culla» conviene glosarla"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mira al recién nacido dormir en la cuna.",
+   "nivel": "B1",
+   "nota": "ambigua (imperativo o 3.ª persona), percepción + infinitivo y «culla» por encima de A2"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_13630080",
+  "italiano": "Stava trasportando il neonato sulla schiena.",
+  "palabra": "neonato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Llevaba al recién nacido a la espalda.",
+   "nivel": "B1",
+   "nota": "«trasportando» poco natural (lo normal es «portava»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Llevaba al recién nacido en la espalda.",
+   "nivel": "B1",
+   "nota": "«trasportare» poco natural (lo normal es «portava»)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2701775",
+  "italiano": "Hanno trovato il corpo di un neonato in un freezer.",
+  "palabra": "neonato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Encontraron el cuerpo de un recién nacido en un congelador.",
+   "nivel": "A2",
+   "nota": "contenido violento"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Encontraron el cuerpo de un recién nacido en un congelador.",
+   "nivel": "A2",
+   "nota": "contenido violento"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1228051",
+  "italiano": "Mia nipote mi sputa.",
+  "palabra": "nipote",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mi sobrina me escupe.",
+   "nivel": "A1",
+   "nota": "contenido raro y poco útil"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mi sobrina me escupe.",
+   "nivel": "A1",
+   "nota": "contenido raro y poco útil"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5996376",
+  "italiano": "Suo nipote vive nei Paesi Bassi.",
+  "palabra": "nipote",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Su nieto vive en los Países Bajos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Su nieto vive en los Países Bajos.",
+   "nivel": "A2",
+   "nota": "«nipote» puede ser también sobrino"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3548204",
+  "italiano": "Lei è la figlia di mio figlio. È mia nipote.",
+  "palabra": "nipote",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella es la hija de mi hijo. Es mi nieta.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella es la hija de mi hijo. Es mi nieta.",
+   "nivel": "A1",
+   "nota": "sustituta rara en el contexto («è mia familiare»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_383873",
+  "italiano": "Ho due nipoti.",
+  "palabra": "nipoti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo dos sobrinos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo dos nietos.",
+   "nivel": "A1",
+   "nota": "también puede ser «dos sobrinos»; el género no se sabe"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1325712",
+  "italiano": "I topi non hanno nipoti.",
+  "palabra": "nipoti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los ratones no tienen nietos.",
+   "nivel": "A1",
+   "nota": "frase absurda, sin sentido práctico"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los ratones no tienen nietos.",
+   "nivel": "A2",
+   "nota": "frase absurda, poco útil para enseñar"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2418849",
+  "italiano": "La nonna dà dei dolci ai suoi nipoti.",
+  "palabra": "nipoti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La abuela les da dulces a sus nietos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La abuela les da dulces a sus nietos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6750137",
+  "italiano": "\"Di che nazionalità sono i nostri nonni?\" \"Nigeriana.\"",
+  "palabra": "nonni",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "«¿De qué nacionalidad son nuestros abuelos?» «Nigeriana.»",
+   "nivel": "A2",
+   "nota": "poco natural: preguntar la nacionalidad de los propios abuelos"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "\"¿De qué nacionalidad son nuestros abuelos?\" \"Nigeriana.\"",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_10696845",
+  "italiano": "Questi sono i miei nonni.",
+  "palabra": "nonni",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estos son mis abuelos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estos son mis abuelos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3647212",
+  "italiano": "Come stanno i tuoi nonni?",
+  "palabra": "nonni",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo están tus abuelos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo están tus abuelos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2009102",
+  "italiano": "Tom è un orfano.",
+  "palabra": "orfano",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es huérfano.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es huérfano.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3060383",
+  "italiano": "Io sono un orfano.",
+  "palabra": "orfano",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy huérfano.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy huérfano.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_873192",
+  "italiano": "Amore? Cos'è? Sono orfano. Non ho mai conosciuto l'amore.",
+  "palabra": "orfano",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Amor? ¿Qué es eso? Soy huérfano. Nunca he conocido el amor.",
+   "nivel": "B1",
+   "nota": "tono literario y abstracto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Amor? ¿Qué es eso? Soy huérfano. Nunca he conocido el amor.",
+   "nivel": "B1",
+   "nota": "tono literario/abstracto, depende de contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2611927",
+  "italiano": "Tom è un ospite.",
+  "palabra": "ospite",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es un invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es un invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5353830",
+  "italiano": "Tom è mio ospite.",
+  "palabra": "ospite",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es mi invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es mi invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1267805",
+  "italiano": "Tom è nostro ospite.",
+  "palabra": "ospite",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es nuestro invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es nuestro invitado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1002608",
+  "italiano": "Ci disponemmo all'entrata e demmo il benvenuto agli ospiti.",
+  "palabra": "ospiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nos colocamos en la entrada y les dimos la bienvenida a los invitados.",
+   "nivel": "B1",
+   "nota": "passato remoto (disponemmo, demmo) y léxico fuera de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nos colocamos en la entrada y dimos la bienvenida a los invitados.",
+   "nivel": "B2",
+   "nota": "pasado remoto («disponemmo», «demmo») fuera de A2"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4179804",
+  "italiano": "Noi abbiamo ospiti.",
+  "palabra": "ospiti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tenemos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tenemos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4179805",
+  "italiano": "Abbiamo degli ospiti.",
+  "palabra": "ospiti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tenemos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tenemos invitados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5022218",
+  "italiano": "Tu non sei mio parente.",
+  "palabra": "parente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tú no eres pariente mío.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tú no eres mi pariente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11143039",
+  "italiano": "Tua madre è mia parente.",
+  "palabra": "parente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tu madre es pariente mía.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tu madre es pariente mía.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4786397",
+  "italiano": "Tom è un mio lontano parente.",
+  "palabra": "parente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es un pariente lejano mío.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es un pariente lejano mío.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2400993",
+  "italiano": "Tutti i miei parenti vivono in questa città.",
+  "palabra": "parenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Todos mis parientes viven en esta ciudad.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Todos mis parientes viven en esta ciudad.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4347200",
+  "italiano": "L´agnosia è una malattia che impedisce di riconoscere i parenti.",
+  "palabra": "parenti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La agnosia es una enfermedad que impide reconocer a los parientes.",
+   "nivel": "B2",
+   "nota": "léxico médico fuera de A2 y apóstrofo incorrecto («L´»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La agnosia es una enfermedad que impide reconocer a los parientes.",
+   "nivel": "B2",
+   "nota": "léxico médico opaco y apóstrofo incorrecto («L´»)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_9473415",
+  "italiano": "Ho molti parenti.",
+  "palabra": "parenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo muchos parientes.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo muchos parientes.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5023994",
+  "italiano": "È il mio patrigno.",
+  "palabra": "patrigno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es mi padrastro.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es mi padrastro.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1250488",
+  "italiano": "Tom è il patrigno di Mary.",
+  "palabra": "patrigno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es el padrastro de Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es el padrastro de Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara («il soprannome di Mary»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5023998",
+  "italiano": "Tom va d'accordo con il patrigno di Mary.",
+  "palabra": "patrigno",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom se lleva bien con el padrastro de Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom se lleva bien con el padrastro de Mary.",
+   "nivel": "A2",
+   "nota": "sustituta rara («d'accordo con il matrimonio»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1003787",
+  "italiano": "Guardate le ragazze.",
+  "palabra": "ragazze",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Miren a las chicas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Miren a las chicas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8573690",
+  "italiano": "Le ragazze sono emozionate.",
+  "palabra": "ragazze",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Las chicas están emocionadas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Las chicas están emocionadas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3323181",
+  "italiano": "A lei piacciono le ragazze, vero?",
+  "palabra": "ragazze",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "A ella le gustan las chicas, ¿verdad?",
+   "nivel": "A2",
+   "nota": "ambigua (ella/usted) y toca orientación sexual"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "A ella le gustan las chicas, ¿verdad?",
+   "nivel": "A2",
+   "nota": "ambigua («Lei» ella/usted) y tema de orientación sexual; ante la duda"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2221659",
+  "italiano": "I ragazzi sono stupidi.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los chicos son tontos.",
+   "nivel": "A1",
+   "nota": "generalización despectiva"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los chicos son estúpidos.",
+   "nivel": "A1",
+   "nota": "generalización ofensiva"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3043052",
+  "italiano": "Quelli sono i tuoi ragazzi?",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Esos son tus chicos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Esos son tus chicos?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1900773",
+  "italiano": "Tutti i ragazzi stavano danzando.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Todos los chicos estaban bailando.",
+   "nivel": "A2",
+   "nota": "«danzando» poco natural; lo normal es «ballando»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Todos los chicos estaban bailando.",
+   "nivel": "A2",
+   "nota": "«danzare» poco natural; lo habitual es «ballare»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4265830",
+  "italiano": "Tom è single.",
+  "palabra": "single",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es soltero.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es soltero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2206790",
+  "italiano": "Io sono single.",
+  "palabra": "single",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy soltero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy soltero.",
+   "nivel": "A1",
+   "nota": "género del hablante no marcado: también «soltera»"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3675465",
+  "italiano": "Odio essere single.",
+  "palabra": "single",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Odio ser soltero.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Odio ser soltero.",
+   "nivel": "A2",
+   "nota": "género no marcado: también «soltera»; sustituta rara («essere erede»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3796953",
+  "italiano": "Ha un soprannome?",
+  "palabra": "soprannome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tiene un apodo?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tiene usted un apodo?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3796950",
+  "italiano": "Hai un soprannome?",
+  "palabra": "soprannome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes un apodo?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes un apodo?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3796955",
+  "italiano": "Avete un soprannome?",
+  "palabra": "soprannome",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienen un apodo?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienen un apodo?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5042945",
+  "italiano": "È la mia sorellastra.",
+  "palabra": "sorellastra",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es mi hermanastra.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es mi hermanastra.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5634008",
+  "italiano": "Susan in realtà è la sua sorellastra.",
+  "palabra": "sorellastra",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "En realidad, Susan es su hermanastra.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "En realidad, Susan es su hermanastra.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5634010",
+  "italiano": "Diane è anche la tua sorellastra, George.",
+  "palabra": "sorellastra",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Diane también es tu hermanastra, George.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Diane también es tu hermanastra, George.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1207405",
+  "italiano": "Quante sorelle hai?",
+  "palabra": "sorelle",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántas hermanas tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántas hermanas tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_876819",
+  "italiano": "Ha tre sorelle più grandi.",
+  "palabra": "sorelle",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene tres hermanas mayores.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene tres hermanas mayores.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1923196",
+  "italiano": "Io non ho quattro sorelle.",
+  "palabra": "sorelle",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "No tengo cuatro hermanas.",
+   "nivel": "A1",
+   "nota": "poco natural sola: negar una cifra concreta sin contexto"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo no tengo cuatro hermanas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3893801",
+  "italiano": "Non sono la tua sorellina.",
+  "palabra": "sorellina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No soy tu hermanita.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No soy tu hermanita.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3893803",
+  "italiano": "Non sono la sua sorellina.",
+  "palabra": "sorellina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No soy su hermanita.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No soy su hermanita.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3893805",
+  "italiano": "Non sono la vostra sorellina.",
+  "palabra": "sorellina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No soy la hermanita de ustedes.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No soy la hermanita de ustedes.",
+   "nivel": "A1",
+   "nota": "sustituta rara («la vostra nascita»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_524706",
+  "italiano": "Lei è la sposa di Alain.",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ella es la esposa de Alain.",
+   "nivel": "A2",
+   "nota": "«sposa» por 'esposa' fuera de la boda suena literaria (lo normal es «moglie»); ambigua con 'novia'"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella es la esposa de Alain.",
+   "nivel": "A1",
+   "nota": "sustituta rara («la nascita di Alain»)"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_5960479",
+  "italiano": "Non conosco la sposa.",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No conozco a la novia.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No conozco a la novia.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11605552",
+  "italiano": "Masaru si sposa oggi.",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Masaru se casa hoy.",
+   "nivel": "A1",
+   "nota": "forma verbal conjugada (si sposa), no el sustantivo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Masaru se casa hoy.",
+   "nivel": "A1",
+   "nota": "«sposa» es forma verbal conjugada (sposarsi), no el sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7841178",
+  "italiano": "Lei è una donna sposata.",
+  "palabra": "sposata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella es una mujer casada.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella es una mujer casada.",
+   "nivel": "A1",
+   "nota": "sustituta rara («una donna nascita»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_591755",
+  "italiano": "Sono sposata e ho due figli.",
+  "palabra": "sposata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy casada y tengo dos hijos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy casada y tengo dos hijos.",
+   "nivel": "A1",
+   "nota": "sustituta rara («sono suocera»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4459",
+  "italiano": "Sono sposata e ho due bambini.",
+  "palabra": "sposata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy casada y tengo dos niños.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy casada y tengo dos niños.",
+   "nivel": "A1",
+   "nota": "sustituta rara («sono nascita»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4251586",
+  "italiano": "Tom non è sposato.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom no está casado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom no está casado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1670823",
+  "italiano": "Ha sposato un americano.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un estadounidense.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un estadounidense.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto (verbo sposare)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_947668",
+  "italiano": "Ha sposato un musicista.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un músico.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un músico.",
+   "nivel": "A2",
+   "nota": "participio dentro de pasado compuesto (verbo sposare)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2902406",
+  "italiano": "Siamo novelli sposi.",
+  "palabra": "sposi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Somos recién casados.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Somos recién casados.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2819915",
+  "italiano": "Eravamo sposi novelli.",
+  "palabra": "sposi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Éramos recién casados.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Éramos recién casados.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2676243",
+  "italiano": "Quanti regali ricevono gli sposi?",
+  "palabra": "sposi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos regalos reciben los novios?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos regalos reciben los novios?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4649443",
+  "italiano": "Mi sposo il mese prossimo.",
+  "palabra": "sposo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me caso el mes que viene.",
+   "nivel": "A1",
+   "nota": "forma verbal conjugada (mi sposo), no el sustantivo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me caso el mes que viene.",
+   "nivel": "A1",
+   "nota": "«sposo» es forma verbal conjugada (sposarsi), no el sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5611931",
+  "italiano": "Mi sposo la settimana prossima.",
+  "palabra": "sposo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Me caso la semana que viene.",
+   "nivel": "A1",
+   "nota": "forma verbal conjugada (mi sposo), no el sustantivo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me caso la semana que viene.",
+   "nivel": "A1",
+   "nota": "«sposo» es forma verbal conjugada (sposarsi), no el sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1060550",
+  "italiano": "Odio mia suocera.",
+  "palabra": "suocera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Odio a mi suegra.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Odio a mi suegra.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11737021",
+  "italiano": "Odia sua suocera.",
+  "palabra": "suocera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Odia a su suegra.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Odia a su suegra.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9054673",
+  "italiano": "Chi è tua suocera?",
+  "palabra": "suocera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Quién es tu suegra?",
+   "nivel": "A1",
+   "nota": "sustituta rara (tua cerimonia sin artículo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Quién es tu suegra?",
+   "nivel": "A1",
+   "nota": "sustituta rara («chi è tua cerimonia»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1341673",
+  "italiano": "La vedova sta arrivando nel mio ufficio piangendo.",
+  "palabra": "vedova",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La viuda viene llorando a mi oficina.",
+   "nivel": "B1",
+   "nota": "poco natural («sta arrivando nel mio ufficio piangendo»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La viuda viene llorando a mi oficina.",
+   "nivel": "B1",
+   "nota": "«sta arrivando nel mio ufficio piangendo» poco natural, gerundio doble"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2565212",
+  "italiano": "Conosco la vedova di Tom.",
+  "palabra": "vedova",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Conozco a la viuda de Tom.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Conozco a la viuda de Tom.",
+   "nivel": "A1",
+   "nota": "sustituta rara («la cerimonia di Tom»)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6835835",
+  "italiano": "Mary è vedova.",
+  "palabra": "vedova",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mary es viuda.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mary es viuda.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6754236",
+  "italiano": "\"Di che nazionalità erano i loro zii?\" \"Siriana.\"",
+  "palabra": "zii",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "«¿De qué nacionalidad eran sus tíos?» «Siria.»",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "\"¿De qué nacionalidad eran sus tíos?\" \"Siria.\"",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4811135",
+  "italiano": "Tom ha tre zii.",
+  "palabra": "zii",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene tres tíos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene tres tíos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6547358",
+  "italiano": "Uno dei miei zii è dottore.",
+  "palabra": "zii",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Uno de mis tíos es médico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Uno de mis tíos es médico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ }
+]

@@ -1,0 +1,578 @@
+[
+ {
+  "id": "s_9724146",
+  "italiano": "Abbiamo adottato un'orfana.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a una huérfana.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto (abbiamo adottato)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a una huérfana.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto (abbiamo adottato)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3359236",
+  "italiano": "Abbiamo adottato un bambino.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a un niño.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a un niño.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4281393",
+  "italiano": "Hanno adottato una ragazzina.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Adoptaron a una niña.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Adoptaron a una niña.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3359239",
+  "italiano": "Abbiamo adottato una bambina.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a una niña.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Adoptamos a una niña.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8155684",
+  "italiano": "Tom e Mary hanno adottato John.",
+  "palabra": "adottato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom y Mary adoptaron a John.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom y Mary adoptaron a John.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11030212",
+  "italiano": "Mi ha nominato suo erede.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me nombró su heredero.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ospite)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Me nombró su heredero.",
+   "nivel": "B1",
+   "nota": "Contexto de herencia/nombramiento, nivel B1"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_2054424",
+  "italiano": "Essendo figlio unico, era l'unico erede.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Como era hijo único, era el único heredero.",
+   "nivel": "B1",
+   "nota": "gerundio «essendo», estructura B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Siendo hijo único, era el único heredero.",
+   "nivel": "B1",
+   "nota": "Gerundio causal, nivel B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_787715",
+  "italiano": "Essendo figlio unico, era il solo erede.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Como era hijo único, era el único heredero.",
+   "nivel": "B1",
+   "nota": "gerundio «essendo», estructura B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Siendo hijo único, era el único heredero.",
+   "nivel": "B1",
+   "nota": "Gerundio causal, nivel B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2054409",
+  "italiano": "Quale principe è l'erede legittimo al trono?",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Qué príncipe es el heredero legítimo al trono?",
+   "nivel": "B1",
+   "nota": "léxico B1 (legittimo, trono)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Qué príncipe es el heredero legítimo al trono?",
+   "nivel": "B1",
+   "nota": "Léxico B1 (legittimo, trono)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2054415",
+  "italiano": "Il figlio maggiore del re è l'erede al trono.",
+  "palabra": "erede",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El hijo mayor del rey es el heredero al trono.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ospite)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El hijo mayor del rey es el heredero al trono.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (trono); contexto de realeza"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_5070406",
+  "italiano": "Il proverbio è familiare.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El proverbio es conocido.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido (adjetivo), no «el familiar»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El proverbio me resulta familiar.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido (adjetivo), no «el familiar»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3663590",
+  "italiano": "La storia ci è familiare.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La historia nos es conocida.",
+   "nivel": "B1",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La historia nos resulta familiar.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3691771",
+  "italiano": "Mi è familiare il tuo nome.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tu nombre me suena.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tu nombre me suena.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3691772",
+  "italiano": "Mi è familiare il suo nome.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Su nombre me suena.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Su nombre me suena.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3675376",
+  "italiano": "Mi è familiare la sua musica.",
+  "palabra": "familiare",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Su música me suena.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Su música me resulta familiar.",
+   "nivel": "A2",
+   "nota": "«familiare» = conocido, no «el familiar»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4824486",
+  "italiano": "Una giumenta è una femmina di cavallo.",
+  "palabra": "femmina",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Una yegua es una hembra de caballo.",
+   "nivel": "B1",
+   "nota": "léxico opaco (giumenta)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Una yegua es una hembra de caballo.",
+   "nivel": "B1",
+   "nota": "Léxico opaco (giumenta)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8919615",
+  "italiano": "Hanno quattro figli: tre maschi e una femmina.",
+  "palabra": "femmina",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tienen cuatro hijos: tres varones y una niña.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tienen cuatro hijos: tres varones y una mujer.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_350998",
+  "italiano": "Quanti ragazzi ci sono in classe tua?",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuántos chicos hay en tu clase?",
+   "nivel": "A1",
+   "nota": "orden poco natural («in classe tua»; mejor «nella tua classe»)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos chicos hay en tu clase?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_842669",
+  "italiano": "Alcuni ragazzi sono entrati in classe.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Algunos chicos entraron en el salón de clases.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Algunos chicos entraron en la clase.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12748709",
+  "italiano": "Nessuno dei quattro ragazzi aveva un alibi.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ninguno de los cuatro chicos tenía coartada.",
+   "nivel": "B1",
+   "nota": "contexto policial, léxico B1 (alibi)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ninguno de los cuatro chicos tenía coartada.",
+   "nivel": "B1",
+   "nota": "Contexto policial; léxico B1 (alibi)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3518694",
+  "italiano": "Tutti e quattro i ragazzi non avevano un alibi.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ninguno de los cuatro chicos tenía coartada.",
+   "nivel": "B1",
+   "nota": "construcción poco natural y contexto policial"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ninguno de los cuatro chicos tenía coartada.",
+   "nivel": "B1",
+   "nota": "Contexto policial; construcción poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1223859",
+  "italiano": "I ragazzi sono pronti a portare allegria nel nostro paese.",
+  "palabra": "ragazzi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los chicos están listos para traer alegría a nuestro país.",
+   "nivel": "B1",
+   "nota": "poco natural, requiere contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los chicos están listos para traer alegría a nuestro país.",
+   "nivel": "A2",
+   "nota": "Necesita contexto; poco natural sola"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10294362",
+  "italiano": "Puoi baciare la sposa!",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Puedes besar a la novia!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Puedes besar a la novia!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3473423",
+  "italiano": "È oggi che Ken si sposa.",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es hoy cuando Ken se casa.",
+   "nivel": "A2",
+   "nota": "«sposa» es verbo (si sposa)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ken se casa hoy.",
+   "nivel": "A2",
+   "nota": "«sposa» es verbo (si sposa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11582189",
+  "italiano": "Quando si sposa tuo fratello?",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuándo se casa tu hermano?",
+   "nivel": "A2",
+   "nota": "«sposa» es verbo (si sposa)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Cuándo se casa tu hermano?",
+   "nivel": "A2",
+   "nota": "«sposa» es verbo (si sposa)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10880014",
+  "italiano": "Conosci i genitori della sposa?",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Conoces a los padres de la novia?",
+   "nivel": "A2",
+   "nota": "sustituta rara (nascita)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Conoces a los padres de la novia?",
+   "nivel": "A2",
+   "nota": "sustituta rara (nascita)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10880016",
+  "italiano": "Conoscete i genitori della sposa?",
+  "palabra": "sposa",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Conocen a los padres de la novia?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Conocen a los padres de la novia?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_383180",
+  "italiano": "Ha sposato un uomo ricco.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un hombre rico.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto (ha sposato)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se casó con un hombre rico.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto (ha sposato)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_429373",
+  "italiano": "George ha sposato mia sorella.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "George se casó con mi hermana.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "George se casó con mi hermana.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7207663",
+  "italiano": "Tom si è sposato molto giovane.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom se casó muy joven.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom se casó muy joven.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto (si è sposato)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2778693",
+  "italiano": "Ha sposato una ragazza molto giovane.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Se casó con una chica muy joven.",
+   "nivel": "A2",
+   "nota": "participio de pasado compuesto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Se casó con una chica muy joven.",
+   "nivel": "A2",
+   "nota": "Participio en tiempo compuesto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_611864",
+  "italiano": "Suo fratello è sposato ma non ha figli.",
+  "palabra": "sposato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Su hermano está casado, pero no tiene hijos.",
+   "nivel": "A2",
+   "nota": "sustituta rara (sposo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Su hermano está casado, pero no tiene hijos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ }
+]

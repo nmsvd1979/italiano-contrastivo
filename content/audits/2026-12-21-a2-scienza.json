@@ -1,0 +1,1514 @@
+[
+ {
+  "id": "s_1064675",
+  "italiano": "Hai un account di Facebook?",
+  "palabra": "account",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una cuenta de Facebook?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una cuenta de Facebook?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_955178",
+  "italiano": "Ha un account su Twitter?",
+  "palabra": "account",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tiene una cuenta en Twitter?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tiene una cuenta en Twitter?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_955176",
+  "italiano": "Hai un account su Twitter?",
+  "palabra": "account",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una cuenta en Twitter?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Tienes una cuenta en Twitter?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_623108",
+  "italiano": "A Jim piace suonare la batteria.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "A Jim le gusta tocar la batería.",
+   "nivel": "A1",
+   "nota": "batteria = instrumento musical, no batería/pila"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "A Jim le gusta tocar la batería.",
+   "nivel": "A1",
+   "nota": "batteria = instrumento musical, no batería/pila"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_958010",
+  "italiano": "Togliete la batteria dalla macchina.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Quiten la batería del auto.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Quiten la batería del coche.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5284255",
+  "italiano": "Tom suona la batteria.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom toca la batería.",
+   "nivel": "A1",
+   "nota": "batteria = instrumento musical"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom toca la batería.",
+   "nivel": "A1",
+   "nota": "batteria = instrumento musical"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5409119",
+  "italiano": "La mia materia preferita è biologia.",
+  "palabra": "biologia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mi asignatura preferida es biología.",
+   "nivel": "A1",
+   "nota": "falta el artículo: lo estándar es «è la biologia»"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi asignatura preferida es biología.",
+   "nivel": "A1",
+   "nota": "sustituta rara (corrente)"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_12921536",
+  "italiano": "Scriverà un libro sulla biologia.",
+  "palabra": "biologia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Escribirá un libro sobre biología.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Escribirá un libro sobre la biología.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_979786",
+  "italiano": "È professore di biologia ad Harvard.",
+  "palabra": "biologia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es profesor de biología en Harvard.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es profesor de biología en Harvard.",
+   "nivel": "A1",
+   "nota": "sustituta rara (professore di scienziata)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1530125",
+  "italiano": "Ho bisogno di un nuovo cavo USB.",
+  "palabra": "cavo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito un cable USB nuevo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito un cable USB nuevo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2576187",
+  "italiano": "Vorrei mandare un cavo in Giappone.",
+  "palabra": "cavo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Quisiera enviar un cable a Japón.",
+   "nivel": "B1",
+   "nota": "sentido ambiguo: «cavo» como cablegrama/telegrama; extraña sin contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Quisiera enviar un cable a Japón.",
+   "nivel": "A2",
+   "nota": "ambigua: calco de 'cable' = telegrama; rara sin contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2974856",
+  "italiano": "Vedi l'uccello sul cavo del telefono?",
+  "palabra": "cavo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Ves el pájaro en el cable del teléfono?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Ves el pájaro en el cable del teléfono?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2477568",
+  "italiano": "Non vedi la connessione?",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿No ves la conexión?",
+   "nivel": "A2",
+   "nota": "«connessione» con sentido de relación lógica; no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿No ves la conexión?",
+   "nivel": "A2",
+   "nota": "connessione = relación lógica entre ideas; no se entiende sola"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2477570",
+  "italiano": "Non vedete la connessione?",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿No ven la conexión?",
+   "nivel": "A2",
+   "nota": "«connessione» con sentido de relación lógica; no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿No ven la conexión?",
+   "nivel": "A2",
+   "nota": "connessione = relación lógica; no se entiende sola"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5991870",
+  "italiano": "Qual è la connessione?",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuál es la conexión?",
+   "nivel": "A2",
+   "nota": "«connessione» = relación entre cosas; no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Cuál es la conexión?",
+   "nivel": "A2",
+   "nota": "connessione = relación lógica; no se entiende sola"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2180711",
+  "italiano": "È al corrente di qualcosa.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Está al tanto de algo.",
+   "nivel": "B1",
+   "nota": "«al corrente» = estar al tanto, no corriente eléctrica"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Está al tanto de algo.",
+   "nivel": "B1",
+   "nota": "'al corrente' = estar enterado, no corriente"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3276422",
+  "italiano": "La corrente non è molto forte.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La corriente no es muy fuerte.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La corriente no es muy fuerte.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2180708",
+  "italiano": "Siete al corrente di qualcosa.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Están al tanto de algo.",
+   "nivel": "B1",
+   "nota": "«al corrente» = estar al tanto, no corriente eléctrica"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ustedes están al tanto de algo.",
+   "nivel": "B1",
+   "nota": "'al corrente' = estar enterado, no corriente"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_379324",
+  "italiano": "L'elettricità è molto utile.",
+  "palabra": "elettricità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La electricidad es muy útil.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La electricidad es muy útil.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_379323",
+  "italiano": "I cavi trasmettono l'elettricità.",
+  "palabra": "elettricità",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los cables transmiten la electricidad.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Los cables transmiten la electricidad.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_990442",
+  "italiano": "Questa centrale da sola fornisce elettricità a diverse città.",
+  "palabra": "elettricità",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Esta central por sí sola suministra electricidad a varias ciudades.",
+   "nivel": "B1",
+   "nota": "léxico B1 (centrale, fornisce, da sola)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Esta central suministra ella sola electricidad a varias ciudades.",
+   "nivel": "B1",
+   "nota": "léxico B1 (centrale, fornire, da sola)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_381936",
+  "italiano": "È pieno di energia.",
+  "palabra": "energia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él está lleno de energía.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Está lleno de energía.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_379772",
+  "italiano": "Il calore è una forma di energia.",
+  "palabra": "energia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El calor es una forma de energía.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El calor es una forma de energía.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_999987",
+  "italiano": "L'energia solare non minaccia l'ambiente.",
+  "palabra": "energia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La energía solar no amenaza el medio ambiente.",
+   "nivel": "B1",
+   "nota": "léxico B1 (minacciare) y frase de tono abstracto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La energía solar no amenaza el medio ambiente.",
+   "nivel": "B1",
+   "nota": "léxico B1 (minacciare); frase abstracta"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_765913",
+  "italiano": "Com'era organizzato l'esperimento? Cosa era connesso e come?",
+  "palabra": "esperimento",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cómo estaba organizado el experimento? ¿Qué estaba conectado y cómo?",
+   "nivel": "B1",
+   "nota": "nivel B1, dos frases, necesita contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Cómo estaba organizado el experimento? ¿Qué estaba conectado y cómo?",
+   "nivel": "B1",
+   "nota": "nivel B1, depende de contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6548667",
+  "italiano": "So che è un esperimento.",
+  "palabra": "esperimento",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sé que es un experimento.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sé que es un experimento.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11539815",
+  "italiano": "Facciamo un esperimento scientifico.",
+  "palabra": "esperimento",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Hagamos un experimento científico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Hagamos un experimento científico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2787438",
+  "italiano": "Posso solo importare dei file GIF.",
+  "palabra": "file",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Solo puedo importar archivos GIF.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Solo puedo importar archivos GIF.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3500313",
+  "italiano": "Chi ha eliminato il file?",
+  "palabra": "file",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Quién eliminó el archivo?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Quién eliminó el archivo?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2830612",
+  "italiano": "Mancano i file.",
+  "palabra": "file",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Faltan los archivos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Faltan los archivos.",
+   "nivel": "A1",
+   "nota": "sustituta rara (i razzo: número)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1019359",
+  "italiano": "In fisica stiamo studiando il riflesso della luce.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "En física estamos estudiando la reflexión de la luz.",
+   "nivel": "B1",
+   "nota": "«riflesso» es reflejo; en física se dice «riflessione»; léxico B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "En física estamos estudiando el reflejo de la luz.",
+   "nivel": "B1",
+   "nota": "'riflesso' por 'riflessione' dudoso; léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4637172",
+  "italiano": "Capisce la fisica.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Entiende la física.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Entiende la física.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5813681",
+  "italiano": "Presi una B in fisica.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Saqué una B en física.",
+   "nivel": "B1",
+   "nota": "passato remoto y calificación con letras ajena a Italia"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Saqué una B en física.",
+   "nivel": "B1",
+   "nota": "passato remoto fuera de A2 y nota con letra ajena al sistema italiano"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1192894",
+  "italiano": "La necessità è la madre dell'invenzione.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La necesidad es la madre de la invención.",
+   "nivel": "B1",
+   "nota": "proverbio"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La necesidad es la madre de la invención.",
+   "nivel": "B1",
+   "nota": "proverbio"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_818299",
+  "italiano": "L'amore è solo un'invenzione.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El amor es solo un invento.",
+   "nivel": "B1",
+   "nota": "frase abstracta; invenzione con sentido de ficción, no de invento"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El amor es solo una invención.",
+   "nivel": "B1",
+   "nota": "frase abstracta; invenzione = ficción, no invento"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11544191",
+  "italiano": "Il computer è un'invenzione recente.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La computadora es un invento reciente.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El computador es un invento reciente.",
+   "nivel": "A2",
+   "nota": "sustituta rara (un'energia recente)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_612137",
+  "italiano": "Questo laboratorio è dove studiamo ogni giorno.",
+  "palabra": "laboratorio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Este laboratorio es donde estudiamos todos los días.",
+   "nivel": "A2",
+   "nota": "construcción poco natural (calco); lo natural es «Questo è il laboratorio dove...»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Este laboratorio es donde estudiamos todos los días.",
+   "nivel": "A2",
+   "nota": "poco natural (calco); lo natural es 'Questo è il laboratorio dove...'"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3231653",
+  "italiano": "Lavora in laboratorio.",
+  "palabra": "laboratorio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Trabaja en el laboratorio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Trabaja en el laboratorio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3231655",
+  "italiano": "Lavora nel laboratorio.",
+  "palabra": "laboratorio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Trabaja en el laboratorio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Trabaja en el laboratorio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_385833",
+  "italiano": "Sei bravo in matematica?",
+  "palabra": "matematica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Eres bueno en matemáticas?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Eres bueno en matemáticas?",
+   "nivel": "A1",
+   "nota": "sustituta rara (bravo in scoperta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7000962",
+  "italiano": "Loro studiano matematica.",
+  "palabra": "matematica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ellos estudian matemáticas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ellos estudian matemáticas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1020040",
+  "italiano": "È un genio della matematica.",
+  "palabra": "matematica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un genio de las matemáticas.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un genio de las matemáticas.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_977444",
+  "italiano": "Il piombo è un metallo.",
+  "palabra": "metallo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El plomo es un metal.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El plomo es un metal.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4644883",
+  "italiano": "Le monete sono di metallo.",
+  "palabra": "metallo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Las monedas son de metal.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Las monedas son de metal.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1701489",
+  "italiano": "La ciotola di metallo è cara.",
+  "palabra": "metallo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El bol de metal es caro.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El bol de metal es caro.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ciotola di pianeta)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9703983",
+  "italiano": "Spegni il motore.",
+  "palabra": "motore",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Apaga el motor.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Apaga el motor.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9703985",
+  "italiano": "Spegnete il motore.",
+  "palabra": "motore",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Apaguen el motor.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Apaguen el motor.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4464719",
+  "italiano": "Apri il vano motore.",
+  "palabra": "motore",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Abre el compartimento del motor.",
+   "nivel": "B1",
+   "nota": "«vano motore» léxico técnico opaco para A2; motore no es el núcleo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Abre el compartimento del motor.",
+   "nivel": "B1",
+   "nota": "léxico opaco (vano motore)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5616139",
+  "italiano": "Venere è un pianeta.",
+  "palabra": "pianeta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Venus es un planeta.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Venus es un planeta.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13529397",
+  "italiano": "Gli Stati Uniti sono un pianeta strano.",
+  "palabra": "pianeta",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estados Unidos es un planeta extraño.",
+   "nivel": "A2",
+   "nota": "sentido figurado y juicio sobre un país; inapropiado"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estados Unidos es un planeta extraño.",
+   "nivel": "A2",
+   "nota": "metafórica, con matiz de opinión sobre un país"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_939867",
+  "italiano": "La Terra è un pianeta piccolo ma bello.",
+  "palabra": "pianeta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La Tierra es un planeta pequeño pero hermoso.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La Tierra es un planeta pequeño pero hermoso.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1701435",
+  "italiano": "Il piatto è di plastica.",
+  "palabra": "plastica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El plato es de plástico.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El plato es de plástico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_537249",
+  "italiano": "Ho un bicchiere di plastica.",
+  "palabra": "plastica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo un vaso de plástico.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo un vaso de plástico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1701511",
+  "italiano": "La sedia di plastica è economica.",
+  "palabra": "plastica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La silla de plástico es barata.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La silla de plástico es barata.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2020422",
+  "italiano": "Superman vola veloce come un razzo.",
+  "palabra": "razzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Superman vuela rápido como un cohete.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Superman vuela rápido como un cohete.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1251675",
+  "italiano": "Il razzo è andato su.",
+  "palabra": "razzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El cohete subió.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El cohete subió.",
+   "nivel": "A2",
+   "nota": "poco natural ('è andato su'); mejor 'è partito/è decollato'"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3373746",
+  "italiano": "Hanno lanciato un razzo.",
+  "palabra": "razzo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lanzaron un cohete.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lanzaron un cohete.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1498284",
+  "italiano": "Lui è sempre alla ricerca di un buon ufficio.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él siempre está buscando una buena oficina.",
+   "nivel": "A2",
+   "nota": "sentido poco natural (buscar «un buon ufficio»); la traducción de Tatoeba no coincide"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Él siempre está buscando una buena oficina.",
+   "nivel": "A2",
+   "nota": "'buon ufficio' raro (la traducción dice trabajo); poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4546218",
+  "italiano": "Secondo la ricerca che ho fatto, non è possibile sapere.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Según la investigación que hice, no es posible saber.",
+   "nivel": "B1",
+   "nota": "frase incompleta: «sapere» sin complemento"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Según la investigación que hice, no es posible saber.",
+   "nivel": "A2",
+   "nota": "incompleta: 'sapere' sin complemento"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_988513",
+  "italiano": "Volete studiare, fare ricerca, insegnare negli Stati Uniti?",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Quieren estudiar, investigar, enseñar en Estados Unidos?",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Quieren estudiar, investigar, enseñar en los Estados Unidos?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13611885",
+  "italiano": "Questo robot è completamente autonomo.",
+  "palabra": "robot",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Este robot es completamente autónomo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Este robot es completamente autónomo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_859657",
+  "italiano": "Un androide è un tipo di robot.",
+  "palabra": "robot",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Un androide es un tipo de robot.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Un androide es un tipo de robot.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13611840",
+  "italiano": "È un robot?",
+  "palabra": "robot",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Es un robot?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Es un robot?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1258255",
+  "italiano": "È uno scienziato.",
+  "palabra": "scienziato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un científico.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un científico.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3772571",
+  "italiano": "Lo considero un grande scienziato.",
+  "palabra": "scienziato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo considero un gran científico.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo considero un gran científico.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2218536",
+  "italiano": "È uno scienziato rispettato da tutti.",
+  "palabra": "scienziato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un científico respetado por todos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un científico respetado por todos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4567555",
+  "italiano": "Questa è una scoperta sorprendente.",
+  "palabra": "scoperta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Este es un descubrimiento sorprendente.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Este es un descubrimiento sorprendente.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4524974",
+  "italiano": "Quella scoperta è stata piuttosto accidentale.",
+  "palabra": "scoperta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ese descubrimiento fue bastante accidental.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ese descubrimiento fue bastante accidental.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5698619",
+  "italiano": "Ho fatto una scoperta.",
+  "palabra": "scoperta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Hice un descubrimiento.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Hice un descubrimiento.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3776793",
+  "italiano": "Tom vuole comprare un nuovo smartphone.",
+  "palabra": "smartphone",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere comprar un smartphone nuevo.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere comprar un smartphone nuevo.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1324840",
+  "italiano": "Ho comprato uno smartphone a mia moglie.",
+  "palabra": "smartphone",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Le compré un smartphone a mi esposa.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Le compré un smartphone a mi esposa.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2448274",
+  "italiano": "Non sono ancora abituato al mio nuovo smartphone!",
+  "palabra": "smartphone",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Todavía no estoy acostumbrado a mi nuevo smartphone!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Todavía no estoy acostumbrado a mi nuevo smartphone!",
+   "nivel": "A2",
+   "nota": "sustituta rara (al mio nuovo scienziato)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1017397",
+  "italiano": "Tatoeba è software libero.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tatoeba es software libre.",
+   "nivel": "A2",
+   "nota": "metarreferencia a Tatoeba; falta artículo natural («un software libero»)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tatoeba es software libre.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_2838248",
+  "italiano": "Ubuntu include molti software.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ubuntu incluye mucho software.",
+   "nivel": "B1",
+   "nota": "«molti software» discutible (invariable, incontable); nombre propio técnico"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ubuntu incluye muchos programas.",
+   "nivel": "A2",
+   "nota": "'molti software' en plural es discutible; mejor 'molti programmi'"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_9976018",
+  "italiano": "Questo software non è utile; cancellalo.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Este software no es útil; bórralo.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Este software no sirve; bórralo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2560881",
+  "italiano": "Ho bisogno di più spazio.",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito más espacio.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito más espacio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_502372",
+  "italiano": "Un cuore batte nello spazio.",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Un corazón late en el espacio.",
+   "nivel": "B1",
+   "nota": "frase literaria, no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Un corazón late en el espacio.",
+   "nivel": "B1",
+   "nota": "literaria, sin sentido claro sola"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6303004",
+  "italiano": "La Terra è la nostra oasi nello spazio.",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La Tierra es nuestro oasis en el espacio.",
+   "nivel": "B1",
+   "nota": "frase literaria («oasi»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La Tierra es nuestro oasis en el espacio.",
+   "nivel": "B1",
+   "nota": "metafórica/literaria (oasi)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1523988",
+  "italiano": "Quella tecnologia è una cosa incredibile!",
+  "palabra": "tecnologia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Esa tecnología es algo increíble!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Esa tecnología es algo increíble!",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_388826",
+  "italiano": "Qual è il vantaggio di questa tecnologia?",
+  "palabra": "tecnologia",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es la ventaja de esta tecnología?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es la ventaja de esta tecnología?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9056800",
+  "italiano": "Con la tecnologia odierna, le barriere linguistiche non esistono.",
+  "palabra": "tecnologia",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Con la tecnología actual, las barreras del idioma no existen.",
+   "nivel": "B1",
+   "nota": "léxico B1 (odierna, barriere linguistiche)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Con la tecnología de hoy, las barreras lingüísticas no existen.",
+   "nivel": "B1",
+   "nota": "léxico B1 (odierna, barriere linguistiche)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_14028827",
+  "italiano": "Cos'ha di speciale il vetro di queste provette ?",
+  "palabra": "vetro",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Qué tiene de especial el vidrio de estos tubos de ensayo?",
+   "nivel": "B1",
+   "nota": "puntuación incorrecta (espacio antes de «?») y léxico opaco (provette)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Qué tiene de especial el vidrio de estos tubos de ensayo?",
+   "nivel": "B1",
+   "nota": "espacio antes de '?' y léxico opaco (provette)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_992407",
+  "italiano": "La bottiglia è fatta di vetro.",
+  "palabra": "vetro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La botella está hecha de vidrio.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La botella está hecha de vidrio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2678154",
+  "italiano": "Non toccate il vetro.",
+  "palabra": "vetro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No toquen el vidrio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No toquen el vidrio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ }
+]

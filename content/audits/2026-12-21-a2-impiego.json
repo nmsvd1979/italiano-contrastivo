@@ -1,0 +1,1928 @@
+[
+ {
+  "id": "s_606799",
+  "italiano": "L'aumento della delinquenza giovanile è un problema grave.",
+  "palabra": "aumento",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El aumento de la delincuencia juvenil es un problema grave.",
+   "nivel": "B1",
+   "nota": "aumento no es subida de sueldo; tema delincuencia; léxico B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El aumento de la delincuencia juvenil es un problema grave.",
+   "nivel": "B1",
+   "nota": "aumento = incremento, no subida de sueldo; léxico B1 (delinquenza)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2556093",
+  "italiano": "Mi serve un aumento.",
+  "palabra": "aumento",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito un aumento.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito un aumento.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2556094",
+  "italiano": "A me serve un aumento.",
+  "palabra": "aumento",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Yo necesito un aumento.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo necesito un aumento.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10512341",
+  "italiano": "Tom era l'autista designato.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom era el conductor designado.",
+   "nivel": "B1",
+   "nota": "calco del inglés (designated driver); autista no profesional"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom era el conductor designado.",
+   "nivel": "B1",
+   "nota": "calco del inglés (designated driver), poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_380383",
+  "italiano": "Ogni autista deve osservare le regole di circolazione.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Todo conductor debe respetar las normas de circulación.",
+   "nivel": "B1",
+   "nota": "autista como conductor en general (automobilista); 'regole di circolazione' poco natural (codice della strada)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Todo conductor debe respetar las normas de tránsito.",
+   "nivel": "B1",
+   "nota": "autista como conductor cualquiera, no profesional; léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6672438",
+  "italiano": "Tom è un autista.",
+  "palabra": "autista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es conductor.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es conductor.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10662309",
+  "italiano": "Tom non è il capo.",
+  "palabra": "capo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom no es el jefe.",
+   "nivel": "A1",
+   "nota": "sustituta rara (turno)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom no es el jefe.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1311164",
+  "italiano": "Il nostro capo è difficile da accontentare.",
+  "palabra": "capo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Nuestro jefe es difícil de complacer.",
+   "nivel": "A2",
+   "nota": "sustituta rara (progetto)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Nuestro jefe es difícil de complacer.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_995405",
+  "italiano": "Mussolini era il capo della dittatura fascista.",
+  "palabra": "capo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mussolini era el jefe de la dictadura fascista.",
+   "nivel": "B1",
+   "nota": "contenido político; capo = líder, no jefe de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mussolini era el jefe de la dictadura fascista.",
+   "nivel": "B1",
+   "nota": "contenido político"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2826223",
+  "italiano": "Molti lo invidiano per la sua brillante carriera.",
+  "palabra": "carriera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Muchos lo envidian por su brillante carrera.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Muchos lo envidian por su brillante carrera.",
+   "nivel": "B1",
+   "nota": "léxico B1 (invidiare); sustituta rara"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_8430055",
+  "italiano": "Sto pensando di cambiare carriera.",
+  "palabra": "carriera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy pensando en cambiar de carrera.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy pensando en cambiar de carrera.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3842704",
+  "italiano": "Tom ha una brillante carriera come medico.",
+  "palabra": "carriera",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene una brillante carrera como médico.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene una brillante carrera como médico.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_851793",
+  "italiano": "Sono solo un cliente.",
+  "palabra": "cliente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Solo soy un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Solo soy un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2554669",
+  "italiano": "Io sono un cliente.",
+  "palabra": "cliente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Yo soy un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo soy un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2950582",
+  "italiano": "Sono con un cliente.",
+  "palabra": "cliente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy con un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estoy con un cliente.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4608344",
+  "italiano": "Quanti clienti ha?",
+  "palabra": "clienti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos clientes tiene?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos clientes tiene?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4608343",
+  "italiano": "Quanti clienti hai?",
+  "palabra": "clienti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos clientes tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos clientes tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12288412",
+  "italiano": "Non ci sono clienti.",
+  "palabra": "clienti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No hay clientes.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No hay clientes.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_666484",
+  "italiano": "Collega un controller.",
+  "palabra": "Collega",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Conecta un control.",
+   "nivel": "A1",
+   "nota": "Collega es el verbo collegare (conectar), no el colega"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Conecta un mando.",
+   "nivel": "A1",
+   "nota": "forma verbal (collegare), no el sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7764195",
+  "italiano": "Ieri lui ha incontrato il suo collega.",
+  "palabra": "collega",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ayer él se encontró con su colega.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ayer él se encontró con su colega.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_396312",
+  "italiano": "È il mio collega.",
+  "palabra": "collega",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es mi colega.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es mi colega.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10451563",
+  "italiano": "Questi sono colleghi.",
+  "palabra": "colleghi",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estos son colegas.",
+   "nivel": "A1",
+   "nota": "poco natural sin artículo ni posesivo; incompleta"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estos son colegas.",
+   "nivel": "A1",
+   "nota": "poco natural sin determinante ni contexto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4975856",
+  "italiano": "Entrambi sono miei colleghi.",
+  "palabra": "colleghi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los dos son mis colegas.",
+   "nivel": "A2",
+   "nota": "más natural 'Sono entrambi miei colleghi', pero correcta"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Los dos son mis colegas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2942364",
+  "italiano": "Vado d'accordo con tutti i miei colleghi.",
+  "palabra": "colleghi",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Me llevo bien con todos mis colegas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Me llevo bien con todos mis colegas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6668482",
+  "italiano": "Tom ha un colloquio di lavoro lunedì.",
+  "palabra": "colloquio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene una entrevista de trabajo el lunes.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene una entrevista de trabajo el lunes.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_388487",
+  "italiano": "Com'è andato il tuo colloquio?",
+  "palabra": "colloquio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo te fue en la entrevista?",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo te fue en la entrevista?",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1598280",
+  "italiano": "Tom ha avuto un colloquio di lavoro stamattina.",
+  "palabra": "colloquio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tuvo una entrevista de trabajo esta mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tuvo una entrevista de trabajo esta mañana.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_396027",
+  "italiano": "Ha commesso un crimine.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ha cometido un crimen.",
+   "nivel": "A2",
+   "nota": "commesso es participio de commettere; contenido delictivo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometió un crimen.",
+   "nivel": "A2",
+   "nota": "participio de commettere, no el dependiente"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6160882",
+  "italiano": "Non ho mai commesso un errore.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nunca he cometido un error.",
+   "nivel": "A2",
+   "nota": "commesso es participio de commettere"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nunca he cometido un error.",
+   "nivel": "A2",
+   "nota": "participio de commettere, no el dependiente"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10842021",
+  "italiano": "Hai commesso un crimine federale.",
+  "palabra": "commesso",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cometiste un delito federal.",
+   "nivel": "B1",
+   "nota": "commesso es participio; delito federal, contexto ajeno"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cometiste un delito federal.",
+   "nivel": "B1",
+   "nota": "participio de commettere; contenido de delito"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3741674",
+  "italiano": "Sono un dipendente.",
+  "palabra": "dipendente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy empleado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy un empleado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2942714",
+  "italiano": "È dipendente da Farmville.",
+  "palabra": "dipendente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es adicto a Farmville.",
+   "nivel": "A2",
+   "nota": "dipendente = adicto (adjetivo), no empleado; nombre propio de marca"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Es adicto a Farmville.",
+   "nivel": "A2",
+   "nota": "dipendente = adicto, no empleado"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2222220",
+  "italiano": "Tom è dipendente da Internet.",
+  "palabra": "dipendente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom es adicto a internet.",
+   "nivel": "A2",
+   "nota": "dipendente = adicto, no empleado"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom es adicto a internet.",
+   "nivel": "A2",
+   "nota": "dipendente = adicto, no empleado"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10274060",
+  "italiano": "Non ho dipendenti.",
+  "palabra": "dipendenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No tengo empleados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No tengo empleados.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2800857",
+  "italiano": "Quanti dipendenti ha?",
+  "palabra": "dipendenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos empleados tiene?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos empleados tiene?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2800856",
+  "italiano": "Quanti dipendenti hai?",
+  "palabra": "dipendenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos empleados tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuántos empleados tienes?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3430651",
+  "italiano": "Io sono disoccupata.",
+  "palabra": "disoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy desempleada.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo estoy desempleada.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7561996",
+  "italiano": "Ha detto che è disoccupata.",
+  "palabra": "disoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dijo que está desempleada.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dijo que está desempleada.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_9010797",
+  "italiano": "Ha detto che era disoccupata.",
+  "palabra": "disoccupata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Dijo que estaba desempleada.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dijo que estaba desempleada.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3403534",
+  "italiano": "Tom è ancora disoccupato.",
+  "palabra": "disoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom sigue desempleado.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom todavía está desempleado.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3430647",
+  "italiano": "Io sono disoccupato.",
+  "palabra": "disoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estoy desempleado.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo estoy desempleado.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2404714",
+  "italiano": "Il signor Tanabe è diventato disoccupato.",
+  "palabra": "disoccupato",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El señor Tanabe quedó desempleado.",
+   "nivel": "A2",
+   "nota": "más natural 'ha perso il lavoro', pero correcta"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El señor Tanabe se quedó sin trabajo.",
+   "nivel": "A2",
+   "nota": "poco natural (lo usual es «è rimasto disoccupato»)"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_4536534",
+  "italiano": "La disoccupazione è ancora alta.",
+  "palabra": "disoccupazione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El desempleo sigue alto.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El desempleo sigue alto.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2701965",
+  "italiano": "La disoccupazione sta crescendo.",
+  "palabra": "disoccupazione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El desempleo está aumentando.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El desempleo está creciendo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2850494",
+  "italiano": "In più, la disoccupazione aumenta.",
+  "palabra": "disoccupazione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Además, el desempleo aumenta.",
+   "nivel": "A2",
+   "nota": "'In più' remite a un contexto previo; no se entiende sola"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Además, el desempleo aumenta.",
+   "nivel": "A2",
+   "nota": "«In più» exige contexto previo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5166617",
+  "italiano": "Amo questa ditta.",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Amo esta empresa.",
+   "nivel": "A1",
+   "nota": "poco natural ('amare' una ditta); calco del inglés"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Amo esta empresa.",
+   "nivel": "A1",
+   "nota": "poco natural"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5833380",
+  "italiano": "Chi è il presidente della ditta?",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién es el presidente de la empresa?",
+   "nivel": "A1",
+   "nota": "'presidente' choca con ditta (empresa pequeña: titolare)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Quién es el presidente de la empresa?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_4972560",
+  "italiano": "La ditta vuole assumere venti persone.",
+  "palabra": "ditta",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La empresa quiere contratar a veinte personas.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La empresa quiere contratar a veinte personas.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1762799",
+  "italiano": "Tom vuole diventare elettricista.",
+  "palabra": "elettricista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere ser electricista.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom quiere ser electricista.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8257802",
+  "italiano": "Non voglio diventare un elettricista.",
+  "palabra": "elettricista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No quiero ser electricista.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No quiero ser electricista.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8257803",
+  "italiano": "Non voglio diventare un'elettricista.",
+  "palabra": "elettricista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No quiero ser una electricista.",
+   "nivel": "A1",
+   "nota": "forma femenina un'elettricista correcta"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No quiero ser electricista (habla una mujer).",
+   "nivel": "A1",
+   "nota": "forma femenina un'elettricista"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7326904",
+  "italiano": "Ho poco esperienza.",
+  "palabra": "esperienza",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tengo poca experiencia.",
+   "nivel": "A1",
+   "nota": "error de concordancia: 'poco esperienza' por 'poca esperienza'"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tengo poca experiencia.",
+   "nivel": "A1",
+   "nota": "error gramatical: debe ser «poca esperienza»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_976863",
+  "italiano": "Lui ha dell'esperienza.",
+  "palabra": "esperienza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él tiene algo de experiencia.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él tiene experiencia.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1578139",
+  "italiano": "Lo dico per esperienza!",
+  "palabra": "esperienza",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Lo digo por experiencia!",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Lo digo por experiencia!",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1278514",
+  "italiano": "Lui lavora in una fabbrica.",
+  "palabra": "fabbrica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él trabaja en una fábrica.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él trabaja en una fábrica.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1393709",
+  "italiano": "Mio padre lavora in una fabbrica.",
+  "palabra": "fabbrica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi padre trabaja en una fábrica.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi padre trabaja en una fábrica.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_878764",
+  "italiano": "Decisero di chiudere la fabbrica.",
+  "palabra": "fabbrica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Decidieron cerrar la fábrica.",
+   "nivel": "B1",
+   "nota": "passato remoto (decisero), fuera de A2"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Decidieron cerrar la fábrica.",
+   "nivel": "B1",
+   "nota": "passato remoto (decisero), B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_12313068",
+  "italiano": "Tom non è un idraulico.",
+  "palabra": "idraulico",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom no es fontanero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom no es fontanero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5511505",
+  "italiano": "Mario è un idraulico.",
+  "palabra": "idraulico",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mario es fontanero.",
+   "nivel": "A1",
+   "nota": "sustituta rara (aumento)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mario es fontanero.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11033642",
+  "italiano": "Sono un'impiegata di banca.",
+  "palabra": "impiegata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy empleada de banco.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy empleada de banco.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_946128",
+  "italiano": "Sono un'impiegata d'ufficio.",
+  "palabra": "impiegata",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy empleada de oficina.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy empleada de oficina.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12031562",
+  "italiano": "La brava impiegata è orgogliosa.",
+  "palabra": "impiegata",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La buena empleada está orgullosa.",
+   "nivel": "A2",
+   "nota": "frase artificial, sin contexto"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La buena empleada está orgullosa.",
+   "nivel": "A2",
+   "nota": "poco natural, frase artificial"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_630713",
+  "italiano": "Sono un infermiere.",
+  "palabra": "infermiere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara (aumento)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3295739",
+  "italiano": "Lui non è medico, ma infermiere.",
+  "palabra": "infermiere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él no es médico, sino enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara (aumento)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él no es médico, sino enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1246859",
+  "italiano": "Voglio essere un infermiere.",
+  "palabra": "infermiere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Quiero ser enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara (aumento)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Quiero ser enfermero.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2215607",
+  "italiano": "Io sono ingegnere.",
+  "palabra": "ingegnere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo soy ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2215604",
+  "italiano": "Sono un ingegnere.",
+  "palabra": "ingegnere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2612556",
+  "italiano": "Tom è un ingegnere.",
+  "palabra": "ingegnere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es ingeniero.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12031294",
+  "italiano": "Sono un lavoratore.",
+  "palabra": "lavoratore",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy un trabajador.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy un trabajador.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8933156",
+  "italiano": "È un buon lavoratore, vero?",
+  "palabra": "lavoratore",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un buen trabajador, ¿verdad?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un buen trabajador, ¿verdad?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8933157",
+  "italiano": "È un bravo lavoratore, vero?",
+  "palabra": "lavoratore",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un buen trabajador, ¿verdad?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un buen trabajador, ¿verdad?",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2215961",
+  "italiano": "I lavoratori stanno scioperando.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Los trabajadores están en huelga.",
+   "nivel": "A2",
+   "nota": "sustituta rara (lavori)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los trabajadores están en huelga.",
+   "nivel": "B1",
+   "nota": "léxico B1 (scioperare)"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_957772",
+  "italiano": "I cinesi sono dei grandi lavoratori.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los chinos son grandes trabajadores.",
+   "nivel": "A2",
+   "nota": "generalización étnica"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los chinos son grandes trabajadores.",
+   "nivel": "A2",
+   "nota": "estereotipo sobre un grupo nacional"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11316154",
+  "italiano": "Ho bisogno di venti lavoratori efficienti.",
+  "palabra": "lavoratori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito veinte trabajadores eficientes.",
+   "nivel": "A2",
+   "nota": "sustituta rara (lavori)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito veinte trabajadores eficientes.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6571786",
+  "italiano": "Ho due lavori.",
+  "palabra": "lavori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tengo dos trabajos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tengo dos trabajos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1217425",
+  "italiano": "Tom ha due lavori.",
+  "palabra": "lavori",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene dos trabajos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom tiene dos trabajos.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10274124",
+  "italiano": "Più lavori, meglio è.",
+  "palabra": "lavori",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Cuanto más trabajas, mejor.",
+   "nivel": "A2",
+   "nota": "lavori leído como verbo (tu lavori); construcción 'più..., meglio è' ambigua"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Cuanto más trabajes, mejor.",
+   "nivel": "B1",
+   "nota": "ambigua con el verbo (tu lavori); estructura comparativa B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3965722",
+  "italiano": "Tom è un meccanico.",
+  "palabra": "meccanico",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es mecánico.",
+   "nivel": "A1",
+   "nota": "sustituta rara (progetto)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es mecánico.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3022741",
+  "italiano": "Non è un meccanico molto bravo.",
+  "palabra": "meccanico",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No es un mecánico muy bueno.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No es un mecánico muy bueno.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3022739",
+  "italiano": "Non sei un meccanico molto bravo.",
+  "palabra": "meccanico",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No eres un mecánico muy bueno.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No eres un mecánico muy bueno.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1561979",
+  "italiano": "Tom ha cambiato mestiere.",
+  "palabra": "mestiere",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom cambió de oficio.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom cambió de oficio.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1701455",
+  "italiano": "Lui paga con una carta di credito.",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él paga con tarjeta de crédito.",
+   "nivel": "A1",
+   "nota": "paga es verbo, no el sueldo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Él paga con tarjeta de crédito.",
+   "nivel": "A1",
+   "nota": "forma verbal de pagare, no el sueldo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3021922",
+  "italiano": "Chi rompe paga e i cocci sono i suoi.",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Quien rompe paga y los pedazos son suyos.",
+   "nivel": "B1",
+   "nota": "proverbio; paga es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Quien rompe paga y los pedazos son suyos.",
+   "nivel": "B1",
+   "nota": "proverbio; paga es verbo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6767791",
+  "italiano": "Chi la paga?",
+  "palabra": "paga",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Quién la paga?",
+   "nivel": "A1",
+   "nota": "paga es verbo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Quién la paga?",
+   "nivel": "A1",
+   "nota": "forma verbal de pagare, no el sueldo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3128408",
+  "italiano": "Voglio andare in pensione.",
+  "palabra": "pensione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Quiero jubilarme.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Quiero jubilarme.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5114361",
+  "italiano": "Tom è un poliziotto in pensione.",
+  "palabra": "pensione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es un policía jubilado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es un policía jubilado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6374226",
+  "italiano": "Tom è un insegnante in pensione.",
+  "palabra": "pensione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom es un profesor jubilado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom es un profesor jubilado.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3961177",
+  "italiano": "È medico di professione.",
+  "palabra": "professione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es médico de profesión.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es médico de profesión.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3838761",
+  "italiano": "Qual è la professione di Tom?",
+  "palabra": "professione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es la profesión de Tom?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es la profesión de Tom?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_5104024",
+  "italiano": "È quasi un professionista.",
+  "palabra": "professionista",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es casi un profesional.",
+   "nivel": "A2",
+   "nota": "depende del contexto; sentido vago"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es casi un profesional.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3319171",
+  "italiano": "Sono un fotografo professionista.",
+  "palabra": "professionista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy fotógrafo profesional.",
+   "nivel": "A1",
+   "nota": "professionista como adjetivo; sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy fotógrafo profesional.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3319173",
+  "italiano": "Sono una fotografa professionista.",
+  "palabra": "professionista",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Soy fotógrafa profesional.",
+   "nivel": "A1",
+   "nota": "professionista como adjetivo; sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Soy fotógrafa profesional.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2773726",
+  "italiano": "È un progetto ambizioso.",
+  "palabra": "progetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un proyecto ambicioso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un proyecto ambicioso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_969541",
+  "italiano": "Non posso approvare il progetto.",
+  "palabra": "progetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No puedo aprobar el proyecto.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No puedo aprobar el proyecto.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1000549",
+  "italiano": "Le voglio esporre il mio progetto.",
+  "palabra": "progetto",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Quiero presentarle mi proyecto.",
+   "nivel": "A2",
+   "nota": "Lei de cortesía"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Quiero exponerle mi proyecto.",
+   "nivel": "B1",
+   "nota": "léxico B1 (esporre) y registro formal"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3283966",
+  "italiano": "Merita una promozione.",
+  "palabra": "promozione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Merece un ascenso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Merece un ascenso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3827665",
+  "italiano": "Merito una promozione.",
+  "palabra": "promozione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Merezco un ascenso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Merezco un ascenso.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1202074",
+  "italiano": "Tom si merita una promozione.",
+  "palabra": "promozione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom se merece un ascenso.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom se merece un ascenso.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12789607",
+  "italiano": "Non sa quando è la riunione.",
+  "palabra": "riunione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "No sabe cuándo es la reunión.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "No sabe cuándo es la reunión.",
+   "nivel": "A1",
+   "nota": "sustituta rara"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_445206",
+  "italiano": "È una riunione molto importante.",
+  "palabra": "riunione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es una reunión muy importante.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es una reunión muy importante.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1662446",
+  "italiano": "Eravamo tutte presenti alla riunione.",
+  "palabra": "riunione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estábamos todas presentes en la reunión.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estábamos todas presentes en la reunión.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1880209",
+  "italiano": "C'è un posto da segretario scoperto.",
+  "palabra": "segretario",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Hay un puesto de secretario vacante.",
+   "nivel": "B1",
+   "nota": "'scoperto' poco natural para un puesto vacante (libero/vacante)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Hay un puesto de secretario vacante.",
+   "nivel": "B1",
+   "nota": "«posto scoperto» opaco para A2"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7074164",
+  "italiano": "Chi è il segretario?",
+  "palabra": "segretario",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Quién es el secretario?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Quién es el secretario?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_8404879",
+  "italiano": "È il nuovo segretario, vero?",
+  "palabra": "segretario",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es el nuevo secretario, ¿verdad?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es el nuevo secretario, ¿verdad?",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2798835",
+  "italiano": "È il mio turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es mi turno.",
+   "nivel": "A1",
+   "nota": "turno = vez en general, no turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Es mi turno.",
+   "nivel": "A1",
+   "nota": "turno de juego/cola, no turno de trabajo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6706446",
+  "italiano": "Era il mio turno?",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Era mi turno?",
+   "nivel": "A1",
+   "nota": "turno = vez en general, no turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Era mi turno?",
+   "nivel": "A1",
+   "nota": "turno de juego/cola, no turno de trabajo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_395546",
+  "italiano": "È il tuo turno.",
+  "palabra": "turno",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Es tu turno.",
+   "nivel": "A1",
+   "nota": "turno = vez en general, no turno de trabajo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Es tu turno.",
+   "nivel": "A1",
+   "nota": "turno de juego/cola, no turno de trabajo"
+  },
+  "final": "reject"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "id": "s_4813389",
+  "italiano": "Non ho più una batteria.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ya no tengo batería.",
+   "nivel": "A2",
+   "nota": "poco natural sin contexto («una batteria»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ya no tengo batería.",
+   "nivel": "A2",
+   "nota": "Poco natural en italiano (una batteria)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4958183",
+  "italiano": "La carica della batteria è bassa!",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡La carga de la batería está baja!",
+   "nivel": "A2",
+   "nota": "sustituta rara (tecnologia)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡La carga de la batería está baja!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_376584",
+  "italiano": "Questo computer funziona a batteria.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Esta computadora funciona con batería.",
+   "nivel": "A2",
+   "nota": "sustituta rara (connessione)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Este computador funciona con batería.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3346754",
+  "italiano": "La mia batteria è scarica.",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi batería está descargada.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi batería está descargada.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2594439",
+  "italiano": "Quanto durerà questa batteria?",
+  "palabra": "batteria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cuánto durará esta batería?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuánto durará esta batería?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_7122654",
+  "italiano": "Ha una connessione a Internet veloce.",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene una conexión a internet rápida.",
+   "nivel": "A2",
+   "nota": "sustituta rara (biologia)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene una conexión a internet rápida.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3544447",
+  "italiano": "Ha una connessione ad Internet veloce.",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tiene una conexión a internet rápida.",
+   "nivel": "A2",
+   "nota": "sustituta rara (batteria)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tiene una conexión a internet rápida.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3133524",
+  "italiano": "La mia connessione a Internet è lenta.",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi conexión a internet es lenta.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi conexión a internet es lenta.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3409726",
+  "italiano": "La mia connessione ha dei problemi sporadici.",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mi conexión tiene problemas esporádicos.",
+   "nivel": "B1",
+   "nota": "léxico B1 (sporadici)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mi conexión tiene problemas esporádicos.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (sporadici)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_826569",
+  "italiano": "Questa connessione è troppo lenta per me per guardare film.",
+  "palabra": "connessione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Esta conexión es demasiado lenta para que yo vea películas.",
+   "nivel": "B1",
+   "nota": "construcción poco natural («per me per»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Esta conexión es demasiado lenta para que yo vea películas.",
+   "nivel": "B1",
+   "nota": "Construcción poco natural (per me per)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1300647",
+  "italiano": "Possiamo sapere il suo conto corrente?",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Podemos saber su cuenta corriente?",
+   "nivel": "B1",
+   "nota": "«conto corrente» (cuenta bancaria), otro sentido"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Podemos saber su cuenta corriente?",
+   "nivel": "B1",
+   "nota": "«corrente» = cuenta corriente, otro sentido"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_375126",
+  "italiano": "Questo condizionatore consuma molta corrente.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Este aire acondicionado consume mucha corriente.",
+   "nivel": "A2",
+   "nota": "sustituta rara (biologia)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Este aire acondicionado consume mucha corriente.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_2812321",
+  "italiano": "Tom vive in una casa senza acqua corrente.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom vive en una casa sin agua corriente.",
+   "nivel": "A2",
+   "nota": "«corrente» adjetivo (agua corriente), no el sustantivo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom vive en una casa sin agua corriente.",
+   "nivel": "A2",
+   "nota": "«corrente» es adjetivo (acqua corrente), no el sustantivo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11107030",
+  "italiano": "Sono al corrente che sei una studentessa qua.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Sé que eres estudiante aquí.",
+   "nivel": "B1",
+   "nota": "«essere al corrente» = estar enterado, otro sentido"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Sé que eres estudiante aquí.",
+   "nivel": "B1",
+   "nota": "«al corriente» = enterado, otro sentido"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2966172",
+  "italiano": "Una corrente elettrica può generare del magnetismo.",
+  "palabra": "corrente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Una corriente eléctrica puede generar magnetismo.",
+   "nivel": "B1",
+   "nota": "léxico científico B1 (magnetismo)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Una corriente eléctrica puede generar magnetismo.",
+   "nivel": "B1",
+   "nota": "Léxico técnico B1 (magnetismo)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_12036404",
+  "italiano": "La fisica lavora molto.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La física trabaja mucho.",
+   "nivel": "A2",
+   "nota": "«fisica» = la científica, no la ciencia; ambigua"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La física trabaja mucho.",
+   "nivel": "A2",
+   "nota": "«fisica» = la física (persona), no la disciplina; ambigua"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4569077",
+  "italiano": "Tom fa attività fisica.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom hace actividad física.",
+   "nivel": "A2",
+   "nota": "«fisica» adjetivo, no la ciencia"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom hace actividad física.",
+   "nivel": "A2",
+   "nota": "«fisica» es adjetivo (attività fisica)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1447626",
+  "italiano": "La fisica è arabo per me.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La física es chino para mí.",
+   "nivel": "B1",
+   "nota": "modismo («è arabo per me»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La física es chino para mí.",
+   "nivel": "B1",
+   "nota": "Modismo (è arabo per me)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4564676",
+  "italiano": "Fai attività fisica all'aperto.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Haz actividad física al aire libre.",
+   "nivel": "A2",
+   "nota": "«fisica» adjetivo, no la ciencia"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Haz actividad física al aire libre.",
+   "nivel": "A2",
+   "nota": "«fisica» es adjetivo (attività fisica)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4564679",
+  "italiano": "Fate attività fisica all'aperto.",
+  "palabra": "fisica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Hagan actividad física al aire libre.",
+   "nivel": "A2",
+   "nota": "«fisica» adjetivo, no la ciencia"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Hagan actividad física al aire libre.",
+   "nivel": "A2",
+   "nota": "«fisica» es adjetivo (attività fisica)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3961055",
+  "italiano": "La lavatrice è un'invenzione magnifica.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La lavadora es un invento magnífico.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La lavadora es un invento magnífico.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_13976134",
+  "italiano": "La pigrizia è la madre dell'invenzione.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La pereza es la madre del invento.",
+   "nivel": "B1",
+   "nota": "proverbio"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La pereza es la madre de la invención.",
+   "nivel": "B1",
+   "nota": "Proverbio"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10465223",
+  "italiano": "Che grande invenzione è l'intelligenza artificiale!",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Qué gran invento es la inteligencia artificial!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Qué gran invento es la inteligencia artificial!",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1589805",
+  "italiano": "Il linguaggio come lo conosciamo è un'invenzione umana.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El lenguaje tal como lo conocemos es un invento humano.",
+   "nivel": "B1",
+   "nota": "abstracta"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El lenguaje tal como lo conocemos es una invención humana.",
+   "nivel": "B1",
+   "nota": "Frase abstracta"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4700345",
+  "italiano": "Il cellulare è un'invenzione senza cui non possiamo vivere.",
+  "palabra": "invenzione",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El celular es un invento sin el cual no podemos vivir.",
+   "nivel": "B1",
+   "nota": "relativo «senza cui», B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El celular es un invento sin el cual no podemos vivir.",
+   "nivel": "B1",
+   "nota": "Relativo «senza cui», B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6638123",
+  "italiano": "Sono alla ricerca di un buon libro introduttivo su Internet.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estoy buscando un buen libro introductorio sobre internet.",
+   "nivel": "B1",
+   "nota": "ambigua y léxico B1 (introduttivo)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estoy buscando un buen libro introductorio sobre internet.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (introduttivo); ambigua (su Internet)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1588707",
+  "italiano": "Abbiamo creato l'istituto allo scopo di facilitare la ricerca.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Creamos el instituto con el fin de facilitar la investigación.",
+   "nivel": "B1",
+   "nota": "léxico B1 (allo scopo di)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Creamos el instituto con el fin de facilitar la investigación.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (allo scopo di)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5457779",
+  "italiano": "Questi topolini sono destinati alla ricerca scientifica.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Estos ratoncitos están destinados a la investigación científica.",
+   "nivel": "B1",
+   "nota": "experimentación con animales; léxico B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Estos ratoncitos están destinados a la investigación científica.",
+   "nivel": "B1",
+   "nota": "Experimentación animal; léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_621041",
+  "italiano": "Si dedica alla ricerca.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Se dedica a la investigación.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Se dedica a la investigación.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4865508",
+  "italiano": "Conduciamo una ricerca.",
+  "palabra": "ricerca",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Realizamos una investigación.",
+   "nivel": "B1",
+   "nota": "poco natural («condurre una ricerca»; mejor «facciamo»)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Realizamos una investigación.",
+   "nivel": "B1",
+   "nota": "«Conduciamo» poco natural; mejor «facciamo»"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11740583",
+  "italiano": "Qual è il tuo software open source preferito?",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Cuál es tu software de código abierto favorito?",
+   "nivel": "B1",
+   "nota": "jerga técnica (open source)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cuál es tu software de código abierto favorito?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_3025726",
+  "italiano": "Il mio software non è compatibile con Windows.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi software no es compatible con Windows.",
+   "nivel": "A2",
+   "nota": "sustituta rara (cavo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi software no es compatible con Windows.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11740586",
+  "italiano": "Tom sta lavorando come ingegnere del software.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está trabajando como ingeniero de software.",
+   "nivel": "A2",
+   "nota": "sustituta rara (cavo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está trabajando como ingeniero de software.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ingegnere del cavo)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1320342",
+  "italiano": "Non dovreste davvero usare del software piratato.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "De verdad no deberían usar software pirata.",
+   "nivel": "B1",
+   "nota": "condicional y tema de piratería"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "De verdad no deberían usar software pirata.",
+   "nivel": "B1",
+   "nota": "Tema de piratería; léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_12292548",
+  "italiano": "La memoria non è sufficiente per installare questo software.",
+  "palabra": "software",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "La memoria no es suficiente para instalar este software.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "La memoria no es suficiente para instalar este software.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4275349",
+  "italiano": "Ci dia un po' di spazio.",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Denos un poco de espacio.",
+   "nivel": "A2",
+   "nota": "registro formal (Lei); sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Denos un poco de espacio.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_388820",
+  "italiano": "Come trovi del cibo nello spazio?",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo encuentras comida en el espacio?",
+   "nivel": "A2",
+   "nota": "sustituta rara (scienziato)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Cómo encuentras comida en el espacio?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12257214",
+  "italiano": "Mi farai spazio?",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Me harás espacio?",
+   "nivel": "A2",
+   "nota": "poco natural (futuro como petición)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Me harás espacio?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_12257217",
+  "italiano": "Mi farete spazio?",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Me harán espacio?",
+   "nivel": "A2",
+   "nota": "poco natural (futuro como petición)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Me harán espacio?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_2278012",
+  "italiano": "Io ho bisogno di spazio.",
+  "palabra": "spazio",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito espacio.",
+   "nivel": "A2",
+   "nota": "sustituta rara (scienziato)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito espacio.",
+   "nivel": "A1",
+   "nota": ""
+  },
+  "final": "keep"
+ }
+]

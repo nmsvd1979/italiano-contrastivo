@@ -1,0 +1,1100 @@
+[
+ {
+  "id": "s_3862910",
+  "italiano": "Hai mai consolato un'amica?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez has consolado a una amiga?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no «consulado»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez consolaste a una amiga?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare, no el consulado"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3862904",
+  "italiano": "Hai mai consolato un amico?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez has consolado a un amigo?",
+   "nivel": "A2",
+   "nota": "participio de consolare, no «consulado»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez consolaste a un amigo?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3862908",
+  "italiano": "Avete mai consolato un amico?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez han consolado a un amigo?",
+   "nivel": "A2",
+   "nota": "participio de consolare, no «consulado»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez consolaron a un amigo?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3862914",
+  "italiano": "Avete mai consolato un'amica?",
+  "palabra": "consolato",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez han consolado a una amiga?",
+   "nivel": "A2",
+   "nota": "participio de consolare, no «consulado»"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿Alguna vez consolaron a una amiga?",
+   "nivel": "A2",
+   "nota": "«consolato» es participio de consolare"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_13907296",
+  "italiano": "Mi mostri i suoi documenti!",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¡Muéstreme sus documentos!",
+   "nivel": "A2",
+   "nota": "registro formal (Lei); sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¡Muéstreme sus documentos!",
+   "nivel": "A2",
+   "nota": "sustituta rara (politici)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6637864",
+  "italiano": "A me servono quei documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Yo necesito esos documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara (partiti)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Yo necesito esos documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara (partiti)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3591307",
+  "italiano": "Posso mostrarle i documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Puedo mostrarle los documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Puedo mostrarle los documentos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3591306",
+  "italiano": "Posso mostrarvi i documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Puedo mostrarles los documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Puedo mostrarles los documentos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_6637860",
+  "italiano": "Ho bisogno di quei documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Necesito esos documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Necesito esos documentos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1662994",
+  "italiano": "Tom sta firmando dei documenti.",
+  "palabra": "documenti",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Tom está firmando unos documentos.",
+   "nivel": "A2",
+   "nota": "sustituta rara (cittadini)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Tom está firmando unos documentos.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1510472",
+  "italiano": "L'investimento del governo creerà molti impieghi.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La inversión del gobierno creará muchos empleos.",
+   "nivel": "B1",
+   "nota": "léxico B1 (investimento, impieghi)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La inversión del gobierno creará muchos empleos.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (investimento, impieghi)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_715201",
+  "italiano": "In Giappone possiamo criticare il governo liberamente.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "En Japón podemos criticar al gobierno libremente.",
+   "nivel": "B1",
+   "nota": "contenido político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "En Japón podemos criticar al gobierno libremente.",
+   "nivel": "B1",
+   "nota": "Tema político sensible"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_5970481",
+  "italiano": "Il governo deve effettuare dei cambiamenti fondamentali.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El gobierno tiene que hacer cambios fundamentales.",
+   "nivel": "B1",
+   "nota": "léxico B1 (effettuare) y tono político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El gobierno tiene que hacer cambios fundamentales.",
+   "nivel": "B1",
+   "nota": "Frase abstracta, léxico B1 (effettuare)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3424781",
+  "italiano": "Abbasso il governo!",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¡Abajo el gobierno!",
+   "nivel": "B1",
+   "nota": "consigna política"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¡Abajo el gobierno!",
+   "nivel": "A2",
+   "nota": "Consigna política"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_11517737",
+  "italiano": "Ogni Stato ha un governo.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Cada Estado tiene un gobierno.",
+   "nivel": "A2",
+   "nota": "sustituta rara (consolato)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Cada Estado tiene un gobierno.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3895843",
+  "italiano": "È un governo democratico.",
+  "palabra": "governo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es un gobierno democrático.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es un gobierno democrático.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11528452",
+  "italiano": "Il primo ministro non sa l'inglese.",
+  "palabra": "ministro",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El primer ministro no sabe inglés.",
+   "nivel": "A2",
+   "nota": "crítica a una persona real implícita; necesita contexto"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "El primer ministro no sabe inglés.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_12004806",
+  "italiano": "Mio padre è un deputato, non un ministro.",
+  "palabra": "ministro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es diputado, no ministro.",
+   "nivel": "A2",
+   "nota": "sustituta rara (popolo)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Mi padre es diputado, no ministro.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_4405680",
+  "italiano": "Il Primo Ministro ha dato le dimissioni ieri.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El primer ministro renunció ayer.",
+   "nivel": "B1",
+   "nota": "léxico B1 (dare le dimissioni)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El primer ministro renunció ayer.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (dare le dimissioni)"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_8611765",
+  "italiano": "Pedro Sánchez è il Primo Ministro della Spagna.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Pedro Sánchez es el presidente del Gobierno de España.",
+   "nivel": "A2",
+   "nota": "político real con nombre; dato que caduca"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Pedro Sánchez es el presidente del Gobierno de España.",
+   "nivel": "A2",
+   "nota": "Político real con nombre; dato que caduca"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6070272",
+  "italiano": "Il Ministro ha approvato i piani di costruzione.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El ministro aprobó los planes de construcción.",
+   "nivel": "A2",
+   "nota": "mayúscula reverencial en «Ministro»; sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El ministro aprobó los planes de construcción.",
+   "nivel": "B1",
+   "nota": "Léxico B1, tema administrativo"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_1857457",
+  "italiano": "Il Primo Ministro terrà domani una conferenza stampa.",
+  "palabra": "Ministro",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "El primer ministro dará mañana una conferencia de prensa.",
+   "nivel": "A2",
+   "nota": "sustituta rara (Municipio)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El primer ministro dará mañana una rueda de prensa.",
+   "nivel": "B1",
+   "nota": "Léxico B1 (conferenza stampa) y orden marcado"
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_9178837",
+  "italiano": "Sono partiti a che ora?",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "¿A qué hora salieron?",
+   "nivel": "A2",
+   "nota": "«partiti» es participio de partire; orden poco natural"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "¿A qué hora se fueron?",
+   "nivel": "A2",
+   "nota": "«partiti» es participio de partire"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3889574",
+  "italiano": "Ci infastidiscono con i loro partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Nos molestan con sus partidos.",
+   "nivel": "B1",
+   "nota": "calco de «parties» (fiestas); poco natural"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Nos molestan con sus partidos.",
+   "nivel": "B1",
+   "nota": "Probable calco de «parties» (fiestas); sentido dudoso"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6034260",
+  "italiano": "Pensavo vi piacessero i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que les gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que les gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "Calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6034261",
+  "italiano": "Pensavo le piacessero i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que le gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que le gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "Calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_6034259",
+  "italiano": "Pensavo ti piacessero i partiti.",
+  "palabra": "partiti",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que te gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Pensaba que te gustaban los partidos.",
+   "nivel": "B1",
+   "nota": "Calco de «parties» (fiestas); subjuntivo B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_999292",
+  "italiano": "A quale partito appartiene?",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido pertenece?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido pertenece?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_999291",
+  "italiano": "A quale partito appartieni?",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido perteneces?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido perteneces?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11531664",
+  "italiano": "So per quale partito votare.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Sé por qué partido votar.",
+   "nivel": "A2",
+   "nota": "sustituta rara (municipio)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Sé por qué partido votar.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_999294",
+  "italiano": "A quale partito appartenete?",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido pertenecen?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿A qué partido pertenecen?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1258237",
+  "italiano": "È già partito.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Ya se fue.",
+   "nivel": "A1",
+   "nota": "«partito» es participio de partire"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Ya se fue.",
+   "nivel": "A2",
+   "nota": "«partito» es participio de partire"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2190664",
+  "italiano": "Tom è partito.",
+  "palabra": "partito",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Tom se fue.",
+   "nivel": "A1",
+   "nota": "«partito» es participio de partire"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Tom se fue.",
+   "nivel": "A2",
+   "nota": "«partito» es participio de partire"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_7788439",
+  "italiano": "La mia patria è il mondo intero.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mi patria es el mundo entero.",
+   "nivel": "B1",
+   "nota": "aforismo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mi patria es el mundo entero.",
+   "nivel": "B1",
+   "nota": "Aforismo"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10953924",
+  "italiano": "Lui non rivedrà mai più la sua patria.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Él nunca más volverá a ver su patria.",
+   "nivel": "B1",
+   "nota": "tono literario"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él nunca más volverá a ver su patria.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "doubt"
+ },
+ {
+  "id": "s_967341",
+  "italiano": "Tutti amano la propria patria.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Todos aman su propia patria.",
+   "nivel": "B1",
+   "nota": "generalización tipo aforismo"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Todos aman su propia patria.",
+   "nivel": "B1",
+   "nota": "Generalización abstracta de tono patriótico"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_10816848",
+  "italiano": "Vivo in Portogallo e amo la mia patria.",
+  "palabra": "patria",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Vivo en Portugal y amo a mi patria.",
+   "nivel": "A2",
+   "nota": "sustituta rara (cittadinanza)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Vivo en Portugal y amo mi patria.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_10451609",
+  "italiano": "Siamo il popolo.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Somos el pueblo.",
+   "nivel": "A2",
+   "nota": "consigna política"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Somos el pueblo.",
+   "nivel": "A2",
+   "nota": "Consigna política"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_4467025",
+  "italiano": "I cinesi sono un popolo amichevole.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los chinos son un pueblo amable.",
+   "nivel": "A2",
+   "nota": "generalización sobre una nacionalidad"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los chinos son un pueblo amable.",
+   "nivel": "A2",
+   "nota": "Estereotipo nacional"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_2587983",
+  "italiano": "Dedico questa canzone al mio popolo.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Le dedico esta canción a mi pueblo.",
+   "nivel": "A2",
+   "nota": "sustituta rara (ministro)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Dedico esta canción a mi pueblo.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1548273",
+  "italiano": "I giapponesi sono un popolo coraggioso.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Los japoneses son un pueblo valiente.",
+   "nivel": "A2",
+   "nota": "generalización sobre una nacionalidad"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Los japoneses son un pueblo valiente.",
+   "nivel": "A2",
+   "nota": "Estereotipo nacional"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_3374633",
+  "italiano": "Il popolo resistette al loro crudele sovrano.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El pueblo resistió a su cruel soberano.",
+   "nivel": "B1",
+   "nota": "passato remoto, léxico B1, tono político"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El pueblo resistió a su cruel soberano.",
+   "nivel": "B1",
+   "nota": "Passato remoto, léxico B1, conflicto"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_622771",
+  "italiano": "Il mio obiettivo è far conoscere l'arte al popolo.",
+  "palabra": "popolo",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Mi objetivo es dar a conocer el arte al pueblo.",
+   "nivel": "B1",
+   "nota": "causativo «far conoscere», B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Mi objetivo es dar a conocer el arte al pueblo.",
+   "nivel": "B1",
+   "nota": "Causativo «far conoscere», frase abstracta"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1863648",
+  "italiano": "Lui ha parlato con il presidente.",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Él habló con el presidente.",
+   "nivel": "A2",
+   "nota": "sustituta rara (tribunale)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Él habló con el presidente.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1640256",
+  "italiano": "Sono un fan del presidente dell'Uruguay.",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Soy fan del presidente de Uruguay.",
+   "nivel": "A2",
+   "nota": "opinión sobre político real"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Soy fan del presidente de Uruguay.",
+   "nivel": "A2",
+   "nota": "Opinión sobre un político real"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_1712919",
+  "italiano": "Barack Obama è il Presidente degli Stati Uniti.",
+  "palabra": "Presidente",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "Barack Obama es el presidente de Estados Unidos.",
+   "nivel": "A2",
+   "nota": "político real con nombre; dato falso hoy"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "Barack Obama es el presidente de los Estados Unidos.",
+   "nivel": "A2",
+   "nota": "Político real con nombre; dato caducado"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_378112",
+  "italiano": "È stato eletto presidente.",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Fue elegido presidente.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Fue elegido presidente.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11735017",
+  "italiano": "È il presidente della banca.",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Es el presidente del banco.",
+   "nivel": "A2",
+   "nota": "sustituta rara (municipio)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Es el presidente del banco.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_935262",
+  "italiano": "Chi voterete come presidente?",
+  "palabra": "presidente",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿A quién van a votar como presidente?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿A quién van a votar como presidente?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11921713",
+  "italiano": "La Francia è una repubblica.",
+  "palabra": "repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Francia es una república.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Francia es una república.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_842577",
+  "italiano": "Gli Stati Uniti sono una repubblica.",
+  "palabra": "repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estados Unidos es una república.",
+   "nivel": "A2",
+   "nota": "sustituta rara (patria)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estados Unidos es una república.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3547302",
+  "italiano": "Praga è la capitale della Repubblica Ceca.",
+  "palabra": "Repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Praga es la capital de la República Checa.",
+   "nivel": "A2",
+   "nota": "palabra dentro de nombre propio; sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Praga es la capital de la República Checa.",
+   "nivel": "A2",
+   "nota": "sustituta rara (Regina Ceca)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3361105",
+  "italiano": "Gli Stati Uniti sono una repubblica, il Regno Unito no.",
+  "palabra": "repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Estados Unidos es una república; el Reino Unido, no.",
+   "nivel": "A2",
+   "nota": "sustituta rara (bandiera)"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Estados Unidos es una república; el Reino Unido, no.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_12526712",
+  "italiano": "La schiavitù era legale nella nuova Repubblica del Texas.",
+  "palabra": "Repubblica",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "La esclavitud era legal en la nueva República de Texas.",
+   "nivel": "B1",
+   "nota": "tema sensible (esclavitud), léxico B1"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "La esclavitud era legal en la nueva República de Texas.",
+   "nivel": "B1",
+   "nota": "Tema sensible (esclavitud), léxico B1"
+  },
+  "final": "reject"
+ },
+ {
+  "id": "s_482558",
+  "italiano": "Kinshasa è la capitale della Repubblica Democratica del Congo.",
+  "palabra": "Repubblica",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Kinshasa es la capital de la República Democrática del Congo.",
+   "nivel": "A2",
+   "nota": "palabra dentro de nombre propio; sustituta rara"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Kinsasa es la capital de la República Democrática del Congo.",
+   "nivel": "A2",
+   "nota": "sustituta rara (Bandiera)"
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11444257",
+  "italiano": "Lo abbiamo eletto sindaco.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Lo elegimos alcalde.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Lo elegimos alcalde.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_11519676",
+  "italiano": "Sarà lei il prossimo sindaco.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Ella será la próxima alcaldesa.",
+   "nivel": "A2",
+   "nota": "«lei» también puede ser usted"
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Ella será la próxima alcaldesa.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3043028",
+  "italiano": "Ha stretto la mano al sindaco.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "Le dio la mano al alcalde.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "Le dio la mano al alcalde.",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3787673",
+  "italiano": "Sa chi è il sindaco di Boston?",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Sabe quién es el alcalde de Boston?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Sabe quién es el alcalde de Boston?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_3787672",
+  "italiano": "Tu sai chi è il sindaco di Boston?",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "keep",
+   "espanol": "¿Sabes quién es el alcalde de Boston?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "auditor2": {
+   "veredicto": "keep",
+   "espanol": "¿Sabes quién es el alcalde de Boston?",
+   "nivel": "A2",
+   "nota": ""
+  },
+  "final": "keep"
+ },
+ {
+  "id": "s_1588076",
+  "italiano": "Il sindaco si è rivolto a un gran pubblico.",
+  "palabra": "sindaco",
+  "auditor1": {
+   "veredicto": "reject",
+   "espanol": "El alcalde se dirigió a un gran público.",
+   "nivel": "B1",
+   "nota": "participio en pasado compuesto ok pero léxico B1 (rivolgersi a)"
+  },
+  "auditor2": {
+   "veredicto": "reject",
+   "espanol": "El alcalde se dirigió a un gran público.",
+   "nivel": "B1",
+   "nota": "Estructura B1 (rivolgersi a)"
+  },
+  "final": "reject"
+ }
+]
