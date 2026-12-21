@@ -942,7 +942,7 @@
       "id": "u18",
       "level": "A1",
       "title": "Sonidos: c y g (ce, ci, che, chi)",
-      "goal_es": "Ante e/i la c y la g suenan suaves (ce = «che» /tʃe/, gi = «yi» /dʒi/) y con h suenan duras (che = /ke/, ghi = /gi/). Se aprende escuchando.",
+      "goal_es": "Ante e o i, la c y la g suenan suaves: ce se lee «che», como en «chico», y gi se lee casi como la «j» del inglés «jam». Con h suenan duras: che se lee «ke» y ghi se lee «gui». Se aprende escuchando.",
       "codes": [
         "ERR_C_G_PALATAL"
       ],
@@ -1135,7 +1135,7 @@
       "id": "u19",
       "level": "A1",
       "title": "Sonidos: sce, sci y sche, schi",
-      "goal_es": "Sce y sci suenan /ʃe/, /ʃi/ (como «sh»); sche y schi suenan /ske/, /ski/. El español no tiene el sonido /ʃ/.",
+      "goal_es": "Sce y sci suenan como «sh» (scena se lee «shena»); sche y schi suenan «ske» y «ski». El español no tiene el sonido «sh».",
       "codes": [
         "ERR_SC_PALATAL"
       ],
@@ -1350,7 +1350,7 @@
       "id": "u20",
       "level": "A1",
       "title": "Sonidos: gli (figlio, famiglia)",
-      "goal_es": "Gli suena como una «ll» muy palatal /ʎ/ (figlio, famiglia, meglio); no es «gl» ni «li».",
+      "goal_es": "Gli suena como una «ll» bien marcada (figlio, famiglia, meglio); no es «gl» ni «li».",
       "codes": [
         "ERR_GLI_PALATAL"
       ],

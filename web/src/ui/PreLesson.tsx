@@ -2,7 +2,7 @@ import type { Course } from "../content/load";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
-export type Topic = { code: string; title: string; goal: string; rule: string; /** Dos o tres frases de muestra, con audio. */ examples?: { it: string; es: string }[] };
+export type Topic = { code: string; title: string; goal: string; rule: string; /** La explicación completa de la unidad (ficha), plegada. */ ficha?: string; /** Dos o tres frases de muestra, con audio. */ examples?: { it: string; es: string }[] };
 
 /** Los temas (códigos de error) que se van a practicar, con su título, los ejemplos y la regla de su unidad. Máximo `max`; sin repetir. */
 export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
@@ -10,7 +10,7 @@ export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
   for (const code of codes) {
     if (out.some((t) => t.code === code) || out.length >= max) continue;
     const u = course.units.find((x) => x.codes[0] === code);
-    if (u) out.push({ code, title: u.title, goal: u.goal_es, rule: u.explanation_es });
+    if (u) out.push({ code, title: u.title, goal: u.goal_es, rule: u.explanation_es, ficha: u.ficha_es });
   }
   return out;
 }
@@ -37,6 +37,12 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/", fo
             <>
               <p className="goal">{t.goal}</p>
               <p>{t.rule}</p>
+              {t.ficha && (
+                <details className="fold-rule">
+                  <summary>Leer la explicación completa</summary>
+                  {t.ficha.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
+                </details>
+              )}
             </>
           )}
           {t.examples?.length ? <ul className="examples">{t.examples.map((e) => <li key={e.it}><span lang="it">{e.it}</span><small>{e.es}</small><SpeakButton text={e.it} /></li>)}</ul> : null}

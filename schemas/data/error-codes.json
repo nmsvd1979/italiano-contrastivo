@@ -428,7 +428,7 @@
     "category": "PHONETIC",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Gli es la lateral palatal /ʎ/ (geminada entre vocales); muchos hispanohablantes la reducen a /li/ o la separan en g + l.",
+    "explanation_es": "Gli suena como una «ll» fuerte, algo alargada entre vocales (figlio se lee casi «fillo»). Muchos hispanohablantes la dicen «li» (filio) o separan la g y la l.",
     "example_wrong": "famiglia pronunciada con /li/",
     "example_right": "famiglia /faˈmiʎ.ʎa/",
     "detectors": [
@@ -443,7 +443,7 @@
     "category": "PHONETIC",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "C y g ante e/i son /tʃ/ y /dʒ/; el español las pronuncia /θ/ o /s/ (c) y /x/ (g).",
+    "explanation_es": "En italiano, ce y ci suenan como la «ch» de «chico» (cena se lee «chena») y ge y gi casi como la «j» inglesa de «jam» (gelato). El español lee esas letras como «s/z» y como «j», y por eso se confunden al oír y al escribir.",
     "example_wrong": "cena pronunciada con /s/ o /θ/",
     "example_right": "cena /ˈtʃe.na/",
     "detectors": [
