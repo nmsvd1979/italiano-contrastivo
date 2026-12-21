@@ -779,7 +779,7 @@
 "k": "opaca"
 },
 "avuto": {
-"g": "tenido",
+"g": "tenido; ho avuto = tuve (es pasado)",
 "k": "opaca"
 },
 "avventura": {
@@ -1000,7 +1000,7 @@
 "k": "opaca"
 },
 "bevuto": {
-"g": "bebido",
+"g": "bebido; ho bevuto = bebí (es pasado)",
 "k": "opaca"
 },
 "bianca": {
@@ -1378,7 +1378,7 @@
 "k": "opaca"
 },
 "capito": {
-"g": "entendido",
+"g": "entendido; ho capito = entendí, ya entiendo (es pasado)",
 "k": "opaca"
 },
 "capovolti": {
@@ -1987,7 +1987,7 @@
 "k": "transparente"
 },
 "comprato": {
-"g": "comprado",
+"g": "comprado; ho comprato = compré (es pasado)",
 "k": "transparente"
 },
 "compravo": {
@@ -3108,7 +3108,7 @@
 "k": "opaca"
 },
 "fatto": {
-"g": "hizo / hecho",
+"g": "hecho; ha fatto = hizo (es pasado)",
 "k": "opaca"
 },
 "fatuo": {
@@ -3852,7 +3852,7 @@
 "r": "otro"
 },
 "incontrato": {
-"g": "encontró / ha encontrado",
+"g": "encontrado; ha incontrato = encontró (es pasado)",
 "k": "regular",
 "n": "encontrar→incontrare",
 "r": "otro"
@@ -4206,7 +4206,7 @@
 "k": "opaca"
 },
 "lei": {
-"g": "ella",
+"g": "ella; con mayúscula (Lei), usted",
 "k": "opaca"
 },
 "lentamente": {
@@ -4523,7 +4523,7 @@
 "k": "opaca"
 },
 "mangiato": {
-"g": "comido",
+"g": "comido; ho mangiato = comí (es pasado)",
 "k": "opaca"
 },
 "mangiavamo": {
@@ -6082,7 +6082,7 @@
 "k": "opaca"
 },
 "portato": {
-"g": "llevado / traído",
+"g": "llevado, traído; ha portato = trajo (es pasado)",
 "k": "transparente"
 },
 "porterò": {
@@ -7755,7 +7755,7 @@
 "k": "opaca"
 },
 "sta": {
-"g": "está (imperativo: sé)",
+"g": "está (de stare); como sta?: ¿cómo está?",
 "k": "opaca"
 },
 "stai": {
@@ -7817,7 +7817,7 @@
 "k": "opaca"
 },
 "stata": {
-"g": "sido / fue",
+"g": "sido (ella); c'è stata = hubo (es pasado)",
 "k": "opaca"
 },
 "stati": {

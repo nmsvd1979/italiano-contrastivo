@@ -1,7 +1,7 @@
 {
   "ERR_ACCENT_TRANSFER": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
   "ERR_ARTICLE_ALLOMORPH": "Elección il / lo / l': il studente, il stesso Dante e il amore son errores frecuentes de hispanohablantes.",
-  "ERR_AUX_ESSERE": "El español usa solo 'haber'; en italiano los verbos de movimiento con meta, cambio de estado y reflexivos piden essere.",
+  "ERR_AUX_ESSERE": "El español usa solo 'haber'; en italiano piden essere los reflexivos, los de cambio de estado (nascere, morire, diventare) y la mayoría de los que indican ir o llegar a un lugar (andare, venire, arrivare, partire, uscire, entrare). Los de moverse sin más (camminare, viaggiare, nuotare) llevan avere.",
   "ERR_CE_AGREEMENT": "C'è se usa con singular y ci sono con plural; el español 'hay' no varía.",
   "ERR_COMPARATIVE_DI": "En el segundo término de una comparación entre nombres o pronombres el italiano usa di; el español usa 'que'.",
   "ERR_ESSERE_STARE": "El español «estar» + estado (cansado, enfermo, contento, casado, de acuerdo) en italiano es essere: sono stanco, è malata, siamo d'accordo. Stare se usa para la salud con bien o mal (sto bene), para la acción en curso (sto mangiando) y en frases fijas (stai tranquillo, sta' zitto), no para describir estados.",

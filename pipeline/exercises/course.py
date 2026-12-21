@@ -1,14 +1,18 @@
 """Ruta guiada: reparte las oraciones utilizables de cada unidad en los pasos del ciclo (descubre, práctica, escucha, prueba).
 La prueba usa oraciones reservadas (no aparecen en Práctica); todo es determinista."""
+import functools
 import json
 import re
 from pathlib import Path
+
+import yaml
 
 from pipeline import config
 from pipeline.audit_rules import _A2_CONGIUNTIVO, italian_issue, length_issue, spanish_issue
 from pipeline.exercises import vocab
 from pipeline.exercises.calques import find_calque
 from pipeline.exercises.capsules import usable_sentences
+from pipeline.exercises.difficulty import grammar_load
 
 TEST_SIZE = 6
 LARGE_TEST_SIZE = 8   # unidades con suficientes oraciones: una prueba de 6 frases deja pasar demasiado por azar o autoaprobación
@@ -39,6 +43,45 @@ _ENCLITIC = re.compile(r"\b\w{3,}(?:ar|er|ir|ur|rr)(?:ci|ne|lo|la|li|le|gli|ce|c
 _AUX_ESSERE_PP = re.compile(r"\b(?:sono|sei|è|siamo|siete)\s+(?:stat[oiae]|andat[oiae]|venut[oiae]|nat[oiae]|arrivat[oiae]|usc[ie]t[oiae]|partit[oiae]|rimast[oiae]|diventat[oiae]|morti|morto|morta)\b|\b(?:mi|ti|si|ci|vi)\s+(?:sono|sei|è|siamo|siete)\s+\w+(?:at|it|ut)[oaie]\b", re.I)  # passato prossimo con essere: A2 (u08)
 
 
+# Las primeras unidades (sonidos y saludos) son lo que ve alguien que no sabe nada: solo palabras frecuentes y poca gramática
+# (revisión 2026-12-21: «I ratti abbondano nella discarica municipale» en u18, «Grazie per quello che stai facendo!» en u37).
+BEGINNER_CODES = SOUND_CODES | {"ERR_VOC_SALUTI"}
+BEGINNER_MAX_LOAD = 2
+_WORD = re.compile(r"[a-zàèéìíòóùú]+", re.I)
+
+
+@functools.cache
+def _frequent() -> frozenset[str]:
+    """Las 6.000 formas más frecuentes de Tatoeba y el vocabulario A1 que la app enseña («buonanotte» no es frecuente en Tatoeba)."""
+    words = set(json.loads((config.ROOT / "pipeline" / "vocab" / "frecuentes_it.json").read_text(encoding="utf8")))
+    for rows in yaml.safe_load((config.ROOT / "pipeline" / "vocab" / "vocab_a1.yaml").read_text(encoding="utf8"))["topics"].values():
+        words |= {w.lower() for row in rows for w in _WORD.findall(row.split("|")[0])}
+    return frozenset(words)
+
+
+def rare_words(it: str) -> list[str]:
+    """Palabras fuera de las 6.000 más frecuentes de Tatoeba. Los nombres propios (mayúscula que no abre la frase) no cuentan."""
+    out = []
+    for m in _WORD.finditer(it):
+        w = m.group()
+        if w[0].isupper() and m.start() > 0 and it[:m.start()].rstrip()[-1:] not in ".?!\"«":
+            continue
+        if w.lower() not in _frequent():
+            out.append(w)
+    return out
+
+
+_OPENER = re.compile(r"^(?:(?:mi\s+)?scus[ia]|grazie|ciao|salve|buongiorno|buonasera|prego)\W+", re.I)
+
+
+def beginner_ok(it: str) -> bool:
+    """Sin palabras raras, sin «stare + gerundio» y con poca gramática. La fórmula que abre la frase («Scusi,», «Grazie,») y las
+    comas no suman: «Scusi, dove sono le uova?» es una frase de principiante."""
+    body = _OPENER.sub("", it)
+    return not rare_words(it) and grammar_load(body) - body.count(",") <= BEGINNER_MAX_LOAD and not _PROGRESSIVE.search(it)
+
+
+_PROGRESSIVE = re.compile(r"\b(?:sto|stai|sta|stiamo|state|stanno)\s+\w+(?:ando|endo)\b", re.I)
 REPEATED_NAMES = re.compile(r"\b(Tom|Mary)\b")
 _IMPF_ARE = re.compile(r"\b(?!schiava\b)\w{4,}(?:ava|avano|avamo)\b", re.I)   # imperfetto de verbos en -are con raíz de 4 letras o más (no «brava», «lava», «ottava»)
 
@@ -55,6 +98,8 @@ def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
     if level not in A1_LEVELS:
         return True
     if _ENCLITIC.search(s["it"]) or (_AUX_ESSERE_PP.search(s["it"]) and code != "ERR_AUX_ESSERE") or (code in SOUND_CODES and len(s["it"].split()) > SOUND_MAX_WORDS):  # «pensarci», «farcela»: pronombres enclíticos y ci/ne son de A2+
+        return False
+    if code in BEGINNER_CODES and not beginner_ok(s["it"]):
         return False
     if _A2_CONGIUNTIVO.search(s["it"]):   # presente de subjuntivo («benché sia», «prima che»): B1, el prefiltro de A1 solo veía el imperfecto
         return False

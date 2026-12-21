@@ -35,7 +35,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "El español usa solo 'haber'; en italiano los verbos de movimiento con meta, cambio de estado y reflexivos piden essere.",
+    "explanation_es": "El español usa solo 'haber'; en italiano piden essere los reflexivos, los de cambio de estado (nascere, morire, diventare) y la mayoría de los que indican ir o llegar a un lugar (andare, venire, arrivare, partire, uscire, entrare). Los de moverse sin más (camminare, viaggiare, nuotare) llevan avere.",
     "example_wrong": "Ho andato a Roma",
     "example_right": "Sono andato a Roma",
     "detectors": [

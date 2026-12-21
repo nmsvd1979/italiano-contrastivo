@@ -26,7 +26,7 @@ for v in audit["veredictos"]:
     new = {k: val for k, val in doc.items() if k not in ("es_source_id", "pivot_via")}
     new.update(es=filters.normalize(v["es"]), translation_kind="llm", es_author="IA (Claude)", qa_flags=sorted(set(doc.get("qa_flags", [])) | {"llm"}))
     store.upsert(auth, "sentences", new)
-    batch.record_decision(auth, v["id"], {"action": "approve", "reason": "revisión del español 2026-12-17: " + v["nota"]}, reviewer="llm-audit")
+    batch.record_decision(auth, v["id"], {"action": "approve", "reason": "revisión del español: " + v["nota"]}, reviewer="llm-audit")
     summary["español_corregido"] += 1
 auth.commit()
 print(dict(summary))
