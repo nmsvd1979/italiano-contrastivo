@@ -1,0 +1,34 @@
+{
+ "veredictos": [
+  {
+   "id": "s_976556",
+   "it": "Davvero hai dei biglietti omaggio per il concerto?",
+   "es": "¿De verdad tienes entradas gratis para el concierto?",
+   "nota": "«billetes» es de España para el concierto; lo neutro es «entradas»"
+  },
+  {
+   "id": "s_1254064",
+   "it": "Quelli sono dei regali.",
+   "es": "Esos son regalos.",
+   "nota": "«quelli» es «esos», no «estos»"
+  },
+  {
+   "id": "s_1922972",
+   "it": "Lui ha delle mani abili.",
+   "es": "Él tiene manos hábiles.",
+   "nota": "traducción más fiel al italiano"
+  },
+  {
+   "id": "s_6607744",
+   "it": "Vorrei delle baguette.",
+   "es": "Quisiera unas baguettes.",
+   "nota": "«vorrei» se enseña como «quisiera»"
+  },
+  {
+   "id": "s_13429752",
+   "it": "Hai dei fumetti?",
+   "es": "¿Tienes cómics?",
+   "nota": "«tebeos» es de España; lo neutro es «cómics»"
+  }
+ ]
+}

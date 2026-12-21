@@ -37,6 +37,7 @@ FOCUS = {
     "ERR_IMPERATIVO_NEG": "el mandato",
     "ERR_IMPERATIVO_VOI": "el mandato",
     "ERR_SUBORDINATA_ES": "la palabra que une las frases",
+    "ERR_PARTITIVO": "cómo se dice «unos, unas»",
     "ERR_CLITICO_MI_TI": "el pronombre",
     "ERR_STARE_GERUNDIO": "el verbo",
     "ERR_ESSERE_STARE": "el verbo",

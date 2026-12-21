@@ -537,8 +537,29 @@ def _mi_ti(it: str):
     return Calque("ERR_CLITICO_MI_TI", m.start(1), m.end(1), p, _cap(_MI_TI_ES[p.lower()], p), "l1_calque")
 
 
+
+# ── ERR_PARTITIVO: «Ho visto dei ragazzi» → *«Ho visto uni ragazzi» (calco de «unos chicos») ─────────────────────────────────────
+# Solo tras un verbo de una lista cerrada (o «ci sono»): tras un sustantivo, «dei» es «de los» («il libro dei ragazzi»), no partitivo.
+_PART_VERBS = (
+    "ho|hai|ha|abbiamo|avete|hanno|sono|sei|siamo|siete|vedo|vedi|vede|vediamo|compro|compri|compra|compriamo|comprano|voglio|vuoi|vuole|"
+    "vogliamo|vorrei|vorresti|mangio|mangi|mangia|mangiamo|bevo|bevi|beve|prendo|prendi|prende|prendiamo|cerco|cerchi|cerca|conosco|conosci|"
+    "conosce|leggo|leggi|legge|scrivo|scrivi|scrive|porto|porti|porta|servono|vende|vendono|visto|comprato|conosciuto|trovato|mangiato|letto|"
+    r"preso|fatto|ricevuto|scritto|portato|incontrato|regalato|invitato|ci\s+sono|c'erano|ci\s+saranno")
+_PARTITIVO = re.compile(r"(?:^|[\s,])(?:" + _PART_VERBS + r")\s+(?:anche\s+|ancora\s+|sempre\s+)?(dei|degli|delle)\s+\w", re.I)
+
+
+def _partitivo(it: str):
+    """El partitivo plural (dei, degli, delle = unos, unas) no se traduce con «uni/une»: el español «unos libros» lleva a *«uni libri»."""
+    found = list(_PARTITIVO.finditer(it))
+    if len(found) != 1:
+        return None
+    m = found[0]
+    art = m.group(1)
+    return Calque("ERR_PARTITIVO", m.start(1), m.end(1), art, _cap("une" if art.lower() == "delle" else "uni", art), "l1_calque")
+
 _GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_AUX_ESSERE": _aux_essere,
+    "ERR_PARTITIVO": _partitivo,
     "ERR_PREP_PLACE": _prep_place,
     "ERR_CE_AGREEMENT": _ce_agreement,
     "ERR_PERSONAL_A": _personal_a,

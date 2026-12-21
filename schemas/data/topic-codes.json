@@ -812,6 +812,20 @@
     "review_status": "needs_review"
   },
   {
+    "code": "ERR_PARTITIVO",
+    "category": "LEXICAL_CHOICE",
+    "sieve": null,
+    "cefr_min": "A1",
+    "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da *uni libri. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
+    "example_wrong": "Ho visto uni ragazzi.",
+    "example_right": "Ho visto dei ragazzi.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; revisión multiperspectiva 2026-12-21 (el partitivo es tema de A1 en los manuales: Nuovo Espresso 1).",
+    "review_status": "needs_review"
+  },
+  {
     "code": "ERR_STARE_GERUNDIO",
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,

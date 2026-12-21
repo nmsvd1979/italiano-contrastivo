@@ -552,6 +552,30 @@
    }
   },
   {
+   "id": "g23",
+   "area": "gramatica",
+   "source": "Nuovo Espresso 1 (docs/referencias-cursos.md)",
+   "text_es": "Partitivo: dei, degli, delle (unos, unas) y del, della (algo de)",
+   "status": "covered",
+   "refs": {
+    "units": [
+     "u126"
+    ]
+   },
+   "evidence": {
+    "regex": "\\b(ho|hai|ha|abbiamo|avete|hanno|sono|vorrei|compro|ci sono)\\s+(dei|degli|delle)\\s+[a-zàèéìòù]+",
+    "min": 5,
+    "in": "sentences",
+    "si": [
+     "Ho dei fratelli.",
+     "Ci sono delle mele."
+    ],
+    "no": [
+     "Il libro dei ragazzi."
+    ]
+   }
+  },
+  {
    "id": "f01",
    "area": "funcion",
    "source": "PLIDA A1",
