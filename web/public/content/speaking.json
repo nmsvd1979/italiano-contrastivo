@@ -1761,8 +1761,23 @@
           "url": "https://pressbooks.uiowa.edu/piacere/chapter/2-i-saluti/",
           "chapter": "I saluti (Domande e espressioni utili)"
         },
-        "missing_es": "El libro no trae «Può ripetere?» ni «Non capisco»: no se incluyeron para no inventar italiano. Aprende esas dos con un recurso de la Biblioteca.",
+        "missing_es": "«Non capisco», «Non ho capito» y «Può ripetere?» no están en el libro: vienen de Tatoeba (n.º 373883 de Pharamp; n.º 2083658 y 5086738 de Guybrush88; CC BY 2.0 FR).",
         "items": [
+          {
+            "it": "Non capisco.",
+            "es": "No entiendo.",
+            "audio": "c8243ee169b5"
+          },
+          {
+            "it": "Non ho capito.",
+            "es": "No entendí.",
+            "audio": "656e0e4043d4"
+          },
+          {
+            "it": "Può ripetere?",
+            "es": "¿Puede repetir? (trato formal)",
+            "audio": "bac3604cadff"
+          },
           {
             "it": "Come si dice...?",
             "es": "¿Cómo se dice...?",

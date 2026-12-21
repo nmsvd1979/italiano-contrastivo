@@ -26376,6 +26376,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "656e0e4043d4",
+    "sha1": "656e0e4043d4300e77588775c1194ce277c7758c",
+    "text": "Non ho capito.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "656ec5c59f51",
     "sha1": "656ec5c59f51e401d7d4f66461d607d90c49305e",
     "text": "Per fortuna avevo un libro e ho letto.",
@@ -48681,6 +48688,13 @@
     "id": "bac1698bb62a",
     "sha1": "bac1698bb62ad267228d0697821a5507b31f3a16",
     "text": "Mia figlia ha preso il raffreddore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bac3604cadff",
+    "sha1": "bac3604cadff2bc0daa867fd79925f5f9ab413c8",
+    "text": "Può ripetere?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
