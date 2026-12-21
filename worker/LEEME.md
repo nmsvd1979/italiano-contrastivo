@@ -55,3 +55,23 @@ Prueba la IA con frases cuya respuesta conocemos (traducciones correctas revisad
 - «origen no permitido»: abriste la app desde otra dirección. La permitida está en `wrangler.toml` (`ALLOWED_ORIGINS`).
 - «cuota»: se acabó la cuota gratuita del día; vuelve mañana.
 - Cambiar de modelo: edita `MODEL` en `wrangler.toml` y repite el paso 5.
+
+## Proveedor externo rápido (opcional, desde 2026-12-20)
+
+El modelo gratuito de Cloudflare tarda 12–14 s y se le escapan errores. El Worker puede usar otro proveedor con el formato
+«chat/completions» (Groq, Gemini, OpenRouter, DeepSeek…) y deja Cloudflare como respaldo si ese falla o tarda.
+
+1. Crea la cuenta gratuita en el proveedor y genera una clave (API key). No la pegues en ningún archivo ni en el chat.
+2. En la terminal, dentro de `worker/`:
+   ```
+   npx wrangler secret put LLM_KEY
+   ```
+   Pega la clave cuando la pida (no se ve en pantalla).
+3. En `wrangler.toml`, bajo `[vars]`, van la dirección y el modelo (no son secretos):
+   ```
+   LLM_URL = "https://api.groq.com/openai/v1"
+   LLM_MODEL = "nombre-del-modelo"
+   ```
+4. Publica: `npx wrangler deploy`. Comprueba con `/ping`: debe decir el modelo nuevo.
+
+Para volver a Cloudflare solo, borra `LLM_URL` de `wrangler.toml` y publica otra vez.

@@ -75,14 +75,46 @@ export function parseModelJson(out) {
 
 const text = (v, max = MAX_TEXT) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
-async function ask(env, system, user) {
-  const r = await env.AI.run(env.MODEL || DEFAULT_MODEL, {
-    messages: [{ role: "system", content: system }, { role: "user", content: user }],
-    max_tokens: 700,
-    temperature: 0,
-  });
+/**
+ * Proveedor externo opcional, con el formato «chat/completions» que comparten casi todos (Groq, Gemini, OpenRouter, DeepSeek…):
+ * LLM_URL (p. ej. https://api.groq.com/openai/v1), LLM_MODEL y el secreto LLM_KEY (`wrangler secret put LLM_KEY`; nunca va en el código).
+ * Si no está configurado, falla o tarda más de LLM_TIMEOUT_MS, se usa Workers AI como respaldo: la app no se queda sin respuesta.
+ */
+export const externalOn = (env) => !!(env.LLM_URL && env.LLM_MODEL && env.LLM_KEY);
+export const modelName = (env) => (externalOn(env) ? env.LLM_MODEL : env.MODEL || DEFAULT_MODEL);
+
+async function askExternal(env, messages, { json: wantJson, max_tokens }) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), Number(env.LLM_TIMEOUT_MS) || 12000);
+  try {
+    const r = await (env.fetch ?? fetch)(`${String(env.LLM_URL).replace(/\/+$/, "")}/chat/completions`, {
+      method: "POST", signal: ctrl.signal,
+      headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.LLM_KEY}` },
+      body: JSON.stringify({ model: env.LLM_MODEL, messages, max_tokens, temperature: 0, ...(wantJson ? { response_format: { type: "json_object" } } : {}) }),
+    });
+    if (!r.ok) throw new Error(`proveedor ${r.status}`);
+    const data = await r.json();
+    const out = data?.choices?.[0]?.message?.content;
+    if (typeof out !== "string" || !out.trim()) throw new Error("proveedor sin texto");
+    return out;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** Texto del modelo: primero el proveedor externo (si hay); si falla, Workers AI. */
+async function complete(env, messages, opts = { json: true, max_tokens: 700 }) {
+  if (externalOn(env)) {
+    try { return await askExternal(env, messages, opts); }
+    catch (e) { console.log(JSON.stringify({ fallback: "workers-ai", why: String(e?.message ?? e).slice(0, 80) })); }   // sin el texto del alumno
+  }
+  const r = await env.AI.run(env.MODEL || DEFAULT_MODEL, { messages, max_tokens: opts.max_tokens, temperature: 0 });
   // Según el modelo, el texto llega en `response` o en el formato de chat (`choices[0].message.content`).
-  return parseModelJson(r && (r.response ?? r.choices?.[0]?.message?.content ?? r.result?.response ?? r));
+  return r && (r.response ?? r.choices?.[0]?.message?.content ?? r.result?.response ?? r);
+}
+
+async function ask(env, system, user) {
+  return parseModelJson(await complete(env, [{ role: "system", content: system }, { role: "user", content: user }]));
 }
 
 export async function check(env, body) {
@@ -151,7 +183,7 @@ export default {
     const started = Date.now();
     const log = (status) => console.log(JSON.stringify({ path, status, ms: Date.now() - started }));   // sin el texto ni el audio
     try {
-      if (path === "/ping") return json({ ok: true, model: env.MODEL || DEFAULT_MODEL }, 200, headers);
+      if (path === "/ping") return json({ ok: true, model: modelName(env) }, 200, headers);
       if (path === "/check") { const r = await check(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }
       if (path === "/correct") { const r = await correct(env, body ?? {}); const s = r.error ? (r.error.startsWith("La IA") ? 502 : 400) : 200; log(s); return json(r, s, headers); }
       if (path === "/transcribe") { const r = await transcribe(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }

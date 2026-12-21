@@ -175,3 +175,37 @@ test("check: si es correcta no viajan partes marcadas", async () => {
   assert.equal(r.ok, undefined);
 });
 
+
+// ── Proveedor externo (formato chat/completions) con respaldo de Workers AI ──
+const external = (handler) => ({ LLM_URL: "https://api.proveedor.test/v1/", LLM_MODEL: "modelo-rapido", LLM_KEY: "clave-secreta", calls: [], fetch(url, init) { this.calls.push({ url, init }); return handler(url, init); } });
+const chatReply = (content) => new Response(JSON.stringify({ choices: [{ message: { content } }] }), { status: 200 });
+
+test("con proveedor externo configurado, lo usa y no llama a Workers AI", async () => {
+  const ext = external(() => chatReply(JSON.stringify({ verdict: "correcta", explanation: "ok" })));
+  const env = envWith({ verdict: "incorrecta", explanation: "no debería usarse" }, { ...ext, fetch: ext.fetch.bind(ext) });
+  const r = await worker.fetch(req("/check", { es: "Hola", refs: ["Ciao"], answer: "Ciao" }), env);
+  assert.equal((await r.json()).verdict, "correcta");
+  assert.equal(env.AI.calls.length, 0);
+  assert.equal(ext.calls[0].url, "https://api.proveedor.test/v1/chat/completions");
+  assert.equal(ext.calls[0].init.headers.Authorization, "Bearer clave-secreta");
+  assert.equal(JSON.parse(ext.calls[0].init.body).model, "modelo-rapido");
+});
+
+test("si el proveedor externo falla, responde Workers AI", async () => {
+  for (const handler of [() => new Response("{}", { status: 429 }), () => { throw new Error("red caída"); }, () => chatReply("")]) {
+    const ext = external(handler);
+    const env = envWith({ verdict: "dudosa", explanation: "respaldo" }, { ...ext, fetch: ext.fetch.bind(ext) });
+    const r = await worker.fetch(req("/check", { es: "Hola", refs: ["Ciao"], answer: "Ciao" }), env);
+    assert.equal(r.status, 200);
+    assert.equal((await r.json()).explanation, "respaldo");
+    assert.equal(env.AI.calls.length, 1);
+  }
+});
+
+test("/ping dice qué modelo responde y nunca muestra la clave", async () => {
+  const ext = external(() => chatReply("{}"));
+  const r = await worker.fetch(req("/ping", {}), envWith({}, { ...ext, fetch: ext.fetch.bind(ext) }));
+  const body = await r.text();
+  assert.deepEqual(JSON.parse(body), { ok: true, model: "modelo-rapido" });
+  assert.ok(!body.includes("clave-secreta"));
+});
