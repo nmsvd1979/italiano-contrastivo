@@ -32,6 +32,7 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/", fo
               <summary>Repasar la regla</summary>
               <p className="goal">{t.goal}</p>
               <p>{t.rule}</p>
+              {t.ficha?.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
             </details>
           ) : (
             <>

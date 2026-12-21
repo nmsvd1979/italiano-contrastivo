@@ -22,7 +22,7 @@ export function AiSettings() {
   return (
     <section aria-label="Corrección con IA">
       <h2>Corrección con IA</h2>
-      <label><input type="checkbox" checked={!off} onChange={(e) => { setAiOff(!e.target.checked); setOff(!e.target.checked); setStatus(null); }} /> Explicar mis errores con IA</label>
+      <label className="check"><input type="checkbox" checked={!off} onChange={(e) => { setAiOff(!e.target.checked); setOff(!e.target.checked); setStatus(null); }} /> Explicar mis errores con IA</label>
       <p><small>Viene encendida y no hay que configurar nada: al fallar, la app manda tu respuesta a tu intermediario gratuito de Cloudflare y la IA te explica el error. La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que se corrige. Necesita internet.</small></p>
       {!off && <TranscribeToggle />}
       <p><small>Opcional: usar otro intermediario (dirección y clave).</small></p>
@@ -45,7 +45,7 @@ function TranscribeToggle() {
   const [on, setOn] = useState(transcribeOn());
   return (
     <div>
-      <label><input type="checkbox" checked={on} onChange={(e) => { setTranscribe(e.target.checked); setOn(e.target.checked); }} /> Transcribir lo que digo al hablar</label>
+      <label className="check"><input type="checkbox" checked={on} onChange={(e) => { setTranscribe(e.target.checked); setOn(e.target.checked); }} /> Transcribir lo que digo al hablar</label>
       <p><small>Viene encendido: cuando te grabas en los juegos de rol, en «Escuchar y repetir» y en las tareas orales, esa grabación <strong>sale de tu teléfono</strong> hacia tu intermediario de Cloudflare, que la pasa a texto con Whisper (Cloudflare declara que no guarda ese audio). Luego la IA corrige ese texto y te explica el error. Whisper entiende bien el italiano, pero a veces oye mal o «corrige» sin querer (no distingue «a le» de «alle»). Apágalo y el audio no sale del teléfono.</small></p>
     </div>
   );

@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { act, cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { PracticeScreen } from "./PracticeScreen";
 import { ProgressScreen } from "./ProgressScreen";
@@ -21,6 +21,15 @@ describe("barra de pestañas", () => {
   it.each(["#/progreso", "#/ajustes", "#/acerca"])("Progreso está activa en %s", (hash) => {
     render(<TabBar hash={hash} />);
     expect(screen.getByText("Progreso").closest("a")?.getAttribute("aria-current")).toBe("page");
+  });
+  it("con el teclado abierto (escribiendo en un campo) la barra se oculta y vuelve al salir", async () => {
+    render(<><textarea aria-label="texto" /><input type="checkbox" aria-label="casilla" /><TabBar hash="#/escribir" /></>);
+    expect(screen.queryByRole("navigation")).not.toBeNull();
+    act(() => screen.getByLabelText("texto").focus());
+    expect(screen.queryByRole("navigation")).toBeNull();
+    act(() => screen.getByLabelText("casilla").focus());   // una casilla no abre el teclado
+    await act(() => new Promise((r) => setTimeout(r, 0)));
+    expect(screen.queryByRole("navigation")).not.toBeNull();
   });
   it("cada pestaña lleva un icono SVG y ningún emoji", () => {
     render(<TabBar hash="#/" />);

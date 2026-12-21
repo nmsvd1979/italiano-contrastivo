@@ -27,6 +27,7 @@ export function MatchItem({ set, onAnswer }: { set: MatchSet; onAnswer: (correct
           {right.map((g) => <li key={g}><button type="button" disabled={glossDone.has(g) || finished || sel === null} data-state={glossDone.has(g) ? "correct" : wrong === g ? "wrong" : undefined} onClick={() => pick(g)}>{g}</button></li>)}
         </ul>
       </div>
+      {wrong !== null && sel !== null && <p className="match-miss" role="status">✗ «{wrong}» no es <span lang="it">{set.pairs[sel][0]}</span>. Prueba con otro significado.</p>}
       {finished && <Feedback ok={mistakes === 0} why={mistakes ? `Te equivocaste ${mistakes} ${mistakes === 1 ? "vez" : "veces"}: repasa esas palabras.` : undefined} onContinue={() => onAnswer(mistakes === 0)} />}
     </div>
   );

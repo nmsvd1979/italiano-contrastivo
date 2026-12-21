@@ -468,7 +468,7 @@ ul.rows a small { display: block; font-size: var(--t-cap); }
 ul.library { list-style: none; padding: 0; margin: 0 0 var(--sp4); display: grid; gap: var(--sp3); }
 ul.library li { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-l); padding: var(--sp5); margin: 0; }
 ul.library h2 { margin: 0 0 var(--sp1); font-size: var(--t-h3); letter-spacing: 0; }
-ul.library h2 a { text-decoration: none; }
+ul.library h2 a { text-decoration: none; display: inline-block; padding: 10px 0; }   /* el título es el enlace: área de toque de 44 pt */
 ul.library p { margin: 0 0 var(--sp2); font-size: 16px; }
 ul.library p:last-child { margin-bottom: 0; }
 
@@ -681,11 +681,11 @@ ul.pareja button { flex: none; min-height: 44px; }
 .reading.chat .line[data-side="r"] .bubble { border-radius: 18px 18px 4px 18px; background: var(--accent-soft); border-color: transparent; }
 .reading .line[data-playing="true"] .bubble { box-shadow: 0 0 0 2px var(--accent); transform: scale(1.015); }
 .reading .bubble .sentence { padding: 2px 4px; flex: 1 1 0; min-width: 0; display: block; }
-.reading:not(.chat) .bubble .sentence { display: inline; flex: none; }
 .reading .bubble { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
 .reading .bubble .mini { flex: none; order: -1; }
 .reading .bubble .gloss { flex-basis: 100%; }
-.reading:not(.chat) .bubble { display: block; }
+.reading:not(.chat) .bubble { align-items: flex-start; }
+.reading:not(.chat) .bubble .mini { margin-top: 2px; }   /* frase larga: el texto se parte a la derecha del altavoz, no debajo (revisión 2026-12-21) */
 .listenbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp3); }
 .listenbar .check { margin: 0; }
 .reading .bubble .gloss { margin: 4px 0 0; }
@@ -763,7 +763,7 @@ main.rp-chat { padding-bottom: 150px; }
 .rd-hint { font-size: var(--t-cap); color: var(--muted); margin: 0 0 var(--sp2); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .reading.chat .speaker { color: var(--muted); font-weight: 600; }
-.reading.chat .bubble .mini { min-height: 36px; min-width: 36px; }
+.reading.chat .bubble .mini { min-height: 44px; min-width: 44px; }   /* 44 pt también en el chat: a 36 se fallaba con el pulgar (revisión 2026-12-21) */
 .rp-thread + .options, .item > .rp-thread { margin-bottom: var(--sp4); }
 
 /* Conversar con la IA: el mismo hilo del juego de rol; tu mensaje lleva debajo la corrección */
@@ -784,3 +784,6 @@ main.chat-ai { padding-bottom: 210px; }
 .chat-fixes li { padding: var(--sp2) 0; border-bottom: 1px solid var(--line); }
 .chat-fixes .was { text-decoration: line-through; color: var(--muted); margin: 0; }
 .chat-fixes .now { font-family: var(--serif); font-size: 18px; margin: 2px 0 6px; }
+
+/* Empareja: el error se dice con palabras, no solo con el color (revisión 2026-12-21). */
+.match-miss { margin: var(--sp3) 0 0; color: var(--bad); font-weight: 600; }

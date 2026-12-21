@@ -23,6 +23,7 @@ describe("Empareja (2.5)", () => {
     render(<MatchItem set={set} onAnswer={done} />);
     fireEvent.click(screen.getByRole("button", { name: "il gatto" }));
     fireEvent.click(screen.getByRole("button", { name: "el perro" }));   // error
+    expect(screen.getByRole("status").textContent).toMatch(/«el perro» no es il gatto/);   // el error se dice con palabras, no solo con color
     fireEvent.click(screen.getByRole("button", { name: "el gato" }));
     fireEvent.click(screen.getByRole("button", { name: "il cane" }));
     fireEvent.click(screen.getByRole("button", { name: "el perro" }));

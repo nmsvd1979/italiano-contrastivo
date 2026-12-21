@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import type { ContentPack, StressWord } from "../content/load";
 import { ACENTO_CODE, ACENTO_SIZE, buildStressRound } from "../state/acento";
 import { localDate, memoryStore } from "../state/store";
+import { isFocusRoute } from "./kit/TabBar";
 import { AcentoScreen } from "./AcentoScreen";
 
 afterEach(cleanup);
@@ -34,6 +35,7 @@ describe("tanda", () => {
 });
 
 describe("pantalla", () => {
+  it("es una pantalla concentrada: la barra de pestañas no tapa el botón «Empezar»", () => expect(isFocusRoute("#/acento")).toBe(true));
   it("antes de la primera tanda explica las vocales y la regla del acento", () => {
     render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={memoryStore()} seed={7} />);
     expect(screen.getByText("Vocales y acento")).toBeTruthy();

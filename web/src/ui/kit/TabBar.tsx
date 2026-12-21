@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Icon, type IconName } from "./Icon";
 
 /** Práctica extra (practicar, hablar, escribir, biblioteca, leer más) se abre desde Hoy: es su pestaña. */
@@ -9,7 +10,25 @@ const TABS: { href: string; ico: IconName; label: string; match: (h: string) => 
   { href: "#/progreso", ico: "progreso", label: "Progreso", match: (h) => h.startsWith("#/progreso") || h.startsWith("#/ajustes") || h.startsWith("#/acerca") },
 ];
 
+/** Un campo donde se escribe (no casillas ni botones): con él enfocado, el teclado del teléfono está abierto. */
+const isTyping = (el: Element | null) => el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && !["checkbox", "radio", "button", "submit", "range"].includes(el.type));
+
+/** Con el teclado abierto la barra se oculta: en el iPhone quedaba flotando sobre el teclado y tapaba el campo (revisión 2026-12-21). */
+function useKeyboardOpen(): boolean {
+  const [open, setOpen] = useState(() => isTyping(document.activeElement));
+  useEffect(() => {
+    const update = () => setOpen(isTyping(document.activeElement));
+    const onOut = () => setTimeout(update, 0);   // al pasar de un campo a otro, el foco llega un instante después
+    document.addEventListener("focusin", update);
+    document.addEventListener("focusout", onOut);
+    return () => { document.removeEventListener("focusin", update); document.removeEventListener("focusout", onOut); };
+  }, []);
+  return open;
+}
+
 export function TabBar({ hash }: { hash: string }) {
+  const keyboard = useKeyboardOpen();
+  if (keyboard) return null;
   return (
     <nav className="tabbar" aria-label="Principal">
       {TABS.map((t) => (
@@ -22,4 +41,4 @@ export function TabBar({ hash }: { hash: string }) {
 }
 
 /** Pantallas de trabajo: sin menú ni distracciones. */
-export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|repaso|debiles|diferida|real|habla\/|leer\/|capsula\/|conversar\/|ubicacion|hito\/)/.test(hash);
+export const isFocusRoute = (hash: string) => /^#\/(unidad\/u\d+\/\w+|modulo\/(?:[ab][12]m|m)\d+\/(?:entrada|cierre|fluidez|texto\/\w+)|repaso|acento|debiles|diferida|real|habla\/|leer\/|capsula\/|conversar\/|ubicacion|hito\/)/.test(hash);
