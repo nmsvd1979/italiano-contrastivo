@@ -4133,14 +4133,13 @@
     "audio": "badb9a49ec33",
     "author": "Nuel",
     "cefr_estimate": "A1",
-    "es": "Aquí nunca cesa de llover.",
-    "es_author": "Seael",
-    "es_source_id": "11692429",
+    "es": "Aquí nunca deja de llover.",
+    "es_author": "IA (Claude)",
     "id": "s_11571774",
     "it": "Qui non smette mai di piovere.",
     "license": "CC BY 2.0 FR",
     "source_id": "11571774",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "f9d587f88bbd",
@@ -9896,22 +9895,6 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Che cosa hai nella borsa bianca?",
-      "Cosa hai nella borsa bianca?"
-    ],
-    "audio": "59ceb73b30a1",
-    "author": "unforgiven95",
-    "cefr_estimate": "A1",
-    "es": "¿Qué tienes en la bolsa blanca?",
-    "es_author": "IA (Claude)",
-    "id": "s_14008532",
-    "it": "Cos'hai nella borsa bianca ?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "14008532",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "8ad47125686e",
     "author": "unforgiven95",
     "cefr_estimate": "A1",
@@ -10177,19 +10160,6 @@
     "it": "So come ti chiami.",
     "license": "CC BY 2.0 FR",
     "source_id": "14070041",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "ad248917bf0a",
-    "author": "unforgiven95",
-    "cefr_estimate": "A1",
-    "es": "¿Cómo se abre esta puerta?",
-    "es_author": "samir_t",
-    "es_source_id": "13095293",
-    "id": "s_14084234",
-    "it": "Come si apre questa porta ?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "14084234",
     "translation_kind": "direct"
   },
   {
@@ -45094,21 +45064,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Avete un libro?"
-    ],
-    "audio": "fc3175a911a2",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "¿Tienen algún libro?",
-    "es_author": "IA (Claude)",
-    "id": "s_740337",
-    "it": "Avete qualche libro.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "740337",
-    "translation_kind": "llm"
-  },
-  {
     "alt": [
       "La mia casa è vicina alla chiesa."
     ],
@@ -60095,19 +60050,6 @@
     "translation_kind": "direct"
   },
   {
-    "audio": "cd153ef13eb8",
-    "author": "unforgiven95",
-    "cefr_estimate": "A2",
-    "es": "¿Puedes abrirlo?",
-    "es_author": "Shishir",
-    "es_source_id": "1917724",
-    "id": "s_14000523",
-    "it": "Puoi aprirlo ?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "14000523",
-    "translation_kind": "direct"
-  },
-  {
     "audio": "9dbcc0911ea0",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
@@ -60233,32 +60175,6 @@
     "it": "Dovresti prendere delle precauzioni.",
     "license": "CC BY 2.0 FR",
     "source_id": "14028837",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "d7a360b80b51",
-    "author": "unforgiven95",
-    "cefr_estimate": "A2",
-    "es": "¿Puedo sentarme con él?",
-    "es_author": "Shishir",
-    "es_source_id": "4001276",
-    "id": "s_14029956",
-    "it": "Posso sedermi con lui ?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "14029956",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "abd7692ab127",
-    "author": "unforgiven95",
-    "cefr_estimate": "A2",
-    "es": "¿Puedo sentarme ahí?",
-    "es_author": "Shishir",
-    "es_source_id": "4138990",
-    "id": "s_14032604",
-    "it": "Posso sedermi lì ?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "14032604",
     "translation_kind": "direct"
   },
   {

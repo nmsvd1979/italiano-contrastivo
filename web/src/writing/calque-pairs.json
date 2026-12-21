@@ -710,11 +710,6 @@
     "wrong": "Ho un appuntamento a le tre."
   },
   {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Cos'hai nella borsa bianca ?",
-    "wrong": "Cos'hai in la borsa bianca ?"
-  },
-  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Voglio cambiare la mia vita.",
     "wrong": "Voglio cambiare mia vita."

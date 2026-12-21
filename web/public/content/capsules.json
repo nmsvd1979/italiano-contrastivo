@@ -12223,7 +12223,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El español usa solo 'haber'; en italiano los verbos de movimiento con meta, cambio de estado y reflexivos piden essere."
+      "text_es": "El español usa solo 'haber'; en italiano piden essere los reflexivos, los de cambio de estado (nascere, morire, diventare) y la mayoría de los que indican ir o llegar a un lugar (andare, venire, arrivare, partire, uscire, entrare). Los de moverse sin más (camminare, viaggiare, nuotare) llevan avere."
     },
     "id": "cap_err_aux_essere",
     "retrieval": [
@@ -12864,23 +12864,29 @@
     "id": "cap_err_clitico_posizione",
     "retrieval": [
       {
-        "id": "it_choice_s_4049878_ERR_CLITICO_POSIZIONE",
+        "id": "it_choice_s_1999878_ERR_CLITICO_POSIZIONE",
         "options": [
           {
             "correct": true,
-            "text": "Tom vuole farla."
+            "text": "Tom può aiutarci?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_ACCENT_TRANSFER",
+            "text": "Tom puo aiutarci?"
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CLITICO_POSIZIONE",
-            "text": "Tom vuole farela."
+            "text": "Tom può aiutareci?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4049878",
+        "sentence_id": "s_1999878",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
@@ -12888,59 +12894,59 @@
       },
       {
         "answers": [
-          "aiutarci"
+          "dirlo"
         ],
-        "hint_es": "¿Tom puede ayudarnos?",
-        "id": "it_cloze_s_1999878_ERR_CLITICO_POSIZIONE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_1999878",
-        "target_error_codes": [
-          "ERR_CLITICO_POSIZIONE"
-        ],
-        "text": "Tom può ___?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
-          "puoi",
-          "dirlo",
-          "ancora"
-        ],
-        "end": "?",
-        "id": "it_reorder_s_1343700_ERR_CLITICO_POSIZIONE",
-        "prompt_es": "Ordena las palabras: «¿Puedes repetirlo?»",
+        "hint_es": "¿Puedes repetirlo?",
+        "id": "it_cloze_s_1343700_ERR_CLITICO_POSIZIONE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1343700",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
+        "text": "Puoi ___ ancora?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "chiunque",
+          "può",
+          "farlo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2196565_ERR_CLITICO_POSIZIONE",
+        "prompt_es": "Ordena las palabras: «Cualquiera puede hacerlo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2196565",
+        "target_error_codes": [
+          "ERR_CLITICO_POSIZIONE"
+        ],
         "tokens": [
-          "dirlo",
-          "ancora",
-          "puoi"
+          "può",
+          "chiunque",
+          "farlo"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_14032604_ERR_CLITICO_POSIZIONE",
+        "id": "it_choice_s_662739_ERR_CLITICO_POSIZIONE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CLITICO_POSIZIONE",
-            "text": "Posso sederemi lì ?"
+            "text": "Puoi averelo gratis."
           },
           {
             "correct": true,
-            "text": "Posso sedermi lì ?"
+            "text": "Puoi averlo gratis."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_14032604",
+        "sentence_id": "s_662739",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
@@ -12950,36 +12956,36 @@
         "answers": [
           "farlo"
         ],
-        "hint_es": "Cualquiera puede hacerlo.",
-        "id": "it_cloze_s_2196565_ERR_CLITICO_POSIZIONE",
+        "hint_es": "Puedo hacerlo solo.",
+        "id": "it_cloze_s_8394690_ERR_CLITICO_POSIZIONE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2196565",
+        "sentence_id": "s_8394690",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
-        "text": "Chiunque può ___.",
+        "text": "Posso ___ da solo.",
         "type": "cloze"
       },
       {
         "answer": [
-          "puoi",
-          "averlo",
-          "gratis"
+          "dove",
+          "posso",
+          "comprarla"
         ],
-        "end": ".",
-        "id": "it_reorder_s_662739_ERR_CLITICO_POSIZIONE",
-        "prompt_es": "Ordena las palabras: «Puedes tenerlo gratis.»",
+        "end": "?",
+        "id": "it_reorder_s_1691780_ERR_CLITICO_POSIZIONE",
+        "prompt_es": "Ordena las palabras: «¿Dónde puedo comprarla?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_662739",
+        "sentence_id": "s_1691780",
         "target_error_codes": [
           "ERR_CLITICO_POSIZIONE"
         ],
         "tokens": [
-          "gratis",
-          "averlo",
-          "puoi"
+          "posso",
+          "comprarla",
+          "dove"
         ],
         "type": "reorder"
       }
@@ -12990,13 +12996,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Puoi aprirlo ?"
+        "Tom vuole farla."
       ],
-      "id": "it_translate_s_14000523_ERR_CLITICO_POSIZIONE",
+      "id": "it_translate_s_4049878_ERR_CLITICO_POSIZIONE",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_14000523",
-      "source_es": "¿Puedes abrirlo?",
+      "sentence_id": "s_4049878",
+      "source_es": "Tom quiere hacerla.",
       "target_error_codes": [
         "ERR_CLITICO_POSIZIONE"
       ],

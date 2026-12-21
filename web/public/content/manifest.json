@@ -175,7 +175,7 @@
     "ERR_CLITICO_POSIZIONE": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 45
     },
     "ERR_CLITIC_CI": {
       "capsule": true,
@@ -300,7 +300,7 @@
     "ERR_INDEFINITI": {
       "capsule": true,
       "reason": null,
-      "usable": 44
+      "usable": 43
     },
     "ERR_MANCARE": {
       "capsule": true,
@@ -505,7 +505,7 @@
     "ERR_VOC_ABITI": {
       "capsule": true,
       "reason": null,
-      "usable": 38
+      "usable": 37
     },
     "ERR_VOC_ACCORDO": {
       "capsule": true,
@@ -600,7 +600,7 @@
     "ERR_VOC_DIMOSTRATIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 40
+      "usable": 39
     },
     "ERR_VOC_DIREZIONI": {
       "capsule": true,
@@ -759,18 +759,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3906,
-    "A2": 2781,
+    "A1": 3903,
+    "A2": 2778,
     "B1": 202,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6870,
+    "llm-audit": 6864,
     "me": 26
   },
-  "sentences_used": 6221,
+  "sentences_used": 6215,
   "translation_kind": {
-    "direct": 2664,
-    "llm": 3557
+    "direct": 2659,
+    "llm": 3556
   }
 }
