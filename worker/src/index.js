@@ -3,14 +3,14 @@
  *
  * La app es una web estática y pública: no puede guardar una llave. Este Worker vive en la cuenta de Cloudflare del usuario, usa el
  * modelo gratuito de Workers AI (sin llave: el permiso es el «binding» AI de la cuenta) y solo atiende al origen permitido (la app publicada).
- * La corrección no pide clave desde el 2026-12-19; la transcripción de voz exige el secreto APP_TOKEN, que el usuario pega en Ajustes.
+ * La corrección (2026-12-19) y la transcripción de voz (2026-12-20) no piden clave: basta el origen permitido. Una clave enviada debe ser APP_TOKEN.
  *
  * En el plan gratuito, al agotar la cuota diaria Workers AI devuelve error y no cobra: no hay riesgo de gasto.
  *
  * Rutas (POST, JSON):
  *   /check   {es, refs[], answer, level?}  → {verdict: "correcta"|"incorrecta"|"dudosa", explanation, correction?, ok?, issues?[{kind, fragment, fix, note}]}
  *   /correct {text, level?, task?}         → {errors: [{fragment, fix, rule}], corrected, comment?}
- *   /transcribe {audio, mime?}            → {text}   (Whisper, solo si el usuario lo activa en Ajustes; plan de mejoras 3.11)
+ *   /transcribe {audio, mime?}            → {text}   (Whisper; desde 2026-12-20 sin clave, como la corrección: el usuario lo pidió para que la IA lo corrija al hablar)
  *   /ping    {}                            → {ok: true, model}
  *
  * Límite: si la cuenta tiene el binding RATE_LIMITER, como mucho 20 consultas por minuto (Workers solo admite ventanas de 10 o 60 s).
@@ -174,11 +174,11 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers });
     if (request.method !== "POST") return json({ error: "solo POST" }, 405, headers);
     const path = new URL(request.url).pathname.replace(/\/+$/, "");
-    // Desde el 2026-12-19 la app publicada usa la corrección sin clave (el usuario pidió que funcione sin configurar nada): basta el origen
-    // permitido y el límite por minuto. Una clave enviada debe coincidir, y la transcripción de voz (audio) la sigue exigiendo.
+    // La app publicada no necesita clave (corrección desde el 2026-12-19, voz desde el 2026-12-20): basta el origen permitido y el
+    // límite por minuto. Una clave enviada debe coincidir.
     const token = request.headers.get("X-App-Token");
     const tokenOk = !!env.APP_TOKEN && token === env.APP_TOKEN;
-    if (path === "/transcribe" ? !tokenOk : !!token && !tokenOk) return json({ error: "clave incorrecta" }, 401, headers);
+    if (!!token && !tokenOk) return json({ error: "clave incorrecta" }, 401, headers);
     let body;
     try { body = await request.json(); } catch { return json({ error: "JSON inválido" }, 400, headers); }
     if (env.RATE_LIMITER) {

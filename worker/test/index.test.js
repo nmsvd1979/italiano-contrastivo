@@ -19,12 +19,13 @@ test("rechaza otro origen y una clave equivocada", async () => {
   assert.equal(env.AI.calls.length, 0);
 });
 
-test("sin clave, la app publicada puede corregir; la voz sigue pidiendo clave", async () => {
+test("sin clave, la app publicada puede corregir y transcribir; otro origen no", async () => {
   const env = envWith({ verdict: "correcta", explanation: "ok" });
   assert.equal((await worker.fetch(req("/ping", {}, { token: null }), env)).status, 200);
   assert.equal((await worker.fetch(req("/check", { es: "Hola", refs: ["Ciao"], answer: "Ciao" }, { token: null }), env)).status, 200);
   assert.equal((await worker.fetch(req("/ping", {}, { token: null, origin: "https://otro.com" }), env)).status, 403);
-  assert.equal((await worker.fetch(req("/transcribe", { audio: "AAAA" }, { token: null }), env)).status, 401);
+  assert.equal((await worker.fetch(req("/transcribe", { audio: "AAAA" }, { token: null }), env)).status, 200);
+  assert.equal((await worker.fetch(req("/transcribe", { audio: "AAAA" }, { token: null, origin: "https://otro.com" }), env)).status, 403);
 });
 
 test("responde la consulta previa del navegador (CORS) solo al origen permitido", async () => {
