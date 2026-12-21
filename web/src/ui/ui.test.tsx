@@ -381,7 +381,7 @@ describe("WriteScreen", () => {
     fireEvent.change(box, { target: { value: "Ho andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
     expect(screen.getByText("«Ho»")).toBeTruthy();
-    expect(screen.getByText(/verbos de movimiento/)).toBeTruthy();
+    expect(screen.getByText(/ir o llegar a un lugar/)).toBeTruthy();
     fireEvent.change(box, { target: { value: "Sono andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
     expect(screen.getByText(/no te puedo decir si está bien/)).toBeTruthy();   // 5.2: sin avisos no es un «sí»

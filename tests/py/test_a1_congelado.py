@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "cad8e3223b9babd5666a473fe9d47c181b7287d310cbc164f9da501b7a115211"   # 2026-12-21: reabierto a propósito (revisión multiperspectiva, plan 2026-12-21, tarea 5): las unidades de sonidos y saludos solo usan palabras frecuentes y poca gramática; también salen 6 frases rechazadas. Antes (2026-12-20): 979c3b5f… 2026-12-20: 74 unidades A1, reabierto a propósito (plan 2026-12-20, 7a): u111 (dare, dire, sapere, uscire, bere), u112 (imperativo de voi), u113 (perché, quando, per + infinitivo) y u16 equilibrada por verbo. Antes (2026-12-17, 71 unidades): 83cab13f… Reabierto a propósito (plan de mejoras, 2.7): fuera de A1 dos frases en imperfetto de u01 (portava, abbreviava). Antes: 80d427dd…
+HUELLA_A1 = "14918b3a8cf6c9183892cfa56449265a754258da7c2cf29ad9da03ebbd9a63c5"   # 2026-12-21: reabierto a propósito (revisión multiperspectiva, plan 2026-12-21, tarea 5): u18 y u37 (primer módulo) solo usan palabras frecuentes y poca gramática; también salen 6 frases rechazadas. Antes (2026-12-20): 979c3b5f… 2026-12-20: 74 unidades A1, reabierto a propósito (plan 2026-12-20, 7a): u111 (dare, dire, sapere, uscire, bere), u112 (imperativo de voi), u113 (perché, quando, per + infinitivo) y u16 equilibrada por verbo. Antes (2026-12-17, 71 unidades): 83cab13f… Reabierto a propósito (plan de mejoras, 2.7): fuera de A1 dos frases en imperfetto de u01 (portava, abbreviava). Antes: 80d427dd…
 
 
 def _huella(course: dict) -> tuple[int, str]:

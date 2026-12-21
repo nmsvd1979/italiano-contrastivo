@@ -43,9 +43,10 @@ _ENCLITIC = re.compile(r"\b\w{3,}(?:ar|er|ir|ur|rr)(?:ci|ne|lo|la|li|le|gli|ce|c
 _AUX_ESSERE_PP = re.compile(r"\b(?:sono|sei|è|siamo|siete)\s+(?:stat[oiae]|andat[oiae]|venut[oiae]|nat[oiae]|arrivat[oiae]|usc[ie]t[oiae]|partit[oiae]|rimast[oiae]|diventat[oiae]|morti|morto|morta)\b|\b(?:mi|ti|si|ci|vi)\s+(?:sono|sei|è|siamo|siete)\s+\w+(?:at|it|ut)[oaie]\b", re.I)  # passato prossimo con essere: A2 (u08)
 
 
-# Las primeras unidades (sonidos y saludos) son lo que ve alguien que no sabe nada: solo palabras frecuentes y poca gramática
-# (revisión 2026-12-21: «I ratti abbondano nella discarica municipale» en u18, «Grazie per quello che stai facendo!» en u37).
-BEGINNER_CODES = SOUND_CODES | {"ERR_VOC_SALUTI"}
+# Las unidades del primer módulo (saludos y el primer sonido, c/g) son lo que ve alguien que no sabe nada: solo palabras frecuentes y poca
+# gramática (revisión 2026-12-21: «I ratti abbondano nella discarica municipale» en u18, «Grazie per quello che stai facendo!» en u37).
+# Solo esas dos: en las demás unidades de sonidos el filtro quitaba justo las palabras que enseñan (scendi, scioglie) y u19 quedaba sin práctica.
+BEGINNER_CODES = {"ERR_C_G_PALATAL", "ERR_VOC_SALUTI"}
 BEGINNER_MAX_LOAD = 2
 _WORD = re.compile(r"[a-zàèéìíòóùú]+", re.I)
 

@@ -109,14 +109,15 @@ describe("pantalla Hablar", () => {
     expect(items.map((i) => i.it)).toEqual(expect.arrayContaining(["Come si dice...?", "Desidera?", "Si prega di pagare alla cassa.", "Non capisco.", "Non capisco, puoi ripetere?", "Che tempo fa?", "piove", "Posso avere il conto, per favore?", "Quanto costa?"]));
     for (const g of speaking.phrases!.groups) { expect(g.source.url, g.id).toMatch(/^https:\/\//); expect(g.source.license, g.id).toBeTruthy(); }
     expect(items.every((i) => /^[0-9a-f]{12}$/.test(i.audio ?? ""))).toBe(true);
-    expect(JSON.stringify(items)).not.toMatch(/Può ripetere/);   // el trato formal «Può ripetere?» no está en ninguna fuente abierta verificada: no se inventa (sí «puoi ripetere», de Giornate italiane)
+    expect(items.map((i) => i.it)).toEqual(expect.arrayContaining(["Non ho capito.", "Può ripetere?"]));   // desde 2026-12-21, de Tatoeba (373883, 2083658, 5086738): antes faltaban por no tener fuente
+    expect(speaking.phrases!.groups.find((g) => g.id === "ph_piacere")!.missing_es).toMatch(/Tatoeba/);
   });
   it("las frases se ocultan hasta pedir cómo se dicen", () => {
     render(<SpeakingScreen pack={pack} store={memoryStore()} />);
     fireEvent.click(screen.getByRole("button", { name: "Ver las frases" }));
     expect(screen.getByText("¿Cómo se dice...?")).toBeTruthy();
     expect(screen.queryByText(/^Come si dice\.\.\.\?/)).toBeNull();
-    fireEvent.click(screen.getAllByRole("button", { name: "Ver cómo se dice" })[0]);
+    fireEvent.click(screen.getAllByRole("button", { name: "Ver cómo se dice" })[3]);   // las tres primeras son «Non capisco», «Non ho capito» y «Può ripetere?»
     expect(screen.getByText(/Come si dice\.\.\.\?/)).toBeTruthy();
   });
 });
