@@ -738,3 +738,19 @@ details.level-fold > summary h2 { margin: 0; font-size: var(--t-cap); font-weigh
 details.level-fold > summary small { color: var(--muted); }
 details.level-fold[open] > summary { margin-bottom: var(--sp2); }
 p > .icon, small > .icon, li > .icon { vertical-align: -4px; width: 18px; height: 18px; }
+
+/* Juego de rol como hilo de conversación (maqueta aprobada 2026-12-20: docs/maquetas/2026-12-20-juego-de-rol.png) */
+main.rp-chat { padding-bottom: 150px; }
+.rp-thread { padding: var(--sp3) 0 0; }
+.rp-thread .line.past { opacity: .62; }
+.rp-thread .bubble { display: block; }
+.rp-thread .it { display: block; font-family: var(--serif); font-size: 19px; line-height: 1.3; }
+.rp-thread .es { display: block; font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+.reading.chat.rp-thread .line .bubble.rp-cue { background: transparent; border: 1.5px dashed var(--accent); }
+.rp-label { font-size: 12px; font-weight: 600; color: var(--accent); margin: 0 0 2px; }
+.rp-thread .say { display: block; font-size: 17px; line-height: 1.35; margin: 0; }
+.rp-hear { margin: 6px 0 0; }
+.rp-dock { display: flex; flex-direction: column; gap: var(--sp2); width: 100%; }
+.rp-note { font-size: var(--t-cap); color: var(--muted); margin: 0; text-align: center; }
+.rp-rate { display: flex; gap: var(--sp2); }
+.rp-rate button { flex: 1; min-height: 52px; }

@@ -166,48 +166,71 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
     );
   }
   const t = turn!;
+  const past = turns.slice(0, i);   // lo ya dicho u oído queda a la vista, como en un chat
   return (
-    <main>
+    <main className="rp-chat">
       <p className="runner-meta">Turno {i + 1} de {turns.length} · tú eres «{me}»</p>
-      {!mine ? (
-        <>
-          <h2>{t.speaker} dice…</h2>
-          <p><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Escuchar otra vez</button></p>
-          <details><summary>Ver el texto</summary><p lang="it" className="big">{t.sentence.it}</p><p><small>{t.sentence.es}</small></p></details>
-          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={next}>Continuar</button></div>
-        </>
-      ) : (
-        <>
-          <h2>Tu turno: di en italiano</h2>
-          <p className="big">{t.sentence.es}</p>
-          {!reveal && (
-            <>
-              <p>
-                {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}><Icon name="mic" /> Grabarme</button>}
-                {rec.phase === "recording" && <button type="button" onClick={rec.stop}>⏹ Terminar</button>}
-                {rec.phase === "done" && <span>{rec.problem ?? "Grabado."} {rec.url && <audio controls src={rec.url} aria-label="Tu grabación" />}</span>}
-              </p>
-              {rec.phase === "done"   /* el modelo se ve después de intentarlo (o si el micrófono no funciona); antes se podía mirar sin hablar (G-2) */
-                ? <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { setReveal(true); void player(t.sentence.it); }}>Ver cómo se dice</button></div>
-                : <p><small>Primero dilo tú: después verás y oirás cómo se dice.</small></p>}
-            </>
-          )}
-          {reveal && (
-            <div className="feedback" role="status" data-state="correct">
-              <div>
-                <p className="head">Modelo</p>
-                <p lang="it" className="big">{t.sentence.it}</p>
-                {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} />}
-                <p><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
-                <p className="again">Compárate con el modelo. ¿Cómo te fue?</p>
-                <div style={{ display: "flex", gap: 8 }}>
-                  {(["bien", "casi", "otra"] as const).map((r) => <button key={r} type="button" className={r === "bien" ? "primary" : ""} style={{ flex: 1 }} onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
-                </div>
+      <div className="reading chat rp-thread">
+        {past.map((p, k) => (
+          <div key={k} className="line past" data-side={p.speaker === me ? "r" : "l"}>
+            <span className="speaker">{p.speaker === me ? "Tú" : p.speaker}</span>
+            <div className="bubble"><span lang="it" className="it">{p.sentence.it}</span><span className="es">{p.sentence.es}</span></div>
+          </div>
+        ))}
+        {!mine ? (
+          <div className="line" data-side="l">
+            <span className="speaker">{t.speaker}</span>
+            <div className="bubble">
+              <p className="rp-hear"><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Escuchar otra vez</button></p>
+              <details><summary>Ver el texto</summary><p lang="it" className="it">{t.sentence.it}</p><p className="es">{t.sentence.es}</p></details>
+            </div>
+          </div>
+        ) : (
+          <>
+            <div className="line" data-side="r">
+              <span className="speaker">Tú</span>
+              <div className="bubble rp-cue">
+                <p className="rp-label">Di en italiano</p>
+                <p className="say">{t.sentence.es}</p>
               </div>
             </div>
-          )}
-        </>
-      )}
+            {reveal && (
+              <div className="line" data-side="l" role="status">
+                <span className="speaker">Modelo</span>
+                <div className="bubble">
+                  <p lang="it" className="it">{t.sentence.it}</p>
+                  {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} />}
+                  <p className="rp-hear"><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
+                </div>
+              </div>
+            )}
+          </>
+        )}
+      </div>
+      <div className="actions-bottom">
+        {!mine ? (
+          <button type="button" className="primary block" onClick={next}>Continuar</button>
+        ) : !reveal ? (
+          <div className="rp-dock">
+            {rec.phase === "idle" && <button type="button" className="primary block" onClick={() => void rec.start()}><Icon name="mic" /> Grabarme</button>}
+            {rec.phase === "recording" && <button type="button" className="primary block" onClick={rec.stop}>⏹ Terminar</button>}
+            {rec.phase === "done" && (
+              <>
+                <p className="rp-note" role="status">{rec.problem ?? "Grabado."} {rec.url && <audio controls src={rec.url} aria-label="Tu grabación" />}</p>
+                <button type="button" className="primary block" onClick={() => { setReveal(true); void player(t.sentence.it); }}>Ver cómo se dice</button>
+              </>
+            )}
+            {rec.phase !== "done" && <p className="rp-note">Primero dilo tú: después verás y oirás cómo se dice.</p>}
+          </div>
+        ) : (
+          <div className="rp-dock">
+            <p className="rp-note">Compárate con el modelo. ¿Cómo te fue?</p>
+            <div className="rp-rate">
+              {(["otra", "casi", "bien"] as const).map((r) => <button key={r} type="button" className={r === "bien" ? "primary" : ""} onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
+            </div>
+          </div>
+        )}
+      </div>
     </main>
   );
 }
