@@ -11,6 +11,7 @@
  *   /check   {es, refs[], answer, level?}  → {verdict: "correcta"|"incorrecta"|"dudosa", explanation, correction?, ok?, issues?[{kind, fragment, fix, note}]}
  *   /correct {text, level?, task?}         → {errors: [{fragment, fix, rule}], corrected, comment?}
  *   /transcribe {audio, mime?}            → {text}   (Whisper; desde 2026-12-20 sin clave, como la corrección: el usuario lo pidió para que la IA lo corrija al hablar)
+ *   /chat    {level?, situation, goals?[], history[{who:"ai"|"me", it}]} → {reply, reply_es, errors[{fragment, fix, why?, tip?}], corrected?, done}
  *   /ping    {}                            → {ok: true, model}
  *
  * Límite: si la cuenta tiene el binding RATE_LIMITER, como mucho 20 consultas por minuto (Workers solo admite ventanas de 10 o 60 s).
@@ -45,6 +46,22 @@ const CHECK_SYSTEM = [
 const KINDS = ["error", "sobra", "cambia el sentido", "falta"];
 /** «Por qué te equivocaste» y «cómo mejorarlo», solo si la IA los dio (no se envían vacíos). */
 const whyTip = (e) => { const why = text(e?.why, 300), tip = text(e?.tip, 300); return { ...(why ? { why } : {}), ...(tip ? { tip } : {}) }; };
+
+const chatSystem = (level, situation, goals) => [
+  `Eres una persona italiana que conversa con alguien hispanohablante que aprende italiano, nivel ${level}.`,
+  `SITUACIÓN: ${situation}. Haz el papel que corresponde a la situación (por ejemplo, quien atiende, un vecino o un amigo) y no salgas de él.`,
+  goals.length ? `El alumno practica: ${goals.join(" ")}` : "",
+  `1. «reply»: responde SOLO en italiano del nivel ${level}: una o dos frases cortas y naturales, y termina casi siempre con una pregunta que le haga hablar.`,
+  "   No uses estructuras de un nivel mayor. Si el alumno escribe en español o no se entiende, responde en italiano muy simple y ayúdale a decirlo.",
+  "2. «reply_es»: la traducción de tu «reply» al español neutro.",
+  "3. «errors»: revisa SOLO el último mensaje del alumno. Como máximo 2 errores reales (gramática, preposiciones, concordancia, léxico, ortografía); no corrijas estilo ni mayúsculas ni puntuación.",
+  "   Si una forma es correcta, NO es error aunque haya otra más frecuente (por ejemplo, «trenta anni» y «trent'anni» valen las dos).",
+  "   «fragment» copia EXACTAMENTE las palabras del mensaje del alumno; «fix» cómo queda bien; «why» POR QUÉ pasó (qué del español lo llevó ahí o qué regla no se cumplió), una frase en español neutro, tuteando; «tip» CÓMO NO VOLVER A FALLAR, una frase.",
+  "   Si no hay errores, errors vacío. Si es el inicio (no hay mensaje del alumno), errors vacío.",
+  "4. «corrected»: el último mensaje del alumno con solo esos errores corregidos (vacío si no hay errores).",
+  "5. «done»: true solo si la situación terminó de forma natural (por ejemplo, ya se despidieron).",
+  'Responde SOLO con JSON: {"reply":"...","reply_es":"...","errors":[{"fragment":"...","fix":"...","why":"...","tip":"..."}],"corrected":"...","done":false}',
+].filter(Boolean).join("\n");
 
 const correctSystem = (level) => [
   `Eres un corrector de italiano para una persona hispanohablante que estudia nivel ${level}.`,
@@ -88,14 +105,14 @@ const text = (v, max = MAX_TEXT) => (typeof v === "string" ? v.trim().slice(0, m
 export const externalOn = (env) => !!(env.LLM_URL && env.LLM_MODEL && env.LLM_KEY);
 export const modelName = (env) => (externalOn(env) ? env.LLM_MODEL : env.MODEL || DEFAULT_MODEL);
 
-async function askExternal(env, messages, { json: wantJson, max_tokens }) {
+async function askExternal(env, messages, { json: wantJson, max_tokens, temperature }) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), Number(env.LLM_TIMEOUT_MS) || 12000);
   try {
     const r = await (env.fetch ?? fetch)(`${String(env.LLM_URL).replace(/\/+$/, "")}/chat/completions`, {
       method: "POST", signal: ctrl.signal,
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.LLM_KEY}` },
-      body: JSON.stringify({ model: env.LLM_MODEL, messages, max_tokens, temperature: 0, ...(wantJson ? { response_format: { type: "json_object" } } : {}) }),
+      body: JSON.stringify({ model: env.LLM_MODEL, messages, max_tokens, temperature: temperature ?? 0, ...(wantJson ? { response_format: { type: "json_object" } } : {}) }),
     });
     if (!r.ok) throw new Error(`proveedor ${r.status}`);
     const data = await r.json();
@@ -113,7 +130,7 @@ async function complete(env, messages, opts = { json: true, max_tokens: 1000 }) 
     try { return await askExternal(env, messages, opts); }
     catch (e) { console.log(JSON.stringify({ fallback: "workers-ai", why: String(e?.message ?? e).slice(0, 80) })); }   // sin el texto del alumno
   }
-  const r = await env.AI.run(env.MODEL || DEFAULT_MODEL, { messages, max_tokens: opts.max_tokens, temperature: 0 });
+  const r = await env.AI.run(env.MODEL || DEFAULT_MODEL, { messages, max_tokens: opts.max_tokens, temperature: opts.temperature ?? 0 });
   // Según el modelo, el texto llega en `response` o en el formato de chat (`choices[0].message.content`).
   return r && (r.response ?? r.choices?.[0]?.message?.content ?? r.result?.response ?? r);
 }
@@ -158,6 +175,33 @@ export async function correct(env, body) {
   return { errors, corrected, ...(out.comment ? { comment: text(out.comment, 300) } : {}) };
 }
 
+const MAX_TURNS = 30;
+/** Conversación libre: la IA hace un papel en la situación del módulo, contesta en italiano del nivel y revisa tu último mensaje. */
+export async function chat(env, body) {
+  const level = LEVELS.includes(body.level) ? body.level : "A1";
+  const situation = text(body.situation, 300);
+  const goals = (Array.isArray(body.goals) ? body.goals : []).map((g) => text(g, 200)).filter(Boolean).slice(0, 5);
+  const history = (Array.isArray(body.history) ? body.history : []).slice(-MAX_TURNS)
+    .map((m) => ({ who: m?.who === "me" ? "me" : "ai", it: text(m?.it, 600) })).filter((m) => m.it);
+  if (!situation) return { error: "falta la situación" };
+  const last = history.length && history[history.length - 1].who === "me" ? history[history.length - 1].it : "";
+  const messages = [
+    { role: "system", content: chatSystem(level, situation, goals) },
+    ...history.map((m) => ({ role: m.who === "me" ? "user" : "assistant", content: m.who === "me" ? m.it : JSON.stringify({ reply: m.it }) })),
+    ...(history.length ? [] : [{ role: "user", content: "(Empieza tú la conversación con un saludo y una pregunta.)" }]),
+  ];
+  const out = parseModelJson(await complete(env, messages, { json: true, max_tokens: 800, temperature: 0.6 }));
+  const reply = text(out?.reply, 600);
+  if (!reply) return { error: "La IA no dio una respuesta clara. Inténtalo de nuevo." };
+  // Solo errores cuyo fragmento está de verdad en tu último mensaje: si la IA inventa una cita, se descarta.
+  const errors = !last ? [] : (Array.isArray(out.errors) ? out.errors : [])
+    .map((e) => ({ fragment: text(e?.fragment, 200), fix: text(e?.fix, 200), ...whyTip(e) }))
+    .filter((e) => e.fragment && e.fix && e.fragment !== e.fix && last.includes(e.fragment))
+    .slice(0, 2);
+  const corrected = errors.length ? errors.reduce((acc, e) => acc.replaceAll(e.fragment, e.fix), last) : "";
+  return { reply, reply_es: text(out.reply_es, 600), errors, ...(corrected ? { corrected } : {}), done: out.done === true };
+}
+
 export async function transcribe(env, body) {
   const audio = typeof body.audio === "string" ? body.audio.replace(/^data:[^,]*,/, "") : "";
   if (!audio) return { error: "falta el audio" };
@@ -191,6 +235,7 @@ export default {
       if (path === "/ping") return json({ ok: true, model: modelName(env) }, 200, headers);
       if (path === "/check") { const r = await check(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }
       if (path === "/correct") { const r = await correct(env, body ?? {}); const s = r.error ? (r.error.startsWith("La IA") ? 502 : 400) : 200; log(s); return json(r, s, headers); }
+      if (path === "/chat") { const r = await chat(env, body ?? {}); const s = r.error ? (r.error.startsWith("La IA") ? 502 : 400) : 200; log(s); return json(r, s, headers); }
       if (path === "/transcribe") { const r = await transcribe(env, body ?? {}); const s = r.error ? 400 : 200; log(s); return json(r, s, headers); }
       return json({ error: "ruta desconocida" }, 404, headers);
     } catch (e) {

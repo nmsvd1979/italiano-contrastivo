@@ -222,3 +222,36 @@ test("cada error trae por qué pasó y cómo mejorarlo, si la IA los da", async 
   assert.equal(c.errors[0].why, "En español siempre «he».");
   assert.equal(c.errors[0].tip, "Verbos de movimiento: essere.");
 });
+
+test("chat: sin historial la IA abre la conversación; no hay errores que revisar", async () => {
+  const env = envWith({ reply: "Buongiorno! Desidera?", reply_es: "¡Buenos días! ¿Qué desea?", errors: [{ fragment: "x", fix: "y" }], done: false });
+  const out = await (await worker.fetch(req("/chat", { level: "A2", situation: "En el bar", goals: ["Pedir un café."], history: [] }, { token: null }), env)).json();
+  assert.equal(out.reply, "Buongiorno! Desidera?");
+  assert.equal(out.reply_es, "¡Buenos días! ¿Qué desea?");
+  assert.deepEqual(out.errors, []);
+  const msgs = env.AI.calls[0].input.messages;
+  assert.match(msgs[0].content, /nivel A2/); assert.match(msgs[0].content, /En el bar/); assert.match(msgs[0].content, /Pedir un café/);
+  assert.equal(msgs.at(-1).role, "user");
+  assert.ok(env.AI.calls[0].input.temperature > 0);   // conversación: algo de variedad
+});
+
+test("chat: revisa solo tu último mensaje, descarta citas inventadas y deja máximo 2", async () => {
+  const env = envWith({ reply: "Ecco il caffè.", reply_es: "Aquí está el café.", done: true, errors: [
+    { fragment: "un caffè per favore a me", fix: "x" }, { fragment: "Voglio", fix: "Vorrei", why: "Calco del «quiero».", tip: "Pide con «vorrei»." },
+    { fragment: "un caffè", fix: "un caffè", why: "igual" }, { fragment: "caffe", fix: "caffè" }, { fragment: "per favore", fix: "per piacere" } ] });
+  const history = [{ who: "ai", it: "Desidera?" }, { who: "me", it: "Voglio un caffe per favore" }];
+  const out = await (await worker.fetch(req("/chat", { situation: "Bar", history }, { token: null }), env)).json();
+  assert.deepEqual(out.errors.map((e) => e.fragment), ["Voglio", "caffe"]);
+  assert.equal(out.errors[0].why, "Calco del «quiero».");
+  assert.equal(out.corrected, "Vorrei un caffè per favore");
+  assert.equal(out.done, true);
+  const msgs = env.AI.calls[0].input.messages;
+  assert.deepEqual(msgs.slice(1).map((m) => m.role), ["assistant", "user"]);
+});
+
+test("chat: sin situación → 400; respuesta vacía de la IA → 502", async () => {
+  const env = envWith({});
+  assert.equal((await worker.fetch(req("/chat", { history: [] }), env)).status, 400);
+  assert.equal(env.AI.calls.length, 0);
+  assert.equal((await worker.fetch(req("/chat", { situation: "Bar", history: [] }), envWith({ reply: "" }))).status, 502);
+});
