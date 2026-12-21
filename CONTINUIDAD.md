@@ -4,6 +4,19 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-21 (80) — Vocabulario A2 por temas: cinco unidades nuevas (l08, l09, l11, l12, l17 cubiertos)
+**Pedido del usuario:** seguir mientras prueba la IA. Plan: `planes/terminados/2026-12-21-juegos-rol-vocab-a2.md`.
+**Hecho (commits 3864bb5, f558e9d):**
+- Cinco temas nuevos en `pipeline/vocab/vocab_a2.yaml`, con su tamiz de parentesco y su código en `topic-codes.json`: emociones (u121, módulo 3), familia y celebraciones (u122), instituciones y vida política (u123, módulo 6), trabajo y empleo (u124, módulo 10), tecnología y ciencia (u125).
+- Frases: cada palabra con al menos una frase aprobada. Dos auditores IA independientes por tema, y en las frases donde no coincidían, la segunda ronda. Así quedaron 159, 112, 69, 85 y 73 frases aprobadas por tema. Las palabras sin frase se quitaron del vocabulario (26).
+- Traducciones de Tatoeba que tenían género, tiempo o registro mal (p. ej. «gemella», «tengo dos nietos») se reescribieron.
+- Tres frases validadas se rechazaron porque el detector de posesivo las marca («È il mio patrigno», «Mi ha fatto suo erede», «Non voglio diventare un elettricista»).
+- `syllabus-a2.json`: l08, l09, l11, l12 y l17 pasan a «covered». Módulos: 5 cápsulas cada uno (el máximo de la prueba). La familia y la ciencia van en a2m08 («Favores, sugerencias e instrucciones»), que encaja peor que su sitio natural (a2m02 y a2m07, llenos).
+- `tests/py/test_calques.py` reconoce los códigos nuevos.
+**Comprobado:** cinco suites en verde (pytest 1725, tsc, web 2479, raíz 29, Worker 27), y regeneración completa.
+**Sin probar:** ninguna frase nueva la revisó un nativo; el audio de las palabras nuevas no se ha escuchado. El iPhone, pendiente del usuario.
+**Siguiente paso:** que el usuario pruebe en el iPhone la voz, la conversación y el vocabulario nuevo. Después, lo que siga en `planes/`.
+
 ## 2026-12-20 (79) — IA con Gemini como profesor: voz corregida, Entrada revisada y conversar con la IA
 **Pedido del usuario:** que la IA cargue rápido y le explique bien cada error (qué, por qué y cómo mejorar), que lo oiga y lo corrija al hablar, poder conversar con ella y rehacer las conversaciones que «se ven horribles». Plan: `planes/terminados/2026-12-21-ia-y-conversaciones.md`.
 **Hecho:**
