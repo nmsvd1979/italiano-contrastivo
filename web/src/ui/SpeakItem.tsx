@@ -4,12 +4,14 @@ import { useSay } from "../audio/AudioContext";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "../state/align";
 import { Marked } from "./kit/Feedback";
+import { WhatISaid } from "./WhatISaid";
 
 type Rating = "bien" | "casi" | "otra";
 const canRecord = () => typeof navigator !== "undefined" && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== "undefined";
 
 /**
- * Escuchar y repetir: oyes el modelo, te grabas, te escuchas y te autoevalúas. La grabación NO sale del teléfono y no se guarda.
+ * Escuchar y repetir: oyes el modelo, te grabas, te escuchas y te autoevalúas. Si la transcripción está encendida (Ajustes), la grabación
+ * sale hacia tu Worker para pasarla a texto y la IA corrige lo que dijiste; si no, no sale del teléfono. No se guarda.
  * Sin micrófono o sin permiso se repite en voz alta igualmente y se autoevalúa. No se puede medir la pronunciación sin análisis
  * de voz: la nota es tuya y no cuenta para la prueba de la unidad.
  */
@@ -17,6 +19,7 @@ export function SpeakItem({ sentence, onAnswer }: { sentence: PackSentence; onAn
   const { play } = useSay(sentence.it);
   const [phase, setPhase] = useState<"listen" | "recording" | "review">("listen");
   const [url, setUrl] = useState<string | null>(null);
+  const [blob, setBlob] = useState<Blob | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const rec = useRef<MediaRecorder | null>(null);
   const stream = useRef<MediaStream | null>(null);
@@ -31,7 +34,9 @@ export function SpeakItem({ sentence, onAnswer }: { sentence: PackSentence; onAn
       r.ondataavailable = (e) => chunks.push(e.data);
       r.onstop = () => {
         stream.current?.getTracks().forEach((t) => t.stop());
-        setUrl(URL.createObjectURL(new Blob(chunks, { type: r.mimeType || "audio/mp4" })));
+        const b = new Blob(chunks, { type: r.mimeType || "audio/mp4" });
+        setBlob(b);
+        setUrl(URL.createObjectURL(b));
         setPhase("review");
       };
       rec.current = r;
@@ -64,6 +69,7 @@ export function SpeakItem({ sentence, onAnswer }: { sentence: PackSentence; onAn
             <p className="head">¿Cómo sonó?</p>
             {problem && <p>{problem}</p>}
             {url && <p><audio controls src={url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
+            {blob && <WhatISaid audio={blob} model={sentence.it} es={sentence.es} />}
             <p className="again">Compárate con el modelo. Esta nota es solo tuya: no hay análisis automático de pronunciación.</p>
             <details>
               <summary>¿Te entiende el teléfono? (dictado)</summary>

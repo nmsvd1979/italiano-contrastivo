@@ -8,6 +8,7 @@ import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
 import { WhatISaid } from "./WhatISaid";
+import { SpokenFeedback } from "./SpokenFeedback";
 import { SaveRecording } from "./SaveRecording";
 import { AgendaRun } from "./AgendaRun";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
@@ -199,7 +200,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
                 <span className="speaker">Modelo</span>
                 <div className="bubble">
                   <p lang="it" className="it">{t.sentence.it}</p>
-                  {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} />}
+                  {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} es={t.sentence.es} />}
                   <p className="rp-hear"><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
                 </div>
               </div>
@@ -280,6 +281,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
         <>
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
           {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
+          <SpokenFeedback audio={rec.blob ?? null} level={(task.level === "A2" ? "A2" : "A1")} task={task.title} store={store} />
           <h2>Autoevaluación</h2>
           <Rubric3 />
           <p><small>Escúchate y marca lo que sí cumpliste. No hay nota automática: sirve para ver qué repetir.</small></p>

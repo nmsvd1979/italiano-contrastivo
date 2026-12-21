@@ -24,7 +24,8 @@ export function AiSettings() {
       <h2>Corrección con IA</h2>
       <label><input type="checkbox" checked={!off} onChange={(e) => { setAiOff(!e.target.checked); setOff(!e.target.checked); setStatus(null); }} /> Explicar mis errores con IA</label>
       <p><small>Viene encendida y no hay que configurar nada: al fallar, la app manda tu respuesta a tu intermediario gratuito de Cloudflare y la IA te explica el error. La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que se corrige. Necesita internet.</small></p>
-      <p><small>Opcional: pega tu clave para poder transcribir tu voz (o usa otro intermediario).</small></p>
+      {!off && <TranscribeToggle />}
+      <p><small>Opcional: usar otro intermediario (dirección y clave).</small></p>
       <label htmlFor="ai-url">Dirección del intermediario</label>
       <input id="ai-url" inputMode="url" autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder="https://italiano-corrector….workers.dev" value={url} onChange={(e) => { setUrl(e.target.value); setStatus(null); }} style={{ width: "100%" }} />
       <label htmlFor="ai-token">Clave</label>
@@ -35,18 +36,17 @@ export function AiSettings() {
       </p>
       {status && <p role={status.kind === "error" ? "alert" : "status"} className={status.kind === "error" ? "alert" : undefined}>{status.text}</p>}
       {!status && saved && <p><small>Clave guardada en este teléfono.</small></p>}
-      {saved && <TranscribeToggle />}
     </section>
   );
 }
 
-/** Interruptor de la transcripción de voz. Apagado por defecto: encenderlo es lo que hace que tu audio salga del teléfono. */
+/** Interruptor de la transcripción de voz. Encendido por defecto desde el 2026-12-20: apagarlo hace que el audio no salga del teléfono. */
 function TranscribeToggle() {
   const [on, setOn] = useState(transcribeOn());
   return (
     <div>
       <label><input type="checkbox" checked={on} onChange={(e) => { setTranscribe(e.target.checked); setOn(e.target.checked); }} /> Transcribir lo que digo al hablar</label>
-      <p><small>Si lo activas, en los juegos de rol de «Hablar» aparece «Ver lo que dije»: al tocarlo, esa grabación <strong>sale de tu teléfono</strong> hacia tu intermediario de Cloudflare, que la convierte en texto con Whisper. Cloudflare declara que no guarda ese audio. Medido con 613 grabaciones: entiende bien el italiano, pero no distingue «a le» de «alle». Apagado, el audio no sale del teléfono.</small></p>
+      <p><small>Viene encendido: cuando te grabas en los juegos de rol, en «Escuchar y repetir» y en las tareas orales, esa grabación <strong>sale de tu teléfono</strong> hacia tu intermediario de Cloudflare, que la pasa a texto con Whisper (Cloudflare declara que no guarda ese audio). Luego la IA corrige ese texto y te explica el error. Whisper entiende bien el italiano, pero a veces oye mal o «corrige» sin querer (no distingue «a le» de «alle»). Apágalo y el audio no sale del teléfono.</small></p>
     </div>
   );
 }

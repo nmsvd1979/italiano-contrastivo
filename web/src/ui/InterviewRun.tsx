@@ -5,6 +5,7 @@ import type { InterviewQuestion } from "../content/load";
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
+import { SpokenFeedback } from "./SpokenFeedback";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 
 type Mark = "bien" | "casi" | "otra";
@@ -85,6 +86,7 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
           <p lang="it" style={{ fontSize: "1.25em" }}>«{q.it}»</p>
           <p><small>{q.es}</small></p>
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu respuesta" style={{ width: "100%" }} /></p>}
+          <SpokenFeedback key={i} audio={rec.blob ?? null} level={q.module.startsWith("a2") ? "A2" : "A1"} task={`Responder a: ${q.it}`} store={store} />
           <p>¿Entendiste la pregunta y respondiste con una frase completa en italiano?</p>
           <div className="actions-bottom" style={{ display: "flex", gap: 8 }}>
             <button type="button" className="primary" onClick={() => rate("bien")}>Bien</button>

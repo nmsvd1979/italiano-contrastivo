@@ -1,29 +1,44 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it, vi } from "vitest";
-import { saveAi, setTranscribe } from "../state/ai";
+import { cleanup, render, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { setAiOff, setTranscribe } from "../state/ai";
 import { WhatISaid } from "./WhatISaid";
 
-afterEach(() => { cleanup(); setTranscribe(false); saveAi(null); vi.unstubAllGlobals(); });
+beforeEach(() => { localStorage.clear(); setAiOff(false); });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 const audio = new Blob(["abc"], { type: "audio/mp4" });
 
-describe("«Ver lo que dije» (Whisper, 3.11)", () => {
-  it("apagado por defecto: no aparece y no se envía nada", () => {
+describe("«Lo que dijiste»: transcripción y corrección con IA", () => {
+  it("apagada en Ajustes (o con la IA apagada): no aparece y no se envía nada", () => {
     const fetchMock = vi.fn(); vi.stubGlobal("fetch", fetchMock);
-    saveAi({ url: "https://w.example", token: "clave-larga" });
-    const { container } = render(<WhatISaid audio={audio} model="Ciao, come stai?" />);
+    setTranscribe(false);
+    const { container } = render(<WhatISaid audio={audio} model="Ciao, come stai?" es="Hola, ¿cómo estás?" />);
     expect(container.textContent).toBe("");
+    setTranscribe(true); setAiOff(true);
+    cleanup();
+    render(<WhatISaid audio={audio} model="Ciao, come stai?" />);
     expect(fetchMock).not.toHaveBeenCalled();
   });
-  it("encendido: envía el audio al Worker y muestra lo que entendió frente al modelo", async () => {
-    const fetchMock = vi.fn(async () => new Response(JSON.stringify({ text: "Ciao come sta" }), { status: 200 }));
+  it("encendida por defecto y sin clave: transcribe sola, muestra lo que entendió y la IA explica el error", async () => {
+    const verdict = { verdict: "incorrecta", explanation: "Con «tú» es «stai».", issues: [{ kind: "error", fragment: "sta", fix: "stai", note: "n", why: "Usaste la forma de usted.", tip: "Tú → stai; Lei → sta." }] };
+    const fetchMock = vi.fn(async (url: string) => new Response(JSON.stringify(url.endsWith("/transcribe") ? { text: "Ciao come sta" } : verdict), { status: 200 }));
     vi.stubGlobal("fetch", fetchMock);
-    saveAi({ url: "https://w.example", token: "clave-larga" });
-    setTranscribe(true);
-    render(<WhatISaid audio={audio} model="Ciao, come stai?" />);
-    fireEvent.click(screen.getByText("Ver lo que dije"));
-    expect(await screen.findByText("Lo que entendió la transcripción")).toBeTruthy();
+    render(<WhatISaid audio={audio} model="Ciao, come stai?" es="Hola, ¿cómo estás?" />);
+    expect(await screen.findByText("Lo que entendí de tu voz")).toBeTruthy();
+    expect(await screen.findByText("Usaste la forma de usted.")).toBeTruthy();
+    expect(screen.getByText("Tú → stai; Lei → sta.")).toBeTruthy();
     const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
-    expect(url).toBe("https://w.example/transcribe");
+    expect(url).toMatch(/\/transcribe$/);
     expect(JSON.parse(init.body as string)).toMatchObject({ audio: btoa("abc"), mime: "audio/mp4" });
+    expect((init.headers as Record<string, string>)["X-App-Token"]).toBeUndefined();
+    const check = fetchMock.mock.calls.find((c) => String(c[0]).endsWith("/check")) as unknown as [string, RequestInit];
+    expect(JSON.parse(check[1].body as string)).toEqual({ es: "Hola, ¿cómo estás?", refs: ["Ciao, come stai?"], answer: "Ciao come sta" });
+  });
+  it("si la transcripción falla, lo dice y deja reintentar", async () => {
+    const fetchMock = vi.fn().mockResolvedValueOnce(new Response(JSON.stringify({ error: "La IA no está disponible ahora" }), { status: 503 }))
+      .mockResolvedValueOnce(new Response(JSON.stringify({ text: "" }), { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    render(<WhatISaid audio={audio} model="Ciao" />);
+    (await screen.findByRole("button", { name: "Reintentar" })).click();
+    expect(await screen.findByText(/no entendí nada/)).toBeTruthy();
   });
 });

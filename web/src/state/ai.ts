@@ -107,11 +107,12 @@ export function markFragments(text: string, errors: AiError1[]): { text: string;
  * El usuario lo aceptó el 2026-12-17, tras medir la calidad (docs/whisper-medicion-2026-12-17.md).
  */
 const TRANSCRIBE_KEY = "italiano-contrastivo.transcribe";
+/** Desde el 2026-12-20 viene encendida y no pide clave (el usuario lo pidió para que la IA corrija lo que dice); se apaga en Ajustes. */
 export function transcribeOn(): boolean {
-  try { return localStorage.getItem(TRANSCRIBE_KEY) === "1" && !aiOff() && savedAi() !== null; } catch { return false; }
+  try { return localStorage.getItem(TRANSCRIBE_KEY) !== "0" && !aiOff(); } catch { return false; }
 }
 export function setTranscribe(on: boolean): void {
-  try { if (on) localStorage.setItem(TRANSCRIBE_KEY, "1"); else localStorage.removeItem(TRANSCRIBE_KEY); } catch { /* sin almacenamiento */ }
+  try { localStorage.setItem(TRANSCRIBE_KEY, on ? "1" : "0"); } catch { /* sin almacenamiento */ }
 }
 const toBase64 = async (b: Blob): Promise<string> => {
   const bytes = new Uint8Array(await b.arrayBuffer());

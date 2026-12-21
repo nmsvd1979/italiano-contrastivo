@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { alignWords } from "../state/align";
 import { fixCard, fixesFromCorrection } from "../state/fixes";
 import type { Store } from "../state/store";
@@ -86,7 +86,8 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
  * Corrección con la IA del intermediario. Según la evidencia sobre corrección escrita: pocos errores (máximo 3), primero DÓNDE están
  * y una pista para que intentes corregirlos tú, y solo después la solución; lo corregido se puede guardar para el repaso.
  */
-function AiCorrection({ text, level, task, store }: { text: string; level: Level; task: string; store: Store }) {
+/** `auto`: se corrige sola y el texto ya no se edita (lo dicho o una respuesta enviada), con `title` propio. Sin `store` no ofrece guardar. */
+export function AiCorrection({ text, level, task, store, auto = false, title = "Corregir con IA" }: { text: string; level: Level; task: string; store?: Store; auto?: boolean; title?: string }) {
   const [state, setState] = useState<{ busy: true } | { result: Correction; of: string } | { error: string } | null>(null);
   const [shown, setShown] = useState(false);
   const [saved, setSaved] = useState<number | null>(null);
@@ -95,10 +96,11 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
     try { setState({ result: await correctText(text, level, task), of: text }); }
     catch (e) { setState({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); }
   };
+  useEffect(() => { if (auto && text.trim() && loadAi()) void run(); }, []); // eslint-disable-line react-hooks/exhaustive-deps   // lo dicho o enviado se corrige solo
   const result = state && "result" in state ? state.result : null;
   const of = state && "result" in state ? state.of : text;   // el texto que vio la IA (puedes editar el tuyo mientras tanto)
   const save = async () => {
-    if (!result) return;
+    if (!result || !store) return;
     const have = new Set((await store.allCards()).map((c) => c.id));
     let added = 0;
     for (const f of fixesFromCorrection(of, result.corrected)) {
@@ -111,7 +113,7 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
   };
   return (
     <section aria-label="Corregir con IA">
-      <h2>Corregir con IA</h2>
+      <h2>{title}</h2>
       <p><small>Marca hasta 3 errores, los más importantes. Es una IA, no un nativo: puede equivocarse.</small></p>
       <p><button type="button" className="primary" disabled={state !== null && "busy" in state} onClick={() => void run()}>{state && "busy" in state ? "Corrigiendo…" : result ? "Corregir de nuevo" : "Corregir con IA"}</button></p>
       {state && "error" in state && <p role="alert" className="alert">{state.error} <button type="button" className="mini" onClick={() => void run()}>Reintentar</button></p>}
@@ -119,7 +121,7 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
       {result && (
         <div role="status">
           {result.errors.length === 0 ? <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
-            <p><strong>{result.errors.length === 1 ? "La IA ve 1 posible error" : `La IA ve ${result.errors.length} posibles errores`}.</strong> {shown ? "Esta es su corrección:" : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}<br />
+            <p><strong>{result.errors.length === 1 ? "La IA ve 1 posible error" : `La IA ve ${result.errors.length} posibles errores`}.</strong> {shown ? "Esta es su corrección:" : auto ? "Piensa cómo quedaría bien antes de ver la solución." : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}<br />
               <small>Es una IA, no un nativo: en la medición marcó como error 1 de cada 3 frases que estaban bien. Si crees que tu frase está bien, puede que tengas razón.</small></p>
             <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>
             <ol>
@@ -129,7 +131,7 @@ function AiCorrection({ text, level, task, store }: { text: string; level: Level
                   {shown && e.tip && <><br /><small><strong>Cómo mejorarlo:</strong> {e.tip}</small></>}</li>
               ))}
             </ol>
-            {!shown ? <p><button type="button" onClick={() => setShown(true)}>Ver la solución</button></p> : (
+            {!shown ? <p><button type="button" onClick={() => setShown(true)}>Ver la solución</button></p> : store && (
               <p><button type="button" className="primary" disabled={saved !== null} onClick={() => void save()}>Guardar para repasar</button>{" "}
                 {saved !== null && <small role="status">{saved === 0 ? "Ya estaban guardadas." : `Guardadas ${saved}: saldrán en tu repaso.`}</small>}</p>
             )}
