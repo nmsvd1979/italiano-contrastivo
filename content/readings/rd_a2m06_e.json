@@ -1,0 +1,119 @@
+{
+  "id": "rd_a2m06_e",
+  "title": "Il certificato di residenza al comune",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Hacer un trámite en el comune: pedir un documento, saber qué hace falta (identidad, marca da bollo) y cuánto tarda. En la ventanilla el certificado se entrega en el momento y lleva un timbre de 16 €; en línea (ANPR) es gratis. Lo escribe la IA.",
+  "sentences": [
+    {
+      "id": "rd_a2m06_e_00",
+      "it": "Buongiorno, desidera?",
+      "es": "Buenos días, ¿en qué le puedo ayudar?",
+      "speaker": "Impiegata"
+    },
+    {
+      "id": "rd_a2m06_e_01",
+      "it": "Buongiorno. Vorrei un certificato di residenza, per favore.",
+      "es": "Buenos días. Quisiera un certificado de residencia, por favor.",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m06_e_02",
+      "it": "Ha un documento d'identità?",
+      "es": "¿Tiene un documento de identidad?",
+      "speaker": "Impiegata"
+    },
+    {
+      "id": "rd_a2m06_e_03",
+      "it": "Sì, ecco la carta d'identità.",
+      "es": "Sí, aquí tiene mi carnet de identidad.",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m06_e_04",
+      "it": "Bene. Serve una marca da bollo da sedici euro.",
+      "es": "Bien. Hace falta un timbre fiscal de dieciséis euros.",
+      "speaker": "Impiegata"
+    },
+    {
+      "id": "rd_a2m06_e_05",
+      "it": "Dove posso comprarla?",
+      "es": "¿Dónde puedo comprarlo?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m06_e_06",
+      "it": "In tabaccheria, qui davanti. Poi torni da me.",
+      "es": "En el estanco, aquí enfrente. Después vuelva conmigo.",
+      "speaker": "Impiegata"
+    },
+    {
+      "id": "rd_a2m06_e_07",
+      "it": "Va bene. Quanto tempo ci vuole?",
+      "es": "Bien. ¿Cuánto tiempo tarda?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m06_e_08",
+      "it": "Pochi minuti. Il certificato è pronto subito.",
+      "es": "Pocos minutos. El certificado está listo enseguida.",
+      "speaker": "Impiegata"
+    },
+    {
+      "id": "rd_a2m06_e_09",
+      "it": "Grazie mille, arrivederci.",
+      "es": "Muchas gracias, hasta luego.",
+      "speaker": "Cliente"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué pide el cliente?",
+      "options": [
+        "Un certificado de residencia",
+        "Un pasaporte",
+        "Un permiso de trabajo"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cuánto cuesta el timbre fiscal (marca da bollo)?",
+      "options": [
+        "Dieciséis euros",
+        "Seis euros",
+        "Sesenta euros"
+      ],
+      "answer": 0,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Dónde se compra?",
+      "options": [
+        "En el estanco (tabaccheria)",
+        "En el banco",
+        "En la misma ventanilla"
+      ],
+      "answer": 0,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Cuánto tarda el certificado?",
+      "options": [
+        "Pocos minutos",
+        "Tres días",
+        "Una semana"
+      ],
+      "answer": 0,
+      "evidence": 8
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

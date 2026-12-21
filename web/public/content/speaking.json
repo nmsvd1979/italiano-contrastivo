@@ -391,30 +391,6 @@
       "goal_es": "Una amiga te llamó anoche y no contestaste: explica dónde estabas, qué hacías cuando sonó el teléfono y qué hiciste después."
     },
     {
-      "id": "rp_a2m04_a",
-      "title": "Cerco il mio libro",
-      "function_es": "Preguntar por un objeto perdido y decir dónde lo dejaste, usando lo/la/le.",
-      "reading": "rd_a2m04_a",
-      "from": 0,
-      "to": 6,
-      "after": [
-        "u88"
-      ],
-      "goal_es": "Pregunta si han visto tu libro, di dónde lo dejaste y qué hiciste para buscarlo."
-    },
-    {
-      "id": "rp_a2m04_b",
-      "title": "Chi ha comprato il pane?",
-      "function_es": "Repartir las compras de la casa con lo/la/li/le, gli/le y ne.",
-      "reading": "rd_a2m04_b",
-      "from": 3,
-      "to": 9,
-      "after": [
-        "u88"
-      ],
-      "goal_es": "Cuenta qué compraste y para quién, y avisa a los demás con gli/le."
-    },
-    {
       "id": "rp_a2m08_a",
       "title": "Pedir ayuda en una biblioteca",
       "function_es": "Pedir información con fórmulas de cortesía (Lei)",
@@ -463,66 +439,6 @@
       "goal_es": "Responde como Anna: recuerda a Davide, di hace cuánto tiempo pasó y acepta la invitación."
     },
     {
-      "id": "rp_a2m05_a",
-      "title": "Quale scegli?",
-      "function_es": "Elegir entre dos objetos comparándolos.",
-      "reading": "rd_a2m05_a",
-      "from": 0,
-      "to": 6,
-      "after": [
-        "u92"
-      ],
-      "goal_es": "Compara dos mochilas por precio y comodidad y di cuál prefieres."
-    },
-    {
-      "id": "rp_a2m05_b",
-      "title": "Al negozio di scarpe",
-      "function_es": "Comprar zapatos en una tienda, con trato de Lei.",
-      "reading": "rd_a2m05_b",
-      "from": 1,
-      "to": 8,
-      "after": [
-        "u92"
-      ],
-      "goal_es": "Pide zapatos cómodos, pregunta el precio y el número, y decide si los llevas."
-    },
-    {
-      "id": "rp_a2m06_a",
-      "title": "Depositar y retirar dinero en el banco",
-      "function_es": "Hablar en una ventanilla",
-      "reading": "rd_a2m06_a",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u96"
-      ],
-      "goal_es": "Pedir un depósito, firmar y preguntar dónde está el cajero y a qué hora cierra el banco."
-    },
-    {
-      "id": "rp_a2m06_b",
-      "title": "Preguntar dónde está una oficina",
-      "function_es": "Pedir y dar indicaciones",
-      "reading": "rd_a2m06_b",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u96"
-      ],
-      "goal_es": "Preguntar por una oficina, entender el camino y averiguar el piso."
-    },
-    {
-      "id": "rp_a2m06_c",
-      "title": "Inscribirte a un curso",
-      "function_es": "Pedir información para inscribirte a un curso",
-      "reading": "rd_a2m06_c",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u96"
-      ],
-      "goal_es": "Preguntar en la secretaría la fecha de inicio, el precio, los documentos y el horario del curso, y preguntar si puedes pagar."
-    },
-    {
       "id": "rp_a2m07_a",
       "title": "Hacer planes según el tiempo",
       "function_es": "Proponer un plan",
@@ -557,42 +473,6 @@
         "u99"
       ],
       "goal_es": "Contar lo que sabes hacer (nadar, cocinar, cantar, conducir) y lo que logras o no logras hacer para entrar a un grupo."
-    },
-    {
-      "id": "rp_a2m10_a",
-      "title": "En la consulta del médico",
-      "function_es": "Describir síntomas simples y recibir un consejo",
-      "reading": "rd_a2m10_a",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u107"
-      ],
-      "goal_es": "Decir qué te duele, desde cuándo y si tienes fiebre, y preguntar qué debes hacer y si puedes ir al trabajo."
-    },
-    {
-      "id": "rp_a2m10_b",
-      "title": "Opinar sobre un plan",
-      "function_es": "Dar una opinión y ponerse de acuerdo",
-      "reading": "rd_a2m10_b",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u107"
-      ],
-      "goal_es": "Dar tu opinión sobre el paseo al lago, estar o no de acuerdo y acordar el medio de transporte y los horarios."
-    },
-    {
-      "id": "rp_a2m10_c",
-      "title": "Con una colega",
-      "function_es": "Hablar de horarios y pedir ayuda en el trabajo",
-      "reading": "rd_a2m10_c",
-      "from": 0,
-      "to": 10,
-      "after": [
-        "u107"
-      ],
-      "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con la computadora, aceptar su ayuda y preguntar por la impresora."
     },
     {
       "id": "rp_a2m09_a",
@@ -641,6 +521,186 @@
         "u105"
       ],
       "goal_es": "Preguntar dónde está la parada, dónde comprar un boleto, cuánto se tarda y pedir que te lleven a la estación en taxi."
+    },
+    {
+      "id": "rp_a2m04_a",
+      "title": "Cerco il mio libro",
+      "function_es": "Preguntar por un objeto perdido y decir dónde lo dejaste, usando lo/la/le.",
+      "reading": "rd_a2m04_a",
+      "from": 0,
+      "to": 6,
+      "after": [
+        "u88"
+      ],
+      "goal_es": "Pregunta si han visto tu libro, di dónde lo dejaste y qué hiciste para buscarlo."
+    },
+    {
+      "id": "rp_a2m04_b",
+      "title": "Chi ha comprato il pane?",
+      "function_es": "Repartir las compras de la casa con lo/la/li/le, gli/le y ne.",
+      "reading": "rd_a2m04_b",
+      "from": 3,
+      "to": 9,
+      "after": [
+        "u88"
+      ],
+      "goal_es": "Cuenta qué compraste y para quién, y avisa a los demás con gli/le."
+    },
+    {
+      "id": "rp_a2m04_c",
+      "title": "Reservar una mesa y pedir un plato",
+      "function_es": "Reservar una mesa, preguntar cómo es un plato y pedirlo.",
+      "reading": "rd_a2m04_c",
+      "from": 0,
+      "to": 8,
+      "after": [
+        "u88"
+      ],
+      "goal_es": "Pide una mesa para dos a las nueve, reserva a nombre propio, pregunta qué es la carbonara y pídela."
+    },
+    {
+      "id": "rp_a2m05_a",
+      "title": "Quale scegli?",
+      "function_es": "Elegir entre dos objetos comparándolos.",
+      "reading": "rd_a2m05_a",
+      "from": 0,
+      "to": 6,
+      "after": [
+        "u92"
+      ],
+      "goal_es": "Compara dos mochilas por precio y comodidad y di cuál prefieres."
+    },
+    {
+      "id": "rp_a2m05_b",
+      "title": "Al negozio di scarpe",
+      "function_es": "Comprar zapatos en una tienda, con trato de Lei.",
+      "reading": "rd_a2m05_b",
+      "from": 1,
+      "to": 8,
+      "after": [
+        "u92"
+      ],
+      "goal_es": "Pide zapatos cómodos, pregunta el precio y el número, y decide si los llevas."
+    },
+    {
+      "id": "rp_a2m05_c",
+      "title": "Buscar un piso",
+      "function_es": "Comparar pisos y pedir precio, visita y piso.",
+      "reading": "rd_a2m05_c",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u92"
+      ],
+      "goal_es": "Pregunta por un piso más grande, compara con el otro, pregunta el precio y cuándo puedes verlo."
+    },
+    {
+      "id": "rp_a2m10_a",
+      "title": "En la consulta del médico",
+      "function_es": "Describir síntomas simples y recibir un consejo",
+      "reading": "rd_a2m10_a",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u114"
+      ],
+      "goal_es": "Decir qué te duele, desde cuándo y si tienes fiebre, y preguntar qué debes hacer y si puedes ir al trabajo."
+    },
+    {
+      "id": "rp_a2m10_b",
+      "title": "Opinar sobre un plan",
+      "function_es": "Dar una opinión y ponerse de acuerdo",
+      "reading": "rd_a2m10_b",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u114"
+      ],
+      "goal_es": "Dar tu opinión sobre el paseo al lago, estar o no de acuerdo y acordar el medio de transporte y los horarios."
+    },
+    {
+      "id": "rp_a2m10_c",
+      "title": "Con una colega",
+      "function_es": "Hablar de horarios y pedir ayuda en el trabajo",
+      "reading": "rd_a2m10_c",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u114"
+      ],
+      "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con la computadora, aceptar su ayuda y preguntar por la impresora."
+    },
+    {
+      "id": "rp_a2m10_d",
+      "title": "Mi experiencia de estudio y de trabajo",
+      "function_es": "Hablar de experiencias de estudio y de trabajo.",
+      "reading": "rd_a2m10_d",
+      "from": 0,
+      "to": 9,
+      "after": [
+        "u114"
+      ],
+      "goal_es": "Responde a la entrevista: qué estudiaste, dónde trabajaste, por qué cambiaste y cuándo puedes empezar."
+    },
+    {
+      "id": "rp_a2m06_a",
+      "title": "Depositar y retirar dinero en el banco",
+      "function_es": "Hablar en una ventanilla",
+      "reading": "rd_a2m06_a",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u96"
+      ],
+      "goal_es": "Pedir un depósito, firmar y preguntar dónde está el cajero y a qué hora cierra el banco."
+    },
+    {
+      "id": "rp_a2m06_b",
+      "title": "Preguntar dónde está una oficina",
+      "function_es": "Pedir y dar indicaciones",
+      "reading": "rd_a2m06_b",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u96"
+      ],
+      "goal_es": "Preguntar por una oficina, entender el camino y averiguar el piso."
+    },
+    {
+      "id": "rp_a2m06_c",
+      "title": "Inscribirte a un curso",
+      "function_es": "Pedir información para inscribirte a un curso",
+      "reading": "rd_a2m06_c",
+      "from": 0,
+      "to": 10,
+      "after": [
+        "u96"
+      ],
+      "goal_es": "Preguntar en la secretaría la fecha de inicio, el precio, los documentos y el horario del curso, y preguntar si puedes pagar."
+    },
+    {
+      "id": "rp_a2m06_d",
+      "title": "Dejar un mensaje en un contestador",
+      "function_es": "Dejar un mensaje en un contestador automático.",
+      "reading": "rd_a2m06_d",
+      "from": 0,
+      "to": 4,
+      "after": [
+        "u96"
+      ],
+      "goal_es": "Llama a Luca, di quién eres, por qué llamas, tu número y pregunta a qué hora es la fiesta."
+    },
+    {
+      "id": "rp_a2m06_e",
+      "title": "Pedir un certificado en el comune",
+      "function_es": "Hacer un trámite en el comune: pedir un documento.",
+      "reading": "rd_a2m06_e",
+      "from": 0,
+      "to": 9,
+      "after": [
+        "u96"
+      ],
+      "goal_es": "Pide un certificado de residencia, pregunta qué hace falta, dónde se compra el timbre y cuánto tarda."
     }
   ],
   "tasks": [
@@ -1085,57 +1145,6 @@
       ]
     },
     {
-      "id": "ht_a2m04",
-      "title": "Le mie compere",
-      "function_es": "Contar qué compraste y qué hiciste con las cosas, usando pronombres.",
-      "level": "A2",
-      "minutes": 2,
-      "after": [
-        "u88"
-      ],
-      "source": {
-        "book": "Texto escrito por la IA (Claude) para esta app",
-        "authors": "Claude (IA), a pedido del usuario",
-        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
-        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
-      },
-      "intro_es": "Cuenta en 2 minutos qué compraste esta semana, dónde lo guardaste y a quién se lo diste o escribiste. Responde en voz alta usando lo, la, li, le, gli o ne.",
-      "questions": [
-        {
-          "it": "Che cosa hai comprato questa settimana? Dove l'hai comprato?",
-          "es": "¿Qué compraste esta semana? ¿Dónde lo compraste?",
-          "audio": "5ed2ccc55f98"
-        },
-        {
-          "it": "Hai comprato anche frutta o verdura? Ne hai comprata molta?",
-          "es": "¿Compraste también fruta o verdura? ¿Compraste mucha?",
-          "audio": "dd722770f728"
-        },
-        {
-          "it": "Dove hai messo le cose? Le trovi facilmente?",
-          "es": "¿Dónde pusiste las cosas? ¿Las encuentras fácilmente?",
-          "audio": "cbafd6411cd1"
-        },
-        {
-          "it": "Hai visto un amico? Che cosa gli hai detto?",
-          "es": "¿Viste a un amigo? ¿Qué le dijiste?",
-          "audio": "8718fb69be53"
-        },
-        {
-          "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
-          "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
-          "audio": "4dc24fdf031f"
-        }
-      ],
-      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
-      "checklist_es": [
-        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
-        "No leí: hablé de corrido, aunque con pausas.",
-        "Cuidé lo que enseña este módulo: Lo/la/li/le o gli/le: el verbo decide; Sin «a» personal; El pronombre pegado: farlo, vederla.",
-        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
-      ]
-    },
-    {
       "id": "ht_a2m08",
       "title": "Favores, consejos, instrucciones",
       "function_es": "Pedir un favor, dar instrucciones y aconsejar",
@@ -1391,6 +1400,159 @@
       ]
     },
     {
+      "id": "ht_a2m07",
+      "title": "Planes, invitaciones e hipótesis",
+      "function_es": "Hablar de planes y de qué haces según el tiempo",
+      "level": "A2",
+      "minutes": 2,
+      "after": [
+        "u99"
+      ],
+      "source": {
+        "book": "Texto escrito por la IA (Claude) para esta app",
+        "authors": "Claude (IA), a pedido del usuario",
+        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+      },
+      "intro_es": "Habla unos 2 minutos, sin leer. Usa el futuro (verrò, andrò, sarò, avrò), frases con «se + presente» y verbos como smettere di, cercare di, pensare a.",
+      "questions": [
+        {
+          "it": "Che cosa farai sabato prossimo?",
+          "es": "¿Qué harás el próximo sábado?",
+          "audio": "6b42fc40a07a"
+        },
+        {
+          "it": "Se piove, che cosa fai? E se c'è il sole?",
+          "es": "Si llueve, ¿qué haces? ¿Y si hay sol?",
+          "audio": "ca8b0f4723b8"
+        },
+        {
+          "it": "Chi vuoi invitare a cena e che cosa cucinerai?",
+          "es": "¿A quién quieres invitar a cenar y qué cocinarás?",
+          "audio": "b90ef0e3210f"
+        },
+        {
+          "it": "Che film o che serie ti piace? Quando la guardi?",
+          "es": "¿Qué película o serie te gusta? ¿Cuándo la ves?",
+          "audio": "2fe29e0fd3a5"
+        },
+        {
+          "it": "Da che cosa dipende il tuo fine settimana?",
+          "es": "¿De qué depende tu fin de semana?",
+          "audio": "7c665797ee54"
+        }
+      ],
+      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
+      "checklist_es": [
+        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
+        "No leí: hablé de corrido, aunque con pausas.",
+        "Cuidé lo que enseña este módulo: Futuro y condicional: la raíz; Verbos con preposición: smettere di, cercare di, pensare a; Vocabulario: cultura, medios y tecnología.",
+        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+      ]
+    },
+    {
+      "id": "ht_a2m09",
+      "title": "Viajar y alojarse",
+      "function_es": "Hablar de un viaje y resolver situaciones en la estación y el hotel",
+      "level": "A2",
+      "minutes": 2,
+      "after": [
+        "u105"
+      ],
+      "source": {
+        "book": "Texto escrito por la IA (Claude) para esta app",
+        "authors": "Claude (IA), a pedido del usuario",
+        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+      },
+      "intro_es": "Habla unos 2 minutos, sin leer. Usa «ci» de lugar (ci vado, ci sono stato), ci vuole / ci metto, y vocabulario de viaje y alojamiento (camera, binario, coincidenza, ritardo).",
+      "questions": [
+        {
+          "it": "Dove vuoi andare per le vacanze? Come ci vai?",
+          "es": "¿Adónde quieres ir de vacaciones? ¿Cómo vas?",
+          "audio": "f2f56ed12265"
+        },
+        {
+          "it": "Quanto tempo ci vuole per arrivarci?",
+          "es": "¿Cuánto tiempo se tarda en llegar?",
+          "audio": "98b7e2d77abf"
+        },
+        {
+          "it": "Che cosa dici alla reception quando arrivi in albergo?",
+          "es": "¿Qué dices en la recepción cuando llegas al hotel?",
+          "audio": "703418526a03"
+        },
+        {
+          "it": "Che cosa fai se perdi una coincidenza?",
+          "es": "¿Qué haces si pierdes una conexión?",
+          "audio": "54c7bc91f76c"
+        },
+        {
+          "it": "Che cosa dici quando rispondi al telefono?",
+          "es": "¿Qué dices cuando contestas el teléfono?",
+          "audio": "a85411b6073f"
+        }
+      ],
+      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
+      "checklist_es": [
+        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
+        "No leí: hablé de corrido, aunque con pausas.",
+        "Cuidé lo que enseña este módulo: Ci de lugar, ci vuole, ci metto; Falsos amigos II: ciudad, viaje y acciones; Vocabulario: viaje y alojamiento.",
+        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+      ]
+    },
+    {
+      "id": "ht_a2m04",
+      "title": "Le mie compere",
+      "function_es": "Contar qué compraste y qué hiciste con las cosas, usando pronombres.",
+      "level": "A2",
+      "minutes": 2,
+      "after": [
+        "u88"
+      ],
+      "source": {
+        "book": "Texto escrito por la IA (Claude) para esta app",
+        "authors": "Claude (IA), a pedido del usuario",
+        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+      },
+      "intro_es": "Cuenta en 2 minutos qué compraste esta semana, dónde lo guardaste y a quién se lo diste o escribiste. Responde en voz alta usando lo, la, li, le, gli o ne.",
+      "questions": [
+        {
+          "it": "Che cosa hai comprato questa settimana? Dove l'hai comprato?",
+          "es": "¿Qué compraste esta semana? ¿Dónde lo compraste?",
+          "audio": "5ed2ccc55f98"
+        },
+        {
+          "it": "Hai comprato anche frutta o verdura? Ne hai comprata molta?",
+          "es": "¿Compraste también fruta o verdura? ¿Compraste mucha?",
+          "audio": "dd722770f728"
+        },
+        {
+          "it": "Dove hai messo le cose? Le trovi facilmente?",
+          "es": "¿Dónde pusiste las cosas? ¿Las encuentras fácilmente?",
+          "audio": "cbafd6411cd1"
+        },
+        {
+          "it": "Hai visto un amico? Che cosa gli hai detto?",
+          "es": "¿Viste a un amigo? ¿Qué le dijiste?",
+          "audio": "8718fb69be53"
+        },
+        {
+          "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
+          "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
+          "audio": "4dc24fdf031f"
+        }
+      ],
+      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
+      "checklist_es": [
+        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
+        "No leí: hablé de corrido, aunque con pausas.",
+        "Cuidé lo que enseña este módulo: Lo/la/li/le o gli/le: el verbo decide; Sin «a» personal; El pronombre pegado: farlo, vederla.",
+        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+      ]
+    },
+    {
       "id": "ht_a2m05",
       "title": "Che cosa vorrei comprare",
       "function_es": "Describir algo que quieres comprar y compararlo con otra cosa.",
@@ -1488,6 +1650,52 @@
       ]
     },
     {
+      "id": "ht_a2m10",
+      "title": "Salud, opiniones y planes",
+      "function_es": "Hablar de un malestar simple y dar una opinión",
+      "level": "A2",
+      "minutes": 2,
+      "after": [
+        "u114"
+      ],
+      "source": {
+        "book": "Texto escrito por la IA (Claude) para esta app",
+        "authors": "Claude (IA), a pedido del usuario",
+        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+      },
+      "intro_es": "Habla unos 2 minutos, sin leer. Usa síntomas simples (mi fa male la gola, ho la febbre), opiniones sin congiuntivo (secondo me, credo di, penso di sì, sono d'accordo) y perché / quando / per + infinitivo.",
+      "questions": [
+        {
+          "it": "Come stai oggi? Hai qualche problema di salute?",
+          "es": "¿Cómo estás hoy? ¿Tienes algún problema de salud?",
+          "audio": "e1dc3c24707d"
+        },
+        {
+          "it": "Che cosa dici in farmacia se hai il raffreddore?",
+          "es": "¿Qué dices en la farmacia si estás resfriado?",
+          "audio": "65144b4d1c8f"
+        },
+        {
+          "it": "Che ne pensi di fare una gita il fine settimana?",
+          "es": "¿Qué piensas de hacer un paseo el fin de semana?",
+          "audio": "9e079e7caff0"
+        },
+        {
+          "it": "Con quale opinione sei d'accordo? Con quale no? Perché?",
+          "es": "¿Con qué opinión estás de acuerdo? ¿Con cuál no? ¿Por qué?",
+          "audio": "cd1df19f8d0a"
+        }
+      ],
+      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
+      "checklist_es": [
+        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
+        "No leí: hablé de corrido, aunque con pausas.",
+        "Cuidé lo que enseña este módulo: Opinar sin congiuntivo: secondo me, penso di sì; Perché: una palabra y con tilde (no «per che»); Saber o conocer: so nuotare, conosco Roma.",
+        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+      ]
+    },
+    {
       "id": "ht_a2m06",
       "title": "Trámites, casa y barrio",
       "function_es": "Describir tu barrio y hablar de trámites",
@@ -1535,154 +1743,6 @@
         "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
         "No leí: hablé de corrido, aunque con pausas.",
         "Cuidé lo que enseña este módulo: Situar: di fronte a, accanto a, in fondo a; Fechas, años y horarios; «Si» impersonal y carteles.",
-        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
-      ]
-    },
-    {
-      "id": "ht_a2m07",
-      "title": "Planes, invitaciones e hipótesis",
-      "function_es": "Hablar de planes y de qué haces según el tiempo",
-      "level": "A2",
-      "minutes": 2,
-      "after": [
-        "u99"
-      ],
-      "source": {
-        "book": "Texto escrito por la IA (Claude) para esta app",
-        "authors": "Claude (IA), a pedido del usuario",
-        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
-        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
-      },
-      "intro_es": "Habla unos 2 minutos, sin leer. Usa el futuro (verrò, andrò, sarò, avrò), frases con «se + presente» y verbos como smettere di, cercare di, pensare a.",
-      "questions": [
-        {
-          "it": "Che cosa farai sabato prossimo?",
-          "es": "¿Qué harás el próximo sábado?",
-          "audio": "6b42fc40a07a"
-        },
-        {
-          "it": "Se piove, che cosa fai? E se c'è il sole?",
-          "es": "Si llueve, ¿qué haces? ¿Y si hay sol?",
-          "audio": "ca8b0f4723b8"
-        },
-        {
-          "it": "Chi vuoi invitare a cena e che cosa cucinerai?",
-          "es": "¿A quién quieres invitar a cenar y qué cocinarás?",
-          "audio": "b90ef0e3210f"
-        },
-        {
-          "it": "Che film o che serie ti piace? Quando la guardi?",
-          "es": "¿Qué película o serie te gusta? ¿Cuándo la ves?",
-          "audio": "2fe29e0fd3a5"
-        },
-        {
-          "it": "Da che cosa dipende il tuo fine settimana?",
-          "es": "¿De qué depende tu fin de semana?",
-          "audio": "7c665797ee54"
-        }
-      ],
-      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
-      "checklist_es": [
-        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
-        "No leí: hablé de corrido, aunque con pausas.",
-        "Cuidé lo que enseña este módulo: Futuro y condicional: la raíz; Verbos con preposición: smettere di, cercare di, pensare a; Vocabulario: cultura, medios y tecnología.",
-        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
-      ]
-    },
-    {
-      "id": "ht_a2m10",
-      "title": "Salud, opiniones y planes",
-      "function_es": "Hablar de un malestar simple y dar una opinión",
-      "level": "A2",
-      "minutes": 2,
-      "after": [
-        "u107"
-      ],
-      "source": {
-        "book": "Texto escrito por la IA (Claude) para esta app",
-        "authors": "Claude (IA), a pedido del usuario",
-        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
-        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
-      },
-      "intro_es": "Habla unos 2 minutos, sin leer. Usa síntomas simples (mi fa male la gola, ho la febbre), opiniones sin congiuntivo (secondo me, credo di, penso di sì, sono d'accordo) y perché / quando / per + infinitivo.",
-      "questions": [
-        {
-          "it": "Come stai oggi? Hai qualche problema di salute?",
-          "es": "¿Cómo estás hoy? ¿Tienes algún problema de salud?",
-          "audio": "e1dc3c24707d"
-        },
-        {
-          "it": "Che cosa dici in farmacia se hai il raffreddore?",
-          "es": "¿Qué dices en la farmacia si estás resfriado?",
-          "audio": "65144b4d1c8f"
-        },
-        {
-          "it": "Che ne pensi di fare una gita il fine settimana?",
-          "es": "¿Qué piensas de hacer un paseo el fin de semana?",
-          "audio": "9e079e7caff0"
-        },
-        {
-          "it": "Con quale opinione sei d'accordo? Con quale no? Perché?",
-          "es": "¿Con qué opinión estás de acuerdo? ¿Con cuál no? ¿Por qué?",
-          "audio": "cd1df19f8d0a"
-        }
-      ],
-      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
-      "checklist_es": [
-        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
-        "No leí: hablé de corrido, aunque con pausas.",
-        "Cuidé lo que enseña este módulo: Opinar sin congiuntivo: secondo me, penso di sì; Perché, quando, per + infinitivo.",
-        "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
-      ]
-    },
-    {
-      "id": "ht_a2m09",
-      "title": "Viajar y alojarse",
-      "function_es": "Hablar de un viaje y resolver situaciones en la estación y el hotel",
-      "level": "A2",
-      "minutes": 2,
-      "after": [
-        "u105"
-      ],
-      "source": {
-        "book": "Texto escrito por la IA (Claude) para esta app",
-        "authors": "Claude (IA), a pedido del usuario",
-        "url": "https://github.com/nmsvd1979/italiano-contrastivo",
-        "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
-      },
-      "intro_es": "Habla unos 2 minutos, sin leer. Usa «ci» de lugar (ci vado, ci sono stato), ci vuole / ci metto, y vocabulario de viaje y alojamiento (camera, binario, coincidenza, ritardo).",
-      "questions": [
-        {
-          "it": "Dove vuoi andare per le vacanze? Come ci vai?",
-          "es": "¿Adónde quieres ir de vacaciones? ¿Cómo vas?",
-          "audio": "f2f56ed12265"
-        },
-        {
-          "it": "Quanto tempo ci vuole per arrivarci?",
-          "es": "¿Cuánto tiempo se tarda en llegar?",
-          "audio": "98b7e2d77abf"
-        },
-        {
-          "it": "Che cosa dici alla reception quando arrivi in albergo?",
-          "es": "¿Qué dices en la recepción cuando llegas al hotel?",
-          "audio": "703418526a03"
-        },
-        {
-          "it": "Che cosa fai se perdi una coincidenza?",
-          "es": "¿Qué haces si pierdes una conexión?",
-          "audio": "54c7bc91f76c"
-        },
-        {
-          "it": "Che cosa dici quando rispondi al telefono?",
-          "es": "¿Qué dices cuando contestas el teléfono?",
-          "audio": "a85411b6073f"
-        }
-      ],
-      "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
-      "checklist_es": [
-        "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
-        "No leí: hablé de corrido, aunque con pausas.",
-        "Cuidé lo que enseña este módulo: Ci de lugar, ci vuole, ci metto; Falsos amigos II: ciudad, viaje y acciones; Vocabulario: viaje y alojamiento.",
         "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
       ]
     }

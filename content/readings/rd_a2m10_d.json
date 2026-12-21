@@ -1,0 +1,119 @@
+{
+  "id": "rd_a2m10_d",
+  "title": "La mia esperienza di studio e di lavoro",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Entrevista de trabajo: contar qué estudiaste y qué trabajaste (passato prossimo e imperfetto). Lo escribe la IA.",
+  "sentences": [
+    {
+      "id": "rd_a2m10_d_00",
+      "it": "Mi parli un po' di lei. Dove ha studiato?",
+      "es": "Hábleme un poco de usted. ¿Dónde estudió?",
+      "speaker": "Responsabile"
+    },
+    {
+      "id": "rd_a2m10_d_01",
+      "it": "Ho studiato economia all'università di Bologna. Mi interessava molto la contabilità.",
+      "es": "Estudié economía en la universidad de Bolonia. Me interesaba mucho la contabilidad.",
+      "speaker": "Candidato"
+    },
+    {
+      "id": "rd_a2m10_d_02",
+      "it": "E ha già lavorato?",
+      "es": "¿Y ya ha trabajado?",
+      "speaker": "Responsabile"
+    },
+    {
+      "id": "rd_a2m10_d_03",
+      "it": "Sì, ho lavorato due anni in un negozio. Lavoravo il sabato.",
+      "es": "Sí, trabajé dos años en una tienda. Trabajaba los sábados.",
+      "speaker": "Candidato"
+    },
+    {
+      "id": "rd_a2m10_d_04",
+      "it": "Perché ha lasciato quel lavoro?",
+      "es": "¿Por qué dejó ese trabajo?",
+      "speaker": "Responsabile"
+    },
+    {
+      "id": "rd_a2m10_d_05",
+      "it": "Ho deciso di cambiare. Volevo un lavoro con più responsabilità.",
+      "es": "Decidí cambiar. Quería un trabajo con más responsabilidad.",
+      "speaker": "Candidato"
+    },
+    {
+      "id": "rd_a2m10_d_06",
+      "it": "Ha mai usato un computer per lavoro?",
+      "es": "¿Ha usado alguna vez una computadora para trabajar?",
+      "speaker": "Responsabile"
+    },
+    {
+      "id": "rd_a2m10_d_07",
+      "it": "Sì, ho usato un programma. Era difficile all'inizio.",
+      "es": "Sí, usé un programa. Al principio era difícil.",
+      "speaker": "Candidato"
+    },
+    {
+      "id": "rd_a2m10_d_08",
+      "it": "Molto bene. Quando può cominciare?",
+      "es": "Muy bien. ¿Cuándo puede empezar?",
+      "speaker": "Responsabile"
+    },
+    {
+      "id": "rd_a2m10_d_09",
+      "it": "Posso cominciare il primo marzo.",
+      "es": "Puedo empezar el primero de marzo.",
+      "speaker": "Candidato"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué estudió?",
+      "options": [
+        "Economía",
+        "Medicina",
+        "Arte"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cuánto tiempo trabajó en la tienda?",
+      "options": [
+        "Dos años",
+        "Dos meses",
+        "Diez años"
+      ],
+      "answer": 0,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Por qué dejó el trabajo?",
+      "options": [
+        "Quería más responsabilidad",
+        "Estaba enfermo",
+        "Lo despidieron"
+      ],
+      "answer": 0,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Cuándo puede empezar?",
+      "options": [
+        "El primero de marzo",
+        "Mañana",
+        "En abril"
+      ],
+      "answer": 0,
+      "evidence": 9
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

@@ -11777,6 +11777,131 @@
     ]
   },
   {
+    "id": "rd_a2m04_c",
+    "title": "Prenotare un tavolo al ristorante",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Para cuántas personas es la mesa?",
+        "options": [
+          "Para cuatro",
+          "Para dos",
+          "Para una"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿A qué hora reservan?",
+        "options": [
+          "A las nueve",
+          "A las ocho",
+          "A las diez"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué quiere saber el cliente sobre la carbonara?",
+        "options": [
+          "Si tiene precio",
+          "Si es vegetariana",
+          "Qué es y qué lleva"
+        ],
+        "answer": 2,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Qué plato pide el cliente?",
+        "options": [
+          "Pizza",
+          "Carbonara",
+          "Lasaña"
+        ],
+        "answer": 1,
+        "evidence": 7
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m04_c_00",
+        "it": "Buonasera! Avete prenotato?",
+        "es": "¡Buenas noches! ¿Tienen reserva?",
+        "speaker": "Cameriere",
+        "audio": "623739ff92cd"
+      },
+      {
+        "id": "rd_a2m04_c_01",
+        "it": "No, non abbiamo prenotato. Avete un tavolo per due, per favore?",
+        "es": "No, no reservamos. ¿Tienen una mesa para dos, por favor?",
+        "speaker": "Cliente",
+        "audio": "7db8c92d540e",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m04_c_02",
+        "it": "È tutto pieno. Alle nove si libera un tavolo. Va bene?",
+        "es": "Está todo lleno. A las nueve se libera una mesa. ¿Les va bien?",
+        "speaker": "Cameriere",
+        "audio": "cbe7c2c0b802"
+      },
+      {
+        "id": "rd_a2m04_c_03",
+        "it": "Sì, alle nove va benissimo. Aspettiamo. Siamo a nome Rossi.",
+        "es": "Sí, a las nueve está muy bien. Esperamos. A nombre de Rossi.",
+        "speaker": "Cliente",
+        "audio": "50851bfcfb21",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m04_c_04",
+        "it": "Perfetto. Intanto ecco il menù, così potete scegliere.",
+        "es": "Perfecto. Mientras tanto, aquí tienen la carta para elegir.",
+        "speaker": "Cameriere",
+        "audio": "30e439a5ab8f"
+      },
+      {
+        "id": "rd_a2m04_c_05",
+        "it": "Grazie. Cos'è la carbonara? Com'è fatta?",
+        "es": "Gracias. ¿Qué es la carbonara? ¿Qué lleva?",
+        "speaker": "Cliente",
+        "audio": "49738313a0ac",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m04_c_06",
+        "it": "Spaghetti con uova, guanciale e pecorino. È molto buono.",
+        "es": "Espaguetis con huevo, guanciale (carrillera de cerdo curada) y pecorino (queso de oveja). Es muy bueno.",
+        "speaker": "Cameriere",
+        "audio": "abef3600d92e"
+      },
+      {
+        "id": "rd_a2m04_c_07",
+        "it": "Allora la prendo. E da bere, un'acqua naturale.",
+        "es": "Entonces la pido. Y de beber, un agua sin gas.",
+        "speaker": "Cliente",
+        "audio": "efa2049444a1",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m04_c_08",
+        "it": "Benissimo. Un'acqua e una carbonara.",
+        "es": "Muy bien. Un agua y una carbonara.",
+        "speaker": "Cameriere",
+        "audio": "a93f15f8daef"
+      }
+    ]
+  },
+  {
     "id": "rd_a2m05_a",
     "title": "Quale scegli, questa o quella?",
     "level": "A2",
@@ -12039,6 +12164,146 @@
         "speaker": "Paolo",
         "audio": "c11368782ae8",
         "voice": 2
+      }
+    ]
+  },
+  {
+    "id": "rd_a2m05_c",
+    "title": "Cercare un appartamento",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cuántas habitaciones busca?",
+        "options": [
+          "Una",
+          "Dos",
+          "Tres"
+        ],
+        "answer": 1,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cuánto cuesta al mes?",
+        "options": [
+          "Ochocientos euros",
+          "Ochocientos mil euros",
+          "Ochenta euros"
+        ],
+        "answer": 0,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Cuándo van a verlo?",
+        "options": [
+          "Mañana a las diez",
+          "El lunes",
+          "Hoy a las cinco"
+        ],
+        "answer": 0,
+        "evidence": 8
+      },
+      {
+        "prompt_es": "¿En qué piso está?",
+        "options": [
+          "El primero",
+          "El tercero",
+          "El quinto"
+        ],
+        "answer": 1,
+        "evidence": 10
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m05_c_00",
+        "it": "Buongiorno! Cerca un appartamento?",
+        "es": "¡Buenos días! ¿Busca un departamento?",
+        "speaker": "Agente",
+        "audio": "309d238fb97c"
+      },
+      {
+        "id": "rd_a2m05_c_01",
+        "it": "Sì, cerco un appartamento più grande del mio, con due camere.",
+        "es": "Sí, busco un departamento más grande que el mío, con dos habitaciones.",
+        "speaker": "Cliente",
+        "audio": "985c651d56e0",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m05_c_02",
+        "it": "Ho un appartamento in centro. È più caro, ma è più luminoso.",
+        "es": "Tengo un departamento en el centro. Es más caro, pero es más luminoso.",
+        "speaker": "Agente",
+        "audio": "891c182bbec1"
+      },
+      {
+        "id": "rd_a2m05_c_03",
+        "it": "Quanto costa al mese?",
+        "es": "¿Cuánto cuesta al mes?",
+        "speaker": "Cliente",
+        "audio": "c76c9f56678f",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m05_c_04",
+        "it": "Ottocento euro, spese escluse.",
+        "es": "Ochocientos euros, gastos aparte.",
+        "speaker": "Agente",
+        "audio": "3c1a89ba5bca"
+      },
+      {
+        "id": "rd_a2m05_c_05",
+        "it": "È più di quello che pensavo. C'è un balcone?",
+        "es": "Es más de lo que pensaba. ¿Tiene balcón?",
+        "speaker": "Cliente",
+        "audio": "b362275412b3",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m05_c_06",
+        "it": "Sì, un balcone piccolo, ma molto bello. Vuole vedere l'appartamento?",
+        "es": "Sí, un balcón pequeño, pero muy bonito. ¿Quiere ver el departamento?",
+        "speaker": "Agente",
+        "audio": "67440ed4068d"
+      },
+      {
+        "id": "rd_a2m05_c_07",
+        "it": "Sì, volentieri. Quando possiamo andare?",
+        "es": "Sí, con gusto. ¿Cuándo podemos ir?",
+        "speaker": "Cliente",
+        "audio": "0571bf62fa5f",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m05_c_08",
+        "it": "Domani mattina alle dieci, va bene?",
+        "es": "Mañana por la mañana a las diez, ¿le parece bien?",
+        "speaker": "Agente",
+        "audio": "72c0cac17084"
+      },
+      {
+        "id": "rd_a2m05_c_09",
+        "it": "Perfetto. A che piano è?",
+        "es": "Perfecto. ¿En qué piso está?",
+        "speaker": "Cliente",
+        "audio": "f55e50d3c608",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m05_c_10",
+        "it": "Al terzo piano, con ascensore.",
+        "es": "En el tercer piso, con ascensor.",
+        "speaker": "Agente",
+        "audio": "a0ffdd7a19b5"
       }
     ]
   },
@@ -12489,6 +12754,235 @@
         "es": "Muchas gracias. ¡Hasta luego!",
         "speaker": "Marco",
         "audio": "28cca5950240"
+      }
+    ]
+  },
+  {
+    "id": "rd_a2m06_d",
+    "title": "Lasciare un messaggio in segreteria",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Para qué llama Anna?",
+        "options": [
+          "Por una cita médica",
+          "Por un trabajo",
+          "Por la fiesta del sábado"
+        ],
+        "answer": 2,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Qué tiene que hacer Luca?",
+        "options": [
+          "Ir a su casa",
+          "Escribirle un correo",
+          "Devolverle la llamada hoy"
+        ],
+        "answer": 2,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Qué quiere saber Anna?",
+        "options": [
+          "La hora de la fiesta",
+          "La dirección",
+          "El precio"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué día es la fiesta?",
+        "options": [
+          "El sábado",
+          "El lunes",
+          "Mañana"
+        ],
+        "answer": 0,
+        "evidence": 1
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m06_d_00",
+        "it": "Luca Bianchi non può rispondere. Lasci un messaggio dopo il segnale.",
+        "es": "Luca Bianchi no puede contestar. Deje un mensaje después de la señal.",
+        "speaker": "Voce registrata",
+        "audio": "7b10ae760f20"
+      },
+      {
+        "id": "rd_a2m06_d_01",
+        "it": "Ciao Luca, sono Anna. Ti chiamo per la festa di sabato.",
+        "es": "Hola, Luca, soy Anna. Te llamo por la fiesta del sábado.",
+        "speaker": "Anna",
+        "audio": "74a4be7104fd",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_d_02",
+        "it": "Puoi richiamarmi oggi, per favore? Il mio numero è 335 456 7890.",
+        "es": "¿Puedes devolverme la llamada hoy, por favor? Mi número es 335 456 7890.",
+        "speaker": "Anna",
+        "audio": "970f0e4d256a",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_d_03",
+        "it": "Ah, un'altra cosa: a che ora comincia la festa? Grazie, ciao!",
+        "es": "Ah, otra cosa: ¿a qué hora empieza la fiesta? ¡Gracias, chao!",
+        "speaker": "Anna",
+        "audio": "8fccdce291ec",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_d_04",
+        "it": "Messaggio registrato.",
+        "es": "Mensaje grabado.",
+        "speaker": "Voce registrata",
+        "audio": "d3ba39e3aed4"
+      }
+    ]
+  },
+  {
+    "id": "rd_a2m06_e",
+    "title": "Il certificato di residenza al comune",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué pide el cliente?",
+        "options": [
+          "Un permiso de trabajo",
+          "Un pasaporte",
+          "Un certificado de residencia"
+        ],
+        "answer": 2,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cuánto cuesta el timbre fiscal (marca da bollo)?",
+        "options": [
+          "Dieciséis euros",
+          "Sesenta euros",
+          "Seis euros"
+        ],
+        "answer": 0,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Dónde se compra?",
+        "options": [
+          "En la misma ventanilla",
+          "En el banco",
+          "En el estanco (tabaccheria)"
+        ],
+        "answer": 2,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Cuánto tarda el certificado?",
+        "options": [
+          "Pocos minutos",
+          "Tres días",
+          "Una semana"
+        ],
+        "answer": 0,
+        "evidence": 8
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m06_e_00",
+        "it": "Buongiorno, desidera?",
+        "es": "Buenos días, ¿en qué le puedo ayudar?",
+        "speaker": "Impiegata",
+        "audio": "303477cd4672"
+      },
+      {
+        "id": "rd_a2m06_e_01",
+        "it": "Buongiorno. Vorrei un certificato di residenza, per favore.",
+        "es": "Buenos días. Quisiera un certificado de residencia, por favor.",
+        "speaker": "Cliente",
+        "audio": "b2008e1f41d5",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_e_02",
+        "it": "Ha un documento d'identità?",
+        "es": "¿Tiene un documento de identidad?",
+        "speaker": "Impiegata",
+        "audio": "de05225fbf95"
+      },
+      {
+        "id": "rd_a2m06_e_03",
+        "it": "Sì, ecco la carta d'identità.",
+        "es": "Sí, aquí tiene mi carnet de identidad.",
+        "speaker": "Cliente",
+        "audio": "e491e6dce053",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_e_04",
+        "it": "Bene. Serve una marca da bollo da sedici euro.",
+        "es": "Bien. Hace falta un timbre fiscal de dieciséis euros.",
+        "speaker": "Impiegata",
+        "audio": "ea5512b620c9"
+      },
+      {
+        "id": "rd_a2m06_e_05",
+        "it": "Dove posso comprarla?",
+        "es": "¿Dónde puedo comprarlo?",
+        "speaker": "Cliente",
+        "audio": "51244f51dca8",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_e_06",
+        "it": "In tabaccheria, qui davanti. Poi torni da me.",
+        "es": "En el estanco, aquí enfrente. Después vuelva conmigo.",
+        "speaker": "Impiegata",
+        "audio": "6ae66875949d"
+      },
+      {
+        "id": "rd_a2m06_e_07",
+        "it": "Va bene. Quanto tempo ci vuole?",
+        "es": "Bien. ¿Cuánto tiempo tarda?",
+        "speaker": "Cliente",
+        "audio": "851225b8d280",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m06_e_08",
+        "it": "Pochi minuti. Il certificato è pronto subito.",
+        "es": "Pocos minutos. El certificado está listo enseguida.",
+        "speaker": "Impiegata",
+        "audio": "d2727e4968ba"
+      },
+      {
+        "id": "rd_a2m06_e_09",
+        "it": "Grazie mille, arrivederci.",
+        "es": "Muchas gracias, hasta luego.",
+        "speaker": "Cliente",
+        "audio": "5add8d75b089",
+        "voice": 2
       }
     ]
   },
@@ -14674,6 +15168,139 @@
         "es": "Eres muy amable. ¡Gracias!",
         "speaker": "Luca",
         "audio": "e4b038d5784e"
+      }
+    ]
+  },
+  {
+    "id": "rd_a2m10_d",
+    "title": "La mia esperienza di studio e di lavoro",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué estudió?",
+        "options": [
+          "Economía",
+          "Arte",
+          "Medicina"
+        ],
+        "answer": 0,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cuánto tiempo trabajó en la tienda?",
+        "options": [
+          "Dos años",
+          "Diez años",
+          "Dos meses"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Por qué dejó el trabajo?",
+        "options": [
+          "Lo despidieron",
+          "Estaba enfermo",
+          "Quería más responsabilidad"
+        ],
+        "answer": 2,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Cuándo puede empezar?",
+        "options": [
+          "Mañana",
+          "El primero de marzo",
+          "En abril"
+        ],
+        "answer": 1,
+        "evidence": 9
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m10_d_00",
+        "it": "Mi parli un po' di lei. Dove ha studiato?",
+        "es": "Hábleme un poco de usted. ¿Dónde estudió?",
+        "speaker": "Responsabile",
+        "audio": "99527d06d2c0"
+      },
+      {
+        "id": "rd_a2m10_d_01",
+        "it": "Ho studiato economia all'università di Bologna. Mi interessava molto la contabilità.",
+        "es": "Estudié economía en la universidad de Bolonia. Me interesaba mucho la contabilidad.",
+        "speaker": "Candidato",
+        "audio": "8e42cef02593",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_d_02",
+        "it": "E ha già lavorato?",
+        "es": "¿Y ya ha trabajado?",
+        "speaker": "Responsabile",
+        "audio": "873319ade8f4"
+      },
+      {
+        "id": "rd_a2m10_d_03",
+        "it": "Sì, ho lavorato due anni in un negozio. Lavoravo il sabato.",
+        "es": "Sí, trabajé dos años en una tienda. Trabajaba los sábados.",
+        "speaker": "Candidato",
+        "audio": "790f6fc24fae",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_d_04",
+        "it": "Perché ha lasciato quel lavoro?",
+        "es": "¿Por qué dejó ese trabajo?",
+        "speaker": "Responsabile",
+        "audio": "a280874ba273"
+      },
+      {
+        "id": "rd_a2m10_d_05",
+        "it": "Ho deciso di cambiare. Volevo un lavoro con più responsabilità.",
+        "es": "Decidí cambiar. Quería un trabajo con más responsabilidad.",
+        "speaker": "Candidato",
+        "audio": "5f3017c35565",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_d_06",
+        "it": "Ha mai usato un computer per lavoro?",
+        "es": "¿Ha usado alguna vez una computadora para trabajar?",
+        "speaker": "Responsabile",
+        "audio": "9517b61a6a38"
+      },
+      {
+        "id": "rd_a2m10_d_07",
+        "it": "Sì, ho usato un programma. Era difficile all'inizio.",
+        "es": "Sí, usé un programa. Al principio era difícil.",
+        "speaker": "Candidato",
+        "audio": "c6cb9e0963b5",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_d_08",
+        "it": "Molto bene. Quando può cominciare?",
+        "es": "Muy bien. ¿Cuándo puede empezar?",
+        "speaker": "Responsabile",
+        "audio": "dd29c159614d"
+      },
+      {
+        "id": "rd_a2m10_d_09",
+        "it": "Posso cominciare il primo marzo.",
+        "es": "Puedo empezar el primero de marzo.",
+        "speaker": "Candidato",
+        "audio": "47d8d126d096",
+        "voice": 2
       }
     ]
   },

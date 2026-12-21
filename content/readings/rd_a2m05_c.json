@@ -1,0 +1,125 @@
+{
+  "id": "rd_a2m05_c",
+  "title": "Cercare un appartamento",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Buscar piso: comparar («più grande di», «più caro, ma più luminoso») y preguntar precio, horario y piso. Lo escribe la IA.",
+  "sentences": [
+    {
+      "id": "rd_a2m05_c_00",
+      "it": "Buongiorno! Cerca un appartamento?",
+      "es": "¡Buenos días! ¿Busca un departamento?",
+      "speaker": "Agente"
+    },
+    {
+      "id": "rd_a2m05_c_01",
+      "it": "Sì, cerco un appartamento più grande del mio, con due camere.",
+      "es": "Sí, busco un departamento más grande que el mío, con dos habitaciones.",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m05_c_02",
+      "it": "Ho un appartamento in centro. È più caro, ma è più luminoso.",
+      "es": "Tengo un departamento en el centro. Es más caro, pero es más luminoso.",
+      "speaker": "Agente"
+    },
+    {
+      "id": "rd_a2m05_c_03",
+      "it": "Quanto costa al mese?",
+      "es": "¿Cuánto cuesta al mes?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m05_c_04",
+      "it": "Ottocento euro, spese escluse.",
+      "es": "Ochocientos euros, gastos aparte.",
+      "speaker": "Agente"
+    },
+    {
+      "id": "rd_a2m05_c_05",
+      "it": "È più di quello che pensavo. C'è un balcone?",
+      "es": "Es más de lo que pensaba. ¿Tiene balcón?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m05_c_06",
+      "it": "Sì, un balcone piccolo, ma molto bello. Vuole vedere l'appartamento?",
+      "es": "Sí, un balcón pequeño, pero muy bonito. ¿Quiere ver el departamento?",
+      "speaker": "Agente"
+    },
+    {
+      "id": "rd_a2m05_c_07",
+      "it": "Sì, volentieri. Quando possiamo andare?",
+      "es": "Sí, con gusto. ¿Cuándo podemos ir?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m05_c_08",
+      "it": "Domani mattina alle dieci, va bene?",
+      "es": "Mañana por la mañana a las diez, ¿le parece bien?",
+      "speaker": "Agente"
+    },
+    {
+      "id": "rd_a2m05_c_09",
+      "it": "Perfetto. A che piano è?",
+      "es": "Perfecto. ¿En qué piso está?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m05_c_10",
+      "it": "Al terzo piano, con ascensore.",
+      "es": "En el tercer piso, con ascensor.",
+      "speaker": "Agente"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cuántas habitaciones busca?",
+      "options": [
+        "Una",
+        "Dos",
+        "Tres"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cuánto cuesta al mes?",
+      "options": [
+        "Ochocientos euros",
+        "Ochenta euros",
+        "Ochocientos mil euros"
+      ],
+      "answer": 0,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Cuándo van a verlo?",
+      "options": [
+        "Mañana a las diez",
+        "Hoy a las cinco",
+        "El lunes"
+      ],
+      "answer": 0,
+      "evidence": 8
+    },
+    {
+      "prompt_es": "¿En qué piso está?",
+      "options": [
+        "El primero",
+        "El tercero",
+        "El quinto"
+      ],
+      "answer": 1,
+      "evidence": 10
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

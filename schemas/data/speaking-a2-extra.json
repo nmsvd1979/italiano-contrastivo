@@ -59,6 +59,56 @@
    "to": 10,
    "goal_es": "Preguntar a una colega a qué hora termina, contar un problema con la computadora, aceptar su ayuda y preguntar por la impresora.",
    "module": "a2m10"
+  },
+  {
+   "id": "rp_a2m04_c",
+   "title": "Reservar una mesa y pedir un plato",
+   "function_es": "Reservar una mesa, preguntar cómo es un plato y pedirlo.",
+   "reading": "rd_a2m04_c",
+   "from": 0,
+   "to": 8,
+   "goal_es": "Pide una mesa para dos a las nueve, reserva a nombre propio, pregunta qué es la carbonara y pídela.",
+   "module": "a2m04"
+  },
+  {
+   "id": "rp_a2m06_d",
+   "title": "Dejar un mensaje en un contestador",
+   "function_es": "Dejar un mensaje en un contestador automático.",
+   "reading": "rd_a2m06_d",
+   "from": 0,
+   "to": 4,
+   "goal_es": "Llama a Luca, di quién eres, por qué llamas, tu número y pregunta a qué hora es la fiesta.",
+   "module": "a2m06"
+  },
+  {
+   "id": "rp_a2m06_e",
+   "title": "Pedir un certificado en el comune",
+   "function_es": "Hacer un trámite en el comune: pedir un documento.",
+   "reading": "rd_a2m06_e",
+   "from": 0,
+   "to": 9,
+   "goal_es": "Pide un certificado de residencia, pregunta qué hace falta, dónde se compra el timbre y cuánto tarda.",
+   "module": "a2m06"
+  },
+  {
+   "id": "rp_a2m10_d",
+   "title": "Mi experiencia de estudio y de trabajo",
+   "function_es": "Hablar de experiencias de estudio y de trabajo.",
+   "reading": "rd_a2m10_d",
+   "from": 0,
+   "to": 9,
+   "goal_es": "Responde a la entrevista: qué estudiaste, dónde trabajaste, por qué cambiaste y cuándo puedes empezar.",
+   "module": "a2m10"
+  },
+  {
+   "id": "rp_a2m05_c",
+   "title": "Buscar un piso",
+   "function_es": "Comparar pisos y pedir precio, visita y piso.",
+   "reading": "rd_a2m05_c",
+   "from": 0,
+   "to": 10,
+   "goal_es": "Pregunta por un piso más grande, compara con el otro, pregunta el precio y cuándo puedes verlo.",
+   "module": "a2m05"
   }
  ],
  "tasks": [

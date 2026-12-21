@@ -3809,20 +3809,17 @@
    "text_es": "Hablar de experiencias de estudio y de trabajo",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m10",
    "refs": {
     "readings": [
      "rd_miastoria"
+    ],
+    "roleplays": [
+     "rp_a2m10_d"
     ]
    },
-   "planned": {
-    "tasks": [
-     "ht_lavoro2"
-    ]
-   },
-   "gap_es": "Solo se lee en la entrada de a2m10; ningún juego de rol ni tarea obliga a hablar de estudios o experiencia laboral.",
-   "how_es": "Se produce en los juegos de rol y tareas planificados del módulo."
+   "how_es": "rp_a2m10_d (rd_a2m10_d): entrevista sobre estudios y trabajo con passato prossimo e imperfetto. Texto escrito por la IA, needs_review."
   },
   {
    "id": "f05",
@@ -4045,21 +4042,18 @@
    "text_es": "Reservar una mesa, pedir un plato y preguntar cómo es un plato",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m04",
    "refs": {
     "readings": [
      "rd_ristorante",
      "ls_a2m04"
-    ]
-   },
-   "planned": {
+    ],
     "roleplays": [
-     "rp_lo_prendo"
+     "rp_a2m04_c"
     ]
    },
-   "gap_es": "La mesa y el plato solo se leen y escuchan; ningún juego de rol ni tarea obliga a reservar o pedir en un restaurante.",
-   "how_es": "Se produce en los juegos de rol y tareas planificados del módulo."
+   "how_es": "rp_a2m04_c (rd_a2m04_c): reservar una mesa, pedir un plato y preguntar cómo es. Texto escrito por la IA, needs_review."
   },
   {
    "id": "f14",
@@ -4247,16 +4241,14 @@
    "text_es": "Dejar un mensaje en un contestador",
    "scope": "O",
    "origen": "oficial",
-   "status": "gap",
+   "status": "covered",
    "module": "a2m06",
-   "refs": {},
-   "planned": {
-    "tasks": [
-     "ht_pratica"
+   "refs": {
+    "roleplays": [
+     "rp_a2m06_d"
     ]
    },
-   "gap_es": "No hay mensaje de contestador ni ejercicio de dejar un mensaje en una contestadora.",
-   "how_es": "Se produce en los juegos de rol y tareas planificados del módulo."
+   "how_es": "rp_a2m06_d (rd_a2m06_d): dejar un mensaje en un contestador. Texto escrito por la IA, needs_review."
   },
   {
    "id": "f22",
@@ -4288,26 +4280,20 @@
    "text_es": "Hacer un trámite en una oficina pública (comune, anagrafe, questura): pedir un documento",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m06",
    "refs": {
     "readings": [
      "doc_a2m06_modulo"
     ],
     "roleplays": [
-     "rp_a2m06_b"
+     "rp_a2m06_e"
     ]
    },
    "capsulas": [
     "a2c25"
    ],
-   "planned": {
-    "roleplays": [
-     "rp_comune"
-    ]
-   },
-   "gap_es": "Solo hay oficina de correos y ventanilla; faltan trámites de comune, anagrafe o questura y pedir un documento.",
-   "how_es": "Se produce en los juegos de rol y tareas planificados del módulo."
+   "how_es": "rp_a2m06_e (rd_a2m06_e): pedir un certificado en el comune y qué documentos traer. Texto escrito por la IA, needs_review."
   },
   {
    "id": "f24",

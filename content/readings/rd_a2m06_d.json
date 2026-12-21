@@ -1,0 +1,89 @@
+{
+  "id": "rd_a2m06_d",
+  "title": "Lasciare un messaggio in segreteria",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Dejar un mensaje en un contestador: quién eres, por qué llamas, tu número y qué necesitas. Lo escribe la IA.",
+  "sentences": [
+    {
+      "id": "rd_a2m06_d_00",
+      "it": "Luca Bianchi non può rispondere. Lasci un messaggio dopo il segnale.",
+      "es": "Luca Bianchi no puede contestar. Deje un mensaje después de la señal.",
+      "speaker": "Voce registrata"
+    },
+    {
+      "id": "rd_a2m06_d_01",
+      "it": "Ciao Luca, sono Anna. Ti chiamo per la festa di sabato.",
+      "es": "Hola, Luca, soy Anna. Te llamo por la fiesta del sábado.",
+      "speaker": "Anna"
+    },
+    {
+      "id": "rd_a2m06_d_02",
+      "it": "Puoi richiamarmi oggi, per favore? Il mio numero è 335 456 7890.",
+      "es": "¿Puedes devolverme la llamada hoy, por favor? Mi número es 335 456 7890.",
+      "speaker": "Anna"
+    },
+    {
+      "id": "rd_a2m06_d_03",
+      "it": "Ah, un'altra cosa: a che ora comincia la festa? Grazie, ciao!",
+      "es": "Ah, otra cosa: ¿a qué hora empieza la fiesta? ¡Gracias, chao!",
+      "speaker": "Anna"
+    },
+    {
+      "id": "rd_a2m06_d_04",
+      "it": "Messaggio registrato.",
+      "es": "Mensaje grabado.",
+      "speaker": "Voce registrata"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Para qué llama Anna?",
+      "options": [
+        "Por la fiesta del sábado",
+        "Por un trabajo",
+        "Por una cita médica"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Qué tiene que hacer Luca?",
+      "options": [
+        "Devolverle la llamada hoy",
+        "Escribirle un correo",
+        "Ir a su casa"
+      ],
+      "answer": 0,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Qué quiere saber Anna?",
+      "options": [
+        "El precio",
+        "La hora de la fiesta",
+        "La dirección"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Qué día es la fiesta?",
+      "options": [
+        "El sábado",
+        "Mañana",
+        "El lunes"
+      ],
+      "answer": 0,
+      "evidence": 1
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

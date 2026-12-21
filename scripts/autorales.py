@@ -1028,6 +1028,96 @@ RESPUESTAS_HABLA = {
 }
 
 
+# Juegos de rol de A2 que faltaban en el programa PLIDA (plan 2026-12-21, f13, f21, f23, f04 y vivienda). Texto propio de la IA:
+# nace needs_review y la interfaz lo declara. El nivel se pasa en extra porque dialog() fija A1 por defecto.
+A2 = {"level": "A2"}
+JUEGOS_ROL_A2 = [
+    dialog("rd_a2m04_c", "Prenotare un tavolo al ristorante", [
+        ("Cameriere", "Buonasera! Avete prenotato?", "¡Buenas noches! ¿Tienen reserva?"),
+        ("Cliente", "No, non abbiamo prenotato. Avete un tavolo per due, per favore?", "No, no reservamos. ¿Tienen una mesa para dos, por favor?"),
+        ("Cameriere", "È tutto pieno. Alle nove si libera un tavolo. Va bene?", "Está todo lleno. A las nueve se libera una mesa. ¿Les va bien?"),
+        ("Cliente", "Sì, alle nove va benissimo. Aspettiamo. Siamo a nome Rossi.", "Sí, a las nueve está muy bien. Esperamos. A nombre de Rossi."),
+        ("Cameriere", "Perfetto. Intanto ecco il menù, così potete scegliere.", "Perfecto. Mientras tanto, aquí tienen la carta para elegir."),
+        ("Cliente", "Grazie. Cos'è la carbonara? Com'è fatta?", "Gracias. ¿Qué es la carbonara? ¿Qué lleva?"),
+        ("Cameriere", "Spaghetti con uova, guanciale e pecorino. È molto buono.", "Espaguetis con huevo, guanciale (carrillera de cerdo curada) y pecorino (queso de oveja). Es muy bueno."),
+        ("Cliente", "Allora la prendo. E da bere, un'acqua naturale.", "Entonces la pido. Y de beber, un agua sin gas."),
+        ("Cameriere", "Benissimo. Un'acqua e una carbonara.", "Muy bien. Un agua y una carbonara."),
+    ], [
+        ("¿Para cuántas personas es la mesa?", ["Para una", "Para dos", "Para cuatro"], 1, 1),
+        ("¿A qué hora reservan?", ["A las ocho", "A las nueve", "A las diez"], 1, 3),
+        ("¿Qué quiere saber el cliente sobre la carbonara?", ["Si tiene precio", "Qué es y qué lleva", "Si es vegetariana"], 1, 5),
+        ("¿Qué plato pide el cliente?", ["Pizza", "Carbonara", "Lasaña"], 1, 7),
+    ], "Reservar una mesa, preguntar cómo es un plato y pedirlo. Usa «la prendo» (el pronombre antes del verbo).", **A2),
+    dialog("rd_a2m06_d", "Lasciare un messaggio in segreteria", [
+        ("Voce registrata", "Luca Bianchi non può rispondere. Lasci un messaggio dopo il segnale.", "Luca Bianchi no puede contestar. Deje un mensaje después de la señal."),
+        ("Anna", "Ciao Luca, sono Anna. Ti chiamo per la festa di sabato.", "Hola, Luca, soy Anna. Te llamo por la fiesta del sábado."),
+        ("Anna", "Puoi richiamarmi oggi, per favore? Il mio numero è 335 456 7890.", "¿Puedes devolverme la llamada hoy, por favor? Mi número es 335 456 7890."),
+        ("Anna", "Ah, un'altra cosa: a che ora comincia la festa? Grazie, ciao!", "Ah, otra cosa: ¿a qué hora empieza la fiesta? ¡Gracias, chao!"),
+        ("Voce registrata", "Messaggio registrato.", "Mensaje grabado."),
+    ], [
+        ("¿Para qué llama Anna?", ["Por la fiesta del sábado", "Por un trabajo", "Por una cita médica"], 0, 1),
+        ("¿Qué tiene que hacer Luca?", ["Devolverle la llamada hoy", "Escribirle un correo", "Ir a su casa"], 0, 2),
+        ("¿Qué quiere saber Anna?", ["El precio", "La hora de la fiesta", "La dirección"], 1, 3),
+        ("¿Qué día es la fiesta?", ["El sábado", "Mañana", "El lunes"], 0, 1),
+    ], "Dejar un mensaje en un contestador: quién eres, por qué llamas, tu número y qué necesitas. Lo escribe la IA.", **A2),
+    dialog("rd_a2m06_e", "Il certificato di residenza al comune", [
+        ("Impiegata", "Buongiorno, desidera?", "Buenos días, ¿en qué le puedo ayudar?"),
+        ("Cliente", "Buongiorno. Vorrei un certificato di residenza, per favore.", "Buenos días. Quisiera un certificado de residencia, por favor."),
+        ("Impiegata", "Ha un documento d'identità?", "¿Tiene un documento de identidad?"),
+        ("Cliente", "Sì, ecco la carta d'identità.", "Sí, aquí tiene mi carnet de identidad."),
+        ("Impiegata", "Bene. Serve una marca da bollo da sedici euro.", "Bien. Hace falta un timbre fiscal de dieciséis euros."),
+        ("Cliente", "Dove posso comprarla?", "¿Dónde puedo comprarlo?"),
+        ("Impiegata", "In tabaccheria, qui davanti. Poi torni da me.", "En el estanco, aquí enfrente. Después vuelva conmigo."),
+        ("Cliente", "Va bene. Quanto tempo ci vuole?", "Bien. ¿Cuánto tiempo tarda?"),
+        ("Impiegata", "Pochi minuti. Il certificato è pronto subito.", "Pocos minutos. El certificado está listo enseguida."),
+        ("Cliente", "Grazie mille, arrivederci.", "Muchas gracias, hasta luego."),
+    ], [
+        ("¿Qué pide el cliente?", ["Un certificado de residencia", "Un pasaporte", "Un permiso de trabajo"], 0, 1),
+        ("¿Cuánto cuesta el timbre fiscal (marca da bollo)?", ["Dieciséis euros", "Seis euros", "Sesenta euros"], 0, 4),
+        ("¿Dónde se compra?", ["En el estanco (tabaccheria)", "En el banco", "En la misma ventanilla"], 0, 6),
+        ("¿Cuánto tarda el certificado?", ["Pocos minutos", "Tres días", "Una semana"], 0, 8),
+    ], "Hacer un trámite en el comune: pedir un documento, saber qué hace falta (identidad, marca da bollo) y cuánto tarda. En la ventanilla el certificado se entrega en el momento y lleva un timbre de 16 €; en línea (ANPR) es gratis. Lo escribe la IA.", **A2),
+]
+JUEGOS_ROL_A2 += [
+    dialog("rd_a2m10_d", "La mia esperienza di studio e di lavoro", [
+        ("Responsabile", "Mi parli un po' di lei. Dove ha studiato?", "Hábleme un poco de usted. ¿Dónde estudió?"),
+        ("Candidato", "Ho studiato economia all'università di Bologna. Mi interessava molto la contabilità.", "Estudié economía en la universidad de Bolonia. Me interesaba mucho la contabilidad."),
+        ("Responsabile", "E ha già lavorato?", "¿Y ya ha trabajado?"),
+        ("Candidato", "Sì, ho lavorato due anni in un negozio. Lavoravo il sabato.", "Sí, trabajé dos años en una tienda. Trabajaba los sábados."),
+        ("Responsabile", "Perché ha lasciato quel lavoro?", "¿Por qué dejó ese trabajo?"),
+        ("Candidato", "Ho deciso di cambiare. Volevo un lavoro con più responsabilità.", "Decidí cambiar. Quería un trabajo con más responsabilidad."),
+        ("Responsabile", "Ha mai usato un computer per lavoro?", "¿Ha usado alguna vez una computadora para trabajar?"),
+        ("Candidato", "Sì, ho usato un programma. Era difficile all'inizio.", "Sí, usé un programa. Al principio era difícil."),
+        ("Responsabile", "Molto bene. Quando può cominciare?", "Muy bien. ¿Cuándo puede empezar?"),
+        ("Candidato", "Posso cominciare il primo marzo.", "Puedo empezar el primero de marzo."),
+    ], [
+        ("¿Qué estudió?", ["Economía", "Medicina", "Arte"], 0, 1),
+        ("¿Cuánto tiempo trabajó en la tienda?", ["Dos años", "Dos meses", "Diez años"], 0, 3),
+        ("¿Por qué dejó el trabajo?", ["Quería más responsabilidad", "Estaba enfermo", "Lo despidieron"], 0, 5),
+        ("¿Cuándo puede empezar?", ["El primero de marzo", "Mañana", "En abril"], 0, 9),
+    ], "Entrevista de trabajo: contar qué estudiaste y qué trabajaste (passato prossimo e imperfetto). Lo escribe la IA.", **A2),
+    dialog("rd_a2m05_c", "Cercare un appartamento", [
+        ("Agente", "Buongiorno! Cerca un appartamento?", "¡Buenos días! ¿Busca un departamento?"),
+        ("Cliente", "Sì, cerco un appartamento più grande del mio, con due camere.", "Sí, busco un departamento más grande que el mío, con dos habitaciones."),
+        ("Agente", "Ho un appartamento in centro. È più caro, ma è più luminoso.", "Tengo un departamento en el centro. Es más caro, pero es más luminoso."),
+        ("Cliente", "Quanto costa al mese?", "¿Cuánto cuesta al mes?"),
+        ("Agente", "Ottocento euro, spese escluse.", "Ochocientos euros, gastos aparte."),
+        ("Cliente", "È più di quello che pensavo. C'è un balcone?", "Es más de lo que pensaba. ¿Tiene balcón?"),
+        ("Agente", "Sì, un balcone piccolo, ma molto bello. Vuole vedere l'appartamento?", "Sí, un balcón pequeño, pero muy bonito. ¿Quiere ver el departamento?"),
+        ("Cliente", "Sì, volentieri. Quando possiamo andare?", "Sí, con gusto. ¿Cuándo podemos ir?"),
+        ("Agente", "Domani mattina alle dieci, va bene?", "Mañana por la mañana a las diez, ¿le parece bien?"),
+        ("Cliente", "Perfetto. A che piano è?", "Perfecto. ¿En qué piso está?"),
+        ("Agente", "Al terzo piano, con ascensore.", "En el tercer piso, con ascensor."),
+    ], [
+        ("¿Cuántas habitaciones busca?", ["Una", "Dos", "Tres"], 1, 1),
+        ("¿Cuánto cuesta al mes?", ["Ochocientos euros", "Ochenta euros", "Ochocientos mil euros"], 0, 4),
+        ("¿Cuándo van a verlo?", ["Mañana a las diez", "Hoy a las cinco", "El lunes"], 0, 8),
+        ("¿En qué piso está?", ["El primero", "El tercero", "El quinto"], 1, 10),
+    ], "Buscar piso: comparar («più grande di», «più caro, ma più luminoso») y preguntar precio, horario y piso. Lo escribe la IA.", **A2),
+]
+ITEMS += JUEGOS_ROL_A2
+
+
 def escribir_respuestas() -> None:
     """Escribe web/public/content/speaking_answers.json; corre después de `pipeline readings`, que genera el banco de preguntas."""
     root = OUT.parents[1]

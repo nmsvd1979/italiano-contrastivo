@@ -113,6 +113,10 @@
 "n": "agua → acqua",
 "r": "otro"
 },
+"acustico": {
+"g": "acústico/a (tono de señal)",
+"k": "transparente"
+},
 "ad": {
 "g": "a (ante vocal)",
 "k": "transparente"
@@ -1105,6 +1109,10 @@
 "g": "cuenta (de luz, gas)",
 "k": "opaca"
 },
+"bollo": {
+"g": "timbre, sello (marca da bollo: timbre fiscal)",
+"k": "opaca"
+},
 "bologna": {
 "g": "Bolonia",
 "k": "transparente"
@@ -1401,6 +1409,10 @@
 "g": "cara (de precio)",
 "k": "transparente"
 },
+"carbonara": {
+"g": "carbonara",
+"k": "transparente"
+},
 "carciofo": {
 "g": "alcachofa",
 "k": "opaca"
@@ -1537,6 +1549,10 @@
 "k": "opaca",
 "n": "Parece 'cerco' (asedio/cerca) pero significa busco"
 },
+"certificato": {
+"g": "certificado",
+"k": "transparente"
+},
 "certo": {
 "g": "claro, por supuesto",
 "k": "regular",
@@ -1573,6 +1589,10 @@
 "g": "llamarla",
 "k": "regular",
 "r": "ll-chi"
+},
+"chiamata": {
+"g": "llamada",
+"k": "opaca"
 },
 "chiamato": {
 "g": "llamado",
@@ -1785,6 +1805,10 @@
 "g": "clientes",
 "k": "transparente"
 },
+"codice": {
+"g": "código",
+"k": "transparente"
+},
 "cognome": {
 "g": "apellido",
 "k": "opaca"
@@ -1844,6 +1868,10 @@
 "comincia": {
 "g": "comienza",
 "k": "transparente"
+},
+"cominciare": {
+"g": "empezar",
+"k": "opaca"
 },
 "cominciata": {
 "g": "comenzada",
@@ -2044,6 +2072,10 @@
 "g": "cuenta",
 "k": "regular",
 "r": "ue-o"
+},
+"contabilità": {
+"g": "contabilidad",
+"k": "transparente"
 },
 "contanti": {
 "g": "efectivo",
@@ -2866,6 +2898,10 @@
 "g": "sales",
 "k": "opaca"
 },
+"escluse": {
+"g": "excluidas",
+"k": "opaca"
+},
 "esco": {
 "g": "salgo",
 "k": "opaca"
@@ -3067,6 +3103,10 @@
 "g": "hacen / hagan",
 "k": "opaca"
 },
+"fatta": {
+"g": "hecha",
+"k": "opaca"
+},
 "fatto": {
 "g": "hizo / hecho",
 "k": "opaca"
@@ -3205,6 +3245,10 @@
 },
 "firmare": {
 "g": "firmar",
+"k": "transparente"
+},
+"fiscale": {
+"g": "fiscal",
 "k": "transparente"
 },
 "fluente": {
@@ -3630,6 +3674,10 @@
 "g": "gratis",
 "k": "transparente"
 },
+"gratuito": {
+"g": "gratuito",
+"k": "transparente"
+},
 "grave": {
 "g": "grave",
 "k": "transparente"
@@ -3654,6 +3702,10 @@
 },
 "guadagnare": {
 "g": "ganar (dinero)",
+"k": "opaca"
+},
+"guanciale": {
+"g": "papada curada (guanciale)",
 "k": "opaca"
 },
 "guarda": {
@@ -3863,6 +3915,10 @@
 "g": "empiezan",
 "k": "transparente"
 },
+"inizio": {
+"g": "principio",
+"k": "opaca"
+},
 "innaffiare": {
 "g": "regar",
 "k": "opaca"
@@ -3903,6 +3959,10 @@
 },
 "interessanti": {
 "g": "interesantes",
+"k": "transparente"
+},
+"interessava": {
+"g": "interesaba",
 "k": "transparente"
 },
 "interesse": {
@@ -4297,6 +4357,10 @@
 "g": "él",
 "k": "opaca"
 },
+"luminoso": {
+"g": "luminoso",
+"k": "transparente"
+},
 "lunedì": {
 "g": "lunes",
 "k": "regular",
@@ -4477,6 +4541,10 @@
 "manzo": {
 "g": "vaca (carne de vaca)",
 "k": "opaca"
+},
+"marca": {
+"g": "marca; marca da bollo: timbre fiscal",
+"k": "transparente"
 },
 "marco": {
 "g": "nombre propio",
@@ -5290,6 +5358,10 @@
 "n": "octubre → ottobre",
 "r": "otro"
 },
+"ottocento": {
+"g": "ochocientos",
+"k": "opaca"
+},
 "ovunque": {
 "g": "dondequiera",
 "k": "opaca"
@@ -5664,6 +5736,10 @@
 "k": "opaca",
 "n": "falso amigo: «che peccato» es «qué lástima»"
 },
+"pecorino": {
+"g": "queso pecorino",
+"k": "opaca"
+},
 "pedalavo": {
 "g": "pedaleaba",
 "k": "transparente"
@@ -5675,6 +5751,10 @@
 "pensato": {
 "g": "pensado",
 "k": "transparente"
+},
+"pensavo": {
+"g": "pensaba",
+"k": "opaca"
 },
 "penserò": {
 "g": "pensaré",
@@ -5837,6 +5917,10 @@
 "g": "platos",
 "k": "regular",
 "r": "pl-pi"
+},
+"piatto": {
+"g": "plato",
+"k": "opaca"
 },
 "piazza": {
 "g": "plaza",
@@ -6208,6 +6292,10 @@
 },
 "prenotazione": {
 "g": "reserva",
+"k": "opaca"
+},
+"prenotiamo": {
+"g": "reservamos",
 "k": "opaca"
 },
 "prenoto": {
@@ -6690,6 +6778,10 @@
 "g": "región",
 "k": "transparente"
 },
+"registrato": {
+"g": "grabado/a, registrado/a",
+"k": "transparente"
+},
 "regolarmente": {
 "g": "regularmente",
 "k": "transparente"
@@ -6698,8 +6790,16 @@
 "g": "reglas",
 "k": "transparente"
 },
+"residenza": {
+"g": "residencia",
+"k": "transparente"
+},
 "resistere": {
 "g": "resistir",
+"k": "transparente"
+},
+"responsabilità": {
+"g": "responsabilidad",
 "k": "transparente"
 },
 "restare": {
@@ -6754,8 +6854,16 @@
 "g": "recibo",
 "k": "opaca"
 },
+"ricevuto": {
+"g": "recibido",
+"k": "transparente"
+},
 "richiama": {
 "g": "vuelve a llamar",
+"k": "opaca"
+},
+"richiamarmi": {
+"g": "devolverme la llamada",
 "k": "opaca"
 },
 "richiamata": {
@@ -6859,6 +6967,10 @@
 "g": "responde",
 "k": "transparente"
 },
+"rispondere": {
+"g": "responder",
+"k": "transparente"
+},
 "rispondevi": {
 "g": "respondías",
 "k": "transparente"
@@ -6900,6 +7012,10 @@
 "g": "retirar / recoger",
 "k": "opaca"
 },
+"ritirarlo": {
+"g": "retirarlo",
+"k": "opaca"
+},
 "ritorno": {
 "g": "vuelta / regreso",
 "k": "transparente"
@@ -6910,6 +7026,10 @@
 },
 "roma": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"romano": {
+"g": "romano",
 "k": "transparente"
 },
 "romeo": {
@@ -7953,6 +8073,10 @@
 "g": "estanquero / tabaquería",
 "k": "opaca"
 },
+"tabaccheria": {
+"g": "estanco, tabaquería (vende timbres y sellos)",
+"k": "transparente"
+},
 "tabellone": {
 "g": "panel de horarios",
 "k": "opaca"
@@ -8165,6 +8289,10 @@
 },
 "torneremo": {
 "g": "volveremos",
+"k": "opaca"
+},
+"torni": {
+"g": "vuelva (usted); de tornare, volver",
 "k": "opaca"
 },
 "torniamo": {
@@ -8435,6 +8563,10 @@
 "g": "usen (ustedes)",
 "k": "transparente"
 },
+"usato": {
+"g": "usado",
+"k": "transparente"
+},
 "usciamo": {
 "g": "salimos",
 "k": "opaca"
@@ -8530,6 +8662,10 @@
 },
 "vedere": {
 "g": "ver",
+"k": "opaca"
+},
+"vederlo": {
+"g": "verlo",
 "k": "opaca"
 },
 "vedete": {
@@ -8815,6 +8951,10 @@
 },
 "volentieri": {
 "g": "con gusto",
+"k": "opaca"
+},
+"volevo": {
+"g": "quería",
 "k": "opaca"
 },
 "volo": {

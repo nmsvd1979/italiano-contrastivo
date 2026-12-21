@@ -1,0 +1,113 @@
+{
+  "id": "rd_a2m04_c",
+  "title": "Prenotare un tavolo al ristorante",
+  "level": "A2",
+  "kind": "dialogo",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Reservar una mesa, preguntar cómo es un plato y pedirlo. Usa «la prendo» (el pronombre antes del verbo).",
+  "sentences": [
+    {
+      "id": "rd_a2m04_c_00",
+      "it": "Buonasera! Avete prenotato?",
+      "es": "¡Buenas noches! ¿Tienen reserva?",
+      "speaker": "Cameriere"
+    },
+    {
+      "id": "rd_a2m04_c_01",
+      "it": "No, non abbiamo prenotato. Avete un tavolo per due, per favore?",
+      "es": "No, no reservamos. ¿Tienen una mesa para dos, por favor?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m04_c_02",
+      "it": "È tutto pieno. Alle nove si libera un tavolo. Va bene?",
+      "es": "Está todo lleno. A las nueve se libera una mesa. ¿Les va bien?",
+      "speaker": "Cameriere"
+    },
+    {
+      "id": "rd_a2m04_c_03",
+      "it": "Sì, alle nove va benissimo. Aspettiamo. Siamo a nome Rossi.",
+      "es": "Sí, a las nueve está muy bien. Esperamos. A nombre de Rossi.",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m04_c_04",
+      "it": "Perfetto. Intanto ecco il menù, così potete scegliere.",
+      "es": "Perfecto. Mientras tanto, aquí tienen la carta para elegir.",
+      "speaker": "Cameriere"
+    },
+    {
+      "id": "rd_a2m04_c_05",
+      "it": "Grazie. Cos'è la carbonara? Com'è fatta?",
+      "es": "Gracias. ¿Qué es la carbonara? ¿Qué lleva?",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m04_c_06",
+      "it": "Spaghetti con uova, guanciale e pecorino. È molto buono.",
+      "es": "Espaguetis con huevo, guanciale (carrillera de cerdo curada) y pecorino (queso de oveja). Es muy bueno.",
+      "speaker": "Cameriere"
+    },
+    {
+      "id": "rd_a2m04_c_07",
+      "it": "Allora la prendo. E da bere, un'acqua naturale.",
+      "es": "Entonces la pido. Y de beber, un agua sin gas.",
+      "speaker": "Cliente"
+    },
+    {
+      "id": "rd_a2m04_c_08",
+      "it": "Benissimo. Un'acqua e una carbonara.",
+      "es": "Muy bien. Un agua y una carbonara.",
+      "speaker": "Cameriere"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Para cuántas personas es la mesa?",
+      "options": [
+        "Para una",
+        "Para dos",
+        "Para cuatro"
+      ],
+      "answer": 1,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿A qué hora reservan?",
+      "options": [
+        "A las ocho",
+        "A las nueve",
+        "A las diez"
+      ],
+      "answer": 1,
+      "evidence": 3
+    },
+    {
+      "prompt_es": "¿Qué quiere saber el cliente sobre la carbonara?",
+      "options": [
+        "Si tiene precio",
+        "Qué es y qué lleva",
+        "Si es vegetariana"
+      ],
+      "answer": 1,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Qué plato pide el cliente?",
+      "options": [
+        "Pizza",
+        "Carbonara",
+        "Lasaña"
+      ],
+      "answer": 1,
+      "evidence": 7
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo"
+}

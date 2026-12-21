@@ -620,7 +620,8 @@
       "entry_reading": "rd_ristorante",
       "roleplays": [
         "rp_a2m04_a",
-        "rp_a2m04_b"
+        "rp_a2m04_b",
+        "rp_a2m04_c"
       ],
       "tasks": [
         "ht_a2m04"
@@ -628,22 +629,12 @@
       "phrase_groups": [],
       "library": "reverso-context",
       "library_task_es": "En Reverso Context busca «lo prendo», «gli telefono» y «ne ho»; lee 5 ejemplos de cada uno y fíjate dónde va el pronombre.",
-      "writing_es": "Responde a Paolo, tu compañero de casa, en 40 a 60 palabras.",
+      "writing_es": "Escribe una nota a un compañero de piso, de 40 a 60 palabras. Cuéntale qué compraste y dónde dejaste las cosas, y a quién escribiste o a quién viste. Usa al menos 3 pronombres de objeto directo (lo, la, li, le), 1 pronombre indirecto (gli o le), 1 pronombre pegado al infinitivo (como «farlo») y 1 «ne» de cantidad.",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a una amiga: pregúntale si ha visto tu chaqueta o tus llaves y dile dónde ya las buscaste. Usa al menos 2 pronombres directos con passato prossimo (por ejemplo «l'hai vista?», «le ho cercate») y 1 pronombre indirecto.",
       "extra_readings": [
         "ls_a2m04",
         "doc_a2m04_nota",
         "vh_a2m04"
-      ],
-      "writing_message": {
-        "from": "Paolo",
-        "it": "Ciao! Sono al lavoro fino alle otto. Hai comprato il latte? E le uova? Se non le hai comprate, le compro io stasera. Ah, hai visto le mie chiavi? Non le trovo! Paolo",
-        "es": "¡Hola! Estoy en el trabajo hasta las ocho. ¿Compraste la leche? ¿Y los huevos? Si no los compraste, los compro yo esta noche. Ah, ¿viste mis llaves? ¡No las encuentro! Paolo"
-      },
-      "writing_check_es": [
-        "Contestas cada una de sus preguntas.",
-        "Usas lo, la, li o le para no repetir las cosas.",
-        "Le dices dónde dejaste algo."
       ]
     },
     {
@@ -665,7 +656,8 @@
       "entry_reading": "rd_negozio",
       "roleplays": [
         "rp_a2m05_a",
-        "rp_a2m05_b"
+        "rp_a2m05_b",
+        "rp_a2m05_c"
       ],
       "tasks": [
         "ht_a2m05",
@@ -674,25 +666,14 @@
       "phrase_groups": [],
       "library": "linguee",
       "library_task_es": "Cuando dudes cómo se dice «el mejor» o «tan… como», búscalo completo en Linguee y compara 3 ejemplos antes de elegir.",
-      "writing_es": "Responde a Elena en 40 a 60 palabras: ayúdala a elegir y cuéntale un regalo que hiciste tú.",
+      "writing_es": "Escribe de 40 a 60 palabras sobre un regalo o una compra que quieres hacer: compara dos cosas de una tienda y di cuál es mejor y por qué. Usa al menos 2 comparaciones con «più… di» o «più… che», «meglio» o «migliore», 1 superlativo en -issimo y «qualche» con singular o «nessun».",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: dile que quieres comprar algo para la casa (por ejemplo una tovaglia o un vaso) y pídele ayuda para elegir. Usa «qualcosa di» más un adjetivo, «quello che» y una comparación.",
       "extra_readings": [
         "ls_a2m05",
         "doc_a2m05_catalogo",
         "ls_a2m05_pubblicita",
         "doc_a2m05_volantino",
-        "vh_a2m05",
-        "ls_a2m05_largo"
-      ],
-      "writing_message": {
-        "from": "Elena",
-        "it": "Ciao! Devo comprare un regalo per mia sorella: una borsa o un profumo. La borsa costa quaranta euro e il profumo trentacinque. Secondo te, cosa è meglio? Tu cosa hai regalato a tua madre a Natale? Elena",
-        "es": "¡Hola! Tengo que comprar un regalo para mi hermana: un bolso o un perfume. El bolso cuesta cuarenta euros y el perfume, treinta y cinco. Según tú, ¿qué es mejor? ¿Tú qué le regalaste a tu mamá en Navidad? Elena"
-      },
-      "writing_check_es": [
-        "Comparas las dos cosas (più… di, meno… di).",
-        "Dices cuál es mejor y por qué.",
-        "Cuentas qué regalaste tú."
+        "vh_a2m05"
       ]
     },
     {
@@ -715,7 +696,9 @@
       "roleplays": [
         "rp_a2m06_a",
         "rp_a2m06_b",
-        "rp_a2m06_c"
+        "rp_a2m06_c",
+        "rp_a2m06_d",
+        "rp_a2m06_e"
       ],
       "tasks": [
         "ht_a2m06"
@@ -723,7 +706,7 @@
       "phrase_groups": [],
       "library": "integrazione-migranti",
       "library_task_es": "Elige en el Portale Integrazione Migranti un recurso de nivel A2 sobre servicios y trámites y haz 10 minutos de sus ejercicios.",
-      "writing_es": "Responde a Anna en 40 a 60 palabras: explícale dónde están los lugares que busca.",
+      "writing_es": "Escribe en italiano un texto de 40–60 palabras sobre tu barrio: dónde están el banco y la oficina de correos. Usa al menos 3 expresiones de lugar (di fronte a, accanto a, in fondo a) y una frase con «si può».",
       "writing_short_es": "Escribe en italiano un mensaje de 25–50 palabras a una oficina de correos: pregunta el horario del sábado y qué documento debes llevar para retirar un paquete. Usa «vorrei» y una hora con «dalle… alle…».",
       "extra_readings": [
         "ls_a2m06",
@@ -732,16 +715,6 @@
         "doc_a2m06_orari",
         "ls_a2m06_segreteria",
         "vh_a2m06"
-      ],
-      "writing_message": {
-        "from": "Anna",
-        "it": "Ciao! Sono appena arrivata nel tuo quartiere. Dove si trova l'ufficio postale? C'è una banca qui vicino? E dove si compra il pane buono? Grazie mille! Anna",
-        "es": "¡Hola! Acabo de llegar a tu barrio. ¿Dónde queda la oficina de correos? ¿Hay un banco aquí cerca? ¿Y dónde se compra el pan bueno? ¡Muchas gracias! Anna"
-      },
-      "writing_check_es": [
-        "Dices dónde está cada lugar (di fronte a, accanto a, in fondo a…).",
-        "Usas una frase con «si» (si compra, si trova…).",
-        "La saludas y le das la bienvenida."
       ]
     },
     {
@@ -911,7 +884,8 @@
       "roleplays": [
         "rp_a2m10_a",
         "rp_a2m10_b",
-        "rp_a2m10_c"
+        "rp_a2m10_c",
+        "rp_a2m10_d"
       ],
       "tasks": [
         "ht_a2m10"
@@ -919,24 +893,13 @@
       "phrase_groups": [],
       "library": "vikidia-it",
       "library_task_es": "Lee en Vikidia un artículo corto de un tema que te guste y escribe en italiano tu opinión en dos frases con «secondo me».",
-      "writing_es": "Responde a Davide en 40 a 60 palabras.",
+      "writing_es": "Escribe un texto de 40 a 60 palabras: cuenta que no te sientes bien (dos síntomas: mi fa male..., ho la...), qué piensas hacer y por qué. Usa al menos 2 de estas fórmulas: secondo me, credo di, penso di sì/no, e un «perché» o un «per + infinitivo».",
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: propón un plan para el fin de semana y pídele su opinión (che ne pensi?). Usa «secondo me» o «credo di», y di cuándo y para qué.",
       "extra_readings": [
         "ls_a2m10",
         "doc_a2m10_annuncio",
         "doc_a2m10_bigliettovisita",
-        "vh_a2m10",
-        "ls_a2m10_largo"
-      ],
-      "writing_message": {
-        "from": "Davide",
-        "it": "Ciao! Oggi non eri in ufficio: stai bene? Il capo ha chiesto di te. Domani c'è una riunione importante. Pensi di venire? Davide",
-        "es": "¡Hola! Hoy no estabas en la oficina: ¿estás bien? El jefe preguntó por ti. Mañana hay una reunión importante. ¿Piensas venir? Davide"
-      },
-      "writing_check_es": [
-        "Dices cómo te sientes (mi fa male…, ho la febbre…).",
-        "Dices qué piensas hacer mañana (penso di…, credo di…).",
-        "Das tu opinión sobre algo (secondo me…)."
+        "vh_a2m10"
       ]
     }
   ],
@@ -18623,6 +18586,7 @@
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
       "ficha_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).\n\nError típico: *Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre.",
+      "productive": false,
       "status": "active",
       "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).",
       "parts": {
@@ -21811,7 +21775,7 @@
       "id": "u107",
       "level": "A2",
       "title": "Perché: una palabra y con tilde (no «per che»)",
-      "goal_es": "Escribir perché (porque y por qué) como una sola palabra con acento agudo, y per questo (por eso) separado.",
+      "goal_es": "Perché: una palabra y con tilde (no «per che»)",
       "codes": [
         "ERR_SUBORDINATE"
       ],
@@ -21919,11 +21883,11 @@
       "id": "u120",
       "level": "A2",
       "title": "Saber o conocer: so nuotare, conosco Roma",
-      "goal_es": "Usar sapere para datos y habilidades (so nuotare, sai dov'è?) y conoscere para personas y lugares (conosco Maria, sin «a»).",
+      "goal_es": "Saber o conocer: so nuotare, conosco Roma",
       "codes": [
         "ERR_SAPERE_CONOSCERE"
       ],
-      "why_here": "Para contar lo que sabes y lo que te dijeron («so che…», «non so dove…») necesitas sapere; conoscere va con personas y lugares («conosco Maria», sin «a»).",
+      "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).\n\nError típico: *Conosco nuotare → So nuotare; *Conosci dov'è? → Sai dov'è?.\n\nTambién es correcto: Conosco Maria (sin «a»); Ho conosciuto Maria = conocí a Maria.",
       "status": "active",
       "explanation_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).",
@@ -22058,11 +22022,11 @@
       "id": "u114",
       "level": "A2",
       "title": "Quando + futuro: quando sarò grande",
-      "goal_es": "Hablar de lo que harás cuando pase algo: quando + futuro (quando avrò tempo), no el subjuntivo del español (cuando tenga).",
+      "goal_es": "Quando + futuro: quando sarò grande",
       "codes": [
         "ERR_QUANDO_FUTURO"
       ],
-      "why_here": "Al opinar y hacer planes en el día a día adulto dices qué harás cuando termines, cuando vuelvas o cuando tengas tiempo.",
+      "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivi (presente); quando sia necessario (formal).",
       "status": "active",
       "explanation_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.",
