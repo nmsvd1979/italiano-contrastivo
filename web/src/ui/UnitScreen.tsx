@@ -33,7 +33,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
       )}
       {unit.ficha_es && (
         <details className="ficha" open={progress.done.descubre === undefined}>
-          <summary><strong>Ficha de la unidad</strong></summary>
+          <summary><strong>Explicación de la unidad</strong></summary>
           {unit.ficha_es.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
         </details>
       )}

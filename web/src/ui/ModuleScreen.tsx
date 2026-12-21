@@ -85,7 +85,7 @@ export function ModuleScreen({ view, pack, store }: { view: ModuleView; pack: Co
                           <span className="pips" role="img" aria-label={canOpen ? status : "Bloqueada"}>
                             {steps.map((st) => <i key={st} className={u.progress.done[st] || u.state === "completed" ? "d" : ""} />)}
                           </span>
-                          {isNow && <a className="tap" href={`#/unidad/${u.unit.id}`}>Ficha</a>}
+                          {isNow && <a className="tap" href={`#/unidad/${u.unit.id}`}>Explicación</a>}
                         </li>
                       );
                     })}

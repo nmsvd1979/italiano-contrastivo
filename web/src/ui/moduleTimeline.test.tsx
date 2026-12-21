@@ -55,7 +55,7 @@ describe("módulo como línea de tiempo", () => {
     render(<ModuleScreen view={v} pack={pack} />);
     const direct = screen.getByRole("link", { name: new RegExp(`^${u.unit.title.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`) });
     expect(direct.getAttribute("href")).toBe(`#/unidad/${u.unit.id}/${u.next}`);
-    expect(within(direct.closest("li")!).getByRole("link", { name: "Ficha" }).getAttribute("href")).toBe(`#/unidad/${u.unit.id}`);
+    expect(within(direct.closest("li")!).getByRole("link", { name: "Explicación" }).getAttribute("href")).toBe(`#/unidad/${u.unit.id}`);
   });
   it("una lección bloqueada no es un enlace", () => {
     const v = m1([entradaHecha]);
@@ -83,7 +83,7 @@ describe("módulo como línea de tiempo", () => {
     const v = m1([]);
     render(<ModuleScreen view={v} pack={pack} />);
     expect(capLinks(v).every((l) => l === null)).toBe(true);
-    expect(screen.queryByRole("link", { name: "Ficha" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Explicación" })).toBeNull();
   });
   it("en un módulo bloqueado ninguna lección es un enlace", () => {
     const v = moduleViews(pack.course, [], false).modules[1];

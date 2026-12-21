@@ -78,7 +78,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       )}
       {state.phase === "closing" && (
         <section>
-          <h2>Cierre</h2>
+          <h2>Resultado</h2>
           <p>Acertaste {correct} de {total}.</p>
           <p><small>Este tema volverá en tus repasos.</small></p>
           {saveError && <p role="alert" className="alert">No se pudo guardar. Inténtalo de nuevo.</p>}

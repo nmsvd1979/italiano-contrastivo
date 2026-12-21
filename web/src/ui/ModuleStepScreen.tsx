@@ -103,7 +103,7 @@ function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const [listened, setListened] = useState(!!view.progress.done[fluidezKey("escucha")]);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de este módulo.</p></main>;
-  if (done) return <Done title="Soltura completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es el cierre del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir al cierre" }} />;
+  if (done) return <Done title="Soltura completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es la prueba final del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir a la prueba final" }} />;
   const leave = () => { window.location.hash = exit; };
   if (!listened) return <FluencyRun reading={reading} store={store} onExit={leave} onComplete={() => { void finishFluidezEscucha(store, view.module.id, new Date()).then(() => setListened(true)); }} />;
   return <TalkRun topics={talkTopics(view.module)} rounds={talkRounds(view.module.level)} store={store} exitHref={exit}
@@ -154,7 +154,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
         </>
       )}
       <h2>Escribir{doneMark("escritura")}</h2>
-      <p>Un mensaje corto tuyo sobre la situación, con la revisión de calcos.</p>
+      <p>Un mensaje corto tuyo sobre la situación. La app te marca dónde traduces palabra por palabra del español (un «calco»), que es el error más común.</p>
       <p><button type="button" onClick={() => setMode({ kind: "write" })}>Escribir mi mensaje</button></p>
       {module.phrase_groups.length > 0 && sp?.phrases && (
         <>
