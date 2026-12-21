@@ -50,9 +50,25 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // sigue siendo un botón, porque aceptar tu versión gasta el comodín.
   useEffect(() => { if (graded?.result === "wrong" && !budget && !override && loadAi() && ai === null) void askAi(); }, [graded]);   // eslint-disable-line react-hooks/exhaustive-deps
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento. El primer intento ya queda anotado como fallo.
-  const check = () => {
+  // En el examen de nivel y en la prueba final del módulo no hay comodín: tu versión no se acepta «porque tú lo dices», pero tampoco se castiga
+  // una traducción correcta que no es la guardada. Si la IA está encendida, ella decide antes de corregir; solo «correcta» cuenta como acierto
+  // (revisión 2026-12-21). Sin IA o si falla, vale la comparación con las respuestas guardadas, como antes.
+  const examJudge = !!budget && budget.left <= 0 && loadAi();
+  const [judging, setJudging] = useState(false);
+  const check = async () => {
     const g = grade();
     if (g.result !== "ok" && run.retry && !retried) { run.onCheck?.(false); setFirstTry(g); return; }
+    if (g.result === "wrong" && examJudge) {
+      setJudging(true);
+      try {
+        const verdict = await checkCached(item.source_es, item.accepted_it, value);
+        setAi({ verdict });
+        if (verdict.verdict === "correcta") { rememberAiAccepted(item.source_es, value); run.onOverride?.(); setOverride(true); }
+      } catch (e) {
+        setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." });
+      }
+      setJudging(false);
+    }
     setGraded(g);
   };
   return (
@@ -70,7 +86,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       )}
       {graded === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={!value.trim()} onClick={check}>Comprobar</button>
+          <button type="button" className="primary block" disabled={!value.trim() || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu versión…" : "Comprobar"}</button>
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (

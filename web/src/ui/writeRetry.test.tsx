@@ -1,10 +1,12 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { Item } from "../generated/item";
+import { setAiOff } from "../state/ai";
 import { writeHint, gradeWrite } from "../state/write";
 import { fromItems, ItemRunner } from "./ItemRunner";
+import { withoutHint } from "./items/ItemView";
 
-afterEach(cleanup);
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); setAiOff(true); localStorage.clear(); });
 const write = (n: number): Item => ({ id: `w${n}`, type: "translate_es_it", source_es: "Yo tengo hambre.", accepted_it: ["Ho fame."], requires_server: false, review_status: "validated" }) as unknown as Item;
 const type = (text: string) => { fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: text } }); fireEvent.click(screen.getByText("Comprobar")); };
 
@@ -75,5 +77,59 @@ describe("En las pruebas no hay pista", () => {
     type("tengo fame");
     expect(screen.queryByText(/Pista/)).toBeNull();
     expect(screen.getByText("Se dice")).toBeTruthy();
+  });
+});
+
+describe("Escribir en el examen (sin comodín): la IA decide si tu versión es válida", () => {
+  const aiSays = (verdict: "correcta" | "incorrecta") => {
+    const fetchMock = vi.fn(async () => new Response(JSON.stringify({ verdict, explanation: verdict === "correcta" ? "Es otra forma válida." : "Falta el verbo.", issues: [] }), { status: 200 }));
+    vi.stubGlobal("fetch", fetchMock);
+    setAiOff(false);
+    return fetchMock;
+  };
+  const exam = (onFinish = vi.fn()) => { render(<ItemRunner items={fromItems([write(1)])} overrideBudget={0} onFinish={onFinish} />); return onFinish; };
+
+  it("una traducción distinta pero correcta, que la IA aprueba, cuenta como acierto", async () => {
+    const fetchMock = aiSays("correcta");
+    const onFinish = exam();
+    type("Sono affamato");
+    await waitFor(() => expect(screen.getByText("¡Correcto!")).toBeTruthy());
+    expect(fetchMock).toHaveBeenCalledOnce();
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 1, total: 1 });
+  });
+  it("si la IA dice que es incorrecta, cuenta como fallo", async () => {
+    aiSays("incorrecta");
+    const onFinish = exam();
+    type("Fame io");
+    await waitFor(() => expect(screen.getByText("Se dice")).toBeTruthy());
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 0, total: 1 });
+  });
+  it("si la IA no responde, vale la comparación con la respuesta guardada (fallo) y se dice", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("sin red"); }));
+    setAiOff(false);
+    const onFinish = exam();
+    type("Sono affamato");
+    await waitFor(() => expect(screen.getByText("Se dice")).toBeTruthy());
+    expect(screen.getByRole("alert").textContent).toMatch(/IA/);
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 0, total: 1 });
+  });
+  it("una respuesta idéntica a la guardada no gasta consulta a la IA", async () => {
+    const fetchMock = aiSays("correcta");
+    exam();
+    type("Ho fame.");
+    await waitFor(() => expect(screen.getByText("¡Correcto!")).toBeTruthy());
+    expect(fetchMock).not.toHaveBeenCalled();
+  });
+});
+
+describe("consignas en las pruebas", () => {
+  it("el examen quita la pista «Fíjate en…» y deja el resto de la consigna", () => {
+    const item = { id: "c1", type: "choice_l1_distractor", prompt_es: "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.", options: [] } as unknown as Item;
+    expect((withoutHint(item) as { prompt_es: string }).prompt_es).toBe("¿Cuál es la frase correcta en italiano?");
+    const sin = { id: "c2", type: "choice_l1_distractor", prompt_es: "Escucha la frase y elige cómo se escribe.", options: [] } as unknown as Item;
+    expect(withoutHint(sin)).toBe(sin);
   });
 });
