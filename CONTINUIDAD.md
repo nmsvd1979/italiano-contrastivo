@@ -4,6 +4,19 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-20 (79) — IA con Gemini como profesor: voz corregida, Entrada revisada y conversar con la IA
+**Pedido del usuario:** que la IA cargue rápido y le explique bien cada error (qué, por qué y cómo mejorar), que lo oiga y lo corrija al hablar, poder conversar con ella y rehacer las conversaciones que «se ven horribles». Plan: `planes/terminados/2026-12-21-ia-y-conversaciones.md`.
+**Hecho:**
+- Worker con proveedor externo y respaldo de Cloudflare; **Gemini 3.5 Flash-Lite** como principal (cuenta nmsvd1979 fijada en `wrangler.toml`). Medido con 60 casos: ~1,6 s por respuesta (Qwen tardaba 9–14 s), 0 errores aceptados como buenos.
+- Cada error trae «Por qué» y «Cómo mejorarlo», con espera visible y Reintentar (`db87c46`).
+- Juego de rol, diálogos de lectura y «completa el diálogo» como hilo de chat según la maqueta aprobada (`4c5c52a`, `58eaacf`).
+- Voz: la transcripción ya no pide clave y viene encendida (`0e0495d`). Lo que dices en el juego de rol y en «escucha y repite» lo explica la IA; las tareas orales, la entrevista y el examen oral se corrigen solos (`38b7e3f`).
+- Entrada: la respuesta escrita la revisa la IA (`062526e`).
+- **Conversar con la IA** (`5762f6f`, `095b18f`): ruta `/chat` y pantalla `#/conversar/<módulo>`, desde «Hablar» y desde cada módulo, opcional. La IA hace un papel en la situación, contesta en italiano del nivel y corrige cada mensaje tuyo (máximo 2 errores, con por qué y cómo mejorar); escribes o hablas (se transcribe y lo retocas); al terminar guardas las correcciones en el repaso y el tiempo suma a «Escribir y hablar». Declara que es una IA.
+**Comprobado:** cinco suites en verde (pytest 1720, tsc, web 2424, raíz 29, Worker 27); transcripción real sin clave; conversación real en vivo (corrige «di Cile» y «a la», ya no marca «trenta anni»); capturas a 390 px en `docs/maquetas/2026-12-20-conversar-ia-*.png`.
+**Sin probar:** en el iPhone, con tu voz real. Nada lo revisó un nativo; la IA puede equivocarse.
+**Siguiente paso:** que el usuario pruebe voz y conversación en el iPhone; después retomar el vocabulario de A2 (`planes/2026-12-21-juegos-rol-vocab-a2.md`, pausado).
+
 ## 2026-12-20 (78) — Auditoría de diseño y uso aplicada; A1 cerrado en código frente a los manuales
 **Pedido del usuario:** «Apruebo todos… dale con todo… Agrega a 1 y a 2… y cuando esté cerrado a 1 y a 2 le damos con B1». Plan: `planes/2026-12-20-auditoria-cursos-reales-b1.md`.
 **Hecho:**
