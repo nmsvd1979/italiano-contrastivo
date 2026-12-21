@@ -27,3 +27,11 @@ Plan detallado de referencia: /Users/administrador/.claude/plans/lovely-gatherin
 - 2026-12-20 21:30 · Plan aprobado. Medido: el Worker (Qwen 27B) tarda 12–14 s y no detectó «ho andato». Decisiones del usuario: nube gratis y rápida; IA para explicar, corregir, oír y conversar; rehacer juego de rol, diálogos de lectura y frases clave. Dato del comune verificado: en ventanilla se entrega en el momento con marca da bollo de 16 €.
 - 2026-12-20 22:00 · Tarea 0 subida (0304e88). Worker con proveedor externo y respaldo (23 pruebas). Averiguado: llama-3.3-70b de Groq fue retirado (reemplazos: gpt-oss-120b, qwen3.6-27b) y Gemini Flash gratis da ~20 consultas/día (Flash-Lite ~500): por eso el Worker no depende de un proveedor. Capturas arregladas (chromium_headless_shell-1255). Maqueta del juego de rol hecha; espera visto bueno.
 - 2026-12-20 22:20 · Visto bueno del usuario a la maqueta nueva del juego de rol (B2). Empieza B3 con el juego de rol.
+
+## Pendientes en orden (anotado 2026-12-20 a petición del usuario)
+1. **Tú:** `npx wrangler logout` y `npx wrangler login` con nmsvd1979@gmail.com; luego `npx wrangler secret put LLM_KEY` (la clave de Gemini, creada en AI Studio). Confirma con `npx wrangler whoami`.
+2. **Tú, después:** volver a entrar con la cuenta de greensol si la usas allí. Opcional: borrar la `LLM_KEY` que quedó por error en greensol (`npx wrangler secret delete LLM_KEY` estando logueada en esa cuenta).
+3. **Yo:** en `worker/wrangler.toml`, `LLM_URL` de Gemini y `LLM_MODEL = gemini-3.5-flash-lite`; fijar `account_id` de nmsvd1979 para que no vuelva a mezclarse; publicar; comprobar `/ping`; medir con `evaluacion/evalua_worker.py` frente a Qwen (aciertos y segundos).
+4. **Yo:** tarea A5 (oír lo que dices en el juego de rol) y A6 (conversar con la IA), cada una con capturas y suites.
+5. **Yo:** CONTINUIDAD.md y cierre del plan. Vocabulario de A2 (B1–B5 del plan anterior) sigue en pausa.
+
