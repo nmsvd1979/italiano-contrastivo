@@ -568,6 +568,7 @@
       "units": [
         "u83",
         "u84",
+        "u121",
         "u109",
         "u119"
       ],
@@ -690,7 +691,8 @@
         "u93",
         "u94",
         "u95",
-        "u96"
+        "u96",
+        "u123"
       ],
       "entry_reading": "rd_a2m06_entrada",
       "roleplays": [
@@ -780,7 +782,9 @@
       "units": [
         "u100",
         "u101",
-        "u102"
+        "u102",
+        "u122",
+        "u125"
       ],
       "entry_reading": "rd_a2m08_entrada",
       "roleplays": [
@@ -877,6 +881,7 @@
       "units": [
         "u106",
         "u107",
+        "u124",
         "u120",
         "u114"
       ],
@@ -17934,6 +17939,738 @@
       ]
     },
     {
+      "id": "u121",
+      "level": "A2",
+      "title": "Vocabulario: emociones y sentimientos",
+      "goal_es": "Vocabulario: emociones y sentimientos",
+      "codes": [
+        "ERR_VOC_EMOZIONI"
+      ],
+      "why_here": "Contar una anécdota es decir qué pasó y cómo te sentías: estabas nervioso, te quedaste sorprendido, estabas orgullosa.",
+      "ficha_es": "Cómo te sientes: arrabbiato (enojado), preoccupato, annoiato (aburrido), spaventato (asustado), nervoso, deluso (decepcionado, no «iluso»), orgoglioso, emozionato, dispiaciuto (apenado), soddisfatto, innamorato; y los nombres rabbia, tristezza, vergogna, fiducia (confianza), coraggio (valor), nostalgia, felicità, curiosità, ansia. Los adjetivos concuerdan y con «essere» dices cómo estás: sono arrabbiata, siamo preoccupati. Cuidado: imbarazzo no es «embarazo» (eso es gravidanza), sino el apuro de quedar mal; annoiato es el que se aburre y el que aburre es noioso.\n\nPalabras de la unidad: arrabbiato, preoccupato, annoiato, spaventato, nervoso, deluso, orgoglioso, emozionato, dispiaciuto, soddisfatto, innamorato, rabbia, tristezza, vergogna, fiducia, coraggio.",
+      "words": [
+        {
+          "form": "arrabbiato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "enojado",
+          "audio": "33cc075f60cc",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "rabia→rabbia"
+        },
+        {
+          "form": "arrabbiata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "enojada",
+          "audio": "89335e2e3784",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "rabia→rabbia"
+        },
+        {
+          "form": "arrabbiati",
+          "gender": "m",
+          "num": "p",
+          "gloss": "enojados",
+          "audio": "ae10d2c8de05",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "rabia→rabbia"
+        },
+        {
+          "form": "preoccupato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "preocupado",
+          "audio": "5b91300ad232",
+          "sieve": "transparente"
+        },
+        {
+          "form": "preoccupata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "preocupada",
+          "audio": "a76c96035ab1",
+          "sieve": "transparente"
+        },
+        {
+          "form": "preoccupati",
+          "gender": "m",
+          "num": "p",
+          "gloss": "preocupados",
+          "audio": "1b3613ec47d6",
+          "sieve": "transparente"
+        },
+        {
+          "form": "annoiato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "aburrido (el que se aburre; el que aburre es «noioso»)",
+          "audio": "f61625f4e10b",
+          "sieve": "opaca"
+        },
+        {
+          "form": "annoiata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "aburrida",
+          "audio": "1ec275f510d2",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sorpreso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "sorprendido",
+          "audio": "6c1fb9a95f75",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sorpresi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "sorprendidos",
+          "audio": "604cc78e0710",
+          "sieve": "transparente"
+        },
+        {
+          "form": "spaventato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "asustado",
+          "audio": "afca9f98e925",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "espantado→spaventato: es→s, p→v"
+        },
+        {
+          "form": "spaventata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "asustada",
+          "audio": "b71933f0452d",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "espantada→spaventata: es→s, p→v"
+        },
+        {
+          "form": "nervoso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "nervioso",
+          "audio": "a0da5bc16196",
+          "sieve": "transparente"
+        },
+        {
+          "form": "nervosa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "nerviosa",
+          "audio": "282b5363ce61",
+          "sieve": "transparente"
+        },
+        {
+          "form": "nervosi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "nerviosos",
+          "audio": "48bca3f66170",
+          "sieve": "transparente"
+        },
+        {
+          "form": "deluso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "decepcionado (no es «iluso»)",
+          "audio": "6f2706bc3e41",
+          "sieve": "opaca"
+        },
+        {
+          "form": "delusa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "decepcionada",
+          "audio": "4ec195f8dd2f",
+          "sieve": "opaca"
+        },
+        {
+          "form": "orgoglioso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "orgulloso",
+          "audio": "cf5f1b3e6a16",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "orgullo→orgoglio: u→o, ll→gl"
+        },
+        {
+          "form": "orgogliosa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "orgullosa",
+          "audio": "2d49773a72e2",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "orgullo→orgoglio: u→o, ll→gl"
+        },
+        {
+          "form": "orgogliosi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "orgullosos",
+          "audio": "f3a4d71dfe76",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "orgullo→orgoglio: u→o, ll→gl"
+        },
+        {
+          "form": "emozionato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "emocionado (de alegría o de nervios)",
+          "audio": "06bde23a993e",
+          "sieve": "regular",
+          "rule": "cion-zione",
+          "note": "emoción→emozione"
+        },
+        {
+          "form": "emozionata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "emocionada",
+          "audio": "aafd333bc8de",
+          "sieve": "regular",
+          "rule": "cion-zione",
+          "note": "emoción→emozione"
+        },
+        {
+          "form": "emozioni",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las emociones",
+          "audio": "926f161ed1f2",
+          "art": "le",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "calmo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "tranquilo, en calma",
+          "audio": "fea1e409fd71",
+          "sieve": "transparente"
+        },
+        {
+          "form": "calma",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la calma",
+          "audio": "8c464210bec2",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "dispiaciuto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "apenado, con pena (dispiaciuto per…)",
+          "audio": "7210b12baa8f",
+          "sieve": "opaca"
+        },
+        {
+          "form": "dispiaciuta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "apenada",
+          "audio": "8eb85cd47c98",
+          "sieve": "opaca"
+        },
+        {
+          "form": "soddisfatto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "satisfecho",
+          "audio": "645d2ff1fe7e",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "satisfecho→soddisfatto: sat→sodd, ch→tt"
+        },
+        {
+          "form": "soddisfatta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "satisfecha",
+          "audio": "82b86ed92e5a",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "satisfecha→soddisfatta: sat→sodd, ch→tt"
+        },
+        {
+          "form": "imbarazzo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el apuro, la vergüenza de quedar mal (no es «embarazo»: eso es gravidanza)",
+          "audio": "564cec6fb0f5",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "coraggio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el valor, el coraje",
+          "audio": "5326ad990c85",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "coraje→coraggio: j→gg"
+        },
+        {
+          "form": "coraggioso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "valiente (él)",
+          "audio": "2a51b710e64d",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "coraje→coraggio: j→gg"
+        },
+        {
+          "form": "coraggiosa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "valiente (ella)",
+          "audio": "9180b3c83f31",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "coraje→coraggio: j→gg"
+        },
+        {
+          "form": "nostalgia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la nostalgia",
+          "audio": "a67edc88d904",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "solitudine",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la soledad",
+          "audio": "0919d020446e",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "soledad→solitudine: -dad→-tudine"
+        },
+        {
+          "form": "depresso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "deprimido",
+          "audio": "d6725227854b",
+          "sieve": "transparente"
+        },
+        {
+          "form": "depressa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "deprimida",
+          "audio": "b723de41321c",
+          "sieve": "transparente"
+        },
+        {
+          "form": "furioso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "furioso",
+          "audio": "cd993a36e19b",
+          "sieve": "transparente"
+        },
+        {
+          "form": "furiosa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "furiosa",
+          "audio": "beb79112deb9",
+          "sieve": "transparente"
+        },
+        {
+          "form": "offeso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "ofendido",
+          "audio": "6894c4a22395",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "ofendido→offeso"
+        },
+        {
+          "form": "offesa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "ofendida",
+          "audio": "0cdc96c88180",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "ofendida→offesa"
+        },
+        {
+          "form": "innamorato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "enamorado",
+          "audio": "2c2e75f6d2be",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "enamorado→innamorato: e→i, d→t"
+        },
+        {
+          "form": "innamorata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "enamorada",
+          "audio": "8fba75215894",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "enamorada→innamorata: e→i, d→t"
+        },
+        {
+          "form": "affetto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el cariño, el afecto",
+          "audio": "e0695bf8a05f",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "afecto→affetto: ff, ct→tt"
+        },
+        {
+          "form": "lacrime",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las lágrimas",
+          "audio": "6a0e5ae43081",
+          "art": "le",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "lágrima→lacrima: g→c"
+        },
+        {
+          "form": "sorriso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la sonrisa",
+          "audio": "99ec559742d3",
+          "art": "il",
+          "gdiv": true,
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "sonrisa→sorriso: n→r"
+        },
+        {
+          "form": "curiosità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la curiosidad",
+          "audio": "2aa84ca9c0b1",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "fortunato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "afortunado",
+          "audio": "86a94f39ecd7",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fortunata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "afortunada",
+          "audio": "476485a4d4b7",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sfortunato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "desafortunado",
+          "audio": "6887f71abb22",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "des-→s-"
+        },
+        {
+          "form": "invidiosa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "envidiosa",
+          "audio": "0b0d5279ef6e",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "envidiosa→invidiosa: e→i"
+        },
+        {
+          "form": "rabbia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la rabia, el enojo",
+          "audio": "7b704feeb6e4",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "rabia→rabbia"
+        },
+        {
+          "form": "felicità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la felicidad",
+          "audio": "a49cad39ccbc",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "tristezza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la tristeza",
+          "audio": "7df42839578e",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "tristeza→tristezza: z→zz"
+        },
+        {
+          "form": "vergogna",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la vergüenza",
+          "audio": "2f7a47c65a84",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "vergüenza→vergogna: üe→o, nz→gn"
+        },
+        {
+          "form": "fiducia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la confianza",
+          "audio": "8564ade4ad42",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ansia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la ansiedad, las ganas nerviosas",
+          "audio": "da2bf7556b76",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Cómo te sientes: arrabbiato (enojado), preoccupato, annoiato (aburrido), spaventato (asustado), nervoso, deluso (decepcionado, no «iluso»), orgoglioso, emozionato, dispiaciuto (apenado), soddisfatto, innamorato; y los nombres rabbia, tristezza, vergogna, fiducia (confianza), coraggio (valor), nostalgia, felicità, curiosità, ansia. Los adjetivos concuerdan y con «essere» dices cómo estás: sono arrabbiata, siamo preoccupati. Cuidado: imbarazzo no es «embarazo» (eso es gravidanza), sino el apuro de quedar mal; annoiato es el que se aburre y el que aburre es noioso.",
+      "parts": {
+        "descubre": [
+          "s_3953810",
+          "s_6997142",
+          "s_1483526",
+          "s_4401123"
+        ],
+        "practica": [
+          "s_3953810",
+          "s_6997142",
+          "s_1483526",
+          "s_4401123",
+          "s_5282757",
+          "s_5282759",
+          "s_3241434",
+          "s_499855",
+          "s_5283995",
+          "s_2191492",
+          "s_5283991",
+          "s_5283993",
+          "s_3009380",
+          "s_3585217",
+          "s_4242570",
+          "s_4394799",
+          "s_13273495",
+          "s_3558758",
+          "s_4602106",
+          "s_4242578",
+          "s_4702120",
+          "s_5340877",
+          "s_10145314",
+          "s_10687824",
+          "s_1471150",
+          "s_2559910",
+          "s_3340764",
+          "s_10829768",
+          "s_1424032",
+          "s_401680",
+          "s_8024499",
+          "s_2672975",
+          "s_6635789",
+          "s_5198474",
+          "s_5198663",
+          "s_10829767",
+          "s_8709681",
+          "s_8918838",
+          "s_2564275",
+          "s_7810849",
+          "s_2470860",
+          "s_379256",
+          "s_3797396",
+          "s_4412792",
+          "s_5550629",
+          "s_5550630",
+          "s_741766",
+          "s_3509483",
+          "s_3509485",
+          "s_3541514",
+          "s_5723396",
+          "s_5723398",
+          "s_1663105",
+          "s_3076000",
+          "s_6394629",
+          "s_717729",
+          "s_717741",
+          "s_10253557",
+          "s_5346155",
+          "s_3241436",
+          "s_4551116",
+          "s_4853744",
+          "s_8927771",
+          "s_5470660",
+          "s_13889974",
+          "s_2435805",
+          "s_2435807",
+          "s_2713863",
+          "s_377259",
+          "s_4897525",
+          "s_5269369",
+          "s_8670282",
+          "s_2023163",
+          "s_2987355",
+          "s_1592980",
+          "s_5133700",
+          "s_886420",
+          "s_2470138",
+          "s_1553844",
+          "s_3967730",
+          "s_896953",
+          "s_962404",
+          "s_3345166",
+          "s_3535287",
+          "s_2697848",
+          "s_2697845",
+          "s_4292095",
+          "s_2506528",
+          "s_4000933",
+          "s_2593629",
+          "s_4407872",
+          "s_3412166",
+          "s_4407866",
+          "s_928155",
+          "s_10203767",
+          "s_653813",
+          "s_653814",
+          "s_1515979",
+          "s_5129223",
+          "s_1228008",
+          "s_6617622",
+          "s_624924",
+          "s_1957936",
+          "s_8778204",
+          "s_833459",
+          "s_8637062",
+          "s_900768",
+          "s_4377907",
+          "s_11800413",
+          "s_2161313",
+          "s_2922640",
+          "s_2922643",
+          "s_13625149",
+          "s_4583105",
+          "s_6206870",
+          "s_2774402",
+          "s_5191211",
+          "s_6206871",
+          "s_6206877",
+          "s_6598282",
+          "s_3392462",
+          "s_13983322",
+          "s_2736418",
+          "s_4226698",
+          "s_4226701",
+          "s_7582249",
+          "s_9213018",
+          "s_10014167",
+          "s_11790131"
+        ],
+        "escucha": [
+          "s_3953810",
+          "s_13273495",
+          "s_6635789",
+          "s_3509485",
+          "s_13889974",
+          "s_896953",
+          "s_653814",
+          "s_13625149"
+        ],
+        "prueba": [
+          "s_5289200",
+          "s_8021370",
+          "s_3797398",
+          "s_2618018",
+          "s_1292230",
+          "s_4407868",
+          "s_2917019",
+          "s_524181"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_3953810",
+          "start": 8,
+          "end": 13,
+          "wrong": "fortunata"
+        },
+        {
+          "id": "s_6997142",
+          "start": 7,
+          "end": 13,
+          "wrong": "soddisfatto"
+        },
+        {
+          "id": "s_1483526",
+          "start": 6,
+          "end": 14,
+          "wrong": "soddisfatta"
+        },
+        {
+          "id": "s_4401123",
+          "start": 6,
+          "end": 15,
+          "wrong": "innamorata"
+        }
+      ]
+    },
+    {
       "id": "u109",
       "level": "A2",
       "title": "Colocaciones: rendersi conto, fare una passeggiata",
@@ -19869,6 +20606,390 @@
       ]
     },
     {
+      "id": "u123",
+      "level": "A2",
+      "title": "Vocabulario: instituciones y vida política",
+      "goal_es": "Vocabulario: instituciones y vida política",
+      "codes": [
+        "ERR_VOC_POLITICA"
+      ],
+      "why_here": "Los trámites con la oficina del ayuntamiento, la nacionalidad y los impuestos: quién manda y a quién preguntas.",
+      "ficha_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos, no las «tasas» de un banco.\n\nPalabras de la unidad: governo, presidente, partito, sindaco, parlamento, ministro, cittadino, popolo, democrazia, repubblica, tribunale, bandiera, ambasciata, nazionalità, identità, tasse, regina.",
+      "words": [
+        {
+          "form": "governo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el gobierno",
+          "audio": "37eeebab5d0d",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "gobierno→governo: b→v"
+        },
+        {
+          "form": "presidente",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el presidente",
+          "audio": "5cfbb084b2b4",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "partito",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el partido político",
+          "audio": "d6bbf6454658",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "partido→partito: d→t"
+        },
+        {
+          "form": "sindaco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el alcalde (no es «síndico»)",
+          "audio": "d28c8396aca1",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "parlamento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el parlamento",
+          "audio": "e4ab007efaeb",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ministro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el ministro",
+          "audio": "c4eb5c99e0a4",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "cittadino",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el ciudadano",
+          "audio": "8efe70df93f4",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "ciudadano→cittadino: iu→itt"
+        },
+        {
+          "form": "cittadina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la ciudadana",
+          "audio": "9d8271c9f134",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "ciudadana→cittadina: iu→itt"
+        },
+        {
+          "form": "cittadini",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los ciudadanos",
+          "audio": "0000b76be5f2",
+          "art": "i",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "ciudadanos→cittadini: iu→itt"
+        },
+        {
+          "form": "cittadinanza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la ciudadanía, la nacionalidad legal",
+          "audio": "78c185f0aa79",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "ciudadanía→cittadinanza"
+        },
+        {
+          "form": "popolo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el pueblo (las personas de un país)",
+          "audio": "c0878600ffe7",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "democrazia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la democracia",
+          "audio": "5f15f32f6727",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "democracia→democrazia: c→z"
+        },
+        {
+          "form": "repubblica",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la república",
+          "audio": "4c2fc88c8053",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "tribunale",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el tribunal",
+          "audio": "99179925c06b",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "candidato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el candidato",
+          "audio": "0f1de6e87233",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "patria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la patria",
+          "audio": "416b444b0339",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "bandiera",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la bandera",
+          "audio": "45a6a1ad84f7",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "regione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la región",
+          "audio": "8df0dede2e23",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "municipio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el ayuntamiento, la alcaldía",
+          "audio": "eea11818ff4d",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ambasciata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la embajada",
+          "audio": "cf21c37df37b",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "embajada→ambasciata: e→a, j→sc"
+        },
+        {
+          "form": "documenti",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los documentos",
+          "audio": "6b5243c7710a",
+          "art": "i",
+          "sieve": "transparente"
+        },
+        {
+          "form": "identità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la identidad",
+          "audio": "66876e69b0bd",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "nazionalità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la nacionalidad",
+          "audio": "efd144b0657c",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "tasse",
+          "gender": "f",
+          "num": "p",
+          "gloss": "los impuestos",
+          "audio": "13fccadb3db3",
+          "art": "le",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "tasa→tassa"
+        },
+        {
+          "form": "regina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la reina",
+          "audio": "b4f30295f9e0",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "reina→regina: i→g"
+        },
+        {
+          "form": "re",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el rey",
+          "audio": "c387c982a132",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "rey→re"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos, no las «tasas» de un banco.",
+      "parts": {
+        "descubre": [
+          "s_14015840",
+          "s_2515041",
+          "s_1271029",
+          "s_4739720"
+        ],
+        "practica": [
+          "s_14015840",
+          "s_2515041",
+          "s_1271029",
+          "s_4739720",
+          "s_378110",
+          "s_2159845",
+          "s_432980",
+          "s_8937715",
+          "s_11856749",
+          "s_708353",
+          "s_10854411",
+          "s_6637863",
+          "s_11524073",
+          "s_3706993",
+          "s_11554164",
+          "s_11517737",
+          "s_3895843",
+          "s_11444257",
+          "s_11792546",
+          "s_4707916",
+          "s_999292",
+          "s_11531664",
+          "s_11921713",
+          "s_11969556",
+          "s_6637864",
+          "s_999294",
+          "s_6637860",
+          "s_3787673",
+          "s_10696760",
+          "s_3787672",
+          "s_1021862",
+          "s_10696762",
+          "s_9541705",
+          "s_11554166",
+          "s_13907296",
+          "s_11735017",
+          "s_3591306",
+          "s_3591307",
+          "s_2732376",
+          "s_3043028",
+          "s_6727239",
+          "s_2587983",
+          "s_842577",
+          "s_3761688",
+          "s_1345908",
+          "s_3665284",
+          "s_10055448",
+          "s_482558",
+          "s_378112",
+          "s_935262",
+          "s_1863648",
+          "s_11518359",
+          "s_610249",
+          "s_12004806"
+        ],
+        "escucha": [
+          "s_14015840",
+          "s_432980",
+          "s_11524073",
+          "s_11792546",
+          "s_6637864",
+          "s_1021862",
+          "s_3591306",
+          "s_842577"
+        ],
+        "prueba": [
+          "s_854644",
+          "s_819944",
+          "s_999291",
+          "s_11519676",
+          "s_10816848",
+          "s_12240255",
+          "s_3547302",
+          "s_3361105"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_14015840",
+          "start": 10,
+          "end": 12,
+          "wrong": "ministro"
+        },
+        {
+          "id": "s_2515041",
+          "start": 9,
+          "end": 15,
+          "wrong": "bandiera"
+        },
+        {
+          "id": "s_1271029",
+          "start": 11,
+          "end": 18,
+          "wrong": "candidato"
+        },
+        {
+          "id": "s_4739720",
+          "start": 9,
+          "end": 18,
+          "wrong": "re"
+        }
+      ]
+    },
+    {
       "id": "u97",
       "level": "A2",
       "title": "Futuro y condicional: la raíz",
@@ -20898,6 +22019,977 @@
       ]
     },
     {
+      "id": "u122",
+      "level": "A2",
+      "title": "Vocabulario: familia y celebraciones",
+      "goal_es": "Vocabulario: familia y celebraciones",
+      "codes": [
+        "ERR_VOC_PARENTI"
+      ],
+      "why_here": "Hablar de la infancia y de tu familia: primos, gemelos, abuelos, cumpleaños, bodas.",
+      "ficha_es": "Familia y celebraciones (más allá de A1): nipote (nieto o sobrino), cugini, gemello/a, parenti (los parientes, no los padres: esos son genitori), cognato, suocera, genero (el yerno, no el «género»), patrigno, sorellastra, vedova, orfano, adottato, coppia, matrimonio, sposa, sposato/a, single (soltero), cognome (apellido), compleanno, invitato, nascita. Cuidado: nipote sirve para nieto y para sobrino; nome es el nombre de pila y cognome el apellido.\n\nPalabras de la unidad: nipote, cugini, gemelli, parenti, cognato, suocera, genero, patrigno, vedova, orfano, coppia, matrimonio, sposa, sposato, nonni, compleanno, invitato, nascita, cognome.",
+      "words": [
+        {
+          "form": "nipote",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el nieto o el sobrino (también la nieta o la sobrina)",
+          "audio": "661eb0a18d23",
+          "sieve": "opaca"
+        },
+        {
+          "form": "nipoti",
+          "gender": "-",
+          "num": "p",
+          "gloss": "los nietos o los sobrinos",
+          "audio": "3bd5b0ae83ff",
+          "sieve": "opaca"
+        },
+        {
+          "form": "cugini",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los primos",
+          "audio": "de5a01e8a829",
+          "art": "i",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "primo→cugino: p→c, m→g"
+        },
+        {
+          "form": "gemello",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el gemelo",
+          "audio": "731d5c16ae66",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "gemella",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la gemela",
+          "audio": "22b843ede7a6",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "gemelli",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los gemelos",
+          "audio": "18064e509e16",
+          "art": "i",
+          "sieve": "transparente"
+        },
+        {
+          "form": "gemelle",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las gemelas",
+          "audio": "59e8ff176674",
+          "art": "le",
+          "sieve": "transparente"
+        },
+        {
+          "form": "parenti",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los parientes (no son los padres: esos son «genitori»)",
+          "audio": "4e6a090ea2da",
+          "art": "i",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "parientes→parenti: ie→e"
+        },
+        {
+          "form": "parente",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el pariente",
+          "audio": "a496c14f907b",
+          "sieve": "regular",
+          "rule": "ie-e"
+        },
+        {
+          "form": "cognato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el cuñado",
+          "audio": "8639a7a6384a",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "suocera",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la suegra",
+          "audio": "f47705435e01",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "genero",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el yerno (no es «género»)",
+          "audio": "95c20fce7574",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "patrigno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el padrastro",
+          "audio": "6ef8a3cd7da9",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sorellastra",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la hermanastra",
+          "audio": "92e47ec2f58f",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "fratellino",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el hermanito",
+          "audio": "b1bd32879f92",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "hermano→fratello: h→f, -ino = hermanito"
+        },
+        {
+          "form": "sorellina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la hermanita",
+          "audio": "0cfe6be04884",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "vedova",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la viuda",
+          "audio": "81e53609eba5",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "viuda→vedova: iu→ed"
+        },
+        {
+          "form": "orfano",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el huérfano",
+          "audio": "28dfe6d19dc1",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "huérfano→orfano: ue→o"
+        },
+        {
+          "form": "adottato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "adoptado",
+          "audio": "71b6910e827e",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "adoptado→adottato: p→tt"
+        },
+        {
+          "form": "coppia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la pareja",
+          "audio": "6e1f32721a70",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "matrimonio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el matrimonio, la boda",
+          "audio": "e348eae30098",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sposa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la novia el día de la boda, la esposa",
+          "audio": "cbf84ff2542a",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sposi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los novios (el día de la boda)",
+          "audio": "79d436f71cb3",
+          "art": "gli",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sposato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "casado",
+          "audio": "99a4d7b12cda",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sposata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "casada",
+          "audio": "e0c722a3ea91",
+          "sieve": "opaca"
+        },
+        {
+          "form": "nonni",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los abuelos",
+          "audio": "03b0caab7a20",
+          "art": "i",
+          "sieve": "opaca"
+        },
+        {
+          "form": "zii",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los tíos",
+          "audio": "f48409cf002e",
+          "art": "gli",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "tío→zio: t→z"
+        },
+        {
+          "form": "sorelle",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las hermanas",
+          "audio": "6d2c5762b23b",
+          "art": "le",
+          "sieve": "opaca"
+        },
+        {
+          "form": "figlie",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las hijas",
+          "audio": "6179909c37a3",
+          "art": "le",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "hija→figlia: j→gl"
+        },
+        {
+          "form": "ragazzi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los chicos",
+          "audio": "07f49695d472",
+          "art": "i",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ragazze",
+          "gender": "f",
+          "num": "p",
+          "gloss": "las chicas",
+          "audio": "d19df82683f9",
+          "art": "le",
+          "sieve": "opaca"
+        },
+        {
+          "form": "erede",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el heredero o la heredera",
+          "audio": "0caf61952f4d",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "heredero→erede: h→∅, d→∅"
+        },
+        {
+          "form": "cerimonia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la ceremonia",
+          "audio": "e7d021ab79a2",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "nascita",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el nacimiento",
+          "audio": "747b407c054d",
+          "art": "la",
+          "gdiv": true,
+          "sieve": "opaca"
+        },
+        {
+          "form": "adulto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el adulto",
+          "audio": "7710b70f8353",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "single",
+          "gender": "-",
+          "num": "s",
+          "gloss": "soltero o soltera",
+          "audio": "ce0b1612aa71",
+          "sieve": "opaca"
+        },
+        {
+          "form": "cognome",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el apellido (el nombre de pila es «nome»)",
+          "audio": "568a7b96b227",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "soprannome",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el apodo",
+          "audio": "aa7e5154439f",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "sobrenombre→soprannome: sobre→sopra"
+        },
+        {
+          "form": "compleanno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el cumpleaños",
+          "audio": "77352baea99d",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "invitato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el invitado",
+          "audio": "79d86dc1db0e",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "invitati",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los invitados",
+          "audio": "6de5cbe4fb7c",
+          "art": "gli",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ospite",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el huésped o el invitado en tu casa",
+          "audio": "93db7fe24fb0",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "huésped→ospite: ue→o, h→∅"
+        },
+        {
+          "form": "ospiti",
+          "gender": "-",
+          "num": "p",
+          "gloss": "los invitados en tu casa, los huéspedes",
+          "audio": "6b6eea47b728",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "huéspedes→ospiti: ue→o, h→∅"
+        },
+        {
+          "form": "femmina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la mujer o la niña, la hembra",
+          "audio": "e33391f8be15",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "hembra→femmina: -mbra→-mmina"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Familia y celebraciones (más allá de A1): nipote (nieto o sobrino), cugini, gemello/a, parenti (los parientes, no los padres: esos son genitori), cognato, suocera, genero (el yerno, no el «género»), patrigno, sorellastra, vedova, orfano, adottato, coppia, matrimonio, sposa, sposato/a, single (soltero), cognome (apellido), compleanno, invitato, nascita. Cuidado: nipote sirve para nieto y para sobrino; nome es el nombre de pila y cognome el apellido.",
+      "parts": {
+        "descubre": [
+          "s_8507921",
+          "s_4539029",
+          "s_1255818",
+          "s_383873"
+        ],
+        "practica": [
+          "s_8507921",
+          "s_4539029",
+          "s_1255818",
+          "s_383873",
+          "s_3964625",
+          "s_399820",
+          "s_2206790",
+          "s_5335285",
+          "s_2400868",
+          "s_11737021",
+          "s_3796953",
+          "s_9473415",
+          "s_1000020",
+          "s_2190404",
+          "s_2190406",
+          "s_3796950",
+          "s_6955882",
+          "s_6955884",
+          "s_9054673",
+          "s_1003787",
+          "s_3796955",
+          "s_2695420",
+          "s_399826",
+          "s_10154084",
+          "s_2252388",
+          "s_399827",
+          "s_7841178",
+          "s_10696845",
+          "s_1333022",
+          "s_985105",
+          "s_11194101",
+          "s_876819",
+          "s_3043052",
+          "s_4880804",
+          "s_706148",
+          "s_1117878",
+          "s_5960479",
+          "s_5022218",
+          "s_3893801",
+          "s_6547358",
+          "s_3893805",
+          "s_5075557",
+          "s_987166",
+          "s_1638243",
+          "s_4179804",
+          "s_3176468",
+          "s_8573690",
+          "s_4179805",
+          "s_3007571",
+          "s_3060383",
+          "s_12751466",
+          "s_3675465",
+          "s_2902406",
+          "s_379750",
+          "s_5042945",
+          "s_2819915",
+          "s_11143039",
+          "s_1689038",
+          "s_1337333",
+          "s_374046",
+          "s_3350848",
+          "s_2400993",
+          "s_3548204",
+          "s_8919615",
+          "s_10294362",
+          "s_12199233",
+          "s_10880014",
+          "s_5278469",
+          "s_10880016",
+          "s_2676243",
+          "s_1588660",
+          "s_2418849",
+          "s_2516574",
+          "s_5634010",
+          "s_591755",
+          "s_4459",
+          "s_6705215",
+          "s_4207926",
+          "s_2680196",
+          "s_6754236",
+          "s_5763883",
+          "s_697906",
+          "s_3699980"
+        ],
+        "escucha": [
+          "s_8507921",
+          "s_3796953",
+          "s_3796955",
+          "s_11194101",
+          "s_3893805",
+          "s_12751466",
+          "s_3350848",
+          "s_1588660"
+        ],
+        "prueba": [
+          "s_1060550",
+          "s_1207405",
+          "s_3647212",
+          "s_3893803",
+          "s_3642420",
+          "s_5634008",
+          "s_5996376",
+          "s_842669"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_8507921",
+          "start": 5,
+          "end": 11,
+          "wrong": "adottato"
+        },
+        {
+          "id": "s_4539029",
+          "start": 6,
+          "end": 12,
+          "wrong": "invitato"
+        },
+        {
+          "id": "s_1255818",
+          "start": 6,
+          "end": 13,
+          "wrong": "suocera"
+        },
+        {
+          "id": "s_383873",
+          "start": 7,
+          "end": 13,
+          "wrong": "ospiti"
+        }
+      ]
+    },
+    {
+      "id": "u125",
+      "level": "A2",
+      "title": "Vocabulario: tecnología y ciencia",
+      "goal_es": "Vocabulario: tecnología y ciencia",
+      "codes": [
+        "ERR_VOC_SCIENZA"
+      ],
+      "why_here": "Planes, instrucciones y permisos con aparatos: energía, batería, conexión, descubrimientos.",
+      "ficha_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».\n\nPalabras de la unidad: scienziato, ricerca, esperimento, laboratorio, scoperta, invenzione, tecnologia, software, batteria, energia, elettricità, corrente, pianeta, spazio, razzo, motore, fisica, vetro, metallo.",
+      "words": [
+        {
+          "form": "scienziato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el científico",
+          "audio": "55cf5a6276db",
+          "art": "lo",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "científico→scienziato"
+        },
+        {
+          "form": "ricerca",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la investigación o la búsqueda",
+          "audio": "06a21a3ebc62",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "esperimento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el experimento",
+          "audio": "297f38f13703",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "experimento→esperimento: x→s"
+        },
+        {
+          "form": "laboratorio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el laboratorio",
+          "audio": "069cf24c53b3",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "scoperta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el descubrimiento",
+          "audio": "614cae46f305",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "invenzione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el invento",
+          "audio": "5c71c15608ca",
+          "art": "l'",
+          "gdiv": true,
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "tecnologia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la tecnología",
+          "audio": "9c72ccdfe640",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "software",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el programa informático, el software",
+          "audio": "c981d125d1a5",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "cavo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el cable",
+          "audio": "40525f11cf8c",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "cable→cavo: bl→v"
+        },
+        {
+          "form": "batteria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la batería, la pila grande",
+          "audio": "1a3700624b06",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "connessione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la conexión",
+          "audio": "60aaed72fbc0",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "conexión→connessione"
+        },
+        {
+          "form": "file",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el archivo del ordenador",
+          "audio": "971c419dd609",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "energia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la energía",
+          "audio": "547d8a5e8c21",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "elettricità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la electricidad",
+          "audio": "5c655d1eb51d",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "corrente",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la corriente (eléctrica o de agua)",
+          "audio": "70af4c1b9e58",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "pianeta",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el planeta",
+          "audio": "8cc2cb58517d",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "pl-pi"
+        },
+        {
+          "form": "spazio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el espacio",
+          "audio": "928aed679d33",
+          "art": "lo",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "espacio→spazio: c→zz"
+        },
+        {
+          "form": "razzo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el cohete",
+          "audio": "ea9f8c568487",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "motore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el motor",
+          "audio": "8d76252a83be",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fisica",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la física",
+          "audio": "964509c8fc82",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "matematica",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la matemática, las matemáticas",
+          "audio": "39e065542b47",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "metallo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el metal",
+          "audio": "a1db9481a7e5",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "metal→metallo"
+        },
+        {
+          "form": "vetro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el vidrio",
+          "audio": "56f0a15f65e2",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "plastica",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el plástico",
+          "audio": "689e2392441c",
+          "art": "la",
+          "gdiv": true,
+          "sieve": "transparente"
+        },
+        {
+          "form": "robot",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el robot",
+          "audio": "b232ae125d1a",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "biologia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la biología",
+          "audio": "7d2f10ddf6bc",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "smartphone",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el teléfono inteligente",
+          "audio": "b520dff52041",
+          "art": "lo",
+          "sieve": "transparente"
+        },
+        {
+          "form": "account",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la cuenta de usuario",
+          "audio": "ca20728d35f0",
+          "art": "l'",
+          "gdiv": true,
+          "sieve": "opaca"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».",
+      "parts": {
+        "descubre": [
+          "s_13611840",
+          "s_9703983",
+          "s_4637172",
+          "s_381936"
+        ],
+        "practica": [
+          "s_13611840",
+          "s_9703983",
+          "s_4637172",
+          "s_381936",
+          "s_9703985",
+          "s_5616139",
+          "s_3231653",
+          "s_1701435",
+          "s_2560881",
+          "s_7000962",
+          "s_955178",
+          "s_4644883",
+          "s_955176",
+          "s_1064675",
+          "s_379324",
+          "s_1701511",
+          "s_11539815",
+          "s_979786",
+          "s_2678154",
+          "s_3231655",
+          "s_1020040",
+          "s_1258255",
+          "s_2830612",
+          "s_977444",
+          "s_3346754",
+          "s_1701489",
+          "s_992407",
+          "s_859657",
+          "s_1530125",
+          "s_379772",
+          "s_3772571",
+          "s_2020422",
+          "s_4567555",
+          "s_11544191",
+          "s_376584",
+          "s_7122654",
+          "s_13611885",
+          "s_3544447",
+          "s_3961055",
+          "s_939867",
+          "s_1523988",
+          "s_388826",
+          "s_375126",
+          "s_10465223",
+          "s_3276422",
+          "s_388820",
+          "s_4958183",
+          "s_958010",
+          "s_2974856",
+          "s_9976018",
+          "s_3025726",
+          "s_5698619",
+          "s_621041",
+          "s_3373746",
+          "s_3500313",
+          "s_2594439",
+          "s_2787438",
+          "s_2218536",
+          "s_4524974",
+          "s_12921536",
+          "s_2448274",
+          "s_988513"
+        ],
+        "escucha": [
+          "s_13611840",
+          "s_1701435",
+          "s_379324",
+          "s_1258255",
+          "s_1530125",
+          "s_7122654",
+          "s_375126",
+          "s_9976018"
+        ],
+        "prueba": [
+          "s_385833",
+          "s_537249",
+          "s_6548667",
+          "s_379323",
+          "s_3133524",
+          "s_4275349",
+          "s_12292548",
+          "s_1324840"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_13611840",
+          "start": 5,
+          "end": 10,
+          "wrong": "vetro"
+        },
+        {
+          "id": "s_9703983",
+          "start": 10,
+          "end": 16,
+          "wrong": "file"
+        },
+        {
+          "id": "s_4637172",
+          "start": 11,
+          "end": 17,
+          "wrong": "biologia"
+        },
+        {
+          "id": "s_381936",
+          "start": 11,
+          "end": 18,
+          "wrong": "invenzione"
+        }
+      ]
+    },
+    {
       "id": "u103",
       "level": "A2",
       "title": "Ci de lugar, ci vuole, ci metto",
@@ -21876,6 +23968,465 @@
           "start": 0,
           "end": 6,
           "wrong": "Per che"
+        }
+      ]
+    },
+    {
+      "id": "u124",
+      "level": "A2",
+      "title": "Vocabulario: trabajo y empleo",
+      "goal_es": "Vocabulario: trabajo y empleo",
+      "codes": [
+        "ERR_VOC_IMPIEGO"
+      ],
+      "why_here": "Contar tu experiencia y opinar sobre el trabajo: entrevista, jefe, colegas, sueldo, carrera.",
+      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. Cuidado: «lavori» como nombre son las obras; pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico.",
+      "words": [
+        {
+          "form": "colloquio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la entrevista (de trabajo o de estudio)",
+          "audio": "779bc9525559",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "disoccupato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "desempleado",
+          "audio": "75f52224dd56",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "desocupado→disoccupato: des→dis, p→cc"
+        },
+        {
+          "form": "disoccupata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "desempleada",
+          "audio": "d317ada35eec",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "desocupada→disoccupata: des→dis"
+        },
+        {
+          "form": "disoccupazione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el desempleo",
+          "audio": "8ef76c4e8126",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "desocupación→disoccupazione: des→dis"
+        },
+        {
+          "form": "collega",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el colega o la colega del trabajo",
+          "audio": "b2d715756502",
+          "sieve": "transparente"
+        },
+        {
+          "form": "colleghi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los colegas, los compañeros de trabajo",
+          "audio": "6b5d6309d088",
+          "art": "i",
+          "sieve": "transparente"
+        },
+        {
+          "form": "capo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el jefe",
+          "audio": "1b7f6da24b72",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "impiegata",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la empleada de oficina",
+          "audio": "ec276eb585ab",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "empleada→impiegata: e→i, l→g"
+        },
+        {
+          "form": "dipendente",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el empleado o la empleada (que trabaja para otro)",
+          "audio": "82303daa245a",
+          "sieve": "opaca"
+        },
+        {
+          "form": "dipendenti",
+          "gender": "-",
+          "num": "p",
+          "gloss": "los empleados",
+          "audio": "a46320ffdf74",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ditta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la empresa pequeña, la firma",
+          "audio": "8eca37a28ffb",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "fabbrica",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la fábrica",
+          "audio": "d0e89d846a65",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "doble",
+          "note": "fábrica→fabbrica"
+        },
+        {
+          "form": "riunione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la reunión",
+          "audio": "6b9fff8a3ba5",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "reunión→riunione: e→i, -ón→-one"
+        },
+        {
+          "form": "cliente",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el cliente o la clienta",
+          "audio": "d94019fd760a",
+          "sieve": "transparente"
+        },
+        {
+          "form": "clienti",
+          "gender": "-",
+          "num": "p",
+          "gloss": "los clientes",
+          "audio": "6a6afdf12eb7",
+          "sieve": "transparente"
+        },
+        {
+          "form": "progetto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el proyecto",
+          "audio": "63b04ae3bd90",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "proyecto→progetto: y→g"
+        },
+        {
+          "form": "esperienza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la experiencia",
+          "audio": "a49229eaa978",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "experiencia→esperienza: x→s"
+        },
+        {
+          "form": "lavoratore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el trabajador",
+          "audio": "0f77de576431",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "lavoratori",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los trabajadores",
+          "audio": "631f726493c6",
+          "art": "i",
+          "sieve": "opaca"
+        },
+        {
+          "form": "carriera",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la carrera profesional",
+          "audio": "7666689b0243",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "promozione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el ascenso en el trabajo",
+          "audio": "8f80d685aafa",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "aumento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el aumento de sueldo, la subida",
+          "audio": "f8112c75c37a",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "pensione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la jubilación, la pensión",
+          "audio": "a5824dc5f88e",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "pensión→pensione"
+        },
+        {
+          "form": "mestiere",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el oficio",
+          "audio": "2eecde73aa35",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "professione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la profesión",
+          "audio": "dad370ebb36c",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "professionista",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el profesional o la profesional",
+          "audio": "60167e91a6b3",
+          "sieve": "transparente"
+        },
+        {
+          "form": "lavori",
+          "gender": "m",
+          "num": "p",
+          "gloss": "las obras, los trabajos",
+          "audio": "f3e7083ced83",
+          "art": "i",
+          "sieve": "opaca"
+        },
+        {
+          "form": "paga",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el pago, el sueldo",
+          "audio": "a4bf98e919fd",
+          "art": "la",
+          "gdiv": true,
+          "sieve": "opaca"
+        },
+        {
+          "form": "infermiere",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el enfermero",
+          "audio": "963b0e9ddc6b",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "enfermero→infermiere: e→i"
+        },
+        {
+          "form": "ingegnere",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el ingeniero o la ingeniera",
+          "audio": "ef77ddbba89b",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "ingeniero→ingegnere: i→e"
+        },
+        {
+          "form": "autista",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el conductor o la conductora profesional",
+          "audio": "cf26d8d36e48",
+          "sieve": "opaca"
+        },
+        {
+          "form": "meccanico",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el mecánico",
+          "audio": "428b37b016d2",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "idraulico",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el fontanero, el plomero",
+          "audio": "9cb00bdb122d",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "elettricista",
+          "gender": "-",
+          "num": "s",
+          "gloss": "el electricista",
+          "audio": "f1e3dc300f44",
+          "sieve": "transparente"
+        },
+        {
+          "form": "segretario",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el secretario",
+          "audio": "3d9e3d2e07b1",
+          "art": "il",
+          "sieve": "transparente"
+        }
+      ],
+      "status": "active",
+      "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. Cuidado: «lavori» como nombre son las obras; pensione es la jubilación y también una pensión pequeña (un alojamiento).",
+      "parts": {
+        "descubre": [
+          "s_6571786",
+          "s_396312",
+          "s_2215604",
+          "s_2215607"
+        ],
+        "practica": [
+          "s_6571786",
+          "s_396312",
+          "s_2215604",
+          "s_2215607",
+          "s_4608344",
+          "s_12031294",
+          "s_2554669",
+          "s_4608343",
+          "s_630713",
+          "s_2950582",
+          "s_7074164",
+          "s_2800857",
+          "s_5511505",
+          "s_851793",
+          "s_11033642",
+          "s_1278514",
+          "s_946128",
+          "s_445206",
+          "s_1393709",
+          "s_3319171",
+          "s_3319173",
+          "s_2556093",
+          "s_8933156",
+          "s_1246859",
+          "s_8404879",
+          "s_8933157",
+          "s_3022741",
+          "s_3022739",
+          "s_3430647",
+          "s_3430651",
+          "s_3295739",
+          "s_8257803",
+          "s_12789607",
+          "s_5339610",
+          "s_2556094",
+          "s_3827665",
+          "s_1578139",
+          "s_2773726",
+          "s_3961177",
+          "s_4975856",
+          "s_3860719",
+          "s_2701965",
+          "s_5276923",
+          "s_2584485",
+          "s_8430055",
+          "s_2942364",
+          "s_11316154",
+          "s_1311164",
+          "s_976863",
+          "s_1662446",
+          "s_1546922",
+          "s_4972560",
+          "s_4386400",
+          "s_388487",
+          "s_969541",
+          "s_7764195",
+          "s_3115190",
+          "s_7561996",
+          "s_9010797"
+        ],
+        "escucha": [
+          "s_6571786",
+          "s_4608343",
+          "s_11033642",
+          "s_2556093",
+          "s_3430647",
+          "s_3827665",
+          "s_5276923",
+          "s_1662446"
+        ],
+        "prueba": [
+          "s_3741674",
+          "s_2800856",
+          "s_10274060",
+          "s_12288412",
+          "s_3283966",
+          "s_4536534",
+          "s_3128408",
+          "s_3009687"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_6571786",
+          "start": 7,
+          "end": 13,
+          "wrong": "lavoratori"
+        },
+        {
+          "id": "s_396312",
+          "start": 9,
+          "end": 16,
+          "wrong": "ingegnere"
+        },
+        {
+          "id": "s_2215604",
+          "start": 8,
+          "end": 17,
+          "wrong": "elettricista"
+        },
+        {
+          "id": "s_2215607",
+          "start": 8,
+          "end": 17,
+          "wrong": "elettricista"
         }
       ]
     },
