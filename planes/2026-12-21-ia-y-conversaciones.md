@@ -12,10 +12,10 @@ Plan detallado de referencia: /Users/administrador/.claude/plans/lovely-gatherin
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 0 | Cerrar los juegos de rol de A2 (comune con el dato verificado) | scripts/autorales.py, content/readings, schemas/data, web/public | - | no | cinco suites | en curso | parte de 31550ab |
-| B1 | Auditoría micro→macro de las tres pantallas de conversación | docs/ | 0 | sí | lista de hallazgos escrita | pendiente | |
-| B2 | Maqueta a 390 px y visto bueno del usuario | scratchpad | B1 | no | capturas mostradas | pendiente | |
-| A1 | Worker: proveedor externo gratuito con respaldo de Cloudflare | worker/src/index.js, worker/test | 0 | sí | node --test worker | pendiente | comprobar plan gratis en la página oficial |
+| 0 | Cerrar los juegos de rol de A2 (comune con el dato verificado) | scripts/autorales.py, content/readings, schemas/data, web/public | - | no | cinco suites | hecha | cinco suites en verde (pytest 1720, tsc, web 2415, raíz 29, Worker 20); commit 0304e88 |
+| B1 | Auditoría micro→macro de las tres pantallas de conversación | docs/ | 0 | sí | lista de hallazgos escrita | en curso | juego de rol visto con capturas; faltan lectura y frases clave |
+| B2 | Maqueta a 390 px y visto bueno del usuario | scratchpad | B1 | no | capturas mostradas | bloqueada | maqueta del juego de rol en docs/maquetas/; espera visto bueno |
+| A1 | Worker: proveedor externo gratuito con respaldo de Cloudflare | worker/src/index.js, worker/test | 0 | sí | node --test worker | hecha, sin probar | 23 pruebas pasan; falta desplegar y probar con una clave real (la pone el usuario) |
 | A2 | Medir proveedores (60 casos + texto libre + segundos) y elegir | evaluacion/ | A1 | no | tabla de resultados | pendiente | |
 | A3 | App: espera visible, reintento y errores claros | web/src/state/ai.ts, ui/AiExplain.tsx, ui/CorrectionPanel.tsx | A1 | sí | vitest web | pendiente | |
 | A4 | Explicación del error automática al fallar | web/src/ui/items, AiExplain.tsx | A3 | no | vitest web | pendiente | |
@@ -26,3 +26,4 @@ Plan detallado de referencia: /Users/administrador/.claude/plans/lovely-gatherin
 
 ## Registro
 - 2026-12-20 21:30 · Plan aprobado. Medido: el Worker (Qwen 27B) tarda 12–14 s y no detectó «ho andato». Decisiones del usuario: nube gratis y rápida; IA para explicar, corregir, oír y conversar; rehacer juego de rol, diálogos de lectura y frases clave. Dato del comune verificado: en ventanilla se entrega en el momento con marca da bollo de 16 €.
+- 2026-12-20 22:00 · Tarea 0 subida (0304e88). Worker con proveedor externo y respaldo (23 pruebas). Averiguado: llama-3.3-70b de Groq fue retirado (reemplazos: gpt-oss-120b, qwen3.6-27b) y Gemini Flash gratis da ~20 consultas/día (Flash-Lite ~500): por eso el Worker no depende de un proveedor. Capturas arregladas (chromium_headless_shell-1255). Maqueta del juego de rol hecha; espera visto bueno.
