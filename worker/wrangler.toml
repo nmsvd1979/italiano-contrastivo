@@ -1,5 +1,6 @@
 # Intermediario de corrección con IA (Cloudflare Worker, plan gratuito). Instrucciones en LEEME.md.
 name = "italiano-corrector"
+account_id = "2e5276005094a6b31674ee7e886abdc7"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 
@@ -10,8 +11,12 @@ binding = "AI"
 [vars]
 # Desde dónde se acepta usar el Worker: la app publicada. localhost se acepta siempre, para probar en el Mac.
 ALLOWED_ORIGINS = "https://nmsvd1979.github.io"
-# Modelo de Workers AI elegido midiendo 60 casos (evaluacion/evalua_worker.py, 2026-12-16): Qwen 3.8 27B aceptó 20 de 30 traducciones buenas y detectó 9 de 10 errores; Llama 3.3 70B, 17 y 6 de 11; Mistral Small 3.1, 11 y 6; Gemma 4 no sirvió. Tarda unos 9 s por respuesta.
+# Medición con Gemini 3.5 Flash-Lite (2026-12-20, evaluacion/evalua_worker.py --n 30): /check aceptó 22 de 30 traducciones buenas y ningún error (29 de 30 rechazados); /correct detectó 9 de 11 errores con 1 falsa alarma. Unos 1,6 s por respuesta, frente a 9–14 s de Qwen.
+# Modelo de Workers AI (respaldo) elegido midiendo 60 casos (evaluacion/evalua_worker.py, 2026-12-16): Qwen 3.8 27B aceptó 20 de 30 traducciones buenas y detectó 9 de 10 errores; Llama 3.3 70B, 17 y 6 de 11; Mistral Small 3.1, 11 y 6; Gemma 4 no sirvió. Tarda unos 9 s por respuesta.
 MODEL = "@cf/qwen/qwen3.8-27b"
+# Proveedor principal (Gemini, formato chat/completions). La clave va en el secreto LLM_KEY, nunca aquí.
+LLM_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
+LLM_MODEL = "gemini-3.5-flash-lite"
 
 # Límite contra ráfagas: 20 consultas por minuto (Workers solo admite ventanas de 10 o 60 s, no de una hora).
 [[ratelimits]]

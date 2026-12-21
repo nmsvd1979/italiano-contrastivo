@@ -62,9 +62,9 @@ def main() -> int:
     ap.add_argument("--n", type=int, default=30, help="casos positivos y negativos de /check (cada uno)")
     ap.add_argument("--sin-correct", action="store_true", help="no probar /correct")
     args = ap.parse_args()
-    url, token = os.environ.get("AI_URL"), os.environ.get("AI_TOKEN")
-    if not url or not token:
-        print("Faltan AI_URL y AI_TOKEN (ver worker/LEEME.md).")
+    url, token = os.environ.get("AI_URL"), os.environ.get("AI_TOKEN", "")   # vacío: la app publicada no necesita clave para corregir
+    if not url:
+        print("Falta AI_URL (ver worker/LEEME.md).")
         return 2
     ping = post(url, token, "/ping", {})
     if "error" in ping:
