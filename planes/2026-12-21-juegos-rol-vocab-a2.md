@@ -1,6 +1,6 @@
 # Plan: juegos de rol y vocabulario de A2 (f13, f21, f23, f04, l08, l09, l11, l12, l17)
-Estado: activo
-Última actualización: 2026-12-21 17:00
+Estado: pausado
+Última actualización: 2026-12-20 21:30
 Objetivo: cerrar los huecos de juegos de rol y de vocabulario de A2 del programa PLIDA.
 Terminado cuando: f04, f13, f21, f23 y l08, l09, l11, l12, l17 quedan «covered» (o con justificación escrita), cobertura y cierre de A2 en verde, y las cinco suites pasan.
 Plan detallado de referencia: /Users/administrador/.claude/plans/lovely-gathering-sonnet-of-8637fb59-c731-4e41-804b-065762e0a7c4.md
@@ -25,3 +25,4 @@ Plan detallado de referencia: /Users/administrador/.claude/plans/lovely-gatherin
 
 ## Registro
 - 2026-12-21 17:00 · Plan aprobado por el usuario (vivienda incluido; ≈80 palabras por tema).
+- 2026-12-20 21:30 · Juegos de rol (A1–A5) auditados por dos auditores Opus y corregidos; se cierran en la tarea 0 de planes/2026-12-21-ia-y-conversaciones.md. Vocabulario (B1–B5) en pausa: el usuario pidió primero arreglar la IA y las conversaciones.
