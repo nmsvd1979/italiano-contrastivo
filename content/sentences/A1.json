@@ -9644,6 +9644,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tenemos fotos.",
+    "es_author": "IA (Claude)",
+    "id": "s_12299798",
+    "it": "Abbiamo delle foto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12299798",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CULTURA"
     ],
     "es": "Soy un buen actor.",
@@ -10583,6 +10606,30 @@
       "ERR_VOC_CITTA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Esos son regalos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1254064",
+    "it": "Quelli sono dei regali.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1254064",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11920,6 +11967,29 @@
     "source_id": "12757878",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Ziri tiene gatos.",
+    "es_author": "IA (Claude)",
+    "id": "s_12762688",
+    "it": "Ziri ha dei gatti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12762688",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -14559,6 +14629,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Como pepinos.",
+    "es_author": "IA (Claude)",
+    "id": "s_13272837",
+    "it": "Mangio dei cetrioli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13272837",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_EMOZIONI"
     ],
     "es": "Mi madre está furiosa.",
@@ -15466,6 +15559,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Hay algunos peces.",
+    "es_author": "IA (Claude)",
+    "id": "s_13373131",
+    "it": "Ci sono dei pesci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13373131",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CORPO"
     ],
     "es": "La sangre contiene ADN.",
@@ -15733,6 +15849,30 @@
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes cómics?",
+    "es_author": "IA (Claude)",
+    "id": "s_13429752",
+    "it": "Hai dei fumetti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13429752",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -20779,6 +20919,30 @@
     "source_id": "1645159",
     "tag_rules": {
       "ERR_STARE_GERUNDIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "matsuteo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tiene problemas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1647210",
+    "it": "Ha dei problemi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1647210",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -28542,6 +28706,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Leo libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_2429256",
+    "it": "Leggo dei libri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2429256",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_FORMA"
     ],
     "es": "Odio las fiestas.",
@@ -28650,6 +28837,29 @@
     "source_id": "2433244",
     "tag_rules": {
       "ERR_PLURAL_FORMA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo preguntas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2433251",
+    "it": "Ho delle domande.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2433251",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30214,6 +30424,30 @@
       "ERR_PRESENT_ERE_IRE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes hijos?",
+    "es_author": "IA (Claude)",
+    "id": "s_2520287",
+    "it": "Hai dei figli?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2520287",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -34707,6 +34941,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Él tiene dinero?",
+    "es_author": "IA (Claude)",
+    "id": "s_2800663",
+    "it": "Lui ha dei soldi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2800663",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
     "es": "¿Cuántos empleados tienes?",
@@ -37788,6 +38045,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes nietos?",
+    "es_author": "IA (Claude)",
+    "id": "s_3015098",
+    "it": "Hai dei nipoti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3015098",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_FORMA"
     ],
     "es": "¿Tiene sobrinos?",
@@ -38685,6 +38966,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienen dinero?",
+    "es_author": "IA (Claude)",
+    "id": "s_3113805",
+    "it": "Avete dei soldi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3113805",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_POSSESSIVE_SPELLING"
     ],
     "es": "Es mi jefe.",
@@ -39260,6 +39565,28 @@
     "source_id": "3174024",
     "tag_rules": {
       "ERR_ACCENT_TRANSFER": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Ella tiene flores rojas.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3191660",
+    "id": "s_3176292",
+    "it": "Lei ha dei fiori rossi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3176292",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -54296,6 +54623,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Quiero dinero.",
+    "es_author": "IA (Claude)",
+    "id": "s_387342",
+    "it": "Voglio dei soldi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "387342",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
     "es": "No puedo aceptar tu regalo.",
@@ -54466,6 +54816,28 @@
       "ERR_PLURAL_FORMA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tenemos visitas.",
+    "es_author": "hayastan",
+    "es_source_id": "2595762",
+    "id": "s_3881917",
+    "it": "Abbiamo dei visitatori.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3881917",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",
@@ -55614,6 +55986,28 @@
       "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tenemos tarea.",
+    "es_author": "hayastan",
+    "es_source_id": "3986676",
+    "id": "s_3974401",
+    "it": "Abbiamo dei compiti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3974401",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -63106,6 +63500,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo algunos regalos.",
+    "es_author": "IA (Claude)",
+    "id": "s_4684154",
+    "it": "Ho dei regali.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4684154",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_AUX_ESSERE"
     ],
     "es": "Fuimos demasiado lejos.",
@@ -63576,6 +63993,30 @@
     "source_id": "4733734",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Quieres dinero?",
+    "es_author": "IA (Claude)",
+    "id": "s_4738110",
+    "it": "Vuoi dei soldi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4738110",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -65567,6 +66008,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienen manzanas?",
+    "es_author": "IA (Claude)",
+    "id": "s_5104855",
+    "it": "Avete delle mele?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5104855",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Solalwliet",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -65768,6 +66232,30 @@
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Vende libros.",
+    "es_author": "IA (Claude)",
+    "id": "s_5135093",
+    "it": "Vende dei libri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5135093",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -69861,6 +70349,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo galletas.",
+    "es_author": "IA (Claude)",
+    "id": "s_5590691",
+    "it": "Ho dei biscotti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5590691",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CULTURA"
     ],
     "es": "¿Cuál es la contraseña?",
@@ -70239,6 +70750,29 @@
     "source_id": "5633830",
     "tag_rules": {
       "ERR_VOC_FRUTTA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Quiero huevos.",
+    "es_author": "IA (Claude)",
+    "id": "s_5633887",
+    "it": "Voglio delle uova.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5633887",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -73764,6 +74298,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Quieres tener hijos?",
+    "es_author": "IA (Claude)",
+    "id": "s_6309362",
+    "it": "Vuoi dei figli?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6309362",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "rado",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -75714,6 +76271,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes CD?",
+    "es_author": "IA (Claude)",
+    "id": "s_6679311",
+    "it": "Hai dei CD?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6679311",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_ERE_IRE"
     ],
     "es": "¿Ustedes duermen lo suficiente?",
@@ -76260,6 +76840,29 @@
       "ERR_VOC_COLORI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo hermanos.",
+    "es_author": "IA (Claude)",
+    "id": "s_6787248",
+    "it": "Ho dei fratelli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6787248",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -80775,6 +81378,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Quiero palomitas.",
+    "es_author": "IA (Claude)",
+    "id": "s_7715956",
+    "it": "Voglio dei popcorn.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7715956",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CASA"
     ],
     "es": "¿Ya están en casa?",
@@ -81335,6 +81962,29 @@
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes gatos?",
+    "es_author": "IA (Claude)",
+    "id": "s_7809883",
+    "it": "Hai dei gatti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7809883",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -83862,6 +84512,28 @@
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tiene ovejas.",
+    "es_author": "Adelpa",
+    "es_source_id": "12600764",
+    "id": "s_8629551",
+    "it": "Ha delle pecore.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8629551",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "riccioberto",

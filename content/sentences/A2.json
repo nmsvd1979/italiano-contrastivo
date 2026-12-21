@@ -6938,6 +6938,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes curitas?",
+    "es_author": "IA (Claude)",
+    "id": "s_10657158",
+    "it": "Hai dei cerotti?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10657158",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -12696,6 +12719,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Las ardillas son mamíferos.",
+    "es_author": "Adelpa",
+    "es_source_id": "12612657",
+    "id": "s_12612659",
+    "it": "Gli scoiattoli sono dei mammiferi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12612659",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -16171,6 +16216,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Hay relámpagos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1397432",
+    "it": "Ci sono dei fulmini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1397432",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "unforgiven95",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -17620,6 +17688,29 @@
     "source_id": "1504726",
     "tag_rules": {
       "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes sábanas?",
+    "es_author": "IA (Claude)",
+    "id": "s_1505705",
+    "it": "Hai delle lenzuola?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1505705",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -19090,6 +19181,29 @@
     "source_id": "1574233",
     "tag_rules": {
       "ERR_PP_VS_IMPERFETTO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Todavía tengo algunas dudas.",
+    "es_author": "IA (Claude)",
+    "id": "s_1574725",
+    "it": "Ho ancora dei dubbi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1574725",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -21872,6 +21986,29 @@
     "source_id": "1903756",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Él tiene manos hábiles.",
+    "es_author": "IA (Claude)",
+    "id": "s_1922972",
+    "it": "Lui ha delle mani abili.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1922972",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -24770,6 +24907,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "El edificio tiene salidas por todos lados.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2268009",
+    "id": "s_2268212",
+    "it": "L'edificio ha delle uscite su tutti i lati.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2268212",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "hitori37",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
     "es": "El auto está parado enfrente de aquel edificio.",
@@ -26542,6 +26701,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Hay riesgos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2524047",
+    "it": "Ci sono dei rischi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2524047",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SE_SI"
     ],
     "es": "Si tienes hambre, entonces come.",
@@ -28032,6 +28214,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Hay figuras en los diccionarios para niños.",
+    "es_author": "marcelostockle",
+    "es_source_id": "2914822",
+    "id": "s_2688362",
+    "it": "Ci sono delle immagini nei dizionari per bambini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2688362",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Póngale más sal a la sopa. (usted)",
@@ -28279,6 +28483,29 @@
     "source_id": "2706443",
     "tag_rules": {
       "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tom tiene gallinas.",
+    "es_author": "IA (Claude)",
+    "id": "s_2708401",
+    "it": "Tom ha dei polli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2708401",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -29028,6 +29255,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tom tiene conejos.",
+    "es_author": "IA (Claude)",
+    "id": "s_2790667",
+    "it": "Tom ha dei conigli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2790667",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
     "es": "¿Los conejos saben nadar?",
@@ -29458,6 +29708,29 @@
       "ERR_VOC_VIAGGIO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes alergias?",
+    "es_author": "IA (Claude)",
+    "id": "s_2838407",
+    "it": "Hai delle allergie?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2838407",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30972,6 +31245,28 @@
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Él tiene manchas rojas en todo el cuerpo.",
+    "es_author": "nancy",
+    "es_source_id": "1155721",
+    "id": "s_3034529",
+    "it": "Lui ha dei punti rossi su tutto il corpo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3034529",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -42235,6 +42530,28 @@
   },
   {
     "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Las palomas blancas son unos bonitos pájaros.",
+    "es_author": "Shishir",
+    "es_source_id": "528575",
+    "id": "s_418421",
+    "it": "Le colombe bianche sono degli uccelli carini.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "418421",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -42319,6 +42636,29 @@
     "source_id": "4202320",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tom tiene planes.",
+    "es_author": "IA (Claude)",
+    "id": "s_4202665",
+    "it": "Tom ha dei piani.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4202665",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -43276,6 +43616,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Los cocodrilos son animales misteriosos.",
+    "es_author": "Adelpa",
+    "es_source_id": "13320107",
+    "id": "s_4301852",
+    "it": "I coccodrilli sono degli animali misteriosi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4301852",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "tiguliano",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -44178,6 +44540,28 @@
     "source_id": "4477",
     "tag_rules": {
       "ERR_IMPERATIVO_FORMA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo deseos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "4477395",
+    "id": "s_4477357",
+    "it": "Ho dei desideri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4477357",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -45274,6 +45658,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes planes para mañana?",
+    "es_author": "Silvestre",
+    "es_source_id": "1271496",
+    "id": "s_4707850",
+    "it": "Hai dei progetti per domani?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4707850",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_POLITICA"
     ],
     "es": "Tiene la ciudadanía ucraniana.",
@@ -45771,6 +46177,28 @@
       "ERR_PP_VS_IMPERFETTO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tengo pesadillas.",
+    "es_author": "don_ramon",
+    "es_source_id": "5017079",
+    "id": "s_4798273",
+    "it": "Ho degli incubi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4798273",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -46625,6 +47053,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Son criminales?",
+    "es_author": "IA (Claude)",
+    "id": "s_5026725",
+    "it": "Sono dei criminali?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5026725",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "ianna",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -47467,6 +47918,28 @@
       "ERR_SE_SI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tenemos botas verdes, azules y amarillas.",
+    "es_author": "hayastan",
+    "es_source_id": "523762",
+    "id": "s_524163",
+    "it": "Abbiamo degli stivali verdi, azzurri e gialli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "524163",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",
@@ -51069,6 +51542,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Tom tiene secretos.",
+    "es_author": "IA (Claude)",
+    "id": "s_5902972",
+    "it": "Tom ha dei segreti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5902972",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "ver",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -54024,6 +54521,53 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tengo caries?",
+    "es_author": "IA (Claude)",
+    "id": "s_6571624",
+    "it": "Ho delle carie?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6571624",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿Tienes tatuajes?",
+    "es_author": "IA (Claude)",
+    "id": "s_6571734",
+    "it": "Hai dei tatuaggi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6571734",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
     "es": "Es el dueño de la empresa.",
@@ -54085,6 +54629,29 @@
     "source_id": "6598282",
     "tag_rules": {
       "ERR_VOC_EMOZIONI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Quisiera unas baguettes.",
+    "es_author": "IA (Claude)",
+    "id": "s_6607744",
+    "it": "Vorrei delle baguette.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6607744",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -61417,6 +61984,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "Hay frases que todo el mundo conoce.",
+    "es_author": "hundo",
+    "es_source_id": "957027",
+    "id": "s_941194",
+    "it": "Ci sono delle frasi che tutti conoscono.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "941194",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "jacopofar",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -62367,6 +62956,29 @@
     "source_id": "976551",
     "tag_rules": {
       "ERR_VOC_VORREI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "hundo",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "es": "¿De verdad tienes entradas gratis para el concierto?",
+    "es_author": "IA (Claude)",
+    "id": "s_976556",
+    "it": "Davvero hai dei biglietti omaggio per il concerto?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "976556",
+    "tag_rules": {
+      "ERR_PARTITIVO": "capsule_calque"
     },
     "translation_kind": "llm"
   },

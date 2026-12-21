@@ -4672,6 +4672,166 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da *uni libri. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo."
+    },
+    "id": "cap_err_partitivo",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2520287_ERR_PARTITIVO",
+        "options": [
+          {
+            "correct": true,
+            "text": "Hai dei figli?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Hai dei figlos?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTITIVO",
+            "text": "Hai uni figli?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «unos, unas».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2520287",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "dei"
+        ],
+        "hint_es": "Tengo algunos regalos.",
+        "id": "it_cloze_s_4684154_ERR_PARTITIVO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_4684154",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "text": "Ho ___ regali.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "hai",
+          "dei",
+          "gatti"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_7809883_ERR_PARTITIVO",
+        "prompt_es": "Ordena las palabras: «¿Tienes gatos?»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_7809883",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "tokens": [
+          "hai",
+          "gatti",
+          "dei"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_3015098_ERR_PARTITIVO",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTITIVO",
+            "text": "Hai uni nipoti?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Hai dei nipotos?"
+          },
+          {
+            "correct": true,
+            "text": "Hai dei nipoti?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «unos, unas».",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3015098",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "dei"
+        ],
+        "hint_es": "¿Tienes cómics?",
+        "id": "it_cloze_s_13429752_ERR_PARTITIVO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_13429752",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "text": "Hai ___ fumetti?",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "ha",
+          "dei",
+          "problemi"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_1647210_ERR_PARTITIVO",
+        "prompt_es": "Ordena las palabras: «Tiene problemas.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1647210",
+        "target_error_codes": [
+          "ERR_PARTITIVO"
+        ],
+        "tokens": [
+          "problemi",
+          "dei",
+          "ha"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_PARTITIVO"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Hai dei CD?"
+      ],
+      "id": "it_translate_s_6679311_ERR_PARTITIVO",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_6679311",
+      "source_es": "¿Tienes CD?",
+      "target_error_codes": [
+        "ERR_PARTITIVO"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A1",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "«Mi piace» y «mi piacciono»: el verbo concuerda con lo que gusta, no con quien siente: mi piace il gelato (uno), mi piacciono i gatti (varios). Con un verbo, siempre «piace»: mi piace nuotare. Con otras personas: ti piace, gli piace (a él), le piace (a ella), ci piace, vi piace, piace loro."
     },
     "id": "cap_err_piacere_accordo",

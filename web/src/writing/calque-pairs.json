@@ -465,6 +465,11 @@
     "wrong": "Tom conosce a Mary da molto tempo."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo delle foto.",
+    "wrong": "Abbiamo di le foto."
+  },
+  {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Corre più veloce di me.",
     "wrong": "Corre più veloce che me."
@@ -653,6 +658,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Io amo il suo profumo!",
     "wrong": "Io amo suo profumo!"
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono dei pesci.",
+    "wrong": "C'è dei pesci."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -1168,6 +1178,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Alle donne piace il tè.",
     "wrong": "A le donne piace il tè."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho delle domande.",
+    "wrong": "Ho di le domande."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2275,6 +2290,11 @@
     "wrong": "Ha di le mele?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Avete delle mele?",
+    "wrong": "Avete di le mele?"
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Come si chiama il vostro avvocato?",
     "wrong": "Come si chiama vostro avvocato?"
@@ -2333,6 +2353,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Mi piace il gelato alla fragola.",
     "wrong": "Mi piace il gelato a la fragola."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Voglio delle uova.",
+    "wrong": "Voglio di le uova."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2913,6 +2938,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Mi piace la sua musica.",
     "wrong": "Mi piace sua musica."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ha delle pecore.",
+    "wrong": "Ha di le pecore."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -4120,6 +4150,11 @@
     "wrong": "Ieri ho visto a Mary."
   },
   {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono dei fulmini.",
+    "wrong": "C'è dei fulmini."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Sono sicuro che i tuoi genitori sono orgogliosi di te.",
     "wrong": "Sono sicuro che tuoi genitori sono orgogliosi di te."
@@ -4198,6 +4233,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Le nubi minacciose si stavano avvicinando, così siamo entrati.",
     "wrong": "Le nubi minacciose si stavano avvicinando, così abbiamo entrati."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Hai delle lenzuola?",
+    "wrong": "Hai di le lenzuola?"
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -4526,6 +4566,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Lui ha delle mani abili.",
+    "wrong": "Lui ha di le mani abili."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "È mattina qui nel mio fuso orario.",
     "wrong": "È mattina qui in il mio fuso orario."
   },
@@ -4650,6 +4695,11 @@
     "wrong": "Abbiamo partiti quattro giorni più tardi."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "L'edificio ha delle uscite su tutti i lati.",
+    "wrong": "L'edificio ha di le uscite su tutti i lati."
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Quando siete nati?",
     "wrong": "Quando avete nati?"
@@ -4770,6 +4820,11 @@
     "wrong": "Qual è il tuo personaggio di la Disney preferito?"
   },
   {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono dei rischi.",
+    "wrong": "C'è dei rischi."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Se hai fame, allora mangia.",
     "wrong": "Se tieni fame, allora mangia."
@@ -4825,6 +4880,11 @@
     "wrong": "Tom ha arrivato otto giorni fa."
   },
   {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono delle immagini nei dizionari per bambini.",
+    "wrong": "C'è delle immagini nei dizionari per bambini."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Metta più sale nella minestra.",
     "wrong": "Metta più sale in la minestra."
@@ -4868,6 +4928,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Io amo Tom.",
     "wrong": "Io amo a Tom."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Hai delle allergie?",
+    "wrong": "Hai di le allergie?"
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -5545,6 +5610,11 @@
     "wrong": "È a l'ottavo piano."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Le colombe bianche sono degli uccelli carini.",
+    "wrong": "Le colombe bianche sono di gli uccelli carini."
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Siamo andati a Londra l'anno scorso.",
     "wrong": "Abbiamo andati a Londra l'anno scorso."
@@ -5608,6 +5678,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La biblioteca è al quarto piano.",
     "wrong": "La biblioteca è a il quarto piano."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "I coccodrilli sono degli animali misteriosi.",
+    "wrong": "I coccodrilli sono di gli animali misteriosi."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -5726,6 +5801,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho degli incubi.",
+    "wrong": "Ho di gli incubi."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Cosa coltivi nella tua fattoria?",
     "wrong": "Cosa coltivi in la tua fattoria?"
   },
@@ -5788,6 +5868,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il museo apre alle nove.",
     "wrong": "Il museo apre a le nove."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Abbiamo degli stivali verdi, azzurri e gialli.",
+    "wrong": "Abbiamo di gli stivali verdi, azzurri e gialli."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6156,6 +6241,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho delle carie?",
+    "wrong": "Ho di le carie?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "È il proprietario dell'azienda.",
     "wrong": "È il proprietario di l'azienda."
   },
@@ -6163,6 +6253,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La partita inizia alle due e mezza.",
     "wrong": "La partita inizia a le due e mezza."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Vorrei delle baguette.",
+    "wrong": "Vorrei di le baguette."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -6558,6 +6653,16 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "È venuto qui dieci minuti fa.",
     "wrong": "Ha venuto qui dieci minuti fa."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono delle frasi che tutti conoscono.",
+    "wrong": "C'è delle frasi che tutti conoscono."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ci sono delle frasi che tutti conoscono.",
+    "wrong": "Ci sono di le frasi che tutti conoscono."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",

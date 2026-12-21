@@ -342,6 +342,7 @@
         "u31",
         "u42",
         "u39",
+        "u126",
         "u61",
         "u47"
       ],
@@ -13202,6 +13203,119 @@
           "start": 2,
           "end": 8,
           "wrong": "tanto"
+        }
+      ]
+    },
+    {
+      "id": "u126",
+      "level": "A1",
+      "title": "Unos, unas, algo de: dei, delle, del (partitivo)",
+      "goal_es": "Decir «unos, unas» y «algo de» con dei, degli, delle y del, della: Vorrei delle mele, Ho dei fratelli. Nunca «uni» ni «une».",
+      "codes": [
+        "ERR_PARTITIVO"
+      ],
+      "why_here": "Al comprar pides cantidades sin contarlas: delle mele, del pane. Es el momento de aprender cómo se dice «unos» y «algo de».",
+      "ficha_es": "Para hablar de una cantidad que no dices exacta, el italiano usa di + artículo, el partitivo.\n\n• En plural es «unos, unas»: dei, degli, delle, según el artículo (i → dei, gli → degli, le → delle). Ho dei fratelli (tengo hermanos). Ci sono delle mele (hay unas manzanas). Ho visto degli amici (vi a unos amigos).\n• En singular es «algo de»: del, dello, della, dell'. Vorrei del pane (quisiera pan). Prendo dell'acqua (tomo agua).\n\nEl error típico: decir *uni libri o *une case, copiando «unos libros». En italiano «uni» y «une» no existen.\n\nDos cosas que alivian: no es obligatorio (Ho fratelli también está bien) y con una cantidad exacta no se pone (tre mele, molti libri, un chilo di pane). Y ojo: después de un sustantivo, «dei» es «de los»: il libro dei ragazzi (el libro de los chicos).",
+      "status": "active",
+      "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da *uni libri. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
+      "parts": {
+        "descubre": [
+          "s_6679311",
+          "s_2520287",
+          "s_4684154",
+          "s_7809883"
+        ],
+        "practica": [
+          "s_6679311",
+          "s_2520287",
+          "s_4684154",
+          "s_7809883",
+          "s_3015098",
+          "s_1647210",
+          "s_2429256",
+          "s_5135093",
+          "s_5590691",
+          "s_8629551",
+          "s_2433251",
+          "s_5104855",
+          "s_12762688",
+          "s_12299798",
+          "s_1254064",
+          "s_3176292",
+          "s_4738110",
+          "s_6309362",
+          "s_13373131",
+          "s_5633887",
+          "s_3974401",
+          "s_6571624",
+          "s_10657158",
+          "s_4477357",
+          "s_4798273",
+          "s_6571734",
+          "s_1505705",
+          "s_2838407",
+          "s_5026725",
+          "s_1574725",
+          "s_6607744",
+          "s_1922972",
+          "s_4707850",
+          "s_3034529",
+          "s_4301852",
+          "s_418421",
+          "s_976556",
+          "s_2524047",
+          "s_1397432",
+          "s_12612659",
+          "s_524163",
+          "s_2688362",
+          "s_2268212",
+          "s_941194"
+        ],
+        "escucha": [
+          "s_6679311",
+          "s_1647210",
+          "s_2433251",
+          "s_3176292",
+          "s_3974401",
+          "s_6571734",
+          "s_6607744",
+          "s_418421"
+        ],
+        "prueba": [
+          "s_13429752",
+          "s_3113805",
+          "s_6787248",
+          "s_2800663",
+          "s_13272837",
+          "s_3881917",
+          "s_387342",
+          "s_7715956"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_6679311",
+          "start": 4,
+          "end": 7,
+          "wrong": "uni"
+        },
+        {
+          "id": "s_2520287",
+          "start": 4,
+          "end": 7,
+          "wrong": "uni"
+        },
+        {
+          "id": "s_4684154",
+          "start": 3,
+          "end": 6,
+          "wrong": "uni"
+        },
+        {
+          "id": "s_7809883",
+          "start": 4,
+          "end": 7,
+          "wrong": "uni"
         }
       ]
     },

@@ -29,6 +29,7 @@
     "cap_err_indefinite_article",
     "cap_err_ora_es",
     "cap_err_participio_es",
+    "cap_err_partitivo",
     "cap_err_piacere_accordo",
     "cap_err_pronome_tonico",
     "cap_err_riflessivo_pronome",
@@ -331,6 +332,11 @@
       "capsule": true,
       "reason": null,
       "usable": 43
+    },
+    "ERR_PARTITIVO": {
+      "capsule": true,
+      "reason": null,
+      "usable": 56
     },
     "ERR_PERSONAL_A": {
       "capsule": true,
@@ -759,18 +765,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3903,
-    "A2": 2778,
+    "A1": 3932,
+    "A2": 2805,
     "B1": 202,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6864,
+    "llm-audit": 6920,
     "me": 26
   },
-  "sentences_used": 6215,
+  "sentences_used": 6271,
   "translation_kind": {
-    "direct": 2659,
-    "llm": 3556
+    "direct": 2674,
+    "llm": 3597
   }
 }

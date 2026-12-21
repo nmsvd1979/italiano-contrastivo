@@ -126,6 +126,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "008e912a71b8",
+    "sha1": "008e912a71b8e23b8a52a719d85d89529e6802f1",
+    "text": "Leggo dei libri.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0090fa3089c8",
     "sha1": "0090fa3089c8d406072fc9b1226b3cafe2d398c2",
     "text": "Tom è timido.",
@@ -2891,6 +2898,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0aeaf0bcd0f8",
+    "sha1": "0aeaf0bcd0f826234b14c651d715d628896af44d",
+    "text": "Ha dei problemi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0afd7e8fd3dc",
     "sha1": "0afd7e8fd3dc8f34b5d27d6c348f3e90ae8e1eef",
     "text": "Ha esitato prima di rispondere.",
@@ -3146,6 +3160,13 @@
     "id": "0c0ac053724a",
     "sha1": "0c0ac053724a64257ba66baa9f9ebdcb718c26e7",
     "text": "Tom ha bisogno di ascoltare Mary.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0c0f53f70d6c",
+    "sha1": "0c0f53f70d6cdafa66a24d9589dc296918e6f6b5",
+    "text": "Ho ancora dei dubbi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4238,6 +4259,13 @@
     "id": "109411519f37",
     "sha1": "109411519f3737a419fa4bdb516d551b0a8572d3",
     "text": "Noi siamo tornati.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "10982a639776",
+    "sha1": "10982a639776a33edf391c0e39c57d42128863f1",
+    "text": "Ho delle carie?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -7357,6 +7385,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1cb6a982659c",
+    "sha1": "1cb6a982659cf365f2c133fb3863fe31bfb83bc0",
+    "text": "Ho dei biscotti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1cbc9d64c9ef",
     "sha1": "1cbc9d64c9efb40c126f7ae7e41d23808c5ec99a",
     "text": "Mi piacciono i gatti neri.",
@@ -7430,6 +7465,13 @@
     "id": "1cf1396a0c9b",
     "sha1": "1cf1396a0c9bc53f37da4d8d8921ddb69bde1378",
     "text": "jeans",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1cf73d164a4d",
+    "sha1": "1cf73d164a4da06416167e1e6a624d8056b8d690",
+    "text": "Davvero hai dei biglietti omaggio per il concerto?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -9362,6 +9404,13 @@
     "id": "2443a8c2c158",
     "sha1": "2443a8c2c1584c4eabd918bba91b660b3892976a",
     "text": "Ora, tu canti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2450f9363415",
+    "sha1": "2450f93634152dce7c73e4e4e7d409893aed5421",
+    "text": "Lui ha dei punti rossi su tutto il corpo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -13818,6 +13867,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "355713131178",
+    "sha1": "355713131178f1f1d292845426626825603ab45f",
+    "text": "Ci sono dei rischi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "355a6f954fa6",
     "sha1": "355a6f954fa60e657fa93b2df8198f578ccf5c4c",
     "text": "Hai dei soldi?",
@@ -13947,6 +14003,13 @@
     "id": "35bb9a89f8d5",
     "sha1": "35bb9a89f8d5d01fb70f9db4daee8b51dd4a1349",
     "text": "Lavorate a Milano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "35c0a25a41cf",
+    "sha1": "35c0a25a41cf753075461aa3f156add00d20df11",
+    "text": "Tom ha dei segreti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14563,6 +14626,13 @@
     "id": "3898f0812085",
     "sha1": "3898f08120852f126cbb01cb4be508bab4e653ad",
     "text": "Secondo me, l'italiano è una lingua bella e utile.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3899c2211970",
+    "sha1": "3899c2211970828466e24559352ce1f9fa6a297f",
+    "text": "Sono dei criminali?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15578,6 +15648,13 @@
     "id": "3ce464f1f741",
     "sha1": "3ce464f1f741279e742af84bf219a6e74927f998",
     "text": "Ho letto tutti i commenti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3cf2381518d3",
+    "sha1": "3cf2381518d37d316b918575a7a95c15026900fe",
+    "text": "Vuoi dei figli?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18459,6 +18536,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "47ac4a853ac3",
+    "sha1": "47ac4a853ac37f4021480a387f226889fc50130d",
+    "text": "Ho delle domande.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "47ca82230074",
     "sha1": "47ca822300748b42dfff461779bda655f1314007",
     "text": "Dopo la scuola giocavamo in strada con gli amici.",
@@ -19299,6 +19383,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4af629eb13a5",
+    "sha1": "4af629eb13a5bdd0b9d3ed7f52bc766a26250634",
+    "text": "Hai dei tatuaggi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4af6ad4836d3",
     "sha1": "4af6ad4836d355b2e0ebbd7ed2327dc856bd686a",
     "text": "Mi dispiace, ma il parcheggio è pieno.",
@@ -19316,6 +19407,13 @@
     "id": "4b104ae31867",
     "sha1": "4b104ae31867899c56a7f3621e97dc81977736d3",
     "text": "segretaria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4b1801a89036",
+    "sha1": "4b1801a8903653a5d48767160e011ce1f187306f",
+    "text": "I coccodrilli sono degli animali misteriosi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -21700,6 +21798,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "53a633ac00d9",
+    "sha1": "53a633ac00d93f436571bdf3436f68a3f4c80a55",
+    "text": "Abbiamo degli stivali verdi, azzurri e gialli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "53b2ed9fb588",
     "sha1": "53b2ed9fb588a293a8aa74e9ef824697bec109d0",
     "text": "numero",
@@ -22746,6 +22851,13 @@
     "id": "575e5b9f5e62",
     "sha1": "575e5b9f5e621003aab79523100219ccef3f639b",
     "text": "Cerco un regalo per Chiara. Che cosa dici?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "57625ddc4f28",
+    "sha1": "57625ddc4f288415fb27a5340dee1ad8ce0d6612",
+    "text": "Hai dei CD?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -24013,6 +24125,13 @@
     "id": "5bea30304cea",
     "sha1": "5bea30304ceaf52e41bafc38f64e57866ff0004b",
     "text": "Come mai non si è fermato?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5bed1ff95acf",
+    "sha1": "5bed1ff95acf295623654df1f1a81ffc61e56fb1",
+    "text": "Lei ha dei fiori rossi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -26712,6 +26831,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "664af62f3de9",
+    "sha1": "664af62f3de967645f79e84a299adb074d9dffb1",
+    "text": "Tom ha dei piani.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "66501c1293f6",
     "sha1": "66501c1293f65f096d29a7523e0fafe0d3a440c9",
     "text": "Hai delle mele? Sì, ne ho tre.",
@@ -26901,6 +27027,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "66f9d85203cf",
+    "sha1": "66f9d85203cff9d35e36e86f2a391f956d51c8ed",
+    "text": "Voglio delle uova.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "66fd2228eddc",
     "sha1": "66fd2228eddc47b66bc21ee148721cba4ef043d2",
     "text": "imbarazzato",
@@ -26995,6 +27128,13 @@
     "id": "676edabb6e16",
     "sha1": "676edabb6e161e26b7bab83445f671158928e290",
     "text": "Penso di essere innamorato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6778ce714af2",
+    "sha1": "6778ce714af2dc8a62d0e36098ab1a84cddb6853",
+    "text": "Ci sono delle frasi che tutti conoscono.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -27618,6 +27758,13 @@
     "id": "698d16555865",
     "sha1": "698d165558653e9571e4f01a18505a1fc3e6fb31",
     "text": "Sì, le ho raccolte ieri. Ne vuole un chilo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "698f9d9da25d",
+    "sha1": "698f9d9da25d4fdc39ebb890a7291ad037905c77",
+    "text": "Lui ha dei soldi?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30205,6 +30352,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7326fabd24be",
+    "sha1": "7326fabd24bec2b2eaf60e005a329a4642f1a310",
+    "text": "Voglio dei popcorn.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7327f13b889f",
     "sha1": "7327f13b889fe69f68ad2e577384dff6d7fe5486",
     "text": "Aprite le porte.",
@@ -30586,6 +30740,13 @@
     "id": "74b75222233b",
     "sha1": "74b75222233bd802100c493d3cc83b4539189e0f",
     "text": "Senta, signora, quanto costa questo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "74c0212c2a0e",
+    "sha1": "74c0212c2a0e8906e8128d21ad80f4a843c7b158",
+    "text": "Ho degli incubi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31713,6 +31874,13 @@
     "id": "78d6c6fedeae",
     "sha1": "78d6c6fedeae60317df84b3e5ba20c1f99e01643",
     "text": "Però non ci è piaciuto il dolce.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "78d7d3bdc62b",
+    "sha1": "78d7d3bdc62b667c8fb0e7cc751cd78452730068",
+    "text": "Hai delle allergie?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -32875,6 +33043,13 @@
     "id": "7d4b8a556a34",
     "sha1": "7d4b8a556a34dee647d4561f57112f3faf28feb0",
     "text": "La stampante non funziona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7d506942e8c7",
+    "sha1": "7d506942e8c7634f12d9412b9b6b7c65a45eb693",
+    "text": "Abbiamo dei visitatori.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36498,6 +36673,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8bcf4ad9542a",
+    "sha1": "8bcf4ad9542ad98a10048cd6c294d91e686ed985",
+    "text": "Abbiamo delle foto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8bd982d41dd5",
     "sha1": "8bd982d41dd5983824fb942789d338af5dc05b55",
     "text": "La scuola inizia alle nove.",
@@ -36848,6 +37030,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8d32d741c3c2",
+    "sha1": "8d32d741c3c22ed4279008705a380d26729c34b1",
+    "text": "Vende dei libri.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8d343057a795",
     "sha1": "8d343057a7952e827a29e15428f7df72ebc510a6",
     "text": "Tom deve fare attenzione a ciò che mangia.",
@@ -36984,6 +37173,13 @@
     "id": "8da4c395b2de",
     "sha1": "8da4c395b2de48d4c72103bcb5a3d35fc9d82fe8",
     "text": "La luce di maggio è meravigliosa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8da66e093bed",
+    "sha1": "8da66e093bed18bc79b35ce68275c86b863633ef",
+    "text": "Vorrei delle baguette.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -37604,6 +37800,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8fbd4309cfc8",
+    "sha1": "8fbd4309cfc88e2827d1742029469334b41c5c1d",
+    "text": "Hai dei cerotti?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8fccdce291ec",
     "sha1": "fc2afefd793788aeaef4d297a358763fd264ecbe",
     "text": "Ah, un'altra cosa: a che ora comincia la festa? Grazie, ciao!",
@@ -37852,6 +38055,13 @@
     "id": "90a5a7d28c75",
     "sha1": "90a5a7d28c757030092cc236002dea1f43ef2796",
     "text": "Sto pensando di cambiare carriera.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "90a7a68a2eeb",
+    "sha1": "90a7a68a2eeb43a89ae474d7f2c96f6436d94dad",
+    "text": "Hai dei progetti per domani?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -38181,6 +38391,13 @@
     "id": "91df607df2a8",
     "sha1": "91df607df2a804c3d1907d8f77a339c8a5a5d033",
     "text": "Noi dobbiamo agire.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "91e499cf357e",
+    "sha1": "91e499cf357e23519c18ca2306ca1d42b2cd75e2",
+    "text": "Ho dei fratelli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -39634,6 +39851,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "976a7631926b",
+    "sha1": "976a7631926b836d766177d8d2f7bfa427571c8a",
+    "text": "Lui ha delle mani abili.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "976cbdb44e3f",
     "sha1": "976cbdb44e3f8b12f4a63fc07410e85ac4c0ef4e",
     "text": "Quanti anni avrai l'anno prossimo?",
@@ -41065,6 +41289,13 @@
     "id": "9cd2e9514f19",
     "sha1": "9cd2e9514f1986fdbdfb821d222e986d8fdda6c1",
     "text": "Chi è tua suocera?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9cd325012ff0",
+    "sha1": "9cd325012ff02e8693dadf0503fe95535f9f0e6d",
+    "text": "Mangio dei cetrioli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -44037,6 +44268,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a910ef8eba59",
+    "sha1": "a910ef8eba59c8c0fefa4ba8ec6bbe3024a2854d",
+    "text": "Avete dei soldi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a91498ac38fd",
     "sha1": "a91498ac38fd6fca7e375a725bf89b67c63d46b6",
     "text": "Lui non abita più qui.",
@@ -44233,6 +44471,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a9e31875b694",
+    "sha1": "a9e31875b694d02ba05ff67970ad213cac90b483",
+    "text": "Abbiamo dei compiti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a9ed11c7d39d",
     "sha1": "a9ed11c7d39d10030ae09eddbc53aed2fb4aba62",
     "text": "Dov'è il cibo?",
@@ -44383,6 +44628,13 @@
     "id": "aa766cde187a",
     "sha1": "aa766cde187a250ae80527767dcefc7e69ddcc03",
     "text": "Rita ha i capelli bianchi e Lino ha i baffi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "aa76a28ec57e",
+    "sha1": "aa76a28ec57eb0fbe8e33121ea9ff4356dcb27e1",
+    "text": "Ziri ha dei gatti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -44929,6 +45181,13 @@
     "id": "ac61bf505a5c",
     "sha1": "ac61bf505a5c4c14cdcbd54faef69ad2a366fdae",
     "text": "Chi è il ragazzo di questa statua?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ac6a9f64e6be",
+    "sha1": "ac6a9f64e6bebee430abc6dcd2908fcce64ac71d",
+    "text": "Gli scoiattoli sono dei mammiferi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -46263,6 +46522,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b18188e37ee4",
+    "sha1": "b18188e37ee4d751e80e0b0d3f1ff3a7db14ab76",
+    "text": "Ho dei desideri.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b197854a9faf",
     "sha1": "02b2c869722e81df36f9d914177348e437b731b2",
     "text": "Adesso io devo andare a fare la spesa.",
@@ -47491,6 +47757,13 @@
     "id": "b60135dede99",
     "sha1": "b60135dede99bb9dff8b92162528888059e8c4ad",
     "text": "Io ho bisogno di più spazio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b60b5aebad6f",
+    "sha1": "b60b5aebad6fd908fb046ad4e8382208b98d3593",
+    "text": "Tom ha dei polli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -48853,6 +49126,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bb6601835026",
+    "sha1": "bb6601835026d2b3b613fd037d73ee2123f71f6d",
+    "text": "Quelli sono dei regali.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "bb69fa209664",
     "sha1": "bb69fa2096640576d6a251192347e5d727686bd5",
     "text": "Casa mia è al quarto piano.",
@@ -48968,6 +49248,13 @@
     "id": "bbd789a63d37",
     "sha1": "bbd789a63d37d0be0f5da9fac1d089cff034e394",
     "text": "Io prendo delle vitamine.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bbe8ba85b4eb",
+    "sha1": "bbe8ba85b4eb3470addb470f97a0cd134a21aa01",
+    "text": "Le colombe bianche sono degli uccelli carini.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -49346,6 +49633,13 @@
     "id": "bd46d61574eb",
     "sha1": "bd46d61574eb5e2a369b81022464c0bd5108d757",
     "text": "Passa un buon fine settimana!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bd477e8f0ea1",
+    "sha1": "bd477e8f0ea1cae0e767ea0d20f1bdb552777d23",
+    "text": "Hai dei nipoti?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50613,6 +50907,13 @@
     "id": "c29f7f5e6935",
     "sha1": "c29f7f5e69350cfd612a113106b177725c0120c1",
     "text": "melone",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c29faffceb26",
+    "sha1": "c29faffceb267c9f40e31e35661e87eaaad10512",
+    "text": "Hai dei figli?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52598,6 +52899,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c96f09d3c5b2",
+    "sha1": "c96f09d3c5b2d7f2acc119430a0c4ae0ce8f0e55",
+    "text": "Ci sono dei pesci.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c9704bf9de77",
     "sha1": "c9704bf9de77941a69abfcba12f7b7102c511b7a",
     "text": "Tom vuole dei soldi.",
@@ -53245,6 +53553,13 @@
     "id": "cbf84ff2542a",
     "sha1": "cbf84ff2542a0567a8de79b0421e3b8bdcbb3459",
     "text": "sposa",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cbfc1533727d",
+    "sha1": "cbfc1533727dfdd0f7d2ae1de70b175d5ad4c972",
+    "text": "Ci sono delle immagini nei dizionari per bambini.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -55335,6 +55650,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d4500eb8172f",
+    "sha1": "d4500eb8172feec2511b35dcbe828741eb3c0cd1",
+    "text": "Hai delle lenzuola?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d4657faccef8",
     "sha1": "d4657faccef8b831c2c51b25b4a65f13be90ea17",
     "text": "Quante borse hai? Ne ho due.",
@@ -55905,6 +56227,13 @@
     "id": "d6c186dfdc5a",
     "sha1": "d6c186dfdc5a403b8dae2047dfd716f238e1c12e",
     "text": "Dove andrai nelle prossime vacanze?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d6ca99d4b1e0",
+    "sha1": "d6ca99d4b1e056724076af81103df3410b198c86",
+    "text": "L'edificio ha delle uscite su tutti i lati.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -57939,6 +58268,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "df12288c1f64",
+    "sha1": "df12288c1f64dd55c821710aa8be5660d5695941",
+    "text": "Ho dei regali.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "df1535389a78",
     "sha1": "df1535389a7806bcc26bca5eaf905754900efafe",
     "text": "Tu bevi troppo caffè.",
@@ -57956,6 +58292,13 @@
     "id": "df3794680cf4",
     "sha1": "df3794680cf480cbbdc2bddbeecb876a77e2eb57",
     "text": "Hai fame Claudia?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "df397feb3227",
+    "sha1": "df397feb3227004b8b1c78b5dde2baf0472e6efc",
+    "text": "Hai dei fumetti?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -58152,6 +58495,13 @@
     "id": "e020cde3e008",
     "sha1": "e020cde3e00807476617f7b5d02260b9ce4072ae",
     "text": "Si parla il francese in Canada?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e02334b33e19",
+    "sha1": "e02334b33e1944ba940bfdac75f072873a14113d",
+    "text": "Avete delle mele?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -58733,6 +59083,13 @@
     "id": "e23e8773a971",
     "sha1": "e23e8773a971b9c3758f1a6ecb7efa42c0df92fe",
     "text": "Che cosa facevi di solito la domenica da bambino?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e240b5283fdb",
+    "sha1": "e240b5283fdb8d4ac041bfe553ab3a3bf4fc36aa",
+    "text": "Ha delle pecore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -59699,6 +60056,13 @@
     "id": "e5ceace7b13f",
     "sha1": "e5ceace7b13fdb0bfe1ea44116414867c1361e97",
     "text": "Bisogna rispettare la legge.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e5d41b1bb19f",
+    "sha1": "e5d41b1bb19f5a9a2dfdf0b5a631951cb6ef19a1",
+    "text": "Ci sono dei fulmini.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -61243,6 +61607,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ec0d6212e039",
+    "sha1": "ec0d6212e03993f4ae125aa208a70e8f98c82273",
+    "text": "Voglio dei soldi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ec0fd461d33b",
     "sha1": "ec0fd461d33b059fba011711ecd7bbade107903b",
     "text": "Non sapevo cosa volevo.",
@@ -61680,6 +62051,13 @@
     "id": "edd079458c24",
     "sha1": "edd079458c24812ce1a5c88de7528b8c35218064",
     "text": "A quanto pare, l'autobus è in ritardo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "edd552884860",
+    "sha1": "edd5528848605b8af4039c1c8f37adae1bdff5a3",
+    "text": "Tom ha dei conigli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -62562,6 +62940,13 @@
     "id": "f0fa9097a41d",
     "sha1": "f0fa9097a41d357ca711da49ab4f935720e67a52",
     "text": "buongiorno",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f105335aa9ae",
+    "sha1": "f105335aa9ae9de5a33ca154ee4dcfaa8c84c3db",
+    "text": "Vuoi dei soldi?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -64487,6 +64872,13 @@
     "id": "f84f323bc5d3",
     "sha1": "f84f323bc5d330047070a881effd1f4e26381463",
     "text": "Io finisco alle sei. Il mio computer non funziona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f858d1f51192",
+    "sha1": "f858d1f511925b174394afb5b505b1c5a8977cca",
+    "text": "Hai dei gatti?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
