@@ -17,7 +17,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 4521,
+    "Guybrush88": 4520,
     "Hachiko": 1,
     "Heracleum": 45,
     "IA (Claude)": 260,
@@ -150,7 +150,7 @@
     "supercoolbeas30": 1,
     "tiguliano": 6,
     "tiramisu": 2,
-    "unforgiven95": 45,
+    "unforgiven95": 40,
     "valealb": 22,
     "ver": 17,
     "viorayli": 2,
@@ -168,7 +168,7 @@
     "ERR_CE_IMPERFETTO": 48,
     "ERR_CHIAMARSI": 45,
     "ERR_CLITICO_MI_TI": 36,
-    "ERR_CLITICO_POSIZIONE": 48,
+    "ERR_CLITICO_POSIZIONE": 45,
     "ERR_CLITIC_CE_NE": 24,
     "ERR_CLITIC_CI": 60,
     "ERR_CLITIC_COMBINED": 4,
@@ -207,7 +207,7 @@
     "ERR_IMPERATIVO_VOI": 74,
     "ERR_IMPERFETTO_FORMA": 44,
     "ERR_INDEFINITE_ARTICLE": 38,
-    "ERR_INDEFINITI": 44,
+    "ERR_INDEFINITI": 43,
     "ERR_INDIRECT_PRONOUN_GENDER": 6,
     "ERR_MAGARI_TENSE": 4,
     "ERR_MANCARE": 57,
@@ -254,7 +254,7 @@
     "ERR_SUBORDINATE": 53,
     "ERR_TEMPO_FA_DA": 47,
     "ERR_TENERE_AVERE": 47,
-    "ERR_VOC_ABITI": 38,
+    "ERR_VOC_ABITI": 37,
     "ERR_VOC_ACCORDO": 32,
     "ERR_VOC_AGGETTIVI": 41,
     "ERR_VOC_ANIMALI": 37,
@@ -273,7 +273,7 @@
     "ERR_VOC_CUCINA": 40,
     "ERR_VOC_CULTURA": 49,
     "ERR_VOC_DENARO": 54,
-    "ERR_VOC_DIMOSTRATIVI": 40,
+    "ERR_VOC_DIMOSTRATIVI": 39,
     "ERR_VOC_DIREZIONI": 49,
     "ERR_VOC_EMOZIONI": 159,
     "ERR_VOC_FALSI_CASA": 50,
@@ -369,17 +369,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3906,
-    "A2": 2781,
+    "A1": 3903,
+    "A2": 2778,
     "B1": 202,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6870,
+    "llm-audit": 6864,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2835,
-    "llm": 4061
+    "direct": 2830,
+    "llm": 4060
   }
 }

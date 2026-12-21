@@ -7293,20 +7293,21 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Aquí nunca cesa de llover.",
-    "es_author": "Seael",
-    "es_source_id": "11692429",
+    "es": "Aquí nunca deja de llover.",
+    "es_author": "IA (Claude)",
     "id": "s_11571774",
     "it": "Qui non smette mai di piovere.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "11571774",
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -16946,29 +16947,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_ABITI"
-    ],
-    "es": "¿Qué tienes en la bolsa blanca?",
-    "es_author": "IA (Claude)",
-    "id": "s_14008532",
-    "it": "Cos'hai nella borsa bianca ?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "14008532",
-    "tag_rules": {
-      "ERR_VOC_ABITI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "unforgiven95",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_POSSESSIVE_ARTICLE"
     ],
     "es": "Quiero cambiar mi vida.",
@@ -17365,28 +17343,6 @@
     "source_id": "14070041",
     "tag_rules": {
       "ERR_CHIAMARSI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "unforgiven95",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_DIMOSTRATIVI"
-    ],
-    "es": "¿Cómo se abre esta puerta?",
-    "es_author": "samir_t",
-    "es_source_id": "13095293",
-    "id": "s_14084234",
-    "it": "Come si apre questa porta ?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "14084234",
-    "tag_rules": {
-      "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -79788,30 +79744,6 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "740336",
-    "tag_rules": {
-      "ERR_INDEFINITI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_INDEFINITI"
-    ],
-    "es": "¿Tienen algún libro?",
-    "es_author": "IA (Claude)",
-    "id": "s_740337",
-    "it": "Avete qualche libro.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation",
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "740337",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
     },

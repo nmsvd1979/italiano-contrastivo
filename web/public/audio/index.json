@@ -23394,13 +23394,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "59ceb73b30a1",
-    "sha1": "59ceb73b30a1d1ed3d14057912295d7377a705ca",
-    "text": "Cos'hai nella borsa bianca ?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "59cff60007fd",
     "sha1": "59cff60007fdef5d890a700592b457f73de78ecd",
     "text": "Ciao Tommaso, cosa fai qui?",
@@ -44737,13 +44730,6 @@
     "license": "CC0 1.0"
   },
   {
-    "id": "abd7692ab127",
-    "sha1": "abd7692ab127c8376c97906dd80e6adaf4694414",
-    "text": "Posso sedermi lì ?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "abe00d6cb0c9",
     "sha1": "abe00d6cb0c962c358f20aabbc5af707a128bced",
     "text": "Sta cenando ora.",
@@ -45118,13 +45104,6 @@
     "id": "ad1cd916a251",
     "sha1": "ad1cd916a251ae9d6972a52b2796b93a7d9449a6",
     "text": "Si accomodi, signora, prego.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "ad248917bf0a",
-    "sha1": "ad248917bf0aec6212263b64eae1b6801d0f1fe4",
-    "text": "Come si apre questa porta ?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -53550,13 +53529,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "cd153ef13eb8",
-    "sha1": "cd153ef13eb8cc85c8e35a5f176640324ea38840",
-    "text": "Puoi aprirlo ?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "cd1d9114360c",
     "sha1": "cd1d9114360c60a885511417553375f69a0027de",
     "text": "Non esce acqua dalla doccia.",
@@ -56143,13 +56115,6 @@
     "id": "d79f064efc60",
     "sha1": "d79f064efc609dbded5ff4daa896a5142b5a6a80",
     "text": "Dammi la pala.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "d7a360b80b51",
-    "sha1": "d7a360b80b51ee690731d63ec1a4414e5d7dc74d",
-    "text": "Posso sedermi con lui ?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -65446,13 +65411,6 @@
     "id": "fc2e704580fe",
     "sha1": "fc2e704580fe7fbe596b3e00781eeef363d3fdfa",
     "text": "So per quale partito votare.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "fc3175a911a2",
-    "sha1": "fc3175a911a2518e5be34d3731d063ec3d85f5fa",
-    "text": "Avete qualche libro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
