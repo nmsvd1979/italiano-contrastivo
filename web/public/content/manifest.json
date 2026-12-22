@@ -76,6 +76,7 @@
     "cap_err_voc_vorrei",
     "cap_err_accent_transfer",
     "cap_err_aux_essere",
+    "cap_err_avverbi_mente",
     "cap_err_avverbi_passato",
     "cap_err_bisogna",
     "cap_err_ce_imperfetto",
@@ -91,6 +92,7 @@
     "cap_err_imperfetto_forma",
     "cap_err_indefiniti",
     "cap_err_opinione",
+    "cap_err_plurale_co_ca",
     "cap_err_pp_ausiliare",
     "cap_err_pp_participi_irreg",
     "cap_err_pp_vs_imperfetto",
@@ -142,6 +144,11 @@
       "capsule": true,
       "reason": null,
       "usable": 46
+    },
+    "ERR_AVVERBI_MENTE": {
+      "capsule": true,
+      "reason": null,
+      "usable": 38
     },
     "ERR_AVVERBI_PASSATO": {
       "capsule": true,
@@ -341,12 +348,17 @@
     "ERR_PERSONAL_A": {
       "capsule": true,
       "reason": null,
-      "usable": 84
+      "usable": 90
     },
     "ERR_PIACERE_ACCORDO": {
       "capsule": true,
       "reason": null,
       "usable": 42
+    },
+    "ERR_PLURALE_CO_CA": {
+      "capsule": true,
+      "reason": null,
+      "usable": 45
     },
     "ERR_PLURAL_FORMA": {
       "capsule": true,
@@ -765,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3932,
-    "A2": 2805,
+    "A1": 3973,
+    "A2": 2853,
     "B1": 202,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 6920,
+    "llm-audit": 7009,
     "me": 26
   },
-  "sentences_used": 6271,
+  "sentences_used": 6360,
   "translation_kind": {
-    "direct": 2674,
-    "llm": 3597
+    "direct": 2741,
+    "llm": 3619
   }
 }

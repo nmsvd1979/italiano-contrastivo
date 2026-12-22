@@ -564,6 +564,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "d72304ec9789",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom no juega limpio.",
+    "es_author": "saverius",
+    "es_source_id": "10143405",
+    "id": "s_10143348",
+    "it": "Tom non gioca lealmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10143348",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "a59de27924b4",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -1603,6 +1616,32 @@
     "license": "CC BY 2.0 FR",
     "source_id": "10653833",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "01e015602baf",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella y yo somos amigos.",
+    "es_author": "saverius",
+    "es_source_id": "10655036",
+    "id": "s_10654725",
+    "it": "Io e lei siamo amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10654725",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "033732b792d7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Ella y yo somos amigas.",
+    "es_author": "saverius",
+    "es_source_id": "10655035",
+    "id": "s_10654726",
+    "it": "Io e lei siamo amiche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10654726",
+    "translation_kind": "direct"
   },
   {
     "audio": "3d7404ec1ee4",
@@ -3181,6 +3220,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "ab2236103b70",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Normalmente está en casa por la noche.",
+    "es_author": "IA (Claude)",
+    "id": "s_1118046",
+    "it": "Normalmente è a casa alla sera.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1118046",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "A lui piace il tè."
     ],
@@ -4075,6 +4126,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "96cfacefce17",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "Ann tiene muchos amigos.",
+    "es_author": "Shishir",
+    "es_source_id": "643656",
+    "id": "s_1152917",
+    "it": "Ann ha molti amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1152917",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "6f1dc7728e89",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -4529,6 +4593,19 @@
     "it": "Tom ha la pelle scura.",
     "license": "CC BY 2.0 FR",
     "source_id": "1177705",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "ccaf95bcad06",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom tiene muchas amigas.",
+    "es_author": "Shishir",
+    "es_source_id": "1570220",
+    "id": "s_1177712",
+    "it": "Tom ha molte amiche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1177712",
     "translation_kind": "direct"
   },
   {
@@ -6583,6 +6660,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1268766",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "c12f87e690b8",
+    "author": "riccioberto",
+    "cefr_estimate": "A1",
+    "es": "Él ha pillado el truco para hacer amigos.",
+    "es_author": "tatoerique",
+    "es_source_id": "341773",
+    "id": "s_1269687",
+    "it": "Sa come farsi degli amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1269687",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -9539,6 +9629,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8ee353f7c965",
+    "author": "Adelpa",
+    "cefr_estimate": "A1",
+    "es": "Los gatos blancos son bellos.",
+    "es_author": "Adelpa",
+    "es_source_id": "13631762",
+    "id": "s_13631750",
+    "it": "I gatti bianchi sono belli.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13631750",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Naturalmente mi piace il golf."
     ],
@@ -9754,6 +9857,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "13922764",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "783765ce8fa9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "También son mis amigos.",
+    "es_author": "ninefi",
+    "es_source_id": "13933381",
+    "id": "s_13933374",
+    "it": "Sono anche miei amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13933374",
+    "translation_kind": "direct"
   },
   {
     "audio": "b26641a15ddc",
@@ -10853,6 +10969,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4ca15f6a4df9",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo muchos amigos aquí.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1496917",
+    "id": "s_1496922",
+    "it": "Ho molti amici qui.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1496922",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "È in ospedale."
     ],
@@ -11030,6 +11159,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1511150",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "9c737a2bbed7",
+    "author": "Shadd",
+    "cefr_estimate": "A1",
+    "es": "El papel arde fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_1511566",
+    "it": "La carta brucia facilmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1511566",
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -12619,6 +12760,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "10b472bdf8be",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom y John son buenos amigos.",
+    "es_author": "Dejo",
+    "es_source_id": "609774",
+    "id": "s_1668536",
+    "it": "Tom e John sono buoni amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1668536",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "214732278ddd",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -13316,6 +13470,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1712509",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "3d74a233094e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Para qué son los amigos?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1551074",
+    "id": "s_1712673",
+    "it": "A cosa servono le amiche?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1712673",
+    "translation_kind": "direct"
   },
   {
     "audio": "950c0578089f",
@@ -15410,6 +15577,18 @@
     "it": "Ho un appuntamento.",
     "license": "CC BY 2.0 FR",
     "source_id": "2041848",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "99152b3d2743",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Yo conozco personalmente a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2041874",
+    "it": "Io conosco personalmente Tom.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2041874",
     "translation_kind": "llm"
   },
   {
@@ -17959,6 +18138,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6a34f605fe5c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tiene los dientes blancos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "6157152",
+    "id": "s_2514876",
+    "it": "Ha i denti bianchi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2514876",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "bed34d395f2d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -18084,6 +18276,32 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7faabe7ef53f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tú tienes muchos amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279509",
+    "id": "s_2515834",
+    "it": "Tu hai molti amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2515834",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "53dbf9018e79",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Usted tiene muchos amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279511",
+    "id": "s_2515837",
+    "it": "Lei ha molti amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2515837",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "Hai molte amiche."
     ],
@@ -18100,6 +18318,19 @@
     "it": "Tu hai molte amiche.",
     "license": "CC BY 2.0 FR",
     "source_id": "2515845",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "78b48adb3191",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Usted tiene muchas amigas.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279517",
+    "id": "s_2515851",
+    "it": "Lei ha molte amiche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2515851",
     "translation_kind": "direct"
   },
   {
@@ -18390,6 +18621,18 @@
     "it": "È sotto la doccia.",
     "license": "CC BY 2.0 FR",
     "source_id": "2552662",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "63acfad6bfa5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Probablemente Tom está durmiendo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2552763",
+    "it": "Tom probabilmente sta dormendo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2552763",
     "translation_kind": "llm"
   },
   {
@@ -25544,6 +25787,32 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9e29616beabd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo un montón de amigos.",
+    "es_author": "hayastan",
+    "es_source_id": "2488744",
+    "id": "s_3431713",
+    "it": "Ho un sacco di amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3431713",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "ea28b64e1b4c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tengo un montón de amigos.",
+    "es_author": "hayastan",
+    "es_source_id": "2488744",
+    "id": "s_3431714",
+    "it": "Io ho un sacco di amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3431714",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Non vengono."
     ],
@@ -26145,6 +26414,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "7e70897aa26a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom se cansa fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_3509684",
+    "it": "Tom si stanca facilmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3509684",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ken deve correre velocemente."
     ],
@@ -26511,6 +26792,18 @@
     "it": "Loro lavorano di notte.",
     "license": "CC BY 2.0 FR",
     "source_id": "3538936",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bb89d911fcb0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Tom es increíblemente ingenuo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3539191",
+    "it": "Tom è incredibilmente ingenuo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3539191",
     "translation_kind": "llm"
   },
   {
@@ -26895,6 +27188,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3577656",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "5dcb18aabb3e",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Olivia y Emma son amigas.",
+    "es_author": "Shishir",
+    "es_source_id": "7586007",
+    "id": "s_3579049",
+    "it": "Olivia ed Emma sono amiche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3579049",
+    "translation_kind": "direct"
   },
   {
     "audio": "70c2c767e561",
@@ -29178,6 +29484,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "36abaf7fde9e",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Ken colecciona monedas antiguas.",
+    "es_author": "Shishir",
+    "es_source_id": "776394",
+    "id": "s_377186",
+    "it": "Ken colleziona monete antiche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "377186",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "I miei genitori sono vecchi."
     ],
@@ -30573,6 +30892,19 @@
     "it": "Ho un cane bianco e nero.",
     "license": "CC BY 2.0 FR",
     "source_id": "384856",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "df9eb8dc35a7",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Eso no es completamente falso.",
+    "es_author": "danilo",
+    "es_source_id": "331452",
+    "id": "s_384860",
+    "it": "Questo non è totalmente falso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "384860",
     "translation_kind": "direct"
   },
   {
@@ -32359,6 +32691,19 @@
     "it": "Il fumo è una cattiva abitudine.",
     "license": "CC BY 2.0 FR",
     "source_id": "410849",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "b50ebb02201b",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Tom y yo somos amigos.",
+    "es_author": "inmachan",
+    "es_source_id": "870259",
+    "id": "s_410948",
+    "it": "Io e Tom siamo amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "410948",
     "translation_kind": "direct"
   },
   {
@@ -34310,6 +34655,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "2a159fd4f45c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Quiénes son sus enemigos?",
+    "es_author": "cueyayotl",
+    "es_source_id": "5070181",
+    "id": "s_4463570",
+    "it": "Chi sono i suoi nemici?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4463570",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "17dab3077b86",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -35713,6 +36071,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c81929b98b07",
+    "author": "madriot",
+    "cefr_estimate": "A1",
+    "es": "¿Cuántos amigos de verdad tienes?",
+    "es_author": "saverius",
+    "es_source_id": "4652846",
+    "id": "s_4651773",
+    "it": "Quanti amici stretti hai?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4651773",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "c223bad1e550",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -35966,6 +36337,18 @@
     "it": "Loro non ascoltano.",
     "license": "CC BY 2.0 FR",
     "source_id": "4721591",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e162fabaf65c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Probablemente él se equivoca.",
+    "es_author": "IA (Claude)",
+    "id": "s_4724068",
+    "it": "Lui probabilmente si sbaglia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4724068",
     "translation_kind": "llm"
   },
   {
@@ -36460,6 +36843,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "03dd646e9fad",
+    "author": "Pharamp",
+    "cefr_estimate": "A1",
+    "es": "Él es un hombre de pocas palabras.",
+    "es_author": "darinmex",
+    "es_source_id": "493768",
+    "id": "s_486180",
+    "it": "È un uomo di poche parole.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "486180",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Usa miele invece di zucchero."
     ],
@@ -36686,6 +37082,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4967056",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "476d2aa28d7c",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Algunos de mis amigos fuman.",
+    "es_author": "Shishir",
+    "es_source_id": "4989266",
+    "id": "s_4983654",
+    "it": "Alcuni dei miei amici fumano.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4983654",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -40225,6 +40634,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "8321e671dd77",
+    "author": "dnnywld",
+    "cefr_estimate": "A1",
+    "es": "Normalmente no llevo falda.",
+    "es_author": "saverius",
+    "es_source_id": "10262306",
+    "id": "s_5769058",
+    "it": "Normalmente non metto gonne.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5769058",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "132e18718bf8",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -40346,6 +40768,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5789185",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "7f3c03d43926",
+    "author": "Valdast",
+    "cefr_estimate": "A1",
+    "es": "Somos amigos desde hace tres años.",
+    "es_author": "baudelaire",
+    "es_source_id": "5789761",
+    "id": "s_5792139",
+    "it": "Siamo amici da tre anni.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5792139",
+    "translation_kind": "direct"
   },
   {
     "audio": "1a26ebaf5c89",
@@ -40790,6 +41225,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5992964",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "b2c46949ac24",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Los griegos son buenos cocineros.",
+    "es_author": "Seael",
+    "es_source_id": "10181421",
+    "id": "s_5994731",
+    "it": "I greci sono dei bravi cuochi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5994731",
+    "translation_kind": "direct"
   },
   {
     "audio": "8faf07ace76b",
@@ -41662,6 +42110,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "38763fb9118b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Bill y yo somos buenos amigos.",
+    "es_author": "Leono",
+    "es_source_id": "630491",
+    "id": "s_630485",
+    "it": "Io e Bill siamo buoni amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "630485",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "367b798919e9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -42068,6 +42529,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "6444792",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "224930ef8c29",
+    "author": "rado",
+    "cefr_estimate": "A1",
+    "es": "Tengo muchos amigos en el extranjero.",
+    "es_author": "Shishir",
+    "es_source_id": "617541",
+    "id": "s_644661",
+    "it": "Ho molti amici all'estero.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "644661",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -43911,6 +44385,19 @@
     "it": "Non vogliono andare in Germania.",
     "license": "CC BY 2.0 FR",
     "source_id": "6988135",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "21c2e9283e02",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "¿Dónde están los amigos?",
+    "es_author": "saverius",
+    "es_source_id": "11800871",
+    "id": "s_6996375",
+    "it": "Dove sono gli amici?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6996375",
     "translation_kind": "direct"
   },
   {
@@ -46615,6 +47102,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "83820ab7d40a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "A mí no me engañan fácilmente.",
+    "es_author": "Seael",
+    "es_source_id": "10320773",
+    "id": "s_7885526",
+    "it": "Non sono facilmente ingannata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7885526",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sei andata a scuola?",
       "Sei stato a scuola?"
@@ -47597,6 +48097,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "841982",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "518a8b831099",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Se rinden demasiado fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_8423819",
+    "it": "Vi arrendete troppo facilmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "8423819",
+    "translation_kind": "llm"
   },
   {
     "audio": "30f7588af2a8",
@@ -50510,6 +51022,19 @@
     "it": "Questa lasagna è bollente!",
     "license": "CC BY 2.0 FR",
     "source_id": "992597",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "929f9166eb4a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A1",
+    "es": "Él no tiene amigos con los que charlar.",
+    "es_author": "tatoerique",
+    "es_source_id": "340035",
+    "id": "s_992691",
+    "it": "Non ha amici con cui parlare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "992691",
     "translation_kind": "direct"
   },
   {
@@ -55045,6 +55570,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5fd31a00a7d3",
+    "author": "leonardo",
+    "cefr_estimate": "A2",
+    "es": "He visto a John en la biblioteca.",
+    "es_author": "IA (Claude)",
+    "id": "s_1062055",
+    "it": "Ho visto John in biblioteca.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1062055",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "b9a3c0dd7b9f",
     "author": "carlosalberto",
     "cefr_estimate": "A2",
@@ -55110,6 +55647,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1068375",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "cd1eef53e17b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Conocí a Jane el otro día.",
+    "es_author": "IA (Claude)",
+    "id": "s_1068387",
+    "it": "Ho conosciuto Jane l'altro giorno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1068387",
+    "translation_kind": "llm"
   },
   {
     "audio": "50e0c8535466",
@@ -56129,6 +56678,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5e35c3829ede",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Generalmente está en casa por la noche.",
+    "es_author": "IA (Claude)",
+    "id": "s_1118042",
+    "it": "Generalmente è a casa alla sera.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1118042",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi piacerebbe tanto aprire un ristorante."
     ],
@@ -56920,6 +57481,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "365ebb16a095",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Este vino es ridículamente caro.",
+    "es_author": "IA (Claude)",
+    "id": "s_11710149",
+    "it": "Questo vino è ridicolmente costoso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11710149",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e2dba9779e3e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57238,6 +57811,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5c22fa59d6a3",
+    "author": "Nuel",
+    "cefr_estimate": "A2",
+    "es": "Tengo dieciséis años y todos mis amigos conducen.",
+    "es_author": "saverius",
+    "es_source_id": "11790681",
+    "id": "s_11789256",
+    "it": "Ora ho sedici anni e tutti i miei amici guidano.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11789256",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Ti senti frustrato per non saper guidare?",
       "Ti senti frustrato perché non sai guidare?"
@@ -57252,6 +57838,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "11789268",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "746a7cdb9791",
+    "author": "Nuel",
+    "cefr_estimate": "A2",
+    "es": "Esta mañana se ha comportado normalmente.",
+    "es_author": "saverius",
+    "es_source_id": "11790503",
+    "id": "s_11790118",
+    "it": "Stamattina si è comportato normalmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "11790118",
+    "translation_kind": "direct"
   },
   {
     "audio": "cca34370117d",
@@ -57930,6 +58529,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "12256594",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "639028948eb6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me encanta cuando sonreís, especialmente si el motivo soy yo.",
+    "es_author": "nancy",
+    "es_source_id": "1230822",
+    "id": "s_1227952",
+    "it": "Amo quando sorridi, specialmente se il motivo sono io.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1227952",
+    "translation_kind": "direct"
   },
   {
     "audio": "6595ced7d717",
@@ -59625,6 +60237,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "f60237f3851f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Has visto a Paul hoy?",
+    "es_author": "IA (Claude)",
+    "id": "s_13352845",
+    "it": "Hai visto Paul oggi?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13352845",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quanta mancia si dà in Spagna?"
     ],
@@ -60255,6 +60879,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a27345203813",
+    "author": "unforgiven95",
+    "cefr_estimate": "A2",
+    "es": "Cada una aporta un significado ligeramente distinto.",
+    "es_author": "arh",
+    "es_source_id": "12406329",
+    "id": "s_13968448",
+    "it": "Ognuna fornisce un significato leggermente diverso.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13968448",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "Devi focalizzarti sul futuro."
     ],
@@ -60567,6 +61204,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "0e1922ed0e7b",
+    "author": "unforgiven95",
+    "cefr_estimate": "A2",
+    "es": "Pues a mí las cigalas no me gustan especialmente.",
+    "es_author": "Seael",
+    "es_source_id": "10266851",
+    "id": "s_14031086",
+    "it": "Beh, non mi piacciono particolarmente i gamberi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14031086",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "d96304446e09",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
@@ -60698,6 +61348,19 @@
     "it": "I ragazzi hanno trovato una moneta.",
     "license": "CC BY 2.0 FR",
     "source_id": "1404994",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "acb5f003eb1a",
+    "author": "unforgiven95",
+    "cefr_estimate": "A2",
+    "es": "Es un buen modo de hacer amigos.",
+    "es_author": "Seael",
+    "es_source_id": "3670780",
+    "id": "s_14054458",
+    "it": "È un buon modo di farsi degli amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "14054458",
     "translation_kind": "direct"
   },
   {
@@ -60925,6 +61588,19 @@
     "it": "Siamo venuti qui per divertirci.",
     "license": "CC BY 2.0 FR",
     "source_id": "1442900",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "448ae1930d54",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Finalmente puede empezar la fiesta.",
+    "es_author": "gianich73",
+    "es_source_id": "3302453",
+    "id": "s_1452984",
+    "it": "Finalmente può iniziare la festa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1452984",
     "translation_kind": "direct"
   },
   {
@@ -62101,6 +62777,19 @@
     "it": "Posso farle una domanda indiscreta?",
     "license": "CC BY 2.0 FR",
     "source_id": "1578258",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "6d8ddbd75849",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Vamos a pescar ocasionalmente.",
+    "es_author": "radu1007",
+    "es_source_id": "1852331",
+    "id": "s_1584458",
+    "it": "Andiamo a pescare occasionalmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1584458",
     "translation_kind": "direct"
   },
   {
@@ -63437,6 +64126,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "3eed944e93ee",
+    "author": "al_ex_an_der",
+    "cefr_estimate": "A2",
+    "es": "También los alemanes tienen sentido del humor.",
+    "es_author": "al_ex_an_der",
+    "es_source_id": "1848345",
+    "id": "s_1848319",
+    "it": "Anche i tedeschi hanno il senso dell'umorismo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1848319",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "Anche i tedeschi hanno il senso dell'umorismo."
     ],
@@ -64309,6 +65011,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2028898",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "3198911afdfb",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hace muchísimo calor esta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "s_2038698",
+    "it": "Fa terribilmente caldo questa mattina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2038698",
+    "translation_kind": "llm"
   },
   {
     "audio": "e5e01cf47d09",
@@ -65310,6 +66024,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9de01225b895",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Los autos alemanes son muy populares.",
+    "es_author": "alexmarcelo",
+    "es_source_id": "952340",
+    "id": "s_2260900",
+    "it": "Le macchine tedesche sono molto popolari.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2260900",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "bcf57c8f8d35",
     "author": "hitori37",
     "cefr_estimate": "A2",
@@ -66162,6 +66889,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "9252a1def7dd",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "El hombre finalmente confesó.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1363653",
+    "id": "s_2477514",
+    "it": "L'uomo ha finalmente confessato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2477514",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Si possono tenere le uova fuori dal frigorifero?"
     ],
@@ -66211,6 +66951,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2478334",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "bf1ebff999d0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Akiko tiene varios amigos en Francia.",
+    "es_author": "Dejo",
+    "es_source_id": "679779",
+    "id": "s_2484445",
+    "it": "Akiko ha diversi amici in Francia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2484445",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -67485,6 +68238,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ed09b983ad4f",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Has destruido a tus enemigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3198250",
+    "id": "s_2719419",
+    "it": "Hai distrutto i tuoi nemici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2719419",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "804b9a8f4bd9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -68200,6 +68966,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ff11ce924b85",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Dónde has visto a Nancy?",
+    "es_author": "IA (Claude)",
+    "id": "s_2846980",
+    "it": "Dove hai visto Nancy?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2846980",
+    "translation_kind": "llm"
+  },
+  {
     "alt": [
       "Si può dire che lui è morto felice."
     ],
@@ -68484,6 +69262,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2914592",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "70575c4229ae",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy completamente satisfecho con mi nueva casa.",
+    "es_author": "Daga007",
+    "es_source_id": "859853",
+    "id": "s_2917018",
+    "it": "Io sono totalmente soddisfatto della mia nuova casa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2917018",
+    "translation_kind": "direct"
   },
   {
     "audio": "5d25a6f39506",
@@ -69156,6 +69947,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3100626",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "d553ec9b1e2b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "El lunes su condición mejoró un poco.",
+    "es_author": "atomsk",
+    "es_source_id": "4541079",
+    "id": "s_3102449",
+    "it": "Lunedì la sua condizione è leggermente migliorata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3102449",
+    "translation_kind": "direct"
   },
   {
     "audio": "aaedd93551b8",
@@ -71079,6 +71883,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "a9ba8de262fa",
+    "author": "al_ex_an_der",
+    "cefr_estimate": "A2",
+    "es": "Todo esto es increíblemente importante.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3881202",
+    "id": "s_3530112",
+    "it": "Tutto questo è incredibilmente importante.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3530112",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "add9da661203",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71941,6 +72758,31 @@
     "it": "La democrazia ha origine nell'antica Grecia.",
     "license": "CC BY 2.0 FR",
     "source_id": "3665284",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "eac3d8ce3538",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Probablemente él exageró su historia.",
+    "es_author": "Seael",
+    "es_source_id": "3666562",
+    "id": "s_3666566",
+    "it": "Probabilmente ha esagerato la sua storia.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3666566",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "f682a908ef8b",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Están intentando confundirme a propósito?",
+    "es_author": "IA (Claude)",
+    "id": "s_3671655",
+    "it": "State cercando intenzionalmente di confondermi?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3671655",
     "translation_kind": "llm"
   },
   {
@@ -72933,6 +73775,19 @@
     "it": "Hai ricevuto la mia lettera?",
     "license": "CC BY 2.0 FR",
     "source_id": "378685",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "f8c2ae7e4750",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Poca gente vive en la isla.",
+    "es_author": "hayastan",
+    "es_source_id": "958648",
+    "id": "s_378699",
+    "it": "Poche persone vivono sull'isola.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "378699",
     "translation_kind": "direct"
   },
   {
@@ -74093,6 +74948,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f6cc6592afca",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Nunca he visto un OVNI en persona.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1713860",
+    "id": "s_395269",
+    "it": "Non ho mai visto personalmente un UFO.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "395269",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Sono venute solo 50 persone."
     ],
@@ -74297,6 +75165,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "cab623b21934",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Generalmente es difícil adaptarse a vivir en una cultura extranjera.",
+    "es_author": "felipeselles",
+    "es_source_id": "866286",
+    "id": "s_399113",
+    "it": "È generalmente difficile adattarsi a vivere in una cultura straniera.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "399113",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Credo che sia meglio non essere maleducato."
     ],
@@ -74326,6 +75207,19 @@
     "it": "Andrai in treno?",
     "license": "CC BY 2.0 FR",
     "source_id": "399671",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "d5d3a881e1ef",
+    "author": "ver",
+    "cefr_estimate": "A2",
+    "es": "Los que viven ahí son amigos nuestros.",
+    "es_author": "Shishir",
+    "es_source_id": "2304903",
+    "id": "s_399698",
+    "it": "Le persone che abitano qui sono nostri amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "399698",
     "translation_kind": "direct"
   },
   {
@@ -74716,6 +75610,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "778e1060a530",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Normalmente los hombres son más altos que las mujeres.",
+    "es_author": "cris",
+    "es_source_id": "862345",
+    "id": "s_409646",
+    "it": "Generalmente, gli uomini sono più alti delle donne.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "409646",
+    "translation_kind": "direct"
+  },
+  {
     "alt": [
       "È andata a Chicago in autobus."
     ],
@@ -74811,6 +75718,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "5e8ea16d5643",
+    "author": "shoras",
+    "cefr_estimate": "A2",
+    "es": "Pocos estudiantes saben leer en latín.",
+    "es_author": "hundo",
+    "es_source_id": "951262",
+    "id": "s_410219",
+    "it": "Pochi studenti sanno leggere il latino.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "410219",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Non sono riuscito a trattenere le mie lacrime.",
       "Non sono riuscita a trattenere le mie lacrime."
@@ -74863,6 +75783,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4106579",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "d6df69d6224d",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "A todos mis amigos les gusta el fútbol.",
+    "es_author": "ildefonk",
+    "es_source_id": "866997",
+    "id": "s_410959",
+    "it": "A tutti i miei amici piace il calcio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "410959",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -75640,6 +76573,18 @@
     "it": "George lavora in una grande fattoria.",
     "license": "CC BY 2.0 FR",
     "source_id": "434026",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0b0d4f0bf4c4",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Esto es totalmente inaceptable.",
+    "es_author": "IA (Claude)",
+    "id": "s_434104",
+    "it": "Questo è totalmente inaccettabile.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "434104",
     "translation_kind": "llm"
   },
   {
@@ -77497,6 +78442,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "890fb852cca7",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estos son los grandes clásicos de la literatura.",
+    "es_author": "hayastan",
+    "es_source_id": "9817075",
+    "id": "s_4993954",
+    "it": "Questi sono i grandi classici della letteratura.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4993954",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "0e42f494832a",
     "author": "Pharamp",
     "cefr_estimate": "A2",
@@ -77788,6 +78746,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "30b82d3b4db8",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él se enfada muy fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5141551",
+    "it": "Lui si arrabbia molto facilmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5141551",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ha comprato molti libri nella libreria."
     ],
@@ -77932,6 +78902,18 @@
     "it": "C'erano molte auto nella strada.",
     "license": "CC BY 2.0 FR",
     "source_id": "5197826",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "eaf5773b4367",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom no se sorprende fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5199771",
+    "it": "Tom non si sorprende facilmente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5199771",
     "translation_kind": "llm"
   },
   {
@@ -79131,6 +80113,18 @@
     "it": "Non ci vorrà molto.",
     "license": "CC BY 2.0 FR",
     "source_id": "5529094",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cbb5d277c596",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Mi pelo es naturalmente rizado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5533469",
+    "it": "I miei capelli sono naturalmente ricci.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5533469",
     "translation_kind": "llm"
   },
   {
@@ -81453,6 +82447,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "fe2227973a81",
+    "author": "Cero",
+    "cefr_estimate": "A2",
+    "es": "No he encontrado amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2879910",
+    "id": "s_635727",
+    "it": "Non ho incontrato amici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "635727",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "24f98606def1",
     "author": "bruno_b",
     "cefr_estimate": "A2",
@@ -82173,6 +83180,19 @@
     "it": "Tom ha un colloquio di lavoro lunedì.",
     "license": "CC BY 2.0 FR",
     "source_id": "6668482",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "d4eb284d7b96",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tom tiene algunas amigas muy ricas.",
+    "es_author": "saverius",
+    "es_source_id": "11857939",
+    "id": "s_6685729",
+    "it": "Tom ha alcune amiche molto ricche.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "6685729",
     "translation_kind": "direct"
   },
   {
@@ -82940,6 +83960,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "1b7ac57edf50",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Finalmente encontré un trabajo.",
+    "es_author": "hayastan",
+    "es_source_id": "1031899",
+    "id": "s_705970",
+    "it": "Ho finalmente trovato un lavoro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "705970",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Mescola la zuppa."
     ],
@@ -83146,6 +84179,19 @@
     "it": "Questo cuscino è più morbido di quell'altro.",
     "license": "CC BY 2.0 FR",
     "source_id": "7138855",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "eec3fa0e9f71",
+    "author": "Tore",
+    "cefr_estimate": "A2",
+    "es": "Después de tantos sacrificios, finalmente hemos logrado nuestro objetivo.",
+    "es_author": "arh",
+    "es_source_id": "7145003",
+    "id": "s_7138862",
+    "it": "Dopo tanti sacrifici abbiamo finalmente raggiunto il nostro obiettivo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7138862",
     "translation_kind": "direct"
   },
   {
@@ -83385,6 +84431,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6f2d3fa864b4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "He visto a James recientemente.",
+    "es_author": "IA (Claude)",
+    "id": "s_719454",
+    "it": "Ho visto James recentemente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "719454",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Non farlo."
     ],
@@ -83556,6 +84614,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4940eac3d6b6",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "He visto a Liz esta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "s_742134",
+    "it": "Ho visto Liz questa mattina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "742134",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ho visto Liz questa mattina.",
       "Stamattina ho visto Liz."
@@ -83689,6 +84759,19 @@
     "it": "Ti ho dato tutto quello che hai chiesto.",
     "license": "CC BY 2.0 FR",
     "source_id": "7529344",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "5f2dd5daed33",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Al final ha pagado su alquiler.",
+    "es_author": "saverius",
+    "es_source_id": "10082352",
+    "id": "s_7532235",
+    "it": "Ha finalmente pagato il suo affitto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7532235",
     "translation_kind": "direct"
   },
   {
@@ -84464,6 +85547,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "c6f1ce087e78",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A mí no me engañan fácilmente.",
+    "es_author": "Seael",
+    "es_source_id": "10320773",
+    "id": "s_7885528",
+    "it": "Io non sono facilmente ingannata.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "7885528",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "86411325daa0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -84694,6 +85790,19 @@
     "it": "Perché vuoi comprare questo libro?",
     "license": "CC BY 2.0 FR",
     "source_id": "794977",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "b91a4a87df3c",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "Los amigos son como flores en el jardín de la vida.",
+    "es_author": "Virgilia",
+    "es_source_id": "1506207",
+    "id": "s_795789",
+    "it": "Gli amici sono come fiori nel giardino della vita.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "795789",
     "translation_kind": "direct"
   },
   {
@@ -85473,6 +86582,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "8637062",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "de5f277efd59",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Tengo muchos amigos extranjeros.",
+    "es_author": "chinopinyin",
+    "es_source_id": "751905",
+    "id": "s_865015",
+    "it": "Ho molti amici in paesi stranieri.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "865015",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -86490,6 +87612,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "945974",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "b9341cc1b1c0",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Hay pocos hombres que no lo saben.",
+    "es_author": "hayastan",
+    "es_source_id": "1068712",
+    "id": "s_945976",
+    "it": "Ci sono pochi uomini che non lo sanno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "945976",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [

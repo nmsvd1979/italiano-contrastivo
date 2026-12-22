@@ -1,0 +1,1418 @@
+[
+ {
+  "id": "s_384860",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Eso no es totalmente falso.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1584458",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Vamos a pescar de vez en cuando.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_7885528",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "A mí no me engañan fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_10143348",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Tom no juega limpio.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3530112",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Todo esto es increíblemente importante.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_13968448",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Cada una da un significado ligeramente distinto.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1452984",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Por fin puede empezar la fiesta.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3139665",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Es increíblemente talentoso.",
+  "nivel": "A1",
+  "nota": "«È incredibilmente di talento» es poco natural."
+ },
+ {
+  "id": "s_7885526",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "A mí no me engañan fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5769058",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Normalmente no llevo falda.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3139666",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Son increíblemente talentosos.",
+  "nivel": "A1",
+  "nota": "«Siete incredibilmente di talento» es poco natural."
+ },
+ {
+  "id": "s_409646",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Generalmente, los hombres son más altos que las mujeres.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_395269",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Nunca he visto un ovni en persona.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_7532235",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Por fin ha pagado su alquiler.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2449499",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Es una experiencia universalmente humana, repetida hasta el infinito.",
+  "nivel": "A2",
+  "nota": "Nivel alto (B2), abstracta."
+ },
+ {
+  "id": "s_7138862",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Después de tantos sacrificios, por fin hemos alcanzado nuestro objetivo.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3469281",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "La ciudad debe literalmente su existencia a Mussolini.",
+  "nivel": "A2",
+  "nota": "Tema político (Mussolini)."
+ },
+ {
+  "id": "s_3666566",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Probablemente exageró su historia.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2477514",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "El hombre por fin confesó.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_11790118",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Esta mañana se ha comportado normalmente.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1227952",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Me encanta cuando sonríes, sobre todo si el motivo soy yo.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4356650",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Él por fin alcanzó su objetivo.",
+  "nivel": "A2",
+  "nota": "«obbiettivo» es variante no estándar; la tarjeta debe usar «obiettivo»."
+ },
+ {
+  "id": "s_399113",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Generalmente es difícil adaptarse a vivir en una cultura extranjera.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3102449",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "El lunes su estado mejoró ligeramente.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2878565",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Uno se enferma fácilmente en un clima como ese.",
+  "nivel": "A2",
+  "nota": "Ci si impersonal: gramática fuera de A2."
+ },
+ {
+  "id": "s_3251527",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Te digo que, personalmente, estoy en contra del aborto.",
+  "nivel": "A2",
+  "nota": "Tema del aborto, no apto."
+ },
+ {
+  "id": "s_14031086",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Bueno, no me gustan especialmente las gambas.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_705970",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Por fin he encontrado un trabajo.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4876022",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Tom está actualmente en prisión por fraude fiscal.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_749477",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "¿El error ocurre de forma regular o esporádica? ¿Es reproducible?",
+  "nivel": "A2",
+  "nota": "Dos frases, vocabulario técnico, nivel B1."
+ },
+ {
+  "id": "s_2917018",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Estoy totalmente satisfecho con mi casa nueva.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_12950465",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Las fregonas actuales se rompen fácilmente y no absorben nada.",
+  "nivel": "A2",
+  "nota": "Vocabulario difícil (stracci, assorbenti), B1."
+ },
+ {
+  "id": "s_2993058",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Esperemos que después de esta manifestación las cosas cambien radicalmente.",
+  "nivel": "A2",
+  "nota": "Tema político/manifestación; nivel B1."
+ },
+ {
+  "id": "s_1135973",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Estoy oficialmente harta de que me piquen los mosquitos a finales de septiembre.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1511566",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "El papel arde fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1118046",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Normalmente está en casa por la noche.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_935063",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "«Todos cometen errores». «¡Sobre todo los idiotas!»",
+  "nivel": "A1",
+  "nota": "Dos hablantes e insulto; no tiene sentido sola."
+ },
+ {
+  "id": "s_2038698",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Hace muchísimo calor esta mañana.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2041874",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Yo conozco personalmente a Tom.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_11710149",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Este vino es ridículamente caro.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_434104",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Esto es totalmente inaceptable.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4724068",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Probablemente él se equivoca.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_8423819",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Se rinden demasiado fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5199771",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Tom no se sorprende fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2552763",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Probablemente Tom está durmiendo.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_609596",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Esto es totalmente inaceptable.",
+  "nivel": "A1",
+  "nota": "«Ciò» formal y duplicado de s_434104."
+ },
+ {
+  "id": "s_3509684",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Tom se cansa fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3671655",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "¿Están intentando confundirme a propósito?",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5141551",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Él se enfada muy fácilmente.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5533469",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Mi pelo es naturalmente rizado.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3539191",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Tom es increíblemente ingenuo.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2846361",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "reject",
+  "espanol": "Tom pierde los estribos fácilmente.",
+  "nivel": "A1",
+  "nota": "Modismo (perdere le staffe), poco claro para A2."
+ },
+ {
+  "id": "s_1118042",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Generalmente está en casa por la noche.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_8719671",
+  "codigo": "ERR_AVVERBI_MENTE",
+  "veredicto": "keep",
+  "espanol": "Probablemente los compra en el extranjero.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_13631750",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Los gatos blancos son bonitos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_10654725",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Ella y yo somos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_377186",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Ken colecciona monedas antiguas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1177712",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom tiene muchas amigas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1338213",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Nos merecemos a estos políticos.",
+  "nivel": "A1",
+  "nota": "Contenido político."
+ },
+ {
+  "id": "s_630485",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Bill y yo somos buenos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5994731",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Los griegos son buenos cocineros.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_13472413",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Estas son más baratas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_6685729",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom tiene algunas amigas muy ricas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3431714",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tengo un montón de amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3431713",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tengo un montón de amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_865015",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tengo muchos amigos en países extranjeros.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_13472412",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Estos son más baratos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_410948",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom y yo somos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4463570",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "¿Quiénes son sus enemigos?",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4983654",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Algunos de mis amigos fuman.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1073246",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Él no tiene amigos con quienes charlar.",
+  "nivel": "A1",
+  "nota": "«per chiacchierare» poco natural; sería «con cui chiacchierare»."
+ },
+ {
+  "id": "s_4651773",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "¿Cuántos amigos íntimos tienes?",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1152917",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Ann tiene muchos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2260900",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Los coches alemanes son muy populares.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_6996375",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "¿Dónde están los amigos?",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1171830",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Parece un campamento de alemanes.",
+  "nivel": "A1",
+  "nota": "Frase rara (campamento de alemanes)."
+ },
+ {
+  "id": "s_2514876",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tiene los dientes blancos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_992691",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "No tiene amigos con quienes hablar.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4249337",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Hasta los paranoicos tienen enemigos.",
+  "nivel": "A1",
+  "nota": "Vocabulario avanzado (paranoici)."
+ },
+ {
+  "id": "s_2719434",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Destruyó a sus enemigos.",
+  "nivel": "A1",
+  "nota": "Passato remoto, fuera de A1-A2."
+ },
+ {
+  "id": "s_390673",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Abajo los políticos corruptos.",
+  "nivel": "A1",
+  "nota": "Contenido político."
+ },
+ {
+  "id": "s_2484445",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Akiko tiene varios amigos en Francia.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_486180",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Es un hombre de pocas palabras.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1668536",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom y John son buenos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3579049",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Olivia y Emma son amigas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_410219",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Pocos estudiantes saben leer latín.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1712673",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "¿Para qué sirven las amigas?",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_13933374",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "También son mis amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_644661",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tengo muchos amigos en el extranjero.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2719444",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Tú destruiste a tus enemigos.",
+  "nivel": "A1",
+  "nota": "Passato remoto, fuera de A1-A2."
+ },
+ {
+  "id": "s_2515837",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Usted tiene muchos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2515851",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Usted tiene muchas amigas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_5792139",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Somos amigos desde hace tres años.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2515834",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tú tienes muchos amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_378699",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Poca gente vive en la isla.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_10654726",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Ella y yo somos amigas.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4639557",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom tiene muchos enemigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1269687",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Él sabe cómo hacer amigos.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_1496922",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tengo muchos amigos aquí.",
+  "nivel": "A1",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_399698",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Las personas que viven aquí son amigos nuestros.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_795789",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Los amigos son como flores en el jardín de la vida.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_410959",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "A todos mis amigos les gusta el fútbol.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_635727",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "No me he encontrado con amigos.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_14054458",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Es una buena manera de hacer amigos.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_4993954",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Estos son los grandes clásicos de la literatura.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2719419",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Has destruido a tus enemigos.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_3103282",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "No hay nadie que no quiera tener buenos amigos.",
+  "nivel": "A2",
+  "nota": "«che non vuole» exigiría congiuntivo (voglia); error y nivel alto."
+ },
+ {
+  "id": "s_3408383",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Tom está jugando al ping-pong con sus amigas.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_946361",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Vivir es de todos, vivir bien es de pocos.",
+  "nivel": "A2",
+  "nota": "Proverbio con forma apocopada «viver»; nivel alto."
+ },
+ {
+  "id": "s_1848319",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "También los alemanes tienen sentido del humor.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2719450",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Usted destruyó a sus enemigos.",
+  "nivel": "A2",
+  "nota": "Passato remoto, fuera de A1-A2."
+ },
+ {
+  "id": "s_945976",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Hay pocos hombres que no lo saben.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_11790214",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "reject",
+  "espanol": "Se entregaba a prácticas sexuales extremas.",
+  "nivel": "A2",
+  "nota": "Contenido sexual, imperfetto y frase de nivel alto."
+ },
+ {
+  "id": "s_11789256",
+  "codigo": "ERR_PLURALE_CO_CA",
+  "veredicto": "keep",
+  "espanol": "Ahora tengo dieciséis años y todos mis amigos conducen.",
+  "nivel": "A2",
+  "nota": "Correcta, natural y de nivel A1-A2; la variante errónea no existe en italiano."
+ },
+ {
+  "id": "s_2001881",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Hoy he visto a Tom.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_6389953",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Simplemente no quiero a Tom.",
+  "nivel": "A1",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_382406",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He dado las gracias a Mary por su ayuda.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4864946",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conozco a Tom desde que nació.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4969488",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom bailar con otra chica.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5403350",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes vieron a Tom intentar encender un fuego?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_8425606",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conocí a Tom en Australia.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3000111",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Cuándo fue la última vez que ustedes vieron a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4289537",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom en la tele muchas veces.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_11605604",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Hoy me he encontrado con Tom.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5587620",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom esta noche.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_13318062",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom tocar la flauta.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1056243",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conocí a Mary ayer.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1545953",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Has invitado a Tom a cenar sin decirme nada?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_719454",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a James recientemente.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5587618",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom esta noche.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3378317",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Dónde se encontraron con Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3512282",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes vieron a Tom esta mañana?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4587834",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conocí a Mary ayer.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5709379",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Dónde has visto a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_13352845",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Has visto a Paul hoy?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1179792",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Por qué has invitado a Tom a la fiesta?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4289536",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom en la tele muchas veces.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4607634",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Has llamado a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_6911557",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom en el trabajo.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3673857",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom entrar.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5587617",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom esta noche.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3673812",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "reject",
+  "espanol": "He visto a Tom disparar a Mary.",
+  "nivel": "A2",
+  "nota": "Violencia (sparare a Mary)."
+ },
+ {
+  "id": "s_3673856",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom entrar.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3484320",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Me encontré con Tom en Boston.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5587616",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom esta noche.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3512275",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Han visto a Tom esta mañana?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_8425605",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Me encontré con Tom en Australia.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3606041",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "reject",
+  "espanol": "Hoy he visto a Tom en tres momentos distintos.",
+  "nivel": "A2",
+  "nota": "Frase rara sin contexto."
+ },
+ {
+  "id": "s_3484325",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conocí a Tom en Boston.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5403349",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Han visto a Tom intentar encender un fuego?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3512276",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Ustedes vieron a Tom esta mañana?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_8920356",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom con Mary.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5796842",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Hoy he llamado a Tom.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5041216",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "reject",
+  "espanol": "Esta es una de las razones por las que amo Tatoeba.",
+  "nivel": "A2",
+  "nota": "El objeto es Tatoeba, no una persona."
+ },
+ {
+  "id": "s_1438328",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Tom ama a Mary con todo su corazón.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_13630193",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Me encontré con Tom delante de la tienda.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_742134",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Liz esta mañana.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1761278",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "No he visto a Tom recientemente.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4703599",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "reject",
+  "espanol": "He visto a Papá Noel besar a mamá.",
+  "nivel": "A2",
+  "nota": "Personaje fantástico y frase rara; no es persona real."
+ },
+ {
+  "id": "s_3378315",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Dónde te encontraste con Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_9068848",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿A qué hora llamaste a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3673870",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "reject",
+  "espanol": "He visto a Tom pegar a Mary.",
+  "nivel": "A2",
+  "nota": "Violencia (picchiare Mary)."
+ },
+ {
+  "id": "s_1179812",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Cuándo fue la última vez que viste a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1062055",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a John en la biblioteca.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_4587833",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Me encontré con Mary ayer.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1287625",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Cuándo viste a Tom por última vez?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_6476783",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Por favor, llame a Tom.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5709373",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Dónde han visto a Tom?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1265958",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom besar a Mary.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_2846980",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Dónde has visto a Nancy?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5067232",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom fumar un cigarrillo.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1979670",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom besar a Mary.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_1068387",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Conocí a Jane el otro día.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_6911549",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "He visto a Tom en el trabajo.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_5642026",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "Ayer por la noche vi a Tom en la biblioteca.",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3512281",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Han visto a Tom esta mañana?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ },
+ {
+  "id": "s_3512272",
+  "codigo": "ERR_PERSONAL_A",
+  "veredicto": "keep",
+  "espanol": "¿Has visto a Tom esta mañana?",
+  "nivel": "A2",
+  "nota": "Objeto directo de persona sin «a»; la variante con «a» es incorrecta."
+ }
+]

@@ -285,6 +285,11 @@
     "wrong": "Mio figlio è più alto che me."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Normalmente è a casa alla sera.",
+    "wrong": "Normalmente è a casa a la sera."
+  },
+  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Perché hai paura?",
     "wrong": "Perché tieni paura?"
@@ -498,6 +503,11 @@
     "code": "ERR_CE_AGREEMENT",
     "correct": "Ci sono molti libri in biblioteca.",
     "wrong": "C'è molti libri in biblioteca."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sa come farsi degli amici.",
+    "wrong": "Sa come farsi di gli amici."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -2515,6 +2525,11 @@
     "wrong": "C'è un gatto su la sedia."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ho molti amici all'estero.",
+    "wrong": "Ho molti amici a l'estero."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Per favore, chiama Tom.",
     "wrong": "Per favore, chiama a Tom."
@@ -3615,6 +3630,16 @@
     "wrong": "C'erano molte persone a la festa?"
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho visto John in biblioteca.",
+    "wrong": "Ho visto a John in biblioteca."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho conosciuto Jane l'altro giorno.",
+    "wrong": "Ho conosciuto a Jane l'altro giorno."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Prepara la tua carta di identità.",
     "wrong": "Prepara tua carta di identità."
@@ -3741,6 +3766,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Generalmente è a casa alla sera.",
+    "wrong": "Generalmente è a casa a la sera."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "L'aeroporto si trova a nord della città.",
     "wrong": "L'aeroporto si trova a nord di la città."
   },
@@ -3833,6 +3863,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Hai ascoltato il suo messaggio?",
     "wrong": "Hai ascoltato suo messaggio?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ora ho sedici anni e tutti i miei amici guidano.",
+    "wrong": "Ora ho sedici anni e tutti miei amici guidano."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -4045,6 +4080,11 @@
     "wrong": "Io amo a Natasha."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Hai visto Paul oggi?",
+    "wrong": "Hai visto a Paul oggi?"
+  },
+  {
     "code": "ERR_PREP_PLACE",
     "correct": "Quanto si dà di mancia in Spagna?",
     "wrong": "Quanto si dà di mancia a Spagna?"
@@ -4188,6 +4228,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "C'erano molte mele marce nella cesta.",
     "wrong": "C'erano molte mele marce in la cesta."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "È un buon modo di farsi degli amici.",
+    "wrong": "È un buon modo di farsi di gli amici."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4546,6 +4591,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Anche i tedeschi hanno il senso dell'umorismo.",
+    "wrong": "Anche i tedeschi hanno il senso di l'umorismo."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Anche i tedeschi hanno un senso dell'umorismo.",
     "wrong": "Anche i tedeschi hanno un senso di l'umorismo."
   },
@@ -4790,6 +4840,11 @@
     "wrong": "Tom ha venuto."
   },
   {
+    "code": "ERR_PREP_PLACE",
+    "correct": "Akiko ha diversi amici in Francia.",
+    "wrong": "Akiko ha diversi amici a Francia."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Ho letto i suoi diari.",
     "wrong": "Ho letto suoi diari."
@@ -4901,6 +4956,11 @@
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Hai distrutto i tuoi nemici.",
+    "wrong": "Hai distrutto tuoi nemici."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Tu hai distrutto i tuoi nemici.",
     "wrong": "Tu hai distrutto tuoi nemici."
   },
@@ -4940,6 +5000,11 @@
     "wrong": "Questo ristorante è rinomato per sue specialità."
   },
   {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Dove hai visto Nancy?",
+    "wrong": "Dove hai visto a Nancy?"
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Si può dire che è morto felice.",
     "wrong": "Si può dire che ha morto felice."
@@ -4968,6 +5033,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Tom è arrivato tre giorni fa.",
     "wrong": "Tom ha arrivato tre giorni fa."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Io sono totalmente soddisfatto della mia nuova casa.",
+    "wrong": "Io sono totalmente soddisfatto di la mia nuova casa."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5048,6 +5118,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "C'è un lago ad est del villaggio.",
     "wrong": "C'è un lago ad est di il villaggio."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Lunedì la sua condizione è leggermente migliorata.",
+    "wrong": "Lunedì sua condizione è leggermente migliorata."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -5305,6 +5380,11 @@
     "wrong": "La democrazia ha origine in l'antica Grecia."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Probabilmente ha esagerato la sua storia.",
+    "wrong": "Probabilmente ha esagerato sua storia."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Io non farei mai una cosa del genere.",
     "wrong": "Io non farei mai una cosa di il genere."
@@ -5403,6 +5483,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Hai ricevuto la mia lettera?",
     "wrong": "Hai ricevuto mia lettera?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Poche persone vivono sull'isola.",
+    "wrong": "Poche persone vivono su l'isola."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -5585,6 +5670,11 @@
     "wrong": "C'erano molti bambini in la stanza."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Generalmente, gli uomini sono più alti delle donne.",
+    "wrong": "Generalmente, gli uomini sono più alti di le donne."
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Lei è andata a Chicago in autobus.",
     "wrong": "Lei ha andata a Chicago in autobus."
@@ -5593,6 +5683,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Non ho potuto controllare le mie lacrime.",
     "wrong": "Non ho potuto controllare mie lacrime."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "A tutti i miei amici piace il calcio.",
+    "wrong": "A tutti miei amici piace il calcio."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5835,6 +5930,11 @@
     "wrong": "Ti piace dormire con il rumore di la pioggia?"
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Questi sono i grandi classici della letteratura.",
+    "wrong": "Questi sono i grandi classici di la letteratura."
+  },
+  {
     "code": "ERR_AUX_ESSERE",
     "correct": "Perché sei andato via?",
     "wrong": "Perché hai andato via?"
@@ -5938,6 +6038,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Eravate a casa alle dieci?",
     "wrong": "Eravate a casa a le dieci?"
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "I miei capelli sono naturalmente ricci.",
+    "wrong": "Miei capelli sono naturalmente ricci."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6350,6 +6455,11 @@
     "wrong": "Il ghiaccio in il mare artico sta scomparendo."
   },
   {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Dopo tanti sacrifici abbiamo finalmente raggiunto il nostro obiettivo.",
+    "wrong": "Dopo tanti sacrifici abbiamo finalmente raggiunto nostro obiettivo."
+  },
+  {
     "code": "ERR_CE_AGREEMENT",
     "correct": "Dalla cima di quell'albero c'è una vista fantastica.",
     "wrong": "Dalla cima di quell'albero ci sono una vista fantastica."
@@ -6391,8 +6501,23 @@
   },
   {
     "code": "ERR_PERSONAL_A",
+    "correct": "Ho visto James recentemente.",
+    "wrong": "Ho visto a James recentemente."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
+    "correct": "Ho visto Liz questa mattina.",
+    "wrong": "Ho visto a Liz questa mattina."
+  },
+  {
+    "code": "ERR_PERSONAL_A",
     "correct": "Ho visto Liz stamattina.",
     "wrong": "Ho visto a Liz stamattina."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Ha finalmente pagato il suo affitto.",
+    "wrong": "Ha finalmente pagato suo affitto."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6673,6 +6798,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il lavoro sarà finito alle sei.",
     "wrong": "Il lavoro sarà finito a le sei."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "Ci sono pochi uomini che non lo sanno.",
+    "wrong": "C'è pochi uomini che non lo sanno."
   },
   {
     "code": "ERR_AUX_ESSERE",

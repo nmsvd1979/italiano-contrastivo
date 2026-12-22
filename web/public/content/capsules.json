@@ -12542,6 +12542,170 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
+      "text_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente."
+    },
+    "id": "cap_err_avverbi_mente",
+    "retrieval": [
+      {
+        "id": "it_choice_s_2041874_ERR_AVVERBI_MENTE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Io conosco personalmente Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Yo conosco personalmente Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_AVVERBI_MENTE",
+            "text": "Io conosco personalemente Tom."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se forma el adverbio.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2041874",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "incredibilmente"
+        ],
+        "hint_es": "Tom es increíblemente ingenuo.",
+        "id": "it_cloze_s_3539191_ERR_AVVERBI_MENTE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3539191",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "text": "Tom è ___ ingenuo.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "Tom",
+          "probabilmente",
+          "sta",
+          "dormendo"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2552763_ERR_AVVERBI_MENTE",
+        "prompt_es": "Ordena las palabras: «Probablemente Tom está durmiendo.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2552763",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "tokens": [
+          "sta",
+          "probabilmente",
+          "dormendo",
+          "Tom"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_10143348_ERR_AVVERBI_MENTE",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_AVVERBI_MENTE",
+            "text": "Tom non gioca lealemente."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Tom no gioca lealmente."
+          },
+          {
+            "correct": true,
+            "text": "Tom non gioca lealmente."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se forma el adverbio.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_10143348",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "facilmente"
+        ],
+        "hint_es": "Tom se cansa fácilmente.",
+        "id": "it_cloze_s_3509684_ERR_AVVERBI_MENTE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_3509684",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "text": "Tom si stanca ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "normalmente",
+          "non",
+          "metto",
+          "gonne"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_5769058_ERR_AVVERBI_MENTE",
+        "prompt_es": "Ordena las palabras: «Normalmente no llevo falda.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5769058",
+        "target_error_codes": [
+          "ERR_AVVERBI_MENTE"
+        ],
+        "tokens": [
+          "metto",
+          "normalmente",
+          "gonne",
+          "non"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "La carta brucia facilmente."
+      ],
+      "id": "it_translate_s_1511566_ERR_AVVERBI_MENTE",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1511566",
+      "source_es": "El papel arde fácilmente.",
+      "target_error_codes": [
+        "ERR_AVVERBI_MENTE"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
       "text_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di."
     },
     "id": "cap_err_avverbi_passato",
@@ -14912,6 +15076,158 @@
       "source_es": "Yo estoy de acuerdo.",
       "target_error_codes": [
         "ERR_OPINIONE"
+      ],
+      "type": "translate_es_it"
+    }
+  },
+  {
+    "cefr": "A2",
+    "estimated_seconds": 225,
+    "explanation": {
+      "text_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi."
+    },
+    "id": "cap_err_plurale_co_ca",
+    "retrieval": [
+      {
+        "id": "it_choice_s_1496922_ERR_PLURALE_CO_CA",
+        "options": [
+          {
+            "correct": true,
+            "text": "Ho molti amici qui."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PLURALE_CO_CA",
+            "text": "Ho molti amichi qui."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el plural: con h o sin h.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1496922",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "bianchi"
+        ],
+        "hint_es": "Tiene los dientes blancos.",
+        "id": "it_cloze_s_2514876_ERR_PLURALE_CO_CA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2514876",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "text": "Ha i denti ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "tu",
+          "hai",
+          "molti",
+          "amici"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2515834_ERR_PLURALE_CO_CA",
+        "prompt_es": "Ordena las palabras: «Tú tienes muchos amigos.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2515834",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "tokens": [
+          "amici",
+          "hai",
+          "molti",
+          "tu"
+        ],
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2515837_ERR_PLURALE_CO_CA",
+        "options": [
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PLURALE_CO_CA",
+            "text": "Lei ha molti amichi."
+          },
+          {
+            "correct": true,
+            "text": "Lei ha molti amici."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el plural: con h o sin h.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2515837",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "amiche"
+        ],
+        "hint_es": "Tom tiene muchas amigas.",
+        "id": "it_cloze_s_1177712_ERR_PLURALE_CO_CA",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_1177712",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "text": "Tom ha molte ___.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "lei",
+          "ha",
+          "molte",
+          "amiche"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_2515851_ERR_PLURALE_CO_CA",
+        "prompt_es": "Ordena las palabras: «Usted tiene muchas amigas.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2515851",
+        "target_error_codes": [
+          "ERR_PLURALE_CO_CA"
+        ],
+        "tokens": [
+          "ha",
+          "amiche",
+          "molte",
+          "lei"
+        ],
+        "type": "reorder"
+      }
+    ],
+    "review_status": "validated",
+    "target_error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "trigger": {
+      "accepted_it": [
+        "Ann ha molti amici."
+      ],
+      "id": "it_translate_s_1152917_ERR_PLURALE_CO_CA",
+      "requires_server": false,
+      "review_status": "validated",
+      "sentence_id": "s_1152917",
+      "source_es": "Ann tiene muchos amigos.",
+      "target_error_codes": [
+        "ERR_PLURALE_CO_CA"
       ],
       "type": "translate_es_it"
     }

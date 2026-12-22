@@ -1041,6 +1041,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Tom no juega limpio.",
+    "es_author": "saverius",
+    "es_source_id": "10143405",
+    "id": "s_10143348",
+    "it": "Tom non gioca lealmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10143348",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SCUOLA"
     ],
     "es": "Elige un idioma.",
@@ -2794,6 +2816,50 @@
       "ERR_VOC_FRUTTA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Ella y yo somos amigos.",
+    "es_author": "saverius",
+    "es_source_id": "10655036",
+    "id": "s_10654725",
+    "it": "Io e lei siamo amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10654725",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Ella y yo somos amigas.",
+    "es_author": "saverius",
+    "es_source_id": "10655035",
+    "id": "s_10654726",
+    "it": "Io e lei siamo amiche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10654726",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -5662,6 +5728,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Normalmente está en casa por la noche.",
+    "es_author": "IA (Claude)",
+    "id": "s_1118046",
+    "it": "Normalmente è a casa alla sera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1118046",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_BAR"
     ],
     "es": "Le gusta el té.",
@@ -7195,6 +7284,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Ann tiene muchos amigos.",
+    "es_author": "Shishir",
+    "es_source_id": "643656",
+    "id": "s_1152917",
+    "it": "Ann ha molti amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1152917",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -7999,6 +8112,30 @@
     "source_id": "1177705",
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tom tiene muchas amigas.",
+    "es_author": "Shishir",
+    "es_source_id": "1570220",
+    "id": "s_1177712",
+    "it": "Tom ha molte amiche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1177712",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -11468,6 +11605,28 @@
     "source_id": "1269471",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Él ha pillado el truco para hacer amigos.",
+    "es_author": "tatoerique",
+    "es_source_id": "341773",
+    "id": "s_1269687",
+    "it": "Sa come farsi degli amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1269687",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -16347,6 +16506,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Los gatos blancos son bellos.",
+    "es_author": "Adelpa",
+    "es_source_id": "13631762",
+    "id": "s_13631750",
+    "it": "I gatti bianchi sono belli.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13631750",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -16747,6 +16928,28 @@
       "ERR_IMPERATIVO_VOI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "También son mis amigos.",
+    "es_author": "ninefi",
+    "es_source_id": "13933381",
+    "id": "s_13933374",
+    "it": "Sono anche miei amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13933374",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "ACB",
@@ -18448,6 +18651,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo muchos amigos aquí.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1496917",
+    "id": "s_1496922",
+    "it": "Ho molti amici qui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1496922",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CITTA"
     ],
     "es": "Él está en el hospital.",
@@ -18721,6 +18946,29 @@
       "ERR_VOC_COLORI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Shadd",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "El papel arde fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_1511566",
+    "it": "La carta brucia facilmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1511566",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -21314,6 +21562,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tom y John son buenos amigos.",
+    "es_author": "Dejo",
+    "es_source_id": "609774",
+    "id": "s_1668536",
+    "it": "Tom e John sono buoni amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1668536",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CULTURA"
     ],
     "es": "¡Esta es la mejor del álbum!",
@@ -22359,6 +22629,28 @@
       "ERR_VOC_SERVIZI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Para qué son los amigos?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1551074",
+    "id": "s_1712673",
+    "it": "A cosa servono le amiche?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1712673",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -25685,6 +25977,29 @@
     "source_id": "2041848",
     "tag_rules": {
       "ERR_VOC_UFFICI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Yo conozco personalmente a Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_2041874",
+    "it": "Io conosco personalmente Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2041874",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -30150,6 +30465,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tiene los dientes blancos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "6157152",
+    "id": "s_2514876",
+    "it": "Ha i denti bianchi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2514876",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CORPO"
     ],
     "es": "Ella tiene los dientes blancos.",
@@ -30360,6 +30699,54 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tú tienes muchos amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279509",
+    "id": "s_2515834",
+    "it": "Tu hai molti amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2515834",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Usted tiene muchos amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279511",
+    "id": "s_2515837",
+    "it": "Lei ha molti amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2515837",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
     "es": "Tienes muchas amigas.",
@@ -30376,6 +30763,30 @@
     "source_id": "2515845",
     "tag_rules": {
       "ERR_VOC_QUANTITA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Usted tiene muchas amigas.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3279517",
+    "id": "s_2515851",
+    "it": "Lei ha molte amiche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2515851",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -30864,6 +31275,29 @@
     "source_id": "2552662",
     "tag_rules": {
       "ERR_VOC_IGIENE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Probablemente Tom está durmiendo.",
+    "es_author": "IA (Claude)",
+    "id": "s_2552763",
+    "it": "Tom probabilmente sta dormendo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2552763",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -42839,6 +43273,54 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo un montón de amigos.",
+    "es_author": "hayastan",
+    "es_source_id": "2488744",
+    "id": "s_3431713",
+    "it": "Ho un sacco di amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3431713",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo un montón de amigos.",
+    "es_author": "hayastan",
+    "es_source_id": "2488744",
+    "id": "s_3431714",
+    "it": "Io ho un sacco di amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3431714",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Ellos no vienen.",
@@ -43956,6 +44438,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Tom se cansa fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_3509684",
+    "it": "Tom si stanca facilmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3509684",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "martin",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -44886,6 +45391,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Tom es increíblemente ingenuo.",
+    "es_author": "IA (Claude)",
+    "id": "s_3539191",
+    "it": "Tom è incredibilmente ingenuo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3539191",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
     "es": "Dame esos guantes.",
@@ -45552,6 +46080,28 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Olivia y Emma son amigas.",
+    "es_author": "Shishir",
+    "es_source_id": "7586007",
+    "id": "s_3579049",
+    "it": "Olivia ed Emma sono amiche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3579049",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "martin",
@@ -51001,6 +51551,28 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Ken colecciona monedas antiguas.",
+    "es_author": "Shishir",
+    "es_source_id": "776394",
+    "id": "s_377186",
+    "it": "Ken colleziona monete antiche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "377186",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
     "error_codes": [],
     "es": "Somos viejos amigos.",
     "es_author": "Shishir",
@@ -54062,6 +54634,28 @@
     "source_id": "384856",
     "tag_rules": {
       "ERR_VOC_ANIMALI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Eso no es completamente falso.",
+    "es_author": "danilo",
+    "es_source_id": "331452",
+    "id": "s_384860",
+    "it": "Questo non è totalmente falso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "384860",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -57265,6 +57859,28 @@
     "source_id": "4108682",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tom y yo somos amigos.",
+    "es_author": "inmachan",
+    "es_source_id": "870259",
+    "id": "s_410948",
+    "it": "Io e Tom siamo amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "410948",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "shoras",
@@ -60976,6 +61592,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Quiénes son sus enemigos?",
+    "es_author": "cueyayotl",
+    "es_source_id": "5070181",
+    "id": "s_4463570",
+    "it": "Chi sono i suoi nemici?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4463570",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "¿Por quién vota?",
@@ -63382,6 +64022,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "madriot",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Cuántos amigos de verdad tienes?",
+    "es_author": "saverius",
+    "es_source_id": "4652846",
+    "id": "s_4651773",
+    "it": "Quanti amici stretti hai?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4651773",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -63834,6 +64498,29 @@
     "source_id": "4721591",
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Probablemente él se equivoca.",
+    "es_author": "IA (Claude)",
+    "id": "s_4724068",
+    "it": "Lui probabilmente si sbaglia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4724068",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -64684,6 +65371,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Él es un hombre de pocas palabras.",
+    "es_author": "darinmex",
+    "es_source_id": "493768",
+    "id": "s_486180",
+    "it": "È un uomo di poche parole.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "486180",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -65072,6 +65783,28 @@
       "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Algunos de mis amigos fuman.",
+    "es_author": "Shishir",
+    "es_source_id": "4989266",
+    "id": "s_4983654",
+    "it": "Alcuni dei miei amici fumano.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4983654",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -71621,6 +72354,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Normalmente no llevo falda.",
+    "es_author": "saverius",
+    "es_source_id": "10262306",
+    "id": "s_5769058",
+    "it": "Normalmente non metto gonne.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5769058",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -71846,6 +72601,28 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Valdast",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Somos amigos desde hace tres años.",
+    "es_author": "baudelaire",
+    "es_source_id": "5789761",
+    "id": "s_5792139",
+    "it": "Siamo amici da tre anni.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5792139",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -72610,6 +73387,28 @@
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Los griegos son buenos cocineros.",
+    "es_author": "Seael",
+    "es_source_id": "10181421",
+    "id": "s_5994731",
+    "it": "I greci sono dei bravi cuochi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5994731",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -74254,6 +75053,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Bill y yo somos buenos amigos.",
+    "es_author": "Leono",
+    "es_source_id": "630491",
+    "id": "s_630485",
+    "it": "Io e Bill siamo buoni amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "630485",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
     "es": "Soy enfermero.",
@@ -74949,6 +75770,28 @@
       "ERR_VOC_IGIENE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo muchos amigos en el extranjero.",
+    "es_author": "Shishir",
+    "es_source_id": "617541",
+    "id": "s_644661",
+    "it": "Ho molti amici all'estero.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "644661",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -77966,6 +78809,28 @@
     "source_id": "6988135",
     "tag_rules": {
       "ERR_PREP_PLACE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Dónde están los amigos?",
+    "es_author": "saverius",
+    "es_source_id": "11800871",
+    "id": "s_6996375",
+    "it": "Dove sono gli amici?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6996375",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -82264,6 +83129,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "A mí no me engañan fácilmente.",
+    "es_author": "Seael",
+    "es_source_id": "10320773",
+    "id": "s_7885526",
+    "it": "Non sono facilmente ingannata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7885526",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_AUX_ESSERE"
     ],
     "es": "¿Fuiste a la escuela?",
@@ -83848,6 +84737,30 @@
       "ERR_VOC_LAVORO": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Se rinden demasiado fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_8423819",
+    "it": "Vi arrendete troppo facilmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8423819",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -88725,6 +89638,28 @@
     "source_id": "992597",
     "tag_rules": {
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Él no tiene amigos con los que charlar.",
+    "es_author": "tatoerique",
+    "es_source_id": "340035",
+    "id": "s_992691",
+    "it": "Non ha amici con cui parlare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "992691",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },

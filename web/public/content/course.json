@@ -525,7 +525,8 @@
         "u116",
         "u80",
         "u81",
-        "u82"
+        "u82",
+        "u128"
       ],
       "entry_reading": "rd_infanzia",
       "roleplays": [
@@ -571,7 +572,8 @@
         "u84",
         "u121",
         "u109",
-        "u119"
+        "u119",
+        "u127"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -17818,6 +17820,108 @@
       ]
     },
     {
+      "id": "u128",
+      "level": "A2",
+      "title": "Plurales en -ci, -chi, -che: amici, bianchi, stanche",
+      "goal_es": "Hacer el plural de amico, simpatico, bianco, stanca y tedesco sin decir *amichi ni *bianci.",
+      "codes": [
+        "ERR_PLURALE_CO_CA"
+      ],
+      "why_here": "Al describir personas y lugares de antes usas muchos plurales de adjetivos: amici simpatici, case bianche, ragazze stanche.",
+      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.",
+      "status": "active",
+      "explanation_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.",
+      "parts": {
+        "descubre": [
+          "s_1152917",
+          "s_1496922",
+          "s_2514876",
+          "s_2515834"
+        ],
+        "practica": [
+          "s_1152917",
+          "s_1496922",
+          "s_2514876",
+          "s_2515834",
+          "s_2515837",
+          "s_2515851",
+          "s_3431713",
+          "s_10654726",
+          "s_13933374",
+          "s_3431714",
+          "s_5792139",
+          "s_1712673",
+          "s_4651773",
+          "s_13631750",
+          "s_3579049",
+          "s_630485",
+          "s_377186",
+          "s_1269687",
+          "s_644661",
+          "s_4983654",
+          "s_5994731",
+          "s_2719419",
+          "s_2484445",
+          "s_865015",
+          "s_410219",
+          "s_2260900",
+          "s_11789256",
+          "s_378699",
+          "s_1848319",
+          "s_4993954",
+          "s_399698",
+          "s_635727",
+          "s_945976"
+        ],
+        "escucha": [
+          "s_1152917",
+          "s_2515837",
+          "s_13933374",
+          "s_4651773",
+          "s_377186",
+          "s_5994731",
+          "s_410219",
+          "s_1848319"
+        ],
+        "prueba": [
+          "s_10654725",
+          "s_4463570",
+          "s_486180",
+          "s_6996375",
+          "s_992691",
+          "s_410959",
+          "s_14054458",
+          "s_795789"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1152917",
+          "start": 13,
+          "end": 18,
+          "wrong": "amichi"
+        },
+        {
+          "id": "s_1496922",
+          "start": 9,
+          "end": 14,
+          "wrong": "amichi"
+        },
+        {
+          "id": "s_2514876",
+          "start": 11,
+          "end": 18,
+          "wrong": "bianci"
+        },
+        {
+          "id": "s_2515834",
+          "start": 13,
+          "end": 18,
+          "wrong": "amichi"
+        }
+      ]
+    },
+    {
       "id": "u83",
       "level": "A2",
       "title": "Trama y fondo: passato prossimo o imperfetto",
@@ -19003,6 +19107,99 @@
       ]
     },
     {
+      "id": "u127",
+      "level": "A2",
+      "title": "Adverbios en -mente: facilmente, regolarmente",
+      "goal_es": "Formar y reconocer los adverbios en -mente (lentamente, facilmente, regolarmente) sin calcar la -e del español.",
+      "codes": [
+        "ERR_AVVERBI_MENTE"
+      ],
+      "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
+      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente.",
+      "status": "active",
+      "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.",
+      "parts": {
+        "descubre": [
+          "s_1511566",
+          "s_5769058",
+          "s_4724068",
+          "s_384860"
+        ],
+        "practica": [
+          "s_1511566",
+          "s_5769058",
+          "s_4724068",
+          "s_384860",
+          "s_1118046",
+          "s_8423819",
+          "s_1584458",
+          "s_434104",
+          "s_11710149",
+          "s_2038698",
+          "s_3530112",
+          "s_3671655",
+          "s_13968448",
+          "s_7138862",
+          "s_1118042",
+          "s_1452984",
+          "s_5141551",
+          "s_2477514",
+          "s_705970",
+          "s_7532235",
+          "s_3666566",
+          "s_7885528",
+          "s_395269",
+          "s_11790118",
+          "s_409646",
+          "s_1227952"
+        ],
+        "escucha": [
+          "s_1511566",
+          "s_384860",
+          "s_1584458",
+          "s_2038698",
+          "s_13968448",
+          "s_1452984",
+          "s_705970",
+          "s_7885528"
+        ],
+        "prueba": [
+          "s_7885526",
+          "s_5533469",
+          "s_399113",
+          "s_2917018",
+          "s_3102449",
+          "s_14031086"
+        ]
+      },
+      "divergences": [
+        {
+          "id": "s_1511566",
+          "start": 16,
+          "end": 26,
+          "wrong": "facilemente"
+        },
+        {
+          "id": "s_5769058",
+          "start": 0,
+          "end": 11,
+          "wrong": "Normalemente"
+        },
+        {
+          "id": "s_4724068",
+          "start": 4,
+          "end": 17,
+          "wrong": "probabilemente"
+        },
+        {
+          "id": "s_384860",
+          "start": 13,
+          "end": 23,
+          "wrong": "totalemente"
+        }
+      ]
+    },
+    {
       "id": "u85",
       "level": "A2",
       "title": "Lo/la/li/le o gli/le: el verbo decide",
@@ -19137,23 +19334,29 @@
           "s_2412034",
           "s_5534421",
           "a_b8f5af44",
-          "a_22e38ea6",
+          "a_bba0130c",
           "a_0b25eac6",
           "a_133fa8ef",
+          "a_001145d9",
           "a_c61be127",
-          "s_2455003",
           "a_702c722c",
           "s_3810643",
+          "a_8f520b21",
           "s_5544909",
-          "a_858dec5c",
+          "s_13352845",
+          "s_2846980",
           "s_995743",
+          "s_375616",
           "s_742135",
-          "a_2a37b288",
           "a_9b4f9dd3",
-          "a_4122001f",
+          "s_1062055",
+          "s_719454",
+          "s_742134",
+          "a_c9af22ce",
           "s_4711088",
           "a_389bd001",
           "s_1224886",
+          "a_2bdd474e",
           "s_1689790",
           "a_e6b41344",
           "a_6f9f7fec",
@@ -19162,22 +19365,22 @@
         ],
         "escucha": [
           "s_3580504",
-          "s_13297471",
-          "s_2412034",
-          "a_22e38ea6",
-          "a_c61be127",
-          "s_3810643",
+          "s_4582937",
+          "a_b8f5af44",
+          "a_001145d9",
+          "a_8f520b21",
           "s_995743",
-          "a_9b4f9dd3"
+          "s_1062055",
+          "s_4711088"
         ],
         "prueba": [
           "s_13297510",
-          "a_bba0130c",
-          "a_001145d9",
-          "a_8f520b21",
-          "s_375616",
-          "a_c9af22ce",
-          "a_2bdd474e",
+          "a_22e38ea6",
+          "s_2455003",
+          "a_858dec5c",
+          "a_2a37b288",
+          "a_4122001f",
+          "s_1068387",
           "a_f36b9047"
         ]
       },

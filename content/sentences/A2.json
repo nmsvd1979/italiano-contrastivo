@@ -6915,6 +6915,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "leonardo",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "He visto a John en la biblioteca.",
+    "es_author": "IA (Claude)",
+    "id": "s_1062055",
+    "it": "Ho visto John in biblioteca.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1062055",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -7037,6 +7060,29 @@
       "ERR_GENERE_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "Conocí a Jane el otro día.",
+    "es_author": "IA (Claude)",
+    "id": "s_1068387",
+    "it": "Ho conosciuto Jane l'altro giorno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1068387",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -8837,6 +8883,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Generalmente está en casa por la noche.",
+    "es_author": "IA (Claude)",
+    "id": "s_1118042",
+    "it": "Generalmente è a casa alla sera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1118042",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -10215,6 +10284,29 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Este vino es ridículamente caro.",
+    "es_author": "IA (Claude)",
+    "id": "s_11710149",
+    "it": "Questo vino è ridicolmente costoso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11710149",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya no bebo cerveza.",
@@ -10786,6 +10878,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo dieciséis años y todos mis amigos conducen.",
+    "es_author": "saverius",
+    "es_source_id": "11790681",
+    "id": "s_11789256",
+    "it": "Ora ho sedici anni e tutti i miei amici guidano.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11789256",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Nuel",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_RIFLESSIVO_PRONOME"
     ],
     "es": "¿Te sientes frustrado por no ser capaz de manejar?",
@@ -10803,6 +10917,28 @@
       "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Nuel",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Esta mañana se ha comportado normalmente.",
+    "es_author": "saverius",
+    "es_source_id": "11790503",
+    "id": "s_11790118",
+    "it": "Stamattina si è comportato normalmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11790118",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Nuel",
@@ -11927,6 +12063,28 @@
       "ERR_IMPERATIVO_VOI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Me encanta cuando sonreís, especialmente si el motivo soy yo.",
+    "es_author": "nancy",
+    "es_source_id": "1230822",
+    "id": "s_1227952",
+    "it": "Amo quando sorridi, specialmente se il motivo sono io.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1227952",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -15055,6 +15213,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Has visto a Paul hoy?",
+    "es_author": "IA (Claude)",
+    "id": "s_13352845",
+    "it": "Hai visto Paul oggi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13352845",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "marco87",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -16149,6 +16330,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Cada una aporta un significado ligeramente distinto.",
+    "es_author": "arh",
+    "es_source_id": "12406329",
+    "id": "s_13968448",
+    "it": "Ognuna fornisce un significato leggermente diverso.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13968448",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "IdiomHunter",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -16670,6 +16873,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Pues a mí las cigalas no me gustan especialmente.",
+    "es_author": "Seael",
+    "es_source_id": "10266851",
+    "id": "s_14031086",
+    "it": "Beh, non mi piacciono particolarmente i gamberi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14031086",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_RELATIVO_CHE"
     ],
     "es": "No me importa lo que piensen.",
@@ -16865,6 +17090,28 @@
     "source_id": "1404994",
     "tag_rules": {
       "ERR_VOC_DENARO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Es un buen modo de hacer amigos.",
+    "es_author": "Seael",
+    "es_source_id": "3670780",
+    "id": "s_14054458",
+    "it": "È un buon modo di farsi degli amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14054458",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -17251,6 +17498,28 @@
     "source_id": "1442900",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Finalmente puede empezar la fiesta.",
+    "es_author": "gianich73",
+    "es_source_id": "3302453",
+    "id": "s_1452984",
+    "it": "Finalmente può iniziare la festa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1452984",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -19276,6 +19545,28 @@
     "source_id": "1578258",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Vamos a pescar ocasionalmente.",
+    "es_author": "radu1007",
+    "es_source_id": "1852331",
+    "id": "s_1584458",
+    "it": "Andiamo a pescare occasionalmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1584458",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -21574,6 +21865,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "También los alemanes tienen sentido del humor.",
+    "es_author": "al_ex_an_der",
+    "es_source_id": "1848345",
+    "id": "s_1848319",
+    "it": "Anche i tedeschi hanno il senso dell'umorismo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1848319",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "al_ex_an_der",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "También los alemanes tienen sentido del humor.",
@@ -23111,6 +23424,29 @@
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Hace muchísimo calor esta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "s_2038698",
+    "it": "Fa terribilmente caldo questa mattina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2038698",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -24880,6 +25216,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Los autos alemanes son muy populares.",
+    "es_author": "alexmarcelo",
+    "es_source_id": "952340",
+    "id": "s_2260900",
+    "it": "Le macchine tedesche sono molto popolari.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2260900",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "hitori37",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -26232,6 +26592,28 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "El hombre finalmente confesó.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1363653",
+    "id": "s_2477514",
+    "it": "L'uomo ha finalmente confessato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2477514",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -26321,6 +26703,28 @@
       "ERR_AUX_ESSERE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Akiko tiene varios amigos en Francia.",
+    "es_author": "Dejo",
+    "es_source_id": "679779",
+    "id": "s_2484445",
+    "it": "Akiko ha diversi amici in Francia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2484445",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "al_ex_an_der",
@@ -28584,6 +28988,28 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Has destruido a tus enemigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3198250",
+    "id": "s_2719419",
+    "it": "Hai distrutto i tuoi nemici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2719419",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_POSSESSIVE_ARTICLE"
     ],
     "es": "Tú has destruido a tus enemigos.",
@@ -29803,6 +30229,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "¿Dónde has visto a Nancy?",
+    "es_author": "IA (Claude)",
+    "id": "s_2846980",
+    "it": "Dove hai visto Nancy?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2846980",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -30260,6 +30709,28 @@
       "ERR_TEMPO_FA_DA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Estoy completamente satisfecho con mi nueva casa.",
+    "es_author": "Daga007",
+    "es_source_id": "859853",
+    "id": "s_2917018",
+    "it": "Io sono totalmente soddisfatto della mia nuova casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2917018",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -31621,6 +32092,28 @@
       "ERR_CONGIUNTIVO_OVERUSE_RELATIVE": "relativa_libera_indicativo"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "El lunes su condición mejoró un poco.",
+    "es_author": "atomsk",
+    "es_source_id": "4541079",
+    "id": "s_3102449",
+    "it": "Lunedì la sua condizione è leggermente migliorata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3102449",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -35041,6 +35534,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "al_ex_an_der",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Todo esto es increíblemente importante.",
+    "es_author": "cueyayotl",
+    "es_source_id": "3881202",
+    "id": "s_3530112",
+    "it": "Tutto questo è incredibilmente importante.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3530112",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -36682,6 +37197,51 @@
     "source_id": "3665284",
     "tag_rules": {
       "ERR_VOC_POLITICA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Probablemente él exageró su historia.",
+    "es_author": "Seael",
+    "es_source_id": "3666562",
+    "id": "s_3666566",
+    "it": "Probabilmente ha esagerato la sua storia.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3666566",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "¿Están intentando confundirme a propósito?",
+    "es_author": "IA (Claude)",
+    "id": "s_3671655",
+    "it": "State cercando intenzionalmente di confondermi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3671655",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -38799,6 +39359,28 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Poca gente vive en la isla.",
+    "es_author": "hayastan",
+    "es_source_id": "958648",
+    "id": "s_378699",
+    "it": "Poche persone vivono sull'isola.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "378699",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
     "error_codes": [],
     "es": "Tiene más o menos mi edad.",
     "es_author": "IA (Claude)",
@@ -40908,6 +41490,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Nunca he visto un OVNI en persona.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1713860",
+    "id": "s_395269",
+    "it": "Non ho mai visto personalmente un UFO.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "395269",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -41274,6 +41880,28 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Generalmente es difícil adaptarse a vivir en una cultura extranjera.",
+    "es_author": "felipeselles",
+    "es_source_id": "866286",
+    "id": "s_399113",
+    "it": "È generalmente difficile adattarsi a vivere in una cultura straniera.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399113",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CONGIUNTIVO_OPINION"
     ],
     "es": "Creo que lo mejor es no ser maleducado.",
@@ -41310,6 +41938,28 @@
     "source_id": "399671",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "ver",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Los que viven ahí son amigos nuestros.",
+    "es_author": "Shishir",
+    "es_source_id": "2304903",
+    "id": "s_399698",
+    "it": "Le persone che abitano qui sono nostri amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "399698",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -41994,6 +42644,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Normalmente los hombres son más altos que las mujeres.",
+    "es_author": "cris",
+    "es_source_id": "862345",
+    "id": "s_409646",
+    "it": "Generalmente, gli uomini sono più alti delle donne.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "409646",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "shoras",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -42128,6 +42802,30 @@
       "ERR_PARTICIPIO_ES": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "shoras",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Pocos estudiantes saben leer en latín.",
+    "es_author": "hundo",
+    "es_source_id": "951262",
+    "id": "s_410219",
+    "it": "Pochi studenti sanno leggere il latino.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "410219",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",
@@ -42281,6 +42979,28 @@
     "source_id": "410947",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "A todos mis amigos les gusta el fútbol.",
+    "es_author": "ildefonk",
+    "es_source_id": "866997",
+    "id": "s_410959",
+    "it": "A tutti i miei amici piace il calcio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "410959",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Nox",
@@ -43746,6 +44466,29 @@
     "source_id": "434026",
     "tag_rules": {
       "ERR_VOC_FALSI_CITTA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Esto es totalmente inaceptable.",
+    "es_author": "IA (Claude)",
+    "id": "s_434104",
+    "it": "Questo è totalmente inaccettabile.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "434104",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -46963,6 +47706,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Estos son los grandes clásicos de la literatura.",
+    "es_author": "hayastan",
+    "es_source_id": "9817075",
+    "id": "s_4993954",
+    "it": "Questi sono i grandi classici della letteratura.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4993954",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -47463,6 +48228,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Él se enfada muy fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5141551",
+    "it": "Lui si arrabbia molto facilmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5141551",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -47692,6 +48480,29 @@
     "source_id": "5197826",
     "tag_rules": {
       "ERR_CE_IMPERFETTO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Tom no se sorprende fácilmente.",
+    "es_author": "IA (Claude)",
+    "id": "s_5199771",
+    "it": "Tom non si sorprende facilmente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5199771",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -49795,6 +50606,29 @@
     "source_id": "5529094",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Mi pelo es naturalmente rizado.",
+    "es_author": "IA (Claude)",
+    "id": "s_5533469",
+    "it": "I miei capelli sono naturalmente ricci.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5533469",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -53780,6 +54614,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Cero",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "No he encontrado amigos.",
+    "es_author": "cueyayotl",
+    "es_source_id": "2879910",
+    "id": "s_635727",
+    "it": "Non ho incontrato amici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "635727",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "bruno_b",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -54944,6 +55800,28 @@
     "source_id": "6668482",
     "tag_rules": {
       "ERR_VOC_IMPIEGO": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tom tiene algunas amigas muy ricas.",
+    "es_author": "saverius",
+    "es_source_id": "11857939",
+    "id": "s_6685729",
+    "it": "Tom ha alcune amiche molto ricche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6685729",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -56302,6 +57180,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Finalmente encontré un trabajo.",
+    "es_author": "hayastan",
+    "es_source_id": "1031899",
+    "id": "s_705970",
+    "it": "Ho finalmente trovato un lavoro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "705970",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -56655,6 +57557,28 @@
     "source_id": "7138855",
     "tag_rules": {
       "ERR_VOC_FALSI_CASA": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Tore",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Después de tantos sacrificios, finalmente hemos logrado nuestro objetivo.",
+    "es_author": "arh",
+    "es_source_id": "7145003",
+    "id": "s_7138862",
+    "it": "Dopo tanti sacrifici abbiamo finalmente raggiunto il nostro obiettivo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7138862",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -57023,6 +57947,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
+    "es": "He visto a James recientemente.",
+    "es_author": "IA (Claude)",
+    "id": "s_719454",
+    "it": "Ho visto James recentemente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "719454",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Heracleum",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -57322,6 +58269,30 @@
     "error_codes": [
       "ERR_PERSONAL_A"
     ],
+    "es": "He visto a Liz esta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "s_742134",
+    "it": "Ho visto Liz questa mattina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "742134",
+    "tag_rules": {
+      "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PERSONAL_A"
+    ],
     "es": "Vi a Liz esta mañana.",
     "es_author": "marco87",
     "es_source_id": "1506684",
@@ -57539,6 +58510,28 @@
     "source_id": "7529344",
     "tag_rules": {
       "ERR_RELATIVO_CHE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "Al final ha pagado su alquiler.",
+    "es_author": "saverius",
+    "es_source_id": "10082352",
+    "id": "s_7532235",
+    "it": "Ha finalmente pagato il suo affitto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7532235",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -58749,6 +59742,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_AVVERBI_MENTE"
+    ],
+    "es": "A mí no me engañan fácilmente.",
+    "es_author": "Seael",
+    "es_source_id": "10320773",
+    "id": "s_7885528",
+    "it": "Io non sono facilmente ingannata.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7885528",
+    "tag_rules": {
+      "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_COLLOCATION_CALQUE"
     ],
     "es": "Tom sale a dar un paseo cada tarde.",
@@ -59115,6 +60132,28 @@
     "source_id": "794977",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Los amigos son como flores en el jardín de la vida.",
+    "es_author": "Virgilia",
+    "es_source_id": "1506207",
+    "id": "s_795789",
+    "it": "Gli amici sono come fiori nel giardino della vita.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "795789",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -60421,6 +61460,30 @@
       "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Tengo muchos amigos extranjeros.",
+    "es_author": "chinopinyin",
+    "es_source_id": "751905",
+    "id": "s_865015",
+    "it": "Ho molti amici in paesi stranieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "865015",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -62117,6 +63180,30 @@
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Hay pocos hombres que no lo saben.",
+    "es_author": "hayastan",
+    "es_source_id": "1068712",
+    "id": "s_945976",
+    "it": "Ci sono pochi uomini che non lo sanno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "945976",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "capsule_calque"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
