@@ -112,6 +112,7 @@ export type CourseModule = {
   extra_readings?: string[];           // textos reales opcionales (documentos, mensajes) del tema
   writing_es?: string;                 // propuesta del mensaje escrito de la Salida
   writing_message?: { from: string; it: string; es: string };   // mensaje en italiano que se contesta (A2, plan de mejoras 2.19)
+  /** Palabras mínimas del mensaje (si falta, 20). */ writing_min?: number;
   writing_check_es?: string[];         // qué debe hacer la respuesta (lista de comprobación)
   library: string; library_task_es: string;                        // 10 minutos sugeridos de la Biblioteca
   gap_es?: string;                     // lo que le falta al módulo, declarado

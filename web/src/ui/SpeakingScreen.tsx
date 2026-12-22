@@ -121,7 +121,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
 }
 
 /** Juego de roles. `onComplete` se llama al terminar la última réplica (el módulo lo usa para marcar la Salida). */
-export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel = "Volver a Hablar" }: { rp: RolePlay; reading: Reading; store: Store; onExit: () => void; onComplete?: () => void; exitLabel?: string }) {
+export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel = "Volver a Hablar" }: { rp: RolePlay; reading: Reading; store: Store; onExit: () => void; onComplete?: (recorded: boolean) => void; exitLabel?: string }) {
   const turns = turnsOf(rp, reading);
   const speakers = speakersOf(turns);
   const player = usePlayer();
@@ -131,6 +131,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
   const [ratings, setRatings] = useState<Rating[]>([]);
   const gaps = useRef<number[]>([]);
   const mark = useRef(Date.now());
+  const voiced = useRef(0);   // réplicas con grabación
   const logged = useRef(false);
   const rec = useRecorder();
   const turn = me ? turns[i] : undefined;
@@ -140,10 +141,10 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
     return () => stopSay();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [i, me]);
-  const next = () => { gaps.current.push((Date.now() - mark.current) / 1000); mark.current = Date.now(); setReveal(false); rec.reset(); setI((x) => x + 1); };
+  const next = () => { gaps.current.push((Date.now() - mark.current) / 1000); mark.current = Date.now(); setReveal(false); if (rec.blob) voiced.current += 1; rec.reset(); setI((x) => x + 1); };
   const finished = me !== null && i >= turns.length;
   useEffect(() => { // el tiempo de la vuelta suma una sola vez a «Escribir y hablar»
-    if (finished && !logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); onComplete?.(); }
+    if (finished && !logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); onComplete?.(voiced.current * 2 >= ratings.length); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished, store]);
   if (!me) {
@@ -163,7 +164,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
     return (
       <main className="center">
         <h1>Listo</h1>
-        <p>Dijiste {ratings.length} frases: {sum.bien} bien, {sum.casi} casi, {sum.otra} para repetir. Es tu propia nota: la app no escuchó tu pronunciación.</p>
+        <p>{voiced.current === 0 ? `Pasaste ${ratings.length} frases sin grabar ninguna` : `Dijiste ${ratings.length} frases`}: {sum.bien} bien, {sum.casi} casi, {sum.otra} para repetir. Es tu propia nota: la app no escuchó tu pronunciación.</p>
         <p><small>Se sumaron ~{Math.max(1, Math.round(cappedSeconds(gaps.current) / 60))} min a «Escribir y hablar».</small></p>
         {sum.otra + sum.casi > 0 && <p>Repítelo otro día: lo que dijiste «casi» o «otra vez» es lo que más se gana repitiendo.</p>}
         <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={onExit}>{exitLabel}</button></div>
@@ -241,7 +242,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
 }
 
 /** Tarea oral. Con `onComplete` (examen de hito) termina entregando cuántos puntos de la rúbrica cumpliste, en vez de volver a Hablar. */
-export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTask; store: Store; onExit: () => void; onComplete?: (checked: number, total: number) => void }) {
+export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTask; store: Store; onExit: () => void; onComplete?: (checked: number, total: number, recorded: boolean) => void }) {
   const player = usePlayer();
   const rec = useRecorder();
   const [phase, setPhase] = useState<"prep" | "speak" | "check">("prep");
@@ -305,7 +306,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
           </details>
           <p><small>Preguntas de {task.source.book} ({task.source.authors}), {task.source.license}: <a href={task.source.url} target="_blank" rel="noopener noreferrer">{task.source.chapter}</a>. {task.adaptation} Traducciones y rúbrica: IA, sin revisar por un nativo.</small></p>
           <div style={{ marginTop: 16 }}>{onComplete
-            ? <button type="button" className="primary block" onClick={() => onComplete(checks.filter(Boolean).length, checks.length)}>Ver mi resultado</button>
+            ? <button type="button" className="primary block" onClick={() => onComplete(checks.filter(Boolean).length, checks.length, spokenSecs > 0)}>Ver mi resultado</button>
             : <button type="button" className="primary block" onClick={onExit}>Volver a Hablar</button>}</div>
         </>
       )}

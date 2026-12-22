@@ -86,7 +86,7 @@ describe("pantalla Hablar", () => {
         fireEvent.click(screen.getByRole("button", { name: "Continuar" }));
       }
     }
-    expect(await screen.findByText(/Dijiste 2 frases: 2 bien/)).toBeTruthy();
+    expect(await screen.findByText(/Pasaste 2 frases sin grabar ninguna: 2 bien/)).toBeTruthy();
     await waitFor(async () => expect((await store.getDay(localDate(new Date()))).seconds?.salida).toBeGreaterThanOrEqual(0));
   });
   it("la tarea oral deja copiar el encargo para una IA y pide autoevaluarse con la rúbrica", async () => {

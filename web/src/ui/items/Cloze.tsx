@@ -5,6 +5,7 @@ import { SpeakButton } from "../SpeakButton";
 import { useSentenceOf } from "../../audio/AudioContext";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
+import { personHint } from "../../state/write";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
@@ -36,7 +37,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
     <div className="item">
       <div className="ask">
         {listen && <><p className="eyebrow">Escucha la frase y escribe la palabra que falta</p><p><SpeakButton text={listen} autoPlayAlways /></p></>}
-        {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p></>}
+        {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p>{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a))) && <p className="es-line">{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a)))}</p>}</>}
         <p className="big" lang="it">
           {before}
           <input lang="it" aria-label="Respuesta" value={value} disabled={result !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="done" size={Math.max(5, value.length + 1)}

@@ -15,7 +15,7 @@ const MAX_SECONDS = 15 * 60;
  * «Preguntas por voz»: la app hace preguntas solo por audio, en orden al azar, y respondes sin guion; te grabas, después ves la pregunta escrita,
  * te escuchas y te autoevalúas. Sin servidor no hay corrección automática: la nota es tuya. «Otra vez» repite la pregunta una vez al final.
  */
-export function InterviewRun({ questions, store, onExit, onComplete }: { questions: InterviewQuestion[]; store: Store; onExit: () => void; onComplete?: () => void }) {
+export function InterviewRun({ questions, store, onExit, onComplete }: { questions: InterviewQuestion[]; store: Store; onExit: () => void; onComplete?: (recorded: boolean) => void }) {
   const player = usePlayer();
   const rec = useRecorder();
   const [queue, setQueue] = useState(questions);
@@ -24,12 +24,14 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
   const [marks, setMarks] = useState<Mark[]>([]);
   const retried = useRef(new Set<string>());
   const started = useRef(0);
+  const voiced = useRef(0);   // respuestas grabadas
   const q = queue[i];
 
   const [noVoice, setNoVoice] = useState(false);
   const play = (text: string) => void player(text).then((r) => { if (r === "no_voice") setNoVoice(true); });
   const ask = (next: InterviewQuestion) => { rec.reset(); setPhase("ask"); play(next.it); };
   const rate = (m: Mark) => {
+    if (rec.blob) voiced.current += 1;
     setMarks((x) => [...x, m]);
     let next = queue;
     if (m === "otra" && !retried.current.has(q.id)) { retried.current.add(q.id); next = [...queue, q]; setQueue(next); }
@@ -56,9 +58,9 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
       <main>
         <h1>Ronda terminada</h1>
         <p role="status">Bien: {count("bien")} · Casi: {count("casi")} · Otra vez: {count("otra")}.</p>
-        <p>{count("otra") + count("casi") > count("bien") ? "Conviene repetir la ronda otro día: las preguntas cambian de orden y algunas de tema." : "Buen trabajo: respondiste sin guion."}</p>
+        <p>{count("otra") + count("casi") > count("bien") ? "Conviene repetir la ronda otro día: las preguntas cambian de orden y algunas de tema." : voiced.current === 0 ? "No grabaste ninguna respuesta: la app no puede saber si hablaste." : "Buen trabajo: respondiste sin guion."}</p>
         <p><small>{fromBook ? "Algunas preguntas son de Piacere! (CC BY-NC-SA). " : ""}{authored ? "Otras las escribió la IA para esta app, sin revisión de un nativo. " : ""}Traducciones: IA. El tiempo se sumó a «Escribir y hablar».</small></p>
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => (onComplete ? onComplete() : onExit())}>Volver a «Hablar y escribir»</button></div>
+        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => (onComplete ? onComplete(voiced.current * 2 >= marks.length) : onExit())}>Volver a «Hablar y escribir»</button></div>
       </main>
     );
   }

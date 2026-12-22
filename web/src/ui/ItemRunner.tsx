@@ -56,7 +56,9 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const current = list[idx];
   // El primer intento de un ejercicio se anota al comprobarlo (al mostrar la corrección), no al pulsar «Continuar»: así salir con la ×
   // después de fallar no lo convierte en acierto al volver. Los ejercicios sin hoja de corrección lo anotan al responder.
+  const [checkedAt, setCheckedAt] = useState(-1);   // posición ya corregida: ahí sobra «No lo sé»
   const register = (correct: boolean) => {
+    setCheckedAt(pos);
     if (first.current[idx] !== null) return;
     first.current[idx] = correct;
     const seconds = (Date.now() - started.current) / 1000;
@@ -103,6 +105,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
           : <ItemView key={`${idx}-${pos}`} item={asListenCloze(current.item!, idx, !!requeueWrong)} exam={overrideBudget === 0} onAnswer={answer} />}
+      {!track && checkedAt !== pos && <p className="center"><button type="button" className="tap" onClick={() => answer(false)}>No lo sé</button></p>}   {/* ubicación: sin inventar una respuesta */}
     </RunProvider>
   );
 }

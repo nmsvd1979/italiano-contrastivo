@@ -101,5 +101,9 @@ describe("pista de persona", () => {
     expect(personHint("Ustedes son muy amables.", ["Loro sono molto gentili."])).toBe("(ustedes = loro)");
     expect(personHint("¿Usted es italiano?", ["Lei è italiano?"])).toBe("(usted = Lei)");
     expect(personHint("Tengo hambre.", ["Ho fame."])).toBe("");
+    expect(personHint("¿Cómo están hoy?", ["Come state oggi?"])).toBe("(ustedes = voi)");
+    expect(personHint("Llámenme mañana.", ["Chiamatemi domani."])).toBe("(ustedes = voi)");
+    expect(personHint("En verano hace calor.", ["In estate fa caldo."])).toBe("");
+    expect(personHint("Estuvimos afuera.", ["Siamo state fuori."])).toBe("");
   });
 });

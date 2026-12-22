@@ -158,7 +158,7 @@ export function fluidezBlocks(input: { pack: ContentPack; day: DayProgress; leve
   const out: SessionBlock[] = [];
   if (next) {
     out.push({ key: "lectura", strand: "fluidez", label: "Lectura fácil", title: BLOCKS.lectura.title, seconds: Math.round(readingWordCount(next) / 100 * 60), href: `#/leer/${next.id}`,
-      done: todayRead.has(next.id), subtitle: `«${next.title}» · ${readingWordCount(next)} palabras que ya conoces` });
+      done: todayRead.has(next.id), subtitle: `«${next.title}» · ${readingWordCount(next)} palabras` });
   }
   if (moduleId) {
     out.push({ key: "voz", strand: "fluidez", label: "Habla", title: BLOCKS.voz.title, seconds: 3 * 60, href: `#/habla/${moduleId}`,

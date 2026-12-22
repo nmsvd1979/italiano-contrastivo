@@ -34,6 +34,12 @@ const HOWTO: Partial<Record<StepId, string[]>> = {
   escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
   prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad. Tienes un comodín si tu versión también es correcta.", "Las palabras que aún no viste aparecen como ayuda: lo que se mide es el tema de la unidad."],
 };
+/** Unidades que solo se reconocen: no se escribe, se elige. */
+const HOWTO_RECOGNISE: Partial<Record<StepId, string[]>> = {
+  practica: ["En esta lección solo se pide reconocer: eliges la frase correcta u ordenas palabras.", "Cada frase sale una sola vez en esta tanda; lo fallado vuelve al final."],
+  practica2: ["Son frases de la misma lección con otro ejercicio. Solo se pide reconocer: no escribes la frase entera."],
+  prueba: ["Reconoces la forma correcta en frases que no viste en la práctica, sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad."],
+};
 const HEADING: Partial<Record<StepId, string>> = { capsula: "Antes de la regla", practica: "Antes de practicar", practica2: "Antes de la segunda práctica", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
 
 type Done = { passed?: boolean; correct?: number; total?: number };
@@ -74,7 +80,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   if (intro) {
     const byId = new Map(pack.sentences.map((x) => [x.id, x]));
     const examples = unit.parts.descubre.slice(0, 2).map((id) => byId.get(id)).filter((x) => !!x).map((x) => ({ it: x!.it, es: x!.es }));
-    return <PreLesson heading={HEADING[step]!} exitHref={exit} topics={[{ code: unit.codes[0], title: unit.title, goal: unit.goal_es, rule: unit.explanation_es, examples }]} howto={HOWTO[step]!} foldRule={step !== "capsula"}
+    return <PreLesson heading={HEADING[step]!} exitHref={exit} topics={[{ code: unit.codes[0], title: unit.title, goal: unit.goal_es, rule: unit.explanation_es, examples }]} howto={(unit.productive === false && HOWTO_RECOGNISE[step]) || HOWTO[step]!} foldRule={step !== "capsula"}
       onStart={() => { markIntroSeen(`paso:${unitId}:${step}`, today); setIntro(false); }} />;
   }
   return (

@@ -4,7 +4,7 @@ import type { ContentPack, CourseModule, RolePlay, SpeakingTask } from "../conte
 import { canDoKey, setCanDo } from "../state/cando";
 import { emptyProgress } from "../state/course";
 import { finishFluidezEscucha, finishModuleStep, finishModuleTest, finishModuleText, finishSalidaPart } from "../state/progress";
-import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, fluidezKey, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey } from "../state/modules";
+import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, fluidezKey, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey, unvoicedKey } from "../state/modules";
 import { INTERVIEW_ID, INTERVIEW_SIZE, interviewRound } from "../state/interview";
 import type { Store } from "../state/store";
 import { fromDictations, fromItems, ItemRunner, type RunResult } from "./ItemRunner";
@@ -115,17 +115,17 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   const { module } = view;
   const sp = pack.speaking;
   useStrandTimer(store, "salida", mode.kind === "write");
-  const mark = async (part: "habla" | "escritura", itemId?: string) => { await finishSalidaPart(store, module, part, new Date(), itemId); onChange(); };
+  const mark = async (part: "habla" | "escritura", itemId?: string, recorded?: boolean) => { await finishSalidaPart(store, module, part, new Date(), itemId, recorded); onChange(); };
   const back = () => setMode({ kind: "menu" });
   const readingOf = (id: string) => (pack.readings ?? []).find((r) => r.id === id);
-  if (mode.kind === "roleplay") { const r = readingOf(mode.rp.reading); return r ? <RolePlayRun rp={mode.rp} reading={r} store={store} onExit={back} exitLabel="Volver a «Hablar y escribir»" onComplete={() => void mark("habla", mode.rp.id)} /> : <p>Falta el diálogo.</p>; }
-  if (mode.kind === "interview") return <InterviewRun questions={interviewRound(sp, pack.course, module.id, Math.floor(Date.now() / 86_400_000))   /* cambia cada día */} store={store} onExit={back} onComplete={() => { void mark("habla", INTERVIEW_ID); back(); }} />;
-  if (mode.kind === "task") return <TaskRun task={mode.task} store={store} onExit={back} onComplete={() => { void mark("habla", mode.task.id); back(); }} />;
+  if (mode.kind === "roleplay") { const r = readingOf(mode.rp.reading); return r ? <RolePlayRun rp={mode.rp} reading={r} store={store} onExit={back} exitLabel="Volver a «Hablar y escribir»" onComplete={(recorded) => void mark("habla", mode.rp.id, recorded)} /> : <p>Falta el diálogo.</p>; }
+  if (mode.kind === "interview") return <InterviewRun questions={interviewRound(sp, pack.course, module.id, Math.floor(Date.now() / 86_400_000))   /* cambia cada día */} store={store} onExit={back} onComplete={(recorded) => { void mark("habla", INTERVIEW_ID, recorded); back(); }} />;
+  if (mode.kind === "task") return <TaskRun task={mode.task} store={store} onExit={back} onComplete={(_c, _t, recorded) => { void mark("habla", mode.task.id, recorded); back(); }} />;
   if (mode.kind === "write") {
     return (
       <main>
         <h1>Tu mensaje escrito</h1>
-        <OwnText store={store} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} checklist={module.writing_check_es} onChecked={() => void mark("escritura")} />
+        <OwnText store={store} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} minWords={module.writing_min} checklist={module.writing_check_es} onChecked={() => void mark("escritura")} />
         <p><button type="button" className="tap" onClick={back}>‹ Hablar y escribir</button></p>
       </main>
     );
@@ -136,6 +136,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   const tasks = (sp?.tasks ?? []).filter((t) => module.tasks.includes(t.id));
   const doneMark = (k: "habla" | "escritura") => (view.progress.done[salidaKey(k)] ? " ✓" : "");
   const itemDone = (id: string) => !!view.progress.done[salidaKey("habla")] || !!view.progress.done[hablaKey(id)];
+  const tick = (id: string) => (!itemDone(id) ? "" : view.progress.done[unvoicedKey(id)] ? " · hecho sin grabar tu voz" : " ✓");
   const speakMissing = hablaMissing(module, view.progress).length;
   return (
     <main>
@@ -147,9 +148,9 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
         <>
           <h2>Hablar{doneMark("habla")}</h2>
           <ul className="library">
-            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{itemDone(rp.id) ? " ✓" : ""}</h3><p>{rp.goal_es}</p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>Practicar</button></li>)}
-            {tasks.map((t) => <li key={t.id}><h3>{t.title}{itemDone(t.id) ? " ✓" : ""}</h3><p><small>~{t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>Empezar</button></li>)}
-            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{itemDone(INTERVIEW_ID) ? " ✓" : ""}</h3><p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>~5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>Empezar</button></li>}
+            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{tick(rp.id)}</h3><p>{rp.goal_es}</p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>Practicar</button></li>)}
+            {tasks.map((t) => <li key={t.id}><h3>{t.title}{tick(t.id)}</h3><p><small>~{t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>Empezar</button></li>)}
+            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{tick(INTERVIEW_ID)}</h3><p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>~5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>Empezar</button></li>}
           </ul>
         </>
       )}

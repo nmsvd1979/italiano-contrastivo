@@ -132,6 +132,8 @@ export const salidaKey = (part: SalidaPart | string) => `salida:${part}`;
 /** Cada juego de rol o tarea oral del módulo tiene su marca; la parte «habla» se da por hecha (`salida:habla`) cuando están todas. */
 export const hablaKey = (itemId: string) => `salida:habla:${itemId}`;
 /** Juegos de rol, tareas orales y la ronda de preguntas por voz (auditoría 2026-11-25: interacción sin guion). */
+/** Práctica hablada que se dio por hecha sin grabar nada: la app no puede saber si hablaste, y lo dice. */
+export const unvoicedKey = (itemId: string) => `sinvoz:${itemId}`;
 export const hablaItems = (m: CourseModule): string[] => [...m.roleplays, ...m.tasks, INTERVIEW_ID];
 /** Juegos de rol y tareas orales que faltan (con la marca general `salida:habla` de antes, ninguno). */
 export const hablaMissing = (m: CourseModule, p: UnitProgress): string[] => (p.done[salidaKey("habla")] ? [] : hablaItems(m).filter((id) => !p.done[hablaKey(id)]));

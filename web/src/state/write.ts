@@ -121,8 +121,17 @@ export function gradeWord(answer: string, form: string, art?: string): WordGrade
  * Pista de persona cuando el español no la deja clara para el italiano: «ustedes» se dice con voi (o, formal, con Loro)
  * y «usted» con Lei. Sale de la respuesta guardada, así no contradice lo que se corrige. Vacía si no hace falta.
  */
+/** Palabras en -ate, -ete, -ite que no son un verbo de «voi». */
+const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete"]);
+/** ¿La frase italiana habla de «voi»? (forma de voi, o vostro); «siamo state» y «sono andate» son participios, no «voi». */
+const usesVoi = (it: string): boolean =>
+  [...it.toLowerCase().matchAll(/(?<!\p{L})(voi|vostr[oaie]|\p{L}+(?:ate|ete|ite)(?:vi|mi|lo|la|li|le|ci|ne|gli)?)(?!\p{L})/gu)]
+    .some((m) => !NOT_VOI.has(m[1]) && !/(?:sono|siamo|erano|eravamo|essere)\s+(?:\p{L}+\s+)?$/u.test(it.toLowerCase().slice(0, m.index)));
+
 export function personHint(es: string, it: readonly string[]): string {
   if (/\bustedes\b/i.test(es)) return it.some((x) => /\bvoi\b|\b\p{L}+(?:ate|ete|ite|avate|evate|ivate)\b/u.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
   if (/\busted\b/i.test(es)) return "(usted = Lei)";
+  // «¿Cómo están hoy?» puede ser «ellos» o «ustedes»: si la respuesta es de voi, se dice (revisión simulada 2026-12-22).
+  if (it[0] && usesVoi(it[0]) && !/(?<!\p{L})vosotr[oa]s(?!\p{L})/iu.test(es)) return "(ustedes = voi)";
   return "";
 }

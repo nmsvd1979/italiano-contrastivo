@@ -26,6 +26,15 @@ export function WriteScreen({ pack, store }: { pack: ContentPack; store: Store }
 /** Escribir un texto propio con la revisión de calcos. `prompt_es` propone el tema (en un módulo, la situación); `onChecked` avisa al revisar un texto de verdad (≥ 20 palabras). */
 /** Palabras mínimas para que un texto propio cuente como hecho en la Salida (antes bastaban 12 caracteres). */
 export const OWN_TEXT_MIN_WORDS = 20;
+/** Palabras muy frecuentes que solo existen en uno de los dos idiomas: sirven para notar un texto escrito en español, no para corregirlo. */
+const ONLY_ES = new Set("el los las y que de en es muy pero porque yo mi fue fui está estoy estaba ayer hoy también hay por para como cuando donde mis sus al nos".split(" "));
+const ONLY_IT = new Set("il gli e che di è molto ma perché io sono ho ha abbiamo anche oggi ieri per come quando dove c'è nel della del con mio mia un'".split(" "));
+/** ¿El texto está en español? Compara cuántas palabras frecuentes hay de cada idioma; con menos de 3 españolas no se dice nada. */
+export function looksSpanish(t: string): boolean {
+  const words = t.toLowerCase().normalize("NFC").split(/[^\p{L}'’]+/u).map((w) => w.replace("’", "'"));
+  const es = words.filter((w) => ONLY_ES.has(w) && !ONLY_IT.has(w)).length, it = words.filter((w) => ONLY_IT.has(w) && !ONLY_ES.has(w)).length;
+  return es >= 3 && es > it;
+}
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
 export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed }: {
@@ -36,6 +45,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   /** Se llama con el texto revisado (palabras y errores típicos encontrados) o con `null` si lo editas después de revisarlo. */ onReviewed?: (r: { words: number; errors: number } | null) => void;
 }) {
   const [text, setText] = useState("");
+  const spanish = looksSpanish(text);
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(null);
   return (
     <section>
@@ -53,7 +63,8 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim()} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords) onChecked?.(); }}>Revisar</button>
+      <button type="button" disabled={!text.trim()} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: spanish ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !spanish) onChecked?.(); }}>Revisar</button>
+      {(onChecked || onReviewed) && spanish && <p role="status"><small>Este texto parece escrito en español. Escríbelo en italiano, aunque sea con frases cortas: si no, este paso no cuenta.</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && (
         <section aria-live="polite">
