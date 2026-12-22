@@ -12,6 +12,7 @@ import { SpokenFeedback } from "./SpokenFeedback";
 import { SaveRecording } from "./SaveRecording";
 import { AgendaRun } from "./AgendaRun";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
+import { clock, SpeakClock } from "./kit/ExamClock";
 import { stopSay, waitCurrentEnd } from "./speech";
 
 type View = { kind: "home" } | { kind: "agenda" } | { kind: "fluency"; reading: Reading } | { kind: "phrases" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "alphabet" };
@@ -248,11 +249,13 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
   const [copied, setCopied] = useState<"ok" | "fail" | null>(null);
   const started = useRef(0);
   const [minutes, setMinutes] = useState(0);
+  const [spokenSecs, setSpokenSecs] = useState(0);
   const prompt = voicePrompt(task);
   // Solo cuenta el tiempo que de verdad se grabó: antes sumaba al menos un minuto aunque no hablaras (diagnóstico 2026-12-17, G-2).
   const finish = async (recording: boolean) => {
     const secs = recording ? Math.min(task.minutes * 2 * 60, Math.round((Date.now() - started.current) / 1000)) : 0;
     setMinutes(Math.round(secs / 60));
+    setSpokenSecs(secs);
     if (secs > 0) await addDaySeconds(store, "salida", secs);
     setPhase("check");
   };
@@ -277,6 +280,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       {phase === "speak" && (
         <>
           <p role="status">{rec.phase === "recording" ? "Grabando… habla todo lo que puedas." : rec.problem ?? "Habla en voz alta."}</p>
+          <SpeakClock startedAt={started.current} targetMinutes={task.minutes} />
           <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { const recording = rec.phase === "recording"; if (recording) rec.stop(); void finish(recording); }}>Terminé</button></div>
         </>
       )}
@@ -292,6 +296,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
             {task.checklist_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
           </ul>
           <p role="status">Cumpliste {checks.filter(Boolean).length} de {checks.length}. Se sumaron {minutes} min a «Escribir y hablar».</p>
+          {spokenSecs > 0 && <p role="status">Hablaste {clock(spokenSecs)}; la tarea pide unos {task.minutes} min{spokenSecs < task.minutes * 60 * 0.6 ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</p>}
           <details>
             <summary>Practicar con una IA gratuita en modo de voz</summary>
             <p><small>Pega este encargo en la app gratuita de ChatGPT, Gemini o Claude y usa su modo de voz. La IA puede equivocarse al corregir: tómalo como una segunda opinión, no como verdad.</small></p>

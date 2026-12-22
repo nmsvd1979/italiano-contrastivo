@@ -23,3 +23,15 @@ describe("cronómetro del examen", () => {
     expect(screen.getByRole("timer").getAttribute("data-over")).toBe("true");
   });
 });
+
+import { SpeakClock } from "./kit/ExamClock";
+
+describe("cronómetro de la tarea oral", () => {
+  it("cuenta lo hablado y avisa al llegar a los minutos de la tarea (llegar es lo bueno)", () => {
+    render(<SpeakClock startedAt={Date.now()} targetMinutes={1} />);
+    expect(screen.getByRole("timer").textContent).toBe("Hablando: 0:00 de unos 1 min");
+    act(() => { vi.advanceTimersByTime(61_000); });
+    expect(screen.getByRole("timer").textContent).toMatch(/ya llegaste al tiempo del examen/);
+    expect(screen.getByRole("timer").getAttribute("data-reached")).toBe("true");
+  });
+});

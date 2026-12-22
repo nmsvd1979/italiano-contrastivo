@@ -21,3 +21,18 @@ export function ExamClock({ startedAt, suggestedSecs }: { startedAt: number; sug
     </p>
   );
 }
+
+/**
+ * Cronómetro de la tarea oral: en el examen real se habla un tiempo fijo, y quedarse corto es lo habitual. Aquí llegar a la meta es lo bueno
+ * (al revés que en ExamClock): muestra lo que llevas hablando frente a los minutos de la tarea y avisa al alcanzarlos. Solo informa.
+ */
+export function SpeakClock({ startedAt, targetMinutes }: { startedAt: number; targetMinutes: number }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const id = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(id); }, []);
+  const elapsed = (now - startedAt) / 1000, reached = elapsed >= targetMinutes * 60;
+  return (
+    <p className="runner-meta" role="timer" aria-label="Tiempo hablando" data-reached={reached ? "true" : undefined}>
+      Hablando: {clock(elapsed)} de unos {targetMinutes} min{reached ? " · ya llegaste al tiempo del examen" : ""}
+    </p>
+  );
+}

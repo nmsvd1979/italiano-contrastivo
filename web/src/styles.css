@@ -790,3 +790,4 @@ main.chat-ai { padding-bottom: 210px; }
 
 /* Cronómetro del examen: informa, no corta; en rojo al pasar el tiempo sugerido. */
 .runner-meta[data-over="true"] { color: var(--bad); font-weight: 600; }
+.runner-meta[data-reached="true"] { color: var(--ok); font-weight: 600; }
