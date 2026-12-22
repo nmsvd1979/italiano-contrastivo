@@ -2943,7 +2943,7 @@
         "ERR_AVVERBI_MENTE"
       ],
       "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
-      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente."
+      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente (el español conserva la -e: fácilmente).\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente."
     },
     {
       "id": "u128",
@@ -2954,7 +2954,7 @@
         "ERR_PLURALE_CO_CA"
       ],
       "why_here": "Al describir personas y lugares de antes usas muchos plurales de adjetivos: amici simpatici, case bianche, ragazze stanche.",
-      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi."
+      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.\n\nError típico: *amichi → amici; *simpatichi → simpatici; *bianci → bianchi; *amice → amiche (el español hace -cos/-cas siempre igual).\n\nTambién es correcto: amici, nemici, medici, simpatici (sin h); bianchi, stanchi, tedeschi, pochi, amiche, bianche (con h)."
     }
   ],
   "planned": [

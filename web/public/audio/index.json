@@ -1190,13 +1190,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "040848093f58",
-    "sha1": "697d0baae4f65c80eca462a4a9926adf41f2ee05",
-    "text": "Ho preso una pastiglia per la febbre, ma non è servita a molto.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "040913963598",
     "sha1": "0409139635988eda4b99ae745c79f8a4979ae7c2",
     "text": "taglia",
@@ -5596,6 +5589,13 @@
     "id": "154f49430294",
     "sha1": "154f49430294c9878572940809dd683cd7dc59f7",
     "text": "Giochiamo in quella spiaggia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "15524a0e62ca",
+    "sha1": "15524a0e62ca40169e3ef09f710c1944f3c6d0d6",
+    "text": "Faccia un respiro profondo. La gola è rossa, ma non è grave.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15925,13 +15925,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "3d360ce8e790",
-    "sha1": "340e40f5a924189bb9be5faff4363e01ed44e44d",
-    "text": "Buonasera, sono Luca Ferri. Ho visto il suo annuncio per l'appartamento in via Verdi.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "3d37da640676",
     "sha1": "3d37da6406766fab283ab91af6802ba369843fcb",
     "text": "Non cambiate argomento.",
@@ -17717,6 +17710,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "43663309cf56",
+    "sha1": "43663309cf562ce960d99deb2e6b1e0cc8a1bc91",
+    "text": "Costa seicento euro, ma l'acqua e la luce non sono comprese.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "43675b99083e",
     "sha1": "43675b99083e6a9535d489f241166c4813b51a25",
     "text": "Dammi due baci.",
@@ -18886,6 +18886,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4865a54f5969",
+    "sha1": "4865a54f5969f5782c1ddf348ba5c1948b0be396",
+    "text": "È vicino alla stazione. L'autobus passa davanti al palazzo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "48747f7eacd9",
     "sha1": "48747f7eacd9368e6dbdc7f0e6fe865c4d43ea62",
     "text": "Questi sono i miei nonni.",
@@ -19521,6 +19528,13 @@
     "text": "Domani vado in centro per comprare un regalo per mia madre.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "4aa19dd4941a",
+    "sha1": "13032f364d45fa3d46ce535cd3bdcac1452c7b73",
+    "text": "Non sto bene, dottore. Ho mal di gola da tre giorni.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "4aa404c9fe54",
@@ -31171,13 +31185,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "74f04e6f7970",
-    "sha1": "74f04e6f797040030d625ce3584a4f8bbf762990",
-    "text": "Costa seicento euro al mese, ma l'acqua e la luce non sono comprese.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "74f8129d9758",
     "sha1": "74f8129d975862eef4115126e302dcd94aed3d6e",
     "text": "So pelare una mela.",
@@ -42406,6 +42413,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9eefa5d647d3",
+    "sha1": "9eefa5d647d30550fb5e9819e21d08dcbbe845e0",
+    "text": "Di niente. Se sta peggio, mi telefoni.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9f003e8bfcba",
     "sha1": "9f003e8bfcba4cf7118e5975b0a18800a54c2428",
     "text": "È mio padre. Si chiama Giorgio. È molto simpatico.",
@@ -45153,13 +45167,6 @@
     "id": "aa30fd6e1204",
     "sha1": "aa30fd6e12040e4a4ab6ffd6b83cb17732e98251",
     "text": "Solo due euro a persona perché siamo studenti.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "aa321df3aee6",
-    "sha1": "aa321df3aee6bff455751ea1abcde6e329a8d956",
-    "text": "È a dieci minuti dalla stazione a piedi, e l'autobus passa proprio davanti al palazzo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50302,6 +50309,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bd33116fabdb",
+    "sha1": "6fa45f99c45f4cfcd05828f44febe88c2b7f509d",
+    "text": "Ho preso una pastiglia per la febbre.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "bd3f6b23e427",
     "sha1": "bd3f6b23e4270dd923af8310eafb3ad5bd5543f7",
     "text": "sito",
@@ -51607,13 +51621,6 @@
     "id": "c29222e98de6",
     "sha1": "c29222e98de6437a383e8d946a9b202298e0aa3a",
     "text": "mani",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c298cb8a8353",
-    "sha1": "c298cb8a835394a82a75409630325d5cbfd06fc4",
-    "text": "Capisco. Faccia un respiro profondo. Sì, la gola è rossa, ma non è niente di grave.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -59003,13 +59010,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "dea9eebe1932",
-    "sha1": "95bbceccbd6305586cd00aaeebd651fbcac44c9a",
-    "text": "Non sto bene, dottore. Da tre giorni ho mal di gola e un po' di febbre.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "deaa8217af92",
     "sha1": "deaa8217af9285ff784db84c88f0c40b0b9dd9d7",
     "text": "Che cosa chiedi alla reception di un albergo?",
@@ -61687,13 +61687,6 @@
     "id": "e8c17dc499b3",
     "sha1": "e8c17dc499b374ea9fc97f15a820c99aa2fa2b3c",
     "text": "Lui ha le gambe lunghe.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "e8c845ef63c7",
-    "sha1": "e8c845ef63c758dc843fbb35f2af0f505cc03bdf",
-    "text": "Prego. Se la febbre non passa, mi telefoni.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -66225,6 +66218,13 @@
     "text": "In futuro penso di lavorare in una banca.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "fa36d3b84034",
+    "sha1": "293ad51bdd30142f086720360b5528f7eb40bf17",
+    "text": "Buonasera, sono Luca Ferri. Ho visto il suo annuncio.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "fa3fd3c52384",

@@ -22,8 +22,8 @@
   },
   {
    "id": "ls_a2hito_03_01",
-   "it": "Non sto bene, dottore. Da tre giorni ho mal di gola e un po' di febbre.",
-   "es": "No estoy bien, doctor. Desde hace tres días tengo dolor de garganta y un poco de fiebre.",
+   "it": "Non sto bene, dottore. Ho mal di gola da tre giorni.",
+   "es": "No estoy bien, doctor. Tengo dolor de garganta desde hace tres días.",
    "speaker": "Giulia"
   },
   {
@@ -46,14 +46,14 @@
   },
   {
    "id": "ls_a2hito_03_05",
-   "it": "Ho preso una pastiglia per la febbre, ma non è servita a molto.",
-   "es": "Tomé una pastilla para la fiebre, pero no sirvió de mucho.",
+   "it": "Ho preso una pastiglia per la febbre.",
+   "es": "Tomé una pastilla para la fiebre.",
    "speaker": "Giulia"
   },
   {
    "id": "ls_a2hito_03_06",
-   "it": "Capisco. Faccia un respiro profondo. Sì, la gola è rossa, ma non è niente di grave.",
-   "es": "Entiendo. Respire hondo. Sí, la garganta está roja, pero no es nada grave.",
+   "it": "Faccia un respiro profondo. La gola è rossa, ma non è grave.",
+   "es": "Respire hondo. La garganta está roja, pero no es grave.",
    "speaker": "Dottor Neri"
   },
   {
@@ -88,8 +88,8 @@
   },
   {
    "id": "ls_a2hito_03_12",
-   "it": "Prego. Se la febbre non passa, mi telefoni.",
-   "es": "De nada. Si la fiebre no pasa, llámeme.",
+   "it": "Di niente. Se sta peggio, mi telefoni.",
+   "es": "De nada. Si se siente peor, llámeme.",
    "speaker": "Dottor Neri"
   }
  ],

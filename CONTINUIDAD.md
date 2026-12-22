@@ -971,3 +971,9 @@ El usuario probó el botón 🎙 (reconocimiento propio de Safari) en su iPhone 
 - Diferido: requisitos A2 parciales (g01, g26, g28, g29, g35, g39, g45), bloque de escucha con varias voces, oral cronometrado.
 - Suites: pytest 1726/1 omitida, tsc, web 2500, raíz 29, Worker 27 (`node --test worker/test/index.test.js`).
 - Sin probar: iPhone, teclado real, audio nuevo; nada revisado por nativo.
+
+### 82. 2026-12-22 · Pendientes de la revisión multiperspectiva
+- A2: u127 (adverbios -lmente/-rmente, a2c51) y u128 (plurales -ci/-chi/-che, a2c52) con generadores propios; g01, g45 y g35 pasan a «covered» (g35 con la regla de evidencia ampliada a más nombres propios y verbos). 89 frases nuevas, dos auditores IA (`content/audits/2026-12-22-a2-mente-plurali-apersonal*.json`). Tope de cápsulas por módulo: 5 → 6 (decisión del usuario).
+- Examen: 4 escuchas nuevas con dos voces (`ls_a1hito_01/02`, `ls_a2hito_03/04`), dos auditores IA. Tarea oral con cronómetro de habla. «Prego» lo marca `italian_issue` como tema religioso: se evita en los textos A2.
+- No hecho: g26, g28, g29, g39 siguen «partial»: no hay error de calco válido ni frases suficientes en el corpus; se evita fabricarlos. Opción: grupo de frases clave en a2m03 (hoy `phrase_groups` solo existe en A1).
+- Sin probar: iPhone, audio nuevo, cronómetros; nada revisado por un nativo.

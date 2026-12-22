@@ -5764,6 +5764,10 @@
 "g": "pedaleaba",
 "k": "transparente"
 },
+"peggio": {
+"g": "peor",
+"k": "opaca"
+},
 "penna": {
 "g": "bolígrafo",
 "k": "opaca"
@@ -7427,10 +7431,6 @@
 },
 "serve": {
 "g": "se necesita / sirve",
-"k": "opaca"
-},
-"servita": {
-"g": "sirvió (de servire; ha servito / è servita)",
 "k": "opaca"
 },
 "servono": {
