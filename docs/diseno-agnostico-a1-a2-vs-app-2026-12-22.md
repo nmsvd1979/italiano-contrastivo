@@ -55,6 +55,8 @@ La diferencia de fondo es de **proporción y de fuente**. La app es una máquina
 - **P2.** ¿Aceptas que la escucha real sea un paso obligatorio con enlaces externos (YouTube o podcasts graduados) que necesitan conexión? La app hoy funciona sin conexión.
 - **P3.** ¿Antes de B1 se hace el ajuste de A1–A2 (puntos 1–6), o se hace en paralelo?
 
+**Respuestas del usuario (2026-12-22):** P1 sí, con su pareja, 30 min semanales. P2 sí, con enlaces bien elegidos y pertinentes a cada módulo. P3: se ajustan A1 y A2 antes de construir B1.
+
 ## 6. Límites
 
 - Ningún estudio compara este diseño con el de la app. Es razonamiento a partir de la evidencia ya reunida en `docs/metodos-y-estructura-de-la-app.md`.
