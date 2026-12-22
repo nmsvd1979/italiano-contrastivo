@@ -65,3 +65,38 @@ Una sesión de Claude propuso otras traducciones válidas para las 4.935 oracion
 39. **«Vai spesso al cinema?» → «Sì, una volta al mese» (iq_m06_2)**: ambos auditores la aprobaron, pero una vez al mes quizá no es «a menudo». Respuesta posible; revisar si un nativo diría *Sì* aquí.
 40. **«Giocavo a calcio e uscivamo il sabato» (iq_ht_a2m02_3)**: mezcla «yo» y «nosotros» en la misma frase; ambos auditores la aprobaron (la pregunta es «¿qué hacías con tus amigos?»). Natural en el habla, pero puede confundir al aprender el imperfecto.
 41. **Género del hablante**: las respuestas que concuerdan con quien habla van con barra (*cileno/a, stanco/a, stato/a*); la voz lee solo la primera forma (`forVoice` en `web/src/ui/speech.ts`). Si el usuario prefiere una sola forma, se puede fijar en ajustes.
+
+## Auditoría de contenido A1–A2 (2026-12-22)
+
+Dos auditores IA (Opus) independientes revisaron 697 frases y las 125 lecturas escritas por la IA (informe en `docs/auditoria-2026-12-22-contenido-a1-a2.md`). Lo que marcaron los dos se corrigió. Lo de abajo lo marcó **uno solo** y no se tocó; nada fue confirmado por un hablante nativo.
+
+Frases:
+
+42. **«Quanti amici stretti hai?» → «amigos de verdad» (s_4651773, u128)**: un auditor pide «amigos cercanos».
+43. **«La popolazione dell'Uganda è in rapida crescita» (s_3537415, u06)**: un auditor dice que el léxico supera A1.
+44. **«Loro sono andate» → «Ellas se fueron» (s_2191280, u09)**: un auditor dice que sin destino lo normal es *se ne sono andate*.
+45. **«Non essendoci taxi, sono dovuto andare a piedi» (s_3557710, u116)**: gerundio causal, quizá de B1.
+46. **«Perché non mi pensa più?» → «no piensa en mí más» (s_1814093, u107)**: mejor «¿Por qué ya no piensa en mí?».
+47. **«Dov'è un forno?» (s_5492025, u52)**: un auditor prefiere *Dove c'è un forno?*.
+48. **«Devi fare attenzione a nuotare in mare» (s_1012385, u109)**: un auditor prefiere *quando nuoti in mare*.
+49. **«Questa frase non ha autori» (s_737520, u38)**: frase que habla de Tatoeba; sin sentido fuera de ahí.
+
+Lecturas, italiano y coherencia:
+
+50. **ls_a2hito_01, frase 12**: «È un po' caro» para 80 € por dos noches es poco creíble.
+51. **ls_a2m03, frase 8**: Paolo «aspettava un taxi» y luego lleva a alguien «in macchina».
+52. **ls_a2m05, frase 7**: «Il prezzo è migliore»; se propone *Costa meno di quella blu*.
+53. **ls_a2m05_largo, frase 27**: «avevo poco denaro»; en conversación, *pochi soldi*.
+54. **ls_a2m10_largo, frase 2**: «Anch'io non sto bene»; lo estándar es *Neanch'io sto bene*. Frase 11: «lavorerò io con i clienti»; se propone *mi occupo io dei clienti*.
+55. **ls_m12_largo, frases 24 y 30**: quien da el horario no es quien lo miró; «Il dottore è molto bravo» no responde a lo anterior.
+56. **rd_a2hito_avviso, frases 1 y 9**: en un aviso el horario iría en 24 h (*alle diciotto*); «chiedi in biblioteca» es raro dentro de la biblioteca.
+57. **rd_a2m05_a, frases 4–8**: empieza comparando un objeto femenino y sigue con *zaino*; la frase 7 no responde a la 6; en español «mochila» pide femenino.
+58. **rd_a2m07_a, frase 7 y pregunta 1**: mezcla el plan de lluvia (cine) con el de sol (bici); un distractor puede parecer correcto.
+59. **rd_a2m09_entrada, frase 9**: a «Devo cambiare? Ci arrivo direttamente?» se responde «Sì…», que contesta lo contrario.
+60. **rd_telefono, frase 4**: «Può chiamare domani mattina?» no dice quién llama a quién; se propone *Il dottore può richiamarmi…?*.
+61. **Preguntas**: ls_m04 pregunta 0 (la respuesta se apoya en dos frases y la evidencia señala una); rd_a2m10_b pregunta 2 (no dice quién prefiere el medio de transporte).
+
+Lecturas, español (regionalismos y concordancia):
+
+62. **Palabras regionales en el español**: «arriendo/arrienda» (doc_a2m10_annuncio, doc_annuncio), «bótala» y «aprieta el botón» (doc_a2m08_istruzioni), «liviano» (doc_a2m05_catalogo), «bocadillo» (lf_a2_treno), «donde los abuelos» (rd_infanzia). La regla del proyecto es español neutro.
+63. **Concordancia y gramática del español**: «Es mucho más barata» por un bolso (ls_a2m05_largo, frase 32); «¿Le puedo ayudar?» a una mujer (frase 0); «la tienda más conveniente» por «la más barata» (frase 29); «¿Quiénes había en el acuario?» (doc_a2m03_cronologia, pregunta 5); «algún bolso» por *qualche borsa* (ls_a2m05, frase 4); «al revés» por *capovolti* (ls_a2m08, frase 5); «Le agradecemos por la reserva» (doc_a2m09_email); minúscula tras el saludo de la carta (doc_a2m07_invito).

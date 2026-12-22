@@ -29,3 +29,4 @@ Plan detallado de referencia: ~/.claude/plans/swirling-pondering-newt-of-8a11966
 - 2026-12-15 22:00 · Audio de DUE-B2 descargado desde cils.unistrasi.it (aprobado por el usuario). La prueba de DUE-B2 ya corrige la escucha; 53/53 comprobaciones.
 - 2026-12-15 21:30 · Diagnóstico construido (tarea 7), sin capturas ni iPhone. Enlace a la prueba oficial: no se pone en la app (app pública, material con copyright); se da la ruta local.
 - 2026-12-15 20:30 · Página del examen oficial terminada (B1 de Euskadi). Esperan: visto bueno de la maqueta y permiso para descargar el audio de B2.
+- 2026-12-22 20:00 · Revisado: las condiciones 1 a 3 están construidas (u108, página privada del examen, diagnóstico en la app). Falta solo la 4: que el usuario haga el examen oficial de muestra y el diagnóstico, y las pruebas en el iPhone.
