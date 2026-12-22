@@ -1,0 +1,155 @@
+{
+ "id": "ls_a2hito_04",
+ "title": "Cercare casa: una telefonata",
+ "kind": "dialogo",
+ "level": "A2",
+ "authored": true,
+ "exam": true,
+ "source": {
+  "book": "Texto escrito por la IA (Claude) para esta app",
+  "authors": "Claude (IA), a pedido del usuario",
+  "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+  "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+ },
+ "adaptation": "Llamada por un anuncio de arriendo escrita por la IA para comprobar comprensión auditiva (se escucha sin ver el texto); usa precios, horas y lugares como el programa A2 de CILS y PLIDA.",
+ "translation": "IA (Claude), sin revisar por un hablante nativo",
+ "sentences": [
+  {
+   "id": "ls_a2hito_04_00",
+   "it": "Pronto?",
+   "es": "¿Aló?",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_01",
+   "it": "Buonasera, sono Luca Ferri. Ho visto il suo annuncio per l'appartamento in via Verdi.",
+   "es": "Buenas noches, soy Luca Ferri. Vi su anuncio del departamento en la calle Verdi.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_02",
+   "it": "Ah sì, è ancora libero. Ha due camere e un piccolo balcone.",
+   "es": "Ah sí, todavía está libre. Tiene dos habitaciones y un balcón pequeño.",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_03",
+   "it": "Quanto costa al mese?",
+   "es": "¿Cuánto cuesta al mes?",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_04",
+   "it": "Costa seicento euro al mese, ma l'acqua e la luce non sono comprese.",
+   "es": "Cuesta seiscientos euros al mes, pero el agua y la luz no están incluidas.",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_05",
+   "it": "È in centro? Io non ho la macchina.",
+   "es": "¿Está en el centro? Yo no tengo auto.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_06",
+   "it": "È a dieci minuti dalla stazione a piedi, e l'autobus passa proprio davanti al palazzo.",
+   "es": "Está a diez minutos a pie de la estación, y el autobús pasa justo frente al edificio.",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_07",
+   "it": "Perfetto. Quando posso vederlo?",
+   "es": "Perfecto. ¿Cuándo puedo verlo?",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_08",
+   "it": "Domani pomeriggio sono libera solo fino alle quattro. Va bene?",
+   "es": "Mañana por la tarde estoy libre solo hasta las cuatro. ¿Le parece bien?",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_09",
+   "it": "Domani lavoro fino alle cinque. Posso venire giovedì?",
+   "es": "Mañana trabajo hasta las cinco. ¿Puedo ir el jueves?",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_10",
+   "it": "Giovedì mattina ho un impegno, ma nel pomeriggio sì. Alle tre?",
+   "es": "El jueves por la mañana tengo un compromiso, pero por la tarde sí. ¿A las tres?",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_11",
+   "it": "D'accordo, giovedì alle tre. Mi può dare l'indirizzo preciso?",
+   "es": "De acuerdo, el jueves a las tres. ¿Me puede dar la dirección exacta?",
+   "speaker": "Luca"
+  },
+  {
+   "id": "ls_a2hito_04_12",
+   "it": "Via Verdi numero dodici, secondo piano. Non c'è l'ascensore.",
+   "es": "Calle Verdi número doce, segundo piso. No hay ascensor.",
+   "speaker": "Signora Conti"
+  },
+  {
+   "id": "ls_a2hito_04_13",
+   "it": "Va bene, non è un problema. Grazie mille, signora, a giovedì.",
+   "es": "Está bien, no es un problema. Muchas gracias, señora, hasta el jueves.",
+   "speaker": "Luca"
+  }
+ ],
+ "questions": [
+  {
+   "prompt_es": "¿Cuántas habitaciones tiene el departamento?",
+   "options": [
+    "Una",
+    "Dos",
+    "Tres"
+   ],
+   "answer": 1,
+   "evidence": 2
+  },
+  {
+   "prompt_es": "¿Qué no está incluido en los seiscientos euros?",
+   "options": [
+    "La calefacción",
+    "El balcón",
+    "El agua y la luz"
+   ],
+   "answer": 2,
+   "evidence": 4
+  },
+  {
+   "prompt_es": "¿Por qué le conviene la ubicación a Luca?",
+   "options": [
+    "Tiene auto",
+    "No tiene auto y hay autobús enfrente",
+    "Trabaja en el mismo edificio"
+   ],
+   "answer": 1,
+   "evidence": 6
+  },
+  {
+   "prompt_es": "¿Cuándo van a ver el departamento?",
+   "options": [
+    "Mañana a las cuatro",
+    "El jueves a las tres",
+    "El jueves por la mañana"
+   ],
+   "answer": 1,
+   "evidence": 11
+  },
+  {
+   "prompt_es": "¿Qué desventaja tiene el edificio?",
+   "options": [
+    "Es muy ruidoso",
+    "No tiene balcón",
+    "No tiene ascensor"
+   ],
+   "answer": 2,
+   "evidence": 12
+  }
+ ],
+ "listen": true
+}

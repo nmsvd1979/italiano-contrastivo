@@ -1,0 +1,29 @@
+{
+ "ls_a1hito_01": {
+  "ok": true,
+  "problemas": []
+ },
+ "ls_a1hito_02": {
+  "ok": true,
+  "problemas": []
+ },
+ "ls_a2hito_03": {
+  "ok": true,
+  "problemas": []
+ },
+ "ls_a2hito_04": {
+  "ok": false,
+  "problemas": [
+   {
+    "donde": "sentences 8-9 (coherencia del diálogo)",
+    "problema": "La signora Conti dice que está libre «dopo le quattro» mañana y Luca responde que trabaja hasta las cinco, pero eso no impide quedar después de las cinco; el rechazo de Luca no se sostiene.",
+    "correccion": "Cambiar la frase 8 a «Domani pomeriggio sono libera solo tra le tre e le quattro. Va bene?» (es: «Mañana por la tarde estoy libre solo entre las tres y las cuatro. ¿Le parece bien?») y dejar la 9 igual."
+   },
+   {
+    "donde": "pregunta 5, opción 1 «Está lejos del centro»",
+    "problema": "Luca pregunta si está en el centro, pero la signora no responde directamente (solo dice que está a diez minutos a pie de la estación); por audio el oyente no puede descartar con certeza esta opción, así que el distractor es algo ambiguo.",
+    "correccion": "Cambiar el distractor a algo claramente falso, p. ej. «Es muy pequeño» o «No tiene balcón» (la frase 2 dice que tiene balcón)."
+   }
+  ]
+ }
+}

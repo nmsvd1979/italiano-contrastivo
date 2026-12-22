@@ -4,7 +4,7 @@ import type { ContentPack } from "../content/load";
 import { hitoOf, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOralTask, milestoneReadings, milestoneWriteItems, scoreMilestone, type Part } from "./milestone";
 import { readPack } from "../test/realPack";
 
-/** Examen de nivel de A2 con el contenido real: lo que pide el plan (reconocimiento 40 + relato, 14 escritas, dictados + 2 escuchas de examen, 3 lecturas no vistas, tarea oral). */
+/** Examen de nivel de A2 con el contenido real: lo que pide el plan (reconocimiento 40 + relato, 14 escritas, dictados + 4 escuchas de examen, 3 lecturas no vistas, tarea oral). */
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { ...readPack(), readings: read("readings.json"), readingItems: read("reading_items.json"), speaking: read("speaking.json") } as ContentPack;
 
@@ -33,9 +33,9 @@ describe("hito de A2", () => {
     expect(write.length).toBeGreaterThanOrEqual(hitoOf("A2").min.write ?? 12);
     expect(milestoneListenSentences(pack, "A2", new Set()).length).toBeGreaterThanOrEqual(6);
   });
-  it("hay 3 lecturas no vistas, 2 escuchas de examen y una tarea oral", () => {
+  it("hay 3 lecturas no vistas, 4 escuchas de examen y una tarea oral", () => {
     expect(milestoneReadings(pack, "A2")).toHaveLength(3);
-    expect(milestoneListening(pack, "A2")).toHaveLength(2);
+    expect(milestoneListening(pack, "A2")).toHaveLength(4);   // eran 2; el examen CILS A2 tiene 4 pruebas de escucha
     expect(milestoneOralTask(pack, "A2", 0)).toBeTruthy();
   });
   it("con todo bien el examen se aprueba y cada parte supera su mínimo de preguntas", () => {

@@ -1190,6 +1190,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "040848093f58",
+    "sha1": "697d0baae4f65c80eca462a4a9926adf41f2ee05",
+    "text": "Ho preso una pastiglia per la febbre, ma non è servita a molto.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "040913963598",
     "sha1": "0409139635988eda4b99ae745c79f8a4979ae7c2",
     "text": "taglia",
@@ -7070,6 +7077,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1b73396ab680",
+    "sha1": "1b73396ab6805501e2daefbf268a851b5b902d9f",
+    "text": "Perfetto. Allora, martedì alle nove e mezza. Arrivederci!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1b7ac57edf50",
     "sha1": "1b7ac57edf50c190a1c115dd3b0f877f22705c57",
     "text": "Ho finalmente trovato un lavoro.",
@@ -9121,6 +9135,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "22fc2c190d6a",
+    "sha1": "ba4acf0ea0ffb976a5c409a01efa18da141cc64c",
+    "text": "E un bicchiere di vino rosso.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "2303c8ee9012",
     "sha1": "2303c8ee9012244a47925a30811d318053bcf6f8",
     "text": "È troppo tardi per pensare.",
@@ -9884,6 +9905,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "25924d869149",
+    "sha1": "25924d869149506ec73d5b74b9ce30bb1c48b7c7",
+    "text": "Come si chiama, scusi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "25938f7b2a8b",
     "sha1": "c76dfd67ab84a7ca30bec6805e94c167f0736d6c",
     "text": "È bella, ma è troppo grande per me.",
@@ -10274,6 +10302,13 @@
     "text": "Come si chiama questa canzone?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "26f96861578f",
+    "sha1": "89f52bdd9eee0220b248306be44ac318aaf800d5",
+    "text": "Anche per me un caffè. Poi il conto, per favore.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "26fd6b60c554",
@@ -11394,6 +11429,13 @@
     "text": "Quella è casa sua.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "2b691e7ddb67",
+    "sha1": "ef4488764255fee91ec66adcd7c3c8f201342f54",
+    "text": "Va bene. Alle nove e mezza.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "2b6b391cc999",
@@ -12953,6 +12995,13 @@
     "id": "30ea8178333b",
     "sha1": "30ea8178333b49fc243f529b9d410fce7badc160",
     "text": "Oh! Oggi è il mio giorno.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "30ee1fb70eae",
+    "sha1": "30ee1fb70eaed1159f9dfda938d681531b72d0f5",
+    "text": "Buongiorno, signora Bianchi. Come sta?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14868,6 +14917,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "394e6712f279",
+    "sha1": "394e6712f279e6d73a95ffb07dd1eafa005b6c1b",
+    "text": "Via Verdi numero dodici, secondo piano. Non c'è l'ascensore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "39509d414ce4",
     "sha1": "39509d414ce402a16baec8bd3c6b5dbd00fdf62c",
     "text": "Odio le carote.",
@@ -15867,6 +15923,13 @@
     "text": "bagno",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "3d360ce8e790",
+    "sha1": "340e40f5a924189bb9be5faff4363e01ed44e44d",
+    "text": "Buonasera, sono Luca Ferri. Ho visto il suo annuncio per l'appartamento in via Verdi.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "3d37da640676",
@@ -18886,6 +18949,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "48a5c95d538e",
+    "sha1": "fbe1bdef385f8db03a74fbd677138d442ede9659",
+    "text": "È in centro? Io non ho la macchina.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "48b5e2f09c2d",
     "sha1": "48b5e2f09c2d4cac4cac3a28cb8be4c425403abd",
     "text": "Odio il cibo precotto.",
@@ -19283,6 +19353,13 @@
     "text": "Mi servono gli occhiali per leggere.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "4a0ce05d2d6e",
+    "sha1": "205ffa8b82cb7b4a9f656fe008c82080ee75dc8b",
+    "text": "Grazie, arrivederci.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "4a136cc918b2",
@@ -21126,6 +21203,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5096982ef2fd",
+    "sha1": "5f2fb8be1962d6d349912ccab2385c567c43655e",
+    "text": "Va bene, non è un problema. Grazie mille, signora, a giovedì.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "509dac455cd6",
     "sha1": "509dac455cd61121414a38a79f8944d8000068d1",
     "text": "deserto",
@@ -22307,6 +22391,13 @@
     "text": "L'ebraico è una lingua difficile.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "54cfc552c48c",
+    "sha1": "68caa5cc4a16cc9421dc35767eec288c4ed75c0f",
+    "text": "Sì, soprattutto la notte. Ieri non ho dormito quasi niente.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "54d6a263d7c9",
@@ -23898,6 +23989,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5a813da370e5",
+    "sha1": "5a813da370e5f3e9e290a4a3d67dbc194cb41dae",
+    "text": "E da bere?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5a8c33e94bf0",
     "sha1": "5a8c33e94bf01db7b909875ee9d5fcdd47fa829c",
     "text": "La mia lingua non si trova nella lista!",
@@ -24472,6 +24570,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5caf94a5fbbd",
+    "sha1": "2b3d20d3a75902f7da0c806f9c005022f77671e6",
+    "text": "D'accordo, giovedì alle tre. Mi può dare l'indirizzo preciso?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "5cb0ca46f668",
     "sha1": "5cb0ca46f6686ea2b9fa2b8aea4b677ef46624d4",
     "text": "Quanti clienti ha?",
@@ -24680,6 +24785,13 @@
     "text": "Ha promesso di venire alle quattro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "5d4ccb4516bd",
+    "sha1": "0c7d9d3a93f4de0f31e2b12168f75bc8c186ae03",
+    "text": "Per me una pasta al pomodoro.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "5d5207cabcb1",
@@ -26519,6 +26631,13 @@
     "id": "64bbe52db7b0",
     "sha1": "64bbe52db7b0ae6656bb812841db9b24d1950e00",
     "text": "Sono le otto meno un quarto ora.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "64c2ab667215",
+    "sha1": "64c2ab667215aa8883862639b800dab2a38717db",
+    "text": "Certo. Ecco il menù.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29190,6 +29309,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6e24abae06f6",
+    "sha1": "6e24abae06f628c7f33fef7fd1a258eb23915cff",
+    "text": "Ah sì, è ancora libero. Ha due camere e un piccolo balcone.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6e296f725499",
     "sha1": "6e296f725499cc837753973f20ed7dd2fe18e009",
     "text": "Posso prenotare un volo per Chicago?",
@@ -29501,6 +29627,13 @@
     "id": "6f15c1f98f6d",
     "sha1": "6f15c1f98f6d35759448860258cbc1414301c8f9",
     "text": "Il loro matrimonio si celebrerà domani.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6f1c6d78c598",
+    "sha1": "6f1c6d78c5985bfbddc5f3d082c92bd9cc3f7cd6",
+    "text": "Giovedì mattina ho un impegno, ma nel pomeriggio sì. Alle tre?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31038,6 +31171,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "74f04e6f7970",
+    "sha1": "74f04e6f797040030d625ce3584a4f8bbf762990",
+    "text": "Costa seicento euro al mese, ma l'acqua e la luce non sono comprese.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "74f8129d9758",
     "sha1": "74f8129d975862eef4115126e302dcd94aed3d6e",
     "text": "So pelare una mela.",
@@ -32359,6 +32499,13 @@
     "text": "sposi",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "79d6517ed44b",
+    "sha1": "f814edbb43e9b152de95c97a557573f617c677ca",
+    "text": "Va bene. Grazie, dottore.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "79d86dc1db0e",
@@ -34139,6 +34286,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "80c539aacd4a",
+    "sha1": "80c539aacd4a36134810f93e9db0d777e7bccb47",
+    "text": "Meglio di no. Torni a lavorare lunedì.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "80ca8352021e",
     "sha1": "80ca8352021ec499909f16f5365d5972c6b411de",
     "text": "Tom sta facendo una doccia.",
@@ -35385,6 +35539,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "85fa9543b4d8",
+    "sha1": "97f54cea6488ee141342c5c0edd6b9f7143f2f23",
+    "text": "Buongiorno, sono Paolo Rossi. Vorrei un appuntamento, per favore.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "86034aec1307",
     "sha1": "86034aec1307f800e686e2d7d556672aebe89beb",
     "text": "Non c'è nessun altro.",
@@ -35787,6 +35948,13 @@
     "id": "8747e0c1f23e",
     "sha1": "8747e0c1f23ef95170b1dd9d12fc3a7a3fb6b57e",
     "text": "Ci siamo divertiti ieri sera.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "87493c9d54bc",
+    "sha1": "87493c9d54bc175e6e66f5d4e4fcefa6b9ffe50a",
+    "text": "Va bene. Volete anche un dolce?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -38192,6 +38360,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "900dcfe177ce",
+    "sha1": "900dcfe177ce4b0c2be09596864705e3a4bea937",
+    "text": "Subito. Sono ventotto euro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "902287fd106b",
     "sha1": "902287fd106bdc113344bdf7dbeb396c4c387b6b",
     "text": "otto",
@@ -39000,6 +39175,13 @@
     "id": "92be16d91d64",
     "sha1": "92be16d91d641a319c920ee8520d13f007b92bcc",
     "text": "Non posso approvare questo progetto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "92cf9a32fdb9",
+    "sha1": "92cf9a32fdb94d48bd69bf1cf0bf1b91f171d94a",
+    "text": "Domani pomeriggio sono libera solo fino alle quattro. Va bene?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -40768,6 +40950,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "994674e9b193",
+    "sha1": "994674e9b1933168dceb3df542d9ce4260a86907",
+    "text": "E il suo numero di telefono?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "994a500292f3",
     "sha1": "994a500292f3fcd36fb7286231e66d58c4675b8d",
     "text": "Il giardino intorno a casa mia è bellissimo.",
@@ -41482,6 +41671,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9c44510afba8",
+    "sha1": "0e393ac4058b52583400a6212d20acf8285410bc",
+    "text": "No, grazie. Solo un caffè alla fine.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "9c47a293bf5f",
     "sha1": "9c47a293bf5ffc39bda7296b9dee0779cf1157fa",
     "text": "Com'è la tua vita in famiglia?",
@@ -41632,6 +41828,13 @@
     "id": "9cc7d7227314",
     "sha1": "9cc7d72273146d2bf0793ddade8ec9d35afa22af",
     "text": "La lavatrice è un'invenzione magnifica.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9ccdba2f6136",
+    "sha1": "9ccdba2f6136101f04d930aa0666fe9dbd86fc11",
+    "text": "Martedì abbiamo posto alle nove e mezza.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -44331,6 +44534,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a7ab9a14b7ec",
+    "sha1": "93b4764df013af94d46c8e08dbe3fa619f14fba2",
+    "text": "Rossi. Paolo Rossi.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "a7acee0e6010",
     "sha1": "a7acee0e6010b2edf3fab4ef598b5f7bd57bb51b",
     "text": "anche",
@@ -44947,6 +45157,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "aa321df3aee6",
+    "sha1": "aa321df3aee6bff455751ea1abcde6e329a8d956",
+    "text": "È a dieci minuti dalla stazione a piedi, e l'autobus passa proprio davanti al palazzo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "aa3f49090919",
     "sha1": "aa3f49090919d8f6236ebda054a813eb4dc83650",
     "text": "Mangiate della frutta!",
@@ -45213,6 +45430,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ab21db9f88d0",
+    "sha1": "8307a4702e474227153e07b241c33ab9d1140ed9",
+    "text": "Sì, grazie. Possiamo mangiare fuori?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "ab2236103b70",
     "sha1": "ab2236103b70d6813e013859a4f034dd393ec8f8",
     "text": "Normalmente è a casa alla sera.",
@@ -45244,6 +45468,13 @@
     "id": "ab3cdd7d5f7d",
     "sha1": "ab3cdd7d5f7da984ce8fe8cfc706d7975d7b0cd9",
     "text": "Tu vieni da Boston?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ab4ed21516c2",
+    "sha1": "ab4ed21516c24cd7227a2be6f33b98dcd6d47a3e",
+    "text": "Studio medico, buongiorno.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -47796,6 +48027,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b48b7d0de75b",
+    "sha1": "f2cd59ebe368728b300c7f04d28a97b750f3451d",
+    "text": "Ecco trenta euro. Grazie!",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "b48cbad8dc6c",
     "sha1": "b48cbad8dc6cc1f5e4d3dc262df1225a2abbd690",
     "text": "Il mio fidanzato lavora in banca.",
@@ -48244,6 +48482,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b6376558c484",
+    "sha1": "b6376558c48406be785676144f02cf4a9fbc5c74",
+    "text": "No, non servono. Beva molta acqua e riposi per due giorni.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b645a5181e05",
     "sha1": "b645a5181e05412f7a64979b72698ce738a83ebe",
     "text": "Noi sappiamo chi è.",
@@ -48415,6 +48660,13 @@
     "id": "b703390a4d71",
     "sha1": "b703390a4d71da0f250009fdcae2d28935f58565",
     "text": "La sabbia è calda.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b70ccdfc6efc",
+    "sha1": "b70ccdfc6efce71d7c448b701f1ddcdab480b4bb",
+    "text": "Buonasera! Un tavolo per due?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50568,6 +50820,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bf2cfe1b9e65",
+    "sha1": "bf2cfe1b9e6557abb9791a91805544e3b73a0079",
+    "text": "Grazie a voi, arrivederci!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "bf2e569ba460",
     "sha1": "bf2e569ba460bf64506a178b16047d9915b71256",
     "text": "Quanto costa questo vestito?",
@@ -51348,6 +51607,13 @@
     "id": "c29222e98de6",
     "sha1": "c29222e98de6437a383e8d946a9b202298e0aa3a",
     "text": "mani",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c298cb8a8353",
+    "sha1": "c298cb8a835394a82a75409630325d5cbfd06fc4",
+    "text": "Capisco. Faccia un respiro profondo. Sì, la gola è rossa, ma non è niente di grave.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -57050,6 +57316,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d7f1e0aa4e6f",
+    "sha1": "309471e24a46d640484fbddaa355632230c267aa",
+    "text": "Martedì o mercoledì, di mattina.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "d7f4b3577943",
     "sha1": "d7f4b3577943588a061b14f45c8d6df4f751a335",
     "text": "Grazie! Ci vediamo sabato alle otto e mezza in stazione.",
@@ -57578,6 +57851,13 @@
     "id": "da1c20bec67b",
     "sha1": "3302521a8e4437ff344d2e3023e98ec0c7214504",
     "text": "Sì, grazie. Il mio numero è tre tre tre, uno due tre, quattro cinque sei sette.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "da25b9440408",
+    "sha1": "22c16fa6a2c1d5a80c51f36f5bde4d4652597e59",
+    "text": "Devo prendere degli antibiotici?",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
   },
@@ -58723,6 +59003,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "dea9eebe1932",
+    "sha1": "95bbceccbd6305586cd00aaeebd651fbcac44c9a",
+    "text": "Non sto bene, dottore. Da tre giorni ho mal di gola e un po' di febbre.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "deaa8217af92",
     "sha1": "deaa8217af9285ff784db84c88f0c40b0b9dd9d7",
     "text": "Che cosa chiedi alla reception di un albergo?",
@@ -59451,6 +59738,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e19ee03c0bb3",
+    "sha1": "e19ee03c0bb3b3105f34fbbed8b4a7b72f02bb67",
+    "text": "Ha preso qualche medicina?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e19f817f7b97",
     "sha1": "e19f817f7b97de3f6300c2e9a116398d5831f89a",
     "text": "Buon fine settimana a tutti!",
@@ -59505,6 +59799,13 @@
     "text": "Come stai oggi? Hai qualche problema di salute?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "e1e59c866090",
+    "sha1": "b23b1b5bbb9921be76cd1b0fcc749ea2624e1244",
+    "text": "Domani lavoro fino alle cinque. Posso venire giovedì?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "e1eda4d66295",
@@ -60760,6 +61061,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e6632da65f90",
+    "sha1": "8cd2920044f05d631a7361f2ea3343f384da9dc4",
+    "text": "Perfetto. Quando posso vederlo?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "e66bfd713e9b",
     "sha1": "e66bfd713e9bc5755e58fbcb0e85ba88abdb2340",
     "text": "Di solito mi svegliavo alle sei. Ieri ho dormito fino alle sette.",
@@ -61040,6 +61348,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e7776ba88c32",
+    "sha1": "3e0bc59311a51fd7e49603522b068760277d2f09",
+    "text": "Io prendo la pizza margherita.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "e777f26f0fa6",
     "sha1": "e777f26f0fa64991eb3dcc1f36e43d12675bd4ba",
     "text": "Per favore, ascoltate.",
@@ -61257,6 +61572,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e8411f5f5ec5",
+    "sha1": "e8411f5f5ec517edd2db6ec697a4d4b954c548c5",
+    "text": "Ha tossito molto?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e84a0490340e",
     "sha1": "e84a0490340eeaabad78bf531d2c906b3602e322",
     "text": "inglesi",
@@ -61365,6 +61687,13 @@
     "id": "e8c17dc499b3",
     "sha1": "e8c17dc499b374ea9fc97f15a820c99aa2fa2b3c",
     "text": "Lui ha le gambe lunghe.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e8c845ef63c7",
+    "sha1": "e8c845ef63c758dc843fbb35f2af0f505cc03bdf",
+    "text": "Prego. Se la febbre non passa, mi telefoni.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -65303,6 +65632,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f7a7eb71640f",
+    "sha1": "f7a7eb71640f4955d2ff9f601b4b024f11361d92",
+    "text": "Sì. Quando può venire?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f7ad7a294ca3",
     "sha1": "f7ad7a294ca345f01cf958a557e4ac6cab026553",
     "text": "Continuate ad andare dritto.",
@@ -65828,6 +66164,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f9eae5b1c1fd",
+    "sha1": "35baa0cc3fa0484175de621bbc457dcb3fa798bc",
+    "text": "Una bottiglia d'acqua, per favore.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "f9f79b7c254c",
     "sha1": "f9f79b7c254c25fe4ce188c2df8794b0c80eb2cc",
     "text": "Ecco, adesso funziona! Grazie mille.",
@@ -66125,6 +66468,13 @@
     "id": "fae91626bf73",
     "sha1": "fae91626bf7395f47b874988b77d5ac39d593f04",
     "text": "Lui è uno scienziato rispettato da tutti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "faed2bf81b21",
+    "sha1": "faed2bf81b213ae0c54dfe4eafc85204ad466619",
+    "text": "Pronto?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -66610,6 +66960,13 @@
     "text": "Tom è tranquillo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "fd0f13c68301",
+    "sha1": "158fe5ddef6d89ac6d0648e9fa0c755bd5d71e99",
+    "text": "Tre tre due, quattro uno cinque, sei sette otto.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "fd1c9e52e865",

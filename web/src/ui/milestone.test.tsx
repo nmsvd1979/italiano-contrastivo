@@ -154,7 +154,7 @@ describe("hito: lectura de textos no vistos", () => {
   it("hay lecturas, un documento y un diálogo para escuchar que ninguna unidad usa, sin traducción visible", () => {
     const ex = [...milestoneReadings(withReadings), ...milestoneListening(withReadings)];
     expect(milestoneReadings(withReadings).map((r) => r.id)).toEqual(["rd_orario", "rd_sms_esame", "rd_valentina"]);
-    expect(milestoneListening(withReadings).map((r) => r.id)).toEqual(["rd_stazione"]);
+    expect(milestoneListening(withReadings).map((r) => r.id)).toEqual(["ls_a1hito_01", "ls_a1hito_02", "rd_stazione"]);   // 3 escuchas de examen en A1 (antes 1)
     const used = new Set(pack.course.units.flatMap((u) => u.readings ?? []));
     expect(ex.some((r) => used.has(r.id))).toBe(false);
     expect(ex.find((r) => r.id === "rd_orario")!.table!.rows.length).toBeGreaterThan(3);

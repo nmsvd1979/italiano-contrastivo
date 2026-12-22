@@ -1,0 +1,143 @@
+{
+ "id": "ls_a1hito_01",
+ "title": "Al telefono: un appuntamento",
+ "kind": "dialogo",
+ "level": "A1",
+ "authored": true,
+ "exam": true,
+ "source": {
+  "book": "Texto escrito por la IA (Claude) para esta app",
+  "authors": "Claude (IA), a pedido del usuario",
+  "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+  "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+ },
+ "adaptation": "Llamada para pedir una cita, escrita por la IA para comprobar comprensión auditiva (se escucha sin ver el texto); usa días, horas y números como el programa A1 de CILS y PLIDA.",
+ "translation": "IA (Claude), sin revisar por un hablante nativo",
+ "sentences": [
+  {
+   "id": "ls_a1hito_01_00",
+   "it": "Studio medico, buongiorno.",
+   "es": "Consultorio médico, buenos días.",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_01",
+   "it": "Buongiorno, sono Paolo Rossi. Vorrei un appuntamento, per favore.",
+   "es": "Buenos días, soy Paolo Rossi. Quisiera una cita, por favor.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "ls_a1hito_01_02",
+   "it": "Sì. Quando può venire?",
+   "es": "Sí. ¿Cuándo puede venir?",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_03",
+   "it": "Martedì o mercoledì, di mattina.",
+   "es": "El martes o el miércoles, por la mañana.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "ls_a1hito_01_04",
+   "it": "Martedì abbiamo posto alle nove e mezza.",
+   "es": "El martes tenemos lugar a las nueve y media.",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_05",
+   "it": "Va bene. Alle nove e mezza.",
+   "es": "Está bien. A las nueve y media.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "ls_a1hito_01_06",
+   "it": "Come si chiama, scusi?",
+   "es": "¿Cómo se llama, disculpe?",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_07",
+   "it": "Rossi. Paolo Rossi.",
+   "es": "Rossi. Paolo Rossi.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "ls_a1hito_01_08",
+   "it": "E il suo numero di telefono?",
+   "es": "¿Y su número de teléfono?",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_09",
+   "it": "Tre tre due, quattro uno cinque, sei sette otto.",
+   "es": "Tres tres dos, cuatro uno cinco, seis siete ocho.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "ls_a1hito_01_10",
+   "it": "Perfetto. Allora, martedì alle nove e mezza. Arrivederci!",
+   "es": "Perfecto. Entonces, el martes a las nueve y media. ¡Hasta luego!",
+   "speaker": "Segretaria"
+  },
+  {
+   "id": "ls_a1hito_01_11",
+   "it": "Grazie, arrivederci.",
+   "es": "Gracias, hasta luego.",
+   "speaker": "Paolo"
+  }
+ ],
+ "questions": [
+  {
+   "prompt_es": "¿Con quién habla Paolo por teléfono?",
+   "options": [
+    "Con un banco",
+    "Con un consultorio médico",
+    "Con una escuela"
+   ],
+   "answer": 1,
+   "evidence": 0
+  },
+  {
+   "prompt_es": "¿Qué día le dan la cita?",
+   "options": [
+    "El lunes",
+    "El martes",
+    "El miércoles"
+   ],
+   "answer": 1,
+   "evidence": 4
+  },
+  {
+   "prompt_es": "¿A qué hora es la cita?",
+   "options": [
+    "A las nueve",
+    "A las nueve y media",
+    "A las diez y media"
+   ],
+   "answer": 1,
+   "evidence": 5
+  },
+  {
+   "prompt_es": "¿Qué otro dato le pide la secretaria?",
+   "options": [
+    "Su dirección",
+    "Su fecha de nacimiento",
+    "Su número de teléfono"
+   ],
+   "answer": 2,
+   "evidence": 8
+  },
+  {
+   "prompt_es": "¿Qué quiere Paolo?",
+   "options": [
+    "Una cita",
+    "Una receta",
+    "El horario del consultorio"
+   ],
+   "answer": 0,
+   "evidence": 1
+  }
+ ],
+ "listen": true
+}

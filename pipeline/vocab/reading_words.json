@@ -469,6 +469,10 @@
 "k": "regular",
 "r": "doble"
 },
+"antibiotici": {
+"g": "antibióticos",
+"k": "transparente"
+},
 "antico": {
 "g": "antiguo",
 "k": "transparente"
@@ -1994,6 +1998,10 @@
 "g": "compraba",
 "k": "transparente"
 },
+"comprese": {
+"g": "incluidas (de comprendere, aquí «incluir»)",
+"k": "opaca"
+},
 "compri": {
 "g": "compras",
 "k": "transparente"
@@ -3149,6 +3157,10 @@
 "g": "Ferragosto (fiesta del 15 de agosto)",
 "k": "opaca"
 },
+"ferri": {
+"g": "Ferri (apellido)",
+"k": "opaca"
+},
 "ferro": {
 "g": "hierro",
 "k": "regular",
@@ -3819,6 +3831,10 @@
 },
 "imparato": {
 "g": "aprendido",
+"k": "opaca"
+},
+"impegno": {
+"g": "compromiso, cosa que hacer",
 "k": "opaca"
 },
 "importante": {
@@ -5698,6 +5714,10 @@
 "g": "pastelitos, pasteles pequeños",
 "k": "opaca"
 },
+"pastiglia": {
+"g": "pastilla",
+"k": "opaca"
+},
 "pastiglie": {
 "g": "pastillas",
 "k": "regular",
@@ -6398,6 +6418,10 @@
 "g": "profesora",
 "k": "transparente"
 },
+"profondo": {
+"g": "hondo, profundo",
+"k": "transparente"
+},
 "profumeria": {
 "g": "perfumería",
 "k": "transparente"
@@ -6796,6 +6820,10 @@
 },
 "resistere": {
 "g": "resistir",
+"k": "transparente"
+},
+"respiro": {
+"g": "respiro, inspiración (respirar hondo)",
 "k": "transparente"
 },
 "responsabilità": {
@@ -7336,6 +7364,10 @@
 "g": "eres (o seis)",
 "k": "opaca"
 },
+"seicento": {
+"g": "seiscientos",
+"k": "opaca"
+},
 "semaforo": {
 "g": "semáforo",
 "k": "transparente"
@@ -7395,6 +7427,10 @@
 },
 "serve": {
 "g": "se necesita / sirve",
+"k": "opaca"
+},
+"servita": {
+"g": "sirvió (de servire; ha servito / è servita)",
 "k": "opaca"
 },
 "servono": {
@@ -8152,6 +8188,10 @@
 "g": "llamado por teléfono",
 "k": "transparente"
 },
+"telefoni": {
+"g": "llame por teléfono (imperativo de usted: telefonare)",
+"k": "opaca"
+},
 "telefoniamo": {
 "g": "telefoneamos",
 "k": "transparente"
@@ -8327,6 +8367,10 @@
 "g": "tos",
 "k": "regular",
 "r": "doble"
+},
+"tossito": {
+"g": "tosido (de tossire: toser)",
+"k": "opaca"
 },
 "tostato": {
 "g": "tostado",
@@ -8951,6 +8995,10 @@
 },
 "volentieri": {
 "g": "con gusto",
+"k": "opaca"
+},
+"volete": {
+"g": "quieren (voi: ustedes quieren)",
 "k": "opaca"
 },
 "volevo": {

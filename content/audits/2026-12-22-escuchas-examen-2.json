@@ -1,0 +1,6 @@
+{
+"ls_a1hito_01": {"ok": true, "problemas": []},
+"ls_a1hito_02": {"ok": false, "problemas": [{"donde": "frase 7 (es)", "problema": "«bicchiere di vino rosso» traducido como «un vaso de vino tinto»; en español neutro el vino se pide en «copa». Es comprensible, pero poco natural.", "correccion": "Y una copa de vino tinto."}]},
+"ls_a2hito_03": {"ok": true, "problemas": []},
+"ls_a2hito_04": {"ok": false, "problemas": [{"donde": "pregunta 3 (evidence 6)", "problema": "La opción correcta («No tiene auto y hay autobús enfrente») necesita dos frases: «non ho la macchina» (5) y el autobús (6). evidence 6 solo sostiene la mitad.", "correccion": "Poner evidence 5 (o admitir ambas frases) si el formato lo permite; si no, mantener 6 sabiendo que cubre solo la parte del autobús."}]}
+}
