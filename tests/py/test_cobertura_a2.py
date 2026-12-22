@@ -138,7 +138,7 @@ def test_cada_modulo_declara_sus_capsulas_codigos_textos_y_tareas():
         assert m["estado"] in {"planificado", "en_construccion", "cerrado"}, m["id"]
         assert 3 <= len(m["can_do_es"]) <= 5 and m["situacion_es"], m["id"]
         assert [c["code"] for c in m["capsulas"]] == m["codes"], m["id"]
-        assert 2 <= len(m["capsulas"]) <= 5, m["id"]
+        assert 2 <= len(m["capsulas"]) <= 6, m["id"]   # tope subido de 5 a 6 el 2026-12-22 (decisión del usuario): a2m02 y a2m03 suman una cápsula para g01 y g45
         assert m["entrada"]["id"] and m["entrada"]["fuente"] and m["libro_entrada_es"] and m["libros_preguntas_es"] and m["autorales_es"], m["id"]
         assert m["library"] in lib and m["library_task_es"], m["id"]
         assert m["writing_es"] and m["writing_short_es"] and m["interview_min"] >= 5, m["id"]

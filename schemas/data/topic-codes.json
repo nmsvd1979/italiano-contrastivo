@@ -1426,5 +1426,33 @@
     ],
     "source": "Proyecto italiano-contrastivo: vocabulario A2 por temas (vocab_a2.yaml); programa PLIDA A2 (áreas semánticas) y falsos amigos del español.",
     "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_AVVERBI_MENTE",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.",
+    "example_wrong": "Parla molto facilemente.",
+    "example_right": "Parla molto facilmente.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g45 del programa A2 (CILS A2: adverbios cualificativos en -mente). El calco español fácilmente → *facilemente es contrastivo ES→IT.",
+    "review_status": "needs_review"
+  },
+  {
+    "code": "ERR_PLURALE_CO_CA",
+    "category": "L1_SINTACTIC_CALQUE",
+    "sieve": null,
+    "cefr_min": "A2",
+    "explanation_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.",
+    "example_wrong": "Ho molti amichi simpatichi.",
+    "example_right": "Ho molti amici simpatici.",
+    "detectors": [
+      "autocheck"
+    ],
+    "source": "Proyecto italiano-contrastivo; requisito g01 del programa A2 (CILS A2: concordancia nombre y adjetivo, -co/-chi, -ca/-che). El español -cos/-cas lleva a *amichi.",
+    "review_status": "needs_review"
   }
 ]

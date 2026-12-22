@@ -526,7 +526,8 @@
         "u116",
         "u80",
         "u81",
-        "u82"
+        "u82",
+        "u128"
       ],
       "entry_reading": "rd_infanzia",
       "roleplays": [
@@ -572,7 +573,8 @@
         "u84",
         "u121",
         "u109",
-        "u119"
+        "u119",
+        "u127"
       ],
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
@@ -2931,6 +2933,28 @@
       ],
       "why_here": "Planes, instrucciones y permisos con aparatos: energía, batería, conexión, descubrimientos.",
       "ficha_es": "Tecnología y ciencia (más allá de lo de uso diario): scienziato (científico), ricerca (investigación o búsqueda), esperimento, laboratorio, scoperta (descubrimiento), invenzione, tecnologia, software, batteria, cavo (cable), file, energia, elettricità, corrente (corriente eléctrica o de agua), pianeta, spazio, razzo (cohete), motore, fisica, matematica, metallo, vetro (vidrio), plastica, robot. Cuidado: ricerca es investigación y también búsqueda; scoperta es «descubrimiento», no «descubierta».\n\nPalabras de la unidad: scienziato, ricerca, esperimento, laboratorio, scoperta, invenzione, tecnologia, software, batteria, energia, elettricità, corrente, pianeta, spazio, razzo, motore, fisica, vetro, metallo."
+    },
+    {
+      "id": "u127",
+      "level": "A2",
+      "title": "Adverbios en -mente: facilmente, regolarmente",
+      "goal_es": "Formar y reconocer los adverbios en -mente (lentamente, facilmente, regolarmente) sin calcar la -e del español.",
+      "codes": [
+        "ERR_AVVERBI_MENTE"
+      ],
+      "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
+      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente."
+    },
+    {
+      "id": "u128",
+      "level": "A2",
+      "title": "Plurales en -ci, -chi, -che: amici, bianchi, stanche",
+      "goal_es": "Hacer el plural de amico, simpatico, bianco, stanca y tedesco sin decir *amichi ni *bianci.",
+      "codes": [
+        "ERR_PLURALE_CO_CA"
+      ],
+      "why_here": "Al describir personas y lugares de antes usas muchos plurales de adjetivos: amici simpatici, case bianche, ragazze stanche.",
+      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi."
     }
   ],
   "planned": [

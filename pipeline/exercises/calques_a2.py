@@ -563,6 +563,39 @@ def collocazioni(it: str):
     m, table = found[0]
     return _mk("ERR_COLLOCATION_CALQUE", m, 1, table[m.group(1).lower()], "l1_calque")
 
+
+# ── ERR_AVVERBI_MENTE: facilmente → *facilemente (el español conserva la -e: fácilmente; el italiano la pierde tras l/r) ───────────
+# Solo -lmente / -rmente (facilmente, normalmente, particolarmente, regolarmente, leggermente). Fuera «dormente» y otras palabras que no son adverbios.
+_MENTE_NO = {"dormente", "ferramente", "parlamente"}
+_MENTE = re.compile(r"\b(\w*[aeiou][lr])(mente)\b", re.I)
+
+
+def avverbi_mente(it: str):
+    m = _only(_MENTE, it)
+    if not m or m.group(0).lower() in _MENTE_NO:
+        return None
+    return Calque("ERR_AVVERBI_MENTE", m.start(0), m.end(0), m.group(0), _cap(m.group(1) + "e" + m.group(2), m.group(0)), "l1_calque")
+
+
+# ── ERR_PLURALE_CO_CA: amici → *amichi, bianchi → *bianci (el español hace -cos/-cas con una sola regla; el italiano no) ─────────
+# Listas cerradas: -ci/-ce que NO llevan h y -chi/-che que SÍ. La variante errónea nunca es una palabra válida (ricchi → ricci sí lo es: fuera).
+_PL_CI = "amici nemici medici simpatici antipatici magici pratici classici tipici storici fisici comici politici economici tecnici greci".split()
+_PL_CHI = "bianchi stanchi tedeschi antichi pochi bianche stanche tedesche antiche poche".split()
+_PL_CHE = "amiche simpatiche antipatiche magiche pratiche classiche tipiche storiche fisiche comiche politiche economiche tecniche".split()
+_PL_CO = re.compile(r"(?<![\w'’])(" + "|".join(sorted(_PL_CI + _PL_CHI + _PL_CHE, key=len, reverse=True)) + r")(?!\w)", re.I)
+
+
+def plurale_co_ca(it: str):
+    m = _only(_PL_CO, it)
+    if not m:
+        return None
+    w = m.group(1).lower()
+    if w in _PL_CI:
+        wrong = w[:-1] + "hi"
+    else:
+        wrong = w.replace("chi", "ci").replace("che", "ce")
+    return Calque("ERR_PLURALE_CO_CA", m.start(1), m.end(1), m.group(1), _cap(wrong, m.group(1)), "l1_calque")
+
 GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_PP_PARTICIPI_IRREG": pp_participi_irreg,
     "ERR_PP_AUSILIARE": pp_ausiliare,
@@ -595,6 +628,8 @@ GENERATORS: dict[str, Callable[[str], Calque | None]] = {
     "ERR_SI_IMPERSONALE": si_impersonale,
     "ERR_MANCARE": mancare_accordo,
     "ERR_COLLOCATION_CALQUE": collocazioni,
+    "ERR_AVVERBI_MENTE": avverbi_mente,
+    "ERR_PLURALE_CO_CA": plurale_co_ca,
 }
 # Se añaden a generadores que ya existen en A1/u09/u10: el original manda; si no encuentra patrón, se prueba el de A2.
 EXTENSIONS: dict[str, Callable[[str], Calque | None]] = {

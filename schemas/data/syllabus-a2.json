@@ -626,6 +626,19 @@
      "productive": true,
      "metodo": "vocabulario (palabras de una sola palabra; sin formas de A1)",
      "calco_es": "*gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche"
+    },
+    {
+     "id": "a2c52",
+     "code": "ERR_PLURALE_CO_CA",
+     "title_es": "Plurales en -ci, -chi, -che: amici, bianchi, stanche",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "*amichi → amici; *simpatichi → simpatici; *bianci → bianchi; *amice → amiche (el español hace -cos/-cas siempre igual)",
+     "formas_validas_es": [
+      "amici, nemici, medici, simpatici (sin h)",
+      "bianchi, stanchi, tedeschi, pochi, amiche, bianche (con h)"
+     ]
     }
    ],
    "codes": [
@@ -633,7 +646,8 @@
     "ERR_DOVERE_PASSATO",
     "ERR_CE_IMPERFETTO",
     "ERR_TEMPO_FA_DA",
-    "ERR_VOC_CARATTERE"
+    "ERR_VOC_CARATTERE",
+    "ERR_PLURALE_CO_CA"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -742,6 +756,19 @@
      "productive": true,
      "metodo": "vocabulario (una palabra por frase; sin formas de A1); frases de Tatoeba aprobadas por dos auditores IA",
      "calco_es": "arrabbiato, preoccupato, annoiato, spaventato, nervoso, deluso, orgoglioso, emozionato, dispiaciuto, soddisfatto, innamorato, rabbia, tristezza, vergogna, fiducia, coraggio"
+    },
+    {
+     "id": "a2c51",
+     "code": "ERR_AVVERBI_MENTE",
+     "title_es": "Adverbios en -mente: facilmente, regolarmente",
+     "scope": "O",
+     "productive": true,
+     "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
+     "calco_es": "*facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente (el español conserva la -e: fácilmente)",
+     "formas_validas_es": [
+      "veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r)",
+      "lento → lentamente, certo → certamente"
+     ]
     }
    ],
    "codes": [
@@ -749,7 +776,8 @@
     "ERR_PRIMA_DI",
     "ERR_COLLOCATION_CALQUE",
     "ERR_STARE_PER",
-    "ERR_VOC_EMOZIONI"
+    "ERR_VOC_EMOZIONI",
+    "ERR_AVVERBI_MENTE"
    ],
    "unidades_existentes": [],
    "entrada": {
@@ -1622,18 +1650,32 @@
    "text_es": "Concordancia entre nombre y adjetivo (-e, -co/-ca → -chi/-che, grupos mixtos)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m02",
    "refs": {
     "units": [
-     "u82"
+     "u82",
+     "u128"
     ]
    },
    "capsulas": [
-    "a2c09"
+    "a2c09",
+    "a2c52"
    ],
-   "gap_es": "Solo aparece dentro del vocabulario de carácter; falta una unidad que practique producir plurales -co/-chi, -ca/-che y grupos mixtos.",
-   "how_es": "Frases con concordancia dentro de a2c09 (gente simpatica, case grandi, amici simpatici)."
+   "how_es": "u128 (a2c52): frases de Tatoeba con plurales -ci/-chi/-che aprobadas por dos auditores IA (content/audits/2026-12-22-a2-mente-plurali-apersonal*.json), frente al calco *amichi / *bianci.",
+   "evidence": {
+    "regex": "(?<![\\w'’])(amici|nemici|medici|simpatici|antipatici|magici|pratici|classici|tipici|storici|fisici|comici|politici|economici|tecnici|greci|bianchi|stanchi|tedeschi|antichi|pochi|amiche|simpatiche|antipatiche|bianche|stanche|tedesche|antiche|poche|magiche|pratiche|classiche|tipiche|storiche|fisiche|comiche|politiche|economiche|tecniche)(?!\\w)",
+    "min": 30,
+    "in": "sentences",
+    "si": [
+     "Ho molti amici simpatici.",
+     "Le mie amiche sono stanche."
+    ],
+    "no": [
+     "Il medico lavora qui.",
+     "Chi è?"
+    ]
+   }
   },
   {
    "id": "g02",
@@ -2847,7 +2889,7 @@
    "text_es": "Ausencia de «a» personal (vedo Maria)",
    "scope": "O",
    "origen": "proyecto",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m04",
    "refs": {
     "units": [
@@ -2861,8 +2903,8 @@
     "a2c13"
    ],
    "evidence": {
-    "regex": "^(?!.*\\b(?:da dove|chi|quante|quanti|quale|quali)\\b)\\b(vedo|vedi|vede|ho visto|ha visto|conosco|ho conosciuto|aspetto|chiamo|ho chiamato|cerco|incontro|ho incontrato|invito) (Maria|Marco|Luca|Anna|Paolo|Giulia|Carlo|Sara|Tom|mia madre|mio padre|mio fratello|mia sorella|il professore|la professoressa|il dottore|lo zio|la zia|i miei amici|mia nonna|mio nonno|un amico|un'amica|una ragazza|un ragazzo|lui|lei)\\b",
-    "min": 25,
+    "regex": "^(?!.*\\b(?:da dove|chi|quante|quanti|quale|quali)\\b)(?:.*\\W)?\\b(vedo|vedi|vede|vediamo|vedete|ho visto|hai visto|ha visto|abbiamo visto|avete visto|conosco|conosci|conosce|conosciamo|ho conosciuto|hai conosciuto|ha conosciuto|aspetto|aspetta|aspettiamo|chiamo|chiami|chiama|ho chiamato|hai chiamato|ha chiamato|cerco|cerca|incontro|incontra|ho incontrato|hai incontrato|ha incontrato|invito|invita|ho invitato|ha invitato|abbiamo invitato|aiuto|aiuta|ho aiutato|ha aiutato|amo|ama|ringrazio|ringrazia|ha ringraziato|hai ringraziato) (Maria|Marco|Luca|Anna|Paolo|Giulia|Carlo|Sara|Tom|mia madre|mio padre|mio fratello|mia sorella|il professore|la professoressa|il dottore|lo zio|la zia|i miei amici|mia nonna|mio nonno|un amico|un'amica|una ragazza|un ragazzo|lui|lei|Alex|Andrea|Bob|Chiara|Dana|Davide|Elisa|Francesca|Fred|Giorgio|Hitomi|James|Jane|Jim|John|Judy|Ken|Laura|Layla|Linda|Liz|Marika|Mary|Matteo|Mattias|Nancy|Natasha|Paul|Piero|Rick|Roberto|Silvia|Stefano|Valentina)\\b",
+    "min": 40,
     "in": "sentences",
     "si": [
      "Vedo Maria ogni giorno.",
@@ -2875,8 +2917,7 @@
      "Cerco lavoro."
     ]
    },
-   "gap_es": "Evidencia 4 de 25 frases en las unidades de A2: se ejercita poco.",
-   "how_es": "Integrar u10 en a2m04 y ampliarla a ≥30 frases (a2c13)."
+   "how_es": "u10 (a2c13): 86 frases distintas con verbo + persona sin «a» (vedo Maria, ho conosciuto Tom), 58 de ellas añadidas el 2026-12-22 con dos auditores IA (content/audits/2026-12-22-a2-mente-plurali-apersonal*.json), frente al calco *vedo a Maria."
   },
   {
    "id": "g36",
@@ -3169,12 +3210,13 @@
    "text_es": "Adverbios cualificativos y de afirmación y negación (-mente, bene/male, certo, neanche, nemmeno)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m03",
    "refs": {
     "units": [
      "u91",
-     "u103"
+     "u103",
+     "u127"
     ]
    },
    "evidence": {
@@ -3197,8 +3239,10 @@
      "ls_a2m03"
     ]
    },
-   "how_es": "Ficha de a2c10 y relatos (improvvisamente, fortunatamente, finalmente, ovviamente).",
-   "gap_es": "Las frases de su módulo solo traen 6 adverbios en -mente (la evidencia pide 10): faltan frases de práctica con -mente."
+   "how_es": "u127 (a2c51): frases de Tatoeba con adverbios en -lmente/-rmente aprobadas por dos auditores IA (content/audits/2026-12-22-a2-mente-plurali-apersonal*.json), frente al calco *facilemente; la ficha de a2c10 y los relatos añaden improvvisamente, fortunatamente, finalmente.",
+   "capsulas": [
+    "a2c51"
+   ]
   },
   {
    "id": "g46",
