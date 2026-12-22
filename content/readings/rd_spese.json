@@ -9,7 +9,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-fare-le-spese/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y el paréntesis con la lista de objetos.",
+  "adaptation": "Se quitaron las glosas en inglés y el paréntesis con la lista de objetos. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_spese_00",
@@ -53,7 +53,7 @@
     },
     {
       "id": "rd_spese_08",
-      "it": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso locati nel centro della città ed è facile fare la spesa a piedi.",
+      "it": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso nel centro della città ed è facile fare la spesa a piedi.",
       "es": "Los precios son más altos que en el supermercado, pero las tiendas suelen estar en el centro de la ciudad y es fácil hacer las compras a pie."
     },
     {

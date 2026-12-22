@@ -48,7 +48,7 @@ describe("capa de tamices en la lectura", () => {
 describe("paso de lectura", () => {
   it("muestra el texto con su fuente y marca la traducción como de IA; tocar una frase la traduce", () => {
     render(<ReadingStep reading={reading} onFinish={() => undefined} />);
-    expect(screen.getByText(/CC BY-NC-SA 4.0\. Traducción al español: IA, sin revisar por un nativo/)).toBeTruthy();
+    expect(screen.getByText(/CC BY-NC-SA 4.0\.( Texto adaptado: con recortes o correcciones menores\.)? Traducción al español: IA, sin revisar por un nativo/)).toBeTruthy();
     expect(screen.queryByText("Elena es una estudiante.")).toBeNull();
     fireEvent.click(screen.getByText("Elena è una studentessa."));
     expect(screen.getByText("Elena es una estudiante.")).toBeTruthy();

@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/3-6-le-arti/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten algunas líneas intermedias y las glosas.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten algunas líneas intermedias y las glosas. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_stemmi_00",
@@ -70,7 +70,7 @@
     },
     {
       "id": "rd_stemmi_10",
-      "it": "Questi stemmi rappresentano le squadre o arti di questi artigiani.",
+      "it": "Questi stemmi rappresentano le corporazioni o arti di questi artigiani.",
       "es": "Estos escudos representan los gremios o artes de estos artesanos.",
       "speaker": "Artemisia"
     },

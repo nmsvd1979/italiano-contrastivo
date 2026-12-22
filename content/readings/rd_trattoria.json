@@ -9,7 +9,7 @@
     "url": "https://openbooks.library.umass.edu/tutt-a-tavola-vol-2/chapter/capitolo-11/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Diálogo del libro (Capitolo 11, ejercicio B, Parte II, Tommaso y Madison en la Trattoria Roma). Se omitieron cuatro réplicas de nivel mayor (la discusión sobre «spaghetti and meatballs» y el vino blanco con la carne, «Quante gaffe faccio…», «Chiedi se ti porta un caffè macchiato…», y «Parli benissimo… Galateo»), el comienzo de la réplica de Madison «Non lo sapevo! Pensavo… Va bene.» y «Ma Tommaso, siamo qui da ore.»; el resto del texto italiano es el original. Se quitó el glosario entre paréntesis. Ninguna unidad la usa como lectura: se practica en «Hablar → Juegos de roles».",
+  "adaptation": "Diálogo del libro (Capitolo 11, ejercicio B, Parte II, Tommaso y Madison en la Trattoria Roma). Se omitieron cuatro réplicas de nivel mayor (la discusión sobre «spaghetti and meatballs» y el vino blanco con la carne, «Quante gaffe faccio…», «Chiedi se ti porta un caffè macchiato…», y «Parli benissimo… Galateo»), el comienzo de la réplica de Madison «Non lo sapevo! Pensavo… Va bene.» y «Ma Tommaso, siamo qui da ore.»; el resto del texto italiano es el original. Se quitó el glosario entre paréntesis. Ninguna unidad la usa como lectura: se practica en «Hablar → Juegos de roles». Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_trattoria_00",
@@ -25,7 +25,7 @@
     },
     {
       "id": "rd_trattoria_02",
-      "it": "Per il primo prendo gli spaghetti all'amatriciana e per il secondo prendo l'ossobuco con gli spinaci al burro.",
+      "it": "Come primo prendo gli spaghetti all'amatriciana e come secondo prendo l'ossobuco con gli spinaci al burro.",
       "es": "De primero tomo los espaguetis a la amatriciana y de segundo el osobuco con espinacas a la mantequilla.",
       "speaker": "Madison"
     },
@@ -37,8 +37,8 @@
     },
     {
       "id": "rd_trattoria_04",
-      "it": "Per il primo prendo gli gnocchi alle cozze e per il secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
-      "es": "De primero tomo ñoquis con choritos y de segundo la fritura mixta de mariscos. Para beber, una copa de vino blanco para mí y vino tinto para ella.",
+      "it": "Come primo prendo gli gnocchi alle cozze e come secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
+      "es": "De primero tomo ñoquis con mejillones y de segundo la fritura mixta de mariscos. Para beber, una copa de vino blanco para mí y vino tinto para ella.",
       "speaker": "Tommaso"
     },
     {
@@ -85,8 +85,8 @@
     },
     {
       "id": "rd_trattoria_12",
-      "it": "Oddio…chiedo il conto adesso.",
-      "es": "Ay, Dios… pido la cuenta ahora.",
+      "it": "Oddio… chiedo il conto adesso. Il conto, per favore!",
+      "es": "Ay, Dios… pido la cuenta ahora. ¡La cuenta, por favor!",
       "speaker": "Tommaso"
     }
   ],
@@ -95,7 +95,7 @@
       "prompt_es": "¿Qué toma Madison de primero?",
       "options": [
         "Espaguetis a la amatriciana",
-        "Ñoquis con choritos",
+        "Ñoquis con mejillones",
         "Flores de calabacín"
       ],
       "answer": 0,

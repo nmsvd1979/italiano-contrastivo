@@ -1308,9 +1308,9 @@
           "audio": "8eda30ac08e6"
         },
         {
-          "it": "Qual è meglio, secondo te: la città o il paese?",
+          "it": "Che cosa è meglio, secondo te: la città o il paese?",
           "es": "¿Cuál es mejor, según tú: la ciudad o el pueblo?",
-          "audio": "f0bc6a11bba2"
+          "audio": "25dd7c080f12"
         }
       ],
       "adaptation": "Tarea del examen de hito de A2 escrita por la IA; sin revisión de un nativo.",
@@ -1563,9 +1563,9 @@
           "audio": "8718fb69be53"
         },
         {
-          "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
+          "it": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
           "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
-          "audio": "4dc24fdf031f"
+          "audio": "f5e8098d9a84"
         }
       ],
       "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
@@ -3065,10 +3065,10 @@
       {
         "id": "iq_ht_a2m04_5",
         "module": "a2m04",
-        "it": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
+        "it": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
         "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
         "task": "ht_a2m04",
-        "audio": "4dc24fdf031f"
+        "audio": "f5e8098d9a84"
       },
       {
         "id": "iq_a2m04_1",

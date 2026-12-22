@@ -33,8 +33,8 @@
   },
   {
    "id": "rd_a2m03_c_03",
-   "it": "Mi sono svegliato alle nove: infatti la sveglia non ha suonato.",
-   "es": "Me desperté a las nueve: de hecho, el despertador no sonó.",
+   "it": "Mi sono svegliato alle nove, perché la sveglia non ha suonato.",
+   "es": "Me desperté a las nueve, porque el despertador no sonó.",
    "speaker": "Luca"
   },
   {
@@ -93,8 +93,8 @@
   },
   {
    "id": "rd_a2m03_c_13",
-   "it": "Sì! Paola mi ha detto: «Che bello, sei venuto!»",
-   "es": "¡Sí! Paola me dijo: «¡Qué bueno, viniste!»",
+   "it": "Sì! Infatti Paola mi ha detto: «Che bello, sei venuto!»",
+   "es": "¡Sí! De hecho, Paola me dijo: «¡Qué bueno, viniste!»",
    "speaker": "Luca"
   },
   {

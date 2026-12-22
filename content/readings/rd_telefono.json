@@ -38,8 +38,8 @@
     },
     {
       "id": "rd_telefono_04",
-      "it": "Può chiamare domani mattina?",
-      "es": "¿Puede llamar mañana en la mañana?",
+      "it": "Mi può richiamare domani mattina?",
+      "es": "¿Me puede devolver la llamada mañana en la mañana?",
       "speaker": "Cliente"
     },
     {
@@ -56,8 +56,8 @@
     },
     {
       "id": "rd_telefono_07",
-      "it": "Perfetto, signor Verdi. Il dottore chiama domani mattina.",
-      "es": "Perfecto, señor Verdi. El doctor llama mañana en la mañana.",
+      "it": "Perfetto, signor Verdi. Il dottore La richiama domani mattina.",
+      "es": "Perfecto, señor Verdi. El doctor le devuelve la llamada mañana en la mañana.",
       "speaker": "Segretaria"
     },
     {

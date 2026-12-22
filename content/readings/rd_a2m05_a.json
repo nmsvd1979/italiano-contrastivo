@@ -15,13 +15,13 @@
   "sentences": [
     {
       "id": "rd_a2m05_a_00",
-      "it": "Quale scegli, questa o quella?",
+      "it": "Quale scegli, questo o quello?",
       "es": "¿Cuál eliges, esta o aquella?",
       "speaker": "Laura"
     },
     {
       "id": "rd_a2m05_a_01",
-      "it": "Non so. Questa è più bella, ma quella è più comoda.",
+      "it": "Non so. Questo è più bello, ma quello è più comodo.",
       "es": "No sé. Esta es más bonita, pero aquella es más cómoda.",
       "speaker": "Davide"
     },
@@ -33,44 +33,44 @@
     },
     {
       "id": "rd_a2m05_a_03",
-      "it": "Questa costa quaranta euro. Quella costa meno di questa.",
+      "it": "Questo costa quaranta euro. Quello costa meno di questo.",
       "es": "Esta cuesta cuarenta euros. Aquella cuesta menos que esta.",
       "speaker": "Davide"
     },
     {
       "id": "rd_a2m05_a_04",
-      "it": "Allora quella è meglio. Hai bisogno di qualcosa di grande?",
+      "it": "Allora quello è meglio. Hai bisogno di qualcosa di grande?",
       "es": "Entonces aquella es mejor. ¿Necesitas algo grande?",
       "speaker": "Laura"
     },
     {
       "id": "rd_a2m05_a_05",
-      "it": "Sì, voglio uno zaino largo. Quello che ho è piccolissimo.",
-      "es": "Sí, quiero una mochila ancha. La que tengo es pequeñísima.",
+      "it": "Sì, voglio uno zaino grande. Quello che ho è piccolissimo.",
+      "es": "Sí, quiero una mochila grande. La que tengo es pequeñísima.",
       "speaker": "Davide"
     },
     {
       "id": "rd_a2m05_a_06",
       "it": "Questo ha qualche tasca in più.",
-      "es": "Este tiene algún bolsillo más.",
+      "es": "Esta tiene algún bolsillo más.",
       "speaker": "Laura"
     },
     {
       "id": "rd_a2m05_a_07",
-      "it": "Nessun problema: il colore va bene.",
-      "es": "Ningún problema: el color está bien.",
+      "it": "Bene! Il mio zaino non ha nessuna tasca.",
+      "es": "¡Bien! Mi mochila no tiene ningún bolsillo.",
       "speaker": "Davide"
     },
     {
       "id": "rd_a2m05_a_08",
       "it": "Allora prendi quello grigio. È migliore dell'altro.",
-      "es": "Entonces toma el gris. Es mejor que el otro.",
+      "es": "Entonces toma la gris. Es mejor que la otra.",
       "speaker": "Laura"
     },
     {
       "id": "rd_a2m05_a_09",
       "it": "Hai ragione. Lo prendo!",
-      "es": "Tienes razón. ¡Lo llevo!",
+      "es": "Tienes razón. ¡La llevo!",
       "speaker": "Davide"
     }
   ],

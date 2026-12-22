@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/2-6-cosa-fanno/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omite la línea sobre comprar entradas en un sitio web.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omite la línea sobre comprar entradas en un sitio web. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_bargello_00",
@@ -82,8 +82,8 @@
     },
     {
       "id": "rd_bargello_12",
-      "it": "Il museo si chiama Bargello perché deriva dal palazzo del Bargello che significa «Palazzo del Popolo».",
-      "es": "El museo se llama Bargello porque viene del palacio del Bargello, que significa «Palacio del Pueblo».",
+      "it": "Il museo si chiama Bargello perché il palazzo era la sede del bargello, il capo della polizia.",
+      "es": "El museo se llama Bargello porque el palacio era la sede del «bargello», el jefe de la policía.",
       "speaker": "Michelangelo"
     },
     {

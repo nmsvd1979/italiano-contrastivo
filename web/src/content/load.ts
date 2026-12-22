@@ -63,6 +63,7 @@ export type Reading = {
   listen?: boolean;
   /** Escrito por la IA para esta app (no es de un libro). */
   authored?: boolean;
+  /** Recortado o corregido respecto del libro: la licencia pide decirlo. */ adapted?: boolean;
   /** Documento (horario, agenda): tabla con las celdas tal cual del libro. */
   table?: { head: string[]; rows: string[][] };
   source: { book: string; authors: string; url: string; license: string };

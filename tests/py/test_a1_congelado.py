@@ -7,7 +7,7 @@ from pathlib import Path
 from pipeline import config
 from pipeline.exercises import capsules
 
-HUELLA_A1 = "d84e3d7cfd481a38757ef3507005a40f7aaa489b0a095802ac7d511c860cdd55"   # 2026-12-22: 75 unidades A1. Reabierto a propósito (revisión simulada 2026-12-22): frases con passato prossimo fuera de las lecciones anteriores a u58, o al final de su práctica. Antes: cf534396…
+HUELLA_A1 = "447a19535ae9512e57d766adadc684ff865a2da88198abd2d01ff910eb740a22"   # 2026-12-22: 75 unidades A1. Reabierto a propósito (revisión simulada 2026-12-22): 6 frases poco naturales retiradas (s_1113206, s_5492025, s_13383810, s_5592644, s_4387186, s_663087), una añadida (a_63a85c9c) y una traducción corregida; frases con passato prossimo fuera de las lecciones anteriores a u58, o al final de su práctica. Antes: 666f2f7b…
 
 
 def _huella(course: dict) -> tuple[int, str]:

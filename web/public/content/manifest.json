@@ -218,7 +218,7 @@
     "ERR_CONDIZIONALE_PERSONA": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 42
     },
     "ERR_CONGIUNTIVO_OPINION": {
       "capsule": true,
@@ -578,7 +578,7 @@
     "ERR_VOC_CLIMA": {
       "capsule": true,
       "reason": null,
-      "usable": 38
+      "usable": 37
     },
     "ERR_VOC_COLORI": {
       "capsule": true,
@@ -603,7 +603,7 @@
     "ERR_VOC_CUCINA": {
       "capsule": true,
       "reason": null,
-      "usable": 40
+      "usable": 39
     },
     "ERR_VOC_CULTURA": {
       "capsule": true,
@@ -723,7 +723,7 @@
     "ERR_VOC_SALUTI": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 42
     },
     "ERR_VOC_SCIENZA": {
       "capsule": true,
@@ -758,7 +758,7 @@
     "ERR_VOC_UFFICI": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 49
     },
     "ERR_VOC_VIAGGIO": {
       "capsule": true,
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3973,
-    "A2": 2853,
+    "A1": 3969,
+    "A2": 2852,
     "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7007,
+    "llm-audit": 7002,
     "me": 26
   },
-  "sentences_used": 6358,
+  "sentences_used": 6353,
   "translation_kind": {
-    "direct": 2733,
-    "llm": 3625
+    "direct": 2729,
+    "llm": 3624
   }
 }

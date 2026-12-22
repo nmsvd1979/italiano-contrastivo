@@ -1,9 +1,13 @@
 import { fireEvent, screen, within } from "@testing-library/react";
 import type { Item } from "../generated/item";
+import { fairListen } from "../state/listenCloze";
 
 /** Contesta bien un ejercicio en pantalla, sea de elegir, completar o ordenar (para pruebas de pantallas que recorren exámenes). Después pulsa «Continuar». */
 export async function answerRight(item: Item): Promise<void> {
-  const it = item as unknown as { type: string; options?: { text: string; correct: boolean }[]; answers?: string[]; answer?: string[]; accepted_it?: string[] };
+  // Fuera de un examen, «escucha y elige» puede mostrarse como «escribe la palabra que oíste»: se contesta lo que esté en pantalla.
+  const fair = fairListen(item);
+  const asCloze = item.type === "choice_l1_distractor" && fair.type === "cloze" && (await screen.findAllByRole("button")).length > 0 && screen.queryByLabelText("Respuesta") !== null;
+  const it = (asCloze ? fair : item) as unknown as { type: string; options?: { text: string; correct: boolean }[]; answers?: string[]; answer?: string[]; accepted_it?: string[] };
   if (it.type === "choice_l1_distractor") {
     fireEvent.click(await screen.findByText(it.options!.find((o) => o.correct)!.text));
   } else if (it.type === "cloze") {

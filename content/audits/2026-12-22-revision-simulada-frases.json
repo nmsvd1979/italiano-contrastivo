@@ -1,0 +1,56 @@
+{
+ "fecha": "2026-12-22",
+ "auditores": "revisor nativo simulado + verificador (IA)",
+ "veredictos": [
+  {
+   "id": "s_10451321",
+   "it": "Tom non ha lezione il mercoledì.",
+   "es": "Tom no tiene clases los miércoles.",
+   "nota": "revisión simulada 2026-12-22"
+  },
+  {
+   "id": "a_d172c70a",
+   "it": "Quante borse hai? Ne ho due.",
+   "es": "¿Cuántos bolsos tienes? Tengo dos.",
+   "nota": "revisión simulada 2026-12-22"
+  },
+  {
+   "id": "s_635727",
+   "it": "Non ho incontrato amici.",
+   "es": "No me encontré con amigos.",
+   "nota": "revisión simulada 2026-12-22"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_1113206",
+   "it": "Tom parla francese appena.",
+   "nota": "«appena» mal ubicado: lo natural es «parla appena il francese»"
+  },
+  {
+   "id": "s_5492025",
+   "it": "Dov'è un forno?",
+   "nota": "para «¿dónde hay…?» lo natural es «Dove c'è un forno?»"
+  },
+  {
+   "id": "s_13383810",
+   "it": "Dov'è un Bancomat?",
+   "nota": "para «¿dónde hay…?» lo natural es «Dove c'è un bancomat?»"
+  },
+  {
+   "id": "s_5592644",
+   "it": "Io sarei felice di andare con te.",
+   "nota": "«andare con te»: lo natural es «venire con te»"
+  },
+  {
+   "id": "s_4387186",
+   "it": "Ciao? C'è nessuno?",
+   "nota": "saludo como pregunta («Ciao?»): poco natural para la primera frase de la lección"
+  },
+  {
+   "id": "s_663087",
+   "it": "C'è caldo qui.",
+   "nota": "«C'è caldo» es regional; lo estándar es «Qui fa caldo»"
+  }
+ ]
+}

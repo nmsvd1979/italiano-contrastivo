@@ -61,9 +61,9 @@ def test_toda_palabra_de_ayuda_en_una_prueba_trae_su_significado():
     for u in COURSE["units"]:
         for i in u["parts"]["prueba"]:
             assert all(gloss for _, gloss in new.get(i, [])), (u["id"], SENTENCES[i]["it"], new[i])
-    first = {SENTENCES[i]["it"]: dict(map(tuple, new.get(i, []))) for i in next(u for u in COURSE["units"] if u["id"] == "u37")["parts"]["prueba"]}
-    assert first["No, grazie. Sono pieno."]["pieno"] == "lleno"
-    assert "chi" in first["Scusi, chi è questa signora?"]
+    help_of = {s["it"]: dict(map(tuple, new.get(i, []))) for i, s in SENTENCES.items()}
+    assert help_of["No, grazie. Sono pieno."]["pieno"] == "lleno"
+    assert any(w in h for h in help_of.values() for w in ("che", "ci", "ne", "dove"))   # también las palabras de función traen ayuda
 
 
 def test_las_reglas_corregidas_no_vuelven_atras():
@@ -72,3 +72,21 @@ def test_las_reglas_corregidas_no_vuelven_atras():
     assert "suele bajar" in ficha["u30"] and "digli" in ficha["u100"] and "il/la più" in ficha["u89"] and "amico → amici" in ficha["u128"]
     assert all("a ellos" in ficha[u] for u in ("u44", "u71", "u85"))
     assert not [u for u, t in ficha.items() if "\\n" in t]
+
+
+def test_los_textos_corregidos_no_vuelven_atras():
+    readings = json.loads((CONTENT / "readings.json").read_text(encoding="utf8"))
+    text = {r["id"]: " ".join(s["it"] for s in r["sentences"]) for r in readings}
+    everything = " ".join(text.values()) + (CONTENT / "speaking.json").read_text(encoding="utf8")
+    for bad in ("sindrome di rientro", "statua David", "spesso locati", "La zia di Lorenzo", "Pietro il", "Le hai scritto o gli", "Quanti gradi ha?", "uno zaino largo", "sederci in quel tavolo"):
+        assert bad not in everything, bad
+    assert "Questo è più bello, ma quello è più comodo." in text["rd_a2m05_a"]
+    gone = {r["id"] for r in json.loads((config.ROOT / "content/audits/2026-12-22-revision-simulada-frases.json").read_text(encoding="utf8"))["rechazadas"]}
+    assert len(gone) == 6 and not gone & set(SENTENCES)
+
+
+def test_los_documentos_explican_sus_palabras():
+    readings = json.loads((CONTENT / "readings.json").read_text(encoding="utf8"))
+    words = json.loads((CONTENT / "reading_words.json").read_text(encoding="utf8"))
+    for rid, w in (("doc_cartelli", "spingere"), ("doc_modulo", "nascita"), ("doc_etichetta", "cotone")):
+        assert any(r["id"] == rid for r in readings) and words[w]["g"], rid

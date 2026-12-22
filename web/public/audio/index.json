@@ -1036,6 +1036,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "03768ca1ca0c",
+    "sha1": "03768ca1ca0c79b45daf6b88a5d0bc299aa09916",
+    "text": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Piero il Gottoso.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "03837acd2f8c",
     "sha1": "03837acd2f8cb922133ee482723c99937aa698ab",
     "text": "Senti Claudia, che cosa ti piace fare?",
@@ -1540,6 +1547,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "059143f553ac",
+    "sha1": "059143f553ac8012f7705bb9aed6ad7a4d6ef24a",
+    "text": "Il museo si chiama Bargello perché il palazzo era la sede del bargello, il capo della polizia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "059321bd5e5d",
     "sha1": "059321bd5e5d69dffdfdb6a39bc11fbf88000541",
     "text": "leucemia",
@@ -1816,13 +1830,6 @@
     "id": "068817a6db59",
     "sha1": "068817a6db591d70fb7c7c325ca1d619e776cb02",
     "text": "Lei mi conosce.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "06908b58ff45",
-    "sha1": "06908b58ff4576ffcb519162fa1e705f964b2f74",
-    "text": "Sono troppi. Mi porta in stazione, per favore?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3367,13 +3374,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "0cda082fc8f7",
-    "sha1": "0cda082fc8f741cce834aa8982ffff149b8de2aa",
-    "text": "Elena ha offerto di pagare il conto.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "0cdc96c88180",
     "sha1": "0cdc96c88180610a36e3df84730d53adcce6c61d",
     "text": "offesa",
@@ -3447,13 +3447,6 @@
     "id": "0d32b28b55bc",
     "sha1": "0d32b28b55bc7003dccae50289312c6d49cde7ed",
     "text": "Dimmi qual è l'obiettivo del tuo piano.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "0d3321ac4197",
-    "sha1": "0d3321ac4197a968e7869de51ab869e7cb000b73",
-    "text": "I nipoti di Giovanni delle Bande Nere sono Caterina e Alessandro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3671,13 +3664,6 @@
     "id": "0e0d331f5389",
     "sha1": "0e0d331f5389aa30c4e63040f4f0e4b2d5394d96",
     "text": "Chiuda a chiave il cancello.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "0e163eea8987",
-    "sha1": "0e163eea8987e95ea2e941e06712c37206177cb3",
-    "text": "Mattarella va dalla cassiera e domanda: «Possiamo sederci in quel tavolo lì?»",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4242,6 +4228,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "105b41833bc5",
+    "sha1": "b97449470844d8222916edbfcff660d6b7823c44",
+    "text": "Questo costa quaranta euro. Quello costa meno di questo.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "106011122b6f",
     "sha1": "106011122b6fd53f2ebe57848ce7cfe92820ab2c",
     "text": "Non ho il numero.",
@@ -4490,6 +4483,13 @@
     "id": "113c23c50922",
     "sha1": "113c23c509220e1ab9b171d0ec22f375055b8eca",
     "text": "Amo i gatti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "11446f186c32",
+    "sha1": "11446f186c3237b991ac3f540e75b810e567ab9e",
+    "text": "La madre di Lorenzo il Magnifico è Lucrezia Tornabuoni.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5194,13 +5194,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "13f0e2669ae5",
-    "sha1": "13f0e2669ae5556a3b9923454e851d7ca8ceefe6",
-    "text": "C'è caldo qui.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "13fccadb3db3",
     "sha1": "13fccadb3db33eff4aaaaf07f6d8d2c6967182e1",
     "text": "tasse",
@@ -5302,13 +5295,6 @@
     "id": "1463546e0124",
     "sha1": "1463546e01248f646b31dd96d57af6b449ccd827",
     "text": "Ciao Matteo! Com'è andato il fine settimana?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "14752b83185f",
-    "sha1": "14752b83185f84ac8a709627ec09cdfd7b896a3d",
-    "text": "Io sarei felice di andare con te.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -6426,13 +6412,6 @@
     "license": "CC0 1.0"
   },
   {
-    "id": "18be96986a4e",
-    "sha1": "18be96986a4e9a9948d3e455a9a61247bea3ad6c",
-    "text": "La sindrome di rientro sarà brutale.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "18c5f6eeee1d",
     "sha1": "18c5f6eeee1d6fb456f06ee9e3acafdc14b4a4d7",
     "text": "Rimanete in piedi, per favore.",
@@ -6877,6 +6856,13 @@
     "id": "1a6a16c244e5",
     "sha1": "1a6a16c244e5243849c124213150f4cb16a82198",
     "text": "Gli piacciono i videogiochi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1a72e271e209",
+    "sha1": "1a72e271e2099841f9b791200b80aa8fce471d34",
+    "text": "Ho visto il Colosseo, il Vaticano, i Musei Vaticani e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -7549,13 +7535,6 @@
     "id": "1cf73d164a4d",
     "sha1": "1cf73d164a4da06416167e1e6a624d8056b8d690",
     "text": "Davvero hai dei biglietti omaggio per il concerto?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "1d111c9f39ec",
-    "sha1": "1d111c9f39ec45bb4854bcc4089ba38a8c463c06",
-    "text": "Ho visto il Colosseo, il Vaticano, il Museo Vaticano e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -8988,6 +8967,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "225812f02912",
+    "sha1": "225812f029126f708ad710247c1f5ae984528c9b",
+    "text": "Martina viene dall'Italia, quindi è italiana.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "2260d8059c19",
     "sha1": "2260d8059c19045260830687fca222d47d069191",
     "text": "Ciao Michelangelo, come stai?",
@@ -9229,13 +9215,6 @@
     "id": "235c146baf73",
     "sha1": "235c146baf739ddc2c568097cc4a5e37f8db47fe",
     "text": "Sono a Boston da ottobre.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "235e4757ffaf",
-    "sha1": "235e4757ffaff8bc7b1b1d8e8eaf354823c3752c",
-    "text": "Faranno pure i fuochi d’artificio la sera del ferragosto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -9996,6 +9975,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "25dd7c080f12",
+    "sha1": "25dd7c080f12c25304b09887dfaf1c9bea1858dd",
+    "text": "Che cosa è meglio, secondo te: la città o il paese?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "25e6decbdcdb",
     "sha1": "25e6decbdcdb67f7a44fa316f27a403c226bd3d7",
     "text": "No, mi dispiace, non ho la tessera.",
@@ -10617,13 +10603,6 @@
     "text": "Buona idea. Smetto di lavorare alle cinque.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
-  },
-  {
-    "id": "2813b42f594e",
-    "sha1": "2813b42f594e39846fb2b9a6bf6bba7db5760aad",
-    "text": "Martina è dell'Italia, quindi è italiana.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
   },
   {
     "id": "2817b29ec11c",
@@ -11823,6 +11802,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2ccb557e9349",
+    "sha1": "2ccb557e934910d1d509a501bc803de3e8ca8e79",
+    "text": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo alla famiglia e al futuro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "2cdf7b4eeae6",
     "sha1": "2cdf7b4eeae6dd50f83f187bd49b6a26daa1e7db",
     "text": "So perché sei qui.",
@@ -11903,6 +11889,13 @@
     "id": "2d115accfad5",
     "sha1": "329e2af1fc7f16df1aa0deaa3ba1eef77737b97b",
     "text": "Poi parlo con mia sorella prima di lavorare.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "2d28b9b104d9",
+    "sha1": "86e736b8e6d3e32eade5c33e832df6cd468ada6f",
+    "text": "Sì! Infatti Paola mi ha detto: «Che bello, sei venuto!»",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
   },
@@ -12127,6 +12120,13 @@
     "id": "2dbd0b7fcdad",
     "sha1": "2dbd0b7fcdad3351c2fc10ed31bdfae66fd96fc0",
     "text": "Amo la minestra.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2dca655a9e4c",
+    "sha1": "2dca655a9e4c71edc248deb95aa8619e8679e0d9",
+    "text": "Mattarella va dalla cassiera e domanda: «Possiamo sederci a quel tavolo lì?»",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -12421,6 +12421,13 @@
     "id": "2ed30cf4d0f8",
     "sha1": "2ed30cf4d0f810199d2eb9697c66100143db3c3e",
     "text": "Questa macchina sta per rompersi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2eddb9d33de8",
+    "sha1": "2eddb9d33de85c2f0dbac463cf87b01456614705",
+    "text": "Allora quello è meglio. Hai bisogno di qualcosa di grande?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14007,13 +14014,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "3553c48c1645",
-    "sha1": "3553c48c1645fe2de4a2ed781e088749e6281e64",
-    "text": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per pulirmi bene.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "3555d655e089",
     "sha1": "3555d655e089053ffbe784142887ac56a5e3acad",
     "text": "Anche io volevo vedere il mare.",
@@ -14299,6 +14299,13 @@
     "text": "Non mi conosce.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "3655fdf5ce58",
+    "sha1": "d20edb7ebca8ece68b0430e9d6eb7c8d7f1b8ffa",
+    "text": "Sì, quello era il posto del vero David.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "365ebb16a095",
@@ -16166,6 +16173,13 @@
     "id": "3debdc5730b3",
     "sha1": "3debdc5730b3f669bf724dd29d5333da508e0460",
     "text": "tedesco",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3dee2d2c11e1",
+    "sha1": "3dee2d2c11e12e87cb809fc897406a278251cd97",
+    "text": "Tom parla appena il francese.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -18214,13 +18228,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "4581f90f4255",
-    "sha1": "9ce730bd9ef56636c5be1472591aa4e3e8358ec7",
-    "text": "Sì, due minuti. Salga subito, il treno parte presto.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "45821c84bb99",
     "sha1": "45821c84bb99ff1831144cffc0b12fc0bd08f46e",
     "text": "Vado in Francia a studiare pittura.",
@@ -18275,6 +18282,13 @@
     "text": "burocrazia",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "45d2d3cf7d5a",
+    "sha1": "c70b287a0ec70a095eb192bd60e4ab806dc0b1d2",
+    "text": "Sì, voglio uno zaino grande. Quello che ho è piccolissimo.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "45d85d6bd635",
@@ -19775,6 +19789,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4b5a5eca7a94",
+    "sha1": "4b5a5eca7a94ee6810ccfc00ae853933a046f72f",
+    "text": "Elena si è offerta di pagare il conto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4b5ab782ec5b",
     "sha1": "4b5ab782ec5b37d438bfb7dba79b3dcb02182227",
     "text": "tardi",
@@ -20485,13 +20506,6 @@
     "id": "4dbfcdb8d257",
     "sha1": "4dbfcdb8d257e3192f639c9f5749401ed1c5dd1f",
     "text": "Fai buon volo!",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "4dc24fdf031f",
-    "sha1": "4dc24fdf031f071de1713923a5000d4ecb6df8f6",
-    "text": "Hai scritto a qualcuno? Le hai scritto o gli hai telefonato?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -21542,13 +21556,6 @@
     "id": "51473a149bff",
     "sha1": "51473a149bff48dde65eb2655360c45cd173d781",
     "text": "Hai un account di Facebook?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "514f0aca29e7",
-    "sha1": "514f0aca29e7d25f3a28b4b270a5dbf322393e98",
-    "text": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo la famiglia e il futuro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -24094,6 +24101,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5a9cfbfa1812",
+    "sha1": "5a9cfbfa18123149a566f8daa5a338078d765b23",
+    "text": "Quale scegli, questo o quello?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5a9d45218e3d",
     "sha1": "5a9d45218e3d8f2a4d6838e76b0241447eacc0cc",
     "text": "Sono terribilmente dispiaciuta.",
@@ -26537,13 +26551,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "63f54f0c32a4",
-    "sha1": "d3957a060acfea22dee3bbc8b5cd746ff61ce3e0",
-    "text": "Mi sono svegliato alle nove: infatti la sveglia non ha suonato.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "63fff65cc3cf",
     "sha1": "63fff65cc3cf0108f372521639732390667e4c2b",
     "text": "Tom ha una bicicletta.",
@@ -26698,6 +26705,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "649054dd1439",
+    "sha1": "3c786ae467a61165796ecedd99e0d800c1f0936a",
+    "text": "Mi può richiamare domani mattina?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "6499c70fb00a",
     "sha1": "6499c70fb00a26f0c4e7d8ba29f9dd2377050e56",
     "text": "Tom era qui un minuto fa.",
@@ -26715,6 +26729,13 @@
     "id": "64b1e840ef6c",
     "sha1": "64b1e840ef6cf6519b3119bad8eb46a6388b3257",
     "text": "È qualcosa di importante?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "64b718ecdfae",
+    "sha1": "64b718ecdfaec325753bc284a2b27b5a0315c059",
+    "text": "Michelangelo, dove c'è un negozio per comprare uno spazzolino da denti, lo shampoo, la schiuma da barba e un rasoio?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -27072,13 +27093,6 @@
     "id": "65ce08a6d51a",
     "sha1": "65ce08a6d51af0fa2069ea18b4a76cb0d54f0217",
     "text": "Non ho più tempo per nulla.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "65d0e67bab4d",
-    "sha1": "65d0e67bab4db2cf8f9c5a19e5b96052d7fc0a11",
-    "text": "Io vado in camera e mi riposo un po', a che ora ci vediamo dopo. Vieni qui?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -27671,25 +27685,11 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "680ceb21a109",
-    "sha1": "680ceb21a109bb5846aa5b9ff60f55d7ee4b424f",
-    "text": "Nel museo dell'Accademia c'è la famosa statua David.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "680cfe802eac",
     "sha1": "dc0f2e3aab442969c425457e37f0e3258d402d39",
     "text": "Mi piace molto. È più comoda di quella che avevo.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
-  },
-  {
-    "id": "680e5fd47f01",
-    "sha1": "680e5fd47f0138f4624e3f02e61d8be8b5b8a92b",
-    "text": "Perfetto, signor Verdi. Il dottore chiama domani mattina.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
   },
   {
     "id": "680e9cc21ff2",
@@ -30289,13 +30289,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "713127f5a22c",
-    "sha1": "713127f5a22c7db25d5af6a7b58a1820fd9dfa00",
-    "text": "I genitori di Giuliano sono Pietro il Gottoso e Lucrezia.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "713bf28d2b56",
     "sha1": "713bf28d2b563b0b4862c9e97b143e14d3ce4ae2",
     "text": "Ora gli eventi del fine settimana.",
@@ -31472,6 +31465,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "75ce9b4eacb3",
+    "sha1": "75ce9b4eacb3cf0a51b8b987576ca79e35832ee4",
+    "text": "Io vado in camera e mi riposo un po'. A che ora ci vediamo dopo? Vieni qui?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "75d923f256f4",
     "sha1": "75d923f256f4a122ef39687f3b4483621c0567df",
     "text": "Sì, ho due sorelle.",
@@ -31643,13 +31643,6 @@
     "id": "7654afbaf94d",
     "sha1": "7654afbaf94d3c52fd216705bfcdfd452c6758ee",
     "text": "È la mia canzone preferita.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "7654ff0d352e",
-    "sha1": "7654ff0d352e5db47d9a84cb58553d195f739f1e",
-    "text": "Dov'è un forno?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -32200,13 +32193,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "77f315af8874",
-    "sha1": "58b27f793e975394bb08877cd754a644de5d0b95",
-    "text": "Può chiamare domani mattina?",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "77f487ef9ef1",
     "sha1": "77f487ef9ef1dcef56c810c5bb557b924239a016",
     "text": "Metti la copertina sul piccolo, fa freddo.",
@@ -32364,6 +32350,13 @@
     "id": "78b75f886cba",
     "sha1": "78b75f886cbae28ed3920313431ec1161f487f0a",
     "text": "Magari avessi saputo parlare francese.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "78bc6ef8ca05",
+    "sha1": "78bc6ef8ca057439e943ccd48b38e5de45296cad",
+    "text": "Qualche volta facciamo una passeggiata in centro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -33005,6 +32998,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7b4de3de1b9b",
+    "sha1": "8c36598c9a37516e24a2cdf05cafa70b86d9c36e",
+    "text": "Prendo l'autobus. Mi prendi un caffè?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "7b5d3dc25920",
     "sha1": "7b5d3dc25920617efd14d09ee3363008aca96c4c",
     "text": "Qual è il tuo numero di telefono?",
@@ -33267,13 +33267,6 @@
     "id": "7c497a1db535",
     "sha1": "7c497a1db535ec55d29e655ed3423e668721ad29",
     "text": "Buongiorno, professoressa!",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "7c4c6a73290d",
-    "sha1": "7c4c6a73290d4255644270c6601d671dfbb9e6b0",
-    "text": "Dov'è un Bancomat?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -34226,6 +34219,13 @@
     "id": "802b07604ea1",
     "sha1": "802b07604ea1b579ed95ae856832bf44e627c3b8",
     "text": "Questo vasetto è pieno di miele.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "802d64d9dfa2",
+    "sha1": "802d64d9dfa26ebc664df851041ab1169b590ca9",
+    "text": "Allora potremmo andare al cinema: vorrei prenotare due biglietti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -35353,6 +35353,13 @@
     "id": "84aa2c52964e",
     "sha1": "84aa2c52964e8d3939e4352b3fecec059a5607e4",
     "text": "Ho bisogno di amici.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "84b17e7db5b5",
+    "sha1": "84b17e7db5b576d7f4c4711200932d65c583956d",
+    "text": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Piero il Gottoso.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36673,6 +36680,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "898928714020",
+    "sha1": "89892871402019700ab5850d4a9d493d7ce24968",
+    "text": "Quanta febbre ha?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "899bb2c0e7bb",
     "sha1": "899bb2c0e7bb637208ad71ff31bfdd737458f389",
     "text": "Quel neo che hai, tesoro mio, vicino alla bocca, non darlo a nessuno, tesoro mio, perché tocca a me.",
@@ -37177,13 +37191,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "8b3cea67911a",
-    "sha1": "8b3cea67911a09f3dbb0739dc8aa8014d31db122",
-    "text": "Quale scegli, questa o quella?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "8b4020ba9a57",
     "sha1": "8b4020ba9a571f293b18f0d61382c162b8af54df",
     "text": "Dove sono i miei occhiali?",
@@ -37257,6 +37264,13 @@
     "id": "8b9d9195d822",
     "sha1": "8b9d9195d822990ec68e47fce61bacd5e5f47823",
     "text": "A me piace questo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8b9de22a2c4d",
+    "sha1": "8b9de22a2c4d6d2b638cbd8f79fa8d9ccb13a0f4",
+    "text": "Questi stemmi rappresentano le corporazioni o arti di questi artigiani.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -37525,13 +37539,6 @@
     "text": "Alle otto. Domenica mattina sarò puntuale, promesso!",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
-  },
-  {
-    "id": "8cb37c506dc2",
-    "sha1": "8cb37c506dc249401d6f958a5ee107b6d4c6c8d6",
-    "text": "Vorrei prenotare due biglietti al cinema.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
   },
   {
     "id": "8cbc9434186f",
@@ -37982,13 +37989,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "8e3a37f27d0e",
-    "sha1": "8e3a37f27d0e77b98884591cd61ee0055b7fac87",
-    "text": "Quanti gradi ha?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "8e42cef02593",
     "sha1": "3fc0e6e977816a6339801040d8acf481f40f4f93",
     "text": "Ho studiato economia all'università di Bologna. Mi interessava molto la contabilità.",
@@ -38211,13 +38211,6 @@
     "text": "cittadino",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "8f029e468fff",
-    "sha1": "eaf44d49ccbad3725b82436a726864d4f137a704",
-    "text": "Intanto lavorerò io con i clienti oggi.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "8f0fa31bf048",
@@ -39739,13 +39732,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "946c9e80af62",
-    "sha1": "946c9e80af625b463ee44ccc3d7fafaa8bf2ab11",
-    "text": "Ciao? C'è nessuno?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "94720ce5ec2b",
     "sha1": "94720ce5ec2b9878fd3a6556fb794441e409f359",
     "text": "Vive a Londra.",
@@ -40129,13 +40115,6 @@
     "text": "gamba",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "95ef49673ab6",
-    "sha1": "2658a479543522563e87dd3e40a0ca6d32d5b518",
-    "text": "Questa costa quaranta euro. Quella costa meno di questa.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "95f6622748d8",
@@ -43743,13 +43722,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "a3c2ee974c3f",
-    "sha1": "a3c2ee974c3f7610fdc5f28683d92b190eed82e3",
-    "text": "Tom parla francese appena.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "a3c6727892af",
     "sha1": "a3c6727892afbb9d47464f91e07475e59ea074c6",
     "text": "Ho tante cose da fare.",
@@ -44093,6 +44065,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a53907fb29ae",
+    "sha1": "d0a8571492973afa896d7b7a80f2ecc7269f3c80",
+    "text": "Intanto oggi ai clienti ci penso io.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "a53bf1e39fd0",
     "sha1": "a53bf1e39fd0ef305490b4a6eae409fb72ce9d14",
     "text": "La ciotola di metallo è cara.",
@@ -44434,6 +44413,13 @@
     "text": "Faccia pure un salto a casa mia quando le pare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "a6bb5ff85c81",
+    "sha1": "ed795631e55635f777f6f567df84bae3ba360727",
+    "text": "Oddio… chiedo il conto adesso. Il conto, per favore!",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "a6beeec1fed1",
@@ -45367,6 +45353,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "aa69595fbf63",
+    "sha1": "51746526e4fb41a3cfe943c2b25d45d2ec822024",
+    "text": "Mi sono svegliato alle nove, perché la sveglia non ha suonato.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "aa6cedcd7183",
     "sha1": "aa6cedcd7183b50f6ec779057a74a0a662bbb704",
     "text": "Odio i gatti.",
@@ -45801,13 +45794,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "abef3600d92e",
-    "sha1": "abef3600d92e38aeb5226ecd1fc09ad57fbd071b",
-    "text": "Spaghetti con uova, guanciale e pecorino. È molto buono.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "abf1aa4a5e1a",
     "sha1": "abf1aa4a5e1ac3fe9069b2a7add8400e4e267223",
     "text": "mano",
@@ -46137,6 +46123,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "acffa0bfab00",
+    "sha1": "c5b0329c38cdc72e2fc10d844cfebfaf40e8ce63",
+    "text": "Bene! Il mio zaino non ha nessuna tasca.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "ad0270b3194e",
     "sha1": "ad0270b3194ed800532911af23d2d7f835ba66a8",
     "text": "Dobbiamo essere fedeli ai nostri principi.",
@@ -46336,6 +46329,13 @@
     "id": "adb9d45d09bb",
     "sha1": "adb9d45d09bb7abb761b8a2a26d093935b3aeb42",
     "text": "Ho una barca.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "adbe054d66b6",
+    "sha1": "adbe054d66b6449344c230f53be64eb36ad754e5",
+    "text": "Nel museo dell'Accademia c'è la famosa statua del David.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -48013,13 +48013,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "b3f2b61a583a",
-    "sha1": "3560afd95375a288eff3cef3edfe2cc10e6cec49",
-    "text": "Per il primo prendo gli gnocchi alle cozze e per il secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "b3f5edfae79b",
     "sha1": "b3f5edfae79b6e40eef2bd1e518ef6e65bb1f826",
     "text": "Cosa c'è in menù?",
@@ -48382,13 +48375,6 @@
     "text": "cielo",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "b550af56b29e",
-    "sha1": "6b89dcd9af4030c4443edf0d22b0247f8bbb8c42",
-    "text": "Prendo l'autobus. Prendi tu il caffè per me?",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "b559f8c70027",
@@ -49427,13 +49413,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "b9a4a52414e1",
-    "sha1": "191507faf268ead7cd6023dccd72d43d08491a96",
-    "text": "Non so. Questa è più bella, ma quella è più comoda.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "b9aac27f39ee",
     "sha1": "55fb04ffc44d0e1ea712439f40f454b6c00debf2",
     "text": "Sì, c'è l'aria condizionata!",
@@ -49577,13 +49556,6 @@
     "id": "ba2daa7e961e",
     "sha1": "ba2daa7e961eb3143c29bf7d0a8d67642248bdd1",
     "text": "Tom non andrà da solo.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "ba328e0ca969",
-    "sha1": "ba328e0ca96942127e420a646dcf5f662474069a",
-    "text": "Il museo si chiama Bargello perché deriva dal palazzo del Bargello che significa «Palazzo del Popolo».",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -49997,6 +49969,13 @@
     "id": "bb834e9b69c1",
     "sha1": "bb834e9b69c14238935d5c9a099c3843cf7f240b",
     "text": "Torni domani, signore, il dottore è occupato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bb86818baf51",
+    "sha1": "bb86818baf51819ec249c49c70a25d96852b10ed",
+    "text": "I nipoti di Cosimo il Vecchio sono Lorenzo e Giuliano.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50603,13 +50582,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "bdf0291bc978",
-    "sha1": "bdf0291bc9786f28b0f74be4e33f0ceedbb8d1b4",
-    "text": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Pietro il Gottoso.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "bdf234be8492",
     "sha1": "bdf234be8492deb0ea123481122c9d0c120c6bc9",
     "text": "Perché Tom è tornato?",
@@ -51212,6 +51184,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c0311e719902",
+    "sha1": "46eb2f55353d89dd64bcee30cc33178d5cfbef1f",
+    "text": "Certo, salga!",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "c048961cf686",
     "sha1": "c048961cf6864c8d5bbfcf75dd5c985c9ee9aa0a",
     "text": "È più vecchia di Tom.",
@@ -51649,13 +51628,6 @@
     "id": "c1eedcad2b83",
     "sha1": "c1eedcad2b834e059a8e51e7299331659dd10f69",
     "text": "Dimmi il tuo nome.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c1f12b9e4053",
-    "sha1": "c1f12b9e40535894602723ab147cb97d117dfbb3",
-    "text": "Qualche volta facciamo una passeggiata in centro?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52493,13 +52465,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "c520b9097332",
-    "sha1": "c520b9097332f0d0f3c80ff494f718bc78e9986a",
-    "text": "La zia di Lorenzo è Lucrezia Tornabuoni.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "c52e2c0b9bb2",
     "sha1": "28915ef0a992bac1836708313550b69c55c92205",
     "text": "Hai parlato con la segretaria?",
@@ -52524,13 +52489,6 @@
     "id": "c555d35b748e",
     "sha1": "c555d35b748eb507643942072a8c1738068d2547",
     "text": "Loro stanno per iniziare.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c5572a02dda1",
-    "sha1": "c5572a02dda16aae50f0ff7a4c30821343bbff43",
-    "text": "Il nonno di Pietro il Fatuo è Pietro il Gottoso; la nonna si chiama Lucrezia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -53042,13 +53000,6 @@
     "id": "c6ba45f1b6cc",
     "sha1": "c6ba45f1b6cc5ef0d2d5f4a16c8d39d36ecc4fe9",
     "text": "burro",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c6bb169ac2c8",
-    "sha1": "c6bb169ac2c811d78e752777137817ed6a8bc172",
-    "text": "Per il primo prendo gli spaghetti all'amatriciana e per il secondo prendo l'ossobuco con gli spinaci al burro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -54880,6 +54831,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "cd7abc9108c3",
+    "sha1": "cd7abc9108c3d7534c19b9e3c2e9acfddcf4e246",
+    "text": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso nel centro della città ed è facile fare la spesa a piedi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "cd993a36e19b",
     "sha1": "cd993a36e19b9c1a126c516b8fc6f80407b3d70b",
     "text": "furioso",
@@ -55244,6 +55202,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "cf2c6c3c0b9b",
+    "sha1": "cf2c6c3c0b9baae58e952bc9bedb4602b0fe0993",
+    "text": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per lavarmi bene.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "cf38a5d307fa",
     "sha1": "cf38a5d307fa24e425d84b4cb4f07eced73c7873",
     "text": "Quando posso restituire il libro?",
@@ -55317,13 +55282,6 @@
     "id": "cf865f71e295",
     "sha1": "cf865f71e295b5e9b06325166d2d8279592b8456",
     "text": "ecco",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "cf8674943ff3",
-    "sha1": "cf8674943ff37777e746c1088aaa958173d10f51",
-    "text": "Michelangelo, dov'è un negozio dove posso comprare uno spazzolino da denti? Shampoo, schiuma da barba e un rasoio?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -56588,6 +56546,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d46f406477df",
+    "sha1": "d46f406477df5b7f6b9f049800d3be323c819937",
+    "text": "Come primo prendo gli spaghetti all'amatriciana e come secondo prendo l'ossobuco con gli spinaci al burro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d47098a5d8d2",
     "sha1": "d47098a5d8d223edff2cbb711d5811548a488f27",
     "text": "Iniziano a parlare.",
@@ -56728,6 +56693,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d4dd3e49cefd",
+    "sha1": "d4dd3e49cefdf6d3c4a5dd055e8bf38f7ff28d6c",
+    "text": "Spaghetti con uova, guanciale e pecorino. È molto buona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d4e369d3252f",
     "sha1": "d4e369d3252fa8d9319fdef5c3c0257df4a60351",
     "text": "voglio",
@@ -56831,13 +56803,6 @@
     "text": "Siamo stati fuori.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "d56e629e81e6",
-    "sha1": "ed2ecb103e75150ed27aa44dfb6ddf1fc8fb7711",
-    "text": "Nessun problema: il colore va bene.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "d56f592f5d35",
@@ -57466,6 +57431,13 @@
     "id": "d7d2b5e274ce",
     "sha1": "d7d2b5e274ce368a109c7c4587e5ea77578403db",
     "text": "Quelli sono i tuoi ragazzi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d7d9711796d0",
+    "sha1": "d7d9711796d060860566942b09cd5f17a588d79f",
+    "text": "La sindrome da rientro sarà brutale.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -59122,6 +59094,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "de6a11256193",
+    "sha1": "e79e1bfce5404cd5bcf0c69866024970c495684f",
+    "text": "Come primo prendo gli gnocchi alle cozze e come secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "de6d9809cb3e",
     "sha1": "92d1ec44ccec2e8b6a0e191ae9967b9d5ee2ee58",
     "text": "Ho qui con me un libro molto interessante: «Le vite» di Giorgio Vasari.",
@@ -60060,13 +60039,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "e22743ca1280",
-    "sha1": "623633963d68a1de4950d5a7eeadeda299c16cd2",
-    "text": "Oddio…chiedo il conto adesso.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "e22a29a9ec1d",
     "sha1": "e22a29a9ec1dde0da5a4763c478566b9f6822b87",
     "text": "Apri la bocca e chiudi gli occhi.",
@@ -60149,6 +60121,13 @@
     "text": "Sei venuto in città?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "e265f80b0211",
+    "sha1": "f818dc4cd32421975040b6d13eb03377531b9667",
+    "text": "Sì, per due minuti. Quando arriva il treno, salga subito.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "e2664c66e879",
@@ -60672,13 +60651,6 @@
     "id": "e44a85357e57",
     "sha1": "e44a85357e5794cc9ab4fe20473a7319d76932a6",
     "text": "Ha lavorato senza pausa per mantenere i suoi figli fino a che si sono sposati.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "e4522a2b60dd",
-    "sha1": "e4522a2b60dd6e9b866f81493d9892a353b2f83f",
-    "text": "Allora quella è meglio. Hai bisogno di qualcosa di grande?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -61388,13 +61360,6 @@
     "text": "Purtroppo non ricordo niente.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "e6ef030837f4",
-    "sha1": "a556c32a2db78bb8800b9d56ccfd8bbbf4d16e2b",
-    "text": "Certo, io sono tassista. Salga!",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "e6f04b5eefe0",
@@ -62419,13 +62384,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "eb12188667e6",
-    "sha1": "0dd98f08037a468ce4ab88cb71eb22bc12b750af",
-    "text": "Sì, quello è il posto del vero David.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "eb1389b36d9d",
     "sha1": "eb1389b36d9d92dd90db6e94240e5f429d2b6bca",
     "text": "Sono completamente in disaccordo con te.",
@@ -62685,13 +62643,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "ec10ffbed96b",
-    "sha1": "ec10ffbed96ba0259189968c236bf59ecf00667c",
-    "text": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Pietro il Gottoso.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "ec1d953e5932",
     "sha1": "ec1d953e59325a0e5b32b54729bfa17cd776b852",
     "text": "Grazie e buon viaggio a tutti.",
@@ -62797,6 +62748,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ec7402252ff0",
+    "sha1": "ec7402252ff03944ae7676d1cd6cb953c0e09ba1",
+    "text": "Perfetto, signor Verdi. Il dottore La richiama domani mattina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ec7c308c47fc",
     "sha1": "ec7c308c47fcbdd05c151d5cb71d3d324e6e3335",
     "text": "Ho dovuto aiutare Tom.",
@@ -62821,13 +62779,6 @@
     "id": "ec8d917c4eb0",
     "sha1": "ec8d917c4eb075596eb7b30fdc39f907ef31b3ee",
     "text": "La domenica è chiusa.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "ec985e7adf0d",
-    "sha1": "ec985e7adf0dfc5f9b2d937e29f115e5e0bce3ff",
-    "text": "Questi stemmi rappresentano le squadre o arti di questi artigiani.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -63910,13 +63861,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "f0bc6a11bba2",
-    "sha1": "f0bc6a11bba2b2492e68116f1acb8c3dc5692f85",
-    "text": "Qual è meglio, secondo te: la città o il paese?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "f0bde825a6a7",
     "sha1": "f0bde825a6a79694a9070b887aae52579e598816",
     "text": "Le mie chiavi non le trovo. Le hai viste tu?",
@@ -64470,13 +64414,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "f2ce607e5ca2",
-    "sha1": "d2554e6171b0de62f90f368b15e3f315c97e7226",
-    "text": "Sì! Paola mi ha detto: «Che bello, sei venuto!»",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "f2d82f2a7733",
     "sha1": "f2d82f2a77336df8f03c6f63057bc6dafa4bb9dd",
     "text": "Ho lavorato alla fattoria tutto il giorno.",
@@ -64496,6 +64433,13 @@
     "text": "I biglietti sono costosi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "f2dfe2e357d3",
+    "sha1": "a5137a27cc2b871a8fab24ca946119184a546edd",
+    "text": "Non so. Questo è più bello, ma quello è più comodo.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "f2ee79d52d98",
@@ -64823,13 +64767,6 @@
     "id": "f40a2be2d1d4",
     "sha1": "f40a2be2d1d4304b80e93792bda1f9f7fa125d04",
     "text": "Svegliami se hai bisogno di me.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "f41915913a36",
-    "sha1": "f41915913a368fd90415410c09030bd83f169dab",
-    "text": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso locati nel centro della città ed è facile fare la spesa a piedi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -65324,6 +65261,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f5e8098d9a84",
+    "sha1": "f5e8098d9a84237357435e9c35bf85343aef4baf",
+    "text": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f5ee3b4ca821",
     "sha1": "f5ee3b4ca821e023f9d37db45958c2e4ef1869cd",
     "text": "Io voglio poter parlare inglese.",
@@ -65614,6 +65558,13 @@
     "id": "f6f5abd111f4",
     "sha1": "f6f5abd111f4706f59f3bcf2c2528084a32d0950",
     "text": "A presto!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f6f65ee77cb4",
+    "sha1": "f6f65ee77cb4fff38a3550a7d1799d812ea81423",
+    "text": "I genitori di Giuliano sono Piero il Gottoso e Lucrezia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -66066,6 +66017,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f8adc02c692e",
+    "sha1": "f8adc02c692e85a7c42de88fdc8030e33a6a6410",
+    "text": "Il nonno di Piero il Fatuo è Piero il Gottoso; la nonna si chiama Lucrezia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f8af6d1a6e7b",
     "sha1": "a9d0926b68e8a52706f0b4b0e0d5d2219373c26a",
     "text": "Lei mi ha detto: «Abbiamo queste gonne e sono in saldo, costano solo 10 euro».",
@@ -66307,6 +66265,13 @@
     "id": "f9b0d1625c92",
     "sha1": "f9b0d1625c925f98b2475c1818d6d52dc9e4ab05",
     "text": "Non ci piace la pioggia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f9b14d72feed",
+    "sha1": "f9b14d72feed508d8a96387eef7874f7cb35e481",
+    "text": "Faranno pure i fuochi d’artificio la sera di Ferragosto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -67074,6 +67039,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fc8cde095158",
+    "sha1": "fc8cde0951580529df107c6a52faddb9f31cf6f5",
+    "text": "Sono troppi. Lei è tassista? Mi porta in stazione, per favore?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fc975c702d35",
     "sha1": "fc975c702d35dbe6570ed6f7b76125d3dce61ff6",
     "text": "Qual è il suo soprannome?",
@@ -67107,13 +67079,6 @@
     "text": "panna",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
-  },
-  {
-    "id": "fcbb60386fe0",
-    "sha1": "34255be1461093b58e7f224dfd26ca9c8cb3c80e",
-    "text": "Sì, voglio uno zaino largo. Quello che ho è piccolissimo.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
   },
   {
     "id": "fcbee2b3e177",

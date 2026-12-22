@@ -1288,13 +1288,13 @@
         "options": [
           "Tocó música",
           "Compró libros",
-          "Preparó veinte tortas"
+          "Preparó veinte pasteles"
         ],
         "answer": 2,
         "evidence": 5
       },
       {
-        "prompt_es": "¿Cuánto costaba una torta?",
+        "prompt_es": "¿Cuánto costaba una porción de pastel?",
         "options": [
           "Diez euros",
           "Un euro",
@@ -4077,6 +4077,7 @@
         "evidence": 25
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "lf_libro_palomar_routine_00",
@@ -4488,7 +4489,7 @@
         "prompt_es": "¿Adónde irá la narradora este verano?",
         "options": [
           "A Roma",
-          "A las Islas Eolias",
+          "A Cerdeña",
           "A Sicilia"
         ],
         "answer": 2,
@@ -4515,6 +4516,7 @@
         "evidence": 16
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "lf_libro_palomar_vacanze_00",
@@ -4524,9 +4526,9 @@
       },
       {
         "id": "lf_libro_palomar_vacanze_01",
-        "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo la famiglia e il futuro.",
+        "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo alla famiglia e al futuro.",
         "es": "Los italianos trabajamos muchas horas y tenemos las preocupaciones típicas por la familia y el futuro.",
-        "audio": "514f0aca29e7"
+        "audio": "2ccb557e9349"
       },
       {
         "id": "lf_libro_palomar_vacanze_02",
@@ -4644,9 +4646,9 @@
       },
       {
         "id": "lf_libro_palomar_vacanze_21",
-        "it": "Faranno pure i fuochi d’artificio la sera del ferragosto.",
+        "it": "Faranno pure i fuochi d’artificio la sera di Ferragosto.",
         "es": "También habrá fuegos artificiales la noche del Ferragosto.",
-        "audio": "235e4757ffaf"
+        "audio": "f9b14d72feed"
       },
       {
         "id": "lf_libro_palomar_vacanze_22",
@@ -4668,9 +4670,9 @@
       },
       {
         "id": "lf_libro_palomar_vacanze_25",
-        "it": "La sindrome di rientro sarà brutale.",
+        "it": "La sindrome da rientro sarà brutale.",
         "es": "El síndrome de la vuelta será brutal.",
-        "audio": "18be96986a4e"
+        "audio": "d7d9711796d0"
       }
     ]
   },
@@ -8663,10 +8665,10 @@
       },
       {
         "id": "ls_a2m10_largo_11",
-        "it": "Intanto lavorerò io con i clienti oggi.",
-        "es": "Mientras tanto, yo atenderé a los clientes hoy.",
+        "it": "Intanto oggi ai clienti ci penso io.",
+        "es": "Mientras tanto, hoy yo me ocupo de los clientes.",
         "speaker": "Alessio",
-        "audio": "8f029e468fff",
+        "audio": "a53907fb29ae",
         "voice": 2
       },
       {
@@ -12286,10 +12288,10 @@
       },
       {
         "id": "rd_a2m03_c_03",
-        "it": "Mi sono svegliato alle nove: infatti la sveglia non ha suonato.",
-        "es": "Me desperté a las nueve: de hecho, el despertador no sonó.",
+        "it": "Mi sono svegliato alle nove, perché la sveglia non ha suonato.",
+        "es": "Me desperté a las nueve, porque el despertador no sonó.",
         "speaker": "Luca",
-        "audio": "63f54f0c32a4",
+        "audio": "aa69595fbf63",
         "voice": 2
       },
       {
@@ -12361,10 +12363,10 @@
       },
       {
         "id": "rd_a2m03_c_13",
-        "it": "Sì! Paola mi ha detto: «Che bello, sei venuto!»",
-        "es": "¡Sí! Paola me dijo: «¡Qué bueno, viniste!»",
+        "it": "Sì! Infatti Paola mi ha detto: «Che bello, sei venuto!»",
+        "es": "¡Sí! De hecho, Paola me dijo: «¡Qué bueno, viniste!»",
         "speaker": "Luca",
-        "audio": "f2ce607e5ca2",
+        "audio": "2d28b9b104d9",
         "voice": 2
       },
       {
@@ -12775,10 +12777,10 @@
       },
       {
         "id": "rd_a2m04_c_06",
-        "it": "Spaghetti con uova, guanciale e pecorino. È molto buono.",
+        "it": "Spaghetti con uova, guanciale e pecorino. È molto buona.",
         "es": "Espaguetis con huevo, guanciale (carrillera de cerdo curada) y pecorino (queso de oveja). Es muy bueno.",
         "speaker": "Cameriere",
-        "audio": "abef3600d92e"
+        "audio": "d4dd3e49cefd"
       },
       {
         "id": "rd_a2m04_c_07",
@@ -12855,17 +12857,17 @@
     "sentences": [
       {
         "id": "rd_a2m05_a_00",
-        "it": "Quale scegli, questa o quella?",
+        "it": "Quale scegli, questo o quello?",
         "es": "¿Cuál eliges, esta o aquella?",
         "speaker": "Laura",
-        "audio": "8b3cea67911a"
+        "audio": "5a9cfbfa1812"
       },
       {
         "id": "rd_a2m05_a_01",
-        "it": "Non so. Questa è più bella, ma quella è più comoda.",
+        "it": "Non so. Questo è più bello, ma quello è più comodo.",
         "es": "No sé. Esta es más bonita, pero aquella es más cómoda.",
         "speaker": "Davide",
-        "audio": "b9a4a52414e1",
+        "audio": "f2dfe2e357d3",
         "voice": 2
       },
       {
@@ -12877,53 +12879,53 @@
       },
       {
         "id": "rd_a2m05_a_03",
-        "it": "Questa costa quaranta euro. Quella costa meno di questa.",
+        "it": "Questo costa quaranta euro. Quello costa meno di questo.",
         "es": "Esta cuesta cuarenta euros. Aquella cuesta menos que esta.",
         "speaker": "Davide",
-        "audio": "95ef49673ab6",
+        "audio": "105b41833bc5",
         "voice": 2
       },
       {
         "id": "rd_a2m05_a_04",
-        "it": "Allora quella è meglio. Hai bisogno di qualcosa di grande?",
+        "it": "Allora quello è meglio. Hai bisogno di qualcosa di grande?",
         "es": "Entonces aquella es mejor. ¿Necesitas algo grande?",
         "speaker": "Laura",
-        "audio": "e4522a2b60dd"
+        "audio": "2eddb9d33de8"
       },
       {
         "id": "rd_a2m05_a_05",
-        "it": "Sì, voglio uno zaino largo. Quello che ho è piccolissimo.",
-        "es": "Sí, quiero una mochila ancha. La que tengo es pequeñísima.",
+        "it": "Sì, voglio uno zaino grande. Quello che ho è piccolissimo.",
+        "es": "Sí, quiero una mochila grande. La que tengo es pequeñísima.",
         "speaker": "Davide",
-        "audio": "fcbb60386fe0",
+        "audio": "45d2d3cf7d5a",
         "voice": 2
       },
       {
         "id": "rd_a2m05_a_06",
         "it": "Questo ha qualche tasca in più.",
-        "es": "Este tiene algún bolsillo más.",
+        "es": "Esta tiene algún bolsillo más.",
         "speaker": "Laura",
         "audio": "1ce8bbab6147"
       },
       {
         "id": "rd_a2m05_a_07",
-        "it": "Nessun problema: il colore va bene.",
-        "es": "Ningún problema: el color está bien.",
+        "it": "Bene! Il mio zaino non ha nessuna tasca.",
+        "es": "¡Bien! Mi mochila no tiene ningún bolsillo.",
         "speaker": "Davide",
-        "audio": "d56e629e81e6",
+        "audio": "acffa0bfab00",
         "voice": 2
       },
       {
         "id": "rd_a2m05_a_08",
         "it": "Allora prendi quello grigio. È migliore dell'altro.",
-        "es": "Entonces toma el gris. Es mejor que el otro.",
+        "es": "Entonces toma la gris. Es mejor que la otra.",
         "speaker": "Laura",
         "audio": "86669a82c4ac"
       },
       {
         "id": "rd_a2m05_a_09",
         "it": "Hai ragione. Lo prendo!",
-        "es": "Tienes razón. ¡Lo llevo!",
+        "es": "Tienes razón. ¡La llevo!",
         "speaker": "Davide",
         "audio": "c6af98408386",
         "voice": 2
@@ -14153,10 +14155,10 @@
       },
       {
         "id": "rd_a2m07_a_04",
-        "it": "Vorrei prenotare due biglietti al cinema.",
-        "es": "Quisiera reservar dos entradas para el cine.",
+        "it": "Allora potremmo andare al cinema: vorrei prenotare due biglietti.",
+        "es": "Entonces podríamos ir al cine: quisiera reservar dos entradas.",
         "speaker": "Matteo",
-        "audio": "8cb37c506dc2"
+        "audio": "802d64d9dfa2"
       },
       {
         "id": "rd_a2m07_a_05",
@@ -15286,10 +15288,10 @@
       },
       {
         "id": "rd_a2m09_b_11",
-        "it": "Sì, due minuti. Salga subito, il treno parte presto.",
-        "es": "Sí, dos minutos. Suba de inmediato, el tren sale pronto.",
+        "it": "Sì, per due minuti. Quando arriva il treno, salga subito.",
+        "es": "Sí, dos minutos. Cuando llegue el tren, suba enseguida.",
         "speaker": "Impiegata",
-        "audio": "4581f90f4255",
+        "audio": "e265f80b0211",
         "voice": 2
       }
     ]
@@ -15407,17 +15409,17 @@
       },
       {
         "id": "rd_a2m09_d_06",
-        "it": "Sono troppi. Mi porta in stazione, per favore?",
-        "es": "Es demasiado. ¿Me lleva a la estación, por favor?",
+        "it": "Sono troppi. Lei è tassista? Mi porta in stazione, per favore?",
+        "es": "Es demasiado. ¿Usted es taxista? ¿Me lleva a la estación, por favor?",
         "speaker": "Marco",
-        "audio": "06908b58ff45"
+        "audio": "fc8cde095158"
       },
       {
         "id": "rd_a2m09_d_07",
-        "it": "Certo, io sono tassista. Salga!",
-        "es": "Claro, yo soy taxista. ¡Suba!",
+        "it": "Certo, salga!",
+        "es": "Claro, ¡suba!",
         "speaker": "Paolo",
-        "audio": "e6ef030837f4",
+        "audio": "c0311e719902",
         "voice": 2
       },
       {
@@ -15715,10 +15717,10 @@
       },
       {
         "id": "rd_a2m10_a_04",
-        "it": "Quanti gradi ha?",
-        "es": "¿Cuántos grados tiene?",
+        "it": "Quanta febbre ha?",
+        "es": "¿Cuánta fiebre tiene?",
         "speaker": "Medico",
-        "audio": "8e3a37f27d0e"
+        "audio": "898928714020"
       },
       {
         "id": "rd_a2m10_a_05",
@@ -16437,6 +16439,7 @@
         "evidence": 11
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_albergo_00",
@@ -16474,10 +16477,10 @@
       },
       {
         "id": "rd_albergo_05",
-        "it": "Io vado in camera e mi riposo un po', a che ora ci vediamo dopo. Vieni qui?",
-        "es": "Yo voy a la habitación y descanso un rato; ¿a qué hora nos vemos después? ¿Vienes aquí?",
+        "it": "Io vado in camera e mi riposo un po'. A che ora ci vediamo dopo? Vieni qui?",
+        "es": "Yo voy a la habitación y descanso un rato. ¿A qué hora nos vemos después? ¿Vienes aquí?",
         "speaker": "Giuditta",
-        "audio": "65d0e67bab4d"
+        "audio": "75ce9b4eacb3"
       },
       {
         "id": "rd_albergo_06",
@@ -16586,6 +16589,7 @@
         "evidence": 7
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_aspetto_00",
@@ -16985,6 +16989,7 @@
         "evidence": 18
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_bargello_00",
@@ -17072,10 +17077,10 @@
       },
       {
         "id": "rd_bargello_12",
-        "it": "Il museo si chiama Bargello perché deriva dal palazzo del Bargello che significa «Palazzo del Popolo».",
-        "es": "El museo se llama Bargello porque viene del palacio del Bargello, que significa «Palacio del Pueblo».",
+        "it": "Il museo si chiama Bargello perché il palazzo era la sede del bargello, il capo della polizia.",
+        "es": "El museo se llama Bargello porque el palacio era la sede del «bargello», el jefe de la policía.",
         "speaker": "Michelangelo",
-        "audio": "ba328e0ca969"
+        "audio": "059143f553ac"
       },
       {
         "id": "rd_bargello_13",
@@ -17187,6 +17192,7 @@
         "evidence": 17
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_casa_00",
@@ -17550,6 +17556,7 @@
         "evidence": 7
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_ciao_00",
@@ -17665,6 +17672,7 @@
         "evidence": 26
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_comesei_00",
@@ -17735,7 +17743,7 @@
       {
         "id": "rd_comesei_09",
         "it": "Sei fidanzato?",
-        "es": "¿Tienes pareja?",
+        "es": "¿Estás comprometido?",
         "speaker": "Artemisia",
         "audio": "87cf45e47c6d"
       },
@@ -17848,7 +17856,7 @@
       {
         "id": "rd_comesei_24",
         "it": "La mia famiglia non è unita.",
-        "es": "Mi familia no está unida.",
+        "es": "Mi familia no es unida.",
         "speaker": "Artemisia",
         "audio": "c792cb5f16c9"
       },
@@ -17922,6 +17930,7 @@
         "evidence": 10
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_dati_00",
@@ -18058,6 +18067,7 @@
         "evidence": 5
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_david_00",
@@ -18067,9 +18077,9 @@
       },
       {
         "id": "rd_david_01",
-        "it": "Nel museo dell'Accademia c'è la famosa statua David.",
+        "it": "Nel museo dell'Accademia c'è la famosa statua del David.",
         "es": "En el museo de la Academia está la famosa estatua del David.",
-        "audio": "680ceb21a109"
+        "audio": "adbe054d66b6"
       },
       {
         "id": "rd_david_02",
@@ -18174,6 +18184,7 @@
         "evidence": 9
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_descriviamo_00",
@@ -18285,9 +18296,9 @@
       },
       {
         "id": "rd_descriviamo_18",
-        "it": "Martina è dell'Italia, quindi è italiana.",
-        "es": "Martina es de Italia, por eso es italiana.",
-        "audio": "2813b42f594e"
+        "it": "Martina viene dall'Italia, quindi è italiana.",
+        "es": "Martina viene de Italia, por eso es italiana.",
+        "audio": "225812f02912"
       }
     ]
   },
@@ -18345,6 +18356,7 @@
         "evidence": 8
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_dovesei_00",
@@ -18826,6 +18838,7 @@
         "evidence": 11
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_faccende_00",
@@ -18999,6 +19012,7 @@
         "evidence": 3
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_festa_00",
@@ -19097,6 +19111,7 @@
         "evidence": 15
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_firenze_00",
@@ -19266,6 +19281,7 @@
         "evidence": 9
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_giornata_00",
@@ -19399,6 +19415,7 @@
         "evidence": 8
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_giornatabrutta_00",
@@ -19556,6 +19573,7 @@
         "evidence": 10
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_gonna_00",
@@ -19885,6 +19903,7 @@
         "evidence": 17
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_incontro_00",
@@ -20253,6 +20272,7 @@
         "evidence": 9
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_lavoro_00",
@@ -20384,6 +20404,7 @@
         "evidence": 15
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_materie_00",
@@ -20559,16 +20580,17 @@
         "evidence": 3
       },
       {
-        "prompt_es": "¿Quién es el abuelo de Pietro il Fatuo?",
+        "prompt_es": "¿Quién es el abuelo de Piero il Fatuo?",
         "options": [
           "Giovanni di Bicci",
           "Cosimo il Vecchio",
-          "Pietro il Gottoso"
+          "Piero il Gottoso"
         ],
         "answer": 2,
         "evidence": 8
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_medici_00",
@@ -20596,33 +20618,33 @@
       },
       {
         "id": "rd_medici_04",
-        "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Pietro il Gottoso.",
-        "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Pietro el Gotoso.",
-        "audio": "bdf0291bc978"
+        "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Piero il Gottoso.",
+        "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Piero el Gotoso.",
+        "audio": "84b17e7db5b5"
       },
       {
         "id": "rd_medici_05",
-        "it": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Pietro il Gottoso.",
-        "es": "Los nietos de Giovanni di Bicci son Pierfrancesco, Carlo, Giovanni y Pietro el Gotoso.",
-        "audio": "ec10ffbed96b"
+        "it": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Piero il Gottoso.",
+        "es": "Los nietos de Giovanni di Bicci son Pierfrancesco, Carlo, Giovanni y Piero el Gotoso.",
+        "audio": "03768ca1ca0c"
       },
       {
         "id": "rd_medici_06",
-        "it": "La zia di Lorenzo è Lucrezia Tornabuoni.",
-        "es": "La tía de Lorenzo es Lucrezia Tornabuoni.",
-        "audio": "c520b9097332"
+        "it": "La madre di Lorenzo il Magnifico è Lucrezia Tornabuoni.",
+        "es": "La madre de Lorenzo el Magnífico es Lucrezia Tornabuoni.",
+        "audio": "11446f186c32"
       },
       {
         "id": "rd_medici_07",
-        "it": "I nipoti di Giovanni delle Bande Nere sono Caterina e Alessandro.",
-        "es": "Los nietos de Giovanni delle Bande Nere son Caterina y Alessandro.",
-        "audio": "0d3321ac4197"
+        "it": "I nipoti di Cosimo il Vecchio sono Lorenzo e Giuliano.",
+        "es": "Los nietos de Cosimo el Viejo son Lorenzo y Giuliano.",
+        "audio": "bb86818baf51"
       },
       {
         "id": "rd_medici_08",
-        "it": "Il nonno di Pietro il Fatuo è Pietro il Gottoso; la nonna si chiama Lucrezia.",
-        "es": "El abuelo de Pietro el Fatuo es Pietro el Gotoso; la abuela se llama Lucrezia.",
-        "audio": "c5572a02dda1"
+        "it": "Il nonno di Piero il Fatuo è Piero il Gottoso; la nonna si chiama Lucrezia.",
+        "es": "El abuelo de Piero el Fatuo es Piero el Gotoso; la abuela se llama Lucrezia.",
+        "audio": "f8adc02c692e"
       },
       {
         "id": "rd_medici_09",
@@ -20638,9 +20660,9 @@
       },
       {
         "id": "rd_medici_11",
-        "it": "I genitori di Giuliano sono Pietro il Gottoso e Lucrezia.",
-        "es": "Los padres de Giuliano son Pietro el Gotoso y Lucrezia.",
-        "audio": "713127f5a22c"
+        "it": "I genitori di Giuliano sono Piero il Gottoso e Lucrezia.",
+        "es": "Los padres de Giuliano son Piero el Gotoso y Lucrezia.",
+        "audio": "f6f65ee77cb4"
       }
     ]
   },
@@ -21028,6 +21050,7 @@
         "evidence": 12
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_moda_00",
@@ -21376,6 +21399,7 @@
       }
     ],
     "exam": true,
+    "adapted": true,
     "table": {
       "head": [
         "",
@@ -21502,6 +21526,7 @@
         "evidence": 14
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_passatempi_00",
@@ -21655,6 +21680,7 @@
         "evidence": 7
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_pasticceria_00",
@@ -21676,9 +21702,9 @@
       },
       {
         "id": "rd_pasticceria_03",
-        "it": "Mattarella va dalla cassiera e domanda: «Possiamo sederci in quel tavolo lì?»",
-        "es": "Mattarella va donde la cajera y pregunta: «¿Podemos sentarnos en esa mesa de allá?»",
-        "audio": "0e163eea8987"
+        "it": "Mattarella va dalla cassiera e domanda: «Possiamo sederci a quel tavolo lì?»",
+        "es": "Mattarella se acerca a la cajera y pregunta: «¿Podemos sentarnos en esa mesa de allá?»",
+        "audio": "2dca655a9e4c"
       },
       {
         "id": "rd_pasticceria_04",
@@ -21903,6 +21929,7 @@
         "evidence": 17
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_poste_00",
@@ -22096,6 +22123,7 @@
         "evidence": 2
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_professore_00",
@@ -22324,6 +22352,7 @@
         "evidence": 4
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_regalo_00",
@@ -22431,6 +22460,7 @@
         "evidence": 25
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_ristorante_00",
@@ -22440,9 +22470,9 @@
       },
       {
         "id": "rd_ristorante_01",
-        "it": "Elena ha offerto di pagare il conto.",
-        "es": "Elena ofreció pagar la cuenta.",
-        "audio": "0cda082fc8f7"
+        "it": "Elena si è offerta di pagare il conto.",
+        "es": "Elena se ofreció a pagar la cuenta.",
+        "audio": "4b5a5eca7a94"
       },
       {
         "id": "rd_ristorante_02",
@@ -22707,6 +22737,7 @@
         "evidence": 4
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_ristorante2_00",
@@ -22810,6 +22841,7 @@
         "evidence": 18
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_routine_00",
@@ -22837,10 +22869,10 @@
       },
       {
         "id": "rd_routine_04",
-        "it": "Michelangelo, dov'è un negozio dove posso comprare uno spazzolino da denti? Shampoo, schiuma da barba e un rasoio?",
-        "es": "Michelangelo, ¿dónde hay una tienda donde pueda comprar un cepillo de dientes? ¿Champú, espuma de afeitar y una máquina de afeitar?",
+        "it": "Michelangelo, dove c'è un negozio per comprare uno spazzolino da denti, lo shampoo, la schiuma da barba e un rasoio?",
+        "es": "Michelangelo, ¿dónde hay una tienda para comprar un cepillo de dientes, champú, espuma de afeitar y una máquina de afeitar?",
         "speaker": "Tommaso",
-        "audio": "cf8674943ff3"
+        "audio": "64b718ecdfae"
       },
       {
         "id": "rd_routine_05",
@@ -22888,10 +22920,10 @@
       },
       {
         "id": "rd_routine_11",
-        "it": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per pulirmi bene.",
-        "es": "Yo también me despierto muy temprano y me gusta pasar un rato en el baño para limpiarme bien.",
+        "it": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per lavarmi bene.",
+        "es": "Yo también me despierto muy temprano y me gusta pasar un rato en el baño para lavarme bien.",
         "speaker": "Artemisia",
-        "audio": "3553c48c1645"
+        "audio": "cf2c6c3c0b9b"
       },
       {
         "id": "rd_routine_12",
@@ -23010,6 +23042,7 @@
         "evidence": 8
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_saluti_00",
@@ -23144,6 +23177,7 @@
         "evidence": 16
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_signoria_00",
@@ -23235,10 +23269,10 @@
       },
       {
         "id": "rd_signoria_13",
-        "it": "Sì, quello è il posto del vero David.",
-        "es": "Sí, ese es el lugar del David verdadero.",
+        "it": "Sì, quello era il posto del vero David.",
+        "es": "Sí, ese era el lugar del David verdadero.",
         "speaker": "Tommaso",
-        "audio": "eb12188667e6",
+        "audio": "3655fdf5ce58",
         "voice": 2
       },
       {
@@ -23475,10 +23509,10 @@
       },
       {
         "id": "rd_sms_esame_03",
-        "it": "Prendo l'autobus. Prendi tu il caffè per me?",
-        "es": "Tomo el autobús. ¿Me pides tú el café?",
+        "it": "Prendo l'autobus. Mi prendi un caffè?",
+        "es": "Tomo el autobús. ¿Me pides un café?",
         "speaker": "Paolo",
-        "audio": "b550af56b29e",
+        "audio": "7b4de3de1b9b",
         "voice": 2
       },
       {
@@ -23569,6 +23603,7 @@
         "evidence": 9
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_spese_00",
@@ -23620,9 +23655,9 @@
       },
       {
         "id": "rd_spese_08",
-        "it": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso locati nel centro della città ed è facile fare la spesa a piedi.",
+        "it": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso nel centro della città ed è facile fare la spesa a piedi.",
         "es": "Los precios son más altos que en el supermercado, pero las tiendas suelen estar en el centro de la ciudad y es fácil hacer las compras a pie.",
-        "audio": "f41915913a36"
+        "audio": "cd7abc9108c3"
       },
       {
         "id": "rd_spese_09",
@@ -23686,6 +23721,7 @@
         "evidence": 4
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_stasera_00",
@@ -23927,6 +23963,7 @@
         "evidence": 14
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_stemmi_00",
@@ -24000,10 +24037,10 @@
       },
       {
         "id": "rd_stemmi_10",
-        "it": "Questi stemmi rappresentano le squadre o arti di questi artigiani.",
+        "it": "Questi stemmi rappresentano le corporazioni o arti di questi artigiani.",
         "es": "Estos escudos representan los gremios o artes de estos artesanos.",
         "speaker": "Artemisia",
-        "audio": "ec985e7adf0d"
+        "audio": "8b9de22a2c4d"
       },
       {
         "id": "rd_stemmi_11",
@@ -24140,10 +24177,10 @@
       },
       {
         "id": "rd_telefono_04",
-        "it": "Può chiamare domani mattina?",
-        "es": "¿Puede llamar mañana en la mañana?",
+        "it": "Mi può richiamare domani mattina?",
+        "es": "¿Me puede devolver la llamada mañana en la mañana?",
         "speaker": "Cliente",
-        "audio": "77f315af8874",
+        "audio": "649054dd1439",
         "voice": 2
       },
       {
@@ -24163,10 +24200,10 @@
       },
       {
         "id": "rd_telefono_07",
-        "it": "Perfetto, signor Verdi. Il dottore chiama domani mattina.",
-        "es": "Perfecto, señor Verdi. El doctor llama mañana en la mañana.",
+        "it": "Perfetto, signor Verdi. Il dottore La richiama domani mattina.",
+        "es": "Perfecto, señor Verdi. El doctor le devuelve la llamada mañana en la mañana.",
         "speaker": "Segretaria",
-        "audio": "680e5fd47f01"
+        "audio": "ec7402252ff0"
       },
       {
         "id": "rd_telefono_08",
@@ -24239,6 +24276,7 @@
         "evidence": 13
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_tempolibero_00",
@@ -24322,10 +24360,10 @@
       },
       {
         "id": "rd_tempolibero_11",
-        "it": "Qualche volta facciamo una passeggiata in centro?",
+        "it": "Qualche volta facciamo una passeggiata in centro.",
         "es": "A veces damos un paseo por el centro.",
         "speaker": "Francesco",
-        "audio": "c1f12b9e4053"
+        "audio": "78bc6ef8ca05"
       },
       {
         "id": "rd_tempolibero_12",
@@ -24517,7 +24555,7 @@
       {
         "prompt_es": "¿Qué toma Madison de primero?",
         "options": [
-          "Ñoquis con choritos",
+          "Ñoquis con mejillones",
           "Espaguetis a la amatriciana",
           "Flores de calabacín"
         ],
@@ -24575,6 +24613,7 @@
         "evidence": 4
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_trattoria_00",
@@ -24593,10 +24632,10 @@
       },
       {
         "id": "rd_trattoria_02",
-        "it": "Per il primo prendo gli spaghetti all'amatriciana e per il secondo prendo l'ossobuco con gli spinaci al burro.",
+        "it": "Come primo prendo gli spaghetti all'amatriciana e come secondo prendo l'ossobuco con gli spinaci al burro.",
         "es": "De primero tomo los espaguetis a la amatriciana y de segundo el osobuco con espinacas a la mantequilla.",
         "speaker": "Madison",
-        "audio": "c6bb169ac2c8"
+        "audio": "d46f406477df"
       },
       {
         "id": "rd_trattoria_03",
@@ -24607,10 +24646,10 @@
       },
       {
         "id": "rd_trattoria_04",
-        "it": "Per il primo prendo gli gnocchi alle cozze e per il secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
-        "es": "De primero tomo ñoquis con choritos y de segundo la fritura mixta de mariscos. Para beber, una copa de vino blanco para mí y vino tinto para ella.",
+        "it": "Come primo prendo gli gnocchi alle cozze e come secondo prendo il fritto misto di mare. Da bere, un bicchiere di vino bianco per me e del vino rosso per lei.",
+        "es": "De primero tomo ñoquis con mejillones y de segundo la fritura mixta de mariscos. Para beber, una copa de vino blanco para mí y vino tinto para ella.",
         "speaker": "Tommaso",
-        "audio": "b3f2b61a583a",
+        "audio": "de6a11256193",
         "voice": 2
       },
       {
@@ -24665,10 +24704,10 @@
       },
       {
         "id": "rd_trattoria_12",
-        "it": "Oddio…chiedo il conto adesso.",
-        "es": "Ay, Dios… pido la cuenta ahora.",
+        "it": "Oddio… chiedo il conto adesso. Il conto, per favore!",
+        "es": "Ay, Dios… pido la cuenta ahora. ¡La cuenta, por favor!",
         "speaker": "Tommaso",
-        "audio": "e22743ca1280",
+        "audio": "a6bb5ff85c81",
         "voice": 2
       }
     ]
@@ -24748,6 +24787,7 @@
       }
     ],
     "exam": true,
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_valentina_00",
@@ -24899,6 +24939,7 @@
         "evidence": 14
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_viaggio_00",
@@ -24926,9 +24967,9 @@
       },
       {
         "id": "rd_viaggio_04",
-        "it": "Ho visto il Colosseo, il Vaticano, il Museo Vaticano e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
-        "es": "Vi el Coliseo, el Vaticano, el Museo Vaticano y la Capilla Sixtina, la Fontana de Trevi y muchas otras cosas.",
-        "audio": "1d111c9f39ec"
+        "it": "Ho visto il Colosseo, il Vaticano, i Musei Vaticani e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
+        "es": "Vi el Coliseo, el Vaticano, los Museos Vaticanos y la Capilla Sixtina, la Fontana de Trevi y muchas otras cosas.",
+        "audio": "1a72e271e209"
       },
       {
         "id": "rd_viaggio_05",
@@ -25092,6 +25133,7 @@
         "evidence": 16
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_viviamo_00",
@@ -25284,6 +25326,7 @@
         "evidence": 10
       }
     ],
+    "adapted": true,
     "sentences": [
       {
         "id": "rd_zaino_00",

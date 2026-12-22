@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/4-1-1-in-citta/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten las tablas de preposiciones y los vídeos.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten las tablas de preposiciones y los vídeos. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_albergo_00",
@@ -41,8 +41,8 @@
     },
     {
       "id": "rd_albergo_05",
-      "it": "Io vado in camera e mi riposo un po', a che ora ci vediamo dopo. Vieni qui?",
-      "es": "Yo voy a la habitación y descanso un rato; ¿a qué hora nos vemos después? ¿Vienes aquí?",
+      "it": "Io vado in camera e mi riposo un po'. A che ora ci vediamo dopo? Vieni qui?",
+      "es": "Yo voy a la habitación y descanso un rato. ¿A qué hora nos vemos después? ¿Vienes aquí?",
       "speaker": "Giuditta"
     },
     {

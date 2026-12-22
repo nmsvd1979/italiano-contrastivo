@@ -9,7 +9,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-al-ristorante/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las notas de vocabulario en inglés y se separaron los nombres de los hablantes; la introducción es narración, no diálogo.",
+  "adaptation": "Se quitaron las notas de vocabulario en inglés y se separaron los nombres de los hablantes; la introducción es narración, no diálogo. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_ristorante_00",
@@ -18,8 +18,8 @@
     },
     {
       "id": "rd_ristorante_01",
-      "it": "Elena ha offerto di pagare il conto.",
-      "es": "Elena ofreció pagar la cuenta."
+      "it": "Elena si è offerta di pagare il conto.",
+      "es": "Elena se ofreció a pagar la cuenta."
     },
     {
       "id": "rd_ristorante_02",

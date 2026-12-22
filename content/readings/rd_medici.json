@@ -9,7 +9,7 @@
     "url": "https://openbooks.library.umass.edu/tutt-a-tavola-vol-1/chapter/capitolo-4/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se tomó solo la descripción del árbol genealógico del capítulo 4; se quitaron las glosas en inglés y los ejercicios.",
+  "adaptation": "Se tomó solo la descripción del árbol genealógico del capítulo 4; se quitaron las glosas en inglés y los ejercicios. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "translation": "IA (Claude), sin revisar por un hablante nativo",
   "sentences": [
     {
@@ -34,28 +34,28 @@
     },
     {
       "id": "rd_medici_04",
-      "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Pietro il Gottoso.",
-      "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Pietro el Gotoso."
+      "it": "Gli zii di Giovanni il Popolano sono Carlo, Giovanni e Piero il Gottoso.",
+      "es": "Los tíos de Giovanni el Popular son Carlo, Giovanni y Piero el Gotoso."
     },
     {
       "id": "rd_medici_05",
-      "it": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Pietro il Gottoso.",
-      "es": "Los nietos de Giovanni di Bicci son Pierfrancesco, Carlo, Giovanni y Pietro el Gotoso."
+      "it": "I nipoti di Giovanni di Bicci sono Pierfrancesco, Carlo, Giovanni e Piero il Gottoso.",
+      "es": "Los nietos de Giovanni di Bicci son Pierfrancesco, Carlo, Giovanni y Piero el Gotoso."
     },
     {
       "id": "rd_medici_06",
-      "it": "La zia di Lorenzo è Lucrezia Tornabuoni.",
-      "es": "La tía de Lorenzo es Lucrezia Tornabuoni."
+      "it": "La madre di Lorenzo il Magnifico è Lucrezia Tornabuoni.",
+      "es": "La madre de Lorenzo el Magnífico es Lucrezia Tornabuoni."
     },
     {
       "id": "rd_medici_07",
-      "it": "I nipoti di Giovanni delle Bande Nere sono Caterina e Alessandro.",
-      "es": "Los nietos de Giovanni delle Bande Nere son Caterina y Alessandro."
+      "it": "I nipoti di Cosimo il Vecchio sono Lorenzo e Giuliano.",
+      "es": "Los nietos de Cosimo el Viejo son Lorenzo y Giuliano."
     },
     {
       "id": "rd_medici_08",
-      "it": "Il nonno di Pietro il Fatuo è Pietro il Gottoso; la nonna si chiama Lucrezia.",
-      "es": "El abuelo de Pietro el Fatuo es Pietro el Gotoso; la abuela se llama Lucrezia."
+      "it": "Il nonno di Piero il Fatuo è Piero il Gottoso; la nonna si chiama Lucrezia.",
+      "es": "El abuelo de Piero el Fatuo es Piero el Gotoso; la abuela se llama Lucrezia."
     },
     {
       "id": "rd_medici_09",
@@ -69,8 +69,8 @@
     },
     {
       "id": "rd_medici_11",
-      "it": "I genitori di Giuliano sono Pietro il Gottoso e Lucrezia.",
-      "es": "Los padres de Giuliano son Pietro el Gotoso y Lucrezia."
+      "it": "I genitori di Giuliano sono Piero il Gottoso e Lucrezia.",
+      "es": "Los padres de Giuliano son Piero el Gotoso y Lucrezia."
     }
   ],
   "questions": [
@@ -115,10 +115,10 @@
       "evidence": 3
     },
     {
-      "prompt_es": "¿Quién es el abuelo de Pietro il Fatuo?",
+      "prompt_es": "¿Quién es el abuelo de Piero il Fatuo?",
       "options": [
         "Cosimo il Vecchio",
-        "Pietro il Gottoso",
+        "Piero il Gottoso",
         "Giovanni di Bicci"
       ],
       "answer": 1,

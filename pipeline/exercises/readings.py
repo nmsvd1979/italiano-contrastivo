@@ -89,7 +89,8 @@ def tokens(text: str) -> list[str]:
 def build_reading_words(readings: list[dict]) -> dict[str, dict]:
     """Glosa y tamiz (parentesco con el español) de cada palabra que aparece en las lecturas. Clasificado por IA; falla si falta alguna."""
     src = json.loads(READING_WORDS.read_text(encoding="utf8"))
-    used = sorted({t for r in readings for s in r["sentences"] for t in tokens(s["it"])})
+    texts = lambda r: [s["it"] for s in r["sentences"]] + [c for row in [(r.get("table") or {}).get("head", []), *(r.get("table") or {}).get("rows", [])] for c in row]  # noqa: E731
+    used = sorted({t for r in readings for x in texts(r) for t in tokens(x)})
     missing = [t for t in used if t not in src]
     if missing:
         raise ValueError(f"Faltan {len(missing)} palabras de las lecturas en reading_words.json: {missing[:15]}")
@@ -153,6 +154,8 @@ def build_pack(src_dir: Path, pack_dir: Path) -> list[dict]:
             d["listen"] = True   # comprensión auditiva: se escucha sin ver el texto
         if r.get("authored"):
             d["authored"] = True   # escrito por la IA para esta app (no es de un libro): la interfaz lo declara
+        elif not r["adaptation"].startswith("Texto tal cual") or "Se corrigieron" in r["adaptation"]:
+            d["adapted"] = True   # recortado o corregido respecto del libro: la licencia pide decirlo
         if r.get("table"):
             d["table"] = r["table"]
         voices = voices_of(r["sentences"])

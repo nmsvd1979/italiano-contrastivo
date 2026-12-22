@@ -10,7 +10,7 @@
     "license": "CC BY 4.0",
     "chapter": "Unidad 5, «Lettura Culturale: Sognando le vacanze», págs. 84-85 (número de página impreso)"
   },
-  "adaptation": "Texto tal cual del libro. Se quitaron el rótulo «Ascolta», los números de página impresos y los caracteres invisibles de formato alrededor de «call center» y «Diabolik». Se conserva la forma «Patirò» del original, que es una errata del libro por «Partirò». Las oraciones están separadas según el punto final. Se corrigió una errata del libro: «Patirò» → «Partirò».",
+  "adaptation": "Texto tal cual del libro. Se quitaron el rótulo «Ascolta», los números de página impresos y los caracteres invisibles de formato alrededor de «call center» y «Diabolik». Se conserva la forma «Patirò» del original, que es una errata del libro por «Partirò». Las oraciones están separadas según el punto final. Se corrigió una errata del libro: «Patirò» → «Partirò». Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "lf_libro_palomar_vacanze_00",
@@ -19,7 +19,7 @@
     },
     {
       "id": "lf_libro_palomar_vacanze_01",
-      "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo la famiglia e il futuro.",
+      "it": "Noi italiani lavoriamo molte ore, e abbiamo le tipiche preoccupazioni riguardo alla famiglia e al futuro.",
       "es": "Los italianos trabajamos muchas horas y tenemos las preocupaciones típicas por la familia y el futuro."
     },
     {
@@ -119,7 +119,7 @@
     },
     {
       "id": "lf_libro_palomar_vacanze_21",
-      "it": "Faranno pure i fuochi d’artificio la sera del ferragosto.",
+      "it": "Faranno pure i fuochi d’artificio la sera di Ferragosto.",
       "es": "También habrá fuegos artificiales la noche del Ferragosto."
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "id": "lf_libro_palomar_vacanze_25",
-      "it": "La sindrome di rientro sarà brutale.",
+      "it": "La sindrome da rientro sarà brutale.",
       "es": "El síndrome de la vuelta será brutal."
     }
   ],
@@ -157,7 +157,7 @@
     {
       "prompt_es": "¿Adónde irá la narradora este verano?",
       "options": [
-        "A las Islas Eolias",
+        "A Cerdeña",
         "A Sicilia",
         "A Roma"
       ],

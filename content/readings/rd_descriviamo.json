@@ -9,7 +9,7 @@
     "url": "https://openbooks.library.umass.edu/tutt-a-tavola-vol-1/chapter/capitolo-2/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se tomaron solo las descripciones de personas del capítulo 2; se quitaron las glosas en inglés y los ejercicios.",
+  "adaptation": "Se tomaron solo las descripciones de personas del capítulo 2; se quitaron las glosas en inglés y los ejercicios. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "translation": "IA (Claude), sin revisar por un hablante nativo",
   "sentences": [
     {
@@ -104,8 +104,8 @@
     },
     {
       "id": "rd_descriviamo_18",
-      "it": "Martina è dell'Italia, quindi è italiana.",
-      "es": "Martina es de Italia, por eso es italiana."
+      "it": "Martina viene dall'Italia, quindi è italiana.",
+      "es": "Martina viene de Italia, por eso es italiana."
     }
   ],
   "questions": [

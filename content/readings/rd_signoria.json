@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/4-2-dove/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se unieron dos frases cortadas («Davanti al palazzo. C'è…»), se corrigió «somiglianza» a «somiglianze» y se omitió el final.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se unieron dos frases cortadas («Davanti al palazzo. C'è…»), se corrigió «somiglianza» a «somiglianze» y se omitió el final. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_signoria_00",
@@ -84,8 +84,8 @@
     },
     {
       "id": "rd_signoria_13",
-      "it": "Sì, quello è il posto del vero David.",
-      "es": "Sí, ese es el lugar del David verdadero.",
+      "it": "Sì, quello era il posto del vero David.",
+      "es": "Sí, ese era el lugar del David verdadero.",
       "speaker": "Tommaso"
     },
     {

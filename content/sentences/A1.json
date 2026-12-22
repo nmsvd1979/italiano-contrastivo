@@ -113,6 +113,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_NAZIONALITA"
+    ],
+    "es": "Tom apenas habla francés.",
+    "es_author": "IA (Claude)",
+    "id": "a_63a85c9c",
+    "it": "Tom parla appena il francese.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_NAZIONALITA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "La carnicería está cerrada los lunes.",
@@ -2075,20 +2097,21 @@
     "error_codes": [
       "ERR_VOC_TEMPO"
     ],
-    "es": "Tom no tiene clases el miércoles.",
-    "es_author": "saverius",
-    "es_source_id": "10451391",
+    "es": "Tom no tiene clases los miércoles.",
+    "es_author": "IA (Claude)",
     "id": "s_10451321",
     "it": "Tom non ha lezione il mercoledì.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "10451321",
     "tag_rules": {
       "ERR_VOC_TEMPO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -5427,28 +5450,6 @@
     "source_id": "1113189",
     "tag_rules": {},
     "translation_kind": "llm"
-  },
-  {
-    "author": "riccioberto",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_NAZIONALITA"
-    ],
-    "es": "Tom apenas puede hablar francés.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1469804",
-    "id": "s_1113206",
-    "it": "Tom parla francese appena.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1113206",
-    "tag_rules": {
-      "ERR_VOC_NAZIONALITA": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "riccioberto",
@@ -15780,29 +15781,6 @@
     "source_id": "13383681",
     "tag_rules": {
       "ERR_VOC_SCUOLA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_UFFICI"
-    ],
-    "es": "¿Dónde hay un cajero automático?",
-    "es_author": "IA (Claude)",
-    "id": "s_13383810",
-    "it": "Dov'è un Bancomat?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "13383810",
-    "tag_rules": {
-      "ERR_VOC_UFFICI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -60575,29 +60553,6 @@
     ],
     "es": "¿Hola? ¿Hay alguien?",
     "es_author": "IA (Claude)",
-    "id": "s_4387186",
-    "it": "Ciao? C'è nessuno?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4387186",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "¿Hola? ¿Hay alguien?",
-    "es_author": "IA (Claude)",
     "id": "s_4387187",
     "it": "Salve? C'è nessuno?",
     "license": "CC BY 2.0 FR",
@@ -70421,29 +70376,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CUCINA"
-    ],
-    "es": "¿Dónde hay un horno?",
-    "es_author": "IA (Claude)",
-    "id": "s_5492025",
-    "it": "Dov'è un forno?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5492025",
-    "tag_rules": {
-      "ERR_VOC_CUCINA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "dnnywld",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -76763,28 +76695,6 @@
     "source_id": "663079",
     "tag_rules": {
       "ERR_VOC_FAMILIA": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CLIMA"
-    ],
-    "es": "Hace calor aquí.",
-    "es_author": "Shishir",
-    "es_source_id": "610310",
-    "id": "s_663087",
-    "it": "C'è caldo qui.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "663087",
-    "tag_rules": {
-      "ERR_VOC_CLIMA": "capsule_calque"
     },
     "translation_kind": "direct"
   },

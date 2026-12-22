@@ -69,6 +69,9 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const writeIndex = writeAnswer && !hideTranslation ? reading.questions.reduce((last, x, i) => (x.evidence !== undefined && reading.sentences[x.evidence] ? i : last), -1) : -1;
   const toggle = (i: number) => setShown((s) => { const n = new Set(s); if (n.has(i)) n.delete(i); else n.add(i); return n; });
 
+  // Un documento (cartel, horario, formulario) no tiene frases que tocar: sus palabras que no se parecen al español se explican en una lista.
+  const tableWords = reading.table ? [...new Set([...reading.table.head, ...reading.table.rows.flat()].flatMap((c) => c.toLowerCase().match(/[a-zà-öø-ÿ]+/g) ?? []))].filter((w) => words[w] && (words[w].k !== "transparente" || words[w].ff)) : [];
+
   if (phase === "read") {
     return (
       <div>
@@ -79,7 +82,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
         )}
         <details className="how src">
           <summary>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · fuente y traducción (IA, sin revisar por un nativo)</summary>
-          <p><small>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · {reading.authored ? "Texto escrito por la IA (Claude) para esta app: no es de un libro ni lo revisó un nativo." : `${reading.source.book} (${reading.source.authors}), ${reading.source.license}.`}{hideTranslation ? "" : " Traducción al español: IA, sin revisar por un nativo."}</small></p>
+          <p><small>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · {reading.authored ? "Texto escrito por la IA (Claude) para esta app: no es de un libro ni lo revisó un nativo." : `${reading.source.book} (${reading.source.authors}), ${reading.source.license}.${reading.adapted ? " Texto adaptado: con recortes o correcciones menores." : ""}`}{hideTranslation ? "" : " Traducción al español: IA, sin revisar por un nativo."}</small></p>
         </details>
         {reading.table && (
           <div style={{ overflowX: "auto" }}>
@@ -88,6 +91,13 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               <tbody>{reading.table.rows.map((row, r) => <tr key={r}>{row.map((c, k) => (k === 0 ? <th key={k} scope="row">{c}</th> : <td key={k}>{c}</td>))}</tr>)}</tbody>
             </table>
           </div>
+        )}
+        {reading.table && !hideTranslation && tableWords.length > 0 && (
+          <details className="how">
+            <summary>Ver qué significan las palabras difíciles</summary>
+            <p>{tableWords.map((w, k) => <span key={w}>{k > 0 && " · "}<strong lang="it">{w}</strong>: {words[w].g}{words[w].n ? ` (${words[w].n})` : ""}</span>)}</p>
+            <p><small>Significados escritos por la IA, sin revisar por un nativo.</small></p>
+          </details>
         )}
         {!reading.table && <p className="listenbar">
           {playing === null

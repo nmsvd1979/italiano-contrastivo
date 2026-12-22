@@ -50,6 +50,7 @@ def test_cada_palabra_de_las_lecturas_tiene_glosa_y_tamiz(tmp_path):
     rs = readings.build_pack(SRC, tmp_path)
     words = json.loads((tmp_path / "reading_words.json").read_text(encoding="utf8"))
     used = {t for r in rs for s in r["sentences"] for t in readings.tokens(s["it"])}
+    used |= {t for r in rs if r.get("table") for row in [r["table"]["head"], *r["table"]["rows"]] for c in row for t in readings.tokens(c)}   # documentos: sus palabras también se explican
     assert used == set(words)
     for w, v in words.items():
         assert v["g"] and v["k"] in {"transparente", "regular", "opaca"}, w

@@ -60,6 +60,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "3dee2d2c11e1",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Tom apenas habla francés.",
+    "es_author": "IA (Claude)",
+    "id": "a_63a85c9c",
+    "it": "Tom parla appena il francese.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "def229709406",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -1170,14 +1182,13 @@
     "audio": "3bec02e6a88a",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Tom no tiene clases el miércoles.",
-    "es_author": "saverius",
-    "es_source_id": "10451391",
+    "es": "Tom no tiene clases los miércoles.",
+    "es_author": "IA (Claude)",
     "id": "s_10451321",
     "it": "Tom non ha lezione il mercoledì.",
     "license": "CC BY 2.0 FR",
     "source_id": "10451321",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -3028,22 +3039,6 @@
     "it": "È solo un sogno.",
     "license": "CC BY 2.0 FR",
     "source_id": "1110071",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Tom parla appena il francese."
-    ],
-    "audio": "a3c2ee974c3f",
-    "author": "riccioberto",
-    "cefr_estimate": "A1",
-    "es": "Tom apenas puede hablar francés.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1469804",
-    "id": "s_1113206",
-    "it": "Tom parla francese appena.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1113206",
     "translation_kind": "direct"
   },
   {
@@ -9186,21 +9181,6 @@
     "it": "Dov'è la gomma?",
     "license": "CC BY 2.0 FR",
     "source_id": "13383681",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Dove c'è un bancomat?"
-    ],
-    "audio": "7c4c6a73290d",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "¿Dónde hay un cajero automático?",
-    "es_author": "IA (Claude)",
-    "id": "s_13383810",
-    "it": "Dov'è un Bancomat?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "13383810",
     "translation_kind": "llm"
   },
   {
@@ -34140,21 +34120,6 @@
   },
   {
     "alt_ia": [
-      "Ciao? C'è qualcuno?"
-    ],
-    "audio": "946c9e80af62",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "¿Hola? ¿Hay alguien?",
-    "es_author": "IA (Claude)",
-    "id": "s_4387186",
-    "it": "Ciao? C'è nessuno?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4387186",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Ciao? C'è nessuno?",
       "Salve? C'è qualcuno?"
     ],
@@ -39615,21 +39580,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt_ia": [
-      "Dove c'è un forno?"
-    ],
-    "audio": "7654ff0d352e",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "¿Dónde hay un horno?",
-    "es_author": "IA (Claude)",
-    "id": "s_5492025",
-    "it": "Dov'è un forno?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "5492025",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "4fdd2de15e07",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -43185,22 +43135,6 @@
     "it": "Questo è mio fratello.",
     "license": "CC BY 2.0 FR",
     "source_id": "663079",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Qui fa caldo."
-    ],
-    "audio": "13f0e2669ae5",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hace calor aquí.",
-    "es_author": "Shishir",
-    "es_source_id": "610310",
-    "id": "s_663087",
-    "it": "C'è caldo qui.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "663087",
     "translation_kind": "direct"
   },
   {
@@ -54147,7 +54081,7 @@
     "audio": "d4657faccef8",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
-    "es": "¿Cuántas carteras tienes? Tengo dos.",
+    "es": "¿Cuántos bolsos tienes? Tengo dos.",
     "es_author": "IA (Claude)",
     "id": "a_d172c70a",
     "it": "Quante borse hai? Ne ho due.",
@@ -67911,6 +67845,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Lui sa parlare giapponese.",
+      "Lui sa parlare il giapponese."
+    ],
     "audio": "6034ad841eec",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80425,18 +80363,6 @@
     "translation_kind": "llm"
   },
   {
-    "audio": "14752b83185f",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Me encantaría ir contigo.",
-    "es_author": "IA (Claude)",
-    "id": "s_5592644",
-    "it": "Io sarei felice di andare con te.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "5592644",
-    "translation_kind": "llm"
-  },
-  {
     "alt_ia": [
       "Potresti passare un mese senza dire bugie?",
       "Potresti passare un mese senza mentire?"
@@ -81102,6 +81028,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Voi sapete parlare francese?",
+      "Voi sapete parlare il francese?"
+    ],
     "audio": "b9f5637a20ae",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -82573,14 +82503,13 @@
     "audio": "fe2227973a81",
     "author": "Cero",
     "cefr_estimate": "A2",
-    "es": "No he encontrado amigos.",
-    "es_author": "cueyayotl",
-    "es_source_id": "2879910",
+    "es": "No me encontré con amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_635727",
     "it": "Non ho incontrato amici.",
     "license": "CC BY 2.0 FR",
     "source_id": "635727",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "24f98606def1",

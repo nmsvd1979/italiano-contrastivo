@@ -100,3 +100,11 @@ Lecturas, español (regionalismos y concordancia):
 
 62. **Palabras regionales en el español**: «arriendo/arrienda» (doc_a2m10_annuncio, doc_annuncio), «bótala» y «aprieta el botón» (doc_a2m08_istruzioni), «liviano» (doc_a2m05_catalogo), «bocadillo» (lf_a2_treno), «donde los abuelos» (rd_infanzia). La regla del proyecto es español neutro.
 63. **Concordancia y gramática del español**: «Es mucho más barata» por un bolso (ls_a2m05_largo, frase 32); «¿Le puedo ayudar?» a una mujer (frase 0); «la tienda más conveniente» por «la más barata» (frase 29); «¿Quiénes había en el acuario?» (doc_a2m03_cronologia, pregunta 5); «algún bolso» por *qualche borsa* (ls_a2m05, frase 4); «al revés» por *capovolti* (ls_a2m08, frase 5); «Le agradecemos por la reserva» (doc_a2m09_email); minúscula tras el saludo de la carta (doc_a2m07_invito).
+
+## Revisión simulada A1–A2 (2026-12-22)
+
+Tres revisores IA y un verificador (`docs/revision-simulada-a1-a2-2026-12-22.md`; textos finales en `content/audits/2026-12-22-revision-simulada.json`). Nada fue confirmado por un hablante nativo.
+
+- **Resueltas por esa revisión:** 38, 47, 57, 58 (en parte: sigue mezclando cine y bicicleta), 60 y la segunda mitad de la 54. Se retiraron 6 frases poco naturales (`content/audits/2026-12-22-revision-simulada-frases.json`).
+- **«Mi sono slogata il collo mentre dormivo» (s_2457609)**: el verificador no pudo decidir si *slogarsi il collo* es natural o si lo normal es *mi è venuto il torcicollo*. Se dejó.
+- **«Il mio zaino non ha nessuna tasca» (rd_a2m05_a, frase 7)**: réplica nueva, escrita para que el diálogo tenga sentido; ningún revisor la vio todavía.

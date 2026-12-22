@@ -9,7 +9,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-un-incontro-parte-2/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_tempolibero_00",
@@ -78,7 +78,7 @@
     },
     {
       "id": "rd_tempolibero_11",
-      "it": "Qualche volta facciamo una passeggiata in centro?",
+      "it": "Qualche volta facciamo una passeggiata in centro.",
       "es": "A veces damos un paseo por el centro.",
       "speaker": "Francesco"
     },

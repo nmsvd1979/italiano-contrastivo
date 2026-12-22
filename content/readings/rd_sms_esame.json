@@ -32,8 +32,8 @@
     },
     {
       "id": "rd_sms_esame_03",
-      "it": "Prendo l'autobus. Prendi tu il caffè per me?",
-      "es": "Tomo el autobús. ¿Me pides tú el café?",
+      "it": "Prendo l'autobus. Mi prendi un caffè?",
+      "es": "Tomo el autobús. ¿Me pides un café?",
       "speaker": "Paolo"
     },
     {

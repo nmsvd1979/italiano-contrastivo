@@ -4427,14 +4427,14 @@
     "error_codes": [
       "ERR_CLITIC_NE"
     ],
-    "es": "¿Cuántas carteras tienes? Tengo dos.",
+    "es": "¿Cuántos bolsos tienes? Tengo dos.",
     "es_author": "IA (Claude)",
     "id": "a_d172c70a",
     "it": "Quante borse hai? Ne ho due.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "qa_flags": [
-      "llm",
-      "authored"
+      "authored",
+      "llm"
     ],
     "review_status": "validated",
     "source": "authored",
@@ -50937,29 +50937,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_CONDIZIONALE_PERSONA"
-    ],
-    "es": "Me encantaría ir contigo.",
-    "es_author": "IA (Claude)",
-    "id": "s_5592644",
-    "it": "Io sarei felice di andare con te.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5592644",
-    "tag_rules": {
-      "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "dnnywld",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -54624,20 +54601,21 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "No he encontrado amigos.",
-    "es_author": "cueyayotl",
-    "es_source_id": "2879910",
+    "es": "No me encontré con amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_635727",
     "it": "Non ho incontrato amici.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "635727",
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "bruno_b",

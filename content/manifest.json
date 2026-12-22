@@ -17,10 +17,10 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 4626,
+    "Guybrush88": 4621,
     "Hachiko": 1,
     "Heracleum": 45,
-    "IA (Claude)": 259,
+    "IA (Claude)": 260,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -138,7 +138,7 @@
     "rado": 81,
     "radu107": 1,
     "remod": 6,
-    "riccioberto": 201,
+    "riccioberto": 200,
     "rul": 4,
     "samir_t": 1,
     "saverius": 3,
@@ -179,7 +179,7 @@
     "ERR_COLLOCATION_CALQUE": 68,
     "ERR_COMPARATIVE_DI": 57,
     "ERR_COMPARATIVO_IRREG": 45,
-    "ERR_CONDIZIONALE_PERSONA": 43,
+    "ERR_CONDIZIONALE_PERSONA": 42,
     "ERR_CONGIUNTIVO_CONCESSIVE": 15,
     "ERR_CONGIUNTIVO_IMPERSONAL": 3,
     "ERR_CONGIUNTIVO_OPINION": 22,
@@ -268,12 +268,12 @@
     "ERR_VOC_CASA": 33,
     "ERR_VOC_CIBO": 37,
     "ERR_VOC_CITTA": 33,
-    "ERR_VOC_CLIMA": 38,
+    "ERR_VOC_CLIMA": 37,
     "ERR_VOC_COLORI": 33,
     "ERR_VOC_COMUNICAZIONE": 33,
     "ERR_VOC_CONNETTIVI": 33,
     "ERR_VOC_CORPO": 34,
-    "ERR_VOC_CUCINA": 40,
+    "ERR_VOC_CUCINA": 39,
     "ERR_VOC_CULTURA": 49,
     "ERR_VOC_DENARO": 54,
     "ERR_VOC_DIMOSTRATIVI": 39,
@@ -297,14 +297,14 @@
     "ERR_VOC_PREPOSIZIONI": 69,
     "ERR_VOC_QUANTITA": 50,
     "ERR_VOC_SALUTE": 32,
-    "ERR_VOC_SALUTI": 44,
+    "ERR_VOC_SALUTI": 43,
     "ERR_VOC_SCIENZA": 73,
     "ERR_VOC_SCUOLA": 37,
     "ERR_VOC_SERVIZI": 39,
     "ERR_VOC_TEMPO": 84,
     "ERR_VOC_TEMPOLIBERO": 31,
     "ERR_VOC_TRASPORTI": 35,
-    "ERR_VOC_UFFICI": 50,
+    "ERR_VOC_UFFICI": 49,
     "ERR_VOC_VIAGGIO": 59,
     "ERR_VOC_VORREI": 84,
     "ERR_Z_AFFRICATE": 23
@@ -372,17 +372,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3973,
-    "A2": 2853,
+    "A1": 3969,
+    "A2": 2852,
     "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7007,
+    "llm-audit": 7002,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2904,
-    "llm": 4129
+    "direct": 2900,
+    "llm": 4128
   }
 }

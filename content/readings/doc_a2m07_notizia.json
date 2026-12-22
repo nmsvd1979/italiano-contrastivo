@@ -78,7 +78,7 @@
   {
    "prompt_es": "¿Qué hizo Anna?",
    "options": [
-    "Preparó veinte tortas",
+    "Preparó veinte pasteles",
     "Tocó música",
     "Compró libros"
    ],
@@ -86,7 +86,7 @@
    "evidence": 5
   },
   {
-   "prompt_es": "¿Cuánto costaba una torta?",
+   "prompt_es": "¿Cuánto costaba una porción de pastel?",
    "options": [
     "Un euro",
     "Diez euros",

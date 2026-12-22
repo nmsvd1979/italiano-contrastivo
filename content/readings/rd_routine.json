@@ -9,7 +9,7 @@
     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/3-1-il-quotidiano-e-la-routine/",
     "license": "CC BY-NC 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten algunas líneas intermedias.",
+  "adaptation": "Se quitaron las glosas en inglés y se separaron los hablantes. Se omiten algunas líneas intermedias. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "sentences": [
     {
       "id": "rd_routine_00",
@@ -33,8 +33,8 @@
     },
     {
       "id": "rd_routine_04",
-      "it": "Michelangelo, dov'è un negozio dove posso comprare uno spazzolino da denti? Shampoo, schiuma da barba e un rasoio?",
-      "es": "Michelangelo, ¿dónde hay una tienda donde pueda comprar un cepillo de dientes? ¿Champú, espuma de afeitar y una máquina de afeitar?",
+      "it": "Michelangelo, dove c'è un negozio per comprare uno spazzolino da denti, lo shampoo, la schiuma da barba e un rasoio?",
+      "es": "Michelangelo, ¿dónde hay una tienda para comprar un cepillo de dientes, champú, espuma de afeitar y una máquina de afeitar?",
       "speaker": "Tommaso"
     },
     {
@@ -75,8 +75,8 @@
     },
     {
       "id": "rd_routine_11",
-      "it": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per pulirmi bene.",
-      "es": "Yo también me despierto muy temprano y me gusta pasar un rato en el baño para limpiarme bien.",
+      "it": "Anch'io mi sveglio molto presto e amo passare un po' di tempo in bagno per lavarmi bene.",
+      "es": "Yo también me despierto muy temprano y me gusta pasar un rato en el baño para lavarme bien.",
       "speaker": "Artemisia"
     },
     {

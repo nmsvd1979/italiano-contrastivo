@@ -51,14 +51,14 @@
   },
   {
    "id": "rd_a2m09_d_06",
-   "it": "Sono troppi. Mi porta in stazione, per favore?",
-   "es": "Es demasiado. ¿Me lleva a la estación, por favor?",
+   "it": "Sono troppi. Lei è tassista? Mi porta in stazione, per favore?",
+   "es": "Es demasiado. ¿Usted es taxista? ¿Me lleva a la estación, por favor?",
    "speaker": "Marco"
   },
   {
    "id": "rd_a2m09_d_07",
-   "it": "Certo, io sono tassista. Salga!",
-   "es": "Claro, yo soy taxista. ¡Suba!",
+   "it": "Certo, salga!",
+   "es": "Claro, ¡suba!",
    "speaker": "Paolo"
   },
   {

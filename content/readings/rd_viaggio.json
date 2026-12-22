@@ -9,7 +9,7 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/lettura-il-mio-viaggio/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y los números de nota; «Giugno» se escribe «giugno». El texto usa passato prossimo con avere y con essere.",
+  "adaptation": "Se quitaron las glosas en inglés y los números de nota; «Giugno» se escribe «giugno». El texto usa passato prossimo con avere y con essere. Se corrigieron erratas o formas poco naturales del original (2026-12-22).",
   "translation": "IA (Claude), sin revisar por un hablante nativo",
   "sentences": [
     {
@@ -34,8 +34,8 @@
     },
     {
       "id": "rd_viaggio_04",
-      "it": "Ho visto il Colosseo, il Vaticano, il Museo Vaticano e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
-      "es": "Vi el Coliseo, el Vaticano, el Museo Vaticano y la Capilla Sixtina, la Fontana de Trevi y muchas otras cosas."
+      "it": "Ho visto il Colosseo, il Vaticano, i Musei Vaticani e la Cappella Sistina, la Fontana di Trevi e molte altre cose.",
+      "es": "Vi el Coliseo, el Vaticano, los Museos Vaticanos y la Capilla Sixtina, la Fontana de Trevi y muchas otras cosas."
     },
     {
       "id": "rd_viaggio_05",
