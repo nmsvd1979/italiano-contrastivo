@@ -12182,6 +12182,209 @@
     ]
   },
   {
+    "id": "rd_a2m03_c",
+    "title": "Cosa ti è successo?",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Por qué perdió Luca el tren?",
+        "options": [
+          "Olvidó el boleto",
+          "Había huelga",
+          "No sonó el despertador"
+        ],
+        "answer": 2,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué le dijo su hermano?",
+        "options": [
+          "Que lo esperara",
+          "Que tomara el autobús",
+          "Que volviera a casa"
+        ],
+        "answer": 1,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿Qué hizo Luca al final?",
+        "options": [
+          "No viajó",
+          "Tomó otro tren a las once",
+          "Tomó el autobús"
+        ],
+        "answer": 1,
+        "evidence": 9
+      },
+      {
+        "prompt_es": "¿Cómo era el segundo tren?",
+        "options": [
+          "Barato y rápido",
+          "Caro pero rápido",
+          "Caro y lento"
+        ],
+        "answer": 0,
+        "evidence": 11
+      },
+      {
+        "prompt_es": "¿Llegó a tiempo a la fiesta?",
+        "options": [
+          "No fue a la fiesta",
+          "No, llegó al día siguiente",
+          "Sí"
+        ],
+        "answer": 2,
+        "evidence": 13
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m03_c_00",
+        "it": "Ciao Luca! Allora, com'è andato il viaggio?",
+        "es": "¡Hola, Luca! Entonces, ¿cómo te fue en el viaje?",
+        "speaker": "Anna",
+        "audio": "bfa0405dc0c4"
+      },
+      {
+        "id": "rd_a2m03_c_01",
+        "it": "Male! Ho perso il treno per Roma.",
+        "es": "¡Mal! Perdí el tren a Roma.",
+        "speaker": "Luca",
+        "audio": "86f2b7c9aefb",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_02",
+        "it": "Che sfortuna! E perché?",
+        "es": "¡Qué mala suerte! ¿Y por qué?",
+        "speaker": "Anna",
+        "audio": "fc3dbdc0a8e3"
+      },
+      {
+        "id": "rd_a2m03_c_03",
+        "it": "Mi sono svegliato alle nove: infatti la sveglia non ha suonato.",
+        "es": "Me desperté a las nueve: de hecho, el despertador no sonó.",
+        "speaker": "Luca",
+        "audio": "63f54f0c32a4",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_04",
+        "it": "E in stazione cosa ti hanno detto?",
+        "es": "¿Y en la estación qué te dijeron?",
+        "speaker": "Anna",
+        "audio": "8dad02a5b297"
+      },
+      {
+        "id": "rd_a2m03_c_05",
+        "it": "L'impiegato mi ha detto: «Il treno è già partito».",
+        "es": "El empleado me dijo: «El tren ya salió».",
+        "speaker": "Luca",
+        "audio": "76afa06f670c",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_06",
+        "it": "E allora cosa hai fatto?",
+        "es": "¿Y entonces qué hiciste?",
+        "speaker": "Anna",
+        "audio": "37efbf2838f1"
+      },
+      {
+        "id": "rd_a2m03_c_07",
+        "it": "Ho chiamato mio fratello. Mi ha detto: «Prendi l'autobus!»",
+        "es": "Llamé a mi hermano. Me dijo: «¡Toma el autobús!»",
+        "speaker": "Luca",
+        "audio": "894da72f3cac",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_08",
+        "it": "E hai preso l'autobus?",
+        "es": "¿Y tomaste el autobús?",
+        "speaker": "Anna",
+        "audio": "a473b56298bc"
+      },
+      {
+        "id": "rd_a2m03_c_09",
+        "it": "No. Invece ho trovato un altro treno alle undici.",
+        "es": "No. En cambio, encontré otro tren a las once.",
+        "speaker": "Luca",
+        "audio": "67bd1a1a3fab",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_10",
+        "it": "Che fortuna! Costava molto?",
+        "es": "¡Qué suerte! ¿Costaba mucho?",
+        "speaker": "Anna",
+        "audio": "60dd9604ef22"
+      },
+      {
+        "id": "rd_a2m03_c_11",
+        "it": "No. Non solo costava poco, ma era anche veloce.",
+        "es": "No. No solo costaba poco, sino que además era rápido.",
+        "speaker": "Luca",
+        "audio": "f94a8a75504d",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_12",
+        "it": "Allora sei arrivato in tempo per la festa?",
+        "es": "Entonces, ¿llegaste a tiempo a la fiesta?",
+        "speaker": "Anna",
+        "audio": "e574bfd12325"
+      },
+      {
+        "id": "rd_a2m03_c_13",
+        "it": "Sì! Paola mi ha detto: «Che bello, sei venuto!»",
+        "es": "¡Sí! Paola me dijo: «¡Qué bueno, viniste!»",
+        "speaker": "Luca",
+        "audio": "f2ce607e5ca2",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_14",
+        "it": "Che bella storia! Quindi alla fine è andato tutto bene.",
+        "es": "¡Qué buena historia! Así que al final todo salió bien.",
+        "speaker": "Anna",
+        "audio": "ba54779f0d61"
+      },
+      {
+        "id": "rd_a2m03_c_15",
+        "it": "Infatti. Mia madre mi ha detto: «Metti due sveglie!»",
+        "es": "Así es. Mi madre me dijo: «¡Pon dos despertadores!»",
+        "speaker": "Luca",
+        "audio": "082bbbd00044",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m03_c_16",
+        "it": "Allora, cosa hai risposto a Paola?",
+        "es": "Entonces, ¿qué le respondiste a Paola?",
+        "speaker": "Anna",
+        "audio": "5914e265ab24"
+      },
+      {
+        "id": "rd_a2m03_c_17",
+        "it": "Ho risposto: «Grazie, sono contento di essere qui!»",
+        "es": "Respondí: «¡Gracias, estoy contento de estar aquí!»",
+        "speaker": "Luca",
+        "audio": "a817e564c2f4",
+        "voice": 2
+      }
+    ]
+  },
+  {
     "id": "rd_a2m04_a",
     "title": "Dov'è il mio libro? L'hai visto?",
     "level": "A2",
@@ -15978,6 +16181,179 @@
         "es": "Puedo empezar el primero de marzo.",
         "speaker": "Candidato",
         "audio": "47d8d126d096",
+        "voice": 2
+      }
+    ]
+  },
+  {
+    "id": "rd_a2m10_e",
+    "title": "Cosa ha detto il dottore?",
+    "level": "A2",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué dice el médico que debe hacer Paolo?",
+        "options": [
+          "Trabajar desde casa",
+          "Tomar antibióticos",
+          "Descansar una semana"
+        ],
+        "answer": 2,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Puede trabajar desde casa?",
+        "options": [
+          "Solo por la mañana",
+          "Sí",
+          "No, no debe trabajar"
+        ],
+        "answer": 2,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Qué respondió su jefe?",
+        "options": [
+          "Que lo llamará mañana",
+          "Que debe ir a la oficina",
+          "Que no hay problema"
+        ],
+        "answer": 2,
+        "evidence": 9
+      },
+      {
+        "prompt_es": "¿Qué le ofrece Marta?",
+        "options": [
+          "Una pastilla",
+          "Un té",
+          "Un café"
+        ],
+        "answer": 1,
+        "evidence": 10
+      },
+      {
+        "prompt_es": "¿Qué le dirá Marta a Luca?",
+        "options": [
+          "Que Paolo lo va a llamar",
+          "Que Paolo no va esta noche",
+          "Que Paolo ya está bien"
+        ],
+        "answer": 1,
+        "evidence": 12
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2m10_e_00",
+        "it": "Ciao Paolo, come stai oggi?",
+        "es": "Hola, Paolo, ¿cómo estás hoy?",
+        "speaker": "Marta",
+        "audio": "199ff74aa15a"
+      },
+      {
+        "id": "rd_a2m10_e_01",
+        "it": "Così così. Sono andato dal dottore stamattina.",
+        "es": "Más o menos. Fui al médico esta mañana.",
+        "speaker": "Paolo",
+        "audio": "57283e97be17",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_02",
+        "it": "E cosa ha detto?",
+        "es": "¿Y qué dijo?",
+        "speaker": "Marta",
+        "audio": "8d3372da3628"
+      },
+      {
+        "id": "rd_a2m10_e_03",
+        "it": "Dice che devo riposare per una settimana.",
+        "es": "Dice que tengo que descansar una semana.",
+        "speaker": "Paolo",
+        "audio": "191a07de2a61",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_04",
+        "it": "Ha detto che puoi lavorare da casa?",
+        "es": "¿Dijo que puedes trabajar desde casa?",
+        "speaker": "Marta",
+        "audio": "dc7766d425db"
+      },
+      {
+        "id": "rd_a2m10_e_05",
+        "it": "No. Ha detto che non devo lavorare.",
+        "es": "No. Dijo que no debo trabajar.",
+        "speaker": "Paolo",
+        "audio": "429698aa165d",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_06",
+        "it": "Lo so che per te è difficile.",
+        "es": "Ya sé que para ti es difícil.",
+        "speaker": "Marta",
+        "audio": "41f68c7b4568"
+      },
+      {
+        "id": "rd_a2m10_e_07",
+        "it": "Sì, ma so che ha ragione.",
+        "es": "Sí, pero sé que tiene razón.",
+        "speaker": "Paolo",
+        "audio": "c41b3f90bce4",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_08",
+        "it": "Il tuo capo sa che sei malato?",
+        "es": "¿Tu jefe sabe que estás enfermo?",
+        "speaker": "Marta",
+        "audio": "2711778754b9"
+      },
+      {
+        "id": "rd_a2m10_e_09",
+        "it": "Sì. Mi ha risposto che non c'è problema.",
+        "es": "Sí. Me respondió que no hay problema.",
+        "speaker": "Paolo",
+        "audio": "5eb15a1666ca",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_10",
+        "it": "Vedo che sei stanco. Vuoi un tè?",
+        "es": "Veo que estás cansado. ¿Quieres un té?",
+        "speaker": "Marta",
+        "audio": "9cd30521d041"
+      },
+      {
+        "id": "rd_a2m10_e_11",
+        "it": "Volentieri. Sento che la febbre non è ancora passata.",
+        "es": "Con gusto. Siento que la fiebre todavía no ha pasado.",
+        "speaker": "Paolo",
+        "audio": "3890457cb72c",
+        "voice": 2
+      },
+      {
+        "id": "rd_a2m10_e_12",
+        "it": "Allora dico a Luca che stasera non vieni. Devi dormire!",
+        "es": "Entonces le digo a Luca que esta noche no vienes. ¡Tienes que dormir!",
+        "speaker": "Marta",
+        "audio": "480200492bed"
+      },
+      {
+        "id": "rd_a2m10_e_13",
+        "it": "Grazie. È vero che ho bisogno di dormire.",
+        "es": "Gracias. Es verdad que necesito dormir.",
+        "speaker": "Paolo",
+        "audio": "eb280a0b1835",
         "voice": 2
       }
     ]

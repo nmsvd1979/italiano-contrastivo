@@ -1385,6 +1385,10 @@
 "g": "entendido; ho capito = entendí, ya entiendo (es pasado)",
 "k": "opaca"
 },
+"capo": {
+"g": "jefe",
+"k": "opaca"
+},
 "capovolti": {
 "g": "al revés / boca abajo",
 "k": "opaca"
@@ -3837,6 +3841,10 @@
 "g": "compromiso, cosa que hacer",
 "k": "opaca"
 },
+"impiegato": {
+"g": "empleado",
+"k": "opaca"
+},
 "importante": {
 "g": "importante",
 "k": "transparente"
@@ -4486,6 +4494,10 @@
 "mal": {
 "g": "dolor (mal di…)",
 "k": "transparente"
+},
+"malato": {
+"g": "enfermo",
+"k": "opaca"
 },
 "male": {
 "g": "mal / dolor",
@@ -5627,6 +5639,10 @@
 "g": "partido (de fútbol)",
 "k": "opaca"
 },
+"partito": {
+"g": "salido (è partito: salió)",
+"k": "opaca"
+},
 "parto": {
 "g": "salgo",
 "k": "opaca"
@@ -5650,6 +5666,10 @@
 },
 "passare": {
 "g": "pasar",
+"k": "transparente"
+},
+"passata": {
+"g": "pasada (è passata: pasó)",
 "k": "transparente"
 },
 "passatempi": {
@@ -7461,6 +7481,10 @@
 "g": "desfile",
 "k": "opaca"
 },
+"sfortuna": {
+"g": "mala suerte",
+"k": "opaca"
+},
 "shampoo": {
 "g": "champú",
 "k": "transparente"
@@ -8081,12 +8105,20 @@
 "g": "suecos",
 "k": "opaca"
 },
+"sveglia": {
+"g": "despertador",
+"k": "opaca"
+},
 "svegliato": {
 "g": "despertado / desperté",
 "k": "opaca"
 },
 "svegliavo": {
 "g": "despertaba",
+"k": "opaca"
+},
+"sveglie": {
+"g": "despertadores",
 "k": "opaca"
 },
 "sveglieremo": {
@@ -8822,6 +8854,10 @@
 "venuti": {
 "g": "venidos, llegados",
 "k": "opaca"
+},
+"venuto": {
+"g": "venido (sei venuto: viniste)",
+"k": "transparente"
 },
 "verde": {
 "g": "verde",

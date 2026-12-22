@@ -680,6 +680,30 @@
     "u96"
    ],
    "goal_es": "Pide un certificado de residencia, pregunta qué hace falta, dónde se compra el timbre y cuánto tarda."
+  },
+  {
+   "id": "rp_a2m03_c",
+   "title": "¿Qué te pasó?",
+   "function_es": "Contar una anécdota y reaccionar",
+   "reading": "rd_a2m03_c",
+   "from": 0,
+   "to": 17,
+   "after": [
+    "u84"
+   ],
+   "goal_es": "Contar por qué perdiste el tren, repetir lo que te dijeron («Mi ha detto: …»), unir las ideas con infatti, invece y non solo… ma anche, y reaccionar con Che sfortuna! y Che fortuna!"
+  },
+  {
+   "id": "rp_a2m10_e",
+   "title": "Lo que dijo el médico",
+   "function_es": "Contar lo que alguien dijo y lo que sabes",
+   "reading": "rd_a2m10_e",
+   "from": 0,
+   "to": 13,
+   "after": [
+    "u114"
+   ],
+   "goal_es": "Contarle a una amiga lo que dijo el médico (dice che…, ha detto che…) y decir lo que sabes o notas (so che…, vedo che…, è vero che…)."
   }
  ],
  "tasks": [

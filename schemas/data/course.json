@@ -579,7 +579,8 @@
       "entry_reading": "rd_eurochocolate",
       "roleplays": [
         "rp_a2m03_a",
-        "rp_a2m03_b"
+        "rp_a2m03_b",
+        "rp_a2m03_c"
       ],
       "tasks": [
         "ht_a2m03"
@@ -894,7 +895,8 @@
         "rp_a2m10_a",
         "rp_a2m10_b",
         "rp_a2m10_c",
-        "rp_a2m10_d"
+        "rp_a2m10_d",
+        "rp_a2m10_e"
       ],
       "tasks": [
         "ht_a2m10"

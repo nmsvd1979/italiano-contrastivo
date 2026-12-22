@@ -1,0 +1,57 @@
+{
+  "rd_a2m03_c": {
+    "ok": false,
+    "problemas": [
+      {
+        "donde": "frase 3",
+        "problema": "«infatti» está mal empleado. Introduce una prueba o una explicación de lo que se acaba de decir, no su consecuencia. Levantarse a las nueve es la consecuencia de que no sonara el despertador, así que un nativo diría «così» o «quindi». Además, lo relevante es despertarse, no levantarse. La traducción repite el mismo problema con «De hecho».",
+        "correccion": "IT: «Mi sono svegliato alle nove: infatti la sveglia non ha suonato.» (infatti = explicación/prueba). ES: «Me desperté a las nueve: es que el despertador no sonó.» Si se prefiere mantener el orden: «La sveglia non ha suonato, così mi sono svegliato alle nove.» / «El despertador no sonó, así que me desperté a las nueve.» (en ese caso se pierde una de las dos apariciones de infatti; queda la de la frase 15). La pregunta 1 sigue funcionando con evidence 3."
+      },
+      {
+        "donde": "frase 5",
+        "problema": "Puntuación del discurso directo. En español (norma de la RAE) el punto va siempre detrás de las comillas de cierre. En italiano lo más habitual también es ponerlo fuera, y así el texto queda coherente con la frase 13.",
+        "correccion": "IT: «L'impiegato mi ha detto: «Il treno è già partito».» → L'impiegato mi ha detto: «Il treno è già partito». ES: El empleado me dijo: «El tren ya salió»."
+      },
+      {
+        "donde": "frase 13",
+        "problema": "«Che bello, sei qui!» se entiende, pero suena poco natural como saludo a quien acaba de llegar. Un nativo diría «sei venuto!» o «che bello vederti!».",
+        "correccion": "IT: Paola mi ha detto: «Che bello, sei venuto!» ES: Paola me dijo: «¡Qué bueno, viniste!»"
+      },
+      {
+        "donde": "frase 14 (español)",
+        "problema": "«¡Qué linda historia!»: «linda» es regional (Cono Sur y otras zonas). No es español neutro.",
+        "correccion": "ES: «¡Qué buena historia! Así que al final todo salió bien.»"
+      },
+      {
+        "donde": "frase 0 (español)",
+        "problema": "Falta la coma del vocativo.",
+        "correccion": "ES: «¡Hola, Luca! Entonces, ¿cómo te fue en el viaje?» (también vale «Y bien, ¿cómo te fue en el viaje?»)"
+      }
+    ]
+  },
+  "rd_a2m10_e": {
+    "ok": false,
+    "problemas": [
+      {
+        "donde": "frase 11",
+        "problema": "«Sento che ho ancora un po' di febbre» suena forzado. Cuando el sujeto es el mismo, el italiano prefiere «sento di avere» o, en lo coloquial, «mi sa che ho». Para practicar «sento che» + indicativo conviene que la subordinada tenga otro sujeto.",
+        "correccion": "IT: «Volentieri. Sento che la febbre non è ancora passata.» ES: «Con gusto. Siento que la fiebre todavía no se me pasa.»"
+      },
+      {
+        "donde": "frase 13",
+        "problema": "Un «È vero che…» suelto, sin «ma» y sin una afirmación previa a la que responda, suena forzado. En boca de un nativo, «è vero che» introduce sobre todo una concesión que sigue con «ma».",
+        "correccion": "IT: «Grazie. È vero che ho bisogno di dormire, ma mi dispiace non vedere Luca.» ES: «Gracias. Es verdad que necesito dormir, pero lamento no ver a Luca.»"
+      },
+      {
+        "donde": "frase 6 (español)",
+        "problema": "«Lo so che» lleva un «lo» enfático coloquial. Está bien en italiano, pero «Sé que» pierde ese matiz.",
+        "correccion": "ES: «Ya sé que para ti es difícil.»"
+      },
+      {
+        "donde": "frase 0 (español)",
+        "problema": "Falta la coma del vocativo.",
+        "correccion": "ES: «Hola, Paolo, ¿cómo estás hoy?»"
+      }
+    ]
+  }
+}

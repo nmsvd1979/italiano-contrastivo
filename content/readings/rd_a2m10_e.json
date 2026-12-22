@@ -1,0 +1,153 @@
+{
+ "id": "rd_a2m10_e",
+ "title": "Cosa ha detto il dottore?",
+ "level": "A2",
+ "kind": "dialogo",
+ "authored": true,
+ "source": {
+  "book": "Texto escrito por la IA (Claude) para esta app",
+  "authors": "Claude (IA), a pedido del usuario",
+  "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+  "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+ },
+ "adaptation": "Diálogo propio de A2 para contar lo que alguien dijo o lo que uno sabe con «che» + indicativo (dice che, ha detto che, so che, vedo che, è vero che).",
+ "translation": "IA (Claude), sin revisar por un hablante nativo",
+ "sentences": [
+  {
+   "id": "rd_a2m10_e_00",
+   "it": "Ciao Paolo, come stai oggi?",
+   "es": "Hola, Paolo, ¿cómo estás hoy?",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_01",
+   "it": "Così così. Sono andato dal dottore stamattina.",
+   "es": "Más o menos. Fui al médico esta mañana.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_02",
+   "it": "E cosa ha detto?",
+   "es": "¿Y qué dijo?",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_03",
+   "it": "Dice che devo riposare per una settimana.",
+   "es": "Dice que tengo que descansar una semana.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_04",
+   "it": "Ha detto che puoi lavorare da casa?",
+   "es": "¿Dijo que puedes trabajar desde casa?",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_05",
+   "it": "No. Ha detto che non devo lavorare.",
+   "es": "No. Dijo que no debo trabajar.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_06",
+   "it": "Lo so che per te è difficile.",
+   "es": "Ya sé que para ti es difícil.",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_07",
+   "it": "Sì, ma so che ha ragione.",
+   "es": "Sí, pero sé que tiene razón.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_08",
+   "it": "Il tuo capo sa che sei malato?",
+   "es": "¿Tu jefe sabe que estás enfermo?",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_09",
+   "it": "Sì. Mi ha risposto che non c'è problema.",
+   "es": "Sí. Me respondió que no hay problema.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_10",
+   "it": "Vedo che sei stanco. Vuoi un tè?",
+   "es": "Veo que estás cansado. ¿Quieres un té?",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_11",
+   "it": "Volentieri. Sento che la febbre non è ancora passata.",
+   "es": "Con gusto. Siento que la fiebre todavía no ha pasado.",
+   "speaker": "Paolo"
+  },
+  {
+   "id": "rd_a2m10_e_12",
+   "it": "Allora dico a Luca che stasera non vieni. Devi dormire!",
+   "es": "Entonces le digo a Luca que esta noche no vienes. ¡Tienes que dormir!",
+   "speaker": "Marta"
+  },
+  {
+   "id": "rd_a2m10_e_13",
+   "it": "Grazie. È vero che ho bisogno di dormire.",
+   "es": "Gracias. Es verdad que necesito dormir.",
+   "speaker": "Paolo"
+  }
+ ],
+ "questions": [
+  {
+   "prompt_es": "¿Qué dice el médico que debe hacer Paolo?",
+   "options": [
+    "Trabajar desde casa",
+    "Descansar una semana",
+    "Tomar antibióticos"
+   ],
+   "answer": 1,
+   "evidence": 3
+  },
+  {
+   "prompt_es": "¿Puede trabajar desde casa?",
+   "options": [
+    "Sí",
+    "No, no debe trabajar",
+    "Solo por la mañana"
+   ],
+   "answer": 1,
+   "evidence": 5
+  },
+  {
+   "prompt_es": "¿Qué respondió su jefe?",
+   "options": [
+    "Que no hay problema",
+    "Que debe ir a la oficina",
+    "Que lo llamará mañana"
+   ],
+   "answer": 0,
+   "evidence": 9
+  },
+  {
+   "prompt_es": "¿Qué le ofrece Marta?",
+   "options": [
+    "Un café",
+    "Una pastilla",
+    "Un té"
+   ],
+   "answer": 2,
+   "evidence": 10
+  },
+  {
+   "prompt_es": "¿Qué le dirá Marta a Luca?",
+   "options": [
+    "Que Paolo no va esta noche",
+    "Que Paolo ya está bien",
+    "Que Paolo lo va a llamar"
+   ],
+   "answer": 0,
+   "evidence": 12
+  }
+ ]
+}

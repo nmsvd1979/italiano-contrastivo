@@ -109,6 +109,26 @@
    "to": 10,
    "goal_es": "Pregunta por un piso más grande, compara con el otro, pregunta el precio y cuándo puedes verlo.",
    "module": "a2m05"
+  },
+  {
+   "id": "rp_a2m03_c",
+   "title": "¿Qué te pasó?",
+   "function_es": "Contar una anécdota y reaccionar",
+   "reading": "rd_a2m03_c",
+   "from": 0,
+   "to": 17,
+   "goal_es": "Contar por qué perdiste el tren, repetir lo que te dijeron («Mi ha detto: …»), unir las ideas con infatti, invece y non solo… ma anche, y reaccionar con Che sfortuna! y Che fortuna!",
+   "module": "a2m03"
+  },
+  {
+   "id": "rp_a2m10_e",
+   "title": "Lo que dijo el médico",
+   "function_es": "Contar lo que alguien dijo y lo que sabes",
+   "reading": "rd_a2m10_e",
+   "from": 0,
+   "to": 13,
+   "goal_es": "Contarle a una amiga lo que dijo el médico (dice che…, ha detto che…) y decir lo que sabes o notas (so che…, vedo che…, è vero che…).",
+   "module": "a2m10"
   }
  ],
  "tasks": [

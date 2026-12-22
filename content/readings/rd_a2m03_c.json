@@ -1,0 +1,177 @@
+{
+ "id": "rd_a2m03_c",
+ "title": "Cosa ti è successo?",
+ "level": "A2",
+ "kind": "dialogo",
+ "authored": true,
+ "source": {
+  "book": "Texto escrito por la IA (Claude) para esta app",
+  "authors": "Claude (IA), a pedido del usuario",
+  "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+  "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+ },
+ "adaptation": "Diálogo propio de A2 para contar una anécdota con exclamaciones (Che fortuna!), conectores (infatti, invece, allora, non solo… ma anche, quindi) y discurso directo (Mi ha detto: «…»).",
+ "translation": "IA (Claude), sin revisar por un hablante nativo",
+ "sentences": [
+  {
+   "id": "rd_a2m03_c_00",
+   "it": "Ciao Luca! Allora, com'è andato il viaggio?",
+   "es": "¡Hola, Luca! Entonces, ¿cómo te fue en el viaje?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_01",
+   "it": "Male! Ho perso il treno per Roma.",
+   "es": "¡Mal! Perdí el tren a Roma.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_02",
+   "it": "Che sfortuna! E perché?",
+   "es": "¡Qué mala suerte! ¿Y por qué?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_03",
+   "it": "Mi sono svegliato alle nove: infatti la sveglia non ha suonato.",
+   "es": "Me desperté a las nueve: de hecho, el despertador no sonó.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_04",
+   "it": "E in stazione cosa ti hanno detto?",
+   "es": "¿Y en la estación qué te dijeron?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_05",
+   "it": "L'impiegato mi ha detto: «Il treno è già partito».",
+   "es": "El empleado me dijo: «El tren ya salió».",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_06",
+   "it": "E allora cosa hai fatto?",
+   "es": "¿Y entonces qué hiciste?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_07",
+   "it": "Ho chiamato mio fratello. Mi ha detto: «Prendi l'autobus!»",
+   "es": "Llamé a mi hermano. Me dijo: «¡Toma el autobús!»",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_08",
+   "it": "E hai preso l'autobus?",
+   "es": "¿Y tomaste el autobús?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_09",
+   "it": "No. Invece ho trovato un altro treno alle undici.",
+   "es": "No. En cambio, encontré otro tren a las once.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_10",
+   "it": "Che fortuna! Costava molto?",
+   "es": "¡Qué suerte! ¿Costaba mucho?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_11",
+   "it": "No. Non solo costava poco, ma era anche veloce.",
+   "es": "No. No solo costaba poco, sino que además era rápido.",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_12",
+   "it": "Allora sei arrivato in tempo per la festa?",
+   "es": "Entonces, ¿llegaste a tiempo a la fiesta?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_13",
+   "it": "Sì! Paola mi ha detto: «Che bello, sei venuto!»",
+   "es": "¡Sí! Paola me dijo: «¡Qué bueno, viniste!»",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_14",
+   "it": "Che bella storia! Quindi alla fine è andato tutto bene.",
+   "es": "¡Qué buena historia! Así que al final todo salió bien.",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_15",
+   "it": "Infatti. Mia madre mi ha detto: «Metti due sveglie!»",
+   "es": "Así es. Mi madre me dijo: «¡Pon dos despertadores!»",
+   "speaker": "Luca"
+  },
+  {
+   "id": "rd_a2m03_c_16",
+   "it": "Allora, cosa hai risposto a Paola?",
+   "es": "Entonces, ¿qué le respondiste a Paola?",
+   "speaker": "Anna"
+  },
+  {
+   "id": "rd_a2m03_c_17",
+   "it": "Ho risposto: «Grazie, sono contento di essere qui!»",
+   "es": "Respondí: «¡Gracias, estoy contento de estar aquí!»",
+   "speaker": "Luca"
+  }
+ ],
+ "questions": [
+  {
+   "prompt_es": "¿Por qué perdió Luca el tren?",
+   "options": [
+    "Había huelga",
+    "No sonó el despertador",
+    "Olvidó el boleto"
+   ],
+   "answer": 1,
+   "evidence": 3
+  },
+  {
+   "prompt_es": "¿Qué le dijo su hermano?",
+   "options": [
+    "Que tomara el autobús",
+    "Que volviera a casa",
+    "Que lo esperara"
+   ],
+   "answer": 0,
+   "evidence": 7
+  },
+  {
+   "prompt_es": "¿Qué hizo Luca al final?",
+   "options": [
+    "Tomó el autobús",
+    "Tomó otro tren a las once",
+    "No viajó"
+   ],
+   "answer": 1,
+   "evidence": 9
+  },
+  {
+   "prompt_es": "¿Cómo era el segundo tren?",
+   "options": [
+    "Caro y lento",
+    "Caro pero rápido",
+    "Barato y rápido"
+   ],
+   "answer": 2,
+   "evidence": 11
+  },
+  {
+   "prompt_es": "¿Llegó a tiempo a la fiesta?",
+   "options": [
+    "Sí",
+    "No, llegó al día siguiente",
+    "No fue a la fiesta"
+   ],
+   "answer": 0,
+   "evidence": 13
+  }
+ ]
+}

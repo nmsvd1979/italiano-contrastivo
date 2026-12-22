@@ -1,0 +1,42 @@
+{
+  "rd_a2m03_c": {
+    "ok": false,
+    "problemas": [
+      {
+        "donde": "frase 3",
+        "problema": "«Infatti» introduce una prueba o confirmación de lo dicho, no una consecuencia. Levantarse a las nueve es consecuencia de que no sonara el despertador, así que «Infatti mi sono alzato alle nove» suena forzado. Además, para «quedarse dormido» lo natural es «svegliarsi», no «alzarsi». La traducción «De hecho» arrastra la misma rareza.",
+        "correccion": "«La sveglia non ha suonato, quindi mi sono svegliato alle nove.» (ES: «El despertador no sonó, así que me desperté a las nueve.») Si se quiere conservar «infatti» con su valor correcto: «Mi sono svegliato tardi. Infatti la sveglia non ha suonato.» (ES: «Me desperté tarde. Es que el despertador no sonó.»)"
+      },
+      {
+        "donde": "frase 14 (traducción)",
+        "problema": "«¡Qué linda historia!» usa «linda», que es regional (América Latina). No es español neutro.",
+        "correccion": "«¡Qué bonita historia!»"
+      },
+      {
+        "donde": "pregunta 0 (opción 2)",
+        "problema": "«boleto» es regional; el español neutro prefiere «billete» o «pasaje». Es un detalle menor.",
+        "correccion": "«Olvidó el billete»"
+      },
+      {
+        "donde": "frases 5, 7 y 13 (puntuación)",
+        "problema": "Es un detalle menor de estilo. En italiano la norma más extendida deja el punto final fuera de las comillas latinas cuando la cita cierra la oración del narrador («...è già partito».). Los signos «!» y «?» propios de la cita sí van dentro. Poner «.» dentro de «» no es un error grave, pero no es lo más habitual.",
+        "correccion": "frase 5: «L'impiegato mi ha detto: «Il treno è già partito».» Las frases 7 y 13 pueden quedar igual (el «!» pertenece a la cita)."
+      }
+    ]
+  },
+  "rd_a2m10_e": {
+    "ok": false,
+    "problemas": [
+      {
+        "donde": "frase 11",
+        "problema": "«Sento che ho ancora un po' di febbre» suena forzado. Cuando el sujeto es el mismo, el italiano prefiere «sento di avere…», y en el habla se diría «Mi sa che ho…» o «Credo di avere…». Con «sentire che» + indicativo queda natural si el sujeto de la subordinada es otro.",
+        "correccion": "«Volentieri. Sento che la febbre non è ancora passata.» (ES: «Con gusto. Siento que la fiebre todavía no se me ha pasado.») Así se mantiene «sento che» + indicativo con un sujeto distinto."
+      },
+      {
+        "donde": "frase 13",
+        "problema": "«È vero che…» funciona como concesión («es verdad que…»), pero nadie ha dicho antes que Paolo necesite dormir, así que la concesión queda en el aire y suena poco natural.",
+        "correccion": "Preparar la frase en la intervención anterior de Marta. Frase 12: «Allora dico a Luca che stasera non vieni. Devi dormire!» (ES: «…¡Tienes que dormir!»). Así la frase 13, «Grazie. È vero che ho bisogno di dormire.», responde a algo."
+      }
+    ]
+  }
+}

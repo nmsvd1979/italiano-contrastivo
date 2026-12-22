@@ -2530,7 +2530,7 @@
    "text_es": "Subordinadas objetivas con «che» + indicativo (dice che…, so che…, vedo che…)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m10",
    "refs": {
     "units": [
@@ -2540,6 +2540,12 @@
      "u91",
      "u97",
      "u107"
+    ],
+    "readings": [
+     "rd_a2m10_e"
+    ],
+    "roleplays": [
+     "rp_a2m10_e"
     ]
    },
    "capsulas": [
@@ -2560,8 +2566,7 @@
     ],
     "acopio": false
    },
-   "gap_es": "Evidencia 9 de 20 frases en las unidades de A2: se ejercita poco.",
-   "how_es": "a2c35 y los relatos; las opiniones (penso che + congiuntivo) son B1: en A2 se opina con g40."
+   "how_es": "Juego de rol obligatorio rp_a2m10_e («Lo que dijo el médico»): el alumno dice dice che…, ha detto che…, so che…, vedo che…; texto de la IA, dos auditores IA (content/audits/2026-12-22-a2-juegos-de-rol*.json). Con las frases de las unidades, 21 muestras en el módulo."
   },
   {
    "id": "g27",
@@ -2603,16 +2608,18 @@
    "text_es": "Coordinadas: o, invece, allora, infatti, non solo… ma anche (y quindi)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m03",
    "refs": {
     "readings": [
      "rd_eurochocolate",
-     "ls_a2m03"
+     "ls_a2m03",
+     "rd_a2m03_c"
     ],
     "roleplays": [
      "rp_a2m03_a",
-     "rp_a2m03_b"
+     "rp_a2m03_b",
+     "rp_a2m03_c"
     ],
     "tasks": [
      "ht_a2m03"
@@ -2621,16 +2628,21 @@
      "a2m03"
     ]
    },
-   "planned": {
-    "extra_readings": [
-     "ls_a2m03"
+   "how_es": "Juego de rol obligatorio rp_a2m03_c («¿Qué te pasó?»): el alumno une las ideas con infatti, invece, allora, quindi y non solo… ma anche; además la entrada rd_eurochocolate y la escucha ls_a2m03; texto de la IA, dos auditores IA (content/audits/2026-12-22-a2-juegos-de-rol*.json).",
+   "evidence": {
+    "regex": "\\b(infatti|invece|allora|quindi|non solo)\\b",
+    "min": 15,
+    "in": "sentences",
+    "si": [
+     "Infatti mi sono alzato tardi.",
+     "Invece ho preso il treno.",
+     "Non solo costava poco, ma era anche veloce."
     ],
-    "relatos": [
-     "relato_a2m03_1"
+    "no": [
+     "Ho preso il treno.",
+     "Che bello!"
     ]
-   },
-   "how_es": "Se practican al hablar y escribir (juegos de rol y relato del módulo a2m03); una cápsula propia queda para B1 si el uso real lo pide.",
-   "gap_es": "Las coordinadas (infatti, invece, allora, non solo… ma anche) se enseñan en la ficha y se leen en los textos del módulo, pero ninguna frase de práctica las usa: no hay ejercicio que las pida."
+   }
   },
   {
    "id": "g29",
@@ -2639,21 +2651,33 @@
    "text_es": "Frase exclamativa (Che bello! Che peccato! Che fortuna!)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m03",
    "refs": {
     "readings": [
      "rd_eurochocolate",
-     "ls_a2m03"
-    ]
-   },
-   "planned": {
+     "ls_a2m03",
+     "rd_a2m03_c"
+    ],
     "roleplays": [
-     "rp_cosa_e_successo"
+     "rp_a2m03_c"
     ]
    },
-   "gap_es": "Las exclamativas aparecen en pocos textos; ningún juego ni tarea obliga a producir «Che bello! Che peccato!».",
-   "how_es": "Juego de rol rp_cosa_e_successo y ficha de a2c10."
+   "how_es": "Juego de rol obligatorio rp_a2m03_c: el alumno reacciona con Che sfortuna!, Che fortuna!, Che bella storia!; también en rd_eurochocolate y ls_a2m03. «Che peccato!» se enseña en la ficha de a2c10 (la regla de nivel del proyecto lo excluye de los textos propios por «peccato»); texto de la IA, dos auditores IA (content/audits/2026-12-22-a2-juegos-de-rol*.json).",
+   "evidence": {
+    "regex": "\\bChe (bell[oaie]|bei|fortuna|sfortuna|sorpresa|strano|brutt[oa])\\b",
+    "min": 6,
+    "in": "sentences",
+    "si": [
+     "Che bello!",
+     "Che fortuna! Sei arrivato in tempo?",
+     "Che sfortuna!"
+    ],
+    "no": [
+     "Che cosa fai?",
+     "Dice che arriva."
+    ]
+   }
   },
   {
    "id": "g30",
@@ -3036,23 +3060,32 @@
    "text_es": "Discurso directo (Mi ha detto: «…»)",
    "scope": "O",
    "origen": "oficial",
-   "status": "partial",
+   "status": "covered",
    "module": "a2m03",
    "refs": {
     "modules": [
      "a2m03"
-    ]
-   },
-   "planned": {
-    "tasks": [
-     "ht_aneddoto"
     ],
-    "relatos": [
-     "relato_a2m03_1"
+    "readings": [
+     "rd_a2m03_c"
+    ],
+    "roleplays": [
+     "rp_a2m03_c"
     ]
    },
-   "gap_es": "Contar lo que alguien dijo es solo meta del módulo; no hay unidad ni tarea que ejercite el discurso directo («mi ha detto: …»).",
-   "how_es": "ht_aneddoto («cuenta lo que te dijo») y los relatos de a2m03."
+   "how_es": "Juego de rol obligatorio rp_a2m03_c: el alumno repite lo que le dijeron con «Mi ha detto: …» (5 turnos); la escritura del módulo pide además una frase de discurso directo; texto de la IA, dos auditores IA (content/audits/2026-12-22-a2-juegos-de-rol*.json).",
+   "evidence": {
+    "regex": "\\b(mi ha detto|ha detto|ha risposto|ho risposto|ho detto|mi ha chiesto)\\s*:\\s*«",
+    "min": 5,
+    "in": "sentences",
+    "si": [
+     "Mi ha detto: «Prendi l'autobus!»"
+    ],
+    "no": [
+     "Mi ha detto che viene.",
+     "Ha detto di sì."
+    ]
+   }
   },
   {
    "id": "g40",
