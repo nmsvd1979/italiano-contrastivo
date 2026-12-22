@@ -20,7 +20,7 @@
     "Guybrush88": 4626,
     "Hachiko": 1,
     "Heracleum": 45,
-    "IA (Claude)": 260,
+    "IA (Claude)": 259,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -88,7 +88,7 @@
     "ema_rega": 3,
     "emigonza": 1,
     "enzolon": 2,
-    "erraticfaerie": 3,
+    "erraticfaerie": 2,
     "faehrmann": 1,
     "farinello": 1,
     "fekundulo": 1,
@@ -225,7 +225,7 @@
     "ERR_PLURAL_FORMA": 48,
     "ERR_PLURAL_VOWEL": 19,
     "ERR_POSSESSIVE_ARTICLE": 59,
-    "ERR_POSSESSIVE_SPELLING": 47,
+    "ERR_POSSESSIVE_SPELLING": 46,
     "ERR_PP_AUSILIARE": 35,
     "ERR_PP_PARTICIPI_IRREG": 41,
     "ERR_PP_VS_IMPERFETTO": 32,
@@ -242,7 +242,7 @@
     "ERR_PRIMA_DI": 71,
     "ERR_PRONOME_TONICO": 30,
     "ERR_PRONOMINAL_VERB": 18,
-    "ERR_QUANDO_FUTURO": 37,
+    "ERR_QUANDO_FUTURO": 36,
     "ERR_REFLEXIVE_AUX": 35,
     "ERR_RELATIVO_CHE": 46,
     "ERR_RIFLESSIVO_PRONOME": 41,
@@ -374,15 +374,15 @@
   "levels": {
     "A1": 3973,
     "A2": 2853,
-    "B1": 202,
+    "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7009,
+    "llm-audit": 7007,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2912,
-    "llm": 4123
+    "direct": 2904,
+    "llm": 4129
   }
 }

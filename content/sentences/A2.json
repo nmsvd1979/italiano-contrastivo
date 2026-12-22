@@ -12071,20 +12071,21 @@
     "error_codes": [
       "ERR_AVVERBI_MENTE"
     ],
-    "es": "Me encanta cuando sonreís, especialmente si el motivo soy yo.",
-    "es_author": "nancy",
-    "es_source_id": "1230822",
+    "es": "Me encanta cuando sonríes, especialmente si el motivo soy yo.",
+    "es_author": "IA (Claude)",
     "id": "s_1227952",
     "it": "Amo quando sorridi, specialmente se il motivo sono io.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1227952",
     "tag_rules": {
       "ERR_AVVERBI_MENTE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -16875,20 +16876,21 @@
     "error_codes": [
       "ERR_AVVERBI_MENTE"
     ],
-    "es": "Pues a mí las cigalas no me gustan especialmente.",
-    "es_author": "Seael",
-    "es_source_id": "10266851",
+    "es": "Bueno, no me gustan especialmente los camarones.",
+    "es_author": "IA (Claude)",
     "id": "s_14031086",
     "it": "Beh, non mi piacciono particolarmente i gamberi.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14031086",
     "tag_rules": {
       "ERR_AVVERBI_MENTE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -34429,20 +34431,21 @@
     "error_codes": [
       "ERR_RELATIVO_CHE"
     ],
-    "es": "Es necesario volver a leer lo que has escrito.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442065",
+    "es": "Debes volver a leer lo que has escrito.",
+    "es_author": "IA (Claude)",
     "id": "s_3441624",
     "it": "Devi rileggere quello che hai scritto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3441624",
     "tag_rules": {
       "ERR_RELATIVO_CHE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -41948,20 +41951,21 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "Los que viven ahí son amigos nuestros.",
-    "es_author": "Shishir",
-    "es_source_id": "2304903",
+    "es": "Las personas que viven aquí son amigos nuestros.",
+    "es_author": "IA (Claude)",
     "id": "s_399698",
     "it": "Le persone che abitano qui sono nostri amici.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "399698",
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -61468,13 +61472,13 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "Tengo muchos amigos extranjeros.",
-    "es_author": "chinopinyin",
-    "es_source_id": "751905",
+    "es": "Tengo muchos amigos en países extranjeros.",
+    "es_author": "IA (Claude)",
     "id": "s_865015",
     "it": "Ho molti amici in paesi stranieri.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -61483,7 +61487,7 @@
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

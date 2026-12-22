@@ -7030,11 +7030,6 @@
     "wrong": "Lo spagnolo è parlato a Messico."
   },
   {
-    "code": "ERR_POSSESSIVE_ARTICLE",
-    "correct": "Il mio cane mi sta aspettando quando torno a casa da scuola.",
-    "wrong": "Mio cane mi sta aspettando quando torno a casa da scuola."
-  },
-  {
     "code": "ERR_TENERE_AVERE",
     "correct": "Parlando in generale, Tom ha ragione.",
     "wrong": "Parlando in generale, Tom tiene ragione."

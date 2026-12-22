@@ -6665,14 +6665,13 @@
     "audio": "c12f87e690b8",
     "author": "riccioberto",
     "cefr_estimate": "A1",
-    "es": "Él ha pillado el truco para hacer amigos.",
-    "es_author": "tatoerique",
-    "es_source_id": "341773",
+    "es": "Sabe cómo hacer amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_1269687",
     "it": "Sa come farsi degli amici.",
     "license": "CC BY 2.0 FR",
     "source_id": "1269687",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -13475,14 +13474,13 @@
     "audio": "3d74a233094e",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¿Para qué son los amigos?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1551074",
+    "es": "¿Para qué sirven las amigas?",
+    "es_author": "IA (Claude)",
     "id": "s_1712673",
     "it": "A cosa servono le amiche?",
     "license": "CC BY 2.0 FR",
     "source_id": "1712673",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "950c0578089f",
@@ -58534,14 +58532,13 @@
     "audio": "639028948eb6",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Me encanta cuando sonreís, especialmente si el motivo soy yo.",
-    "es_author": "nancy",
-    "es_source_id": "1230822",
+    "es": "Me encanta cuando sonríes, especialmente si el motivo soy yo.",
+    "es_author": "IA (Claude)",
     "id": "s_1227952",
     "it": "Amo quando sorridi, specialmente se il motivo sono io.",
     "license": "CC BY 2.0 FR",
     "source_id": "1227952",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "6595ced7d717",
@@ -61207,14 +61204,13 @@
     "audio": "0e1922ed0e7b",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
-    "es": "Pues a mí las cigalas no me gustan especialmente.",
-    "es_author": "Seael",
-    "es_source_id": "10266851",
+    "es": "Bueno, no me gustan especialmente los camarones.",
+    "es_author": "IA (Claude)",
     "id": "s_14031086",
     "it": "Beh, non mi piacciono particolarmente i gamberi.",
     "license": "CC BY 2.0 FR",
     "source_id": "14031086",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "d96304446e09",
@@ -71336,14 +71332,13 @@
     "audio": "c6bfc805c180",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Es necesario volver a leer lo que has escrito.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3442065",
+    "es": "Debes volver a leer lo que has escrito.",
+    "es_author": "IA (Claude)",
     "id": "s_3441624",
     "it": "Devi rileggere quello che hai scritto.",
     "license": "CC BY 2.0 FR",
     "source_id": "3441624",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "5106c45c86f0",
@@ -75213,14 +75208,13 @@
     "audio": "d5d3a881e1ef",
     "author": "ver",
     "cefr_estimate": "A2",
-    "es": "Los que viven ahí son amigos nuestros.",
-    "es_author": "Shishir",
-    "es_source_id": "2304903",
+    "es": "Las personas que viven aquí son amigos nuestros.",
+    "es_author": "IA (Claude)",
     "id": "s_399698",
     "it": "Le persone che abitano qui sono nostri amici.",
     "license": "CC BY 2.0 FR",
     "source_id": "399698",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "e30b4091e6db",
@@ -86587,14 +86581,13 @@
     "audio": "de5f277efd59",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Tengo muchos amigos extranjeros.",
-    "es_author": "chinopinyin",
-    "es_source_id": "751905",
+    "es": "Tengo muchos amigos en países extranjeros.",
+    "es_author": "IA (Claude)",
     "id": "s_865015",
     "it": "Ho molti amici in paesi stranieri.",
     "license": "CC BY 2.0 FR",
     "source_id": "865015",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -88603,18 +88596,6 @@
     "translation_kind": "llm"
   },
   {
-    "audio": "7d5116de4ef0",
-    "author": "IA (Claude)",
-    "cefr_estimate": "B1",
-    "es": "Cuando hayan terminado, pueden salir.",
-    "es_author": "IA (Claude)",
-    "id": "a_d1b8f5d4",
-    "it": "Quando avrete finito, uscite pure.",
-    "license": "texto propio de la app, escrito por IA (uso personal)",
-    "source": "authored",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "01d27f72cc54",
     "author": "IA (Claude)",
     "cefr_estimate": "B1",
@@ -89965,22 +89946,6 @@
     "it": "Nonostante sia giovane è molto attento.",
     "license": "CC BY 2.0 FR",
     "source_id": "4652738",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Il mio cane mi sta aspettando quando arrivo a casa da scuola."
-    ],
-    "audio": "6d7cfe583fae",
-    "author": "erraticfaerie",
-    "cefr_estimate": "B1",
-    "es": "Mi perro me está esperando cuando llego a casa de la escuela.",
-    "es_author": "gianich73",
-    "es_source_id": "3300451",
-    "id": "s_4656878",
-    "it": "Il mio cane mi sta aspettando quando torno a casa da scuola.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4656878",
     "translation_kind": "direct"
   },
   {

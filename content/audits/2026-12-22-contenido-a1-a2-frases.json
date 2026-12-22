@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-12-22",
+ "auditores": "dos auditores IA (Opus) independientes; no es revisión de un hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_14031086",
+   "it": "Beh, non mi piacciono particolarmente i gamberi.",
+   "es": "Bueno, no me gustan especialmente los camarones.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_399698",
+   "it": "Le persone che abitano qui sono nostri amici.",
+   "es": "Las personas que viven aquí son amigos nuestros.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_1227952",
+   "it": "Amo quando sorridi, specialmente se il motivo sono io.",
+   "es": "Me encanta cuando sonríes, especialmente si el motivo soy yo.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_1269687",
+   "it": "Sa come farsi degli amici.",
+   "es": "Sabe cómo hacer amigos.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_865015",
+   "it": "Ho molti amici in paesi stranieri.",
+   "es": "Tengo muchos amigos en países extranjeros.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_1712673",
+   "it": "A cosa servono le amiche?",
+   "es": "¿Para qué sirven las amigas?",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  },
+  {
+   "id": "s_3441624",
+   "it": "Devi rileggere quello che hai scritto.",
+   "es": "Debes volver a leer lo que has escrito.",
+   "nota": "auditoría de contenido 2026-12-22: dos auditores Opus coinciden en que el español no correspondía al italiano"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_4656878",
+   "motivo": "italiano: «mi sta aspettando quando torno» mezcla progresivo con acción habitual"
+  },
+  {
+   "id": "a_d1b8f5d4",
+   "motivo": "nivel: futuro anteriore («avrete finito») no es de A2"
+  }
+ ]
+}

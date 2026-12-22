@@ -373,7 +373,7 @@
     "ERR_POSSESSIVE_SPELLING": {
       "capsule": true,
       "reason": null,
-      "usable": 46
+      "usable": 45
     },
     "ERR_PP_AUSILIARE": {
       "capsule": true,
@@ -448,7 +448,7 @@
     "ERR_QUANDO_FUTURO": {
       "capsule": true,
       "reason": null,
-      "usable": 37
+      "usable": 36
     },
     "ERR_REFLEXIVE_AUX": {
       "capsule": true,
@@ -779,16 +779,16 @@
   "levels": {
     "A1": 3973,
     "A2": 2853,
-    "B1": 202,
+    "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7009,
+    "llm-audit": 7007,
     "me": 26
   },
-  "sentences_used": 6360,
+  "sentences_used": 6358,
   "translation_kind": {
-    "direct": 2741,
-    "llm": 3619
+    "direct": 2733,
+    "llm": 3625
   }
 }

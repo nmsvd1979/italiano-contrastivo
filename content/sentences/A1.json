@@ -11613,20 +11613,21 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "Él ha pillado el truco para hacer amigos.",
-    "es_author": "tatoerique",
-    "es_source_id": "341773",
+    "es": "Sabe cómo hacer amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_1269687",
     "it": "Sa come farsi degli amici.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1269687",
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -22637,20 +22638,21 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "¿Para qué son los amigos?",
-    "es_author": "marcelostockle",
-    "es_source_id": "1551074",
+    "es": "¿Para qué sirven las amigas?",
+    "es_author": "IA (Claude)",
     "id": "s_1712673",
     "it": "A cosa servono le amiche?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1712673",
     "tag_rules": {
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
