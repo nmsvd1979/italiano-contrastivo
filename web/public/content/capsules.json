@@ -12,14 +12,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "L'uomo ha ragione."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
             "text": "L'uomo ha rayione."
+          },
+          {
+            "correct": true,
+            "text": "L'uomo ha ragione."
           },
           {
             "correct": false,
@@ -60,13 +60,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
-            "text": "Domani vado a Parighi."
+            "text": "Domani vado a Pariyi."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
-            "text": "Domani vado a Pariyi."
+            "text": "Domani vado a Parighi."
           },
           {
             "correct": true,
@@ -102,6 +102,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_C_G_PALATAL",
+            "text": "Forse loro sono felichi."
+          },
+          {
             "correct": true,
             "text": "Forse loro sono felici."
           },
@@ -110,12 +116,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_C_G_PALATAL",
             "text": "Forse loro sono felitchi."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_C_G_PALATAL",
-            "text": "Forse loro sono felichi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -176,14 +176,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "È suo figlio."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
             "text": "È suo fiyo."
+          },
+          {
+            "correct": true,
+            "text": "È suo figlio."
           },
           {
             "correct": false,
@@ -221,6 +221,10 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Ha un figlio."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
@@ -231,10 +235,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
             "text": "Ha un fiyo."
-          },
-          {
-            "correct": true,
-            "text": "Ha un figlio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -266,14 +266,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "È sua moglie?"
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GLI_PALATAL",
             "text": "È sua molie?"
+          },
+          {
+            "correct": true,
+            "text": "È sua moglie?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -341,12 +341,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_SC_PALATAL",
             "text": "Schenda da lì."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "schenda da lì."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -360,7 +354,8 @@
       },
       {
         "answers": [
-          "scelte"
+          "scelte",
+          "opzioni"
         ],
         "hint_es": "Tiene tres opciones.",
         "id": "it_cloze_s_10540721_ERR_SC_PALATAL",
@@ -423,20 +418,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Scegli l'arma."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_SC_PALATAL",
             "text": "Schegli l'arma."
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_SC_PALATAL",
-            "text": "schegli l'arma."
+            "correct": true,
+            "text": "Scegli l'arma."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -501,15 +490,15 @@
           },
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "È el tuo DVD?"
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_POSSESSIVE_SPELLING",
             "text": "È il tu DVD?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "È el tuo DVD?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
@@ -523,7 +512,8 @@
       },
       {
         "answers": [
-          "suo"
+          "suo",
+          "loro"
         ],
         "hint_es": "¿Es su DVD?",
         "id": "it_cloze_s_12939129_ERR_POSSESSIVE_SPELLING",
@@ -564,10 +554,8 @@
         "id": "it_choice_s_11078609_ERR_POSSESSIVE_SPELLING",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_POSSESSIVE_SPELLING",
-            "text": "È la su casa?"
+            "correct": true,
+            "text": "È la sua casa?"
           },
           {
             "correct": false,
@@ -576,8 +564,10 @@
             "text": "Es la sua casa?"
           },
           {
-            "correct": true,
-            "text": "È la sua casa?"
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_POSSESSIVE_SPELLING",
+            "text": "È la su casa?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
@@ -660,14 +650,14 @@
         "id": "it_choice_s_2552857_ERR_CLITICO_MI_TI",
         "options": [
           {
-            "correct": true,
-            "text": "Lei mi ama."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CLITICO_MI_TI",
             "text": "Lei me ama."
+          },
+          {
+            "correct": true,
+            "text": "Lei mi ama."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -868,14 +858,14 @@
         "id": "it_choice_s_2515071_ERR_ESSERE_STARE",
         "options": [
           {
+            "correct": true,
+            "text": "Tu sei triste."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_ESSERE_STARE",
             "text": "Tu stai triste."
-          },
-          {
-            "correct": true,
-            "text": "Tu sei triste."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
@@ -958,17 +948,17 @@
         "id": "it_choice_s_3306884_ERR_IMPERATIVO_NEG",
         "options": [
           {
-            "correct": true,
-            "text": "Non essere pigra!"
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_NEG",
             "text": "Non sei pigra!"
+          },
+          {
+            "correct": true,
+            "text": "Non essere pigra!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3306884",
@@ -1028,7 +1018,7 @@
             "text": "Non essere ridicolo!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_898424",
@@ -1117,7 +1107,7 @@
             "text": "Vengano giù!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a varios amigos (voi).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4560476",
@@ -1145,17 +1135,17 @@
         "id": "it_choice_s_4390187_ERR_IMPERATIVO_VOI",
         "options": [
           {
+            "correct": true,
+            "text": "Restate seduti!"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_VOI",
             "text": "Restino seduti!"
-          },
-          {
-            "correct": true,
-            "text": "Restate seduti!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a varios amigos (voi).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_4390187",
@@ -1193,7 +1183,7 @@
             "text": "Ascoltino tutti!"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a varios amigos (voi).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2620476",
@@ -1249,14 +1239,14 @@
         "id": "it_choice_s_1084099_ERR_POSSESSIVE_ARTICLE",
         "options": [
           {
-            "correct": true,
-            "text": "Fai i tuoi compiti."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Fai i tuoi compitos."
+          },
+          {
+            "correct": true,
+            "text": "Fai i tuoi compiti."
           },
           {
             "correct": false,
@@ -1317,14 +1307,14 @@
         "id": "it_choice_s_1655825_ERR_POSSESSIVE_ARTICLE",
         "options": [
           {
+            "correct": true,
+            "text": "Odio i suoi genitori."
+          },
+          {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_POSSESSIVE_ARTICLE",
             "text": "Odio suoi genitori."
-          },
-          {
-            "correct": true,
-            "text": "Odio i suoi genitori."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.",
@@ -1417,13 +1407,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ARE",
-            "text": "Io ami l'amore."
+            "text": "Io amiamo l'amore."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ARE",
-            "text": "Io amiamo l'amore."
+            "text": "Io ami l'amore."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1478,10 +1468,8 @@
         "id": "it_choice_s_374400_ERR_PRESENT_ARE",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_ARE",
-            "text": "Tu pensas troppo."
+            "correct": true,
+            "text": "Tu pensi troppo."
           },
           {
             "correct": false,
@@ -1490,8 +1478,10 @@
             "text": "Tu pensate troppo."
           },
           {
-            "correct": true,
-            "text": "Tu pensi troppo."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ARE",
+            "text": "Tu pensas troppo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1529,6 +1519,12 @@
         "id": "it_choice_s_1539457_ERR_PRESENT_ARE",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ARE",
+            "text": "Noi compramos CD."
+          },
+          {
             "correct": true,
             "text": "Noi compriamo CD."
           },
@@ -1537,12 +1533,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ARE",
             "text": "Noi compro CD."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_ARE",
-            "text": "Noi compramos CD."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1586,10 +1576,6 @@
         "id": "it_choice_s_3410241_ERR_PRESENT_ERE_IRE",
         "options": [
           {
-            "correct": true,
-            "text": "Voi vivete qui?"
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ERE_IRE",
@@ -1600,6 +1586,10 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ERE_IRE",
             "text": "Voi viveis qui?"
+          },
+          {
+            "correct": true,
+            "text": "Voi vivete qui?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1654,10 +1644,8 @@
         "id": "it_choice_s_2865496_ERR_PRESENT_ERE_IRE",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_ERE_IRE",
-            "text": "Tu vendes scarpe."
+            "correct": true,
+            "text": "Tu vendi scarpe."
           },
           {
             "correct": false,
@@ -1666,8 +1654,10 @@
             "text": "Tu vendete scarpe."
           },
           {
-            "correct": true,
-            "text": "Tu vendi scarpe."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ERE_IRE",
+            "text": "Tu vendes scarpe."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1758,13 +1748,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ESSERE_AVERE",
-            "text": "Tu è qui."
+            "text": "Tu siete qui."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ESSERE_AVERE",
-            "text": "Tu siete qui."
+            "text": "Tu è qui."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1820,17 +1810,17 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_ESSERE_AVERE",
-            "text": "Tu siete Mary?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_ESSERE_AVERE",
             "text": "Tu è Mary?"
           },
           {
             "correct": true,
             "text": "Tu sei Mary?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_ESSERE_AVERE",
+            "text": "Tu siete Mary?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1919,13 +1909,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Voi stanno lì."
+            "text": "Voi stai lì."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Voi stai lì."
+            "text": "Voi stanno lì."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -1980,10 +1970,8 @@
         "id": "it_choice_s_3353575_ERR_PRESENT_IRREGULAR",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_IRREGULAR",
-            "text": "Noi sto bene."
+            "correct": true,
+            "text": "Noi stiamo bene."
           },
           {
             "correct": false,
@@ -1992,8 +1980,10 @@
             "text": "Noi state bene."
           },
           {
-            "correct": true,
-            "text": "Noi stiamo bene."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR",
+            "text": "Noi sto bene."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -2077,8 +2067,10 @@
         "id": "it_choice_s_2942743_ERR_PRESENT_IRREGULAR_2",
         "options": [
           {
-            "correct": true,
-            "text": "Tu sai cos'è?"
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Tu sapete cos'è?"
           },
           {
             "correct": false,
@@ -2087,10 +2079,8 @@
             "text": "Tu sa cos'è?"
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_IRREGULAR_2",
-            "text": "Tu sapete cos'è?"
+            "correct": true,
+            "text": "Tu sai cos'è?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -2145,10 +2135,8 @@
         "id": "it_choice_s_5867461_ERR_PRESENT_IRREGULAR_2",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRESENT_IRREGULAR_2",
-            "text": "Io usciamo oggi."
+            "correct": true,
+            "text": "Io esco oggi."
           },
           {
             "correct": false,
@@ -2157,8 +2145,10 @@
             "text": "Io esci oggi."
           },
           {
-            "correct": true,
-            "text": "Io esco oggi."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRESENT_IRREGULAR_2",
+            "text": "Io usciamo oggi."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -2239,10 +2229,6 @@
         "id": "it_choice_s_3637343_ERR_PRESENT_MODAL",
         "options": [
           {
-            "correct": true,
-            "text": "Tu vuoi farla?"
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_MODAL",
@@ -2253,6 +2239,10 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PRESENT_MODAL",
             "text": "Tu volete farla?"
+          },
+          {
+            "correct": true,
+            "text": "Tu vuoi farla?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -2400,14 +2390,14 @@
         "id": "it_choice_s_1255783_ERR_STARE_GERUNDIO",
         "options": [
           {
-            "correct": true,
-            "text": "Lei sta urlando."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_STARE_GERUNDIO",
             "text": "Lei è urlando."
+          },
+          {
+            "correct": true,
+            "text": "Lei sta urlando."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
@@ -2481,7 +2471,8 @@
       },
       {
         "answers": [
-          "sta"
+          "sta",
+          "cosa sta"
         ],
         "hint_es": "¿Qué está diciendo?",
         "id": "it_cloze_s_1824273_ERR_STARE_GERUNDIO",
@@ -2549,14 +2540,14 @@
         "id": "it_choice_s_868634_ERR_ARTICLE_ALLOMORPH",
         "options": [
           {
-            "correct": true,
-            "text": "Dov'è lo zoo?"
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_ARTICLE_ALLOMORPH",
             "text": "Dov'è il zoo?"
+          },
+          {
+            "correct": true,
+            "text": "Dov'è lo zoo?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
@@ -2700,14 +2691,14 @@
         "id": "it_choice_s_1008292_ERR_CE_AGREEMENT",
         "options": [
           {
-            "correct": true,
-            "text": "C'è un ristorante qui."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CE_AGREEMENT",
             "text": "Ci sono un ristorante qui."
+          },
+          {
+            "correct": true,
+            "text": "C'è un ristorante qui."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay».",
@@ -2857,14 +2848,14 @@
         "id": "it_choice_s_2883964_ERR_PLURAL_FORMA",
         "options": [
           {
-            "correct": true,
-            "text": "Amo i libri."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Amo los libri."
+          },
+          {
+            "correct": true,
+            "text": "Amo i libri."
           },
           {
             "correct": false,
@@ -2923,6 +2914,10 @@
         "id": "it_choice_s_373502_ERR_PLURAL_FORMA",
         "options": [
           {
+            "correct": true,
+            "text": "Amo i gatti."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
@@ -2933,10 +2928,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Amo los gatti."
-          },
-          {
-            "correct": true,
-            "text": "Amo i gatti."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el plural.",
@@ -3018,8 +3009,10 @@
         "id": "it_choice_s_1459263_ERR_PREP_ARTICLE_CONTRACTION",
         "options": [
           {
-            "correct": true,
-            "text": "La colpa è del governo."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
+            "text": "La colpa è di il governo."
           },
           {
             "correct": false,
@@ -3028,10 +3021,8 @@
             "text": "La colpa es del governo."
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
-            "text": "La colpa è di il governo."
+            "correct": true,
+            "text": "La colpa è del governo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición con el artículo.",
@@ -3189,14 +3180,14 @@
         "id": "it_choice_s_2706954_ERR_PREP_PLACE",
         "options": [
           {
-            "correct": true,
-            "text": "Vive a Roma."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Vive en Roma."
+          },
+          {
+            "correct": true,
+            "text": "Vive a Roma."
           },
           {
             "correct": false,
@@ -3306,6 +3297,12 @@
         "id": "it_choice_s_1100715_ERR_PREP_PLACE",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PREP_PLACE",
+            "text": "Siamo in Parigi."
+          },
+          {
             "correct": true,
             "text": "Siamo a Parigi."
           },
@@ -3314,12 +3311,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Siamo en Parigi."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PREP_PLACE",
-            "text": "Siamo in Parigi."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
@@ -3523,14 +3514,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Ammetto il mio errore."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
             "text": "Ametto il mio errore."
+          },
+          {
+            "correct": true,
+            "text": "Ammetto il mio errore."
           },
           {
             "correct": false,
@@ -3568,10 +3559,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Qual è il tuo sopranome?"
+            "correct": true,
+            "text": "Qual è il tuo soprannome?"
           },
           {
             "correct": false,
@@ -3580,8 +3569,10 @@
             "text": "Qual è il tuo sopranomme?"
           },
           {
-            "correct": true,
-            "text": "Qual è il tuo soprannome?"
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "Qual è il tuo sopranome?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -3595,7 +3586,8 @@
       },
       {
         "answers": [
-          "soprannome"
+          "soprannome",
+          "nomignolo"
         ],
         "hint_es": "¿Cuál es su sobrenombre?",
         "id": "it_cloze_s_3796402_ERR_CONSONANTE_DOPPIA",
@@ -3620,13 +3612,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e aroggante."
+            "text": "È orgoglioso e arogante."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e arogante."
+            "text": "È orgoglioso e aroggante."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -3685,14 +3677,14 @@
         "id": "it_choice_s_3681983_ERR_GENERE_ES",
         "options": [
           {
-            "correct": true,
-            "text": "Io odio il latte."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Yo odio il latte."
+          },
+          {
+            "correct": true,
+            "text": "Io odio il latte."
           },
           {
             "correct": false,
@@ -3853,8 +3845,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "È solo un sogno."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_GN_Z_SPELLING",
+            "text": "È solo un soño."
           },
           {
             "correct": false,
@@ -3863,10 +3857,8 @@
             "text": "È solo un sonyo."
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_GN_Z_SPELLING",
-            "text": "È solo un soño."
+            "correct": true,
+            "text": "È solo un sogno."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -3880,7 +3872,8 @@
       },
       {
         "answers": [
-          "poliziotto"
+          "poliziotto",
+          "agente di polizia"
         ],
         "hint_es": "Tom es un policía.",
         "id": "it_cloze_s_2611941_ERR_GN_Z_SPELLING",
@@ -3901,13 +3894,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
-            "text": "Fai colacione a casa?"
+            "text": "Fai colasione a casa?"
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
-            "text": "Fai colasione a casa?"
+            "text": "Fai colacione a casa?"
           },
           {
             "correct": true,
@@ -3950,13 +3943,13 @@
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
-            "text": "Tom ha bisonio di noi."
+            "text": "Tom ha bisoño di noi."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_GN_Z_SPELLING",
-            "text": "Tom ha bisoño di noi."
+            "text": "Tom ha bisonio di noi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -4031,7 +4024,7 @@
             "text": "Beve il tuo vino."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_11710396",
@@ -4083,17 +4076,17 @@
         "id": "it_choice_s_6007453_ERR_IMPERATIVO_FORMA",
         "options": [
           {
+            "correct": true,
+            "text": "Apri la tua valigia."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_IMPERATIVO_FORMA",
             "text": "Apre la tua valigia."
-          },
-          {
-            "correct": true,
-            "text": "Apri la tua valigia."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Es una orden a un amigo (tu).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_6007453",
@@ -4173,14 +4166,14 @@
         "id": "it_choice_s_1008747_ERR_INDEFINITE_ARTICLE",
         "options": [
           {
-            "correct": true,
-            "text": "Torno tra un'ora."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_INDEFINITE_ARTICLE",
             "text": "Torno tra un ora."
+          },
+          {
+            "correct": true,
+            "text": "Torno tra un'ora."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
@@ -4226,14 +4219,14 @@
             "text": "Questa è un ombra."
           },
           {
+            "correct": true,
+            "text": "Questa è un'ombra."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Questa es un'ombra."
-          },
-          {
-            "correct": true,
-            "text": "Questa è un'ombra."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el artículo.",
@@ -4343,10 +4336,6 @@
         "id": "it_choice_s_4752049_ERR_ORA_ES",
         "options": [
           {
-            "correct": true,
-            "text": "Sono le otto e mezza."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
@@ -4357,6 +4346,10 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_ORA_ES",
             "text": "Sono le otto e media."
+          },
+          {
+            "correct": true,
+            "text": "Sono le otto e mezza."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la hora.",
@@ -4412,15 +4405,15 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_ORA_ES",
-            "text": "Sono le nove e quarto."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Sono le novas e un quarto."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_ORA_ES",
+            "text": "Sono le nove e quarto."
           },
           {
             "correct": true,
@@ -4512,6 +4505,12 @@
         "id": "it_choice_s_4711094_ERR_PARTICIPIO_ES",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PARTICIPIO_ES",
+            "text": "Hai portado il libro?"
+          },
+          {
             "correct": true,
             "text": "Hai portato il libro?"
           },
@@ -4520,12 +4519,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Hai portato el libro?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PARTICIPIO_ES",
-            "text": "Hai portado il libro?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
@@ -4584,14 +4577,14 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PARTICIPIO_ES",
-            "text": "Abbiamo ordinado il pasto."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Abbiamo ordinato el pasto."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Abbiamo ordinato el pasto."
+            "error_code": "ERR_PARTICIPIO_ES",
+            "text": "Abbiamo ordinado il pasto."
           },
           {
             "correct": true,
@@ -4752,14 +4745,14 @@
             "text": "Hai uni nipoti?"
           },
           {
+            "correct": true,
+            "text": "Hai dei nipoti?"
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Hai dei nipotos?"
-          },
-          {
-            "correct": true,
-            "text": "Hai dei nipoti?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «unos, unas».",
@@ -4832,7 +4825,7 @@
     "cefr": "A1",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "«Mi piace» y «mi piacciono»: el verbo concuerda con lo que gusta, no con quien siente: mi piace il gelato (uno), mi piacciono i gatti (varios). Con un verbo, siempre «piace»: mi piace nuotare. Con otras personas: ti piace, gli piace (a él), le piace (a ella), ci piace, vi piace, piace loro."
+      "text_es": "«Mi piace» y «mi piacciono»: el verbo concuerda con lo que gusta, no con quien siente: mi piace il gelato (uno), mi piacciono i gatti (varios). Con un verbo, siempre «piace»: mi piace nuotare. Con otras personas: ti piace, gli piace (a él, a ellos o a ellas), le piace (a ella), ci piace, vi piace."
     },
     "id": "cap_err_piacere_accordo",
     "retrieval": [
@@ -4840,14 +4833,14 @@
         "id": "it_choice_s_850891_ERR_PIACERE_ACCORDO",
         "options": [
           {
-            "correct": true,
-            "text": "A Susan piacciono i gatti."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "A Susan piacciono i gattos."
+          },
+          {
+            "correct": true,
+            "text": "A Susan piacciono i gatti."
           },
           {
             "correct": false,
@@ -4909,12 +4902,6 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PIACERE_ACCORDO",
-            "text": "Mi piacciono il pane."
-          },
-          {
-            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Mi piace el pane."
@@ -4922,6 +4909,12 @@
           {
             "correct": true,
             "text": "Mi piace il pane."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PIACERE_ACCORDO",
+            "text": "Mi piacciono il pane."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo piacere.",
@@ -4949,6 +4942,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "il",
+            "rock",
+            "mi",
+            "piace"
+          ]
+        ],
         "answer": [
           "mi",
           "piace",
@@ -5076,6 +5077,10 @@
         "id": "it_choice_s_5840606_ERR_PRONOME_TONICO",
         "options": [
           {
+            "correct": true,
+            "text": "A me piace il reggae."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRONOME_TONICO",
@@ -5086,10 +5091,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "A me piace el reggae."
-          },
-          {
-            "correct": true,
-            "text": "A me piace il reggae."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -5131,10 +5132,6 @@
         "id": "it_choice_s_3512064_ERR_PRONOME_TONICO",
         "options": [
           {
-            "correct": true,
-            "text": "Anche a me piace ballare."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
@@ -5145,6 +5142,10 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PRONOME_TONICO",
             "text": "Anche a io piace ballare."
+          },
+          {
+            "correct": true,
+            "text": "Anche a me piace ballare."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -5188,14 +5189,14 @@
         "id": "it_choice_s_1636882_ERR_RIFLESSIVO_PRONOME",
         "options": [
           {
-            "correct": true,
-            "text": "Lui si alza presto."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_RIFLESSIVO_PRONOME",
             "text": "Lui se alza presto."
+          },
+          {
+            "correct": true,
+            "text": "Lui si alza presto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -5250,6 +5251,10 @@
         "id": "it_choice_s_2259841_ERR_RIFLESSIVO_PRONOME",
         "options": [
           {
+            "correct": true,
+            "text": "Io capisco come ti senti."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_RIFLESSIVO_PRONOME",
@@ -5260,10 +5265,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Yo capisco come ti senti."
-          },
-          {
-            "correct": true,
-            "text": "Io capisco come ti senti."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -5348,14 +5349,14 @@
         "id": "it_choice_s_1562000_ERR_SUBORDINATA_ES",
         "options": [
           {
-            "correct": true,
-            "text": "Quando sono con voi sono felice."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SUBORDINATA_ES",
             "text": "Cuando sono con voi sono felice."
+          },
+          {
+            "correct": true,
+            "text": "Quando sono con voi sono felice."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la palabra que une las frases.",
@@ -5574,18 +5575,18 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_TENERE_AVERE",
-            "text": "Tengono paura di Tom."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Hanno paura de Tom."
           },
           {
             "correct": true,
             "text": "Hanno paura di Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_TENERE_AVERE",
+            "text": "Tengono paura di Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el verbo.",
@@ -5671,14 +5672,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Dov'è il mio anello?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ABITI",
             "text": "Dov'è il mio orologio?"
+          },
+          {
+            "correct": true,
+            "text": "Dov'è il mio anello?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -5706,6 +5707,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "la",
+            "tua",
+            "gonna",
+            "è",
+            "carina"
+          ]
+        ],
         "answer": [
           "è",
           "carina",
@@ -5736,10 +5746,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ABITI",
-            "text": "Dov'è la tua sciarpa?"
+            "correct": true,
+            "text": "Dov'è la tua cravatta?"
           },
           {
             "correct": false,
@@ -5748,8 +5756,10 @@
             "text": "Dov'è la tua cravata?"
           },
           {
-            "correct": true,
-            "text": "Dov'è la tua cravatta?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ABITI",
+            "text": "Dov'è la tua sciarpa?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -5839,13 +5849,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
-            "text": "Magari è Tom."
+            "text": "Volentieri è Tom."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
-            "text": "Volentieri è Tom."
+            "text": "Magari è Tom."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -5877,10 +5887,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ACCORDO",
-            "text": "Siete d'ovviamente?"
+            "correct": true,
+            "text": "Siete d'accordo?"
           },
           {
             "correct": false,
@@ -5889,8 +5897,10 @@
             "text": "Siete d'esatto?"
           },
           {
-            "correct": true,
-            "text": "Siete d'accordo?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ACCORDO",
+            "text": "Siete d'ovviamente?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -5946,10 +5956,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Lei è d'accordo?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
@@ -5960,6 +5966,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ACCORDO",
             "text": "Lei è d'ovviamente?"
+          },
+          {
+            "correct": true,
+            "text": "Lei è d'accordo?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6006,6 +6016,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_AGGETTIVI",
+            "text": "È un libro cattivo."
+          },
+          {
             "correct": true,
             "text": "È un libro nuovo."
           },
@@ -6014,12 +6030,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
             "text": "È un libro basso."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AGGETTIVI",
-            "text": "È un libro cattivo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6066,14 +6076,14 @@
             "text": "È una storia nuova."
           },
           {
+            "correct": true,
+            "text": "È una storia lunga."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
             "text": "È una storia grassa."
-          },
-          {
-            "correct": true,
-            "text": "È una storia lunga."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6129,10 +6139,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Tom è molto vecchio."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
@@ -6143,6 +6149,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AGGETTIVI",
             "text": "Tom è molto biondo."
+          },
+          {
+            "correct": true,
+            "text": "Tom è molto vecchio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6188,10 +6198,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Il cane è tuo."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ANIMALI",
@@ -6202,6 +6208,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_ANIMALI",
             "text": "Il serpente è tuo."
+          },
+          {
+            "correct": true,
+            "text": "Il cane è tuo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6257,10 +6267,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ANIMALI",
-            "text": "I gatti sono leali."
+            "correct": true,
+            "text": "I cani sono leali."
           },
           {
             "correct": false,
@@ -6269,8 +6277,10 @@
             "text": "I cavalli sono leali."
           },
           {
-            "correct": true,
-            "text": "I cani sono leali."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ANIMALI",
+            "text": "I gatti sono leali."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6421,10 +6431,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_ASTRATTI",
-            "text": "È un sogno."
+            "correct": true,
+            "text": "È un segreto."
           },
           {
             "correct": false,
@@ -6433,8 +6441,10 @@
             "text": "È un problema."
           },
           {
-            "correct": true,
-            "text": "È un segreto."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_ASTRATTI",
+            "text": "È un sogno."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6518,8 +6528,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Lui è ancora vivo."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_AVVERBI",
+            "text": "Lui è prima vivo."
           },
           {
             "correct": false,
@@ -6528,10 +6540,8 @@
             "text": "Lui è già vivo."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_AVVERBI",
-            "text": "Lui è prima vivo."
+            "correct": true,
+            "text": "Lui è ancora vivo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6587,6 +6597,10 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Parla spesso con lui."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AVVERBI",
@@ -6597,10 +6611,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_AVVERBI",
             "text": "Parla tardi con lui."
-          },
-          {
-            "correct": true,
-            "text": "Parla spesso con lui."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6689,13 +6699,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_BAR",
-            "text": "Amo il tovagliolo."
+            "text": "Amo il conto."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_BAR",
-            "text": "Amo il conto."
+            "text": "Amo il tovagliolo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6754,17 +6764,17 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_BAR",
-            "text": "Dov'è il mio succo?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_BAR",
             "text": "Dov'è il mio tovagliolo?"
           },
           {
             "correct": true,
             "text": "Dov'è il mio tè?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_BAR",
+            "text": "Dov'è il mio succo?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6847,8 +6857,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Tom è in giardino."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CASA",
+            "text": "Tom è in cortile."
           },
           {
             "correct": false,
@@ -6857,10 +6869,8 @@
             "text": "Tom è in ghiardino."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CASA",
-            "text": "Tom è in cortile."
+            "correct": true,
+            "text": "Tom è in giardino."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -6901,10 +6911,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CASA",
-            "text": "Andiamo a parete mia."
+            "correct": true,
+            "text": "Andiamo a casa mia."
           },
           {
             "correct": false,
@@ -6913,8 +6921,10 @@
             "text": "Andiamo a chiave mia."
           },
           {
-            "correct": true,
-            "text": "Andiamo a casa mia."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CASA",
+            "text": "Andiamo a parete mia."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7036,13 +7046,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CIBO",
-            "text": "Le piace il pollo."
+            "text": "Le piace il gelato."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CIBO",
-            "text": "Le piace il gelato."
+            "text": "Le piace il pollo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7070,6 +7080,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "piccolo",
+            "il",
+            "pane"
+          ]
+        ],
         "answer": [
           "il",
           "pane",
@@ -7372,13 +7390,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CLIMA",
-            "text": "Fa un po' vento."
+            "text": "Fa un po' caldo."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CLIMA",
-            "text": "Fa un po' caldo."
+            "text": "Fa un po' vento."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7425,14 +7443,14 @@
             "text": "Fa molto sole oggi."
           },
           {
+            "correct": true,
+            "text": "Fa molto caldo oggi."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CLIMA",
             "text": "Fa molto temporale oggi."
-          },
-          {
-            "correct": true,
-            "text": "Fa molto caldo oggi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7475,6 +7493,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CLIMA",
+            "text": "Il fulmine sta cambiando."
+          },
+          {
             "correct": true,
             "text": "Il clima sta cambiando."
           },
@@ -7483,12 +7507,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CLIMA",
             "text": "Il freddo sta cambiando."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CLIMA",
-            "text": "Il fulmine sta cambiando."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7556,13 +7574,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COLORI",
-            "text": "Il fiore è rosa."
+            "text": "Il fiore è verde."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COLORI",
-            "text": "Il fiore è verde."
+            "text": "Il fiore è rosa."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7576,7 +7594,9 @@
       },
       {
         "answers": [
-          "blu"
+          "blu",
+          "azzurro",
+          "celeste"
         ],
         "hint_es": "El cielo es azul.",
         "id": "it_cloze_s_386850_ERR_VOC_COLORI",
@@ -7619,12 +7639,6 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_COLORI",
-            "text": "L'auto è nera."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_COLORI",
             "text": "L'auto è giala."
@@ -7632,6 +7646,12 @@
           {
             "correct": true,
             "text": "L'auto è gialla."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_COLORI",
+            "text": "L'auto è nera."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7716,6 +7736,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_COMUNICAZIONE",
+            "text": "Ho un sito."
+          },
+          {
             "correct": true,
             "text": "Ho un messaggio."
           },
@@ -7724,12 +7750,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
             "text": "Ho un canale."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_COMUNICAZIONE",
-            "text": "Ho un sito."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7789,14 +7809,14 @@
             "text": "Accendi la chiamata."
           },
           {
+            "correct": true,
+            "text": "Accendi la radio."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
             "text": "Accendi la linea."
-          },
-          {
-            "correct": true,
-            "text": "Accendi la radio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7835,10 +7855,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Questa è una radio?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
@@ -7849,6 +7865,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_COMUNICAZIONE",
             "text": "Questa è una tastiera?"
+          },
+          {
+            "correct": true,
+            "text": "Questa è una radio?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7893,6 +7913,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CONNETTIVI",
+            "text": "Odio mentre amo."
+          },
+          {
             "correct": true,
             "text": "Odio e amo."
           },
@@ -7901,12 +7927,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CONNETTIVI",
             "text": "Odio però amo."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CONNETTIVI",
-            "text": "Odio mentre amo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -7951,14 +7971,14 @@
             "text": "Mentre amo dormire!"
           },
           {
+            "correct": true,
+            "text": "Ma amo dormire!"
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CONNETTIVI",
             "text": "Quindi amo dormire!"
-          },
-          {
-            "correct": true,
-            "text": "Ma amo dormire!"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8014,14 +8034,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Anche io l'amo."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CONNETTIVI",
             "text": "E io l'amo."
+          },
+          {
+            "correct": true,
+            "text": "Anche io l'amo."
           },
           {
             "correct": false,
@@ -8073,8 +8093,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Ho mal di pancia."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CORPO",
+            "text": "Ho mal di bocca."
           },
           {
             "correct": false,
@@ -8083,10 +8105,8 @@
             "text": "Ho mal di panchia."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CORPO",
-            "text": "Ho mal di bocca."
+            "correct": true,
+            "text": "Ho mal di pancia."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8145,13 +8165,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CORPO",
-            "text": "Ha il piede appuntito."
+            "text": "Ha il viso appuntito."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CORPO",
-            "text": "Ha il viso appuntito."
+            "text": "Ha il piede appuntito."
           },
           {
             "correct": true,
@@ -8243,8 +8263,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Sono a pranzo."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CUCINA",
+            "text": "Sono a cucchiaino."
           },
           {
             "correct": false,
@@ -8253,10 +8275,8 @@
             "text": "Sono a fornello."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CUCINA",
-            "text": "Sono a cucchiaino."
+            "correct": true,
+            "text": "Sono a pranzo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8313,17 +8333,17 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CUCINA",
-            "text": "Finisci il fornello."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_CUCINA",
             "text": "Finisci il sapore."
           },
           {
             "correct": true,
             "text": "Finisci il cibo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_CUCINA",
+            "text": "Finisci il fornello."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8405,8 +8425,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Ha una moneta?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_DENARO",
+            "text": "Ha una spesa?"
           },
           {
             "correct": false,
@@ -8415,10 +8437,8 @@
             "text": "Ha una banconota?"
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_DENARO",
-            "text": "Ha una spesa?"
+            "correct": true,
+            "text": "Ha una moneta?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8478,14 +8498,14 @@
             "text": "Il centesimo è alto."
           },
           {
+            "correct": true,
+            "text": "Il prezzo è alto."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_DENARO",
             "text": "Il prezo è alto."
-          },
-          {
-            "correct": true,
-            "text": "Il prezzo è alto."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8570,14 +8590,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Quei libri sono tuoi."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIMOSTRATIVI",
             "text": "Questi libri sono tuoi."
+          },
+          {
+            "correct": true,
+            "text": "Quei libri sono tuoi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8639,14 +8659,14 @@
             "text": "Io amo quel cellulare."
           },
           {
+            "correct": true,
+            "text": "Io amo questo cellulare."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIMOSTRATIVI",
             "text": "Io amo quello cellulare."
-          },
-          {
-            "correct": true,
-            "text": "Io amo questo cellulare."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8674,6 +8694,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "questo",
+            "indirizzo",
+            "è",
+            "di",
+            "chi"
+          ]
+        ],
         "answer": [
           "di",
           "chi",
@@ -8733,10 +8762,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Cosa c'è lì dentro?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIREZIONI",
@@ -8747,6 +8772,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIREZIONI",
             "text": "Cosa c'è lì dritto?"
+          },
+          {
+            "correct": true,
+            "text": "Cosa c'è lì dentro?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8804,6 +8833,10 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Tom è dietro di me."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIREZIONI",
@@ -8814,10 +8847,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_DIREZIONI",
             "text": "Tom è fuori di me."
-          },
-          {
-            "correct": true,
-            "text": "Tom è dietro di me."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8904,10 +8933,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "È di mio fratello."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FAMILIA",
@@ -8918,6 +8943,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FAMILIA",
             "text": "È di mio ragazzo."
+          },
+          {
+            "correct": true,
+            "text": "È di mio fratello."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -8973,10 +9002,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FAMILIA",
-            "text": "Dov'è vostra bambina?"
+            "correct": true,
+            "text": "Dov'è vostra madre?"
           },
           {
             "correct": false,
@@ -8985,8 +9012,10 @@
             "text": "Dov'è vostra cugina?"
           },
           {
-            "correct": true,
-            "text": "Dov'è vostra madre?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_FAMILIA",
+            "text": "Dov'è vostra bambina?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9134,17 +9163,17 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FRUTTA",
-            "text": "La noce è dolce."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FRUTTA",
             "text": "La carota è dolce."
           },
           {
             "correct": true,
             "text": "La banana è dolce."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_FRUTTA",
+            "text": "La noce è dolce."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9235,13 +9264,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_IGIENE",
-            "text": "La spazzola è pronta?"
+            "text": "La doccia è pronta?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_IGIENE",
-            "text": "La doccia è pronta?"
+            "text": "La spazzola è pronta?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9393,6 +9422,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_INTERROG",
+            "text": "Chi sono le docce?"
+          },
+          {
             "correct": true,
             "text": "Dove sono le docce?"
           },
@@ -9401,12 +9436,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_INTERROG",
             "text": "Quanto sono le docce?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_INTERROG",
-            "text": "Chi sono le docce?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9462,10 +9491,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_INTERROG",
-            "text": "Cosa sono i tuoi nemici?"
+            "correct": true,
+            "text": "Chi sono i tuoi nemici?"
           },
           {
             "correct": false,
@@ -9474,8 +9501,10 @@
             "text": "Quando sono i tuoi nemici?"
           },
           {
-            "correct": true,
-            "text": "Chi sono i tuoi nemici?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_INTERROG",
+            "text": "Cosa sono i tuoi nemici?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9489,7 +9518,8 @@
       },
       {
         "answers": [
-          "cosa"
+          "cosa",
+          "che cosa"
         ],
         "hint_es": "¿Para qué sirven los museos?",
         "id": "it_cloze_s_6003305_ERR_VOC_INTERROG",
@@ -9619,13 +9649,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_LAVORO",
-            "text": "Dove va questo medico?"
+            "text": "Dove va questo cameriere?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_LAVORO",
-            "text": "Dove va questo cameriere?"
+            "text": "Dove va questo medico?"
           },
           {
             "correct": true,
@@ -9694,13 +9724,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_LAVORO",
-            "text": "Chi è il tuo lavoro?"
+            "text": "Chi è il tuo libro?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_LAVORO",
-            "text": "Chi è il tuo libro?"
+            "text": "Chi è il tuo lavoro?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9745,14 +9775,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "L'erba è verde."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NATURA",
             "text": "L'onda è verde."
+          },
+          {
+            "correct": true,
+            "text": "L'erba è verde."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9806,10 +9836,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_NATURA",
-            "text": "Odio il bosco."
+            "correct": true,
+            "text": "Odio il deserto."
           },
           {
             "correct": false,
@@ -9818,8 +9846,10 @@
             "text": "Odio il sentiero."
           },
           {
-            "correct": true,
-            "text": "Odio il deserto."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_NATURA",
+            "text": "Odio il bosco."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -9903,14 +9933,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "È italiano di nascita."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NAZIONALITA",
             "text": "È americano di nascita."
+          },
+          {
+            "correct": true,
+            "text": "È italiano di nascita."
           },
           {
             "correct": false,
@@ -9980,14 +10010,14 @@
             "text": "Lei parla bene l'italiano."
           },
           {
+            "correct": true,
+            "text": "Lei parla bene l'inglese."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NAZIONALITA",
             "text": "Lei parla bene l'americano."
-          },
-          {
-            "correct": true,
-            "text": "Lei parla bene l'inglese."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10075,8 +10105,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "La libreria è aperta."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_NEGOZI",
+            "text": "La macelleria è aperta."
           },
           {
             "correct": false,
@@ -10085,10 +10117,8 @@
             "text": "La lavanderia è aperta."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_NEGOZI",
-            "text": "La macelleria è aperta."
+            "correct": true,
+            "text": "La libreria è aperta."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10147,17 +10177,17 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NEGOZI",
-            "text": "La tabaccheria è in centro."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_NEGOZI",
             "text": "La cartoleria è in centro."
           },
           {
             "correct": true,
             "text": "La profumeria è in centro."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_NEGOZI",
+            "text": "La tabaccheria è in centro."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10243,10 +10273,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Io ho due occhi."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
@@ -10257,6 +10283,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_NUMERI",
             "text": "Io ho tredici occhi."
+          },
+          {
+            "correct": true,
+            "text": "Io ho due occhi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10313,12 +10343,6 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_NUMERI",
-            "text": "Ho dodici anni."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_NUMERI",
             "text": "Ho dicioto anni."
@@ -10326,6 +10350,12 @@
           {
             "correct": true,
             "text": "Ho diciotto anni."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_NUMERI",
+            "text": "Ho dodici anni."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10417,13 +10447,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_OGGETTI",
-            "text": "Questo è un quadro?"
+            "text": "Questo è un foglio?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_OGGETTI",
-            "text": "Questo è un foglio?"
+            "text": "Questo è un quadro?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10479,10 +10509,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_OGGETTI",
-            "text": "Dov'è il giocattolo?"
+            "correct": true,
+            "text": "Dov'è il cellulare?"
           },
           {
             "correct": false,
@@ -10491,8 +10519,10 @@
             "text": "Dov'è il celulare?"
           },
           {
-            "correct": true,
-            "text": "Dov'è il cellulare?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_OGGETTI",
+            "text": "Dov'è il giocattolo?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10533,6 +10563,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_OGGETTI",
+            "text": "Quella è una candela."
+          },
+          {
             "correct": true,
             "text": "Quella è una bambola."
           },
@@ -10541,12 +10577,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_OGGETTI",
             "text": "Quella è una palla."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_OGGETTI",
-            "text": "Quella è una candela."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10754,6 +10784,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_QUANTITA",
+            "text": "È poco alta."
+          },
+          {
             "correct": true,
             "text": "È molto alta."
           },
@@ -10762,12 +10798,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_QUANTITA",
             "text": "È tanto alta."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_QUANTITA",
-            "text": "È poco alta."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -10987,13 +11017,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SALUTE",
-            "text": "Hai febbre ora?"
+            "text": "Hai pastiglia ora?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SALUTE",
-            "text": "Hai pastiglia ora?"
+            "text": "Hai febbre ora?"
           },
           {
             "correct": true,
@@ -11088,13 +11118,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SALUTI",
-            "text": "Complimenti? C'è nessuno?"
+            "text": "Grazie? C'è nessuno?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SALUTI",
-            "text": "Grazie? C'è nessuno?"
+            "text": "Complimenti? C'è nessuno?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11127,10 +11157,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_SALUTI",
-            "text": "Buonasera. Come sta oggi?"
+            "correct": true,
+            "text": "Buongiorno. Come sta oggi?"
           },
           {
             "correct": false,
@@ -11139,8 +11167,10 @@
             "text": "Buonghiorno. Come sta oggi?"
           },
           {
-            "correct": true,
-            "text": "Buongiorno. Come sta oggi?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SALUTI",
+            "text": "Buonasera. Come sta oggi?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11246,8 +11276,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Cos'è una parola?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SCUOLA",
+            "text": "Cos'è una laurea?"
           },
           {
             "correct": false,
@@ -11256,10 +11288,8 @@
             "text": "Cos'è una lingua?"
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_SCUOLA",
-            "text": "Cos'è una laurea?"
+            "correct": true,
+            "text": "Cos'è una parola?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11300,10 +11330,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_SCUOLA",
-            "text": "Che pagina parla?"
+            "correct": true,
+            "text": "Che lingua parla?"
           },
           {
             "correct": false,
@@ -11312,8 +11340,10 @@
             "text": "Che frase parla?"
           },
           {
-            "correct": true,
-            "text": "Che lingua parla?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SCUOLA",
+            "text": "Che pagina parla?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11367,10 +11397,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Leggiamo il testo."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SCUOLA",
@@ -11381,6 +11407,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SCUOLA",
             "text": "Leggiamo il voto."
+          },
+          {
+            "correct": true,
+            "text": "Leggiamo il testo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11426,6 +11456,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SERVIZI",
+            "text": "Il francobollo è qua."
+          },
+          {
             "correct": true,
             "text": "Il pacco è qua."
           },
@@ -11434,12 +11470,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SERVIZI",
             "text": "Il documento è qua."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_SERVIZI",
-            "text": "Il francobollo è qua."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11498,13 +11528,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SERVIZI",
-            "text": "Chiama la busta!"
+            "text": "Chiama la dogana!"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SERVIZI",
-            "text": "Chiama la dogana!"
+            "text": "Chiama la busta!"
           },
           {
             "correct": true,
@@ -11522,7 +11552,8 @@
       },
       {
         "answers": [
-          "posta"
+          "posta",
+          "corrispondenza"
         ],
         "hint_es": "¿Dónde está mi correspondencia?",
         "id": "it_cloze_s_11475944_ERR_VOC_SERVIZI",
@@ -11591,10 +11622,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Ora è giugno."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TEMPO",
@@ -11605,6 +11632,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_TEMPO",
             "text": "Ora è marzo."
+          },
+          {
+            "correct": true,
+            "text": "Ora è giugno."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11664,14 +11695,14 @@
             "text": "Vengo a maggio."
           },
           {
+            "correct": true,
+            "text": "Vengo a luglio."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TEMPO",
             "text": "Vengo a lullio."
-          },
-          {
-            "correct": true,
-            "text": "Vengo a luglio."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11754,10 +11785,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Lei ha una fotografia."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_TEMPOLIBERO",
@@ -11768,6 +11795,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_TEMPOLIBERO",
             "text": "Lei ha una musica."
+          },
+          {
+            "correct": true,
+            "text": "Lei ha una fotografia."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11823,10 +11854,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_TEMPOLIBERO",
-            "text": "Qual è la tua squadra?"
+            "correct": true,
+            "text": "Qual è la tua chitarra?"
           },
           {
             "correct": false,
@@ -11835,8 +11864,10 @@
             "text": "Qual è la tua citarra?"
           },
           {
-            "correct": true,
-            "text": "Qual è la tua chitarra?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TEMPOLIBERO",
+            "text": "Qual è la tua squadra?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -11920,14 +11951,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Dov'è il taxi?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_TRASPORTI",
             "text": "Dov'è il semaforo?"
+          },
+          {
+            "correct": true,
+            "text": "Dov'è il taxi?"
           },
           {
             "correct": false,
@@ -11972,10 +12003,8 @@
         "listen": true,
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_TRASPORTI",
-            "text": "Ha un viaggio?"
+            "correct": true,
+            "text": "Ha un biglietto?"
           },
           {
             "correct": false,
@@ -11984,8 +12013,10 @@
             "text": "Ha un biglieto?"
           },
           {
-            "correct": true,
-            "text": "Ha un biglietto?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TRASPORTI",
+            "text": "Ha un viaggio?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -12017,6 +12048,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TRASPORTI",
+            "text": "Dov'è la barca?"
+          },
+          {
             "correct": true,
             "text": "Dov'è la macchina?"
           },
@@ -12025,12 +12062,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_TRASPORTI",
             "text": "Dov'è la maccina?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_TRASPORTI",
-            "text": "Dov'è la barca?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -12043,19 +12074,28 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "autobus"
+        "answer": [
+          "la",
+          "macchina",
+          "è",
+          "lenta"
         ],
-        "hint_es": "Hay un bus aquí.",
-        "id": "it_cloze_s_12559888_ERR_VOC_TRASPORTI",
+        "end": ".",
+        "id": "it_reorder_s_1701563_ERR_VOC_TRASPORTI",
+        "prompt_es": "Ordena las palabras: «El auto es lento.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_12559888",
+        "sentence_id": "s_1701563",
         "target_error_codes": [
           "ERR_VOC_TRASPORTI"
         ],
-        "text": "C'è un ___ qui.",
-        "type": "cloze"
+        "tokens": [
+          "macchina",
+          "la",
+          "lenta",
+          "è"
+        ],
+        "type": "reorder"
       }
     ],
     "review_status": "validated",
@@ -12090,14 +12130,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Io vorrei andare."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VORREI",
             "text": "Io prendo andare."
+          },
+          {
+            "correct": true,
+            "text": "Io vorrei andare."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -12151,14 +12191,14 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Prendiamo un taxi."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VORREI",
             "text": "Vorremmo un taxi."
-          },
-          {
-            "correct": true,
-            "text": "Prendiamo un taxi."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -12239,14 +12279,14 @@
         "id": "it_choice_s_3102894_ERR_ACCENT_TRANSFER",
         "options": [
           {
-            "correct": true,
-            "text": "Sta già urlando."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_ACCENT_TRANSFER",
             "text": "Sta gia urlando."
+          },
+          {
+            "correct": true,
+            "text": "Sta già urlando."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en los acentos y las consonantes dobles.",
@@ -12301,14 +12341,14 @@
         "id": "it_choice_s_3812030_ERR_ACCENT_TRANSFER",
         "options": [
           {
+            "correct": true,
+            "text": "Sono così nervosa."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_ACCENT_TRANSFER",
             "text": "Sono cosi nervosa."
-          },
-          {
-            "correct": true,
-            "text": "Sono così nervosa."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en los acentos y las consonantes dobles.",
@@ -12453,10 +12493,8 @@
         "id": "it_choice_s_1152783_ERR_AUX_ESSERE",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_AUX_ESSERE",
-            "text": "Hai venuto in città?"
+            "correct": true,
+            "text": "Sei venuto in città?"
           },
           {
             "correct": false,
@@ -12465,8 +12503,10 @@
             "text": "Sei venuto in citta?"
           },
           {
-            "correct": true,
-            "text": "Sei venuto in città?"
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_AUX_ESSERE",
+            "text": "Hai venuto in città?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
@@ -12550,10 +12590,6 @@
         "id": "it_choice_s_2041874_ERR_AVVERBI_MENTE",
         "options": [
           {
-            "correct": true,
-            "text": "Io conosco personalmente Tom."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
@@ -12564,6 +12600,10 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_AVVERBI_MENTE",
             "text": "Io conosco personalemente Tom."
+          },
+          {
+            "correct": true,
+            "text": "Io conosco personalmente Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se forma el adverbio.",
@@ -12873,15 +12913,15 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PLURAL_FORMA",
-            "text": "Bisogna seguire le regolas."
-          },
-          {
-            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_BISOGNA",
             "text": "C'è che seguire le regole."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PLURAL_FORMA",
+            "text": "Bisogna seguire le regolas."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay que».",
@@ -12938,10 +12978,8 @@
         "id": "it_choice_a_53d193bd_ERR_BISOGNA",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_BISOGNA",
-            "text": "C'è che leggere bene le istruzioni."
+            "correct": true,
+            "text": "Bisogna leggere bene le istruzioni."
           },
           {
             "correct": false,
@@ -12950,8 +12988,10 @@
             "text": "Bisogna leggere bene las istruzioni."
           },
           {
-            "correct": true,
-            "text": "Bisogna leggere bene le istruzioni."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_BISOGNA",
+            "text": "C'è che leggere bene le istruzioni."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «hay que».",
@@ -13100,14 +13140,14 @@
         "id": "it_choice_s_9045437_ERR_CE_IMPERFETTO",
         "options": [
           {
+            "correct": true,
+            "text": "C'era una volta..."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CE_IMPERFETTO",
             "text": "C'erano una volta..."
-          },
-          {
-            "correct": true,
-            "text": "C'era una volta..."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había».",
@@ -13135,6 +13175,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "qui",
+            "c'era",
+            "un",
+            "ponte"
+          ]
+        ],
         "answer": [
           "c'era",
           "un",
@@ -13191,6 +13239,12 @@
         "id": "it_choice_s_1999878_ERR_CLITICO_POSIZIONE",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CLITICO_POSIZIONE",
+            "text": "Tom può aiutareci?"
+          },
+          {
             "correct": true,
             "text": "Tom può aiutarci?"
           },
@@ -13199,12 +13253,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_ACCENT_TRANSFER",
             "text": "Tom puo aiutarci?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CLITICO_POSIZIONE",
-            "text": "Tom può aiutareci?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -13257,14 +13305,14 @@
         "id": "it_choice_s_662739_ERR_CLITICO_POSIZIONE",
         "options": [
           {
+            "correct": true,
+            "text": "Puoi averlo gratis."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CLITICO_POSIZIONE",
             "text": "Puoi averelo gratis."
-          },
-          {
-            "correct": true,
-            "text": "Puoi averlo gratis."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -13337,7 +13385,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian."
+      "text_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella»."
     },
     "id": "cap_err_clitic_direct_indirect",
     "retrieval": [
@@ -13345,14 +13393,14 @@
         "id": "it_choice_s_1297524_ERR_CLITIC_DIRECT_INDIRECT",
         "options": [
           {
-            "correct": true,
-            "text": "Lei lo aiuta."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
             "text": "Lei gli aiuta."
+          },
+          {
+            "correct": true,
+            "text": "Lei lo aiuta."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -13390,6 +13438,10 @@
         "id": "it_choice_s_1553650_ERR_CLITIC_DIRECT_INDIRECT",
         "options": [
           {
+            "correct": true,
+            "text": "Io lo conosco?"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
@@ -13400,10 +13452,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Yo lo conosco?"
-          },
-          {
-            "correct": true,
-            "text": "Io lo conosco?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -13441,6 +13489,12 @@
         "id": "it_choice_s_1098236_ERR_CLITIC_DIRECT_INDIRECT",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
+            "text": "La piace il tè?"
+          },
+          {
             "correct": true,
             "text": "Le piace il tè?"
           },
@@ -13449,12 +13503,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Le piace el tè?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
-            "text": "La piace il tè?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -13514,7 +13562,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "En el segundo término de una comparación entre nombres o pronombres el italiano usa di; el español usa 'que'."
+      "text_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano)."
     },
     "id": "cap_err_comparative_di",
     "retrieval": [
@@ -13522,8 +13570,10 @@
         "id": "it_choice_s_2894293_ERR_COMPARATIVE_DI",
         "options": [
           {
-            "correct": true,
-            "text": "È più bassa di me."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_COMPARATIVE_DI",
+            "text": "È più bassa che me."
           },
           {
             "correct": false,
@@ -13532,10 +13582,8 @@
             "text": "È piu bassa di me."
           },
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_COMPARATIVE_DI",
-            "text": "È più bassa che me."
+            "correct": true,
+            "text": "È più bassa di me."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
@@ -13592,6 +13640,10 @@
         "id": "it_choice_s_3759154_ERR_COMPARATIVE_DI",
         "options": [
           {
+            "correct": true,
+            "text": "È più basso di Tom."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_COMPARATIVE_DI",
@@ -13602,10 +13654,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_ACCENT_TRANSFER",
             "text": "È piu basso di Tom."
-          },
-          {
-            "correct": true,
-            "text": "È più basso di Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
@@ -13682,7 +13730,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo."
+      "text_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia."
     },
     "id": "cap_err_comparativo_irreg",
     "retrieval": [
@@ -13690,14 +13738,14 @@
         "id": "it_choice_s_4641407_ERR_COMPARATIVO_IRREG",
         "options": [
           {
-            "correct": true,
-            "text": "Stai meglio ora?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_COMPARATIVO_IRREG",
             "text": "Stai migliore ora?"
+          },
+          {
+            "correct": true,
+            "text": "Stai meglio ora?"
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
@@ -13756,14 +13804,14 @@
             "text": "Tom è giovanisimo."
           },
           {
+            "correct": true,
+            "text": "Tom è giovanissimo."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Tom es giovanissimo."
-          },
-          {
-            "correct": true,
-            "text": "Tom è giovanissimo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la comparación.",
@@ -13915,10 +13963,8 @@
         "id": "it_choice_s_3828396_ERR_CONDIZIONALE_PERSONA",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONDIZIONALE_PERSONA",
-            "text": "Io dovrebbe parlare con Tom."
+            "correct": true,
+            "text": "Io dovrei parlare con Tom."
           },
           {
             "correct": false,
@@ -13927,8 +13973,10 @@
             "text": "Yo dovrei parlare con Tom."
           },
           {
-            "correct": true,
-            "text": "Io dovrei parlare con Tom."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONDIZIONALE_PERSONA",
+            "text": "Io dovrebbe parlare con Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la persona del verbo.",
@@ -14013,14 +14061,14 @@
         "id": "it_choice_s_2168474_ERR_DOVERE_PASSATO",
         "options": [
           {
-            "correct": true,
-            "text": "Dovevo dire la verità."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_DOVERE_PASSATO",
             "text": "Avevo che dire la verità."
+          },
+          {
+            "correct": true,
+            "text": "Dovevo dire la verità."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «tener que».",
@@ -14165,14 +14213,14 @@
         "id": "it_choice_s_10802520_ERR_FUTURO_RADICE",
         "options": [
           {
-            "correct": true,
-            "text": "Sarebbe troppo."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_FUTURO_RADICE",
             "text": "Esserebbe troppo."
+          },
+          {
+            "correct": true,
+            "text": "Sarebbe troppo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -14231,14 +14279,14 @@
             "text": "Anderai in treno?"
           },
           {
+            "correct": true,
+            "text": "Andrai in treno?"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Andrai en treno?"
-          },
-          {
-            "correct": true,
-            "text": "Andrai in treno?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
@@ -14320,14 +14368,14 @@
         "id": "it_choice_s_11817093_ERR_IMPERATIVO_LEI",
         "options": [
           {
-            "correct": true,
-            "text": "Scriva il suo nome."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_IMPERATIVO_LEI",
             "text": "Scrivi il suo nome."
+          },
+          {
+            "correct": true,
+            "text": "Scriva il suo nome."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
@@ -14382,14 +14430,14 @@
         "id": "it_choice_s_3494566_ERR_IMPERATIVO_LEI",
         "options": [
           {
+            "correct": true,
+            "text": "Vada ad aiutare Tom."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_IMPERATIVO_LEI",
             "text": "Vai ad aiutare Tom."
-          },
-          {
-            "correct": true,
-            "text": "Vada ad aiutare Tom."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
@@ -14464,7 +14512,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre."
+      "text_es": "Con el imperativo de tu el pronombre se pega al final: scrivimi, prendilo, aspettaci. Solo con da', di', fa', sta' y va' se duplica la consonante del pronombre: dammi, dimmi, fammi, dallo, fallo, vacci (no *dami, *dimi, *fami). Nunca con gli: digli, dagli."
     },
     "id": "cap_err_imperativo_pronomi",
     "retrieval": [
@@ -14477,15 +14525,15 @@
           },
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Dimmi de Tom."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_IMPERATIVO_PRONOMI",
             "text": "Dimi di Tom."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Dimmi de Tom."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el mandato.",
@@ -14499,7 +14547,9 @@
       },
       {
         "answers": [
-          "Dimmi"
+          "Dimmi",
+          "Raccontami",
+          "Parlami"
         ],
         "hint_es": "Cuéntame de él.",
         "id": "it_cloze_s_7049275_ERR_IMPERATIVO_PRONOMI",
@@ -14626,14 +14676,14 @@
         "id": "it_choice_s_2859867_ERR_IMPERFETTO_FORMA",
         "options": [
           {
-            "correct": true,
-            "text": "Io non ero occupato."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Io no ero occupato."
+          },
+          {
+            "correct": true,
+            "text": "Io non ero occupato."
           },
           {
             "correct": false,
@@ -14693,15 +14743,15 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_IMPERFETTO_FORMA",
-            "text": "Io era deluso."
-          },
-          {
-            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Yo ero deluso."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_IMPERFETTO_FORMA",
+            "text": "Io era deluso."
           },
           {
             "correct": true,
@@ -15001,14 +15051,14 @@
         "id": "it_choice_s_3641072_ERR_OPINIONE",
         "options": [
           {
+            "correct": true,
+            "text": "Secondo me hai torto."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_OPINIONE",
             "text": "Secondo io hai torto."
-          },
-          {
-            "correct": true,
-            "text": "Secondo me hai torto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fórmula para opinar.",
@@ -15022,7 +15072,8 @@
       },
       {
         "answers": [
-          "Sono d'accordo"
+          "Sono d'accordo",
+          "Concordo"
         ],
         "hint_es": "Estoy de acuerdo contigo.",
         "id": "it_cloze_a_c056a31f_ERR_OPINIONE",
@@ -15084,7 +15135,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi."
+      "text_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Una pista, no una regla fija: con el acento en la antepenúltima sílaba suelen hacer -ci y -gi (simpatico → simpatici, medico → medici, psicologo → psicologi); con el acento en la penúltima, -chi y -ghi (bianco → bianchi, albergo → alberghi). Excepciones frecuentes: amico → amici, nemico → nemici, greco → greci."
     },
     "id": "cap_err_plurale_co_ca",
     "retrieval": [
@@ -15244,8 +15295,10 @@
         "id": "it_choice_s_1306591_ERR_PP_AUSILIARE",
         "options": [
           {
-            "correct": true,
-            "text": "È stato in India."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PP_AUSILIARE",
+            "text": "Ha stato in India."
           },
           {
             "correct": false,
@@ -15254,10 +15307,8 @@
             "text": "È stato en India."
           },
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PP_AUSILIARE",
-            "text": "Ha stato in India."
+            "correct": true,
+            "text": "È stato in India."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
@@ -15268,21 +15319,6 @@
           "ERR_PP_AUSILIARE"
         ],
         "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "È stato"
-        ],
-        "hint_es": "¿Era un sueño?",
-        "id": "it_cloze_s_5688443_ERR_PP_AUSILIARE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_5688443",
-        "target_error_codes": [
-          "ERR_PP_AUSILIARE"
-        ],
-        "text": "___ un sogno?",
-        "type": "cloze"
       },
       {
         "answer": [
@@ -15345,6 +15381,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "così",
+            "è",
+            "sempre",
+            "stato"
+          ]
+        ],
         "answer": [
           "è",
           "sempre",
@@ -15367,6 +15411,35 @@
           "così"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2448614_ERR_PP_AUSILIARE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Sono stato in India."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Sono stato en India."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PP_AUSILIARE",
+            "text": "Ho stato in India."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_2448614",
+        "target_error_codes": [
+          "ERR_PP_AUSILIARE"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -15400,10 +15473,6 @@
         "id": "it_choice_s_14070048_ERR_PP_PARTICIPI_IRREG",
         "options": [
           {
-            "correct": true,
-            "text": "Le ho chiesto consiglio."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
@@ -15414,6 +15483,10 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
             "text": "Le ho chieduto consiglio."
+          },
+          {
+            "correct": true,
+            "text": "Le ho chiesto consiglio."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
@@ -15470,14 +15543,14 @@
         "id": "it_choice_a_af70e905_ERR_PP_PARTICIPI_IRREG",
         "options": [
           {
+            "correct": true,
+            "text": "Ha chiesto un bicchiere d'acqua."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PP_PARTICIPI_IRREG",
             "text": "Ha chieduto un bicchiere d'acqua."
-          },
-          {
-            "correct": true,
-            "text": "Ha chiesto un bicchiere d'acqua."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
@@ -15567,6 +15640,12 @@
         "id": "it_choice_s_2409009_ERR_PP_VS_IMPERFETTO",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "tense_mismatch",
+            "error_code": "ERR_PP_VS_IMPERFETTO",
+            "text": "Di solito il teatro ha aperto a quest'ora."
+          },
+          {
             "correct": true,
             "text": "Di solito il teatro apriva a quest'ora."
           },
@@ -15575,12 +15654,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Di solito el teatro apriva a quest'ora."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "tense_mismatch",
-            "error_code": "ERR_PP_VS_IMPERFETTO",
-            "text": "Di solito il teatro ha aperto a quest'ora."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
@@ -15608,6 +15681,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "all'improvviso",
+            "il",
+            "tempo",
+            "è",
+            "cambiato"
+          ]
+        ],
         "answer": [
           "il",
           "tempo",
@@ -15678,6 +15760,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "abbiamo",
+            "sentito",
+            "uno",
+            "sparo",
+            "all'improvviso"
+          ]
+        ],
         "answer": [
           "all'improvviso",
           "abbiamo",
@@ -15736,8 +15827,10 @@
         "id": "it_choice_s_11036023_ERR_PRIMA_DI",
         "options": [
           {
-            "correct": true,
-            "text": "È libera dopo la scuola?"
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRIMA_DI",
+            "text": "È libera dopo di la scuola?"
           },
           {
             "correct": false,
@@ -15746,10 +15839,8 @@
             "text": "Es libera dopo la scuola?"
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRIMA_DI",
-            "text": "È libera dopo di la scuola?"
+            "correct": true,
+            "text": "È libera dopo la scuola?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la construcción con prima y dopo.",
@@ -15763,7 +15854,8 @@
       },
       {
         "answers": [
-          "dopo il pranzo"
+          "dopo il pranzo",
+          "dopo pranzo"
         ],
         "hint_es": "Ella lee después del almuerzo.",
         "id": "it_cloze_s_3884572_ERR_PRIMA_DI",
@@ -15806,14 +15898,14 @@
         "id": "it_choice_s_11036020_ERR_PRIMA_DI",
         "options": [
           {
+            "correct": true,
+            "text": "Siete liberi dopo la scuola?"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PRIMA_DI",
             "text": "Siete liberi dopo de la scuola?"
-          },
-          {
-            "correct": true,
-            "text": "Siete liberi dopo la scuola?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la construcción con prima y dopo.",
@@ -15841,6 +15933,16 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "dopo",
+            "i",
+            "pasti",
+            "lavati",
+            "i",
+            "denti"
+          ]
+        ],
         "answer": [
           "lavati",
           "i",
@@ -15900,6 +16002,12 @@
         "id": "it_choice_a_2ec2ad3b_ERR_QUANDO_FUTURO",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_QUANDO_FUTURO",
+            "text": "Quando lo sappia, dimmelo subito."
+          },
+          {
             "correct": true,
             "text": "Quando lo saprai, dimmelo subito."
           },
@@ -15908,12 +16016,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Cuando lo saprai, dimmelo subito."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_QUANDO_FUTURO",
-            "text": "Quando lo sappia, dimmelo subito."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
@@ -15980,14 +16082,14 @@
             "text": "Quando dobbiate scegliere, pensateci bene."
           },
           {
+            "correct": true,
+            "text": "Quando dovrete scegliere, pensateci bene."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Cuando dovrete scegliere, pensateci bene."
-          },
-          {
-            "correct": true,
-            "text": "Quando dovrete scegliere, pensateci bene."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
@@ -16078,14 +16180,14 @@
         "id": "it_choice_s_618233_ERR_REFLEXIVE_AUX",
         "options": [
           {
-            "correct": true,
-            "text": "Si è arrabbiata."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_REFLEXIVE_AUX",
             "text": "Si ha arrabbiata."
+          },
+          {
+            "correct": true,
+            "text": "Si è arrabbiata."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
@@ -16140,14 +16242,14 @@
         "id": "it_choice_s_4569287_ERR_REFLEXIVE_AUX",
         "options": [
           {
+            "correct": true,
+            "text": "Chi si è fermato?"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_REFLEXIVE_AUX",
             "text": "Chi si ha fermato?"
-          },
-          {
-            "correct": true,
-            "text": "Chi si è fermato?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el auxiliar.",
@@ -16234,14 +16336,14 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Quello que dice è vero."
+            "error_code": "ERR_RELATIVO_CHE",
+            "text": "Lo che dice è vero."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_RELATIVO_CHE",
-            "text": "Lo che dice è vero."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Quello que dice è vero."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el relativo.",
@@ -16301,14 +16403,14 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_RELATIVO_CHE",
-            "text": "Condivido lo che dici."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Condivido quello que dici."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Condivido quello que dici."
+            "error_code": "ERR_RELATIVO_CHE",
+            "text": "Condivido lo che dici."
           },
           {
             "correct": true,
@@ -16401,14 +16503,14 @@
         "id": "it_choice_s_2524456_ERR_SE_SI",
         "options": [
           {
-            "correct": true,
-            "text": "Se hai fame, allora mangia."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SE_SI",
             "text": "Si hai fame, allora mangia."
+          },
+          {
+            "correct": true,
+            "text": "Se hai fame, allora mangia."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
@@ -16467,14 +16569,14 @@
         "id": "it_choice_s_2524458_ERR_SE_SI",
         "options": [
           {
+            "correct": true,
+            "text": "Se avete fame, allora mangiate."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SE_SI",
             "text": "Si avete fame, allora mangiate."
-          },
-          {
-            "correct": true,
-            "text": "Se avete fame, allora mangiate."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el «si» del español.",
@@ -16720,10 +16822,6 @@
         "id": "it_choice_s_2711123_ERR_STARE_PER",
         "options": [
           {
-            "correct": true,
-            "text": "Io sto per partire."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
@@ -16734,6 +16832,10 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_STARE_PER",
             "text": "Io sto a punto di partire."
+          },
+          {
+            "correct": true,
+            "text": "Io sto per partire."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «estar a punto de».",
@@ -16788,14 +16890,14 @@
         "id": "it_choice_s_2848998_ERR_STARE_PER",
         "options": [
           {
+            "correct": true,
+            "text": "Lui sta per partire."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_STARE_PER",
             "text": "Lui sta a punto di partire."
-          },
-          {
-            "correct": true,
-            "text": "Lui sta per partire."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «estar a punto de».",
@@ -16941,15 +17043,15 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_SUBORDINATE",
-            "text": "Per che le piante sono verdi?"
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PLURAL_FORMA",
             "text": "Perché le piantas sono verdi?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SUBORDINATE",
+            "text": "Per che le piante sono verdi?"
           },
           {
             "correct": true,
@@ -17103,14 +17205,14 @@
         "id": "it_choice_s_2074930_ERR_TEMPO_FA_DA",
         "options": [
           {
+            "correct": true,
+            "text": "Tom era qui un minuto fa."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_TEMPO_FA_DA",
             "text": "Tom era qui fa un minuto."
-          },
-          {
-            "correct": true,
-            "text": "Tom era qui un minuto fa."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la expresión de tiempo.",
@@ -17217,7 +17319,8 @@
       },
       {
         "answers": [
-          "stati"
+          "stati",
+          "state"
         ],
         "hint_es": "Estuvimos allá.",
         "id": "it_cloze_s_8550352_ERR_PARTICIPLE_AGREEMENT",
@@ -17277,7 +17380,8 @@
       },
       {
         "answers": [
-          "stati"
+          "stati",
+          "state"
         ],
         "hint_es": "Estuvimos en casa anoche.",
         "id": "it_cloze_s_5339513_ERR_PARTICIPLE_AGREEMENT",
@@ -17327,7 +17431,8 @@
       "accepted_it": [
         "Siamo stati lì.",
         "Siamo stati là.",
-        "Ci siamo stati."
+        "Ci siamo stati.",
+        "Siamo state lì."
       ],
       "id": "it_translate_s_8550350_ERR_PARTICIPLE_AGREEMENT",
       "requires_server": false,
@@ -17352,14 +17457,14 @@
         "id": "it_choice_s_1708386_ERR_DATE_ORARI",
         "options": [
           {
-            "correct": true,
-            "text": "Parto alle quattro."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_DATE_ORARI",
             "text": "Parto a le quattro."
+          },
+          {
+            "correct": true,
+            "text": "Parto alle quattro."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fecha o la hora.",
@@ -17414,14 +17519,14 @@
         "id": "it_choice_s_1708390_ERR_DATE_ORARI",
         "options": [
           {
+            "correct": true,
+            "text": "Il treno parte alle sei."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_DATE_ORARI",
             "text": "Il treno parte a le sei."
-          },
-          {
-            "correct": true,
-            "text": "Il treno parte alle sei."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la fecha o la hora.",
@@ -17507,8 +17612,10 @@
         "id": "it_choice_s_2023151_ERR_PERSONAL_A",
         "options": [
           {
-            "correct": true,
-            "text": "Io amo Mary così tanto."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PERSONAL_A",
+            "text": "Io amo a Mary così tanto."
           },
           {
             "correct": false,
@@ -17517,10 +17624,8 @@
             "text": "Io amo Mary cosi tanto."
           },
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PERSONAL_A",
-            "text": "Io amo a Mary così tanto."
+            "correct": true,
+            "text": "Io amo Mary così tanto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en lo que sigue al verbo.",
@@ -17562,10 +17667,8 @@
         "id": "it_choice_s_1469188_ERR_PERSONAL_A",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PERSONAL_A",
-            "text": "Tom conosce a Mary molto bene."
+            "correct": true,
+            "text": "Tom conosce Mary molto bene."
           },
           {
             "correct": false,
@@ -17574,8 +17677,10 @@
             "text": "Tom conosce Mary molto bien."
           },
           {
-            "correct": true,
-            "text": "Tom conosce Mary molto bene."
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PERSONAL_A",
+            "text": "Tom conosce a Mary molto bene."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en lo que sigue al verbo.",
@@ -17619,14 +17724,14 @@
         "id": "it_choice_s_2560818_ERR_PERSONAL_A",
         "options": [
           {
-            "correct": true,
-            "text": "Io non amo Tom."
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Io no amo Tom."
+          },
+          {
+            "correct": true,
+            "text": "Io non amo Tom."
           },
           {
             "correct": false,
@@ -17704,14 +17809,14 @@
         "id": "it_choice_s_11737452_ERR_PREP_FIXED_GOV",
         "options": [
           {
-            "correct": true,
-            "text": "Pensa a me."
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PRONOME_TONICO",
             "text": "Pensa a io."
+          },
+          {
+            "correct": true,
+            "text": "Pensa a me."
           },
           {
             "correct": false,
@@ -17863,15 +17968,15 @@
           },
           {
             "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PRONOME_TONICO",
-            "text": "Abita accanto a io."
-          },
-          {
-            "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SPAZIO_PREP",
             "text": "Abita accanto di me."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PRONOME_TONICO",
+            "text": "Abita accanto a io."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la preposición.",
@@ -18096,14 +18201,14 @@
         "id": "it_choice_s_11490467_ERR_COLLOCATION_CALQUE",
         "options": [
           {
+            "correct": true,
+            "text": "Fate attenzione con quel coltello."
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_COLLOCATION_CALQUE",
             "text": "Mettete attenzione con quel coltello."
-          },
-          {
-            "correct": true,
-            "text": "Fate attenzione con quel coltello."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano?",
@@ -18190,8 +18295,10 @@
         "id": "it_choice_s_8693745_ERR_MANCARE",
         "options": [
           {
-            "correct": true,
-            "text": "Le manca la sua ex."
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_MANCARE",
+            "text": "Le mancano la sua ex."
           },
           {
             "correct": false,
@@ -18200,10 +18307,8 @@
             "text": "Las manca la sua ex."
           },
           {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_MANCARE",
-            "text": "Le mancano la sua ex."
+            "correct": true,
+            "text": "Le manca la sua ex."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano?",
@@ -18354,14 +18459,14 @@
         "id": "it_choice_s_3671790_ERR_SAPERE_CONOSCERE",
         "options": [
           {
-            "correct": true,
-            "text": "So fare il pane."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_SAPERE_CONOSCERE",
             "text": "Conosco fare il pane."
+          },
+          {
+            "correct": true,
+            "text": "So fare il pane."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
@@ -18416,14 +18521,14 @@
         "id": "it_choice_s_10058714_ERR_SAPERE_CONOSCERE",
         "options": [
           {
+            "correct": true,
+            "text": "Sanno quanto li amo."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_SAPERE_CONOSCERE",
             "text": "Conoscono quanto li amo."
-          },
-          {
-            "correct": true,
-            "text": "Sanno quanto li amo."
           }
         ],
         "prompt_es": "¿Cuál dice esto en italiano?",
@@ -18507,14 +18612,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Tom è geloso?"
-          },
-          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_CARATTERE",
             "text": "Tom è gheloso?"
+          },
+          {
+            "correct": true,
+            "text": "Tom è geloso?"
           },
           {
             "correct": false,
@@ -18577,13 +18682,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CARATTERE",
-            "text": "Tu sei gelosa."
+            "text": "Tu sei tranquilla."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CARATTERE",
-            "text": "Tu sei tranquilla."
+            "text": "Tu sei gelosa."
           },
           {
             "correct": true,
@@ -18733,13 +18838,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CULTURA",
-            "text": "Amo questo telegiornale."
+            "text": "Amo questo personaggio."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_CULTURA",
-            "text": "Amo questo personaggio."
+            "text": "Amo questo telegiornale."
           },
           {
             "correct": true,
@@ -18827,14 +18932,14 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Tom è furioso."
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_EMOZIONI",
             "text": "Tom è fortunato."
+          },
+          {
+            "correct": true,
+            "text": "Tom è furioso."
           },
           {
             "correct": false,
@@ -18894,6 +18999,10 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Lei è depressa."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_EMOZIONI",
@@ -18904,10 +19013,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_EMOZIONI",
             "text": "Lei è nostalgia."
-          },
-          {
-            "correct": true,
-            "text": "Lei è depressa."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -18989,6 +19094,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_IMPIEGO",
+            "text": "È il mio ingegnere."
+          },
+          {
             "correct": true,
             "text": "È il mio collega."
           },
@@ -18997,12 +19108,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_IMPIEGO",
             "text": "È il mio elettricista."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_IMPIEGO",
-            "text": "È il mio ingegnere."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19058,6 +19163,10 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Sono un ingegnere."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_IMPIEGO",
@@ -19068,10 +19177,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_IMPIEGO",
             "text": "Sono un inghegnere."
-          },
-          {
-            "correct": true,
-            "text": "Sono un ingegnere."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19160,13 +19265,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_PARENTI",
-            "text": "Tom è adottato."
+            "text": "Tom è orfano."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_PARENTI",
-            "text": "Tom è orfano."
+            "text": "Tom è adottato."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19226,14 +19331,14 @@
             "text": "È una suocera."
           },
           {
+            "correct": true,
+            "text": "È una gemella."
+          },
+          {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_PARENTI",
             "text": "È una ghemella."
-          },
-          {
-            "correct": true,
-            "text": "È una gemella."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19315,6 +19420,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_POLITICA",
+            "text": "Vedo una bandiera."
+          },
+          {
             "correct": true,
             "text": "Vedo una regina."
           },
@@ -19323,12 +19434,6 @@
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_POLITICA",
             "text": "Vedo una reghina."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_POLITICA",
-            "text": "Vedo una bandiera."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19385,17 +19490,17 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_POLITICA",
-            "text": "Dov'è il ministro?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_POLITICA",
             "text": "Dov'è il popolo?"
           },
           {
             "correct": true,
             "text": "Dov'è il presidente?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_POLITICA",
+            "text": "Dov'è il ministro?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19479,8 +19584,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Spegni il motore."
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_SCIENZA",
+            "text": "Spegni il file."
           },
           {
             "correct": false,
@@ -19489,10 +19596,8 @@
             "text": "Spegni il cavo."
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_SCIENZA",
-            "text": "Spegni il file."
+            "correct": true,
+            "text": "Spegni il motore."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19551,13 +19656,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SCIENZA",
-            "text": "Spegnete il pianeta."
+            "text": "Spegnete il razzo."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_SCIENZA",
-            "text": "Spegnete il razzo."
+            "text": "Spegnete il pianeta."
           },
           {
             "correct": true,
@@ -19643,10 +19748,6 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Hai la patente?"
-          },
-          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
@@ -19657,6 +19758,10 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
             "text": "Hai la multa?"
+          },
+          {
+            "correct": true,
+            "text": "Hai la patente?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19713,13 +19818,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Dov'è un Pagamento?"
+            "text": "Dov'è un Contratto?"
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_UFFICI",
-            "text": "Dov'è un Contratto?"
+            "text": "Dov'è un Pagamento?"
           },
           {
             "correct": true,
@@ -19813,13 +19918,13 @@
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VIAGGIO",
-            "text": "Ho la partenza."
+            "text": "Ho la frontiera."
           },
           {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VIAGGIO",
-            "text": "Ho la frontiera."
+            "text": "Ho la partenza."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19833,7 +19938,8 @@
       },
       {
         "answers": [
-          "mappa"
+          "mappa",
+          "cartina"
         ],
         "hint_es": "¿Dónde está el mapa?",
         "id": "it_cloze_s_13383845_ERR_VOC_VIAGGIO",
@@ -19873,14 +19979,14 @@
         "listen": true,
         "options": [
           {
+            "correct": true,
+            "text": "Siete in orario."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_VIAGGIO",
             "text": "Siete in atterraggio."
-          },
-          {
-            "correct": true,
-            "text": "Siete in orario."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -19894,7 +20000,9 @@
       },
       {
         "answers": [
-          "mappa"
+          "mappa",
+          "piantina",
+          "cartina"
         ],
         "hint_es": "Tom tiene un mapa.",
         "id": "it_cloze_s_2858171_ERR_VOC_VIAGGIO",
@@ -19963,6 +20071,12 @@
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_FALSI_CASA",
+            "text": "Il buco è lenzuolo."
+          },
+          {
             "correct": true,
             "text": "Il buco è largo."
           },
@@ -19971,12 +20085,6 @@
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FALSI_CASA",
             "text": "Il buco è vaso."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FALSI_CASA",
-            "text": "Il buco è lenzuolo."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -20033,15 +20141,15 @@
         "options": [
           {
             "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FALSI_CASA",
-            "text": "Svuotate le calze."
-          },
-          {
-            "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_VOC_FALSI_CASA",
             "text": "Svuotate le tasce."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_FALSI_CASA",
+            "text": "Svuotate le calze."
           },
           {
             "correct": true,
@@ -20059,7 +20167,8 @@
       },
       {
         "answers": [
-          "morbido"
+          "morbido",
+          "molle"
         ],
         "hint_es": "La mantequilla está blanda.",
         "id": "it_cloze_s_3811027_ERR_VOC_FALSI_CASA",
@@ -20131,8 +20240,10 @@
         "listen": true,
         "options": [
           {
-            "correct": true,
-            "text": "Tutto è pronto?"
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_FALSI_CITTA",
+            "text": "Tutto è parcheggio?"
           },
           {
             "correct": false,
@@ -20141,10 +20252,8 @@
             "text": "Tutto è marciapiede?"
           },
           {
-            "correct": false,
-            "distractor_kind": "different_word",
-            "error_code": "ERR_VOC_FALSI_CITTA",
-            "text": "Tutto è parcheggio?"
+            "correct": true,
+            "text": "Tutto è pronto?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -20204,14 +20313,14 @@
             "text": "Sono quasi marciapiede."
           },
           {
+            "correct": true,
+            "text": "Sono quasi pronto."
+          },
+          {
             "correct": false,
             "distractor_kind": "different_word",
             "error_code": "ERR_VOC_FALSI_CITTA",
             "text": "Sono quasi parcheggio."
-          },
-          {
-            "correct": true,
-            "text": "Sono quasi pronto."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
@@ -20292,14 +20401,14 @@
         "id": "it_choice_s_4727159_ERR_CLITIC_CI",
         "options": [
           {
-            "correct": true,
-            "text": "Quanto ci vuole in macchina?"
-          },
-          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Quanto ci vuole en macchina?"
+          },
+          {
+            "correct": true,
+            "text": "Quanto ci vuole in macchina?"
           },
           {
             "correct": false,
@@ -20319,7 +20428,8 @@
       },
       {
         "answers": [
-          "ci vorrà"
+          "ci vorrà",
+          "ci metterà"
         ],
         "hint_es": "¿Cuánto tiempo tomará?",
         "id": "it_cloze_s_611855_ERR_CLITIC_CI",
@@ -20370,14 +20480,14 @@
             "text": "Quanto mettete in autobus?"
           },
           {
+            "correct": true,
+            "text": "Quanto ci mettete in autobus?"
+          },
+          {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Quanto ci mettete en autobus?"
-          },
-          {
-            "correct": true,
-            "text": "Quanto ci mettete in autobus?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -20472,14 +20582,14 @@
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Credo que sia felice."
+            "error_code": "ERR_CONGIUNTIVO_OPINION",
+            "text": "Credo che è felice."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
-            "error_code": "ERR_CONGIUNTIVO_OPINION",
-            "text": "Credo che è felice."
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Credo que sia felice."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el modo del verbo.",
@@ -20493,7 +20603,8 @@
       },
       {
         "answers": [
-          "sia"
+          "sia",
+          "lei sia"
         ],
         "hint_es": "Creo que ella está enferma.",
         "id": "it_cloze_s_380817_ERR_CONGIUNTIVO_OPINION",
@@ -20534,10 +20645,8 @@
         "id": "it_choice_s_3176207_ERR_CONGIUNTIVO_OPINION",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_CONGIUNTIVO_OPINION",
-            "text": "Credi che deve farlo?"
+            "correct": true,
+            "text": "Credi che debba farlo?"
           },
           {
             "correct": false,
@@ -20546,8 +20655,10 @@
             "text": "Credi que debba farlo?"
           },
           {
-            "correct": true,
-            "text": "Credi che debba farlo?"
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_CONGIUNTIVO_OPINION",
+            "text": "Credi che deve farlo?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el modo del verbo.",
@@ -20561,7 +20672,8 @@
       },
       {
         "answers": [
-          "sia"
+          "sia",
+          "lui sia"
         ],
         "hint_es": "Creo que él está enojado.",
         "id": "it_cloze_s_1246391_ERR_CONGIUNTIVO_OPINION",
@@ -20633,6 +20745,12 @@
         "id": "it_choice_s_4721619_ERR_PARTICIPLE_AGREEMENT_CLITIC",
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+            "text": "Le ho visto."
+          },
+          {
             "correct": true,
             "text": "Le ho viste."
           },
@@ -20641,12 +20759,6 @@
             "distractor_kind": "l1_calque",
             "error_code": "ERR_PAROLA_SPAGNOLA",
             "text": "Las ho viste."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
-            "text": "Le ho visto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el participio.",
@@ -20789,14 +20901,14 @@
         "id": "it_choice_a_3ca33d4e_ERR_CLITIC_NE",
         "options": [
           {
-            "correct": true,
-            "text": "Quante zie hai? Ne ho tre."
-          },
-          {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_NE",
             "text": "Quante zie hai? Ho tre."
+          },
+          {
+            "correct": true,
+            "text": "Quante zie hai? Ne ho tre."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -20827,14 +20939,14 @@
         "id": "it_choice_a_6ed039d6_ERR_CLITIC_NE",
         "options": [
           {
+            "correct": true,
+            "text": "Quante camere hai? Ne ho tre."
+          },
+          {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_NE",
             "text": "Quante camere hai? Ho tre."
-          },
-          {
-            "correct": true,
-            "text": "Quante camere hai? Ne ho tre."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
@@ -20865,14 +20977,14 @@
         "id": "it_choice_a_5da790f8_ERR_CLITIC_NE",
         "options": [
           {
-            "correct": true,
-            "text": "Quanti amici hai? Ne ho molti."
-          },
-          {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_NE",
             "text": "Quanti amici hai? Ho molti."
+          },
+          {
+            "correct": true,
+            "text": "Quanti amici hai? Ne ho molti."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",

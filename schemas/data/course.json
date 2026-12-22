@@ -66,7 +66,8 @@
       "extra_readings": [
         "ls_m01",
         "vh_m01"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m02",
@@ -103,7 +104,8 @@
         "doc_modulo",
         "ls_m02",
         "vh_m02"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m03",
@@ -137,7 +139,8 @@
       "extra_readings": [
         "ls_m03",
         "vh_m03"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m04",
@@ -172,7 +175,8 @@
       "extra_readings": [
         "ls_m04",
         "vh_m04"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m05",
@@ -209,7 +213,8 @@
         "doc_orari",
         "ls_m05",
         "vh_m05"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m06",
@@ -247,7 +252,8 @@
         "vh_m06",
         "ls_m06_largo",
         "en_m06"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m07",
@@ -287,7 +293,8 @@
         "doc_annuncio",
         "ls_m07",
         "vh_m07"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m08",
@@ -327,7 +334,8 @@
         "doc_menu",
         "ls_m08",
         "vh_m08"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m09",
@@ -362,7 +370,8 @@
       "extra_readings": [
         "ls_m09",
         "vh_m09"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m10",
@@ -398,7 +407,8 @@
       "extra_readings": [
         "ls_m10",
         "vh_m10"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m11",
@@ -430,7 +440,8 @@
       "extra_readings": [
         "ls_m11",
         "vh_m11"
-      ]
+      ],
+      "writing_min": 20
     },
     {
       "id": "m12",
@@ -464,7 +475,8 @@
       ],
       "writing_es": "Escribe un mensaje para dejar en un contestador: quién eres, por qué llamas y a qué número te pueden llamar.",
       "library": "integrazione-migranti",
-      "library_task_es": "Abre un curso A1 de Integrazione Migranti y mira una lección sobre servicios."
+      "library_task_es": "Abre un curso A1 de Integrazione Migranti y mira una lección sobre servicios.",
+      "writing_min": 20
     },
     {
       "id": "a2m01",
@@ -509,7 +521,8 @@
         "Saludas y te despides.",
         "Cuentas al menos tres cosas que hiciste.",
         "Le preguntas algo sobre su viaje a Nápoles."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m02",
@@ -557,7 +570,8 @@
         "Describes cómo era el lugar y qué hacías allí.",
         "Dices qué había cerca de tu casa.",
         "Dices algo que hoy es distinto."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m03",
@@ -604,7 +618,8 @@
         "Dices dónde estabas y qué hacías cuando pasó.",
         "Cuentas qué pasó, en orden.",
         "Dices cómo terminó."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m04",
@@ -641,7 +656,8 @@
         "ls_a2m04",
         "doc_a2m04_nota",
         "vh_a2m04"
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m05",
@@ -680,7 +696,8 @@
         "ls_a2m05_pubblicita",
         "doc_a2m05_volantino",
         "vh_a2m05"
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m06",
@@ -722,7 +739,8 @@
         "doc_a2m06_orari",
         "ls_a2m06_segreteria",
         "vh_a2m06"
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m07",
@@ -773,7 +791,8 @@
         "Aceptas o rechazas y das una razón.",
         "Cuentas qué harás ese fin de semana.",
         "Propones algo para otro día."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m08",
@@ -819,7 +838,8 @@
         "Aceptas el favor.",
         "Le preguntas lo que necesitas saber del gato.",
         "Le das dos consejos para el viaje con el imperativo (porta…, non dimenticare…)."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m09",
@@ -871,7 +891,8 @@
         "Saludas y te despides de forma formal.",
         "Dices a qué hora llegas y cómo.",
         "Haces una pregunta al hotel (el desayuno, el estacionamiento…)."
-      ]
+      ],
+      "writing_min": 40
     },
     {
       "id": "a2m10",
@@ -911,7 +932,8 @@
         "doc_a2m10_annuncio",
         "doc_a2m10_bigliettovisita",
         "vh_a2m10"
-      ]
+      ],
+      "writing_min": 40
     }
   ],
   "units": [
@@ -1505,7 +1527,7 @@
       "readings": [
         "rd_dovesei"
       ],
-      "ficha_es": "Palabras para preguntar: dove (dónde), quando (cuándo), perché (por qué y porque), come (cómo), chi (quién), quanto/a/i/e (cuánto), quale (cuál), cosa o che cosa (qué).\n\nOjo: «perché» sirve para preguntar (¿por qué?) y para responder (porque). «Che cosa» y «cosa» equivalen a «qué»; «quale» concuerda solo en número (quali). La entonación sube al final de la pregunta, y no se invierte el sujeto como en inglés."
+      "ficha_es": "Palabras para preguntar: dove (dónde), quando (cuándo), perché (por qué y porque), come (cómo), chi (quién), quanto/a/i/e (cuánto), quale (cuál), cosa o che cosa (qué).\n\nOjo: «perché» sirve para preguntar (¿por qué?) y para responder (porque). «Che cosa» y «cosa» equivalen a «qué»; «quale» concuerda solo en número (quali). En las preguntas de sí o no la voz suele subir al final: Maria abita a Roma? Con dove, quando, come… suele bajar, y el sujeto va casi siempre después del verbo: Dove abita Maria?"
     },
     {
       "id": "u38",
@@ -1639,7 +1661,7 @@
         "ERR_GN_Z_SPELLING"
       ],
       "why_here": "Los sonidos que el español escribe distinto (gn, z), con palabras de comida y casa que ya conoces.",
-      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoqui», lasagne «lasaña», bagno «baño». Se escribe siempre gn, nunca ñ.\\n\\nLa z italiana suena [ts] (pizza, grazie, zio con [dz]): se parece a «ts», no a la «z» española de España ni a una simple «s». No se escribe «c» ante e, i: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.",
+      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoqui», lasagne «lasaña», bagno «baño». Se escribe siempre gn, nunca ñ.\n\nLa z italiana suena [ts] (pizza, grazie, zio con [dz]): se parece a «ts», no a la «z» española de España ni a una simple «s». No se escribe «c» ante e, i: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.",
       "words": [
         {
           "form": "gnocchi",
@@ -1846,7 +1868,7 @@
         "ERR_CONSONANTE_DOPPIA"
       ],
       "why_here": "Cierra los sonidos de A1: la diferencia de duración que el español casi no usa.",
-      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» (o «caro») y carro es un carro de carga, no un coche.\\n\\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). La «ss» no se practica aquí porque la voz sintética de la app no la alarga bien. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
+      "ficha_es": "En italiano las consonantes dobles no son un detalle de ortografía: se pronuncian más largas y cambian el sentido. Fato es el destino y fatto es «hecho»; sete es «sed» y sette es «siete»; pala es la pala y palla es la pelota; caro es «querido» (o «caro») y carro es un carro de carga, no un coche.\n\nPara decir la doble se mantiene el cierre de la consonante casi el doble de tiempo (t, p, c, l, n, m, r, b, d, g). La «ss» no se practica aquí porque la voz sintética de la app no la alarga bien. Practicas escuchando y eligiendo cómo se escribe; no se mide tu pronunciación y un nativo no ha verificado el audio.",
       "words": [
         {
           "form": "fato",
@@ -1958,7 +1980,7 @@
       "readings": [
         "rd_ristorante"
       ],
-      "ficha_es": "Comida y bebida: pane, latte, acqua, vino, caffè, mela, pesce, carne, pollo, riso, pasta, formaggio, uovo, frutta, verdura, zucchero, birra, pizza, gelato. Los sustantivos en -e o -o no siempre coinciden con el español: il latte (la leche), il pane.\n\n«Frutta» y «verdura» son colectivos (no se pluralizan como «frutas, verduras»): mangio la frutta. «Colazione» es el desayuno; «pranzo» el almuerzo; «cena» la cena."
+      "ficha_es": "Comida y bebida: pane, latte, acqua, vino, caffè, mela, pesce, carne, pollo, riso, pasta, formaggio, uovo, frutta, verdura, zucchero, birra, pizza, gelato. Los sustantivos en -e o -o no siempre coinciden con el español: il latte (la leche), il pane.\n\n«Frutta» se usa normalmente en singular: mangio la frutta. «Verdura» admite los dos: la verdura, le verdure. «Colazione» es el desayuno; «pranzo» el almuerzo; «cena» la cena."
     },
     {
       "id": "u44",
@@ -1969,7 +1991,7 @@
         "ERR_PIACERE_ACCORDO"
       ],
       "why_here": "Decir qué te gusta, con los artículos y el vocabulario ya vistos.",
-      "ficha_es": "Mi piace + singular (mi piace il gelato) y mi piacciono + plural (mi piacciono i gatti). El verbo concuerda con lo que gusta, no con quien siente: así funciona el español «me gusta / me gustan». Con un verbo, siempre piace: mi piace nuotare.\n\nPersonas: mi piace, ti piace, gli piace (a él), le piace (a ella), ci piace, vi piace, piace loro (a ellos). «A me piace» enfatiza. No se dice «io piaccio il gelato».",
+      "ficha_es": "Mi piace + singular (mi piace il gelato) y mi piacciono + plural (mi piacciono i gatti). El verbo concuerda con lo que gusta, no con quien siente: así funciona el español «me gusta / me gustan». Con un verbo, siempre piace: mi piace nuotare.\n\nPersonas: mi piace, ti piace, gli piace (a él, a ellos o a ellas), le piace (a ella), ci piace, vi piace. En lengua formal, para «a ellos» o «a ellas»: piace loro. «A me piace» enfatiza. No se dice «io piaccio il gelato».",
       "readings": [
         "rd_ristorante2"
       ]
@@ -1997,7 +2019,7 @@
         "ERR_VOC_VORREI"
       ],
       "why_here": "Para pedir en el bar y en las tiendas con lo ya visto de comida y compras.",
-      "ficha_es": "Para pedir algo con cortesía se usa vorrei (quisiera): Vorrei un caffè, per favore. Voglio (quiero) existe y es correcto, pero en un bar o una tienda suena demasiado directo. Otra fórmula frecuente es prendo (tomo, me llevo): Prendo un cappuccino.\\n\\nEn plural: vorremmo (quisiéramos) y prendiamo (tomamos): Vorremmo due caffè. Para pagar: Il conto, per favore (la cuenta, por favor). El español usa «quisiera» o «me gustaría»; el italiano, vorrei, que es una forma del condicional que se aprende ya en A1 solo como fórmula de cortesía. Fuente: sillabo A1 de los enti certificatori y Piacere! (capítulos «I saluti» y «Al ristorante»).",
+      "ficha_es": "Para pedir algo con cortesía se usa vorrei (quisiera): Vorrei un caffè, per favore. Voglio (quiero) existe y es correcto, pero en un bar o una tienda suena demasiado directo. Otra fórmula frecuente es prendo (tomo, me llevo): Prendo un cappuccino.\n\nEn plural: vorremmo (quisiéramos) y prendiamo (tomamos): Vorremmo due caffè. Para pagar: Il conto, per favore (la cuenta, por favor). El español usa «quisiera» o «me gustaría»; el italiano, vorrei, que es una forma del condicional que se aprende ya en A1 solo como fórmula de cortesía. Fuente: sillabo A1 de los enti certificatori y Piacere! (capítulos «I saluti» y «Al ristorante»).",
       "readings": [
         "rd_ristorante"
       ]
@@ -2109,12 +2131,12 @@
       "id": "u08",
       "level": "A1",
       "title": "Sono andato: el auxiliar essere",
-      "goal_es": "Verbos de movimiento y cambio piden essere: sono andato, no «ho andato».",
+      "goal_es": "Los verbos de ir o llegar y los de cambio piden essere: sono andato, no «ho andato».",
       "codes": [
         "ERR_AUX_ESSERE"
       ],
       "why_here": "Contar lo que hiciste con verbos de movimiento: el programa de CILS A1 pide elegir bien el auxiliar (essere o avere). Con essere el participio concuerda con el sujeto (sono andata): aquí lo reconoces y en A2 lo practicas a fondo.",
-      "ficha_es": "Aquí aprendes que los verbos de movimiento y de cambio de estado usan essere como auxiliar: sono andato, sono arrivata, sono partiti. El español usa «haber» siempre («he ido, he llegado»).\n\nError típico: «ho andato» en vez de sono andato. Con essere el participio concuerda con el sujeto (sono andata, siamo partiti).",
+      "ficha_es": "Aquí aprendes que los verbos de ir o llegar a un lugar (andare, arrivare, partire) y los de cambio de estado (nascere, diventare) usan essere como auxiliar: sono andato, sono arrivata, sono partiti. Los de moverse sin más (camminare, viaggiare, nuotare) llevan avere: ho camminato. El español usa «haber» siempre («he ido, he llegado»).\n\nError típico: «ho andato» en vez de sono andato. Con essere el participio concuerda con el sujeto (sono andata, siamo partiti).",
       "readings": [
         "rd_giornatabrutta"
       ]
@@ -2150,7 +2172,7 @@
         "ERR_COMPARATIVE_DI"
       ],
       "why_here": "Cierra A2 con una estructura de contraste.",
-      "ficha_es": "El segundo término de una comparación se introduce con di (con un sustantivo o pronombre) o con che (con adjetivo, adverbio o verbo): sei più alto di me, è più facile parlare che scrivere.\n\nError típico: «più alto che me». Con pronombres personales se usa di: di me, di te, di lui. En español se dice «que» siempre."
+      "ficha_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano). Para decir que son iguales: Anna è alta come me; Questo zaino è (tanto) comodo quanto quello.\n\nError típico: «più alto che me». Con pronombres personales se usa di: di me, di te, di lui. En español casi siempre se dice «que»."
     },
     {
       "id": "u12",
@@ -2227,7 +2249,7 @@
         "ERR_VOC_ASTRATTI"
       ],
       "why_here": "Hablar de lo que piensas y sientes con las palabras más comunes.",
-      "ficha_es": "Ideas y sentimientos: amore, amicizia, idea, problema, storia, notizia, verità, sogno, gioia, vita, morte, pace, guerra, libertà, speranza, segreto, successo, errore. Las palabras terminadas en -ia, -tà, -zione son femeninas (la amicizia, la libertà); «problema» y «sistema» son masculinos aunque terminen en -a.\n\n«Storia» es historia y también cuento. «Sogno» es el sueño al dormir (no el sueño de dormir, que es «sonno»)."
+      "ficha_es": "Ideas y sentimientos: amore, amicizia, idea, problema, storia, notizia, verità, sogno, gioia, vita, morte, pace, guerra, libertà, speranza, segreto, successo, errore. Las palabras terminadas en -ia, -tà, -zione son femeninas (l'amicizia, la libertà); «problema» y «sistema» son masculinos aunque terminen en -a.\n\n«Storia» es historia y también cuento. «Sogno» es el sueño al dormir (no el sueño de dormir, que es «sonno»)."
     },
     {
       "id": "u51",
@@ -2360,7 +2382,7 @@
         "ERR_CLITICO_MI_TI"
       ],
       "why_here": "Son los pronombres que más usas con personas cercanas (te quiero, me entiendes) y el español te tienta a escribir «te» y «me».",
-      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Para la tercera persona hay dos series. Objeto directo: lo, la, li, le (lo, la, los, las): Lo vedo. La conosco. Objeto indirecto: gli (a él) y le (a ella): Gli parlo. Le scrivo.",
+      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Para la tercera persona hay dos series. Objeto directo: lo, la, li, le (lo, la, los, las): Lo vedo. La conosco. Objeto indirecto: gli (a él, a ellos o a ellas) y le (a ella): Gli parlo. Le scrivo.",
       "readings": [
         "rd_telefono"
       ]
@@ -2535,7 +2557,7 @@
         "ERR_CLITIC_DIRECT_INDIRECT"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian.\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio)."
+      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella».\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio)."
     },
     {
       "id": "u86",
@@ -2591,7 +2613,7 @@
         "ERR_COMPARATIVO_IRREG"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo.\n\nError típico: *più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo.\n\nTambién es correcto: più buono, più cattivo."
+      "ficha_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.\n\nError típico: *più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo.\n\nTambién es correcto: più buono, più cattivo."
     },
     {
       "id": "u90",
@@ -2747,7 +2769,7 @@
         "ERR_IMPERATIVO_PRONOMI"
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
-      "ficha_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi).\n\nTambién es correcto: non farlo / non lo fare; dicci, dalle."
+      "ficha_es": "Con el imperativo de tu el pronombre se pega al final: scrivimi, prendilo, aspettaci. Solo con da', di', fa', sta' y va' se duplica la consonante del pronombre: dammi, dimmi, fammi, dallo, fallo, vacci (no *dami, *dimi, *fami). Nunca con gli: digli, dagli.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi).\n\nTambién es correcto: non farlo / non lo fare; dicci, dalle."
     },
     {
       "id": "u101",
@@ -2956,49 +2978,39 @@
         "ERR_PLURALE_CO_CA"
       ],
       "why_here": "Al describir personas y lugares de antes usas muchos plurales de adjetivos: amici simpatici, case bianche, ragazze stanche.",
-      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.\n\nError típico: *amichi → amici; *simpatichi → simpatici; *bianci → bianchi; *amice → amiche (el español hace -cos/-cas siempre igual).\n\nTambién es correcto: amici, nemici, medici, simpatici (sin h); bianchi, stanchi, tedeschi, pochi, amiche, bianche (con h)."
+      "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Una pista, no una regla fija: con el acento en la antepenúltima sílaba suelen hacer -ci y -gi (simpatico → simpatici, medico → medici, psicologo → psicologi); con el acento en la penúltima, -chi y -ghi (bianco → bianchi, albergo → alberghi). Excepciones frecuentes: amico → amici, nemico → nemici, greco → greci.\n\nError típico: *amichi → amici; *simpatichi → simpatici; *bianci → bianchi; *amice → amiche (el español hace -cos/-cas siempre igual).\n\nTambién es correcto: amici, nemici, medici, simpatici (sin h); bianchi, stanchi, tedeschi, pochi, amiche, bianche (con h)."
     }
   ],
   "planned": [
     {
-      "level": "A2",
-      "title": "Passato prossimo e imperfetto",
-      "reason": "Se enseña en los módulos 2 y 3 de A2 (en construcción)."
-    },
-    {
-      "level": "A2",
-      "title": "Ci y ne",
-      "reason": "Se enseña en los módulos 4 y 9 de A2 (en construcción)."
-    },
-    {
       "level": "B1",
       "title": "Pronombres combinados (glielo, ce ne)",
-      "reason": "Faltan oraciones validadas y generador."
+      "reason": "Se estudian en B1."
     },
     {
       "level": "B2",
       "title": "Consecutio temporum y período hipotético",
-      "reason": "Faltan oraciones validadas B2."
+      "reason": "Se estudian en B2."
     },
     {
       "level": "B2",
       "title": "Concesivas y pasiva",
-      "reason": "Faltan oraciones validadas B2."
+      "reason": "Se estudian en B2."
     },
     {
       "level": "A1",
       "title": "Pedir aclaraciones: come? non ho capito",
-      "reason": "Probado: con el método de palabras clave (repetir, explicar, despacio) las oraciones del corpus no son de aclaración (domina «piano» = plan o piso) y no enseñan la función. Necesita diálogos propios de las fuentes (Piacere!, «I saluti»: «cosa vuol dire…?», «come si dice…?») con ejercicios hechos a mano."
+      "reason": "Hoy se practica en las frases útiles y en «Preguntas por voz». Aún no tiene lección propia."
     },
     {
       "level": "A1",
       "title": "Entonación: afirmación o pregunta",
-      "reason": "Medido con Serena (scripts/medir_entonacion.py): solo 7 de 10 frases suben ≥2 semitonos al final como pregunta, menos del 90 % exigido; además el español y el italiano usan una subida parecida. Queda para audio nativo verificado."
+      "reason": "Hoy se practica reconociendo frases grabadas por personas. Aún no tiene lección propia."
     },
     {
       "level": "A1",
       "title": "Alfabeto y vocales",
-      "reason": "Las vocales italianas coinciden con las españolas; lo que difiere (c/g, sc, gli, gn y z, consonantes dobles) tiene su unidad o espera audio nativo verificado."
+      "reason": "Las vocales suenan casi como en español; el alfabeto y el deletreo están en «Hablar»."
     }
   ]
 }

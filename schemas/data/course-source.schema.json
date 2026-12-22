@@ -163,6 +163,10 @@
      "type": "string",
      "minLength": 1
     },
+    "writing_min": {
+     "type": "integer",
+     "minimum": 10
+    },
     "writing_es": {
      "type": "string",
      "minLength": 1

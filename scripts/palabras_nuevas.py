@@ -21,6 +21,12 @@ OUT = CONTENT / "new_words.json"
 CONTENT_POS = {"NOUN", "ADJ", "ADV", "VERB"}
 INFINITIVE = re.compile(r"(are|ere|ire|rre|rsi)$")
 MAX_PER_SENTENCE = 4
+# La práctica no muestra todas las frases de una unidad: la primera tanda trae entre 13 y 30 ejercicios, uno por frase. Se cuentan como vistas
+# solo las primeras (sin las de Descubre, que van al final, ni la reserva, que la app aparta al cargar). La segunda tanda no se cuenta.
+PRACTICE_SHOWN = 18
+RESERVE_SIZE, RESERVE_MAX_WORDS = 5, 9   # iguales a web/src/content/load.ts
+LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
+GLOSSES_FILE = ROOT / "content" / "glosas_ayuda.json"
 
 
 def ordered_units(course: dict) -> list[dict]:
@@ -30,7 +36,26 @@ def ordered_units(course: dict) -> list[dict]:
     return order + [u for u in course["units"] if u["id"] not in seen]
 
 
-def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp) -> dict[str, list[list]]:
+def reserve(unit: dict, by_id: dict[str, dict]) -> set[str]:
+    """Frases que la app aparta de la práctica para el Cierre (mismo cálculo que `reserveParts` en web/src/content/load.ts)."""
+    parts = unit["parts"]
+    skip = set(parts.get("descubre", [])) | set(parts.get("escucha", []))
+    short = [i for i in parts.get("practica", []) if i not in skip and len(by_id[i]["it"].split()) <= RESERVE_MAX_WORDS]
+    rank = LEVEL_RANK.get(unit["level"].rstrip("+"), 0)
+    own = [i for i in short if LEVEL_RANK.get(by_id[i].get("cefr_estimate"), 99) <= rank]
+    pool = own if len(own) >= RESERVE_SIZE else [i for i in short if LEVEL_RANK.get(by_id[i].get("cefr_estimate"), 99) <= rank + 1]
+    if len(parts.get("practica", [])) < 20 or len(pool) < RESERVE_SIZE:
+        return set()
+    return {pool[int((k + 0.5) * len(pool) / RESERVE_SIZE)] for k in range(RESERVE_SIZE)}
+
+
+def shown_in_practice(unit: dict, kept: set[str]) -> list[str]:
+    seen = set(unit["parts"].get("descubre", []))
+    return [i for i in unit["parts"].get("practica", []) if i not in seen and i not in kept][:PRACTICE_SHOWN]
+
+
+def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None) -> dict[str, list[list]]:
+    extra = extra or {}
     by_id = {s["id"]: s for s in sentences}
     used = [i for u in course["units"] for part in u["parts"].values() for i in part]
     docs = dict(zip(dict.fromkeys(used), nlp.pipe([by_id[i]["it"] for i in dict.fromkeys(used)], batch_size=256)))
@@ -44,35 +69,58 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp) -> 
 
     # Un lema de verbo solo se muestra si es una palabra que existe en el propio contenido (spaCy inventa infinitivos como «lavoravare»).
     real = set(glosses) | {t.text.lower() for d in docs.values() for t in d} | {t.text.lower() for d in nlp.pipe([s["it"] for s in sentences if s["id"] not in docs], batch_size=256) for t in d}
+    def every(sid: str) -> set[str]:
+        """Todas las palabras de la oración (también «chi», «che», «nel»), por lema y forma."""
+        return {x for t in docs[sid] if t.is_alpha for x in (t.lemma_.lower(), t.text.lower())}
+
+    def target(unit: dict, sid: str) -> set[str]:
+        """Las palabras que la unidad está evaluando: darlas como ayuda sería dar la respuesta."""
+        from pipeline.exercises.calques import find_calque
+        hit = find_calque(unit["codes"][0], by_id[sid]["it"]) if unit.get("codes") else None
+        return {w.lower() for w in re.findall(r"[^\W\d_]+", by_id[sid]["it"][hit.start:hit.end])} if hit else set()
+
     known: set[str] = set()
+    met: set[str] = set()   # todo lo que ya se vio escrito, incluidas las palabras cortas
     out: dict[str, list[list]] = {}
     for u in ordered_units(course):
         parts = u["parts"]
         taught = {w["form"].lower() for w in u.get("words", [])}
         taught |= {t.lemma_.lower() for w in u.get("words", []) for t in nlp(w["form"])}
         base = known | taught | {k for sid in parts.get("descubre", []) for k in keys(sid)}
-        practised = base | {k for part in ("practica", "escucha") for sid in parts.get(part, []) for k in keys(sid)}
+        kept = reserve(u, by_id) if all("it" in by_id[i] for i in parts.get("practica", [])) else set()
+        shown = shown_in_practice(u, kept) + parts.get("escucha", [])
+        practised = base | {k for sid in shown for k in keys(sid)}
+        met |= taught | {k for sid in parts.get("descubre", []) + shown for k in every(sid)}
         for part in ("practica", "escucha", "prueba"):
-            ref = practised if part == "prueba" else base
             for sid in parts.get(part, []):
+                asked = part == "prueba" or sid in kept   # se pide escribirla sin haberla practicado
+                ref = practised if asked else base
                 if sid in out:
                     continue
-                new, shown = [], set()
+                new, listed = [], set()
+                aim = target(u, sid) if asked else set()
                 for lemma, form, pos in content(sid):
-                    if lemma in ref or form in ref:
+                    if lemma in ref or form in ref or form in aim:
                         continue
                     if pos == "VERB":
                         if not INFINITIVE.search(lemma) or lemma not in real:
                             continue
                         word = lemma
                     else:
-                        word = lemma if lemma in glosses else form
-                    if word in shown:
+                        word = form if form in glosses or lemma not in glosses else lemma   # «signora», no «signore»
+                    if word in listed:
                         continue
-                    shown.add(word)
-                    new.append([word, glosses.get(word) or (None if pos == "VERB" else glosses.get(form))])
+                    listed |= {word, form}
+                    new.append([word, glosses.get(word) or (None if pos == "VERB" else glosses.get(form)) or extra.get(word) or extra.get(form)])
+                # Lo que el filtro de arriba no mira: palabras cortas o de función nunca vistas y formas que spaCy lematiza mal, si hay glosa.
+                for t in docs[sid] if asked else []:
+                    form = t.text.lower()
+                    if t.is_alpha and form not in listed and form not in aim and form not in met and t.lemma_.lower() not in met and form in extra:
+                        listed.add(form)
+                        new.append([form, extra[form]])
                 out[sid] = new[:MAX_PER_SENTENCE]
         known = practised | {k for sid in parts.get("prueba", []) for k in keys(sid)}
+        met |= {k for sid in parts.get("prueba", []) for k in every(sid)}
     return {sid: words for sid, words in out.items() if words}
 
 
@@ -96,7 +144,7 @@ def main() -> None:
     from pipeline.nlp import get_nlp
     course = json.loads((CONTENT / "course.json").read_text(encoding="utf8"))
     sentences = json.loads((CONTENT / "sentences.json").read_text(encoding="utf8"))
-    out = build(course, sentences, load_glosses(), get_nlp())
+    out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in json.loads(GLOSSES_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")})
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf8")
     if "--medir" in sys.argv:
         for level in ("A1", "A2"):

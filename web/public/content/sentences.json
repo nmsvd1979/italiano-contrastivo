@@ -4019,6 +4019,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione con quel coltello."
+    ],
     "audio": "9c8208d1dfbb",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -9730,7 +9733,8 @@
   {
     "alt_ia": [
       "Sei stata in Italia.",
-      "Sei stato in Italia."
+      "Sei stato in Italia.",
+      "Sei andata in Italia."
     ],
     "audio": "4609420434da",
     "author": "Guybrush88",
@@ -11931,6 +11935,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a quello che dice."
+    ],
     "audio": "433a4267f6bf",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -11943,6 +11950,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a ciò che dice."
+    ],
     "audio": "8466fe79a5eb",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -12354,6 +12364,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione attraversando la strada."
+    ],
     "audio": "7c6c25e5459a",
     "author": "hitori37",
     "cefr_estimate": "A1",
@@ -16629,6 +16642,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione al tuo cibo."
+    ],
     "audio": "0cc71ba15da4",
     "author": "miccap",
     "cefr_estimate": "A1",
@@ -23274,6 +23290,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siamo state fuori."
+    ],
     "audio": "d569e44a862f",
     "author": "faehrmann",
     "cefr_estimate": "A1",
@@ -25108,7 +25127,8 @@
   },
   {
     "alt_ia": [
-      "Partiamo in treno."
+      "Partiamo in treno.",
+      "Siamo partite in treno."
     ],
     "audio": "022635b3c1ea",
     "author": "bailujia",
@@ -26935,6 +26955,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione alle api."
+    ],
     "audio": "dd7b64fa9fd6",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -27268,6 +27291,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione! Sta arrivando una macchina."
+    ],
     "audio": "6a4f742eb87a",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -29890,6 +29916,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione. Il pavimento è scivoloso."
+    ],
     "audio": "3ad7744fd6a5",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -31392,7 +31421,8 @@
   },
   {
     "alt_ia": [
-      "Legge dopo pranzo."
+      "Legge dopo pranzo.",
+      "Lei legge dopo pranzo."
     ],
     "audio": "8578ac189687",
     "author": "Guybrush88",
@@ -34356,7 +34386,8 @@
   },
   {
     "alt_ia": [
-      "Siamo stati qui due giorni."
+      "Siamo stati qui due giorni.",
+      "Siamo state qui per due giorni."
     ],
     "audio": "088215159c09",
     "author": "Guybrush88",
@@ -35155,7 +35186,8 @@
   {
     "alt_ia": [
       "Sei stato a Boston?",
-      "Sei stata a Boston?"
+      "Sei stata a Boston?",
+      "Sei andata a Boston?"
     ],
     "audio": "ea2fa6c5e783",
     "author": "Guybrush88",
@@ -35846,7 +35878,8 @@
   },
   {
     "alt_ia": [
-      "Partiamo in treno."
+      "Partiamo in treno.",
+      "Siamo partite con il treno."
     ],
     "audio": "eb2d14898dcc",
     "author": "Guybrush88",
@@ -38304,6 +38337,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tu sei coraggiosa."
+    ],
     "audio": "3ca7ccaca236",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -38316,6 +38352,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tu sei coraggioso."
+    ],
     "audio": "7ea0ee0a5003",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -38755,7 +38794,8 @@
   },
   {
     "alt_ia": [
-      "Siamo stati a casa ieri notte."
+      "Siamo stati a casa ieri notte.",
+      "Siamo state a casa ieri sera."
     ],
     "audio": "b8742a768eba",
     "author": "Guybrush88",
@@ -48302,7 +48342,8 @@
   {
     "alt_ia": [
       "Siamo stati là.",
-      "Ci siamo stati."
+      "Ci siamo stati.",
+      "Siamo state lì."
     ],
     "audio": "fe32f9d517f2",
     "author": "Guybrush88",
@@ -48318,7 +48359,8 @@
   {
     "alt_ia": [
       "Siamo state là.",
-      "Ci siamo state."
+      "Ci siamo state.",
+      "Siamo stati lì."
     ],
     "audio": "1411a6a6ac3e",
     "author": "Guybrush88",
@@ -48334,7 +48376,8 @@
   {
     "alt_ia": [
       "Siamo stati lì.",
-      "Ci siamo stati."
+      "Ci siamo stati.",
+      "Siamo state là."
     ],
     "audio": "cb066f31effd",
     "author": "Guybrush88",
@@ -48350,7 +48393,8 @@
   {
     "alt_ia": [
       "Siamo state lì.",
-      "Ci siamo state."
+      "Ci siamo state.",
+      "Siamo stati là."
     ],
     "audio": "8269a5cf3cec",
     "author": "Guybrush88",
@@ -55498,6 +55542,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non urtare le altre automobili mentre guidi."
+    ],
     "audio": "c868c86466b5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -56073,7 +56120,8 @@
   },
   {
     "alt_ia": [
-      "Siamo usciti attraverso la finestra."
+      "Siamo usciti attraverso la finestra.",
+      "Siamo uscite dalla finestra."
     ],
     "audio": "4d0b1291421f",
     "author": "Guybrush88",
@@ -56564,6 +56612,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono dovuta andare a casa a piedi."
+    ],
     "audio": "7f78367b89db",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57252,6 +57303,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siete venute in città?"
+    ],
     "audio": "d3e318251fa8",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57264,6 +57318,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siete venuti in città?"
+    ],
     "audio": "1591800e9b03",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57455,6 +57512,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non fare cadere la bottiglia."
+    ],
     "audio": "bf699544250c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -57750,6 +57810,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non rompere le uova."
+    ],
     "audio": "e376e248146b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -58321,6 +58384,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a dove cammini."
+    ],
     "audio": "db6a6f787997",
     "author": "carlosalberto",
     "cefr_estimate": "A2",
@@ -58366,7 +58432,8 @@
   },
   {
     "alt_ia": [
-      "Siamo stati a Londra due settimane."
+      "Siamo stati a Londra due settimane.",
+      "Siamo state a Londra per due settimane."
     ],
     "audio": "b9fba08b0368",
     "author": "Guybrush88",
@@ -58834,7 +58901,8 @@
   },
   {
     "alt_ia": [
-      "Ci baciamo."
+      "Ci baciamo.",
+      "Ci siamo baciate."
     ],
     "audio": "0996a0c8fc8e",
     "author": "Guybrush88",
@@ -59264,6 +59332,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione, un cane!"
+    ],
     "audio": "58a3e1752360",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -60561,7 +60632,8 @@
   },
   {
     "alt_ia": [
-      "Siamo arrivati puntuali in ufficio."
+      "Siamo arrivati puntuali in ufficio.",
+      "Noi siamo arrivate in tempo all'ufficio."
     ],
     "audio": "99957145fc71",
     "author": "Guybrush88",
@@ -60671,6 +60743,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Di fatto non siamo state testimoni di questo incidente."
+    ],
     "audio": "452993426413",
     "author": "riccioberto",
     "cefr_estimate": "A2",
@@ -61529,7 +61604,9 @@
   {
     "alt_ia": [
       "Quando siete partiti?",
-      "Quando ve ne siete andati?"
+      "Quando ve ne siete andati?",
+      "Quando siete andate?",
+      "Quando siete partite?"
     ],
     "audio": "6b5d8796ebeb",
     "author": "Guybrush88",
@@ -61572,7 +61649,8 @@
   },
   {
     "alt_ia": [
-      "Siamo venuti qui a divertirci."
+      "Siamo venuti qui a divertirci.",
+      "Siamo venute qui per divertirci."
     ],
     "audio": "61f69c4694d3",
     "author": "rado",
@@ -61826,7 +61904,8 @@
   },
   {
     "alt_ia": [
-      "Le nubi minacciose si stavano avvicinando, quindi siamo entrati."
+      "Le nubi minacciose si stavano avvicinando, quindi siamo entrati.",
+      "Le nubi minacciose si stavano avvicinando, così siamo entrate."
     ],
     "audio": "acb59ef12ab8",
     "author": "Virgilia",
@@ -63647,7 +63726,8 @@
   },
   {
     "alt_ia": [
-      "Dove siete state per tutto questo tempo?"
+      "Dove siete state per tutto questo tempo?",
+      "Dove siete stati tutto questo tempo?"
     ],
     "audio": "a42d37a3ff1d",
     "author": "Guybrush88",
@@ -65779,6 +65859,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' più attenzione d'ora in poi."
+    ],
     "audio": "32758159c64f",
     "author": "hitori37",
     "cefr_estimate": "A2",
@@ -66006,7 +66089,8 @@
   {
     "alt_ia": [
       "Siamo partiti quattro giorni dopo.",
-      "Ce ne siamo andati quattro giorni dopo."
+      "Ce ne siamo andati quattro giorni dopo.",
+      "Siamo partite quattro giorni più tardi."
     ],
     "audio": "1b13b024b50b",
     "author": "Guybrush88",
@@ -66399,6 +66483,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siete state grandi."
+    ],
     "audio": "722aa095d6aa",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -68439,6 +68526,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Oh, sono dispiaciuta."
+    ],
     "audio": "c93fefa80dce",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69742,6 +69832,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sei stata pessima!"
+    ],
     "audio": "645b5dbaffe0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70289,7 +70382,8 @@
   {
     "alt_ia": [
       "Sono già stato in macelleria questa mattina.",
-      "Sono già andato in macelleria stamattina."
+      "Sono già andato in macelleria stamattina.",
+      "Sono già andata in macelleria questa mattina."
     ],
     "audio": "3b25915436e8",
     "author": "Guybrush88",
@@ -70335,6 +70429,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Non siamo andate a Torino."
+    ],
     "audio": "aee09324c0f9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70534,6 +70631,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non scivolare sulle piastrelle bagnate."
+    ],
     "audio": "b02369ce9531",
     "author": "carlosalberto",
     "cefr_estimate": "A2",
@@ -70704,6 +70804,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non metterti nei guai."
+    ],
     "audio": "70a73f465b5f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70757,6 +70860,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siamo dovute andare a piedi."
+    ],
     "audio": "0b80c4518a92",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -75076,7 +75182,8 @@
   {
     "alt_ia": [
       "Dopo un'ora in macchina, siamo arrivati all'aeroporto.",
-      "Dopo un'ora in macchina, siamo arrivate all'aeroporto."
+      "Dopo un'ora in macchina, siamo arrivate all'aeroporto.",
+      "Dopo un'ora di macchina, siamo arrivate all'aeroporto."
     ],
     "audio": "37cabd0f2d1e",
     "author": "Pharamp",
@@ -76320,6 +76427,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Voi siete rimaste."
+    ],
     "audio": "81eed812e271",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -76610,6 +76720,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tu sei sfortunata?"
+    ],
     "audio": "6b93c6514eb2",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -77606,7 +77719,8 @@
   },
   {
     "alt_ia": [
-      "Siamo andati troppo lontano."
+      "Siamo andati troppo lontano.",
+      "Noi siamo andati troppo lontano."
     ],
     "audio": "c3f39602879a",
     "author": "Guybrush88",
@@ -78264,6 +78378,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono dovuta andare lì ieri."
+    ],
     "audio": "7a327b2028c0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -78276,6 +78393,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Io sono dovuta andare lì ieri."
+    ],
     "audio": "aaee0a371bd5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -78288,6 +78408,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Io sono dovuto andare lì ieri."
+    ],
     "audio": "6a14297af8c8",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80161,6 +80284,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Noi siamo andate a fare una passeggiata."
+    ],
     "audio": "117e7ee79b75",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80248,6 +80374,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono dovuta andare al pronto soccorso."
+    ],
     "audio": "66e8817f2185",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -82963,6 +83092,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono terribilmenti dispiaciuta."
+    ],
     "audio": "5a9d45218e3d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -83271,6 +83403,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fa' attenzione a non prendere un raffreddore."
+    ],
     "audio": "8e0ceadea4cc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -83350,6 +83485,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ho dovuto noleggiare una macchina.",
+      "Ho dovuto noleggiare un'auto."
+    ],
     "audio": "57f3d471b888",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -85235,6 +85374,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Siamo uscite a fare una passeggiata."
+    ],
     "audio": "1d51cad474b3",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -87408,7 +87550,8 @@
   {
     "alt_ia": [
       "Sono stato in Romania qualche anno fa.",
-      "Alcuni anni fa sono stato in Romania."
+      "Alcuni anni fa sono stato in Romania.",
+      "Qualche anno fa sono stata in Romania."
     ],
     "audio": "d425ac3241fb",
     "author": "zhou24",
@@ -87422,6 +87565,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ci siamo divertite ieri sera."
+    ],
     "audio": "8747e0c1f23e",
     "author": "zhou24",
     "cefr_estimate": "A2",
@@ -87593,7 +87739,8 @@
   },
   {
     "alt_ia": [
-      "Siamo qui da abbastanza tempo."
+      "Siamo qui da abbastanza tempo.",
+      "Siamo state qui abbastanza a lungo."
     ],
     "audio": "3e6174d0b7cb",
     "author": "Guybrush88",
@@ -87740,7 +87887,8 @@
     "alt_ia": [
       "Siete arrivati troppo tardi.",
       "Sono arrivati troppo tardi.",
-      "Siete arrivate troppo tardi."
+      "Siete arrivate troppo tardi.",
+      "Siete venute troppo tardi."
     ],
     "audio": "edf1a9a53f4a",
     "author": "Guybrush88",
@@ -89271,7 +89419,8 @@
   },
   {
     "alt_ia": [
-      "Si sono stretti la mano."
+      "Si sono stretti la mano.",
+      "Si sono date la mano."
     ],
     "audio": "67b4c2c6ed2a",
     "author": "Guybrush88",
@@ -89599,6 +89748,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non essendoci taxi, sono dovuta andare a piedi."
+    ],
     "audio": "3f245f144ef3",
     "author": "Guybrush88",
     "cefr_estimate": "B1",
@@ -90066,7 +90218,8 @@
   {
     "alt_ia": [
       "Sono stati pagati, vero?",
-      "Vi hanno pagato, vero?"
+      "Vi hanno pagato, vero?",
+      "Siete state pagate, vero?"
     ],
     "audio": "2150a86c4046",
     "author": "Guybrush88",
@@ -90406,7 +90559,8 @@
   },
   {
     "alt_ia": [
-      "Non solo siamo andati a Parigi, ma abbiamo visitato anche Roma."
+      "Non solo siamo andati a Parigi, ma abbiamo visitato anche Roma.",
+      "Non solo siamo andate a Parigi, ma abbiamo anche visitato Roma."
     ],
     "audio": "e009562316fc",
     "author": "dpu",
@@ -90530,6 +90684,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Fino a quando continueremo a credere che siamo nate per sterminarci a vicenda e che lo sterminio reciproco sia il nostro destino?"
+    ],
     "audio": "4cf096243e32",
     "author": "carlosalberto",
     "cefr_estimate": "B2",

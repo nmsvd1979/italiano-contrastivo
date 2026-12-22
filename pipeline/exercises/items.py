@@ -156,6 +156,12 @@ def spanish_word_wrong(it: str, calque: Calque) -> dict | None:
     return None
 
 
+# A quién se da la orden. Sin decirlo, la opción «falsa» es italiano válido: «Vengano giù!» es la orden a personas de usted y
+# «Beve il tuo vino.» es «él bebe» (revisión simulada 2026-12-22: 74 órdenes de voi, 34 de tu y 16 negativas).
+ORDER_TO = {"ERR_IMPERATIVO_VOI": "Es una orden a varios amigos (voi).", "ERR_IMPERATIVO_FORMA": "Es una orden a un amigo (tu).",
+            "ERR_IMPERATIVO_NEG": "Es una orden a un amigo (tu)."}
+
+
 def _choice_prompt(calque: Calque) -> str:
     if calque.listen:
         return "Escucha la frase y elige cómo se escribe."
@@ -164,7 +170,7 @@ def _choice_prompt(calque: Calque) -> str:
         return "¿Cuál dice esto en italiano?"
     from pipeline.exercises.focus import FOCUS
     focus = FOCUS.get(calque.code)   # dónde mirar, sin decir la regla
-    return "¿Cuál es la frase correcta en italiano?" + (f" Fíjate en {focus}." if focus else "")
+    return "¿Cuál es la frase correcta en italiano?" + (f" {ORDER_TO[calque.code]}" if calque.code in ORDER_TO else f" Fíjate en {focus}." if focus else "")
 
 
 def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
@@ -184,6 +190,11 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
         third = cross_wrong(it, calque) or same_slot_spanish(it, calque) or spanish_word_wrong(it, calque)
         if third:
             options.insert((seed + 1) % 3, third)
+    # Dos opciones que solo cambian en la mayúscula («schenda» / «Schenda») son la misma: queda una.
+    seen: set[str] = set()
+    options = [o for o in options if o["text"].lower() not in seen and not seen.add(o["text"].lower())]
+    # Lugar al azar, fijo por ejercicio: con el turno por `seed`, en alguna prueba la correcta caía casi siempre primera (u84: 8 de 10).
+    random.Random(zlib.crc32(f"{calque.code}:{sentence['id']}".encode())).shuffle(options)
     item = {**_base("choice", sentence, calque.code), "type": "choice_l1_distractor",
             "prompt_es": _choice_prompt(calque), "options": options}
     if calque.listen:
@@ -309,7 +320,7 @@ def attested_orders(sentences: list[dict], proper=None) -> dict[tuple[str, ...],
     return {k: v for k, v in out.items() if len(v) > 1}
 
 
-def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=None, orders: dict | None = None) -> dict | None:
+def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=None, orders: dict | None = None, alts: list[str] | None = None) -> dict | None:
     parts = reorder_parts(sentence["it"], proper)
     if not parts:
         return None
@@ -321,6 +332,11 @@ def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=Non
     while tokens == answer:
         rng.shuffle(tokens)
     alt = [o for o in (orders or {}).get(tuple(sorted(answer)), []) if o != answer]
+    # Las traducciones que ya se aceptan al escribir valen también al ordenar, si usan las mismas fichas («Ieri ho conosciuto Ken»).
+    for text in alts or []:
+        other = reorder_parts(text, proper)
+        if other and sorted(other[0]) == sorted(answer) and other[0] != answer and other[0] not in alt:
+            alt.append(other[0])
     return {**_base("reorder", sentence, code), "type": "reorder",
             "prompt_es": f"Ordena las palabras: «{sentence['es']}»", "tokens": tokens, "answer": answer, "end": end,
             **({"alt_answers": alt} if alt else {})}

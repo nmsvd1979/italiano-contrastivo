@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos.",
  "a_001145d9": [
   "È un'ora che cerco Chiara."
  ],
@@ -968,7 +968,8 @@
   "Ho visto qualcosa d'interessante."
  ],
  "s_1082620": [
-  "Siamo usciti attraverso la finestra."
+  "Siamo usciti attraverso la finestra.",
+  "Siamo uscite dalla finestra."
  ],
  "s_1082635": [
   "Nelle Antille ci sono spiagge magnifiche.",
@@ -1633,7 +1634,8 @@
   "Ha un sito internet?"
  ],
  "s_1210737": [
-  "Siamo stati a Londra due settimane."
+  "Siamo stati a Londra due settimane.",
+  "Siamo state a Londra per due settimane."
  ],
  "s_1211841": [
   "Ma adoro dormire!"
@@ -1830,7 +1832,8 @@
   "I gatti non mangiano banane."
  ],
  "s_1254189": [
-  "Ci baciamo."
+  "Ci baciamo.",
+  "Ci siamo baciate."
  ],
  "s_1254484": [
   "Quest'orologio è guasto."
@@ -2460,7 +2463,8 @@
   "Il mare mi piace."
  ],
  "s_1358832": [
-  "Siamo arrivati puntuali in ufficio."
+  "Siamo arrivati puntuali in ufficio.",
+  "Noi siamo arrivate in tempo all'ufficio."
  ],
  "s_1358919": [
   "Sono d'accordo con il suo piano.",
@@ -2492,7 +2496,8 @@
  ],
  "s_13747888": [
   "Sei stata in Italia.",
-  "Sei stato in Italia."
+  "Sei stato in Italia.",
+  "Sei andata in Italia."
  ],
  "s_13795343": [
   "I gatti neri mi piacciono."
@@ -2671,7 +2676,9 @@
  ],
  "s_1438874": [
   "Quando siete partiti?",
-  "Quando ve ne siete andati?"
+  "Quando ve ne siete andati?",
+  "Quando siete andate?",
+  "Quando siete partite?"
  ],
  "s_1438876": [
   "Quando siete partite?"
@@ -2680,7 +2687,8 @@
   "Io vivo a Milano."
  ],
  "s_1442900": [
-  "Siamo venuti qui a divertirci."
+  "Siamo venuti qui a divertirci.",
+  "Siamo venute qui per divertirci."
  ],
  "s_1448590": [
   "Hanno un appuntamento?"
@@ -2763,7 +2771,8 @@
   "Mi serve una sigaretta."
  ],
  "s_1501957": [
-  "Le nubi minacciose si stavano avvicinando, quindi siamo entrati."
+  "Le nubi minacciose si stavano avvicinando, quindi siamo entrati.",
+  "Le nubi minacciose si stavano avvicinando, così siamo entrate."
  ],
  "s_1504380": [
   "Domani non andrò al cinema.",
@@ -3261,7 +3270,8 @@
   "Dove siete state tutto questo tempo?"
  ],
  "s_1724749": [
-  "Dove siete state per tutto questo tempo?"
+  "Dove siete state per tutto questo tempo?",
+  "Dove siete stati tutto questo tempo?"
  ],
  "s_1725058": [
   "A volte sono senza denaro."
@@ -3903,7 +3913,8 @@
  ],
  "s_2255744": [
   "Siamo partiti quattro giorni dopo.",
-  "Ce ne siamo andati quattro giorni dopo."
+  "Ce ne siamo andati quattro giorni dopo.",
+  "Siamo partite quattro giorni più tardi."
  ],
  "s_2256837": [
   "Ti piace la cucina giapponese?"
@@ -4650,7 +4661,8 @@
   "Non so nulla di Tom."
  ],
  "s_2846987": [
-  "Si sono stretti la mano."
+  "Si sono stretti la mano.",
+  "Si sono date la mano."
  ],
  "s_2848375": [
   "Possiamo dire che è morto felice."
@@ -5070,7 +5082,8 @@
  ],
  "s_3158946": [
   "Sono già stato in macelleria questa mattina.",
-  "Sono già andato in macelleria stamattina."
+  "Sono già andato in macelleria stamattina.",
+  "Sono già andata in macelleria questa mattina."
  ],
  "s_3161121": [
   "Annibale, mentre stava per attraversare le Alpi, rafforzò il morale dei soldati."
@@ -5322,7 +5335,8 @@
   "Vieni a casa nostra."
  ],
  "s_3353952": [
-  "Partiamo in treno."
+  "Partiamo in treno.",
+  "Siamo partite in treno."
  ],
  "s_3356874": [
   "Quante volte ti fai la doccia?"
@@ -6552,7 +6566,8 @@
   "Mi piace parlare dell'amore."
  ],
  "s_3884572": [
-  "Legge dopo pranzo."
+  "Legge dopo pranzo.",
+  "Lei legge dopo pranzo."
  ],
  "s_388482": [
   "Qual è la valigia vostra?"
@@ -6684,7 +6699,8 @@
  ],
  "s_398002": [
   "Dopo un'ora in macchina, siamo arrivati all'aeroporto.",
-  "Dopo un'ora in macchina, siamo arrivate all'aeroporto."
+  "Dopo un'ora in macchina, siamo arrivate all'aeroporto.",
+  "Dopo un'ora di macchina, siamo arrivate all'aeroporto."
  ],
  "s_398121": [
   "Il tifone non ha causato alcun danno.",
@@ -7109,7 +7125,8 @@
   "Non posso vivere senza te."
  ],
  "s_4415930": [
-  "Siamo stati qui due giorni."
+  "Siamo stati qui due giorni.",
+  "Siamo state qui per due giorni."
  ],
  "s_4415932": [
   "Siamo stati qui per due giorni.",
@@ -7234,7 +7251,8 @@
  ],
  "s_4511722": [
   "Sei stato a Boston?",
-  "Sei stata a Boston?"
+  "Sei stata a Boston?",
+  "Sei andata a Boston?"
  ],
  "s_4513634": [
   "Sono d'accordo al cento per cento."
@@ -7319,7 +7337,8 @@
   "Vado a fare un bagno."
  ],
  "s_4621": [
-  "Partiamo in treno."
+  "Partiamo in treno.",
+  "Siamo partite con il treno."
  ],
  "s_4624931": [
   "Ci sono tante persone qui."
@@ -7397,7 +7416,8 @@
   "Siamo andati troppo lontano."
  ],
  "s_4690733": [
-  "Siamo andati troppo lontano."
+  "Siamo andati troppo lontano.",
+  "Noi siamo andati troppo lontano."
  ],
  "s_4697206": [
   "Sta nascosto sotto il letto."
@@ -7795,7 +7815,8 @@
   "Non ti senti sciocca adesso?"
  ],
  "s_5339513": [
-  "Siamo stati a casa ieri notte."
+  "Siamo stati a casa ieri notte.",
+  "Siamo state a casa ieri sera."
  ],
  "s_5339590": [
   "Tom ha chiesto dei soldi."
@@ -8171,7 +8192,8 @@
  ],
  "s_5805500": [
   "Sono stati pagati, vero?",
-  "Vi hanno pagato, vero?"
+  "Vi hanno pagato, vero?",
+  "Siete state pagate, vero?"
  ],
  "s_5815089": [
   "Vivo al quinto piano."
@@ -9936,19 +9958,23 @@
  ],
  "s_8550350": [
   "Siamo stati là.",
-  "Ci siamo stati."
+  "Ci siamo stati.",
+  "Siamo state lì."
  ],
  "s_8550351": [
   "Siamo state là.",
-  "Ci siamo state."
+  "Ci siamo state.",
+  "Siamo stati lì."
  ],
  "s_8550352": [
   "Siamo stati lì.",
-  "Ci siamo stati."
+  "Ci siamo stati.",
+  "Siamo state là."
  ],
  "s_8550353": [
   "Siamo state lì.",
-  "Ci siamo state."
+  "Ci siamo state.",
+  "Siamo stati là."
  ],
  "s_8552816": [
   "Sta piovendo qui."
@@ -9980,7 +10006,8 @@
   "Com'è questa professoressa?"
  ],
  "s_861399": [
-  "Non solo siamo andati a Parigi, ma abbiamo visitato anche Roma."
+  "Non solo siamo andati a Parigi, ma abbiamo visitato anche Roma.",
+  "Non solo siamo andate a Parigi, ma abbiamo anche visitato Roma."
  ],
  "s_861872": [
   "Due anni fa sono andato in Cina.",
@@ -10294,7 +10321,8 @@
  ],
  "s_934491": [
   "Sono stato in Romania qualche anno fa.",
-  "Alcuni anni fa sono stato in Romania."
+  "Alcuni anni fa sono stato in Romania.",
+  "Qualche anno fa sono stata in Romania."
  ],
  "s_934961": [
   "Ha scelto un tema?"
@@ -10328,7 +10356,8 @@
   "È tuo dovere studiare."
  ],
  "s_945974": [
-  "Siamo qui da abbastanza tempo."
+  "Siamo qui da abbastanza tempo.",
+  "Siamo state qui abbastanza a lungo."
  ],
  "s_946207": [
   "Mi sono alzato presto."
@@ -10370,7 +10399,8 @@
  "s_950173": [
   "Siete arrivati troppo tardi.",
   "Sono arrivati troppo tardi.",
-  "Siete arrivate troppo tardi."
+  "Siete arrivate troppo tardi.",
+  "Siete venute troppo tardi."
  ],
  "s_951720": [
   "Ho la coscienza pulita.",
@@ -10627,5 +10657,132 @@
  ],
  "s_999974": [
   "Mi piace la cucina egiziana."
+ ],
+ "s_3081279": [
+  "Siamo state fuori."
+ ],
+ "s_5283991": [
+  "Tu sei coraggiosa."
+ ],
+ "s_5283993": [
+  "Tu sei coraggioso."
+ ],
+ "s_1113277": [
+  "Sono dovuta andare a casa a piedi."
+ ],
+ "s_1152788": [
+  "Siete venute in città?"
+ ],
+ "s_1152789": [
+  "Siete venuti in città?"
+ ],
+ "s_1367022": [
+  "Di fatto non siamo state testimoni di questo incidente."
+ ],
+ "s_2416913": [
+  "Siete state grandi."
+ ],
+ "s_2736418": [
+  "Oh, sono dispiaciuta."
+ ],
+ "s_3174439": [
+  "Non siamo andate a Torino."
+ ],
+ "s_3305201": [
+  "Siamo dovute andare a piedi."
+ ],
+ "s_4260528": [
+  "Voi siete rimaste."
+ ],
+ "s_4377907": [
+  "Tu sei sfortunata?"
+ ],
+ "s_4953459": [
+  "Sono dovuta andare lì ieri."
+ ],
+ "s_4953460": [
+  "Io sono dovuta andare lì ieri."
+ ],
+ "s_4953465": [
+  "Io sono dovuto andare lì ieri."
+ ],
+ "s_5541264": [
+  "Noi siamo andate a fare una passeggiata."
+ ],
+ "s_5580079": [
+  "Sono dovuta andare al pronto soccorso."
+ ],
+ "s_6598282": [
+  "Sono terribilmenti dispiaciuta."
+ ],
+ "s_7746145": [
+  "Siamo uscite a fare una passeggiata."
+ ],
+ "s_934492": [
+  "Ci siamo divertite ieri sera."
+ ],
+ "s_3557710": [
+  "Non essendoci taxi, sono dovuta andare a piedi."
+ ],
+ "s_13894907": [
+  "Fino a quando continueremo a credere che siamo nate per sterminarci a vicenda e che lo sterminio reciproco sia il nostro destino?"
+ ],
+ "s_3033587": [
+  "Sei stata pessima!"
+ ],
+ "s_6727406": [
+  "Ho dovuto noleggiare una macchina.",
+  "Ho dovuto noleggiare un'auto."
+ ],
+ "s_11490465": [
+  "Fa' attenzione con quel coltello."
+ ],
+ "s_1552075": [
+  "Fa' attenzione a quello che dice."
+ ],
+ "s_1552076": [
+  "Fa' attenzione a ciò che dice."
+ ],
+ "s_1607339": [
+  "Fa' attenzione attraversando la strada."
+ ],
+ "s_2220582": [
+  "Fa' attenzione al tuo cibo."
+ ],
+ "s_3555318": [
+  "Fa' attenzione alle api."
+ ],
+ "s_3589590": [
+  "Fa' attenzione! Sta arrivando una macchina."
+ ],
+ "s_3783550": [
+  "Fa' attenzione. Il pavimento è scivoloso."
+ ],
+ "s_10478799": [
+  "Fa' attenzione a non urtare le altre automobili mentre guidi."
+ ],
+ "s_11708777": [
+  "Fa' attenzione a non fare cadere la bottiglia."
+ ],
+ "s_11760339": [
+  "Fa' attenzione a non rompere le uova."
+ ],
+ "s_12042436": [
+  "Fa' attenzione a dove cammini."
+ ],
+ "s_12763379": [
+  "Fa' attenzione, un cane!"
+ ],
+ "s_2198449": [
+  "Fa' più attenzione d'ora in poi."
+ ],
+ "s_3254290": [
+  "Fa' attenzione a non scivolare sulle piastrelle bagnate."
+ ],
+ "s_3290895": [
+  "Fa' attenzione a non metterti nei guai."
+ ],
+ "s_670820": [
+  "Fa' attenzione a non prendere un raffreddore."
  ]
 }

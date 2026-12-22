@@ -43,7 +43,7 @@ def usable_sentences(code: str, sentences: list[dict]) -> list[dict]:
     return out
 
 
-def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None) -> dict | None:
+def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None, alts: dict[str, list[str]] | None = None) -> dict | None:
     c = code["code"]
     usable = usable_sentences(c, sentences)
     if len(usable) < MIN_SENTENCES:
@@ -53,10 +53,11 @@ def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None)
     builders = [
         lambda s, i: build_choice(s, find_calque(c, s["it"]), seed=i),
         lambda s, i: build_cloze(s, find_calque(c, s["it"])),
-        lambda s, i: None if c in SOUND_CODES else build_reorder(s, seed=i, code=c, orders=orders),   # ordenar palabras no prueba un sonido
+        lambda s, i: None if c in SOUND_CODES else build_reorder(s, seed=i, code=c, orders=orders, alts=(alts or {}).get(s["id"])),   # ordenar palabras no prueba un sonido
     ]
     rounds = [[builders[(i + p) % 3](s, i) for i, s in enumerate(rest)] for p in range(3)]
-    retrieval = [it for rnd in rounds for it in rnd if it][:6]
+    # Se amplían ANTES de elegir seis: así la lección acepta lo mismo que la práctica y sigue teniendo seis ejercicios.
+    retrieval = widen_cloze([it for rnd in rounds for it in rnd if it], alts or {})[:6]
     if len(retrieval) < 4:
         return None
     return {"id": f"cap_{c.lower()}", "cefr": code["cefr_min"], "target_error_codes": [c],
@@ -132,13 +133,13 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     caps, items_by_code, codes_info, used = {}, {}, {}, set()
     for code in CALQUE_CODES:
         usable = usable_sentences(code, sentences)
-        cap = build_capsule(catalog[code], sentences, orders)
+        cap = build_capsule(catalog[code], sentences, orders, alt_texts)
         codes_info[code] = {"usable": len(usable), "capsule": cap is not None, "reason": None if cap else NO_CAPSULE}
         if cap:
             caps[code] = cap
             items_by_code[code] = [it for i, s in enumerate(usable) for it in
                                    (build_choice(s, find_calque(code, s["it"]), seed=i), build_cloze(s, find_calque(code, s["it"])),
-                                    None if code in SOUND_CODES else build_reorder(s, seed=i, code=code, orders=orders)) if it]
+                                    None if code in SOUND_CODES else build_reorder(s, seed=i, code=code, orders=orders, alts=alt_texts[s["id"]])) if it]
             items_by_code[code] = widen_cloze(items_by_code[code], alt_texts)
             if code in VOCAB_CODES:  # vocabulario: además, el significado de la palabra del tema
                 for i, s in enumerate(usable):

@@ -410,7 +410,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "«Mi piace» y «mi piacciono»: el verbo concuerda con lo que gusta, no con quien siente: mi piace il gelato (uno), mi piacciono i gatti (varios). Con un verbo, siempre «piace»: mi piace nuotare. Con otras personas: ti piace, gli piace (a él), le piace (a ella), ci piace, vi piace, piace loro.",
+    "explanation_es": "«Mi piace» y «mi piacciono»: el verbo concuerda con lo que gusta, no con quien siente: mi piace il gelato (uno), mi piacciono i gatti (varios). Con un verbo, siempre «piace»: mi piace nuotare. Con otras personas: ti piace, gli piace (a él, a ellos o a ellas), le piace (a ella), ci piace, vi piace.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -984,7 +984,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo.",
+    "explanation_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.",
     "example_wrong": "Parla migliore di me.",
     "example_right": "Parla meglio di me.",
     "detectors": [
@@ -1040,7 +1040,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Con el imperativo el pronombre se pega y la consonante se duplica: dammi, dimmi, fammi, dacci, dallo, fallo, dillo, vacci (no *dami, *dimi, *fami). Es la forma de tu de da', di', fa', va' más el pronombre.",
+    "explanation_es": "Con el imperativo de tu el pronombre se pega al final: scrivimi, prendilo, aspettaci. Solo con da', di', fa', sta' y va' se duplica la consonante del pronombre: dammi, dimmi, fammi, dallo, fallo, vacci (no *dami, *dimi, *fami). Nunca con gli: digli, dagli.",
     "example_wrong": "Dami il libro!",
     "example_right": "Dammi il libro!",
     "detectors": [
@@ -1446,7 +1446,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Hay que aprender cada palabra; la regla práctica: los -ico con acento en la antepenúltima (simpatico, medico) hacen -ci; las demás, -chi.",
+    "explanation_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Una pista, no una regla fija: con el acento en la antepenúltima sílaba suelen hacer -ci y -gi (simpatico → simpatici, medico → medici, psicologo → psicologi); con el acento en la penúltima, -chi y -ghi (bianco → bianchi, albergo → alberghi). Excepciones frecuentes: amico → amici, nemico → nemici, greco → greci.",
     "example_wrong": "Ho molti amichi simpatichi.",
     "example_right": "Ho molti amici simpatici.",
     "detectors": [

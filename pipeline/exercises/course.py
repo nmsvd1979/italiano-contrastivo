@@ -121,14 +121,15 @@ def test_rank(s: dict, level: str) -> int | None:
     return {"A1": 0, "A2": 1}.get(s.get("cefr_estimate", "A1"))
 
 
-def assign_parts(usable: list[dict], codes: list[str], level: str = "A1") -> dict:
+def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset()) -> dict:
     """`usable` viene de la más fácil a la más difícil. «Descubre» = las más fáciles; la prueba (reservada) se reparte
     de forma pareja por todo el resto (solo entre las aptas para prueba), para medir la dificultad real de la unidad y no solo su extremo más duro."""
     n_test = LARGE_TEST_SIZE if len(usable) >= LARGE_UNIT else TEST_SIZE
+    usable = [s for s in usable if s["id"] not in late] + [s for s in usable if s["id"] in late]   # `late`: usan algo que aún no se enseñó
     rest = usable[DISCOVER_SIZE:]
     picked: set[int] = set()
     for rank in (0, 1):  # primero se reparte entre las A1; si no alcanzan, se completa con A2
-        eligible = [i for i, s in enumerate(rest) if test_rank(s, level) == rank]
+        eligible = [i for i, s in enumerate(rest) if test_rank(s, level) == rank and s["id"] not in late]
         want = min(n_test - len(picked), len(eligible))
         if want > 0:
             step = len(eligible) / want
@@ -236,20 +237,38 @@ def _without_repeated_names(level: str, usable: list[dict]) -> list[dict]:
     return kept if len(kept) >= (A2_MIN_SENTENCES if level == "A2" else A1_MIN_SENTENCES) else usable
 
 
+# Passato prossimo con avere («ho capito»): se enseña en u58. Antes salía en 28 frases de ejercicios de lecciones anteriores (revisión simulada
+# 2026-12-22). Si una
+# unidad se quedaría corta sin ellas, se conservan al final de la práctica, nunca en Descubre ni en la prueba.
+PASSATO_UNIT = "u58"
+_AVERE_PP = re.compile(r"\b(?:ho|hai|ha|abbiamo|avete|hanno)\s+(?:(?:già|mai|sempre|appena|anche|solo|ancora|proprio|molto)\s+)?(?!tutt|molt|sett|ott|dicio|solt|affatt|frett|mat|sonn|quatt|gust|post)"
+                        r"(?:\w+(?:ato|uto|ito|ata|ati|ate|uta|uti|ute|ita|iti|ite)|\w*(?:etto|atto|itto|otto|isto|osto|erto|erso|orso|eso|iso|usto|into|anto|unto))\b", re.I)
+
+
+def before_passato(units: list[dict], modules: list[dict]) -> set[str]:
+    order = [x for m in modules for x in m["units"]]
+    return set(order[: order.index(PASSATO_UNIT)]) if PASSATO_UNIT in order else set()
+
+
 def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     """Devuelve el curso para la app. Una unidad sin oraciones suficientes baja a `planned` con la razón (nunca se inventa)."""
     raw = load_course()
     units, planned = [], [dict(p) for p in raw["planned"]]
+    early = before_passato(raw["units"], raw.get("modules", []))
     for u in raw["units"]:
         # Se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica de A2 y al 4,8 % de la de A1. Solo si la unidad
         # conserva al menos A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 se reabrió a propósito el 2026-12-17 (plan de mejoras, 2.12).
         usable = {c: _without_repeated_names(u["level"], balance_by_word([s for s in usable_sentences(c, sentences) if fit_for_level(s, u["level"], c)], c)) for c in u["codes"]}
+        if u["id"] in early:
+            clean = {c: [s for s in v if not _AVERE_PP.search(s["it"])] for c, v in usable.items()}
+            usable = {c: clean[c] if len(clean[c]) >= A1_MIN_SENTENCES else usable[c] for c in usable}
         total = sum(len(v) for v in usable.values())
         if len(u["codes"]) != 1 or total < MIN_USABLE:  # una unidad = un objetivo atómico (un código)
             planned.append({"level": u["level"], "title": u["title"], "reason": f"Solo {total} oraciones validadas utilizables (se necesitan {MIN_USABLE})."})
             continue
         code = u["codes"][0]
-        parts = assign_parts(usable[code], u["codes"], u["level"])
+        late = frozenset(s["id"] for s in usable[code] if u["id"] in early and _AVERE_PP.search(s["it"]))
+        parts = assign_parts(usable[code], u["codes"], u["level"], late)
         by_id = {s["id"]: s for s in usable[code]}
         from pipeline.tts.ids import clip_id
         verbal = code in ("ERR_VOC_VORREI",)  # formas verbales: sin género ni número que mostrar
