@@ -112,7 +112,8 @@
         "Dolor de cabeza y de estómago",
         "Solo tos"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 1
     },
     {
       "prompt_es": "¿Cuándo tose más Paolo?",
@@ -121,7 +122,8 @@
         "En la noche",
         "Todo el día"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 5
     },
     {
       "prompt_es": "¿Cuándo debe tomar las pastillas?",
@@ -130,7 +132,8 @@
         "Después de las comidas",
         "Solo al acostarse"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 8
     },
     {
       "prompt_es": "¿Cuándo debe ir al médico?",
@@ -139,7 +142,8 @@
         "Mañana mismo",
         "Nunca"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 11
     },
     {
       "prompt_es": "¿Cuánto cuesta todo?",
@@ -148,7 +152,8 @@
         "5,70 euros",
         "17,50 euros"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 13
     }
   ],
   "listen": true

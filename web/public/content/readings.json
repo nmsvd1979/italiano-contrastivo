@@ -409,9 +409,9 @@
       },
       {
         "id": "doc_a2m04_nota_06",
-        "it": "Giulia viene anche: le ho scritto ieri sera.",
-        "es": "Giulia también viene: le escribí anoche.",
-        "audio": "9dbecc8fcd45"
+        "it": "Viene anche Giulia: le ho scritto ieri sera.",
+        "es": "También viene Giulia: le escribí anoche.",
+        "audio": "5c294a7cbec9"
       },
       {
         "id": "doc_a2m04_nota_07",
@@ -771,7 +771,7 @@
         "answer": 1
       },
       {
-        "prompt_es": "¿Dónde se retiran los paquetes?",
+        "prompt_es": "¿Dónde se atienden los paquetes?",
         "options": [
           "Ventanilla 1, planta baja",
           "Ventanilla 3, primer piso",
@@ -1364,9 +1364,9 @@
       },
       {
         "id": "doc_a2m07_notizia_06",
-        "it": "Tutti hanno comprato una torta per un euro.",
-        "es": "Todos compraron una torta por un euro.",
-        "audio": "7da8226cbfb9"
+        "it": "Tutti hanno comprato una fetta di torta a un euro.",
+        "es": "Todos compraron una porción de pastel a un euro.",
+        "audio": "fd4c93927d75"
       },
       {
         "id": "doc_a2m07_notizia_07",
@@ -2751,8 +2751,8 @@
       {
         "prompt_es": "¿Cuál es el primer plato más barato?",
         "options": [
-          "Lasagne della casa al ragù",
-          "Risotto ai funghi porcini",
+          "Lasagne",
+          "Risotto ai funghi",
           "Spaghetti al pomodoro"
         ],
         "answer": 2
@@ -5147,10 +5147,10 @@
       },
       {
         "id": "ls_a2hito_01_09",
-        "it": "Costa meno di quello di venerdì, allora. Io prenoto l'albergo.",
-        "es": "Cuesta menos que el del viernes, entonces. Yo reservo el hotel.",
+        "it": "Costa poco, allora. Io prenoto l'albergo.",
+        "es": "Cuesta poco, entonces. Yo reservo el hotel.",
         "speaker": "Sara",
-        "audio": "e5c994472852",
+        "audio": "9cb16067c213",
         "voice": 2
       },
       {
@@ -6503,7 +6503,7 @@
         "options": [
           "Un bolso",
           "Una bufanda",
-          "Bombones"
+          "Ningún bolso"
         ],
         "answer": 1,
         "evidence": 4
@@ -6872,25 +6872,25 @@
       },
       {
         "id": "ls_a2m05_largo_17",
-        "it": "Sì, pago con la carta. Si può pagare in contanti?",
-        "es": "Sí, pago con tarjeta. ¿Se puede pagar en efectivo?",
+        "it": "Sì. Posso pagare con la carta o in contanti?",
+        "es": "Sí. ¿Puedo pagar con tarjeta o en efectivo?",
         "speaker": "Valentina",
-        "audio": "a74ceb61e72a",
+        "audio": "8672d34b0dd8",
         "voice": 2
       },
       {
         "id": "ls_a2m05_largo_18",
-        "it": "Certo, possiamo accettare entrambi.",
-        "es": "Claro, podemos aceptar los dos.",
+        "it": "Certo, accettiamo tutti e due.",
+        "es": "Claro, aceptamos los dos.",
         "speaker": "Matteo",
-        "audio": "932c5697eebc"
+        "audio": "764b95002a3e"
       },
       {
         "id": "ls_a2m05_largo_19",
-        "it": "Quando ero più giovane compravo sempre i vestiti nel mercato.",
+        "it": "Quando ero più giovane compravo sempre i vestiti al mercato.",
         "es": "Cuando era más joven, siempre compraba la ropa en el mercado.",
         "speaker": "Valentina",
-        "audio": "004c3c0c4878",
+        "audio": "324bafa96267",
         "voice": 2
       },
       {
@@ -6940,10 +6940,10 @@
       },
       {
         "id": "ls_a2m05_largo_26",
-        "it": "Allora hai fatto bene a non comprarlo!",
-        "es": "¡Entonces hiciste bien en no comprarlo!",
+        "it": "Allora ha fatto bene a non comprarlo!",
+        "es": "¡Entonces hizo bien en no comprarlo!",
         "speaker": "Matteo",
-        "audio": "62f13b1ce78d"
+        "audio": "4f4f5ae83687"
       },
       {
         "id": "ls_a2m05_largo_27",
@@ -6970,10 +6970,10 @@
       },
       {
         "id": "ls_a2m05_largo_30",
-        "it": "Grazie! Ecco lo scontrino. Vuole la borsa?",
-        "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere el bolso?",
+        "it": "Grazie! Ecco lo scontrino. Vuole anche questa borsa?",
+        "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere también este bolso?",
         "speaker": "Matteo",
-        "audio": "aa4cc2a4a6a1"
+        "audio": "5505c902205a"
       },
       {
         "id": "ls_a2m05_largo_31",
@@ -7820,7 +7820,8 @@
           "Los restos de comida",
           "El agua sucia del fregadero, antes de cargar"
         ],
-        "answer": 1
+        "answer": 1,
+        "evidence": 3
       },
       {
         "prompt_es": "¿Cómo se ponen los vasos?",
@@ -7829,7 +7830,8 @@
           "Boca arriba, abajo",
           "Con la boca hacia abajo, arriba"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 5
       },
       {
         "prompt_es": "¿Dónde se pone el detergente?",
@@ -7838,7 +7840,8 @@
           "Sobre los platos",
           "En el cajón de la derecha"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 7
       },
       {
         "prompt_es": "¿Cuánto dura el programa eco?",
@@ -7847,7 +7850,8 @@
           "Una hora, el programa más rápido",
           "Dos horas y media, con secado extra"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 9
       },
       {
         "prompt_es": "¿Qué botón hay que apretar?",
@@ -7856,7 +7860,8 @@
           "El azul",
           "El rojo"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 10
       }
     ],
     "listen": true,
@@ -7996,7 +8001,8 @@
           "Individual",
           "Doble"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 2
       },
       {
         "prompt_es": "¿Cuánto atraso tiene el tren?",
@@ -8005,7 +8011,8 @@
           "Una hora y media de retraso",
           "Diez minutos"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 5
       },
       {
         "prompt_es": "¿Cómo irá Davide al hotel?",
@@ -8014,7 +8021,8 @@
           "En taxi",
           "En autobús"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 7
       },
       {
         "prompt_es": "¿En qué piso está la habitación?",
@@ -8023,7 +8031,8 @@
           "En la planta baja",
           "En el primero"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 10
       },
       {
         "prompt_es": "¿Hasta qué hora hay desayuno?",
@@ -8032,7 +8041,8 @@
           "Hasta las once",
           "Hasta las diez"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 12
       }
     ],
     "listen": true,
@@ -8047,10 +8057,10 @@
       },
       {
         "id": "ls_a2m09_01",
-        "it": "Buongiorno, sono Davide Rossi. Ho una camera per stasera.",
-        "es": "Buenos días, soy Davide Rossi. Tengo una habitación para esta noche.",
+        "it": "Buongiorno, sono Davide Rossi. Ho prenotato una camera per stasera.",
+        "es": "Buenos días, soy Davide Rossi. Reservé una habitación para esta noche.",
         "speaker": "Davide",
-        "audio": "447dcc334613",
+        "audio": "e280be92d76d",
         "voice": 2
       },
       {
@@ -8311,7 +8321,8 @@
           "Resfriado y dolor de garganta",
           "Dolor de cabeza y de estómago"
         ],
-        "answer": 1
+        "answer": 1,
+        "evidence": 1
       },
       {
         "prompt_es": "¿Cuándo tose más Paolo?",
@@ -8320,7 +8331,8 @@
           "Todo el día",
           "En la noche"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 5
       },
       {
         "prompt_es": "¿Cuándo debe tomar las pastillas?",
@@ -8329,7 +8341,8 @@
           "Antes de comer",
           "Después de las comidas"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 8
       },
       {
         "prompt_es": "¿Cuándo debe ir al médico?",
@@ -8338,7 +8351,8 @@
           "Nunca",
           "Mañana mismo"
         ],
-        "answer": 0
+        "answer": 0,
+        "evidence": 11
       },
       {
         "prompt_es": "¿Cuánto cuesta todo?",
@@ -8347,7 +8361,8 @@
           "5,70 euros",
           "7,50 euros"
         ],
-        "answer": 2
+        "answer": 2,
+        "evidence": 13
       }
     ],
     "listen": true,
@@ -8701,10 +8716,10 @@
       },
       {
         "id": "ls_a2m10_largo_18",
-        "it": "Io ho studiato chimica, ma non ho trovato lavoro.",
-        "es": "Yo estudié química, pero no encontré trabajo.",
+        "it": "Io ho studiato chimica, ma non ho trovato lavoro come chimica.",
+        "es": "Yo estudié química, pero no encontré trabajo de química.",
         "speaker": "Marta",
-        "audio": "58ac748fdf39"
+        "audio": "68cb898ccc82"
       },
       {
         "id": "ls_a2m10_largo_19",
@@ -8746,10 +8761,10 @@
       },
       {
         "id": "ls_a2m10_largo_24",
-        "it": "Bravo tu! Io farò più sport dal mese prossimo.",
-        "es": "¡Qué bien por ti! Yo haré más deporte desde el mes que viene.",
+        "it": "Bravo! Io farò più sport dal mese prossimo.",
+        "es": "¡Muy bien! Yo haré más deporte desde el mes que viene.",
         "speaker": "Marta",
-        "audio": "11e161d9b3c1"
+        "audio": "92726d00c3d0"
       },
       {
         "id": "ls_a2m10_largo_25",
@@ -10353,7 +10368,7 @@
           "La espalda"
         ],
         "answer": 1,
-        "evidence": 1
+        "evidence": 3
       },
       {
         "prompt_es": "¿Desde cuándo está enferma?",
@@ -10751,10 +10766,10 @@
       },
       {
         "id": "ls_m12_largo_09",
-        "it": "No, sono andato a casa a piedi. Fa bel tempo.",
-        "es": "No, fui a casa a pie. Hace buen tiempo.",
+        "it": "No, sono andato a casa a piedi.",
+        "es": "No, fui a casa a pie.",
         "speaker": "Andrea",
-        "audio": "30cc96144561",
+        "audio": "839d9ff3d9c0",
         "voice": 2
       },
       {
@@ -10781,10 +10796,10 @@
       },
       {
         "id": "ls_m12_largo_13",
-        "it": "Perfetto. Il dottore ti richiama domani, certo?",
-        "es": "Perfecto. El médico te devuelve la llamada mañana, ¿seguro?",
+        "it": "Perfetto. Il dottore ti richiama domani, vero?",
+        "es": "Perfecto. El médico te devuelve la llamada mañana, ¿verdad?",
         "speaker": "Andrea",
-        "audio": "41d19bf50a4d",
+        "audio": "04c37e883bfe",
         "voice": 2
       },
       {
@@ -10826,10 +10841,10 @@
       },
       {
         "id": "ls_m12_largo_19",
-        "it": "Ah, sono andato anche a Firenze l'anno scorso.",
+        "it": "Ah, anch'io sono andato a Firenze l'anno scorso.",
         "es": "Ah, yo también fui a Florencia el año pasado.",
         "speaker": "Andrea",
-        "audio": "c93adb5832fa",
+        "audio": "93f57630728c",
         "voice": 2
       },
       {
@@ -12681,14 +12696,14 @@
         "evidence": 1
       },
       {
-        "prompt_es": "¿A qué hora reservan?",
+        "prompt_es": "¿A qué hora se libera una mesa?",
         "options": [
           "A las nueve",
           "A las ocho",
           "A las diez"
         ],
         "answer": 0,
-        "evidence": 3
+        "evidence": 2
       },
       {
         "prompt_es": "¿Qué quiere saber el cliente sobre la carbonara?",
@@ -12878,7 +12893,7 @@
       {
         "id": "rd_a2m05_a_05",
         "it": "Sì, voglio uno zaino largo. Quello che ho è piccolissimo.",
-        "es": "Sí, quiero una mochila ancha. La que tengo es chiquitita.",
+        "es": "Sí, quiero una mochila ancha. La que tengo es pequeñísima.",
         "speaker": "Davide",
         "audio": "fcbb60386fe0",
         "voice": 2
@@ -13838,7 +13853,7 @@
       {
         "id": "rd_a2m06_e_06",
         "it": "In tabaccheria, qui davanti. Poi torni da me.",
-        "es": "En el estanco, aquí enfrente. Después vuelva conmigo.",
+        "es": "En el estanco, aquí enfrente. Después vuelva aquí.",
         "speaker": "Impiegata",
         "audio": "6ae66875949d"
       },
@@ -14692,7 +14707,7 @@
         "evidence": 5
       },
       {
-        "prompt_es": "¿Dónde quedan para esperar a Sara el sábado?",
+        "prompt_es": "¿Dónde deben esperar a Luca el sábado?",
         "options": [
           "En la estación",
           "Frente al cine",
@@ -15204,10 +15219,10 @@
       },
       {
         "id": "rd_a2m09_b_02",
-        "it": "Ho una coincidenza a Bologna alle undici. La perdo?",
-        "es": "Tengo una conexión en Bolonia a las once. ¿La pierdo?",
+        "it": "Ho una coincidenza a Bologna per Venezia. La perdo?",
+        "es": "Tengo una conexión en Bolonia hacia Venecia. ¿La pierdo?",
         "speaker": "Matteo",
-        "audio": "34f5a226a376"
+        "audio": "d36f83de1c1d"
       },
       {
         "id": "rd_a2m09_b_03",
@@ -16723,9 +16738,9 @@
       },
       {
         "id": "rd_avvisi_02",
-        "it": "Buongiorno, siete in contatto con lo studio del dottor Bianchi.",
-        "es": "Buenos días, se comunicó con la consulta del doctor Bianchi.",
-        "audio": "b538ea73691e"
+        "it": "Buongiorno, avete chiamato lo studio del dottor Bianchi.",
+        "es": "Buenos días, llamaron a la consulta del doctor Bianchi.",
+        "audio": "f71298ac0b19"
       },
       {
         "id": "rd_avvisi_03",
@@ -18704,10 +18719,10 @@
       },
       {
         "id": "rd_eurochocolate_09",
-        "it": "Sì! All'improvviso ho sentito un rumore: una torre è caduta.",
-        "es": "¡Sí! De repente sentí un ruido: una torre se cayó.",
+        "it": "Sì! All'improvviso è caduta una torre di cioccolato.",
+        "es": "¡Sí! De repente se cayó una torre de chocolate.",
         "speaker": "Giulia",
-        "audio": "e6e758a30744",
+        "audio": "eb96692fed60",
         "voice": 2
       },
       {
@@ -18734,10 +18749,10 @@
       },
       {
         "id": "rd_eurochocolate_13",
-        "it": "Sì, ma dopo la torre il pasticcere ha regalato cioccolatini.",
-        "es": "Sí, pero después de la torre el pastelero regaló bombones.",
+        "it": "Sì, ma dopo il pasticcere ha regalato cioccolatini a tutti.",
+        "es": "Sí, pero después el pastelero regaló bombones a todos.",
         "speaker": "Giulia",
-        "audio": "af2f0cfed337",
+        "audio": "336de862de94",
         "voice": 2
       },
       {
@@ -20914,7 +20929,7 @@
       {
         "id": "rd_miastoria_08",
         "it": "Secondo me, l'italiano è una lingua bella e utile.",
-        "es": "Según yo, el italiano es una lengua bonita y útil.",
+        "es": "En mi opinión, el italiano es una lengua bonita y útil.",
         "audio": "3898f0812085"
       },
       {
@@ -23461,7 +23476,7 @@
       {
         "id": "rd_sms_esame_03",
         "it": "Prendo l'autobus. Prendi tu il caffè per me?",
-        "es": "Tomo el autobús. ¿Pides tú el café por mí?",
+        "es": "Tomo el autobús. ¿Me pides tú el café?",
         "speaker": "Paolo",
         "audio": "b550af56b29e",
         "voice": 2

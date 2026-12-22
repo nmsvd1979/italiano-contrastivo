@@ -3078,9 +3078,7 @@
     "regex": "\\b(mi ha detto|ha detto|ha risposto|ho risposto|ho detto|mi ha chiesto)\\s*:\\s*«",
     "min": 5,
     "in": "sentences",
-    "si": [
-     "Mi ha detto: «Prendi l'autobus!»"
-    ],
+    "si": ["Mi ha detto: «Prendi l'autobus!»", "Ho risposto: «Grazie, sono contento di essere qui!»"],
     "no": [
      "Mi ha detto che viene.",
      "Ha detto di sì."

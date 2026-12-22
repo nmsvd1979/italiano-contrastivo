@@ -116,19 +116,19 @@
     },
     {
       "id": "ls_a2m05_largo_17",
-      "it": "Sì, pago con la carta. Si può pagare in contanti?",
-      "es": "Sí, pago con tarjeta. ¿Se puede pagar en efectivo?",
+      "it": "Sì. Posso pagare con la carta o in contanti?",
+      "es": "Sí. ¿Puedo pagar con tarjeta o en efectivo?",
       "speaker": "Valentina"
     },
     {
       "id": "ls_a2m05_largo_18",
-      "it": "Certo, possiamo accettare entrambi.",
-      "es": "Claro, podemos aceptar los dos.",
+      "it": "Certo, accettiamo tutti e due.",
+      "es": "Claro, aceptamos los dos.",
       "speaker": "Matteo"
     },
     {
       "id": "ls_a2m05_largo_19",
-      "it": "Quando ero più giovane compravo sempre i vestiti nel mercato.",
+      "it": "Quando ero più giovane compravo sempre i vestiti al mercato.",
       "es": "Cuando era más joven, siempre compraba la ropa en el mercado.",
       "speaker": "Valentina"
     },
@@ -170,8 +170,8 @@
     },
     {
       "id": "ls_a2m05_largo_26",
-      "it": "Allora hai fatto bene a non comprarlo!",
-      "es": "¡Entonces hiciste bien en no comprarlo!",
+      "it": "Allora ha fatto bene a non comprarlo!",
+      "es": "¡Entonces hizo bien en no comprarlo!",
       "speaker": "Matteo"
     },
     {
@@ -194,8 +194,8 @@
     },
     {
       "id": "ls_a2m05_largo_30",
-      "it": "Grazie! Ecco lo scontrino. Vuole la borsa?",
-      "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere el bolso?",
+      "it": "Grazie! Ecco lo scontrino. Vuole anche questa borsa?",
+      "es": "¡Gracias! Aquí tiene el recibo. ¿Quiere también este bolso?",
       "speaker": "Matteo"
     },
     {

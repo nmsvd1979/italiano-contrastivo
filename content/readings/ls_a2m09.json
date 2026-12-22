@@ -21,8 +21,8 @@
     },
     {
       "id": "ls_a2m09_01",
-      "it": "Buongiorno, sono Davide Rossi. Ho una camera per stasera.",
-      "es": "Buenos días, soy Davide Rossi. Tengo una habitación para esta noche.",
+      "it": "Buongiorno, sono Davide Rossi. Ho prenotato una camera per stasera.",
+      "es": "Buenos días, soy Davide Rossi. Reservé una habitación para esta noche.",
       "speaker": "Davide"
     },
     {
@@ -112,7 +112,8 @@
         "Doble",
         "Familiar"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 2
     },
     {
       "prompt_es": "¿Cuánto atraso tiene el tren?",
@@ -121,7 +122,8 @@
         "Veinte minutos",
         "Una hora"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 5
     },
     {
       "prompt_es": "¿Cómo irá Davide al hotel?",
@@ -130,7 +132,8 @@
         "En autobús",
         "A pie"
       ],
-      "answer": 2
+      "answer": 2,
+      "evidence": 7
     },
     {
       "prompt_es": "¿En qué piso está la habitación?",
@@ -139,7 +142,8 @@
         "En el primero",
         "En la planta baja"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 10
     },
     {
       "prompt_es": "¿Hasta qué hora hay desayuno?",
@@ -148,7 +152,8 @@
         "Hasta las diez",
         "Hasta las once"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 12
     }
   ],
   "listen": true

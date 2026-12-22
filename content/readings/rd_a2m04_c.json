@@ -79,14 +79,14 @@
       "evidence": 1
     },
     {
-      "prompt_es": "¿A qué hora reservan?",
+      "prompt_es": "¿A qué hora se libera una mesa?",
       "options": [
         "A las ocho",
         "A las nueve",
         "A las diez"
       ],
       "answer": 1,
-      "evidence": 3
+      "evidence": 2
     },
     {
       "prompt_es": "¿Qué quiere saber el cliente sobre la carbonara?",

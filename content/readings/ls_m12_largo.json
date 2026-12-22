@@ -68,8 +68,8 @@
     },
     {
       "id": "ls_m12_largo_09",
-      "it": "No, sono andato a casa a piedi. Fa bel tempo.",
-      "es": "No, fui a casa a pie. Hace buen tiempo.",
+      "it": "No, sono andato a casa a piedi.",
+      "es": "No, fui a casa a pie.",
       "speaker": "Andrea"
     },
     {
@@ -92,8 +92,8 @@
     },
     {
       "id": "ls_m12_largo_13",
-      "it": "Perfetto. Il dottore ti richiama domani, certo?",
-      "es": "Perfecto. El médico te devuelve la llamada mañana, ¿seguro?",
+      "it": "Perfetto. Il dottore ti richiama domani, vero?",
+      "es": "Perfecto. El médico te devuelve la llamada mañana, ¿verdad?",
       "speaker": "Andrea"
     },
     {
@@ -128,7 +128,7 @@
     },
     {
       "id": "ls_m12_largo_19",
-      "it": "Ah, sono andato anche a Firenze l'anno scorso.",
+      "it": "Ah, anch'io sono andato a Firenze l'anno scorso.",
       "es": "Ah, yo también fui a Florencia el año pasado.",
       "speaker": "Andrea"
     },

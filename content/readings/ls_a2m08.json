@@ -112,7 +112,8 @@
         "Las etiquetas",
         "El agua"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 3
     },
     {
       "prompt_es": "¿Cómo se ponen los vasos?",
@@ -121,7 +122,8 @@
         "Con la boca hacia abajo, arriba",
         "De lado, en el centro"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 5
     },
     {
       "prompt_es": "¿Dónde se pone el detergente?",
@@ -130,7 +132,8 @@
         "En el cajón de la derecha",
         "Sobre los platos"
       ],
-      "answer": 0
+      "answer": 0,
+      "evidence": 7
     },
     {
       "prompt_es": "¿Cuánto dura el programa eco?",
@@ -139,7 +142,8 @@
         "Dos horas",
         "Tres horas"
       ],
-      "answer": 2
+      "answer": 2,
+      "evidence": 9
     },
     {
       "prompt_es": "¿Qué botón hay que apretar?",
@@ -148,7 +152,8 @@
         "El verde",
         "El azul"
       ],
-      "answer": 1
+      "answer": 1,
+      "evidence": 10
     }
   ],
   "listen": true

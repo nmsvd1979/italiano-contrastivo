@@ -122,8 +122,8 @@
     },
     {
       "id": "ls_a2m10_largo_18",
-      "it": "Io ho studiato chimica, ma non ho trovato lavoro.",
-      "es": "Yo estudié química, pero no encontré trabajo.",
+      "it": "Io ho studiato chimica, ma non ho trovato lavoro come chimica.",
+      "es": "Yo estudié química, pero no encontré trabajo de química.",
       "speaker": "Marta"
     },
     {
@@ -158,8 +158,8 @@
     },
     {
       "id": "ls_a2m10_largo_24",
-      "it": "Bravo tu! Io farò più sport dal mese prossimo.",
-      "es": "¡Qué bien por ti! Yo haré más deporte desde el mes que viene.",
+      "it": "Bravo! Io farò più sport dal mese prossimo.",
+      "es": "¡Muy bien! Yo haré más deporte desde el mes que viene.",
       "speaker": "Marta"
     },
     {
