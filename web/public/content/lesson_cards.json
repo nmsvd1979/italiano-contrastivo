@@ -4824,8 +4824,8 @@
   ],
   "lead": "«Comí» y «he comido» se dicen igual: «ho mangiato». Es «ho, hai, ha…» más una forma en -ato, -uto o -ito.",
   "model": {
-   "es": "Ayer trabajé y después vi la televisión.",
-   "it": "Ieri ho lavorato e poi ho guardato la televisione."
+   "es": "Ayer comí pizza y compré un libro.",
+   "it": "Ieri ho mangiato la pizza e ho comprato un libro."
   },
   "rows": [
    [

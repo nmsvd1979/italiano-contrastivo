@@ -1785,8 +1785,8 @@
   },
   "say": "Di dos cosas que comiste, compraste o viste ayer, con «ho».",
   "model": {
-   "it": "Ieri ho lavorato e poi ho guardato la televisione.",
-   "es": "Ayer trabajé y después vi la televisión."
+   "it": "Ieri ho mangiato la pizza e ho comprato un libro.",
+   "es": "Ayer comí pizza y compré un libro."
   }
  },
  "u08": {

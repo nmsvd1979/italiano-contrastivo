@@ -16759,59 +16759,58 @@
       "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.",
       "parts": {
         "descubre": [
-          "s_11759900",
+          "s_2486527",
+          "s_3518231",
           "s_1264152",
-          "s_13308934",
-          "s_1106380"
+          "s_3183045"
         ],
         "practica": [
-          "s_11759900",
+          "s_2486527",
+          "s_3518231",
           "s_1264152",
-          "s_13308934",
-          "s_1106380",
-          "s_9211547",
           "s_3183045",
+          "s_9211547",
           "s_620732",
           "a_c8456ace",
           "s_388817",
           "a_96d2878f",
-          "s_2486527",
+          "s_5402346",
+          "s_1679227",
+          "s_1125652",
           "s_14070048",
-          "a_78b5c351",
-          "s_5370728",
-          "a_f1e1d4a8",
           "a_e09dfea3",
+          "a_f1e1d4a8",
           "a_2860c57c",
           "s_1019236",
+          "s_1106380",
           "s_6141496",
-          "s_5402346",
-          "s_12311832",
+          "s_10249417",
           "s_380824",
-          "s_859423",
-          "a_af70e905",
           "s_3066301",
-          "s_6141494",
+          "s_5370728",
+          "a_af70e905",
           "a_1689da64",
+          "s_12311832",
           "s_791112",
           "s_1824232",
           "s_1517044",
           "s_3441647"
         ],
         "escucha": [
-          "s_11759900",
-          "s_1106380",
-          "s_620732",
-          "a_96d2878f",
-          "a_78b5c351",
-          "a_e09dfea3",
+          "s_2486527",
+          "s_3183045",
+          "a_c8456ace",
+          "s_5402346",
+          "s_14070048",
+          "a_2860c57c",
           "s_6141496",
-          "s_380824"
+          "s_3066301"
         ],
         "prueba": [
-          "s_3518231",
-          "s_1679227",
-          "s_10249417",
-          "s_1125652",
+          "s_11759900",
+          "s_13308934",
+          "a_78b5c351",
+          "s_859423",
           "s_1131858",
           "a_f314df57",
           "s_7824015",
@@ -16820,10 +16819,16 @@
       },
       "divergences": [
         {
-          "id": "s_11759900",
+          "id": "s_2486527",
           "start": 3,
           "end": 8,
           "wrong": "leggiuto"
+        },
+        {
+          "id": "s_3518231",
+          "start": 3,
+          "end": 8,
+          "wrong": "prenduto"
         },
         {
           "id": "s_1264152",
@@ -16832,16 +16837,10 @@
           "wrong": "chieduto"
         },
         {
-          "id": "s_13308934",
-          "start": 15,
-          "end": 21,
-          "wrong": "chiudito"
-        },
-        {
-          "id": "s_1106380",
-          "start": 13,
-          "end": 18,
-          "wrong": "prenduto"
+          "id": "s_3183045",
+          "start": 21,
+          "end": 26,
+          "wrong": "spenduto"
         }
       ]
     },
@@ -21659,7 +21658,7 @@
           "art": "la",
           "sieve": "regular",
           "rule": "otro",
-          "note": "Parece «escala», pero es la escalera",
+          "note": "Casi siempre es «escalera» (también «escala», como la de un mapa)",
           "ff": true
         }
       ],

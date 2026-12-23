@@ -3019,14 +3019,14 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "¿Cerraste la puerta con llave?",
+    "es": "¿Cerraste la puerta con llave? (con llave = a chiave)",
     "es_author": "IA (Claude)",
     "id": "a_78b5c351",
     "it": "Hai chiuso la porta a chiave?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "qa_flags": [
-      "llm",
-      "authored"
+      "authored",
+      "llm"
     ],
     "review_status": "validated",
     "source": "authored",
@@ -6517,20 +6517,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "Acabo de leer este libro.",
-    "es_author": "DanaDescalza",
-    "es_source_id": "1017965",
+    "es": "Acabo de leer este libro. (acabo de… = ho appena…)",
+    "es_author": "IA (Claude)",
     "id": "s_1019236",
     "it": "Ho appena letto questo libro.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1019236",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -9583,7 +9584,7 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "Pedí prestados dos libros.",
+    "es": "Pedí prestados dos libros. (pedir prestado = prendere in prestito)",
     "es_author": "IA (Claude)",
     "id": "s_1125652",
     "it": "Ho preso in prestito due libri.",
@@ -21340,7 +21341,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Una chica apareció frente a mí.",
+    "es": "Una chica apareció frente a mí. (apareció = è apparsa)",
     "es_author": "IA (Claude)",
     "id": "s_1726436",
     "it": "Una ragazza è apparsa di fronte a me.",
@@ -43058,7 +43059,7 @@
     "error_codes": [
       "ERR_PARTICIPIO_ES"
     ],
-    "es": "Conocí a una chica estadounidense.",
+    "es": "Me encontré con una chica estadounidense.",
     "es_author": "IA (Claude)",
     "id": "s_410216",
     "it": "Ho incontrato una ragazza americana.",
@@ -51973,7 +51974,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Miren hacia delante, por favor.",
+    "es": "Miren hacia delante, por favor. (delante de ustedes)",
     "es_author": "IA (Claude)",
     "id": "s_5733864",
     "it": "Guardate davanti a voi, per favore.",
@@ -53751,13 +53752,13 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "Le he pedido que venga.",
-    "es_author": "glossboss",
-    "es_source_id": "13743985",
+    "es": "Le he pedido que venga. (a él; pedir que… = chiedere di + infinitivo)",
+    "es_author": "IA (Claude)",
     "id": "s_6141494",
     "it": "Gli ho chiesto di venire.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -53766,7 +53767,7 @@
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -53775,13 +53776,13 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "Le he pedido que venga.",
-    "es_author": "glossboss",
-    "es_source_id": "13743985",
+    "es": "Le he pedido que venga. (pedir que… = chiedere di + infinitivo)",
+    "es_author": "IA (Claude)",
     "id": "s_6141496",
     "it": "Le ho chiesto di venire.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -53790,7 +53791,7 @@
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

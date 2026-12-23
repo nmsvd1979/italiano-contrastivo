@@ -34,5 +34,6 @@ def test_cada_alternativa_del_paquete_tiene_atribucion():
     with_alt = [s for s in sents if s.get("alt")]
     assert len(with_alt) > 200
     for s in with_alt:
-        assert s.get("translation_kind") == "direct", s["id"]
+        # «llm» solo si al español de Tatoeba se le añadió una aclaración entre paréntesis: las alternativas siguen traduciendo la misma frase.
+        assert s.get("translation_kind") == "direct" or s["es"].endswith(")"), s["id"]
         assert attr.count(f"- {s['id']} (alternativa)") == len(s["alt"]), s["id"]

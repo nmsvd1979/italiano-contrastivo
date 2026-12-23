@@ -413,6 +413,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "019e144c661f",
+    "sha1": "019e144c661f7c11eaab48d0d3469cc7fe28ced7",
+    "text": "Il sabato gioco a tennis e suono il pianoforte.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "01a203d1b60e",
     "sha1": "01a203d1b60efecbd07c2d76cc8664327970c17f",
     "text": "C'erano molte mele marce nella cesta.",
@@ -528,6 +535,13 @@
     "id": "01e098afff19",
     "sha1": "01e098afff19b64938cbcf7d97ccdc6f57222b43",
     "text": "Com'è strana la vita!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "01e560e7b95d",
+    "sha1": "01e560e7b95d80cb5ea81e6fd47e932fd5033f4e",
+    "text": "Vado al lavoro in metropolitana e torno a piedi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -903,6 +917,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "02fd0d169052",
+    "sha1": "02fd0d16905203979cbae05ba8a6e6d4895d1343",
+    "text": "La mia amica Laura è timida, ma molto sincera.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "03051ad602b8",
     "sha1": "03051ad602b862138915f2f31f3e7c1b57c22475",
     "text": "Voi state lì.",
@@ -1088,6 +1109,13 @@
     "id": "039929935259",
     "sha1": "039929935259dc86652b54394272bbd2e3da020b",
     "text": "ricevuta",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "039a7e6403e4",
+    "sha1": "039a7e6403e446233b7921c2dc3f5f2787c423f3",
+    "text": "Ho una camera, una cucina piccola e un armadio grande.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -1715,9 +1743,23 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "05e60a4abbeb",
+    "sha1": "05e60a4abbebf78a4be48297a6f939c3ce8ad916",
+    "text": "Domani ho una riunione con il capo. I miei colleghi sono simpatici.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "05ea7caa7f33",
     "sha1": "05ea7caa7f33164e7c175fed6aa19f467b095256",
     "text": "Facciamo colazione alle sette.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "05f07f3f459c",
+    "sha1": "05f07f3f459cf7253fde28f1d3cef638189d4672",
+    "text": "Ho dieci libri e quattro penne.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -1802,6 +1844,13 @@
     "id": "064d95e17596",
     "sha1": "064d95e175962a6ee521698d6b5c947d73f48458",
     "text": "Tom ha dovuto prendere un taxi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0654f2e6c0c1",
+    "sha1": "0654f2e6c0c16aa7ee17e45577d5db58115acbf2",
+    "text": "Voglio uscire, ma non posso perché devo studiare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -2296,6 +2345,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "085669467a54",
+    "sha1": "085669467a540e4c9799c17ad8f8605b3909fc96",
+    "text": "Quanto costano queste scarpe? Pago in contanti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0865e43bee64",
     "sha1": "0865e43bee64e169441faa93561f25ada39cf2fd",
     "text": "Non vuoi perderlo.",
@@ -2502,6 +2558,13 @@
     "id": "0907bff5ff23",
     "sha1": "0907bff5ff23241774fed7aa329cf1b8d0692b51",
     "text": "Il ritardo è di venti minuti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "090b371f63a6",
+    "sha1": "090b371f63a6e804e1178d068c2b29a1353d4c7a",
+    "text": "Ho trent'anni e adesso ho sete.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -3612,6 +3675,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0d4fb33f977d",
+    "sha1": "0d4fb33f977dc4a23354cfd4eb9cfbf58ee43747",
+    "text": "C'è una piazza, ma non c'è una stazione.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0d54485435f8",
     "sha1": "0d54485435f870e8724e546797ccbcd2097101ba",
     "text": "Ti sei fatto male?",
@@ -3927,6 +3997,20 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0e97f506372f",
+    "sha1": "0e97f506372f2772307804800b0db763995aca14",
+    "text": "Ieri ho letto un libro e ho speso venti euro al mercato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0eaafa4cd3fc",
+    "sha1": "0eaafa4cd3fc28c4cd471f4f953fd443ca3de837",
+    "text": "Vorrei delle mele e del formaggio, per favore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0eb57679c414",
     "sha1": "0eb57679c414aa94e46dba0d403333248c550ddb",
     "text": "foto",
@@ -4014,6 +4098,13 @@
     "id": "0ef188ecd92e",
     "sha1": "0ef188ecd92e8be919310ad0dddd94af3d2a7f11",
     "text": "Dipende da lei.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0ef1ee3603b6",
+    "sha1": "0ef1ee3603b68b03e4854edc9976172cd68ab774",
+    "text": "Mia sorella è più alta di me, ma legge meno di me.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4147,6 +4238,13 @@
     "id": "0f6f08c4dca8",
     "sha1": "0f6f08c4dca8d190409a6b62b9e435a4644f8a47",
     "text": "Io non stavo sognando.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "0f6f317c8c07",
+    "sha1": "0f6f317c8c077c79e660c0548af958462fa51440",
+    "text": "Paolo è un mio amico. Lo vedo spesso e gli piace cucinare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5719,6 +5817,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "151b59046f4a",
+    "sha1": "151b59046f4a1592152025607dba1c7f29977402",
+    "text": "Mi fa male la schiena e mi fanno male i piedi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "151f01bf157c",
     "sha1": "151f01bf157c9da9040d60a628771b806e320b72",
     "text": "Stanotte fa freddo.",
@@ -5799,6 +5904,13 @@
     "id": "15558e60f22b",
     "sha1": "15558e60f22b503541f973f80679d72a45db46e6",
     "text": "Dove si trova la biglietteria?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "15559c42cdf5",
+    "sha1": "15559c42cdf55532e8eaa2423f7f6bc12993e0ae",
+    "text": "Voglio mandare una lettera e ho bisogno di una busta.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -5908,6 +6020,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "15b2bd8e42d8",
+    "sha1": "15b2bd8e42d8ba959ad5573a7ab3ca5ec1217a2d",
+    "text": "Ho uno zio italiano e un'amica italiana.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "15be21305997",
     "sha1": "15be21305997351e4584ea7500e787f6a0a356c0",
     "text": "Ciao Matteo! Com'è stato il weekend?",
@@ -5953,6 +6072,13 @@
     "id": "161cf3862d42",
     "sha1": "161cf3862d4208629dc8ec4c72de0c0f5ae1d738",
     "text": "Loro guardano la TV?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1621a065f730",
+    "sha1": "1621a065f7306d862b3319987c762dd5ca07dd38",
+    "text": "Il mio volo è in ritardo: arrivo alle dieci di sera.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -6135,6 +6261,13 @@
     "id": "16ea6726e1a7",
     "sha1": "16ea6726e1a710d51b48bd70fd45dcefd1615af2",
     "text": "crema",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "16ef02cb58c4",
+    "sha1": "16ef02cb58c46a7fd425db7c13c13c55cf7e9b2e",
+    "text": "Io parlo spagnolo e italiano. Tu parli inglese?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -7042,6 +7175,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1a39da945ead",
+    "sha1": "1a39da945ead9e48775e215008591f05247e9e0b",
+    "text": "Buongiorno, vorrei un appuntamento per lunedì. Dov'è il bancomat?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1a3a84e9cc32",
     "sha1": "1a3a84e9cc325410f724b893f35b34671a076ae7",
     "text": "Suo padre è giapponese.",
@@ -7469,6 +7609,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1bc8994bc711",
+    "sha1": "1bc8994bc711bb60957c00c440861d1f24882cc2",
+    "text": "Ciao! Io mi chiamo Ana. Tu come ti chiami?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1bc8cad403a3",
     "sha1": "1bc8cad403a361350875b223a70c75b1e1af6245",
     "text": "Abbiamo lo stesso padre.",
@@ -7647,6 +7794,13 @@
     "id": "1c4b9945eacb",
     "sha1": "1c4b9945eacb25a8b749e4a05d8940b84ef40453",
     "text": "Costa sessanta euro. Quella nera costa meno: cinquanta euro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1c4ca639691e",
+    "sha1": "1c4ca639691ed3ca872cb87ebb5ca5014312d131",
+    "text": "Scusa, sto per uscire: il mio autobus sta per arrivare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -8729,6 +8883,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "20387804d7ed",
+    "sha1": "20387804d7edacbeb4959d9f9f348a697a689999",
+    "text": "C'era una piccola piazza e c'erano molti alberi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "204935b95524",
     "sha1": "204935b95524f527a46c565a09d0abd56ee9592f",
     "text": "Non capisco la tua domanda.",
@@ -8921,6 +9082,13 @@
     "id": "20ecde40d9fb",
     "sha1": "20ecde40d9fbf21912ce8e6001e21ed9f4a60ccf",
     "text": "È il nuovo segretario, vero?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "20ececc941f0",
+    "sha1": "20ececc941f0e4d3b336f943240b835e59842def",
+    "text": "Facciamo una passeggiata? Ma fai attenzione: la strada è bagnata!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -9933,6 +10101,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "249c5687f06b",
+    "sha1": "249c5687f06b30660416b369826e8caf3b770c67",
+    "text": "Compro il sapone e un asciugamano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "24a2e286174f",
     "sha1": "24a2e286174f205866e0f558aa2f02aef73de59d",
     "text": "Bevi il tuo vino.",
@@ -10941,6 +11116,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "27c6cd7b40e9",
+    "sha1": "27c6cd7b40e93f0714dec91778a834565280459d",
+    "text": "Oggi fa freddo e piove.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "27df3e918b17",
     "sha1": "27df3e918b179c5abbd517e758cba63693042995",
     "text": "Gli piacciono i film gialli.",
@@ -11077,6 +11259,13 @@
     "id": "2852ffd3a730",
     "sha1": "2852ffd3a730ae8b0a15fd840e3432b35141458f",
     "text": "La nostra azienda ha una lunga, lunga storia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2857c7316514",
+    "sha1": "2857c7316514b76cbe90f72e1b89b4b9a1c0b3ec",
+    "text": "Prima dell'esame ero nervosa. Dopo ero molto soddisfatta.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -11494,6 +11683,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "29d266f9653e",
+    "sha1": "29d266f9653e93218c0561a19035056b40a37e9f",
+    "text": "Il mio paese è una repubblica. La bandiera è bianca, rossa e blu.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "29d7538cc98d",
     "sha1": "29d7538cc98d3c780bd0247e84c9656065b88189",
     "text": "Pronto, chi parla?",
@@ -11665,6 +11861,13 @@
     "id": "2a5ede0be109",
     "sha1": "2a5ede0be1094d53803d2c858a8b7d66e7fcd918",
     "text": "Fa molto freddo qui a febbraio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2a5f44534b75",
+    "sha1": "2a5f44534b75e14e8ec629520426b3bfc8b4050f",
+    "text": "Abito a Bogotá, in Colombia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -12131,6 +12334,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2c70695d6f90",
+    "sha1": "2c70695d6f90b1e5785e6423e76508a1c54c07bf",
+    "text": "Vado in macelleria e poi in pasticceria.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "2c7f4aa4c53c",
     "sha1": "2c7f4aa4c53c709351c273b60a25ce9c68958cec",
     "text": "L'immagine rende meglio da lontano.",
@@ -12148,6 +12358,13 @@
     "id": "2c82af1734c2",
     "sha1": "2c82af1734c290899060b2e9b326d1c0a8c030b9",
     "text": "mesi",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2c8d4bbc0907",
+    "sha1": "2c8d4bbc0907e4772e686844dfc0293b02078d04",
+    "text": "Se domenica c'è il sole, andiamo al mare. Se piove, restiamo a casa.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -13489,6 +13706,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "30f7b147bb49",
+    "sha1": "30f7b147bb49da62ca1ae77ba07e94e76bae318f",
+    "text": "In autobus ci metto venti minuti. A piedi ci vuole un'ora.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "30fc2b5e44df",
     "sha1": "30fc2b5e44dfcd334ee2d6f9f672ca821163dd7f",
     "text": "Il burro è morbido.",
@@ -14560,6 +14784,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "35676dfc6e5d",
+    "sha1": "35676dfc6e5d95b41a709ec4a34a6f60eb6269e5",
+    "text": "Sono stato al mare e ho camminato molto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "356dd8b23b84",
     "sha1": "356dd8b23b84b6da0cea09df051f449418a2558d",
     "text": "Dice che hai un nuovo lavoro: congratulazioni!",
@@ -14584,6 +14815,13 @@
     "id": "3577381b64c1",
     "sha1": "3577381b64c125760145eb14ea909f2985e13e1b",
     "text": "È solo un sogno.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3580d9d72bf6",
+    "sha1": "3580d9d72bf6371201fd972817a36e1ea0c5868b",
+    "text": "Vorrei una pizza e un bicchiere di vino, per favore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14801,6 +15039,13 @@
     "id": "363eb224f6ff",
     "sha1": "363eb224f6ff8d3c5163a8805222acbf939a65b3",
     "text": "su",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "364408268e2e",
+    "sha1": "364408268e2e249e88966146aab3ada24c5eea9a",
+    "text": "Non mangio più dolci perché voglio stare meglio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15267,6 +15512,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "3833ed10d23a",
+    "sha1": "3833ed10d23a3f4d1bc22ecfad6e2e3d68d67054",
+    "text": "Vada sempre dritto, signora, e poi giri a destra.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "383f3c4ac56e",
     "sha1": "383f3c4ac56e2380964cb1fbd4fe5eae3276513b",
     "text": "Ho trovato il libro in quella libreria per caso.",
@@ -15676,6 +15928,13 @@
     "id": "39db24e78225",
     "sha1": "39db24e782254a9ebce0eea749ee9dcf0528d5ae",
     "text": "contro",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "39de32d7c569",
+    "sha1": "39de32d7c569d17ffbca60eb61fd54b71fa13225",
+    "text": "Io sono cilena. Tu sei italiano?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -16387,6 +16646,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "3cad02d8bee2",
+    "sha1": "3cad02d8bee2f23bfe06b33de873f8df0b7bda94",
+    "text": "Domani vado a teatro. Vieni con me?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3cad988b14d6",
     "sha1": "3cad988b14d6873f99d4fba051dd5ce7fe7dfeb0",
     "text": "Si sono sposate tre mesi fa.",
@@ -16558,6 +16824,13 @@
     "id": "3d39703ab9ca",
     "sha1": "3d39703ab9caf43355e1c9af13e257c2963bce11",
     "text": "ombrello",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3d4a1e97881a",
+    "sha1": "3d4a1e97881ab5d1b1db1550a98eed2016087bb7",
+    "text": "pesce, schiena",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17139,6 +17412,13 @@
     "id": "3f424d9eab7a",
     "sha1": "3f424d9eab7aeeeaf60bd5e7e33e045fa526a0ce",
     "text": "Voi cantate sempre.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3f43990ddeb3",
+    "sha1": "3f43990ddeb3acf299e332cedabf7aa0ce86484c",
+    "text": "Studio sempre di sera e non ceno mai tardi.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17731,6 +18011,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "40ef98985b52",
+    "sha1": "40ef98985b52f63b2e029dddcbb87240a4572e68",
+    "text": "Amo gli spaghetti e i gatti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "410f195c448e",
     "sha1": "410f195c448e45538f55970adc8a3b683d28bbf0",
     "text": "Abbiamo bisogno di un'ambulanza.",
@@ -17948,6 +18235,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "41e2e293075e",
+    "sha1": "41e2e293075eb8dcfd0c6af6373711b586ba993d",
+    "text": "Mio fratello si chiama Luis e il mio gatto si chiama Leo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "41e67152466a",
     "sha1": "41e67152466a78ebe8f97a8ff2858ce84b5f78f1",
     "text": "È esattamente lo stesso principio di questa!",
@@ -18074,6 +18368,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "424f0ceaa00c",
+    "sha1": "424f0ceaa00cfefe22ebd311c1c2975dc66e0c5a",
+    "text": "Quando sarò in vacanza, andrò in montagna con i miei amici.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4253904ebde9",
     "sha1": "4253904ebde9bd5b4ac62b71c414e2afbe751533",
     "text": "Potete venire alle nove?",
@@ -18098,6 +18399,13 @@
     "id": "4274795cf46c",
     "sha1": "4274795cf46cf1609eb175c54ffde39d9524f929",
     "text": "Vado in vacanza per due mesi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "427eefd8d5ca",
+    "sha1": "427eefd8d5ca8b19d82e1fcddd72711aa91cf174",
+    "text": "Vuoi mangiare con me? Ho una torta per te.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -19019,6 +19327,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "463b1f6faa06",
+    "sha1": "463b1f6faa06208279fa93b745960c6515679052",
+    "text": "C'è un tavolo e ci sono quattro sedie.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "463e0b3974bd",
     "sha1": "463e0b3974bdd567ead6ad7d8b0d2fdfb722dded",
     "text": "Ecco fatto. Quanto costa la raccomandata?",
@@ -19764,6 +20079,13 @@
     "id": "490de1320b65",
     "sha1": "490de1320b653d8130eb7353f62956a088f76fa1",
     "text": "Tom è un attore?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "490e339cea47",
+    "sha1": "490e339cea47a901e4f3afa24c6d8c7436d95b32",
+    "text": "C'è un sentiero nel bosco e ci sono molte foglie.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -21007,6 +21329,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4d333e5dfa32",
+    "sha1": "4d333e5dfa32ad777786b8824286e5f84d872698",
+    "text": "La mia migliore amica cucina benissimo: cucina meglio di me!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4d36e01fb8ca",
     "sha1": "4d36e01fb8caf133d6a39e8d20223564e4cbbe06",
     "text": "Mi manca la mia gatta.",
@@ -21052,6 +21381,13 @@
     "id": "4d5beb79107f",
     "sha1": "4d5beb79107f94cbf47f3207806ec52509fcb171",
     "text": "Lui sa suonare il pianoforte.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4d6345e5b934",
+    "sha1": "4d6345e5b9347092d697bef96164d557d6c34656",
+    "text": "Ho ventisei anni e ho due gatti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -21126,6 +21462,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4d951ba113c2",
+    "sha1": "4d951ba113c23153c58b3d931790dbb7df954278",
+    "text": "Bisogna prenotare l'albergo e bisogna controllare il passaporto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4d9629565879",
     "sha1": "4d96295658796520603b9e2bed5467ce8f51a5da",
     "text": "Non sono geloso.",
@@ -21164,6 +21507,13 @@
     "id": "4dbbbfd4a79b",
     "sha1": "4dbbbfd4a79bfbda74046d85add0a46c047e78ea",
     "text": "Ti è piaciuto? Perché?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "4dbe25402d02",
+    "sha1": "4dbe25402d02a570caa6da50ec44c4c46bb4f8f7",
+    "text": "Apri la finestra e prendi l'acqua, per favore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -25130,6 +25480,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5b9d0089124a",
+    "sha1": "5b9d0089124adcfb45f00d82e2d8e818a670fa63",
+    "text": "Casa mia è di fronte al parco, accanto alla farmacia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5ba747773fb0",
     "sha1": "5ba747773fb0c67693fd8deba8b22fbf54cf2f60",
     "text": "Alle 12:30 va alla paninoteca in centro per mangiare un panino con gli amici.",
@@ -25168,6 +25525,13 @@
     "id": "5bbb1f251123",
     "sha1": "5bbb1f2511237f53f712a671fb86e2bc512354b8",
     "text": "Allora domani vado dal medico, poi torno al lavoro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5bc1931a743d",
+    "sha1": "5bc1931a743df7e92be6864f72a890f9ddd4da1f",
+    "text": "Oggi porto una camicia bianca e i pantaloni neri.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -25630,6 +25994,13 @@
     "id": "5d47aeea1f50",
     "sha1": "5d47aeea1f5036df965ceacf8f7508a4aff12d08",
     "text": "Ha promesso di venire alle quattro.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5d47e7cefc30",
+    "sha1": "5d47e7cefc30c9b83b994b40966a35ecddb4a2cb",
+    "text": "Mi sono svegliata alle sette e mi sono lavata i capelli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -26232,6 +26603,13 @@
     "id": "5fab03666f1f",
     "sha1": "5fab03666f1fceffe6562d7868a678d8cfa75a81",
     "text": "Ha comprato una macchina nuova.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "5faf9c6a6b9d",
+    "sha1": "5faf9c6a6b9d756177986dff2a60c3d82fe87c1d",
+    "text": "I miei amici oggi sono stanchi, ma le mie amiche sono sempre simpatiche.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -27048,6 +27426,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6262156a7191",
+    "sha1": "6262156a7191adb6fb84ff5a3c88b09cc09a2dde",
+    "text": "So cucinare la pasta e conosco bene Napoli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "626ad493ff54",
     "sha1": "626ad493ff54caef047ec09e43b8aec4e5158050",
     "text": "Quali sono i tuoi luoghi preferiti?",
@@ -27424,6 +27809,13 @@
     "text": "Buongiorno. Cerco un paio di scarpe comode.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "6442077d29b0",
+    "sha1": "6442077d29b0a178f20a2139d1d17b39721ad064",
+    "text": "Mi sveglio alle sette e mi lavo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "64437a044cfc",
@@ -28343,6 +28735,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6726fc49f3a3",
+    "sha1": "6726fc49f3a32f60f204a3679b2f4326e3f0f60e",
+    "text": "La mia famiglia è grande.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "672eb0ff96ca",
     "sha1": "672eb0ff96cad1f8bbb7ccf5f1bd3b35eadb084b",
     "text": "Vi sto aiutando.",
@@ -28430,6 +28829,13 @@
     "id": "679ca022ebb5",
     "sha1": "679ca022ebb51e6d9f5483b0be7a3383b2dafb61",
     "text": "Dovresti chiedergli un consiglio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "67a78b2be596",
+    "sha1": "67a78b2be596421aeaaa2b0ff988f3f018fc874a",
+    "text": "Entrate e prendete qualcosa da bere!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -28542,6 +28948,13 @@
     "id": "6815debc8550",
     "sha1": "6815debc8550ede16539b0d14187f666a4a19d40",
     "text": "Sono un gemello.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "681890ec0d98",
+    "sha1": "681890ec0d980a4e4bc2c67e70828cd89cf74463",
+    "text": "Sono nata nel 2003. Abito al secondo piano ed esco alle otto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -28983,6 +29396,13 @@
     "id": "696bd23396fe",
     "sha1": "696bd23396fe3e6d50677dc3568b023aa5d7a62c",
     "text": "Devo lavare i piatti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "696d02a3cf93",
+    "sha1": "696d02a3cf93d80ccc7f230c95ac017d8d8015e2",
+    "text": "Voglio uscire, ma stasera devo studiare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -29512,6 +29932,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6b2ba50c6857",
+    "sha1": "6b2ba50c6857c2e6357833da2d3bd99a86ea2709",
+    "text": "Ho una sorella, due fratelli e nove cugini.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6b2c1ba395b5",
     "sha1": "6b2c1ba395b52dc8697ac03dc35330d9ec63e880",
     "text": "Quand'è il tuo compleanno?",
@@ -29708,6 +30135,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6bc19646b702",
+    "sha1": "6bc19646b702b9c98301685a62e5d265a34466b1",
+    "text": "Sabato vorrei andare al mare. Tu dovresti riposare un po'.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6bcbe01842e4",
     "sha1": "6bcbe01842e49f98ac6dd89a483ce2578001ea46",
     "text": "Il negozio è aperto tutti i giorni, anche la domenica.",
@@ -29893,6 +30327,13 @@
     "id": "6c7a2852195e",
     "sha1": "6c7a2852195e63ce7f941aa463933c624c24cab8",
     "text": "Vorrei un'insalata.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6c86b47627f2",
+    "sha1": "6c86b47627f2d4122f33ef44429bddb059c81b6b",
+    "text": "Ho uno zaino nero e una matita gialla.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30159,6 +30600,13 @@
     "id": "6d8ddbd75849",
     "sha1": "6d8ddbd758495376af41d64aaa74a9bd0e707956",
     "text": "Andiamo a pescare occasionalmente.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6d977a23b231",
+    "sha1": "6d977a23b231c45e300d261e2fffd0b1dcf5a04e",
+    "text": "Cerco di smettere di fumare. Penso spesso a mia nonna.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30492,6 +30940,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6e9f47bfac01",
+    "sha1": "6e9f47bfac018e270f360f57bf57ff3df69fb7e4",
+    "text": "Mi piace il pesce, ma non mi piacciono le uova.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6ea4d049ff6a",
     "sha1": "6ea4d049ff6ac0179237c0188b3ed0f15204f6e5",
     "text": "Noi balliamo insieme.",
@@ -30523,6 +30978,13 @@
     "id": "6ebfa2636e9a",
     "sha1": "6ebfa2636e9a2e94173a52ad5c3f1ac61f85745d",
     "text": "Sto cenando ora.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6ec701431a08",
+    "sha1": "6ec701431a08c42f4289741a2962bff33b756920",
+    "text": "Ieri ho dovuto lavorare, ma volevo andare al mare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30796,6 +31258,13 @@
     "id": "6fc1d3f64822",
     "sha1": "6fc1d3f64822926433703f65a05bbfd517ca1de7",
     "text": "Andammo a fare una passeggiata nel bosco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "6fc6562d198a",
+    "sha1": "6fc6562d198a28f9b890c9c4f41b6e0e51bb29f7",
+    "text": "Sono le sette e mezza. Io ceno alle nove.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -31143,6 +31612,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "70dae4acbbd7",
+    "sha1": "70dae4acbbd766c43c30eee95550f519507ad789",
+    "text": "Mentre cucinavo, all'improvviso è arrivato mio fratello.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "70f7898f740b",
     "sha1": "70f7898f740bc2b00599ac7536910104558de50e",
     "text": "Quando leggerai la lettera, capirai tutto.",
@@ -31246,6 +31722,13 @@
     "text": "Stampo i biglietti. Ha bisogno di una guida?",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "7152262dbf72",
+    "sha1": "7152262dbf7246a744f99e8143e7bee502907ac6",
+    "text": "Buonasera, professoressa! Come sta?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "7156dfd3ca03",
@@ -31603,6 +32086,13 @@
     "text": "Sì, vorrei la taglia media, se c'è. Grazie.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "7289416652b9",
+    "sha1": "7289416652b9009b2ec918201fba03b2f5a60a4d",
+    "text": "La farmacia è a destra, vicino alla piazza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "728993213e09",
@@ -32606,6 +33096,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "765c8adfbae0",
+    "sha1": "765c8adfbae0490acaabebf2f01de297a0edf8f8",
+    "text": "Sto studiando italiano. Tu che cosa stai facendo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "766250612b00",
     "sha1": "766250612b00c87c9ad28b29ff19c881a040510f",
     "text": "idea",
@@ -32823,6 +33320,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "76d880899e0b",
+    "sha1": "76d880899e0bd1802a77351c671ad01d50f2630a",
+    "text": "Mi mancano i miei fratelli e mi manca la cucina di casa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "76de33ee87dd",
     "sha1": "76de33ee87dd1e1ea2b99ca6928bc2775ec21de5",
     "text": "Quanto costa una birra?",
@@ -32868,6 +33372,13 @@
     "id": "7701e484c190",
     "sha1": "7701e484c190e6ba2a4a8ae16c30d8896e878333",
     "text": "Il telefono blu è sul tavolo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7702c5e6e290",
+    "sha1": "7702c5e6e29098939478c59d195bc40d7ce7dd97",
+    "text": "Perché studi l'italiano? Io lo studio perché amo l'Italia.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -32945,6 +33456,13 @@
     "id": "77293c5070da",
     "sha1": "77293c5070da03be240ea6f5a6e10b69a02f2083",
     "text": "vecchio",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7729c1616e3f",
+    "sha1": "7729c1616e3f2e920bdf1f36eada6981cca88576",
+    "text": "Secondo me è meglio la campagna. Marco non è d'accordo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -33274,6 +33792,13 @@
     "id": "7873b8efbb4b",
     "sha1": "7873b8efbb4b269a535a84a3e8e210e401494d3f",
     "text": "Hai un'idea migliore?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "78868a0c6a18",
+    "sha1": "78868a0c6a18e0c5f30bc0a29abd1fd9ff579532",
+    "text": "Compro questo zaino e quella scatola.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -33985,6 +34510,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7b17f3b0a2dd",
+    "sha1": "7b17f3b0a2dd8709c84dd020dd058736a1cb111f",
+    "text": "Oggi è il sei marzo. Il lunedì studio italiano.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7b1e20f66119",
     "sha1": "7b1e20f66119683dc1929d77d25bd43f31ec0de7",
     "text": "È d'accordo?",
@@ -34468,6 +35000,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7ccfbc459611",
+    "sha1": "7ccfbc459611d543b6d9961a8c1ea66f7d003e87",
+    "text": "Due cappuccini e un panino, per favore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7cd3b22d6d35",
     "sha1": "7cd3b22d6d35c6eeb5679f3d50aeb09d0c888f17",
     "text": "Ciao, il mio nome è Tom.",
@@ -34611,6 +35150,13 @@
     "id": "7d4b8a556a34",
     "sha1": "7d4b8a556a34dee647d4561f57112f3faf28feb0",
     "text": "La stampante non funziona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7d4d99efd88d",
+    "sha1": "7d4d99efd88d347d2908b56471a6f5bb0924b375",
+    "text": "Sono avvocato e lavoro in un ufficio in centro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36176,6 +36722,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "837c39f4234b",
+    "sha1": "837c39f4234bffe06ab7171f58bf88f42bec1e20",
+    "text": "Purtroppo stasera non posso, forse domani.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "837eca52b491",
     "sha1": "837eca52b4911dfa9dfd956993c79c0b49c435b2",
     "text": "Il mio migliore amico è filippino.",
@@ -36706,6 +37259,13 @@
     "text": "Piacere. Come va?",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "85aa6d8103f8",
+    "sha1": "85aa6d8103f82faf2cda4a99c774040b6d100a6a",
+    "text": "Sono pronto! La macchina è nel parcheggio vicino all'officina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "85aef27cd52c",
@@ -37518,6 +38078,13 @@
     "text": "ville",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "888424aaf1bf",
+    "sha1": "888424aaf1bfa0d0b188e8574f7d54c7b67b5523",
+    "text": "Al mio compleanno c'erano i miei genitori, i nonni e due cugini.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "8885c461dd1c",
@@ -38367,6 +38934,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "8b446c77023a",
+    "sha1": "8b446c77023a6818becaab72bb75046230d33b0c",
+    "text": "Cerco qualcosa di economico. Ho qualche domanda sul prezzo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "8b4d8609164f",
     "sha1": "8b4d8609164fea42bc0bd2b3a5ae0dbc5bdafa72",
     "text": "Loro sono nervosi.",
@@ -38804,6 +39378,13 @@
     "id": "8ceba966b3be",
     "sha1": "8ceba966b3be2924bd0cc854a2ce9c2ff020f81f",
     "text": "Il sole sta per calare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8cf2cc1faaeb",
+    "sha1": "8cf2cc1faaeb650b108657e185a06b5f5abde76c",
+    "text": "Mi piacciono i cani, ma ho paura dei serpenti.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -39462,6 +40043,13 @@
     "id": "8f34d0fa57ea",
     "sha1": "8f34d0fa57eaf7c57023bc6083a1b556fc0e7080",
     "text": "Ho tagliato le cipolle e le ho messe in una casseruola con burro e olio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "8f3d5118f3a7",
+    "sha1": "8f3d5118f3a77d721a99ada0c28bcee9767b2985",
+    "text": "Da bambino ero timido e giocavo sempre a calcio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -40656,6 +41244,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "930b854a5675",
+    "sha1": "930b854a56756a0bb3603ffd7df7c2fefe148ef9",
+    "text": "Il telefono è sul tavolo e le chiavi sono nella borsa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9314d1939929",
     "sha1": "9314d1939929b4d7fb6116208297ded6ba071f47",
     "text": "La gente si è alzata.",
@@ -41748,6 +42343,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9736afce5915",
+    "sha1": "9736afce59155ba1cc47b656537288e715866804",
+    "text": "Il mio zaino è nero e la mia penna è blu.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "973c3b6ad9f4",
     "sha1": "956f5287c030cd056e20a11181208bd4c0a42151",
     "text": "Si dice «gomma». Ecco una gomma.",
@@ -42441,6 +43043,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "996094ecceae",
+    "sha1": "996094ecceaef0de19e484083e18bde55171fadc",
+    "text": "Non fare rumore e non accendere la luce!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9969637fd645",
     "sha1": "9969637fd645b58a38167c032a9fd74021b28ff6",
     "text": "A che ora ti svegli la mattina?",
@@ -42756,6 +43365,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "9a8be9798f22",
+    "sha1": "9a8be9798f222a10d763e14dabbc495accc6789a",
+    "text": "cena, chiave",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9a8c7de28a6d",
     "sha1": "9a8c7de28a6ddf7553852e2877c5c8fb47b51dfb",
     "text": "Cosa sarebbe il mondo senza le donne?",
@@ -42920,6 +43536,13 @@
     "id": "9b1ae868d350",
     "sha1": "9b1ae868d350c117644b6f9cf7e405895f9d3ca0",
     "text": "Apri la porta e lascia entrare il cane.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9b2a5dd884de",
+    "sha1": "9b2a5dd884de090186b64048eb4982c24c31435d",
+    "text": "Nell'insalata metto le carote, il sale e l'aceto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -45108,6 +45731,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a37b51cceea2",
+    "sha1": "a37b51cceea2b224345059514e64f589cf086a21",
+    "text": "L'amicizia e la libertà sono importanti per me.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a37de23e7533",
     "sha1": "a37de23e75334ad49b4faf3d491d5a7d2886611c",
     "text": "venti",
@@ -45447,6 +46077,13 @@
     "id": "a4f64631fd78",
     "sha1": "a4f64631fd78f150fd1061b95f2ddf42a97caae5",
     "text": "Eravamo sposi novelli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a503a151aa1c",
+    "sha1": "a503a151aa1cfb1bcfbf456d9e9d95b6cd21bf3f",
+    "text": "Studio regolarmente l'italiano e leggo lentamente.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -46156,6 +46793,13 @@
     "text": "Ieri mattina mi sono alzato presto.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "a7b8ffe174b6",
+    "sha1": "a7b8ffe174b65cf79d89a6ce80115ab43ec87651",
+    "text": "Sono di Quito e vivo con mia sorella.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "a7c02277440b",
@@ -47474,6 +48118,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ac785ca61b9a",
+    "sha1": "ac785ca61b9a434f1dd610da2de265ac7edd81c8",
+    "text": "Studio l'italiano perché mi piace e per lavorare in Italia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ac7b2503a884",
     "sha1": "ac7b2503a88477621ebc75cd0edd2f9a9aea0c01",
     "text": "Non mi ama!",
@@ -48387,6 +49038,13 @@
     "id": "b02369ce9531",
     "sha1": "b02369ce95314e894bf628e43093b703efcd6fe3",
     "text": "Fai attenzione a non scivolare sulle piastrelle bagnate.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b02e3e4d9131",
+    "sha1": "b02e3e4d9131f0e4f100c74cabed96efd90bdbf9",
+    "text": "Puoi aiutarmi con la valigia? Non posso portarla da sola.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -50407,6 +51065,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b715ebc9ac4b",
+    "sha1": "b715ebc9ac4b39d5e131f1b13b4d915b59f70dcd",
+    "text": "Non fumo più. Oggi non ho ancora fatto la spesa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b71748dd4329",
     "sha1": "b71748dd4329c289a7ac31c999d084f5e5bc7453",
     "text": "So che ha ragione.",
@@ -50515,6 +51180,13 @@
     "id": "b7403904d61e",
     "sha1": "b7403904d61e4c5d755e78556bd56ca195c04ac7",
     "text": "Io preferirei abitare da solo in campagna.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b74320bc1542",
+    "sha1": "b74320bc1542053e114716d2ce069c367a6cac52",
+    "text": "Compro il miele e una matita.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52066,6 +52738,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "bd0e99225e72",
+    "sha1": "bd0e99225e72f014d1d2a0aab8d66323244b13db",
+    "text": "Ho iniziato a studiare italiano un anno fa. Abito qui da dieci anni.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "bd125171b1d5",
     "sha1": "bd125171b1d5b3c8477e2d227c41ab0d486b1f26",
     "text": "Ho il detersivo. Dove lo metto?",
@@ -52118,6 +52797,13 @@
     "id": "bd4001b8ad6d",
     "sha1": "bd4001b8ad6d20b45efbf3c3e25efd1b36169ac7",
     "text": "È il libro migliore che abbia mai letto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bd41c6fbd6c4",
+    "sha1": "bd41c6fbd6c419c0b1a23df38d27ca10957b98dc",
+    "text": "Vorrei una minestra calda e un bicchiere d'acqua, per favore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -52272,6 +52958,13 @@
     "id": "bdf9173a4f7d",
     "sha1": "bdf9173a4f7d211c0a17efbbc598e1c5eb8111e5",
     "text": "Sono già in volo verso casa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "be012266f5a4",
+    "sha1": "be012266f5a494ddfe14d6927600ac68e41b4587",
+    "text": "Mio nonno ha sette cappelli.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -53592,6 +54285,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c326653144f3",
+    "sha1": "c326653144f3483b13a7dcf7e756f665f22979b0",
+    "text": "Ho molti libri, ma ho poco tempo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c32b26520da0",
     "sha1": "c32b26520da01ae2429438b3b0b9d879567ead5d",
     "text": "Ma ti piace!",
@@ -54418,6 +55118,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c5bf26354e6b",
+    "sha1": "c5bf26354e6b0c16218c01681acbd117134fcd0b",
+    "text": "Oggi mi sento bene. E tu, come ti senti?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c5d4ed86b288",
     "sha1": "c5d4ed86b2887fb4d78e72bc9a3b398efa439e3d",
     "text": "Molte famiglie sono venute in piazza.",
@@ -54694,6 +55401,13 @@
     "id": "c693cdfe72a9",
     "sha1": "c693cdfe72a90c4d05d23102ab81ebcfcf065715",
     "text": "La libreria è vicina al parco.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c69524c71eea",
+    "sha1": "c69524c71eeaabb6ea3930606efefe5456abfda1",
+    "text": "Ciao, sono Ana e ho sete.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -54995,6 +55709,13 @@
     "id": "c79f28c6e703",
     "sha1": "c79f28c6e703e4d1d8d60cd3e478732b74cab5d1",
     "text": "simpatica",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c7bcb5ff8945",
+    "sha1": "c7bcb5ff8945db70380b383b07d0ae92cbf4aaff",
+    "text": "Leggi questo romanzo! Il personaggio principale è molto simpatico.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -55356,6 +56077,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c8ec064bfd49",
+    "sha1": "c8ec064bfd493d9e255e92aa182e87a2854e5eb3",
+    "text": "Studio la lingua italiana e amo la grammatica.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c8eef11ac961",
     "sha1": "c8eef11ac961c0a3b873672f17c7025f866855ba",
     "text": "Io amo questa musica romantica.",
@@ -55541,6 +56269,13 @@
     "id": "c9832bc884d7",
     "sha1": "c9832bc884d7775cbb20cfa1b15ca3740561d803",
     "text": "Buongiorno da Radio Città! Ecco il tempo per il fine settimana.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "c9834af9af07",
+    "sha1": "c9834af9af070f0ed16e142aafaf45cd32fcd0b4",
+    "text": "So cucinare e la mattina bevo il caffè.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -56605,6 +57340,13 @@
     "id": "cd7abc9108c3",
     "sha1": "cd7abc9108c3d7534c19b9e3c2e9acfddcf4e246",
     "text": "I prezzi sono più alti dei prezzi al supermercato, ma i negozi sono spesso nel centro della città ed è facile fare la spesa a piedi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "cd872e27fd3b",
+    "sha1": "cd872e27fd3b6b37003c4d0e95532d2cf9b5d6ac",
+    "text": "Le chiavi? Le ho messe in borsa. I biglietti? Li ho messi nello zaino.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -59479,6 +60221,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "d8af7d441979",
+    "sha1": "d8af7d441979190d2bfdd45c6e21a5087dd894d2",
+    "text": "Chiamo spesso mia sorella e aiuto mia madre in cucina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d8b88397e7c7",
     "sha1": "d8b88397e7c7438ce3ba567d40f79d24d46c4e29",
     "text": "Uno struzzo non vola.",
@@ -59727,6 +60476,13 @@
     "id": "d9997c3e8ea8",
     "sha1": "d9997c3e8ea8ad0893eb55aa72ab15ee9e2d7eac",
     "text": "passo",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d9a7699cba70",
+    "sha1": "d9a7699cba70649f175d4523333b54b16c1d6896",
+    "text": "Dammi l'acqua, per favore, e dimmi che ore sono.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -60900,6 +61656,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "ddfebf67c0e8",
+    "sha1": "ddfebf67c0e8708c4a2528d54dccdfd3be9cbbae",
+    "text": "Quello che mi piace di più della mia città è il mare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "de05225fbf95",
     "sha1": "de05225fbf952bf11fec3363d2490dbfc1594029",
     "text": "Ha un documento d'identità?",
@@ -61565,6 +62328,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e0e069b2375c",
+    "sha1": "e0e069b2375c3269903ff43454990005f4284ae2",
+    "text": "Ho la febbre e mal di testa. Vorrei una medicina, per favore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e0e0c0e5fa9c",
     "sha1": "e0e0c0e5fa9ce2ac31f27b355424dd1f51d08504",
     "text": "sacchetto",
@@ -61617,6 +62387,13 @@
     "id": "e10faf916fa9",
     "sha1": "e10faf916fa918f3838262f1806df0aedd94a111",
     "text": "Ci vediamo domani a scuola.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e112a40c1974",
+    "sha1": "e112a40c197435f78bbf2391dcdc9bf8be29b215",
+    "text": "Sabato siamo andati al cinema e siamo tornati a mezzanotte.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -61750,6 +62527,13 @@
     "id": "e185d5eeb9b0",
     "sha1": "e185d5eeb9b0902ed6de2f80e6ef4e9daa19fe3d",
     "text": "ore",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e18a78c5ea9c",
+    "sha1": "e18a78c5ea9cd4b86ac2deb6064e451d3be28f93",
+    "text": "Sto bene, ma oggi sono stanca.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -61971,6 +62755,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e23de407a8ac",
+    "sha1": "e23de407a8acfcaa8d9118df2d97c48b4cb9cbc0",
+    "text": "Grazie, signora! La pizza è molto buona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e23e8773a971",
     "sha1": "e23e8773a971b9c3758f1a6ecb7efa42c0df92fe",
     "text": "Che cosa facevi di solito la domenica da bambino?",
@@ -62163,6 +62954,13 @@
     "id": "e2c9744a3b04",
     "sha1": "e2c9744a3b0428e40ab7b6b8327222b9f57aa090",
     "text": "Ho più di diciotto anni.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e2caa215d4ae",
+    "sha1": "e2caa215d4aeb788cc707366a33a30d10cf248a2",
+    "text": "Io leggo un libro italiano. Tu capisci l'italiano?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -64421,6 +65219,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "eb3debc5b629",
+    "sha1": "eb3debc5b629049cf727d044ad91dc93adc95854",
+    "text": "A colazione mangio pane e burro e bevo un caffè.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "eb446033fcd7",
     "sha1": "eb446033fcd7eccab472011624a1786e5a955379",
     "text": "Mi piacciono gli orologi.",
@@ -64834,6 +65639,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "ecdf6768f5c4",
+    "sha1": "ecdf6768f5c47b4ef1962a74be40669eb8036d16",
+    "text": "Mia sorella è alta e molto simpatica.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "ece77f54eccb",
     "sha1": "ece77f54eccb91f1aba7197ddef0ea8e1db6a6f4",
     "text": "limone",
@@ -64851,6 +65663,13 @@
     "id": "eceb2d5ceb64",
     "sha1": "eceb2d5ceb647aa45672588949f084587f2b37e4",
     "text": "Ciao! Come stai?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "eceb8e36763d",
+    "sha1": "eceb8e36763d17677364b59ad135267fafed1164",
+    "text": "Dove abiti? E perché studi l'italiano?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -65222,6 +66041,13 @@
     "id": "ee395dadc6c7",
     "sha1": "ee395dadc6c704902175ef98c57aa7a758c6b389",
     "text": "Di che nazionalità è il tuo amico? / Di che nazionalità è la tua amica?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ee3ec49d5b58",
+    "sha1": "ee3ec49d5b586c70d242c0c2f19a2f4fbb337736",
+    "text": "Ieri ho mangiato la pizza e ho comprato un libro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -66815,6 +67641,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f4340506741c",
+    "sha1": "f4340506741c088bb98a0cd44eb716fe1564a2bc",
+    "text": "Ho uno zaino e un cellulare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f43d797becf2",
     "sha1": "f43d797becf23b7842ee72f2b9aeb0bb35f04fc1",
     "text": "Quanto ci vuole ad andare a Vienna a piedi?",
@@ -67473,6 +68306,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f67f7a903b18",
+    "sha1": "f67f7a903b185251e673109423566661af824d75",
+    "text": "Pranzo all'una e ceno alle otto e mezza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f6811f71ab5d",
     "sha1": "f6811f71ab5d41c7049dbf9daf6b91fac51945d4",
     "text": "Di solito faccio la doccia la sera.",
@@ -67938,6 +68778,13 @@
     "id": "f80c26193e4b",
     "sha1": "f80c26193e4b36b78178013a96c608e892c4536b",
     "text": "Io credo in Dio.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f80e3fd636e1",
+    "sha1": "f80e3fd636e1fffa7e592b2db8eda7e67ef2c4f2",
+    "text": "Mi dai il tuo numero? Ti mando un messaggio domani.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -68866,6 +69713,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "fb8b3af0dd7e",
+    "sha1": "fb8b3af0dd7e19945b7d1884e2b411f39634587f",
+    "text": "Il mio telefono è vecchio: la batteria dura poco e la connessione è lenta.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "fb8c685d2c2d",
     "sha1": "fb8c685d2c2d49f0a584254ea183292780b881a1",
     "text": "ritardo",
@@ -69478,6 +70332,13 @@
     "id": "fdfd97d0880d",
     "sha1": "fdfd97d0880d14c288bfaf3356dbe49e7bdb1165",
     "text": "Mi dispiace molto di essere in ritardo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fe063cdb9d76",
+    "sha1": "fe063cdb9d762cdf5ecec2f778ce0aa1950838ab",
+    "text": "Sabato sono andato al mare e sono arrivato alle dieci.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

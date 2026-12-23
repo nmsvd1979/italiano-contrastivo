@@ -79,7 +79,9 @@ def texts_for_pack(pack_dir: Path) -> list[str]:
     spoken = set(speaking_mod.texts({"tasks": [], "alphabet": {"letters": []}, **speaking}))
     # Las frases que dice la segunda voz tienen su propio clip: no se genera además el de la primera (a menos que el mismo texto se use en otro sitio).
     first_voice = {s["it"] for r in readings for s in r["sentences"] if s.get("voice") != 2}
-    return sorted({s["it"] for s in sentences} | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena") | stress_words(pack_dir))
+    lc = pack_dir / "lesson_cards.json"
+    models = {c["model"]["it"] for c in json.loads(lc.read_text(encoding="utf8")).values() if c.get("model")} if lc.exists() else set()   # los modelos de «Ahora tú»
+    return sorted({s["it"] for s in sentences} | models | {l["form"] for l in lexemes} | first_voice | words | spoken | pair_words(pack_dir, "serena") | stress_words(pack_dir))
 
 
 def pair_words(pack_dir: Path, voice: str) -> set[str]:

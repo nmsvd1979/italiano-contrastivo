@@ -7,6 +7,10 @@ AUDIT = json.loads((ROOT / "content/audits/2026-11-25-pruebas.json").read_text(e
 SENTS = {s["id"]: s for s in json.loads((ROOT / "web/public/content/sentences.json").read_text(encoding="utf8"))}
 
 
+# Precisadas de nuevo por una auditoría posterior (content/audits/2026-12-23-loop-ronda-4-espanol.json).
+LATER = {v["id"] for v in json.loads((ROOT / "content/audits/2026-12-23-loop-ronda-4-espanol.json").read_text(encoding="utf8"))["veredictos"]}
+
+
 def test_las_rechazadas_no_estan_en_el_paquete():
     rejected = [v["id"] for v in AUDIT if v["v"] == "reject"]
     assert len(rejected) >= 40
@@ -15,7 +19,7 @@ def test_las_rechazadas_no_estan_en_el_paquete():
 
 def test_las_corregidas_llevan_el_espanol_nuevo_marcado_como_ia():
     for v in AUDIT:
-        if v["v"] == "fix" and v["id"] in SENTS:
+        if v["v"] == "fix" and v["id"] in SENTS and v["id"] not in LATER:
             s = SENTS[v["id"]]
             assert s["es"] == v["es"] and s["translation_kind"] == "llm" and "es_source_id" not in s, v["id"]
 

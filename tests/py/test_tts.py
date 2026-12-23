@@ -33,7 +33,8 @@ def test_textos_solo_de_oraciones_y_lexemas_y_nunca_un_distractor():
     from pipeline.exercises import speaking  # preguntas de las tareas orales, nombres de letras y frases de supervivencia (del libro)
     spoken = set(speaking.texts(json.loads((PACK / "speaking.json").read_text(encoding="utf8"))))
     pair_words = gen.pair_words(PACK, "serena")  # palabras de «Entrena el oído» que esta voz distingue
-    assert set(texts) == sentences | forms | reading | course_words | spoken | pair_words | gen.stress_words(PACK)
+    models = {c["model"]["it"] for c in json.loads((PACK / "lesson_cards.json").read_text(encoding="utf8")).values() if c.get("model")}  # los modelos de «Ahora tú»
+    assert set(texts) == sentences | models | forms | reading | course_words | spoken | pair_words | gen.stress_words(PACK)
     wrong = {o["text"] for items in load_items(PACK).values()
              for it in items if not it["id"].startswith("it_meaning")   # «¿qué significa…?»: sus opciones son glosas en español, no italiano
              for o in it.get("options", [])

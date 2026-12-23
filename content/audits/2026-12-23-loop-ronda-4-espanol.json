@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "hallazgos de un lector de IA con papel de profesor; no es revisión de un hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_6141496",
+   "it": "Le ho chiesto di venire.",
+   "es": "Le he pedido que venga. (pedir que… = chiedere di + infinitivo)",
+   "nota": "estructura no enseñada: la consigna la da"
+  },
+  {
+   "id": "s_6141494",
+   "it": "Gli ho chiesto di venire.",
+   "es": "Le he pedido que venga. (a él; pedir que… = chiedere di + infinitivo)",
+   "nota": "estructura no enseñada: la consigna la da"
+  },
+  {
+   "id": "s_1019236",
+   "it": "Ho appena letto questo libro.",
+   "es": "Acabo de leer este libro. (acabo de… = ho appena…)",
+   "nota": "estructura no enseñada: la consigna la da"
+  },
+  {
+   "id": "a_78b5c351",
+   "it": "Hai chiuso la porta a chiave?",
+   "es": "¿Cerraste la puerta con llave? (con llave = a chiave)",
+   "nota": "expresión no enseñada: la consigna la da"
+  },
+  {
+   "id": "s_1125652",
+   "it": "Ho preso in prestito due libri.",
+   "es": "Pedí prestados dos libros. (pedir prestado = prendere in prestito)",
+   "nota": "expresión no enseñada: la consigna la da"
+  },
+  {
+   "id": "s_1726436",
+   "it": "Una ragazza è apparsa di fronte a me.",
+   "es": "Una chica apareció frente a mí. (apareció = è apparsa)",
+   "nota": "participio no enseñado: la consigna lo da"
+  },
+  {
+   "id": "s_5733864",
+   "it": "Guardate davanti a voi, per favore.",
+   "es": "Miren hacia delante, por favor. (delante de ustedes)",
+   "nota": "la consigna no llevaba a «davanti a voi»"
+  },
+  {
+   "id": "s_410216",
+   "it": "Ho incontrato una ragazza americana.",
+   "es": "Me encontré con una chica estadounidense.",
+   "nota": "«ho incontrato» es encontrarse; «conocí» sería «ho conosciuto»"
+  }
+ ]
+}

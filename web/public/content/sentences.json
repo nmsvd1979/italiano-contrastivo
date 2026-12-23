@@ -53244,7 +53244,7 @@
     "audio": "d7879713c40a",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
-    "es": "¿Cerraste la puerta con llave?",
+    "es": "¿Cerraste la puerta con llave? (con llave = a chiave)",
     "es_author": "IA (Claude)",
     "id": "a_78b5c351",
     "it": "Hai chiuso la porta a chiave?",
@@ -55396,14 +55396,13 @@
     "audio": "127ae255cce2",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Acabo de leer este libro.",
-    "es_author": "DanaDescalza",
-    "es_source_id": "1017965",
+    "es": "Acabo de leer este libro. (acabo de… = ho appena…)",
+    "es_author": "IA (Claude)",
     "id": "s_1019236",
     "it": "Ho appena letto questo libro.",
     "license": "CC BY 2.0 FR",
     "source_id": "1019236",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -57146,7 +57145,7 @@
     "audio": "abab8abe3598",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Pedí prestados dos libros.",
+    "es": "Pedí prestados dos libros. (pedir prestado = prendere in prestito)",
     "es_author": "IA (Claude)",
     "id": "s_1125652",
     "it": "Ho preso in prestito due libri.",
@@ -63935,7 +63934,7 @@
     "audio": "37b3ea8a1c14",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Una chica apareció frente a mí.",
+    "es": "Una chica apareció frente a mí. (apareció = è apparsa)",
     "es_author": "IA (Claude)",
     "id": "s_1726436",
     "it": "Una ragazza è apparsa di fronte a me.",
@@ -75978,7 +75977,7 @@
     "audio": "15a0b53bb789",
     "author": "shoras",
     "cefr_estimate": "A2",
-    "es": "Conocí a una chica estadounidense.",
+    "es": "Me encontré con una chica estadounidense.",
     "es_author": "IA (Claude)",
     "id": "s_410216",
     "it": "Ho incontrato una ragazza americana.",
@@ -81081,7 +81080,7 @@
     "audio": "fa89467e96eb",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Miren hacia delante, por favor.",
+    "es": "Miren hacia delante, por favor. (delante de ustedes)",
     "es_author": "IA (Claude)",
     "id": "s_5733864",
     "it": "Guardate davanti a voi, per favore.",
@@ -82108,14 +82107,13 @@
     "audio": "61f4143f45a5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Le he pedido que venga.",
-    "es_author": "glossboss",
-    "es_source_id": "13743985",
+    "es": "Le he pedido que venga. (a él; pedir que… = chiedere di + infinitivo)",
+    "es_author": "IA (Claude)",
     "id": "s_6141494",
     "it": "Gli ho chiesto di venire.",
     "license": "CC BY 2.0 FR",
     "source_id": "6141494",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -82124,14 +82122,13 @@
     "audio": "5d943dfdf4dd",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Le he pedido que venga.",
-    "es_author": "glossboss",
-    "es_source_id": "13743985",
+    "es": "Le he pedido que venga. (pedir que… = chiedere di + infinitivo)",
+    "es_author": "IA (Claude)",
     "id": "s_6141496",
     "it": "Le ho chiesto di venire.",
     "license": "CC BY 2.0 FR",
     "source_id": "6141496",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "9c432d3cb5a9",

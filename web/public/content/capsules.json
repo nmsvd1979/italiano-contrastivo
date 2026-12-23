@@ -15492,7 +15492,7 @@
         "answers": [
           "chiesto"
         ],
-        "hint_es": "Le he pedido que venga.",
+        "hint_es": "Le he pedido que venga. (pedir que… = chiedere di + infinitivo)",
         "id": "it_cloze_s_6141496_ERR_PP_PARTICIPI_IRREG",
         "requires_server": false,
         "review_status": "validated",
