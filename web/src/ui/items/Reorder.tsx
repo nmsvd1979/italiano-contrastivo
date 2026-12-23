@@ -1,7 +1,14 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Item } from "../../generated/item";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
+import { useSentenceOf } from "../../audio/AudioContext";
+import { gradeWrite } from "../../state/write";
+import { NewWords } from "../kit/NewWords";
+import { loadAi } from "../../state/ai";
+import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
+import { checkCached } from "../AiExplain";
+import { AI_WAIT_MS } from "./Write";
 import { useRun } from "../kit/RunContext";
 
 export type ReorderItem = Extract<Item, { type?: "reorder" }>;
@@ -17,6 +24,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const [result, setResult] = useState<boolean | null>(null);
   const [override, setOverride] = useState(false);
   const run = useRun();
+  const sentence = useSentenceOf((item as ReorderItem & { sentence_id?: string }).sentence_id);
   const budget = run.overrides;
   const built = chosen.map((i) => item.tokens[i]);
   const end = item.end ?? "";
@@ -24,14 +32,34 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   /** La oración como se escribe: primera letra en mayúscula y su signo de cierre. */
   const written = (order: readonly string[]) => { const t = order.join(" "); return t.charAt(0).toUpperCase() + t.slice(1) + end; };
   const prompt = item.prompt_es.match(/^(.*?):\s*«(.+)»\.?$/); // «Ordena las palabras: «Es lo mismo.»» → consigna + frase en español
+  const [judging, setJudging] = useState(false);
+  const [refused, setRefused] = useState(false);   // la IA vio un error en tu orden
+  const alive = useRef(true);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
+  const check = async () => {
+    const mine = written(built), es = prompt?.[2];
+    if (same(item.answer) || (item.alt_answers ?? []).some(same) || (end === "?" && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && aiAccepted(es).includes(mine))) { setResult(true); return; }
+    // Las fichas son las correctas: solo cambia el orden, y a veces el italiano admite otro. Se pregunta antes de decir que no, unos segundos como mucho.
+    if (es && loadAi()) {
+      setJudging(true);
+      const opinion = checkCached(es, [written(item.answer)], mine).then((v) => v.verdict, () => "dudosa" as const);
+      const said = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
+      if (!alive.current) return;
+      setJudging(false);
+      if (said === "correcta") { rememberAiAccepted(es, mine); run.onOverride?.(); setOverride(true); }
+      setRefused(said === "incorrecta");
+    }
+    setResult(false);
+  };
   return (
     <div className="item">
       <div className="ask">
         {prompt ? <><p className="eyebrow">{prompt[1]}</p><p className="es">{prompt[2]}</p></> : <p className="es">{item.prompt_es}</p>}
       </div>
+      {result === null && <NewWords words={sentence?.new_words} />}
       <p className="built" aria-label="Tu orden">
         {chosen.map((idx, pos) => (
-          <button key={pos} type="button" lang="it" disabled={result !== null} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{item.tokens[idx]}</button>
+          <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{item.tokens[idx]}</button>
         ))}
         {end && <span className="end" lang="it">{end}</span>}
       </p>
@@ -42,12 +70,12 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
       </p>
       {result === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length} onClick={() => setResult(same(item.answer) || (item.alt_answers ?? []).some(same))}>Comprobar</button>
+          <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
         <Feedback ok={result || override} answer={result ? undefined : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
-          extra={!result && !override ? (budget && budget.left <= 0
+          extra={!result && !override && !refused ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setOverride(true); }}>Mi orden también es correcto</button><br />
               <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : undefined}

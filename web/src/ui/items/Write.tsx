@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import { gradeWrite, hasTarget, personHint, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
-import { useCardFor } from "../kit/RulesContext";
-import { lessonError } from "../../state/diagnose";
+import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
+import { diagnose, isCertain, lessonError } from "../../state/diagnose";
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
@@ -23,7 +23,7 @@ export function looksSimilar(said: string, right: string): boolean {
 }
 
 /** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
-const AI_WAIT_MS = 4000;
+export const AI_WAIT_MS = 4000;
 /** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
 const GAVE_UP = /^\W*(?:non (?:lo )?so|no (?:lo )?s[eé]|boh|x+)?\W*$/i;
 
@@ -36,9 +36,14 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
   const fix = (item as WriteItem & { fix_wrong?: string }).fix_wrong;   // «Corrige el error»: la frase con el error típico a la vista
+  const diag = useDiagnoseCtx();
+  const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
+  /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
+  const known = (said: string) => !!lesson(said) || diagnose(said, item.accepted_it[0], diag).some(isCertain);
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
-  const ok = graded?.result === "ok" || graded?.result === "typo" || override;
+  const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
+  const themeOk = !!run.theme && !fix && graded?.result === "wrong" && showsTarget(value, graded.best, item.target);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c));
   const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es, strict);
@@ -61,13 +66,17 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // En el examen de nivel y en la prueba final del módulo no hay comodín: tu versión no se acepta «porque tú lo dices», pero tampoco se castiga
   // una traducción correcta que no es la guardada. Si la IA está encendida, ella decide antes de corregir; solo «correcta» cuenta como acierto
   // (revisión 2026-12-21). Sin IA o si falla, vale la comparación con las respuestas guardadas, como antes.
-  // En la práctica se pregunta antes de decir «todavía no» solo si la versión trae la forma de la lección: ahí es probable que sea válida.
-  const judges = loadAi() && ((!!budget && !GAVE_UP.test(value)) || (hasTarget(value, item.target) && looksSimilar(value, item.accepted_it[0])));
+  // En la práctica se pregunta antes de decir «todavía no» si la versión se parece y la app no reconoce un error: ahí puede ser válida.
+  // En la prueba de una lección no hace falta si lo enseñado está bien: ya cuenta.
+  const judges = loadAi() && !(run.theme && !fix && showsTarget(value, item.accepted_it[0], item.target)) && ((!!budget && !GAVE_UP.test(value)) || (!fix && looksSimilar(value, item.accepted_it[0]) && (hasTarget(value, item.target) || !known(value))));
+  // En la lección de reflexivos la glosa no regala el pronombre que se pregunta («rade = afeita», sin «si rade = se afeita»).
+  const glossFor = (es: string) => ((item.target_error_codes ?? []).some((c) => c.startsWith("ERR_RIFLESSIVO")) ? es.replace(/\s*\((?:mi|ti|si|ci|vi) [^)]*\)/g, "") : es);
   const [judging, setJudging] = useState(false);
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
   const current = useRef(value);
   current.current = value;
+  const ok = exact || themeOk;
   const check = async () => {
     const g = grade();
     if (g.result === "wrong" && judges) {
@@ -96,12 +105,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
       {item.new_words && graded === null && (
-        <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${es}`}</span>)}</p>
+        <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${glossFor(es)}`}</span>)}</p>
       )}
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
-        <p className="note retry" role="status"><strong>Todavía no.</strong> {lessonError(firstTry.said, { target: item.target, codes: item.target_error_codes, trap: card?.trap }) ?? ""} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
+        <p className="note retry" role="status"><strong>Todavía no.</strong> {lesson(firstTry.said) ?? ""} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
       )}
       {graded === null ? (
         <div className="actions-bottom">
@@ -109,9 +118,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={ok} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target)}
-          answer={ok && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
-          said={ok ? undefined : value} right={graded.best}
+        <Feedback ok={ok} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
+          answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
+          said={exact ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
@@ -120,7 +129,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && <p role="alert" className="alert">{ai.error}</p>}
-            {graded.result === "wrong" && allowOverride && !override && (budget && budget.left <= 0
+            {graded.result === "wrong" && !themeOk && allowOverride && !override && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta" && !budget) && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}

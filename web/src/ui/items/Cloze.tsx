@@ -4,10 +4,11 @@ import { fillSegments } from "../kit/diff";
 import { SpeakButton } from "../SpeakButton";
 import { useSentenceOf } from "../../audio/AudioContext";
 import { Feedback, Marked } from "../kit/Feedback";
+import { NewWords } from "../kit/NewWords";
 import { useRun } from "../kit/RunContext";
 import { personHint } from "../../state/write";
 import { gapAccepts } from "../../state/equivalents";
-import { useCardFor } from "../kit/RulesContext";
+import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { lessonError, registerNote } from "../../state/diagnose";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
@@ -26,6 +27,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [trato, setTrato] = useState<string>();   // el primer intento falló en el trato o en lo que enseña la lección: la pista lo dice
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
+  const { verbs } = useDiagnoseCtx();
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
   const [before, after] = item.text.split("___");
@@ -33,7 +35,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
   const check = () => {
     const ok = gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0]) ?? (listen ? undefined : lessonError(value, { target: item.answers[0], codes: item.target_error_codes, trap: card?.trap }))); return; }
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0]) ?? (listen ? undefined : lessonError(value, { target: item.answers[0], codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
     setResult(ok);
   };
   return (
@@ -48,6 +50,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           {after}
         </p>
       </div>
+      {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
         <p className="note retry" role="status"><strong>Todavía no.</strong> {trato ?? clozeHint(item.answers[0])} Prueba otra vez.</p>
       )}

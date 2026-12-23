@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { ContentPack, PackSentence, Unit } from "../content/load";
 import { ownTextProblem, PROBLEM_ES } from "../state/ownText";
+import { ownNotes } from "../state/ownNotes";
 import type { Store } from "../state/store";
 import { AiCorrection } from "./CorrectionPanel";
 import { RuleCard } from "./kit/RuleCard";
@@ -30,6 +31,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
   const models = unit.card?.model ? [{ id: "model", ...unit.card.model }] : diloModels(unit, pack);
   const level = (unit.level.slice(0, 2) === "A2" ? "A2" : unit.level.slice(0, 2) === "B1" ? "B1" : "A1") as "A1" | "A2" | "B1";
   const card = unit.card;
+  const notes = sent ? ownNotes(text) : [];
   const task = card?.say ?? `Dos frases propias con el tema de la lección: ${unit.title}. ${unit.goal_es}`;
   const check = () => {
     const p = ownTextProblem(text, pack);
@@ -56,6 +58,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       {!sent && <p><small>Nadie te pone nota aquí. Después comparas con un modelo.</small></p>}
       {sent && (
         <section aria-label="Modelo">
+          {notes.length > 0 && <div className="note retry" role="status"><strong>Fíjate en esto:</strong><ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul></div>}
           <h3>Compara con un modelo</h3>
           <p><small>No hay una sola respuesta. Mira si usaste la forma de la lección como aquí:</small></p>
           <ul className="models">
@@ -63,7 +66,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
               <li key={m.id}><p className="big" lang="it">{m.it}</p><p className="es-line">{m.es}</p><SpeakButton text={m.it} /></li>
             ))}
           </ul>
-          <AiCorrection text={text} level={level} task={task} store={store} title="¿Quieres que la IA lo revise?" />
+          <AiCorrection text={text} level={level} task={task} store={store} seen={notes.length > 0} title="¿Quieres que la IA lo revise?" />
         </section>
       )}
       <div className="actions-bottom">

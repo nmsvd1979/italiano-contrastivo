@@ -43,8 +43,8 @@ export function useSay(text: string): { source: "native" | "comunitaria" | "clip
 }
 
 /** La frase (italiano y español) de una oración por su id, si el paquete la tiene; `undefined` sin id, sin proveedor o sin esa oración. */
-export function useSentenceOf(sentenceId?: string): { it: string; es: string } | undefined {
+export function useSentenceOf(sentenceId?: string): { it: string; es: string; new_words?: [string, string | null][] } | undefined {
   const ctx = useContext(Ctx);
-  const byId = useMemo(() => new Map((ctx?.pack.sentences ?? []).map((x) => [x.id, { it: x.it, es: x.es }])), [ctx?.pack.sentences]);
+  const byId = useMemo(() => new Map((ctx?.pack.sentences ?? []).map((x) => [x.id, { it: x.it, es: x.es, new_words: x.new_words }])), [ctx?.pack.sentences]);
   return sentenceId ? byId.get(sentenceId) : undefined;
 }

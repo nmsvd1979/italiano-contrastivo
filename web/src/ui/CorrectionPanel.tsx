@@ -87,7 +87,7 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
  * y una pista para que intentes corregirlos tú, y solo después la solución; lo corregido se puede guardar para el repaso.
  */
 /** `auto`: se corrige sola y el texto ya no se edita (lo dicho o una respuesta enviada), con `title` propio. Sin `store` no ofrece guardar. */
-export function AiCorrection({ text, level, task, store, auto = false, title = "Corregir con IA" }: { text: string; level: Level; task: string; store?: Store; auto?: boolean; title?: string }) {
+export function AiCorrection({ text, level, task, store, auto = false, seen = false, title = "Corregir con IA" }: { /** La app ya marcó algo por su cuenta: no se dice «sin errores». */ seen?: boolean; text: string; level: Level; task: string; store?: Store; auto?: boolean; title?: string }) {
   const [state, setState] = useState<{ busy: true } | { result: Correction; of: string } | { error: string } | null>(null);
   const [shown, setShown] = useState(false);
   const [saved, setSaved] = useState<number | null>(null);
@@ -120,7 +120,7 @@ export function AiCorrection({ text, level, task, store, auto = false, title = "
       {result && of !== text && <p><small>Cambiaste el texto: toca «Corregir de nuevo» para comprobar si quedó bien.</small></p>}
       {result && (
         <div role="status">
-          {result.errors.length === 0 ? <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
+          {result.errors.length === 0 ? seen ? <p>La IA no agregó nada a lo que ya te marcamos arriba.</p> : <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
             <p><strong>{result.errors.length === 1 ? "La IA ve 1 posible error" : `La IA ve ${result.errors.length} posibles errores`}.</strong> {shown ? "Esta es su corrección:" : auto ? "Piensa cómo quedaría bien antes de ver la solución." : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}<br />
               <small>Es una IA, no un nativo: en la medición marcó como error 1 de cada 3 frases que estaban bien. Si crees que tu frase está bien, puede que tengas razón.</small></p>
             <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>

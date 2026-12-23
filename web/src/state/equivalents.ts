@@ -11,8 +11,10 @@
 export const joinSpelling = (s: string): string =>
   s.replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2");
 
+/** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
+const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;
 /** El español trata de usted: ahí «ciao» y «scusa» no sirven. */
-const formal = (es: string, it: string): boolean => /\busted\b/i.test(es) || /\bcome (?:sta|si chiama)\b/i.test(it);
+const formal = (es: string, it: string): boolean => /\busted\b|trato formal/i.test(es) || /\bcome (?:sta|si chiama)\b/i.test(it) || TITLE.test(it);
 
 type Ctx = { es: string; it: string; before: string; after: string; from: string; to: string };
 type Rule = {
@@ -91,6 +93,18 @@ const RULES: Rule[] = [
   // «Disculpe» / «Disculpa»: con o sin el pronombre. El trato no se toca: «scusa» no vale por «scusi».
   { es: /\bdisculpe\b|\bperdone\b/i, sets: [["scusi", "mi scusi"]], when: (c) => startsClause(c.before) },
   { es: /\bdisculpa\b|\bperdona\b/i, sets: [["scusa", "scusami"]], when: (c) => startsClause(c.before) },
+  // Fórmulas con más de una forma habitual (auditoría de los saludos, ronda 3 del loop).
+  { es: /\bgracias\b/i, sets: [["grazie mille", "mille grazie", "molte grazie", "tante grazie", "grazie tante"]] },
+  { es: /\bde nada\b/i, sets: [["prego", "di niente", "di nulla", "non c'è di che"]], when: (c) => startsClause(c.before) },
+  { es: /cumpleaños/i, sets: [["tanti auguri", "auguri", "buon compleanno", "tanti auguri di buon compleanno"]], when: (c) => startsClause(c.before) },
+  { es: /\bfelicitaciones\b|\bfelicito\b/i, sets: [["complimenti", "congratulazioni"]], when: (c) => startsClause(c.before) },
+  { es: /(?<!\p{L})(?:adiós|hasta luego)(?!\p{L})/iu, sets: [["arrivederci", "arrivederla"]], when: (c) => startsClause(c.before) && formal(c.es, c.it) },
+  // Variantes rechazadas en la ronda 2 (docs/loop/ronda-02-profesor.md, I3).
+  { es: /dónde est/i, sets: [["dov'è", "dove si trova"], ["dove sono", "dove si trovano"]] },
+  { es: /\b(?:me|te|se|nos) qued|\bquedad/i, sets: [["rimasto", "restato"], ["rimasta", "restata"], ["rimasti", "restati"], ["rimaste", "restate"]] },
+  { es: /\b(?:entend|comprend)/i, sets: [["capito", "compreso"]], when: (c) => /(?:^|\s)(?:ho|hai|ha|abbiamo|avete|hanno)\s+(?:non\s+)?$/i.test(c.before) },
+  { es: /\blas doce\b|\bmediodía\b/i, sets: [["a mezzogiorno", "alle dodici"]] },
+  { es: /\bsentad/i, sets: [["ero seduto", "stavo seduto"], ["ero seduta", "stavo seduta"], ["eri seduto", "stavi seduto"], ["eri seduta", "stavi seduta"], ["era seduto", "stava seduto"], ["era seduta", "stava seduta"]] },
   // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
   { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
   { es: /\bhola\b/i, sets: [["salve", "buongiorno"]], when: (c) => c.from === "salve" && startsClause(c.before) && formal(c.es, c.it) },

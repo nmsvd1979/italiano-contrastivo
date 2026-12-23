@@ -28,7 +28,7 @@ export function MatchItem({ set, onAnswer }: { set: MatchSet; onAnswer: (correct
         </ul>
       </div>
       {wrong !== null && sel !== null && <p className="match-miss" role="status">✗ «{wrong}» no es <span lang="it">{set.pairs[sel][0]}</span>. Prueba con otro significado.</p>}
-      {finished && <Feedback ok={mistakes === 0} why={mistakes ? `Te equivocaste ${mistakes} ${mistakes === 1 ? "vez" : "veces"}: repasa esas palabras.` : undefined} onContinue={() => onAnswer(mistakes === 0)} />}
+      {finished && <Feedback ok={mistakes === 0} title={mistakes ? "Terminaste, con algún error" : undefined} why={mistakes ? `Te equivocaste ${mistakes} ${mistakes === 1 ? "vez" : "veces"}: repasa esas palabras.` : undefined} onContinue={() => onAnswer(mistakes === 0)} />}
     </div>
   );
 }

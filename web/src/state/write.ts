@@ -50,9 +50,9 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : undefined;
 };
 
-/** El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
+/** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
 const innerSubject = (s: string): string =>
-  s.replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
+  s.replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
 
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
@@ -94,6 +94,22 @@ export function writeHint(first: WriteResult, mine: string): string {
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
 /** ¿La versión escrita trae la forma de la lección? */
 export const hasTarget = (answer: string, target?: string): boolean => !!target && ` ${clean(answer)} `.includes(` ${clean(target)} `);
+/**
+ * ¿La respuesta demuestra lo que la lección enseña? Trae la forma en su sitio y al menos la mitad de la frase. Con formas de una o dos letras
+ * («a», «si») se exige además una palabra vecina: solas aparecen en cualquier frase. En la prueba de una lección esto vale el punto, porque
+ * reprobar los saludos por «è libero» no mide los saludos (docs/loop/ronda-02-principiante.md, G1).
+ */
+export function showsTarget(answer: string, right: string, target?: string): boolean {
+  if (!hasTarget(answer, target)) return false;
+  const mine = clean(answer).split(" "), good = clean(right).split(" "), t = clean(target!).split(" ");
+  const common = [...new Set(good)].filter((w) => mine.includes(w)).length;
+  if (common * 2 < new Set(good).size) return false;
+  if (t.join("").length > 2) return true;
+  const at = good.findIndex((_, i) => t.every((w, k) => good[i + k] === w));
+  const text = ` ${mine.join(" ")} `;
+  return at < 0 || [[good[at - 1], ...t], [...t, good[at + t.length]]].some((x) => x.every(Boolean) && text.includes(` ${x.join(" ")} `));
+}
+
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
 export const writeItemOf = (s: PackSentence, code?: string, target?: string): WriteItem =>
   ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}), ...(target ? { target } : {}) }) as WriteItem;

@@ -27,8 +27,8 @@ export type RunResult = { correct: number; total: number; answers: boolean[] };
  * y tiempo restante. Mide cuánto tarda cada ejercicio. Con `requeueWrong`, lo fallado vuelve una vez al final; la nota
  * cuenta solo el primer intento. Con `persistKey` se puede retomar a la mitad.
  */
-export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "#/", why, fichaHref, persistKey, overrideBudget, track = true }: {
-  items: RunItem[]; requeueWrong?: boolean; onFinish: (r: RunResult) => void; exitHref?: string; why?: string; fichaHref?: string; persistKey?: string; overrideBudget?: number;
+export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "#/", why, fichaHref, persistKey, overrideBudget, theme, track = true }: {
+  items: RunItem[]; requeueWrong?: boolean; onFinish: (r: RunResult) => void; exitHref?: string; why?: string; fichaHref?: string; persistKey?: string; overrideBudget?: number; /** Prueba de una lección (ver Run.theme). */ theme?: boolean;
   /** Anotar el primer intento de cada ejercicio en su tema (para «lo que más te cuesta»); la ubicación no lo hace. */ track?: boolean;
 }) {
   const trackAttempt = useTrackAttempt();
@@ -94,7 +94,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const count = again ? `Repaso ${pos - list.length + 1} / ${queue.length - list.length}` : `${pos + 1} / ${list.length}`;
 
   return (
-    <RunProvider value={{ why, fichaHref, onCheck: register, onOverride: () => { first.current[idx] = true; }, requeue: requeueWrong && !requeued.current.has(idx), retry: requeueWrong && !requeued.current.has(idx), overrides: overrideBudget === undefined ? undefined : { left: overridesLeft, use: () => setOverridesLeft((n) => Math.max(0, n - 1)) } }}>
+    <RunProvider value={{ why, fichaHref, theme, onCheck: register, onOverride: () => { first.current[idx] = true; }, requeue: requeueWrong && !requeued.current.has(idx), retry: requeueWrong && !requeued.current.has(idx), overrides: overrideBudget === undefined ? undefined : { left: overridesLeft, use: () => setOverridesLeft((n) => Math.max(0, n - 1)) } }}>
       <FocusHead progress={list.length ? done.length / list.length : 0} exitHref={exitHref} count={count} segments={{ total: list.length, done: done.length }} />
       {saved && pos === saved.pos && pos > 0 && <p className="runner-meta">Retomado donde lo dejaste</p>}
       {streak > 0 && streak % 5 === 0 && checkedAt !== pos && <p className="cheer" role="note">¡{streak} aciertos seguidos!</p>}

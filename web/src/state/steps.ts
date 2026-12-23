@@ -121,7 +121,14 @@ export function arrangePractice(items: Item[], order: PracticeOrder = "trenzado"
 }
 
 /** Práctica de la lección según las veces que se intentó la prueba: tras reprobar se practica con otras frases u otro tipo de ejercicio, no con los mismos en el mismo orden. */
-export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0): Item[] {
+export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0, failed: string[] = []): Item[] {
+  if (failed.length) {
+    // Primero lo que falló en la prueba, completando y ordenando; luego el resto de la tanda. La prueba que sigue usa otras frases.
+    const own = unitItems(unit, pack, failed);
+    const redo = failed.flatMap((id) => { const list = own.get(id) ?? []; return [list.find((x) => x.type === "cloze"), list.find((x) => x.type === "reorder")].filter((x): x is Item => !!x); }).slice(0, 6);
+    const rest = lessonPractice(unit, pack, tries).filter((x) => !redo.includes(x));
+    return [...redo, ...rest].slice(0, Math.max(PRACTICE_MAX, redo.length));
+  }
   if (tries % 2 === 0) return practiceItems(unit, pack);
   const other = practiceItems(unit, pack, {}, undefined, 2);
   return other.length >= PRACTICE_MIN ? other : practiceItems(unit, pack);
@@ -130,12 +137,38 @@ export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0): Item[]
 /** Dictados de la práctica de la lección: las primeras frases de escucha de la unidad. */
 export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[] => dictationSentences(unit, pack).slice(0, DICTATIONS_IN_PRACTICE);
 
-/** Prueba de la unidad: escribir en italiano cada oración reservada (no están en la práctica), desde el español. Sin opciones: no se puede acertar adivinando. */
-export function testItems(unit: Unit, pack: ContentPack): Item[] {
+/** Palabras sueltas que completan la prueba de una lección de vocabulario. */
+export const TEST_WORDS = 4;
+const isVocab = (unit: Unit) => unit.codes[0].startsWith("ERR_VOC_") && !!unit.words?.length;
+const plain = (t: string) => t.toLowerCase().replace(/\([^)]*\)/g, "").trim();
+/** Palabras de la lección que ninguna frase de la prueba pide: se preguntan sueltas («de nada» → prego). Otras en cada intento. */
+function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
+  if (!isVocab(unit)) return [];
+  const used = new Set(asked.map((x) => ((x as { target?: string }).target ?? "").toLowerCase()));
+  const left = unit.words!.filter((w) => w.gloss && !used.has(w.form.toLowerCase()));
+  const word = (w: { art?: string; form: string }) => (w.art ? `${w.art}${w.art.endsWith("'") ? "" : " "}${w.form}` : w.form);
+  return rotate(left, tries * TEST_WORDS).slice(0, TEST_WORDS).map((w) => ({
+    id: `word_${unit.id}_${w.form}`, type: "translate_es_it", source_es: w.gloss, requires_server: false, review_status: "validated", target_error_codes: [unit.codes[0]],
+    accepted_it: [...new Set(unit.words!.filter((x) => plain(x.gloss ?? "") === plain(w.gloss!)).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form]))],
+  } as unknown as Item));
+}
+/**
+ * Prueba de la unidad: escribir en italiano frases que no están en la práctica, desde el español. Sin opciones: no se puede acertar adivinando.
+ * En vocabulario se suman palabras sueltas. En los intentos impares (tras reprobar) usa otras frases, las últimas de la lista de práctica, que
+ * no salen en las tandas: con las mismas se aprobaba de memoria (docs/loop/ronda-02-principiante.md, I4).
+ */
+export function testItems(unit: Unit, pack: ContentPack, tries = 0): Item[] {
   if (unit.productive === false) return recognitionItems(unit, pack);   // lo que solo se reconoce (lecciones [A]) se prueba eligiendo, no escribiendo
   const idx = sentenceIndex(pack);
-  const own = unitItems(unit, pack, unit.parts.prueba);
-  return unit.parts.prueba.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
+  let ids = unit.parts.prueba;
+  if (tries % 2 === 1) {
+    const practised = new Set([...practiceItems(unit, pack), ...practiceItems(unit, pack, {}, undefined, 2)].map((x) => (x as { sentence_id?: string }).sentence_id));
+    const spare = unit.parts.practica.filter((id) => !practised.has(id) && !unit.parts.descubre.includes(id)).slice(-ids.length);
+    ids = [...spare, ...[...ids].reverse()].slice(0, ids.length);
+  }
+  const own = unitItems(unit, pack, ids);
+  const sentences = ids.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
+  return [...testWords(unit, sentences, tries), ...sentences];
 }
 
 const reservedCache = new WeakMap<object, Set<string>>();

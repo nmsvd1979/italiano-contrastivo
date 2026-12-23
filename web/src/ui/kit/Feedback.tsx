@@ -20,7 +20,7 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, title, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
   const card = useCardFor(codes);
   const ruleText = useRuleFor(codes);
@@ -44,8 +44,15 @@ export function Feedback({ ok, differs, answer, said, right, why, extra, analysi
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
-        {ok && answer && <p className="answer" lang={lang}>{answer}</p>}
+        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
+        {partial && said && <p className="why">Cuenta como acierto. Mira lo que cambia en el resto de la frase:</p>}
+        {partial && said && answer && (
+          <dl className="cmp">
+            <dt>Escribiste</dt><dd lang={lang}>{said}</dd>
+            <dt>Guardada</dt><dd lang={lang} className="answer">{answer}</dd>
+          </dl>
+        )}
+        {ok && !partial && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
             <dt>Dijiste</dt><dd lang={lang}>{soft ? said : <del>{said}</del>}</dd>
@@ -61,7 +68,7 @@ export function Feedback({ ok, differs, answer, said, right, why, extra, analysi
             <p>{causes[0]}</p>
           </section>
         )}
-        {soft && <p className="why">La forma de la lección la usaste bien. Lo que cambia es otra parte, y el italiano a veces admite las dos.</p>}
+        {soft && <p className="why">La forma de la lección la usaste bien. Cambia otra parte: puede ser otra forma de decirlo o un error que la app no reconoce.</p>}
         {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}
         {analysis && !foldAnalysis && analysis}
         {extra}

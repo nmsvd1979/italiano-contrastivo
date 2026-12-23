@@ -3,6 +3,7 @@ import type { Item } from "../../generated/item";
 import { useSentenceOf } from "../../audio/AudioContext";
 import { SpeakButton } from "../SpeakButton";
 import { diffWords } from "../kit/diff";
+import { NewWords } from "../kit/NewWords";
 import { Feedback, Marked } from "../kit/Feedback";
 
 export type ChoiceItem = Extract<Item, { type?: "choice_l1_distractor" }>;
@@ -44,6 +45,7 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
           : <p className="ask-q">{item.prompt_es}</p>}
         {item.listen && <p><SpeakButton text={right.text} autoPlayAlways /></p>}
       </div>
+      {!answered && !item.listen && italianOptions && <NewWords words={sentence?.new_words?.filter(([w]) => item.options.every((o) => o.text.toLowerCase().includes(w.toLowerCase())))} />}
       <ul className="options">
         {item.options.map((o, i) => (
           <li key={i}>

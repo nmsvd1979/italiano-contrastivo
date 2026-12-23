@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
 import { matchSet } from "../state/match";
 import type { Unit } from "../content/load";
@@ -26,6 +27,7 @@ import { resultTitle } from "../state/resultTitle";
 import { WordsStep } from "./WordsStep";
 import { PreLesson } from "./PreLesson";
 import { RuleCard } from "./kit/RuleCard";
+import { failedSentences, saveFailed } from "../state/failedTest";
 import { introSeen, markIntroSeen } from "../state/intro";
 
 /** Qué se pide en cada paso, dicho antes de empezar (mini clase): así no se descubre con cada error. */
@@ -33,7 +35,7 @@ const HOWTO: Partial<Record<StepId, string[]>> = {
   practica: ["Son pocos ejercicios y van de menos a más: primero eliges y completas; después ordenas y escribes la frase entera.", "Entre medio hay tres dictados cortos.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
   practica2: ["Práctica de más, opcional: otras frases de la lección, con los mismos tipos de ejercicio.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
   escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
-  prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la lección. Tienes un comodín si tu versión también es correcta.", "Las palabras que aún no viste aparecen como ayuda: lo que se mide es el tema de la lección."],
+  prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la lección. Tienes un comodín si tu versión también es correcta.", "Si lo de la lección está bien, cuenta, aunque falle otra parte de la frase. Las palabras que aún no viste aparecen como ayuda."],
 };
 /** Unidades que solo se reconocen: no se escribe, se elige. */
 const HOWTO_RECOGNISE: Partial<Record<StepId, string[]>> = {
@@ -43,7 +45,7 @@ const HOWTO_RECOGNISE: Partial<Record<StepId, string[]>> = {
 };
 const HEADING: Partial<Record<StepId, string>> = { practica: "Antes de practicar", practica2: "Antes de la práctica extra", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
 
-type Done = { passed?: boolean; correct?: number; total?: number; /** Prueba reprobada: las posiciones que fallaron. */ failed?: number[] };
+type Done = { /** La prueba que se hizo, para mostrar lo que falló. */ test?: Item[]; passed?: boolean; correct?: number; total?: number; /** Prueba reprobada: las posiciones que fallaron. */ failed?: number[] };
 
 export function StepScreen({ unitId, step, pack, store }: { unitId: string; step: StepId; pack: ContentPack; store: Store }) {
   const [views, setViews] = useState<UnitView[] | null>(null);
@@ -65,8 +67,10 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
 
   const finish = async (r?: RunResult) => {
     if (step === "prueba" && r) {
+      const test = testItems(unit, pack, view.progress.tries);
+      saveFailed(unitId, r.answers.flatMap((ok, i) => (ok ? [] : [(test[i] as { sentence_id?: string })?.sentence_id ?? ""])).filter(Boolean));
       const res = await finishTest(store, unitId, r.correct, r.total, now());
-      setDone({ passed: res.passed, correct: r.correct, total: r.total, failed: r.answers.flatMap((ok, i) => (ok ? [] : [i])) });
+      setDone({ test, passed: res.passed, correct: r.correct, total: r.total, failed: r.answers.flatMap((ok, i) => (ok ? [] : [i])) });
     } else {
       await finishStep(store, unitId, step, now(), r);
       if (step === "palabras") await addWordCards(store, unit, now()); // las palabras estudiadas pasan al repaso espaciado
@@ -93,11 +97,11 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
       {step === "palabras" && <WordsStep unit={unit} exitHref={exit} cards={pack.wordCards} sentences={pack.sentences} onFinish={() => void finish()} />}
       {step === "lectura" && readingOf(unit, pack) && <ReadingStep reading={readingOf(unit, pack)!} words={pack.readingWords} exitHref={exit} learnerLevel={unit.level} onFinish={() => void finish()} />}
       {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded skipTrigger card={unit.card} examples={unit.card ? undefined : ruleExamples(unit, pack)} exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
-      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica${view.progress.tries ? `:${view.progress.tries}` : ""}`} items={withMatch(unit, (view.progress.tries ?? 0) % 2, withDictations(fromItems(lessonPractice(unit, pack, view.progress.tries)), fromDictations(practiceDictations(unit, pack))))} requeueWrong onFinish={(r) => void finish(r)} />}
+      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica${view.progress.tries ? `:${view.progress.tries}` : ""}`} items={withMatch(unit, (view.progress.tries ?? 0) % 2, withDictations(fromItems(lessonPractice(unit, pack, view.progress.tries, failedSentences(unitId))), fromDictations(practiceDictations(unit, pack))))} requeueWrong onFinish={(r) => void finish(r)} />}
       {step === "dilo" && <DiloStep unit={unit} pack={pack} store={store} exitHref={exit} onFinish={() => void finish()} />}
       {step === "practica2" && <ItemRunner {...run} persistKey={`${unitId}:practica2`} items={withMatch(unit, 1, fromItems(practiceItems(unit, pack, samples, undefined, 2)))} requeueWrong onFinish={(r) => void finish(r)} />}
       {step === "escucha" && <ItemRunner {...run} persistKey={`${unitId}:escucha`} items={fromVoice(voiceItems(unit, pack, samples))} onFinish={(r) => void finish(r)} />}
-      {step === "prueba" && <ItemRunner {...run} persistKey={`${unitId}:prueba`} overrideBudget={1} items={fromItems(testItems(unit, pack))} onFinish={(r) => void finish(r)} />}
+      {step === "prueba" && <ItemRunner {...run} persistKey={`${unitId}:prueba${view.progress.tries ? `:${view.progress.tries}` : ""}`} overrideBudget={1} theme items={fromItems(testItems(unit, pack, view.progress.tries))} onFinish={(r) => void finish(r)} />}
     </main>
   );
 }
@@ -128,7 +132,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
         <h1>{resultTitle(done.correct ?? 0, done.total ?? 0, false, "")}</h1>
         <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} />
         <p>Hacen falta 80 % o más. Mira lo que falló, practica con otros ejercicios y vuelve a la prueba.</p>
-        <FailedReview unit={unit} pack={pack} failed={done.failed ?? []} />
+        <FailedReview unit={unit} items={(done.failed ?? []).map((i) => done.test?.[i]).filter((x): x is Item => !!x)} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 2 }} href={`#/unidad/${unit.id}/practica`}>Practicar otra vez</a>
           <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
@@ -175,16 +179,14 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
 }
 
 /** Lo que falló en la prueba, con su respuesta y la regla: se enseña antes de volver a practicar. */
-function FailedReview({ unit, pack, failed }: { unit: Unit; pack: ContentPack; failed: number[] }) {
-  const items = testItems(unit, pack);
-  const byId = new Map(pack.sentences.map((x) => [x.id, x]));
-  const missed = failed.map((i) => byId.get((items[i] as { sentence_id?: string } | undefined)?.sentence_id ?? "")).filter((x) => !!x);
+function FailedReview({ unit, items }: { unit: Unit; items: Item[] }) {
+  const missed = items.map((x) => { const w = x as { id: string; source_es?: string; accepted_it?: string[]; prompt_es?: string; options?: { text: string; correct: boolean }[] }; return { id: w.id, it: w.accepted_it?.[0] ?? w.options?.find((o) => o.correct)?.text, es: w.source_es ?? w.prompt_es }; }).filter((x) => x.it);
   return (
     <>
       {missed.length > 0 && (
         <section className="learned" aria-label="Lo que falló">
           <h2>Lo que falló</h2>
-          <ul>{missed.map((x) => <li key={x!.id}><span lang="it">{x!.it}</span><small>{x!.es}</small></li>)}</ul>
+          <ul>{missed.map((x) => <li key={x.id}><span lang="it">{x.it}</span><small>{x.es}</small></li>)}</ul>
         </section>
       )}
       <section aria-label="La regla"><h2>La regla</h2><RuleCard card={unit.card} text={unit.explanation_es} /></section>

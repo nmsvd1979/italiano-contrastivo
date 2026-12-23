@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
-import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
+import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, TEST_WORDS, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
 import { readItems } from "../test/realPack";
@@ -57,7 +57,10 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     if (firstHard >= 0 && lastEasy >= 0) expect(lastEasy).toBeLessThan(firstHard);
   });
   it("la prueba es escribir en italiano cada oración reservada (sin opciones), y ninguna aparece en la práctica", () => {
-    const test = testItems(unit, pack);
+    const all = testItems(unit, pack);
+    const test = all.filter((i) => !i.id.startsWith("word_"));   // en vocabulario se suman hasta 4 palabras sueltas
+    expect(all.length - test.length).toBeLessThanOrEqual(TEST_WORDS);
+    expect(all.every((i) => unit.productive === false || i.type === "translate_es_it")).toBe(true);
     if (unit.productive === false) {   // las lecciones que solo se reconocen (A2 [A]) se prueban eligiendo, con hasta 10 ítems
       expect(test.length).toBeGreaterThan(5);
       expect(test.every((i) => i.type === "choice_l1_distractor" || i.type === "cloze")).toBe(true);

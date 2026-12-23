@@ -943,3 +943,6 @@ textarea { resize: none; }
 label.chip:has(input[type="checkbox"]) input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 label.chip:has(input:checked) { background: var(--it-soft); border-color: var(--it); color: var(--ink); }
 label.chip:has(input:focus-visible) { outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; }
+.today .finished { list-style: none; padding: 0; margin: 0 0 var(--sp4); }
+.today .finished li { padding: var(--sp2) 0; color: var(--ink); font-weight: 600; font-size: var(--t-sm); }
+.today .finished li > span:first-child { color: var(--ok); margin-right: 4px; }

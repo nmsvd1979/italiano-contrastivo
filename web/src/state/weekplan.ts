@@ -7,7 +7,7 @@ import { milestoneListening, milestoneReadings, milestoneTexts } from "./milesto
 import { audioKey, MODULE_STEP_LABEL, MODULE_STEP_SECONDS, moduleProgressId, salidaKey, type ModuleStepId } from "./modules";
 import { isNewWord, type TodayPlan } from "./session";
 import { stepSeconds } from "./steps";
-import type { DayMinutes, DayProgress, StepId, UnitProgress } from "./store";
+import { type DayMinutes, type DayProgress, localDate, type StepId, type UnitProgress } from "./store";
 import { isActive } from "./streak";
 import { estimateSeconds, type Samples } from "./timing";
 import type { WeakSpot } from "./weak";
@@ -90,6 +90,7 @@ export type WeekPlan = {
   minutes: DayMinutes; rows: WeekRow[]; /** Día que toca (0 = lunes). */ today: number; /** Por qué el plan de hoy es distinto, si lo es. */ note?: string;
   /** Módulo del que salen la escucha, el tema para hablar y el guion: el actual o, si aún no terminas ninguna lección suya, el anterior. */ focus?: CourseModule;
   week: ("done" | "today" | "todo")[];
+  /** Lecciones y etapas terminadas hoy: siguen a la vista cuando el plan pasa a lo siguiente. */ finished: string[];
 };
 
 const heard = (l: ListeningLink, p?: UnitProgress) => p?.done[audioKey(l.id)];
@@ -171,7 +172,15 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   const week = Array.from({ length: 7 }, (_, i) => (i === today ? "today" as const : i < today && active.has(monday + i) ? "done" as const : "todo" as const));
 
   const pending = plan.review.due + plan.review.newAvailable;
+  const finishedUnits = units.filter((u) => u.completed && u.mastery !== "ubicacion" && /^u\d+$/.test(u.unitId));
+  const isToday = (at?: string) => !!at && localDate(new Date(at)) === day.date;
+  const finished = [
+    ...modules.filter((m) => isToday(byId.get(moduleProgressId(m))?.done.entrada)).map((m) => `Entrada de «${m.title}»`),
+    ...finishedUnits.filter((u) => isToday(u.completedAt)).map((u) => pack.course.units.find((x) => x.id === u.unitId)?.title).filter((t): t is string => !!t),
+  ];
+  const firstDay = finishedUnits.length > 0 && finishedUnits.every((u) => isToday(u.completedAt));   // todo lo terminado es de hoy: el repaso empieza mañana, como dice la lección
   const review = (m: number): WeekRow[] => {
+    if (firstDay && day.reviewsDone === 0) return [];
     const finished = day.reviewsDone > 0 && (pending === 0 || day.reviewsDone >= plan.review.cap);   // una tanda completa cierra el bloque aunque queden más
     if (pending + plan.review.filler === 0 && day.reviewsDone === 0) return [];
     return [{ id: "repaso", label: "Repaso", subtitle: finished ? "Hecho hoy" : plan.review.waitingWords ? `${plan.review.waitingWords} palabras nuevas esperan a los próximos días` : "Lo que toca recordar hoy", minutes: m, href: "#/repaso", done: finished || pending + plan.review.filler === 0 }];
@@ -208,13 +217,13 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     const out: WeekRow[] = [];
     let budget = m * 60;
     if (deferredDue || done.has(DIFERIDA_KEY)) { const s = DEFERRED_SIZE * estimateSeconds("translate", samples); out.push({ id: "diferida", label: "Prueba diferida", subtitle: done.has(DIFERIDA_KEY) ? "Hecho hoy" : "Frases de lecciones que terminaste hace dos semanas o más", minutes: min(s), href: "#/diferida", done: done.has(DIFERIDA_KEY) }); budget -= s; }
-    else if (weak.length > 0 || done.has(REFUERZO_KEY)) { const s = 10 * estimateSeconds("choice", samples); out.push({ id: "refuerzo", label: "Refuerzo", subtitle: done.has(REFUERZO_KEY) ? "Hecho hoy" : "Lo que más te cuesta: 10 frases", minutes: min(s), href: "#/debiles", done: done.has(REFUERZO_KEY) }); budget -= s; }
+    else if ((weak.length > 0 && !firstDay && finishedUnits.length > 0) || done.has(REFUERZO_KEY)) { const s = 10 * estimateSeconds("cloze", samples); out.push({ id: "refuerzo", label: "Refuerzo", subtitle: done.has(REFUERZO_KEY) ? "Hecho hoy" : "Lo que más te cuesta: 10 frases", minutes: min(s), href: "#/debiles", done: done.has(REFUERZO_KEY) }); budget -= s; }
     const row = budget >= MIN_BLOCK || !out.length ? lessonRow(plan, day, pack, samples, budget) : null;
     return row ? [...out, row] : out;
   };
 
   const missed = missedDays(days, day.date);
-  const base = { minutes, today, focus, week };
+  const base = { minutes, today, focus, week, finished };
   // Vuelta tras una semana o más: repasar y repetir la última lección terminada.
   const last = missed >= COMEBACK_AFTER ? units.filter((u) => u.completed && u.mastery !== "ubicacion" && u.completedAt && /^u\d+$/.test(u.unitId)).sort((a, b) => a.completedAt!.localeCompare(b.completedAt!)).at(-1) : undefined;
   const lastUnit = last && pack.course.units.find((u) => u.id === last.unitId);

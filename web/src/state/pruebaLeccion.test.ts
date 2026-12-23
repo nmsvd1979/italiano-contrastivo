@@ -1,0 +1,85 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { reserveParts, type ContentPack } from "../content/load";
+import { readItems } from "../test/realPack";
+import { mixedRegister } from "./diagnose";
+import { lessonPractice, testItems } from "./steps";
+import { gradeWrite, showsTarget } from "./write";
+
+/** Contenido real publicado (docs/loop/ronda-02-principiante.md: G1, I2, I4 e I6). */
+const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
+const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"),
+  course: read("course.json"), readings: read("readings.json"), readingItems: read("reading_items.json") } as ContentPack;
+reserveParts(pack.course, pack.sentences);
+const units = pack.course.units.filter((u) => u.level !== "B1");
+type W = { source_es?: string; id: string; sentence_id?: string; target?: string; accepted_it?: string[] };
+
+describe("prueba de una lección de vocabulario", () => {
+  const vocab = units.filter((u) => u.codes[0].startsWith("ERR_VOC_") && u.words?.length && u.productive !== false);
+  it("la de saludos pide al menos seis palabras distintas de la lección", () => {
+    const u = units.find((x) => x.id === "u37")!;
+    const forms = new Set(u.words!.map((w) => w.form));
+    const asked = new Set((testItems(u, pack) as unknown as W[]).map((x) => (x.id.startsWith("word_") ? x.id.split("_").pop()! : x.target?.toLowerCase() ?? "")));
+    expect([...asked].filter((x) => forms.has(x)).length).toBeGreaterThanOrEqual(6);
+  });
+  it("suma palabras sueltas que ninguna frase pide, y otras en el intento siguiente", () => {
+    for (const u of vocab) {
+      const [a, b] = [0, 1].map((t) => (testItems(u, pack, t) as unknown as W[]).filter((x) => x.id.startsWith("word_")).map((x) => x.id));
+      expect(new Set(a).size, u.id).toBe(a.length);
+      if (u.words!.length >= 18) expect(b.some((x: string) => !a.includes(x)), u.id).toBe(true);
+    }
+  });
+});
+
+describe("tras reprobar", () => {
+  it("la segunda prueba no es la primera en el mismo orden", () => {
+    for (const u of units.filter((x) => x.productive !== false)) expect(testItems(u, pack, 1).map((x) => x.id), u.id).not.toEqual(testItems(u, pack, 0).map((x) => x.id));
+  });
+  it("la práctica empieza por lo que falló", () => {
+    const u = units.find((x) => x.id === "u56")!;
+    const failed = u.parts.prueba.slice(0, 2);
+    const items = lessonPractice(u, pack, 1, failed) as unknown as W[];
+    expect(items.slice(0, 2).every((x) => failed.includes(x.sentence_id!))).toBe(true);
+    expect(new Set(items.map((x) => x.id)).size).toBe(items.length);
+  });
+});
+
+describe("el punto por lo que la lección enseña", () => {
+  it("cuenta si la forma está bien y la frase está casi entera", () => {
+    expect(showsTarget("Scusi, sta libero qui?", "Scusi, è libero qui?", "Scusi")).toBe(true);
+    expect(showsTarget("Vive accanto a me", "Abita accanto a me.", "a")).toBe(true);
+  });
+  it("no cuenta si falta la forma, si va en otro sitio o si queda muy poco de la frase", () => {
+    expect(showsTarget("Scusa, è libero qui?", "Scusi, è libero qui?", "Scusi")).toBe(false);
+    expect(showsTarget("A me abita accanto di", "Abita accanto a me.", "a")).toBe(true);   // «a me» va junto: lo de la lección está
+    expect(showsTarget("Abita a accanto di lui", "Abita accanto a lui.", "a")).toBe(false);
+    expect(showsTarget("Scusi", "Scusi, dove si trova la spiaggia?", "Scusi")).toBe(false);
+  });
+});
+
+it("«sei tu Ana?» y «tu sei Ana?» son la misma pregunta", () => expect(gradeWrite("Ciao, sei tu Ana?", ["Ciao, tu sei Ana?"], "Hola, ¿eres Ana?").result).toBe("ok"));
+
+describe("«Ahora tú»: tú y usted mezclados", () => {
+  it("avisa", () => expect(mixedRegister("Buonasera professora, professoressa, come stai?")).toMatch(/«stai» es de tú/));
+  it("no avisa si no se dirige a esa persona o si el trato es el que va", () => {
+    expect(mixedRegister("Buonasera, professoressa. Come sta?")).toBeUndefined();
+    expect(mixedRegister("Ciao, Marco! Come stai?")).toBeUndefined();
+    expect(mixedRegister("Ciao Anna, come stai? La professoressa è simpatica.")).toBeUndefined();
+    expect(mixedRegister("Buonasera, professoressa. Come sta?\nCiao, Marco! Come stai?")).toBeUndefined();
+  });
+});
+
+describe("saludos: otras formas habituales también valen, y el trato se respeta", () => {
+  it.each([
+    ["Muchas gracias, señora.", "Grazie mille, signora.", "Molte grazie, signora."],
+    ["De nada, Anna.", "Prego, Anna.", "Di niente, Anna."],
+    ["¡Muchas felicidades, Anna! (en su cumpleaños)", "Tanti auguri, Anna!", "Buon compleanno, Anna!"],
+    ["¡Felicitaciones, Marco! (por un logro)", "Complimenti, Marco!", "Congratulazioni, Marco!"],
+    ["Adiós, profesor. (trato formal)", "Arrivederci, professore.", "ArrivederLa, professore."],
+    ["Hola, señora. (trato formal)", "Salve, signora.", "Buongiorno, signora."],
+  ])("%s: %s = %s", (es, stored, mine) => expect(gradeWrite(mine, [stored], es).result).toBe("ok"));
+  it.each([
+    ["Hola, señora. (trato formal)", "Salve, signora.", "Ciao, signora."],
+    ["Adiós, profesor. (trato formal)", "Arrivederci, professore.", "Ciao, professore."],
+  ])("%s: %s no es %s", (es, stored, mine) => expect(gradeWrite(mine, [stored], es).result).toBe("wrong"));
+});

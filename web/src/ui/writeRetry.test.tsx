@@ -151,6 +151,26 @@ describe("Escribir en el examen (sin comodín): la IA decide si tu versión es v
   });
 });
 
+describe("prueba de una lección: el punto es por lo que la lección enseña", () => {
+  const item = { id: "p1", type: "translate_es_it", source_es: "Disculpe, ¿está libre aquí?", accepted_it: ["Scusi, è libero qui?"], target: "Scusi", requires_server: false, review_status: "validated" } as unknown as Item;
+  it("con la forma bien cuenta aunque falle otra parte, y muestra la diferencia", () => {
+    const onFinish = vi.fn();
+    render(<ItemRunner items={fromItems([item])} overrideBudget={1} theme onFinish={onFinish} />);
+    type("Scusi, sta libero qui?");
+    expect(screen.getByText("Lo de la lección está bien")).toBeTruthy();
+    expect(screen.getByText("Scusi, sta libero qui?", { selector: "dd" })).toBeTruthy();
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 1, total: 1 });
+  });
+  it("sin la forma de la lección es un fallo", () => {
+    const onFinish = vi.fn();
+    render(<ItemRunner items={fromItems([item])} overrideBudget={1} theme onFinish={onFinish} />);
+    type("Scusa, è libero qui?");
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 0, total: 1 });
+  });
+});
+
 describe("consignas en las pruebas", () => {
   it("el examen quita la pista «Fíjate en…» y deja el resto de la consigna", () => {
     const item = { id: "c1", type: "choice_l1_distractor", prompt_es: "¿Cuál es la frase correcta en italiano? Fíjate en el posesivo.", options: [] } as unknown as Item;

@@ -1,6 +1,8 @@
 import { joinSpelling } from "../state/equivalents";
 import { Icon } from "./kit/Icon";
 import { useState } from "react";
+import { participleNote } from "../state/diagnose";
+import { useDiagnoseCtx } from "./kit/RulesContext";
 import { useSay } from "../audio/AudioContext";
 import { Feedback, Marked } from "./kit/Feedback";
 import { diffWords } from "./kit/diff";
@@ -24,17 +26,27 @@ function distance(a: string, b: string): number {
 }
 
 export type DictationVerdict = "exact" | "accent" | "near" | "wrong";
-/** Compara lo escrito con la frase: ignora mayúsculas y puntuación; una tilde mal puesta o una letra de más/menos cuentan como «casi». */
-export function judgeDictation(typed: string, target: string): DictationVerdict {
+/** La palabra que no coincide, si es una sola. */
+const oddWord = (a: string, b: string): [string, string] | undefined => {
+  const x = a.split(" "), y = b.split(" ");
+  const at = x.length === y.length ? x.flatMap((w, i) => (w !== y[i] ? [i] : [])) : [];
+  return at.length === 1 ? [x[at[0]], y[at[0]]] : undefined;
+};
+/** Una letra que cambia la gramática no es una errata: la vocal final (scusa / scusi), el participio (dormido / dormito), una palabra corta (di / da) u otra palabra que existe. */
+const changesMeaning = (w: string, r: string, exists?: (w: string) => boolean): boolean =>
+  r.length <= 3 || w.at(-1) !== r.at(-1) || !!participleNote(w, r) || !!exists?.(w);
+/** Compara lo escrito con la frase: ignora mayúsculas y puntuación; una tilde mal puesta o una errata de una letra cuentan como «casi». */
+export function judgeDictation(typed: string, target: string, exists?: (w: string) => boolean): DictationVerdict {
   const a = clean(typed), b = clean(target);
   if (a === b) return "exact";
   if (strip(a) === strip(b)) return "accent";
-  if (b.length >= 12 && distance(strip(a), strip(b)) <= 1) return "near";
+  const odd = oddWord(strip(a), strip(b));
+  if (b.length >= 12 && odd && distance(odd[0], odd[1]) <= 1 && !changesMeaning(odd[0], odd[1], exists)) return "near";
   return "wrong";
 }
 
 const NOTE: Record<DictationVerdict, string> = {
-  exact: "¡Correcto!", accent: "Correcto, pero revisa las tildes.", near: "Casi: te faltó o te sobró una letra.", wrong: "No coincide con lo que se dijo.",
+  exact: "¡Correcto!", accent: "Correcto, pero revisa las tildes.", near: "Casi: revisa una letra.", wrong: "No coincide con lo que se dijo.",
 };
 
 /** Palabras de la frase con su posición; una de cada tres (la 2.ª, 5.ª, 8.ª…) queda en blanco en el dictado parcial. */
@@ -96,6 +108,8 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
   const { play } = useSay(sentence.it);
   const [value, setValue] = useState("");
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
+  const { gloss } = useDiagnoseCtx();
+  const odd = verdict === "near" ? oddWord(strip(clean(value)), strip(clean(sentence.it))) : undefined;
   return (
     <section className="item">
       <div className="ask">
@@ -109,10 +123,10 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
         onChange={(e) => setValue(e.target.value)} />
       {verdict === null ? (
         <div className="actions-bottom">
-          <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it))}>Comprobar</button>
+          <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it, (w) => !!gloss?.(w)))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );

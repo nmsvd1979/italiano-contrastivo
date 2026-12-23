@@ -34,6 +34,7 @@ describe("dictado", () => {
     ["È venuto ieri sera da noi.", "e venuto ieri sera da noi", "accent"],
     ["Mia sorella vive a Roma.", "Mia sorella vive a Romma", "near"],
     ["Mia sorella vive a Roma.", "Mia sorella vive a Madrid", "wrong"],
+    ["Ho dormito bene.", "Ho dormido bene", "wrong"], ["Abbiamo finito la lezione.", "Abbiamo finido la lezione", "wrong"], ["Scusi, dov'è il bagno?", "Scusa, dov'è il bagno?", "wrong"],   // la letra que se enseña no es una errata
     ["Ho fame.", "Ho sete", "wrong"], // frases cortas no admiten «casi»
   ])("%s ← «%s» = %s", (target, typed, v) => expect(judgeDictation(typed, target)).toBe(v));
 });

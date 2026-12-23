@@ -77,6 +77,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       <section aria-label="Tu plan de hoy">
         <h2>Tu plan de hoy</h2>
         {today.note && <p className="note"><small>{today.note}</small></p>}
+        {today.finished.length > 0 && <ul className="finished" aria-label="Ya hiciste hoy">{today.finished.map((t) => <li key={t}><span aria-hidden="true">✓</span> {t}<span className="sr-only"> · hecho hoy</span></li>)}</ul>}
         {rows.length > 0
           ? <PathList label="Tu plan de hoy" items={rows.map((r, i) => ({ key: r.id, label: r.label, subtitle: r.subtitle, state: r.done ? "done" : i === next ? "now" : "todo", href: r.href, tag: <span className="mins">{r.minutes} min</span> }))} />
           : <p>Hoy no queda nada pendiente.</p>}

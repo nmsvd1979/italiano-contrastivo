@@ -12,7 +12,7 @@ const plan = (over: Partial<TodayPlan> = {}, due = 0): TodayPlan => ({
 });
 const row = (over: Partial<WeekRow>): WeekRow => ({ id: "repaso", label: "Repaso", subtitle: "Lo que toca recordar hoy", minutes: 8, href: "#/repaso", done: false, ...over });
 const ROWS = [row({}), row({ id: "escucha-nuevo", label: "Escucha", minutes: 15, href: "#/escucha/m02/m02-a1/nuevo" }), row({ id: "leccion", label: "Lección", minutes: 22, href: "#/unidad/u01/descubre" })];
-const week = (over: Partial<WeekPlan> = {}): WeekPlan => ({ minutes: 45, rows: ROWS, today: 2, focus: { id: "m02" } as WeekPlan["focus"], week: ["done", "todo", "today", "todo", "todo", "todo", "todo"], ...over });
+const week = (over: Partial<WeekPlan> = {}): WeekPlan => ({ minutes: 45, rows: ROWS, today: 2, focus: { id: "m02" } as WeekPlan["focus"], week: ["done", "todo", "today", "todo", "todo", "todo", "todo"], finished: [], ...over });
 const show = (p: TodayPlan, w: WeekPlan, over: Partial<Parameters<typeof TodayScreen>[0]> = {}) => render(<TodayScreen plan={p} today={w} onMinutes={() => undefined} {...over} />);
 const moduleView = { module: { id: "m03", level: "A1", title: "Presentarte" }, index: 2 } as never;
 
