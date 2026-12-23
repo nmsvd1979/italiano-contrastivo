@@ -28,9 +28,9 @@ export const newWordsCap = (backlog: number): number => (backlog > NEW_WORDS_BAC
 export const isNewWord = (c: Card): boolean => c.subject.kind === "lexeme" && c.subject.ref.startsWith(WORD_PREFIX) && c.fsrs.reps === 0;
 
 /** Quita las palabras nuevas que no caben hoy (las más antiguas entran primero). Las tarjetas ya vistas nunca se recortan. */
-export function withinNewWordQuota(cards: Card[], day?: DayProgress): { cards: Card[]; waiting: number; cap: number } {
+export function withinNewWordQuota(cards: Card[], day?: DayProgress, /** Vuelves de una pausa: hoy no se abren palabras nuevas. */ pauseNew = false): { cards: Card[]; waiting: number; cap: number } {
   // La fila del comienzo del día = las que esperan + las que ya abriste hoy: así el cupo no cambia mientras repasas.
-  const cap = newWordsCap(cards.filter(isNewWord).length + (day?.newWords ?? 0));
+  const cap = pauseNew ? 0 : newWordsCap(cards.filter(isNewWord).length + (day?.newWords ?? 0));
   let room = Math.max(0, cap - (day?.newWords ?? 0));
   const ordered = [...cards].sort((a, b) => new Date(a.fsrs.due).getTime() - new Date(b.fsrs.due).getTime());
   const skip = new Set<string>();
@@ -91,13 +91,13 @@ export function pendingMilestone(course: Course, modules: ModuleView[], units: U
   return last && flagged(last) && complete(last) && passed(last) ? { level: last, passed: true } : null;
 }
 
-export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayProgress; now: Date; units?: UnitProgress[]; samples?: Samples }): TodayPlan {
-  const { pack, cards, now, units = [], samples = {} } = input;
+export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayProgress; now: Date; units?: UnitProgress[]; samples?: Samples; pauseNew?: boolean }): TodayPlan {
+  const { pack, cards, now, units = [], samples = {}, pauseNew = false } = input;
   const day = normalizeDay(input.day, now);
-  const quota = withinNewWordQuota(dueCards(cards, now, Infinity), day);
+  const quota = withinNewWordQuota(dueCards(cards, now, Infinity), day, pauseNew);
   const due = quota.cards.length;
   const room = Math.max(0, REVIEW_CAP - Math.min(due, REVIEW_CAP));
-  const queue = reviewQueue({ pack, cards, now, units, samples, day });
+  const queue = reviewQueue({ pack, cards, now, units, samples, day, pauseNew });
   const seconds = queue.reduce((t, e) => t + entrySeconds(e, samples), 0);
   const mv = moduleViews(pack.course, units);
   const views = mv.units;
@@ -107,7 +107,7 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
   const step = cur?.next ?? null;
   const modStep = cm && cm.next && cm.next !== "capsulas" ? cm.next : null;
   return {
-    review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap: REVIEW_CAP, seconds, filler: queue.filter((e) => "filler" in e).length },
+    review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) && !pauseNew ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap: REVIEW_CAP, seconds, filler: queue.filter((e) => "filler" in e).length },
     unit: cur && step ? { view: cur, step, seconds: stepSeconds(cur.unit, step, pack, samples) } : null,
     module: cm && modStep ? { view: cm, step: modStep, seconds: MODULE_STEP_SECONDS[modStep] } : null,
     route: { done: summary(views).done, total: views.length },
@@ -122,11 +122,11 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
  * 5 min, práctica de recuperación con ejercicios de unidades ya completadas (intercalados entre unidades). Nunca se inventa relleno
  * si aún no hay unidades completadas: el bloque simplemente dura lo que dura.
  */
-export function reviewQueue(input: { pack: ContentPack; cards: Card[]; now: Date; units?: UnitProgress[]; samples?: Samples; day?: DayProgress }): ReviewEntry[] {
+export function reviewQueue(input: { pack: ContentPack; cards: Card[]; now: Date; units?: UnitProgress[]; samples?: Samples; day?: DayProgress; pauseNew?: boolean }): ReviewEntry[] {
   const day = input.day && normalizeDay(input.day, input.now);
-  const due = dueCards(withinNewWordQuota(dueCards(input.cards, input.now, Infinity), day).cards, input.now, REVIEW_CAP).map((card) => ({ card }));
+  const due = dueCards(withinNewWordQuota(dueCards(input.cards, input.now, Infinity), day, input.pauseNew).cards, input.now, REVIEW_CAP).map((card) => ({ card }));
   const room = REVIEW_CAP - due.length;
-  const fresh = freshAllowed(input.units) ? unseenLexemes(input.pack, input.cards).slice(0, Math.min(NEW_LEXEMES_PER_BATCH, room)).map((lexeme) => ({ lexeme })) : [];
+  const fresh = freshAllowed(input.units) && !input.pauseNew ? unseenLexemes(input.pack, input.cards).slice(0, Math.min(NEW_LEXEMES_PER_BATCH, room)).map((lexeme) => ({ lexeme })) : [];
   const queue: ReviewEntry[] = [...due, ...fresh];
   const samples = input.samples ?? {};
   let seconds = queue.reduce((t, e) => t + entrySeconds(e, samples), 0);

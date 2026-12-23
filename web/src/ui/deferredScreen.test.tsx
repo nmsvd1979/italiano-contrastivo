@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import type { ContentPack, Course, PackSentence } from "../content/load";
-import { planSession } from "../state/dayplan";
+import { weekPlan } from "../state/weekplan";
 import { planToday } from "../state/session";
 import { localDate, memoryStore, type UnitProgress } from "../state/store";
 import { DeferredScreen } from "./DeferredScreen";
@@ -47,14 +47,13 @@ describe("DeferredScreen", () => {
 });
 
 describe("Hoy ofrece la prueba diferida", () => {
-  const day = { date: localDate(new Date()), reviewsDone: 0, capsulesDone: [] };
+  const day = { date: localDate(new Date()), reviewsDone: 0, capsulesDone: [], minutes: 45 as const };
   const plan = planToday({ pack, cards: [], day, now: new Date(), units: [] });
-  it("aparece como fila cuando toca, y desaparece como pendiente cuando se hizo", () => {
-    expect(planSession({ plan, day, pack }).some((b) => b.href === "#/diferida")).toBe(false);
-    const due = planSession({ plan, day, pack, deferredDue: true }).find((b) => b.href === "#/diferida")!;
-    expect(due).toMatchObject({ label: "Prueba diferida", done: false });
-    const hecha = planSession({ plan, day: { ...day, stepsDone: ["diferida"] }, pack }).find((b) => b.href === "#/diferida")!;
-    expect(hecha.done).toBe(true);
+  const row = (over: object) => weekPlan({ plan, day, days: [], units: [], pack, ...over }).rows.find((r) => r.href === "#/diferida");
+  it("aparece como fila cuando toca, y queda hecha cuando se hizo", () => {
+    expect(row({})).toBeUndefined();
+    expect(row({ deferredDue: true })).toMatchObject({ label: "Prueba diferida", done: false });
+    expect(row({ day: { ...day, stepsDone: ["diferida"] } })).toMatchObject({ done: true });
   });
   it("«Continuar» la ofrece después del repaso y el refuerzo", () => {
     expect(nextAction({ ...plan, review: { ...plan.review, due: 0, newAvailable: 0 }, unit: undefined, module: undefined } as never, false, true)).toEqual({ href: "#/diferida", label: "Prueba diferida" });

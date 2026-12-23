@@ -80,7 +80,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
   return (
     <main>
       <p><a className="tap" href={exit}>‹ {module.title}</a></p>
-      <h1>Textos reales</h1>
+      <h1>Textos</h1>
       <p>Documentos, mensajes y conversaciones como los que verás y oirás de verdad. Léelos o escúchalos sin traducción y responde las preguntas. {all ? "Ya hiciste todos." : "Para pasar a «Hablar y escribir» hace falta hacerlos todos."}</p>
       <ul className="library">
         {ids.map((id) => {

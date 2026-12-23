@@ -27,7 +27,7 @@ describe("«Tu ritmo» en Progreso", () => {
     expect(card.textContent).toContain("Nivel A1: referencia de ≈ 100 h");
     expect(card.textContent).toMatch(/en 24 meses harían falta unas 5,8 h por semana \(≈ 49 min al día\) y en 18 meses harían falta unas 7,7 h por semana \(≈ 66 min al día\)/);
     expect(card.textContent).toContain("no hay una cifra medida");
-    expect(card.textContent).toContain("30 min diarios");
+    expect(card.textContent).toContain("45 min diarios");
   });
   it("el plazo al ritmo reciente se dice en años cuando pasa de 3", () => {
     render1([{ date: "2026-12-10", reviewsDone: 0, capsulesDone: [], seconds: { foco: 3600 } }]);   // 0,25 h por semana en 4 semanas → décadas

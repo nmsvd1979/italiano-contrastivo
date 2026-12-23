@@ -4,7 +4,7 @@ import { DAILY_MIN_SECONDS } from "../state/targets";
 const mins = (s: number) => (s < 60 ? (s > 0 ? "<1" : "0") : String(Math.round(s / 60)));
 
 /** Guía de la semana: los minutos diarios de referencia × 7. */
-export const WEEK_GUIDE_MIN = (DAILY_MIN_SECONDS / 60) * 7;
+export const WEEK_GUIDE_MIN = (DAILY_MIN_SECONDS / 60) * 6 + 30;   // de lunes a sábado y los 30 con tu pareja
 /** Parte de la guía por hebra: partes parecidas (Nation), redondeada a 5 min hacia abajo (210 / 4 = 52,5 → 50). */
 export const STRAND_GUIDE_MIN = Math.floor(WEEK_GUIDE_MIN / STRANDS.length / 5) * 5;
 
@@ -13,7 +13,7 @@ const WHERE: Record<Strand, { href: string; label: string }> = {
   entrada: { href: "#/real", label: "Italiano real de hoy" },
   foco: { href: "#/", label: "la ruta de Hoy" },
   salida: { href: "#/hablar", label: "Hablar o Escribir" },
-  fluidez: { href: "#/", label: "Lectura fácil y Habla, en Hoy" },
+  fluidez: { href: "#/leer", label: "Lecturas fáciles" },
 };
 
 /** «Tu semana»: tiempo ACTIVO real por hebra en los últimos 7 días, frente a una guía de partes parecidas. Medido, no estimado. */
@@ -25,7 +25,7 @@ export function WeekCard({ week }: { week: Seconds }) {
   return (
     <section aria-label="Tu semana">
       <h2>Tu semana</h2>
-      <p><small>{mins(total)} de {WEEK_GUIDE_MIN} min de guía ({DAILY_MIN_SECONDS / 60} min al día), contando solo el tiempo activo de 7 días. Cada barra va hasta su parte de la guía: ~{STRAND_GUIDE_MIN} min por tipo, en partes parecidas como propone Nation (una guía, no una meta demostrada).</small></p>
+      <p><small>{mins(total)} de {WEEK_GUIDE_MIN} min de guía ({DAILY_MIN_SECONDS / 60} min de lunes a sábado y 30 el domingo), contando solo el tiempo activo de 7 días. Cada barra va hasta su parte de la guía: ~{STRAND_GUIDE_MIN} min por tipo, en partes parecidas como propone Nation (una guía, no una meta demostrada).</small></p>
       <ul className="week">
         {STRANDS.map((s) => {
           const m = (week[s] ?? 0) / 60;
@@ -42,7 +42,7 @@ export function WeekCard({ week }: { week: Seconds }) {
           );
         })}
       </ul>
-      <p><small>Se mide solo lo que haces dentro de la app (y lo que registras en Italiano real); se deja de contar tras 2 min sin tocar la pantalla. Hablar con tu pareja no se cuenta.</small></p>
+      <p><small>Se mide solo lo que haces dentro de la app (y lo que registras en Italiano real); se deja de contar tras 2 min sin tocar la pantalla. La sesión con tu pareja suma si usas el reloj de la app.</small></p>
     </section>
   );
 }

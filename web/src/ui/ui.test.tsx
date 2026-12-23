@@ -6,7 +6,7 @@ import type { Item } from "../generated/item";
 import { newCard } from "../state/srs";
 import { localDate, memoryStore } from "../state/store";
 import { planToday } from "../state/session";
-import { planSession } from "../state/dayplan";
+import { weekPlan } from "../state/weekplan";
 import { emptyProgress, masterByPlacement } from "../state/course";
 import { AboutScreen } from "./AboutScreen";
 import { CapsuleScreen } from "./CapsuleScreen";
@@ -124,43 +124,28 @@ const pack = (over: Partial<ContentPack> = {}): ContentPack => ({
 
 describe("TodayScreen", () => {
   const day = { date: localDate(NOW), reviewsDone: 2, capsulesDone: ["cap_x"] };
-  it("muestra los bloques de hoy con sus minutos y un solo botón «Continuar» hacia el siguiente paso", () => {
-    const twoDone = ["x1", "x2"].map((id) => masterByPlacement(emptyProgress(id), NOW));
-    const plan = planToday({ pack: pack(), cards: [], day, now: NOW, units: twoDone });
-    render(<TodayScreen plan={plan} day={day} blocks={planSession({ plan, day, pack: pack() })} />);
-    expect(screen.getByText("Tener no es tenere")).toBeTruthy();
-    expect(screen.getByText("Repaso")).toBeTruthy();
-    expect(screen.getByText("Descubre")).toBeTruthy();
-    const go = screen.getByText(/^Continuar · Descubre/) as HTMLAnchorElement;
-    expect(go.getAttribute("href")).toBe("#/unidad/u01/descubre");
-    expect(screen.getByText(/2 repasos/)).toBeTruthy();
-    expect(screen.getByText(/Hay repaso pendiente/)).toBeTruthy();
-    expect(screen.queryByText(/Tienes \d+ para repasar/)).toBeNull();   // 5.8: el total no se muestra
+  const show = (p: ContentPack, units: ReturnType<typeof emptyProgress>[] = [], cards: ReturnType<typeof newCard>[] = [], extra = {}) => {
+    const plan = planToday({ pack: p, cards, day, now: NOW, units });
+    render(<TodayScreen plan={plan} today={weekPlan({ plan, day, days: [], units, pack: p })} onMinutes={() => undefined} {...extra} />);
+  };
+  it("con tarjetas vencidas el botón principal lleva primero al repaso", () => {
+    show(pack(), [], [newCard({ kind: "error_code", ref: "ERR_TENERE_AVERE" }, "not_applicable", new Date("2026-11-01T00:00:00Z"))]);
+    expect(screen.getByText(/^(Empezar|Continuar) · Repaso/).getAttribute("href")).toBe("#/repaso");
   });
-  it("con tarjetas vencidas «Continuar» lleva primero al repaso", () => {
-    const plan = planToday({ pack: pack(), cards: [newCard({ kind: "error_code", ref: "ERR_TENERE_AVERE" }, "not_applicable", new Date("2026-11-01T00:00:00Z"))], day, now: NOW });
-    render(<TodayScreen plan={plan} day={day} />);
-    expect((screen.getByText(/^Continuar · Repaso/) as HTMLAnchorElement).getAttribute("href")).toBe("#/repaso");
-  });
-  it("muestra la racha y avisa si hoy aún no se estudió", () => {
-    const plan = planToday({ pack: pack(), cards: [], day, now: NOW });
-    render(<TodayScreen plan={plan} day={day} streak={{ streak: 4, studiedToday: false, protectorUsed: false }} />);
-    expect(screen.getByText(/4 días · estudia hoy/)).toBeTruthy();
-  });
-  it("sin repasos pendientes lo dice", () => {
-    const plan = planToday({ pack: pack({ lexemes: [] }), cards: [], day, now: NOW });
-    render(<TodayScreen plan={plan} day={day} blocks={planSession({ plan, day, pack: pack({ lexemes: [] }) })} />);
-    expect(screen.getByText(/No tienes repasos pendientes ahora/)).toBeTruthy();
-  });
-  it("con todas las unidades completas lo dice", () => {
-    const plan = planToday({ pack: pack(), cards: [], day, now: NOW, units: [masterByPlacement(emptyProgress("u01"), NOW)] });
-    render(<TodayScreen plan={plan} day={day} />);
-    expect(screen.getByText(/Completaste todas las unidades disponibles/)).toBeTruthy();
+  it("con todas las lecciones completas lo dice", () => {
+    show(pack(), [masterByPlacement(emptyProgress("u01"), NOW)]);
+    expect(screen.getByText(/Completaste todas las lecciones disponibles/)).toBeTruthy();
   });
   it("avisa si no se puede guardar el progreso", () => {
-    const plan = planToday({ pack: pack(), cards: [], day, now: NOW });
-    render(<TodayScreen plan={plan} day={day} storeError="No se puede guardar el progreso en este navegador." />);
+    show(pack(), [], [], { storeError: "No se puede guardar el progreso en este navegador." });
     expect(screen.getByRole("alert").textContent).toContain("No se puede guardar el progreso");
+  });
+  it("muestra cómo empezar solo la primera vez", () => {
+    show(pack(), [], [], { firstTime: true });
+    expect(screen.getByText("Cómo empezar")).toBeTruthy();
+    cleanup();
+    show(pack());
+    expect(screen.queryByText("Cómo empezar")).toBeNull();
   });
 });
 
@@ -430,17 +415,6 @@ describe("recuperación ante errores de guardado", () => {
     await screen.findByText(/Lección completada/);
     expect((await store.allLogs()).length).toBe(1);
     expect((await store.getDay(localDate(NOW))).capsulesDone).toEqual(["cap_err_tenere_avere"]);
-  });
-});
-
-describe("TodayScreen", () => {
-  it("muestra cómo empezar solo la primera vez", () => {
-    const plan = planToday({ pack: pack(), cards: [], day: { date: localDate(NOW), reviewsDone: 0, capsulesDone: [] }, now: NOW });
-    const day = { date: localDate(NOW), reviewsDone: 0, capsulesDone: [] };
-    const { rerender } = render(<TodayScreen plan={plan} day={day} firstTime />);
-    expect(screen.getByText("Cómo empezar")).toBeTruthy();
-    rerender(<TodayScreen plan={plan} day={day} />);
-    expect(screen.queryByText("Cómo empezar")).toBeNull();
   });
 });
 

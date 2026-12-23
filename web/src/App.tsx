@@ -26,12 +26,11 @@ import { StepScreen } from "./ui/StepScreen";
 import { UnitScreen } from "./ui/UnitScreen";
 import { ReviewScreen } from "./ui/ReviewScreen";
 import { TodayScreen } from "./ui/TodayScreen";
-import { contrastCards } from "./ui/kit/ContrastCard";
 import { TabBar, isFocusRoute } from "./ui/kit/TabBar";
 import { useScrollTop } from "./ui/kit/useScrollTop";
-import { computeStreak } from "./state/streak";
 import { weekTotals } from "./state/strands";
-import { planSession } from "./state/dayplan";
+import { moduleWeek, pauseNewWords, weekPlan } from "./state/weekplan";
+import { chooseMinutes } from "./state/progress";
 import { isPreview, PREVIEW_DB, REAL_DB, setPreview } from "./state/preview";
 import { WriteScreen } from "./ui/WriteScreen";
 import { ChatScreen } from "./ui/ChatScreen";
@@ -41,12 +40,14 @@ import { FreeReadingScreen, LeerMasScreen } from "./ui/LeerMasScreen";
 import { OidoScreen } from "./ui/OidoScreen";
 import { TransformScreen } from "./ui/TransformScreen";
 import { RealScreen } from "./ui/RealScreen";
+import { isListenMode, ListeningScreen } from "./ui/ListeningScreen";
+import { PartnerSession } from "./ui/PartnerSession";
+import { WriteTodayScreen } from "./ui/WriteTodayScreen";
 import { HablaDiariaScreen } from "./ui/HablaDiariaScreen";
 import { AcentoScreen } from "./ui/AcentoScreen";
 import { deferredDue } from "./state/deferred";
 import { weakSpots } from "./state/weak";
 import { wordStats } from "./state/words";
-import { readSummary } from "./state/leerMas";
 import { paceSummary } from "./state/pace";
 import { PracticeScreen } from "./ui/PracticeScreen";
 import { ProgressScreen } from "./ui/ProgressScreen";
@@ -79,7 +80,7 @@ function useHash() {
 type DayData = { cards: Card[]; day: DayProgress; units: UnitProgress[]; days: DayProgress[] };
 
 /** Carga lo guardado del día; al volver a la app (p. ej. otro día) se recalcula. */
-function useDayData(store: Store): DayData | null {
+function useDayData(store: Store): (DayData & { reload: () => void }) | null {
   const [data, setData] = useState<DayData | null>(null);
   const [tick, setTick] = useState(0);
   useEffect(() => {
@@ -91,15 +92,18 @@ function useDayData(store: Store): DayData | null {
     const now = new Date();
     Promise.all([store.allCards(), store.getDay(localDate(now)), store.allUnits(), store.allDays()]).then(([cards, day, units, days]) => setData({ cards, day: normalizeDay(day, now), units, days }));
   }, [store, tick]);
-  return data;
+  return data && { ...data, reload: () => setTick((t) => t + 1) };
 }
 
 function Today({ pack, store, storeError }: Ready) {
   const data = useDayData(store);
   if (!data) return <Loading />;
-  const samples = loadSamples();
-  const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples });
-  return <TodayScreen plan={plan} blocks={planSession({ plan, day: data.day, pack, samples, weak: weakSpots(data.days, pack.course, localDate(new Date())).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), localDate(new Date())), readIds: readSummary(data.days).ids, units: data.units })} day={data.day} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0} streak={computeStreak(data.days, localDate(new Date()))} week={weekTotals(data.days, localDate(new Date()))} phrase={plan.unit ? contrastCards(plan.unit.view.unit, pack, 1)[0] : undefined}
+  const samples = loadSamples(), date = localDate(new Date());
+  const plan = planToday({ pack, cards: data.cards, day: data.day, now: new Date(), units: data.units, samples, pauseNew: pauseNewWords(data.days, date, data.cards, new Date()) });
+  const today = weekPlan({ plan, day: data.day, days: data.days, units: data.units, pack, samples, weak: weakSpots(data.days, pack.course, date).spots, deferredDue: deferredDue(pack.course, data.units, data.days, new Date(), date) });
+  const links = plan.place && pack.links?.modules[plan.place.view.module.id];
+  return <TodayScreen plan={plan} today={today} goal={links?.goal_es} week={plan.place && links ? moduleWeek(plan.place.view.module, data.units, date, links.weeks) : null} storeError={storeError} firstTime={data.cards.length === 0 && data.units.length === 0 && data.day.reviewsDone === 0}
+    onMinutes={(m) => { void chooseMinutes(store, m, new Date()).then(data.reload, data.reload); }}
     backupReminder={!storeError && !isPreview() && backupDue(new Date(), data.days.filter((d) => d.reviewsDone > 0 || (d.stepsDone?.length ?? 0) > 0).map((d) => d.date).sort()[0])} />;
 }
 
@@ -144,7 +148,7 @@ function Routes({ ready, hash }: { ready: Ready; hash: string }) {
   if (txt) return <ModuleTextScreen key={hash} moduleId={txt[1]} textId={txt[2]} pack={ready.pack} store={ready.store} />;
   if (mod && mod[2]) return <ModuleStepScreen key={hash} moduleId={mod[1]} step={mod[2] as ModuleStepId} pack={ready.pack} store={ready.store} />;
   const modView = mod && views.modules.find((v) => v.module.id === mod[1]);
-  if (modView) return <ModuleScreen view={modView} pack={ready.pack} store={ready.store} />;
+  if (modView) return <ModuleScreen view={modView} pack={ready.pack} />;
   if (m && m[2]) return <StepScreen key={hash} unitId={m[1]} step={m[2] as StepId} pack={ready.pack} store={ready.store} />;
   const view = m && views.units.find((v) => v.unit.id === m[1]);
   if (view) return <UnitScreen view={view} pack={ready.pack} />;
@@ -170,6 +174,7 @@ export function App() {
   }, []);
   if (error) return <p role="alert" className="alert">{error}</p>;
   if (!ready) return <Loading />;
+  const listen = hash.match(new RegExp(`^#/escucha/(${MODULE_ID})/([\\w-]+)/(\\w+)(/modulo)?$`));   // con «/modulo» al final se vuelve al módulo; sin eso, a Hoy
   const capsule = hash.startsWith("#/capsula/") ? ready.pack.capsules.find((c) => c.id === hash.slice("#/capsula/".length)) : undefined;
   return (
     <AudioProvider pack={ready.pack} index={ready.audio} words={ready.words}>
@@ -189,6 +194,9 @@ export function App() {
         : hash === "#/transformar" ? <TransformScreen pack={ready.pack} store={ready.store} />
         : hash.startsWith("#/habla/") ? <HablaDiariaScreen pack={ready.pack} store={ready.store} moduleId={hash.slice("#/habla/".length)} />
         : hash === "#/real" || hash.startsWith("#/real/") ? <RealScreen pack={ready.pack} store={ready.store} id={hash.slice("#/real/".length) || undefined} />
+        : listen && isListenMode(listen[3]) ? <ListeningScreen key={hash} pack={ready.pack} store={ready.store} moduleId={listen[1]} linkId={listen[2]} mode={listen[3]} back={listen[4] ? `#/modulo/${listen[1]}` : "#/"} />
+        : hash.startsWith("#/pareja/") ? <PartnerSession key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/pareja/".length)} />
+        : hash.startsWith("#/escribir/") ? <WriteTodayScreen key={hash} pack={ready.pack} store={ready.store} moduleId={hash.slice("#/escribir/".length)} />
         : hash === "#/acento" ? <AcentoScreen pack={ready.pack} store={ready.store} />
         : hash === "#/leer" ? <LeerMasScreen pack={ready.pack} store={ready.store} />
         : hash === "#/fichas" ? <FichasExtraScreen />

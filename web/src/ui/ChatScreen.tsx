@@ -5,6 +5,7 @@ import { AiError, type ChatError, chatTurn, loadAi, transcribeAudio, transcribeO
 import { fixCard, fixFor } from "../state/fixes";
 import { cappedSeconds } from "../state/speaking";
 import { addDaySeconds } from "../state/strands";
+import { finishChat } from "../state/progress";
 import type { Store } from "../state/store";
 import { Icon } from "./kit/Icon";
 import { useRecorder } from "./recorder";
@@ -39,6 +40,24 @@ function ChatPicker({ modules }: { modules: CourseModule[] }) {
       ))}
       <p><a href="#/hablar">‹ Volver a Hablar</a></p>
     </main>
+  );
+}
+
+/** Para conversar por voz con otra IA: las instrucciones listas para copiar y los minutos. */
+function OtherAi({ module, store, level }: { module: CourseModule; store: Store; level: string }) {
+  const [msg, setMsg] = useState("");
+  const prompt = `Hablemos en italiano nivel ${level}. Frases cortas, una pregunta a la vez. La situación es: ${module.title}. Tú haces el papel de la otra persona y pones un problema pequeño. No me corrijas durante la conversación. Al final dime máximo 3 errores, en español, con la forma correcta. Si no estás seguro de algo, dilo. No subas de nivel.`;
+  const copy = async () => { try { await navigator.clipboard.writeText(prompt); setMsg("Copiado."); } catch { setMsg("No se pudo copiar: selecciona el texto."); } };
+  const log = async () => { await addDaySeconds(store, "salida", 10 * 60); await finishChat(store, new Date()); window.location.hash = "#/"; };
+  return (
+    <section aria-label="Con otra IA">
+      <h2>Con otra IA, por voz</h2>
+      <p>{prompt}</p>
+      <p><button type="button" className="block" onClick={() => void copy()}>Copiar las instrucciones</button></p>
+      {msg && <p role="status"><small>{msg}</small></p>}
+      <p><small>No le pidas nota de pronunciación ni le des datos personales.</small></p>
+      <p><button type="button" className="primary block" onClick={() => void log()}>Ya conversé · registrar 10 min</button></p>
+    </section>
   );
 }
 
@@ -98,7 +117,7 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
     void ask([...msgs, { who: "me", it, errors: [] }]);
   };
   const finish = () => {
-    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); }
+    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); if (msgs.some((m) => m.who === "me")) void finishChat(store, new Date()); }
     stopSay(); setEnded(true);
   };
   const save = async (k: number, m: Extract<Msg, { who: "me" }>) => {
@@ -112,8 +131,9 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
     return (
       <main>
         <h1>Conversar con la IA</h1>
-        <p role="status">La IA está apagada. Enciéndela en <a href="#/ajustes">Ajustes</a> para conversar.</p>
-        <p><a href="#/conversar">‹ Volver</a></p>
+        <p role="status">La IA de la app está apagada. Enciéndela en <a href="#/ajustes">Ajustes</a> o conversa con la que ya usas.</p>
+        <OtherAi module={module} store={store} level={level} />
+        <p><a href="#/">‹ Volver a Hoy</a></p>
       </main>
     );
   }

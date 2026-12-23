@@ -4,5 +4,5 @@ export const UNIT_TARGET_MINUTES = Object.values(TARGET_MINUTES).reduce((a, b) =
 /** Objetivo histórico de la fase A1 (cuando eran 48 unidades). La app ya no lo muestra: la referencia de horas por nivel es `ref_hours` en `course.json`. */
 export const A1_TARGET_HOURS = 50;
 export const MIN_SENTENCES_TARGET = 40; // oraciones validadas con audio por unidad
-/** Referencia diaria de estudio: 30 min de tiempo activo (sube desde 15 min: B2 en 18–24 meses pide ≈ 50–65 min al día). Es una guía: no bloquea ni cambia el plan. */
-export const DAILY_MIN_SECONDS = 30 * 60;
+/** Guía diaria de estudio: 45 min de tiempo activo (plan de estudio A1–A2, 2026-12-22; antes 30). No bloquea ni cambia nada. */
+export const DAILY_MIN_SECONDS = 45 * 60;

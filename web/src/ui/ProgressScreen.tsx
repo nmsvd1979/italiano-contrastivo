@@ -154,7 +154,7 @@ function PaceCard({ pace }: { pace: Pace }) {
           {goal.needs.map((n, i) => <span key={n.months}>{i > 0 ? " y " : ""}en {n.months} meses harían falta unas <b>{num(n.hoursPerWeek)} h por semana</b> (≈ {Math.round(n.minutesPerDay)} min al día)</span>)}.
           {goal.monthsAtRecentPace !== undefined && <> A tu ritmo de las últimas 4 semanas serían {span(goal.monthsAtRecentPace)}.</>}</p>
       )}
-      <p><small>La guía de Hoy son 30 min diarios: con eso se avanza, pero a ese ritmo B2 en 18–24 meses queda justo o no alcanza, según tu ritmo real.</small></p>
+      <p><small>La guía de Hoy son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
     </section>
   );
 }

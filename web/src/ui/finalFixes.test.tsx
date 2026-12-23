@@ -3,38 +3,15 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
-import { emptyProgress } from "../state/course";
-import { planSession } from "../state/dayplan";
-import { moduleProgressId, moduleViews } from "../state/modules";
-import { planToday } from "../state/session";
-import type { DayProgress } from "../state/store";
+import { moduleViews } from "../state/modules";
 import { PracticeScreen } from "./PracticeScreen";
 import { RouteScreen } from "./RouteScreen";
-import { nextAction } from "./TodayScreen";
 
 import { readItems } from "../test/realPack";
 afterEach(cleanup);
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"),
   course: read("course.json"), readings: read("readings.json"), readingWords: read("reading_words.json"), speaking: read("speaking.json"), library: read("library.json") } as ContentPack;
-const NOW = new Date("2026-11-24T12:00:00.000Z");
-const day: DayProgress = { date: "2026-11-24", reviewsDone: 0, capsulesDone: [] };
-const M1 = pack.course.modules![0].id;
-const entradaHecha = { ...emptyProgress(moduleProgressId(M1)), done: { entrada: NOW.toISOString() } };
-
-describe("el botón principal de Hoy solo lleva a lo que se puede abrir ya", () => {
-  const firstPending = (blocks: ReturnType<typeof planSession>) => blocks.find((b) => !b.done && b.key !== "repaso")?.href;
-  it("con una unidad en curso, apunta al primer paso pendiente y no a uno posterior bloqueado", () => {
-    const plan = planToday({ pack, cards: [], day, now: NOW, units: [entradaHecha] });
-    const blocks = planSession({ plan, day, pack });
-    expect(nextAction(plan).href).toBe(firstPending(blocks));
-  });
-  it("con un paso propio del módulo en curso, apunta a ese paso", () => {
-    const plan = planToday({ pack, cards: [], day, now: NOW, units: [] });
-    const blocks = planSession({ plan, day, pack });
-    expect(nextAction(plan).href).toBe(firstPending(blocks));
-  });
-});
 
 describe("Practicar", () => {
   it("con solo práctica de recuperación (sin tarjetas vencidas) sigue ofreciendo «Repasar»", () => {

@@ -1,4 +1,3 @@
-import { unlockedTopics } from "./fluency";
 import { INTERVIEW_ID } from "./interview";
 import type { Course, CourseModule, Unit } from "../content/load";
 import { emptyProgress, isOptional, unitViews, type UnitView } from "./course";
@@ -16,7 +15,7 @@ import { reserveChoiceItems, reserveItems, rotate, testItems } from "./steps";
  */
 export type ModuleStepId = "entrada" | "textos" | "salida" | "fluidez" | "cierre";
 export type ModuleNext = ModuleStepId | "capsulas";
-export const MODULE_STEP_LABEL: Record<ModuleNext, string> = { entrada: "Entrada", capsulas: "Lecciones", textos: "Textos reales", salida: "Hablar y escribir", fluidez: "Soltura", cierre: "Prueba final" };
+export const MODULE_STEP_LABEL: Record<ModuleNext, string> = { entrada: "Entrada", capsulas: "Lecciones", textos: "Textos", salida: "Hablar y escribir", fluidez: "Soltura", cierre: "Prueba final" };
 export const MODULE_PASS_RATIO = 0.8;
 /** Forma de un id de módulo en las direcciones de la app: `m01` (A1), `a2m01` (A2)… */
 export const MODULE_ID = String.raw`(?:[ab][12]m\d+|m\d+)`;
@@ -189,9 +188,6 @@ export function moduleTestItems(view: ModuleView, pack: ContentPack, attempt = 0
   return out;
 }
 
-/**
- * «Para hablar con tu pareja»: hasta 3 misiones de conversación por módulo, sacadas de lo que el módulo enseña a hacer (`can_do_es`).
- * Son opcionales: no abren ni cierran nada y no se miden en minutos. Se marcan en el progreso del módulo con `pareja:<n>`.
- */
-export const parejaKey = (k: number) => `pareja:${k}`;
-export const parejaMissions = (m: CourseModule, doneUnits?: number): string[] => m.can_do_es.slice(0, unlockedTopics(m, doneUnits));
+/** Marca de un audio o video externo ya oído, en el progreso del módulo. No abre ni cierra nada. */
+export const audioKey = (linkId: string) => `audio:${linkId}`;
+export const linksHeard = (links: { id: string }[], p: UnitProgress): number => links.filter((l) => p.done[audioKey(l.id)]).length;

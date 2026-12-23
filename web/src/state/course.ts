@@ -9,13 +9,19 @@ export const STEP_LABEL: Record<StepId, string> = {
   descubre: "Descubre", palabras: "Palabras", lectura: "Lectura", capsula: "Regla", practica: "Práctica", escucha: "Escucha", practica2: "Práctica 2", prueba: "Prueba de la unidad",
 };
 export const PASS_RATIO = 0.8;
+/** Con esto o más al primer intento en la primera práctica, la segunda es opcional. Criterio propio, no medido. */
+export const SKIP_PRACTICE2_RATIO = 0.9;
+/** Si hoy hace falta este paso para seguir: la segunda práctica deja de hacer falta cuando la primera salió con 90 % o más. */
+export const needed = (p: UnitProgress, s: StepId) => !p.done[s] && !(s === "practica2" && p.practica2Optional);
+/** Cierra la primera práctica: decide si la segunda es opcional. Repetirla no lo cambia, y si ya fallaste la prueba de la lección hacen falta las dos. */
+export const applyPractice = (p: UnitProgress, correct: number, total: number): UnitProgress => ({ ...p, practica2Optional: !p.tries && total > 0 && correct / total >= SKIP_PRACTICE2_RATIO });
 
 export const emptyProgress = (unitId: string): UnitProgress => ({ unitId, done: {}, testBest: null, completed: false });
 
 /** Siguiente paso pendiente de una unidad (los pasos van en orden); null si está completada. */
 export function nextStep(p: UnitProgress, unit?: Unit): StepId | null {
   if (p.completed) return null;
-  return stepsFor(unit).find((s) => !p.done[s]) ?? null;
+  return stepsFor(unit).find((s) => needed(p, s)) ?? null;
 }
 
 /** Unidad opcional (vocabulario ampliado): no cuenta para el examen de hito ni bloquea las demás. */
@@ -48,7 +54,7 @@ export function canDoStep(view: UnitView, step: StepId): boolean {
   if (view.state === "completed") return true;
   const steps = stepsFor(view.unit);
   const idx = steps.indexOf(step);
-  return idx >= 0 && steps.slice(0, idx).every((s) => view.progress.done[s]);
+  return idx >= 0 && steps.slice(0, idx).every((s) => !needed(view.progress, s));
 }
 
 export function markStep(p: UnitProgress, step: StepId, now: Date): UnitProgress {
@@ -67,7 +73,7 @@ export function applyTest(p: UnitProgress, correct: number, total: number, now: 
     return { passed: true, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: { ...p.done, prueba: now.toISOString() }, completed: true, completedAt: now.toISOString(), mastery: p.mastery === "ubicacion" ? "ubicacion" : "prueba" } };
   }
   const { practica: _a, practica2: _b, prueba: _t, ...rest } = p.done;  // hay que rehacer las dos tandas de práctica
-  return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: rest } };
+  return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: rest, practica2Optional: false } };
 }
 
 export function masterByPlacement(p: UnitProgress, now: Date): UnitProgress {

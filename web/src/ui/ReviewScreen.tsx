@@ -25,6 +25,7 @@ import { RunProvider } from "./kit/RunContext";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { PreLesson, topicsOf } from "./PreLesson";
 import { introSeen, markIntroSeen } from "../state/intro";
+import { pauseNewWords } from "../state/weekplan";
 
 export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: Store; now?: Date }) {
   const [queue, setQueue] = useState<ReviewEntry[] | null>(null);
@@ -38,7 +39,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   useEffect(() => {
     Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date())), store.allDays()]).then(([cards, units, day, days]) => {
       setMissed(pendingMisses(days, now ?? new Date()));
-      setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day }));
+      setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day, pauseNew: pauseNewWords(days, localDate(now ?? new Date()), cards, now ?? new Date()) }));
     });
   }, [pack, store, now]);
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);

@@ -49,7 +49,7 @@ describe("conversar con la IA", () => {
   it("con la IA apagada no envía nada y explica cómo encenderla", () => {
     const f = vi.fn(); vi.stubGlobal("fetch", f); setAiOff(true);
     render(<ChatScreen pack={pack} store={memoryStore()} moduleId="m01" />);
-    expect(screen.getByText(/La IA está apagada/)).toBeTruthy();
+    expect(screen.getByText(/La IA de la app está apagada/)).toBeTruthy();
     expect(f).not.toHaveBeenCalled();
   });
 });

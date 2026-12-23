@@ -1,13 +1,15 @@
 import type { Course, Unit } from "../content/load";
 import type { Card } from "../generated/card";
-import { applyTest, emptyProgress, markStep, masterByPlacement } from "./course";
-import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, moduleProgressId, parejaKey, salidaKey, salidaMissing, textoKey, textosMissing, unvoicedKey, type ModuleStepId, type SalidaPart } from "./modules";
+import { applyPractice, applyTest, emptyProgress, markStep, masterByPlacement } from "./course";
+import { applyModuleTest, fluidezKey, hablaKey, hablaMissing, markModuleStep, audioKey, moduleProgressId, salidaKey, salidaMissing, textoKey, textosMissing, unvoicedKey, type ModuleStepId, type SalidaPart } from "./modules";
 import { newCard, review } from "./srs";
-import { localDate, type Store, type StepId, type UnitProgress } from "./store";
+import { localDate, type DayMinutes, type PartnerSessionLog, type Store, type StepId, type UnitProgress } from "./store";
 import { normalizeDay } from "./session";
 import { updateDayStrict } from "./attempts";
 import { EXTERNA_KEY, HABLA_KEY, REFUERZO_KEY } from "./dayplan";
 import { DIFERIDA_KEY } from "./deferred";
+import { addSeconds } from "./strands";
+import { CHAT_KEY, listenKey, PARTNER_KEY, WRITE_KEY, type ListenMode } from "./weekplan";
 
 // Todas las escrituras del día pasan por la misma cola que los intentos y el tiempo medido: si no, dos que leen a la vez se pisan.
 const bumpDay = (store: Store, key: string, now: Date): Promise<void> =>
@@ -32,8 +34,10 @@ export const finishDeferred = (store: Store, correct: number, total: number, now
 const load = async (store: Store, unitId: string) => (await store.getUnit(unitId)) ?? emptyProgress(unitId);
 
 /** Marca un paso como hecho (los pasos completados no se «des-hacen» al repetirlos). */
-export async function finishStep(store: Store, unitId: string, step: StepId, now: Date): Promise<UnitProgress> {
-  const p = markStep(await load(store, unitId), step, now);
+export async function finishStep(store: Store, unitId: string, step: StepId, now: Date, /** Aciertos a la primera (en la práctica decide si la segunda es opcional). */ score?: { correct: number; total: number }): Promise<UnitProgress> {
+  const before = await load(store, unitId);
+  const marked = markStep(before, step, now);
+  const p = step === "practica" && score && !before.completed && !before.done.practica ? applyPractice(marked, score.correct, score.total) : marked;
   await store.putUnit(p);
   await bumpDay(store, `${unitId}:${step}`, now);
   return p;
@@ -121,10 +125,30 @@ export async function finishModuleTest(store: Store, moduleId: string, correct: 
   return r;
 }
 
-/** Marca una misión de conversación («Para hablar con tu pareja») como hecha. No cuenta como paso del día ni completa nada. */
-export async function finishPareja(store: Store, moduleId: string, k: number, now: Date): Promise<UnitProgress> {
+/** Guarda cuánto tiempo hay hoy. Solo cambia ese día. */
+export const chooseMinutes = (store: Store, minutes: DayMinutes, now: Date): Promise<void> => updateDayStrict(store, now, (day) => ({ ...day, minutes }));
+
+/** Anota un audio o video externo: queda «Oído» en su módulo y suma sus minutos a «Entender», todo o nada en el día. */
+export async function finishListening(store: Store, moduleId: string, linkId: string, mode: ListenMode, minutes: number, now: Date): Promise<void> {
   const p = await load(store, moduleProgressId(moduleId));
-  const q = { ...p, done: { ...p.done, [parejaKey(k)]: p.done[parejaKey(k)] ?? now.toISOString() } };
-  await store.putUnit(q);
-  return q;
+  await store.putUnit({ ...p, done: { ...p.done, [audioKey(linkId)]: p.done[audioKey(linkId)] ?? now.toISOString() } });
+  await updateDayStrict(store, now, (day) => {
+    const steps = day.stepsDone ?? [];
+    return addSeconds({ ...day, stepsDone: steps.includes(listenKey(mode)) ? steps : [...steps, listenKey(mode)] }, "entrada", minutes * 60);
+  });
 }
+
+/** Cierra una sesión con la pareja: el tiempo real suma a «Escribir y hablar» y el resultado queda en el módulo. */
+export async function finishPartnerSession(store: Store, moduleId: string, session: PartnerSessionLog): Promise<void> {
+  const now = new Date(session.at);
+  const p = await load(store, moduleProgressId(moduleId));
+  await store.putUnit({ ...p, sessions: [...(p.sessions ?? []), session] });
+  await updateDayStrict(store, now, (day) => {
+    const steps = day.stepsDone ?? [];
+    return addSeconds({ ...day, stepsDone: steps.includes(PARTNER_KEY) ? steps : [...steps, PARTNER_KEY] }, "salida", session.seconds);
+  });
+}
+
+/** Anota que hoy conversaste con la IA o escribiste el texto del plan (el tiempo lo mide cada pantalla). */
+export const finishChat = (store: Store, now: Date): Promise<void> => bumpDay(store, CHAT_KEY, now);
+export const finishWriting = (store: Store, now: Date): Promise<void> => bumpDay(store, WRITE_KEY, now);

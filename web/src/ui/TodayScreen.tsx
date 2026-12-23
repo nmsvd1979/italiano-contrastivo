@@ -1,24 +1,13 @@
+import { useState } from "react";
 import { STEP_LABEL } from "../state/course";
-import { type SessionBlock, sectionOf, SECTION_LABEL, type PlanSection } from "../state/dayplan";
 import { MODULE_STEP_LABEL } from "../state/modules";
 import type { TodayPlan } from "../state/session";
-import type { DayProgress } from "../state/store";
-import type { Seconds } from "../state/strands";
-import { totalSeconds } from "../state/strands";
-import { DAILY_MIN_SECONDS } from "../state/targets";
-import type { ContrastData } from "./kit/ContrastCard";
-import { DayRing } from "./kit/DayRing";
-import { Icon } from "./kit/Icon";
+import type { DayMinutes } from "../state/store";
+import { DAY_OPTIONS, WEEK_HINT, WEEKDAYS, type WeekPlan } from "../state/weekplan";
 import { ModuleMotif, toneOf } from "./kit/ModuleMotif";
-import { ModuleStrip } from "./kit/ModuleStrip";
 import { PathList } from "./kit/PathList";
-import { Tag } from "./kit/Tag";
-import { WeekBar } from "./kit/WeekBar";
 
-const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
-export type Streak = { streak: number; studiedToday: boolean; protectorUsed: boolean };
-
-/** Qué hace «Continuar»: primero el repaso si hay tarjetas vencidas, luego el refuerzo si toca y, si no, el siguiente paso de tu unidad. */
+/** El siguiente paso cuando el plan del día no deja ninguna fila: primero el repaso vencido, luego la ruta. */
 export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPending = false): { href: string; label: string } {
   const pending = plan.review.due + plan.review.newAvailable;
   if (plan.review.due > 0) return { href: "#/repaso", label: "Repaso" };
@@ -31,123 +20,82 @@ export function nextAction(plan: TodayPlan, refuerzoPending = false, diferidaPen
   return { href: "#/ruta", label: "Ver la ruta" };
 }
 
-/**
- * Meta del día: cuánto es el plan completo de hoy y cuánto se recomienda (30 min de estudio activo).
- * `recommended`: cuántas de las tareas pendientes caben en lo que falta para los 30 min; las demás son extra.
- */
-function DayGoal({ day, pending, recommended }: { day: DayProgress; pending?: SessionBlock[]; recommended: number }) {
-  const total = totalSeconds(day.seconds ?? {});
-  const mins = Math.floor(total / 60);
-  const rec = DAILY_MIN_SECONDS / 60;
-  const met = total >= DAILY_MIN_SECONDS;
-  const minOf = (bs: SessionBlock[]) => Math.max(1, Math.round(bs.reduce((n, x) => n + x.seconds, 0) / 60));
-  const extra = (pending?.length ?? 0) - recommended;
-  return (
-    <div className="dayrow" role="group" aria-label="Meta de hoy">
-      <DayRing seconds={total} goalSeconds={DAILY_MIN_SECONDS} />
-      <div className="t">
-        <b>{met ? `Hoy llevas ${mins} min: cumpliste los ${rec} recomendados` : `Hoy llevas ${mins} de ${rec} min recomendados`}</b>
-        {!pending ? null : pending.length > 0 ? (
-          <>
-            <small>Plan completo de hoy: {plural(pending.length, "tarea", "tareas")}, unos {minOf(pending)} min.</small>
-            <small>{met
-              ? "Todo lo que hagas ahora es extra: suma, pero no es obligatorio."
-              : extra > 0
-                ? `Recomendado: ${recommended === pending.length ? "todas" : recommended === 1 ? "la primera" : `las ${recommended} primeras`} (unos ${minOf(pending.slice(0, recommended))} min). ${plural(extra, "tarea marcada", "tareas marcadas")} «Extra» si te sobra tiempo.`
-                : "Todo cabe en lo recomendado."}</small>
-          </>
-        ) : <small>No quedan tareas en el plan de hoy.</small>}
-      </div>
-    </div>
-  );
-}
+type Props = {
+  plan: TodayPlan; today: WeekPlan;
+  /** Meta del módulo («Avanzas cuando puedes…») y semana orientativa. */ goal?: string; week?: { n: number; of?: number } | null;
+  onMinutes: (m: DayMinutes) => void;
+  storeError?: string | null; firstTime?: boolean; /** Hace 14 días o más que no guardas una copia del progreso. */ backupReminder?: boolean;
+};
 
-/** `phrase`: un ejemplo real (frase de fuente abierta) de la lección de hoy, para abrir la pantalla con el italiano. */
-export function TodayScreen({ plan, day, storeError, firstTime, streak, blocks, week, phrase, backupReminder }: { plan: TodayPlan; day: DayProgress; storeError?: string | null; firstTime?: boolean; streak?: Streak; blocks?: SessionBlock[]; week?: Seconds; phrase?: ContrastData; /** Hace 14 días o más que no guardas una copia de tu progreso. */ backupReminder?: boolean }) {
-  const pending = plan.review.due + plan.review.newAvailable;
-  const { unit, route } = plan;
-  const refuerzoPending = !!blocks?.some((b) => b.href === "#/debiles" && !b.done);
-  const diferidaPending = !!blocks?.some((b) => b.href === "#/diferida" && !b.done);
-  // «Continuar» va a la primera fila sin hacer; el repaso solo cuenta si hay tarjetas vencidas (como antes: lo nuevo espera).
-  const firstPending = blocks?.find((b) => !b.done && !(b.label === "Repaso" && plan.review.due === 0));
-  const action = firstPending ? { href: firstPending.href, label: firstPending.label } : nextAction(plan, refuerzoPending, diferidaPending);
-  const nothingToday = day.reviewsDone === 0 && plan.stepsToday === 0;
-  const moduleIndex = plan.place?.view.index ?? plan.module?.view.index;
-  const pendingBlocks = blocks?.filter((x) => !x.done) ?? [];
-  // Lo recomendado: las tareas pendientes, en el orden en que se ven, hasta completar los 30 min de hoy (la que cruza el límite cuenta).
-  const left = Math.max(0, DAILY_MIN_SECONDS - totalSeconds(day.seconds ?? {}));
-  let acc = 0, recommended = 0;
-  const ordered = (['aprender', 'entender', 'fluidez'] as PlanSection[]).flatMap((s) => pendingBlocks.filter((b) => sectionOf(b) === s));
-  for (const b of ordered) { if (acc >= left) break; acc += b.seconds; recommended++; }
-  const extraSet = new Set(ordered.slice(recommended));
-  const sections = (blocks ? (['aprender', 'entender', 'fluidez'] as PlanSection[]) : []).map((s) => ({ s, items: blocks!.map((b, i) => ({ b, i })).filter((x) => sectionOf(x.b) === s) })).filter((sec) => sec.items.length > 0);
+/** «Hoy»: el módulo en que vas, cuánto tiempo tienes, qué hacer en ese tiempo y la semana. Pantalla aprobada el 2026-12-22. */
+export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, firstTime, backupReminder }: Props) {
+  const [shown, setShown] = useState(today.today);
+  const { rows } = today;
+  const next = rows.findIndex((r) => !r.done);
+  const allDone = rows.length > 0 && next < 0;
+  const action = rows[next] ?? nextAction(plan);
+  const place = plan.place;
+  const index = place?.view.index ?? plan.module?.view.index;
+  const exam = plan.milestone && !plan.unit && !plan.module ? plan.milestone : null;
   return (
-    <main className="today" data-tone={moduleIndex === undefined ? undefined : toneOf(moduleIndex)}>
-      <div className="top">
-        <h1>Hoy</h1>
-        {streak && streak.streak > 0 && (
-          <span className="chip" title={streak.protectorUsed ? "Un día sin estudiar se perdonó (protector semanal)" : undefined}>
-            <Icon name="racha" />{plural(streak.streak, "día", "días")}{streak.studiedToday ? "" : " · estudia hoy"}
-          </span>
-        )}
-      </div>
+    <main className="today" data-tone={index === undefined ? undefined : toneOf(index)}>
+      <div className="top"><h1>Hoy</h1></div>
       {storeError && <p role="alert" className="alert">{storeError}</p>}
       {backupReminder && <p className="note"><small>Hace más de dos semanas que no guardas una copia de tu progreso, que vive solo en este teléfono. <a href="#/ajustes">Guardar copia</a></small></p>}
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>
-          <p>Aquí está tu plan de hoy, en orden: cada módulo es una situación (por ejemplo, presentarte): entras con un texto real, estudias sus lecciones, hablas y escribes tú, y cierras con una prueba. Solo tienes que seguir las filas; el repaso te devuelve lo aprendido justo antes de olvidarlo. Como referencia, apunta a unos 30 minutos al día. Si ya sabes algo, la <a href="#/ubicacion">prueba de ubicación</a> te deja saltarlo.</p>
+          <p>Elige cuánto tiempo tienes y sigue las filas en orden. Cada módulo es una situación, por ejemplo presentarte: la oyes, la estudias, la dices, la escribes y la usas con tu pareja. Lo que no alcances hoy no se acumula. ¿Ya sabes algo de italiano? <a href="#/ubicacion">Haz la prueba de ubicación</a>.</p>
         </details>
       )}
       <div className="hero">
-        {moduleIndex !== undefined && <ModuleMotif index={moduleIndex} className="motif motif-bg" />}
-        {unit ? (
+        {index !== undefined && <ModuleMotif index={index} className="motif motif-bg" />}
+        {place ? (
           <>
-            <div className="eyebrow">{plan.place ? `${plan.place.level} · Módulo ${plan.place.module} de ${plan.place.modules}${plan.place.capsule ? ` · Lección ${plan.place.capsule} de ${plan.place.capsules}` : ""}` : `${unit.view.unit.level} · Unidad ${unit.view.index + 1} de ${route.total}`}</div>
-            {phrase ? (
-              <>
-                <p className="phrase" lang="it" data-long={(phrase.before + phrase.changed + phrase.after).length > 26}>{phrase.before}<mark>{phrase.changed}</mark>{phrase.after}</p>
-                <p className="gloss">{phrase.es}</p>
-                <p className="unit-title">{unit.view.unit.title}</p>
-              </>
-            ) : <div className="title" lang="it">{unit.view.unit.title}</div>}
+            <div className="eyebrow">{place.level} · Módulo {place.module} de {place.modules}{week ? ` · Semana ${week.n}${week.of ? ` de ${week.of}` : ""}` : ""}</div>
+            <div className="title">{place.title}</div>
+            {goal && <p className="gloss goal">Meta: {goal}.</p>}
           </>
-        ) : plan.module ? (
+        ) : exam && !exam.passed ? (
           <>
-            <div className="eyebrow">{plan.module.view.module.level} · Módulo {plan.module.view.number}{plan.place ? ` de ${plan.place.modules}` : ""}</div>
-            <div className="title">{plan.module.view.module.title}</div>
-            <p className="now-step">Ahora: {MODULE_STEP_LABEL[plan.module.step]}</p>
-          </>
-        ) : plan.milestone && !plan.milestone.passed ? (
-          <>
-            <div className="eyebrow">{plan.milestone.level} · Último paso</div>
-            <div className="title">Examen de nivel {plan.milestone.level}</div>
+            <div className="eyebrow">{exam.level} · Último paso</div>
+            <div className="title">Examen de nivel {exam.level}</div>
             <p><small>Completaste los módulos. Ahora la prueba de todo el nivel.</small></p>
           </>
-        ) : plan.milestone ? (
-          <div className="title">{plan.milestone.level} completo. El siguiente nivel está en construcción. <a href="#/ruta">Ver la ruta</a></div>
+        ) : exam ? (
+          <div className="title">{exam.level} completo. El siguiente nivel está en construcción. <a href="#/ruta">Ver la ruta</a></div>
+        ) : plan.unit ? (
+          <div className="title">{plan.unit.view.unit.title}</div>
         ) : (
-          <div className="title">Completaste todas las unidades disponibles. <a href="#/ruta">Ver la ruta</a></div>
+          <div className="title">Completaste todas las lecciones disponibles. <a href="#/ruta">Ver la ruta</a></div>
         )}
-        {plan.place && <ModuleStrip view={plan.place.view} />}
       </div>
-      <DayGoal day={day} pending={blocks ? pendingBlocks : undefined} recommended={recommended} />
-      {sections.map((sec) => {
-        // Un «toca ahora» por sección: las secciones 2 y 3 se hacen cuando quieras, no esperan a que termines la primera.
-        const nowIndex = sec.items.find(({ b }) => !b.done)?.i;
-        return (
-          <section key={sec.s} aria-label={SECTION_LABEL[sec.s]}>
-            <p className="eyebrow" style={{ margin: "12px 0 4px" }}>{SECTION_LABEL[sec.s]}</p>
-            {sec.s !== "aprender" && <p className="note" style={{ margin: "0 0 4px" }}><small>Puedes hacerlo cuando quieras, en cualquier orden.</small></p>}
-            <PathList label={SECTION_LABEL[sec.s]} items={sec.items.map(({ b, i }) => ({ key: `${b.key}-${b.step ?? "r"}-${i}`, label: b.label, subtitle: extraSet.has(b) ? `Extra, si te sobra tiempo${b.subtitle ? ` · ${b.subtitle}` : ""}` : b.subtitle || undefined, state: b.done ? "done" : i === nowIndex ? "now" : "todo", tag: <Tag strand={b.strand} />, href: b.href }))} />
-          </section>
-        );
-      })}
-      <p><a className="button block" href="#/practicar">Práctica extra: hablar, escribir, repasar y más italiano real</a></p>
-      <p className="tally"><small>Hoy llevas {plural(plan.stepsToday, "paso", "pasos")} y {plural(day.reviewsDone, "repaso", "repasos")}.</small></p>
-      {week && <WeekBar week={week} />}
+      <fieldset className="time">
+        <legend>¿Cuánto tiempo tienes hoy?</legend>
+        <div>{DAY_OPTIONS.map((o) => <button key={o.minutes} type="button" aria-pressed={today.minutes === o.minutes} onClick={() => onMinutes(o.minutes)}><b>{o.minutes} min</b><small>{o.label}</small></button>)}</div>
+      </fieldset>
+      <section aria-label="Tu plan de hoy">
+        <h2>Tu plan de hoy</h2>
+        {today.note && <p className="note"><small>{today.note}</small></p>}
+        {rows.length > 0
+          ? <PathList label="Tu plan de hoy" items={rows.map((r, i) => ({ key: r.id, label: r.label, subtitle: r.subtitle, state: r.done ? "done" : i === next ? "now" : "todo", href: r.href, tag: <span className="mins">{r.minutes} min</span> }))} />
+          : <p>Hoy no queda nada pendiente.</p>}
+        {allDone && <p role="status"><strong>Listo por hoy.</strong> <small>Si te sobra tiempo, puedes seguir; no hace falta.</small></p>}
+      </section>
+      <section aria-label="Tu semana">
+        <h2>Tu semana</h2>
+        <div className="wkstrip" role="group" aria-label="Días de la semana">
+          {WEEKDAYS.map((name, i) => (
+            <button key={name} type="button" data-state={today.week[i]} aria-pressed={shown === i} aria-label={`${name}${today.week[i] === "done" ? ", estudiaste" : i === today.today ? ", hoy" : ""}`} onClick={() => setShown(i)}><i aria-hidden="true" />{name[0]}</button>
+          ))}
+        </div>
+        <p><b>{WEEKDAYS[shown]}{shown === today.today ? ", hoy" : ""}</b><br /><small>{WEEK_HINT[shown]}</small></p>
+        {shown === 6 && today.focus && <p><a className="button block" href={`#/pareja/${today.focus.id}`}>Ver el guion</a></p>}
+      </section>
+      <p><small>Si un día no puedes, sigue con el plan del día siguiente. Nada se acumula.</small></p>
+      <p><a className="button block" href="#/practicar">Práctica extra</a></p>
       <div className="actions-bottom above-tabs">
-        <a className="button primary block" href={action.href}>{action.href === "#/ruta" ? action.label : `${nothingToday ? "Empezar" : "Continuar"} · ${action.label}`}</a>
+        <a className="button primary block" href={action.href}>{action.href === "#/ruta" ? action.label : `${rows.some((r) => r.done) ? "Continuar" : "Empezar"} · ${action.label}`}</a>
       </div>
     </main>
   );

@@ -2,7 +2,13 @@ import type { Card } from "../generated/card";
 import type { ReviewLog } from "../generated/review-log";
 import { schemaValidator } from "../content/schemas";
 
-export type DayProgress = { date: string; reviewsDone: number; capsulesDone: string[]; stepsDone?: string[]; /** Palabras nuevas abiertas hoy (cupo diario del repaso). */ newWords?: number; /** Tiempo activo del día por hebra (segundos). */ seconds?: Partial<Record<"entrada" | "foco" | "salida" | "fluidez", number>>; /** Primeros intentos del día por tema (código de error): aciertos y total. */ attempts?: Record<string, { ok: number; n: number }>; /** Prueba diferida de ese día: aciertos a la primera y total (una sola por día cuenta; si se repite, se suma). */ deferred?: { ok: number; n: number }; /** Lecturas libres («Leer más») terminadas ese día, con sus palabras. */ freeRead?: { id: string; words: number }[]; /** Primer intento de cada ejercicio hecho ese día, uno por uno (para medir qué ejercicios y qué tipos se fallan). */ answers?: ItemAnswer[] };
+/** Cuánto tiempo hay hoy (minutos). Vale solo para ese día: al siguiente vuelve a 45. */
+export type DayMinutes = 15 | 45 | 75;
+/** «¿Lo lograste?» al cerrar los 30 minutos con la pareja: opinión propia, no una nota. */
+export type Achieved = "no" | "ayuda" | "si";
+/** Una sesión con la pareja: cuándo, segundos reales y el resultado. */
+export type PartnerSessionLog = { at: string; seconds: number; achieved?: Achieved };
+export type DayProgress = { /** Tiempo elegido hoy; ausente = 45. */ minutes?: DayMinutes; date: string; reviewsDone: number; capsulesDone: string[]; stepsDone?: string[]; /** Palabras nuevas abiertas hoy (cupo diario del repaso). */ newWords?: number; /** Tiempo activo del día por hebra (segundos). */ seconds?: Partial<Record<"entrada" | "foco" | "salida" | "fluidez", number>>; /** Primeros intentos del día por tema (código de error): aciertos y total. */ attempts?: Record<string, { ok: number; n: number }>; /** Prueba diferida de ese día: aciertos a la primera y total (una sola por día cuenta; si se repite, se suma). */ deferred?: { ok: number; n: number }; /** Lecturas libres («Leer más») terminadas ese día, con sus palabras. */ freeRead?: { id: string; words: number }[]; /** Primer intento de cada ejercicio hecho ese día, uno por uno (para medir qué ejercicios y qué tipos se fallan). */ answers?: ItemAnswer[] };
 /** Un primer intento: ejercicio (`id`), tipo (`t`), si se acertó, segundos que tomó (`s`) y, al elegir, cuántas opciones tenía (`n`). Nombres cortos: se guarda uno por ejercicio hecho. */
 export type ItemAnswer = { id: string; t: string; ok: boolean; s?: number; n?: number };
 export type StepId = "descubre" | "palabras" | "lectura" | "capsula" | "practica" | "escucha" | "practica2" | "prueba";
@@ -16,6 +22,10 @@ export type UnitProgress = {
   /** Veces que se rindió la prueba (de la lección, del Cierre o del hito): rota las frases para no repetir siempre las mismas. */
   tries?: number;
   mastery?: "prueba" | "ubicacion";
+  /** Sesiones con la pareja de un módulo (solo en «mod:…»). No abren ni cierran nada. */
+  sessions?: PartnerSessionLog[];
+  /** La segunda práctica quedó opcional: la primera salió con 90 % o más al primer intento. Fallar la prueba lo quita. */
+  practica2Optional?: boolean;
 };
 export type CapsuleProgress = {
   capsuleId: string;

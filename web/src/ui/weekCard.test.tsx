@@ -13,10 +13,10 @@ describe("Tu semana", () => {
     const { rerender } = render(<WeekCard week={{}} />);
     expect(screen.getByText(/aquí verás cuánto tiempo real/)).toBeTruthy();
     rerender(<WeekCard week={{ foco: 95 * 60, entrada: 18 * 60, salida: 22 * 60, fluidez: 10 * 60 }} />);
-    expect(screen.getByText(/145 de 210 min de guía/)).toBeTruthy();
+    expect(screen.getByText(/145 de 300 min de guía/)).toBeTruthy();
     const row = (label: string) => screen.getByText(label).closest("li")!;
     expect(row("Estudiar la lengua").textContent).toContain("95 min ✓");
-    expect(row("Entender").textContent).toContain("18 de ~50 min");
+    expect(row("Entender").textContent).toContain("18 de ~75 min");
     expect(row("Entender").querySelector("a")!.getAttribute("href")).toBe("#/real");
     expect(row("Entender").textContent).toContain("Te faltan ~30 min");
     expect(row("Fluidez").textContent).toContain("Te faltan ~40 min");

@@ -40,13 +40,13 @@ describe("acción del módulo", () => {
 });
 
 describe("módulo como línea de tiempo", () => {
-  it("muestra las seis etapas (con Textos reales: la escucha) y su estado en texto", () => {
+  it("muestra las seis etapas (sin enlaces cargados, solo las de la app) y su estado en texto", () => {
     const { container } = render(<ModuleScreen view={m1([entradaHecha])} pack={pack} />);
     const items = container.querySelectorAll("ol.tl > li");
     expect(items).toHaveLength(6);
     expect(items[0].textContent).toMatch(/Entrada.*hecho/);
     expect(items[1].textContent).toMatch(/Lecciones.*toca ahora/);
-    expect(items[2].textContent).toMatch(/Textos reales.*pendiente/);
+    expect(items[2].textContent).toMatch(/Textos.*pendiente/);
     expect(items[3].textContent).toMatch(/Hablar y escribir.*pendiente/);
   });
   it("la lección en curso enlaza directo a su paso y tiene un enlace «Ficha»", () => {

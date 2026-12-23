@@ -1,6 +1,5 @@
 import { cleanup, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
-import { DayRing } from "./DayRing";
 import { EmptyState } from "./EmptyState";
 import { MOTIF_COUNT, toneOf } from "./ModuleMotif";
 import { PathList } from "./PathList";
@@ -32,21 +31,6 @@ describe("sello", () => {
   it("solo se anima el sello ganado y marcado como nuevo", () => {
     render(<Stamp index={0} earned fresh />);
     expect(screen.getByRole("img").getAttribute("data-fresh")).toBe("true");
-  });
-});
-
-describe("anillo del día", () => {
-  it("dice los minutos en texto y no pasa del círculo completo", () => {
-    const { container } = render(<DayRing seconds={9 * 60 + 20} goalSeconds={15 * 60} />);
-    const bar = screen.getByRole("progressbar");
-    expect([bar.getAttribute("aria-valuenow"), bar.getAttribute("aria-valuemax")]).toEqual(["9", "15"]);
-    const fg = container.querySelector(".dayring-fg")!;
-    const [on, total] = fg.getAttribute("stroke-dasharray")!.split(" ").map(Number);
-    expect(on / total).toBeCloseTo((9 * 60 + 20) / 900, 1);
-    cleanup();
-    const full = render(<DayRing seconds={40 * 60} goalSeconds={15 * 60} />).container.querySelector(".dayring-fg")!;
-    const [a, b] = full.getAttribute("stroke-dasharray")!.split(" ").map(Number);
-    expect(a).toBeCloseTo(b, 0);
   });
 });
 

@@ -67,7 +67,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
       const res = await finishTest(store, unitId, r.correct, r.total, now());
       setDone({ passed: res.passed, correct: r.correct, total: r.total });
     } else {
-      await finishStep(store, unitId, step, now());
+      await finishStep(store, unitId, step, now(), r);
       if (step === "palabras") await addWordCards(store, unit, now()); // las palabras estudiadas pasan al repaso espaciado
       await addVerbCards(store, unitId, pack.verbs, now()); // los verbos de una unidad de verbos pasan al repaso («conjuga»); no se duplican
       setDone(r ? { correct: r.correct, total: r.total } : {});
@@ -105,7 +105,9 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
 function StepDone({ view, step, done, pack, store }: { view: UnitView; step: StepId; done: Done; pack: ContentPack; store: Store }) {
   const { unit } = view;
   const steps = stepsFor(unit);
-  const nextStep = steps[steps.indexOf(step) + 1];
+  const after = steps[steps.indexOf(step) + 1];
+  const optional = after === "practica2" && !!view.progress.practica2Optional && !view.progress.done.practica2;
+  const nextStep = optional ? steps[steps.indexOf(after) + 1] : after;
   const samples = loadSamples();
   const [day, setDay] = useState<{ seconds: number; newWords: number } | null>(null);
   useEffect(() => {
@@ -133,6 +135,7 @@ function StepDone({ view, step, done, pack, store }: { view: UnitView; step: Ste
       {nextStep ? (
         <p>Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
       ) : null}
+      {optional && <p><small>La segunda práctica es opcional: acertaste 90 % o más en la primera. <a href={`#/unidad/${unit.id}/practica2`}>Hacerla igual</a></small></p>}
       <div className="actions-bottom" style={{ gap: 10 }}>
         {nextStep && <a className="button primary" style={{ flex: 1 }} href={`#/unidad/${unit.id}/${nextStep}`}>Seguir</a>}
         <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
