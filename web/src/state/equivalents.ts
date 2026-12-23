@@ -114,6 +114,7 @@ const RULES: Rule[] = [
   { es: /\bentre\b/i, sets: ["noi", "voi", "loro"].map((p) => [`in mezzo a ${p}`, `tra ${p}`]), when: (c) => c.from.startsWith("in mezzo") },
   { es: /\bafeit/i, sets: [["mi rado", "mi faccio la barba"], ["ti radi", "ti fai la barba"], ["si rade", "si fa la barba"], ["ci radiamo", "ci facciamo la barba"], ["vi radete", "vi fate la barba"], ["si radono", "si fanno la barba"]], when: (c) => c.from.includes("rad") && !/^\s+la barba/i.test(c.after) },
   { es: /\bse llama usted\b/i, sets: [["come si chiama", "qual è il suo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
+  { es: /\bme llamo\b/i, sets: [["io mi chiamo", "mi chiamo", "il mio nome è"]], when: (c) => c.from !== "il mio nome è" && startsClause(c.before) && /^\s+\p{Lu}/u.test(c.after) },
   { es: /\bte llamas\b/i, sets: [["come ti chiami", "qual è il tuo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
   { es: /\ba diario\b/i, sets: [["quotidianamente", "ogni giorno", "tutti i giorni"]] },
   // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
@@ -149,6 +150,22 @@ export function adjectiveOrder(it: string): string | undefined {
   return it.slice(0, m.index) + `${m[1]} ${m[3]} ${m[2]}` + it.slice(m.index + m[0].length);
 }
 
+const WHEN = "(?:oggi|ieri|domani|adesso|stasera|stamattina|stanotte|ogni (?:giorno|mattina|sera|settimana|mese|anno)|tutti i giorni|tutte le (?:mattine|sere|settimane)|quest[ao] (?:mattina|sera|settimana|mese|anno)|tutto il giorno)";
+/**
+ * «Come ti senti oggi?» y «Oggi come ti senti?»: en una oración simple, cuándo pasa va al principio o al final. Solo si ya está en una de las
+ * dos puntas y no depende de una preposición («il pane di ieri», «a domani»); con comas o nexos no se toca (docs/loop/ronda-07-profesor.md).
+ */
+export function timeOrder(it: string): string | undefined {
+  const m = /^(.*[.!?]\s+)?([^.!?]+)([.!?]*)$/su.exec(it.trim());
+  if (!m || /,|(?<!\p{L})(?:e|ed|o|ma|che|se|perché|quando|mentre|finché)(?!\p{L})|(?:oggi|ieri|domani) (?:pomeriggio|mattina|sera|notte)|(?<!\p{L})non(?!\p{L}).*(?:ogni|tutt[ie]) /iu.test(m[2])) return undefined;   // «non viene ogni giorno» no es «ogni giorno non viene»
+  const lower = (s: string) => s[0].toLowerCase() + s.slice(1), upper = (s: string) => s[0].toUpperCase() + s.slice(1);
+  const first = new RegExp(`^(${WHEN})\\s+(.+)$`, "iu").exec(m[2]), last = new RegExp(`^(.+?)\\s+(${WHEN})$`, "iu").exec(m[2]);
+  // Hace falta un resto con sentido propio: dos palabras o más, y sin «è» pegado («Oggi è lunedì» tiene «oggi» de sujeto).
+  if (first && first[2].includes(" ") && !/^(?:è|era|sarà)\s/i.test(first[2])) return `${m[1] ?? ""}${upper(first[2])} ${lower(first[1])}${m[3]}`;
+  if (last && last[1].includes(" ") && !/(?:^|\s)(?:a|di|da|per|fino a|entro|in|con|è|era|sarà|non|come|solo|anche|quasi|molto)$/i.test(last[1])) return `${m[1] ?? ""}${upper(last[2])} ${/^(?!(?:Io|Tu|Lui|Lei|Noi|Voi|Loro|Non|Mi|Ti|Si|Ci|Vi|Cosa|Dove|Come|Chi)\s)\p{Lu}\p{Ll}+\s+(?:è|ha|si|va|fa|deve|sta)\s/u.test(last[1]) ? last[1] : lower(last[1])}${m[3]}`;
+  return undefined;
+}
+
 /**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
@@ -158,6 +175,8 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (!es) return out;
   const moved = adjectiveOrder(it);
   if (moved) out.push(moved);
+  const when = timeOrder(it);
+  if (when) out.push(when);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
     for (const rule of RULES) {
       if (!rule.es.test(es)) continue;

@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { readPack } from "../test/realPack";
 import { tongueOf } from "../ui/kit/RulesContext";
 import { diagnose, isCertain, isFormError } from "./diagnose";
+import { timeOrder } from "./equivalents";
 import { ownNotes } from "./ownNotes";
 import { gradeWord, gradeWrite } from "./write";
 import { testItems } from "./steps";
@@ -71,4 +72,29 @@ describe("ronda 6, principiante", () => {
     expect(gradeWord("lo sbaglio", "errore", "l'").result).toBe("sinonimo");
     expect(synonymsOf("constructor")).toEqual([]);
   });
+});
+
+describe("ronda 7, principiante", () => {
+  it.each([
+    ["Buoni giorni. Come stai oggi?", "Buongiorno. Come stai oggi?", /^Saludo/],
+    ["Buone notti, signora.", "Buonanotte, signora.", /^Saludo/],
+    ["Grazie, Anna. Fino a domani.", "Grazie, Anna. A domani.", /^Despedida/],
+  ])("«%s»: es un calco y se dice", (said, right, why) => {
+    const c = diagnose(said, right, ctx);
+    expect(c[0]).toMatch(why); expect(c.some(isFormError)).toBe(true);
+  });
+  it("«Lavoro fino a domani» no es una despedida", () => expect(diagnose("Lavoro fino a domani.", "Lavoro fino a domenica.", ctx).join(" ")).not.toMatch(/Despedida/));
+  it("«Il mio nome è Luis» vale; «Chiamo a Elisa» no se toca", () => {
+    expect(gradeWrite("Il mio nome è Luis", ["Io mi chiamo Luis."], "Yo me llamo Luis.").result).toBe("ok");
+    expect(gradeWrite("Il mio nome è Elisa", ["Stasera chiamo Elisa."], "Esta noche llamo a Elisa.").result).toBe("wrong");
+  });
+});
+
+describe("ronda 7, profesor: cuándo pasa va al principio o al final", () => {
+  it.each([
+    ["Oggi come ti senti?", "Come ti senti oggi?", "¿Cómo te sientes hoy?"],
+    ["Buongiorno. Oggi come stai?", "Buongiorno. Come stai oggi?", "Buenos días. ¿Cómo estás hoy?"],
+    ["Ogni mattina Carol si alza presto.", "Carol si alza presto ogni mattina.", "Carol se levanta temprano todas las mañanas."],
+  ])("«%s»", (said, stored, es) => expect(gradeWrite(said, [stored], es).result).toBe("ok"));
+  it.each(["Grazie, Anna. A domani.", "Questo è il pane di ieri.", "Oggi è lunedì.", "Il giorno prima di oggi.", "Lavoro fino a domani.", "Oggi pomeriggio devo andare dal dentista.", "Lui non viene qui ogni giorno."])("«%s» no se mueve", (t) => expect(timeOrder(t)).toBeUndefined());
 });

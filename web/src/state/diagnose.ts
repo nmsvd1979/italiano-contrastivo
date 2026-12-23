@@ -139,6 +139,18 @@ const fusedNote = (mine: string[], r: string): string | undefined => {
   return hit && `En italiano «${hit[0].replace(" ", "» y «")}» se juntan en una sola palabra.`;
 };
 
+/** Fórmulas traducidas palabra por palabra: [lo escrito, lo que lleva la respuesta, por qué]. Solo cuentan si la respuesta era justo esa fórmula. */
+const PHRASES: [RegExp, RegExp, string][] = [
+  [/ buon[oi]? giorni /, / buongiorno /, "Saludo: del español sale «buenos días», pero en italiano va en singular y en una palabra: «buongiorno»."],
+  [/ (?:buone (?:sere|tardi)|buon[ae] tard[ei]|buone pomeriggi[o]?) /, / buonasera /, "Saludo: en italiano va en singular y en una palabra: «buonasera»."],
+  [/ buone (?:notti|notte) /, / buonanotte /, "Saludo: en italiano va en singular y en una palabra: «buonanotte»."],
+  [/ fino a? ?(?:domani|dopo|presto|più tardi|luned|marted|mercoled|gioved|venerd|sabato|domenica)/, /(?<! fino) a(?:l)? (?:domani|dopo|presto|più tardi|luned|marted|mercoled|gioved|venerd|sabato|domenica)/, "Despedida: «hasta mañana» es «a domani». «Fino a» se usa para un plazo («lavoro fino a domani»), no para despedirse."],
+  [/ (?:molte|tante) grazia | grazia /, / grazie /, "Saludo: «gracias» es siempre «grazie»."],
+];
+const phraseNote = (a: readonly string[], b: readonly string[]): string | undefined => {
+  const said = ` ${a.join(" ")} `, right = ` ${b.join(" ")} `;
+  return PHRASES.find(([bad, good]) => bad.test(said) && good.test(right) && !bad.test(right))?.[2];
+};
 /** Falsos amigos que se confunden al escribir: lo que sale del español → lo que va. Solo cuenta si la respuesta era justo la otra palabra. */
 const FALSE_PAIR: Record<string, string> = { largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera" };
 const GO = /^(?:vado|vai|va|andiamo|andate|vanno)$/;
@@ -231,14 +243,14 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo)/.test(cause);
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo|Saludo|Despedida)/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación)/.test(cause);
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -271,12 +283,13 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   const a = words(said), b = words(right);
   if (!a.length || a.join(" ") === b.join(" ")) return [];
   if ([...a].sort().join(" ") === [...b].sort().join(" ")) return ["Son las mismas palabras en otro orden: lo marcado va en otro lugar."];
+  const phrase = phraseNote(a, b);
   // alineación en orden (subsecuencia común más larga) → tramos de diferencia
   const dp: number[][] = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
   if (dp[0][0] < Math.max(1, b.length) / 3 && b.length > 2) {
     // Muy distinta: solo se dice lo que se sabe seguro (el trato del comienzo o una palabra española).
-    const sure = [registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
+    const sure = [phrase, registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
     return sure.length ? sure : ["Tu respuesta no se parece a la frase esperada: compárala palabra por palabra con la correcta y vuelve a oírla."];
   }
   const question = /\?/.test(right);
@@ -292,7 +305,7 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
     else { cur.del.push(a[i]); i++; }
   }
   close();
-  const out: string[] = [];
+  const out: string[] = phrase ? [phrase] : [];
   // Una palabra que está en tu frase, pero en otro sitio, no «falta» ni «sobra»: se movió.
   const moved = hunks.flatMap((h) => h.del).filter((w) => hunks.some((h) => h.ins.includes(w)));
   if (moved.length) {

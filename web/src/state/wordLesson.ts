@@ -47,7 +47,9 @@ export function groupSteps(group: Word[], all: Word[]): LessonStep[] {
   const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0
     ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1, sameSense) }
     : { kind: "listen", word, options: options(word.form, forms, i + 1) }));
-  return [...cards, ...match, ...quiz];
+  // En otro orden que las tarjetas: si no, se acertaba «escucha y elige» sin escuchar (docs/loop/ronda-07-principiante.md, M5).
+  const turned = rotate(quiz, 2), mixed = turned.map((_, i) => turned[i % 2 === 0 ? Math.min(i + 1, turned.length - 1) : i - 1]);
+  return [...cards, ...match, ...mixed];
 }
 
 /** Hasta qué grupo llegaste en esta unidad (para seguir otro día). Solo en este dispositivo. */

@@ -64,7 +64,9 @@ describe("«Palabras» como lección por grupos", () => {
     expect(steps.slice(0, 5).every((s) => s.kind === "card")).toBe(true);
     expect(steps[5].kind).toBe("match");
     const quiz = steps.slice(6);
-    expect(quiz.map((s) => s.kind)).toEqual(["meaning", "listen", "meaning", "listen", "meaning"]);
+    expect(quiz.map((s) => s.kind).sort()).toEqual(["listen", "listen", "meaning", "meaning", "meaning"]);
+    const asked = quiz.map((s) => (s as { word: { form: string } }).word.form), shown = steps.slice(0, 5).map((s) => (s as { word: { form: string } }).word.form);
+    expect([...asked].sort()).toEqual([...shown].sort()); expect(asked).not.toEqual(shown);   // todas, en otro orden
     for (const s of quiz) if (s.kind === "meaning" || s.kind === "listen") { expect(s.options).toHaveLength(3); expect(new Set(s.options).size).toBe(3); expect(s.options).toContain(s.kind === "listen" ? s.word.form : s.word.gloss.replace(/\s*\(.*\)$/, "")); }
   });
   it("la tarjeta trae imagen, significado y la frase de ejemplo; al terminar un grupo se guarda el avance", () => {
