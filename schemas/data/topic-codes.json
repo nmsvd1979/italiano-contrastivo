@@ -130,7 +130,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione, la città.",
+    "explanation_es": "Città, strada, piazza, chiesa, stazione, mare, fiume… Muchas palabras en -e son masculinas o femeninas sin que se note: il ponte, il mare, il fiume, pero la stazione. Las que terminan en -à, como la città, son femeninas.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -158,7 +158,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Testa, mano, occhio, braccio, sangue… Ojo con el género y con los plurales raros: la mano → le mani, l'occhio → gli occhi, il braccio → le braccia, il sangue (masculino, a diferencia del español «la sangre»).",
+    "explanation_es": "Testa, mano, occhio, braccio, sangue… Ojo con el género y con los plurales raros: la mano → le mani, il braccio → le braccia, il sangue (masculino, a diferencia del español «la sangre»).",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -256,7 +256,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Pioggia, vento, neve, sole, nuvola, temporale… Para el tiempo se dice «fa caldo», «fa freddo» (con fare, no «è caldo»), y «piove», «nevica» son verbos sin sujeto, como «llueve», «nieva».",
+    "explanation_es": "Pioggia, vento, neve, sole, nuvola, temporale… Para el tiempo se dice «fa caldo», «fa freddo» (con fare: «hace calor», «hace frío»), y «piove», «nevica» son verbos sin sujeto, como «llueve», «nieva».",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -466,7 +466,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Sapone, spazzolino, dentifricio, asciugamano, doccia… «Spazzolino» es el cepillo de dientes; «spazzola», el del pelo. «Pettine» es el peine. En casa se usa el artículo: il sapone, lo spazzolino.",
+    "explanation_es": "Sapone, spazzolino, dentifricio, asciugamano, doccia… «Spazzolino» es el cepillo de dientes; «spazzola», el del pelo. «Pettine» es el peine.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -494,7 +494,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Amore, amicizia, idea, problema, storia, verità, libertà… Las palabras en -ia y -tà son femeninas (la amicizia, la libertà, la verità); «problema» y «sistema» son masculinos aunque terminen en -a: il problema.",
+    "explanation_es": "Amore, amicizia, idea, problema, storia, verità, libertà… Las palabras en -ia y -tà son femeninas (l'amicizia, la libertà, la verità); «problema» y «sistema» son masculinos aunque terminen en -a: il problema.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -522,7 +522,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Pentola, padella, forno, frigorifero, tovaglia… La «pentola» es la olla y la «padella», la sartén. «Forno» es el horno y también la panadería. «Cena» (la cena) y «pranzo» (el almuerzo) son sustantivos y también formas verbales: io ceno, io pranzo.",
+    "explanation_es": "Pentola, padella, forno, frigorifero, tovaglia… La «pentola» es la olla y la «padella», la sartén. «Forno» es el horno y también la panadería. «La cena» y «il pranzo» (el almuerzo) son sustantivos; cenar es cenare (io ceno) y almorzar, pranzare (io pranzo).",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -724,7 +724,7 @@
       "autocheck"
     ],
     "review_status": "needs_review",
-    "explanation_es": "Las palabras que unen frases: e (y), ma (pero), o (o), anche (también), però (sin embargo), allora (entonces), mentre (mientras), quindi (por lo tanto). «Perché» (porque) y «quando» (cuando) también unen frases, pero se estudian con las palabras para preguntar (unidad de interrogativos). Ojo: «e» se escribe y se oye muy corta; «però» lleva tilde.",
+    "explanation_es": "Las palabras que unen frases: e (y), ma (pero), o (o), anche (también), però (sin embargo), allora (entonces), mentre (mientras), quindi (por lo tanto). «Perché» (porque) y «quando» (cuando) también unen frases, pero se estudian con las palabras para preguntar (unidad de interrogativos). Ojo: «però» lleva tilde.",
     "source": "Proyecto italiano-contrastivo: programa A1 de CILS y PLIDA (docs/cobertura-a1); lista de palabras en vocab_a1.yaml."
   },
   {
@@ -752,7 +752,7 @@
       "autocheck"
     ],
     "review_status": "needs_review",
-    "explanation_es": "Las preposiciones simples: di (de), da (desde, de origen, a casa de), con, su (sobre, en), per (para, por), tra y fra (entre), senza (sin), verso (hacia), contro (contra). Las de lugar (sopra, sotto, dentro, fuori, davanti, dietro) están con las direcciones. Ojo: «de/desde» se reparte entre di y da; «para y por» son per; «sobre la mesa» es «sulla tavola» (su + la).",
+    "explanation_es": "Las preposiciones simples: di (de), da (desde, a casa de), con, su (sobre, en), per (para, por), tra y fra (entre), senza (sin), verso (hacia), contro (contra). Las de lugar (sopra, sotto, dentro, fuori, davanti, dietro) están con las direcciones. Ojo: «de/desde» se reparte entre di y da; «para y por» son per; «sobre la mesa» es «sul tavolo» (su + il).",
     "source": "Proyecto italiano-contrastivo: programa A1 de CILS y PLIDA (docs/cobertura-a1); lista de palabras en vocab_a1.yaml."
   },
   {
@@ -780,7 +780,7 @@
       "autocheck"
     ],
     "review_status": "needs_review",
-    "explanation_es": "El mandato negativo con «tu» es non + infinitivo: non parlare!, non mangiare!, non dormire!. El español usa otra forma del verbo («no hables»), pero en italiano «non parli» es «tú no hablas», no una orden.",
+    "explanation_es": "El mandato negativo con «tu» es non + infinitivo: non parlare!, non mangiare!, non dormire!. El español usa otra forma del verbo («no hables»), pero en italiano «non parli», dicho a un amigo, es «no hablas», no una orden.",
     "source": "Piacere! (Univ. de Iowa), «Imperativo (tu, noi, voi)»; programa A1 de CILS: imperativo afirmativo y negativo."
   },
   {
@@ -816,7 +816,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da *uni libri. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
+    "explanation_es": "Para decir «unos, unas» o «algo de», el italiano usa di + artículo: dei, degli, delle (Ho dei fratelli: tengo hermanos; Ci sono delle mele: hay unas manzanas) y del, della, dello en singular (Vorrei del pane: quisiera pan). No existe «uni» ni «une»: el calco del español «unos libros» da «uni libri», que está mal. Ponerlo no es obligatorio (Ho fratelli también es correcto) y con una cantidad exacta no va (tre mele, molti libri). Ojo: después de un sustantivo, «dei» es «de los» (il libro dei ragazzi), no partitivo.",
     "example_wrong": "Ho visto uni ragazzi.",
     "example_right": "Ho visto dei ragazzi.",
     "detectors": [
@@ -1278,7 +1278,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia con compromiso; el simple «novio» sin compromiso es ragazzo), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.",
+    "explanation_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia; también se dice «il mio ragazzo», «la mia ragazza»), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1390,7 +1390,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos, no las «tasas» de un banco.",
+    "explanation_es": "Instituciones y vida cívica: governo (gobierno), presidente, partito (partido), sindaco (el alcalde, no el «síndico»), parlamento, ministro, cittadino/a (ciudadano), cittadinanza, popolo (pueblo), democrazia, repubblica, tribunale, candidato, bandiera (bandera), ambasciata (embajada), municipio, nazionalità, identità, documenti, tasse (los impuestos), re y regina. Cuidado: cittadina también es «pueblo pequeño»; tasse son los impuestos (y las tasas de un trámite o de la universidad); la tasa de interés de un banco es il tasso.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1432,7 +1432,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.",
+    "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.",
     "example_wrong": "Parla molto facilemente.",
     "example_right": "Parla molto facilmente.",
     "detectors": [

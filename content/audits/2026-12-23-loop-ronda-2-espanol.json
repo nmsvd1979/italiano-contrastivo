@@ -1,0 +1,102 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "redactores de IA de la ronda 2 del loop; no es revisión de un hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_12531932",
+   "it": "La Pasqua è alle porte.",
+   "es": "La Pascua está a la vuelta de la esquina.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_13186007",
+   "it": "Di solito vado al parco.",
+   "es": "Normalmente voy al parque.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_2620476",
+   "it": "Ascoltate tutti!",
+   "es": "¡Escuchen todos!",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_4454",
+   "it": "Chiamate la polizia!",
+   "es": "¡Llamen a la policía!",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_6775261",
+   "it": "Vieni da me!",
+   "es": "¡Ven a mi casa!",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_1115649",
+   "it": "Tutta la sua famiglia lavora in una fattoria.",
+   "es": "Toda su familia trabaja en una granja.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_1125652",
+   "it": "Ho preso in prestito due libri.",
+   "es": "Pedí prestados dos libros.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_3034529",
+   "it": "Lui ha dei punti rossi su tutto il corpo.",
+   "es": "Él tiene puntos rojos en todo el cuerpo.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_3154286",
+   "it": "Riesco a venire alle tre.",
+   "es": "Puedo venir a las tres.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_3237328",
+   "it": "Si adatta perfettamente a tutte le tue esigenze?",
+   "es": "¿Se adapta perfectamente a todas tus exigencias?",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_4275349",
+   "it": "Ci dia un po' di spazio.",
+   "es": "Denos un poco de espacio.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "s_475662",
+   "it": "Mi sono sbagliato.",
+   "es": "Me equivoqué.",
+   "nota": "traducción más fiel o en español neutro"
+  },
+  {
+   "id": "a_b0d8cddd",
+   "it": "Vi svegliate presto?",
+   "es": "¿Ustedes se despiertan temprano?",
+   "nota": "fija la persona, que es lo que se practica (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_b10eb048",
+   "it": "C'è una piazza in fondo alla strada.",
+   "es": "Hay una plaza al final de la calle.",
+   "nota": "más natural para una calle (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_1685ccf4",
+   "it": "Abbiamo finito la lezione.",
+   "es": "Ya terminamos la clase.",
+   "nota": "deja claro que es pasado (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_a43d5594",
+   "it": "Ho fame, quindi mangio.",
+   "es": "Tengo hambre, así que como.",
+   "nota": "menos rígido que «por lo tanto como» (auditor independiente, 2026-12-23)"
+  }
+ ]
+}

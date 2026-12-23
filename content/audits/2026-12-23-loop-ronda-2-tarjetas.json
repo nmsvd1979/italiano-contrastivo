@@ -1,0 +1,361 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "dos auditores de IA independientes; no es revisión de un hablante nativo",
+ "tarjetas": 127,
+ "hallazgos_A": [
+  {
+   "id": "u77",
+   "campo": "lead",
+   "cita": "Con «me, te, se» en pasado, el italiano usa «sono», no «ho»: «me he levantado» es «mi sono alzato».",
+   "problema": "Regla falsa tal como está: «me ha visto» también lleva «me» y es «mi ha visto», con avere (la tarjeta u87 lo enseña). Vale solo para verbos reflexivos.",
+   "correccion": "Con verbos como «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «me he levantado» es «mi sono alzato».",
+   "gravedad": "error"
+  },
+  {
+   "id": "u86",
+   "campo": "rows[3][0]",
+   "cita": "traerte",
+   "problema": "El ejemplo «Voglio portarti al mare» solo puede ser «quiero llevarte al mar»; «traerte» no lo traduce.",
+   "correccion": "llevarte, traerte",
+   "gravedad": "error"
+  },
+  {
+   "id": "u41",
+   "campo": "rows[7][0]",
+   "cita": "hermoso, bueno ante un nombre masculino",
+   "problema": "«Bel» no vale ante cualquier masculino: es «un bell'uomo», no «un bel uomo» (y «un bello studente»). La fila lleva a generalizar mal.",
+   "correccion": "hermoso (ante consonante), bueno, antes de un nombre masculino",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u41",
+   "campo": "trap.wrong",
+   "cita": "Questa lettera è molto larga.",
+   "problema": "Es italiano correcto si se quiere decir «muy ancha»; sin contexto no es un error. Conviene una frase donde «largo» sea imposible.",
+   "correccion": "Questo film è molto largo.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u41",
+   "campo": "trap.right",
+   "cita": "Questa lettera è molto lunga.",
+   "problema": "Va junto con el cambio de trap.wrong.",
+   "correccion": "Questo film è molto lungo.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u32",
+   "campo": "rows[4][0]",
+   "cita": "verde, café, naranja",
+   "problema": "«Café» como color es regional y se confunde con la bebida; «marrón» se entiende en todas partes y se parece a «marrone».",
+   "correccion": "verde, marrón, naranja",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u50",
+   "campo": "lead",
+   "cita": "Las palabras en -tà, -zione y casi todas las en -ia son femeninas; «problema» termina en -a, pero es masculino.",
+   "problema": "«Todas las en -ia» no es español natural.",
+   "correccion": "Las palabras en -tà y -zione, y casi todas las que terminan en -ia, son femeninas; «problema» termina en -a, pero es masculino.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u56",
+   "campo": "lead",
+   "cita": "Los pronombres cambian de vocal: donde el español dice e, el italiano dice i.",
+   "problema": "Solo vale para me, te, se. No explica «nos → ci» ni «os → vi», que están en la misma tabla.",
+   "correccion": "«Me, te, se» pasan a «mi, ti, si». «Nos» es «ci», y «os» o «se» (ustedes) es «vi».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u43",
+   "campo": "rows[1][0]",
+   "cita": "tengo resfriado, tengo gripe",
+   "problema": "En español se dice «estoy resfriado» o «tengo un resfriado».",
+   "correccion": "estoy resfriado, tengo gripe",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u58",
+   "campo": "rows[1][0]",
+   "cita": "verbos en -ere",
+   "problema": "Presentado como regla general lleva a «prenduto», «leggiuto»: gran parte de los verbos en -ere tiene participio irregular.",
+   "correccion": "algunos verbos en -ere",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u67",
+   "campo": "rows[5][2]",
+   "cita": "Non andare via!",
+   "problema": "«Non andare via» es «no te vayas», no «no vayas», que es lo que dice la primera columna.",
+   "correccion": "Non andare al mare oggi!",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u91",
+   "campo": "model.it",
+   "cita": "Quello che mi piace della mia città è il mare.",
+   "problema": "La tarea pide lo que MÁS te gusta; falta «di più».",
+   "correccion": "Quello che mi piace di più della mia città è il mare.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u91",
+   "campo": "model.es",
+   "cita": "Lo que me gusta de mi ciudad es el mar.",
+   "problema": "Va junto con el cambio de model.it.",
+   "correccion": "Lo que más me gusta de mi ciudad es el mar.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u121",
+   "campo": "rows[7][0]",
+   "cita": "nombres: confianza, valor, apuro",
+   "problema": "«Apuro» significa prisa en gran parte de América; «imbarazzo» es incomodidad o vergüenza.",
+   "correccion": "nombres: confianza, valor, incomodidad",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u127",
+   "campo": "rows[1][2]",
+   "cita": "Dormo facilmente.",
+   "problema": "Poco natural: para «me duermo con facilidad» se dice «mi addormento facilmente».",
+   "correccion": "Mi addormento facilmente.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u124",
+   "campo": "rows[6][1]",
+   "cita": "la promozione, l'aumento, la paga",
+   "problema": "La palabra habitual para «sueldo» es «lo stipendio»; «la paga» existe, pero es menos común y suena a pago por jornada.",
+   "correccion": "la promozione, l'aumento, lo stipendio",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u120",
+   "campo": "rows[4][0]",
+   "cita": "sé, sabes, sabe, sabemos, saben, saben",
+   "problema": "«Saben» repetido no deja ver cuál es «sapete» y cuál «sanno».",
+   "correccion": "sé, sabes, sabe, sabemos, saben (ustedes), saben (ellos)",
+   "gravedad": "duda"
+  }
+ ],
+ "hallazgos_B": [
+  {
+   "id": "u13",
+   "campo": "lead",
+   "cita": "Essere es «ser» y «estar»; avere es «tener». Cada persona tiene su forma, y la h de «ho» no suena.",
+   "problema": "«Essere es ser y estar» se contradice con «come stai? / sto bene» (u37, u108): con «bene» y «male», estar es «stare».",
+   "correccion": "Essere es «ser» y casi siempre «estar»; avere es «tener». Cada persona tiene su forma, y la h de «ho» no suena.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u13",
+   "campo": "rows[0][2]",
+   "cita": "Sono Ana. Ho venti anni.",
+   "problema": "Lo habitual en italiano es elidir ante «anni»: «vent'anni». «Venti anni» no es incorrecto, pero suena poco natural.",
+   "correccion": "Sono Ana. Ho vent'anni.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u13",
+   "campo": "trap.right",
+   "cita": "Ho venti anni.",
+   "problema": "Mismo caso: lo habitual es «vent'anni» (cambiar también trap.wrong a «Tengo vent'anni.» para que solo cambie el verbo).",
+   "correccion": "Ho vent'anni.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u04",
+   "campo": "rows[5][1]",
+   "cita": "ho venti anni",
+   "problema": "Lo habitual es «vent'anni».",
+   "correccion": "ho vent'anni",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u04",
+   "campo": "rows[5][2]",
+   "cita": "Marco ha venti anni.",
+   "problema": "Lo habitual es «vent'anni».",
+   "correccion": "Marco ha vent'anni.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u04",
+   "campo": "model.it",
+   "cita": "Ho trenta anni e adesso ho sete.",
+   "problema": "Lo habitual es «trent'anni».",
+   "correccion": "Ho trent'anni e adesso ho sete.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u26",
+   "campo": "lead",
+   "cita": "Desde el 20, el número va en una sola palabra: «ventidue». Ante uno y otto se cae la vocal: «ventuno», «ventotto».",
+   "problema": "«Desde el 20» sin límite incluye el 101 y el 108, donde la vocal no se cae: «centouno», «centootto».",
+   "correccion": "Del 20 al 99, el número va en una sola palabra: «ventidue». Ante uno y otto se cae la vocal: «ventuno», «ventotto».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u41",
+   "campo": "rows[1][1]",
+   "cita": "basso, simpatico, pigro; cambian como alto",
+   "problema": "«Simpatico» no cambia igual que «alto» en femenino plural: es «simpatiche», con h. La nota lleva a escribir «simpatice».",
+   "correccion": "basso, pigro; cambian como alto. simpatico: simpatici, simpatiche",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u41",
+   "campo": "rows[7][0]",
+   "cita": "hermoso, bueno ante un nombre masculino",
+   "problema": "«Bel» no va ante cualquier nombre masculino: «un bello zaino», «un bell'uomo». Tampoco «buon»: «un buono studente» en la norma tradicional.",
+   "correccion": "hermoso (ante palabras con «il»), bueno (ante palabras con «un»)",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u25",
+   "campo": "lead",
+   "cita": "Días y meses van con minúscula. La fecha es «il» + número + mes, y solo el día 1 se dice «primo».",
+   "problema": "Con 8 y 11 el artículo es «l'»: «l'8 marzo», «l'11 maggio». La regla da «il otto marzo».",
+   "correccion": "Días y meses van con minúscula. La fecha es «il» («l'» con 8 y 11) + número + mes; solo el día 1 se dice «primo».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u94",
+   "campo": "lead",
+   "cita": "Cada dato lleva su palabra: la hora, «alle»; el año, «nel»; el piso, «al»; y el día del mes, solo «il».",
+   "problema": "«El día del mes, solo il» falla con 8 y 11: «l'8 maggio», «l'11 maggio».",
+   "correccion": "Cada dato lleva su palabra: la hora, «alle»; el año, «nel»; el piso, «al»; y el día del mes, «il» («l'» con 8 y 11).",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u94",
+   "campo": "rows[6][0]",
+   "cita": "primer, segundo, tercer, cuarto piso",
+   "problema": "En gran parte de América «primer piso» es la planta baja, mientras que «primo piano» es el que está encima de ella. La equivalencia literal puede engañar.",
+   "correccion": "primer, segundo, tercer, cuarto piso (sin contar la planta baja)",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u56",
+   "campo": "lead",
+   "cita": "Los pronombres cambian de vocal: donde el español dice e, el italiano dice i.",
+   "problema": "La regla e → i solo vale para me, te, se; la tabla incluye «nos» → «ci» y «os» → «vi», que no la siguen.",
+   "correccion": "«Me, te, se» pasan a «mi, ti, si»; «nos» es «ci», y para ustedes o vosotros se usa «vi».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u36",
+   "campo": "lead",
+   "cita": "Con los deportes se dice «giocare a» y con los instrumentos, «suonare»: «gioco a calcio», «suono la chitarra».",
+   "problema": "No todos los deportes van con «giocare a»: «fare nuoto», «fare yoga», «sciare». Vale para juegos y deportes de pelota.",
+   "correccion": "Con los deportes de pelota se dice «giocare a» y con los instrumentos, «suonare»: «gioco a calcio», «suono la chitarra».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u05",
+   "campo": "lead",
+   "cita": "Con ciudades se usa «a» y con países se usa «in», tanto para estar como para ir.",
+   "problema": "Contraejemplo frecuente: algunos países que son islas llevan «a» («vado a Cuba», «a Malta»).",
+   "correccion": "Con ciudades se usa «a» y con casi todos los países, «in», tanto para estar como para ir. Excepción: «a Cuba».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u47",
+   "campo": "lead",
+   "cita": "Muchas tiendas terminan en -eria y son femeninas; «en» o «a» la tienda se dice con «in»: in libreria.",
+   "problema": "«En o a la tienda se dice con in» no vale para todas las tiendas de la tabla: se dice «al panificio», «all'edicola».",
+   "correccion": "Muchas tiendas terminan en -eria y son femeninas; con ellas, «en» o «a» se dice «in»: in libreria.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u29",
+   "campo": "rows[7][0]",
+   "cita": "clase, lección, examen",
+   "problema": "«Clase» como hora de clase es «lezione» («ho lezione»), no «classe». La celda empareja clase = classe sin aclararlo.",
+   "correccion": "clase (el grupo), clase (la hora) o lección, examen",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u43",
+   "campo": "rows[1][0]",
+   "cita": "tengo resfriado, tengo gripe",
+   "problema": "«Tengo resfriado» no es natural en español: se dice «estoy resfriado».",
+   "correccion": "estoy resfriado, tengo gripe",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u58",
+   "campo": "lead",
+   "cita": "El pasado se arma con «ho, hai, ha…» y un verbo terminado en -ato, -uto o -ito.",
+   "problema": "Contraejemplos muy frecuentes: ho fatto, ho visto, ho preso, ho letto. Conviene limitar la regla a los verbos regulares.",
+   "correccion": "El pasado se arma con «ho, hai, ha…» y, en los verbos regulares, una forma terminada en -ato, -uto o -ito.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u79",
+   "campo": "model.it",
+   "cita": "Da bambino ero timido e giocavo sempre con mio fratello.",
+   "problema": "La tarea pregunta a qué jugabas y el modelo responde con quién jugabas.",
+   "correccion": "Da bambino ero timido e giocavo sempre a calcio.",
+   "gravedad": "error"
+  },
+  {
+   "id": "u79",
+   "campo": "model.es",
+   "cita": "De niño era tímido y siempre jugaba con mi hermano.",
+   "problema": "Traducción del modelo, que debe responder a qué jugabas.",
+   "correccion": "De niño era tímido y siempre jugaba al fútbol.",
+   "gravedad": "error"
+  },
+  {
+   "id": "u82",
+   "campo": "lead",
+   "cita": "Las palabras de carácter cambian con la persona: -o para un hombre, -a para una mujer. Van con «essere».",
+   "problema": "No todas las palabras de carácter cambian -o/-a: gentile, intelligente, felice sirven para los dos.",
+   "correccion": "Muchas palabras de carácter cambian con la persona: -o para un hombre, -a para una mujer. Van con «essere».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u121",
+   "campo": "rows[7][0]",
+   "cita": "nombres: confianza, valor, apuro",
+   "problema": "«Apuro» en gran parte de América significa prisa; «imbarazzo» es vergüenza o incomodidad.",
+   "correccion": "nombres: confianza, valor, incomodidad",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u127",
+   "campo": "rows[1][2]",
+   "cita": "Dormo facilmente.",
+   "problema": "«Dormo facilmente» es poco idiomático: para dormirse sin dificultad se dice «mi addormento facilmente».",
+   "correccion": "Imparo facilmente.",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u87",
+   "campo": "rows[5][0]",
+   "cita": "me vio, nos vio (las dos valen)",
+   "problema": "La celda anuncia también «nos vio», pero el italiano solo da «mi ha visto / mi ha vista»; «nos vio» sería «ci ha visto / ci ha visti».",
+   "correccion": "me vio (a mí, mujer; las dos valen)",
+   "gravedad": "error"
+  },
+  {
+   "id": "u91",
+   "campo": "say",
+   "cita": "Di qué es lo que más te gusta de tu ciudad. Empieza con «Quello che mi piace…».",
+   "problema": "La tarea pide «lo que más te gusta», pero el comienzo dado y el modelo dicen solo «lo que me gusta» (faltaría «di più»).",
+   "correccion": "Di qué te gusta de tu ciudad. Empieza con «Quello che mi piace…».",
+   "gravedad": "duda"
+  },
+  {
+   "id": "u124",
+   "campo": "rows[6][1]",
+   "cita": "la promozione, l'aumento, la paga",
+   "problema": "«Sueldo» es normalmente «lo stipendio»; «la paga» es más coloquial o se usa para pagos por jornada.",
+   "correccion": "la promozione, l'aumento, lo stipendio",
+   "gravedad": "duda"
+  }
+ ]
+}

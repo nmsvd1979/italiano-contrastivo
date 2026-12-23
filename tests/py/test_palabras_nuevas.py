@@ -31,10 +31,23 @@ def test_solo_se_ofrece_lo_que_la_ruta_no_enseno():
         {"id": "u1", "level": "A1", "words": [{"form": "gatto"}], "parts": {"descubre": ["a"], "practica": ["a"], "escucha": [], "prueba": ["b"]}},
     ]}
     out = palabras_nuevas.build(course, sentences, {"volare": "volar"}, Nlp())
-    assert out["b"] == [["struzzo", None], ["volare", "volar"]]   # nuevas en la prueba de u1: se ofrecen, el verbo en infinitivo
+    assert out["b"] == [["struzzo", None], ["vola", "de volare: volar"]]   # nuevas en la prueba de u1: se ofrecen; el verbo, en la forma de la frase, porque aún no se enseñó a conjugar
     assert "a" not in out                                         # gatto está en «Palabras» y dormire se vio en Descubre
     assert "c" not in out                                         # en u2 ya se vieron gatto y volare
     assert "d" not in out                                         # un infinitivo inventado por el lematizador no se muestra
+
+
+def test_con_los_verbos_ya_ensenados_se_da_el_infinitivo():
+    sentences = [{"id": "b", "it": "Lo struzzo vola."}, {"id": "e", "it": "volare"}]
+    course = {"modules": [{"units": ["u15"]}], "units": [{"id": "u15", "level": "A1", "parts": {"descubre": [], "practica": [], "escucha": [], "prueba": ["b"]}}]}
+    assert ["volare", "volar"] in palabras_nuevas.build(course, sentences, {"volare": "volar"}, Nlp())["b"]
+
+
+def test_ninguna_frase_de_prueba_trae_una_palabra_sin_explicar():
+    out = json.loads((ROOT / "web/public/content/new_words.json").read_text(encoding="utf8"))
+    course = json.loads((ROOT / "web/public/content/course.json").read_text(encoding="utf8"))
+    test = [i for u in course["units"] if u["level"] in ("A1", "A2") for i in u["parts"]["prueba"]]
+    assert [(i, w) for i in test for w, g in out.get(i, []) if g is None] == []
 
 
 def test_el_archivo_publicado_solo_nombra_oraciones_de_la_ruta():

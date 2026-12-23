@@ -1,6 +1,6 @@
 {
   "ERR_ACCENT_TRANSFER": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
-  "ERR_ARTICLE_ALLOMORPH": "Elección il / lo / l': il studente, il stesso Dante e il amore son errores frecuentes de hispanohablantes.",
+  "ERR_ARTICLE_ALLOMORPH": "El artículo masculino depende de cómo empieza la palabra que sigue: il libro; lo ante z, gn, ps y s + consonante (lo studente, lo zio); l' ante vocal (l'amore). En plural: i libri, gli studenti, gli amici.",
   "ERR_AUX_ESSERE": "El español usa solo 'haber'; en italiano piden essere los reflexivos, los de cambio de estado (nascere, morire, diventare) y la mayoría de los que indican ir o llegar a un lugar (andare, venire, arrivare, partire, uscire, entrare). Los de moverse sin más (camminare, viaggiare, nuotare) llevan avere.",
   "ERR_CE_AGREEMENT": "C'è se usa con singular y ci sono con plural; el español 'hay' no varía.",
   "ERR_COMPARATIVE_DI": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano).",

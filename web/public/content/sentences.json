@@ -1,5 +1,65 @@
 [
   {
+    "audio": "ce84ccfe6a2f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Me despierto a las siete.",
+    "es_author": "IA (Claude)",
+    "id": "a_0020d23f",
+    "it": "Mi sveglio alle sette.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "251939549aff",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Anna también baila.",
+    "es_author": "IA (Claude)",
+    "id": "a_0330c40f",
+    "it": "Anche Anna balla.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7e5888327055",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Recibí un mensaje.",
+    "es_author": "IA (Claude)",
+    "id": "a_132caea8",
+    "it": "Ho ricevuto un messaggio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "b9037b373002",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Los niños se lavan los dientes.",
+    "es_author": "IA (Claude)",
+    "id": "a_134879aa",
+    "it": "I bambini si lavano i denti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "04de439255b1",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Ya terminamos la clase.",
+    "es_author": "IA (Claude)",
+    "id": "a_1685ccf4",
+    "it": "Abbiamo finito la lezione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "293641708d03",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -72,6 +132,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "fd5d391ed196",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Vendió el auto.",
+    "es_author": "IA (Claude)",
+    "id": "a_6e3fe72a",
+    "it": "Ha venduto la macchina.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "22658f264729",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Tengo hambre, así que como.",
+    "es_author": "IA (Claude)",
+    "id": "a_a43d5594",
+    "it": "Ho fame, quindi mangio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "def229709406",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -96,6 +180,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f1330c928722",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¿Ustedes se despiertan temprano?",
+    "es_author": "IA (Claude)",
+    "id": "a_b0d8cddd",
+    "it": "Vi svegliate presto?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0545b40de78a",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -103,6 +199,18 @@
     "es_author": "IA (Claude)",
     "id": "a_b4ea8eaa",
     "it": "Compro una torta in pasticceria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8bac3a889d64",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Dormí bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_b7483db1",
+    "it": "Ho dormito bene.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -168,6 +276,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f3cb51836332",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Nos lavamos las manos.",
+    "es_author": "IA (Claude)",
+    "id": "a_e00444bf",
+    "it": "Ci laviamo le mani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "b596bb79f7d4",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -175,6 +295,18 @@
     "es_author": "IA (Claude)",
     "id": "a_e15c4707",
     "it": "Porto i vestiti in lavanderia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "cabcab5c4889",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Nosotros nos levantamos a las ocho.",
+    "es_author": "IA (Claude)",
+    "id": "a_e996db4b",
+    "it": "Noi ci alziamo alle otto.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -3239,18 +3371,6 @@
     "translation_kind": "direct"
   },
   {
-    "audio": "ab2236103b70",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Normalmente está en casa por la noche.",
-    "es_author": "IA (Claude)",
-    "id": "s_1118046",
-    "it": "Normalmente è a casa alla sera.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1118046",
-    "translation_kind": "llm"
-  },
-  {
     "alt": [
       "A lui piace il tè."
     ],
@@ -5525,22 +5645,6 @@
   },
   {
     "alt_ia": [
-      "Questa è una cassetta della posta.",
-      "Questa è una buca delle lettere."
-    ],
-    "audio": "cd05f3c47160",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Esto es un buzón.",
-    "es_author": "IA (Claude)",
-    "id": "s_12265801",
-    "it": "Questa è una casella di posta.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "12265801",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Loro non si arrendono mai."
     ],
     "audio": "c0237d2e0121",
@@ -6098,14 +6202,13 @@
     "audio": "696ed9d957f7",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
-    "es": "La Semana Santa está a la vuelta de la esquina.",
-    "es_author": "carlosalberto",
-    "es_source_id": "12531925",
+    "es": "La Pascua está a la vuelta de la esquina.",
+    "es_author": "IA (Claude)",
     "id": "s_12531932",
     "it": "La Pasqua è alle porte.",
     "license": "CC BY 2.0 FR",
     "source_id": "12531932",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "bac373c63ea0",
@@ -8246,14 +8349,13 @@
     "audio": "30af74d1e0fc",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "A menudo voy al parque.",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232540",
+    "es": "Normalmente voy al parque.",
+    "es_author": "IA (Claude)",
     "id": "s_13186007",
     "it": "Di solito vado al parco.",
     "license": "CC BY 2.0 FR",
     "source_id": "13186007",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -15745,51 +15847,6 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Ti stai mettendo le calze al contrario."
-    ],
-    "audio": "f3d4b20cc54c",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Te estás poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069201",
-    "it": "Stai indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2069201",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Si sta mettendo le calze al contrario."
-    ],
-    "audio": "774fa5ac5526",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Se está poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069202",
-    "it": "Sta indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2069202",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Si stanno mettendo le calze al contrario."
-    ],
-    "audio": "c86e31f96903",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Se están poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069203",
-    "it": "State indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2069203",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "845166188696",
     "author": "Tamy",
     "cefr_estimate": "A1",
@@ -19620,14 +19677,13 @@
     "audio": "ae34d61c534d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¡Todo el mundo, escuchad!",
-    "es_author": "teskmon",
-    "es_source_id": "2620471",
+    "es": "¡Escuchen todos!",
+    "es_author": "IA (Claude)",
     "id": "s_2620476",
     "it": "Ascoltate tutti!",
     "license": "CC BY 2.0 FR",
     "source_id": "2620476",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "d93672dcf8df",
@@ -21323,22 +21379,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2824957",
     "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Oggi non fa freddo."
-    ],
-    "audio": "ad4aab5a7596",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hoy no hace frío.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1923239",
-    "id": "s_2825371",
-    "it": "Non c'è freddo oggi.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2825371",
-    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -32870,22 +32910,6 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Qual è la temperatura del ghiaccio?"
-    ],
-    "audio": "d4cdbb678e9b",
-    "author": "shoras",
-    "cefr_estimate": "A1",
-    "es": "¿Cuál es la temperatura del hielo?",
-    "es_author": "hayastan",
-    "es_source_id": "1396133",
-    "id": "s_414476",
-    "it": "Quale è la temperatura del ghiaccio?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "414476",
-    "translation_kind": "direct"
-  },
-  {
     "audio": "e7f6b102db8d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -34147,22 +34171,6 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "Ciao? C'è nessuno?",
-      "Salve? C'è qualcuno?"
-    ],
-    "audio": "5bf010ebf221",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "¿Hola? ¿Hay alguien?",
-    "es_author": "IA (Claude)",
-    "id": "s_4387187",
-    "it": "Salve? C'è nessuno?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4387187",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "b279369b2bf3",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -34610,14 +34618,13 @@
     "audio": "d62dd3b6265f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "¡Llama a la policía!",
-    "es_author": "Shishir",
-    "es_source_id": "2884",
+    "es": "¡Llamen a la policía!",
+    "es_author": "IA (Claude)",
     "id": "s_4454",
     "it": "Chiamate la polizia!",
     "license": "CC BY 2.0 FR",
     "source_id": "4454",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -35160,21 +35167,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4508978",
     "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Anche Tom balla."
-    ],
-    "audio": "e5aac97e63f9",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Tom también baila.",
-    "es_author": "IA (Claude)",
-    "id": "s_4511706",
-    "it": "Tom balla anche.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "4511706",
-    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -36552,22 +36544,6 @@
     "it": "Le tue scarpe sono qui.",
     "license": "CC BY 2.0 FR",
     "source_id": "475361",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Il caffè mi tiene sveglia."
-    ],
-    "audio": "4f78a2668ac2",
-    "author": "Pharamp",
-    "cefr_estimate": "A1",
-    "es": "El café me mantiene despierta.",
-    "es_author": "Shishir",
-    "es_source_id": "475522",
-    "id": "s_475622",
-    "it": "Il caffè mi mantiene sveglia.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "475622",
     "translation_kind": "direct"
   },
   {
@@ -43706,14 +43682,13 @@
     "audio": "0d6422d1dbe5",
     "author": "dnnywld",
     "cefr_estimate": "A1",
-    "es": "Ven aquí.",
-    "es_author": "Liface",
-    "es_source_id": "374136",
+    "es": "¡Ven a mi casa!",
+    "es_author": "IA (Claude)",
     "id": "s_6775261",
     "it": "Vieni da me!",
     "license": "CC BY 2.0 FR",
     "source_id": "6775261",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -46590,22 +46565,6 @@
   },
   {
     "alt_ia": [
-      "Io sono uguale."
-    ],
-    "audio": "d477975eafd3",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Yo soy igual.",
-    "es_author": "arh",
-    "es_source_id": "7745723",
-    "id": "s_7727077",
-    "it": "Io sono lo stesso.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "7727077",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
       "Voglio la stessa cosa."
     ],
     "audio": "6e231754f06f",
@@ -47082,19 +47041,6 @@
     "it": "Tuo padre è spagnolo?",
     "license": "CC BY 2.0 FR",
     "source_id": "7872410",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "83820ab7d40a",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "A mí no me engañan fácilmente.",
-    "es_author": "Seael",
-    "es_source_id": "10320773",
-    "id": "s_7885526",
-    "it": "Non sono facilmente ingannata.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "7885526",
     "translation_kind": "direct"
   },
   {
@@ -51358,6 +51304,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "9c8f0a811b30",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Anna tuvo que volver a casa.",
+    "es_author": "IA (Claude)",
+    "id": "a_0a95f2fc",
+    "it": "Anna è dovuta tornare a casa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quindi conosci Silvia?"
     ],
@@ -52525,6 +52483,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "ecc1780372c7",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Te espero delante de la estación.",
+    "es_author": "IA (Claude)",
+    "id": "a_4f1ff150",
+    "it": "Ti aspetto davanti alla stazione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8864e31a4625",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -52778,6 +52748,18 @@
     "es_author": "IA (Claude)",
     "id": "a_5f836863",
     "it": "Da Roma a Napoli ci vogliono due ore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "1af71675efea",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Tuvimos que irnos.",
+    "es_author": "IA (Claude)",
+    "id": "a_5ff84894",
+    "it": "Siamo dovuti andare via.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -53246,6 +53228,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8811e2df8dfe",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "El baño está al fondo del pasillo.",
+    "es_author": "IA (Claude)",
+    "id": "a_8028c096",
+    "it": "Il bagno è in fondo al corridoio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "79816d39ad05",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -53380,6 +53374,18 @@
     "es_author": "IA (Claude)",
     "id": "a_88bbc0e9",
     "it": "Sei sempre così curioso!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d01caf89fd46",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "El bar está enfrente del cine.",
+    "es_author": "IA (Claude)",
+    "id": "a_8aeafbb1",
+    "it": "Il bar è di fronte al cinema.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -53655,6 +53661,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "feb03ac13aa8",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "El banco está al lado del hospital.",
+    "es_author": "IA (Claude)",
+    "id": "a_9f494125",
+    "it": "La banca è accanto all'ospedale.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "a237adf4fd21",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -53777,6 +53795,18 @@
     "es_author": "IA (Claude)",
     "id": "a_af70e905",
     "it": "Ha chiesto un bicchiere d'acqua.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6261597dc434",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Hay una plaza al final de la calle.",
+    "es_author": "IA (Claude)",
+    "id": "a_b10eb048",
+    "it": "C'è una piazza in fondo alla strada.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -54281,6 +54311,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e90f5f25971e",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "El supermercado está enfrente de la escuela.",
+    "es_author": "IA (Claude)",
+    "id": "a_d6154241",
+    "it": "Il supermercato è di fronte alla scuola.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "32eb2e1da05d",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -54400,6 +54442,18 @@
     "es_author": "IA (Claude)",
     "id": "a_e15e82ac",
     "it": "Questo è il ristorante più caro della zona.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9fa5dc3f7837",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "La oficina está al fondo del pasillo, a la derecha.",
+    "es_author": "IA (Claude)",
+    "id": "a_e1699705",
+    "it": "L'ufficio è in fondo al corridoio, a destra.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -54567,6 +54621,18 @@
     "es_author": "IA (Claude)",
     "id": "a_eb1242ca",
     "it": "Non sono d'accordo con il capo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ba83b0ad03b1",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "La farmacia está al lado del banco.",
+    "es_author": "IA (Claude)",
+    "id": "a_eba05b15",
+    "it": "La farmacia è accanto alla banca.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -55602,22 +55668,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "10465223",
     "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "La sua vita è stata breve."
-    ],
-    "audio": "444f685e3cf5",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Su vida ha sido corta.",
-    "es_author": "saverius",
-    "es_source_id": "10803545",
-    "id": "s_10467445",
-    "it": "La sua vita è stata corta.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "10467445",
-    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -56800,25 +56850,12 @@
     "audio": "a7e8b9c7bc50",
     "author": "riccioberto",
     "cefr_estimate": "A2",
-    "es": "Toda su familia trabaja en una estancia.",
-    "es_author": "hayastan",
-    "es_source_id": "1116643",
+    "es": "Toda su familia trabaja en una granja.",
+    "es_author": "IA (Claude)",
     "id": "s_1115649",
     "it": "Tutta la sua famiglia lavora in una fattoria.",
     "license": "CC BY 2.0 FR",
     "source_id": "1115649",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "5e35c3829ede",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Generalmente está en casa por la noche.",
-    "es_author": "IA (Claude)",
-    "id": "s_1118042",
-    "it": "Generalmente è a casa alla sera.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1118042",
     "translation_kind": "llm"
   },
   {
@@ -57016,14 +57053,13 @@
     "audio": "abab8abe3598",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "He pedido prestado dos libros.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4549648",
+    "es": "Pedí prestados dos libros.",
+    "es_author": "IA (Claude)",
     "id": "s_1125652",
     "it": "Ho preso in prestito due libri.",
     "license": "CC BY 2.0 FR",
     "source_id": "1125652",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "740c8547b9b5",
@@ -58758,19 +58794,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1238378",
     "translation_kind": "llm"
-  },
-  {
-    "audio": "89f95b40b3d1",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Si necesitas algo dímelo.",
-    "es_author": "saverius",
-    "es_source_id": "11800896",
-    "id": "s_1238394",
-    "it": "Se hai bisogno di qualcosa, chiedimi.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1238394",
-    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -66872,22 +66895,6 @@
   },
   {
     "alt_ia": [
-      "Mi sono slogato il collo mentre dormivo.",
-      "Mi sono storto il collo mentre dormivo."
-    ],
-    "audio": "f2dae5d39f5f",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Me torcí el cuello mientras dormía.",
-    "es_author": "IA (Claude)",
-    "id": "s_2457609",
-    "it": "Mi sono slogata il collo mentre dormivo.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2457609",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Vive accanto a me."
     ],
     "audio": "2a589c055845",
@@ -67637,22 +67644,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "2556099",
     "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Avevo molta fame."
-    ],
-    "audio": "0dde13ab72da",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Yo tenía mucha hambre.",
-    "es_author": "saverius",
-    "es_source_id": "10802723",
-    "id": "s_2559312",
-    "it": "Io avevo così fame.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "2559312",
-    "translation_kind": "direct"
   },
   {
     "audio": "9246218ceb80",
@@ -69943,14 +69934,13 @@
     "audio": "2450f9363415",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Él tiene manchas rojas en todo el cuerpo.",
-    "es_author": "nancy",
-    "es_source_id": "1155721",
+    "es": "Él tiene puntos rojos en todo el cuerpo.",
+    "es_author": "IA (Claude)",
     "id": "s_3034529",
     "it": "Lui ha dei punti rossi su tutto il corpo.",
     "license": "CC BY 2.0 FR",
     "source_id": "3034529",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "22f973d60f65",
@@ -70399,7 +70389,7 @@
     "audio": "6213bc15ef9f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Logro venir a las tres.",
+    "es": "Puedo venir a las tres.",
     "es_author": "IA (Claude)",
     "id": "s_3154286",
     "it": "Riesco a venire alle tre.",
@@ -70661,14 +70651,13 @@
     "audio": "ba6643cab80e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¿Se adapta por completo a todas tus exigencias?",
-    "es_author": "Seael",
-    "es_source_id": "3674739",
+    "es": "¿Se adapta perfectamente a todas tus exigencias?",
+    "es_author": "IA (Claude)",
     "id": "s_3237328",
     "it": "Si adatta perfettamente a tutte le tue esigenze?",
     "license": "CC BY 2.0 FR",
     "source_id": "3237328",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "2081d120719a",
@@ -76582,14 +76571,13 @@
     "audio": "67b329e82fe3",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Danos un poco de espacio.",
-    "es_author": "uptonpark1973",
-    "es_source_id": "5740390",
+    "es": "Denos un poco de espacio.",
+    "es_author": "IA (Claude)",
     "id": "s_4275349",
     "it": "Ci dia un po' di spazio.",
     "license": "CC BY 2.0 FR",
     "source_id": "4275349",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt": [
@@ -78096,14 +78084,13 @@
     "audio": "3f1d83513839",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Estaba equivocado.",
-    "es_author": "Shishir",
-    "es_source_id": "473444",
+    "es": "Me equivoqué.",
+    "es_author": "IA (Claude)",
     "id": "s_475662",
     "it": "Mi sono sbagliato.",
     "license": "CC BY 2.0 FR",
     "source_id": "475662",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -80345,21 +80332,6 @@
     "it": "I miei capelli sono naturalmente ricci.",
     "license": "CC BY 2.0 FR",
     "source_id": "5533469",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Ha tempo fino alle due e mezza."
-    ],
-    "audio": "dbc7582de60d",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Ella tiene hasta las dos y media.",
-    "es_author": "IA (Claude)",
-    "id": "s_5533480",
-    "it": "Lei ha fino alle due e mezza.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "5533480",
     "translation_kind": "llm"
   },
   {
@@ -85223,22 +85195,6 @@
   },
   {
     "alt_ia": [
-      "Non costruirà cimiteri in Germania?"
-    ],
-    "audio": "16cf90cf4002",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "¿No va a construir cementerios en Alemania?",
-    "es_author": "saverius",
-    "es_source_id": "10799344",
-    "id": "s_7630523",
-    "it": "Non va a costruire cimiteri in Germania?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "7630523",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
       "Ci sono anche uffici al secondo piano.",
       "Al secondo piano ci sono anche degli uffici."
     ],
@@ -85786,19 +85742,6 @@
     "it": "Siamo andate al centro commerciale ieri.",
     "license": "CC BY 2.0 FR",
     "source_id": "7844546",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "c6f1ce087e78",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "A mí no me engañan fácilmente.",
-    "es_author": "Seael",
-    "es_source_id": "10320773",
-    "id": "s_7885528",
-    "it": "Io non sono facilmente ingannata.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "7885528",
     "translation_kind": "direct"
   },
   {

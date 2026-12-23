@@ -1,6 +1,16 @@
 [
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Mi sveglio alle sette.",
+    "wrong": "Mi sveglio a le sette."
+  },
+  {
+    "code": "ERR_TENERE_AVERE",
+    "correct": "Ho fame, quindi mangio.",
+    "wrong": "Tengo fame, quindi mangio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La gelateria è vicino alla piazza.",
     "wrong": "La gelateria è vicino a la piazza."
   },
@@ -8,6 +18,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La pasticceria apre alle otto.",
     "wrong": "La pasticceria apre a le otto."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Noi ci alziamo alle otto.",
+    "wrong": "Noi ci alziamo a le otto."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -283,11 +298,6 @@
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Mio figlio è più alto di me.",
     "wrong": "Mio figlio è più alto che me."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Normalmente è a casa alla sera.",
-    "wrong": "Normalmente è a casa a la sera."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -1088,21 +1098,6 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Devo andare al lavoro adesso.",
     "wrong": "Devo andare a il lavoro adesso."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Stai indossando le calze al contrario.",
-    "wrong": "Stai indossando le calze a il contrario."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Sta indossando le calze al contrario.",
-    "wrong": "Sta indossando le calze a il contrario."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "State indossando le calze al contrario.",
-    "wrong": "State indossando le calze a il contrario."
   },
   {
     "code": "ERR_PERSONAL_A",
@@ -2053,11 +2048,6 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "È nella mia tasca.",
     "wrong": "È in la mia tasca."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Quale è la temperatura del ghiaccio?",
-    "wrong": "Quale è la temperatura di il ghiaccio?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3306,6 +3296,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Ti aspetto davanti alla stazione.",
+    "wrong": "Ti aspetto davanti a la stazione."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Nel vecchio lavoro bisognava indossare la divisa.",
     "wrong": "In il vecchio lavoro bisognava indossare la divisa."
   },
@@ -3401,6 +3396,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Il bagno è in fondo al corridoio.",
+    "wrong": "Il bagno è in fondo a il corridoio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Secondo me il treno è più comodo dell'aereo.",
     "wrong": "Secondo me il treno è più comodo di l'aereo."
   },
@@ -3413,6 +3413,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Adesso aspetto Sara davanti alla stazione.",
     "wrong": "Adesso aspetto Sara davanti a la stazione."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Il bar è di fronte al cinema.",
+    "wrong": "Il bar è di fronte a il cinema."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3475,9 +3480,24 @@
     "wrong": "Hai di la frutta? Sì, ne ho tanta."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La banca è accanto all'ospedale.",
+    "wrong": "La banca è accanto a l'ospedale."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Quando vedrai la mia città, ti piacerà.",
     "wrong": "Quando vedrai mia città, ti piacerà."
+  },
+  {
+    "code": "ERR_CE_AGREEMENT",
+    "correct": "C'è una piazza in fondo alla strada.",
+    "wrong": "Ci sono una piazza in fondo alla strada."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "C'è una piazza in fondo alla strada.",
+    "wrong": "C'è una piazza in fondo a la strada."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3530,6 +3550,11 @@
     "wrong": "Non ho risposto a la sua email."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Il supermercato è di fronte alla scuola.",
+    "wrong": "Il supermercato è di fronte a la scuola."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Quando vedrò Marta, le darò il tuo regalo.",
     "wrong": "Quando vedrò Marta, le darò tuo regalo."
@@ -3545,6 +3570,11 @@
     "wrong": "Questo è il ristorante più caro di la zona."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "L'ufficio è in fondo al corridoio, a destra.",
+    "wrong": "L'ufficio è in fondo a il corridoio, a destra."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Il mio ragazzo è molto geloso.",
     "wrong": "Mio ragazzo è molto geloso."
@@ -3553,6 +3583,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Adesso cerco Valentina, ma non risponde.",
     "wrong": "Adesso cerco a Valentina, ma non risponde."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "La farmacia è accanto alla banca.",
+    "wrong": "La farmacia è accanto a la banca."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3658,11 +3693,6 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Metta quei cuscini sul divano.",
     "wrong": "Metta quei cuscini su il divano."
-  },
-  {
-    "code": "ERR_POSSESSIVE_ARTICLE",
-    "correct": "La sua vita è stata corta.",
-    "wrong": "Sua vita è stata corta."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3803,11 +3833,6 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Ho incontrato Tom mentre andavo a scuola.",
     "wrong": "Ho incontrato a Tom mentre andavo a scuola."
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Generalmente è a casa alla sera.",
-    "wrong": "Generalmente è a casa a la sera."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6080,11 +6105,6 @@
     "wrong": "Miei capelli sono naturalmente ricci."
   },
   {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Lei ha fino alle due e mezza.",
-    "wrong": "Lei ha fino a le due e mezza."
-  },
-  {
     "code": "ERR_PERSONAL_A",
     "correct": "Jean ama Maria.",
     "wrong": "Jean ama a Maria."
@@ -6578,11 +6598,6 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Lei ama Tom più di me.",
     "wrong": "Lei ama a Tom più di me."
-  },
-  {
-    "code": "ERR_PREP_PLACE",
-    "correct": "Non va a costruire cimiteri in Germania?",
-    "wrong": "Non va a costruire cimiteri a Germania?"
   },
   {
     "code": "ERR_AUX_ESSERE",

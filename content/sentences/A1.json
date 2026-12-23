@@ -3,6 +3,116 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_RIFLESSIVO_PRONOME"
+    ],
+    "es": "Me despierto a las siete.",
+    "es_author": "IA (Claude)",
+    "id": "a_0020d23f",
+    "it": "Mi sveglio alle sette.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_RIFLESSIVO_PRONOME": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CONNETTIVI"
+    ],
+    "es": "Anna también baila.",
+    "es_author": "IA (Claude)",
+    "id": "a_0330c40f",
+    "it": "Anche Anna balla.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CONNETTIVI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTICIPIO_ES"
+    ],
+    "es": "Recibí un mensaje.",
+    "es_author": "IA (Claude)",
+    "id": "a_132caea8",
+    "it": "Ho ricevuto un messaggio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PARTICIPIO_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_RIFLESSIVO_PRONOME"
+    ],
+    "es": "Los niños se lavan los dientes.",
+    "es_author": "IA (Claude)",
+    "id": "a_134879aa",
+    "it": "I bambini si lavano i denti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_RIFLESSIVO_PRONOME": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTICIPIO_ES"
+    ],
+    "es": "Ya terminamos la clase.",
+    "es_author": "IA (Claude)",
+    "id": "a_1685ccf4",
+    "it": "Abbiamo finito la lezione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PARTICIPIO_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "En la pescadería el pescado es fresco.",
@@ -135,6 +245,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTICIPIO_ES"
+    ],
+    "es": "Vendió el auto.",
+    "es_author": "IA (Claude)",
+    "id": "a_6e3fe72a",
+    "it": "Ha venduto la macchina.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PARTICIPIO_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CONNETTIVI"
+    ],
+    "es": "Tengo hambre, así que como.",
+    "es_author": "IA (Claude)",
+    "id": "a_a43d5594",
+    "it": "Ho fame, quindi mangio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CONNETTIVI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "La carnicería está cerrada los lunes.",
@@ -179,6 +333,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_RIFLESSIVO_PRONOME"
+    ],
+    "es": "¿Ustedes se despiertan temprano?",
+    "es_author": "IA (Claude)",
+    "id": "a_b0d8cddd",
+    "it": "Vi svegliate presto?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_RIFLESSIVO_PRONOME": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "Compro un pastel en la pastelería.",
@@ -194,6 +370,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PARTICIPIO_ES"
+    ],
+    "es": "Dormí bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_b7483db1",
+    "it": "Ho dormito bene.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PARTICIPIO_ES": "loop"
     },
     "translation_kind": "llm"
   },
@@ -311,6 +509,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_RIFLESSIVO_PRONOME"
+    ],
+    "es": "Nos lavamos las manos.",
+    "es_author": "IA (Claude)",
+    "id": "a_e00444bf",
+    "it": "Ci laviamo le mani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_RIFLESSIVO_PRONOME": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "Llevo la ropa a la lavandería.",
@@ -326,6 +546,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_RIFLESSIVO_PRONOME"
+    ],
+    "es": "Nosotros nos levantamos a las ocho.",
+    "es_author": "IA (Claude)",
+    "id": "a_e996db4b",
+    "it": "Noi ci alziamo alle otto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_RIFLESSIVO_PRONOME": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5752,29 +5994,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_AVVERBI_MENTE"
-    ],
-    "es": "Normalmente está en casa por la noche.",
-    "es_author": "IA (Claude)",
-    "id": "s_1118046",
-    "it": "Normalmente è a casa alla sera.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1118046",
-    "tag_rules": {
-      "ERR_AVVERBI_MENTE": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_BAR"
     ],
     "es": "Le gusta el té.",
@@ -9737,29 +9956,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_SERVIZI"
-    ],
-    "es": "Esto es un buzón.",
-    "es_author": "IA (Claude)",
-    "id": "s_12265801",
-    "it": "Questa è una casella di posta.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "12265801",
-    "tag_rules": {
-      "ERR_VOC_SERVIZI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_AVVERBI"
     ],
     "es": "Ellos nunca se rinden.",
@@ -10683,20 +10879,21 @@
     "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
-    "es": "La Semana Santa está a la vuelta de la esquina.",
-    "es_author": "carlosalberto",
-    "es_source_id": "12531925",
+    "es": "La Pascua está a la vuelta de la esquina.",
+    "es_author": "IA (Claude)",
     "id": "s_12531932",
     "it": "La Pasqua è alle porte.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "12531932",
     "tag_rules": {
       "ERR_PREP_ARTICLE_CONTRACTION": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "LucyDee",
@@ -14244,20 +14441,21 @@
     "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
-    "es": "A menudo voy al parque.",
-    "es_author": "UccelloRosso",
-    "es_source_id": "13232540",
+    "es": "Normalmente voy al parque.",
+    "es_author": "IA (Claude)",
     "id": "s_13186007",
     "it": "Di solito vado al parco.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "13186007",
     "tag_rules": {
       "ERR_PREP_ARTICLE_CONTRACTION": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Tzung_hsien_Chen",
@@ -26256,75 +26454,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_FALSI_CASA"
-    ],
-    "es": "Te estás poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069201",
-    "it": "Stai indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2069201",
-    "tag_rules": {
-      "ERR_VOC_FALSI_CASA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_FALSI_CASA"
-    ],
-    "es": "Se está poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069202",
-    "it": "Sta indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2069202",
-    "tag_rules": {
-      "ERR_VOC_FALSI_CASA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_FALSI_CASA"
-    ],
-    "es": "Se están poniendo las medias al revés.",
-    "es_author": "IA (Claude)",
-    "id": "s_2069203",
-    "it": "State indossando le calze al contrario.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2069203",
-    "tag_rules": {
-      "ERR_VOC_FALSI_CASA": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Tamy",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -32886,13 +33015,13 @@
     "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
-    "es": "¡Todo el mundo, escuchad!",
-    "es_author": "teskmon",
-    "es_source_id": "2620471",
+    "es": "¡Escuchen todos!",
+    "es_author": "IA (Claude)",
     "id": "s_2620476",
     "it": "Ascoltate tutti!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -32901,7 +33030,7 @@
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -35805,28 +35934,6 @@
       "ERR_VOC_IGIENE": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CLIMA"
-    ],
-    "es": "Hoy no hace frío.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1923239",
-    "id": "s_2825371",
-    "it": "Non c'è freddo oggi.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2825371",
-    "tag_rules": {
-      "ERR_VOC_CLIMA": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -58130,28 +58237,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "shoras",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_INTERROG"
-    ],
-    "es": "¿Cuál es la temperatura del hielo?",
-    "es_author": "hayastan",
-    "es_source_id": "1396133",
-    "id": "s_414476",
-    "it": "Quale è la temperatura del ghiaccio?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "414476",
-    "tag_rules": {
-      "ERR_VOC_INTERROG": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -60572,29 +60657,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "¿Hola? ¿Hay alguien?",
-    "es_author": "IA (Claude)",
-    "id": "s_4387187",
-    "it": "Salve? C'è nessuno?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4387187",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_ASTRATTI"
     ],
     "es": "Mi vida es aburrida.",
@@ -61454,13 +61516,13 @@
     "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
-    "es": "¡Llama a la policía!",
-    "es_author": "Shishir",
-    "es_source_id": "2884",
+    "es": "¡Llamen a la policía!",
+    "es_author": "IA (Claude)",
     "id": "s_4454",
     "it": "Chiamate la polizia!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -61469,7 +61531,7 @@
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -62419,29 +62481,6 @@
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CONNETTIVI"
-    ],
-    "es": "Tom también baila.",
-    "es_author": "IA (Claude)",
-    "id": "s_4511706",
-    "it": "Tom balla anche.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4511706",
-    "tag_rules": {
-      "ERR_VOC_CONNETTIVI": "capsule_calque"
-    },
-    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -64826,30 +64865,6 @@
     "source_id": "475361",
     "tag_rules": {
       "ERR_VOC_DIREZIONI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Pharamp",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CIBO"
-    ],
-    "es": "El café me mantiene despierta.",
-    "es_author": "Shishir",
-    "es_source_id": "475522",
-    "id": "s_475622",
-    "it": "Il caffè mi mantiene sveglia.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "475622",
-    "tag_rules": {
-      "ERR_VOC_CIBO": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -77578,13 +77593,13 @@
     "error_codes": [
       "ERR_VOC_PREPOSIZIONI"
     ],
-    "es": "Ven aquí.",
-    "es_author": "Liface",
-    "es_source_id": "374136",
+    "es": "¡Ven a mi casa!",
+    "es_author": "IA (Claude)",
     "id": "s_6775261",
     "it": "Vieni da me!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -77593,7 +77608,7 @@
     "tag_rules": {
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "rado",
@@ -82249,30 +82264,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_ESSERE_AVERE"
-    ],
-    "es": "Yo soy igual.",
-    "es_author": "arh",
-    "es_source_id": "7745723",
-    "id": "s_7727077",
-    "it": "Io sono lo stesso.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7727077",
-    "tag_rules": {
-      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
     "es": "Quiero lo mismo.",
@@ -83036,30 +83027,6 @@
     "source_id": "788105",
     "tag_rules": {},
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_AVVERBI_MENTE"
-    ],
-    "es": "A mí no me engañan fácilmente.",
-    "es_author": "Seael",
-    "es_source_id": "10320773",
-    "id": "s_7885526",
-    "it": "Non sono facilmente ingannata.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7885526",
-    "tag_rules": {
-      "ERR_AVVERBI_MENTE": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",

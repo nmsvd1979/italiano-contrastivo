@@ -1,0 +1,214 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "escritas por la IA y revisadas por otro auditor de IA; no es revisión de un hablante nativo",
+ "nuevas": [
+  {
+   "it": "Mi sveglio alle sette.",
+   "es": "Me despierto a las siete.",
+   "codigo": "ERR_RIFLESSIVO_PRONOME",
+   "nivel": "A1"
+  },
+  {
+   "it": "Noi ci alziamo alle otto.",
+   "es": "Nosotros nos levantamos a las ocho.",
+   "codigo": "ERR_RIFLESSIVO_PRONOME",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ci laviamo le mani.",
+   "es": "Nos lavamos las manos.",
+   "codigo": "ERR_RIFLESSIVO_PRONOME",
+   "nivel": "A1"
+  },
+  {
+   "it": "Vi svegliate presto?",
+   "es": "¿Ustedes se despiertan temprano?",
+   "codigo": "ERR_RIFLESSIVO_PRONOME",
+   "nivel": "A1"
+  },
+  {
+   "it": "I bambini si lavano i denti.",
+   "es": "Los niños se lavan los dientes.",
+   "codigo": "ERR_RIFLESSIVO_PRONOME",
+   "nivel": "A1"
+  },
+  {
+   "it": "La farmacia è accanto alla banca.",
+   "es": "La farmacia está al lado del banco.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "Il bar è di fronte al cinema.",
+   "es": "El bar está enfrente del cine.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "Il bagno è in fondo al corridoio.",
+   "es": "El baño está al fondo del pasillo.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "C'è una piazza in fondo alla strada.",
+   "es": "Hay una plaza al final de la calle.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "Ti aspetto davanti alla stazione.",
+   "es": "Te espero delante de la estación.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "Il supermercato è di fronte alla scuola.",
+   "es": "El supermercado está enfrente de la escuela.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "L'ufficio è in fondo al corridoio, a destra.",
+   "es": "La oficina está al fondo del pasillo, a la derecha.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "La banca è accanto all'ospedale.",
+   "es": "El banco está al lado del hospital.",
+   "codigo": "ERR_SPAZIO_PREP",
+   "nivel": "A2"
+  },
+  {
+   "it": "Ho dormito bene.",
+   "es": "Dormí bien.",
+   "codigo": "ERR_PARTICIPIO_ES",
+   "nivel": "A1"
+  },
+  {
+   "it": "Abbiamo finito la lezione.",
+   "es": "Ya terminamos la clase.",
+   "codigo": "ERR_PARTICIPIO_ES",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ha venduto la macchina.",
+   "es": "Vendió el auto.",
+   "codigo": "ERR_PARTICIPIO_ES",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ho ricevuto un messaggio.",
+   "es": "Recibí un mensaje.",
+   "codigo": "ERR_PARTICIPIO_ES",
+   "nivel": "A1"
+  },
+  {
+   "it": "Siamo dovuti andare via.",
+   "es": "Tuvimos que irnos.",
+   "codigo": "ERR_DOVERE_PASSATO",
+   "nivel": "A2"
+  },
+  {
+   "it": "Anna è dovuta tornare a casa.",
+   "es": "Anna tuvo que volver a casa.",
+   "codigo": "ERR_DOVERE_PASSATO",
+   "nivel": "A2"
+  },
+  {
+   "it": "Anche Anna balla.",
+   "es": "Anna también baila.",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ho fame, quindi mangio.",
+   "es": "Tengo hambre, así que como.",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "nivel": "A1"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_4387187",
+   "nota": "«Salve? C'è nessuno?» suena raro como llamada; era la primera frase del curso"
+  },
+  {
+   "id": "s_1118046",
+   "nota": "«alla sera» regional; lo normal es «la sera»"
+  },
+  {
+   "id": "s_1118042",
+   "nota": "«alla sera» regional"
+  },
+  {
+   "id": "s_12265801",
+   "nota": "casella di posta no es el buzón de la calle"
+  },
+  {
+   "id": "s_2069201",
+   "nota": "indossare es llevar puesto, no ponerse"
+  },
+  {
+   "id": "s_2069202",
+   "nota": "ídem"
+  },
+  {
+   "id": "s_2069203",
+   "nota": "ídem"
+  },
+  {
+   "id": "s_2825371",
+   "nota": "«Non c'è freddo» no es natural"
+  },
+  {
+   "id": "s_414476",
+   "nota": "lo normal es «Qual è»"
+  },
+  {
+   "id": "s_4511706",
+   "nota": "lo natural es «Anche Tom balla»"
+  },
+  {
+   "id": "s_475622",
+   "nota": "lo natural es «mi tiene sveglia»"
+  },
+  {
+   "id": "s_7727077",
+   "nota": "«Io sono lo stesso» no se entiende"
+  },
+  {
+   "id": "s_7885526",
+   "nota": "calco del inglés"
+  },
+  {
+   "id": "s_7885528",
+   "nota": "calco del inglés"
+  },
+  {
+   "id": "s_10467445",
+   "nota": "lo natural es «breve»"
+  },
+  {
+   "id": "s_2457609",
+   "nota": "slogarsi il collo es dislocarse"
+  },
+  {
+   "id": "s_2559312",
+   "nota": "«così fame» coloquial"
+  },
+  {
+   "id": "s_1238394",
+   "nota": "lo natural es «chiedi pure»"
+  },
+  {
+   "id": "s_7630523",
+   "nota": "refuerza el calco «andare a» = futuro"
+  },
+  {
+   "id": "s_5533480",
+   "nota": "lo natural es «ha tempo fino alle»"
+  }
+ ]
+}

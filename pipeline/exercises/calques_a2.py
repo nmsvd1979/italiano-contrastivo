@@ -471,12 +471,13 @@ def sapere_conoscere(it: str):
 
 
 # ── ERR_SPAZIO_PREP ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-_SPAZIO = re.compile(r"\b(?:di fronte|accanto|in fondo|davanti|di fianco|in mezzo|intorno|attorno|dirimpetto) (a)\b", re.I)
+_A_ART = {"a": "di", "al": "del", "allo": "dello", "alla": "della", "all'": "dell'", "ai": "dei", "agli": "degli", "alle": "delle"}
+_SPAZIO = re.compile(r"\b(?:di fronte|accanto|in fondo|davanti|di fianco|in mezzo|intorno|attorno|dirimpetto) (all'|(?:allo|alla|alle|agli|al|ai|a)\b)", re.I)
 
 
 def spazio_prep(it: str):
     m = _only(_SPAZIO, it)
-    return m and _mk("ERR_SPAZIO_PREP", m, 1, "di", "l1_calque")
+    return m and _mk("ERR_SPAZIO_PREP", m, 1, _A_ART[m.group(1).lower()], "l1_calque")
 
 
 # ── ERR_DATE_ORARI ───────────────────────────────────────────────────────────────────────────────────────────────────────────

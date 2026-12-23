@@ -21,9 +21,12 @@ OUT = CONTENT / "new_words.json"
 CONTENT_POS = {"NOUN", "ADJ", "ADV", "VERB"}
 INFINITIVE = re.compile(r"(are|ere|ire|rre|rsi)$")
 MAX_PER_SENTENCE = 4
-# La práctica no muestra todas las frases de una unidad: la primera tanda trae entre 13 y 30 ejercicios, uno por frase. Se cuentan como vistas
-# solo las primeras (sin las de Descubre, que van al final, ni la reserva, que la app aparta al cargar). La segunda tanda no se cuenta.
-PRACTICE_SHOWN = 18
+# La práctica no muestra todas las frases de una unidad: la lección trae 12 ejercicios, uno por frase, y 3 dictados (web/src/state/steps.ts). Se
+# cuentan como vistas solo esas (sin las de Descubre, que van al final, ni la reserva, que la app aparta al cargar). La práctica extra no se cuenta.
+# Hasta la ronda 1 del loop se contaban 18 y toda la escucha: la prueba de la primera lección pedía «parla» sin haberlo enseñado ni explicado.
+PRACTICE_SHOWN, DICTATIONS_SHOWN = 12, 3
+# Hasta esta unidad no se ha enseñado a conjugar: la ayuda da la forma que va en la frase («chiami»), no el infinitivo.
+VERBS_TAUGHT_AT = "u15"
 RESERVE_SIZE, RESERVE_MAX_WORDS = 5, 9   # iguales a web/src/content/load.ts
 LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 GLOSSES_FILE = ROOT / "content" / "glosas_ayuda.json"
@@ -54,7 +57,7 @@ def shown_in_practice(unit: dict, kept: set[str]) -> list[str]:
     return [i for i in unit["parts"].get("practica", []) if i not in seen and i not in kept][:PRACTICE_SHOWN]
 
 
-def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None) -> dict[str, list[list]]:
+def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None, missing: list | None = None) -> dict[str, list[list]]:
     extra = extra or {}
     by_id = {s["id"]: s for s in sentences}
     used = [i for u in course["units"] for part in u["parts"].values() for i in part]
@@ -82,13 +85,15 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
     known: set[str] = set()
     met: set[str] = set()   # todo lo que ya se vio escrito, incluidas las palabras cortas
     out: dict[str, list[list]] = {}
+    conjugates = False
     for u in ordered_units(course):
         parts = u["parts"]
+        conjugates = conjugates or u["id"] == VERBS_TAUGHT_AT
         taught = {w["form"].lower() for w in u.get("words", [])}
         taught |= {t.lemma_.lower() for w in u.get("words", []) for t in nlp(w["form"])}
         base = known | taught | {k for sid in parts.get("descubre", []) for k in keys(sid)}
         kept = reserve(u, by_id) if all("it" in by_id[i] for i in parts.get("practica", [])) else set()
-        shown = shown_in_practice(u, kept) + parts.get("escucha", [])
+        shown = shown_in_practice(u, kept) + parts.get("escucha", [])[:DICTATIONS_SHOWN]
         practised = base | {k for sid in shown for k in keys(sid)}
         met |= taught | {k for sid in parts.get("descubre", []) + shown for k in every(sid)}
         for part in ("practica", "escucha", "prueba"):
@@ -105,19 +110,29 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                     if pos == "VERB":
                         if not INFINITIVE.search(lemma) or lemma not in real:
                             continue
-                        word = lemma
+                        word = lemma if conjugates or not asked else form
                     else:
                         word = form if form in glosses or lemma not in glosses else lemma   # «signora», no «signore»
                     if word in listed:
                         continue
                     listed |= {word, form}
-                    new.append([word, glosses.get(word) or (None if pos == "VERB" else glosses.get(form)) or extra.get(word) or extra.get(form)])
+                    gloss = glosses.get(word) or (None if pos == "VERB" else glosses.get(form)) or extra.get(word) or extra.get(form)
+                    if gloss is None and pos == "VERB" and word == form and (base_gloss := glosses.get(lemma) or extra.get(lemma)):
+                        gloss = f"de {lemma}: {base_gloss}"
+                    new.append([word, gloss])
                 # Lo que el filtro de arriba no mira: palabras cortas o de función nunca vistas y formas que spaCy lematiza mal, si hay glosa.
                 for t in docs[sid] if asked else []:
                     form = t.text.lower()
-                    if t.is_alpha and form not in listed and form not in aim and form not in met and t.lemma_.lower() not in met and form in extra:
+                    if t.is_alpha and form not in listed and form not in aim and form not in met and (not conjugates or t.lemma_.lower() not in met):
+                        gloss = extra.get(form) or glosses.get(form)
+                        if gloss is None:
+                            if missing is not None and t.pos_ != "PROPN":
+                                missing.append((u["id"], form, by_id[sid]["it"], by_id[sid].get("es", "")))
+                            continue
+                        if gloss == form and len(form) < 4:   # «no» = «no»: no ayuda
+                            continue
                         listed.add(form)
-                        new.append([form, extra[form]])
+                        new.append([form, gloss])
                 out[sid] = new[:MAX_PER_SENTENCE]
         known = practised | {k for sid in parts.get("prueba", []) for k in keys(sid)}
         met |= {k for sid in parts.get("prueba", []) for k in every(sid)}
@@ -145,7 +160,8 @@ def main() -> None:
     from pipeline.nlp import get_nlp
     course = json.loads((CONTENT / "course.json").read_text(encoding="utf8"))
     sentences = json.loads((CONTENT / "sentences.json").read_text(encoding="utf8"))
-    out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in json.loads(GLOSSES_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")})
+    missing: list[tuple[str, str, str, str]] = []
+    out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in json.loads(GLOSSES_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}, missing)
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf8")
     if "--medir" in sys.argv:
         for level in ("A1", "A2"):
@@ -154,6 +170,14 @@ def main() -> None:
             no_gloss = [i for i in with_new if any(g is None for _, g in out[i])]
             print(f"{level}: {len(test)} oraciones de prueba; {len(with_new)} ({len(with_new) * 100 // max(1, len(test))} %) traen palabras no enseñadas; "
                   f"{len(no_gloss)} ({len(no_gloss) * 100 // max(1, len(test))} %) con alguna sin glosa")
+    if "--faltan" in sys.argv:
+        for uid, form, it, es in missing:
+            print(f"{uid}\t{form}\t{it}\t{es}")
+        for sid, words in out.items():
+            for w, g in words:
+                if g is None:
+                    s = next(x for x in sentences if x["id"] == sid)
+                    print(f"?\t{w}\t{s['it']}\t{s['es']}")
     print(f"  palabras nuevas: {len(out)} oraciones con ayuda → {OUT.relative_to(ROOT)}")
 
 

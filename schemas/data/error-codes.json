@@ -319,7 +319,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani.",
+    "explanation_es": "Los pronombres de objeto directo (lo, la, li, le) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani.",
     "example_wrong": "Gli vedo ogni giorno",
     "example_right": "Lo vedo ogni giorno",
     "detectors": [
@@ -697,7 +697,7 @@
     "category": "GENDER_NUMBER_AGREEMENT",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Elección il / lo / l': il studente, il stesso Dante e il amore son errores frecuentes de hispanohablantes.",
+    "explanation_es": "El artículo masculino depende de cómo empieza la palabra que sigue: il libro; lo ante z, gn, ps y s + consonante (lo studente, lo zio); l' ante vocal (l'amore). En plural: i libri, gli studenti, gli amici.",
     "example_wrong": "il studente",
     "example_right": "lo studente",
     "detectors": [

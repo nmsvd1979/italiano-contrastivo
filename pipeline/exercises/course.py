@@ -121,6 +121,38 @@ def test_rank(s: dict, level: str) -> int | None:
     return {"A1": 0, "A2": 1}.get(s.get("cefr_estimate", "A1"))
 
 
+def _target_form(code: str, s: dict) -> str:
+    """Lo que la lección enseña dentro de la frase («ci», «chiuso», «accanto a»), en minúsculas."""
+    c = find_calque(code, s["it"])
+    if not c:
+        return ""
+    if code == "ERR_SPAZIO_PREP":   # lo marcado es solo «a»; lo que varía es la expresión: accanto, di fronte, in fondo…
+        return " ".join(s["it"][:c.start].split()[-1:]).lower() + " " + s["it"][c.start:c.end].lower()
+    return s["it"][c.start:c.end].lower().strip()
+
+
+_SUBJECT = re.compile(r"\b(?:io|tu|lui|lei|noi|voi|loro)\b ?", re.I)
+
+
+def same_sentence(it: str) -> str:
+    """La frase sin sujeto, signos ni mayúsculas, para reconocer dos que son la misma."""
+    return " ".join(re.findall(r"\w+", _SUBJECT.sub("", it).lower()))
+
+
+PRACTICE_POOL_MIN = 25   # frases que la práctica de una lección debe tener para dos tandas y la reserva
+
+
+def spread_forms(items: list[dict], code: str) -> list[dict]:
+    """Reordena sin quitar nada: da vueltas por las formas que enseña la lección, y en cada vuelta toma la frase más fácil de cada una. Con el
+    orden por dificultad, «participios irregulares» mostraba cuatro veces «chiesto» y la rutina casi no traía «ci» ni «vi», aunque la prueba los
+    pedía (docs/loop/ronda-00-profesor.md, C2)."""
+    groups: dict[str, list[dict]] = {}
+    for s in items:
+        groups.setdefault(_target_form(code, s), []).append(s)
+    order = sorted(groups.values(), key=len, reverse=True)   # las formas más frecuentes primero: si hay más formas que ejercicios, que falten las raras
+    return [g[k] for k in range(max(map(len, order), default=0)) for g in order if k < len(g)]
+
+
 def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset()) -> dict:
     """`usable` viene de la más fácil a la más difícil. «Descubre» = las más fáciles; la prueba (reservada) se reparte
     de forma pareja por todo el resto (solo entre las aptas para prueba), para medir la dificultad real de la unidad y no solo su extremo más duro."""
@@ -136,6 +168,14 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
             picked |= {eligible[int(step * k + step / 2)] for k in range(want)}
     test = [s for i, s in enumerate(rest) if i in picked]
     pool = usable[:DISCOVER_SIZE] + [s for i, s in enumerate(rest) if i not in picked]
+    # «Mi sveglio alle sei» y «Io mi sveglio alle sei» son la misma frase: si una está en la prueba, la otra no se practica (la prueba dice que son nuevas).
+    asked = {same_sentence(s["it"]) for s in test}
+    unseen = [s for s in pool if same_sentence(s["it"]) not in asked]
+    repeats = [s for s in pool if same_sentence(s["it"]) in asked][: max(0, PRACTICE_POOL_MIN - len(unseen))]   # solo si faltan frases, y al final
+    pool = unseen
+    ready = spread_forms([s for s in pool if s["id"] not in late and (test_rank(s, level) or 0) == 0], codes[0])
+    first = {s["id"] for s in ready}
+    pool = ready + spread_forms([s for s in pool if s["id"] not in first and s["id"] not in late], codes[0]) + [s for s in pool if s["id"] in late] + repeats
     step = max(1, len(pool) // LISTEN_SIZE)
     listen = [pool[i] for i in range(0, len(pool), step)][:LISTEN_SIZE]
     return {

@@ -179,6 +179,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Anna tuvo que volver a casa.",
+    "es_author": "IA (Claude)",
+    "id": "a_0a95f2fc",
+    "it": "Anna è dovuta tornare a casa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "Entonces, ¿conoces a Silvia?",
@@ -1983,6 +2005,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "Te espero delante de la estación.",
+    "es_author": "IA (Claude)",
+    "id": "a_4f1ff150",
+    "it": "Ti aspetto davanti alla stazione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_BISOGNA"
     ],
     "es": "En el trabajo anterior había que usar uniforme.",
@@ -2372,6 +2416,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tuvimos que irnos.",
+    "es_author": "IA (Claude)",
+    "id": "a_5ff84894",
+    "it": "Siamo dovuti andare via.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -3105,6 +3171,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "El baño está al fondo del pasillo.",
+    "es_author": "IA (Claude)",
+    "id": "a_8028c096",
+    "it": "Il bagno è in fondo al corridoio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando le escribas a Giulia, salúdala de mi parte.",
@@ -3318,6 +3406,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "El bar está enfrente del cine.",
+    "es_author": "IA (Claude)",
+    "id": "a_8aeafbb1",
+    "it": "Il bar è di fronte al cinema.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
     },
     "translation_kind": "llm"
   },
@@ -3743,6 +3853,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "El banco está al lado del hospital.",
+    "es_author": "IA (Claude)",
+    "id": "a_9f494125",
+    "it": "La banca è accanto all'ospedale.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_BISOGNA"
     ],
     "es": "Hay que lavarse las manos antes de comer.",
@@ -3934,6 +4066,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "Hay una plaza al final de la calle.",
+    "es_author": "IA (Claude)",
+    "id": "a_b10eb048",
+    "it": "C'è una piazza in fondo alla strada.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4711,6 +4865,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "El supermercado está enfrente de la escuela.",
+    "es_author": "IA (Claude)",
+    "id": "a_d6154241",
+    "it": "Il supermercato è di fronte alla scuola.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_CARATTERE"
     ],
     "es": "Quiero un amigo sincero.",
@@ -4902,6 +5078,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "La oficina está al fondo del pasillo, a la derecha.",
+    "es_author": "IA (Claude)",
+    "id": "a_e1699705",
+    "it": "L'ufficio è in fondo al corridoio, a destra.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5166,6 +5364,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "La farmacia está al lado del banco.",
+    "es_author": "IA (Claude)",
+    "id": "a_eba05b15",
+    "it": "La farmacia è accanto alla banca.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "loop"
     },
     "translation_kind": "llm"
   },
@@ -6976,28 +7196,6 @@
       "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_PP_AUSILIARE"
-    ],
-    "es": "Su vida ha sido corta.",
-    "es_author": "saverius",
-    "es_source_id": "10803545",
-    "id": "s_10467445",
-    "it": "La sua vita è stata corta.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "10467445",
-    "tag_rules": {
-      "ERR_PP_AUSILIARE": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -9064,41 +9262,19 @@
     "error_codes": [
       "ERR_VOC_FALSI_CITTA"
     ],
-    "es": "Toda su familia trabaja en una estancia.",
-    "es_author": "hayastan",
-    "es_source_id": "1116643",
+    "es": "Toda su familia trabaja en una granja.",
+    "es_author": "IA (Claude)",
     "id": "s_1115649",
     "it": "Tutta la sua famiglia lavora in una fattoria.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1115649",
-    "tag_rules": {
-      "ERR_VOC_FALSI_CITTA": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_AVVERBI_MENTE"
-    ],
-    "es": "Generalmente está en casa por la noche.",
-    "es_author": "IA (Claude)",
-    "id": "s_1118042",
-    "it": "Generalmente è a casa alla sera.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
       "llm"
     ],
     "review_status": "validated",
     "source": "tatoeba",
-    "source_id": "1118042",
+    "source_id": "1115649",
     "tag_rules": {
-      "ERR_AVVERBI_MENTE": "capsule_calque"
+      "ERR_VOC_FALSI_CITTA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -9429,20 +9605,21 @@
     "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
-    "es": "He pedido prestado dos libros.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4549648",
+    "es": "Pedí prestados dos libros.",
+    "es_author": "IA (Claude)",
     "id": "s_1125652",
     "it": "Ho preso in prestito due libri.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1125652",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -12401,30 +12578,6 @@
       "ERR_SPAZIO_PREP": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_SE_SI"
-    ],
-    "es": "Si necesitas algo dímelo.",
-    "es_author": "saverius",
-    "es_source_id": "11800896",
-    "id": "s_1238394",
-    "it": "Se hai bisogno di qualcosa, chiedimi.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1238394",
-    "tag_rules": {
-      "ERR_SE_SI": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -26496,29 +26649,6 @@
   },
   {
     "author": "Guybrush88",
-    "cefr_confidence": 0.9,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_PP_VS_IMPERFETTO"
-    ],
-    "es": "Me torcí el cuello mientras dormía.",
-    "es_author": "IA (Claude)",
-    "id": "s_2457609",
-    "it": "Mi sono slogata il collo mentre dormivo.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2457609",
-    "tag_rules": {
-      "ERR_PP_VS_IMPERFETTO": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -27801,28 +27931,6 @@
       "ERR_POSSESSIVE_ARTICLE": "possessivo_con_articolo"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.6,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_IMPERFETTO_FORMA"
-    ],
-    "es": "Yo tenía mucha hambre.",
-    "es_author": "saverius",
-    "es_source_id": "10802723",
-    "id": "s_2559312",
-    "it": "Io avevo così fame.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "2559312",
-    "tag_rules": {
-      "ERR_IMPERFETTO_FORMA": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -31905,20 +32013,21 @@
     "error_codes": [
       "ERR_PARTITIVO"
     ],
-    "es": "Él tiene manchas rojas en todo el cuerpo.",
-    "es_author": "nancy",
-    "es_source_id": "1155721",
+    "es": "Él tiene puntos rojos en todo el cuerpo.",
+    "es_author": "IA (Claude)",
     "id": "s_3034529",
     "it": "Lui ha dei punti rossi su tutto il corpo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3034529",
     "tag_rules": {
       "ERR_PARTITIVO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -32715,7 +32824,7 @@
     "error_codes": [
       "ERR_DATE_ORARI"
     ],
-    "es": "Logro venir a las tres.",
+    "es": "Puedo venir a las tres.",
     "es_author": "IA (Claude)",
     "id": "s_3154286",
     "it": "Riesco a venire alle tre.",
@@ -33101,20 +33210,21 @@
     "error_codes": [
       "ERR_POSSESSIVE_ARTICLE"
     ],
-    "es": "¿Se adapta por completo a todas tus exigencias?",
-    "es_author": "Seael",
-    "es_source_id": "3674739",
+    "es": "¿Se adapta perfectamente a todas tus exigencias?",
+    "es_author": "IA (Claude)",
     "id": "s_3237328",
     "it": "Si adatta perfettamente a tutte le tue esigenze?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3237328",
     "tag_rules": {
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -44343,13 +44453,13 @@
     "error_codes": [
       "ERR_VOC_SCIENZA"
     ],
-    "es": "Danos un poco de espacio.",
-    "es_author": "uptonpark1973",
-    "es_source_id": "5740390",
+    "es": "Denos un poco de espacio.",
+    "es_author": "IA (Claude)",
     "id": "s_4275349",
     "it": "Ci dia un po' di spazio.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -44358,7 +44468,7 @@
     "tag_rules": {
       "ERR_VOC_SCIENZA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -46953,20 +47063,21 @@
     "error_codes": [
       "ERR_REFLEXIVE_AUX"
     ],
-    "es": "Estaba equivocado.",
-    "es_author": "Shishir",
-    "es_source_id": "473444",
+    "es": "Me equivoqué.",
+    "es_author": "IA (Claude)",
     "id": "s_475662",
     "it": "Mi sono sbagliato.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "475662",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "gina",
@@ -50813,29 +50924,6 @@
     "source_id": "5533469",
     "tag_rules": {
       "ERR_AVVERBI_MENTE": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_ORA_ES"
-    ],
-    "es": "Ella tiene hasta las dos y media.",
-    "es_author": "IA (Claude)",
-    "id": "s_5533480",
-    "it": "Lei ha fino alle due e mezza.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5533480",
-    "tag_rules": {
-      "ERR_ORA_ES": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -59018,28 +59106,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PREP_PLACE"
-    ],
-    "es": "¿No va a construir cementerios en Alemania?",
-    "es_author": "saverius",
-    "es_source_id": "10799344",
-    "id": "s_7630523",
-    "it": "Non va a costruire cimiteri in Germania?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7630523",
-    "tag_rules": {
-      "ERR_PREP_PLACE": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
       "ERR_DATE_ORARI"
     ],
     "es": "También hay oficinas en el segundo piso.",
@@ -59896,30 +59962,6 @@
     "source_id": "7844546",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_AVVERBI_MENTE"
-    ],
-    "es": "A mí no me engañan fácilmente.",
-    "es_author": "Seael",
-    "es_source_id": "10320773",
-    "id": "s_7885528",
-    "it": "Io non sono facilmente ingannata.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7885528",
-    "tag_rules": {
-      "ERR_AVVERBI_MENTE": "capsule_calque"
     },
     "translation_kind": "direct"
   },

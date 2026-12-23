@@ -465,7 +465,6 @@
      "metodo": "generador (listas disjuntas de u08)",
      "calco_es": "*ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato",
      "formas_validas_es": [
-      "ha successo (tener éxito)",
       "sono corso a casa / ho corso",
       "ho / sono salito, ho / sono cambiato, ho / è finito, ha / è piovuto (admiten los dos auxiliares)",
       "ho dovuto andare / sono dovuto andare"
@@ -764,7 +763,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
-     "calco_es": "*facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente (el español conserva la -e: fácilmente)",
+     "calco_es": "*facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente. Dos excepciones: leggero → leggermente, violento → violentemente",
      "formas_validas_es": [
       "veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r)",
       "lento → lentamente, certo → certamente"

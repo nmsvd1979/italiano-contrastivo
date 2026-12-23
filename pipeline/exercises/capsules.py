@@ -43,9 +43,13 @@ def usable_sentences(code: str, sentences: list[dict]) -> list[dict]:
     return out
 
 
-def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None, alts: dict[str, list[str]] | None = None) -> dict | None:
+def build_capsule(code: dict, sentences: list[dict], orders: dict | None = None, alts: dict[str, list[str]] | None = None, tested: frozenset[str] = frozenset()) -> dict | None:
+    """`tested`: frases de la prueba de la lección; la regla no las adelanta (salvo que sin ellas no alcance para armar la cápsula)."""
+    from pipeline.exercises.course import same_sentence  # import local: course.py usa usable_sentences de este módulo
     c = code["code"]
     usable = usable_sentences(c, sentences)
+    fresh = [s for s in usable if same_sentence(s["it"]) not in tested]
+    usable = fresh if len(fresh) >= max(MIN_SENTENCES, 7) else usable
     if len(usable) < MIN_SENTENCES:
         return None
     trigger, rest = usable[0], usable[1:]
@@ -130,10 +134,15 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     alt_texts = {s["id"]: [a["it"] for a in alts.get(s["id"], [])] + reviewed_alts().get(s["id"], []) for s in sentences}
     orders = attested_orders(sentences)     # otros órdenes de las mismas palabras que existen como oración: «ordenar» los acepta
 
+    from pipeline.exercises.course import same_sentence, write_course  # import local: course.py usa usable_sentences de este módulo
+    course = write_course(out_dir, sentences, catalog)
+    text = {s["id"]: s["it"] for s in sentences}
+    tested = {u["codes"][0]: frozenset(same_sentence(text[i]) for i in u["parts"]["prueba"]) for u in course["units"]}
+
     caps, items_by_code, codes_info, used = {}, {}, {}, set()
     for code in CALQUE_CODES:
         usable = usable_sentences(code, sentences)
-        cap = build_capsule(catalog[code], sentences, orders, alt_texts)
+        cap = build_capsule(catalog[code], sentences, orders, alt_texts, tested.get(code, frozenset()))
         codes_info[code] = {"usable": len(usable), "capsule": cap is not None, "reason": None if cap else NO_CAPSULE}
         if cap:
             caps[code] = cap
@@ -155,8 +164,6 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
     used_sentences = [{**{k: s[k] for k in SENTENCE_FIELDS if k in s}, **({"source": "authored"} if s.get("source") == "authored" else {}), "audio": clip_id(s["it"]),
                        **_alts_of(s["id"], alts)} for s in sentences if s["id"] in used]
 
-    from pipeline.exercises.course import write_course  # import local: course.py usa usable_sentences de este módulo
-    course = write_course(out_dir, sentences, catalog)
     _dump(out_dir / "capsules.json", ordered)
     for stale in out_dir.glob("items_*.json"):
         stale.unlink()   # ni el archivo único de antes ni niveles que ya no tienen ejercicios

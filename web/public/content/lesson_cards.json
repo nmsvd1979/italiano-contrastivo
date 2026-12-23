@@ -1,0 +1,7135 @@
+{
+ "u01": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Delante de «mi», «tu», «su» va el artículo: «il mio libro». Se quita con un solo pariente: «mio padre».",
+  "model": {
+   "es": "Mi hermano se llama Luis y mi gato se llama Leo.",
+   "it": "Mio fratello si chiama Luis e il mio gatto si chiama Leo."
+  },
+  "rows": [
+   [
+    "mi",
+    "il mio, la mia",
+    "il mio libro, la mia casa"
+   ],
+   [
+    "mis",
+    "i miei, le mie",
+    "i miei libri, le mie penne"
+   ],
+   [
+    "tu",
+    "il tuo, la tua",
+    "il tuo zaino"
+   ],
+   [
+    "su (de él, de ella, de usted)",
+    "il suo, la sua",
+    "la sua penna"
+   ],
+   [
+    "nuestro, nuestra",
+    "il nostro, la nostra",
+    "la nostra casa"
+   ],
+   [
+    "su (de ustedes), vuestro",
+    "il vostro, la vostra",
+    "il vostro corso"
+   ],
+   [
+    "su (de ellos): siempre con artículo",
+    "il loro, la loro",
+    "la loro casa"
+   ],
+   [
+    "Un solo pariente: sin artículo",
+    "mio, tua, suo, nostra…",
+    "mio padre, tua madre"
+   ],
+   [
+    "Varios parientes: con artículo",
+    "i miei, le tue…",
+    "i miei fratelli"
+   ]
+  ],
+  "say": "Presenta a un hermano o primo y a tu perro o gato: di cómo se llaman.",
+  "trap": {
+   "right": "Questo è il mio zaino.",
+   "wrong": "Questo è mio zaino."
+  }
+ },
+ "u02": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Mi», «tu», «su» se dicen «mio», «tuo», «suo», y cambian según la cosa, no según el dueño.",
+  "model": {
+   "es": "Mi mochila es negra y mi bolígrafo es azul.",
+   "it": "Il mio zaino è nero e la mia penna è blu."
+  },
+  "rows": [
+   [
+    "mi (masculino)",
+    "il mio",
+    "il mio zaino"
+   ],
+   [
+    "mi (femenino)",
+    "la mia",
+    "la mia penna"
+   ],
+   [
+    "mis (masculino)",
+    "i miei",
+    "i miei libri"
+   ],
+   [
+    "mis (femenino)",
+    "le mie",
+    "le mie amiche"
+   ],
+   [
+    "tu",
+    "il tuo, la tua",
+    "il tuo gatto, la tua lettera"
+   ],
+   [
+    "tus",
+    "i tuoi, le tue",
+    "i tuoi amici, le tue scarpe"
+   ],
+   [
+    "su (de él, de ella, de usted)",
+    "il suo, la sua",
+    "il suo cellulare, la sua famiglia"
+   ],
+   [
+    "sus",
+    "i suoi, le sue",
+    "i suoi figli, le sue matite"
+   ]
+  ],
+  "say": "Di de qué color son dos cosas tuyas: una masculina y otra femenina en italiano.",
+  "trap": {
+   "right": "Il mio zaino è rosso.",
+   "wrong": "Il mi zaino è rosso."
+  }
+ },
+ "u03": {
+  "head": [
+   "Cuándo",
+   "Se dice",
+   "Ejemplo"
+  ],
+  "lead": "El «hay» español se divide en dos: «c'è» si hay una cosa y «ci sono» si hay varias.",
+  "model": {
+   "es": "Hay una mesa y hay cuatro sillas.",
+   "it": "C'è un tavolo e ci sono quattro sedie."
+  },
+  "rows": [
+   [
+    "hay una cosa",
+    "c'è",
+    "C'è un bagno."
+   ],
+   [
+    "hay varias cosas",
+    "ci sono",
+    "Ci sono due sedie."
+   ],
+   [
+    "no hay una cosa",
+    "non c'è",
+    "Non c'è un tavolo."
+   ],
+   [
+    "no hay varias cosas",
+    "non ci sono",
+    "Non ci sono finestre."
+   ],
+   [
+    "¿hay una cosa?",
+    "c'è…?",
+    "C'è una farmacia qui?"
+   ],
+   [
+    "¿hay varias cosas?",
+    "ci sono…?",
+    "Ci sono camere libere?"
+   ]
+  ],
+  "say": "Mira la habitación donde estás: di una cosa que hay y otra de la que hay varias.",
+  "trap": {
+   "right": "Ci sono due sedie.",
+   "wrong": "C'è due sedie."
+  }
+ },
+ "u04": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Tener hambre, sed, miedo o años se dice con «avere»; «tenere» es sostener o mantener.",
+  "model": {
+   "es": "Tengo treinta años y ahora tengo sed.",
+   "it": "Ho trent'anni e adesso ho sete."
+  },
+  "rows": [
+   [
+    "tengo hambre, tengo sed",
+    "ho fame, ho sete",
+    "Hai fame?"
+   ],
+   [
+    "tengo frío, tengo calor",
+    "ho freddo, ho caldo",
+    "Anna ha freddo."
+   ],
+   [
+    "tengo sueño",
+    "ho sonno",
+    "Il bambino ha sonno."
+   ],
+   [
+    "tengo miedo de",
+    "ho paura di",
+    "Ho paura del mare."
+   ],
+   [
+    "tienes razón",
+    "hai ragione",
+    "Hai ragione tu."
+   ],
+   [
+    "tengo veinte años",
+    "ho vent'anni",
+    "Marco ha vent'anni."
+   ],
+   [
+    "sostener, mantener",
+    "tenere",
+    "Tieni la porta!"
+   ]
+  ],
+  "say": "¿Cuántos años tienes? ¿Y qué sientes ahora: hambre, sed, sueño, frío?",
+  "trap": {
+   "right": "Ho fame.",
+   "wrong": "Tengo fame."
+  }
+ },
+ "u05": {
+  "head": [
+   "Cuándo",
+   "Se usa",
+   "Ejemplo"
+  ],
+  "lead": "Con ciudades se usa «a» y con casi todos los países, «in», tanto para estar como para ir. Excepción: «a Cuba».",
+  "model": {
+   "es": "Vivo en Bogotá, en Colombia.",
+   "it": "Abito a Bogotá, in Colombia."
+  },
+  "rows": [
+   [
+    "estar en una ciudad",
+    "a",
+    "Abito a Lima."
+   ],
+   [
+    "ir a una ciudad",
+    "a",
+    "Vado a Firenze."
+   ],
+   [
+    "estar en un país",
+    "in",
+    "Sono in Messico."
+   ],
+   [
+    "ir a un país",
+    "in",
+    "Vado in Francia."
+   ],
+   [
+    "una región",
+    "in",
+    "Vado in Toscana."
+   ],
+   [
+    "un país en plural",
+    "negli",
+    "Vado negli Stati Uniti."
+   ],
+   [
+    "a casa de alguien",
+    "da",
+    "Vado da Marco."
+   ]
+  ],
+  "say": "¿En qué ciudad y en qué país vives? Di las dos cosas en una frase.",
+  "trap": {
+   "right": "Vado in Italia.",
+   "wrong": "Vado a Italia."
+  }
+ },
+ "u06": {
+  "head": [
+   "Preposición",
+   "Con el artículo",
+   "Ejemplo"
+  ],
+  "lead": "«A», «da», «di», «in» y «su» se pegan al artículo y forman una sola palabra: in + la = nella.",
+  "model": {
+   "es": "El teléfono está sobre la mesa y las llaves están en el bolso.",
+   "it": "Il telefono è sul tavolo e le chiavi sono nella borsa."
+  },
+  "rows": [
+   [
+    "in (en)",
+    "nel, nello, nella, nell', nei, negli, nelle",
+    "È nella borsa."
+   ],
+   [
+    "su (sobre)",
+    "sul, sullo, sulla, sull', sui, sugli, sulle",
+    "È sul tavolo."
+   ],
+   [
+    "a (a, en)",
+    "al, allo, alla, all', ai, agli, alle",
+    "Vado al mare."
+   ],
+   [
+    "di (de)",
+    "del, dello, della, dell', dei, degli, delle",
+    "La porta della camera."
+   ],
+   [
+    "da (desde)",
+    "dal, dallo, dalla, dall', dai, dagli, dalle",
+    "Vengo dalla stazione."
+   ],
+   [
+    "da (ir donde alguien)",
+    "dal, dalla…",
+    "Vado dal medico."
+   ],
+   [
+    "con, per, tra",
+    "no se unen",
+    "Parlo con la professoressa."
+   ]
+  ],
+  "say": "¿Dónde están tu teléfono y tus llaves? Contesta con «nel», «nella» o «sul».",
+  "trap": {
+   "right": "Il libro è nella borsa.",
+   "wrong": "Il libro è in la borsa."
+  }
+ },
+ "u07": {
+  "head": [
+   "Cuándo",
+   "Uno / varios",
+   "Ejemplo"
+  ],
+  "lead": "El artículo depende de cómo empieza la palabra siguiente: «il libro», pero «lo studente» y «l'amico».",
+  "model": {
+   "es": "Me encantan los espaguetis y los gatos.",
+   "it": "Amo gli spaghetti e i gatti."
+  },
+  "rows": [
+   [
+    "Masculino, casi siempre",
+    "il / i",
+    "il libro, i libri"
+   ],
+   [
+    "Masculino ante s + consonante",
+    "lo / gli",
+    "lo studente, gli studenti"
+   ],
+   [
+    "Masculino ante z, gn, ps",
+    "lo / gli",
+    "lo zio, gli zii"
+   ],
+   [
+    "Masculino ante vocal",
+    "l' / gli",
+    "l'amico, gli amici"
+   ],
+   [
+    "Femenino ante consonante",
+    "la / le",
+    "la casa, le case"
+   ],
+   [
+    "Femenino ante vocal",
+    "l' / le",
+    "l'amica, le amiche"
+   ]
+  ],
+  "say": "Di dos cosas que te encantan con «amo»: una con «gli» y otra con «i» o «le».",
+  "trap": {
+   "right": "Lo studente è qui.",
+   "wrong": "Il studente è qui."
+  }
+ },
+ "u08": {
+  "head": [
+   "Verbo",
+   "Pasado",
+   "Ejemplo"
+  ],
+  "lead": "Con ir, llegar, salir o nacer se usa «essere», y el final cambia según quién: è andato, è andata.",
+  "model": {
+   "es": "El sábado fui a la playa y llegué a las diez.",
+   "it": "Sabato sono andato al mare e sono arrivato alle dieci."
+  },
+  "rows": [
+   [
+    "ir (un hombre)",
+    "sono andato",
+    "Marco è andato a casa."
+   ],
+   [
+    "ir (una mujer)",
+    "sono andata",
+    "Anna è andata a casa."
+   ],
+   [
+    "ir (varios)",
+    "siamo andati",
+    "Siamo andati al cinema."
+   ],
+   [
+    "ir (solo mujeres)",
+    "siamo andate",
+    "Siamo andate al mare."
+   ],
+   [
+    "venir, salir",
+    "sono venuto, sono uscito",
+    "Tom è uscito presto."
+   ],
+   [
+    "llegar, partir",
+    "sono arrivato, sono partito",
+    "Il treno è partito."
+   ],
+   [
+    "nacer",
+    "sono nato, sono nata",
+    "Anna è nata a Lima."
+   ],
+   [
+    "levantarse, lavarse",
+    "mi sono alzato, mi sono lavato",
+    "Mi sono alzato tardi."
+   ],
+   [
+    "caminar, viajar, nadar",
+    "ho camminato, ho viaggiato, ho nuotato",
+    "Ho camminato molto."
+   ]
+  ],
+  "say": "¿Adónde fuiste el sábado y a qué hora llegaste?",
+  "trap": {
+   "right": "Sono andato al mare.",
+   "wrong": "Ho andato al mare."
+  }
+ },
+ "u09": {
+  "head": [
+   "Quién",
+   "Final",
+   "Ejemplo"
+  ],
+  "lead": "Con «sono, sei, è…» la forma «andato» cambia según quién lo hizo: hombre, mujer o varias personas.",
+  "model": {
+   "es": "El sábado fuimos al cine y volvimos a medianoche.",
+   "it": "Sabato siamo andati al cinema e siamo tornati a mezzanotte."
+  },
+  "rows": [
+   [
+    "un hombre",
+    "-o",
+    "Marco è andato a casa."
+   ],
+   [
+    "una mujer",
+    "-a",
+    "Anna è andata a casa."
+   ],
+   [
+    "varios hombres, o hombres y mujeres",
+    "-i",
+    "Siamo andati al cinema."
+   ],
+   [
+    "solo mujeres",
+    "-e",
+    "Le ragazze sono andate via."
+   ],
+   [
+    "algo que te gustó (cambia según la cosa)",
+    "piaciuto, -a, -i, -e",
+    "Mi è piaciuta la pizza."
+   ]
+  ],
+  "say": "Cuenta adónde fuiste con tus amigos el sábado y a qué hora volvieron.",
+  "trap": {
+   "right": "Io e Marco siamo andati al mare.",
+   "wrong": "Io e Marco siamo andato al mare."
+  }
+ },
+ "u10": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "En español ves «a» Marco; en italiano la persona va directo, sin «a»: «vedo Marco».",
+  "model": {
+   "es": "Llamo a menudo a mi hermana y ayudo a mi madre en la cocina.",
+   "it": "Chiamo spesso mia sorella e aiuto mia madre in cucina."
+  },
+  "rows": [
+   [
+    "veo a Marco",
+    "vedere + persona",
+    "Vedo Marco ogni giorno."
+   ],
+   [
+    "busco a mi hermano",
+    "cercare + persona",
+    "Cerco mio fratello."
+   ],
+   [
+    "llamo a Laura",
+    "chiamare + persona",
+    "Chiamo Laura stasera."
+   ],
+   [
+    "espero al doctor",
+    "aspettare + persona",
+    "Aspetto il dottore."
+   ],
+   [
+    "ayudo a mi madre",
+    "aiutare + persona",
+    "Aiuto mia madre."
+   ],
+   [
+    "conozco a Luca, quiero a Luca",
+    "conoscere, amare + persona",
+    "Conosco Luca da un anno."
+   ],
+   [
+    "estos sí llevan «a»",
+    "telefonare a, scrivere a",
+    "Telefono a Marco."
+   ]
+  ],
+  "say": "Di a quién llamas más por teléfono y a quién ayudas en casa. Usa «chiamare» y «aiutare».",
+  "trap": {
+   "right": "Aspetto mio fratello.",
+   "wrong": "Aspetto a mio fratello."
+  }
+ },
+ "u100": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Al pedir algo a un amigo, «me» o «lo» va pegado al final; en verbos muy cortos dobla la letra: «dammi».",
+  "model": {
+   "es": "Dame el agua, por favor, y dime qué hora es.",
+   "it": "Dammi l'acqua, per favore, e dimmi che ore sono."
+  },
+  "rows": [
+   [
+    "dame",
+    "da' + mi = dammi",
+    "Dammi il libro."
+   ],
+   [
+    "dime",
+    "di' + mi = dimmi",
+    "Dimmi la verità."
+   ],
+   [
+    "hazme, hazlo",
+    "fa' + mi / lo = fammi, fallo",
+    "Fallo subito!"
+   ],
+   [
+    "ve allí",
+    "va' + ci = vacci",
+    "Vacci domani."
+   ],
+   [
+    "escríbeme, tómalo, dile a él (no se dobla)",
+    "scrivimi, prendilo, digli",
+    "Scrivimi stasera."
+   ],
+   [
+    "hablen, denme (a varios)",
+    "parlate, datemi",
+    "Parlate più piano!"
+   ],
+   [
+    "no lo hagas (las dos valen)",
+    "non farlo / non lo fare",
+    "Non farlo adesso."
+   ]
+  ],
+  "say": "Pide a un amigo dos favores: que te dé el agua y que te diga la hora.",
+  "trap": {
+   "right": "Dammi il telefono, per favore.",
+   "wrong": "Dami il telefono, per favore."
+  }
+ },
+ "u101": {
+  "head": [
+   "Español (usted)",
+   "De tú a usted",
+   "Ejemplo"
+  ],
+  "lead": "Para tratar de usted se cambia la vocal, como en «tome» o «mire»: «scusa» pasa a «scusi» y «prendi», a «prenda».",
+  "model": {
+   "es": "Vaya todo recto, señora, y luego gire a la derecha.",
+   "it": "Vada sempre dritto, signora, e poi giri a destra."
+  },
+  "rows": [
+   [
+    "disculpe, espere, gire",
+    "scusa → scusi, aspetta → aspetti, gira → giri",
+    "Giri a sinistra."
+   ],
+   [
+    "tome, lea, cierre, ponga",
+    "prendi → prenda, leggi → legga, chiudi → chiuda, metti → metta",
+    "Prenda l'autobus."
+   ],
+   [
+    "abra, escuche",
+    "apri → apra, senti → senta",
+    "Senta, dov'è la banca?"
+   ],
+   [
+    "vaya, venga",
+    "vai → vada, vieni → venga",
+    "Vada sempre dritto."
+   ],
+   [
+    "haga, salga",
+    "fai → faccia, esci → esca",
+    "Faccia con calma."
+   ],
+   [
+    "dígame, discúlpeme (mi va antes)",
+    "dimmi → mi dica, scusami → mi scusi",
+    "Mi dica il Suo nome."
+   ],
+   [
+    "pase, póngase cómodo",
+    "accomodati → si accomodi",
+    "Prego, si accomodi."
+   ]
+  ],
+  "say": "Una señora te pregunta por la estación. Explícale el camino tratándola de usted.",
+  "trap": {
+   "right": "Scusi, signora, prenda l'autobus.",
+   "wrong": "Scusa, signora, prendi l'autobus."
+  }
+ },
+ "u102": {
+  "head": [
+   "Cuándo",
+   "Se escribe",
+   "Ejemplo"
+  ],
+  "lead": "El acento se escribe solo en la última vocal de la palabra: «città», pero «telefono» sin nada.",
+  "model": {
+   "es": "Ya no como dulces porque quiero estar mejor.",
+   "it": "Non mangio più dolci perché voglio stare meglio."
+  },
+  "rows": [
+   [
+    "por qué, porque",
+    "perché (é, no è)",
+    "Perché ridi?"
+   ],
+   [
+    "es / y",
+    "è / e",
+    "Luca è alto e bello."
+   ],
+   [
+    "más, ya, puede, así",
+    "più, già, può, così",
+    "Marco può venire."
+   ],
+   [
+    "ciudad, hablaré",
+    "città, parlerò",
+    "La città è grande."
+   ],
+   [
+    "un poco (con apóstrofo)",
+    "un po'",
+    "Ho un po' di fame."
+   ],
+   [
+    "cuál es (sin apóstrofo)",
+    "qual è",
+    "Qual è il tuo nome?"
+   ],
+   [
+    "querríamos / querremos",
+    "vorremmo / vorremo",
+    "Vorremmo un caffè."
+   ],
+   [
+    "con doble letra",
+    "dammi, dimmi, bellissimo",
+    "Roma è bellissima."
+   ]
+  ],
+  "say": "Escribe una frase con «perché» y «più» sobre algo que ya no haces.",
+  "trap": {
+   "right": "Perché sei triste?",
+   "wrong": "Perchè sei triste?"
+  }
+ },
+ "u103": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decir «allí» sin repetir el lugar, pon «ci» antes del verbo. «Ci» también sirve para decir cuánto se tarda.",
+  "model": {
+   "es": "En autobús tardo veinte minutos. A pie se tarda una hora.",
+   "it": "In autobus ci metto venti minuti. A piedi ci vuole un'ora."
+  },
+  "rows": [
+   [
+    "voy allí",
+    "ci vado",
+    "Roma? Ci vado domani."
+   ],
+   [
+    "pienso en eso",
+    "ci penso",
+    "Va bene, ci penso."
+   ],
+   [
+    "se tarda una hora",
+    "ci vuole un'ora (una cosa)",
+    "Ci vuole un'ora."
+   ],
+   [
+    "se tarda dos horas",
+    "ci vogliono due ore (varias)",
+    "Ci vogliono due ore."
+   ],
+   [
+    "se tardará",
+    "ci vorrà / ci vorranno",
+    "Ci vorranno dieci minuti."
+   ],
+   [
+    "yo tardo, tú tardas, él tarda, nosotros tardamos",
+    "ci metto, ci metti, ci mette, ci mettiamo",
+    "Ci metto un'ora a piedi."
+   ],
+   [
+    "me voy",
+    "me ne vado",
+    "È tardi, me ne vado."
+   ]
+  ],
+  "say": "¿Cuánto tardas en llegar al trabajo o a clase? ¿Y cuánto se tarda a pie?",
+  "trap": {
+   "right": "Ci vogliono due ore in treno.",
+   "wrong": "Ci vuole due ore in treno."
+  }
+ },
+ "u104": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Estas palabras parecen españolas, pero dicen otra cosa: «sono pronto» es «estoy listo».",
+  "model": {
+   "es": "¡Estoy listo! El auto está en el estacionamiento cerca del taller.",
+   "it": "Sono pronto! La macchina è nel parcheggio vicino all'officina."
+  },
+  "rows": [
+   [
+    "listo / pronto, temprano",
+    "pronto / presto",
+    "La cena è pronta."
+   ],
+   [
+    "avergonzada / embarazada",
+    "imbarazzata / incinta",
+    "Anna è incinta."
+   ],
+   [
+    "taller / oficina",
+    "l'officina / l'ufficio",
+    "La macchina è in officina."
+   ],
+   [
+    "tema",
+    "l'argomento",
+    "È un argomento interessante."
+   ],
+   [
+    "granja / fábrica",
+    "la fattoria / la fabbrica",
+    "La fattoria ha molti animali."
+   ],
+   [
+    "subir / salir",
+    "salire / uscire",
+    "Salgo sul treno."
+   ],
+   [
+    "parar, quieto / firmar",
+    "fermare, fermo / firmare",
+    "Il treno è fermo."
+   ],
+   [
+    "enlace de trenes (y coincidencia)",
+    "la coincidenza",
+    "Ho perso la coincidenza."
+   ],
+   [
+    "empresa, acera, estacionamiento",
+    "l'azienda, il marciapiede, il parcheggio",
+    "Il parcheggio è pieno."
+   ]
+  ],
+  "say": "Un amigo te espera para salir: dile que ya estás listo y dónde está el auto.",
+  "trap": {
+   "right": "Mia sorella è incinta di sei mesi.",
+   "wrong": "Mia sorella è imbarazzata di sei mesi."
+  }
+ },
+ "u105": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para la hora de un viaje hay dos frases: «in orario» es puntual e «in ritardo» es con retraso.",
+  "model": {
+   "es": "Mi vuelo tiene retraso: llego a las diez de la noche.",
+   "it": "Il mio volo è in ritardo: arrivo alle dieci di sera."
+  },
+  "rows": [
+   [
+    "puntual / con retraso",
+    "in orario / in ritardo",
+    "Il treno è in ritardo."
+   ],
+   [
+    "vuelo, vuelos, aterrizaje",
+    "il volo, i voli, l'atterraggio",
+    "Il volo è alle sei."
+   ],
+   [
+    "salida, llegada, horario",
+    "la partenza, l'arrivo, l'orario",
+    "L'arrivo è alle nove."
+   ],
+   [
+    "enlace, huelga, avería",
+    "la coincidenza, lo sciopero, il guasto",
+    "Domani c'è sciopero."
+   ],
+   [
+    "mapa (femenino), frontera",
+    "la mappa, la frontiera",
+    "Hai una mappa?"
+   ],
+   [
+    "excursión, turistas",
+    "la gita, i turisti",
+    "Domani facciamo una gita."
+   ],
+   [
+    "reservar, albergue, camping",
+    "prenotare, l'ostello, il campeggio",
+    "Il campeggio è vicino."
+   ]
+  ],
+  "say": "Avisa a un amigo que tu vuelo tiene retraso y dile a qué hora llegas.",
+  "trap": {
+   "right": "Hai la mappa della città?",
+   "wrong": "Hai il mappa della città?"
+  }
+ },
+ "u106": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para opinar basta «secondo me» y la frase normal: «secondo me è bello» es «creo que es bonito».",
+  "model": {
+   "es": "En mi opinión, es mejor el campo. Marco no está de acuerdo.",
+   "it": "Secondo me è meglio la campagna. Marco non è d'accordo."
+  },
+  "rows": [
+   [
+    "en mi opinión",
+    "secondo me",
+    "Secondo me è caro."
+   ],
+   [
+    "¿en tu opinión?",
+    "secondo te",
+    "Secondo te piove?"
+   ],
+   [
+    "estoy de acuerdo",
+    "sono d'accordo",
+    "Sono d'accordo con te."
+   ],
+   [
+    "no estoy de acuerdo",
+    "non sono d'accordo",
+    "Non sono d'accordo con lui."
+   ],
+   [
+    "creo que sí / creo que no",
+    "penso di sì / penso di no",
+    "Viene? Penso di sì."
+   ],
+   [
+    "creo que tengo razón (yo y yo)",
+    "credo di + verbo",
+    "Credo di avere ragione."
+   ],
+   [
+    "pienso quedarme",
+    "penso di + verbo",
+    "Penso di restare qui."
+   ]
+  ],
+  "say": "¿Es mejor vivir en la ciudad o en el campo? Da tu opinión y di si un amigo está de acuerdo.",
+  "trap": {
+   "right": "Secondo me, il film è bello.",
+   "wrong": "Secondo io, il film è bello."
+  }
+ },
+ "u107": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Por qué» y «porque» son la misma palabra en italiano: «perché», junta y con acento en la e.",
+  "model": {
+   "es": "¿Por qué estudias italiano? Yo lo estudio porque amo Italia.",
+   "it": "Perché studi l'italiano? Io lo studio perché amo l'Italia."
+  },
+  "rows": [
+   [
+    "¿por qué?",
+    "perché…?",
+    "Perché non mangi?"
+   ],
+   [
+    "porque",
+    "perché",
+    "Perché non ho fame."
+   ],
+   [
+    "¿por qué no…?",
+    "perché non…?",
+    "Perché non usciamo?"
+   ],
+   [
+    "no sé por qué",
+    "non so perché",
+    "Non so perché piange."
+   ],
+   [
+    "por eso",
+    "per questo",
+    "Per questo resto a casa."
+   ],
+   [
+    "para (hacer algo)",
+    "per + verbo",
+    "Esco per comprare il pane."
+   ]
+  ],
+  "say": "Pregúntale a un amigo por qué estudia italiano y di por qué lo estudias tú.",
+  "trap": {
+   "right": "Non esco perché piove.",
+   "wrong": "Non esco per che piove."
+  }
+ },
+ "u108": {
+  "head": [
+   "Cuándo",
+   "Se dice",
+   "Ejemplo"
+  ],
+  "lead": "Para decir cómo estás se usa essere: «sono stanco». Con «bene» y «male» se usa stare: «sto bene».",
+  "model": {
+   "es": "Estoy bien, pero hoy estoy cansada.",
+   "it": "Sto bene, ma oggi sono stanca."
+  },
+  "rows": [
+   [
+    "Cansado, triste, contento",
+    "essere: sono stanco",
+    "Oggi sono contento."
+   ],
+   [
+    "Enfermo, casado",
+    "essere: sono malato, sono sposato",
+    "Mia sorella è sposata."
+   ],
+   [
+    "De acuerdo",
+    "essere: sono d'accordo",
+    "Siamo d'accordo."
+   ],
+   [
+    "Lleno, vacío, roto",
+    "essere: è pieno",
+    "La scatola è piena."
+   ],
+   [
+    "Bien o mal",
+    "stare: sto bene, sto male",
+    "I miei genitori stanno bene."
+   ],
+   [
+    "Lo que haces ahora",
+    "stare: sto mangiando",
+    "Ana sta mangiando."
+   ],
+   [
+    "Frases hechas",
+    "stare: stai tranquillo",
+    "Stai tranquillo, Luis!"
+   ]
+  ],
+  "say": "Una amiga te pregunta cómo estás: dile que bien, pero cansado o cansada.",
+  "trap": {
+   "right": "Oggi sono stanco.",
+   "wrong": "Oggi sto stanco."
+  }
+ },
+ "u109": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunas parejas de palabras cambian de verbo: un paseo no se da, se hace: «fare una passeggiata».",
+  "model": {
+   "es": "¿Damos un paseo? Pero ten cuidado: ¡la calle está mojada!",
+   "it": "Facciamo una passeggiata? Ma fai attenzione: la strada è bagnata!"
+  },
+  "rows": [
+   [
+    "dar un paseo",
+    "fare una passeggiata",
+    "Facciamo una passeggiata?"
+   ],
+   [
+    "dar una vuelta",
+    "fare un giro",
+    "Faccio un giro in centro."
+   ],
+   [
+    "tener cuidado, poner atención",
+    "fare attenzione",
+    "Fai attenzione!"
+   ],
+   [
+    "tener cuidado con algo",
+    "fare attenzione a",
+    "Fai attenzione alle macchine."
+   ],
+   [
+    "tener cuidado de no…",
+    "fare attenzione a non + verbo",
+    "Fai attenzione a non cadere."
+   ],
+   [
+    "darse cuenta",
+    "rendersi conto",
+    "Mi rendo conto del problema."
+   ],
+   [
+    "me di cuenta",
+    "mi sono reso / resa conto",
+    "Mi sono resa conto tardi."
+   ]
+  ],
+  "say": "Invita a un amigo a dar un paseo y avísale que tenga cuidado: el suelo está mojado.",
+  "trap": {
+   "right": "Voglio fare una passeggiata.",
+   "wrong": "Voglio dare una passeggiata."
+  }
+ },
+ "u11": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Más alto que yo» se dice «più alto di me»: con una persona o un nombre, «que» es «di».",
+  "model": {
+   "es": "Mi hermana es más alta que yo, pero lee menos que yo.",
+   "it": "Mia sorella è più alta di me, ma legge meno di me."
+  },
+  "rows": [
+   [
+    "más alto que yo, que tú, que él",
+    "più alto di me, di te, di lui",
+    "Luca è più alto di me."
+   ],
+   [
+    "menos caro que…",
+    "meno… di",
+    "Pisa è meno cara di Roma."
+   ],
+   [
+    "más simpático que el, que la (di + artículo)",
+    "più simpatico del, della",
+    "Luca è più simpatico del fratello."
+   ],
+   [
+    "más libros que revistas",
+    "più… che (entre dos cosas)",
+    "Ho più libri che riviste."
+   ],
+   [
+    "más fácil leer que escribir",
+    "più… che (entre dos acciones)",
+    "È più facile leggere che scrivere."
+   ],
+   [
+    "más aquí que en Roma",
+    "più… che (antes de a, in, con)",
+    "Piove più qui che a Roma."
+   ],
+   [
+    "tan alta como yo",
+    "alta come me, (tanto)… quanto",
+    "Anna è alta come me."
+   ]
+  ],
+  "say": "Compárate con alguien de tu familia: ¿quién es más alto?, ¿quién lee más?",
+  "trap": {
+   "right": "Mio fratello è più alto di me.",
+   "wrong": "Mio fratello è più alto che me."
+  }
+ },
+ "u110": {
+  "head": [
+   "Español",
+   "Italiano"
+  ],
+  "lead": "«Te extraño» se dice al revés, como «me faltas»: «mi manchi». Manda la persona que no está.",
+  "model": {
+   "es": "Extraño a mis hermanos y extraño la comida de casa.",
+   "it": "Mi mancano i miei fratelli e mi manca la cucina di casa."
+  },
+  "rows": [
+   [
+    "te extraño",
+    "Mi manchi."
+   ],
+   [
+    "me extrañas",
+    "Ti manco."
+   ],
+   [
+    "extraño a mi familia (una)",
+    "Mi manca la mia famiglia."
+   ],
+   [
+    "extraño a mis amigos (varios)",
+    "Mi mancano i miei amici."
+   ],
+   [
+    "él / ella extraña su casa",
+    "Gli manca la sua casa. / Le manca la sua casa."
+   ],
+   [
+    "extrañamos el mar",
+    "Ci manca il mare."
+   ],
+   [
+    "a mí me falta tiempo",
+    "A me manca il tempo."
+   ]
+  ],
+  "say": "Estás de viaje lejos de casa. Di a quién extrañas y qué cosa extrañas.",
+  "trap": {
+   "right": "Mi mancano i miei amici.",
+   "wrong": "Mi manca i miei amici."
+  }
+ },
+ "u111": {
+  "head": [
+   "Verbo",
+   "yo, tú, él o ella",
+   "nosotros, ustedes, ellos"
+  ],
+  "lead": "«So» con otro verbo dice lo que sabes hacer: «so nuotare», sé nadar. Este y otros cuatro verbos no siguen la regla.",
+  "model": {
+   "es": "Sé cocinar y en la mañana bebo café.",
+   "it": "So cucinare e la mattina bevo il caffè."
+  },
+  "rows": [
+   [
+    "dar (dare)",
+    "do, dai, dà",
+    "diamo, date, danno"
+   ],
+   [
+    "decir (dire)",
+    "dico, dici, dice",
+    "diciamo, dite, dicono"
+   ],
+   [
+    "saber (sapere)",
+    "so, sai, sa",
+    "sappiamo, sapete, sanno"
+   ],
+   [
+    "salir (uscire)",
+    "esco, esci, esce",
+    "usciamo, uscite, escono"
+   ],
+   [
+    "beber (bere)",
+    "bevo, bevi, beve",
+    "beviamo, bevete, bevono"
+   ]
+  ],
+  "say": "Cuenta algo que sabes hacer y algo que bebes en la mañana.",
+  "trap": {
+   "right": "Noi usciamo stasera.",
+   "wrong": "Noi esciamo stasera."
+  }
+ },
+ "u112": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para dar una orden a varias personas se usa el presente de «voi»: parlate, aprite, venite.",
+  "model": {
+   "es": "¡Entren y tomen algo de beber!",
+   "it": "Entrate e prendete qualcosa da bere!"
+  },
+  "rows": [
+   [
+    "hablen",
+    "parlate",
+    "Parlate piano!"
+   ],
+   [
+    "abran",
+    "aprite",
+    "Aprite la porta!"
+   ],
+   [
+    "lean",
+    "leggete",
+    "Leggete questo libro!"
+   ],
+   [
+    "vengan",
+    "venite",
+    "Venite qui!"
+   ],
+   [
+    "hagan",
+    "fate",
+    "Fate silenzio!"
+   ],
+   [
+    "digan",
+    "dite",
+    "Dite la verità!"
+   ],
+   [
+    "vayan",
+    "andate",
+    "Andate a casa!"
+   ],
+   [
+    "sean, tengan (cambian)",
+    "siate, abbiate",
+    "Siate puntuali!"
+   ],
+   [
+    "no hablen",
+    "non parlate",
+    "Non parlate adesso!"
+   ]
+  ],
+  "say": "Llegan tres amigos a tu casa: diles dos cosas que hagan.",
+  "trap": {
+   "right": "Ragazzi, aprite la porta!",
+   "wrong": "Ragazzi, aprano la porta!"
+  }
+ },
+ "u113": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Perché» dice la causa, «quando» el momento y «per» con un verbo dice para qué.",
+  "model": {
+   "es": "Estudio italiano porque me gusta y para trabajar en Italia.",
+   "it": "Studio l'italiano perché mi piace e per lavorare in Italia."
+  },
+  "rows": [
+   [
+    "porque",
+    "perché",
+    "Resto a casa perché piove."
+   ],
+   [
+    "¿por qué?",
+    "perché…?",
+    "Perché studi l'italiano?"
+   ],
+   [
+    "cuando",
+    "quando",
+    "Quando piove, leggo."
+   ],
+   [
+    "cuando llegue (futuro)",
+    "quando + presente",
+    "Ti chiamo quando arrivo."
+   ],
+   [
+    "para + verbo",
+    "per + verbo",
+    "Vado al mare per nuotare."
+   ]
+  ],
+  "say": "¿Por qué estudias italiano y para qué? Contesta con «perché» y «per».",
+  "trap": {
+   "right": "Non vengo perché lavoro.",
+   "wrong": "Non vengo porque lavoro."
+  }
+ },
+ "u114": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para algo que aún no pasa, «cuando tenga» se dice con futuro en italiano: «quando avrò».",
+  "model": {
+   "es": "Cuando esté de vacaciones, iré a la montaña con mis amigos.",
+   "it": "Quando sarò in vacanza, andrò in montagna con i miei amici."
+  },
+  "rows": [
+   [
+    "cuando sea grande",
+    "quando sarò grande",
+    "Quando sarò grande, viaggerò."
+   ],
+   [
+    "cuando tenga tiempo",
+    "quando avrò tempo",
+    "Quando avrò tempo, leggerò."
+   ],
+   [
+    "cuando vayas",
+    "quando andrai",
+    "Quando andrai a Roma, scrivimi."
+   ],
+   [
+    "cuando venga (él, ella)",
+    "quando verrà",
+    "Quando verrà Anna, mangeremo."
+   ],
+   [
+    "cuando termine (yo)",
+    "quando finirò",
+    "Quando finirò, ti chiamerò."
+   ],
+   [
+    "cuando puedas",
+    "quando potrai",
+    "Chiamami quando potrai."
+   ],
+   [
+    "cuando llegue (muy pronto, al hablar)",
+    "quando arrivo",
+    "Ti chiamo quando arrivo."
+   ]
+  ],
+  "say": "¿Qué harás cuando estés de vacaciones? Empieza con «Quando sarò in vacanza…».",
+  "trap": {
+   "right": "Quando avrò tempo, leggerò questo libro.",
+   "wrong": "Quando abbia tempo, leggerò questo libro."
+  }
+ },
+ "u115": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Yo querría» y «él querría» no son iguales en italiano: «io vorrei», pero «lui vorrebbe».",
+  "model": {
+   "es": "El sábado querría ir a la playa. Tú deberías descansar un poco.",
+   "it": "Sabato vorrei andare al mare. Tu dovresti riposare un po'."
+  },
+  "rows": [
+   [
+    "yo querría",
+    "io vorrei",
+    "Vorrei un caffè."
+   ],
+   [
+    "tú querrías",
+    "tu vorresti",
+    "Vorresti un gelato?"
+   ],
+   [
+    "él, ella, usted querría",
+    "lui/lei vorrebbe",
+    "Anna vorrebbe un cane."
+   ],
+   [
+    "nosotros querríamos",
+    "noi vorremmo",
+    "Vorremmo un tavolo."
+   ],
+   [
+    "ustedes querrían",
+    "voi vorreste",
+    "Vorreste uscire?"
+   ],
+   [
+    "ellos querrían",
+    "loro vorrebbero",
+    "Vorrebbero dormire."
+   ],
+   [
+    "yo podría, yo debería",
+    "io potrei, io dovrei",
+    "Dovrei dormire di più."
+   ],
+   [
+    "yo haría, yo preferiría",
+    "io farei, io preferirei",
+    "Preferirei restare a casa."
+   ],
+   [
+    "pedir con cortesía / dar un consejo",
+    "potrebbe…? / dovresti…",
+    "Potrebbe aiutarmi?"
+   ]
+  ],
+  "say": "Di qué te gustaría hacer este sábado y dale un consejo a un amigo cansado.",
+  "trap": {
+   "right": "Io vorrei un caffè.",
+   "wrong": "Io vorrebbe un caffè."
+  }
+ },
+ "u116": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Tener que» es «dovere», nunca «avere che»: «ho dovuto» si lo hiciste; «dovevo» si era tu deber, lo hicieras o no.",
+  "model": {
+   "es": "Ayer tuve que trabajar, pero quería ir a la playa.",
+   "it": "Ieri ho dovuto lavorare, ma volevo andare al mare."
+  },
+  "rows": [
+   [
+    "tuve que (y lo hice)",
+    "ho dovuto",
+    "Ho dovuto aspettare un'ora."
+   ],
+   [
+    "tuve que ir, salir (también vale «ho»)",
+    "sono dovuto / dovuta",
+    "Sono dovuta uscire presto."
+   ],
+   [
+    "tuvimos que ir",
+    "siamo dovuti / dovute",
+    "Siamo dovuti tornare a casa."
+   ],
+   [
+    "tenía que (deber o costumbre)",
+    "dovevo",
+    "Dovevo studiare, ma ero stanco."
+   ],
+   [
+    "pude / podía",
+    "ho potuto / potevo",
+    "Non potevo dormire."
+   ],
+   [
+    "quise / quería",
+    "ho voluto / volevo",
+    "Volevo un gelato."
+   ]
+  ],
+  "say": "Cuenta algo que tuviste que hacer ayer y algo que querías hacer pero no hiciste.",
+  "trap": {
+   "right": "Ho dovuto lavorare ieri.",
+   "wrong": "Ho avuto che lavorare ieri."
+  }
+ },
+ "u117": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El «si» de las condiciones es «se» en italiano: «si quieres» se dice «se vuoi».",
+  "model": {
+   "es": "Si el domingo hace sol, vamos a la playa. Si llueve, nos quedamos en casa.",
+   "it": "Se domenica c'è il sole, andiamo al mare. Se piove, restiamo a casa."
+  },
+  "rows": [
+   [
+    "si quieres",
+    "se vuoi",
+    "Se vuoi, vieni."
+   ],
+   [
+    "si llueve",
+    "se piove",
+    "Se piove, non esco."
+   ],
+   [
+    "si tienes hambre",
+    "se hai fame",
+    "Se hai fame, mangia."
+   ],
+   [
+    "si no trabajas",
+    "se non lavori",
+    "Se non lavori, usciamo."
+   ],
+   [
+    "aunque llueva, aunque llueve",
+    "anche se piove",
+    "Esco anche se piove."
+   ],
+   [
+    "se llama (otra palabra)",
+    "si chiama",
+    "Si chiama Anna."
+   ],
+   [
+    "sí (con acento)",
+    "sì",
+    "Sì, grazie."
+   ]
+  ],
+  "say": "Invita a un amigo: di qué hacen el domingo si hace sol y qué hacen si llueve.",
+  "trap": {
+   "right": "Se vuoi, vieni a cena.",
+   "wrong": "Si vuoi, vieni a cena."
+  }
+ },
+ "u118": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Hay que» es una sola palabra, «bisogna», y detrás va el verbo sin cambiar: «bisogna studiare».",
+  "model": {
+   "es": "Hay que reservar el hotel y hay que revisar el pasaporte.",
+   "it": "Bisogna prenotare l'albergo e bisogna controllare il passaporto."
+  },
+  "rows": [
+   [
+    "hay que",
+    "bisogna",
+    "Bisogna prenotare."
+   ],
+   [
+    "no hay que",
+    "non bisogna",
+    "Non bisogna correre."
+   ],
+   [
+    "había que",
+    "bisognava",
+    "Bisognava aspettare."
+   ],
+   [
+    "habrá que",
+    "bisognerà",
+    "Bisognerà partire presto."
+   ],
+   [
+    "hay que, se debe",
+    "si deve",
+    "Si deve pagare qui."
+   ],
+   [
+    "hay (algo está)",
+    "c'è, ci sono",
+    "C'è un museo."
+   ]
+  ],
+  "say": "Un amigo viaja a tu país: dile dos cosas que hay que hacer antes del viaje.",
+  "trap": {
+   "right": "Bisogna prenotare il tavolo.",
+   "wrong": "C'è che prenotare il tavolo."
+  }
+ },
+ "u119": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Estar a punto de» se dice «stare per» más el verbo: «sto per uscire». Solo cambia «stare».",
+  "model": {
+   "es": "Disculpa, estoy a punto de salir: mi autobús está por llegar.",
+   "it": "Scusa, sto per uscire: il mio autobus sta per arrivare."
+  },
+  "rows": [
+   [
+    "estoy a punto de",
+    "sto per",
+    "Sto per uscire."
+   ],
+   [
+    "estás a punto de",
+    "stai per",
+    "Stai per finire?"
+   ],
+   [
+    "está a punto de",
+    "sta per",
+    "Il treno sta per partire."
+   ],
+   [
+    "estamos a punto de",
+    "stiamo per",
+    "Stiamo per mangiare."
+   ],
+   [
+    "ustedes están a punto de",
+    "state per",
+    "State per uscire?"
+   ],
+   [
+    "están a punto de",
+    "stanno per",
+    "I negozi stanno per chiudere."
+   ],
+   [
+    "estaba a punto de (yo / él, ella)",
+    "stavo per / stava per",
+    "Stavo per chiamarti."
+   ]
+  ],
+  "say": "Un amigo te llama justo cuando vas a salir de casa. Dile qué estás a punto de hacer.",
+  "trap": {
+   "right": "Il treno sta per partire.",
+   "wrong": "Il treno sta a punto di partire."
+  }
+ },
+ "u120": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Igual que en español: «sapere» es saber algo o saber hacerlo; «conoscere» es conocer a alguien o un lugar.",
+  "model": {
+   "es": "Sé cocinar la pasta y conozco bien Nápoles.",
+   "it": "So cucinare la pasta e conosco bene Napoli."
+  },
+  "rows": [
+   [
+    "sé nadar (saber hacer)",
+    "sapere + verbo",
+    "So nuotare."
+   ],
+   [
+    "¿sabes dónde está? (un dato)",
+    "sapere + dove, come, chi, cosa",
+    "Sai dov'è Marco?"
+   ],
+   [
+    "conozco a María (sin «a»)",
+    "conoscere + persona",
+    "Conosco Maria."
+   ],
+   [
+    "conozco Roma",
+    "conoscere + lugar",
+    "Conosci Roma?"
+   ],
+   [
+    "sé, sabes, sabe, sabemos, saben (ustedes), saben (ellos)",
+    "so, sai, sa, sappiamo, sapete, sanno",
+    "Anna sa cucinare."
+   ],
+   [
+    "yo sabía / él sabía",
+    "sapevo / sapeva",
+    "Non sapevo il tuo nome."
+   ],
+   [
+    "conocí a (la primera vez)",
+    "ho conosciuto",
+    "Ho conosciuto Luca ieri."
+   ]
+  ],
+  "say": "Di algo que sabes hacer bien y una ciudad que conoces.",
+  "trap": {
+   "right": "So nuotare molto bene.",
+   "wrong": "Conosco nuotare molto bene."
+  }
+ },
+ "u121": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decir cómo te sientes usa «essere» y cambia el final: «sono stanco» si eres hombre, «sono stanca» si eres mujer.",
+  "model": {
+   "es": "Antes del examen estaba nerviosa. Después estaba muy satisfecha.",
+   "it": "Prima dell'esame ero nervosa. Dopo ero molto soddisfatta."
+  },
+  "rows": [
+   [
+    "enojado, furioso, ofendido",
+    "arrabbiato, furioso, offeso",
+    "Marco è arrabbiato con me."
+   ],
+   [
+    "preocupado, nervioso, asustado",
+    "preoccupato, nervoso, spaventato",
+    "Siamo preoccupati per Anna."
+   ],
+   [
+    "decepcionado, deprimido, apenado",
+    "deluso, depresso, dispiaciuto",
+    "Anna è delusa."
+   ],
+   [
+    "orgulloso, satisfecho, emocionado",
+    "orgoglioso, soddisfatto, emozionato",
+    "Sono orgogliosa di te."
+   ],
+   [
+    "aburrido: quien se aburre / lo que aburre",
+    "annoiato / noioso",
+    "Il film è noioso."
+   ],
+   [
+    "enamorado, valiente, tranquilo",
+    "innamorato, coraggioso, calmo",
+    "Luca è innamorato."
+   ],
+   [
+    "nombres: rabia, tristeza, vergüenza, ansiedad",
+    "rabbia, tristezza, vergogna, ansia",
+    "Che vergogna!"
+   ],
+   [
+    "nombres: confianza, valor, incomodidad",
+    "fiducia, coraggio, imbarazzo",
+    "Ho fiducia in te."
+   ]
+  ],
+  "say": "¿Cómo te sentías antes de tu último examen y cómo te sentiste después?",
+  "trap": {
+   "right": "Il film è molto noioso.",
+   "wrong": "Il film è molto annoiato."
+  }
+ },
+ "u122": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«I parenti» son todos los familiares; para mamá y papá se dice «i genitori».",
+  "model": {
+   "es": "En mi cumpleaños estaban mis padres, mis abuelos y dos primos.",
+   "it": "Al mio compleanno c'erano i miei genitori, i nonni e due cugini."
+  },
+  "rows": [
+   [
+    "padres / parientes",
+    "i genitori / i parenti",
+    "I miei genitori sono giovani."
+   ],
+   [
+    "abuelos, tíos, primos",
+    "i nonni, gli zii, i cugini",
+    "I miei cugini sono simpatici."
+   ],
+   [
+    "nieto o sobrino, nieta o sobrina",
+    "il nipote, la nipote",
+    "Mio nipote ha due anni."
+   ],
+   [
+    "cuñado, suegra, yerno",
+    "il cognato, la suocera, il genero",
+    "Mio cognato è medico."
+   ],
+   [
+    "hermanita, gemelo, hermanastra, padrastro",
+    "la sorellina, il gemello, la sorellastra, il patrigno",
+    "Luca ha un gemello."
+   ],
+   [
+    "casado, soltero, viuda, pareja",
+    "sposato, single, la vedova, la coppia",
+    "Anna è sposata."
+   ],
+   [
+    "boda, ceremonia, novios (ese día)",
+    "il matrimonio, la cerimonia, gli sposi",
+    "Gli sposi sono felici."
+   ],
+   [
+    "cumpleaños, nacimiento, invitado",
+    "il compleanno, la nascita, l'invitato",
+    "Oggi è il mio compleanno."
+   ],
+   [
+    "nombre / apellido / apodo",
+    "il nome / il cognome / il soprannome",
+    "Il mio cognome è Rossi."
+   ]
+  ],
+  "say": "Cuenta quiénes fueron a tu último cumpleaños: nombra a dos o tres familiares.",
+  "trap": {
+   "right": "I miei genitori si chiamano Anna e Luca.",
+   "wrong": "I miei padri si chiamano Anna e Luca."
+  }
+ },
+ "u123": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Casi todas se parecen al español, pero dos engañan: «il sindaco» es el alcalde y «le tasse», los impuestos.",
+  "model": {
+   "es": "Mi país es una república. La bandera es blanca, roja y azul.",
+   "it": "Il mio paese è una repubblica. La bandiera è bianca, rossa e blu."
+  },
+  "rows": [
+   [
+    "gobierno, parlamento, ministro",
+    "il governo, il parlamento, il ministro",
+    "Il governo è a Roma."
+   ],
+   [
+    "presidente, rey, reina",
+    "il presidente, il re, la regina",
+    "La regina è anziana."
+   ],
+   [
+    "alcalde, ayuntamiento",
+    "il sindaco, il municipio",
+    "Il sindaco è in municipio."
+   ],
+   [
+    "partido, candidato",
+    "il partito, il candidato",
+    "Il candidato è giovane."
+   ],
+   [
+    "ciudadano, ciudadana, pueblo",
+    "il cittadino, la cittadina, il popolo",
+    "Sono cittadino italiano."
+   ],
+   [
+    "documentos, ciudadanía, identidad",
+    "i documenti, la cittadinanza, l'identità",
+    "Ecco i miei documenti."
+   ],
+   [
+    "impuestos, tribunal, embajada",
+    "le tasse, il tribunale, l'ambasciata",
+    "Pago le tasse."
+   ],
+   [
+    "república, democracia",
+    "la repubblica, la democrazia",
+    "L'Italia è una repubblica."
+   ],
+   [
+    "bandera, patria, región",
+    "la bandiera, la patria, la regione",
+    "La Toscana è una regione."
+   ]
+  ],
+  "say": "Presenta tu país: ¿es una república?, ¿cómo es su bandera?",
+  "trap": {
+   "right": "La bandiera italiana è verde, bianca e rossa.",
+   "wrong": "La bandera italiana è verde, bianca e rossa."
+  }
+ },
+ "u124": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "La entrevista de trabajo es «il colloquio»; «l'intervista» es la que hace un periodista.",
+  "model": {
+   "es": "Mañana tengo una reunión con el jefe. Mis colegas son simpáticos.",
+   "it": "Domani ho una riunione con il capo. I miei colleghi sono simpatici."
+  },
+  "rows": [
+   [
+    "entrevista de trabajo",
+    "il colloquio",
+    "Domani ho un colloquio."
+   ],
+   [
+    "jefe, colega",
+    "il capo, il collega, la collega",
+    "Il mio capo è gentile."
+   ],
+   [
+    "empleado, trabajador",
+    "il dipendente, l'impiegato, il lavoratore",
+    "La ditta ha dieci dipendenti."
+   ],
+   [
+    "desempleado, desempleo",
+    "disoccupato, la disoccupazione",
+    "Luca è disoccupato."
+   ],
+   [
+    "empresa, fábrica",
+    "la ditta, la fabbrica",
+    "Lavoro in una fabbrica."
+   ],
+   [
+    "reunión, proyecto, cliente",
+    "la riunione, il progetto, il cliente",
+    "La riunione è alle dieci."
+   ],
+   [
+    "ascenso, aumento, sueldo",
+    "la promozione, l'aumento, lo stipendio",
+    "Vorrei un aumento."
+   ],
+   [
+    "jubilación, estar jubilado",
+    "la pensione, essere in pensione",
+    "Mio padre è in pensione."
+   ],
+   [
+    "oficios: ingeniero, plomero, enfermero, chofer",
+    "l'ingegnere, l'idraulico, l'infermiere, l'autista",
+    "Mia zia è ingegnere."
+   ]
+  ],
+  "say": "Cuenta qué tienes mañana en el trabajo y cómo es tu jefe o un colega.",
+  "trap": {
+   "right": "Domani ho un colloquio di lavoro.",
+   "wrong": "Domani ho un'intervista di lavoro."
+  }
+ },
+ "u125": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Quien trabaja en ciencia es «uno scienziato»; «scientifico» solo describe cosas, como un libro.",
+  "model": {
+   "es": "Mi teléfono es viejo: la batería dura poco y la conexión es lenta.",
+   "it": "Il mio telefono è vecchio: la batteria dura poco e la connessione è lenta."
+  },
+  "rows": [
+   [
+    "científico (la persona)",
+    "lo scienziato",
+    "Mio zio è uno scienziato."
+   ],
+   [
+    "investigación, búsqueda",
+    "la ricerca",
+    "Faccio una ricerca."
+   ],
+   [
+    "experimento, laboratorio",
+    "l'esperimento, il laboratorio",
+    "Il laboratorio è chiuso."
+   ],
+   [
+    "descubrimiento, invento",
+    "la scoperta, l'invenzione",
+    "È una scoperta importante."
+   ],
+   [
+    "física, matemáticas, biología",
+    "la fisica, la matematica, la biologia",
+    "Studio matematica."
+   ],
+   [
+    "batería, cable, archivo",
+    "la batteria, il cavo, il file",
+    "La batteria è scarica."
+   ],
+   [
+    "conexión, cuenta, programa",
+    "la connessione, l'account, il software",
+    "Ho un account nuovo."
+   ],
+   [
+    "vidrio, plástico, metal",
+    "il vetro, la plastica, il metallo",
+    "La bottiglia è di vetro."
+   ],
+   [
+    "espacio, planeta, cohete, energía",
+    "lo spazio, il pianeta, il razzo, l'energia",
+    "La Terra è un pianeta."
+   ]
+  ],
+  "say": "Tienes un problema con el teléfono: explica qué pasa con la batería o la conexión.",
+  "trap": {
+   "right": "Mio zio è uno scienziato.",
+   "wrong": "Mio zio è uno scientifico."
+  }
+ },
+ "u126": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decir «unos, unas» o «algo de», el italiano une «di» y el artículo: dei libri, del pane.",
+  "model": {
+   "es": "Quisiera unas manzanas y algo de queso, por favor.",
+   "it": "Vorrei delle mele e del formaggio, per favore."
+  },
+  "rows": [
+   [
+    "unos (los que llevan «i»)",
+    "dei",
+    "Compro dei libri."
+   ],
+   [
+    "unos (los que llevan «gli»)",
+    "degli",
+    "Ho degli amici qui."
+   ],
+   [
+    "unas",
+    "delle",
+    "Ci sono delle mele."
+   ],
+   [
+    "algo de (con «il»)",
+    "del",
+    "Vorrei del pane."
+   ],
+   [
+    "algo de (con «lo»)",
+    "dello",
+    "Vorrei dello zucchero."
+   ],
+   [
+    "algo de (con «la»)",
+    "della",
+    "Mangio della frutta."
+   ],
+   [
+    "algo de (ante vocal)",
+    "dell'",
+    "Bevo dell'acqua."
+   ],
+   [
+    "con cantidad exacta",
+    "no se pone",
+    "Compro tre mele."
+   ]
+  ],
+  "say": "Estás en el mercado: pide dos cosas sin decir la cantidad exacta.",
+  "trap": {
+   "right": "Compro dei libri.",
+   "wrong": "Compro uni libri."
+  }
+ },
+ "u127": {
+  "head": [
+   "Cuándo",
+   "Se forma así",
+   "Ejemplo"
+  ],
+  "lead": "Se forma con el femenino más -mente («lentamente»), pero si termina en -le o -re pierde la e: «facile, facilmente».",
+  "model": {
+   "es": "Estudio italiano con regularidad y leo despacio.",
+   "it": "Studio regolarmente l'italiano e leggo lentamente."
+  },
+  "rows": [
+   [
+    "termina en -o: pasa a -a",
+    "lento → lentamente, certo → certamente",
+    "Mangio lentamente."
+   ],
+   [
+    "termina en -le: pierde la e",
+    "facile → facilmente, normale → normalmente",
+    "Imparo facilmente."
+   ],
+   [
+    "más con -le",
+    "generale → generalmente, naturale → naturalmente",
+    "Generalmente ceno alle otto."
+   ],
+   [
+    "termina en -re: pierde la e",
+    "regolare → regolarmente, particolare → particolarmente",
+    "Studio regolarmente."
+   ],
+   [
+    "otras en -e: la e se queda",
+    "veloce → velocemente, felice → felicemente",
+    "Corre velocemente."
+   ],
+   [
+    "excepción",
+    "leggero → leggermente",
+    "Sono leggermente stanco."
+   ]
+  ],
+  "say": "¿Qué haces con regularidad y qué haces despacio? Usa dos palabras en -mente.",
+  "trap": {
+   "right": "Imparo le parole facilmente.",
+   "wrong": "Imparo le parole facilemente."
+  }
+ },
+ "u128": {
+  "head": [
+   "Cuándo",
+   "Plural",
+   "Ejemplo"
+  ],
+  "lead": "En el plural, la h guarda el sonido fuerte de «casa»: «bianco, bianchi». Sin h suena como «ch»: «amico, amici».",
+  "model": {
+   "es": "Mis amigos hoy están cansados, pero mis amigas son siempre simpáticas.",
+   "it": "I miei amici oggi sono stanchi, ma le mie amiche sono sempre simpatiche."
+  },
+  "rows": [
+   [
+    "blanco, cansado, alemán, poco",
+    "bianchi, stanchi, tedeschi, pochi",
+    "I ragazzi sono stanchi."
+   ],
+   [
+    "amigo, enemigo, griego (excepciones)",
+    "amici, nemici, greci",
+    "I miei amici sono greci."
+   ],
+   [
+    "médico, simpático (acento lejos del final)",
+    "medici, simpatici",
+    "I medici sono simpatici."
+   ],
+   [
+    "femenino en -ca: siempre con h",
+    "amiche, bianche, stanche, simpatiche",
+    "Le mie amiche sono stanche."
+   ],
+   [
+    "hotel, largo (-go con h)",
+    "alberghi, lunghi",
+    "Gli alberghi sono cari."
+   ],
+   [
+    "psicólogo (-go sin h)",
+    "psicologi",
+    "Conosco due psicologi."
+   ],
+   [
+    "femenino en -ga: siempre con h",
+    "lunghe",
+    "Le strade sono lunghe."
+   ]
+  ],
+  "say": "Describe a tus amigos y a tus amigas: cómo son o cómo están hoy.",
+  "trap": {
+   "right": "I miei amici sono simpatici.",
+   "wrong": "I miei amichi sono simpatichi."
+  }
+ },
+ "u13": {
+  "head": [
+   "Persona",
+   "Essere / avere",
+   "Ejemplo"
+  ],
+  "lead": "Essere es «ser» y casi siempre «estar»; avere es «tener». Cada persona tiene su forma, y la h de «ho» no suena.",
+  "model": {
+   "es": "Hola, soy Ana y tengo sed.",
+   "it": "Ciao, sono Ana e ho sete."
+  },
+  "rows": [
+   [
+    "yo",
+    "sono / ho",
+    "Sono Ana. Ho vent'anni."
+   ],
+   [
+    "tú",
+    "sei / hai",
+    "Sei Luis? Hai fame?"
+   ],
+   [
+    "él, ella, usted",
+    "è / ha",
+    "È qui. Ha sete."
+   ],
+   [
+    "nosotros",
+    "siamo / abbiamo",
+    "Siamo qui. Abbiamo fame."
+   ],
+   [
+    "ustedes, vosotros",
+    "siete / avete",
+    "Siete qui? Avete sete?"
+   ],
+   [
+    "ellos, ellas",
+    "sono / hanno",
+    "Sono qui. Hanno fame."
+   ]
+  ],
+  "say": "Llegas a casa de una amiga: di quién eres con «sono» y si tienes hambre o sed con «ho».",
+  "trap": {
+   "right": "Ho vent'anni.",
+   "wrong": "Tengo vent'anni."
+  }
+ },
+ "u14": {
+  "head": [
+   "Persona",
+   "Parlare",
+   "Ejemplo"
+  ],
+  "lead": "En los verbos en -are, el final dice quién habla: «tú» termina en -i y «nosotros» en -iamo.",
+  "model": {
+   "es": "Yo hablo español e italiano. ¿Tú hablas inglés?",
+   "it": "Io parlo spagnolo e italiano. Tu parli inglese?"
+  },
+  "rows": [
+   [
+    "yo (-o)",
+    "parlo",
+    "Parlo spagnolo."
+   ],
+   [
+    "tú (-i)",
+    "parli",
+    "Parli italiano?"
+   ],
+   [
+    "él, ella, usted (-a)",
+    "parla",
+    "Ana parla inglese."
+   ],
+   [
+    "nosotros (-iamo)",
+    "parliamo",
+    "Parliamo italiano."
+   ],
+   [
+    "ustedes, vosotros (-ate)",
+    "parlate",
+    "Parlate francese?"
+   ],
+   [
+    "ellos, ellas (-ano)",
+    "parlano",
+    "Parlano cinese."
+   ]
+  ],
+  "say": "Di qué idiomas hablas y pregúntale a un amigo si habla inglés.",
+  "trap": {
+   "right": "Tu parli italiano?",
+   "wrong": "Tu parlas italiano?"
+  }
+ },
+ "u15": {
+  "head": [
+   "Persona",
+   "Leggere (-ere)",
+   "Dormire, finire (-ire)"
+  ],
+  "lead": "Los verbos en -ere y en -ire solo se distinguen en «voi»: leggete, dormite. Algunos en -ire agregan -isc-: finisco.",
+  "model": {
+   "es": "Yo leo un libro italiano. ¿Tú entiendes el italiano?",
+   "it": "Io leggo un libro italiano. Tu capisci l'italiano?"
+  },
+  "rows": [
+   [
+    "yo",
+    "leggo",
+    "dormo, finisco"
+   ],
+   [
+    "tú",
+    "leggi",
+    "dormi, finisci"
+   ],
+   [
+    "él, ella, usted",
+    "legge",
+    "dorme, finisce"
+   ],
+   [
+    "nosotros",
+    "leggiamo",
+    "dormiamo, finiamo"
+   ],
+   [
+    "ustedes, vosotros",
+    "leggete",
+    "dormite, finite"
+   ],
+   [
+    "ellos, ellas",
+    "leggono",
+    "dormono, finiscono"
+   ],
+   [
+    "Otros verbos iguales (yo)",
+    "vivo, vedo, scrivo",
+    "apro; capisco, preferisco"
+   ]
+  ],
+  "say": "Di qué lees y pregúntale a un amigo si entiende el italiano.",
+  "trap": {
+   "right": "Noi viviamo a Roma.",
+   "wrong": "Noi vivimo a Roma."
+  }
+ },
+ "u16": {
+  "head": [
+   "Persona",
+   "Andare / fare",
+   "Stare / venire"
+  ],
+  "lead": "Cuatro verbos que no siguen la regla: «vado» es voy, «faccio» es hago, «sto» es estoy y «vengo» es vengo.",
+  "model": {
+   "es": "Mañana voy al teatro. ¿Vienes conmigo?",
+   "it": "Domani vado a teatro. Vieni con me?"
+  },
+  "rows": [
+   [
+    "yo",
+    "vado / faccio",
+    "sto / vengo"
+   ],
+   [
+    "tú",
+    "vai / fai",
+    "stai / vieni"
+   ],
+   [
+    "él, ella, usted",
+    "va / fa",
+    "sta / viene"
+   ],
+   [
+    "nosotros",
+    "andiamo / facciamo",
+    "stiamo / veniamo"
+   ],
+   [
+    "ustedes, vosotros",
+    "andate / fate",
+    "state / venite"
+   ],
+   [
+    "ellos, ellas",
+    "vanno / fanno",
+    "stanno / vengono"
+   ]
+  ],
+  "say": "Di adónde vas mañana e invita a un amigo: pregúntale si viene contigo.",
+  "trap": {
+   "right": "Io vado a scuola.",
+   "wrong": "Io ando a scuola."
+  }
+ },
+ "u17": {
+  "head": [
+   "Persona",
+   "Volere / potere",
+   "Dovere"
+  ],
+  "lead": "Después de querer, poder y deber, el otro verbo va sin cambiar, terminado en -re: «voglio mangiare».",
+  "model": {
+   "es": "Quiero salir, pero esta noche tengo que estudiar.",
+   "it": "Voglio uscire, ma stasera devo studiare."
+  },
+  "rows": [
+   [
+    "yo",
+    "voglio / posso",
+    "devo"
+   ],
+   [
+    "tú",
+    "vuoi / puoi",
+    "devi"
+   ],
+   [
+    "él, ella, usted",
+    "vuole / può",
+    "deve"
+   ],
+   [
+    "nosotros",
+    "vogliamo / possiamo",
+    "dobbiamo"
+   ],
+   [
+    "ustedes, vosotros",
+    "volete / potete",
+    "dovete"
+   ],
+   [
+    "ellos, ellas",
+    "vogliono / possono",
+    "devono"
+   ],
+   [
+    "Con otro verbo",
+    "voglio dormire, posso venire",
+    "devo studiare"
+   ]
+  ],
+  "say": "Un amigo te invita a salir: di qué quieres hacer y qué debes hacer esta noche.",
+  "trap": {
+   "right": "Devo studiare.",
+   "wrong": "Ho che studiare."
+  }
+ },
+ "u18": {
+  "head": [
+   "Se escribe",
+   "Suena",
+   "Ejemplo"
+  ],
+  "lead": "Ante e, i, la c suena como en «chico» y la g como la «j» inglesa de «jam». Con una h en medio, suenan fuertes.",
+  "model": {
+   "es": "cena, llave",
+   "it": "cena, chiave"
+  },
+  "rows": [
+   [
+    "ce, ci",
+    "«che», «chi», como en «chico»",
+    "cena, cinema"
+   ],
+   [
+    "ge, gi",
+    "como la «j» inglesa de «jam»",
+    "gelato, pagina"
+   ],
+   [
+    "cia, cio, gia, gio",
+    "igual de suave; la i casi no suena",
+    "ciao, giorno"
+   ],
+   [
+    "che, chi",
+    "«que», «qui»",
+    "perché, chiave"
+   ],
+   [
+    "ghe, ghi",
+    "«gue», «gui»",
+    "spaghetti, ghiaccio"
+   ],
+   [
+    "ca, co, cu, ga, go, gu",
+    "como en español",
+    "casa, gatto"
+   ]
+  ],
+  "say": "Escribe dos palabras: una con ce o ci, y otra con che o chi.",
+  "trap": {
+   "right": "Ciao, Ana!",
+   "wrong": "Chiao, Ana!"
+  }
+ },
+ "u19": {
+  "head": [
+   "Se escribe",
+   "Suena",
+   "Ejemplo"
+  ],
+  "lead": "Sc ante e, i suena como cuando pides silencio, «sh»; con una h en medio suena «sk».",
+  "model": {
+   "es": "pescado, espalda",
+   "it": "pesce, schiena"
+  },
+  "rows": [
+   [
+    "sce",
+    "«she»",
+    "scena, pesce"
+   ],
+   [
+    "sci",
+    "«shi»",
+    "sci, scimmia"
+   ],
+   [
+    "scia, scio",
+    "«sha», «sho»; la i casi no suena",
+    "fascia, sciopero"
+   ],
+   [
+    "sche",
+    "«ske»",
+    "schema, pesche"
+   ],
+   [
+    "schi",
+    "«ski»",
+    "schiena"
+   ],
+   [
+    "sca, sco, scu",
+    "«ska», «sko», «sku»",
+    "scarpa, scuola"
+   ]
+  ],
+  "say": "Escribe dos palabras: una que suene «sh» y otra que suene «sk».",
+  "trap": {
+   "right": "Compro il pesce.",
+   "wrong": "Compro il pesche."
+  }
+ },
+ "u20": {
+  "head": [
+   "Se escribe",
+   "Suena",
+   "Ejemplo"
+  ],
+  "lead": "«Gli» es un solo sonido: una l con la lengua pegada al paladar, como la «ll» antigua de España. La g no suena.",
+  "model": {
+   "es": "Mi familia es grande.",
+   "it": "La mia famiglia è grande."
+  },
+  "rows": [
+   [
+    "glia",
+    "«lla» antigua",
+    "famiglia, figlia"
+   ],
+   [
+    "glie",
+    "«lle» antigua",
+    "moglie, bottiglie"
+   ],
+   [
+    "glio",
+    "«llo» antiguo",
+    "figlio, foglio"
+   ],
+   [
+    "gli",
+    "«lli» antigua",
+    "figli, gli amici"
+   ],
+   [
+    "lia (sin g)",
+    "«lia», como en español",
+    "Italia"
+   ]
+  ],
+  "say": "Escribe una frase sobre tu familia con una palabra que lleve «gli».",
+  "trap": {
+   "right": "Ho una figlia.",
+   "wrong": "Ho una filia."
+  }
+ },
+ "u21": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«I genitori» son tu padre y tu madre; los parientes en general son «i parenti».",
+  "model": {
+   "es": "Tengo una hermana, dos hermanos y nueve primos.",
+   "it": "Ho una sorella, due fratelli e nove cugini."
+  },
+  "rows": [
+   [
+    "el padre, la madre",
+    "il padre, la madre",
+    "La madre di Ana è italiana."
+   ],
+   [
+    "los padres (padre y madre)",
+    "i genitori",
+    "I genitori sono qui."
+   ],
+   [
+    "el hermano, la hermana",
+    "il fratello, la sorella",
+    "Ho un fratello."
+   ],
+   [
+    "el hijo, la hija",
+    "il figlio, la figlia",
+    "Ana ha due figli."
+   ],
+   [
+    "el abuelo, la abuela",
+    "il nonno, la nonna",
+    "La nonna abita qui."
+   ],
+   [
+    "el tío, la tía",
+    "lo zio, la zia",
+    "Lo zio lavora a Roma."
+   ],
+   [
+    "el primo, la prima",
+    "il cugino, la cugina",
+    "Ho dieci cugini."
+   ],
+   [
+    "el marido, la esposa",
+    "il marito, la moglie",
+    "Il marito di Ana lavora."
+   ],
+   [
+    "el hombre, la mujer",
+    "l'uomo, la donna",
+    "Quella donna è francese."
+   ]
+  ],
+  "say": "Cuenta cómo es tu familia: di cuántos hermanos, hijos o primos tienes.",
+  "trap": {
+   "right": "I genitori di Ana sono Luis e Sara.",
+   "wrong": "I padri di Ana sono Luis e Sara."
+  }
+ },
+ "u22": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunas palabras de comida engañan: «burro» es mantequilla y «torta» es pastel.",
+  "model": {
+   "es": "En el desayuno como pan con mantequilla y bebo un café.",
+   "it": "A colazione mangio pane e burro e bevo un caffè."
+  },
+  "rows": [
+   [
+    "mantequilla",
+    "il burro",
+    "Mangio pane e burro."
+   ],
+   [
+    "pastel",
+    "la torta",
+    "La torta è buona."
+   ],
+   [
+    "leche",
+    "il latte",
+    "Il latte è freddo."
+   ],
+   [
+    "agua, vino, cerveza",
+    "l'acqua, il vino, la birra",
+    "L'acqua è fredda."
+   ],
+   [
+    "carne, pescado, queso",
+    "la carne, il pesce, il formaggio",
+    "Il pesce è buono."
+   ],
+   [
+    "huevo, huevos",
+    "l'uovo, le uova",
+    "Mangio due uova."
+   ],
+   [
+    "desayunar",
+    "fare colazione",
+    "Faccio colazione alle otto."
+   ],
+   [
+    "un poco de",
+    "un po' di",
+    "Un po' di pane."
+   ]
+  ],
+  "say": "¿Qué comes y qué bebes en el desayuno?",
+  "trap": {
+   "right": "Il latte è freddo.",
+   "wrong": "La latte è fredda."
+  }
+ },
+ "u23": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Si la palabra empieza con vocal, el artículo singular se acorta a «l'»: l'armadio, no «il armadio».",
+  "model": {
+   "es": "Tengo un dormitorio, una cocina pequeña y un armario grande.",
+   "it": "Ho una camera, una cucina piccola e un armadio grande."
+  },
+  "rows": [
+   [
+    "dormitorio",
+    "la camera",
+    "La camera è piccola."
+   ],
+   [
+    "habitación cualquiera",
+    "la stanza",
+    "Ho tre stanze."
+   ],
+   [
+    "cocina, baño",
+    "la cucina, il bagno",
+    "La cucina è grande."
+   ],
+   [
+    "puerta, ventana",
+    "la porta, la finestra",
+    "La finestra è aperta."
+   ],
+   [
+    "mesa (el mueble)",
+    "il tavolo",
+    "Il tavolo è nuovo."
+   ],
+   [
+    "mesa puesta para comer",
+    "la tavola",
+    "Siamo a tavola."
+   ],
+   [
+    "ante vocal",
+    "l'appartamento, l'armadio",
+    "L'appartamento è bello."
+   ],
+   [
+    "espejo (s + consonante)",
+    "lo specchio",
+    "Lo specchio è in bagno."
+   ]
+  ],
+  "say": "Di qué tienes en tu casa: nombra dos habitaciones y un mueble.",
+  "trap": {
+   "right": "L'armadio è grande.",
+   "wrong": "Il armadio è grande."
+  }
+ },
+ "u24": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Si una palabra termina en -e, no se ve si es masculina o femenina: apréndela con su artículo.",
+  "model": {
+   "es": "Hay una plaza, pero no hay una estación.",
+   "it": "C'è una piazza, ma non c'è una stazione."
+  },
+  "rows": [
+   [
+    "mar, río, puente",
+    "il mare, il fiume, il ponte",
+    "Il fiume è lungo."
+   ],
+   [
+    "estación",
+    "la stazione",
+    "La stazione è lontana."
+   ],
+   [
+    "ciudad, universidad",
+    "la città, l'università",
+    "La città è bella."
+   ],
+   [
+    "calle, plaza",
+    "la strada, la piazza",
+    "La piazza è grande."
+   ],
+   [
+    "calle, con su nombre",
+    "via",
+    "Abito in via Roma."
+   ],
+   [
+    "banco (de dinero)",
+    "la banca",
+    "La banca è chiusa."
+   ],
+   [
+    "biblioteca (presta libros)",
+    "la biblioteca",
+    "Studio in biblioteca."
+   ],
+   [
+    "hotel, restaurante",
+    "l'albergo, il ristorante",
+    "L'albergo è caro."
+   ]
+  ],
+  "say": "¿Qué hay cerca de tu casa? Nombra un lugar que hay y otro que no hay.",
+  "trap": {
+   "right": "La città è grande.",
+   "wrong": "La citta è grande."
+  }
+ },
+ "u25": {
+  "head": [
+   "Cuándo",
+   "Se dice",
+   "Ejemplo"
+  ],
+  "lead": "Días y meses van con minúscula. La fecha es «il» («l'» con 8 y 11) + número + mes; solo el día 1 se dice «primo».",
+  "model": {
+   "es": "Hoy es seis de marzo. Los lunes estudio italiano.",
+   "it": "Oggi è il sei marzo. Il lunedì studio italiano."
+  },
+  "rows": [
+   [
+    "Los días",
+    "lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica",
+    "Lunedì lavoro."
+   ],
+   [
+    "Todos los lunes",
+    "il lunedì",
+    "Il lunedì lavoro."
+   ],
+   [
+    "Enero a junio",
+    "gennaio, febbraio, marzo, aprile, maggio, giugno",
+    "A maggio lavoro."
+   ],
+   [
+    "Julio a diciembre",
+    "luglio, agosto, settembre, ottobre, novembre, dicembre",
+    "Vengo a dicembre."
+   ],
+   [
+    "Las estaciones",
+    "la primavera, l'estate, l'autunno, l'inverno",
+    "In estate dormo molto."
+   ],
+   [
+    "La fecha",
+    "il tre ottobre, il venti marzo",
+    "Oggi è il tre ottobre."
+   ],
+   [
+    "El día 1",
+    "il primo",
+    "È il primo maggio."
+   ],
+   [
+    "1.º a 5.º",
+    "primo, secondo, terzo, quarto, quinto",
+    "la prima volta"
+   ],
+   [
+    "6.º a 10.º",
+    "sesto, settimo, ottavo, nono, decimo",
+    "il sesto piano"
+   ]
+  ],
+  "say": "Di la fecha de hoy y qué haces todos los lunes.",
+  "trap": {
+   "right": "Oggi è il primo maggio.",
+   "wrong": "Oggi è il uno maggio."
+  }
+ },
+ "u26": {
+  "head": [
+   "Número",
+   "Se dice",
+   "Ejemplo"
+  ],
+  "lead": "Del 20 al 99, el número va en una sola palabra: «ventidue». Ante uno y otto se cae la vocal: «ventuno», «ventotto».",
+  "model": {
+   "es": "Tengo veintiséis años y tengo dos gatos.",
+   "it": "Ho ventisei anni e ho due gatti."
+  },
+  "rows": [
+   [
+    "1 al 5",
+    "uno, due, tre, quattro, cinque",
+    "Ho tre gatti."
+   ],
+   [
+    "6 al 10",
+    "sei, sette, otto, nove, dieci",
+    "Ana ha nove anni."
+   ],
+   [
+    "11 al 16 (-dici)",
+    "undici, dodici, tredici, quattordici, quindici, sedici",
+    "Ho quindici anni."
+   ],
+   [
+    "17 al 19",
+    "diciassette, diciotto, diciannove",
+    "Luis ha diciassette anni."
+   ],
+   [
+    "20 al 50",
+    "venti, trenta, quaranta, cinquanta",
+    "Ho quaranta euro."
+   ],
+   [
+    "60 al 90",
+    "sessanta, settanta, ottanta, novanta",
+    "Ho settanta libri."
+   ],
+   [
+    "21, 22, 23, 28",
+    "ventuno, ventidue, ventitré, ventotto",
+    "Ho ventitré anni."
+   ],
+   [
+    "100, 1000, 2000",
+    "cento, mille, duemila",
+    "Abbiamo cento euro."
+   ],
+   [
+    "«uno» antes de una cosa",
+    "un, una",
+    "un libro, una casa"
+   ]
+  ],
+  "say": "Di cuántos años tienes y cuántos primos o gatos tienes. Escribe los números con letras.",
+  "trap": {
+   "right": "Ho ventidue anni.",
+   "wrong": "Ho venti e due anni."
+  }
+ },
+ "u27": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunas partes del cuerpo terminan en -o si es una y en -a si son varias: il braccio, le braccia.",
+  "model": {
+   "es": "Me duele la espalda y me duelen los pies.",
+   "it": "Mi fa male la schiena e mi fanno male i piedi."
+  },
+  "rows": [
+   [
+    "brazo, brazos",
+    "il braccio, le braccia",
+    "Ho le braccia lunghe."
+   ],
+   [
+    "dedo, dedos",
+    "il dito, le dita",
+    "Ho dieci dita."
+   ],
+   [
+    "mano, manos",
+    "la mano, le mani",
+    "Ho le mani fredde."
+   ],
+   [
+    "ojo, ojos",
+    "l'occhio, gli occhi",
+    "Ha gli occhi verdi."
+   ],
+   [
+    "sangre, nariz",
+    "il sangue, il naso",
+    "Il sangue è rosso."
+   ],
+   [
+    "dientes, pies",
+    "i denti, i piedi",
+    "Mi lavo i denti."
+   ],
+   [
+    "pelo",
+    "i capelli",
+    "Ha i capelli neri."
+   ],
+   [
+    "me duele (una parte)",
+    "mi fa male",
+    "Mi fa male la testa."
+   ],
+   [
+    "me duelen (varias)",
+    "mi fanno male",
+    "Mi fanno male le gambe."
+   ]
+  ],
+  "say": "Estás en el médico: dile qué te duele, con una parte del cuerpo y otra en plural.",
+  "trap": {
+   "right": "Il sangue è rosso.",
+   "wrong": "La sangue è rossa."
+  }
+ },
+ "u28": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunos animales cambian de género: «la tigre» es el tigre y «il serpente» es la serpiente.",
+  "model": {
+   "es": "Me gustan los perros, pero les tengo miedo a las serpientes.",
+   "it": "Mi piacciono i cani, ma ho paura dei serpenti."
+  },
+  "rows": [
+   [
+    "perro, perros",
+    "il cane, i cani",
+    "I cani corrono."
+   ],
+   [
+    "gato, gatos",
+    "il gatto, i gatti",
+    "Il gatto dorme."
+   ],
+   [
+    "caballo, caballos",
+    "il cavallo, i cavalli",
+    "Il cavallo è veloce."
+   ],
+   [
+    "pájaro, pájaros",
+    "l'uccello, gli uccelli",
+    "Gli uccelli cantano."
+   ],
+   [
+    "tigre, tigres",
+    "la tigre, le tigri",
+    "La tigre è grande."
+   ],
+   [
+    "mono, monos",
+    "la scimmia, le scimmie",
+    "La scimmia mangia una banana."
+   ],
+   [
+    "serpiente, serpientes",
+    "il serpente, i serpenti",
+    "Il serpente è lungo."
+   ],
+   [
+    "vaca, vacas",
+    "la mucca, le mucche",
+    "Le mucche mangiano l'erba."
+   ],
+   [
+    "mosca, abeja",
+    "la mosca, l'ape",
+    "L'ape è piccola."
+   ]
+  ],
+  "say": "¿Qué animales te gustan y a cuáles les tienes miedo?",
+  "trap": {
+   "right": "Gli uccelli cantano.",
+   "wrong": "I uccelli cantano."
+  }
+ },
+ "u29": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Muchas profesiones cambian si es mujer, a veces con -essa: il professore, la professoressa.",
+  "model": {
+   "es": "Soy abogado y trabajo en una oficina en el centro.",
+   "it": "Sono avvocato e lavoro in un ufficio in centro."
+  },
+  "rows": [
+   [
+    "estudiante",
+    "lo studente, la studentessa",
+    "Sono uno studente."
+   ],
+   [
+    "profesor, profesora",
+    "il professore, la professoressa",
+    "La professoressa è simpatica."
+   ],
+   [
+    "abogado, abogada",
+    "l'avvocato, l'avvocata",
+    "Mio zio è avvocato."
+   ],
+   [
+    "camarero, camarera",
+    "il cameriere, la cameriera",
+    "Marco fa il cameriere."
+   ],
+   [
+    "médico (también mujer)",
+    "il medico",
+    "Anna è medico."
+   ],
+   [
+    "trabajo, oficina",
+    "il lavoro, l'ufficio",
+    "Vado in ufficio."
+   ],
+   [
+    "tareas",
+    "i compiti",
+    "Faccio i compiti."
+   ],
+   [
+    "clase (el grupo), clase (la hora) o lección, examen",
+    "la classe, la lezione, l'esame",
+    "L'esame è domani."
+   ],
+   [
+    "bolígrafo, computadora",
+    "la penna, il computer",
+    "Il computer è nuovo."
+   ]
+  ],
+  "say": "Preséntate: di qué estudias o en qué trabajas, y dónde.",
+  "trap": {
+   "right": "La professoressa è simpatica.",
+   "wrong": "La professora è simpatica."
+  }
+ },
+ "u30": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Perché» sirve para preguntar y para responder: es «por qué» y también «porque».",
+  "model": {
+   "es": "¿Dónde vives? ¿Y por qué estudias italiano?",
+   "it": "Dove abiti? E perché studi l'italiano?"
+  },
+  "rows": [
+   [
+    "dónde",
+    "dove",
+    "Dove abita Maria?"
+   ],
+   [
+    "cuándo",
+    "quando",
+    "Quando vieni?"
+   ],
+   [
+    "por qué, porque",
+    "perché",
+    "Perché non dormi?"
+   ],
+   [
+    "cómo",
+    "come",
+    "Come stai?"
+   ],
+   [
+    "quién",
+    "chi",
+    "Chi è quella donna?"
+   ],
+   [
+    "cuánto, cuánta, cuántos, cuántas",
+    "quanto, quanta, quanti, quante",
+    "Quanti anni hai?"
+   ],
+   [
+    "cuál, cuáles",
+    "quale, quali; qual è",
+    "Qual è la tua casa?"
+   ],
+   [
+    "qué",
+    "cosa, che cosa",
+    "Che cosa fai stasera?"
+   ]
+  ],
+  "say": "Conoces a alguien en una fiesta: hazle dos preguntas para saber más de su vida.",
+  "trap": {
+   "right": "Dove abiti?",
+   "wrong": "¿Dove abiti?"
+  }
+ },
+ "u31": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El artículo depende de cómo empieza la prenda: il cappotto, pero lo stivale, l'orologio y gli occhiali.",
+  "model": {
+   "es": "Hoy llevo una camisa blanca y los pantalones negros.",
+   "it": "Oggi porto una camicia bianca e i pantaloni neri."
+  },
+  "rows": [
+   [
+    "camisa, falda, chaqueta",
+    "la camicia, la gonna, la giacca",
+    "La gonna è rossa."
+   ],
+   [
+    "abrigo, vestido",
+    "il cappotto, il vestito",
+    "Il cappotto è lungo."
+   ],
+   [
+    "camiseta de punto, suéter",
+    "la maglia, il maglione",
+    "Il maglione è caldo."
+   ],
+   [
+    "pantalones, zapatos",
+    "i pantaloni, le scarpe",
+    "Le scarpe sono nuove."
+   ],
+   [
+    "bota, botas",
+    "lo stivale, gli stivali",
+    "Gli stivali sono neri."
+   ],
+   [
+    "lentes",
+    "gli occhiali",
+    "Dove sono gli occhiali?"
+   ],
+   [
+    "reloj, anillo",
+    "l'orologio, l'anello",
+    "L'orologio è nuovo."
+   ],
+   [
+    "bolso",
+    "la borsa",
+    "La borsa è piccola."
+   ],
+   [
+    "me queda bien",
+    "mi sta bene",
+    "La gonna mi sta bene."
+   ]
+  ],
+  "say": "¿Qué ropa llevas hoy? Nombra dos prendas y su color.",
+  "trap": {
+   "right": "Lo stivale è nero.",
+   "wrong": "Il stivale è nero."
+  }
+ },
+ "u32": {
+  "head": [
+   "Color",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El color va después de la cosa y cambia con ella, menos «blu», «rosa» y «viola», que nunca cambian.",
+  "model": {
+   "es": "Tengo una mochila negra y un lápiz amarillo.",
+   "it": "Ho uno zaino nero e una matita gialla."
+  },
+  "rows": [
+   [
+    "rojo",
+    "rosso, rossa, rossi, rosse",
+    "una matita rossa"
+   ],
+   [
+    "negro, amarillo, celeste",
+    "nero, giallo, azzurro; cambian como rosso",
+    "due penne nere"
+   ],
+   [
+    "blanco",
+    "bianco, bianca, bianchi, bianche",
+    "due gatti bianchi"
+   ],
+   [
+    "gris",
+    "grigio, grigia, grigi, grigie",
+    "una coperta grigia"
+   ],
+   [
+    "verde, marrón, naranja",
+    "verde, marrone, arancione; varios: -i",
+    "due scatole verdi"
+   ],
+   [
+    "azul oscuro, rosado, violeta",
+    "blu, rosa, viola; no cambian",
+    "due matite blu"
+   ]
+  ],
+  "say": "Di dos cosas que tienes y de qué color es cada una.",
+  "trap": {
+   "right": "Ho due penne rosa.",
+   "wrong": "Ho due penne rose."
+  }
+ },
+ "u33": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El calor y el frío se dicen con «fa»; para la lluvia y la nieve basta un verbo: piove, nevica.",
+  "model": {
+   "es": "Hoy hace frío y llueve.",
+   "it": "Oggi fa freddo e piove."
+  },
+  "rows": [
+   [
+    "hace calor, hace frío",
+    "fa caldo, fa freddo",
+    "D'inverno fa freddo."
+   ],
+   [
+    "hace buen o mal tiempo",
+    "fa bel tempo, fa brutto tempo",
+    "Oggi fa bel tempo."
+   ],
+   [
+    "llueve, nieva",
+    "piove, nevica",
+    "Oggi piove molto."
+   ],
+   [
+    "hay sol, hay viento",
+    "c'è il sole, c'è vento",
+    "Oggi c'è il sole."
+   ],
+   [
+    "hay nubes, hay niebla",
+    "ci sono nuvole, c'è nebbia",
+    "Ci sono molte nuvole."
+   ],
+   [
+    "tengo calor, tengo frío",
+    "ho caldo, ho freddo",
+    "Ho freddo, prendo la giacca."
+   ],
+   [
+    "algo está caliente o frío",
+    "è caldo, è freddo",
+    "Il tè è caldo."
+   ],
+   [
+    "lluvia, nieve",
+    "la pioggia, la neve",
+    "La neve è bianca."
+   ],
+   [
+    "luna, estrella",
+    "la luna, la stella",
+    "La luna è bella."
+   ]
+  ],
+  "say": "¿Qué tiempo hace hoy en tu ciudad? Da dos datos.",
+  "trap": {
+   "right": "In estate fa caldo.",
+   "wrong": "In estate fa calore."
+  }
+ },
+ "u34": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decir en qué viajas se usa «in»: in treno, in macchina. A pie es la excepción: «a piedi».",
+  "model": {
+   "es": "Voy al trabajo en metro y vuelvo a pie.",
+   "it": "Vado al lavoro in metropolitana e torno a piedi."
+  },
+  "rows": [
+   [
+    "en tren, en autobús",
+    "in treno, in autobus",
+    "Vado in treno."
+   ],
+   [
+    "en auto, en avión",
+    "in macchina, in aereo",
+    "Andiamo in macchina."
+   ],
+   [
+    "a pie",
+    "a piedi",
+    "Torno a piedi."
+   ],
+   [
+    "boleto",
+    "il biglietto",
+    "Ho due biglietti."
+   ],
+   [
+    "parada, andén",
+    "la fermata, il binario",
+    "Dov'è la fermata?"
+   ],
+   [
+    "metro",
+    "la metropolitana",
+    "La metropolitana è veloce."
+   ],
+   [
+    "maleta",
+    "la valigia",
+    "La valigia è pesante."
+   ],
+   [
+    "gasolina",
+    "la benzina",
+    "La benzina è cara."
+   ]
+  ],
+  "say": "¿Cómo vas al trabajo o a la escuela, y cómo vuelves?",
+  "trap": {
+   "right": "Vado a scuola a piedi.",
+   "wrong": "Vado a scuola a piede."
+  }
+ },
+ "u35": {
+  "head": [
+   "Para qué",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para pedir en un bar basta decir lo que quieres y agregar «per favore».",
+  "model": {
+   "es": "Dos capuchinos y un sándwich, por favor.",
+   "it": "Due cappuccini e un panino, per favore."
+  },
+  "rows": [
+   [
+    "pedir algo de beber",
+    "un caffè, un cappuccino, un tè",
+    "Un tè, per favore."
+   ],
+   [
+    "pedir la cuenta",
+    "il conto",
+    "Il conto, per favore."
+   ],
+   [
+    "pedir la carta",
+    "il menù",
+    "Il menù, per favore."
+   ],
+   [
+    "sándwich",
+    "il panino",
+    "Un panino al formaggio."
+   ],
+   [
+    "jugo; jugo recién exprimido",
+    "il succo; la spremuta",
+    "Una spremuta d'arancia."
+   ],
+   [
+    "cuchara, taza, servilleta",
+    "il cucchiaio, la tazza, il tovagliolo",
+    "Il cucchiaio è sporco."
+   ],
+   [
+    "más de uno: no cambian",
+    "due tè, due menù",
+    "Due tè freddi."
+   ],
+   [
+    "reserva",
+    "la prenotazione",
+    "Ho una prenotazione."
+   ]
+  ],
+  "say": "Estás en un bar con un amigo: pide dos bebidas y algo de comer.",
+  "trap": {
+   "right": "Due tè, per favore.",
+   "wrong": "Due tès, per favore."
+  }
+ },
+ "u36": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Con los deportes de pelota se dice «giocare a» y con los instrumentos, «suonare»: «gioco a calcio», «suono la chitarra».",
+  "model": {
+   "es": "Los sábados juego al tenis y toco el piano.",
+   "it": "Il sabato gioco a tennis e suono il pianoforte."
+  },
+  "rows": [
+   [
+    "jugar al fútbol, al tenis",
+    "giocare a calcio, a tennis",
+    "Gioco a calcio."
+   ],
+   [
+    "tocar la guitarra, el piano",
+    "suonare la chitarra, il pianoforte",
+    "Ana suona il pianoforte."
+   ],
+   [
+    "el partido, el equipo",
+    "la partita, la squadra",
+    "La partita è alle otto."
+   ],
+   [
+    "la película, el deporte",
+    "il film, lo sport; varios: i film, gli sport",
+    "Questi film sono belli."
+   ],
+   [
+    "la canción, el concierto",
+    "la canzone, il concerto",
+    "È una bella canzone."
+   ],
+   [
+    "el diario, la revista",
+    "il giornale, la rivista",
+    "Leggo una rivista."
+   ],
+   [
+    "dar un paseo",
+    "fare una passeggiata",
+    "Faccio una passeggiata."
+   ],
+   [
+    "la fiesta, las vacaciones",
+    "la festa, le vacanze",
+    "La festa è sabato."
+   ]
+  ],
+  "say": "Cuenta qué haces en tu tiempo libre: un deporte que juegas y un instrumento que tocas.",
+  "trap": {
+   "right": "La partita di calcio è alle otto.",
+   "wrong": "Il partito di calcio è alle otto."
+  }
+ },
+ "u37": {
+  "head": [
+   "Cuándo",
+   "Se dice",
+   "Significa"
+  ],
+  "lead": "«Buonasera» es para saludar desde la tarde; «buonanotte» solo se dice al despedirse para ir a dormir.",
+  "model": {
+   "es": "¡Buenas noches, señora! ¿Cómo está?",
+   "it": "Buonasera, signora! Come sta?"
+  },
+  "rows": [
+   [
+    "De día",
+    "buongiorno",
+    "buenos días"
+   ],
+   [
+    "Desde la tarde",
+    "buonasera",
+    "buenas tardes, buenas noches"
+   ],
+   [
+    "Al irse a dormir",
+    "buonanotte",
+    "buenas noches"
+   ],
+   [
+    "Con amigos, al llegar o al irse",
+    "ciao",
+    "hola, chao"
+   ],
+   [
+    "Al irse, con cualquier persona",
+    "arrivederci",
+    "hasta luego"
+   ],
+   [
+    "A un amigo (tú)",
+    "Scusa, come stai?",
+    "Disculpa, ¿cómo estás?"
+   ],
+   [
+    "A quien tratas de usted",
+    "Scusi, come sta?",
+    "Disculpe, ¿cómo está?"
+   ],
+   [
+    "Para agradecer y responder",
+    "grazie, prego",
+    "gracias, de nada"
+   ]
+  ],
+  "say": "Son las ocho de la noche y entra tu profesora: salúdala y pregúntale cómo está.",
+  "trap": {
+   "right": "Buonasera, Ana! Come stai?",
+   "wrong": "Buonanotte, Ana! Come stai?"
+  }
+ },
+ "u38": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Questo» es lo que está cerca y «quello» lo que está lejos; ante un nombre, «quello» cambia como el artículo.",
+  "model": {
+   "es": "Compro esta mochila y esa caja.",
+   "it": "Compro questo zaino e quella scatola."
+  },
+  "rows": [
+   [
+    "este, esta",
+    "questo, questa",
+    "questo libro, questa casa"
+   ],
+   [
+    "estos, estas",
+    "questi, queste",
+    "questi libri, queste case"
+   ],
+   [
+    "ese, aquel (como il)",
+    "quel",
+    "quel libro"
+   ],
+   [
+    "ese, aquel (como lo)",
+    "quello",
+    "quello studente, quello zaino"
+   ],
+   [
+    "ese, esa ante vocal (como l')",
+    "quell'",
+    "quell'amico, quell'amica"
+   ],
+   [
+    "esa, aquella (como la)",
+    "quella",
+    "quella casa"
+   ],
+   [
+    "esos, aquellos (como i)",
+    "quei",
+    "quei libri"
+   ],
+   [
+    "esos, aquellos (como gli)",
+    "quegli",
+    "quegli studenti, quegli amici"
+   ],
+   [
+    "esas, aquellas (como le)",
+    "quelle",
+    "quelle case"
+   ]
+  ],
+  "say": "Estás en una tienda: di que compras una cosa que está cerca y otra que está lejos.",
+  "trap": {
+   "right": "Compro quel libro.",
+   "wrong": "Compro quello libro."
+  }
+ },
+ "u39": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Antes de una cosa cambian (molta acqua); junto a una cualidad o un verbo no cambian (molto bella).",
+  "model": {
+   "es": "Tengo muchos libros, pero tengo poco tiempo.",
+   "it": "Ho molti libri, ma ho poco tempo."
+  },
+  "rows": [
+   [
+    "mucho, muchos",
+    "molto, molti",
+    "Ho molti libri."
+   ],
+   [
+    "mucha, muchas",
+    "molta, molte",
+    "Bevo molta acqua."
+   ],
+   [
+    "poco, poca, pocos, pocas",
+    "poco, poca, pochi, poche",
+    "Dormo poche ore."
+   ],
+   [
+    "demasiado, -a, -os, -as",
+    "troppo, troppa, troppi, troppe",
+    "C'è troppa gente."
+   ],
+   [
+    "tanto, tanta, tantos, tantas",
+    "tanto, tanta, tanti, tante",
+    "Ho tanti amici."
+   ],
+   [
+    "muy, demasiado + cualidad",
+    "molto, troppo",
+    "Anna è molto bella."
+   ],
+   [
+    "con un verbo",
+    "molto, poco, troppo",
+    "Lavoro troppo."
+   ],
+   [
+    "bastante (nunca cambia)",
+    "abbastanza",
+    "È abbastanza grande."
+   ],
+   [
+    "un poco de",
+    "un po' di",
+    "Un po' di pane."
+   ]
+  ],
+  "say": "¿De qué tienes mucho y de qué tienes poco?",
+  "trap": {
+   "right": "Anna è molto stanca.",
+   "wrong": "Anna è molta stanca."
+  }
+ },
+ "u40": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Nunca» va en dos partes: «non» antes del verbo y «mai» después. «Non dormo mai» es «nunca duermo».",
+  "model": {
+   "es": "Siempre estudio de noche y nunca ceno tarde.",
+   "it": "Studio sempre di sera e non ceno mai tardi."
+  },
+  "rows": [
+   [
+    "ayer, hoy, mañana",
+    "ieri, oggi, domani",
+    "Domani lavoro."
+   ],
+   [
+    "ahora, enseguida",
+    "adesso, subito",
+    "Adesso studio."
+   ],
+   [
+    "esta mañana, esta noche",
+    "stamattina, stasera",
+    "Stasera leggo un libro."
+   ],
+   [
+    "temprano, tarde",
+    "presto, tardi",
+    "Ceno tardi."
+   ],
+   [
+    "siempre, a menudo",
+    "sempre, spesso",
+    "Ana legge spesso."
+   ],
+   [
+    "nunca",
+    "non … mai",
+    "Non dormo mai."
+   ],
+   [
+    "ya",
+    "già",
+    "Sono già qui."
+   ],
+   [
+    "todavía",
+    "ancora",
+    "Luis dorme ancora."
+   ],
+   [
+    "antes, después, luego",
+    "prima, dopo, poi",
+    "Prima mangio, poi studio."
+   ]
+  ],
+  "say": "Cuenta algo que haces siempre y algo que no haces nunca.",
+  "trap": {
+   "right": "Non mi alzo mai presto.",
+   "wrong": "Mai mi alzo presto."
+  }
+ },
+ "u41": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El adjetivo cambia con la persona: «alto», «alta»; los que terminan en -e sirven igual para él y para ella.",
+  "model": {
+   "es": "Mi hermana es alta y muy simpática.",
+   "it": "Mia sorella è alta e molto simpatica."
+  },
+  "rows": [
+   [
+    "alto, alta, altos, altas",
+    "alto, alta, alti, alte",
+    "Mia sorella è alta."
+   ],
+   [
+    "bajo, perezoso; simpático",
+    "basso, pigro (como alto); simpatico: simpatici, simpatiche",
+    "Ana è simpatica."
+   ],
+   [
+    "joven, feliz, inteligente (él o ella)",
+    "giovane, felice, intelligente",
+    "Mia madre è giovane."
+   ],
+   [
+    "grandes, jóvenes (ellos o ellas)",
+    "grandi, giovani",
+    "due case grandi"
+   ],
+   [
+    "largo",
+    "lungo",
+    "una lettera lunga"
+   ],
+   [
+    "ancho",
+    "largo",
+    "un tappeto largo"
+   ],
+   [
+    "malo",
+    "cattivo",
+    "un uomo cattivo"
+   ],
+   [
+    "hermoso (ante palabras con «il»), bueno (ante palabras con «un»)",
+    "bel, buon",
+    "un bel libro, un buon amico"
+   ]
+  ],
+  "say": "Describe a una persona de tu familia con dos adjetivos.",
+  "trap": {
+   "right": "Questo film è molto lungo.",
+   "wrong": "Questo film è molto largo."
+  }
+ },
+ "u42": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El dinero va en plural, «i soldi», y «euro» nunca cambia: un euro, due euro.",
+  "model": {
+   "es": "¿Cuánto cuestan estos zapatos? Pago en efectivo.",
+   "it": "Quanto costano queste scarpe? Pago in contanti."
+  },
+  "rows": [
+   [
+    "¿cuánto cuesta? (una cosa)",
+    "quanto costa?",
+    "Quanto costa la borsa?"
+   ],
+   [
+    "¿cuánto cuestan? (varias)",
+    "quanto costano?",
+    "Quanto costano le scarpe?"
+   ],
+   [
+    "euros",
+    "euro",
+    "Costa venti euro."
+   ],
+   [
+    "dinero",
+    "i soldi",
+    "Dove sono i soldi?"
+   ],
+   [
+    "en efectivo",
+    "in contanti",
+    "Pago in contanti."
+   ],
+   [
+    "moneda, billete",
+    "la moneta, la banconota",
+    "Ho una banconota."
+   ],
+   [
+    "precio, descuento",
+    "il prezzo, lo sconto",
+    "C'è uno sconto?"
+   ],
+   [
+    "caja, recibo",
+    "la cassa, la ricevuta",
+    "Dov'è la cassa?"
+   ],
+   [
+    "hacer la compra",
+    "fare la spesa",
+    "Faccio la spesa."
+   ]
+  ],
+  "say": "En una tienda, pregunta cuánto cuestan unos zapatos y di cómo vas a pagar.",
+  "trap": {
+   "right": "Costa dieci euro.",
+   "wrong": "Costa dieci euros."
+  }
+ },
+ "u43": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Lo que sientes se dice con «avere»; la fiebre y la tos llevan artículo: ho la febbre, ho la tosse.",
+  "model": {
+   "es": "Tengo fiebre y me duele la cabeza. Quisiera un remedio, por favor.",
+   "it": "Ho la febbre e mal di testa. Vorrei una medicina, per favore."
+  },
+  "rows": [
+   [
+    "tengo fiebre, tengo tos",
+    "ho la febbre, ho la tosse",
+    "Anna ha la febbre."
+   ],
+   [
+    "estoy resfriado, tengo gripe",
+    "ho il raffreddore, ho l'influenza",
+    "Marco ha l'influenza."
+   ],
+   [
+    "me duele la cabeza",
+    "ho mal di testa",
+    "Oggi ho mal di testa."
+   ],
+   [
+    "me duele una parte",
+    "mi fa male",
+    "Mi fa male la schiena."
+   ],
+   [
+    "tengo hambre, sed, sueño",
+    "ho fame, ho sete, ho sonno",
+    "Il bambino ha sonno."
+   ],
+   [
+    "tengo miedo de",
+    "ho paura di",
+    "Ho paura dei cani."
+   ],
+   [
+    "remedio, pastilla",
+    "la medicina, la pastiglia",
+    "Prendo una pastiglia."
+   ],
+   [
+    "receta",
+    "la ricetta",
+    "Ecco la ricetta."
+   ]
+  ],
+  "say": "Estás en la farmacia: di qué tienes y pide algo.",
+  "trap": {
+   "right": "Ho mal di testa.",
+   "wrong": "Ho dolore di testa."
+  }
+ },
+ "u44": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Si gusta una cosa o una acción, «piace»; si gustan varias cosas, «piacciono».",
+  "model": {
+   "es": "Me gusta el pescado, pero no me gustan los huevos.",
+   "it": "Mi piace il pesce, ma non mi piacciono le uova."
+  },
+  "rows": [
+   [
+    "me gusta una cosa",
+    "mi piace",
+    "Mi piace la pizza."
+   ],
+   [
+    "me gustan varias",
+    "mi piacciono",
+    "Mi piacciono le mele."
+   ],
+   [
+    "me gusta hacer algo",
+    "mi piace + verbo",
+    "Mi piace cucinare."
+   ],
+   [
+    "te gusta",
+    "ti piace",
+    "Ti piace il vino?"
+   ],
+   [
+    "a él, a ellos, a ellas",
+    "gli piace",
+    "Gli piace il mare."
+   ],
+   [
+    "a ella, a usted",
+    "le piace",
+    "Le piace la torta."
+   ],
+   [
+    "nos gusta, les gusta (a ustedes)",
+    "ci piace, vi piace",
+    "Vi piace Roma?"
+   ],
+   [
+    "con nombre o énfasis",
+    "a Marco piace, a me piace",
+    "A Marco piace il calcio."
+   ],
+   [
+    "no me gusta",
+    "non mi piace",
+    "Non mi piace la birra."
+   ]
+  ],
+  "say": "Di una comida que te gusta y otra, en plural, que no te gusta.",
+  "trap": {
+   "right": "Mi piacciono gli spaghetti.",
+   "wrong": "Mi piace gli spaghetti."
+  }
+ },
+ "u45": {
+  "head": [
+   "Cuándo",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Las nacionalidades y los idiomas van con minúscula; las que terminan en -e sirven igual para hombre y mujer.",
+  "model": {
+   "es": "Yo soy chilena. ¿Tú eres italiano?",
+   "it": "Io sono cilena. Tu sei italiano?"
+  },
+  "rows": [
+   [
+    "Termina en -o: la mujer lleva -a",
+    "cileno, cilena",
+    "Ana è cilena."
+   ],
+   [
+    "En -o y -a, más de uno",
+    "cileni, cilene",
+    "Siamo cileni."
+   ],
+   [
+    "Termina en -e: igual para los dos",
+    "francese, inglese, cinese",
+    "Marie è francese."
+   ],
+   [
+    "En -e, más de uno",
+    "francesi, inglesi, cinesi",
+    "Loro sono inglesi."
+   ],
+   [
+    "alemán, alemana",
+    "tedesco, tedesca",
+    "Karl è tedesco."
+   ],
+   [
+    "estadounidense",
+    "americano, americana",
+    "John è americano."
+   ],
+   [
+    "El idioma",
+    "italiano, spagnolo, inglese",
+    "Parlo spagnolo."
+   ]
+  ],
+  "say": "Di de qué nacionalidad eres y pregúntale a un chico si es italiano.",
+  "trap": {
+   "right": "Mary è inglese.",
+   "wrong": "Mary è inglesa."
+  }
+ },
+ "u46": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "La sal y la miel son masculinas en italiano: il sale, il miele.",
+  "model": {
+   "es": "En la ensalada pongo las zanahorias, la sal y el vinagre.",
+   "it": "Nell'insalata metto le carote, il sale e l'aceto."
+  },
+  "rows": [
+   [
+    "sal, pimienta",
+    "il sale, il pepe",
+    "Il sale è bianco."
+   ],
+   [
+    "miel",
+    "il miele",
+    "Mangio pane e miele."
+   ],
+   [
+    "vinagre (no aceite)",
+    "l'aceto",
+    "Olio e aceto."
+   ],
+   [
+    "mermelada",
+    "la marmellata",
+    "La marmellata è dolce."
+   ],
+   [
+    "crema de leche",
+    "la panna",
+    "Un gelato con panna."
+   ],
+   [
+    "papas, cebollas, zanahorias",
+    "le patate, le cipolle, le carote",
+    "Compro le patate."
+   ],
+   [
+    "plátano, uva, melón",
+    "la banana, l'uva, il melone",
+    "L'uva è dolce."
+   ],
+   [
+    "frijoles, hongos, espinacas",
+    "i fagioli, i funghi, gli spinaci",
+    "Gli spinaci sono verdi."
+   ]
+  ],
+  "say": "¿Qué le pones a la ensalada? Nombra una verdura y dos condimentos.",
+  "trap": {
+   "right": "Il miele è dolce.",
+   "wrong": "La miele è dolce."
+  }
+ },
+ "u47": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Muchas tiendas terminan en -eria y son femeninas; con ellas, «en» o «a» se dice «in»: in libreria.",
+  "model": {
+   "es": "Voy a la carnicería y después a la pastelería.",
+   "it": "Vado in macelleria e poi in pasticceria."
+  },
+  "rows": [
+   [
+    "pastelería, heladería",
+    "la pasticceria, la gelateria",
+    "Andiamo in gelateria."
+   ],
+   [
+    "panadería",
+    "il panificio",
+    "Il panificio è aperto."
+   ],
+   [
+    "carnicería, pescadería",
+    "la macelleria, la pescheria",
+    "Vado in macelleria."
+   ],
+   [
+    "librería (vende libros)",
+    "la libreria",
+    "Lavoro in libreria."
+   ],
+   [
+    "quiosco de diarios",
+    "l'edicola",
+    "L'edicola è in piazza."
+   ],
+   [
+    "tabaquería (y estampillas)",
+    "la tabaccheria",
+    "La tabaccheria è chiusa."
+   ],
+   [
+    "papelería",
+    "la cartoleria",
+    "Vado in cartoleria."
+   ],
+   [
+    "perfumería, joyería",
+    "la profumeria, la gioielleria",
+    "La gioielleria è cara."
+   ],
+   [
+    "lavandería",
+    "la lavanderia",
+    "La lavanderia è vicina."
+   ]
+  ],
+  "say": "Necesitas carne y un pastel: di a qué dos tiendas vas.",
+  "trap": {
+   "right": "Il panificio è chiuso.",
+   "wrong": "La panificio è chiusa."
+  }
+ },
+ "u48": {
+  "head": [
+   "Para qué",
+   "Palabras",
+   "Ejemplo"
+  ],
+  "lead": "«Lo spazzolino» es el cepillo de dientes y «la spazzola», el del pelo. Ducharse se dice «fare la doccia».",
+  "model": {
+   "es": "Compro el jabón y una toalla.",
+   "it": "Compro il sapone e un asciugamano."
+  },
+  "rows": [
+   [
+    "Para lavarte",
+    "il sapone, lo shampoo",
+    "Compro il sapone."
+   ],
+   [
+    "Para los dientes",
+    "lo spazzolino, il dentifricio",
+    "Lo spazzolino è nuovo."
+   ],
+   [
+    "Para el pelo",
+    "la spazzola, il pettine",
+    "La spazzola è rossa."
+   ],
+   [
+    "Para secarte",
+    "l'asciugamano",
+    "L'asciugamano è bianco."
+   ],
+   [
+    "Para arreglarte",
+    "il rasoio, il deodorante, il profumo, il trucco",
+    "Questo profumo è buono."
+   ],
+   [
+    "En el baño",
+    "la doccia, la vasca, il lavandino",
+    "La vasca è grande."
+   ],
+   [
+    "ducharse, lavarse los dientes",
+    "fare la doccia, lavarsi i denti",
+    "Mi lavo i denti."
+   ]
+  ],
+  "say": "Vas de viaje: di dos cosas que compras para el baño.",
+  "trap": {
+   "right": "Compro lo spazzolino.",
+   "wrong": "Compro il spazzolino."
+  }
+ },
+ "u49": {
+  "head": [
+   "Para qué",
+   "Palabras",
+   "Ejemplo"
+  ],
+  "lead": "«La lettera» es la carta que envías; «la carta» es el papel.",
+  "model": {
+   "es": "Tengo una mochila y un celular.",
+   "it": "Ho uno zaino e un cellulare."
+  },
+  "rows": [
+   [
+    "Para llamar",
+    "il telefono, il cellulare",
+    "Cerco il telefono."
+   ],
+   [
+    "Para escribir y estudiar",
+    "la matita, il foglio, il dizionario",
+    "Ho una matita."
+   ],
+   [
+    "Para llevar o guardar",
+    "lo zaino, la borsetta, la scatola",
+    "Compro uno zaino."
+   ],
+   [
+    "La carta que se envía",
+    "la lettera",
+    "È una lettera."
+   ],
+   [
+    "El papel",
+    "la carta",
+    "Compro la carta."
+   ],
+   [
+    "Para regalar",
+    "il regalo, il fiore, la bambola",
+    "Ho un regalo."
+   ],
+   [
+    "Para la casa",
+    "il tappeto, il cuscino, la coperta, il quadro",
+    "Compro due cuscini."
+   ]
+  ],
+  "say": "Di dos objetos que llevas contigo hoy, con «un», «uno» o «una».",
+  "trap": {
+   "right": "Scrivo una lettera a Luis.",
+   "wrong": "Scrivo una carta a Luis."
+  }
+ },
+ "u50": {
+  "head": [
+   "Cómo es",
+   "Palabras",
+   "Ejemplo"
+  ],
+  "lead": "Las palabras en -tà y -zione, y casi todas las que terminan en -ia, son femeninas; «problema» termina en -a, pero es masculino.",
+  "model": {
+   "es": "La amistad y la libertad son importantes para mí.",
+   "it": "L'amicizia e la libertà sono importanti per me."
+  },
+  "rows": [
+   [
+    "En -tà: femeninas",
+    "la verità, la libertà",
+    "Amo la libertà."
+   ],
+   [
+    "En -ia: femeninas",
+    "l'amicizia, la storia, la notizia",
+    "È una bella storia."
+   ],
+   [
+    "En -zione: femeninas",
+    "la traduzione",
+    "La traduzione è difficile."
+   ],
+   [
+    "En -ma, algunas masculinas",
+    "il problema, il sistema",
+    "Ho un problema."
+   ],
+   [
+    "En -ore: masculinas",
+    "l'amore, l'errore",
+    "È un errore importante."
+   ],
+   [
+    "Otras femeninas",
+    "la vita, la pace, la guerra, la morte",
+    "La vita è bella."
+   ],
+   [
+    "Lo que sueñas o deseas",
+    "il sogno",
+    "È un bel sogno."
+   ]
+  ],
+  "say": "Di dos ideas que son importantes para ti, como la amistad o la libertad.",
+  "trap": {
+   "right": "L'amicizia è importante.",
+   "wrong": "La amicizia è importante."
+  }
+ },
+ "u51": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Bosco» es el bosque de siempre; «foresta» es uno grande y espeso.",
+  "model": {
+   "es": "Hay un sendero en el bosque y hay muchas hojas.",
+   "it": "C'è un sentiero nel bosco e ci sono molte foglie."
+  },
+  "rows": [
+   [
+    "bosque",
+    "il bosco",
+    "Il bosco è tranquillo."
+   ],
+   [
+    "bosque grande y espeso",
+    "la foresta",
+    "La foresta è grande."
+   ],
+   [
+    "valle",
+    "la valle",
+    "La valle è verde."
+   ],
+   [
+    "colina, sendero",
+    "la collina, il sentiero",
+    "Il sentiero è lungo."
+   ],
+   [
+    "tierra, suelo",
+    "la terra",
+    "Il libro è per terra."
+   ],
+   [
+    "campo (también deportivo)",
+    "il campo",
+    "Il campo è verde."
+   ],
+   [
+    "pasto, hoja",
+    "l'erba, la foglia",
+    "Le foglie sono gialle."
+   ],
+   [
+    "piedra, arena, ola",
+    "la pietra, la sabbia, l'onda",
+    "La sabbia è bianca."
+   ],
+   [
+    "fuego, volcán",
+    "il fuoco, il vulcano",
+    "Il vulcano è alto."
+   ]
+  ],
+  "say": "Piensa en un lugar de naturaleza que te gusta: di dos cosas que hay ahí.",
+  "trap": {
+   "right": "La valle è verde.",
+   "wrong": "Il valle è verde."
+  }
+ },
+ "u52": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Almorzar y cenar tienen verbo propio: pranzo all'una (almuerzo a la una), ceno alle otto (ceno a las ocho).",
+  "model": {
+   "es": "Almuerzo a la una y ceno a las ocho y media.",
+   "it": "Pranzo all'una e ceno alle otto e mezza."
+  },
+  "rows": [
+   [
+    "el almuerzo",
+    "il pranzo",
+    "Il pranzo è pronto."
+   ],
+   [
+    "almuerzo (yo)",
+    "pranzo",
+    "Pranzo all'una."
+   ],
+   [
+    "la cena",
+    "la cena",
+    "La cena è alle otto."
+   ],
+   [
+    "ceno (yo)",
+    "ceno",
+    "Ceno a casa."
+   ],
+   [
+    "comida, sabor",
+    "il cibo, il sapore",
+    "Il cibo è buono."
+   ],
+   [
+    "olla, sartén",
+    "la pentola, la padella",
+    "La pentola è calda."
+   ],
+   [
+    "horno (y panadería)",
+    "il forno",
+    "Il forno è acceso."
+   ],
+   [
+    "refrigerador",
+    "il frigorifero",
+    "Il latte è nel frigorifero."
+   ],
+   [
+    "mantel, cucharita",
+    "la tovaglia, il cucchiaino",
+    "La tovaglia è bianca."
+   ]
+  ],
+  "say": "¿A qué hora almuerzas y a qué hora cenas?",
+  "trap": {
+   "right": "Il cucchiaino è sul tavolo.",
+   "wrong": "La cucchiaino è sul tavolo."
+  }
+ },
+ "u53": {
+  "head": [
+   "Para hablar de",
+   "Palabras",
+   "Ejemplo"
+  ],
+  "lead": "Dos palabras que engañan: «il voto» es la nota de un examen y «la lingua» es el idioma.",
+  "model": {
+   "es": "Estudio la lengua italiana y me encanta la gramática.",
+   "it": "Studio la lingua italiana e amo la grammatica."
+  },
+  "rows": [
+   [
+    "El idioma",
+    "la lingua, la parola, la frase",
+    "È una parola italiana."
+   ],
+   [
+    "La sala de clases",
+    "la lavagna, la gomma",
+    "La lavagna è nera."
+   ],
+   [
+    "El libro",
+    "il testo, la pagina",
+    "Questa pagina è bianca."
+   ],
+   [
+    "Las personas",
+    "il maestro, la maestra, il compagno, la compagna",
+    "La maestra è italiana."
+   ],
+   [
+    "Lo que estudias",
+    "la materia, il corso, la grammatica, la traduzione",
+    "Amo questa materia."
+   ],
+   [
+    "La nota de un examen",
+    "il voto",
+    "Che voto hai?"
+   ],
+   [
+    "Los títulos",
+    "il diploma, la laurea (universitario)",
+    "Ho una laurea."
+   ]
+  ],
+  "say": "Di qué idioma estudias, con «lingua», y qué te encanta de ese curso, con «amo».",
+  "trap": {
+   "right": "Che voto hai in inglese?",
+   "wrong": "Che nota hai in inglese?"
+  }
+ },
+ "u54": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunas palabras tienen otro género que en español: la leche es «il latte» y el mapa es «la mappa».",
+  "model": {
+   "es": "Compro la miel y un lápiz.",
+   "it": "Compro il miele e una matita."
+  },
+  "rows": [
+   [
+    "la leche, la sal, la miel",
+    "il latte, il sale, il miele",
+    "Compro il sale."
+   ],
+   [
+    "la nariz, la sangre",
+    "il naso, il sangue",
+    "Il naso è qui."
+   ],
+   [
+    "la flor, la sonrisa",
+    "il fiore, il sorriso",
+    "È un fiore."
+   ],
+   [
+    "el mapa",
+    "la mappa",
+    "Ho una mappa."
+   ],
+   [
+    "el lápiz, el bolígrafo",
+    "la matita, la penna",
+    "Compro una matita."
+   ],
+   [
+    "el zapato, el bolso",
+    "la scarpa, la borsa",
+    "Compro la borsa."
+   ],
+   [
+    "Más de uno: -o, -e pasan a -i",
+    "il naso, i nasi; il fiore, i fiori",
+    "Amo i fiori."
+   ],
+   [
+    "Más de una: -a pasa a -e",
+    "la scarpa, le scarpe",
+    "Compro le scarpe."
+   ]
+  ],
+  "say": "Estás en una tienda: di dos cosas que compras, una masculina y una femenina en italiano.",
+  "trap": {
+   "right": "Compro il latte.",
+   "wrong": "Compro la latte."
+  }
+ },
+ "u55": {
+  "head": [
+   "Cuándo",
+   "Se usa",
+   "Ejemplo"
+  ],
+  "lead": "Lo normal es «un» en masculino y «una» en femenino; «uno» y «un'» dependen de cómo empieza la palabra siguiente.",
+  "model": {
+   "es": "Tengo un tío italiano y una amiga italiana.",
+   "it": "Ho uno zio italiano e un'amica italiana."
+  },
+  "rows": [
+   [
+    "Masculino, casi siempre",
+    "un",
+    "un libro"
+   ],
+   [
+    "Masculino ante vocal, sin apóstrofo",
+    "un",
+    "un amico"
+   ],
+   [
+    "Masculino ante s + consonante",
+    "uno",
+    "uno studente"
+   ],
+   [
+    "Masculino ante z, gn, ps",
+    "uno",
+    "uno zio, uno psicologo"
+   ],
+   [
+    "Femenino ante consonante",
+    "una",
+    "una casa"
+   ],
+   [
+    "Femenino ante vocal, con apóstrofo",
+    "un'",
+    "un'amica"
+   ]
+  ],
+  "say": "Di que tienes un tío y una amiga que son italianos.",
+  "trap": {
+   "right": "Luis è uno studente.",
+   "wrong": "Luis è un studente."
+  }
+ },
+ "u56": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Me, te, se» pasan a «mi, ti, si»; «nos» es «ci», y para ustedes o vosotros se usa «vi».",
+  "model": {
+   "es": "Me despierto a las siete y me lavo.",
+   "it": "Mi sveglio alle sette e mi lavo."
+  },
+  "rows": [
+   [
+    "me",
+    "mi",
+    "Mi sveglio alle sette."
+   ],
+   [
+    "te",
+    "ti",
+    "Ti alzi presto."
+   ],
+   [
+    "se (él, ella, usted)",
+    "si",
+    "Ana si lava."
+   ],
+   [
+    "nos",
+    "ci",
+    "Ci vestiamo."
+   ],
+   [
+    "os, se (ustedes)",
+    "vi",
+    "Vi riposate."
+   ],
+   [
+    "se (ellos, ellas)",
+    "si",
+    "Si divertono."
+   ]
+  ],
+  "say": "Cuenta dos cosas que haces en la mañana, con «mi».",
+  "trap": {
+   "right": "Mi sveglio alle sette.",
+   "wrong": "Me sveglio alle sette."
+  }
+ },
+ "u57": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Cerca de», «delante de» y «al lado de» llevan «a»; «lejos de» lleva «da».",
+  "model": {
+   "es": "La farmacia está a la derecha, cerca de la plaza.",
+   "it": "La farmacia è a destra, vicino alla piazza."
+  },
+  "rows": [
+   [
+    "a la derecha, a la izquierda",
+    "a destra, a sinistra",
+    "Giri a destra."
+   ],
+   [
+    "derecho (siga)",
+    "dritto",
+    "Vada dritto."
+   ],
+   [
+    "cerca de",
+    "vicino a",
+    "È vicino alla stazione."
+   ],
+   [
+    "lejos de",
+    "lontano da",
+    "È lontano dal centro."
+   ],
+   [
+    "delante de",
+    "davanti a",
+    "È davanti al cinema."
+   ],
+   [
+    "detrás de",
+    "dietro",
+    "È dietro la chiesa."
+   ],
+   [
+    "al lado de",
+    "accanto a",
+    "È accanto alla banca."
+   ],
+   [
+    "encima, debajo",
+    "sopra, sotto",
+    "È sotto il tavolo."
+   ],
+   [
+    "domicilio; sentido",
+    "l'indirizzo; la direzione",
+    "Ecco il mio indirizzo."
+   ]
+  ],
+  "say": "Un turista busca la farmacia de tu barrio: dile dónde está, con dos datos.",
+  "trap": {
+   "right": "È lontano dalla stazione.",
+   "wrong": "È lontano della stazione."
+  }
+ },
+ "u58": {
+  "head": [
+   "Cuándo",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Comí» y «he comido» se dicen igual: «ho mangiato». Es «ho, hai, ha…» más una forma en -ato, -uto o -ito.",
+  "model": {
+   "es": "Ayer trabajé y después vi la televisión.",
+   "it": "Ieri ho lavorato e poi ho guardato la televisione."
+  },
+  "rows": [
+   [
+    "verbos en -are",
+    "-ato (mangiato)",
+    "Ho mangiato la pizza."
+   ],
+   [
+    "verbos en -ere (los regulares)",
+    "-uto (venduto)",
+    "Ho venduto la macchina."
+   ],
+   [
+    "verbos en -ire",
+    "-ito (dormito)",
+    "Ho dormito bene."
+   ],
+   [
+    "beber (bere)",
+    "bevuto",
+    "Ho bevuto un tè."
+   ],
+   [
+    "yo, tú, él o ella",
+    "ho, hai, ha",
+    "Hai parlato con Anna?"
+   ],
+   [
+    "nosotros, ustedes, ellos",
+    "abbiamo, avete, hanno",
+    "Abbiamo ordinato due caffè."
+   ],
+   [
+    "para negar",
+    "non + ho, hai, ha…",
+    "Non ho capito."
+   ]
+  ],
+  "say": "Di dos cosas que hiciste ayer, con «ho».",
+  "trap": {
+   "right": "Ho mangiato la pizza.",
+   "wrong": "Ho mangiado la pizza."
+  }
+ },
+ "u59": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "La hora va con «sono le», salvo la una: «è l'una». «Y media» es «e mezza»; «y cuarto», «e un quarto».",
+  "model": {
+   "es": "Son las siete y media. Yo ceno a las nueve.",
+   "it": "Sono le sette e mezza. Io ceno alle nove."
+  },
+  "rows": [
+   [
+    "¿Qué hora es?",
+    "Che ore sono? Che ora è?",
+    "Ana, che ore sono?"
+   ],
+   [
+    "Son las dos, las tres…",
+    "Sono le…",
+    "Sono le due."
+   ],
+   [
+    "Es la una, mediodía, medianoche",
+    "È l'una, è mezzogiorno, è mezzanotte",
+    "È l'una e dieci."
+   ],
+   [
+    "y veinte",
+    "e venti",
+    "Sono le tre e venti."
+   ],
+   [
+    "y cuarto",
+    "e un quarto",
+    "Sono le sei e un quarto."
+   ],
+   [
+    "y media",
+    "e mezza",
+    "Sono le quattro e mezza."
+   ],
+   [
+    "menos diez, menos cuarto",
+    "meno dieci, meno un quarto",
+    "Sono le cinque meno dieci."
+   ],
+   [
+    "a las dos, a la una, al mediodía",
+    "alle due, all'una, a mezzogiorno",
+    "Mangio all'una."
+   ],
+   [
+    "de la mañana, de la noche",
+    "di mattina, di sera",
+    "Sono le nove di sera."
+   ]
+  ],
+  "say": "Son las siete y media: dilo y cuenta a qué hora cenas.",
+  "trap": {
+   "right": "Sono le sei e mezza.",
+   "wrong": "Sono le sei e media."
+  }
+ },
+ "u60": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decir tu nombre se usa «mi», no «me»: «mi chiamo». Al preguntar a un amigo, «ti»: «come ti chiami?».",
+  "model": {
+   "es": "¡Hola! Yo me llamo Ana. ¿Tú cómo te llamas?",
+   "it": "Ciao! Io mi chiamo Ana. Tu come ti chiami?"
+  },
+  "rows": [
+   [
+    "me llamo",
+    "mi chiamo",
+    "Mi chiamo Ana."
+   ],
+   [
+    "te llamas",
+    "ti chiami",
+    "Come ti chiami?"
+   ],
+   [
+    "se llama (él, ella, usted)",
+    "si chiama",
+    "Come si chiama, signora?"
+   ],
+   [
+    "nos llamamos",
+    "ci chiamiamo",
+    "Ci chiamiamo Ana e Luis."
+   ],
+   [
+    "se llaman (ustedes), os llamáis",
+    "vi chiamate",
+    "Come vi chiamate?"
+   ],
+   [
+    "se llaman (ellos, ellas)",
+    "si chiamano",
+    "Si chiamano Sara e Marco."
+   ]
+  ],
+  "say": "Conoces a un chico de tu edad: dile tu nombre y pregúntale el suyo.",
+  "trap": {
+   "right": "Mi chiamo Ana.",
+   "wrong": "Me chiamo Ana."
+  }
+ },
+ "u61": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Después de «con», «per», «a», «di» o «da» se dice «me» y «te», nunca «io» ni «tu».",
+  "model": {
+   "es": "¿Quieres comer conmigo? Tengo un pastel para ti.",
+   "it": "Vuoi mangiare con me? Ho una torta per te."
+  },
+  "rows": [
+   [
+    "conmigo, contigo",
+    "con me, con te",
+    "Vengo con te."
+   ],
+   [
+    "para mí, para ti",
+    "per me, per te",
+    "Questo è per te."
+   ],
+   [
+    "a mí, a ti",
+    "a me, a te",
+    "A te piace il mare?"
+   ],
+   [
+    "de mí, de ti",
+    "di me, di te",
+    "Parlano di te."
+   ],
+   [
+    "en mi casa, en la tuya",
+    "da me, da te",
+    "Mangiamo da me?"
+   ],
+   [
+    "sin mí, sin ti",
+    "senza di me, senza di te",
+    "Non esco senza di te."
+   ],
+   [
+    "con los demás no cambia",
+    "lui, lei, noi, voi, loro",
+    "Vado con loro."
+   ]
+  ],
+  "say": "Invita a un amigo a comer contigo y dile que tienes algo para él.",
+  "trap": {
+   "right": "Questo regalo è per te.",
+   "wrong": "Questo regalo è per ti."
+  }
+ },
+ "u62": {
+  "head": [
+   "Verbo",
+   "Orden a «tu»",
+   "Ejemplo"
+  ],
+  "lead": "Orden a un amigo: los verbos en -are terminan en -a (parla); casi todos los demás, en -i (leggi, apri).",
+  "model": {
+   "es": "Abre la ventana y toma el agua, por favor.",
+   "it": "Apri la finestra e prendi l'acqua, per favore."
+  },
+  "rows": [
+   [
+    "verbos en -are",
+    "-a (parla, guarda)",
+    "Guarda il mare!"
+   ],
+   [
+    "verbos en -ere",
+    "-i (leggi, scrivi)",
+    "Leggi il libro!"
+   ],
+   [
+    "verbos en -ire",
+    "-i (apri, dormi)",
+    "Apri la finestra!"
+   ],
+   [
+    "terminar (finire)",
+    "finisci",
+    "Finisci i compiti!"
+   ],
+   [
+    "venir",
+    "vieni",
+    "Vieni qui!"
+   ],
+   [
+    "ir, hacer",
+    "va' o vai, fa' o fai",
+    "Vai a casa!"
+   ],
+   [
+    "dar",
+    "da' o dai",
+    "Dai il libro a Marco!"
+   ],
+   [
+    "decir",
+    "di'",
+    "Di' la verità!"
+   ],
+   [
+    "quedarse, estar",
+    "sta' o stai",
+    "Stai qui!"
+   ]
+  ],
+  "say": "Hace calor y un amigo está en tu cocina: pídele dos cosas.",
+  "trap": {
+   "right": "Marco, apri la porta!",
+   "wrong": "Marco, apre la porta!"
+  }
+ },
+ "u63": {
+  "head": [
+   "Se escribe",
+   "Suena",
+   "Ejemplo"
+  ],
+  "lead": "El sonido de la ñ se escribe «gn», y la z suena «ts» o «ds», nunca como una s: «grazie» suena «gratsie».",
+  "model": {
+   "es": "¡Gracias, señora! La pizza está muy buena.",
+   "it": "Grazie, signora! La pizza è molto buona."
+  },
+  "rows": [
+   [
+    "gn",
+    "«ñ»",
+    "bagno, signora, gnocchi"
+   ],
+   [
+    "z",
+    "«ts»",
+    "grazie, stazione, pazienza"
+   ],
+   [
+    "z, a menudo al inicio",
+    "«ds»",
+    "zero, zaino"
+   ],
+   [
+    "zz",
+    "«ts» más larga",
+    "pizza, ragazzo"
+   ],
+   [
+    "zz en algunas palabras",
+    "«ds» más larga",
+    "azzurro, mezzanotte"
+   ]
+  ],
+  "say": "Estás en una pizzería: da las gracias o di algo de la comida, con «z» y con «gn».",
+  "trap": {
+   "right": "Grazie, signora!",
+   "wrong": "Gracie, signora!"
+  }
+ },
+ "u64": {
+  "head": [
+   "Una consonante",
+   "Doble",
+   "Significan"
+  ],
+  "lead": "La consonante doble suena más larga y cambia el significado: sete es sed y sette es siete.",
+  "model": {
+   "es": "Mi abuelo tiene siete sombreros.",
+   "it": "Mio nonno ha sette cappelli."
+  },
+  "rows": [
+   [
+    "sete",
+    "sette",
+    "sed / siete"
+   ],
+   [
+    "fato",
+    "fatto",
+    "destino / hecho"
+   ],
+   [
+    "pala",
+    "palla",
+    "pala / pelota"
+   ],
+   [
+    "caro",
+    "carro",
+    "caro, querido / carreta"
+   ],
+   [
+    "pena",
+    "penna",
+    "pena / bolígrafo"
+   ],
+   [
+    "nono",
+    "nonno",
+    "noveno / abuelo"
+   ],
+   [
+    "capello",
+    "cappello",
+    "pelo / sombrero"
+   ]
+  ],
+  "say": "Escribe una frase con «nonno» o «mamma» y otra palabra con consonante doble.",
+  "trap": {
+   "right": "Ho sette euro.",
+   "wrong": "Ho sete euro."
+  }
+ },
+ "u65": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para pedir con amabilidad se dice «vorrei» (quisiera); «voglio» (quiero) suena seco.",
+  "model": {
+   "es": "Quisiera una pizza y una copa de vino, por favor.",
+   "it": "Vorrei una pizza e un bicchiere di vino, per favore."
+  },
+  "rows": [
+   [
+    "quisiera",
+    "vorrei",
+    "Vorrei un tè, per favore."
+   ],
+   [
+    "quisiéramos",
+    "vorremmo",
+    "Vorremmo due pizze."
+   ],
+   [
+    "quisiera hacer algo",
+    "vorrei + verbo",
+    "Vorrei pagare."
+   ],
+   [
+    "pido, me llevo",
+    "prendo",
+    "Prendo un cappuccino."
+   ],
+   [
+    "pedimos, nos llevamos",
+    "prendiamo",
+    "Prendiamo due caffè."
+   ],
+   [
+    "¿me da…?",
+    "mi dà…?",
+    "Mi dà un panino?"
+   ],
+   [
+    "tomo (un transporte)",
+    "prendo",
+    "Prendo l'autobus."
+   ]
+  ],
+  "say": "Estás en una pizzería: pide con amabilidad algo de comer y algo de beber.",
+  "trap": {
+   "right": "Vorrei un caffè, per favore.",
+   "wrong": "Vorrei un caffè, per favor."
+  }
+ },
+ "u66": {
+  "head": [
+   "Cómo termina",
+   "Uno → varios",
+   "Ejemplo"
+  ],
+  "lead": "El plural no lleva -s: cambia la última vocal de la palabra, y también cambia el artículo.",
+  "model": {
+   "es": "Tengo diez libros y cuatro bolígrafos.",
+   "it": "Ho dieci libri e quattro penne."
+  },
+  "rows": [
+   [
+    "-o → -i",
+    "libro → libri, amico → amici",
+    "Ho due libri."
+   ],
+   [
+    "-a → -e",
+    "casa → case",
+    "Abbiamo due case."
+   ],
+   [
+    "-e → -i",
+    "studente → studenti",
+    "Ho dieci studenti."
+   ],
+   [
+    "-ca, -ga → -che, -ghe",
+    "amica → amiche",
+    "Ho tre amiche."
+   ],
+   [
+    "-cia, -gia tras consonante → -ce, -ge",
+    "arancia → arance",
+    "Compro sei arance."
+   ],
+   [
+    "-cia, -gia tras vocal → -cie, -gie",
+    "camicia → camicie",
+    "Compro due camicie."
+   ],
+   [
+    "Con tilde o extranjera: no cambia",
+    "città → città, bar → bar",
+    "Amo le città."
+   ],
+   [
+    "El artículo",
+    "il → i, lo → gli, la → le",
+    "i libri, gli studenti, le case"
+   ]
+  ],
+  "say": "Di dos cosas que tienes en casa, más de una de cada una, con su número.",
+  "trap": {
+   "right": "Ho due libri.",
+   "wrong": "Ho due libros."
+  }
+ },
+ "u67": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para decirle a un amigo que no haga algo: «non» y el verbo sin cambiar, como en el diccionario.",
+  "model": {
+   "es": "¡No hagas ruido y no enciendas la luz!",
+   "it": "Non fare rumore e non accendere la luce!"
+  },
+  "rows": [
+   [
+    "no hables",
+    "non parlare",
+    "Non parlare adesso!"
+   ],
+   [
+    "no comas",
+    "non mangiare",
+    "Non mangiare qui!"
+   ],
+   [
+    "no abras",
+    "non aprire",
+    "Non aprire la porta!"
+   ],
+   [
+    "no leas",
+    "non leggere",
+    "Non leggere a tavola!"
+   ],
+   [
+    "no hagas",
+    "non fare",
+    "Non fare rumore!"
+   ],
+   [
+    "no vayas",
+    "non andare",
+    "Non andare al mare oggi!"
+   ],
+   [
+    "no seas, no estés",
+    "non essere",
+    "Non essere triste!"
+   ],
+   [
+    "no tengas",
+    "non avere",
+    "Non avere paura!"
+   ]
+  ],
+  "say": "Tu hermano duerme y llega un amigo: dile dos cosas que no debe hacer.",
+  "trap": {
+   "right": "Per favore, non aprire la finestra!",
+   "wrong": "Per favore, non apri la finestra!"
+  }
+ },
+ "u68": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Estas palabras unen ideas y no cambian. «También» es «anche» y va antes de la persona: «anche io», yo también.",
+  "model": {
+   "es": "Quiero salir, pero no puedo porque tengo que estudiar.",
+   "it": "Voglio uscire, ma non posso perché devo studiare."
+  },
+  "rows": [
+   [
+    "y",
+    "e",
+    "Ana canta e balla."
+   ],
+   [
+    "o",
+    "o",
+    "Vieni o stai qui?"
+   ],
+   [
+    "pero, sin embargo",
+    "ma, però",
+    "È piccolo ma bello."
+   ],
+   [
+    "también",
+    "anche",
+    "Anche io studio."
+   ],
+   [
+    "entonces",
+    "allora",
+    "Allora andiamo!"
+   ],
+   [
+    "por lo tanto",
+    "quindi",
+    "Sono stanco, quindi dormo."
+   ],
+   [
+    "mientras",
+    "mentre",
+    "Mangio mentre leggo."
+   ],
+   [
+    "luego",
+    "poi",
+    "Ceno e poi esco."
+   ],
+   [
+    "porque, cuando",
+    "perché, quando",
+    "Dormo perché sono stanco."
+   ]
+  ],
+  "say": "Di qué quieres hacer hoy y por qué no puedes: une las ideas con «ma» y «perché».",
+  "trap": {
+   "right": "Anche io studio italiano.",
+   "wrong": "Io anche studio italiano."
+  }
+ },
+ "u69": {
+  "head": [
+   "Para decir",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Con una sola palabra puedes aceptar, dudar o lamentar algo; también puedes agregarla a una frase.",
+  "model": {
+   "es": "Lamentablemente esta noche no puedo, quizás mañana.",
+   "it": "Purtroppo stasera non posso, forse domani."
+  },
+  "rows": [
+   [
+    "claro, exacto",
+    "certo, esatto",
+    "Sì, certo!"
+   ],
+   [
+    "de acuerdo",
+    "d'accordo",
+    "Va bene, d'accordo."
+   ],
+   [
+    "obviamente, naturalmente",
+    "ovviamente, naturalmente",
+    "Ovviamente è vero."
+   ],
+   [
+    "con gusto",
+    "volentieri",
+    "Vengo volentieri."
+   ],
+   [
+    "quizás",
+    "forse",
+    "Forse è tardi."
+   ],
+   [
+    "a lo mejor, ojalá",
+    "magari",
+    "Magari domani."
+   ],
+   [
+    "lamentablemente",
+    "purtroppo",
+    "Purtroppo devo lavorare."
+   ]
+  ],
+  "say": "Un amigo te invita al cine esta noche: acepta con gusto o di que lamentablemente no puedes.",
+  "trap": {
+   "right": "Sono d'accordo.",
+   "wrong": "Sono di accordo."
+  }
+ },
+ "u70": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El «de» español se divide: «di» dice de quién o de qué; «da» dice desde dónde.",
+  "model": {
+   "es": "Soy de Quito y vivo con mi hermana.",
+   "it": "Sono di Quito e vivo con mia sorella."
+  },
+  "rows": [
+   [
+    "de (de quién, de qué)",
+    "di",
+    "La casa di Tom."
+   ],
+   [
+    "de (tu ciudad de origen)",
+    "di",
+    "Sono di Lima."
+   ],
+   [
+    "desde; donde alguien",
+    "da",
+    "Vengo da Roma."
+   ],
+   [
+    "depende de",
+    "dipende da",
+    "Dipende dal prezzo."
+   ],
+   [
+    "con, sin",
+    "con, senza",
+    "Un caffè senza zucchero."
+   ],
+   [
+    "sobre",
+    "su",
+    "Il libro è sul tavolo."
+   ],
+   [
+    "para, por",
+    "per",
+    "È per Marco."
+   ],
+   [
+    "entre",
+    "tra, fra",
+    "È tra Roma e Napoli."
+   ],
+   [
+    "hacia, contra",
+    "verso, contro",
+    "Vado verso il centro."
+   ]
+  ],
+  "say": "¿De qué ciudad eres y con quién vives?",
+  "trap": {
+   "right": "Vengo da Roma in treno.",
+   "wrong": "Vengo di Roma in treno."
+  }
+ },
+ "u71": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Antes del verbo, «me» y «te» se dicen «mi» y «ti». «Me» y «te» solo van después de palabras como «con» y «per».",
+  "model": {
+   "es": "Hoy me siento bien. Y tú, ¿cómo te sientes?",
+   "it": "Oggi mi sento bene. E tu, come ti senti?"
+  },
+  "rows": [
+   [
+    "me + verbo",
+    "mi",
+    "Mi capisci?"
+   ],
+   [
+    "te + verbo",
+    "ti",
+    "Ti amo."
+   ],
+   [
+    "no me, no te + verbo",
+    "non mi, non ti",
+    "Non ti conosco."
+   ],
+   [
+    "me siento, te sientes",
+    "mi sento, ti senti",
+    "Ti senti bene?"
+   ],
+   [
+    "lo, la + verbo",
+    "lo, la",
+    "Lo vedo. La conosco."
+   ],
+   [
+    "conmigo, contigo",
+    "con me, con te",
+    "Parlo con te."
+   ],
+   [
+    "para mí, para ti",
+    "per me, per te",
+    "È per te."
+   ]
+  ],
+  "say": "Di cómo te sientes hoy y pregúntale a un amigo cómo se siente él.",
+  "trap": {
+   "right": "Ti amo, Ana!",
+   "wrong": "Te amo, Ana!"
+  }
+ },
+ "u72": {
+  "head": [
+   "Cuándo",
+   "Se dice",
+   "Ejemplo"
+  ],
+  "lead": "Lo que haces ahora mismo se dice con «sto», «stai», «sta»… y el verbo terminado en -ando o -endo.",
+  "model": {
+   "es": "Estoy estudiando italiano. ¿Tú qué estás haciendo?",
+   "it": "Sto studiando italiano. Tu che cosa stai facendo?"
+  },
+  "rows": [
+   [
+    "yo",
+    "sto",
+    "Sto mangiando."
+   ],
+   [
+    "tú",
+    "stai",
+    "Stai leggendo?"
+   ],
+   [
+    "él, ella, usted",
+    "sta",
+    "Ana sta dormendo."
+   ],
+   [
+    "nosotros",
+    "stiamo",
+    "Stiamo studiando."
+   ],
+   [
+    "ustedes, vosotros",
+    "state",
+    "State lavorando?"
+   ],
+   [
+    "ellos, ellas",
+    "stanno",
+    "I bambini stanno giocando."
+   ],
+   [
+    "Verbos en -are",
+    "-ando",
+    "parlare → parlando"
+   ],
+   [
+    "Verbos en -ere, -ire",
+    "-endo",
+    "leggere → leggendo"
+   ],
+   [
+    "Especiales: fare, dire",
+    "facendo, dicendo",
+    "Che cosa stai facendo?"
+   ]
+  ],
+  "say": "Te llama un amigo: di qué estás haciendo ahora y pregúntale qué está haciendo él.",
+  "trap": {
+   "right": "Sto mangiando.",
+   "wrong": "Sono mangiando."
+  }
+ },
+ "u73": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Dos palabras cambian de género: «lo schermo» es la pantalla y «la mail» es el correo electrónico.",
+  "model": {
+   "es": "¿Me das tu número? Te mando un mensaje mañana.",
+   "it": "Mi dai il tuo numero? Ti mando un messaggio domani."
+  },
+  "rows": [
+   [
+    "correo electrónico",
+    "la mail, l'e-mail",
+    "Ti mando una mail."
+   ],
+   [
+    "mensaje",
+    "il messaggio",
+    "Leggo il messaggio."
+   ],
+   [
+    "llamada",
+    "la chiamata",
+    "Aspetto una chiamata."
+   ],
+   [
+    "número",
+    "il numero",
+    "Qual è il tuo numero?"
+   ],
+   [
+    "radio, canal",
+    "la radio, il canale",
+    "Ascolto la radio."
+   ],
+   [
+    "sitio web, red",
+    "il sito, la rete",
+    "Il sito è nuovo."
+   ],
+   [
+    "aplicación, videojuego",
+    "l'applicazione, il videogioco",
+    "L'applicazione è utile."
+   ],
+   [
+    "pantalla",
+    "lo schermo",
+    "Lo schermo è rotto."
+   ],
+   [
+    "teclado, línea",
+    "la tastiera, la linea",
+    "La tastiera è nuova."
+   ]
+  ],
+  "say": "Conociste a alguien en una fiesta: pídele el número y dile que le mandas un mensaje.",
+  "trap": {
+   "right": "Lo schermo è rotto.",
+   "wrong": "La schermo è rotta."
+  }
+ },
+ "u74": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Dos palabras engañan: «modulo» es formulario y «carta» es papel o tarjeta, no la carta que escribes.",
+  "model": {
+   "es": "Quiero mandar una carta y necesito un sobre.",
+   "it": "Voglio mandare una lettera e ho bisogno di una busta."
+  },
+  "rows": [
+   [
+    "formulario",
+    "il modulo",
+    "Dov'è il modulo?"
+   ],
+   [
+    "tarjeta, papel",
+    "la carta",
+    "Pago con la carta."
+   ],
+   [
+    "carta que se escribe",
+    "la lettera",
+    "Scrivo una lettera."
+   ],
+   [
+    "correo, paquete, sobre",
+    "la posta, il pacco, la busta",
+    "Vado alla posta."
+   ],
+   [
+    "estampilla, postal",
+    "il francobollo, la cartolina",
+    "Compro un francobollo."
+   ],
+   [
+    "ventanilla",
+    "lo sportello",
+    "Lo sportello è chiuso."
+   ],
+   [
+    "boletería",
+    "la biglietteria",
+    "La biglietteria è aperta."
+   ],
+   [
+    "aduana, policía",
+    "la dogana, la polizia",
+    "La dogana è qui."
+   ],
+   [
+    "necesito",
+    "ho bisogno di",
+    "Ho bisogno di un documento."
+   ]
+  ],
+  "say": "Estás en el correo: di qué quieres mandar y qué necesitas.",
+  "trap": {
+   "right": "Ho bisogno di una busta.",
+   "wrong": "Ho bisogno una busta."
+  }
+ },
+ "u75": {
+  "head": [
+   "Español",
+   "Verbo y forma",
+   "Ejemplo"
+  ],
+  "lead": "Muchos verbos en -ere tienen una forma propia para «he tomado», «he leído»: no se puede adivinar, se aprende con el verbo.",
+  "model": {
+   "es": "Ayer leí un libro y gasté veinte euros en el mercado.",
+   "it": "Ieri ho letto un libro e ho speso venti euro al mercato."
+  },
+  "rows": [
+   [
+    "tomado, puesto",
+    "prendere → preso, mettere → messo",
+    "Ho preso il treno."
+   ],
+   [
+    "leído, elegido",
+    "leggere → letto, scegliere → scelto",
+    "Hai scelto il vino?"
+   ],
+   [
+    "cerrado",
+    "chiudere → chiuso",
+    "Ho chiuso la finestra."
+   ],
+   [
+    "decidido, gastado",
+    "decidere → deciso, spendere → speso",
+    "Ho speso dieci euro."
+   ],
+   [
+    "pedido, respondido",
+    "chiedere → chiesto, rispondere → risposto",
+    "Marco ha risposto subito."
+   ],
+   [
+    "quedado",
+    "rimanere → rimasto",
+    "Sono rimasto a casa."
+   ],
+   [
+    "vendido, recibido (regulares: -uto)",
+    "vendere → venduto, ricevere → ricevuto",
+    "Ho venduto la macchina."
+   ]
+  ],
+  "say": "Cuenta dos cosas que hiciste ayer: algo que leíste y algo en lo que gastaste dinero.",
+  "trap": {
+   "right": "Ho preso il treno delle otto.",
+   "wrong": "Ho prenduto il treno delle otto."
+  }
+ },
+ "u76": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El español dice siempre «he»; el italiano usa «sono» con estar, quedarse, gustar o llegar a ser, y «ho» con caminar o dormir.",
+  "model": {
+   "es": "Estuve en la playa y caminé mucho.",
+   "it": "Sono stato al mare e ho camminato molto."
+  },
+  "rows": [
+   [
+    "he estado, he sido",
+    "sono stato / sono stata",
+    "Sono stato a Roma."
+   ],
+   [
+    "me quedé",
+    "sono rimasto / sono rimasta",
+    "Sono rimasta a casa."
+   ],
+   [
+    "me gustó, costó",
+    "mi è piaciuto, è costato",
+    "Il film mi è piaciuto."
+   ],
+   [
+    "me volví, logré",
+    "sono diventato, sono riuscito a",
+    "Sono riuscito a dormire."
+   ],
+   [
+    "caminé, viajé, nadé",
+    "ho camminato, ho viaggiato, ho nuotato",
+    "Ho camminato molto."
+   ],
+   [
+    "dormí",
+    "ho dormito",
+    "Ho dormito bene."
+   ],
+   [
+    "almorcé, cené",
+    "ho pranzato, ho cenato",
+    "Ho cenato con Anna."
+   ]
+  ],
+  "say": "Cuenta dónde estuviste el fin de semana y si caminaste mucho. Usa «sono» y «ho».",
+  "trap": {
+   "right": "Il film mi è piaciuto molto.",
+   "wrong": "Il film mi ha piaciuto molto."
+  }
+ },
+ "u77": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Con verbos como «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «me he levantado» es «mi sono alzato».",
+  "model": {
+   "es": "Me desperté a las siete y me lavé el pelo.",
+   "it": "Mi sono svegliata alle sette e mi sono lavata i capelli."
+  },
+  "rows": [
+   [
+    "me levanté",
+    "mi sono alzato / alzata",
+    "Mi sono alzato alle sette."
+   ],
+   [
+    "te divertiste",
+    "ti sei divertito / divertita",
+    "Ti sei divertita ieri?"
+   ],
+   [
+    "se despertó",
+    "si è svegliato / svegliata",
+    "Anna si è svegliata presto."
+   ],
+   [
+    "nos casamos",
+    "ci siamo sposati / sposate",
+    "Ci siamo sposati a maggio."
+   ],
+   [
+    "ustedes se equivocaron",
+    "vi siete sbagliati / sbagliate",
+    "Vi siete sbagliati, ragazzi."
+   ],
+   [
+    "se saludaron",
+    "si sono salutati / salutate",
+    "Si sono salutati al bar."
+   ]
+  ],
+  "say": "Cuenta a qué hora te despertaste hoy y qué te lavaste después.",
+  "trap": {
+   "right": "Mi sono alzato tardi.",
+   "wrong": "Mi ho alzato tardi."
+  }
+ },
+ "u78": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Ya no» se parte en dos: «non» va antes del verbo y «più» después. Las palabras como «già» van en medio de «ho mangiato».",
+  "model": {
+   "es": "Ya no fumo. Hoy todavía no he hecho las compras.",
+   "it": "Non fumo più. Oggi non ho ancora fatto la spesa."
+  },
+  "rows": [
+   [
+    "ya no",
+    "non… più",
+    "Non abito più qui."
+   ],
+   [
+    "ya",
+    "già",
+    "Ho già mangiato."
+   ],
+   [
+    "todavía no",
+    "non… ancora",
+    "Non ho ancora deciso."
+   ],
+   [
+    "acabo de",
+    "appena",
+    "Sono appena arrivato."
+   ],
+   [
+    "nunca",
+    "non… mai",
+    "Non ho mai fumato."
+   ],
+   [
+    "alguna vez (pregunta)",
+    "mai",
+    "Hai mai visto Venezia?"
+   ],
+   [
+    "siempre",
+    "sempre",
+    "Ho sempre abitato qui."
+   ]
+  ],
+  "say": "Di algo que ya no haces y algo que todavía no has hecho hoy.",
+  "trap": {
+   "right": "Non abito più a Milano.",
+   "wrong": "Già non abito a Milano."
+  }
+ },
+ "u79": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para «hablaba, era», el italiano separa «yo» de «él»: con «io» termina en -o y con «lui» o «lei», en -a.",
+  "model": {
+   "es": "De niño era tímido y siempre jugaba al fútbol.",
+   "it": "Da bambino ero timido e giocavo sempre a calcio."
+  },
+  "rows": [
+   [
+    "yo hablaba, yo era",
+    "io parlavo, io ero",
+    "Da bambino ero timido."
+   ],
+   [
+    "tú hablabas, tú eras",
+    "tu parlavi, tu eri",
+    "Dove eri ieri?"
+   ],
+   [
+    "él o ella hablaba, era",
+    "lui/lei parlava, era",
+    "Mia nonna era alta."
+   ],
+   [
+    "nosotros hablábamos, éramos",
+    "noi parlavamo, eravamo",
+    "Eravamo molto stanchi."
+   ],
+   [
+    "ustedes hablaban, eran",
+    "voi parlavate, eravate",
+    "Eravate a scuola?"
+   ],
+   [
+    "ellos hablaban, eran",
+    "loro parlavano, erano",
+    "I bambini erano felici."
+   ],
+   [
+    "hacía, decía, bebía (yo)",
+    "facevo, dicevo, bevevo",
+    "Bevevo sempre il latte."
+   ],
+   [
+    "tenía, leía, dormía (yo)",
+    "avevo, leggevo, dormivo",
+    "Leggevo molti libri."
+   ]
+  ],
+  "say": "¿Cómo eras de niño y a qué jugabas? Responde con «ero» y «giocavo».",
+  "trap": {
+   "right": "Da bambino io ero timido.",
+   "wrong": "Da bambino io era timido."
+  }
+ },
+ "u80": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Había» tiene dos formas en italiano: «c'era» para una cosa y «c'erano» para varias.",
+  "model": {
+   "es": "Había una plaza pequeña y había muchos árboles.",
+   "it": "C'era una piccola piazza e c'erano molti alberi."
+  },
+  "rows": [
+   [
+    "había (una cosa)",
+    "c'era",
+    "C'era una piazza."
+   ],
+   [
+    "había (varias cosas)",
+    "c'erano",
+    "C'erano molti alberi."
+   ],
+   [
+    "había gente (gente es singular)",
+    "c'era",
+    "C'era molta gente."
+   ],
+   [
+    "no había",
+    "non c'era / non c'erano",
+    "Non c'erano macchine."
+   ],
+   [
+    "hubo (algo que pasó)",
+    "c'è stato / c'è stata",
+    "C'è stata una festa."
+   ],
+   [
+    "hubo (varias cosas que pasaron)",
+    "ci sono stati / ci sono state",
+    "Ci sono stati due incidenti."
+   ]
+  ],
+  "say": "¿Qué había en el barrio de tu infancia? Nombra una cosa sola y otra en plural.",
+  "trap": {
+   "right": "C'erano molte persone alla festa.",
+   "wrong": "C'era molte persone alla festa."
+  }
+ },
+ "u81": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Hace» va detrás del tiempo: «hace dos años» se dice «due anni fa», al revés que en español.",
+  "model": {
+   "es": "Empecé a estudiar italiano hace un año. Vivo aquí desde hace diez años.",
+   "it": "Ho iniziato a studiare italiano un anno fa. Abito qui da dieci anni."
+  },
+  "rows": [
+   [
+    "hace dos años (ya pasó)",
+    "due anni fa",
+    "Sono arrivato due anni fa."
+   ],
+   [
+    "desde hace dos años (y sigue)",
+    "da due anni",
+    "Studio italiano da due anni."
+   ],
+   [
+    "durante dos años (ya terminó)",
+    "per due anni",
+    "Ho studiato per due anni."
+   ],
+   [
+    "dentro de dos días",
+    "fra due giorni / tra due giorni",
+    "Parto fra due giorni."
+   ],
+   [
+    "en dos días (lo que se tarda)",
+    "in due giorni",
+    "L'ho finito in due giorni."
+   ],
+   [
+    "el año pasado, la semana pasada",
+    "l'anno scorso, la settimana scorsa",
+    "L'anno scorso ero a Roma."
+   ]
+  ],
+  "say": "Di cuándo empezaste a estudiar italiano y desde hace cuánto vives en tu ciudad.",
+  "trap": {
+   "right": "Due anni fa ho comprato la macchina.",
+   "wrong": "Fa due anni ho comprato la macchina."
+  }
+ },
+ "u82": {
+  "head": [
+   "Español",
+   "Él / ella",
+   "Ejemplo"
+  ],
+  "lead": "Muchas palabras de carácter cambian con la persona: -o para un hombre, -a para una mujer. Van con «essere».",
+  "model": {
+   "es": "Mi amiga Laura es tímida, pero muy sincera.",
+   "it": "La mia amica Laura è timida, ma molto sincera."
+  },
+  "rows": [
+   [
+    "tímido",
+    "timido / timida",
+    "Mia sorella è timida."
+   ],
+   [
+    "curioso",
+    "curioso / curiosa",
+    "Il gatto è curioso."
+   ],
+   [
+    "celoso (con g)",
+    "geloso / gelosa",
+    "Paolo è geloso."
+   ],
+   [
+    "sincero",
+    "sincero / sincera",
+    "Anna è sempre sincera."
+   ],
+   [
+    "tranquilo",
+    "tranquillo / tranquilla",
+    "Il bambino è tranquillo."
+   ],
+   [
+    "simpático",
+    "simpatico / simpatica",
+    "La vicina è simpatica."
+   ],
+   [
+    "novio, novia",
+    "fidanzato / fidanzata",
+    "La sua fidanzata è straniera."
+   ]
+  ],
+  "say": "Describe el carácter de un amigo o una amiga con dos palabras de la lección.",
+  "trap": {
+   "right": "Mia sorella è molto gelosa.",
+   "wrong": "Mia sorella è molto celosa."
+  }
+ },
+ "u83": {
+  "head": [
+   "Cuándo",
+   "Forma",
+   "Ejemplo"
+  ],
+  "lead": "Lo que pasó va con «ho mangiato»; cómo era todo, la costumbre o lo que estaba pasando va con «mangiavo».",
+  "model": {
+   "es": "Mientras cocinaba, de repente llegó mi hermano.",
+   "it": "Mentre cucinavo, all'improvviso è arrivato mio fratello."
+  },
+  "rows": [
+   [
+    "algo pasó y terminó",
+    "ho visto, è arrivato",
+    "Ieri ho visto Paolo."
+   ],
+   [
+    "de repente pasó algo",
+    "all'improvviso + è arrivato",
+    "All'improvviso è arrivato Luca."
+   ],
+   [
+    "cómo era o estaba todo",
+    "era, faceva",
+    "Faceva freddo."
+   ],
+   [
+    "costumbre",
+    "giocavo, andavo",
+    "Da piccolo giocavo a calcio."
+   ],
+   [
+    "estaba pasando y algo lo interrumpe",
+    "mentre dormivo + è suonato",
+    "Mentre dormivo, è suonato il telefono."
+   ],
+   [
+    "dos cosas a la vez",
+    "mentre cucinavo, cantavo",
+    "Mentre cucinavo, cantavo."
+   ]
+  ],
+  "say": "Cuenta algo que pasó mientras hacías otra cosa: «Mentre…, all'improvviso…».",
+  "trap": {
+   "right": "Quando ero piccolo, giocavo sempre a calcio.",
+   "wrong": "Quando sono stato piccolo, giocavo sempre a calcio."
+  }
+ },
+ "u84": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Antes de» más una acción es «prima di»: «prima di uscire». Con una cosa, «después de» es solo «dopo»: «dopo cena».",
+  "model": null,
+  "rows": [
+   [
+    "antes de salir",
+    "prima di + verbo",
+    "Chiudo tutto prima di uscire."
+   ],
+   [
+    "antes de la cena",
+    "prima di + cosa (di + la = della)",
+    "Studio prima della cena."
+   ],
+   [
+    "después de la cena",
+    "dopo + cosa",
+    "Leggo dopo cena."
+   ],
+   [
+    "después de la escuela",
+    "dopo la, dopo il",
+    "Gioco dopo la scuola."
+   ],
+   [
+    "después de comer",
+    "dopo aver mangiato",
+    "Dopo aver mangiato, dormo."
+   ],
+   [
+    "después de comer (al hablar)",
+    "dopo mangiato",
+    "Dopo mangiato, un caffè!"
+   ]
+  ],
+  "say": null,
+  "trap": {
+   "right": "Mi lavo le mani prima di mangiare.",
+   "wrong": "Mi lavo le mani prima mangiare."
+  }
+ },
+ "u85": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El verbo decide: «vedere» y «aiutare» piden «lo, la, li, le»; «telefonare», «dire» y «piacere» piden «gli, le».",
+  "model": {
+   "es": "Paolo es un amigo mío. Lo veo a menudo y le gusta cocinar.",
+   "it": "Paolo è un mio amico. Lo vedo spesso e gli piace cucinare."
+  },
+  "rows": [
+   [
+    "lo veo (a él)",
+    "lo + vedere, conoscere, aiutare",
+    "Lo vedo domani."
+   ],
+   [
+    "la veo (a ella)",
+    "la + vedere, conoscere, aiutare",
+    "La conosco bene."
+   ],
+   [
+    "los veo / las veo",
+    "li / le + vedere, conoscere",
+    "Li aiuto spesso."
+   ],
+   [
+    "le digo (a él)",
+    "gli + dire, telefonare, piacere",
+    "Gli telefono stasera."
+   ],
+   [
+    "le digo (a ella)",
+    "le + dire, telefonare, piacere",
+    "Le telefono stasera."
+   ],
+   [
+    "le digo (a usted, hombre o mujer)",
+    "Le + dire, telefonare, piacere",
+    "Le piace Roma, signore?"
+   ],
+   [
+    "les digo (a ellos o a ellas)",
+    "gli + dire, telefonare, piacere",
+    "Gli piace il gelato."
+   ]
+  ],
+  "say": "Habla de un amigo: di si lo ves mucho y qué le gusta. No repitas su nombre.",
+  "trap": {
+   "right": "Conosco Marco e lo vedo spesso.",
+   "wrong": "Conosco Marco e gli vedo spesso."
+  }
+ },
+ "u86": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Hacerlo» también va junto en italiano, pero el verbo pierde la e final: «fare» más «lo» es «farlo».",
+  "model": {
+   "es": "¿Puedes ayudarme con la maleta? No puedo llevarla sola.",
+   "it": "Puoi aiutarmi con la valigia? Non posso portarla da sola."
+  },
+  "rows": [
+   [
+    "hacerlo",
+    "fare + lo = farlo",
+    "Voglio farlo oggi."
+   ],
+   [
+    "verla",
+    "vedere + la = vederla",
+    "Posso vederla domani."
+   ],
+   [
+    "decirme",
+    "dire + mi = dirmi",
+    "Puoi dirmi il nome?"
+   ],
+   [
+    "llevarte, traerte",
+    "portare + ti = portarti",
+    "Voglio portarti al mare."
+   ],
+   [
+    "ayudarnos",
+    "aiutare + ci = aiutarci",
+    "Potete aiutarci?"
+   ],
+   [
+    "lo puedo hacer (también vale)",
+    "lo posso fare = posso farlo",
+    "Lo posso fare io."
+   ],
+   [
+    "trato de hacerlo (solo al final)",
+    "cerco di farlo",
+    "Cerco di farlo bene."
+   ]
+  ],
+  "say": "Pídele a un amigo que te ayude con la maleta y dile que no la puedes llevar.",
+  "trap": {
+   "right": "Non posso farlo adesso.",
+   "wrong": "Non posso farelo adesso."
+  }
+ },
+ "u87": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Si «lo, la, li, le» va antes de «ho», el final del verbo lo copia: a ella, «l'ho vista»; a ellos, «li ho visti».",
+  "model": {
+   "es": "¿Las llaves? Las puse en el bolso. ¿Los boletos? Los puse en la mochila.",
+   "it": "Le chiavi? Le ho messe in borsa. I biglietti? Li ho messi nello zaino."
+  },
+  "rows": [
+   [
+    "lo vi (a él)",
+    "l'ho visto",
+    "Marco? L'ho visto ieri."
+   ],
+   [
+    "la vi (a ella)",
+    "l'ho vista",
+    "Anna? L'ho vista ieri."
+   ],
+   [
+    "los compré",
+    "li ho comprati",
+    "I libri? Li ho comprati."
+   ],
+   [
+    "las compré",
+    "le ho comprate",
+    "Le mele? Le ho comprate."
+   ],
+   [
+    "la puse, los puse, las puse",
+    "l'ho messa, li ho messi, le ho messe",
+    "Le chiavi? Le ho messe qui."
+   ],
+   [
+    "me vio (a mí, mujer; las dos valen)",
+    "mi ha visto / mi ha vista",
+    "Paolo mi ha vista."
+   ]
+  ],
+  "say": "Te preguntan por las llaves y por los boletos. Di dónde los pusiste, sin repetir los nombres.",
+  "trap": {
+   "right": "Le camicie? Le ho comprate ieri.",
+   "wrong": "Le camicie? Le ho comprato ieri."
+  }
+ },
+ "u88": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Si dices una cantidad sin repetir la cosa, añade «ne» antes del verbo: «tengo dos» es «ne ho due».",
+  "model": null,
+  "rows": [
+   [
+    "tengo dos (hermanos)",
+    "ne ho due",
+    "Fratelli? Ne ho due."
+   ],
+   [
+    "tengo una (hermana)",
+    "ne ho una",
+    "Sorelle? Ne ho una."
+   ],
+   [
+    "tengo muchos, tengo pocas",
+    "ne ho molti, ne ho poche",
+    "Amici? Ne ho molti."
+   ],
+   [
+    "compro un kilo",
+    "ne compro un chilo",
+    "Mele? Ne compro un chilo."
+   ],
+   [
+    "no tengo ninguno",
+    "non ne ho nessuno",
+    "Cugini? Non ne ho nessuno."
+   ],
+   [
+    "compré tres (manzanas)",
+    "ne ho comprate tre",
+    "Mele? Ne ho comprate tre."
+   ]
+  ],
+  "say": null,
+  "trap": {
+   "right": "Quante sorelle hai? Ne ho due.",
+   "wrong": "Quante sorelle hai? Ho due."
+  }
+ },
+ "u89": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Mejor» se divide en dos: «migliore» describe a alguien o algo; «meglio» dice cómo se hace o cómo está.",
+  "model": {
+   "es": "Mi mejor amiga cocina muy bien: ¡cocina mejor que yo!",
+   "it": "La mia migliore amica cucina benissimo: cucina meglio di me!"
+  },
+  "rows": [
+   [
+    "mejor (persona o cosa)",
+    "migliore",
+    "È il ristorante migliore."
+   ],
+   [
+    "mejor (cómo se hace, cómo estás)",
+    "meglio",
+    "Oggi sto meglio."
+   ],
+   [
+    "peor (persona o cosa)",
+    "peggiore",
+    "È il giorno peggiore."
+   ],
+   [
+    "peor (cómo se hace, cómo estás)",
+    "peggio",
+    "Lui canta peggio di me."
+   ],
+   [
+    "buenísimo, bellísimo",
+    "-issimo, con dos eses",
+    "La torta è buonissima."
+   ],
+   [
+    "muchísimo, poquísimo",
+    "moltissimo, pochissimo",
+    "Ho pochissimo tempo."
+   ],
+   [
+    "el más alto de",
+    "il più / la più… di",
+    "È il più alto della classe."
+   ]
+  ],
+  "say": "Habla de tu mejor amigo o amiga: ¿qué hace mejor que tú?",
+  "trap": {
+   "right": "Anna parla italiano meglio di me.",
+   "wrong": "Anna parla italiano più bene di me."
+  }
+ },
+ "u90": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Algunos libros» puede decirse con «qualche», pero lo que sigue va en singular: «qualche libro».",
+  "model": {
+   "es": "Busco algo económico. Tengo algunas preguntas sobre el precio.",
+   "it": "Cerco qualcosa di economico. Ho qualche domanda sul prezzo."
+  },
+  "rows": [
+   [
+    "algunos, algunas",
+    "qualche + singular",
+    "Ho qualche libro italiano."
+   ],
+   [
+    "unos, unas",
+    "dei, degli, delle + plural",
+    "Ho dei libri italiani."
+   ],
+   [
+    "algo bueno, algo nuevo",
+    "qualcosa di",
+    "Vorrei qualcosa di buono."
+   ],
+   [
+    "nada especial",
+    "niente di",
+    "Non è niente di speciale."
+   ],
+   [
+    "ningún libro, ningún amigo",
+    "nessun",
+    "Non ho nessun libro."
+   ],
+   [
+    "ningún estudiante, ningún tío",
+    "nessuno (antes de z o s + consonante)",
+    "Non c'è nessuno studente."
+   ],
+   [
+    "ninguna casa, ninguna amiga",
+    "nessuna, nessun'",
+    "Non vedo nessuna casa."
+   ]
+  ],
+  "say": "En una tienda, di que buscas algo barato y que tienes algunas preguntas.",
+  "trap": {
+   "right": "Ho comprato qualche libro.",
+   "wrong": "Ho comprato qualche libri."
+  }
+ },
+ "u91": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "«Lo que» se dice «quello che»: «lo» y «che» nunca van juntos con ese sentido.",
+  "model": {
+   "es": "Lo que más me gusta de mi ciudad es el mar.",
+   "it": "Quello che mi piace di più della mia città è il mare."
+  },
+  "rows": [
+   [
+    "lo que",
+    "quello che",
+    "Capisco quello che dici."
+   ],
+   [
+    "lo que (más formal)",
+    "ciò che",
+    "Ciò che dici è giusto."
+   ],
+   [
+    "todo lo que",
+    "tutto quello che",
+    "Mangio tutto quello che cucini."
+   ],
+   [
+    "la persona que (hace algo)",
+    "che",
+    "La ragazza che canta è Anna."
+   ],
+   [
+    "el libro que (leo, compro)",
+    "che",
+    "Il libro che leggo è bello."
+   ]
+  ],
+  "say": "Di qué es lo que más te gusta de tu ciudad. Empieza con «Quello che mi piace di più…».",
+  "trap": {
+   "right": "Non capisco quello che dici.",
+   "wrong": "Non capisco lo che dici."
+  }
+ },
+ "u92": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Algunas palabras parecen españolas y engañan: un río «largo» en italiano es un río ancho.",
+  "model": {
+   "es": "Quisiera una sopa caliente y un vaso de agua, por favor.",
+   "it": "Vorrei una minestra calda e un bicchiere d'acqua, per favore."
+  },
+  "rows": [
+   [
+    "ancho / largo",
+    "largo / lungo",
+    "Il fiume è largo."
+   ],
+   [
+    "florero, maceta / vaso de beber",
+    "il vaso / il bicchiere",
+    "I fiori sono nel vaso."
+   ],
+   [
+    "suave, blando",
+    "morbido",
+    "Il letto è morbido."
+   ],
+   [
+    "sopa / caldo",
+    "la minestra / il brodo",
+    "La minestra è buona."
+   ],
+   [
+    "caliente",
+    "caldo",
+    "Il caffè è caldo."
+   ],
+   [
+    "mantequilla, vinagre",
+    "il burro, l'aceto",
+    "Pane e burro, grazie."
+   ],
+   [
+    "bolsillo, medias, sábana",
+    "la tasca, le calze, il lenzuolo",
+    "Ho le chiavi in tasca."
+   ],
+   [
+    "costumbre, traje de baño",
+    "il costume",
+    "Metto il costume al mare."
+   ],
+   [
+    "tienda / tienda de campaña, cortina",
+    "il negozio / la tenda",
+    "Il negozio è aperto."
+   ]
+  ],
+  "say": "Estás en un restaurante: pide una sopa y un vaso de agua.",
+  "trap": {
+   "right": "Bevo un bicchiere d'acqua.",
+   "wrong": "Bevo un vaso d'acqua."
+  }
+ },
+ "u93": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Para situar, donde el español dice «de», el italiano suele decir «a»: «al lado de» es «accanto a».",
+  "model": {
+   "es": "Mi casa está enfrente del parque, al lado de la farmacia.",
+   "it": "Casa mia è di fronte al parco, accanto alla farmacia."
+  },
+  "rows": [
+   [
+    "enfrente de",
+    "di fronte a",
+    "È di fronte alla banca."
+   ],
+   [
+    "al lado de",
+    "accanto a, di fianco a",
+    "Abito accanto alla scuola."
+   ],
+   [
+    "delante de",
+    "davanti a",
+    "Aspetto davanti al cinema."
+   ],
+   [
+    "al fondo de",
+    "in fondo a",
+    "Sono in fondo al corridoio."
+   ],
+   [
+    "alrededor de",
+    "intorno a",
+    "C'è un muro intorno al parco."
+   ],
+   [
+    "con el artículo se juntan",
+    "a + il = al, a + la = alla",
+    "accanto al bar, accanto alla banca"
+   ],
+   [
+    "debajo de (sin «a» ni «di»)",
+    "sotto",
+    "Il gatto è sotto il tavolo."
+   ]
+  ],
+  "say": "Explica dónde está tu casa: qué hay enfrente y qué hay al lado.",
+  "trap": {
+   "right": "La farmacia è accanto al bar.",
+   "wrong": "La farmacia è accanto del bar."
+  }
+ },
+ "u94": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Cada dato lleva su palabra: la hora, «alle»; el año, «nel»; el piso, «al»; y el día del mes, «il» («l'» con 8 y 11).",
+  "model": {
+   "es": "Nací en 2003. Vivo en el segundo piso y salgo a las ocho.",
+   "it": "Sono nata nel 2003. Abito al secondo piano ed esco alle otto."
+  },
+  "rows": [
+   [
+    "a las ocho",
+    "alle otto (a la una: all'una)",
+    "La banca apre alle otto."
+   ],
+   [
+    "de nueve a cinco",
+    "dalle nove alle cinque",
+    "Lavoro dalle nove alle cinque."
+   ],
+   [
+    "hasta las seis",
+    "fino alle sei",
+    "Studio fino alle sei."
+   ],
+   [
+    "en 2020",
+    "nel 2020",
+    "Sono arrivato nel 2020."
+   ],
+   [
+    "el 3 de mayo (sin «de»)",
+    "il 3 maggio",
+    "Parto il 3 maggio."
+   ],
+   [
+    "el 1 de mayo",
+    "il primo maggio",
+    "Il primo maggio non lavoro."
+   ],
+   [
+    "primer, segundo, tercer, cuarto piso (sin contar la planta baja)",
+    "al primo, secondo, terzo, quarto piano",
+    "Abito al terzo piano."
+   ],
+   [
+    "quinto a séptimo",
+    "quinto, sesto, settimo",
+    "La camera è al settimo piano."
+   ],
+   [
+    "octavo a décimo",
+    "ottavo, nono, decimo",
+    "L'ufficio è al nono piano."
+   ]
+  ],
+  "say": "Di en qué año naciste, en qué piso vives y a qué hora sales de casa.",
+  "trap": {
+   "right": "Sono nato nel 2003.",
+   "wrong": "Sono nato in 2003."
+  }
+ },
+ "u95": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "El «se» de «se habla» y «se puede» es «si» en italiano: «si parla, si può».",
+  "model": null,
+  "rows": [
+   [
+    "se habla",
+    "si parla",
+    "Qui si parla italiano."
+   ],
+   [
+    "se puede",
+    "si può",
+    "Si può entrare?"
+   ],
+   [
+    "se dice",
+    "si dice",
+    "Come si dice «casa»?"
+   ],
+   [
+    "se venden casas (plural)",
+    "si vendono",
+    "Si vendono case."
+   ],
+   [
+    "se pueden visitar (plural)",
+    "si possono",
+    "Si possono visitare le chiese."
+   ],
+   [
+    "carteles: prohibido, permitido, obligatorio",
+    "vietato, permesso, obbligatorio",
+    "Vietato fumare"
+   ],
+   [
+    "carteles: no tocar",
+    "non + verbo",
+    "Non toccare"
+   ]
+  ],
+  "say": null,
+  "trap": {
+   "right": "Qui si parla italiano.",
+   "wrong": "Qui se parla italiano."
+  }
+ },
+ "u96": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "En oficinas hay palabras que engañan: «la patente» es el carné de conducir y «la domanda» es una solicitud.",
+  "model": {
+   "es": "Buenos días, quisiera una cita para el lunes. ¿Dónde está el cajero?",
+   "it": "Buongiorno, vorrei un appuntamento per lunedì. Dov'è il bancomat?"
+  },
+  "rows": [
+   [
+    "cita",
+    "un appuntamento",
+    "Il mio appuntamento è alle nove."
+   ],
+   [
+    "firma, contrato",
+    "la firma, il contratto",
+    "Ecco il contratto."
+   ],
+   [
+    "carné de conducir",
+    "la patente",
+    "Ho la patente da un anno."
+   ],
+   [
+    "cajero, cheque, pago",
+    "il bancomat, l'assegno, il pagamento",
+    "Dov'è il bancomat?"
+   ],
+   [
+    "multa, impuesto",
+    "la multa, la tassa",
+    "Devo pagare una multa."
+   ],
+   [
+    "permiso, certificado",
+    "il permesso, il certificato",
+    "Mi serve un certificato."
+   ],
+   [
+    "solicitud, cola",
+    "la domanda, la fila",
+    "C'è una lunga fila."
+   ],
+   [
+    "empleado, ayuntamiento",
+    "l'impiegato, il comune",
+    "L'impiegato è gentile."
+   ]
+  ],
+  "say": "Llegas al banco: pide una cita para el lunes y pregunta dónde está el cajero.",
+  "trap": {
+   "right": "Vorrei un appuntamento per lunedì.",
+   "wrong": "Vorrei una cita per lunedì."
+  }
+ },
+ "u97": {
+  "head": [
+   "Verbo",
+   "Futuro (yo)",
+   "Condicional (yo)"
+  ],
+  "lead": "«Hablaré» y «hablaría» tienen el mismo comienzo: «parler-». Cambia el final: -ò para lo que harás, -ei para lo que harías.",
+  "model": null,
+  "rows": [
+   [
+    "hablar (parlare: la a pasa a e)",
+    "parlerò",
+    "parlerei"
+   ],
+   [
+    "ser, estar (essere)",
+    "sarò",
+    "sarei"
+   ],
+   [
+    "ir (andare)",
+    "andrò",
+    "andrei"
+   ],
+   [
+    "tener, haber (avere)",
+    "avrò",
+    "avrei"
+   ],
+   [
+    "poder, deber (potere, dovere)",
+    "potrò, dovrò",
+    "potrei, dovrei"
+   ],
+   [
+    "saber, ver (sapere, vedere)",
+    "saprò, vedrò",
+    "saprei, vedrei"
+   ],
+   [
+    "venir, querer (venire, volere)",
+    "verrò, vorrò",
+    "verrei, vorrei"
+   ],
+   [
+    "hacer, dar, quedarse (fare, dare, stare)",
+    "farò, darò, starò",
+    "farei, darei, starei"
+   ],
+   [
+    "él o ella: será, sería",
+    "sarà, andrà, potrà",
+    "sarebbe, andrebbe, potrebbe"
+   ]
+  ],
+  "say": null,
+  "trap": {
+   "right": "Domani andrò a Roma.",
+   "wrong": "Domani anderò a Roma."
+  }
+ },
+ "u98": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Cada verbo trae su palabrita fija, y a veces no es la del español: «pensar en» es «pensare a».",
+  "model": {
+   "es": "Trato de dejar de fumar. Pienso a menudo en mi abuela.",
+   "it": "Cerco di smettere di fumare. Penso spesso a mia nonna."
+  },
+  "rows": [
+   [
+    "dejar de",
+    "smettere di",
+    "Smetto di lavorare alle sei."
+   ],
+   [
+    "tratar de, intentar",
+    "cercare di",
+    "Cerco di dormire."
+   ],
+   [
+    "soñar con hacer algo",
+    "sognare di",
+    "Sogno di vivere in Italia."
+   ],
+   [
+    "pensar en",
+    "pensare a",
+    "Penso a te."
+   ],
+   [
+    "lograr, poder",
+    "riuscire a",
+    "Non riesco a dormire."
+   ],
+   [
+    "interesado en",
+    "interessato a",
+    "Sono interessato a questo corso."
+   ],
+   [
+    "depender de, venir de",
+    "dipendere da, venire da",
+    "Dipende dal prezzo."
+   ]
+  ],
+  "say": "Di algo que tratas de dejar de hacer y en quién piensas a menudo.",
+  "trap": {
+   "right": "Penso a te ogni giorno.",
+   "wrong": "Penso in te ogni giorno."
+  }
+ },
+ "u99": {
+  "head": [
+   "Español",
+   "Italiano",
+   "Ejemplo"
+  ],
+  "lead": "Dos palabras engañan: «la mostra» es una exposición, no una muestra; y la novela es «il romanzo».",
+  "model": {
+   "es": "¡Lee esta novela! El personaje principal es muy simpático.",
+   "it": "Leggi questo romanzo! Il personaggio principale è molto simpatico."
+  },
+  "rows": [
+   [
+    "exposición, estatua",
+    "la mostra, la statua",
+    "La mostra è molto bella."
+   ],
+   [
+    "novela, personaje, portada",
+    "il romanzo, il personaggio, la copertina",
+    "Leggo un romanzo italiano."
+   ],
+   [
+    "noticiero, programa, publicidad",
+    "il telegiornale, il programma, la pubblicità",
+    "Guardo il telegiornale."
+   ],
+   [
+    "episodio, actor",
+    "la puntata, l'attore",
+    "È l'ultima puntata."
+   ],
+   [
+    "espectáculo, concierto",
+    "lo spettacolo, il concerto",
+    "Il concerto è stasera."
+   ],
+   [
+    "video, álbum (no cambian en plural)",
+    "il video, l'album",
+    "Ho visto due video."
+   ],
+   [
+    "contraseña, impresora",
+    "la password, la stampante",
+    "La stampante non funziona."
+   ],
+   [
+    "descargar, subir a internet",
+    "scaricare, caricare",
+    "Scarico un album."
+   ]
+  ],
+  "say": "Recomienda una novela o un programa a un amigo y di por qué te gusta.",
+  "trap": {
+   "right": "Leggo un romanzo di Elena Ferrante.",
+   "wrong": "Leggo una novela di Elena Ferrante."
+  }
+ }
+}
