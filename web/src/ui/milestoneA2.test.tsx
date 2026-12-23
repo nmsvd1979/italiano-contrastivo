@@ -112,7 +112,7 @@ describe("examen de hito A2: texto propio", () => {
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Seguir" }));
     fireEvent.click(await screen.findByRole("button", { name: "Guardar y hacerla en nuestra sesión" }));
-    await waitFor(async () => expect((await store.getUnit(hitoId("A2")))?.pendingOral).toBeTruthy());
+    await waitFor(async () => expect((await store.getUnit(hitoId("A2")))?.pendingExam).toBeTruthy());
     expect((await store.getUnit(hitoId("A2")))!.completed).toBe(false);
     cleanup();
     render(<MilestoneScreen pack={pack} store={store} level="A2" />);
@@ -121,18 +121,66 @@ describe("examen de hito A2: texto propio", () => {
     expect(await screen.findByText("¡Nivel A2 completado!")).toBeTruthy();
     expect(screen.getByText(/valorado por tu pareja/)).toBeTruthy();
     const u = (await store.getUnit(hitoId("A2")))!;
-    expect([u.completed, u.tries, u.pendingOral]).toEqual([true, 1, undefined]);
+    expect([u.completed, u.tries, u.pendingExam]).toEqual([true, 1, undefined]);
   });
 
   it("si la app se cierra a mitad de los textos, se retoma desde el texto que falta sin repetir las preguntas", async () => {
     const store = await toText();   // preguntas y primer texto entregados; falta el segundo
-    await waitFor(async () => expect((await store.getUnit(hitoId("A2")))?.pendingOral?.texts).toHaveLength(1));
+    await waitFor(async () => expect((await store.getUnit(hitoId("A2")))?.pendingExam?.texts).toHaveLength(1));
     cleanup();
     render(<MilestoneScreen pack={pack} store={store} level="A2" />);
-    expect(await screen.findByText("Te falta un texto y la parte oral")).toBeTruthy();
+    expect(await screen.findByText(/Te falta: un texto y la parte oral\./)).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Seguir el examen" }));
     expect(await screen.findByText("Un texto")).toBeTruthy();
     expect((await store.getUnit(hitoId("A2")))!.completed).toBe(false);
+  });
+
+  it("si la app se cierra durante las preguntas o las lecturas, sigue ahí: no se empieza otra vez con las respuestas ya vistas", async () => {
+    setPreview(true);
+    const store = memoryStore();
+    render(<MilestoneScreen pack={pack} store={store} level="A2" />);
+    fireEvent.click(await screen.findByText("Empezar"));
+    const m = milestoneItems(pack, "A2");
+    await answerRight(m.items[0]);
+    await answerRight(m.items[1]);
+    cleanup();
+    render(<MilestoneScreen pack={pack} store={store} level="A2" />);
+    fireEvent.click(await screen.findByRole("button", { name: "Seguir donde lo dejaste" }));
+    expect(await screen.findByText("Retomado donde lo dejaste")).toBeTruthy();
+  });
+
+  it("si se cierra entre dos lecturas, retoma en la que falta", async () => {
+    setPreview(true);
+    const store = memoryStore();
+    const m = milestoneItems(pack, "A2");
+    await store.putUnit({ ...emptyProgress(hitoId("A2")), pendingExam: { attempt: 0, at: "2026-12-22T10:00:00.000Z", run: { parts: m.parts, answers: m.parts.map(() => true) }, read: [{ part: "listen", ok: true }], readDone: 5, texts: [] } });
+    render(<MilestoneScreen pack={pack} store={store} level="A2" />);
+    expect(await screen.findByText(/Te falta: 1 lectura o audio, dos textos y la parte oral\./)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Seguir el examen" }));
+    const last = milestoneReadings(pack, "A2").at(-1)!;
+    expect((await screen.findAllByText(last.title)).length).toBeGreaterThan(0);
+  });
+
+  it("no acepta un texto en español ni la misma palabra repetida", async () => {
+    await toText();
+    const box = screen.getByLabelText("Tu texto en italiano"), send = () => (screen.getByRole("button", { name: "Entregar" }) as HTMLButtonElement).disabled;
+    fireEvent.change(box, { target: { value: "El fin de semana pasado fui a la playa con mi familia y comimos pescado. ".repeat(6) } });
+    expect(screen.getByText(/parece escrito en español/)).toBeTruthy();
+    expect(send()).toBe(true);
+    fireEvent.change(box, { target: { value: "ciao pizza ".repeat(40) } });
+    expect(screen.getByText(/Repites casi siempre las mismas palabras/)).toBeTruthy();
+    expect(send()).toBe(true);
+    fireEvent.change(box, { target: { value: GOOD } });
+    expect(send()).toBe(false);
+  });
+
+  it("sin nadie que te escuche, el examen queda pendiente: no hay autoevaluación que cierre A2", async () => {
+    await toText();
+    writeText(GOOD);
+    for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
+    fireEvent.click(screen.getByRole("button", { name: "Seguir" }));
+    await screen.findByRole("button", { name: "Hacerla ahora" });
+    expect(screen.queryByText(/me evalúo yo/)).toBeNull();
   });
 
   it("si tu pareja no te entiende, no se aprueba", async () => {
@@ -140,7 +188,7 @@ describe("examen de hito A2: texto propio", () => {
     writeText(GOOD);
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Seguir" }));
-    await oral("In parte");   // 4 de 8
+    await oral("In parte");   // 5 de 10
     expect(await screen.findByText("Todavía no")).toBeTruthy();
     expect((await store.getUnit(hitoId("A2")))!.completed).toBe(false);
   });

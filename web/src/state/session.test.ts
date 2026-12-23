@@ -3,7 +3,7 @@ import type { Capsule } from "../generated/capsule";
 import type { Card } from "../generated/card";
 import type { Item } from "../generated/item";
 import type { ContentPack, Lexeme } from "../content/load";
-import { NEW_WORDS_BACKLOG, NEW_WORDS_CATCHUP, newWordsCap, afterCapsule, afterReview, closeCapsule, entrySeconds, normalizeDay, pickItem, planToday, ratingFromAnswer, reviewQueue } from "./session";
+import { NEW_WORDS_BACKLOG, NEW_WORDS_CATCHUP, newWordsCap, afterCapsule, afterReview, closeCapsule, entrySeconds, normalizeDay, pickItem, planToday, ratingFromAnswer, reviewQueue, reviewCap } from "./session";
 import { newCard } from "./srs";
 import { localDate } from "./store";
 import { masterByPlacement, emptyProgress } from "./course";
@@ -40,7 +40,7 @@ describe("planToday", () => {
   });
   it("sin tarjetas y con dos unidades hechas: nada vencido, primera unidad en su primer paso, hasta 3 léxicos nuevos y su duración", () => {
     const p = planToday({ pack: pack(), cards: [], day: emptyDay, now: NOW, units: twoDone });
-    expect(p.review).toMatchObject({ due: 0, newAvailable: 3, doneToday: 0, cap: 12 });
+    expect(p.review).toMatchObject({ due: 0, newAvailable: 3, doneToday: 0, cap: 32 });
     expect(p.review.seconds).toBe(45); // 3 tarjetas × 15 s a priori
     expect(p.unit?.view.unit.id).toBe("u01");
     expect(p.unit?.step).toBe("descubre");
@@ -56,7 +56,7 @@ describe("planToday", () => {
   it("cuenta solo las tarjetas vencidas y no mezcla el progreso de otro día", () => {
     const cards = [errCard("ERR_A"), errCard("ERR_B", "2026-11-20T00:00:00.000Z")];
     const p = planToday({ pack: pack([]), cards, day: { date: "2026-11-15", reviewsDone: 9, capsulesDone: ["cap_x"], stepsDone: ["u01:descubre"] }, now: NOW });
-    expect(p.review).toMatchObject({ due: 1, newAvailable: 0, doneToday: 0, cap: 12 });
+    expect(p.review).toMatchObject({ due: 1, newAvailable: 0, doneToday: 0, cap: 32 });
     expect(p.stepsToday).toBe(0);
   });
   it("los repasos no avanzan la unidad", () => {
@@ -68,7 +68,7 @@ describe("planToday", () => {
     const q = reviewQueue({ pack: pack(), cards: [], now: NOW, units: [] });
     expect(q.every((e) => !("filler" in e))).toBe(true);
   });
-  it("con una unidad completada el repaso se llena a ≈5 min con práctica de esa unidad, sin repetir ítems", () => {
+  it("con una unidad completada el repaso se llena a ≈8 min con práctica de esa unidad, sin repetir ítems", () => {
     const items = Array.from({ length: 30 }, (_, i) => ({ id: `z${i}`, type: "cloze", sentence_id: `s${i}`, text: "a ___ b", answers: ["c"], requires_server: false, review_status: "validated" }));
     const p = pack([]);
     p.itemsByCode = { ERR_A: items as unknown as Item[] };
@@ -76,8 +76,8 @@ describe("planToday", () => {
     const done = masterByPlacement(emptyProgress("u01"), NOW);
     const q = reviewQueue({ pack: p, cards: [], now: NOW, units: [done] });
     const secs = q.reduce((t, e) => t + entrySeconds(e), 0);
-    expect(secs).toBeGreaterThanOrEqual(300);
-    expect(secs).toBeLessThan(330);
+    expect(secs).toBeGreaterThanOrEqual(480);
+    expect(secs).toBeLessThan(510);
     expect(new Set(q.map((e) => ("filler" in e ? e.filler.id : ""))).size).toBe(q.length);
     expect(planToday({ pack: p, cards: [], day: emptyDay, now: NOW, units: [done] }).review.filler).toBe(q.length);
   });
@@ -97,12 +97,25 @@ describe("día", () => {
   });
 });
 
+describe("tamaño de la tanda", () => {
+  it("llena 8 minutos a tu ritmo, entre 12 y 40 tarjetas", () => {
+    expect(reviewCap()).toBe(32);
+    expect(reviewCap({ flashcard: [5, 5, 5, 5, 5] })).toBe(40);
+    expect(reviewCap({ flashcard: [90, 90, 90, 90, 90] })).toBe(12);
+  });
+  it("con más de 40 vencidas ya vistas entra la mitad de palabras nuevas", () => {
+    expect(newWordsCap(100, 41)).toBe(6);
+    expect(newWordsCap(100, 40)).toBe(18);
+    expect(newWordsCap(10)).toBe(12);
+  });
+});
+
 describe("reviewQueue", () => {
-  it("vencidas primero (máx. 12) y luego hasta 3 léxicos nuevos si sobra cupo", () => {
-    const due = Array.from({ length: 10 }, (_, i) => errCard(`ERR_${i}`, `2026-11-1${i % 5}T00:00:00.000Z`));
+  it("vencidas primero (máx. las que caben en 8 min) y luego hasta 3 léxicos nuevos si sobra cupo", () => {
+    const due = Array.from({ length: 30 }, (_, i) => errCard(`ERR_${i}`, `2026-11-1${i % 5}T00:00:00.000Z`));
     const q = reviewQueue({ pack: pack(), cards: [...due, errCard("ERR_FUT", "2026-12-01T00:00:00.000Z")], now: NOW, units: ["x1", "x2"].map((id) => masterByPlacement(emptyProgress(id), NOW)) });
-    expect(q.length).toBe(12);
-    expect(q.filter((e) => "card" in e).length).toBe(10);
+    expect(q.length).toBe(32);
+    expect(q.filter((e) => "card" in e).length).toBe(30);
     expect(q.filter((e) => "lexeme" in e).length).toBe(2);
   });
   it("no repite léxicos que ya tienen tarjeta", () => {

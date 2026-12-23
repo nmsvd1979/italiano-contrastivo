@@ -13,7 +13,10 @@ import { type DayProgress, localDate, type StepId, type UnitProgress } from "./s
 import { hitoId } from "./milestone";
 import { WORD_PREFIX } from "./words";
 
-export const REVIEW_CAP = 12; // ≈5 min por tanda
+/** Minutos del bloque de repaso de Hoy. Antes la tanda paraba en 12 tarjetas (3 a 5 min) y las vencidas se acumulaban (revisión del 2026-12-22). */
+export const REVIEW_SECONDS = 8 * 60;
+/** Tarjetas de una tanda: las que caben en el bloque a tu ritmo medido, entre 12 y 40 (32 mientras no hay mediciones). */
+export const reviewCap = (samples: Samples = {}): number => Math.min(40, Math.max(12, Math.round(REVIEW_SECONDS / estimateSeconds("flashcard", samples))));
 export const NEW_LEXEMES_PER_BATCH = 3;
 /** Los falsos amigos nuevos entran al repaso solo cuando ya completaste algunas unidades: el primer día no se repasa lo que no has estudiado. */
 export const FRESH_AFTER_UNITS = 2;
@@ -24,13 +27,15 @@ export const NEW_WORDS_PER_DAY = 12;
 /** Si al empezar el día esperan más de 40 palabras nuevas (vas más rápido que el repaso), el cupo sube a 18 hasta vaciar la fila. */
 export const NEW_WORDS_BACKLOG = 40;
 export const NEW_WORDS_CATCHUP = 18;
-export const newWordsCap = (backlog: number): number => (backlog > NEW_WORDS_BACKLOG ? NEW_WORDS_CATCHUP : NEW_WORDS_PER_DAY);
+/** Con más de 40 tarjetas ya vistas vencidas, primero se repasa: entra la mitad de palabras nuevas hasta ponerse al día. */
+export const OVERDUE_LIMIT = 40;
+export const newWordsCap = (backlog: number, overdue = 0): number => (overdue > OVERDUE_LIMIT ? NEW_WORDS_PER_DAY / 2 : backlog > NEW_WORDS_BACKLOG ? NEW_WORDS_CATCHUP : NEW_WORDS_PER_DAY);
 export const isNewWord = (c: Card): boolean => c.subject.kind === "lexeme" && c.subject.ref.startsWith(WORD_PREFIX) && c.fsrs.reps === 0;
 
 /** Quita las palabras nuevas que no caben hoy (las más antiguas entran primero). Las tarjetas ya vistas nunca se recortan. */
 export function withinNewWordQuota(cards: Card[], day?: DayProgress, /** Vuelves de una pausa: hoy no se abren palabras nuevas. */ pauseNew = false): { cards: Card[]; waiting: number; cap: number } {
   // La fila del comienzo del día = las que esperan + las que ya abriste hoy: así el cupo no cambia mientras repasas.
-  const cap = pauseNew ? 0 : newWordsCap(cards.filter(isNewWord).length + (day?.newWords ?? 0));
+  const cap = pauseNew ? 0 : newWordsCap(cards.filter(isNewWord).length + (day?.newWords ?? 0), cards.filter((c) => !isNewWord(c)).length);
   let room = Math.max(0, cap - (day?.newWords ?? 0));
   const ordered = [...cards].sort((a, b) => new Date(a.fsrs.due).getTime() - new Date(b.fsrs.due).getTime());
   const skip = new Set<string>();
@@ -38,8 +43,7 @@ export function withinNewWordQuota(cards: Card[], day?: DayProgress, /** Vuelves
   return { cards: cards.filter((c) => !skip.has(c.id)), waiting: skip.size, cap };
 }
 
-export const REVIEW_SECONDS = 5 * 60; // presupuesto del bloque ① de las fuentes
-export const FILLER_MAX = 20;
+export const FILLER_MAX = 30;
 /** `filler` = práctica de recuperación de unidades ya completadas, para llenar el bloque cuando hay pocas tarjetas vencidas. */
 export type ReviewEntry = { card: Card } | { lexeme: Lexeme } | { filler: Item };
 
@@ -96,7 +100,8 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
   const day = normalizeDay(input.day, now);
   const quota = withinNewWordQuota(dueCards(cards, now, Infinity), day, pauseNew);
   const due = quota.cards.length;
-  const room = Math.max(0, REVIEW_CAP - Math.min(due, REVIEW_CAP));
+  const cap = reviewCap(samples);
+  const room = Math.max(0, cap - Math.min(due, cap));
   const queue = reviewQueue({ pack, cards, now, units, samples, day, pauseNew });
   const seconds = queue.reduce((t, e) => t + entrySeconds(e, samples), 0);
   const mv = moduleViews(pack.course, units);
@@ -107,7 +112,7 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
   const step = cur?.next ?? null;
   const modStep = cm && cm.next && cm.next !== "capsulas" ? cm.next : null;
   return {
-    review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) && !pauseNew ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap: REVIEW_CAP, seconds, filler: queue.filter((e) => "filler" in e).length },
+    review: { due, waitingWords: quota.waiting, newWordsCap: quota.cap, newAvailable: freshAllowed(units) && !pauseNew ? Math.min(NEW_LEXEMES_PER_BATCH, room, unseenLexemes(pack, cards).length) : 0, doneToday: day.reviewsDone, cap, seconds, filler: queue.filter((e) => "filler" in e).length },
     unit: cur && step ? { view: cur, step, seconds: stepSeconds(cur.unit, step, pack, samples) } : null,
     module: cm && modStep ? { view: cm, step: modStep, seconds: MODULE_STEP_SECONDS[modStep] } : null,
     route: { done: summary(views).done, total: views.length },
@@ -119,13 +124,14 @@ export function planToday(input: { pack: ContentPack; cards: Card[]; day: DayPro
 
 /**
  * Una tanda de repaso: tarjetas vencidas (las más atrasadas primero), falsos amigos nuevos si sobra cupo y, si el bloque no llega a
- * 5 min, práctica de recuperación con ejercicios de unidades ya completadas (intercalados entre unidades). Nunca se inventa relleno
+ * 8 min, práctica de recuperación con ejercicios de unidades ya completadas (intercalados entre unidades). Nunca se inventa relleno
  * si aún no hay unidades completadas: el bloque simplemente dura lo que dura.
  */
 export function reviewQueue(input: { pack: ContentPack; cards: Card[]; now: Date; units?: UnitProgress[]; samples?: Samples; day?: DayProgress; pauseNew?: boolean }): ReviewEntry[] {
   const day = input.day && normalizeDay(input.day, input.now);
-  const due = dueCards(withinNewWordQuota(dueCards(input.cards, input.now, Infinity), day, input.pauseNew).cards, input.now, REVIEW_CAP).map((card) => ({ card }));
-  const room = REVIEW_CAP - due.length;
+  const cap = reviewCap(input.samples);
+  const due = dueCards(withinNewWordQuota(dueCards(input.cards, input.now, Infinity), day, input.pauseNew).cards, input.now, cap).map((card) => ({ card }));
+  const room = cap - due.length;
   const fresh = freshAllowed(input.units) && !input.pauseNew ? unseenLexemes(input.pack, input.cards).slice(0, Math.min(NEW_LEXEMES_PER_BATCH, room)).map((lexeme) => ({ lexeme })) : [];
   const queue: ReviewEntry[] = [...due, ...fresh];
   const samples = input.samples ?? {};

@@ -96,7 +96,7 @@ describe("pantallas de módulo", () => {
     fireEvent.change(await screen.findByLabelText("Tu texto en italiano"), { target: { value: "Questo è il mio zaino." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
     expect((await store.getUnit(moduleProgressId(noSpeech.id)))?.done.salida).toBeFalsy();   // 5 palabras: se revisa, pero no se da por hecho
-    fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: Array.from({ length: 20 }, () => "zaino").join(" ") } });
+    fireEvent.change(screen.getByLabelText("Tu texto en italiano"), { target: { value: "Questo è il mio zaino nuovo. Dentro ci sono due libri, una penna blu e la mia agenda. Lo zaino di Marco è rosso e molto grande." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
     await waitFor(async () => expect((await store.getUnit(moduleProgressId(noSpeech.id)))?.done.salida).toBeTruthy());
   });

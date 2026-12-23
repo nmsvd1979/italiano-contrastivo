@@ -14,7 +14,8 @@ export type ItemAnswer = { id: string; t: string; ok: boolean; s?: number; n?: n
 export type StepId = "descubre" | "palabras" | "lectura" | "capsula" | "practica" | "escucha" | "practica2" | "prueba";
 /** Avance de una unidad: pasos hechos (fecha ISO), mejor nota de la prueba y si quedó completada. */
 export type UnitProgress = {
-  /** Examen de nivel con la parte escrita entregada y la oral por hacer con tu pareja. */ pendingOral?: { attempt: number; score: import("./milestone").MilestoneScore; texts: import("./milestone").TextResult[]; at: string };
+  /** Examen de nivel a medias: lo entregado hasta ahora. Sin `score`, aún faltan lecturas; con `score`, faltan textos o la parte oral. */
+  pendingExam?: { attempt: number; at: string; run?: { parts: import("./milestone").Part[]; answers: boolean[] }; read?: { part: import("./milestone").Part; ok: boolean }[]; readDone?: number; score?: import("./milestone").MilestoneScore; texts: import("./milestone").TextResult[] };
   unitId: string;
   done: Partial<Record<string, string>>;   // pasos de la unidad, o de un módulo (id «mod:…»: entrada, salida, fluidez, cierre y las partes «salida:…»)
   testBest: number | null;

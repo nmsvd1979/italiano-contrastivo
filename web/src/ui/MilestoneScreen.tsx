@@ -12,6 +12,8 @@ import { ExamClock, clock } from "./kit/ExamClock";
 import { kindOf } from "../state/steps";
 import { TaskRun } from "./SpeakingScreen";
 import { ReadingStep } from "./ReadingStep";
+import { clearDraft } from "../state/ownText";
+import { loadRunFrozen } from "../state/runState";
 import { MilestoneText } from "./MilestoneText";
 import { PartnerOral } from "./PartnerOral";
 
@@ -22,7 +24,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [phase, setPhase] = useState<"intro" | "run" | "read" | "text" | "oral" | "oral-pair" | "oral-self" | "done">("intro");
   const textRes = useRef<TextResult[]>([]);
   const [textIdx, setTextIdx] = useState(0);
-  const [pendingOral, setPendingOral] = useState<UnitProgress["pendingOral"]>();
+  const [pendingExam, setPendingExam] = useState<UnitProgress["pendingExam"]>();
   const [missing, setMissing] = useState<BeforeExam | null>(null);
   const [readIdx, setReadIdx] = useState(0);
   const [runDone, setRunDone] = useState<{ parts: Part[]; answers: boolean[] } | null>(null);
@@ -32,11 +34,12 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [tries, setTries] = useState(0);
   const startedAt = useRef(0);   // cuándo se pulsó «Empezar»: el cronómetro cuenta preguntas, lecturas, texto y parte oral
   const finishedAt = useRef(0);
+  const resumed = useRef(false);   // retomado otro día: el tiempo total no significa nada
   useEffect(() => {
     store.allUnits().then((u) => {
       const mine = u.find((x) => x.unitId === hitoId(level));
-      setTries(mine?.pendingOral?.attempt ?? mine?.tries ?? 0);
-      setPendingOral(mine?.pendingOral);
+      setTries(mine?.pendingExam?.attempt ?? mine?.tries ?? 0);
+      setPendingExam(mine?.pendingExam);
       setMissing(beforeExam(pack, u, level));
       const units = milestoneOpen(pack, new Set(u.filter((x) => x.completed).map((x) => x.unitId)), level, isPreview());
       const mods = moduleViews(pack.course, u).modules.filter((m) => m.module.level === level);
@@ -62,6 +65,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   if (open === null) return <p>Cargando…</p>;
   if (!open) return <main><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
 
+  const draftKey = (k: number) => `hito:${level}:${tries}:${k}`;
   const save = async (s: ReturnType<typeof scoreMilestone>, oral: Oral | null) => {
     const written = textRes.current;
     const passedAll = s.passed && (oral === null || oralPassed(oral)) && written.length >= texts.length && written.every(textPassed);
@@ -69,10 +73,27 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     await store.putUnit(milestoneProgress(prev, level, s.total, passedAll, new Date()));
     finishedAt.current = Date.now();
     setRes({ ...s, oral, texts: written, passedAll });
-    setPendingOral(undefined);
+    setPendingExam(undefined);
     setPhase("done");
   };
 
+  // El examen de A2 dura cerca de dos horas: lo entregado se guarda al cerrar cada parte, para que cerrar la app no lo borre.
+  const checkpoint = async (part: Partial<NonNullable<UnitProgress["pendingExam"]>>) => {
+    const u = (await store.allUnits()).find((x) => x.unitId === hitoId(level)) ?? emptyProgress(hitoId(level));
+    const next = { at: new Date().toISOString(), ...u.pendingExam, texts: textRes.current, ...part, attempt: tries };
+    await store.putUnit({ ...u, pendingExam: next });
+    setPendingExam(next);
+  };
+  // Después de las preguntas y las lecturas: el texto propio (si el nivel lo pide), luego la tarea oral (si hay) y, al final, el resultado.
+  const afterQuestions = async (s: ReturnType<typeof scoreMilestone>) => {
+    setPartial(s);
+    textRes.current = [];
+    setTextIdx(0);
+    await checkpoint({ score: s });
+    if (texts.length) { setPhase("text"); return; }
+    if (task) { setPhase("oral-self"); return; }
+    await save(s, null);
+  };
   if (phase === "done" && res) {
     const pct = (a: number, b: number) => `${a} de ${b}`;
     const pct65 = Math.round(HITO.PASS_GLOBAL * 100), pctPart = Math.round(HITO.PASS_PART * 100);
@@ -86,28 +107,41 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
           {res.oral && <> Hablar ({res.oral.by === "pareja" ? "valorado por tu pareja" : "autoevaluación"}): {pct(res.oral.checked, res.oral.total)} puntos.</>}</p>
         <p>{res.passedAll
           ? `Cumpliste el criterio: ${pct65} % o más en total, ${pctPart} % o más en cada parte${texts.length ? ", dos textos que cuentan" : ""} y la parte oral.`
-          : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja" : "la mitad de la rúbrica oral"}. Repasa las unidades que más te costaron y reintenta cuando quieras.`}</p>
+          : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Repasa las unidades que más te costaron y reintenta cuando quieras.`}</p>
         {(res.oral || res.texts.length > 0) && <p><small>{res.oral?.by === "pareja" ? "Los textos los evaluaste tú y la parte oral, tu pareja" : res.texts.length ? "Los textos y la parte oral los evaluaste tú" : "La parte oral la evalúas tú"}: la app no mide la calidad de tu italiano ni tu pronunciación.</small></p>}
-        {startedAt.current > 0 && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
+        {startedAt.current > 0 && !resumed.current && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
         <div className="actions-bottom"><a className="button primary block" href="#/ruta">Ver la ruta</a></div>
       </main>
     );
   }
-  if (phase === "intro" && pendingOral && task) {
-    const left = Math.max(0, texts.length - pendingOral.texts.length);
-    const fresh = async () => {   // examen nuevo: se descarta el escrito y se pasa a la otra versión
+  if (phase === "intro" && pendingExam?.run) {
+    const p = pendingExam, readLeft = p.score ? 0 : readings.length - (p.readDone ?? 0), left = Math.max(0, texts.length - p.texts.length);
+    const fresh = async () => {   // examen nuevo: se descarta lo entregado y se pasa a la otra versión
       const u = (await store.allUnits()).find((x) => x.unitId === hitoId(level));
       if (!u) return;
-      await store.putUnit({ ...u, pendingOral: undefined, tries: pendingOral.attempt + 1 });
-      setTries(pendingOral.attempt + 1);
-      setPendingOral(undefined);
+      texts.forEach((_, k) => clearDraft(draftKey(k)));
+      await store.putUnit({ ...u, pendingExam: undefined, tries: p.attempt + 1 });
+      setTries(p.attempt + 1);
+      setPendingExam(undefined);
     };
+    const resume = () => {
+      textRes.current = p.texts;
+      setRunDone(p.run!);
+      readAcc.current = p.read ?? [];
+      if (!p.score && readLeft <= 0) { const read = p.read ?? []; void afterQuestions(scoreMilestone([...p.run!.parts, ...read.map((x) => x.part)], [...p.run!.answers, ...read.map((x) => x.ok)], level)); return; }
+      if (!p.score) { setReadIdx(p.readDone ?? 0); startedAt.current = Date.now(); resumed.current = true; setPhase("read"); return; }
+      setPartial(p.score);
+      setTextIdx(p.texts.length);
+      setPhase(left ? "text" : texts.length ? "oral" : "oral-self");
+    };
+    const rest = [readLeft > 0 && `${readLeft} ${readLeft === 1 ? "lectura o audio" : "lecturas y audios"}`, left > 0 && (left === 1 ? "un texto" : "dos textos"), !!task && "la parte oral"].filter((x): x is string => !!x);
+    const minutes = readLeft * 4 + texts.slice(p.texts.length).reduce((n, t) => n + t.minutes, 0);
     return (
       <main>
         <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
-        <h1>{left ? `Te ${left === 1 ? "falta un texto" : "faltan dos textos"} y la parte oral` : "Te falta la parte oral"}</h1>
-        <p>Lo que ya entregaste del examen de {level} quedó guardado el {new Date(pendingOral.at).toLocaleDateString("es")}.{left > 0 && ` Los textos toman unos ${texts.slice(-left).reduce((n, t) => n + t.minutes, 0)} minutos.`} La parte oral son unos 10 minutos con tu pareja, dentro de los 30 de la semana.</p>
-        <div className="actions-bottom"><button type="button" className="primary block" onClick={() => { textRes.current = pendingOral.texts; setPartial(pendingOral.score); setTextIdx(pendingOral.texts.length); setPhase(left ? "text" : "oral"); }}>{left ? "Seguir el examen" : "Hacer la parte oral"}</button></div>
+        <h1>{rest.length === 1 && task ? "Te falta la parte oral" : "Sigue tu examen"}</h1>
+        <p>Lo que ya entregaste del examen de {level} quedó guardado el {new Date(p.at).toLocaleDateString("es")}.{rest.length > 1 && ` Te falta: ${rest.slice(0, -1).join(", ")} y ${rest.at(-1)}.`}{minutes > 0 && ` Son unos ${minutes} minutos${task ? ", más la parte oral" : ""}.`}{texts.length > 0 && " La parte oral son unos 10 minutos con tu pareja, dentro de los 30 de la semana."}</p>
+        <div className="actions-bottom"><button type="button" className="primary block" onClick={resume}>{rest.length === 1 && task ? "Hacer la parte oral" : "Seguir el examen"}</button></div>
         <p><button type="button" className="link" onClick={() => void fresh()}>Descartarlo y empezar un examen nuevo</button></p>
       </main>
     );
@@ -132,30 +166,17 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
             <p><small>Puedes hacer el examen igual. <a href="#/ruta">Ver los módulos</a></small></p>
           </section>
         )}
-        <div className="actions-bottom"><button type="button" className="primary block" onClick={() => { startedAt.current = Date.now(); setPhase("run"); }}>Empezar</button></div>
+        <div className="actions-bottom"><button type="button" className="primary block" onClick={() => { startedAt.current = Date.now(); resumed.current = !!loadRunFrozen(`hito:${level}:${tries}`); setPhase("run"); }}>{loadRunFrozen(`hito:${level}:${tries}`) ? "Seguir donde lo dejaste" : "Empezar"}</button></div>
       </main>
     );
   }
-  // El examen de A2 dura cerca de dos horas: lo entregado se guarda al cerrar cada parte, para que cerrar la app no lo borre.
-  const checkpoint = async (score: ReturnType<typeof scoreMilestone>) => {
-    const u = (await store.allUnits()).find((x) => x.unitId === hitoId(level)) ?? emptyProgress(hitoId(level));
-    await store.putUnit({ ...u, pendingOral: { attempt: tries, score, texts: textRes.current, at: pendingOral?.at ?? new Date().toISOString() } });
-  };
-  // Después de las preguntas y las lecturas: el texto propio (si el nivel lo pide), luego la tarea oral (si hay) y, al final, el resultado.
-  const afterQuestions = async (s: ReturnType<typeof scoreMilestone>) => {
-    setPartial(s);
-    textRes.current = [];
-    setTextIdx(0);
-    if (texts.length) { await checkpoint(s); setPhase("text"); return; }
-    if (task) { setPhase("oral-self"); return; }
-    await save(s, null);
-  };
   if (phase === "run") {
     return (
       <main className="focus">
         <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} />
-        <ItemRunner items={exam.run} exitHref="#/ruta" overrideBudget={0} onFinish={async (r) => {
+        <ItemRunner items={exam.run} exitHref="#/ruta" overrideBudget={0} persistKey={`hito:${level}:${tries}`} onFinish={async (r) => {
           readAcc.current = [];
+          await checkpoint({ run: { parts: exam.parts, answers: r.answers } });
           setRunDone({ parts: exam.parts, answers: r.answers });
           if (readings.length) { setReadIdx(0); setPhase("read"); return; }
           await afterQuestions(scoreMilestone(exam.parts, r.answers, level));
@@ -169,6 +190,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} />
         <ReadingStep key={readings[readIdx].r.id} reading={readings[readIdx].r} hideTranslation listenOnly={readings[readIdx].listenOnly} exitHref="#/ruta" onFinish={async (correct, total) => {
           readAcc.current.push(...Array.from({ length: total }, (_, i) => ({ part: readings[readIdx].part, ok: i < correct })));
+          await checkpoint({ read: readAcc.current, readDone: readIdx + 1 });
           if (readIdx + 1 < readings.length) { setReadIdx(readIdx + 1); return; }
           const parts = [...runDone.parts, ...readAcc.current.map((x) => x.part)];
           await afterQuestions(scoreMilestone(parts, [...runDone.answers, ...readAcc.current.map((x) => x.ok)], level));
@@ -177,16 +199,16 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     );
   }
   if (phase === "text") {
-    return <MilestoneText key={textIdx} spec={texts[textIdx]} index={textIdx} count={texts.length} store={store} onDone={(t) => {
+    return <MilestoneText key={textIdx} spec={texts[textIdx]} index={textIdx} count={texts.length} store={store} pack={pack} draftKey={draftKey(textIdx)} onDone={(t) => {
       textRes.current = [...textRes.current, t];
-      void checkpoint(partial!);
+      void checkpoint({});
       if (textIdx + 1 < texts.length) { setTextIdx(textIdx + 1); return; }
       if (task) setPhase("oral"); else void save(partial!, null);
     }} />;
   }
   if (phase === "oral") {   // niveles con textos (A2): la parte oral es con tu pareja, ahora o en la próxima sesión
     const later = async () => {
-      await checkpoint(partial!);
+      await checkpoint({});
       window.location.hash = "#/";
     };
     return (
@@ -195,7 +217,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <h1>Hablar con tu pareja</h1>
         <p>Tu pareja te hace cinco o seis preguntas que no has visto y valora si te entendió. Toma unos 10 minutos.</p>
         <p><button type="button" className="block" onClick={() => void later()}>Guardar y hacerla en nuestra sesión</button></p>
-        <p><button type="button" className="link" onClick={() => setPhase("oral-self")}>No puedo con mi pareja: me evalúo yo</button></p>
+        <p><small>Hasta que alguien te escuche, el nivel queda sin cerrar: la app no puede saber si se te entiende.</small></p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={() => setPhase("oral-pair")}>Hacerla ahora</button></div>
       </main>
     );
@@ -204,7 +226,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   return (
     <main>
       <p className="runner-meta">Última parte: hablar</p>
-      <TaskRun task={task!} store={store} onExit={() => setPhase(texts.length ? "oral" : "intro")} onComplete={(checked, total) => void save(partial!, { checked, total, by: "yo" })} />
+      <TaskRun task={task!} store={store} onExit={() => setPhase("intro")} onComplete={(checked, total) => void save(partial!, { checked, total, by: "yo" })} />
     </main>
   );
 }

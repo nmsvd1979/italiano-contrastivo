@@ -42,7 +42,7 @@ export function PartnerOral({ task, store, onDone, onExit }: { task: SpeakingTas
       {PARTNER_RUBRIC_IT.map((c, i) => (
         <fieldset key={c} className="time"><legend>{c}</legend><div>{POINTS.map((label, v) => <button key={label} type="button" aria-pressed={points[i] === v} onClick={() => setPoints((x) => x.map((o, k) => (k === i ? v : o)))}>{label}</button>)}</div></fieldset>
       ))}
-      <div className="actions-bottom"><button type="button" className="primary block" disabled={!ready} onClick={() => onDone({ checked: points.reduce<number>((n, p) => n + (p ?? 0), 0), total: PARTNER_RUBRIC_IT.length * 2, by: "pareja" })}>Salva</button></div>
+      <div className="actions-bottom"><button type="button" className="primary block" disabled={!ready} onClick={() => onDone({ checked: points.reduce<number>((n, p) => n + (p ?? 0), 0), total: PARTNER_RUBRIC_IT.length * 2, by: "pareja", zero: points.some((p) => p === 0) })}>Salva</button></div>
     </main>
   );
 }

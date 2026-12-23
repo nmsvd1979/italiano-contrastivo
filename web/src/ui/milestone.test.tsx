@@ -105,6 +105,7 @@ describe("examen de hito A1", () => {
     expect(oralPassed({ checked: 0, total: 0 })).toBe(false);
     expect(oralPassed({ checked: 4, total: 8, by: "pareja" })).toBe(false);   // con tu pareja, el 60 %
     expect(oralPassed({ checked: 5, total: 8, by: "pareja" })).toBe(true);
+    expect(oralPassed({ checked: 8, total: 10, by: "pareja", zero: true })).toBe(false);   // un criterio en «No» no se compensa con los demás
   });
   it("con tarea oral, el examen termina en la rúbrica y solo aprueba si cumples la mitad", async () => {
     const withOral = { ...pack, speaking } as ContentPack;
@@ -190,5 +191,18 @@ describe("hito: lectura de textos no vistos", () => {
     fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
     expect(await screen.findByText("Todavía no")).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A1"))?.completed).toBeFalsy();
+  });
+});
+
+describe("examen de A1: segundo intento", () => {
+  it("no repite ninguna frase del primero", () => {
+    const ids = (attempt: number) => {
+      const m = milestoneItems(pack, "A1", attempt), used = new Set(m.items.map((i) => (i as { sentence_id?: string }).sentence_id!).filter(Boolean));
+      const write = milestoneWriteItems(pack, "A1", used, attempt), listen = milestoneListenSentences(pack, "A1", used, attempt);
+      expect([m.items.length, write.length, listen.length]).toEqual([40, 12, 6]);
+      return new Set([...m.items, ...write].map((i) => (i as { sentence_id?: string }).sentence_id!).concat(listen.map((x) => x.id)));
+    };
+    const first = ids(0);
+    expect([...ids(1)].filter((x) => first.has(x))).toEqual([]);
   });
 });

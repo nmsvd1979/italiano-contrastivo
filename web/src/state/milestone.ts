@@ -76,19 +76,21 @@ export function mixedPool(cands: Item[], k: number, attempt: number): Item[] {
   return out;
 }
 
+/** Versiones del examen con frases distintas. En A2 también cambian los textos y audios (FORMS); en A1 no hay otros, y se repiten. */
+const VERSIONS: Record<string, number> = { A1: 2, A2: 2 };
 /**
- * Qué frases puede usar este intento. Con dos versiones (A2), las frases de cada parte de cada unidad se reparten una y una, y cada versión solo usa las
+ * Qué frases puede usar este intento. Con dos versiones, las frases de cada parte de cada unidad se reparten una y una, y cada versión solo usa las
  * suyas: así dos intentos seguidos no comparten ninguna, tampoco entre partes distintas (elegir, escribir, dictado). Sin versiones, todas.
  */
 function inForm(pack: ContentPack, level: string, attempt: number): (sentenceId: string) => boolean {
-  const n = FORMS[level]?.length;
+  const n = VERSIONS[level];
   if (!n) return () => true;
   const form = new Map<string, number>();
   for (const u of levelUnits(pack, level)) for (const ids of Object.values(u.parts)) { let k = 0; for (const id of ids ?? []) if (!form.has(id)) form.set(id, k++ % n); }
   return (id) => (form.get(id) ?? attempt % n) === attempt % n;
 }
 /** Vuelta dentro de la misma versión: el tercer intento repite versión, pero gira las frases. */
-const turnOf = (level: string, attempt: number) => Math.floor(attempt / (FORMS[level]?.length ?? 1));
+const turnOf = (level: string, attempt: number) => Math.floor(attempt / (VERSIONS[level] ?? 1));
 
 /** Elige ítems de las pruebas de las unidades del nivel, de a uno por unidad y por vuelta, respetando la ponderación. */
 export function milestoneItems(pack: ContentPack, level = "A1", attempt = 0): MilestoneItems {
@@ -202,20 +204,21 @@ export type TextResult = { words: number; errors: number; checked: number; total
 export const textPassed = (r: TextResult): boolean => r.words >= r.min && r.errors <= HITO.TEXT_MAX_ERRORS && r.total > 0 && r.checked / r.total >= HITO.PASS_ORAL;
 
 /** Quién valoró la parte oral: tu pareja (0, 1 o 2 puntos por criterio) o tú (casillas). */
-export type Oral = { checked: number; total: number; by: "pareja" | "yo" };
-/** Con tu pareja hace falta el 60 % de los puntos, como en las demás partes; si te evalúas tú, la mitad de la rúbrica. */
-export const oralPassed = (o: { checked: number; total: number; by?: Oral["by"] }): boolean => o.total > 0 && o.checked / o.total >= (o.by === "pareja" ? HITO.PASS_PART : HITO.PASS_ORAL);
+export type Oral = { checked: number; total: number; by: "pareja" | "yo"; /** Algún criterio quedó en «No». */ zero?: boolean };
+/** Con tu pareja hace falta el 60 % de los puntos, como en las demás partes, y ningún criterio en «No»; si te evalúas tú, la mitad de la rúbrica. */
+export const oralPassed = (o: { checked: number; total: number; by?: Oral["by"]; zero?: boolean }): boolean => !o.zero && o.total > 0 && o.checked / o.total >= (o.by === "pareja" ? HITO.PASS_PART : HITO.PASS_ORAL);
 /** Lo que valora tu pareja, en italiano. Criterio propio, inspirado en lo que miran CILS y PLIDA (cumplir la tarea, hacerse entender, extensión, corrección); no es una rúbrica oficial. */
 export const PARTNER_RUBRIC_IT = [
   "Ha risposto a quello che ho chiesto.",
   "Ho capito senza dover chiedere di ripetere.",
   "Ha detto più di una frase per risposta.",
   "Gli errori non mi hanno impedito di capire.",
+  "Quando ha raccontato qualcosa, ha usato il passato.",
 ];
 
 export const milestoneProgress = (prev: UnitProgress | undefined, level: string, score: number, passed: boolean, now: Date): UnitProgress => {
   const p = prev ?? emptyProgress(hitoId(level));
-  return { ...p, pendingOral: undefined, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
+  return { ...p, pendingExam: undefined, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
 };
 
 /** El examen se abre al completar todas las unidades del nivel (las de sus módulos, si los tiene) o en modo de prueba. */

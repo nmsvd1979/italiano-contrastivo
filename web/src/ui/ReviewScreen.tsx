@@ -6,11 +6,11 @@ import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
 import { recognitionStep } from "../state/wordLesson";
 import { Quiz } from "./WordsStep";
 import type { Card } from "../generated/card";
-import { afterReview, normalizeDay, pendingMisses, pickItem, ratingFor, reviewQueue, isNewWord, type ReviewEntry } from "../state/session";
+import { afterReview, normalizeDay, pendingMisses, pickItem, ratingFor, reviewQueue, isNewWord, entrySeconds, type ReviewEntry } from "../state/session";
 import { fixItemOf } from "../state/fixes";
 import { newCard, review } from "../state/srs";
 import { localDate, type Store } from "../state/store";
-import { loadSamples } from "../state/timing";
+import { formatDuration, loadSamples } from "../state/timing";
 import { SpeakButton } from "./SpeakButton";
 import { WordRecall } from "./items/WordRecall";
 import { VerbRecall } from "./VerbsScreen";
@@ -36,16 +36,19 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   useStrandTimer(store, "foco");
   const busy = useRef(false); // un segundo toque mientras se guarda no debe calificar dos veces
   const [missed, setMissed] = useState<Set<string>>(new Set());
-  useEffect(() => {
+  const [more, setMore] = useState<ReviewEntry[]>([]);   // lo que queda vencido al terminar la tanda
+  const load = () =>
     Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date())), store.allDays()]).then(([cards, units, day, days]) => {
       setMissed(pendingMisses(days, now ?? new Date()));
-      setQueue(reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day, pauseNew: pauseNewWords(days, localDate(now ?? new Date()), cards, now ?? new Date()) }));
+      return reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day, pauseNew: pauseNewWords(days, localDate(now ?? new Date()), cards, now ?? new Date()) });
     });
-  }, [pack, store, now]);
+  useEffect(() => { void load().then(setQueue); }, [pack, store, now]);
+  const finished = queue !== null && queue.length > 0 && i >= queue.length;
+  useEffect(() => { if (finished) void load().then((q) => setMore(q.some((e) => "card" in e) ? q : [])); }, [finished]);
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
   if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={{ href: "#/", label: "Volver a Hoy" }} />;
-  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2><div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
+  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
 
   const today = localDate(now ?? new Date());
   if (intro && i === 0 && !introSeen("repaso", today)) {

@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import type { ContentPack } from "../content/load";
 import { DETECTED_KINDS, detectErrors, type WritingError } from "../writing/detect";
+import { loadDraft, ownTextProblem, PROBLEM_ES, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
 import { CorrectionPanel } from "./CorrectionPanel";
 import { useStrandTimer } from "./kit/useStrandTimer";
@@ -18,7 +19,7 @@ export function WriteScreen({ pack, store }: { pack: ContentPack; store: Store }
         <button type="button" aria-pressed={mode === "reconstruir"} className={mode === "reconstruir" ? "primary" : ""} style={{ flex: 1 }} onClick={() => setMode("reconstruir")}>Reconstruir un texto</button>
         <button type="button" aria-pressed={mode === "texto"} className={mode === "texto" ? "primary" : ""} style={{ flex: 1 }} onClick={() => setMode("texto")}>Mi propio texto</button>
       </div>
-      {mode === "reconstruir" ? <ReconstructPanel pack={pack} /> : <OwnText store={store} />}
+      {mode === "reconstruir" ? <ReconstructPanel pack={pack} /> : <OwnText store={store} pack={pack} />}
     </main>
   );
 }
@@ -37,7 +38,9 @@ export function looksSpanish(t: string): boolean {
 }
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false }: {
+export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false, pack, draftKey }: {
+  /** Con el contenido a mano se comprueba que el texto esté en italiano (no en español ni con la misma palabra repetida). */ pack?: Pick<ContentPack, "sentences" | "readings">;
+  /** Guarda el borrador en este teléfono con esta clave, para no perderlo si se cierra la app. */ draftKey?: string;
   /** Examen: se entrega una sola vez y la corrección aparece después, no mientras escribes. */ exam?: boolean;
   store: Store; prompt_es?: string; onChecked?: () => void;
   /** Mensaje en italiano que se contesta (con su traducción a pedido) y qué debe hacer la respuesta (plan de mejoras 2.19). */
@@ -45,9 +48,10 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   /** Palabras mínimas para que el texto cuente (por defecto 20; el examen de hito pide 70). */ minWords?: number;
   /** Se llama con el texto revisado (palabras y errores típicos encontrados) o con `null` si lo editas después de revisarlo. */ onReviewed?: (r: { words: number; errors: number } | null) => void;
 }) {
-  const [text, setText] = useState("");
-  const spanish = looksSpanish(text);
-  const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(null);
+  const [draft] = useState(() => (draftKey ? loadDraft(draftKey) : null));
+  const [text, setText] = useState(draft?.text ?? "");
+  const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
+  const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: detectErrors(draft.text) } : null));
   return (
     <section>
       {message && (
@@ -61,12 +65,12 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       {checklist && checklist.length > 0 && (
         <div><p><small>Antes de revisar, comprueba que tu respuesta:</small></p><ul>{checklist.map((c) => <li key={c}>{c}</li>)}</ul></div>
       )}
-      {exam ? <p><small>Sin diccionario ni ayudas. Se entrega una sola vez; después verás los errores que detecte la app. El texto no se guarda.</small></p>
+      {exam ? <p><small>Sin diccionario ni ayudas. Se entrega una sola vez; después verás los errores que detecte la app. El borrador queda en este teléfono hasta que pases a lo siguiente.</small></p>
       : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
-      <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim() || (exam && (checked !== null || spanish || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: spanish ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !spanish) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
-      {(onChecked || onReviewed) && spanish && <p role="status"><small>Este texto parece escrito en español. Escríbelo en italiano, aunque sea con frases cortas: si no, este paso no cuenta.</small></p>}
+      <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); if (draftKey) saveDraft(draftKey, { text: e.target.value }); setChecked(null); onReviewed?.(null); }} />
+      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
+      {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && (
         <section aria-live="polite">
