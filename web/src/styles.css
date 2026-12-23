@@ -132,7 +132,7 @@ del { color: var(--bad); text-decoration-thickness: 1.5px; }
 .banner button { min-height: 44px; padding: 2px 12px; }
 .version { text-align: center; padding: 0 16px calc(var(--tab-h) + env(safe-area-inset-bottom, 0px) + 16px); }
 .version small { font-size: 12px; }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sr, input[type="file"].sr { position: absolute; width: 1px; min-height: 0; padding: 0; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .attributions { font-size: var(--t-sm); }
 pre.prompt { white-space: pre-wrap; font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: var(--sp3); }
 

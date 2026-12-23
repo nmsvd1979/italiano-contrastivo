@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it } from "vitest";
 import type { Item } from "../generated/item";
 import { diagnose, isCertain, isFormError } from "../state/diagnose";
 import { gapAccepts } from "../state/equivalents";
-import { gradeWrite } from "../state/write";
+import { gradeWrite, personHint } from "../state/write";
 import { fromItems, ItemRunner } from "./ItemRunner";
 
 afterEach(() => { cleanup(); localStorage.clear(); });
@@ -53,4 +53,8 @@ describe("ronda 8 · barrido: números en cifras y descuidos que no lo son", () 
     expect(gradeWrite("purtropo", ["purtroppo"], undefined, false, undefined, T, true).result).toBe("typo");
     expect(gradeWrite("munichipio", ["municipio"], undefined, false, undefined, T, true).result).toBe("wrong");
   });
+});
+
+describe("ronda 8 · «ustedes» es voi también con el posesivo", () => {
+  it.each([["Acepto la propuesta de ustedes.", "Accetto la vostra proposta."], ["Los vi a ustedes.", "Vi ho visti."]])("%s", (es, it) => expect(personHint(es, [it])).toBe("(ustedes = voi)"));
 });
