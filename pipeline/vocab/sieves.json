@@ -3887,5 +3887,838 @@
  },
  "account": {
   "k": "opaca"
+ },
+ "voce": {
+  "k": "transparente"
+ },
+ "diario": {
+  "k": "transparente"
+ },
+ "spendere": {
+  "k": "opaca"
+ },
+ "scegliere": {
+  "k": "opaca"
+ },
+ "continuare": {
+  "k": "transparente"
+ },
+ "decidere": {
+  "k": "regular",
+  "r": "inf-e"
+ },
+ "riuscire": {
+  "k": "opaca"
+ },
+ "incidente": {
+  "k": "transparente"
+ },
+ "incubo": {
+  "k": "opaca"
+ },
+ "ultimo": {
+  "k": "transparente"
+ },
+ "almeno": {
+  "k": "opaca"
+ },
+ "corto": {
+  "k": "transparente"
+ },
+ "tagliare": {
+  "k": "opaca"
+ },
+ "lavare": {
+  "k": "transparente"
+ },
+ "sbagliare": {
+  "k": "opaca"
+ },
+ "scorso": {
+  "k": "opaca"
+ },
+ "salutare": {
+  "k": "transparente"
+ },
+ "telefonare": {
+  "k": "transparente"
+ },
+ "rimanere": {
+  "k": "opaca"
+ },
+ "nascere": {
+  "k": "transparente"
+ },
+ "appena": {
+  "k": "transparente"
+ },
+ "sforzo": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "avvicinare": {
+  "k": "opaca"
+ },
+ "forza": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "ricordare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "invece": {
+  "k": "opaca"
+ },
+ "breve": {
+  "k": "transparente"
+ },
+ "ordine": {
+  "k": "transparente"
+ },
+ "sognare": {
+  "k": "regular",
+  "r": "n-gn"
+ },
+ "disegnare": {
+  "k": "opaca"
+ },
+ "ritornare": {
+  "k": "transparente"
+ },
+ "fontana": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "ambasciatore": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "memoria": {
+  "k": "transparente"
+ },
+ "decisione": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "salvare": {
+  "k": "transparente"
+ },
+ "fretta": {
+  "k": "opaca"
+ },
+ "abbandonare": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "rimandare": {
+  "k": "opaca"
+ },
+ "silenzio": {
+  "k": "transparente"
+ },
+ "muro": {
+  "k": "transparente"
+ },
+ "castello": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "folla": {
+  "k": "opaca"
+ },
+ "dappertutto": {
+  "k": "opaca"
+ },
+ "ballo": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "soltanto": {
+  "k": "opaca"
+ },
+ "affare": {
+  "k": "opaca"
+ },
+ "parte": {
+  "k": "transparente"
+ },
+ "smettere": {
+  "k": "opaca"
+ },
+ "padrone": {
+  "k": "opaca",
+  "ff": true,
+  "n": "No es el padrón: es el dueño"
+ },
+ "modo": {
+  "k": "transparente"
+ },
+ "paese": {
+  "k": "transparente"
+ },
+ "nemico": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "antico": {
+  "k": "transparente"
+ },
+ "stretto": {
+  "k": "regular",
+  "r": "ch-tt"
+ },
+ "distruggere": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "passo": {
+  "k": "transparente"
+ },
+ "palazzo": {
+  "k": "regular",
+  "r": "otro",
+  "ff": true,
+  "n": "No solo es un palacio: es cualquier edificio de departamentos"
+ },
+ "piangere": {
+  "k": "regular",
+  "r": "ll-pi"
+ },
+ "attraversare": {
+  "k": "transparente"
+ },
+ "improvviso": {
+  "k": "opaca"
+ },
+ "sigaretta": {
+  "k": "opaca"
+ },
+ "gioco": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "legge": {
+  "k": "opaca"
+ },
+ "aria": {
+  "k": "opaca"
+ },
+ "tramonto": {
+  "k": "opaca"
+ },
+ "pasto": {
+  "k": "opaca",
+  "ff": true,
+  "n": "Parece «pasto» (hierba), pero es una comida del día"
+ },
+ "pulito": {
+  "k": "opaca"
+ },
+ "attenzione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "cadere": {
+  "k": "transparente"
+ },
+ "rompere": {
+  "k": "transparente"
+ },
+ "scivolare": {
+  "k": "opaca"
+ },
+ "pavimento": {
+  "k": "transparente"
+ },
+ "bagnato": {
+  "k": "opaca"
+ },
+ "diventare": {
+  "k": "opaca"
+ },
+ "insegnare": {
+  "k": "regular",
+  "r": "n-gn"
+ },
+ "scaricare": {
+  "k": "opaca"
+ },
+ "monumento": {
+  "k": "transparente"
+ },
+ "occupato": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "urlare": {
+  "k": "opaca"
+ },
+ "motivo": {
+  "k": "transparente"
+ },
+ "obiettivo": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "raggiungere": {
+  "k": "opaca"
+ },
+ "infatti": {
+  "k": "opaca"
+ },
+ "bruciare": {
+  "k": "opaca"
+ },
+ "confondere": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "nemmeno": {
+  "k": "opaca"
+ },
+ "geografia": {
+  "k": "transparente"
+ },
+ "dividere": {
+  "k": "transparente"
+ },
+ "differenza": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "cucinare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "recentemente": {
+  "k": "transparente"
+ },
+ "aspetto": {
+  "k": "opaca"
+ },
+ "ringraziare": {
+  "k": "opaca"
+ },
+ "corridoio": {
+  "k": "opaca"
+ },
+ "asilo": {
+  "k": "opaca",
+  "ff": true,
+  "n": "Parece «asilo» (de ancianos), pero suele ser el jardín infantil"
+ },
+ "futuro": {
+  "k": "transparente"
+ },
+ "colpa": {
+  "k": "regular",
+  "r": "u-o"
+ },
+ "portare": {
+  "k": "opaca"
+ },
+ "nascondere": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "negare": {
+  "k": "transparente"
+ },
+ "sopportare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "anticipo": {
+  "k": "transparente"
+ },
+ "avvertire": {
+  "k": "opaca"
+ },
+ "raccogliere": {
+  "k": "regular",
+  "r": "j-gli"
+ },
+ "ordinare": {
+  "k": "transparente"
+ },
+ "fresco": {
+  "k": "transparente"
+ },
+ "frigo": {
+  "k": "opaca"
+ },
+ "dubbio": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "invito": {
+  "k": "transparente"
+ },
+ "desiderare": {
+  "k": "transparente"
+ },
+ "fetta": {
+  "k": "opaca"
+ },
+ "chilo": {
+  "k": "transparente"
+ },
+ "famoso": {
+  "k": "transparente"
+ },
+ "popolare": {
+  "k": "transparente"
+ },
+ "maturo": {
+  "k": "transparente"
+ },
+ "moda": {
+  "k": "transparente"
+ },
+ "scelta": {
+  "k": "opaca"
+ },
+ "spettacolo": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "teatrale": {
+  "k": "transparente"
+ },
+ "mondo": {
+  "k": "transparente"
+ },
+ "restare": {
+  "k": "opaca",
+  "ff": true,
+  "n": "Parece «restar», pero significa quedarse"
+ },
+ "dipingere": {
+  "k": "opaca"
+ },
+ "entrambi": {
+  "k": "opaca"
+ },
+ "pericolo": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "interessante": {
+  "k": "transparente"
+ },
+ "semplice": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "posto": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "segnalare": {
+  "k": "regular",
+  "r": "n-gn"
+ },
+ "giusto": {
+  "k": "transparente"
+ },
+ "ottenere": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "condividere": {
+  "k": "transparente"
+ },
+ "esattamente": {
+  "k": "regular",
+  "r": "x-s"
+ },
+ "importare": {
+  "k": "transparente"
+ },
+ "pensiero": {
+  "k": "transparente"
+ },
+ "provare": {
+  "k": "transparente"
+ },
+ "fronte": {
+  "k": "transparente"
+ },
+ "fianco": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "pubblico": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "intorno": {
+  "k": "opaca"
+ },
+ "fondo": {
+  "k": "transparente"
+ },
+ "scala": {
+  "k": "regular",
+  "r": "otro",
+  "ff": true,
+  "n": "Parece «escala», pero es la escalera"
+ },
+ "piano": {
+  "k": "opaca"
+ },
+ "edificio": {
+  "k": "transparente"
+ },
+ "sveglia": {
+  "k": "opaca"
+ },
+ "conferenza": {
+  "k": "transparente"
+ },
+ "trasferire": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "ascensore": {
+  "k": "transparente"
+ },
+ "migliorare": {
+  "k": "opaca"
+ },
+ "intero": {
+  "k": "transparente"
+ },
+ "monte": {
+  "k": "transparente"
+ },
+ "istruzione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "vendere": {
+  "k": "transparente"
+ },
+ "odore": {
+  "k": "transparente"
+ },
+ "crudo": {
+  "k": "transparente"
+ },
+ "comunque": {
+  "k": "opaca"
+ },
+ "elenco": {
+  "k": "opaca"
+ },
+ "mentire": {
+  "k": "transparente"
+ },
+ "tesoro": {
+  "k": "transparente"
+ },
+ "informare": {
+  "k": "transparente"
+ },
+ "gruppo": {
+  "k": "transparente"
+ },
+ "evento": {
+  "k": "transparente"
+ },
+ "genere": {
+  "k": "transparente"
+ },
+ "campagna": {
+  "k": "opaca",
+  "ff": true,
+  "n": "Casi siempre es el campo (no la ciudad)"
+ },
+ "milione": {
+  "k": "transparente"
+ },
+ "restituire": {
+  "k": "opaca"
+ },
+ "torto": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "qualità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "fastidio": {
+  "k": "opaca",
+  "ff": true,
+  "n": "«Dare fastidio» es molestar"
+ },
+ "realizzare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "gridare": {
+  "k": "transparente"
+ },
+ "disturbare": {
+  "k": "transparente"
+ },
+ "adottare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "leggero": {
+  "k": "opaca"
+ },
+ "peso": {
+  "k": "transparente"
+ },
+ "costo": {
+  "k": "transparente"
+ },
+ "risolvere": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "preoccupare": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "significare": {
+  "k": "transparente"
+ },
+ "fumare": {
+  "k": "transparente"
+ },
+ "peccato": {
+  "k": "opaca",
+  "ff": true,
+  "n": "«Peccato!» no es un insulto ni un pecado: es «qué lástima»"
+ },
+ "possibilità": {
+  "k": "regular",
+  "r": "dad-ta"
+ },
+ "dettaglio": {
+  "k": "opaca"
+ },
+ "abbraccio": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "guancia": {
+  "k": "opaca"
+ },
+ "rapido": {
+  "k": "transparente"
+ },
+ "bacio": {
+  "k": "opaca"
+ },
+ "intenzione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "tema": {
+  "k": "transparente",
+  "ff": true,
+  "n": "En la escuela, también es una redacción"
+ },
+ "possibile": {
+  "k": "transparente"
+ },
+ "immediatamente": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "attimo": {
+  "k": "opaca"
+ },
+ "farina": {
+  "k": "regular",
+  "r": "h-f"
+ },
+ "cancello": {
+  "k": "opaca"
+ },
+ "seguente": {
+  "k": "transparente"
+ },
+ "ricco": {
+  "k": "transparente"
+ },
+ "sano": {
+  "k": "transparente"
+ },
+ "stupido": {
+  "k": "transparente"
+ },
+ "esistere": {
+  "k": "regular",
+  "r": "x-s"
+ },
+ "ingenuo": {
+  "k": "transparente"
+ },
+ "oceano": {
+  "k": "transparente"
+ },
+ "circa": {
+  "k": "transparente"
+ },
+ "ritorno": {
+  "k": "transparente"
+ },
+ "destino": {
+  "k": "transparente"
+ },
+ "mettere": {
+  "k": "opaca"
+ },
+ "diretto": {
+  "k": "regular",
+  "r": "ch-tt"
+ },
+ "annuncio": {
+  "k": "regular",
+  "r": "doble"
+ },
+ "talento": {
+  "k": "transparente"
+ },
+ "disciplina": {
+  "k": "transparente"
+ },
+ "ispirazione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "motivazione": {
+  "k": "regular",
+  "r": "cion-zione"
+ },
+ "corda": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "senso": {
+  "k": "transparente"
+ },
+ "torre": {
+  "k": "transparente"
+ },
+ "rischio": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "regola": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "divisa": {
+  "k": "opaca",
+  "ff": true,
+  "n": "No es solo moneda: también es el uniforme"
+ },
+ "ferro": {
+  "k": "regular",
+  "r": "h-f"
+ },
+ "spegnere": {
+  "k": "opaca"
+ },
+ "prenotare": {
+  "k": "opaca"
+ },
+ "togliere": {
+  "k": "opaca"
+ },
+ "compilare": {
+  "k": "opaca"
+ },
+ "questione": {
+  "k": "transparente"
+ },
+ "proposta": {
+  "k": "regular",
+  "r": "ue-o"
+ },
+ "teoria": {
+  "k": "transparente"
+ },
+ "limite": {
+  "k": "transparente"
+ },
+ "perdita": {
+  "k": "transparente"
+ },
+ "corretto": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "soprattutto": {
+  "k": "transparente"
+ },
+ "spiegare": {
+  "k": "opaca"
+ },
+ "panchina": {
+  "k": "opaca"
+ },
+ "verbo": {
+  "k": "transparente"
+ },
+ "pianta": {
+  "k": "regular",
+  "r": "pl-pi"
+ },
+ "odiare": {
+  "k": "transparente"
+ },
+ "economia": {
+  "k": "transparente"
+ },
+ "apprezzare": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "mantenere": {
+  "k": "transparente"
+ },
+ "saltare": {
+  "k": "transparente"
+ },
+ "volare": {
+  "k": "transparente"
+ },
+ "semplicemente": {
+  "k": "regular",
+  "r": "otro"
+ },
+ "ragno": {
+  "k": "opaca"
+ },
+ "finalmente": {
+  "k": "transparente"
+ },
+ "crescere": {
+  "k": "opaca"
+ },
+ "guadagnare": {
+  "k": "opaca"
+ },
+ "riposo": {
+  "k": "transparente"
+ },
+ "gola": {
+  "k": "opaca",
+  "ff": true,
+  "n": "No es la gula: es la garganta"
+ },
+ "guarire": {
+  "k": "opaca",
+  "ff": true,
+  "n": "No es guarecerse: es curarse"
  }
 }

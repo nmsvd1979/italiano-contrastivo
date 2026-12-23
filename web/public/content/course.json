@@ -16704,6 +16704,59 @@
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "ficha_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.\n\nError típico: *prenduto, *chiudito, *leggiuto, *metuto → preso, chiuso, letto, messo; también *vendito/*ricevito → venduto/ricevuto.\n\nTambién es correcto: veduto y perduto; fatto, detto, scritto, aperto (irregulares también en español: hecho, dicho, escrito, abierto).",
+      "words": [
+        {
+          "form": "voce",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la voz",
+          "audio": "72c7396959a7",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "diario",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el diario (personal, no el periódico)",
+          "audio": "37b3214f997d",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "spendere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "gastar (dinero)",
+          "audio": "0c968cde61e9",
+          "sieve": "opaca"
+        },
+        {
+          "form": "scegliere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "elegir",
+          "audio": "e5cd5df60c6d",
+          "sieve": "opaca"
+        },
+        {
+          "form": "continuare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "continuar, seguir",
+          "audio": "6d26e7b8e07b",
+          "sieve": "transparente"
+        },
+        {
+          "form": "decidere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "decidir",
+          "audio": "43d94015f088",
+          "sieve": "regular",
+          "rule": "inf-e"
+        }
+      ],
       "status": "active",
       "explanation_es": "Algunos participios italianos son irregulares aunque el verbo se parezca al español: prendere → preso (no *prenduto), mettere → messo, chiudere → chiuso, leggere → letto, decidere → deciso, chiedere → chiesto, scegliere → scelto, rispondere → risposto, spendere → speso. Hay que aprenderlos como formas propias.",
       "parts": {
@@ -16804,6 +16857,58 @@
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "ficha_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).\n\nError típico: *ha piaciuto, *ha costato, *ho stato, *ha rimasto → è piaciuto, è costato, sono stato, è rimasto; y en sentido contrario *sono camminato, *sono viaggiato → ho camminato, ho viaggiato.\n\nTambién es correcto: ha successo (tener éxito); sono corso a casa / ho corso; ho / sono salito, ho / sono cambiato, ho / è finito, ha / è piovuto (admiten los dos auxiliares); ho dovuto andare / sono dovuto andare.",
+      "words": [
+        {
+          "form": "riuscire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "lograr, conseguir",
+          "audio": "bcab0a1a8ad2",
+          "sieve": "opaca"
+        },
+        {
+          "form": "incidente",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el accidente",
+          "audio": "f430038bf4ad",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "incubo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la pesadilla",
+          "audio": "0dc33ced57a1",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ultimo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "último",
+          "audio": "768c2c5da27d",
+          "sieve": "transparente"
+        },
+        {
+          "form": "almeno",
+          "gender": "x",
+          "num": "x",
+          "gloss": "al menos",
+          "audio": "9c3ef400de9b",
+          "sieve": "opaca"
+        },
+        {
+          "form": "corto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "corto (de largo)",
+          "audio": "a523e5667a5c",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).",
       "parts": {
@@ -16900,6 +17005,56 @@
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "ficha_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).\n\nError típico: *mi ho alzato, *si ha svegliato → mi sono alzato/a, si è svegliato/a.\n\nTambién es correcto: mi sono dovuto alzare / ho dovuto alzarmi.",
+      "words": [
+        {
+          "form": "tagliare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "cortar",
+          "audio": "943c8cf55ca7",
+          "sieve": "opaca"
+        },
+        {
+          "form": "lavare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "lavar",
+          "audio": "a60cd5931958",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sbagliare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "equivocarse",
+          "audio": "803719bcba94",
+          "sieve": "opaca"
+        },
+        {
+          "form": "scorso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "pasado (la semana o el año anterior)",
+          "audio": "8ce63d823f12",
+          "sieve": "opaca"
+        },
+        {
+          "form": "salutare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "saludar",
+          "audio": "fc57b070fe00",
+          "sieve": "transparente"
+        },
+        {
+          "form": "telefonare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "llamar por teléfono",
+          "audio": "746713a6bb4f",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Los reflexivos forman los tiempos compuestos con essere (mi sono sentito); el español usa siempre haber (me he sentido).",
       "parts": {
@@ -16995,6 +17150,50 @@
       ],
       "why_here": "Continúa la unidad del auxiliar essere.",
       "ficha_es": "Con essere el participio concuerda en género y número con el sujeto: lui è andato, lei è andata, loro sono andati, loro sono andate. El español no cambia el participio (ha ido).\n\nError típico: «siamo andato» o «sono arrivato» dicho por una mujer. Mira siempre el sujeto: si son varias personas, -i (masculino o mixto) o -e (solo femenino).",
+      "words": [
+        {
+          "form": "rimanere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "quedarse",
+          "audio": "152052d53b9e",
+          "sieve": "opaca"
+        },
+        {
+          "form": "nascere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "nacer",
+          "audio": "768ffbc6c6bd",
+          "sieve": "transparente"
+        },
+        {
+          "form": "appena",
+          "gender": "x",
+          "num": "x",
+          "gloss": "apenas, recién",
+          "audio": "307d50dce6dc",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sforzo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el esfuerzo",
+          "audio": "0c4e3f8c4a9b",
+          "art": "lo",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "avvicinare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "acercar",
+          "audio": "6bb671ba6c94",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con essere el participio concuerda en género y número con el sujeto.",
       "parts": {
@@ -17128,6 +17327,52 @@
       ],
       "why_here": "El fin de semana, ayer, un viaje: contar lo que hiciste y preguntar a otros.",
       "ficha_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.\n\nError típico: *già non abito → non abito più; *finisco di arrivare → sono appena arrivato.\n\nTambién es correcto: ancora non ho mangiato (menos frecuente).",
+      "words": [
+        {
+          "form": "forza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la fuerza",
+          "audio": "0c703a0dbb83",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "ricordare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "recordar",
+          "audio": "82a2a0e7cd50",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "invece",
+          "gender": "x",
+          "num": "x",
+          "gloss": "en cambio",
+          "audio": "7a28c754ee82",
+          "sieve": "opaca"
+        },
+        {
+          "form": "breve",
+          "gender": "-",
+          "num": "s",
+          "gloss": "breve, corto (de tiempo)",
+          "audio": "79e09b4ff9a8",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ordine",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el orden, el pedido",
+          "audio": "70d90f06eeaa",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con el passato prossimo, già, appena, ancora, mai y sempre van entre el auxiliar y el participio (ho già mangiato, sono appena arrivato, non ho ancora deciso). «Ya no» es non… più (non abito più), no *già non; «acabo de» es appena (sono appena arrivato), no *finisco di.",
       "parts": {
@@ -17224,6 +17469,53 @@
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
       "ficha_es": "En español la 1.ª y la 3.ª persona del imperfecto son iguales (yo hablaba, él hablaba). En italiano no: io parlavo, lui parlava; io ero, lui era. Además se escribe con v: parlavo, no *parlabo.\n\nError típico: *io parlava, *io era → io parlavo, io ero; *parlaba → parlavo (con v); irregulares: ero, facevo, dicevo, bevevo.\n\nTambién es correcto: lui diceva, lui faceva (3.ª persona).",
+      "words": [
+        {
+          "form": "sognare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "soñar",
+          "audio": "512501fe7a7b",
+          "sieve": "regular",
+          "rule": "n-gn"
+        },
+        {
+          "form": "disegnare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "dibujar",
+          "audio": "79e4c3786a42",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ritornare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "volver, regresar",
+          "audio": "5ff6815fdf96",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fontana",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la fuente",
+          "audio": "025efcfd5720",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "ambasciatore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el embajador",
+          "audio": "2ef4943b55bf",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro"
+        }
+      ],
       "status": "active",
       "explanation_es": "En español la 1.ª y la 3.ª persona del imperfecto son iguales (yo hablaba, él hablaba). En italiano no: io parlavo, lui parlava; io ero, lui era. Además se escribe con v: parlavo, no *parlabo.",
       "parts": {
@@ -17325,6 +17617,61 @@
       ],
       "why_here": "Para contar cómo eran las cosas y qué pasó necesitas decir lo que tenías que hacer (dovevo) y lo que tuviste que hacer (ho dovuto); el imperfetto lo acabas de ver.",
       "ficha_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.\n\nError típico: *ho avuto che correre → ho dovuto correre; *avevo che studiare → dovevo studiare (calco de «tuve que / tenía que»).\n\nTambién es correcto: ho dovuto andare / sono dovuto andare (las dos valen); ho potuto, potevo; ho voluto, volevo.",
+      "words": [
+        {
+          "form": "memoria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la memoria",
+          "audio": "7333237b9caa",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "decisione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la decisión",
+          "audio": "6846ae4562cd",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "salvare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "salvar, guardar",
+          "audio": "a1ed4ce0e448",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fretta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la prisa",
+          "audio": "287cf277673b",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "abbandonare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "abandonar",
+          "audio": "949ed7eadacb",
+          "sieve": "regular",
+          "rule": "doble"
+        },
+        {
+          "form": "rimandare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "aplazar, dejar para después",
+          "audio": "6944071e54dc",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "«Tener que» se dice con dovere, nunca con «avere che»: tuve que ir → sono dovuto andare (o ho dovuto andare: las dos valen; con essere el participio concuerda: sono dovuta andare); tenía que estudiar → dovevo studiare. El passato prossimo (ho dovuto) cuenta que la obligación se cumplió; el imperfetto (dovevo) habla de una obligación habitual o de algo que había que hacer y quizá no se hizo. Lo mismo con potere y volere: ho potuto / potevo, ho voluto / volevo.",
       "parts": {
@@ -17441,6 +17788,63 @@
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
       "ficha_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.\n\nError típico: *c'era molte persone, *c'erano una casa → c'erano molte persone, c'era una casa.\n\nTambién es correcto: ci sono stati / c'è stato.",
+      "words": [
+        {
+          "form": "silenzio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el silencio",
+          "audio": "af0343adecce",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "muro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la pared exterior, el muro",
+          "audio": "10f8e6ddbbb6",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "castello",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el castillo",
+          "audio": "99931d78209f",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "folla",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la multitud",
+          "audio": "3265abdd36d7",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "dappertutto",
+          "gender": "x",
+          "num": "x",
+          "gloss": "en todas partes",
+          "audio": "1adbd17f1ff8",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ballo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el baile",
+          "audio": "0b3b7bfa4d62",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        }
+      ],
       "status": "active",
       "explanation_es": "El imperfecto de «c'è / ci sono» concuerda con lo que había: c'era una casa, c'erano molte persone. El español dice «había» para el singular y para el plural, y por eso se tiende a decir *c'era molte persone.",
       "parts": {
@@ -17550,6 +17954,53 @@
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
       "ficha_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.\n\nError típico: *fa due anni → due anni fa; *in due giorni → fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio.\n\nTambién es correcto: ho studiato per due anni (pasado cerrado); la settimana passata.",
+      "words": [
+        {
+          "form": "soltanto",
+          "gender": "x",
+          "num": "x",
+          "gloss": "solamente",
+          "audio": "e0d29d13efb3",
+          "sieve": "opaca"
+        },
+        {
+          "form": "affare",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el negocio, la ganga",
+          "audio": "b4cbf780121c",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "parte",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la parte",
+          "audio": "3653c5dfa95b",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "smettere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "dejar de (hacer algo)",
+          "audio": "8849f1030150",
+          "sieve": "opaca"
+        },
+        {
+          "form": "padrone",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el dueño",
+          "audio": "ddc967b0f6cd",
+          "art": "il",
+          "sieve": "opaca",
+          "note": "No es el padrón: es el dueño",
+          "ff": true
+        }
+      ],
       "status": "active",
       "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.",
       "parts": {
@@ -17839,6 +18290,62 @@
       ],
       "why_here": "Al describir personas y lugares de antes usas muchos plurales de adjetivos: amici simpatici, case bianche, ragazze stanche.",
       "ficha_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Una pista, no una regla fija: con el acento en la antepenúltima sílaba suelen hacer -ci y -gi (simpatico → simpatici, medico → medici, psicologo → psicologi); con el acento en la penúltima, -chi y -ghi (bianco → bianchi, albergo → alberghi). Excepciones frecuentes: amico → amici, nemico → nemici, greco → greci.\n\nError típico: *amichi → amici; *simpatichi → simpatici; *bianci → bianchi; *amice → amiche (el español hace -cos/-cas siempre igual).\n\nTambién es correcto: amici, nemici, medici, simpatici (sin h); bianchi, stanchi, tedeschi, pochi, amiche, bianche (con h).",
+      "words": [
+        {
+          "form": "modo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el modo, la manera",
+          "audio": "b828c7599e28",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "paese",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el país, el pueblo",
+          "audio": "a8fade2eb5ee",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "nemico",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el enemigo",
+          "audio": "f74913e15242",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "antico",
+          "gender": "m",
+          "num": "s",
+          "gloss": "antiguo",
+          "audio": "b486e12a85a3",
+          "sieve": "transparente"
+        },
+        {
+          "form": "stretto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "estrecho, apretado",
+          "audio": "7ae603b27c3c",
+          "sieve": "regular",
+          "rule": "ch-tt"
+        },
+        {
+          "form": "distruggere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "destruir",
+          "audio": "197ef04cffda",
+          "sieve": "regular",
+          "rule": "otro"
+        }
+      ],
       "status": "active",
       "explanation_es": "El plural de las palabras en -co/-ca y -go/-ga no sigue una sola regla. Con la h (-chi, -che) se conserva el sonido duro: bianco → bianchi, stanca → stanche, tedesco → tedeschi, poco → pochi. Sin la h (-ci) el sonido es suave: amico → amici, nemico → nemici, medico → medici, simpatico → simpatici. Todos los femeninos en -ca/-ga hacen -che/-ghe: amica → amiche, simpatica → simpatiche. Error típico: *amichi, *simpatichi (por «amigos, simpáticos») o *bianci. Una pista, no una regla fija: con el acento en la antepenúltima sílaba suelen hacer -ci y -gi (simpatico → simpatici, medico → medici, psicologo → psicologi); con el acento en la penúltima, -chi y -ghi (bianco → bianchi, albergo → alberghi). Excepciones frecuentes: amico → amici, nemico → nemici, greco → greci.",
       "parts": {
@@ -17941,6 +18448,63 @@
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
       "ficha_es": "El passato prossimo cuenta lo que pasó (una acción terminada); el imperfetto describe el fondo, la costumbre o lo que estaba pasando: Mentre dormivo, è suonato il telefono. Se elige por la función de la frase, no por la palabra que la acompaña: «Quando ero piccolo giocavo…» lleva imperfetto aunque haya «quando».\n\nClave: se elige por la función (acción puntual y terminada, o fondo, estado y hábito), nunca por la palabra conectora: «Quando ero piccolo…» lleva imperfetto.\n\nTambién es correcto: ieri alle 8 facevo / ho fatto colazione según el sentido; dovevo partire / sono dovuto partire (cambia el sentido).",
+      "words": [
+        {
+          "form": "passo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el paso",
+          "audio": "d9997c3e8ea8",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "palazzo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el edificio, el palacio",
+          "audio": "8a22d7e3e16a",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "No solo es un palacio: es cualquier edificio de departamentos",
+          "ff": true
+        },
+        {
+          "form": "piangere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "llorar",
+          "audio": "b178f1c06eae",
+          "sieve": "regular",
+          "rule": "ll-pi"
+        },
+        {
+          "form": "attraversare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "cruzar",
+          "audio": "83b284e35655",
+          "sieve": "transparente"
+        },
+        {
+          "form": "improvviso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "repentino, de repente",
+          "audio": "b99f0b7d0566",
+          "sieve": "opaca"
+        },
+        {
+          "form": "sigaretta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el cigarrillo",
+          "audio": "61259caf0723",
+          "art": "la",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "El passato prossimo cuenta lo que pasó (una acción terminada); el imperfetto describe el fondo, la costumbre o lo que estaba pasando: Mentre dormivo, è suonato il telefono. Se elige por la función de la frase, no por la palabra que la acompaña: «Quando ero piccolo giocavo…» lleva imperfetto aunque haya «quando».",
       "parts": {
@@ -18033,6 +18597,64 @@
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
       "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial).",
       "productive": false,
+      "words": [
+        {
+          "form": "gioco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el juego",
+          "audio": "0a5733e54e24",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "legge",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la ley",
+          "audio": "2682be436831",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "aria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el aire",
+          "audio": "e53e8ae89e2a",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "tramonto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la puesta de sol",
+          "audio": "2a5d6610ac70",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "pasto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la comida (desayuno, almuerzo o cena)",
+          "audio": "564925cec612",
+          "art": "il",
+          "sieve": "opaca",
+          "note": "Parece «pasto» (hierba), pero es una comida del día",
+          "ff": true
+        },
+        {
+          "form": "pulito",
+          "gender": "m",
+          "num": "s",
+          "gloss": "limpio",
+          "audio": "05ad063d4424",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.",
       "parts": {
@@ -18895,6 +19517,59 @@
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
       "ficha_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata.\n\nError típico: *mi sono dato conto → mi sono reso conto; *dare una passeggiata → fare una passeggiata; *mettere attenzione → fare attenzione.\n\nTambién es correcto: prestare attenzione (prestar atención); fare un giro (dar una vuelta).",
+      "words": [
+        {
+          "form": "attenzione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la atención, ¡cuidado!",
+          "audio": "1842131a6a81",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "cadere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "caerse",
+          "audio": "22e1523df31b",
+          "sieve": "transparente"
+        },
+        {
+          "form": "rompere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "romper",
+          "audio": "c2870852e0a2",
+          "sieve": "transparente"
+        },
+        {
+          "form": "scivolare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "resbalar",
+          "audio": "1e3bde4e0e56",
+          "sieve": "opaca"
+        },
+        {
+          "form": "pavimento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el suelo (de una casa)",
+          "audio": "f3398a501837",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "bagnato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "mojado",
+          "audio": "4edfa5d7431b",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Colocaciones traducidas palabra por palabra: darse cuenta → rendersi conto, poner atención → fare attenzione, dar un paseo → fare una passeggiata.",
       "parts": {
@@ -19015,6 +19690,59 @@
       ],
       "why_here": "Al contar en pasado: «stavo per uscire quando è arrivato Marco». Y en la estación: il treno sta per partire.",
       "ficha_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».\n\nError típico: *Il treno sta a punto di partire → Il treno sta per partire.\n\nTambién es correcto: Sono sul punto di partire.",
+      "words": [
+        {
+          "form": "diventare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "volverse, llegar a ser",
+          "audio": "430286de9241",
+          "sieve": "opaca"
+        },
+        {
+          "form": "insegnare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "enseñar",
+          "audio": "e24d5482eb3e",
+          "sieve": "regular",
+          "rule": "n-gn"
+        },
+        {
+          "form": "scaricare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "descargar",
+          "audio": "97a8dcfa0684",
+          "sieve": "opaca"
+        },
+        {
+          "form": "monumento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el monumento",
+          "audio": "b4b82088539e",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "occupato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "ocupado",
+          "audio": "e7bdd95a1499",
+          "sieve": "regular",
+          "rule": "doble"
+        },
+        {
+          "form": "urlare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "gritar",
+          "audio": "fbfa543189e4",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "«Estar a punto de» se dice «stare per» + infinitivo: sto per uscire, il treno sta per partire, stavo per chiamarti. También vale «essere sul punto di», pero no *«stare a punto di».",
       "parts": {
@@ -19126,6 +19854,60 @@
       ],
       "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
       "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente (el español conserva la -e: fácilmente).\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente.",
+      "words": [
+        {
+          "form": "motivo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el motivo",
+          "audio": "94a4613e0e7c",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "obiettivo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el objetivo",
+          "audio": "80f8737ede8a",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "raggiungere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "alcanzar",
+          "audio": "24a80b974170",
+          "sieve": "opaca"
+        },
+        {
+          "form": "infatti",
+          "gender": "x",
+          "num": "x",
+          "gloss": "de hecho, en efecto",
+          "audio": "3fff618ebcd6",
+          "sieve": "opaca"
+        },
+        {
+          "form": "bruciare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "quemar",
+          "audio": "07506df319a4",
+          "sieve": "opaca"
+        },
+        {
+          "form": "confondere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "confundir",
+          "audio": "3539c36cae09",
+          "sieve": "regular",
+          "rule": "otro"
+        }
+      ],
       "status": "active",
       "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. El español conserva la -e (fácilmente, normalmente) y de ahí sale el error *facilemente. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.",
       "parts": {
@@ -19219,6 +20001,52 @@
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
       "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella».\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio).",
+      "words": [
+        {
+          "form": "nemmeno",
+          "gender": "x",
+          "num": "x",
+          "gloss": "ni siquiera",
+          "audio": "db51e5077e00",
+          "sieve": "opaca"
+        },
+        {
+          "form": "geografia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la geografía",
+          "audio": "0959f0fe4e10",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "dividere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "dividir, repartir",
+          "audio": "a3636cc328e7",
+          "sieve": "transparente"
+        },
+        {
+          "form": "differenza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la diferencia",
+          "audio": "22cde39016e4",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "doble"
+        },
+        {
+          "form": "cucinare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "cocinar",
+          "audio": "7c93cb3549a1",
+          "sieve": "regular",
+          "rule": "otro"
+        }
+      ],
       "status": "active",
       "explanation_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella».",
       "parts": {
@@ -19325,6 +20153,53 @@
       ],
       "why_here": "Verbos de uso diario; sigue al estudio de los complementos.",
       "ficha_es": "En español la «a» personal se usa con personas (veo a Juan). En italiano no existe: vedo Marco, amo mia madre, chiamo il dottore.\n\nError típico: «vedo a Marco». La preposición a solo se usa si el verbo la pide (telefono a Marco: llamo por teléfono a Marco).",
+      "words": [
+        {
+          "form": "recentemente",
+          "gender": "x",
+          "num": "x",
+          "gloss": "recientemente",
+          "audio": "f8ee06b02ebf",
+          "sieve": "transparente"
+        },
+        {
+          "form": "aspetto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el aspecto",
+          "audio": "20d6155d107a",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "ringraziare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "agradecer",
+          "audio": "705fbe2fa72a",
+          "sieve": "opaca"
+        },
+        {
+          "form": "corridoio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el pasillo",
+          "audio": "12ed6417644f",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "asilo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el jardín infantil",
+          "audio": "0aa9dded062e",
+          "art": "l'",
+          "sieve": "opaca",
+          "note": "Parece «asilo» (de ancianos), pero suele ser el jardín infantil",
+          "ff": true
+        }
+      ],
       "status": "active",
       "explanation_es": "El español marca el objeto directo animado con 'a'; el italiano no. Verbos típicos: cercare, chiamare, aspettare, vedere, aiutare.",
       "parts": {
@@ -19431,6 +20306,70 @@
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
       "ficha_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.\n\nError típico: *farelo, *fare lo, *vederela → farlo, vederla (se quita la -e); *lo cerco di fare → cercare di farlo (no sube con estos verbos).\n\nTambién es correcto: lo posso fare / posso farlo; lo vado a prendere (con andare a, venire a y los modales el pronombre sí puede subir); non lo fare / non farlo.",
+      "words": [
+        {
+          "form": "futuro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el futuro",
+          "audio": "daa24f3311df",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "colpa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la culpa",
+          "audio": "96590c3d4439",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "u-o"
+        },
+        {
+          "form": "portare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "llevar, traer",
+          "audio": "dd184165db1f",
+          "sieve": "opaca"
+        },
+        {
+          "form": "nascondere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "esconder",
+          "audio": "f728fc5cfa0e",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "negare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "negar",
+          "audio": "6fc1ae4167f2",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sopportare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "soportar",
+          "audio": "2a37b64b051c",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "anticipo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el adelanto",
+          "audio": "f7ca35482c64",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con el infinitivo el pronombre se pega al final y el infinitivo pierde la -e: fare + lo = farlo, vedere + la = vederla. No se dice *farelo ni *fare lo. Con un verbo modal también puede ir antes (lo posso fare); las dos formas son correctas.",
       "parts": {
@@ -19534,6 +20473,50 @@
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
       "ficha_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.\n\nError típico: *le ho comprato (las camisetas), *l'ho visto (hablando de una mujer) → le ho comprate, l'ho vista (concuerda con lo/la/li/le; con mi/ti/ci/vi es opcional).\n\nTambién es correcto: mi ha visto / mi ha vista (con mi, ti, ci, vi es opcional).",
+      "words": [
+        {
+          "form": "avvertire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "avisar, advertir",
+          "audio": "56abf12fa6cf",
+          "sieve": "opaca"
+        },
+        {
+          "form": "raccogliere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "recoger",
+          "audio": "4e4a9b615b1c",
+          "sieve": "regular",
+          "rule": "j-gli"
+        },
+        {
+          "form": "ordinare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "pedir (en un local), ordenar",
+          "audio": "4831826421c7",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fresco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "fresco",
+          "audio": "c72419139535",
+          "sieve": "transparente"
+        },
+        {
+          "form": "frigo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el refrigerador",
+          "audio": "3aa814055edd",
+          "art": "il",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con avere, el participio concuerda con el clítico de objeto directo de 3.ª persona (le ho viste); el español nunca concuerda.",
       "parts": {
@@ -19635,6 +20618,54 @@
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
       "ficha_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).\n\nError típico: *Quanti fratelli hai? Ho due. → Ne ho due; *Ho comprato tre (mele) → Ne ho comprate tre.",
       "productive": false,
+      "words": [
+        {
+          "form": "dubbio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la duda",
+          "audio": "0b2e20afc5bc",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "invito",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la invitación",
+          "audio": "afd8b5cc01b5",
+          "art": "l'",
+          "gdiv": true,
+          "sieve": "transparente"
+        },
+        {
+          "form": "desiderare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "desear",
+          "audio": "9172ff5ab0c3",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fetta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la rebanada, la tajada",
+          "audio": "a8dac6c4f4e4",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "chilo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el kilo",
+          "audio": "c286217add96",
+          "art": "il",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Cuando dices una cantidad sin repetir el nombre, el italiano exige ne: Quanti fratelli hai? Ne ho due. El español no pone nada («tengo dos»). En el passato prossimo el participio concuerda con lo que ne reemplaza: ne ho comprate tre (mele).",
       "parts": {
@@ -19739,6 +20770,50 @@
       ],
       "why_here": "Cierra A2 con una estructura de contraste.",
       "ficha_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano). Para decir que son iguales: Anna è alta come me; Questo zaino è (tanto) comodo quanto quello.\n\nError típico: «più alto che me». Con pronombres personales se usa di: di me, di te, di lui. En español casi siempre se dice «que».",
+      "words": [
+        {
+          "form": "famoso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "famoso",
+          "audio": "a7c4e6d735b9",
+          "sieve": "transparente"
+        },
+        {
+          "form": "popolare",
+          "gender": "-",
+          "num": "s",
+          "gloss": "popular",
+          "audio": "28a80299f40e",
+          "sieve": "transparente"
+        },
+        {
+          "form": "maturo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "maduro",
+          "audio": "c3948f558a60",
+          "sieve": "transparente"
+        },
+        {
+          "form": "moda",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la moda",
+          "audio": "344dd78426a5",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "scelta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la elección, la opción",
+          "audio": "9bc9d8fd9f60",
+          "art": "la",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Se usa di ante el nombre o pronombre con que se compara: sei più alto di me, Roma è più grande di Pisa. Se usa che entre dos cosas del mismo tipo: dos nombres (ho più libri che riviste), dos adjetivos, dos verbos (è più facile parlare che scrivere) o ante preposición (fa più caldo a Roma che a Milano).",
       "parts": {
@@ -19846,6 +20921,62 @@
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
       "ficha_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.\n\nError típico: *più bene, *più male, *parla migliore, *è meglio amico → meglio/peggio (adverbios), migliore/peggiore (adjetivos); *bellisimo → bellissimo.\n\nTambién es correcto: più buono, più cattivo.",
+      "words": [
+        {
+          "form": "spettacolo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el espectáculo",
+          "audio": "7b0694a6d486",
+          "art": "lo",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "teatrale",
+          "gender": "-",
+          "num": "s",
+          "gloss": "teatral",
+          "audio": "0c61e3b5a4f2",
+          "sieve": "transparente"
+        },
+        {
+          "form": "mondo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el mundo",
+          "audio": "c031b3fd8d8a",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "restare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "quedarse",
+          "audio": "e918013f4485",
+          "sieve": "opaca",
+          "note": "Parece «restar», pero significa quedarse",
+          "ff": true
+        },
+        {
+          "form": "dipingere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "pintar",
+          "audio": "6de9b7249084",
+          "sieve": "opaca"
+        },
+        {
+          "form": "entrambi",
+          "gender": "m",
+          "num": "p",
+          "gloss": "los dos, ambos",
+          "audio": "0ec8b6edda35",
+          "art": "gli",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Buono y bene tienen comparativos propios: migliore (adjetivo: la mia migliore amica) y meglio (adverbio: parla meglio); cattivo y male: peggiore y peggio. No se dice *più bene ni *parla migliore. El superlativo absoluto lleva -issimo con dos eses: bellissimo, no *bellisimo. Para «el más… de» se usa il/la più + adjetivo + di: È il ragazzo più alto della classe. È la città più bella d'Italia.",
       "parts": {
@@ -19948,6 +21079,54 @@
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
       "ficha_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.\n\nError típico: *qualche libri, *uni ragazzi, *qualcosa buono, *nessuno libro → qualche libro, dei ragazzi, qualcosa di buono, nessun libro.\n\nTambién es correcto: ogni giorno (ogni también va con singular); ogni tanto.",
+      "words": [
+        {
+          "form": "pericolo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el peligro",
+          "audio": "1cfb9d0ff978",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "interessante",
+          "gender": "-",
+          "num": "s",
+          "gloss": "interesante",
+          "audio": "59d5ff35f49e",
+          "sieve": "transparente"
+        },
+        {
+          "form": "semplice",
+          "gender": "-",
+          "num": "s",
+          "gloss": "sencillo",
+          "audio": "6910b9c98abb",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "posto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el lugar, el sitio",
+          "audio": "625e1feb434b",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "segnalare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "señalar, avisar",
+          "audio": "9cfd8553cd27",
+          "sieve": "regular",
+          "rule": "n-gn"
+        }
+      ],
       "status": "active",
       "explanation_es": "Qualche va siempre con un nombre en singular (qualche libro, no *qualche libri). Para «algo + adjetivo» el italiano pone di: qualcosa di buono, niente di speciale. Nessuno cambia como el artículo un / uno: nessun libro, nessun amico (no *nessuno libro), pero nessuno studente, nessuno zio.",
       "parts": {
@@ -20051,6 +21230,67 @@
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
       "ficha_es": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.\n\nError típico: *lo che → quello che / ciò che; *la persona chi → la persona che.\n\nTambién es correcto: con cui (solo reconocer).",
+      "words": [
+        {
+          "form": "giusto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "justo, correcto",
+          "audio": "4abcbe5185fd",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ottenere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "obtener",
+          "audio": "d324beac34c9",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "condividere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "compartir",
+          "audio": "21363e5fa823",
+          "sieve": "transparente"
+        },
+        {
+          "form": "esattamente",
+          "gender": "x",
+          "num": "x",
+          "gloss": "exactamente",
+          "audio": "f67aeb5bbaf5",
+          "sieve": "regular",
+          "rule": "x-s"
+        },
+        {
+          "form": "importare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "importar",
+          "audio": "c28f43638ff6",
+          "sieve": "transparente"
+        },
+        {
+          "form": "pensiero",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el pensamiento",
+          "audio": "f1783ba330aa",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "provare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "probar, probarse, intentar",
+          "audio": "a14eb14c2aa2",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "«Lo que» se dice quello che o ciò che, nunca *lo che. El relativo che sirve para sujeto y objeto: la ragazza che abita qui, il libro che leggo.",
       "parts": {
@@ -20361,6 +21601,65 @@
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a.",
+      "words": [
+        {
+          "form": "fronte",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la frente (di fronte: enfrente)",
+          "audio": "33fee6af1666",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fianco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el costado (di fianco: al lado)",
+          "audio": "92f2bb47c27f",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "pubblico",
+          "gender": "m",
+          "num": "s",
+          "gloss": "público",
+          "audio": "e03d0272eafe",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "intorno",
+          "gender": "x",
+          "num": "x",
+          "gloss": "alrededor",
+          "audio": "eaa25bd5c114",
+          "sieve": "opaca"
+        },
+        {
+          "form": "fondo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el fondo",
+          "audio": "1932ad89bc60",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "scala",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la escalera",
+          "audio": "54274edafa75",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro",
+          "note": "Parece «escala», pero es la escalera",
+          "ff": true
+        }
+      ],
       "status": "active",
       "explanation_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).",
       "parts": {
@@ -20456,6 +21755,62 @@
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "ficha_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
+      "words": [
+        {
+          "form": "piano",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el piso, la planta",
+          "audio": "5c07d1e47b9d",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "edificio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el edificio",
+          "audio": "affe4c6c9667",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sveglia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el despertador",
+          "audio": "4b15f21af012",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "conferenza",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la conferencia",
+          "audio": "9dcb2c025982",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "trasferire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "trasladar",
+          "audio": "846c32af97ff",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "ascensore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el ascensor",
+          "audio": "7b944fba886b",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.",
       "parts": {
@@ -20592,6 +21947,68 @@
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
       "ficha_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.\n\nError típico: *se dice, *se può → si dice, si può; vietato, permesso, obbligatorio, non + infinitivo en carteles.\n\nTambién es correcto: si è andati (impersonal en pasado).",
       "productive": false,
+      "words": [
+        {
+          "form": "migliorare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "mejorar",
+          "audio": "3c0edd1a7915",
+          "sieve": "opaca"
+        },
+        {
+          "form": "intero",
+          "gender": "m",
+          "num": "s",
+          "gloss": "entero",
+          "audio": "959702370c64",
+          "sieve": "transparente"
+        },
+        {
+          "form": "monte",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el monte",
+          "audio": "5d07cf5e8ea6",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "istruzione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la instrucción, la educación",
+          "audio": "35457d826201",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "vendere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "vender",
+          "audio": "a9dcfc528234",
+          "sieve": "transparente"
+        },
+        {
+          "form": "odore",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el olor",
+          "audio": "f1dd3ddf00e8",
+          "art": "l'",
+          "sieve": "transparente"
+        },
+        {
+          "form": "crudo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "crudo",
+          "audio": "27b07ffc8b02",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "El español dice «se habla»; el italiano, si parla, si può, si dice (con si, no *se). Es la misma construcción con otra palabra: si vendono case.",
       "parts": {
@@ -21309,6 +22726,68 @@
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
       "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover».\n\nTambién es correcto: quando arrivi ti chiamo (el presente con valor de futuro); se pioverà / se piove; vado a mangiare (con movimiento real: voy a comer); volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei).",
       "productive": false,
+      "words": [
+        {
+          "form": "comunque",
+          "gender": "x",
+          "num": "x",
+          "gloss": "de todos modos",
+          "audio": "3f71aaedaffb",
+          "sieve": "opaca"
+        },
+        {
+          "form": "elenco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la lista",
+          "audio": "3a4bf1adcc6b",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "mentire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "mentir",
+          "audio": "e3e76166ea31",
+          "sieve": "transparente"
+        },
+        {
+          "form": "tesoro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el tesoro, cariño",
+          "audio": "b484fa1a7e07",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "informare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "informar",
+          "audio": "7937d7ffaf6a",
+          "sieve": "transparente"
+        },
+        {
+          "form": "gruppo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el grupo",
+          "audio": "6cc020103495",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "evento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el evento",
+          "audio": "92f90dbcb244",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.",
       "parts": {
@@ -21437,6 +22916,56 @@
       ],
       "why_here": "Para invitar, pedir un favor y aconsejar necesitas el condicional; la raíz (vorr-, potr-, dovr-) ya la viste con el futuro.",
       "ficha_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.\n\nError típico: *io vorrebbe → io vorrei (en español yo y él comparten forma: yo querría, él querría).\n\nTambién es correcto: Vorrebbe un caffè? (Lei).",
+      "words": [
+        {
+          "form": "genere",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el género, el tipo",
+          "audio": "34595b8812b9",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "campagna",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el campo, la campaña",
+          "audio": "48ae4a9e9ef2",
+          "art": "la",
+          "gdiv": true,
+          "sieve": "opaca",
+          "note": "Casi siempre es el campo (no la ciudad)",
+          "ff": true
+        },
+        {
+          "form": "milione",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el millón",
+          "audio": "b1e541525399",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "restituire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "devolver",
+          "audio": "6a6fbaf5a0c7",
+          "sieve": "opaca"
+        },
+        {
+          "form": "torto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la equivocación (avere torto: no tener razón)",
+          "audio": "317750558a32",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "ue-o"
+        }
+      ],
       "status": "active",
       "explanation_es": "El condicional se forma con la raíz del futuro + -ei, -esti, -ebbe, -emmo, -este, -ebbero: io vorrei, tu vorresti, lui/lei vorrebbe, noi vorremmo, voi vorreste, loro vorrebbero. Sirve para pedir con cortesía (Vorrei un caffè. Potrebbe aiutarmi?), aconsejar (Dovresti dormire di più) y decir qué harías (Io non lo farei). En español «yo querría» y «él querría» son iguales; en italiano no: con «io» siempre -rei (io potrei, io dovrei). Normalmente el sujeto no se dice (Vorrei un caffè); «io» se pone para contrastar.",
       "parts": {
@@ -21534,6 +23063,71 @@
       ],
       "why_here": "Para invitar y proponer planes necesitas condiciones: «se hai tempo, vieni». En italiano «si» es otra palabra (si chiama).",
       "ficha_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.\n\nError típico: *Si vuoi, vieni → Se vuoi, vieni; *Si piove, non esco → Se piove, non esco.\n\nTambién es correcto: si chiama, si mangia (pronombre: otra palabra); anche se piove (aunque).",
+      "words": [
+        {
+          "form": "qualità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la calidad",
+          "audio": "0719346384d3",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "fastidio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la molestia",
+          "audio": "f5aa5307d9c2",
+          "art": "il",
+          "sieve": "opaca",
+          "note": "«Dare fastidio» es molestar",
+          "ff": true
+        },
+        {
+          "form": "realizzare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "realizar, hacer realidad",
+          "audio": "6fc71dc25bc6",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "gridare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "gritar",
+          "audio": "535f3185b03e",
+          "sieve": "transparente"
+        },
+        {
+          "form": "disturbare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "molestar",
+          "audio": "ecc9df712f05",
+          "sieve": "transparente"
+        },
+        {
+          "form": "adottare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "adoptar",
+          "audio": "8bb57236de4f",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "leggero",
+          "gender": "m",
+          "num": "s",
+          "gloss": "liviano, ligero",
+          "audio": "21cc766fd9cd",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "En italiano «si» es un pronombre (si chiama, si mangia); el «si» condicional del español se dice «se»: Se vuoi, vieni. Se piove, non esco. La hipótesis real va con «se» + presente, como en español: se hai tempo, chiamami.",
       "parts": {
@@ -21653,6 +23247,71 @@
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
       "ficha_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
+      "words": [
+        {
+          "form": "peso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el peso",
+          "audio": "b0c7efa6f3eb",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "costo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el costo",
+          "audio": "85d2dfc1e7be",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "risolvere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "resolver",
+          "audio": "f7f4ea60128b",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "preoccupare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "preocupar",
+          "audio": "bfb24f8d3c5b",
+          "sieve": "regular",
+          "rule": "doble"
+        },
+        {
+          "form": "significare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "significar",
+          "audio": "8fcbef4386db",
+          "sieve": "transparente"
+        },
+        {
+          "form": "fumare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "fumar",
+          "audio": "8f2f54149839",
+          "sieve": "transparente"
+        },
+        {
+          "form": "peccato",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la pena (che peccato: qué lástima)",
+          "audio": "48a135890151",
+          "art": "il",
+          "sieve": "opaca",
+          "note": "«Peccato!» no es un insulto ni un pecado: es «qué lástima»",
+          "ff": true
+        }
+      ],
       "status": "active",
       "explanation_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).",
       "parts": {
@@ -21967,6 +23626,73 @@
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
       "ficha_es": "Con el imperativo de tu el pronombre se pega al final: scrivimi, prendilo, aspettaci. Solo con da', di', fa', sta' y va' se duplica la consonante del pronombre: dammi, dimmi, fammi, dallo, fallo, vacci (no *dami, *dimi, *fami). Nunca con gli: digli, dagli.\n\nError típico: *dami, *dimi, *fami, *dalo → dammi, dimmi, fammi, dallo; vacci; parlate (voi).\n\nTambién es correcto: non farlo / non lo fare; dicci, dalle.",
+      "words": [
+        {
+          "form": "possibilità",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la posibilidad",
+          "audio": "99db366c1952",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "dad-ta"
+        },
+        {
+          "form": "dettaglio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el detalle",
+          "audio": "af8c748102f9",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "abbraccio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el abrazo",
+          "audio": "bf73f92cae1e",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "doble"
+        },
+        {
+          "form": "guancia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la mejilla",
+          "audio": "9fc742172c96",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "rapido",
+          "gender": "m",
+          "num": "s",
+          "gloss": "rápido",
+          "audio": "90bc5d18c1ba",
+          "sieve": "transparente"
+        },
+        {
+          "form": "bacio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el beso",
+          "audio": "c2fd0c3e2d42",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "intenzione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la intención",
+          "audio": "f826d9e34dd0",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con el imperativo de tu el pronombre se pega al final: scrivimi, prendilo, aspettaci. Solo con da', di', fa', sta' y va' se duplica la consonante del pronombre: dammi, dimmi, fammi, dallo, fallo, vacci (no *dami, *dimi, *fami). Nunca con gli: digli, dagli.",
       "parts": {
@@ -22075,6 +23801,72 @@
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
       "ficha_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error.\n\nError típico: *Prendi la prima a destra, signora → Prenda la prima a destra; *Vai sempre dritto (a usted) → Vada sempre dritto.\n\nTambién es correcto: Prenda, Vada, Venga, Faccia, Scusi, Senta, Mi dica.",
+      "words": [
+        {
+          "form": "tema",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el tema, la redacción escolar",
+          "audio": "ed63f7c210eb",
+          "art": "il",
+          "sieve": "transparente",
+          "note": "En la escuela, también es una redacción",
+          "ff": true
+        },
+        {
+          "form": "possibile",
+          "gender": "-",
+          "num": "s",
+          "gloss": "posible",
+          "audio": "5ff4296d9ab9",
+          "sieve": "transparente"
+        },
+        {
+          "form": "immediatamente",
+          "gender": "x",
+          "num": "x",
+          "gloss": "inmediatamente",
+          "audio": "044b5cc0dd35",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "attimo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el instante",
+          "audio": "0715a8fd0622",
+          "art": "l'",
+          "sieve": "opaca"
+        },
+        {
+          "form": "farina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la harina",
+          "audio": "7a5de26ad674",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "h-f"
+        },
+        {
+          "form": "cancello",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la reja, el portón",
+          "audio": "66e053023ff3",
+          "art": "il",
+          "sieve": "opaca"
+        },
+        {
+          "form": "seguente",
+          "gender": "-",
+          "num": "s",
+          "gloss": "siguiente",
+          "audio": "76a9b171a8df",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Con «lei» (usted) el imperativo cruza la vocal, como en español «tome, vaya»: los verbos en -are terminan en -i (aspetti, scusi, giri) y los en -ere/-ire en -a (prenda, apra, chiuda); los irregulares salen del presente: vada, venga, faccia, dica, esca. El pronombre va antes: mi dica, si accomodi. Usar la forma de tu (prendi, vai, scusa) con alguien a quien tratas de usted es un error.",
       "parts": {
@@ -22236,6 +24028,58 @@
       ],
       "why_here": "Pedir un favor, dar una sugerencia, carteles de prohibición, instrucciones de uso. (Aconsejar con detalle es B1.)",
       "ficha_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).\n\nError típico: *perchè, *perche → perché; *pò → po'; *qual'è → qual è; è/e; più, già, può, città; dammi, dimmi, -issimo; vorremmo/vorremo.",
+      "words": [
+        {
+          "form": "ricco",
+          "gender": "m",
+          "num": "s",
+          "gloss": "rico (con dinero)",
+          "audio": "793745974f99",
+          "sieve": "transparente"
+        },
+        {
+          "form": "sano",
+          "gender": "m",
+          "num": "s",
+          "gloss": "sano",
+          "audio": "c534143be2f8",
+          "sieve": "transparente"
+        },
+        {
+          "form": "stupido",
+          "gender": "m",
+          "num": "s",
+          "gloss": "tonto",
+          "audio": "715f76cfa2fd",
+          "sieve": "transparente"
+        },
+        {
+          "form": "esistere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "existir",
+          "audio": "beb375c32ae8",
+          "sieve": "regular",
+          "rule": "x-s"
+        },
+        {
+          "form": "ingenuo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "ingenuo",
+          "audio": "7ee16c927a41",
+          "sieve": "transparente"
+        },
+        {
+          "form": "oceano",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el océano",
+          "audio": "22e47338da8b",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Tildes puestas por analogía con el español: en italiano solo se escribe acento en la vocal final de las palabras agudas (parlerò, città, perché). Dentro de la palabra no se escribe nunca: perdere, telefono (no *pérdere, *teléfono).",
       "parts": {
@@ -23307,6 +25151,61 @@
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
+      "words": [
+        {
+          "form": "circa",
+          "gender": "x",
+          "num": "x",
+          "gloss": "más o menos, aproximadamente",
+          "audio": "9b8c5093f33b",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ritorno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la vuelta, el regreso",
+          "audio": "9502651a15e4",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "destino",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el destino (la suerte, no el lugar al que vas)",
+          "audio": "8a130f0549a1",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "mettere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "poner, meter",
+          "audio": "c98db5af6d0d",
+          "sieve": "opaca"
+        },
+        {
+          "form": "diretto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "directo",
+          "audio": "ebbf5503c403",
+          "sieve": "regular",
+          "rule": "ch-tt"
+        },
+        {
+          "form": "annuncio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el anuncio",
+          "audio": "f610a84138dd",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "doble"
+        }
+      ],
       "status": "active",
       "explanation_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.",
       "parts": {
@@ -23855,6 +25754,74 @@
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).\n\nError típico: *mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi.\n\nTambién es correcto: a me manca… (con «a me» delante, para insistir).",
+      "words": [
+        {
+          "form": "talento",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el talento",
+          "audio": "fd1b2475b4ec",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "disciplina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la disciplina",
+          "audio": "aaa0c8fd471d",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "ispirazione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la inspiración",
+          "audio": "d5b97dfc79e4",
+          "art": "l'",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "motivazione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la motivación",
+          "audio": "a9682326307f",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "cion-zione"
+        },
+        {
+          "form": "corda",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la cuerda",
+          "audio": "9b1403099f26",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "senso",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el sentido",
+          "audio": "10de08a7f84a",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "torre",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la torre",
+          "audio": "a006e3e5ba20",
+          "art": "la",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).",
       "parts": {
@@ -23957,6 +25924,81 @@
       ],
       "why_here": "En viajes y trámites hay reglas: bisogna prenotare, bisogna timbrare il biglietto.",
       "ficha_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.\n\nError típico: *C'è che prenotare → Bisogna prenotare; *c'era che → bisognava.\n\nTambién es correcto: Si deve prenotare; Non c'è che dire (frase hecha).",
+      "words": [
+        {
+          "form": "rischio",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el riesgo",
+          "audio": "c1c00c87df3d",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "regola",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la regla",
+          "audio": "370057469a97",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "divisa",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el uniforme, la moneda extranjera",
+          "audio": "8f1fc813f1ad",
+          "art": "la",
+          "sieve": "opaca",
+          "note": "No es solo moneda: también es el uniforme",
+          "ff": true
+        },
+        {
+          "form": "ferro",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el hierro",
+          "audio": "48cb0202d189",
+          "art": "il",
+          "sieve": "regular",
+          "rule": "h-f"
+        },
+        {
+          "form": "spegnere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "apagar",
+          "audio": "0f3498c7ba24",
+          "sieve": "opaca"
+        },
+        {
+          "form": "prenotare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "reservar",
+          "audio": "dcc96a9533bc",
+          "sieve": "opaca"
+        },
+        {
+          "form": "togliere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "quitar",
+          "audio": "d609d28bcf90",
+          "sieve": "opaca"
+        },
+        {
+          "form": "compilare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "rellenar (un formulario)",
+          "audio": "619737d4c7e0",
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.",
       "parts": {
@@ -24062,6 +26104,71 @@
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.\n\nError típico: *secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1).",
+      "words": [
+        {
+          "form": "questione",
+          "gender": "f",
+          "num": "s",
+          "gloss": "el asunto, la cuestión",
+          "audio": "c93094cc5f2b",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "proposta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la propuesta",
+          "audio": "d8d08d0b0151",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "ue-o"
+        },
+        {
+          "form": "teoria",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la teoría",
+          "audio": "258d2fbeed23",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "limite",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el límite",
+          "audio": "2ff59e0ce7fa",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "perdita",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la pérdida",
+          "audio": "2768e728fc5a",
+          "art": "la",
+          "sieve": "transparente"
+        },
+        {
+          "form": "corretto",
+          "gender": "m",
+          "num": "s",
+          "gloss": "correcto",
+          "audio": "b860020481ce",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "soprattutto",
+          "gender": "x",
+          "num": "x",
+          "gloss": "sobre todo",
+          "audio": "7e30481e2989",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.",
       "parts": {
@@ -24181,6 +26288,61 @@
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.\n\nError típico: *per che, *perchè, *perche → perché.\n\nTambién es correcto: per questo (por eso).",
+      "words": [
+        {
+          "form": "spiegare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "explicar",
+          "audio": "c8125dcc8bb4",
+          "sieve": "opaca"
+        },
+        {
+          "form": "panchina",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la banca, el banco (para sentarse)",
+          "audio": "fd5e3d1f93b2",
+          "art": "la",
+          "sieve": "opaca"
+        },
+        {
+          "form": "verbo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el verbo",
+          "audio": "61d5c2b96bed",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "pianta",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la planta",
+          "audio": "ff55c61c50f8",
+          "art": "la",
+          "sieve": "regular",
+          "rule": "pl-pi"
+        },
+        {
+          "form": "odiare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "odiar",
+          "audio": "0d0a97ecadb3",
+          "sieve": "transparente"
+        },
+        {
+          "form": "economia",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la economía",
+          "audio": "9077b7a6987f",
+          "art": "l'",
+          "sieve": "transparente"
+        }
+      ],
       "status": "active",
       "explanation_es": "«Porque» y «por qué» se escriben igual en italiano: perché, una sola palabra y con acento agudo (é). Perché non vieni? (¿por qué no vienes?) — Perché sono stanco (porque estoy cansado). «Por eso» va separado: per questo. Y «para + infinitivo» es per + infinitivo (per studiare), como viste en A1.",
       "parts": {
@@ -24748,6 +26910,60 @@
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).\n\nError típico: *Conosco nuotare → So nuotare; *Conosci dov'è? → Sai dov'è?.\n\nTambién es correcto: Conosco Maria (sin «a»); Ho conosciuto Maria = conocí a Maria.",
+      "words": [
+        {
+          "form": "apprezzare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "valorar, apreciar",
+          "audio": "637a2c985715",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "mantenere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "mantener",
+          "audio": "6c795395f8be",
+          "sieve": "transparente"
+        },
+        {
+          "form": "saltare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "saltar",
+          "audio": "6e8d560f56db",
+          "sieve": "transparente"
+        },
+        {
+          "form": "volare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "volar",
+          "audio": "ab31537ce7e0",
+          "sieve": "transparente"
+        },
+        {
+          "form": "semplicemente",
+          "gender": "x",
+          "num": "x",
+          "gloss": "simplemente",
+          "audio": "b421f50142a8",
+          "sieve": "regular",
+          "rule": "otro"
+        },
+        {
+          "form": "ragno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la araña",
+          "audio": "0b90c5d78d3f",
+          "art": "il",
+          "gdiv": true,
+          "sieve": "opaca"
+        }
+      ],
       "status": "active",
       "explanation_es": "Como en español: «sapere» es saber (un dato, hacer algo: so nuotare; sai dov'è?) y «conoscere» es conocer (una persona, un lugar: conosco Maria, conosci Roma?). Con infinitivo o con dove/come/quando solo va sapere. Ojo: «conosco Maria», sin «a»; y «ho conosciuto Maria» = conocí a Maria (la vi por primera vez).",
       "parts": {
@@ -24887,6 +27103,62 @@
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
       "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivi (presente); quando sia necessario (formal).",
+      "words": [
+        {
+          "form": "finalmente",
+          "gender": "x",
+          "num": "x",
+          "gloss": "por fin",
+          "audio": "9fd313fc053a",
+          "sieve": "transparente"
+        },
+        {
+          "form": "crescere",
+          "gender": "x",
+          "num": "x",
+          "gloss": "crecer",
+          "audio": "6cdc62b8e951",
+          "sieve": "opaca"
+        },
+        {
+          "form": "guadagnare",
+          "gender": "x",
+          "num": "x",
+          "gloss": "ganar (dinero)",
+          "audio": "4cc761765604",
+          "sieve": "opaca"
+        },
+        {
+          "form": "riposo",
+          "gender": "m",
+          "num": "s",
+          "gloss": "el descanso",
+          "audio": "c8060e1cca14",
+          "art": "il",
+          "sieve": "transparente"
+        },
+        {
+          "form": "gola",
+          "gender": "f",
+          "num": "s",
+          "gloss": "la garganta",
+          "audio": "8defcb2f29b4",
+          "art": "la",
+          "sieve": "opaca",
+          "note": "No es la gula: es la garganta",
+          "ff": true
+        },
+        {
+          "form": "guarire",
+          "gender": "x",
+          "num": "x",
+          "gloss": "curarse, sanar",
+          "audio": "0f9b8cd97607",
+          "sieve": "opaca",
+          "note": "No es guarecerse: es curarse",
+          "ff": true
+        }
+      ],
       "status": "active",
       "explanation_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.",
       "parts": {

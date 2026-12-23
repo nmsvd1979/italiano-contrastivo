@@ -1,19 +1,25 @@
 """Tarjeta de cada palabra del vocabulario: una frase de ejemplo y, si es algo concreto, una imagen (plan «aprender italiano a fondo», tarea 8).
 
 La frase de ejemplo no se escribe: se elige entre las oraciones ya publicadas (la más corta que contiene la palabra tal cual; primero las de
-la propia unidad, después las de cualquier unidad del mismo nivel o anterior). La imagen es un emoji de `pipeline/vocab/emoji.txt`.
+la propia unidad, después las de cualquier unidad del mismo nivel o anterior). Si ninguna la trae tal cual, vale otra forma de la misma
+palabra («piangere» → «Il bambino piangeva»), reconocida por su lema. La imagen es un emoji de `pipeline/vocab/emoji.txt`.
 Salida: web/public/content/word_cards.json  {forma: {"e": emoji, "ex": id de la oración}}
 
 Uso: .venv/bin/python scripts/tarjetas_palabras.py
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "web/public/content"
 OUT = CONTENT / "word_cards.json"
+sys.path.insert(0, str(ROOT))
 MAX_WORDS = 8
+MAX_WORDS_LEMMA = 11   # con otra forma de la palabra se acepta una frase algo más larga
+# Frases donde la palabra tiene otro sentido y el analizador no lo distingue: se escribe el comienzo de la frase que no sirve.
+WRONG_SENSE = {"salutare": ("Il tè nero",), "legge": ("Legge ",), "invito": ("Quanti amici inviti",), "parte": ("Prenderai parte",), "mettere": ("Quanto ci mettete",)}
 RANK = {"A1": 1, "A1+": 1, "A2": 2, "B1": 3, "B2": 4}
 
 
@@ -37,6 +43,7 @@ def build(course: dict, sentences: list[dict], emoji: dict[str, str]) -> dict[st
     for u in course["units"]:
         pool.setdefault(RANK.get(u["level"], 9), []).extend(i for part in ("descubre", "practica", "escucha") for i in u["parts"].get(part, []))
     out: dict[str, dict] = {}
+    pending: list[tuple[dict, list[str], list[str]]] = []
     for u in course["units"]:
         own = [i for part in ("descubre", "practica", "escucha") for i in u["parts"].get(part, [])]
         rank = RANK.get(u["level"], 9)
@@ -49,14 +56,51 @@ def build(course: dict, sentences: list[dict], emoji: dict[str, str]) -> dict[st
             card: dict = {}
             if form in emoji:
                 card["e"] = emoji[form]
-            for ids in (own, wider):
-                fit = [i for i in dict.fromkeys(ids) if key in toks[i] and len(toks[i]) <= MAX_WORDS and by_id[i].get("es")]
-                if fit:
-                    card["ex"] = min(fit, key=lambda i: (len(toks[i]), i))
-                    break
-            if card:
+            if rank == RANK["A2"]:   # A1 está congelado: sus tarjetas no cambian
+                pending.append((w, own, wider))
+            else:
+                for ids in (own, wider):
+                    fit = [i for i in dict.fromkeys(ids) if key in toks[i] and len(toks[i]) <= MAX_WORDS and by_id[i].get("es")]
+                    if fit:
+                        card["ex"] = min(fit, key=lambda i: (len(toks[i]), i))
+                        break
+            if card or rank == RANK["A2"]:
                 out[form] = card
-    return out
+    add_by_lemma(out, pending, by_id, toks)
+    return {form: card for form, card in out.items() if card}
+
+
+def word_class(w: dict) -> set[str] | None:
+    """Categoría que debe tener la palabra en la frase: «il gioco» no se ilustra con «io gioco», ni «salutare» con «il tè è salutare»."""
+    if w.get("art"):
+        return {"NOUN", "PROPN"}
+    if w["gender"] == "x":
+        return {"VERB", "AUX"} if re.search(r"(are|ere|ire|rre)$", w["form"]) else None
+    return {"ADJ", "VERB", "DET", "PRON", "NOUN"} if w["gender"] == "-" else {"ADJ", "DET", "PRON"}
+
+
+def add_by_lemma(out: dict[str, dict], pending: list[tuple[dict, list[str], list[str]]], by_id: dict[str, dict], toks: dict[str, list[str]]) -> None:
+    if not pending:
+        return
+    from pipeline.nlp import get_nlp
+    stems = tuple({w["form"].lower()[:3] for w, _, _ in pending})
+    ids = {i for _, _, wider in pending for i in wider}
+    near = [i for i in sorted(ids) if by_id[i].get("es") and len(toks[i]) <= MAX_WORDS_LEMMA and any(t.startswith(stems) for t in toks[i])]
+    seen = {i: [(t.text.lower(), t.lemma_.lower().split()[0], t.pos_) for t in d if t.is_alpha] for i, d in zip(near, get_nlp().pipe([by_id[i]["it"] for i in near], batch_size=256))}
+    for w, own, wider in pending:
+        key, kind = w["form"].lower(), word_class(w)
+
+        def has(i: str, exact: bool, any_class: bool) -> bool:
+            if by_id[i]["it"].startswith(WRONG_SENSE.get(key, ("\0",))):
+                return False
+            return any(key == text if exact else key == lemma for text, lemma, pos in seen.get(i, ()) if any_class or kind is None or pos in kind)
+
+        # Primero la palabra tal cual, luego otra forma suya; al final, la forma exacta aunque el analizador le dé otra categoría («innamorata»).
+        # Un infinitivo no llega a ese último intento: «salutare» también es «saludable».
+        tries = [(True, False), (False, False)] + ([] if kind and "VERB" in kind and w["gender"] == "x" else [(True, True)])
+        fit = next((f for exact, free in tries for group in (own, wider) if (f := [i for i in dict.fromkeys(group) if has(i, exact, free)])), [])
+        if fit:
+            out[w["form"]]["ex"] = min(fit, key=lambda i: (len(toks[i]), i))
 
 
 def main() -> None:
