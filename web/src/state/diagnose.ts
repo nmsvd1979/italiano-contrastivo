@@ -6,13 +6,12 @@
  * Regla de oro (2026-12-23): solo se nombra una causa que se puede SABER con las dos frases a la vista. «Scusi» por «Scusa» decía
  * «concuerda en género y número», y era el trato. Una causa falsa enseña mal: ante la duda se dice qué va y qué no, sin porqué.
  */
-import { formal } from "./equivalents";
-import type { VerbsDoc } from "./verbs";
-import { formsOf, type AnyTense } from "./verbs";
-import { joinSpelling } from "./equivalents";
-import { slipNotes } from "./ownNotes";
+import { closeness, closest, distance, formal, likeness, wordsOf } from "./equivalents";
+import type { AnyTense, VerbsDoc } from "./verbs";
+import { slipsIn } from "./ownNotes";
+import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
-export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined };
+export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[] };
 
 const PERSON_ES = ["yo (io)", "tú (tu)", "él o ella, y también usted (lui / lei / Lei)", "nosotros (noi)", "ustedes / vosotros (voi)", "ellos (loro)"];
 const TENSE_ES: Record<AnyTense, string> = { presente: "presente", imperfetto: "imperfetto", futuro: "futuro", condizionale: "condicional", passato: "passato prossimo" };
@@ -23,41 +22,13 @@ const PREPS = new Set(["a", "di", "da", "in", "con", "su", "per", "tra", "fra",
   "sul", "sullo", "sulla", "sull'", "sui", "sugli", "sulle"]);
 const PRONOUNS = new Set(["mi", "ti", "si", "ci", "vi", "lo", "la", "li", "le", "gli", "ne", "me", "te", "se", "ce", "ve", "glielo", "gliela", "lui", "lei", "loro", "noi", "voi", "io", "tu"]);
 
-const key = (w: string) => w.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "");
-const words = (s: string) => joinSpelling(s).split(/\s+/).map(key).filter(Boolean);
+const words = wordsOf;
+/** «un' amica» → «un'amica», para mostrarlo. */
+const show = (ws: readonly string[]) => ws.join(" ").replace(/' (?=\p{L})/gu, "'");
 const noAccent = (w: string) => w.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const single = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 
-function distance(a: string, b: string): number {
-  const prev = Array.from({ length: b.length + 1 }, (_, j) => j);
-  for (let i = 1; i <= a.length; i++) {
-    let diag = prev[0];
-    prev[0] = i;
-    for (let j = 1; j <= b.length; j++) {
-      const tmp = prev[j];
-      prev[j] = Math.min(prev[j] + 1, prev[j - 1] + 1, diag + (a[i - 1] === b[j - 1] ? 0 : 1));
-      diag = tmp;
-    }
-  }
-  return prev[b.length];
-}
-
-type VerbHit = { inf: string; es: string; tense: AnyTense; person: number };
-const indexCache = new WeakMap<VerbsDoc, Map<string, VerbHit[]>>();
-/** Cada forma conjugada de las tablas (una palabra; el passato cuenta por su auxiliar) → qué verbo, tiempo y persona es. */
-function verbIndex(doc: VerbsDoc): Map<string, VerbHit[]> {
-  const hit = indexCache.get(doc);
-  if (hit) return hit;
-  const m = new Map<string, VerbHit[]>();
-  for (const v of doc.verbs) for (const tense of ["presente", "imperfetto", "futuro", "condizionale"] as const) {
-    formsOf(v, tense, doc.verbs).forEach((f, person) => {
-      const k = key(f);
-      m.set(k, [...(m.get(k) ?? []), { inf: v.inf, es: v.es, tense, person }]);
-    });
-  }
-  indexCache.set(doc, m);
-  return m;
-}
+export const isDeterminer = (w: string) => ARTICLES.has(w) || PREPS.has(w);
 
 /** Parejas en las que solo cambia el trato. */
 const TU_FORM = new Set(["scusa", "scusami"]);
@@ -98,19 +69,21 @@ const ADVERB = new Set(["molto", "così", "più", "meno", "troppo", "sempre", "n
 /** Tras «essere», estas no cambian: no hay concordancia. */
 const INVARIABLE = new Set(["bene", "male", "tardi", "presto", "oggi", "ieri", "domani", "fuori", "sopra", "sotto", "dentro", "insieme", "sempre", "meglio", "peggio", "come", "dove", "vicino", "lontano"]);
 const POSSESSIVE = /^(mi[oae]|miei|tu[oae]|tuoi|su[oae]|suoi|nostr[oaie]|vostr[oaie]|loro)$/;
+/** Tras un nombre de persona o un intensificador, «molto» acompaña a un adjetivo. */
+const PERSON_WORD = /^(?:sembr|divent|rest|riman)/;
 const DEFINITE = new Set(["il", "lo", "la", "l'", "i", "gli", "le"]);
 const prepBase = (p: string): string =>
   /^(a|al|allo|alla|all'|ai|agli|alle)$/.test(p) ? "a" : /^(di|del|dello|della|dell'|dei|degli|delle)$/.test(p) ? "di" : /^(da|dal|dallo|dalla|dall'|dai|dagli|dalle)$/.test(p) ? "da"
     : /^(in|nel|nello|nella|nell'|nei|negli|nelle)$/.test(p) ? "in" : /^(su|sul|sullo|sulla|sull'|sui|sugli|sulle)$/.test(p) ? "su" : p;
 
-type Place = { prev?: string; prev2?: string; next?: string; /** La frase correcta es una pregunta. */ question: boolean; /** La frase correcta entera. */ sentence?: string };
+type Place = { prev?: string; prev2?: string; prev3?: string; next?: string; /** ¿Tu frase sigue con la misma palabra que la respuesta? */ sameNext?: boolean; /** ¿Y venía de la misma? */ samePrev?: boolean; /** Dos palabras antes, en tu frase. */ minePrev2?: string; /** ¿O con otra forma de la misma? */ kinNext?: boolean; /** La frase correcta es una pregunta. */ question: boolean; /** La frase correcta entera. */ sentence?: string };
 const persons = (hits: VerbHit[]): string => [...new Set(hits.map((h) => h.person))].map((p) => PERSON_ES[p]).join(", o ");
 /**
  * «Guarda» y «guardi» son presente (él / tú) y también imperativo (tú / usted), justo al revés: al comienzo de una frase que no pregunta no se
  * puede saber cuál es, y no se nombra la persona.
  */
 const maybeImperative = (h: VerbHit, at: Place): boolean =>
-  h.tense === "presente" && h.inf.endsWith("are") && (h.person === 1 || h.person === 2) && !at.question && (!at.prev || (/^(mi|ti|si|non|e)$/.test(at.prev) && !at.prev2));
+  h.tense === "presente" && h.inf.endsWith("are") && (h.person === 1 || h.person === 2) && !at.question && (!at.prev || at.prev === "e" || (/^(mi|ti|si|non)$/.test(at.prev) && !at.prev2));   // «apri la porta e lascia…»: tras «e» sigue la orden
 
 /** El participio de la tabla («andato») y sus cuatro terminaciones → el auxiliar de ese verbo. */
 const auxOf = (participle: string, doc: VerbsDoc): string | undefined => {
@@ -123,10 +96,11 @@ export function participleNote(w: string, r: string, verbs?: VerbsDoc): string |
   const m = r.match(/^(.+)(at|it|ut)([oaie])$/), d = m && w.match(/^(.+)(ad|id|ud)([oaie])$/);
   if (m && d && d[1] === m[1]) return `Participio: terminaste en «-${d[2]}${d[3]}», como en español. En italiano es «-${m[2]}${m[3]}», con «t».`;
   if (/at[oaie]$/.test(r) && /(?:it|ut)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3)) return "Participio: los verbos en «-are» lo forman con «-ato».";
-  if (/ut[oaie]$/.test(r) && /(?:id|it)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3)) return "Participio: los verbos en «-ere» no lo forman con «-ido» ni «-ito», sino con «-uto».";
-  if (/(?:at|it|ut|ad|id|ud)[oaie]$/.test(w) && !/(?:at|it|ut)[oaie]$/.test(r) && w[0] === r[0]) {
-    const v = verbs?.verbs.find((x) => x.participio && x.participio.slice(0, -1) === r.slice(0, -1) && /[oaie]$/.test(r) && x.participio.length === r.length);
-    if (v) return `Participio: «${v.inf}» no sigue la regla, tiene una forma propia que hay que aprender.`;
+  const v = /[oaie]$/.test(r) ? verbs?.verbs.find((x) => x.participio && x.participio.slice(0, -1) === r.slice(0, -1) && x.participio.length === r.length) : undefined;
+  if (/ut[oaie]$/.test(r) && /(?:id|it)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3).replace(/i$/, ""))
+    return v?.inf.endsWith("ire") || /venut/.test(r) ? `Participio: «${v?.inf ?? "venire"}» no sigue la regla de los verbos en «-ire», tiene una forma propia que hay que aprender.` : "Participio: muchos verbos en «-ere», como este, lo forman con «-uto», no con «-ido» ni «-ito».";
+  if (/(?:at|it|ut|ad|id|ud)[oaie]$/.test(w) && !/(?:at|it|ut)[oaie]$/.test(r) && w.slice(0, 3) === (v?.inf ?? r).slice(0, 3)) {
+    if (v || /(?:ert|[aeiou]s|ss|tt|[lr]t|[aeiou]nt|st)[oaie]$/.test(r) && !/(?:mento|[ae]nt[ei])$/.test(r)) return v ? `Participio: «${v.inf}» no sigue la regla, tiene una forma propia que hay que aprender.` : "Participio: este verbo no sigue la regla, tiene una forma propia que hay que aprender.";
   }
   return undefined;
 }
@@ -142,6 +116,9 @@ const fusedNote = (mine: string[], r: string): string | undefined => {
 
 /** Fórmulas traducidas palabra por palabra: [lo escrito, lo que lleva la respuesta, por qué]. Solo cuentan si la respuesta era justo esa fórmula. */
 const PHRASES: [RegExp, RegExp, string][] = [
+  [/ già non /, / non .* più /, "Orden y palabra: «ya no» se dice «non… più» (non vivo più), no «già non»."],
+  [/ (?:ho|hai|ha|abbiamo|avete|hanno|avevo|avevi|aveva|avevamo|avevate|avevano)(?: avuto)? che /, / (?:dov|bisogn)/, "«Tener que» se dice con «dovere»: «devo andare», «ho dovuto andare». «Avere che» no existe con ese sentido."],
+  [/ a punto di /, / (?:per|sul punto di) /, "«A punto de» se dice «stare per» + infinitivo: «sto per uscire»."],
   [/ buon[oi]? giorni /, / buongiorno /, "Saludo: del español sale «buenos días», pero en italiano va en singular y en una palabra: «buongiorno»."],
   [/ (?:buone (?:sere|tardi)|buon[ae] tard[ei]|buone pomeriggi[o]?) /, / buonasera /, "Saludo: en italiano va en singular y en una palabra: «buonasera»."],
   [/ buone (?:notti|notte) /, / buonanotte /, "Saludo: en italiano va en singular y en una palabra: «buonanotte»."],
@@ -153,52 +130,105 @@ const phraseNote = (a: readonly string[], b: readonly string[]): string | undefi
   return PHRASES.find(([bad, good]) => bad.test(said) && good.test(right) && !bad.test(right))?.[2];
 };
 /** Falsos amigos que se confunden al escribir: lo que sale del español → lo que va. Solo cuenta si la respuesta era justo la otra palabra. */
-const FALSE_PAIR: Record<string, string> = { largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera" };
+const FALSE_PAIR: Record<string, string> = { largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera", falda: "gonna", banco: "banca", banchi: "banche", sonno: "sogno", sonni: "sogni", stazione: "stagione", stazioni: "stagioni", copertura: "copertina" };
+/** Palabras cortas del español que se cuelan → lo que suelen ser. */
+const SPANISH_SHORT = new Set(["el", "él", "los", "las", "de", "y", "que", "nos", "os", "por", "une", "unos", "unas"]);
+/** Plurales irregulares y femeninos: «uovo» → «uova». */
+const ODD_PLURAL: Record<string, [string, string]> = { uovi: ["uovo", "uova"], bracci: ["braccio", "braccia"], diti: ["dito", "dita"], labbri: ["labbro", "labbra"], ginocchi: ["ginocchio", "ginocchia"], lenzuoli: ["lenzuolo", "lenzuola"], ossi: ["osso", "ossa"] };
+const UNOS = /^(?:une|unas|unos|uni)$/, UNOS_NOTE = "Palabra del español: «un» y «una» no tienen plural en italiano. Para «unos» o «unas» se dice «dei», «degli» o «delle», o no se pone nada.";
+const AVERE = /^(?:ho|hai|ha|abbiamo|avete|hanno|avevo|avevi|aveva|avevano)$/;
+const CLITIC = "mi|ti|si|ci|vi|lo|la|li|le|gli|ne";
 const GO = /^(?:vado|vai|va|andiamo|andate|vanno)$/;
 /** La causa de un par «escribiste X / va Y» de una palabra, o nada si no se puede saber. */
 function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | undefined {
-  const { next } = at;
+  const { next, prev } = at;
+  // «Cerco» por «sto cercando» es otra manera de decirlo: hay causas que solo se saben si lo de al lado coincide.
+  const after = at.samePrev !== false, local = after && at.sameNext !== false;
   if (noAccent(w) === noAccent(r)) {
     const rAcc = r !== noAccent(r), wAcc = w !== noAccent(w);
     return rAcc && !wAcc ? `Falta el acento: se escribe «${r}», no «${w}».${r === "è" ? " «È» es «es»; «e», sin acento, es «y»." : ""}`
       : !rAcc && wAcc ? `Sobra el acento: se escribe «${r}», sin tilde.${r === "e" ? " «E» es «y»; «è», con acento, es «es»." : ""}`
-      : `El acento va distinto: «${r}» (no «${w}»).`;
+      : `El acento va hacia el otro lado: «${r}», no «${w}».`;
   }
   const trato = registerNote(w, r, at.sentence);
   if (trato) return trato;
   const idx = ctx.verbs ? verbIndex(ctx.verbs) : undefined;
   const noun = (x: string) => ALSO_NOUN.has(x) || !!ctx.gloss?.(x);
   const isVerb = (x?: string) => !!x && !!idx?.has(x) && !noun(x);
+  const base = (x: string) => x.slice(0, -1);
+  // «Os vi», «el libro», «une foto»: palabras cortas del español.
+  if (UNOS.test(w)) return `${UNOS_NOTE} Aquí va «${r}».`;
+  if (/^(?:os|nos)$/.test(w) && PRONOUNS.has(r)) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
+  if (SPANISH_SHORT.has(w)) return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
+  // «Si vuoi» por «se vuoi»: el «si» de condición no es un pronombre.
+  if (r === "se" && PRONOUNS.has(w) && (at.sameNext !== false || at.kinNext) && !/^(?:ne|lo|la|li|le)$/.test(next ?? "") && !(prev && PREPS.has(prev))) return `Condición: el «si» del español («si quieres») en italiano es «se».${w === "si" ? " «Si» es otra cosa: el pronombre de «si lava» (se lava)." : ""}`;
+  if (w === "lo" && next === "che") return "Escribiste «lo che»: «lo que» se dice «quello che» o «ciò che».";
+  if (/^nessun(?:o|a|')?$/.test(w) && /^nessun(?:o|a|')?$/.test(r) && next) return `Concordancia: «nessuno» cambia como «uno»: delante de «${next}» va «${r}», no «${w}».`;
   // Artículo o pronombre: «la», «lo», «gli» y «le» son las dos cosas. Lo dice la palabra que sigue: ante un verbo, pronombre.
   const both = (x: string) => ARTICLES.has(x) && PRONOUNS.has(x);
-  // «Me lo scordi», «non la vedo»: tras un pronombre o «non» tampoco es artículo, aunque el verbo no esté en las tablas.
-  const afterPronoun = !!at.prev && /^(me|te|se|ce|ve|mi|ti|si|ci|vi|non|io|tu|lui|lei|noi|voi)$/.test(at.prev);
+  // «Me lo scordi», «non la vedo»: tras un pronombre o «non» tampoco es artículo, aunque el verbo no esté en las tablas. «Gli telefono»: «gli» es plural.
+  const pronounHere = (!!prev && /^(me|te|se|ce|ve|mi|ti|si|ci|vi|non|io|tu|lui|lei|noi|voi)$/.test(prev)) || (r === "gli" && /o$/.test(next ?? "") && !noun(next ?? "")) || isVerb(next);
   if (/^e-?mail$/.test(next ?? "") && ARTICLES.has(r) && ARTICLES.has(w)) return "Artículo: delante de «e-mail», que es femenino, va «una e-mail» o «un'e-mail».";
-  if (ARTICLES.has(r) && ARTICLES.has(w) && next && !(both(r) && (afterPronoun || isVerb(next))))
-    return DEFINITE.has(r) === DEFINITE.has(w)
-      ? `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra (lo/gli ante s + consonante, z, gn; l' ante vocal).`
-      : `Artículo: aquí va «${r}», no «${w}».`;
+  if (ARTICLES.has(r) && ARTICLES.has(w) && next && !(both(r) && pronounHere)) {
+    if (DEFINITE.has(r) !== DEFINITE.has(w)) return `Artículo: aquí va «${r}», no «${w}».`;
+    if (at.sameNext === false) return `Artículo: con «${next}» va «${r}», no «${w}».`;   // cambió también el sustantivo
+    if (r === "un'") return `Artículo: «${next}» es femenino y empieza por vocal: va «un'», con apóstrofo («un'${next}»)${w === "una" ? "" : "; «un» y «uno» son masculinos"}.`;
+    if (r === "l'" && /^(?:il|lo|la)$/.test(w)) return `Artículo: delante de vocal, «il», «lo» y «la» se vuelven «l'»: «l'${next}».`;
+    if (r === "gli") return `Artículo: en masculino plural, delante de ${/^[aeiouàèéìòù]/.test(next) ? "vocal" : "s + consonante, z, gn o ps"} va «gli»: «gli ${next}», no «${w}».`;
+    return `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra.`;
+  }
   // Tras «accanto», «di fronte», «davanti»… va siempre «a»: esto se sabe sin preguntar a la IA (docs/loop/ronda-04-profesor.md, G1).
-  if (PREPS.has(r) && PREPS.has(w) && prepBase(r) === "a" && prepBase(w) === "di" && /^(accanto|fronte|davanti|fianco|intorno|attorno|vicino)$/.test(at.prev ?? "") && !(at.prev === "fianco" && at.prev2 === "a"))
-    return `Lugar: tras «${at.prev2 === "di" ? "di " : ""}${at.prev}» va «a», no «di»: «${at.prev} ${r}».`;
+  if (after && PREPS.has(r) && PREPS.has(w) && prepBase(r) === "a" && prepBase(w) === "di" && /^(accanto|fronte|davanti|fianco|intorno|attorno|vicino)$/.test(prev ?? "") && !(prev === "fianco" && at.prev2 === "a"))
+    return `Lugar: tras «${at.prev2 === "di" ? "di " : ""}${prev}» va «a», no «di»: «${prev} ${r}».`;
   if (w === "in" && r === "di" && next === "fronte") return "Lugar: «enfrente de» se dice «di fronte a», no «in fronte».";
-  if (PREPS.has(r) && PREPS.has(w)) return prepBase(r) === prepBase(w)
+  if (r === "di" && /^(?:qualcosa|niente|nulla)$/.test(prev ?? "")) return `Preposición: tras «${prev}» va «di» delante del adjetivo: «${prev} di ${next ?? "…"}».`;
+  if (PREPS.has(r) && PREPS.has(w) && !(!prev && prepBase(r) === "da")) return prepBase(r) === prepBase(w)   // «Dagli» al comienzo es «dale»
     ? `La preposición («${prepBase(r)}») es la misma, pero aquí va ${r === prepBase(r) ? "sin artículo" : w === prepBase(w) ? "unida a su artículo" : "unida a otro artículo"}: «${r}», no «${w}».`
-    : `Preposición: aquí va «${r}», no «${w}». Las preposiciones no se traducen palabra por palabra desde el español.`;
-  // «Rispondere la» por «rispondere alla»: falta la preposición, no el artículo. («Il lunedì» y «al lunedì» valen las dos: con «al» no se afirma.)
-  if (DEFINITE.has(w) && w !== "il" && PREPS.has(r) && prepBase(r) !== r && FUSED[`${prepBase(r)} ${w}`] === r) return `Falta la preposición: «${r}» es «${prepBase(r)}» + «${w}».`;
+    : `Preposición: la respuesta de la app lleva «${r}», no «${w}». Las preposiciones no se traducen palabra por palabra desde el español.`;
+  // «Rispondere la» por «rispondere alla»: falta la preposición, no el artículo. («Il lunedì» y «al lunedì» valen las dos; «delle scarpe» puede ser «unos zapatos».)
+  if (after && DEFINITE.has(w) && w !== "il" && PREPS.has(r) && !/^(?:di|in)$/.test(prepBase(r)) && prepBase(r) !== r && FUSED[`${prepBase(r)} ${w}`] === r) return `Falta la preposición: «${r}» es «${prepBase(r)}» + «${w}».`;
+  if (POSSESSIVE.test(w) && POSSESSIVE.test(r) && w.slice(0, 2) === r.slice(0, 2) && next && at.sameNext !== false && !POSSESSIVE.test(next)) return `Concordancia: «${r}» concuerda con «${next}»: «${r} ${next}», no «${w}».`;
   if (/^tutt[oaie]$/.test(w) && /^tutt[oaie]$/.test(r) && next && DEFINITE.has(next)) return `Concordancia: «${r} ${next}…», no «${w}». «Tutto» cambia con la palabra a la que acompaña.`;
+  const MUCH = /^(?:molt|tropp|tant|poc|poch)[oaie]$/;
+  if (MUCH.test(w) && MUCH.test(r) && w.slice(0, 3) === r.slice(0, 3) && next && at.sameNext !== false) return r.endsWith("o") && ((prev && (ESSERE.has(prev) || ADVERB.has(prev) || PERSON_WORD.test(prev))) || ADVERB.has(next) || INVARIABLE.has(next))
+    ? `Concordancia: «${r}» no cambia delante de un adjetivo o de un adverbio («${r} ${next}»). Solo cambia delante de un sustantivo.` : `Concordancia: delante de un sustantivo «${r}» cambia con él: «${r} ${next}», no «${w}».`;
   if (w === "si" && r === "vi") return "Pronombre: «si» es de ellos (loro) o de usted; con «voi» va «vi».";
-  if (w === "no" && r === "non") return "Negación: delante del verbo va «non», no «no». «No» solo se usa suelto, para responder.";
+  if (w === "no" && r === "non") return isVerb(next) || idx?.has(next ?? "") || /^(?:mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/.test(next ?? "") || /[aei]re$/.test(next ?? "") ? "Negación: delante del verbo va «non», no «no». «No» solo se usa suelto, para responder." : "Negación: para negar algo dentro de la frase va «non». «No» solo se usa suelto, para responder.";
   if (FALSE_PAIR[w] === r) return `Falso amigo: «${w}» existe, pero no significa eso. Aquí va «${r}».`;
-  if (ctx.tongue?.(w) === "es") return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
+  if (ODD_PLURAL[w]?.[1] === r) return `Plural irregular: «${ODD_PLURAL[w][0]}» hace «${r}», que es femenino: «le ${r}».`;
+  if (r === "d'accordo" && w.includes("accord") && w !== "concordo") return "Concordancia: «d'accordo» es una expresión fija, no cambia nunca.";
+  if (/(?:dad|dade|tade|tad)$/.test(w) && r.endsWith("tà")) return `Palabra del español: los sustantivos en «-dad» terminan en «-tà»: «${r}», no «${w}».`;
   if (w === "como" && r === "come") return "Ortografía: «como» es español; en italiano es «come».";
-  if (/^[mts]e$/.test(w) && r === `${w[0]}i`) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
-  if (PRONOUNS.has(r) && PRONOUNS.has(w) && !(both(r) && !afterPronoun && !isVerb(next))) return `Pronombre: aquí va «${r}», no «${w}».`;
+  if (/^[mts]e$/.test(w) && r === `${w[0]}i` && after) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
+  if (after && prev && /^(?:per|con|di|a|da|su|tra|fra|secondo|in)$/.test(prev) && /^(?:me|te|lui|lei|noi|voi|loro)$/.test(r) && /^(?:io|tu|mi|ti|mio|mia|tuo|tua|si|ci|vi)$/.test(w)) return `Pronombre: detrás de «${prev}» va «${r}», no «${w}».`;
+  if (PRONOUNS.has(r) && PRONOUNS.has(w) && !(both(r) && !pronounHere)) return `Pronombre: aquí va «${r}», no «${w}».`;
+  // Pronombre pegado al infinitivo: «mostrarti» / «mostrarvi», «farela» / «farla».
+  const stuck = new RegExp(`^(\\p{L}*[aeiu]r)(e?)(${CLITIC})$`, "u"), cw = idx?.has(w) ? null : stuck.exec(w), cr = idx?.has(r) ? null : stuck.exec(r);   // «parla» no es «par» + «la»
+  if (cw && cr && cw[1] === cr[1] && (local || cw[3] === cr[3])) return cw[3] === cr[3] ? `Pronombre: el infinitivo pierde la «-e» cuando se le pega el pronombre: «${r}», no «${w}».` : `Pronombre: al final del verbo va «-${cr[3]}», no «-${cw[3]}»: «${r}».`;
+  if (cw && r === `${cw[1]}e`) return `La respuesta de la app no lleva «-${cw[3]}»: dice «${r}».`;
+  if (cr && w === `${cr[1]}e`) return `La respuesta de la app lleva «-${cr[3]}» al final del verbo: «${r}».`;
+  const spanishPast = (w.endsWith("o") || [at.prev, at.prev2].some((x) => !!x && (AVERE.test(x) || ESSERE.has(x))) || r.endsWith("ti")) && /[ts][oaie]$/.test(r) && /[aiu]t[oaie]$/.test(w) && ctx.tongue && !ctx.tongue(w) && ctx.tongue(spanishOf(w)) === "es" && likeness(w, r) < 0.7;
+  if (spanishPast) return `Palabra del español: «${w}» sale de «${spanishOf(w)}». Aquí va «${r}».`;
+  const participle = (prev && ARTICLES.has(prev)) || ctx.tongue?.(w) === "it" ? undefined : participleNote(w, r, ctx.verbs);
+  if (participle && (!participle.includes("este verbo no") || [at.prev, at.prev2].some((x) => !!x && (ESSERE.has(x) || (AVERE.test(x) && r.endsWith("o")))))) return `${participle} Se dice «${r}».`;
+  if (ctx.tongue?.(w) === "es") return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
+  // «Ho letti i libri»: con «avere» el participio no concuerda, salvo tras lo, la, li, le, ne.
+  const before = [at.prev, at.prev2, at.prev3].filter((x) => x && !ADVERB.has(x));
+  if (after && AVERE.test(before[0] ?? "") && r.endsWith("o") && /(?:[aiu]t|[aeiou]s|ss|tt|[lnr]t|st)o$/.test(r) && w !== r && base(w) === base(r) && !/^(?:lo|la|li|le|l'|ne|mi|ti|ci|vi)$/.test(before[1] ?? "") && !/^(?:lo|la|li|le|l'|ne)$/.test(at.minePrev2 ?? "")) return `Participio: con «avere» no cambia, aunque sean varios o sea femenino: «${before[0]} ${r}», no «${w}».`;
+  if (after && ESSERE.has(prev ?? "") && /[aiu]t[oaie]$/.test(r) && /[oaie]$/.test(w) && base(w) === base(r)) return `Terminación: «${r}», no «${w}». Concuerda en género y número con el sujeto de «essere».`;
   const hw = idx?.get(w), hr = idx?.get(r);
-  if (hr && !(noun(w) && noun(r))) {
+  const nounHere = noun(r) && !!prev && (isDeterminer(prev) || MUCH.test(prev) || POSSESSIVE.test(prev));
+  if (hr && !nounHere && !(noun(w) && noun(r))) {
     const pairs = (hw ?? []).flatMap((x) => hr.filter((y) => y.inf === x.inf).map((y) => ({ x, y })));
     const pair = pairs.find((p) => p.x.tense === p.y.tense) ?? pairs[0];
+    // «Quando sappia»: el subjuntivo del español. «Arrivi» también es presente (tú): tras «quando» lo más probable es el calco.
+    const subj = ctx.verbs && congiuntivo(ctx.verbs).get(w)?.filter((c) => hr.some((y) => y.inf === c.inf && (y.person === c.person || !pair)));
+    if (subj?.length) {
+      const voi = hr.some((y) => y.person === 4 && y.tense === "presente");
+      if ([at.prev, at.prev2, at.prev3].includes("quando") && (!hw || pair)) return `Modo verbal: «${w}» es como «${hr[0].inf === "essere" ? "sea" : "venga"}» en «cuando ${hr[0].inf === "essere" ? "sea" : "venga"}»: detrás de «quando» el italiano no usa esa forma, sino el presente o el futuro: «${r}».`;
+      if (!hw && voi && subj.some((c) => c.person === 5)) return `Modo verbal: «${w}» existe, pero es para «ustedes» muy formal (Loro) y hoy es raro. A varias personas se les habla de «voi»: «${r}».`;
+      if (!hw) return `Modo verbal: «${w}» existe, pero es otra forma (congiuntivo) de «${hr[0].inf}». Aquí va «${r}».`;
+    }
     if (pair) {
       const { x, y } = pair;
       if (x.tense !== y.tense) return `Tiempo verbal: «${w}» es ${TENSE_ES[x.tense]} de «${y.inf}»; aquí va ${TENSE_ES[y.tense]}: «${r}».`;
@@ -206,52 +236,57 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       const of = (hits: VerbHit[]) => persons(hits.filter((h) => h.inf === y.inf && h.tense === y.tense));
       return `Conjugación de «${y.inf}» (${y.es}): «${w}» es la forma de ${of(hw!)}; aquí va la de ${of(hr)}: «${r}».`;
     }
-    // «Stano» por «state»: ni es una forma de ese verbo en las tablas ni sale en ningún texto de la app.
-    if (!hw && /^\p{L}{4,}$/u.test(w) && w.slice(0, 3) === r.slice(0, 3) && /[oaie]$|no$/.test(w) && ctx.tongue && !ctx.tongue(w) && single(w) !== single(r)) return `Forma que no existe en las tablas de «${hr[0].inf}» (${hr[0].es}): «${w}». Aquí va «${r}».`;
     const aux = (h?: VerbHit[]) => h?.find((x) => x.inf === "essere" || x.inf === "avere")?.inf;
-    if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr)) return `Auxiliar: este verbo forma el pasado con «${aux(hr)}», no con «${aux(hw)}». Va «${r} ${next}».`;
-    if (aux(hw) === "avere" && at.prev && next && REFLEXIVE_ESSERE[at.prev]?.test(r) && /[aiu]t[oaie]$|(?:s|rt|tt)[oaie]$/.test(next)) return `Auxiliar: con «${at.prev}» (verbo reflexivo) el pasado se forma con «essere», no con «avere». Va «${at.prev} ${r} ${next}».`;
-    if (hw && !noun(w) && !noun(r)) return `Verbo: «${w}» es de «${hw[0].inf}» (${hw[0].es}); aquí va «${hr[0].inf}» (${hr[0].es}): «${r}».`;
+    if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext) return `Auxiliar: este verbo forma el pasado con «${aux(hr)}», no con «${aux(hw)}». Va «${r} ${next}».`;
+    if (aux(hw) === "avere" && after && at.kinNext && prev && next && REFLEXIVE_ESSERE[prev]?.test(r) && /[aiu]t[oaie]$|(?:s|rt|tt)[oaie]$/.test(next)) return `Auxiliar: con «${prev}» (verbo reflexivo) el pasado se forma con «essere», no con «avere». Va «${prev} ${r} ${next}».`;
+    const ending = futureNote(w, r, ctx.verbs) ?? (hw || !local ? undefined : endingNote(w, r, at, true));
+    if (ending) return ending;
+    if (hw && !noun(w) && !noun(r)) return `Verbo: la respuesta de la app usa «${hr[0].inf}» (${hr[0].es}): «${r}». «${cap(w)}» es de «${hw[0].inf}» (${hw[0].es}).`;
+    // «Volono», «berete», «podiamo»: no es ninguna forma conocida de ese verbo.
+    if (!hw && (ctx.tongue?.(w) !== "it" || (/^(?:io|tu|lui|lei|noi|voi|loro)$/.test(prev ?? "") && distance(w, r) === 1 && !/re$/.test(w))) && w[0] === r[0] && (local || w.slice(-1) === r.slice(-1)) && !/(?:re|ndo)$/.test(w) && single(w) !== single(r) && !ALSO_NOUN.has(r) && likeness(w, r) >= 0.5)
+      return `Forma del verbo: la de ${persons(hr.filter((h) => h.tense === hr[0].tense))} de «${hr[0].inf}» (${hr[0].es}) es «${r}», no «${w}».`;
   }
+  const ending = hr || nounHere || ((noun(w) || noun(r)) && !(/(?:[ao]no|iamo)$/.test(r) && !ALSO_NOUN.has(r))) ? undefined : futureNote(w, r, ctx.verbs) ?? (local ? endingNote(w, r, at) : undefined);
+  if (ending) return ending;
   if (single(w) === single(r)) return r.length > w.length ? `Consonante doble: se escribe «${r}». En italiano la doble se pronuncia más larga y puede cambiar el significado.`
     : r.length < w.length ? `Aquí la consonante es simple: «${r}», no «${w}».` : `Las consonantes dobles van en otro lugar: «${r}», no «${w}».`;
   const stem = r.length - 1;
-  if (stem >= 3 && w.length === r.length && w.slice(0, stem) === r.slice(0, stem) && /[aeio]$/.test(r) && /[aeio]$/.test(w)) {
+  if (stem >= 3 && w.length === r.length && base(w) === base(r) && /[aeioàò]$/.test(r) && /[aeioàò]$/.test(w)) {
     // Solo tras «essere» se sabe que lo que cambia es la concordancia con el sujeto («la casa è bella»). Fuera de ahí puede ser el trato, la persona…
-    const agrees = !hr && !INVARIABLE.has(r) && !(r.endsWith("e") && ctx.gloss?.(r)) && !!at.prev && (ESSERE.has(at.prev) || (ADVERB.has(at.prev) && !!at.prev2 && ESSERE.has(at.prev2)));
+    const agrees = !hr && !INVARIABLE.has(r) && !(r.endsWith("e") && ctx.gloss?.(r)) && !!prev && (ESSERE.has(prev) || (ADVERB.has(prev) && !!at.prev2 && ESSERE.has(at.prev2)));
     return `Terminación: «${r}», no «${w}».${agrees ? " Concuerda en género y número con el sujeto de «essere»." : ""}`;
   }
-  if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: en italiano no se pone «e» antes de «s» + consonante: «${r}», no «${w}».`;
-  const participle = participleNote(w, r, ctx.verbs);
-  if (participle) return `${participle} Se dice «${r}».`;
-  if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && distance(w, r) <= (r.length >= 8 ? 2 : 1)) return `Ortografía: se escribe «${r}» (escribiste «${w}»).`;
+  if (stem >= 4 && w.replace(/h?[aeio]$/, "") === r.replace(/h?[aeio]$/, "")) return `Terminación: «${r}», no «${w}».`;   // matematiche / matematica, amichi / amici
+  if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: aquí no se pone «e» antes de «s» + consonante, como en español: «${r}», no «${w}».`;
+  if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) return `Ortografía: se escribe «${r}» (escribiste «${w}»).`;
   return undefined;
 }
+/** «cerrato» → «cerrado», «sentati» → «sentados». */
+const spanishOf = (w: string): string => w.replace(/t([oaie])$/, (_m, v: string) => `d${({ i: "os", e: "as" } as Record<string, string>)[v] ?? v}`);
+const cap = (w: string) => w[0].toUpperCase() + w.slice(1);
 
-/** Un par de palabras: su causa o, si no se sabe, qué va y qué significa. */
-function explainPair(w: string, r: string, at: Place, ctx: DiagnoseCtx): string {
-  const cause = causeOf(w, r, at, ctx);
-  if (cause) return cause;
-  const g = ctx.gloss?.(r);
-  return `La respuesta de la app dice «${r}»${g ? ` (${g})` : ""}, no «${w}».`;   // sin causa segura no se afirma que tu palabra esté mal: puede ser un sinónimo
-}
+/** La glosa de una palabra, sin sus aclaraciones entre paréntesis. «Quello che» es «lo que», no «aquel que». */
+const glossOf = (r: string, next: string | undefined, ctx: DiagnoseCtx): string => {
+  const g = r === "quello" && next === "che" ? "lo que, con «che»" : ctx.gloss?.(r)?.replace(/\s*\([^()]*\)/g, "").trim();
+  return g ? ` (${g})` : "";
+};
 
 /** Sujeto o artículo ante un idioma: ponerlos o no, las dos formas son italiano correcto. No se dice que falten ni que sobren. */
 const OPTIONAL_SUBJECT = new Set(["io", "tu", "noi", "voi", "lui", "lei", "loro"]);
 const LANGUAGE = /^(italiano|inglese|spagnolo|francese|tedesco|portoghese|russo|cinese|giapponese|arabo|esperanto|latino|greco|coreano)$/;
 const optional = (one: string, prev?: string, next?: string): boolean =>
-  (OPTIONAL_SUBJECT.has(one) && !/^(con|per|di|da|a|su|tra|fra|come)$/.test(prev ?? "")) || (ARTICLES.has(one) && !!next && LANGUAGE.test(next) && /^(parl|studi|impar)/.test(prev ?? ""));
+  (OPTIONAL_SUBJECT.has(one) && !/^(con|per|di|da|a|su|tra|fra|come)$/.test(prev ?? "")) || (ARTICLES.has(one) && !!next && LANGUAGE.test(next) && /^(parl|studi|impar)/.test(prev ?? "")) || (one === "in" && !!next && LANGUAGE.test(next));
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo|Saludo|Despedida)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: tras|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»)/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -276,87 +311,195 @@ export function lessonError(said: string, { target, codes, trap, verbs }: Slip):
   return hit && `Es justo lo de esta lección: del español sale «${hit[0]}», pero en italiano es «${hit[1]}».`;
 }
 
+/** Con el pronombre delante o pegado al infinitivo es la misma frase: «ti stavo per scrivere» = «stavo per scriverti». */
+const attached = (s: string): string => s.replace(new RegExp(`(?<!\\p{L})(${CLITIC})\\s+((?:\\p{L}+\\s+){1,3}?\\p{L}*[aeiu]r)e(?!\\p{L})`, "iu"), (_m, c: string, rest: string) => rest + c.toLowerCase());
+
+/** Una causa segura, un hecho (falta, sobra) o una diferencia que puede ser válida. De esta última se guardan las palabras, por si hay que resumirla. */
+type Note = { text: string; maybe?: string; /** Las palabras tuyas de las que habla. */ of?: string[] };
+
+const UNSURE = " La app no sabe si lo tuyo también vale.";
 /**
- * Las causas del error, de una a tres frases. Vacío si las respuestas son iguales. Para una respuesta muy distinta (menos de un tercio
- * de las palabras en común) no se inventa una causa: se dice que no se parece.
+ * Las causas del error, de una a tres frases. Vacío si las respuestas son iguales. Para una respuesta muy distinta no se inventa una causa: se
+ * dice que no se parece. Se compara con la respuesta aceptada más parecida (`ctx.accepted`), y `right` gana los empates.
  */
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
-  const causes = compare(said, right, ctx);
-  if (!causes.length || causes.some(isCertain)) return causes;
-  // La comparación no da con una causa segura. Antes de culpar a un sinónimo («bus» por «autobus»), se miran los errores que se ven en la frase
-  // sola, sin saber la respuesta: «davanti di casa», «ho inviado» (docs/loop/ronda-07-profesor.md, I1 e I2).
-  return [...slipNotes(said, right, ctx.verbs), ...causes].slice(0, 3);
+  const all = [right, ...(ctx.accepted ?? [])], stuck = new RegExp(`[aeiu]r(?:${CLITIC})(?!\\p{L})`, "iu").test(said);
+  const near = (t: string) => closest(t, stuck ? [...all, ...all.map(attached)] : all), ref = near(said);
+  // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
+  // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
+  const slips = compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs) : [];
+  const fix = (list: typeof slips): Note[] => {
+    let text = said, end = Infinity;
+    const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });
+    return [...used.reverse().map((s) => ({ text: s.note })), ...compare(text, near(text), ctx)];
+  };
+  const first = slips.filter((s) => s.first), seen = fix(first).filter((n) => isCertain(n.text)).flatMap((n) => n.of ?? []);
+  const notes = fix(slips.filter((s) => s.first || !s.bad.some((w) => seen.includes(w))));
+  // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
+  const rank = (n: Note) => (!isCertain(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
+  const firm = notes.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = notes.filter((n) => n.maybe);
+  const doubts = [...new Set(maybe.filter((n) => words(n.maybe!).every((w) => mine.includes(w))).map((n) => `«${n.maybe}»`))];
+  // Si solo se sabe el artículo, porque cambió la palabra, primero va la palabra.
+  if (maybe.length && firm.length && firm.every((n) => rank(n) === 1)) return [...maybe, ...firm].slice(0, 3).map((n) => n.text);
+  // Con el error ya nombrado, lo demás se resume: puede ser otra forma de decirlo y no se culpa a cada palabra.
+  const texts = firm.length && maybe.length ? [...firm.map((n) => n.text).slice(0, doubts.length ? 2 : 3), ...(doubts.length ? [`También cambia ${doubts.join(", ")}: la app no sabe si eso vale.`] : [])] : [...firm, ...maybe].map((n) => n.text);
+  const names = properNames(ref);
+  return [...new Set(texts)].slice(0, 3).map((t) => (names.size ? t.replace(/«([^»]*)»/g, (_m, q: string) => `«${q.replace(/\p{L}+/gu, (w) => names.get(w) ?? w)}»`) : t));
 }
-function compare(said: string, right: string, ctx: DiagnoseCtx): string[] {
-  const a = words(said), b = words(right);
-  if (!a.length || a.join(" ") === b.join(" ")) return [];
-  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return ["Son las mismas palabras en otro orden: lo marcado va en otro lugar."];
+/** «terra» → «Terra»: los nombres propios de la respuesta se nombran con su mayúscula. */
+function properNames(right: string): Map<string, string> {
+  const ws = right.match(/\p{L}+|[.!?:«"]/gu) ?? [], plain = new Set(ws.filter((w) => /^\p{Ll}/u.test(w)));
+  return new Map(ws.flatMap((w, i) => (i > 0 && /^\p{Lu}/u.test(w) && !/^[.!?:«"]$/.test(ws[i - 1]) && !plain.has(w.toLowerCase()) ? [[w.toLowerCase(), w] as [string, string]] : [])));
+}
+
+const CONTENT = (w: string): boolean => !isDeterminer(w) && !PRONOUNS.has(w) && !ESSERE.has(w) && !AVERE.test(w) && !/^(?:e|o|ma|che|se|non|no|è)$/.test(w);
+/** Cuánto se corresponden dos palabras de un mismo tramo: por su clase, por su verbo o por sus letras. 0 = no se emparejan. */
+function affinity(w: string, r: string, ctx: DiagnoseCtx): number {
+  if (FALSE_PAIR[w] === r || (/^(?:el|los|las|une|unos|unas)$/.test(w) && isDeterminer(r)) || (/^(?:nos|os|me|te)$/.test(w) && PRONOUNS.has(r)) || (w === "de" && prepBase(r) === "di") || (w === "él" && r === "lui")) return 0.9;
+  if (ARTICLES.has(w) && ARTICLES.has(r)) return 0.9;
+  if (PREPS.has(w) && PREPS.has(r)) return prepBase(w) === prepBase(r) ? 0.9 : 0.7;
+  if (PRONOUNS.has(w) && PRONOUNS.has(r)) return 0.7;
+  if (DEFINITE.has(w) && PREPS.has(r) && r.length > 2) return 0.4;
+  const idx = ctx.verbs && verbIndex(ctx.verbs), hw = idx?.get(w), hr = idx?.get(r);
+  if (hw && hr && hw.some((x) => hr.some((y) => x.inf === y.inf))) return 0.9;
+  if (CONTENT(w) !== CONTENT(r) && !(hw && hr)) return w[0] === r[0] && likeness(w, r) >= 0.6 ? 0.6 : 0;
+  const s = likeness(w, r);
+  return s >= (ctx.tongue?.(w) === "es" ? 0.6 : 0.5) ? s : hw && hr ? 0.4 : 0;
+}
+type Gap = { del: string[]; ins: string[]; i: number; j: number };
+/** Parte un tramo en parejas y en lo que queda suelto entre ellas. */
+function pairUp({ del, ins, i: i0, j: j0 }: Gap, ctx: DiagnoseCtx): (Gap & { pair?: true })[] {
+  const n = del.length, m = ins.length, dp: number[][] = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
+  const s = del.map((w) => ins.map((r) => affinity(w, r, ctx)));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1], s[i][j] ? dp[i + 1][j + 1] + s[i][j] : 0);
+  const out: (Gap & { pair?: true })[] = [];
+  let i = 0, j = 0, a = 0, b = 0;
+  const loose = () => { if (i > a || j > b) out.push({ del: del.slice(a, i), ins: ins.slice(b, j), i: i0 + a, j: j0 + b }); };
+  while (i < n && j < m) {
+    if (s[i][j] && Math.abs(dp[i][j] - dp[i + 1][j + 1] - s[i][j]) < 1e-9) { loose(); out.push({ del: [del[i]], ins: [ins[j]], i: i0 + i, j: j0 + j, pair: true }); a = ++i; b = ++j; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++;
+  }
+  i = n; j = m; loose();
+  return out;
+}
+
+function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
+  const out: Note[] = [], a = words(said), b = words(right);
+  const twice = a.findIndex((w, i) => i > 0 && w === a[i - 1] && !b.some((x, j) => j > 0 && x === w && b[j - 1] === w));
+  if (twice > 0) { out.push({ text: `Repetida: escribiste «${a[twice]}» dos veces seguidas; en la frase ya estaba.` }); a.splice(twice, 1); }
+  if (!a.length || a.join(" ") === b.join(" ")) return out;
+  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return [...out, { text: "Son las mismas palabras en otro orden: lo marcado va en otro lugar." }];
+  // «Por che» y «di accordo»: dos palabras que en italiano son una.
+  const por = a.findIndex((w, i) => w === "por" && /^(?:que|qué|che)$/.test(a[i + 1] ?? "")), di = a.findIndex((w, i) => w === "di" && a[i + 1] === "accordo");
+  if (por >= 0) { out.push({ text: "Palabra del español: «por» no es italiano. «Por qué» se dice «perché», en una sola palabra." }); a.splice(por, 2, b.includes("perché") ? "perché" : b[por] ?? "perché"); }
+  if (di >= 0 && b.includes("d'accordo")) { out.push({ text: "Ortografía: se escribe «d'accordo», con apóstrofo, no «di accordo»." }); a.splice(di, 2, "d'accordo"); }
+  if (a.join(" ") === b.join(" ")) return out;
   const phrase = phraseNote(a, b);
+  if (phrase) out.push({ text: phrase });
   // alineación en orden (subsecuencia común más larga) → tramos de diferencia
   const dp: number[][] = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
-  if (dp[0][0] < Math.max(1, b.length) / 3 && b.length > 2) {
+  if (b.length > 2 && dp[0][0] < b.length / 3 && closeness(said, right) < 0.5) {
     // Muy distinta: solo se dice lo que se sabe seguro (el trato del comienzo o una palabra española).
-    const sure = [phrase, registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
-    return sure.length ? sure : ["Tu respuesta no se parece a la frase esperada: compárala palabra por palabra con la correcta y vuelve a oírla."];
+    const sure = [registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
+    out.push(...sure.map((text) => ({ text })));
+    return out.length ? out : [{ text: "Tu respuesta no se parece a la frase guardada: compárala palabra por palabra con la correcta." }];
   }
-  const question = /\?/.test(right);
-  const names = new Set(right.split(/\s+/).slice(1).filter((w) => /^\p{Lu}/u.test(w)).map(key));   // Maria, Roma…: con mayúscula y no al comienzo
-  const hunks: { del: string[]; ins: string[]; at: number }[] = [];
-  let cur: { del: string[]; ins: string[] } | null = null;
-  let i = 0, j = 0;
-  const close = () => { if (cur) { hunks.push({ ...cur, at: j - cur.ins.length }); cur = null; } };
-  while (i < a.length || j < b.length) {
-    if (i < a.length && j < b.length && a[i] === b[j]) { close(); i++; j++; continue; }
-    cur ??= { del: [], ins: [] };
-    if (j < b.length && (i >= a.length || dp[i][j + 1] >= dp[i + 1][j])) { cur.ins.push(b[j]); j++; }
-    else { cur.del.push(a[i]); i++; }
+  const question = /\?/.test(right), idx = ctx.verbs && verbIndex(ctx.verbs);
+  const names = properNames(right);
+  const verbish = (w?: string) => !!w && (!!idx?.has(w) || ESSERE.has(w) || AVERE.test(w) || /[aei]re$/.test(w) || w === "c'è" || w === "c'era");
+  let hunks: Gap[] = [], cur: Gap | null = null;
+  for (let i = 0, j = 0; i < a.length || j < b.length;) {
+    if (i < a.length && j < b.length && a[i] === b[j]) { cur = null; i++; j++; continue; }
+    if (!cur) hunks.push((cur = { del: [], ins: [], i, j }));
+    if (j < b.length && (i >= a.length || dp[i][j + 1] >= dp[i + 1][j])) cur.ins.push(b[j++]); else cur.del.push(a[i++]);
   }
-  close();
-  const out: string[] = phrase ? [phrase] : [];
-  // Una palabra que está en tu frase, pero en otro sitio, no «falta» ni «sobra»: se movió.
-  const moved = hunks.flatMap((h) => h.del).filter((w) => hunks.some((h) => h.ins.includes(w)));
-  if (moved.length) {
-    for (const h of hunks) {
-      h.del = h.del.filter((w) => !moved.includes(w));
-      while (h.ins.length && moved.includes(h.ins[0])) { h.ins.shift(); h.at++; }
-      h.ins = h.ins.filter((w) => !moved.includes(w));
-    }
-    hunks.splice(0, hunks.length, ...hunks.filter((h) => h.del.length + h.ins.length > 0));
-  }
+  // Una palabra que está en tu frase, pero en otro sitio, no «falta» ni «sobra»: se movió. De las palabras cortas no se dice nada.
+  const moved = new Set(hunks.flatMap((h) => h.del).filter((w) => hunks.some((h) => h.ins.includes(w))));
+  const order = [...moved].filter(CONTENT);
+  hunks = hunks.flatMap((h) => {   // las palabras movidas parten el tramo, sin perder la posición de las demás
+    const di = h.del.findIndex((w) => order.includes(w)), ij = h.ins.findIndex((w) => order.includes(w));
+    const cut = (xs: string[], at: number, k: number): [string[], number][] => (at < 0 ? [[xs, k]] : [[xs.slice(0, at), k], [xs.slice(at + 1), k + at + 1]]);
+    const ds = cut(h.del, di, h.i), is = cut(h.ins, ij, h.j);
+    return ds.length === is.length ? ds.map(([del, i], k) => ({ del, i, ins: is[k][0], j: is[k][1] })) : [{ del: ds.flatMap((d) => d[0]), i: h.i + (di === 0 ? 1 : 0), ins: is.flatMap((d) => d[0]), j: h.j + (ij === 0 ? 1 : 0) }];
+  }).filter((h) => h.del.length + h.ins.length > 0);
+
+  const place = (g: Gap): Place => ({ prev: b[g.j - 1], prev2: b[g.j - 2], prev3: b[g.j - 3], next: b[g.j + 1], sameNext: a[g.i + 1] === b[g.j + 1], minePrev2: a[g.i - 2], samePrev: a[g.i - 1] === b[g.j - 1], kinNext: a[g.i + 1]?.slice(0, 3) === b[g.j + 1]?.slice(0, 3), question, sentence: right });
+  const differs = (g: Gap): Note => {
+    const w = show(g.del), r = show(g.ins), one = g.ins.length === 1 ? glossOf(g.ins[0], b[g.j + 1], ctx) : "";
+    const known = !ctx.tongue || g.del.every((x) => ctx.tongue!(x) === "it" || isDeterminer(x) || PRONOUNS.has(x));
+    return { text: `La respuesta de la app dice «${r}»${one}, no «${w}».${!ctx.tongue ? "" : known ? UNSURE : ` La app no conoce «${show(g.del.filter((x) => ctx.tongue!(x) !== "it" && CONTENT(x))) || w}».`}`, maybe: w };
+  };
+  const explain = (g: Gap): Note => { const text = causeOf(g.del[0], g.ins[0], place(g), ctx); return !text ? differs(g) : /^(?:Verbo:|Preposición: la respuesta|La respuesta)/.test(text) ? { text, maybe: g.del[0], of: g.del } : { text, of: g.del }; };
+
   for (const h of hunks) {
-    if (out.length >= 3) break;
-    const place = (k: number): Place => ({ prev: b[h.at + k - 1], prev2: b[h.at + k - 2], next: b[h.at + k + 1], question, sentence: right });
-    const next = b[h.at + h.ins.length], one = h.del.length + h.ins.length === 1;
-    const isArticle = (x: string) => one && ARTICLES.has(x) && !!next && !(PRONOUNS.has(x) && ctx.verbs && verbIndex(ctx.verbs).has(next) && !ctx.gloss?.(next));
     const trato = registerNote(h.del.join(" "), h.ins.join(" "), right);
-    if (trato) { out.push(trato); continue; }
-    if (h.del.length === 1 && h.ins.length === 1) { out.push(explainPair(h.del[0], h.ins[0], place(0), ctx)); continue; }
-    if (h.del.length === h.ins.length && h.del.length <= 3) {
-      // Varias palabras seguidas: se explican una por una solo si se sabe la causa de todas; si no, emparejarlas sería adivinar.
-      const causes = h.del.map((w, k) => causeOf(w, h.ins[k], place(k), ctx));
-      if (causes.every(Boolean)) { for (const c of causes) if (out.length < 3) out.push(c!); continue; }
+    if (trato) { out.push({ text: trato }); continue; }
+    // «In la scuola», «a las tre»: la preposición y su artículo se miran juntos contra la preposición de la respuesta.
+    const p = h.del.findIndex((w, k) => /^(?:a|da|di|de|in|su)$/.test(w) && /^(?:il|lo|la|l'|i|gli|le|el|los|las)$/.test(h.del[k + 1] ?? "")), q = h.ins.findIndex((r) => PREPS.has(r) && !/^(?:con|per|tra|fra)$/.test(r));
+    if (p >= 0 && q >= 0) {
+      const [x, art] = h.del.slice(p, p + 2), r = h.ins[q], after = b[h.j + q + 1] ?? "", full = show([r, after]);
+      out.push({ of: [x, art], text: /^(?:el|los|las)$/.test(art) ? `Palabra del español: «${art}» no es italiano. En lugar de «${x} ${art}» va «${r}».`
+        : prepBase(r) === r ? `Preposición y artículo: aquí va «${r}», sin artículo: «${full}», no «${show([x, art])}».`
+        : prepBase(r) === prepBase(x) ? `Preposición y artículo: «${x}» y el artículo se juntan en una sola palabra: «${full}».`
+        : `Preposición y artículo: aquí va «${r}» («${prepBase(r)}» y el artículo, juntos): «${full}», no «${show([x, art])}».` });
+      h.del.splice(p, 2, r);   // resuelto: el resto del tramo se empareja alrededor
     }
-    // «Capido» por «capito il»: primero la causa del error y luego lo que falta.
-    if (h.del.length === 1 && h.ins.length === 2) {
-      const k = h.ins.findIndex((r, n) => { const c = causeOf(h.del[0], r, place(n), ctx); return !!c && isCertain(c); });
-      if (k >= 0) { out.push(causeOf(h.del[0], h.ins[k], place(k), ctx)!, `Falta «${h.ins[1 - k]}».`); continue; }
+    for (const g of pairUp(h, ctx)) {
+      if (g.pair) {
+        if (g.del[0] === g.ins[0]) continue;
+        const mate = a[g.i + 1], next = b[g.j + 1];
+        if (g.del[0].endsWith("'") && g.del[0].slice(0, -1) === g.ins[0].slice(0, -1) && !ARTICLES.has(g.ins[0])) continue;   // «quest'orologio» = «questo orologio»
+        // Con otra palabra detrás («la stanza» por «una camera») el artículo no es el error, salvo que esa palabra tampoco sea italiana o sea la misma con
+        // otra terminación («un buon idea»).
+        if (isDeterminer(g.del[0]) && isDeterminer(g.ins[0]) && next && mate && next !== mate && ctx.tongue?.(mate) === "it" && FALSE_PAIR[mate] !== next && !(likeness(mate, next) >= 0.5 && a[g.i + 2] === b[g.j + 2] && CONTENT(b[g.j + 2] ?? "e"))) continue;
+        out.push(explain(g));
+      } else loose(g);
     }
-    if (one && optional(h.del[0] ?? h.ins[0], h.del.length ? a[a.indexOf(h.del[0]) - 1] : b[h.at - 1], next)) continue;   // las dos formas valen
-    // «Ho deciso continuare»: estos verbos piden «di» antes de otro verbo.
-    if (one && h.ins[0] === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(b[h.at - 1] ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push(`Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).`); continue; }
-    // «Me vado a dormire»: el pronombre del español que en italiano no va. «Me lo dai» y «per me» son otra cosa.
-    if (one && /^(?:me|te)$/.test(h.del[0] ?? "") && next && ctx.verbs && verbIndex(ctx.verbs).has(next)) { out.push(`Pronombre: del español sale «${h.del[0]}», pero en italiano aquí no va: «${next}».`); continue; }
-    if (one && /^(?:mi|ti|si|ci|vi)$/.test(h.del[0] ?? "") && GO.test(next ?? "")) { out.push(`Pronombre: del español sale «${h.del[0]} ${next}», pero «andare» no lleva pronombre: «${next}».`); continue; }
-    // «A la» por «alla», aunque alrededor falle algo más.
-    const joined = h.ins.map((r) => fusedNote(h.del, r)).find(Boolean);
-    if (joined) { out.push(joined); continue; }
-    const spanish = h.del.find((w) => ctx.tongue?.(w) === "es");
-    if (spanish) { out.push(`Palabra del español: «${spanish}» no es italiano.${h.ins.length ? ` Aquí va «${h.ins.join(" ")}».` : ""}`); continue; }
-    if (!h.del.length) out.push(isArticle(h.ins[0]) ? `Falta el artículo: «${h.ins[0]}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` : `Falta «${h.ins.join(" ")}».`);
-    else if (!h.ins.length) out.push(one && h.del[0] === "a" ? (next && names.has(next) ? "Sobra la «a»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»)." : "Sobra la «a».") : isArticle(h.del[0]) ? `Sobra el artículo «${h.del[0]}».` : `Sobra «${h.del.join(" ")}».`);
-    else out.push(`Escribiste «${h.del.join(" ")}»; la respuesta de la app dice «${h.ins.join(" ")}».`);
   }
-  if (moved.length && out.length < 3) out.push(`Orden: «${[...new Set(moved)].join("» y «")}» va en otro lugar de la frase.`);
-  return out.sort((x, y) => Number(isCertain(y)) - Number(isCertain(x)));   // primero lo que se sabe seguro: es lo único que se ve sin desplegar
+  if (order.length) out.push({ text: `Orden: la respuesta de la app pone «${order.join("» y «")}» en otro lugar.` });
+  return out;
+
+  /** Lo que quedó sin pareja: falta, sobra o es otra manera de decirlo. */
+  function loose({ del, ins, i, j }: Gap): void {
+    while (ins.length && optional(ins[0], b[j - 1], b[j + 1])) { ins = ins.slice(1); j++; }   // el sujeto se omite: nunca falta
+    if (del.length && optional(del[0], a[i - 1], a[i + 1])) { del = del.slice(1); i++; }
+    const next = b[j + ins.length], one = del.length + ins.length === 1;
+    if (!del.length && !ins.length) return;
+    if (del.length && ins.length) {
+      const bare = ins.filter((r) => !isDeterminer(r));   // «jugo» = «succo», aunque la respuesta diga «del succo»
+      if (del.length === 1 && bare.length === 1 && ins.at(-1) === bare[0]) { out.push(explain({ del, ins: bare, i, j: j + ins.length - 1 })); return; }
+      if (del.length === ins.length && del.every((w, k) => CONTENT(w) === CONTENT(ins[k]))) { del.forEach((w, k) => out.push(explain({ del: [w], ins: [ins[k]], i: i + k, j: j + k }))); return; }
+      const spanish = del.find((w) => ctx.tongue?.(w) === "es" || SPANISH_SHORT.has(w));
+      if (spanish && UNOS.test(spanish)) { out.push({ of: del, text: UNOS_NOTE }); return; }
+      if (spanish) { out.push({ of: del, text: `Palabra del español: «${spanish}» no es italiano.${del.length + ins.length > 4 ? "" : del.length === 1 ? ` Aquí va «${show(ins)}».` : ` En lugar de «${show(del)}» va «${show(ins)}».`}` }); return; }
+      out.push(differs({ del, ins, i, j })); return;
+    }
+    if (!del.length) {
+      const [r] = ins, prev = b[j - 1];
+      // «Ho deciso continuare»: estos verbos piden «di» antes de otro verbo.
+      if (one && r === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(prev ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push({ of: del, text: `Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).` }); return; }
+      if (moved.has(r) && one) return;
+      if (one && PRONOUNS.has(r) && !ARTICLES.has(r) && a.some((x) => x.length > r.length + 2 && x.endsWith(r))) return;   // «portami» ya lleva el «mi»
+      if (one && /^(?:del|dello|della|dell'|dei|degli|delle)$/.test(r) && (!prev || verbish(prev) || prev === "ci")) return;   // «(dei) gatti», «(della) pizza»: con o sin, vale
+      const isArticle = one && ARTICLES.has(r) && !!next && !(PRONOUNS.has(r) && idx?.has(next) && !ctx.gloss?.(next));
+      if (isArticle && !(prev === "e" && next === "quarto") && (a[i] !== next || (POSSESSIVE.test(next!) ? !b[j + 2] : prev))) { out.push({ of: del, text: `La respuesta de la app lleva también el artículo «${r}».${UNSURE}`, maybe: r }); return; }
+      if (isArticle) { out.push({ of: del, text: `Falta el artículo: «${r}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` }); return; }
+      const needed = ins.every((x) => !CONTENT(x)) && !(one && (/^(?:lo|la|li|le|gli|ne|vi)$/.test(r) || (r === "ci" && !(/^(?:vuol|vogl|vorr|è|sono|era|sarà)/.test(next ?? "") && next === a[i]))));
+      out.push(needed ? { text: `Falta «${show(ins)}».` } : { text: `La respuesta de la app lleva también «${show(ins)}».${UNSURE}`, maybe: show(ins) });
+      return;
+    }
+    const [w] = del, after = a[i + 1];
+    // «Me vado a dormire»: el pronombre del español que en italiano no va. «Me lo dai» y «per me» son otra cosa.
+    if (one && /^(?:me|te)$/.test(w) && next && after === next && idx?.has(next)) { out.push({ of: del, text: `Pronombre: del español sale «${w}», pero en italiano aquí no va: «${next}».` }); return; }
+    if (one && /^(?:mi|ti|si|ci|vi)$/.test(w) && a[i + 1] === next && GO.test(next ?? "")) { out.push({ of: del, text: `Pronombre: del español sale «${w} ${next}», pero «andare» no lleva pronombre: «${next}».` }); return; }
+    const spanish = del.find((x) => ctx.tongue?.(x) === "es" || SPANISH_SHORT.has(x));
+    if (spanish) { out.push({ of: del, text: UNOS.test(spanish) ? UNOS_NOTE : `Palabra del español: «${spanish}» no es italiano.` }); return; }
+    if ((moved.has(w) || (phrase && words(phrase).includes(w))) && one) return;
+    if (one && /^ad?$/.test(w) && a[i - 1] === b[j - 1]) { out.push({ of: del, text: next && names.has(next) ? `Sobra la «${w}»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»).` : `Sobra la «${w}».` }); return; }
+    if (one && ARTICLES.has(w) && /^(?:a|da|di|in|su)$/.test(a[i - 1] ?? "") && a[i - 1] === b[j - 1]) { out.push({ of: del, text: `Preposición y artículo: aquí «${a[i - 1]}» va sin artículo: «${show([a[i - 1], next ?? ""])}».` }); return; }
+    if (one && ARTICLES.has(w) && after && POSSESSIVE.test(after)) { out.push({ of: del, text: `Sobra el artículo «${w}».` }); return; }
+    if (one && /^(?:il|lo|la)$/.test(w) && /^(?!i[aeou])[aeiouàèéìòù]/.test(after ?? "") && !idx?.has(after!)) { out.push({ of: del, text: `Artículo: delante de vocal, «${w}» se vuelve «l'»: «l'${after}».` }); return; }
+    out.push(/^(?:di|a|da|per|con|che|non|mi|ti|si|me|te)$/.test(w) && one ? { of: del, text: `Sobra «${w}».` } : { of: del, text: `La respuesta de la app no lleva «${show(del)}».${UNSURE}`, maybe: show(del) });
+  }
 }

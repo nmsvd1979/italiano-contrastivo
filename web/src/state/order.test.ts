@@ -19,5 +19,5 @@ it("ningún orden atestiguado del paquete se da por imposible", () => {
 });
 it("con dos errores juntos se nombra primero la causa", () => {
   const d = diagnose("Ho capido mio errore.", "Ho capito il mio errore.");
-  expect(d.join(" ")).toMatch(/-ito/); expect(d.join(" ")).toContain("Falta «il»");
+  expect(d.join(" ")).toMatch(/-ito/); expect(d.join(" ")).toMatch(/Falta el artículo: «il»/);
 });

@@ -38,8 +38,10 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const built = chosen.map((i) => item.tokens[i]);
   const end = item.end ?? "";
   const same = (order: readonly string[]) => order.join(" ") === built.join(" ");
+  /** Una ficha con coma («corridoio,») no la muestra si queda al final: el signo de cierre va solo. */
+  const tidy = (t: string) => (end ? t.replace(/[,;]$/, "") : t);
   /** La oración como se escribe: primera letra en mayúscula y su signo de cierre. */
-  const written = (order: readonly string[]) => { const t = order.join(" "); return t.charAt(0).toUpperCase() + t.slice(1) + end; };
+  const written = (order: readonly string[]) => { const t = tidy(order.join(" ")); return t.charAt(0).toUpperCase() + t.slice(1) + end; };
   const prompt = item.prompt_es.match(/^(.*?):\s*«(.+)»\.?$/); // «Ordena las palabras: «Es lo mismo.»» → consigna + frase en español
   const [judging, setJudging] = useState(false);
   const [refused, setRefused] = useState(false);   // la IA vio un error en tu orden
@@ -71,7 +73,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
       {result === null && <NewWords words={sentence?.new_words} />}
       <p className="built" aria-label="Tu orden">
         {chosen.map((idx, pos) => (
-          <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{item.tokens[idx]}</button>
+          <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{pos === item.tokens.length - 1 ? tidy(item.tokens[idx]) : item.tokens[idx]}</button>
         ))}
         {end && (end !== "." || chosen.length > 0) && <span className="end" lang="it">{end}</span>}
       </p>

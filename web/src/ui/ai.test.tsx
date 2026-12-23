@@ -98,7 +98,7 @@ describe("«Escribe en italiano» con la IA", () => {
     render(<Write item={item} onAnswer={onAnswer} />);
     answerWrong("Vivo in Roma.");
     await screen.findByText(/ve un posible error/);
-    expect(screen.getByText(/Con ciudades/)).toBeTruthy();
+    expect(screen.getAllByText(/Con ciudades/).length).toBeGreaterThan(0);   // también lo explica la app sin IA
     expect(screen.queryByText("¿Está bien igual? Que lo revise la IA")).toBeNull();
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(false);

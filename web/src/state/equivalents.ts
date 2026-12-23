@@ -211,3 +211,39 @@ export function gapAccepts(text: string, answers: readonly string[], value: stri
   const mine = fill(value);
   return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
 }
+
+const ELISION = /(?<![\p{L}'])(l|un|dell|all|nell|sull|dall|quest|quell|nessun|d)'(?=\p{L})(?!accordo)/gu;
+/** Palabras de una frase para compararla: minúsculas, sin puntuación y con el artículo apostrofado aparte («l'amica» = «l'» + «amica»). */
+export const wordsOf = (s: string): string[] =>
+  joinSpelling(s.normalize("NFC").replace(/[’`´]/g, "'")).toLowerCase().replace(ELISION, "$1' ").split(/\s+/).map((w) => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "")).filter(Boolean);
+
+/** Letras que hay que cambiar, poner o quitar para pasar de una palabra a la otra. */
+export function distance(a: string, b: string): number {
+  let row = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++) next.push(Math.min(row[j] + 1, next[j - 1] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)));
+    row = next;
+  }
+  return row[b.length];
+}
+/** Parecido de dos palabras por sus letras, de 0 a 1. */
+export const likeness = (a: string, b: string): number => (a === b ? 1 : 0.95 - distance(a, b) / Math.max(a.length, b.length, 1) * 0.95);
+/** Palabras cortas del mismo tipo: «la computer» se parece a «il computer», no a «computer». */
+const KINDS = [/^(?:il|lo|la|l'|i|gli|le|un|uno|una|un')$/, /^(?:(?:de|a|da|ne|su)(?:l|llo|lla|ll'|i|gli|lle)|di|a|da|in|su|con|per)$/, /^(?:mi|ti|si|ci|vi|me|te|se)$/];
+const paired = (a: string, b: string): number => { const s = likeness(a, b); return s >= 0.5 ? s : KINDS.some((k) => k.test(a) && k.test(b)) ? 0.5 : 0; };
+/** El sujeto del comienzo se omite: no cuenta. */
+const noSubject = (ws: string[]): string[] => (ws.length > 1 && /^(?:io|tu|lui|lei|noi|voi|loro)$/.test(ws[0]) ? ws.slice(1) : ws);
+/** Parecido de dos frases, de 0 a 1: en orden, y una palabra casi igual («piza» / «pizza») cuenta casi entera. */
+export function closeness(mine: string, other: string): number {
+  const a = noSubject(wordsOf(mine)), b = noSubject(wordsOf(other));
+  let row = new Array<number>(b.length + 1).fill(0);
+  for (const w of a) { const next = [0]; for (let j = 0; j < b.length; j++) { const s = paired(w, b[j]); next.push(Math.max(row[j + 1], next[j], s ? row[j] + s : 0)); } row = next; }
+  return (2 * row[b.length]) / Math.max(1, a.length + b.length);
+}
+/** La respuesta más parecida a lo escrito; la primera gana los empates. */
+export const closest = (mine: string, all: readonly string[]): string => {
+  let best = all[0], top = -1;
+  for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9) { best = x; top = n; } }
+  return best;
+};

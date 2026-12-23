@@ -51,16 +51,16 @@ describe("ronda 6, principiante", () => {
     const c = diagnose(said, right, ctx);
     expect(c.join(" ")).toMatch(why); expect(c.some(isCertain)).toBe(true); expect(c.some(isFormError)).toBe(true);
   });
-  it("«Come stano oggi?»: la forma no existe", () => {
+  it("«Come stano oggi?»: se dice la forma que va, sin afirmar que la escrita sea de otra persona", () => {
     const c = diagnose("Come stano oggi?", "Come state oggi?", ctx);
-    expect(c[0]).toMatch(/^Forma que no existe/); expect(c.some(isCertain)).toBe(true);
+    expect(c[0]).toMatch(/^Forma del verbo: la de .*«state», no «stano»/); expect(c.some(isCertain)).toBe(true);
   });
   it("de lo que también es italiano no se dice que sea español", () => {
     for (const w of ["tarde", "loro", "calle", "domani", "canta", "Marco", "Luis"]) expect(ctx.tongue(w), w).not.toBe("es");
     for (const w of ["hasta", "gracias", "mañana", "dónde"]) expect(ctx.tongue(w), w).toBe("es");
   });
-  it("ninguna alternativa guardada recibe «español», «me sobra» ni «no existe»", () => {
-    const bad = pack.sentences.flatMap((s) => [...(s.alt ?? []), ...(s.alt_ia ?? [])].flatMap((a) => diagnose(a, s.it, ctx).filter((c) => /^(?:Palabra del español|Forma que no existe|Pronombre: del español sale «(?:me|te)», pero en italiano aquí no va)/.test(c)).map((c) => `${a} | ${c}`)));
+  it("ninguna alternativa guardada recibe «español», «me sobra» ni una forma mal hecha", () => {
+    const bad = pack.sentences.flatMap((s) => [...(s.alt ?? []), ...(s.alt_ia ?? [])].flatMap((a) => diagnose(a, s.it, ctx).filter((c) => /^(?:Palabra del español|Forma del verbo: la de|Pronombre: del español sale «(?:me|te)», pero en italiano aquí no va)/.test(c)).map((c) => `${a} | ${c}`)));
     expect(bad).toEqual([]);
   });
   it("«felicitazioni» vale por «complimenti», suelta, en el repaso y en frase", () => {

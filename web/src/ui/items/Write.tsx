@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from "react";
-import { fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { acceptedForms, fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -30,6 +30,11 @@ const usedInPlace = (said: string, right: string, target?: string): boolean => {
   const ws = (t: string) => t.toLowerCase().normalize("NFC").split(/[^\p{L}'’]+/u).filter(Boolean), r = ws(right), i = r.indexOf((target ?? "").toLowerCase());
   return !target || target.length > 5 || i < 1 || ws(said).join(" ").includes(`${r[i - 1]} ${r[i]}`) || (i + 1 < r.length && ws(said).join(" ").includes(`${r[i]} ${r[i + 1]}`));
 };
+/** Las palabras están bien y falla un acento: ¿falta, sobra o va hacia el otro lado? */
+function accentWhy(said: string, right: string): string {
+  const marks = (t: string) => (t.normalize("NFD").match(/[\u0300\u0301]/g) ?? []).length, mine = marks(said), good = marks(right);
+  return `Las palabras son las correctas: ${mine < good ? "falta un acento, que en italiano cambia la palabra o su pronunciación" : mine > good ? "sobra un acento. En italiano solo se escribe en la última vocal, y no en todas las palabras" : "el acento no va así"}.`;
+}
 /** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
 export const AI_WAIT_MS = 4000;
 /** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
@@ -44,10 +49,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
   const fix = (item as WriteItem & { fix_wrong?: string }).fix_wrong;   // «Corrige el error»: la frase con el error típico a la vista
-  const diag = useDiagnoseCtx();
+  const tables = useDiagnoseCtx();
+  const accepted = useMemo(() => acceptedForms(item.accepted_it, item.source_es), [item]);
+  const diag = useMemo(() => ({ ...tables, accepted }), [tables, accepted]);
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
-  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || [item.accepted_it[0], gradeWrite(said, item.accepted_it, item.source_es).best].some((r) => diagnose(said, r, diag).some(isCertain));
+  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain);
   /** Trae la forma de la lección y no le falta casi toda la frase («Grazie, tante» no es otra forma de decir «Solo estoy mirando, gracias»). */
   const enough = (said: string, right: string) => said.trim().split(/\s+/).length * 2 > right.trim().split(/\s+/).length;
   /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */
@@ -65,9 +72,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
+  /** «giappone» → «Giappone»: como está en la respuesta, salvo la mayúscula del comienzo. */
+  const inBest = (w: string) => graded?.best.slice(1).match(/\p{L}+/gu)?.find((x) => x.toLowerCase() === w) ?? w;
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
   // En los saludos lo que se enseña es la frase entera: «Hasta domani» y «Come stano?» no la demuestran aunque lleven la palabra pedida.
-  const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma que no existe)/.test(c));
+  const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes) && !notItalian(value, graded.best);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const grade = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
@@ -156,12 +165,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       ) : (
         <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best)) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
-          said={exact ? undefined : value} right={graded.best}
-          why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? (diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
+          said={exact ? undefined : value} right={graded.best} accepted={accepted}
+          why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
-            {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
+            {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{inBest(w)}</span>»</span>)}.</p>}
             {item.id.startsWith("word_") && graded.result === "ok" && graded.best.replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") !== item.accepted_it[0].replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {!item.id.startsWith("word_") && graded.result === "ok" && item.target && !hasTarget(graded.best, item.target) && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}

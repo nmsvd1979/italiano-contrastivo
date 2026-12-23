@@ -2,7 +2,7 @@ import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
-import { equivalents, joinSpelling } from "./equivalents";
+import { closeness, equivalents, joinSpelling } from "./equivalents";
 
 /**
  * Corrección de «Escribe en italiano». Compara con la traducción guardada, que es UNA de varias posibles: por eso se tolera lo que no
@@ -66,10 +66,22 @@ const innerSubject = (s: string, es = ""): string =>
 
 /** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
 const NEAR_ENOUGH = 0.7;
+/** Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates. */
+export const acceptedForms = (stored: readonly string[], es?: string): string[] => [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
+/** Terminaciones del imperfetto y del condicional que van con cada sujeto. */
+const WITH_SUBJECT: Record<string, RegExp> = { io: /(?:vo|rei|^ero)$/, tu: /(?:vi|resti)$/, lui: /(?:va|rebbe|^era)$/, lei: /(?:va|rebbe|^era)$/, noi: /(?:vamo|remmo)$/, voi: /(?:vate|reste)$/ };
+/**
+ * «Hablaba» puede ser yo o él, así que se guardan «Parlavo…» y «Parlava…»; pero quien escribe «Io» ya eligió: «Io parlava» no vale por «Parlava»
+ * (barrido de la ronda 8).
+ */
+const fitsSubject = (answer: string, stored: string): boolean => {
+  const said = /^\s*(io|tu|lui|lei|noi|voi)\s/i.exec(answer)?.[1].toLowerCase();
+  const verb = /^(?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*(\p{L}+)/iu.exec(stored.trim())?.[1].toLowerCase() ?? "";
+  return !said || !/(?:[aei]v(?:[oia]|amo|ate)|r(?:ei|esti|ebbe|emmo|este)|^er[oia])$/.test(verb) || WITH_SUBJECT[said].test(verb);
+};
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string, /** ¿La palabra escrita existe en italiano o es del español? Entonces no es un descuido: «pulizia» no es «polizia». */ tongue?: (w: string) => "it" | "es" | undefined, /** Se pregunta una palabra suelta: solo se perdona la consonante doble. */ single = false): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
-  // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
-  const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
+  const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a)), accepted = fitting.length ? fitting : forms;
   const third = thirdPerson(es);
   const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s), es);
   const mine = norm(answer);
@@ -90,7 +102,8 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   // La guardada más parecida, contando también lo que sobra o falta: «Vive accanto di me» se compara con «Vive accanto a me» y no con «Vive di
   // fianco a me», que llevaba a decir «sobra «accanto»» (docs/loop/ronda-04-profesor.md, G1). Solo si se parece de verdad: si no, se muestra la
   // guardada, que es la que se enseñó («a presto» no debe enseñar «a dopo» en vez de «arrivederci»: docs/loop/ronda-05-principiante.md, I1).
-  const near = (a: string) => { const m = alignWords(a, answer); return (2 * m.matched) / Math.max(1, m.original.length + m.mine.length); };
+  // Una palabra casi igual cuenta casi entera: «Beve suco» se parece a «Beve succo», no a «Beve del succo» (barrido de la ronda 8).
+  const near = (a: string) => closeness(answer, a);
   const best = accepted.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), accepted[0]);
   return { result: "wrong", best };
 }
@@ -101,7 +114,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
  * primera palabra.
  */
 export function writeHint(first: WriteResult, mine: string): string {
-  if (first.result === "accent") return "Las palabras son las correctas, pero falta o sobra un acento.";
+  if (first.result === "accent") return "Las palabras son las correctas, pero un acento falta, sobra o va hacia el otro lado.";
   const segs = alignWords(first.best, mine).original;
   const none = segs.every((s) => s.changed);
   if (segs.every((s) => !s.changed)) return "Pista: tienes todas las palabras; sobra alguna o va en otro orden.";
@@ -183,7 +196,7 @@ export function gradeWord(answer: string, form: string, art?: string): WordGrade
  * y «usted» con Lei. Sale de la respuesta guardada, así no contradice lo que se corrige. Vacía si no hace falta.
  */
 /** Palabras en -ate, -ete, -ite que no son un verbo de «voi». */
-const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete", "pulite", "bagnate", "spalancate", "incrociate", "matite"]);
+const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete", "pulite", "bagnate", "spalancate", "incrociate", "matite", "ripete"]);
 /** ¿La frase italiana habla de «voi»? (forma de voi, o vostro); «siamo state» y «sono andate» son participios, no «voi». */
 const usesVoi = (it: string): boolean =>
   [...it.toLowerCase().matchAll(/(?<!\p{L})(voi|vostr[oaie]|\p{L}+(?:ate|ete|ite)(?:vi|mi|lo|la|li|le|ci|ne|gli)?)(?!\p{L})/gu)]

@@ -9,7 +9,7 @@ import { keepEndings } from "../kit/ending";
 import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
 import { personHint } from "../../state/write";
-import { gapAccepts } from "../../state/equivalents";
+import { equivalents, gapAccepts, likeness } from "../../state/equivalents";
 import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { lessonError, registerNote } from "../../state/diagnose";
 
@@ -23,6 +23,17 @@ export function clozeHint(answer: string, said = ""): string {
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
 }
+
+/** De varias respuestas que valen, la que más se parece a lo escrito («chiamado» → «chiamato», no «telefonato»); si ninguna se parece, la primera. */
+const nearest = (said: string, answers: readonly string[]): string => {
+  const by = (a: string) => likeness(said.trim().toLowerCase(), a.trim().toLowerCase());
+  return answers.reduce((x, a) => (by(a) >= 0.7 && by(a) > by(x) ? a : x), answers[0]);
+};
+/** El hueco va pegado a lo que sigue («___atmosfera»): si con la respuesta no forma una palabra («un'atmosfera», «di utile»), lo escrito va separado. */
+const spaced = (said: string, before: string, after: string, isWord: (w: string) => boolean, answer: string): string => {
+  const rest = /^\p{L}+/u.exec(after)?.[0];
+  return said.trim() + (rest && !/\p{L}$/u.test(before) && !/['’]$/.test(said.trim()) && !isWord(answer + rest) ? " " : "");
+};
 
 /** «me», «te», «se» por «mi», «ti», «si»: el calco se nombra, en vez de contar letras. */
 const PRONOUN: Record<string, string> = { mi: "me", ti: "te", si: "se" };
@@ -41,15 +52,16 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [trato, setTrato] = useState<string>();   // el primer intento falló en el trato o en lo que enseña la lección: la pista lo dice
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
-  const { verbs } = useDiagnoseCtx();
+  const { verbs, tongue } = useDiagnoseCtx();
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
   const [before, after] = item.text.split("___");
+  const best = nearest(value, item.answers), full = (a: string) => fillSegments(item.text, a).map((x) => x.text).join("");
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
   const check = () => {
     const ok = gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0], item.text.replace("___", item.answers[0]), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: item.answers[0], codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, best, item.text.replace("___", best), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: best, codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
     setResult(ok);
   };
   return (
@@ -66,7 +78,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
-        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0], value))} Prueba otra vez.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, best) ?? clozeHint(best, value))} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">
@@ -74,9 +86,9 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           {retried && <button type="button" className="block" onClick={() => setResult(false)}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={result} answer={result ? undefined : <Marked segs={fillSegments(item.text, item.answers[0])} glue="" />}
-          said={result ? undefined : `${before}${value.trim()}${after}`}
-          speak={listen ?? fillSegments(item.text, item.answers[0]).map((x) => x.text).join("")} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
+        <Feedback ok={result} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
+          said={result ? undefined : `${before}${spaced(value, before, after, (w) => tongue?.(w.toLowerCase()) === "it", best)}${after}`} right={listen ? undefined : full(best)} accepted={listen ? undefined : item.answers.flatMap((a) => equivalents(full(a), item.hint_es))}
+          speak={listen ?? full(best)} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}
           onContinue={() => onAnswer(retried ? false : result)} />
       )}

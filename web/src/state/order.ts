@@ -17,7 +17,8 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
     if (!once(w)) return false;
     const mineNext = next(m, w);
     // «Ho mangiato»: entre el auxiliar y el participio solo cabe un adverbio, y el participio no va antes.
-    if (AUX.test(w) && PARTICIPLE.test(r[i + 1] ?? "")) { const a = m.indexOf(w), p = m.indexOf(r[i + 1]); return p < a || m.slice(a + 1, p).some((x) => !BETWEEN.test(x)); }
+    if (AUX.test(w) && PARTICIPLE.test(r[i + 1] ?? "") && r[i + 1] !== "sbagliato") {   // «hai il numero sbagliato» existe: ahí es adjetivo
+ const a = m.indexOf(w), p = m.indexOf(r[i + 1]); return p < a || m.slice(a + 1, p).some((x) => !BETWEEN.test(x)); }
     if (CLITIC.test(w)) return mineNext !== r[i + 1];   // pegado a su verbo
     if (w === "non") return mineNext === undefined || (mineNext !== r[i + 1] && !BETWEEN.test(mineNext) && !BETWEEN.test(r[i + 1] ?? ""));   // «non sempre ha ragione» sí existe
     if (ARTICLE.test(w)) return mineNext === undefined || (FUNCTION.test(mineNext) && !FUNCTION.test(r[i + 1] ?? ""));

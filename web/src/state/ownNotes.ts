@@ -1,6 +1,7 @@
 import { detectErrors } from "../writing/detect";
 import type { VerbsDoc } from "./verbs";
-import { mixedRegister } from "./diagnose";
+import { isDeterminer, mixedRegister } from "./diagnose";
+import { wordsOf } from "./equivalents";
 
 /**
  * Lo que la app sabe ver sola en un texto propio («Ahora tú»), sin IA: su detector y los errores que son el tema de una lección. Antes solo se
@@ -8,6 +9,7 @@ import { mixedRegister } from "./diagnose";
  * ninguna oración del paquete debe salir marcada (ownNotes.test.ts).
  */
 const NOT_PARTICIPLE = /^(?:strada|spada|rugiada|grado|guado|contrada|guida|sfida|grida|corrida)$/i;
+const NOT_GERUND = /^\s+(?:sempre\s+|ancora\s+|già\s+)?(?:quando|stupendo|tremendo|orrendo|comando|bando|reverendo)(?!\p{L})/iu;
 const MADE_UP: Record<string, string> = {
   chieduto: "chiesto", chiedito: "chiesto", rispondito: "risposto", risponduto: "risposto", leggiuto: "letto", leggito: "letto", leguto: "letto", prenduto: "preso", prendito: "preso",
   scrivuto: "scritto", scrivito: "scritto", spenduto: "speso", spendito: "speso", mettuto: "messo", mettito: "messo", aprito: "aperto", romputo: "rotto", rompito: "rotto", diciuto: "detto", dicito: "detto", faciuto: "fatto", facito: "fatto",
@@ -21,45 +23,68 @@ const TO_A: Record<string, string> = { di: "a", del: "al", dello: "allo", della:
 function participleOf(stem: string, end: string, last: string, verbs?: VerbsDoc): string | undefined {
   const s = stem.toLowerCase(), inf = verbs?.verbs.find((v) => (end === "ad" ? [`${s}are`] : [`${s}ire`, `${s}ere`]).includes(v.inf));
   if (inf?.participio) return /o$/.test(inf.participio) ? inf.participio.slice(0, -1) + last : inf.participio;
-  return end === "ad" ? `${s}at${last}` : undefined;   // los verbos en -are son regulares; los demás, solo con la tabla
+  return end === "ad" && !verbs ? `${s}at${last}` : undefined;   // con la tabla a mano no se adivina: «cerrado» no da «cerrato»
 }
+/** «È facendo»: la acción en curso no se hace con «essere». */
+const IN_COURSE: Record<string, string> = { sono: "sto", sei: "stai", è: "sta", siamo: "stiamo", siete: "state", ero: "stavo", eri: "stavi", era: "stava", eravamo: "stavamo", eravate: "stavate", erano: "stavano" };
 
-export function ownNotes(text: string, verbs?: VerbsDoc): string[] {
-  const out: string[] = [];
-  const say = (bad: string, good: string, why: string) => out.push(`Escribiste «${bad}»: se dice «${good}». ${why}`);
+/** Un error que se ve en la frase sola: el aviso y, si se sabe cómo queda, el tramo y su arreglo. */
+type Slip = { note: string; start?: number; end?: number; good?: string; code?: string };
+
+export const ownNotes = (text: string, verbs?: VerbsDoc): string[] => [...new Set(findSlips(text, verbs).map((s) => s.note))].slice(0, 3);
+function findSlips(text: string, verbs?: VerbsDoc): Slip[] {
+  const out: Slip[] = [];
+  const say = (start: number, bad: string, good: string, why: string, code?: string) => out.push({ note: `Escribiste «${bad.trim()}»: se dice «${good.trim()}». ${why}`, start, end: start + bad.length, good, code });
   const register = mixedRegister(text);
-  if (register) out.push(register);
-  if (/\bbuonanotte\b[^\n]{0,40}\bcome (?:stai|sta|va|state)\b/i.test(text)) out.push("«Buonanotte» es para despedirse antes de dormir. Para saludar de noche y preguntar cómo está, se dice «buonasera».");
+  if (register) out.push({ note: register });
+  if (/\bbuonanotte\b[^\n]{0,40}\bcome (?:stai|sta|va|state)\b/i.test(text)) out.push({ note: "«Buonanotte» es para despedirse antes de dormir. Para saludar de noche y preguntar cómo está, se dice «buonasera»." });
   for (const m of text.matchAll(re("(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:(?:già|non|sempre|anche)\\s+)?(\\p{L}{2,}?)(ad|id|ud)([oaie])"))) {
     const word = m[2] + m[3] + m[4];
     if (NOT_PARTICIPLE.test(word)) continue;
     const good = participleOf(m[2], m[3].toLowerCase(), m[4], verbs);
-    if (good) say(word, good, m[3].toLowerCase() === "ad" ? "En italiano el participio lleva «t», no «d»." : /[iu]t[oaie]$/.test(good) ? "Los verbos en -ire terminan en «-ito» y muchos en -ere, en «-uto»." : "Este participio tiene una forma propia.");
-    else out.push(`Escribiste «${word}»: en italiano el participio no termina en «-${m[3]}${m[4]}». Es «-ito» (verbos en -ire), «-uto» (muchos en -ere) o una forma propia: búscala en «Verbos».`);
+    if (good) say(m.index + m[0].length - word.length, word, good, m[3].toLowerCase() === "ad" ? "En italiano el participio lleva «t», no «d»." : /[iu]t[oaie]$/.test(good) ? "Los verbos en -ire terminan en «-ito» y muchos en -ere, en «-uto»." : "Este participio tiene una forma propia.");
+    else out.push({ note: `Escribiste «${word}»: en italiano el participio no termina en «-${m[3]}${m[4]}». Es «-ato» (verbos en -are), «-ito» (en -ire), «-uto» (muchos en -ere) o una forma propia: búscala en «Verbos».` });
   }
-  for (const m of text.matchAll(re("no\\s+(ho|hai|ha|abbiamo|avete|hanno|sono|è|mi|ti|si|ci|vi|lo|la|vado|voglio|posso|so|mangio|parlo|capisco)"))) say(m[0], `non ${m[1]}`, "Delante del verbo va «non»; «no» solo se usa suelto, para responder.");
-  for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
-  for (const m of text.matchAll(re("(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
-  for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m[0], good, "Este participio tiene una forma propia."); }
+  for (const m of text.matchAll(re("no\\s+(ho|hai|ha|abbiamo|avete|hanno|sono|è|mi|ti|si|ci|vi|lo|la|vado|voglio|posso|so|mangio|parlo|capisco)"))) say(m.index, m[0], `non ${m[1]}`, "Delante del verbo va «non»; «no» solo se usa suelto, para responder.");
+  for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m.index, m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
+  for (const m of text.matchAll(re("(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m.index, m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
+  for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m.index, m[0], good, "Este participio tiene una forma propia."); }
   // «Me sveglio», «te piace»: el pronombre español. «Per me», «secondo te», «me lo» son italiano correcto.
   for (const m of text.matchAll(new RegExp(`(?<!${B}(?:per|a|di|con|da|su|tra|fra|secondo|come|e|o|anche|solo|che|senza|verso)\\s)${B}(me|te)\\s+(chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|pettino|rado|trucco|siedo|fermo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti|annoi|prepari|piace|piacciono|manca|mancano)${E}`, "giu")))
-    say(`${m[1]} ${m[2]}`, `${m[1][0]}i ${m[2]}`, `El pronombre es «${m[1][0].toLowerCase()}i», no «${m[1].toLowerCase()}».`);
+    say(m.index, m[0], `${m[1][0]}i ${m[2]}`, `El pronombre es «${m[1][0].toLowerCase()}i», no «${m[1].toLowerCase()}».`);
   // «di fronte di la scuola»: un solo aviso, con la forma final («alla»). Antes salían dos que se contradecían (docs/loop/ronda-03-profesor.md, I5).
   const seen: [number, number][] = [];
   for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(?:di|a)\\s+(il|lo|la|i|gli|le)"))) {
     seen.push([m.index, m.index + m[0].length]);
     const art = m[2].toLowerCase();
-    say(m[0], `${m[1]} ${art === "il" ? "al" : art === "i" ? "ai" : art === "gli" ? "agli" : `al${art}`}`, `Tras «${m[1].toLowerCase()}» va «a», que se junta con el artículo.`);
+    say(m.index, m[0], `${m[1]} ${art === "il" ? "al" : art === "i" ? "ai" : art === "gli" ? "agli" : `al${art}`}`, `Tras «${m[1].toLowerCase()}» va «a», que se junta con el artículo.`);
   }
-  for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di(?!\\s+(?:il|lo|la|i|gli|le)(?![\\p{L}]))|del|dello|della|dei|degli|delle)"))) say(m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
+  for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di(?!\\s+(?:il|lo|la|i|gli|le)(?![\\p{L}]))|del|dello|della|dei|degli|delle)"))) say(m.index, m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
   // «Vicino di casa» es el vecino; ante un pronombre, siempre es el lugar.
-  for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
-  for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.found.trim(), e.suggestion, e.message); else out.push(`Sobra «${e.found.trim()}». ${e.message}`);
-  return [...new Set(out)].slice(0, 3);
+  for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m.index, m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
+  for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.start, e.found, e.suggestion, e.message, e.code); else out.push({ note: `Sobra «${e.found.trim()}». ${e.message}` });
+  for (const m of text.matchAll(re(`(${Object.keys(IN_COURSE).join("|")})(?=\\s+(?:sempre\\s+|ancora\\s+|già\\s+)?\\p{L}+(?:ando|endo)${E})`))) if (!NOT_GERUND.test(text.slice(m.index + m[0].length))) say(m.index, m[0], IN_COURSE[m[1].toLowerCase()], "Para lo que está pasando ahora se usa «stare» + gerundio, no «essere»: sto parlando.");
+  return out;
 }
 
-/** Lo mismo para una respuesta de un ejercicio: solo los errores de forma («Escribiste «davanti di»: se dice…») que no estén también en la frase guardada. */
-export function slipNotes(said: string, right: string, verbs?: VerbsDoc): string[] {
-  const inRight = right.toLowerCase();
-  return ownNotes(said, verbs).filter((n) => { const bad = n.match(/^Escribiste «([^»]+)»: /)?.[1].toLowerCase(); return !!bad && !inRight.includes(bad); });
+/** Avisos que solo valen si la respuesta lleva esa forma: «in la scuola» no se arregla con «nella» si la frase es «a scuola». */
+const NEEDS_ANSWER = new Set(["ERR_PREP_ARTICLE_CONTRACTION", "ERR_POSSESSIVE_ARTICLE", "ERR_PREP_PLACE", "ERR_INDEFINITI"]);
+/** Estos arreglan el artículo de una palabra: valen también si la respuesta la trae sin artículo («euro» → «l'euro»). */
+const ABOUT_NOUN = new Set(["ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "ERR_GENERE_ES"]);
+
+/**
+ * Lo mismo para una respuesta de un ejercicio: solo los errores de forma que no contradicen a ninguna respuesta aceptada. Cada uno trae la frase
+ * ya arreglada en ese punto, para seguir comparando lo demás.
+ */
+export function slipsIn(said: string, accepted: readonly string[], verbs?: VerbsDoc): { note: string; bad: string[]; start: number; end: number; good: string; /** Se ve mejor aquí que comparando: va antes. */ first: boolean }[] {
+  const all = accepted.map((a) => wordsOf(a)), has = (seq: string[]) => all.some((a) => ` ${a.join(" ")} `.includes(` ${seq.join(" ")} `));
+  return findSlips(said, verbs).flatMap(({ note, start, end, good, code }) => {
+    if (start === undefined || end === undefined || good === undefined) return [];
+    const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];
+    if (has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
+    const fits = has(wordsOf(good + rest));
+    if (!fits && code && NEEDS_ANSWER.has(code)) return [];
+    if (!fits && code && ABOUT_NOUN.has(code) && !(noun && all.some((a) => a.includes(noun)) && all.every((a) => !a.includes(noun) || !isDeterminer(a[a.indexOf(noun) - 1] ?? "")))) return [];
+    return [{ note, bad: wordsOf(said.slice(start, end)), start, end, good, first: code === "ERR_PREP_ARTICLE_CONTRACTION" || code === "ERR_RELATIVO_CHE" }];
+  });
 }

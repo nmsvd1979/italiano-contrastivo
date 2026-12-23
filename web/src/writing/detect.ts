@@ -75,6 +75,8 @@ function afterCopula(before: string): boolean {
   return w.length > 0 && COPULA.has(w[w.length - 1]);
 }
 
+/** Vale para los dos géneros: «estate» es femenino y la regla del artículo masculino no la explica (barrido de la ronda 8). */
+const ELIDED = "Delante de vocal, el artículo singular («il», «lo», «la») se escribe «l'»: l'inverno, l'estate, all'ombra.";
 type Hit = { start: number; end: number; suggestion: string; message?: string };
 type Rule = { code: WritingError["code"]; run: (text: string) => Hit[] };
 
@@ -104,7 +106,7 @@ const RULES: Rule[] = [
     run: (t) => [
       ...all(new RegExp(`${B}([Cc]['’]è)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("ci sono", m[1]) })),
-      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}`, "dgu"), t)
+      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'è", m[1]) })),
     ],
   },
@@ -174,7 +176,7 @@ const RULES: Rule[] = [
     run: (t) => all(new RegExp(`${B}((?:n|d|a|s|da)?(?:el)?l[oa]|lo|la)\\s+(?=[aeiouàèéìòùAEIOU])(?!un[ao]?${E})(${L}+)`, "dgu"), t)
       // Solo preposición + artículo: «lo/la» sueltos pueden ser pronombres («la amo»).
       .filter((m) => /^(nello|nella|dello|della|allo|alla|dallo|dalla|sullo|sulla)$/i.test(m[1]))
-      .map((m) => ({ start: span(m, 1)[0], end: span(m, 2)[0], suggestion: m[1].slice(0, -1) + "'" })),
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 2)[0], suggestion: m[1].slice(0, -1) + "'", message: ELIDED })),
   },
 ];
 
@@ -265,7 +267,7 @@ const A2_RULES: Rule[] = [
       const [s] = span(m, 1);
       const e = span(m, 2)[0];
       const to = a === "il" ? (impura ? "lo " : vowel ? "l'" : null) : a === "i" ? (impura || vowel ? "gli " : null) : (impura ? "uno " : null);
-      return to ? [{ start: s, end: e, suggestion: cap(to, m[1]) }] : [];
+      return to ? [{ start: s, end: e, suggestion: cap(to, m[1]), ...(to === "l'" ? { message: ELIDED } : to === "gli " ? { message: "En masculino plural va «gli» delante de vocal, s + consonante, z, gn o ps: gli amici, gli studenti." } : {}) }] : [];
     }),
   },
   {
@@ -273,10 +275,10 @@ const A2_RULES: Rule[] = [
     run: (t) => all(new RegExp(`${B}(${L}+)${E}`, "dgu"), t).flatMap((m) => {
       const w = m[1], lw = w.toLowerCase();
       const fixed = ACCENT_FIX.get(lw);
-      if (fixed) return [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(fixed, w) }];
+      if (fixed) return [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(fixed, w), message: w === "pò" ? "Es «poco» recortado: lleva apóstrofo, no acento." : /[èé]$/.test(w) ? "El acento va hacia el otro lado." : "Lleva acento en la última vocal." }];
       // Tilde española dentro de la palabra: el italiano no escribe acento en una vocal que no sea la final.
       // Los nombres propios (con mayúscula y fuera de inicio de frase o no) se dejan: Valparaíso, Bogotá.
-      if (/^\p{Lu}/u.test(w)) return [];
+      if (/^\p{Lu}/u.test(w) || lw === "él") return [];   // «él» es español («lui»), no «el» con tilde
       let out = w.replace(/[áéíóú](?=\p{L})/gu, (c) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" } as Record<string, string>)[c]);
       // Acento final: grave en a, o (y en i, u, que es la grafía más común); agudo solo en e cerrada (perché), que no se toca.
       out = out.replace(/[áó]$/u, (c) => (c === "á" ? "à" : "ò"));
