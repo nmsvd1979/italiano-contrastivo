@@ -1,6 +1,6 @@
 # Plan: llevar el plan de estudio A1–A2 a la app
 Estado: activo
-Última actualización: 2026-12-22 23:00
+Última actualización: 2026-12-23
 Objetivo: que «Hoy», cada módulo de A1 y A2 y «Con tu pareja» guíen el plan de estudio aprobado, sin perder el progreso guardado.
 Terminado cuando: las tareas 0a a 10, 15 y 16 y la 13 están «hecha» o «hecha, sin probar», con comprobación y commit; el usuario hizo la tarea 11 en su iPhone; `pytest`, `npm --prefix web test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Las tareas 12 y 14 son una segunda etapa y no bloquean este cierre. B1 tiene plan propio.
 Plan detallado de referencia: docs/plan-de-estudio-a1-a2.md (contenido y minutos) y docs/maquetas/2026-12-22-plan-estudio.html (pantallas aprobadas).
@@ -77,3 +77,4 @@ La lectura de A2 con fuente real (7e del plan 2026-12-20) sigue abierta: la escu
 - 2026-12-22 21:40 · Tareas 1 a 9 construidas (commits locales, sin publicar). Comprobado: Python 1.737 pasan; web 2.532 pruebas, con 3 que citaban textos antiguos ya corregidas; tipos sin errores; compilación; capturas a 375 px con progreso vacío, de A1 y de A2. Añadido a la maqueta: la traducción de las frases de ayuda en el inicio de la sesión con la pareja. Sin comprobar: iPhone, micrófono, audio de los enlaces y modo oscuro (falta repetir la captura).
 - 2026-12-22 · Tareas 15 y 16 (236c71c) y 13 (cfae335) hechas, sin publicar. Examen A2: dos versiones; una prueba comprueba que dos intentos seguidos no comparten frases, dictados, lecturas, audios ni oral (el tercero vuelve a la primera versión, con otras frases). Vocabulario: 500 palabras. `wordfreq` se usó solo para ordenar candidatas: no se copió la lista; 41 palabras quedan sin frase de ejemplo. Comprobado: Python 1.739, web 2.540 y tipos, con una falla de prueba ya corregida.
 - 2026-12-22 23:00 · Segunda ronda de simulaciones y verificador: graves corregidos (docs/revision-simulada-a1-a2-2026-12-22.md). Última suite completa: Python 1.739 pasan y 1 falla, corregida después y vuelta a pasar junto a sus pruebas vecinas; web 2.550 pasan; tipos sin errores; compilación y capturas a 375 px bien. Se hallaron y guardaron 289 audios que faltaban en los commits anteriores. Falta que el usuario decida el ritmo (42 semanas anunciadas en los módulos, unas 72 medidas) y dé permiso para publicar.
+- 2026-12-23 · El usuario decide mostrar el tiempo real: semanas por módulo de 42 a 73 en total (A1 43, A2 30), según la simulación. Falta su permiso y copia de seguridad para publicar.

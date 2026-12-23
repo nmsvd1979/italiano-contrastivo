@@ -9,7 +9,7 @@
  },
  "modules": {
   "m01": {
-   "weeks": 1,
+   "weeks": 2,
    "goal_es": "presentarte 30 segundos, con «tu» y con «Lei»",
    "listen": [
     {
@@ -57,7 +57,7 @@
    ]
   },
   "m02": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "dar tus datos y anotar un teléfono de oído",
    "listen": [
     {
@@ -105,7 +105,7 @@
    ]
   },
   "m03": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "nombrar 15 cosas con su artículo y pedir que repitan",
    "listen": [
     {
@@ -153,7 +153,7 @@
    "no_video_es": "Los audios de este módulo ya son videolecciones: no hace falta otro video."
   },
   "m04": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "describir a tres personas",
    "listen": [
     {
@@ -189,7 +189,7 @@
    ]
   },
   "m05": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "contar tu día durante un minuto, con horas",
    "listen": [
     {
@@ -237,7 +237,7 @@
    ]
   },
   "m06": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "proponer, aceptar y rechazar un plan",
    "listen": [
     {
@@ -273,7 +273,7 @@
    ]
   },
   "m07": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "describir tu casa y seguir una dirección de oído",
    "listen": [
     {
@@ -333,7 +333,7 @@
    ]
   },
   "m08": {
-   "weeks": 2,
+   "weeks": 5,
    "goal_es": "pedir, preguntar y pagar sin guion",
    "listen": [
     {
@@ -375,7 +375,7 @@
    ]
   },
   "m09": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "comprar con talla y cantidad, y entender el precio de oído",
    "listen": [
     {
@@ -423,7 +423,7 @@
    ]
   },
   "m10": {
-   "weeks": 2,
+   "weeks": 4,
    "goal_es": "decir qué te duele y en qué trabajas",
    "listen": [
     {
@@ -477,7 +477,7 @@
    ]
   },
   "m11": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "contar tu fin de semana durante un minuto",
    "listen": [
     {
@@ -519,7 +519,7 @@
    "no_video_es": "No encontré un video corto en italiano para este tema: usa la ayuda en español y los audios."
   },
   "m12": {
-   "weeks": 1,
+   "weeks": 2,
    "goal_es": "pedir una hora y dejar un mensaje",
    "listen": [
     {
@@ -555,7 +555,7 @@
    ]
   },
   "a2m01": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "contar tu semana en 90 segundos, eligiendo bien «essere» o «avere»",
    "listen": [
     {
@@ -597,7 +597,7 @@
    ]
   },
   "a2m02": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "describir tu infancia",
    "listen": [
     {
@@ -639,7 +639,7 @@
    ]
   },
   "a2m03": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "contar una anécdota de dos minutos, con lo que pasaba y lo que pasó",
    "listen": [
     {
@@ -681,7 +681,7 @@
    ]
   },
   "a2m04": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "hablar de un regalo sin repetir los nombres",
    "listen": [
     {
@@ -711,7 +711,7 @@
    "no_video_es": "No encontré un video corto en italiano para este tema: usa la ayuda en español y el audio."
   },
   "a2m05": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "elegir entre dos cosas y explicar por qué",
    "listen": [
     {
@@ -753,7 +753,7 @@
    ]
   },
   "a2m06": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "resolver un trámite con un problema inesperado",
    "listen": [
     {
@@ -807,7 +807,7 @@
    ]
   },
   "a2m07": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "organizar un plan y cambiarlo con «se…»",
    "listen": [
     {
@@ -849,7 +849,7 @@
    ]
   },
   "a2m08": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "pedir un favor y explicar una receta",
    "listen": [
     {
@@ -879,7 +879,7 @@
    "no_video_es": "No encontré un buen video para este tema: practica con los juegos de rol de la app."
   },
   "a2m09": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "reservar, reclamar y cambiar un pasaje",
    "listen": [
     {
@@ -927,7 +927,7 @@
    ]
   },
   "a2m10": {
-   "weeks": 2,
+   "weeks": 3,
    "goal_es": "explicar un problema de salud y dar tu opinión",
    "listen": [
     {

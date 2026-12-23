@@ -15,7 +15,7 @@ describe("enlaces de escucha por módulo", () => {
     for (const id of ids) {
       const m = links.modules[id];
       expect(m.goal_es.length, id).toBeGreaterThan(5);
-      expect([1, 2], id).toContain(m.weeks);
+      expect(m.weeks >= 2 && m.weeks <= 5, id).toBe(true);   // lo que tomó cada módulo en la simulación del 2026-12-22, a 45 min diarios
       for (const k of ["listen", "again", "help"] as const) expect(m[k].length, `${id} ${k}`).toBeGreaterThan(0);
     }
   });

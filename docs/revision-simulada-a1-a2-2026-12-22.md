@@ -101,7 +101,7 @@ El nativo aprobaría el italiano con correcciones: marcó 21 de 300 frases (7 %)
 
 ## Lo que sigue abierto
 
-1. **Ritmo.** El módulo dice 1 o 2 semanas y toma de 2 a 5. Dos cálculos independientes dan 72 y 76 semanas. No se cambió: es tu plan de estudio.
+1. **Ritmo.** El módulo dice 1 o 2 semanas y toma de 2 a 5. Dos cálculos independientes dan 72 y 76 semanas. Resuelto el 2026-12-23: por decisión del usuario, cada módulo muestra ahora de 2 a 5 semanas, 73 en total.
 2. **Repaso en A2.** Repetida la simulación con el código nuevo, una tanda diaria deja unas 97 tarjetas atrasadas de media en A1 y 240 en A2. Con dos tandas: 70 y 167.
 3. **15 minutos todos los días** casi no avanzan de lección: el plan corto es repaso y escucha. Al terminarlo, el botón sí ofrece la lección.
 4. **Pruebas finales de los módulos 1 a 3:** 5 o 6 de 20 frases traen algo no enseñado. Se añadieron significados a la ayuda, pero no todas esas frases la muestran.

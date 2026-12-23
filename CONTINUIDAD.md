@@ -9,8 +9,9 @@ Registro de avances. Lo más reciente arriba.
 **Hecho (commits locales desde 33a2faa):** «Hoy» de 15, 45 o 75 minutos, Escucha con enlaces externos, módulo nuevo, sesión «Con tu pareja» con 22 guiones, examen A2 con dos versiones, 500 palabras de A2 y aviso antes del examen. La segunda ronda corrigió: textos en español aceptados en el examen, examen que se perdía al cerrar, nivel aprobado sin hablar, «le» = a usted, «gli entrambi», respuestas correctas rechazadas y repaso que paraba a los 3 minutos.
 **Comprobado:** pytest, web y tipos (cifras en el plan); compilación; capturas a 375 px en claro y oscuro con progreso vacío, de A1, de A2 y en el examen; simulación de 507 días con el código real.
 **Sin probar:** iPhone, micrófono, audio, IA real y enlaces. Ningún nativo revisó lo nuevo.
-**Abierto:** ritmo real de unas 72 semanas frente a 42 en los módulos (decide el usuario); en A2 se acumulan unas 240 tarjetas con una tanda diaria. Detalle en `docs/revision-simulada-a1-a2-2026-12-22.md`.
-**Siguiente paso:** decisión sobre el ritmo; después, copia de seguridad del usuario y su visto bueno para publicar (push a `main`); luego la prueba en iPhone (tarea 11).
+**Ritmo (decisión del usuario, 2026-12-23):** los módulos muestran el tiempo medido, 73 semanas en total (antes 42).
+**Abierto:** en A2 se acumulan unas 240 tarjetas con una tanda diaria. Detalle en `docs/revision-simulada-a1-a2-2026-12-22.md`.
+**Siguiente paso:** copia de seguridad del usuario y su visto bueno para publicar (push a `main`); luego la prueba en iPhone (tarea 11).
 
 ## 2026-12-21 (80) — Vocabulario A2 por temas: cinco unidades nuevas (l08, l09, l11, l12, l17 cubiertos)
 **Pedido del usuario:** seguir mientras prueba la IA. Plan: `planes/terminados/2026-12-21-juegos-rol-vocab-a2.md`.
