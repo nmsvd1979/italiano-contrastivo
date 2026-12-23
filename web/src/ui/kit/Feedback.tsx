@@ -21,7 +21,7 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, title, mine, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, title, mine, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, noRule, onContinue }: { ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; /** La regla del bloque no trata de lo que se falló: no se muestra. */ noRule?: boolean; onContinue: () => void }) {
   const run = useRun();
   const lessonCard = useCardFor(codes);
   const lessonRule = useRuleFor(codes);
@@ -43,7 +43,9 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
   const [more, setMore] = useState(false);
   const foldAnalysis = !ok && !!analysis && causes.length > 0 && isCertain(causes[0]);   // sin causa segura, lo de la IA explica mejor y va a la vista
   const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
-  const folded = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || !!card || !!run.fichaHref || (askAi && !!(causes.length || rule || why)));
+  const reasons = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || (!!card && !!rule) || (askAi && !!(causes.length || rule || why)));
+  const folded = reasons && !noRule || (noRule && causes.length > 1);
+  const ficha = !ok && run.fichaHref ? <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a> : null;   // sin nada que explicar no se esconde tras «¿Por qué?»
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // El foco pasa al resultado: el lector de pantalla lo lee al aparecer y el foco no se queda en un botón que ya no está.
@@ -63,12 +65,12 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
         {ok && !partial && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
-            <dt>Dijiste</dt><dd lang={lang}>{soft ? said : <del>{said}</del>}</dd>
-            <dt>{soft ? "Guardada" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
+            <dt>{lang === "es" ? "Elegiste" : "Dijiste"}</dt><dd lang={lang}>{soft ? said : <del>{said}</del>}</dd>
+            <dt>{soft ? "Guardada" : lang === "es" ? "Significa" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
           </dl>
         )}
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}
-        {es && <p className="fb-es"><span>Significa</span> {es}</p>}
+        {es && !(lang === "es" && !ok) && <p className="fb-es"><span>Significa</span> {es}</p>}
         {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
         {causes.length > 0 && !vague && (
           <section className="fb-why" aria-label="Tu error">
@@ -80,19 +82,20 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
         {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}
         {analysis && !foldAnalysis && analysis}
         {extra}
-        {!ok && rule && !causes.length && !soft && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><p>{rule}</p></section>}
+        {!ok && !noRule && rule && !causes.length && !soft && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><p>{rule}</p></section>}
         {askAi && !folded && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
         {folded && (
-          <details className="fb-more" onToggle={(e) => setMore((e.currentTarget as HTMLDetailsElement).open)}>
+          <details className="fb-more" onToggle={(e) => { const d = e.currentTarget as HTMLDetailsElement; setMore(d.open); if (d.open) d.scrollIntoView?.({ block: "start", behavior: matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }}>
             <summary>¿Por qué?</summary>
             {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{keepEndings(c)}</li>)}</ul>}
             {why && causes.length > 0 && <p className="why">{why}</p>}
             {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={vocab || !causes.length} /></section>}
             {foldAnalysis && analysis}
             {askAi && more && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
-            {run.fichaHref && <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a>}
+            {ficha}
           </details>
         )}
+        {!folded && ficha && <p>{ficha}</p>}
         {!ok && run.requeue && <p className="again">Este ejercicio volverá al final para que lo repases.</p>}
         <button type="button" className="primary" onClick={onContinue}>Continuar</button>
       </div>

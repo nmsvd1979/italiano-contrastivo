@@ -15,7 +15,7 @@ const WHY: Record<string, string> = {
   hypercorrection: "Esa versión corrige de más.",
   tense_mismatch: "El tiempo verbal no corresponde.",
   aspect_mismatch: "El aspecto verbal no corresponde.",
-  different_word: "Esa opción es otra palabra: no coincide con lo que se pregunta u oye.",
+  different_word: "Esa opción es otra palabra.",
 };
 
 /** Errores que lo son por su forma: la frase falsa no es italiano, se pueda o no traducir. */
@@ -54,7 +54,7 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
         ))}
       </ul>
       {chosen && (
-        <Feedback ok={chosen.correct} answer={chosen.correct ? undefined : <Marked segs={diffWords(right.text, chosen.text)} />} said={chosen.correct ? undefined : chosen.text} right={right.text} lang={italianOptions ? "it" : "es"}
+        <Feedback ok={chosen.correct} answer={chosen.correct ? undefined : !italianOptions ? right.text : <Marked segs={diffWords(right.text, chosen.text)} />} said={chosen.correct ? undefined : chosen.text} right={right.text} lang={italianOptions ? "it" : "es"}
           why={chosen.correct ? undefined : WHY[chosen.distractor_kind ?? ""] ?? "Esa opción es un error típico."}
           speak={sentence?.it ?? (italianOptions ? right.text : undefined)} es={sentence?.es} codes={chosen.correct ? undefined : [chosen.error_code, ...(item.target_error_codes ?? [])].filter(Boolean) as string[]} onContinue={() => onAnswer(chosen.correct)} />
       )}

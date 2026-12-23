@@ -45,9 +45,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
-  const themeOk = !!run.theme && !fix && graded?.result === "wrong" && showsTarget(value, graded.best, item.target);   // la lección se demostró; lo demás se muestra, pero no resta
+  const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
-  const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c));
   const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es, strict);
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
@@ -127,7 +127,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best}
-          why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
+          why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? (diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>

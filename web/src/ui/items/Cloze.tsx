@@ -21,6 +21,13 @@ export function clozeHint(answer: string): string {
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
 }
 
+/** «me», «te», «se» por «mi», «ti», «si»: el calco se nombra, en vez de contar letras. */
+const PRONOUN: Record<string, string> = { mi: "me", ti: "te", si: "se" };
+const pronounHint = (said: string, answer: string): string | undefined => {
+  const es = PRONOUN[answer.trim().toLowerCase()];
+  return es && said.trim().toLowerCase() === es ? `«${es}» sale del español; en italiano esta palabra termina en «-i».` : undefined;
+};
+
 /** Saludos que caben en el mismo hueco: de oído solo vale el que suena. */
 const SALUTI = /^(?:ciao|salve|buon\s?giorno|buona\s?sera)$/i;
 
@@ -56,7 +63,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
-        <p className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? clozeHint(item.answers[0]))} Prueba otra vez.</p>
+        <p className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0]))} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">

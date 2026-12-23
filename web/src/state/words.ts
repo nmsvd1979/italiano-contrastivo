@@ -66,7 +66,7 @@ export const falseFriendNote = (form: string, gloss: string): string => `Falso a
 
 /** Tamiz de la palabra (EuroComRom, tamices 1–4): qué tan reconocible es para quien habla español. */
 export type Sieve = "transparente" | "regular" | "opaca";
-export const SIEVE_LABEL: Record<Sieve, string> = { transparente: "se parece al español", regular: "cambio regular", opaca: "opaca: hay que aprenderla" };
+export const SIEVE_LABEL: Record<Sieve, string> = { transparente: "se parece al español", regular: "cambio regular", opaca: "hay que aprenderla" };
 /** Correspondencias regulares español → italiano (las etiquetas las fija pipeline/vocab/sieves.json). */
 export const RULE_TEXT: Record<string, string> = {
   "cion-zione": "-ción → -zione", "dad-ta": "-dad → -tà", "ch-tt": "ch → tt (noche → notte)", "ll-chi": "ll → chi (llave → chiave)", "ll-pi": "ll → pi (llano → piano)",

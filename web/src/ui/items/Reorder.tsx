@@ -69,7 +69,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
         {chosen.map((idx, pos) => (
           <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{item.tokens[idx]}</button>
         ))}
-        {end && <span className="end" lang="it">{end}</span>}
+        {end && (end !== "." || chosen.length > 0) && <span className="end" lang="it">{end}</span>}
       </p>
       <p className="bank">
         {item.tokens.map((t, i) => (

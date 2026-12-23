@@ -52,15 +52,20 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : /^(?:lui|lei)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|ne)\s+)*(?:ha|è|può|\p{L}{2,}[ae])(?:\s|$))/u;
 };
 
+const NOT_BEFORE_SUBJECT = /^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/;
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
-const innerSubject = (s: string): string =>
-  s.replace(/(^|\s)(come (?:sta|si chiama)|di dov'è) lei(?=\s|$)/gu, "$1$2").replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
+const innerSubject = (s: string, es = ""): string =>
+  // «Lei» es «usted» (o «ella»): se puede poner u omitir en «come sta», «come si chiama»… y, si la consigna trata de usted, en cualquier parte como
+  // sujeto («Buongiorno, Lei come si chiama?»). Si el español dice «él», no: ahí «lei» cambia de persona.
+  (/(?<!\p{L})él(?!\p{L})/iu.test(es) ? s : s.replace(/(^|\s)(come (?:sta|si chiama)|di dov'è) lei(?=\s|$)/gu, "$1$2").replace(/(^|\s)lei (?=(?:come (?:sta|si chiama)|di dov'è)(?:\s|$))/gu, "$1")
+    .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && !NOT_BEFORE_SUBJECT.test(prev) ? "" : m)))
+    .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (NOT_BEFORE_SUBJECT.test(prev) ? m : ""));
 
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
   const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
   const third = thirdPerson(es);
-  const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s));
+  const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s), es);
   const mine = norm(answer);
   for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
   for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };

@@ -10,7 +10,7 @@ import type { WordStats } from "../state/words";
 import { Stamp } from "./kit/Stamp";
 import { WeekCard } from "./WeekCard";
 
-const DOW = ["L", "M", "X", "J", "V", "S", "D"];
+const DOW = ["L", "M", "M", "J", "V", "S", "D"];
 const LABEL = { completado: "módulo completado (prueba de cierre)", saltado: "módulo saltado por la prueba de ubicación", marcado: "marcado por ti", pendiente: "pendiente" } as const;
 
 function total(seconds: number): string {

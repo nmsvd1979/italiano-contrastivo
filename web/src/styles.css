@@ -951,3 +951,10 @@ label.chip:has(input:focus-visible) { outline: 3px solid color-mix(in srgb, var(
 .built button, .bank button { min-width: 44px; }
 /* Solo el botón de seguir va pegado al pie de la hoja: el de la IA, dentro del texto, tapaba su propio resultado. */
 .feedback section button.primary { position: static; box-shadow: none; width: auto; }
+
+/* Ronda 4 (docs/loop/ronda-04-disenador.md): elegida ≠ resuelta al emparejar; la semana cabe en su tarjeta; enlaces de Progreso con alto de dedo. */
+.match .options button[aria-pressed="true"]:not(:disabled) { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); background: var(--card); font-weight: 600; }
+.match .options button:disabled[data-state="correct"] { border-color: transparent; color: var(--muted); }
+.match-missed { margin: 0 0 var(--sp3); padding-left: 18px; }
+.wkstrip { margin-inline: -8px; }
+ul.week small a { display: flex; align-items: center; min-height: 44px; }

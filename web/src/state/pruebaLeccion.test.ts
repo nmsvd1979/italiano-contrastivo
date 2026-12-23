@@ -109,3 +109,10 @@ it("«Lei si sveglia…» vale si la consigna no dice quién; «Lei ho fame» no
   expect(gradeWrite("Lei si sveglia presto", ["Lui si sveglia presto."], "Él se despierta temprano.").result).toBe("wrong");
 });
 it("«A dopo» vale por «hasta luego»", () => expect(gradeWrite("A dopo", ["arrivederci"], "hasta luego (al despedirse)").result).toBe("ok"));
+
+it("«Lei» como sujeto de usted se puede poner u omitir también tras un saludo; con «él» no", () => {
+  expect(gradeWrite("Buongiorno, Lei come si chiama?", ["Buongiorno, come si chiama?"], "Hola, ¿cómo se llama usted?").result).toBe("ok");
+  expect(gradeWrite("Scusi, Lei parla italiano?", ["Scusi, parla italiano?"], "Disculpe, ¿habla usted italiano?").result).toBe("ok");
+  expect(gradeWrite("Lei come si chiama?", ["Lui come si chiama?"], "¿Cómo se llama él?").result).toBe("wrong");
+  expect(gradeWrite("Vengo con parla", ["Vengo con Lei parla"], "Vengo con usted").result).toBe("wrong");
+});
