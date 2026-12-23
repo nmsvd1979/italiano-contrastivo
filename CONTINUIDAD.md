@@ -4,7 +4,7 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-22 (81) — Plan de estudio A1–A2 dentro de la app y dos rondas de revisión simulada (publicado el 2026-12-23)
+## 2026-12-22 (84) — Plan de estudio A1–A2 dentro de la app y dos rondas de revisión simulada (publicado el 2026-12-23)
 **Pedido del usuario:** meter el plan de estudio completo en la app y revisarla como alumno, docente y nativo hasta que lo deje en A2. Plan: `planes/2026-12-22-ajuste-a1-a2-segun-informe.md`.
 **Hecho (commits locales desde 33a2faa):** «Hoy» de 15, 45 o 75 minutos, Escucha con enlaces externos, módulo nuevo, sesión «Con tu pareja» con 22 guiones, examen A2 con dos versiones, 500 palabras de A2 y aviso antes del examen. La segunda ronda corrigió: textos en español aceptados en el examen, examen que se perdía al cerrar, nivel aprobado sin hablar, «le» = a usted, «gli entrambi», respuestas correctas rechazadas y repaso que paraba a los 3 minutos.
 **Comprobado:** pytest, web y tipos (cifras en el plan); compilación; capturas a 375 px en claro y oscuro con progreso vacío, de A1, de A2 y en el examen; simulación de 507 días con el código real.
