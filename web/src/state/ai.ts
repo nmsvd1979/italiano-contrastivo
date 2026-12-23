@@ -5,6 +5,8 @@
  *
  * La IA no es un nativo y puede equivocarse: por eso solo se usa como segunda opinión, y la interfaz lo dice.
  */
+import { joinSpelling } from "./equivalents";
+
 export type AiConfig = { url: string; token: string };
 const KEY = "italiano-contrastivo.ai";
 
@@ -67,17 +69,22 @@ async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 
 export type CheckIssue = { kind: "error" | "sobra" | "cambia el sentido" | "falta"; fragment: string; fix: string; note: string; why?: string; tip?: string };
 export type CheckVerdict = { verdict: "correcta" | "incorrecta" | "dudosa"; explanation: string; correction?: string; ok?: string; issues?: CheckIssue[] };
 /** ¿Tu traducción también es correcta? La IA compara con el español y con las respuestas guardadas. */
-export const checkAnswer = (es: string, refs: string[], answer: string) => call<CheckVerdict>("/check", { es, refs, answer });
+export const checkAnswer = (es: string, refs: string[], answer: string) => call<CheckVerdict>("/check", { es, refs, answer: joinSpelling(answer) });   // «Buon giorno» es otra grafía de «buongiorno»: la IA la marcaba como error (docs/loop/ronda-05-principiante.md, G1)
 
 export type AiError1 = { fragment: string; fix: string; rule: string; why?: string; tip?: string };
 export type Correction = { errors: AiError1[]; corrected: string; comment?: string };
 /** Corrección de un texto libre: como máximo 3 errores, cada uno con el fragmento exacto, la forma correcta y una pista. */
-export const correctText = (text: string, level: string, task?: string) => call<Correction>("/correct", { text, level, task });
+/** Cambiar «buon giorno» por «buongiorno» no es corregir: son dos grafías de lo mismo. */
+const realErrors = <T extends { errors?: { fragment: string; fix: string }[] }>(r: T): T => {
+  const same = (t: string) => joinSpelling(t ?? "").trim().toLowerCase();
+  return Array.isArray(r.errors) ? { ...r, errors: r.errors.filter((e) => same(e.fragment) !== same(e.fix)) } : r;
+};
+export const correctText = (text: string, level: string, task?: string) => call<Correction>("/correct", { text, level, task }).then(realErrors);
 
 /** Un error de tu último mensaje en la conversación: qué falla, cómo queda, por qué y cómo mejorarlo. */
 export type ChatError = { fragment: string; fix: string; why?: string; tip?: string };
 export type ChatReply = { reply: string; reply_es: string; errors: ChatError[]; corrected?: string; done: boolean };
-export const chatTurn = (body: { level: string; situation: string; goals: string[]; history: { who: "ai" | "me"; it: string }[] }) => call<ChatReply>("/chat", body);
+export const chatTurn = (body: { level: string; situation: string; goals: string[]; history: { who: "ai" | "me"; it: string }[] }) => call<ChatReply>("/chat", body).then(realErrors);
 
 export const pingAi = (cfg: AiConfig) => call<{ ok: boolean; model: string }>("/ping", {}, cfg, 15000);
 

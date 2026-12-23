@@ -150,3 +150,8 @@ describe("ronda 4, profesor", () => {
     expect(sure("Sto soltanto guardando, grazie", "Sto solo guardando, grazie.")).toEqual([]);
   });
 });
+
+it("ronda 5: en un error se muestra la respuesta enseñada, salvo que otra aceptada se parezca de verdad", () => {
+  expect(gradeWrite("a presto", ["arrivederci"], "hasta luego (al despedirse)").best).toBe("arrivederci");
+  expect(gradeWrite("Scusi, dove è il bagno?", ["Scusa, dov'è il bagno?"], "Disculpa, ¿dónde está el baño?").best).toBe("Scusa, dov'è il bagno?");
+});

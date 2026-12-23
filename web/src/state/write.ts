@@ -59,6 +59,8 @@ const innerSubject = (s: string, es = ""): string =>
     .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && !NOT_BEFORE_SUBJECT.test(prev) ? "" : m)))
     .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (NOT_BEFORE_SUBJECT.test(prev) ? m : ""));
 
+/** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
+const NEAR_ENOUGH = 0.7;
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
@@ -81,9 +83,10 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
     }
   }
   // La guardada más parecida, contando también lo que sobra o falta: «Vive accanto di me» se compara con «Vive accanto a me» y no con «Vive di
-  // fianco a me», que llevaba a decir «sobra «accanto»» (docs/loop/ronda-04-profesor.md, G1). En empate gana la primera.
+  // fianco a me», que llevaba a decir «sobra «accanto»» (docs/loop/ronda-04-profesor.md, G1). Solo si se parece de verdad: si no, se muestra la
+  // guardada, que es la que se enseñó («a presto» no debe enseñar «a dopo» en vez de «arrivederci»: docs/loop/ronda-05-principiante.md, I1).
   const near = (a: string) => { const m = alignWords(a, answer); return (2 * m.matched) / Math.max(1, m.original.length + m.mine.length); };
-  const best = accepted.reduce((b, a) => (near(a) > near(b) + 1e-9 ? a : b), accepted[0]);
+  const best = accepted.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), accepted[0]);
   return { result: "wrong", best };
 }
 

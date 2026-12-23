@@ -6,6 +6,7 @@ import { useSentenceOf } from "../../audio/AudioContext";
 import { Feedback, Marked } from "../kit/Feedback";
 import { NewWords } from "../kit/NewWords";
 import { keepEndings } from "../kit/ending";
+import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
 import { personHint } from "../../state/write";
 import { gapAccepts } from "../../state/equivalents";
@@ -63,7 +64,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
-        <p className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0]))} Prueba otra vez.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0]))} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">

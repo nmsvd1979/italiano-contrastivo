@@ -3,6 +3,7 @@ import { gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHi
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
+import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
 import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { diagnose, isCertain, isFormError, lessonError } from "../../state/diagnose";
@@ -41,7 +42,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const diag = useDiagnoseCtx();
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
-  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, item.accepted_it[0], diag).some(isCertain);
+  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || [item.accepted_it[0], gradeWrite(said, item.accepted_it, item.source_es).best].some((r) => diagnose(said, r, diag).some(isCertain));
   /** Lo que escribiste no es italiano: la IA no puede darlo por bueno, ni ahora ni por haberlo aprobado antes. */
   const malformed = (said: string) => detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isFormError);
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
@@ -119,7 +120,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
-        <p className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(lesson(firstTry.said) ?? "")} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(lesson(firstTry.said) ?? "")} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
       )}
       {graded === null ? (
         <div className="actions-bottom">
@@ -147,7 +148,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
                   <p>{loadAi() && ai === null
                     ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
                     : <button type="button" onClick={() => { setByMe(true); accept(); }}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
-                  <br /><small>Solo hay una respuesta guardada y a veces el italiano admite otra{loadAi() && ai === null ? ": la IA la revisa primero" : ": tú decides"}.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
+                  <br /><small>La app guarda pocas respuestas y a veces el italiano admite otra{loadAi() && ai === null ? ": la IA la revisa primero" : ": tú decides"}.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
                 )}
               </>)}
           </>}

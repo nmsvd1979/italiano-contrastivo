@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
+import { joinSpelling } from "../state/equivalents";
 import { AiError, checkAnswer, loadAi, markFragments, type CheckIssue, type CheckVerdict } from "../state/ai";
 
 /**
  * La IA explica el error. Las respuestas ya analizadas se guardan en este teléfono: la misma frase con la misma respuesta no vuelve a
  * gastar la cuota gratuita del día ni a esperar los ~9 s que tarda el modelo.
  */
-const KEY = "italiano-contrastivo.ai-cache";
+const KEY = "italiano-contrastivo.ai-cache-2"   /* la 1 guardaba opiniones falsas («buon giorno» como error) */;
 const MAX = 300;
 type Cached = { k: string; v: CheckVerdict };
 const load = (): Cached[] => { try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); return Array.isArray(v) ? v : []; } catch { return []; } };
@@ -42,7 +43,8 @@ export function AiExplain({ es, refs, answer }: { es: string; refs: string[]; an
 const KIND_LABEL: Record<CheckIssue["kind"], string> = { error: "Error", sobra: "Sobra", "cambia el sentido": "Cambia el sentido", falta: "Falta" };
 
 /** El análisis de la IA: tu frase con las partes marcadas, qué está bien y, por cada problema, cómo queda bien. */
-export function AiAnalysis({ verdict: v, answer }: { verdict: CheckVerdict; answer: string }) {
+export function AiAnalysis({ verdict: v, answer: written }: { verdict: CheckVerdict; answer: string }) {
+  const answer = joinSpelling(written);   // lo mismo que leyó la IA
   const issues = v.issues ?? [];
   const inAnswer = issues.filter((e) => e.kind !== "falta");
   const marks = new Map(inAnswer.map((e, i) => [i, issues.indexOf(e)]));

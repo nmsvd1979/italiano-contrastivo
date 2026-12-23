@@ -7,7 +7,7 @@ import { falseFriendNote, GENDER_NOTE, sieveText, withArticle } from "../state/w
 import { groupSteps, lessonGroups, saveGroup, savedGroup, shortGloss, type Word, type WordCard } from "../state/wordLesson";
 import { playCue } from "../state/sound";
 
-const KIND: Record<string, string> = { "m|s": "masculino", "f|s": "femenino", "m|p": "masculino plural", "f|p": "femenino plural", "-|s": "masculino y femenino", "-|p": "plural", "-|-": "no cambia" };
+const KIND: Record<string, string> = { "m|s": "masculino", "f|s": "femenino", "m|p": "masculino plural", "f|p": "femenino plural", "-|s": "masculino y femenino", "-|p": "plural" };
 
 /** La lista completa del tema, con significado y audio. Se puede tapar el significado para comprobar de memoria (no se califica). */
 export function WordList({ words }: { words: Word[] }) {
