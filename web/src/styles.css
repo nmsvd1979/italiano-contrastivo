@@ -967,3 +967,4 @@ main.fin section[aria-label="La regla"] { text-align: left; }
 ol.strip { gap: 7px; }
 ol.strip li { flex: 1 0 min-content; font-size: 11.5px; }   /* el ancho sale de la palabra más larga: ninguna etiqueta toca a la siguiente */
 main.center .actions-bottom[style] { display: flex; }   /* «Ver las lecciones» y «Ver el módulo» se tocaban */
+.feedback button.primary { margin-top: 32px; }   /* al final de la hoja, la última línea queda por encima del difuminado (docs/loop/ronda-07-disenador.md, menor 1) */
