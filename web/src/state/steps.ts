@@ -142,6 +142,9 @@ export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[
 export const TEST_WORDS = 4;
 const isVocab = (unit: Unit) => unit.codes[0].startsWith("ERR_VOC_") && !!unit.words?.length;
 const plain = (t: string) => t.toLowerCase().replace(/\([^)]*\)/g, "").trim();
+/** La aclaración entre paréntesis manda: «estadounidense (femenino)» pide «americana», no «americano» (barrido de la ronda 8). «Otra forma de tra» no distingue nada. */
+const aside = (t: string) => t.toLowerCase().match(/\(([^)]*)\)/)?.[1] ?? "";
+const sameGloss = (asked: string, other: string) => plain(asked) === plain(other) && (!aside(asked) || /otra forma/.test(aside(asked)) || aside(asked) === aside(other));
 /** Palabras de la lección que ninguna frase de la prueba pide: se preguntan sueltas («de nada» → prego). Otras en cada intento. */
 function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   if (!isVocab(unit)) return [];
@@ -150,7 +153,7 @@ function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   const word = (w: { art?: string; form: string }) => (w.art ? `${w.art}${w.art.endsWith("'") ? "" : " "}${w.form}` : w.form);
   return rotate(left, tries * TEST_WORDS).slice(0, TEST_WORDS).map((w) => ({
     id: `word_${unit.id}_${w.form}`, type: "translate_es_it", source_es: w.gloss, requires_server: false, review_status: "validated", target_error_codes: [unit.codes[0]],
-    accepted_it: [...new Set(unit.words!.filter((x) => plain(x.gloss ?? "") === plain(w.gloss!)).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form])), ...synonymsOf(w.form)],
+    accepted_it: [...new Set(unit.words!.filter((x) => sameGloss(w.gloss!, x.gloss ?? "")).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form])), ...synonymsOf(w.form)],
   } as unknown as Item));
 }
 /**
