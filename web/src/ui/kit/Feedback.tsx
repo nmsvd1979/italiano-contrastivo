@@ -23,9 +23,15 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  */
 export function Feedback({ ok, title, mine, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
-  const card = useCardFor(codes);
-  const ruleText = useRuleFor(codes);
-  const rule = card?.lead ?? ruleText ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
+  const lessonCard = useCardFor(codes);
+  const lessonRule = useRuleFor(codes);
+  // En vocabulario la tabla trae muchas palabras: solo se muestran las filas de la que se preguntaba, y ninguna si no está.
+  const vocab = !!codes?.some((c) => c.startsWith("ERR_VOC_"));
+  const goal = ` ${(right ?? speak ?? "").toLowerCase().replace(/[^\p{L}']+/gu, " ")} `;
+  const rows = vocab ? lessonCard?.rows.filter((r) => r[1].toLowerCase().split(/[^\p{L}']+/u).some((w) => w.length > 3 && goal.includes(` ${w} `))) : undefined;
+  const card = !vocab || !lessonCard ? lessonCard : rows!.length ? { ...lessonCard, rows: rows!, trap: null } : undefined;
+  const ruleText = vocab && lessonCard ? undefined : lessonRule;
+  const rule = vocab && lessonCard ? (card ? `${card.rows[0][1]}: ${card.rows[0][2] ?? card.rows[0][0]}` : undefined) : card?.lead ?? ruleText ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   const diag = useDiagnoseCtx();
   const target = right ?? speak;
   const all = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
@@ -81,7 +87,7 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
             <summary>¿Por qué?</summary>
             {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{keepEndings(c)}</li>)}</ul>}
             {why && causes.length > 0 && <p className="why">{why}</p>}
-            {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={!causes.length} /></section>}
+            {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={vocab || !causes.length} /></section>}
             {foldAnalysis && analysis}
             {askAi && more && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
             {run.fichaHref && <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a>}

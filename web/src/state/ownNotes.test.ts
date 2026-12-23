@@ -41,3 +41,9 @@ describe("la pista nombra el error", () => {
     expect(diagnose("Buongiorno, come si chiama Lei?", "Buongiorno, come si chiama?")).toEqual([]);
   });
 });
+
+it("«di fronte di la scuola» da un solo aviso, con la forma correcta", () => {
+  const n = ownNotes("Il bar è di fronte di la scuola.");
+  expect(n).toHaveLength(1); expect(n[0]).toContain("di fronte alla"); expect(n[0]).not.toContain("«della»");
+  expect(ownNotes("Il bar è accanto a il parco.")[0]).toContain("accanto al");
+});

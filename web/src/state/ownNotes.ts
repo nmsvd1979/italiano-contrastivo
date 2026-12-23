@@ -42,7 +42,14 @@ export function ownNotes(text: string, verbs?: VerbsDoc): string[] {
   // «Me sveglio», «te piace»: el pronombre español. «Per me», «secondo te», «me lo» son italiano correcto.
   for (const m of text.matchAll(new RegExp(`(?<!${B}(?:per|a|di|con|da|su|tra|fra|secondo|come|e|o|anche|solo|che|senza|verso)\\s)${B}(me|te)\\s+(chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|pettino|rado|trucco|siedo|fermo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti|annoi|prepari|piace|piacciono|manca|mancano)${E}`, "giu")))
     say(`${m[1]} ${m[2]}`, `${m[1][0]}i ${m[2]}`, `El pronombre es «${m[1][0].toLowerCase()}i», no «${m[1].toLowerCase()}».`);
-  for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di|del|dello|della|dei|degli|delle)"))) say(m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
-  for (const e of detectErrors(text)) if (e.suggestion) say(e.found.trim(), e.suggestion, e.message); else out.push(`Sobra «${e.found.trim()}». ${e.message}`);
+  // «di fronte di la scuola»: un solo aviso, con la forma final («alla»). Antes salían dos que se contradecían (docs/loop/ronda-03-profesor.md, I5).
+  const seen: [number, number][] = [];
+  for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(?:di|a)\\s+(il|lo|la|i|gli|le)"))) {
+    seen.push([m.index, m.index + m[0].length]);
+    const art = m[2].toLowerCase();
+    say(m[0], `${m[1]} ${art === "il" ? "al" : art === "i" ? "ai" : art === "gli" ? "agli" : `al${art}`}`, `Tras «${m[1].toLowerCase()}» va «a», que se junta con el artículo.`);
+  }
+  for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di(?!\\s+(?:il|lo|la|i|gli|le)(?![\\p{L}]))|del|dello|della|dei|degli|delle)"))) say(m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
+  for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.found.trim(), e.suggestion, e.message); else out.push(`Sobra «${e.found.trim()}». ${e.message}`);
   return [...new Set(out)].slice(0, 3);
 }
