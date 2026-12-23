@@ -1,5 +1,5 @@
 {
- "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código.",
+ "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código. 2026-12-23: 114 más del barrido completo de la ronda 8.",
  "it_cloze_s_1520394_ERR_VOC_INTERROG": [
   "che cosa"
  ],
@@ -104,5 +104,320 @@
  ],
  "it_cloze_a_983e1ce7_ERR_COMPARATIVE_DI": [
   "come"
+ ],
+ "it_cloze_s_1152788_ERR_AUX_ESSERE": [
+  "Sono"
+ ],
+ "it_cloze_a_85c824c9_ERR_IMPERATIVO_LEI": [
+  "Mi scusi"
+ ],
+ "it_cloze_s_1106818_ERR_IMPERATIVO_LEI": [
+  "Imbocchi"
+ ],
+ "it_cloze_a_2874559f_ERR_CLITIC_CI": [
+  "Servono"
+ ],
+ "it_cloze_s_2746673_ERR_CLITIC_CI": [
+  "tempo ci vorrà"
+ ],
+ "it_cloze_s_2842838_ERR_CLITIC_CI": [
+  "tempo ci vorrà"
+ ],
+ "it_cloze_s_376197_ERR_CLITIC_CI": [
+  "servono"
+ ],
+ "it_cloze_s_13383845_ERR_VOC_VIAGGIO": [
+  "piantina"
+ ],
+ "it_cloze_a_ab86a1d1_ERR_OPINIONE": [
+  "Ho intenzione di"
+ ],
+ "it_cloze_a_f71a0b12_ERR_OPINIONE": [
+  "Concordo"
+ ],
+ "it_cloze_s_12763381_ERR_COLLOCATION_CALQUE": [
+  "Prestate"
+ ],
+ "it_cloze_s_1520657_ERR_IMPERATIVO_VOI": [
+  "Proseguite"
+ ],
+ "it_cloze_a_7e17678a_ERR_QUANDO_FUTURO": [
+  "andate"
+ ],
+ "it_cloze_a_c8cad0be_ERR_QUANDO_FUTURO": [
+  "venite"
+ ],
+ "it_cloze_a_cca8ae5f_ERR_QUANDO_FUTURO": [
+  "arriva",
+  "arriverà"
+ ],
+ "it_cloze_s_1794800_ERR_DOVERE_PASSATO": [
+  "Io ho dovuto"
+ ],
+ "it_cloze_s_3783819_ERR_DOVERE_PASSATO": [
+  "Doveva"
+ ],
+ "it_cloze_s_4974127_ERR_DOVERE_PASSATO": [
+  "Lui ha dovuto"
+ ],
+ "it_cloze_s_5084375_ERR_DOVERE_PASSATO": [
+  "Io ho dovuto"
+ ],
+ "it_cloze_a_530ca7a6_ERR_BISOGNA": [
+  "si doveva"
+ ],
+ "it_cloze_s_6060330_ERR_SAPERE_CONOSCERE": [
+  "Tu sai"
+ ],
+ "it_cloze_s_7702392_ERR_SAPERE_CONOSCERE": [
+  "Io so"
+ ],
+ "it_cloze_s_2190872_ERR_VOC_EMOZIONI": [
+  "stupito"
+ ],
+ "it_cloze_s_2191492_ERR_VOC_EMOZIONI": [
+  "agitati"
+ ],
+ "it_cloze_s_401680_ERR_VOC_EMOZIONI": [
+  "agitato"
+ ],
+ "it_cloze_s_4265830_ERR_VOC_PARENTI": [
+  "celibe",
+  "scapolo"
+ ],
+ "it_cloze_s_2215607_ERR_VOC_IMPIEGO": [
+  "un ingegnere"
+ ],
+ "it_cloze_s_3430647_ERR_VOC_IMPIEGO": [
+  "senza lavoro"
+ ],
+ "it_cloze_s_3430651_ERR_VOC_IMPIEGO": [
+  "senza lavoro"
+ ],
+ "it_cloze_s_4203708_ERR_PRESENT_ARE": [
+  "adorano"
+ ],
+ "it_cloze_s_1538943_ERR_C_G_PALATAL": [
+  "semplice"
+ ],
+ "it_cloze_s_10540720_ERR_SC_PALATAL": [
+  "alternative"
+ ],
+ "it_cloze_s_10540721_ERR_SC_PALATAL": [
+  "alternative"
+ ],
+ "it_cloze_s_11949804_ERR_SC_PALATAL": [
+  "Comprende"
+ ],
+ "it_cloze_s_1970624_ERR_SC_PALATAL": [
+  "sa"
+ ],
+ "it_cloze_s_3395827_ERR_VOC_DIMOSTRATIVI": [
+  "Quest'"
+ ],
+ "it_cloze_s_1274677_ERR_VOC_CUCINA": [
+  "gusto"
+ ],
+ "it_cloze_s_3516070_ERR_PARTICIPIO_ES": [
+  "scordato"
+ ],
+ "it_cloze_s_2052028_ERR_GN_Z_SPELLING": [
+  "occupata"
+ ],
+ "it_cloze_s_644717_ERR_PP_AUSILIARE": [
+  "Sei mai stato",
+  "Sei mai stata"
+ ],
+ "it_cloze_s_10249854_ERR_REFLEXIVE_AUX": [
+  "Io mi sono"
+ ],
+ "it_cloze_s_1081053_ERR_REFLEXIVE_AUX": [
+  "io mi sono"
+ ],
+ "it_cloze_s_1254189_ERR_REFLEXIVE_AUX": [
+  "Noi ci siamo"
+ ],
+ "it_cloze_s_3505209_ERR_REFLEXIVE_AUX": [
+  "vi siete"
+ ],
+ "it_cloze_s_6143177_ERR_REFLEXIVE_AUX": [
+  "Io mi sono"
+ ],
+ "it_cloze_s_946207_ERR_REFLEXIVE_AUX": [
+  "Io mi sono"
+ ],
+ "it_cloze_s_2593892_ERR_AVVERBI_PASSATO": [
+  "Non riesco più a"
+ ],
+ "it_cloze_s_3507703_ERR_AVVERBI_PASSATO": [
+  "Io non torno più",
+  "Non ritorno più"
+ ],
+ "it_cloze_s_432028_ERR_AVVERBI_PASSATO": [
+  "Loro non hanno più"
+ ],
+ "it_cloze_s_539113_ERR_AVVERBI_PASSATO": [
+  "Io non sono più vegetariano"
+ ],
+ "it_cloze_s_663766_ERR_AVVERBI_PASSATO": [
+  "Tu non sei più un bambino"
+ ],
+ "it_cloze_s_7097942_ERR_AVVERBI_PASSATO": [
+  "Io non voglio più"
+ ],
+ "it_cloze_s_883307_ERR_IMPERFETTO_FORMA": [
+  "Lei giocava"
+ ],
+ "it_cloze_s_2615881_ERR_PP_VS_IMPERFETTO": [
+  "stavo radendo",
+  "facevo la barba"
+ ],
+ "it_cloze_s_2617550_ERR_PP_VS_IMPERFETTO": [
+  "stava giocando"
+ ],
+ "it_cloze_s_3337614_ERR_PP_VS_IMPERFETTO": [
+  "stava parlando"
+ ],
+ "it_cloze_s_612180_ERR_PP_VS_IMPERFETTO": [
+  "stava camminando"
+ ],
+ "it_cloze_s_616997_ERR_PP_VS_IMPERFETTO": [
+  "ho udito"
+ ],
+ "it_cloze_s_714560_ERR_PP_VS_IMPERFETTO": [
+  "si è fatto"
+ ],
+ "it_cloze_s_664308_ERR_PRIMA_DI": [
+  "dopo pranzo"
+ ],
+ "it_cloze_s_1082281_ERR_CLITIC_DIRECT_INDIRECT": [
+  "Io la"
+ ],
+ "it_cloze_s_1510822_ERR_CLITIC_DIRECT_INDIRECT": [
+  "A lui"
+ ],
+ "it_cloze_s_991605_ERR_CLITICO_POSIZIONE": [
+  "ascoltarmi"
+ ],
+ "it_cloze_s_5720345_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  "arrestati"
+ ],
+ "it_cloze_s_5720347_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  "arrestate"
+ ],
+ "it_cloze_a_0b3936f8_ERR_CLITIC_NE": [
+  "Io ne ho"
+ ],
+ "it_cloze_a_5a02cda9_ERR_CLITIC_NE": [
+  "Io ne ho"
+ ],
+ "it_cloze_a_9f1ebc2f_ERR_CLITIC_NE": [
+  "Io ne ho"
+ ],
+ "it_cloze_a_b24bbaca_ERR_CLITIC_NE": [
+  "Io ne ho"
+ ],
+ "it_cloze_a_d52a9539_ERR_CLITIC_NE": [
+  "Io ne ho"
+ ],
+ "it_cloze_s_6612148_ERR_COMPARATIVO_IRREG": [
+  "miglior"
+ ],
+ "it_cloze_s_1098101_ERR_INDEFINITI": [
+  "alcun"
+ ],
+ "it_cloze_s_1720986_ERR_INDEFINITI": [
+  "d'"
+ ],
+ "it_cloze_s_3347185_ERR_INDEFINITI": [
+  "alcun"
+ ],
+ "it_cloze_s_14025249_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_1774152_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_3203481_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_374587_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_4923746_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_624931_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_701131_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_7362356_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_7138855_ERR_VOC_FALSI_CASA": [
+  "soffice"
+ ],
+ "it_cloze_s_967824_ERR_VOC_FALSI_CASA": [
+  "ampio"
+ ],
+ "it_cloze_s_375634_ERR_FUTURO_RADICE": [
+  "Tu andrai"
+ ],
+ "it_cloze_s_5955453_ERR_FUTURO_RADICE": [
+  "Noi andremo"
+ ],
+ "it_cloze_s_12939129_ERR_POSSESSIVE_SPELLING": [
+  "vostro"
+ ],
+ "it_cloze_s_2199989_ERR_POSSESSIVE_SPELLING": [
+  "loro",
+  "vostra"
+ ],
+ "it_cloze_s_1752992_ERR_PRESENT_ERE_IRE": [
+  "comprendete"
+ ],
+ "it_cloze_s_5520809_ERR_PRESENT_ERE_IRE": [
+  "proviamo"
+ ],
+ "it_cloze_s_1333588_ERR_GLI_PALATAL": [
+  "clown"
+ ],
+ "it_cloze_s_3298422_ERR_GLI_PALATAL": [
+  "magnifico",
+  "stupendo"
+ ],
+ "it_cloze_s_630457_ERR_VOC_AVVERBI": [
+  "di buon'ora"
+ ],
+ "it_cloze_s_410849_ERR_VOC_AGGETTIVI": [
+  "brutta"
+ ],
+ "it_cloze_s_1708388_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_1876918_ERR_ORA_ES": [
+  "mezzo"
+ ],
+ "it_cloze_s_3768543_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_3834096_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_5556143_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_6598139_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_5692705_ERR_STARE_GERUNDIO": [
+  "Io sto"
  ]
 }

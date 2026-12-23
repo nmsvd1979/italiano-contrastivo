@@ -361,6 +361,7 @@
       {
         "answers": [
           "scelte",
+          "alternative",
           "opzioni"
         ],
         "hint_es": "Tiene tres opciones.",
@@ -446,6 +447,7 @@
       {
         "answers": [
           "scelte",
+          "alternative",
           "opzioni"
         ],
         "hint_es": "Tienes tres opciones.",
@@ -520,6 +522,7 @@
       {
         "answers": [
           "suo",
+          "vostro",
           "loro"
         ],
         "hint_es": "¿Es su DVD?",
@@ -1382,7 +1385,8 @@
     "trigger": {
       "accepted_it": [
         "Dov'è la mia auto?",
-        "Dov'è la mia macchina?"
+        "Dov'è la mia macchina?",
+        "Dov'è la mia automobile?"
       ],
       "id": "it_translate_s_1999832_ERR_POSSESSIVE_ARTICLE",
       "requires_server": false,
@@ -3650,7 +3654,8 @@
       "accepted_it": [
         "Stanotte fa freddo.",
         "Questa notte fa freddo.",
-        "Stasera fa freddo."
+        "Stasera fa freddo.",
+        "Fa freddo questa notte."
       ],
       "id": "it_translate_a_f5e1d397_ERR_CONSONANTE_DOPPIA",
       "requires_server": false,
@@ -4311,7 +4316,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ho già un'idea."
+        "Ho già un'idea.",
+        "Un'idea ce l'ho già."
       ],
       "id": "it_translate_s_11796625_ERR_INDEFINITE_ARTICLE",
       "requires_server": false,
@@ -5140,7 +5146,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "A me piace l'arte."
+        "A me piace l'arte.",
+        "L'arte mi piace.",
+        "A me l'arte piace."
       ],
       "id": "it_translate_s_2433358_ERR_PRONOME_TONICO",
       "requires_server": false,
@@ -8222,7 +8230,8 @@
       "accepted_it": [
         "Cos'hai in mano?",
         "Cosa hai in mano?",
-        "Che cosa hai in mano?"
+        "Che cosa hai in mano?",
+        "Che cos'hai in mano?"
       ],
       "id": "it_translate_s_717902_ERR_VOC_CORPO",
       "requires_server": false,
@@ -11881,21 +11890,6 @@
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "pianoforte"
-        ],
-        "hint_es": "Es un viejo piano.",
-        "id": "it_cloze_s_373819_ERR_VOC_TEMPOLIBERO",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_373819",
-        "target_error_codes": [
-          "ERR_VOC_TEMPOLIBERO"
-        ],
-        "text": "È un vecchio ___.",
-        "type": "cloze"
-      },
-      {
         "answer": [
           "lunedì",
           "prossimo",
@@ -11918,6 +11912,36 @@
           "festa"
         ],
         "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_962438_ERR_VOC_TEMPOLIBERO",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "Tom ama studiare musica."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TEMPOLIBERO",
+            "text": "Tom ama studiare partita."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "different_word",
+            "error_code": "ERR_VOC_TEMPOLIBERO",
+            "text": "Tom ama studiare rivista."
+          }
+        ],
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_962438",
+        "target_error_codes": [
+          "ERR_VOC_TEMPOLIBERO"
+        ],
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -12621,6 +12645,20 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "Tom",
+            "sta",
+            "probabilmente",
+            "dormendo"
+          ],
+          [
+            "probabilmente",
+            "Tom",
+            "sta",
+            "dormendo"
+          ]
+        ],
         "answer": [
           "Tom",
           "probabilmente",
@@ -12779,7 +12817,9 @@
       },
       {
         "answers": [
-          "Non torno più"
+          "Non torno più",
+          "Io non torno più",
+          "Non ritorno più"
         ],
         "hint_es": "No vuelvo más.",
         "id": "it_cloze_s_3507703_ERR_AVVERBI_PASSATO",
@@ -12843,7 +12883,8 @@
       },
       {
         "answers": [
-          "Non sono più vegetariano"
+          "Non sono più vegetariano",
+          "Io non sono più vegetariano"
         ],
         "hint_es": "Ya no soy vegetariano.",
         "id": "it_cloze_s_539113_ERR_AVVERBI_PASSATO",
@@ -14079,7 +14120,8 @@
       },
       {
         "answers": [
-          "Ho dovuto"
+          "Ho dovuto",
+          "Io ho dovuto"
         ],
         "hint_es": "Tuve que ayudar a Tom.",
         "id": "it_cloze_s_5084375_ERR_DOVERE_PASSATO",
@@ -14141,7 +14183,8 @@
       },
       {
         "answers": [
-          "Dovevo"
+          "Dovevo",
+          "Doveva"
         ],
         "hint_es": "Tenía que hablar con Tom.",
         "id": "it_cloze_s_3783819_ERR_DOVERE_PASSATO",
@@ -14232,7 +14275,8 @@
       },
       {
         "answers": [
-          "Andrai"
+          "Andrai",
+          "Tu andrai"
         ],
         "hint_es": "¿Irás con Tom?",
         "id": "it_cloze_s_375634_ERR_FUTURO_RADICE",
@@ -15657,7 +15701,8 @@
       },
       {
         "answers": [
-          "ho sentito"
+          "ho sentito",
+          "ho udito"
         ],
         "hint_es": "De repente oí un grito.",
         "id": "it_cloze_s_616997_ERR_PP_VS_IMPERFETTO",
@@ -16012,7 +16057,8 @@
       },
       {
         "answers": [
-          "verrete"
+          "verrete",
+          "venite"
         ],
         "hint_es": "Cuando vengan a nuestra casa, traigan las fotos.",
         "id": "it_cloze_a_c8cad0be_ERR_QUANDO_FUTURO",
@@ -16086,7 +16132,9 @@
       },
       {
         "answers": [
-          "verrà"
+          "verrà",
+          "arriva",
+          "arriverà"
         ],
         "hint_es": "Cuando llegue el verano, haremos un viaje.",
         "id": "it_cloze_a_cca8ae5f_ERR_QUANDO_FUTURO",
@@ -16138,7 +16186,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Quando sarete grandi, capirete."
+        "Quando sarete grandi, capirete.",
+        "Capirete quando sarete grandi.",
+        "Quando sarete grandi, lo capirete."
       ],
       "id": "it_translate_a_37c11772_ERR_QUANDO_FUTURO",
       "requires_server": false,
@@ -16184,7 +16234,8 @@
       },
       {
         "answers": [
-          "Ci siamo"
+          "Ci siamo",
+          "Noi ci siamo"
         ],
         "hint_es": "Nos besamos.",
         "id": "it_cloze_s_1254189_ERR_REFLEXIVE_AUX",
@@ -16342,7 +16393,8 @@
       {
         "answers": [
           "quello",
-          "ciò"
+          "ciò",
+          "quel"
         ],
         "hint_es": "Es lo que hace todo el mundo.",
         "id": "it_cloze_s_7362356_ERR_RELATIVO_CHE",
@@ -16413,7 +16465,8 @@
       {
         "answers": [
           "quello",
-          "ciò"
+          "ciò",
+          "quel"
         ],
         "hint_es": "Haz lo que creas correcto.",
         "id": "it_cloze_s_624931_ERR_RELATIVO_CHE",
@@ -17226,6 +17279,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "una",
+            "settimana",
+            "fa",
+            "l'ho",
+            "vista"
+          ]
+        ],
         "answer": [
           "l'ho",
           "vista",
@@ -18466,7 +18528,8 @@
       },
       {
         "answers": [
-          "Sai"
+          "Sai",
+          "Tu sai"
         ],
         "hint_es": "¿Sabes andar en bicicleta?",
         "id": "it_cloze_s_6060330_ERR_SAPERE_CONOSCERE",
@@ -18528,7 +18591,8 @@
       },
       {
         "answers": [
-          "So"
+          "So",
+          "Io so"
         ],
         "hint_es": "Sé lo que estoy diciendo.",
         "id": "it_cloze_s_7702392_ERR_SAPERE_CONOSCERE",
@@ -19012,7 +19076,8 @@
       },
       {
         "answers": [
-          "sorpreso"
+          "sorpreso",
+          "stupito"
         ],
         "hint_es": "Tom está sorprendido.",
         "id": "it_cloze_s_2190872_ERR_VOC_EMOZIONI",
@@ -19176,7 +19241,8 @@
       },
       {
         "answers": [
-          "ingegnere"
+          "ingegnere",
+          "un ingegnere"
         ],
         "hint_es": "Soy ingeniero.",
         "id": "it_cloze_s_2215607_ERR_VOC_IMPIEGO",
@@ -19218,7 +19284,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Ho due lavori."
+        "Ho due lavori.",
+        "Faccio due lavori."
       ],
       "id": "it_translate_s_6571786_ERR_VOC_IMPIEGO",
       "requires_server": false,
@@ -19271,7 +19338,9 @@
       },
       {
         "answers": [
-          "single"
+          "single",
+          "celibe",
+          "scapolo"
         ],
         "hint_es": "Tom es soltero.",
         "id": "it_cloze_s_4265830_ERR_VOC_PARENTI",
@@ -19925,6 +19994,7 @@
       {
         "answers": [
           "mappa",
+          "piantina",
           "cartina"
         ],
         "hint_es": "¿Dónde está el mapa?",
@@ -20487,7 +20557,8 @@
       },
       {
         "answers": [
-          "ci vorrà"
+          "ci vorrà",
+          "tempo ci vorrà"
         ],
         "hint_es": "¿Cuánto tiempo tomará llegar allá?",
         "id": "it_cloze_s_2746673_ERR_CLITIC_CI",
@@ -20920,7 +20991,8 @@
       },
       {
         "answers": [
-          "Ne ho"
+          "Ne ho",
+          "Io ne ho"
         ],
         "hint_es": "¿Tienes boletos? Tengo pocos.",
         "id": "it_cloze_a_0b3936f8_ERR_CLITIC_NE",
@@ -20958,7 +21030,8 @@
       },
       {
         "answers": [
-          "Ne ho"
+          "Ne ho",
+          "Io ne ho"
         ],
         "hint_es": "¿Cuántas primas tienes? Tengo tres.",
         "id": "it_cloze_a_b24bbaca_ERR_CLITIC_NE",
@@ -20996,7 +21069,8 @@
       },
       {
         "answers": [
-          "Ne ho"
+          "Ne ho",
+          "Io ne ho"
         ],
         "hint_es": "¿Cuántos tíos tienes? Tengo cuatro.",
         "id": "it_cloze_a_d52a9539_ERR_CLITIC_NE",

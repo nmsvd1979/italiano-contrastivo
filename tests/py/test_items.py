@@ -108,6 +108,7 @@ def test_respuestas_extra_apuntan_a_ejercicios_que_existen():
     pack = Path("web/public/content")
     ids = {i["id"] for f in ("items_A1.json", "items_A2.json") for v in json.loads((pack / f).read_text(encoding="utf8")).values() for i in v}
     ids |= {i["id"] for v in json.loads((pack / "reading_items.json").read_text(encoding="utf8")).values() for i in v}
+    ids |= {i["id"] for c in json.loads((pack / "capsules.json").read_text(encoding="utf8")) for i in c["retrieval"]}   # los de la regla también usan respuestas extra
     missing = [k for k in items._extra() if k not in ids]
     assert not missing, missing
 
