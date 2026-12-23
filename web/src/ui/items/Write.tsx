@@ -146,7 +146,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
-            {ai && "error" in ai && <p role="alert" className="alert">{ai.error}</p>}
+            {ai && "error" in ai && !lesson(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}
             {graded.result === "wrong" && !themeOk && allowOverride && !override && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta" && !budget) && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
               : <>

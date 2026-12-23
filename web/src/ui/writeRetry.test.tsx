@@ -112,7 +112,7 @@ describe("Escribir en el examen (sin comodín): la IA decide si tu versión es v
     const onFinish = exam();
     type("Sono affamato");
     await waitFor(() => expect(screen.getByText("Se dice")).toBeTruthy());
-    expect(screen.getByRole("alert").textContent).toMatch(/IA/);
+    expect(document.querySelector(".ai-off")?.textContent).toMatch(/IA/);
     fireEvent.click(screen.getByText("Continuar"));
     expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 0, total: 1 });
   });

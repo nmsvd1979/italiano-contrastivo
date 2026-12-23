@@ -960,3 +960,9 @@ label.chip:has(input:focus-visible) { outline: 3px solid color-mix(in srgb, var(
 ul.week small a { display: flex; align-items: center; min-height: 44px; }
 .note.retry { scroll-margin-bottom: calc(150px + env(safe-area-inset-bottom)); }
 main.fin section[aria-label="La regla"] { text-align: left; }
+
+/* Ronda 6 (docs/loop/ronda-06-disenador.md): se nota que la hoja sigue bajo «Continuar»; etiquetas de la ruta con aire; aviso de la IA discreto. */
+.feedback button.primary::before { content: ""; position: absolute; left: -10px; right: -10px; bottom: calc(100% + 10px); height: 22px; background: linear-gradient(to top, var(--fb-bg), transparent); pointer-events: none; }
+.ai-off { color: var(--muted); }
+ol.strip { gap: 7px; }
+ol.strip li { flex: 1 0 min-content; font-size: 11.5px; }   /* el ancho sale de la palabra más larga: ninguna etiqueta toca a la siguiente */

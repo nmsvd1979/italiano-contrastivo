@@ -1,3 +1,4 @@
+import { keepEndings } from "./kit/ending";
 import type { ContentPack } from "../content/load";
 import { canDoStep, EXTRA_STEPS, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
 import { stepSeconds } from "../state/steps";
@@ -21,8 +22,8 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
     <main className="unit" data-tone={module ? toneOf(modules.indexOf(module)) : undefined}>
       <p><a className="tap" href={module ? `#/modulo/${module.id}` : "#/ruta"} style={{ textDecoration: "none" }}>‹ {module ? module.title : "Ruta"}</a></p>
       <p><small>{unit.level} · Lección {view.index + 1}</small></p>
-      <h1 lang="it">{unit.title}</h1>
-      <p>{unit.goal_es}</p>
+      <h1 lang="it">{keepEndings(unit.title)}</h1>
+      <p>{keepEndings(unit.goal_es)}</p>
       {view.state === "locked" && <p role="status">Esta lección se abre cuando completes la anterior.</p>}
       <UnitStrip view={view} />
       {cards.length > 0 && (

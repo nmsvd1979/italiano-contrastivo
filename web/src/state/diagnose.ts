@@ -303,6 +303,11 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
       const causes = h.del.map((w, k) => causeOf(w, h.ins[k], place(k), ctx));
       if (causes.every(Boolean)) { for (const c of causes) if (out.length < 3) out.push(c!); continue; }
     }
+    // «Capido» por «capito il»: primero la causa del error y luego lo que falta.
+    if (h.del.length === 1 && h.ins.length === 2) {
+      const k = h.ins.findIndex((r, n) => { const c = causeOf(h.del[0], r, place(n), ctx); return !!c && isCertain(c); });
+      if (k >= 0) { out.push(causeOf(h.del[0], h.ins[k], place(k), ctx)!, `Falta «${h.ins[1 - k]}».`); continue; }
+    }
     if (one && optional(h.del[0] ?? h.ins[0], h.del.length ? a[a.indexOf(h.del[0]) - 1] : b[h.at - 1], next)) continue;   // las dos formas valen
     // «Ho deciso continuare»: estos verbos piden «di» antes de otro verbo.
     if (one && h.ins[0] === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(b[h.at - 1] ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push(`Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).`); continue; }
