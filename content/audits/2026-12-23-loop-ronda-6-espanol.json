@@ -1,0 +1,9 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "hallazgos de un lector de IA con papel de profesor; no es revisión de un hablante nativo",
+ "veredictos": [
+  {"id": "s_2402974", "it": "Mi sono seduto in mezzo a loro.", "es": "Me senté en medio de ellos.", "nota": "«entre ellos» pide «tra loro»; la frase practica «in mezzo a»"},
+  {"id": "s_2402972", "it": "Io sedevo in mezzo a loro.", "es": "Yo estaba sentado en medio de ellos.", "nota": "«entre ellos» pide «tra loro»; la frase practica «in mezzo a»"},
+  {"id": "s_3134250", "it": "Lui abitava accanto a suo zio.", "es": "Él vivía al lado de su tío.", "nota": "«vivía junto a su tío» también se entiende como vivir con él"}
+ ]
+}

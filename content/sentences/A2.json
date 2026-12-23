@@ -25962,7 +25962,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Yo estaba sentado entre ellos.",
+    "es": "Yo estaba sentado en medio de ellos.",
     "es_author": "IA (Claude)",
     "id": "s_2402972",
     "it": "Io sedevo in mezzo a loro.",
@@ -25985,7 +25985,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Me senté entre ellos.",
+    "es": "Me senté en medio de ellos.",
     "es_author": "IA (Claude)",
     "id": "s_2402974",
     "it": "Mi sono seduto in mezzo a loro.",
@@ -32780,7 +32780,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Él vivía junto a su tío.",
+    "es": "Él vivía al lado de su tío.",
     "es_author": "IA (Claude)",
     "id": "s_3134250",
     "it": "Lui abitava accanto a suo zio.",
