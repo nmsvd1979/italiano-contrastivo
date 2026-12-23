@@ -4,14 +4,16 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-22 (81) — Plan de estudio A1–A2 dentro de la app y dos rondas de revisión simulada (sin publicar)
+## 2026-12-22 (81) — Plan de estudio A1–A2 dentro de la app y dos rondas de revisión simulada (publicado el 2026-12-23)
 **Pedido del usuario:** meter el plan de estudio completo en la app y revisarla como alumno, docente y nativo hasta que lo deje en A2. Plan: `planes/2026-12-22-ajuste-a1-a2-segun-informe.md`.
 **Hecho (commits locales desde 33a2faa):** «Hoy» de 15, 45 o 75 minutos, Escucha con enlaces externos, módulo nuevo, sesión «Con tu pareja» con 22 guiones, examen A2 con dos versiones, 500 palabras de A2 y aviso antes del examen. La segunda ronda corrigió: textos en español aceptados en el examen, examen que se perdía al cerrar, nivel aprobado sin hablar, «le» = a usted, «gli entrambi», respuestas correctas rechazadas y repaso que paraba a los 3 minutos.
 **Comprobado:** pytest, web y tipos (cifras en el plan); compilación; capturas a 375 px en claro y oscuro con progreso vacío, de A1, de A2 y en el examen; simulación de 507 días con el código real.
 **Sin probar:** iPhone, micrófono, audio, IA real y enlaces. Ningún nativo revisó lo nuevo.
 **Ritmo (decisión del usuario, 2026-12-23):** los módulos muestran el tiempo medido, 73 semanas en total (antes 42).
 **Abierto:** en A2 se acumulan unas 240 tarjetas con una tanda diaria. Detalle en `docs/revision-simulada-a1-a2-2026-12-22.md`.
-**Siguiente paso:** copia de seguridad del usuario y su visto bueno para publicar (push a `main`); luego la prueba en iPhone (tarea 11).
+**Publicado:** 2026-12-23, commit 250505f. Las publicaciones fallaban desde el 2026-12-21 (última buena: 83ada42) porque la app sin conexión superaba el tope de 16 MB; ahora `vite.config.ts` compacta los JSON al compilar (15,63 MB). Quedan unos 0,4 MB de margen: B1 necesitará revisarlo. Comprobado en línea: contenido igual al local, 1.267 audios nuevos accesibles, versión correcta y apertura sin red en Chrome.
+**Ojo:** compilar siempre con `npm --prefix web run build`; `npx vite build` se salta el control de peso. Tras cada push, mirar que GitHub termine bien.
+**Siguiente paso:** prueba en iPhone (tarea 11), a cargo del usuario.
 
 ## 2026-12-21 (80) — Vocabulario A2 por temas: cinco unidades nuevas (l08, l09, l11, l12, l17 cubiertos)
 **Pedido del usuario:** seguir mientras prueba la IA. Plan: `planes/terminados/2026-12-21-juegos-rol-vocab-a2.md`.
