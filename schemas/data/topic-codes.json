@@ -956,7 +956,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.",
+    "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni). «In due giorni» dice cuánto se tarda: l'ho finito in due giorni.",
     "example_wrong": "Fa due anni sono arrivato.",
     "example_right": "Sono arrivato due anni fa.",
     "detectors": [
@@ -1026,7 +1026,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.",
+    "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). Fare, dare y stare conservan la a: farò, darò, starò; farei, darei, starei. El español dice «vendré»: en italiano es verrò.",
     "example_wrong": "Domani parlarò con lui.",
     "example_right": "Domani parlerò con lui.",
     "detectors": [

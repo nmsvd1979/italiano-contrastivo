@@ -1665,9 +1665,9 @@
           "audio": "8718fb69be53"
         },
         {
-          "it": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
-          "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
-          "audio": "f5e8098d9a84"
+          "it": "Hai sentito qualche amico? Gli hai scritto o gli hai telefonato?",
+          "es": "¿Hablaste con algún amigo? ¿Le escribiste o lo llamaste por teléfono?",
+          "audio": "cc4759260ba6"
         }
       ],
       "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
@@ -3167,10 +3167,10 @@
       {
         "id": "iq_ht_a2m04_5",
         "module": "a2m04",
-        "it": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
-        "es": "¿Le escribiste a alguien? ¿Le escribiste o lo llamaste por teléfono?",
+        "it": "Hai sentito qualche amico? Gli hai scritto o gli hai telefonato?",
+        "es": "¿Hablaste con algún amigo? ¿Le escribiste o lo llamaste por teléfono?",
         "task": "ht_a2m04",
-        "audio": "f5e8098d9a84"
+        "audio": "cc4759260ba6"
       },
       {
         "id": "iq_a2m04_1",

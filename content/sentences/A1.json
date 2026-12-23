@@ -330,6 +330,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_CONSONANTE_DOPPIA"
+    ],
+    "es": "Esta noche hace frío.",
+    "es_author": "IA (Claude)",
+    "id": "a_f5e1d397",
+    "it": "Stanotte fa freddo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -1576,20 +1598,21 @@
     "error_codes": [
       "ERR_VOC_CLIMA"
     ],
-    "es": "Me encanta el sol.",
-    "es_author": "laszchamachla",
-    "es_source_id": "745261",
+    "es": "Me gusta el sol.",
+    "es_author": "IA (Claude)",
     "id": "s_1018977",
     "it": "Mi piace il sole.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1018977",
     "tag_rules": {
       "ERR_VOC_CLIMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -37373,13 +37396,13 @@
     "error_codes": [
       "ERR_VOC_COLORI"
     ],
-    "es": "Su tapete es completamente blanco.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4535021",
+    "es": "Su alfombra es completamente blanca.",
+    "es_author": "IA (Claude)",
     "id": "s_2930658",
     "it": "Il loro tappeto è completamente bianco.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -37388,7 +37411,7 @@
     "tag_rules": {
       "ERR_VOC_COLORI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -82513,28 +82536,6 @@
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_CONSONANTE_DOPPIA"
-    ],
-    "es": "No tengo planes para esta noche.",
-    "es_author": "arh",
-    "es_source_id": "7785413",
-    "id": "s_7766399",
-    "it": "Io non ho piani per stanotte.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7766399",
-    "tag_rules": {
-      "ERR_CONSONANTE_DOPPIA": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",

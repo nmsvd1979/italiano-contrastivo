@@ -1,0 +1,76 @@
+{
+ "fecha": "2026-12-22",
+ "auditores": "revisores y verificador de IA; no es revisión de un hablante nativo",
+ "nuevas": [
+  {
+   "id": "a_b4bd51ba",
+   "it": "Anna è alta come me.",
+   "es": "Anna es alta como yo.",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "a_c8850a9f",
+   "it": "Tu sei bravo come lei.",
+   "es": "Tú eres tan bueno como ella.",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "a_71efded1",
+   "it": "Mio fratello è simpatico come te.",
+   "es": "Mi hermano es tan simpático como tú.",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "a_1bf39b4a",
+   "it": "Non sono veloce come Marco.",
+   "es": "No soy tan rápido como Marco.",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "a_983e1ce7",
+   "it": "Questo zaino è comodo quanto quello.",
+   "es": "Esta mochila es tan cómoda como aquella.",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "a_1e622506",
+   "it": "È il ragazzo più alto della classe.",
+   "es": "Es el chico más alto de la clase.",
+   "codigo": "ERR_COMPARATIVO_IRREG"
+  },
+  {
+   "id": "a_2cf64592",
+   "it": "È la città più bella d'Italia.",
+   "es": "Es la ciudad más linda de Italia.",
+   "codigo": "ERR_COMPARATIVO_IRREG"
+  },
+  {
+   "id": "a_e15e82ac",
+   "it": "Questo è il ristorante più caro della zona.",
+   "es": "Este es el restaurante más caro de la zona.",
+   "codigo": "ERR_COMPARATIVO_IRREG"
+  },
+  {
+   "id": "a_6d6118e3",
+   "it": "Sei la persona più gentile dell'ufficio.",
+   "es": "Eres la persona más amable de la oficina.",
+   "codigo": "ERR_COMPARATIVO_IRREG"
+  },
+  {
+   "id": "a_f5e1d397",
+   "it": "Stanotte fa freddo.",
+   "es": "Esta noche hace frío.",
+   "codigo": "ERR_CONSONANTE_DOPPIA"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_12124075",
+   "nota": "lo natural es «Prenditi il tuo tempo»"
+  },
+  {
+   "id": "s_7766399",
+   "nota": "«piani per stanotte» poco natural"
+  }
+ ]
+}

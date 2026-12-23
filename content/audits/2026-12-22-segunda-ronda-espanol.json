@@ -1,0 +1,60 @@
+{
+ "fecha": "2026-12-22",
+ "auditores": "revisor nativo simulado + verificador (IA)",
+ "veredictos": [
+  {
+   "id": "s_4381",
+   "it": "Per farlo, bisogna correre dei rischi.",
+   "es": "Para hacer eso, hay que correr riesgos.",
+   "nota": "«bisogna» es impersonal"
+  },
+  {
+   "id": "s_5837498",
+   "it": "Lui sa parlare anche il francese.",
+   "es": "Él sabe hablar también francés.",
+   "nota": "«anche» va con francés"
+  },
+  {
+   "id": "s_2825572",
+   "it": "Io non voglio più tornare a casa!",
+   "es": "¡Ya no quiero volver a casa!",
+   "nota": "orden natural"
+  },
+  {
+   "id": "s_422370",
+   "it": "La mia camera è al quarto piano.",
+   "es": "Mi habitación está en el cuarto piso.",
+   "nota": "español neutro"
+  },
+  {
+   "id": "s_2930658",
+   "it": "Il loro tappeto è completamente bianco.",
+   "es": "Su alfombra es completamente blanca.",
+   "nota": "español neutro"
+  },
+  {
+   "id": "s_1471862",
+   "it": "Noi ci saremo comunque.",
+   "es": "De todos modos, allí estaremos.",
+   "nota": "«comunque»"
+  },
+  {
+   "id": "s_14028837",
+   "it": "Dovresti prendere delle precauzioni.",
+   "es": "Deberías tomar precauciones.",
+   "nota": "«dovresti»"
+  },
+  {
+   "id": "s_5962421",
+   "it": "Lui ha paura di dire ai suoi genitori che è omosessuale.",
+   "es": "Él teme decirles a sus padres que es homosexual.",
+   "nota": "concordancia"
+  },
+  {
+   "id": "s_1018977",
+   "it": "Mi piace il sole.",
+   "es": "Me gusta el sol.",
+   "nota": "«mi piace»"
+  }
+ ]
+}

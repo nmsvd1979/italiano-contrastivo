@@ -192,6 +192,8 @@ _MIGL_NOUN = re.compile(r"\b(?:il|la|i|le|un|una|mio|mia|miei|mie|tuo|tua|suo|su
 _ADV_MEGLIO = re.compile(r"\b(?:parla|parlano|canta|cucina|scrive|gioca|lavora|studia|dorme|mangia|ballano|vivono|sto|stai|sta|stiamo|state|stanno) (meglio|peggio)\b", re.I)
 _ISSIMO = re.compile(r"\b(\w{3,}?)(iss)(im[oaie])\b", re.I)
 
+_SUPERLATIVO = re.compile(r"\bpiù \w+ (della |dell'|d')(?=\w)")   # «il più alto della classe», no «de la classe»
+
 
 def comparativo_irreg(it: str):
     m = _only(_MIGL_NOUN, it)
@@ -203,6 +205,10 @@ def comparativo_irreg(it: str):
     m = _only(_ISSIMO, it)
     if m and m.group(1).lower() not in {"per", "pe"}:
         return Calque("ERR_COMPARATIVO_IRREG", m.start(2), m.end(2), m.group(2), "is", "morphological")
+    m = _only(_SUPERLATIVO, it)
+    if m:
+        right = m.group(1).rstrip()
+        return Calque("ERR_COMPARATIVO_IRREG", m.start(1), m.start(1) + len(right), right, {"della": "de la", "dell'": "de l'", "d'": "de "}[right], "morphological")
     return None
 
 

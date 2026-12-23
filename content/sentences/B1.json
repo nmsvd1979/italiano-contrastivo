@@ -3866,20 +3866,21 @@
     "error_codes": [
       "ERR_TENERE_AVERE"
     ],
-    "es": "Él teme decirle a sus padres que es homosexual.",
-    "es_author": "baudelaire",
-    "es_source_id": "5962103",
+    "es": "Él teme decirles a sus padres que es homosexual.",
+    "es_author": "IA (Claude)",
     "id": "s_5962421",
     "it": "Lui ha paura di dire ai suoi genitori che è omosessuale.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "5962421",
     "tag_rules": {
       "ERR_TENERE_AVERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

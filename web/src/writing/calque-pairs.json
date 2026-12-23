@@ -3220,6 +3220,16 @@
     "wrong": "Ci metto mezz'ora per andare a il lavoro."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Non sono veloce come Marco.",
+    "wrong": "Non sono veloce che Marco."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "È il ragazzo più alto della classe.",
+    "wrong": "È il ragazzo più alto di la classe."
+  },
+  {
     "code": "ERR_PREP_PLACE",
     "correct": "Quando sarai a Roma, visita il Colosseo.",
     "wrong": "Quando sarai in Roma, visita il Colosseo."
@@ -3340,6 +3350,11 @@
     "wrong": "Penso di andare a il mare domani."
   },
   {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Sei la persona più gentile dell'ufficio.",
+    "wrong": "Sei la persona più gentile di l'ufficio."
+  },
+  {
     "code": "ERR_PREP_PLACE",
     "correct": "Per andare a Milano ci metto un'ora e mezza.",
     "wrong": "Per andare in Milano ci metto un'ora e mezza."
@@ -3358,6 +3373,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Io conosco Luca da molti anni.",
     "wrong": "Io conosco a Luca da molti anni."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Mio fratello è simpatico come te.",
+    "wrong": "Mio fratello è simpatico che te."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3430,6 +3450,11 @@
     "wrong": "Quanti libri leggi? Ne leggo uno a il mese."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Questo zaino è comodo quanto quello.",
+    "wrong": "Questo zaino è comodo che quello."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quante lezioni hai? Ne ho cinque alla settimana.",
     "wrong": "Quante lezioni hai? Ne ho cinque a la settimana."
@@ -3460,6 +3485,11 @@
     "wrong": "Quando farà caldo, andremo a il mare."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Anna è alta come me.",
+    "wrong": "Anna è alta che me."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Oggi vedi Stefano?",
     "wrong": "Oggi vedi a Stefano?"
@@ -3473,6 +3503,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Lei ama Matteo da due anni.",
     "wrong": "Lei ama a Matteo da due anni."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Tu sei bravo come lei.",
+    "wrong": "Tu sei bravo che lei."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3503,6 +3538,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Venga domani, professore, alle nove.",
     "wrong": "Venga domani, professore, a le nove."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Questo è il ristorante più caro della zona.",
+    "wrong": "Questo è il ristorante più caro di la zona."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -3918,11 +3958,6 @@
     "code": "ERR_PREP_PLACE",
     "correct": "Siamo stati a Londra per due settimane.",
     "wrong": "Siamo stati in Londra per due settimane."
-  },
-  {
-    "code": "ERR_POSSESSIVE_ARTICLE",
-    "correct": "Prendi il tuo tempo prima di rispondere.",
-    "wrong": "Prendi tuo tempo prima di rispondere."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

@@ -112,3 +112,13 @@ Tres revisores IA y un verificador (`docs/revision-simulada-a1-a2-2026-12-22.md`
 ## Guiones de «Con tu pareja» (2026-12-22)
 
 - **Los 22 guiones de `web/public/content/partner_scripts.json` los escribió una IA** y ninguna persona nativa los ha revisado. La app lo dice en la pantalla. Lo más útil es que tu pareja lea las instrucciones en italiano una vez, dentro de una sesión.
+
+## Segunda ronda de la revisión simulada (2026-12-22)
+
+El verificador pidió un nativo real para estas; se dejaron como estaban, salvo donde se indica.
+
+- **«Mio fratellino sta guardando la tele», sin artículo** (s_1337333): el docente la da por válida; la norma escolar pide «il mio fratellino». La app solo acepta con artículo.
+- **ls_a2m05_largo, frase 9** «Io preferivo la nera. È più scura.» y **ls_a2m10_largo, frase 9** «Il medico ti visiterà bene.»: ¿suenan naturales?
+- **«Gli italiani mangiano sempre degli spaghetti»** (s_2436763): ¿o «gli spaghetti»?
+- **«Dovete fare attenzione a nuotare in mare»** (s_1012387): ¿o «quando nuotate»?
+- **Frases nuevas escritas por la IA:** las 10 de `content/audits/2026-12-22-segunda-ronda-frases.json`.

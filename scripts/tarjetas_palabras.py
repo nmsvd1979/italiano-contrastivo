@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT))
 MAX_WORDS = 8
 MAX_WORDS_LEMMA = 11   # con otra forma de la palabra se acepta una frase algo más larga
 # Frases donde la palabra tiene otro sentido y el analizador no lo distingue: se escribe el comienzo de la frase que no sirve.
-WRONG_SENSE = {"salutare": ("Il tè nero",), "legge": ("Legge ",), "invito": ("Quanti amici inviti",), "parte": ("Prenderai parte",), "mettere": ("Quanto ci mettete",)}
+WRONG_SENSE = {"appena": ("Tom parla appena", "Mia figlia ha appena"), "intorno": ("Ho guardato",), "attenzione": ("Fai attenzione, un cane", "Fate attenzione, un cane"), "salutare": ("Il tè nero",), "legge": ("Legge ",), "invito": ("Quanti amici inviti",), "parte": ("Prenderai parte",), "mettere": ("Quanto ci mettete",)}
 RANK = {"A1": 1, "A1+": 1, "A2": 2, "B1": 3, "B2": 4}
 
 

@@ -208,12 +208,12 @@
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
       "reason": null,
-      "usable": 57
+      "usable": 62
     },
     "ERR_COMPARATIVO_IRREG": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 49
     },
     "ERR_CONDIZIONALE_PERSONA": {
       "capsule": true,
@@ -273,7 +273,7 @@
     "ERR_IMPERATIVO_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 34
+      "usable": 33
     },
     "ERR_IMPERATIVO_LEI": {
       "capsule": true,
@@ -778,17 +778,17 @@
   },
   "levels": {
     "A1": 3969,
-    "A2": 2852,
+    "A2": 2860,
     "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7002,
+    "llm-audit": 7010,
     "me": 26
   },
-  "sentences_used": 6353,
+  "sentences_used": 6361,
   "translation_kind": {
-    "direct": 2729,
-    "llm": 3624
+    "direct": 2720,
+    "llm": 3641
   }
 }

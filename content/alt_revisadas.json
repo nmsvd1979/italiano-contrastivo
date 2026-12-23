@@ -1640,9 +1640,6 @@
  "s_1211841": [
   "Ma adoro dormire!"
  ],
- "s_12124075": [
-  "Prenditi il tuo tempo prima di rispondere."
- ],
  "s_12129110": [
   "Oggi è il 26 ottobre."
  ],
@@ -6110,7 +6107,8 @@
   "Lo vedi di frequente?"
  ],
  "s_3758616": [
-  "Lo vede di frequente?"
+  "Lo vede di frequente?",
+  "Spesso lo vede?"
  ],
  "s_3758947": [
   "Dice sempre lo stesso."
@@ -8215,7 +8213,8 @@
   "È andato via dieci minuti fa."
  ],
  "s_5829668": [
-  "Forse viene lei."
+  "Forse viene lei.",
+  "Lei forse viene."
  ],
  "s_5833379": [
   "Chi è il presidente della società?"
@@ -8367,7 +8366,8 @@
  ],
  "s_610262": [
   "Oggi fa un caldo terribile.",
-  "Oggi fa un caldo orribile."
+  "Oggi fa un caldo orribile.",
+  "Oggi è terribilmente caldo."
  ],
  "s_6111292": [
   "Questa frase è errata.",
@@ -9139,7 +9139,9 @@
   "Mi sono alzata presto come al solito."
  ],
  "s_714001": [
-  "Improvvisamente sono diventato fortunato."
+  "Improvvisamente sono diventato fortunato.",
+  "Sono diventato fortunato all'improvviso.",
+  "Sono diventata fortunata all'improvviso."
  ],
  "s_714025": [
   "Questo libro ha due pagine mancanti."
@@ -9559,10 +9561,6 @@
  "s_7764707": [
   "Io volevo essere professore di francese.",
   "Io volevo fare l'insegnante di francese."
- ],
- "s_7766399": [
-  "Non ho programmi per stasera.",
-  "Non ho piani per questa sera."
  ],
  "s_777326": [
   "Dove si trova il mio orologio?"
@@ -10668,7 +10666,8 @@
   "Tu sei coraggioso."
  ],
  "s_1113277": [
-  "Sono dovuta andare a casa a piedi."
+  "Sono dovuta andare a casa a piedi.",
+  "Ho dovuto andare a casa a piedi."
  ],
  "s_1152788": [
   "Siete venute in città?"
@@ -10689,7 +10688,8 @@
   "Non siamo andate a Torino."
  ],
  "s_3305201": [
-  "Siamo dovute andare a piedi."
+  "Siamo dovute andare a piedi.",
+  "Abbiamo dovuto andare a piedi."
  ],
  "s_4260528": [
   "Voi siete rimaste."
@@ -10698,19 +10698,23 @@
   "Tu sei sfortunata?"
  ],
  "s_4953459": [
-  "Sono dovuta andare lì ieri."
+  "Sono dovuta andare lì ieri.",
+  "Ho dovuto andare lì ieri."
  ],
  "s_4953460": [
-  "Io sono dovuta andare lì ieri."
+  "Io sono dovuta andare lì ieri.",
+  "Io ho dovuto andare lì ieri."
  ],
  "s_4953465": [
-  "Io sono dovuto andare lì ieri."
+  "Io sono dovuto andare lì ieri.",
+  "Io ho dovuto andare lì ieri."
  ],
  "s_5541264": [
   "Noi siamo andate a fare una passeggiata."
  ],
  "s_5580079": [
-  "Sono dovuta andare al pronto soccorso."
+  "Sono dovuta andare al pronto soccorso.",
+  "Ho dovuto andare al pronto soccorso."
  ],
  "s_6598282": [
   "Sono terribilmenti dispiaciuta."
@@ -10722,7 +10726,8 @@
   "Ci siamo divertite ieri sera."
  ],
  "s_3557710": [
-  "Non essendoci taxi, sono dovuta andare a piedi."
+  "Non essendoci taxi, sono dovuta andare a piedi.",
+  "Non essendoci taxi, ho dovuto andare a piedi."
  ],
  "s_13894907": [
   "Fino a quando continueremo a credere che siamo nate per sterminarci a vicenda e che lo sterminio reciproco sia il nostro destino?"
@@ -10792,5 +10797,72 @@
  "s_5829740": [
   "Voi sapete parlare francese?",
   "Voi sapete parlare il francese?"
+ ],
+ "s_2986539": [
+  "Mi piacerebbe imparare a suonare il banjo."
+ ],
+ "s_4407872": [
+  "Non sono affatto nervoso.",
+  "Non sono affatto nervosa.",
+  "Non sono per niente nervoso.",
+  "Non sono per niente nervosa.",
+  "Non sono per nulla nervosa."
+ ],
+ "s_1337333": [
+  "Il mio fratellino sta guardando la tele.",
+  "Il mio fratellino sta guardando la televisione."
+ ],
+ "s_4381": [
+  "Per farlo devi rischiare.",
+  "Per farlo devi correre dei rischi.",
+  "Per farlo bisogna rischiare."
+ ],
+ "a_6be88e47": [
+  "Quando l'acqua bolle, bisogna buttare la pasta."
+ ],
+ "s_1297520": [
+  "Chiuda il cancello a chiave."
+ ],
+ "s_1113285": [
+  "Ho dovuto andare in America.",
+  "Sono dovuta andare in America."
+ ],
+ "s_3486017": [
+  "Mary ha dovuto andare a scuola."
+ ],
+ "s_5981556": [
+  "Tom ha dovuto tornare da Boston."
+ ],
+ "s_5997168": [
+  "Tom ha dovuto partire."
+ ],
+ "s_2706434": [
+  "Tom è dovuto andarci da solo."
+ ],
+ "a_b4bd51ba": [
+  "Anna è alta quanto me."
+ ],
+ "a_983e1ce7": [
+  "Questo zaino è comodo come quello.",
+  "Questo zaino è tanto comodo quanto quello."
+ ],
+ "a_c8850a9f": [
+  "Sei bravo come lei.",
+  "Sei brava come lei.",
+  "Tu sei brava come lei.",
+  "Sei bravo quanto lei.",
+  "Sei brava quanto lei.",
+  "Tu sei bravo quanto lei.",
+  "Tu sei brava quanto lei."
+ ],
+ "a_71efded1": [
+  "Mio fratello è simpatico quanto te."
+ ],
+ "a_1bf39b4a": [
+  "Non sono veloce quanto Marco."
+ ],
+ "a_f5e1d397": [
+  "Questa notte fa freddo.",
+  "Stasera fa freddo."
  ]
 }

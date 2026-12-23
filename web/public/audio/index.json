@@ -1204,6 +1204,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0414d4df774a",
+    "sha1": "0414d4df774a8f78344a792e44f29c8df394ca1a",
+    "text": "Tu sei bravo come lei.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "041ed04236be",
     "sha1": "2e955aca797c8c22042fd8a5a17a3794897a0b0b",
     "text": "Va bene, da che parte va?",
@@ -2068,6 +2075,13 @@
     "id": "07659d45a7b7",
     "sha1": "07659d45a7b78d59a476b859367a7fc2872246fd",
     "text": "Voi siete utili.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "076bae3d0f7c",
+    "sha1": "076bae3d0f7cb667c9b7c0e1a6bbde02cb6edb00",
+    "text": "Questo zaino è comodo quanto quello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -4207,6 +4221,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "0fbf785cec31",
+    "sha1": "0fbf785cec31578f36b6f5401c60791c9c241eb6",
+    "text": "Anna è alta come me.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "0fc654e14131",
     "sha1": "0fc654e14131839d14fe3c1f40f632d29cfc18f2",
     "text": "Adesso sto suonando il pianoforte.",
@@ -5701,6 +5722,13 @@
     "id": "151a6c958d65",
     "sha1": "151a6c958d65bb36aacd51d7ce395eb7c186118a",
     "text": "messaggio",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "151f01bf157c",
+    "sha1": "151f01bf157c9da9040d60a628771b806e320b72",
+    "text": "Stanotte fa freddo.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -9096,6 +9124,13 @@
     "id": "21ac32c80b9a",
     "sha1": "21ac32c80b9a46b46788c2d410ba379f98744c0f",
     "text": "La cipolla è deliziosa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "21ae5df7c47f",
+    "sha1": "21ae5df7c47f7a1fd830e63280baf0c5c28501c6",
+    "text": "Non sono veloce come Marco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -17479,6 +17514,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4056b617450d",
+    "sha1": "4056b617450db7a328460b56f48266b1e8944877",
+    "text": "Questo è il ristorante più caro della zona.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "40670906869a",
     "sha1": "40670906869a2835d8d8d5781274cee0a6d3f2fd",
     "text": "Partirò il dieci agosto e soggiornerò per quindici giorni.",
@@ -22207,6 +22249,13 @@
     "id": "5172ab92ca50",
     "sha1": "5172ab92ca50e52b62ce50df82d1b5acb6bc0ec0",
     "text": "Lui come lo sa?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "517897c7d559",
+    "sha1": "517897c7d55963d84e50f3aafa5d197b7e9e0f0d",
+    "text": "Allora prende la giacca blu? Sono sessanta euro.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -37877,13 +37926,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "8a02100291f9",
-    "sha1": "8a02100291f9318303d77eb093b3d2f772219a82",
-    "text": "Prendi il tuo tempo prima di rispondere.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "8a130f0549a1",
     "sha1": "8a130f0549a101c9fdcf96420f6e4ae884814374",
     "text": "destino",
@@ -39924,6 +39966,13 @@
     "id": "90d8c21ea14a",
     "sha1": "90d8c21ea14a0986d45717e2c0ac4ca60c1a92f4",
     "text": "Io mi chiamo Sascha.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "90da118ab947",
+    "sha1": "90da118ab947153a0a7e5192ae5c36e891f400f0",
+    "text": "Mio fratello è simpatico come te.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -42700,6 +42749,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9aa031e48134",
+    "sha1": "9aa031e481343bf8eefe911786d17e586f4ed83c",
+    "text": "È il ragazzo più alto della classe.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9aa482c33a8a",
     "sha1": "9aa482c33a8a39dc2ac8b8bf8c074157df64b397",
     "text": "prego",
@@ -44121,13 +44177,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "9ff6c48b41be",
-    "sha1": "9ff6c48b41be076e2acaddffb973bfce154d5769",
-    "text": "Io non ho piani per stanotte.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "9ff98f5a499d",
     "sha1": "9ff98f5a499d291091dd369a4fd40819f1b6af14",
     "text": "Lei ha il naso lungo.",
@@ -44964,13 +45013,6 @@
     "id": "a358130964c3",
     "sha1": "a358130964c3576934c46f97ef85733ad017eb47",
     "text": "Cos'ha imparato a scuola oggi?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "a35c0cf4c0a0",
-    "sha1": "a35c0cf4c0a0f16cecb16ab8f8401fc2628c030b",
-    "text": "Allora la giacca blu costa sessanta euro, giusto?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -56175,6 +56217,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "cc4759260ba6",
+    "sha1": "cc4759260ba6482cba28d1723334e0e9798b99b3",
+    "text": "Hai sentito qualche amico? Gli hai scritto o gli hai telefonato?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "cc4a70ebab11",
     "sha1": "cc4a70ebab1178ac8f25b6e6e829e3e7b456f5c0",
     "text": "mancia",
@@ -57788,6 +57837,13 @@
     "id": "d2dd8c310ee8",
     "sha1": "d2dd8c310ee81c16ae89abbfbf641bf22528429d",
     "text": "Mi piacciono gli uomini.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d2e797a085c2",
+    "sha1": "d2e797a085c2df48b14228561197db124fc659b8",
+    "text": "Sei la persona più gentile dell'ufficio.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -61829,6 +61885,13 @@
     "text": "Ieri sera avevo trentotto. Mi fa male anche la testa.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
+  },
+  {
+    "id": "e21d4d494f93",
+    "sha1": "e21d4d494f93d4b1a5a3b533d2c89f625695551e",
+    "text": "È la città più bella d'Italia.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
   },
   {
     "id": "e220c286a5cd",
@@ -67182,13 +67245,6 @@
     "id": "f5e24e7b1029",
     "sha1": "f5e24e7b1029b18508c60e109655b32a951c0c4e",
     "text": "Cosa significa questa frase?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "f5e8098d9a84",
-    "sha1": "f5e8098d9a84237357435e9c35bf85343aef4baf",
-    "text": "Hai scritto a qualcuno? Gli hai scritto o gli hai telefonato?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

@@ -110,8 +110,8 @@
     },
     {
       "id": "ls_a2m05_largo_16",
-      "it": "Allora la giacca blu costa sessanta euro, giusto?",
-      "es": "Entonces la chaqueta azul cuesta sesenta euros, ¿verdad?",
+      "it": "Allora prende la giacca blu? Sono sessanta euro.",
+      "es": "Entonces, ¿se lleva la chaqueta azul? Son sesenta euros.",
       "speaker": "Matteo"
     },
     {
@@ -189,7 +189,7 @@
     {
       "id": "ls_a2m05_largo_29",
       "it": "Ottimo! È il negozio più conveniente della zona.",
-      "es": "¡Genial! Es la tienda más conveniente de la zona.",
+      "es": "¡Genial! Es la tienda más barata de la zona.",
       "speaker": "Valentina"
     },
     {

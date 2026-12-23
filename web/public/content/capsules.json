@@ -3510,30 +3510,30 @@
     "id": "cap_err_consonante_doppia",
     "retrieval": [
       {
-        "id": "it_choice_s_373873_ERR_CONSONANTE_DOPPIA",
+        "id": "it_choice_s_1446016_ERR_CONSONANTE_DOPPIA",
         "listen": true,
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Ametto il mio errore."
-          },
-          {
-            "correct": true,
-            "text": "Ammetto il mio errore."
+            "text": "A me piace corerre."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Ammeto il mio errore."
+            "text": "A me piace corere."
+          },
+          {
+            "correct": true,
+            "text": "A me piace correre."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_373873",
+        "sentence_id": "s_1446016",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
@@ -3541,44 +3541,39 @@
       },
       {
         "answers": [
-          "rubinetto"
+          "Ammetto",
+          "Riconosco"
         ],
-        "hint_es": "El grifo está cerrado.",
-        "id": "it_cloze_s_4562309_ERR_CONSONANTE_DOPPIA",
+        "hint_es": "Admito mi error.",
+        "id": "it_cloze_s_373873_ERR_CONSONANTE_DOPPIA",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4562309",
+        "sentence_id": "s_373873",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
-        "text": "Il ___ è chiuso.",
+        "text": "___ il mio errore.",
         "type": "cloze"
       },
       {
-        "id": "it_choice_s_3796401_ERR_CONSONANTE_DOPPIA",
+        "id": "it_choice_s_2362996_ERR_CONSONANTE_DOPPIA",
         "listen": true,
         "options": [
           {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "Sta arivando l'inverno."
+          },
+          {
             "correct": true,
-            "text": "Qual è il tuo soprannome?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Qual è il tuo sopranomme?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "Qual è il tuo sopranome?"
+            "text": "Sta arrivando l'inverno."
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3796401",
+        "sentence_id": "s_2362996",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
@@ -3589,61 +3584,70 @@
           "soprannome",
           "nomignolo"
         ],
-        "hint_es": "¿Cuál es su sobrenombre?",
-        "id": "it_cloze_s_3796402_ERR_CONSONANTE_DOPPIA",
+        "hint_es": "¿Cuál es tu sobrenombre?",
+        "id": "it_cloze_s_3796401_ERR_CONSONANTE_DOPPIA",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3796402",
+        "sentence_id": "s_3796401",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
-        "text": "Qual è il suo ___?",
+        "text": "Qual è il tuo ___?",
         "type": "cloze"
       },
       {
-        "id": "it_choice_s_5133701_ERR_CONSONANTE_DOPPIA",
+        "id": "it_choice_s_4641_ERR_CONSONANTE_DOPPIA",
         "listen": true,
         "options": [
           {
             "correct": true,
-            "text": "È orgoglioso e arrogante."
+            "text": "Accetta carte di credito?"
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e arogante."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_CONSONANTE_DOPPIA",
-            "text": "È orgoglioso e aroggante."
+            "text": "Acceta carte di credito?"
           }
         ],
         "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_5133701",
+        "sentence_id": "s_4641",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
         "type": "choice_l1_distractor"
       },
       {
-        "answers": [
-          "gioielli"
+        "id": "it_choice_s_3363404_ERR_CONSONANTE_DOPPIA",
+        "listen": true,
+        "options": [
+          {
+            "correct": true,
+            "text": "È solo istinto protettivo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "È solo istinto protetivo."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "morphological",
+            "error_code": "ERR_CONSONANTE_DOPPIA",
+            "text": "È solo istinto prottetivo."
+          }
         ],
-        "hint_es": "Estas joyas son caras.",
-        "id": "it_cloze_s_1701522_ERR_CONSONANTE_DOPPIA",
+        "prompt_es": "Escucha la frase y elige cómo se escribe.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1701522",
+        "sentence_id": "s_3363404",
         "target_error_codes": [
           "ERR_CONSONANTE_DOPPIA"
         ],
-        "text": "Questi ___ sono cari.",
-        "type": "cloze"
+        "type": "choice_l1_distractor"
       }
     ],
     "review_status": "validated",
@@ -3652,13 +3656,15 @@
     ],
     "trigger": {
       "accepted_it": [
-        "A me piace correre."
+        "Stanotte fa freddo.",
+        "Questa notte fa freddo.",
+        "Stasera fa freddo."
       ],
-      "id": "it_translate_s_1446016_ERR_CONSONANTE_DOPPIA",
+      "id": "it_translate_a_f5e1d397_ERR_CONSONANTE_DOPPIA",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "s_1446016",
-      "source_es": "Me gusta correr.",
+      "sentence_id": "a_f5e1d397",
+      "source_es": "Esta noche hace frío.",
       "target_error_codes": [
         "ERR_CONSONANTE_DOPPIA"
       ],
@@ -13406,7 +13412,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella»."
+      "text_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani."
     },
     "id": "cap_err_clitic_direct_indirect",
     "retrieval": [
@@ -14209,7 +14215,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Tom è dovuto partire."
+        "Tom è dovuto partire.",
+        "Tom ha dovuto partire."
       ],
       "id": "it_translate_s_5997168_ERR_DOVERE_PASSATO",
       "requires_server": false,
@@ -14226,7 +14233,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò."
+      "text_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). Fare, dare y stare conservan la a: farò, darò, starò; farei, darei, starei. El español dice «vendré»: en italiano es verrò."
     },
     "id": "cap_err_futuro_radice",
     "retrieval": [
@@ -17154,7 +17161,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni."
+      "text_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni). «In due giorni» dice cuánto se tarda: l'ho finito in due giorni."
     },
     "id": "cap_err_tempo_fa_da",
     "retrieval": [

@@ -42,7 +42,7 @@ export function turnOf(doc: PartnerScripts, s: PartnerScript, phase: number, pai
     case 0: return pairs
       ? { you: "Escucha una palabra de cada pareja y di cuál oíste.", partner: ["Leggi ad alta voce una sola parola per ogni coppia, senza dire quale. Poi, se resta tempo:", s.listen_it], pairs: doc.pairs }
       : { you: "Escucha sin interrumpir. Luego di en italiano qué entendiste.", partner: [s.listen_it] };
-    case 1: return { you: s.you_es, partner: [s.partner_it, s.twist_it], help: s.help };
+    case 1: return { you: s.you_es, partner: [s.partner_it, `Dopo un paio di minuti, aggiungi un imprevisto: ${s.twist_it[0].toLowerCase()}${s.twist_it.slice(1)}`], help: s.help };
     case 2: return { you: "Anota hasta tres y repítelas en voz alta.", partner: ["Scegli al massimo tre errori e di' la forma corretta."] };
     case 3: return { you: s.change_es, partner: [s.change_it], help: s.help };
     case 4: return { you: "Conversa en italiano y pregunta tú también. Ahora no hay correcciones.", partner: ["Parlate della vostra settimana. Non correggere.", ...s.free_it] };

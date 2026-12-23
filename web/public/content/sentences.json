@@ -180,6 +180,22 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Questa notte fa freddo.",
+      "Stasera fa freddo."
+    ],
+    "audio": "151f01bf157c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Esta noche hace frío.",
+    "es_author": "IA (Claude)",
+    "id": "a_f5e1d397",
+    "it": "Stanotte fa freddo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "5cc7b2f54112",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -868,14 +884,13 @@
     "audio": "d3dc97b887fd",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Me encanta el sol.",
-    "es_author": "laszchamachla",
-    "es_source_id": "745261",
+    "es": "Me gusta el sol.",
+    "es_author": "IA (Claude)",
     "id": "s_1018977",
     "it": "Mi piace il sole.",
     "license": "CC BY 2.0 FR",
     "source_id": "1018977",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -22314,14 +22329,13 @@
     "audio": "2732fa4eb5e5",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Su tapete es completamente blanco.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4535021",
+    "es": "Su alfombra es completamente blanca.",
+    "es_author": "IA (Claude)",
     "id": "s_2930658",
     "it": "Il loro tappeto è completamente bianco.",
     "license": "CC BY 2.0 FR",
     "source_id": "2930658",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "8861c03a29db",
@@ -40858,7 +40872,8 @@
   },
   {
     "alt_ia": [
-      "Forse viene lei."
+      "Forse viene lei.",
+      "Lei forse viene."
     ],
     "audio": "00990df0aba5",
     "author": "Guybrush88",
@@ -41600,7 +41615,8 @@
   {
     "alt_ia": [
       "Oggi fa un caldo terribile.",
-      "Oggi fa un caldo orribile."
+      "Oggi fa un caldo orribile.",
+      "Oggi è terribilmente caldo."
     ],
     "audio": "04783b683882",
     "author": "Guybrush88",
@@ -46759,26 +46775,6 @@
     "translation_kind": "llm"
   },
   {
-    "alt": [
-      "Io non ho piani per stasera."
-    ],
-    "alt_ia": [
-      "Non ho programmi per stasera.",
-      "Non ho piani per questa sera."
-    ],
-    "audio": "9ff6c48b41be",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "No tengo planes para esta noche.",
-    "es_author": "arh",
-    "es_source_id": "7785413",
-    "id": "s_7766399",
-    "it": "Io non ho piani per stanotte.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "7766399",
-    "translation_kind": "direct"
-  },
-  {
     "alt_ia": [
       "Dove si trova il mio orologio?"
     ],
@@ -51638,6 +51634,21 @@
   },
   {
     "alt_ia": [
+      "Non sono veloce quanto Marco."
+    ],
+    "audio": "21ae5df7c47f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "No soy tan rápido como Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_1bf39b4a",
+    "it": "Non sono veloce come Marco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
       "Hai dei dubbi? Sì, ne ho molti.",
       "Hai dubbi? Sì, ne ho tanti."
     ],
@@ -51675,6 +51686,18 @@
     "es_author": "IA (Claude)",
     "id": "a_1d6dd545",
     "it": "Aspetti, signora, arrivo subito.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9aa031e48134",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Es el chico más alto de la clase.",
+    "es_author": "IA (Claude)",
+    "id": "a_1e622506",
+    "it": "È il ragazzo più alto della classe.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -51902,6 +51925,18 @@
     "es_author": "IA (Claude)",
     "id": "a_2bdd474e",
     "it": "Hai ringraziato Laura per il regalo?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e21d4d494f93",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Es la ciudad más linda de Italia.",
+    "es_author": "IA (Claude)",
+    "id": "a_2cf64592",
+    "it": "È la città più bella d'Italia.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -52854,6 +52889,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quando l'acqua bolle, bisogna buttare la pasta."
+    ],
     "audio": "e3ddfc00d15b",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -52885,6 +52923,18 @@
     "es_author": "IA (Claude)",
     "id": "a_6c979274",
     "it": "Quanti libri compri? Ne compro quattro.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d2e797a085c2",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Eres la persona más amable de la oficina.",
+    "es_author": "IA (Claude)",
+    "id": "a_6d6118e3",
+    "it": "Sei la persona più gentile dell'ufficio.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -53008,6 +53058,21 @@
     "es_author": "IA (Claude)",
     "id": "a_71c17e89",
     "it": "Per arrivare in aeroporto ci vogliono venti minuti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
+      "Mio fratello è simpatico quanto te."
+    ],
+    "audio": "90da118ab947",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Mi hermano es tan simpático como tú.",
+    "es_author": "IA (Claude)",
+    "id": "a_71efded1",
+    "it": "Mio fratello è simpatico come te.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -53485,6 +53550,22 @@
   },
   {
     "alt_ia": [
+      "Questo zaino è comodo come quello.",
+      "Questo zaino è tanto comodo quanto quello."
+    ],
+    "audio": "076bae3d0f7c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Esta mochila es tan cómoda como aquella.",
+    "es_author": "IA (Claude)",
+    "id": "a_983e1ce7",
+    "it": "Questo zaino è comodo quanto quello.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
       "Quante lezioni hai? Ne ho cinque a settimana."
     ],
     "audio": "985b42101d32",
@@ -53753,6 +53834,21 @@
   },
   {
     "alt_ia": [
+      "Anna è alta quanto me."
+    ],
+    "audio": "0fbf785cec31",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Anna es alta como yo.",
+    "es_author": "IA (Claude)",
+    "id": "a_b4bd51ba",
+    "it": "Anna è alta come me.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
       "Per preparare la valigia ci vogliono 20 minuti."
     ],
     "audio": "39f59772edec",
@@ -53914,6 +54010,27 @@
     "es_author": "IA (Claude)",
     "id": "a_c8456ace",
     "it": "Sono rimasto a casa tutto il giorno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
+      "Sei bravo come lei.",
+      "Sei brava come lei.",
+      "Tu sei brava come lei.",
+      "Sei bravo quanto lei.",
+      "Sei brava quanto lei.",
+      "Tu sei bravo quanto lei.",
+      "Tu sei brava quanto lei."
+    ],
+    "audio": "0414d4df774a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Tú eres tan bueno como ella.",
+    "es_author": "IA (Claude)",
+    "id": "a_c8850a9f",
+    "it": "Tu sei bravo come lei.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -54256,6 +54373,18 @@
     "es_author": "IA (Claude)",
     "id": "a_e09dfea3",
     "it": "Ho speso troppo questo mese.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4056b617450d",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Este es el restaurante más caro de la zona.",
+    "es_author": "IA (Claude)",
+    "id": "a_e15e82ac",
+    "it": "Questo è il ristorante più caro della zona.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -56547,7 +56676,8 @@
   },
   {
     "alt_ia": [
-      "Sono dovuta andare a casa a piedi."
+      "Sono dovuta andare a casa a piedi.",
+      "Ho dovuto andare a casa a piedi."
     ],
     "audio": "7f78367b89db",
     "author": "Guybrush88",
@@ -56561,6 +56691,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ho dovuto andare in America.",
+      "Sono dovuta andare in America."
+    ],
     "audio": "57fbd0d2e9c9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -58383,22 +58517,6 @@
   },
   {
     "alt_ia": [
-      "Prenditi il tuo tempo prima di rispondere."
-    ],
-    "audio": "8a02100291f9",
-    "author": "Adelpa",
-    "cefr_estimate": "A2",
-    "es": "Tómate tu tiempo antes de responder.",
-    "es_author": "Adelpa",
-    "es_source_id": "12124093",
-    "id": "s_12124075",
-    "it": "Prendi il tuo tempo prima di rispondere.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "12124075",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
       "Quando li ha visti la prima volta?"
     ],
     "audio": "4b2205375fe6",
@@ -59543,6 +59661,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Chiuda il cancello a chiave."
+    ],
     "audio": "0e0d331f5389",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -60292,6 +60413,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Il mio fratellino sta guardando la tele.",
+      "Il mio fratellino sta guardando la televisione."
+    ],
     "audio": "acdb5f037255",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -61200,14 +61325,13 @@
     "audio": "694846a9cb8a",
     "author": "unforgiven95",
     "cefr_estimate": "A2",
-    "es": "Convendría que tomases precauciones.",
-    "es_author": "Seael",
-    "es_source_id": "13597920",
+    "es": "Deberías tomar precauciones.",
+    "es_author": "IA (Claude)",
     "id": "s_14028837",
     "it": "Dovresti prendere delle precauzioni.",
     "license": "CC BY 2.0 FR",
     "source_id": "14028837",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "0e1922ed0e7b",
@@ -61726,14 +61850,13 @@
     "audio": "7665c918578c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Sea lo que sea, allí estaremos.",
-    "es_author": "estambulista",
-    "es_source_id": "2766795",
+    "es": "De todos modos, allí estaremos.",
+    "es_author": "IA (Claude)",
     "id": "s_1471862",
     "it": "Noi ci saremo comunque.",
     "license": "CC BY 2.0 FR",
     "source_id": "1471862",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -68187,6 +68310,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tom è dovuto andarci da solo."
+    ],
     "audio": "0ecbd4d20af4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -68878,14 +69004,13 @@
     "audio": "87674f0f0e6a",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "¡No quiero más volver a casa!",
-    "es_author": "alexmarcelo",
-    "es_source_id": "2924677",
+    "es": "¡Ya no quiero volver a casa!",
+    "es_author": "IA (Claude)",
     "id": "s_2825572",
     "it": "Io non voglio più tornare a casa!",
     "license": "CC BY 2.0 FR",
     "source_id": "2825572",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -69552,6 +69677,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mi piacerebbe imparare a suonare il banjo."
+    ],
     "audio": "152530ee8464",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70799,7 +70927,8 @@
   },
   {
     "alt_ia": [
-      "Siamo dovute andare a piedi."
+      "Siamo dovute andare a piedi.",
+      "Abbiamo dovuto andare a piedi."
     ],
     "audio": "0b80c4518a92",
     "author": "Guybrush88",
@@ -71481,6 +71610,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mary ha dovuto andare a scuola."
+    ],
     "audio": "38415138c41f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -73336,7 +73468,8 @@
   },
   {
     "alt_ia": [
-      "Lo vede di frequente?"
+      "Lo vede di frequente?",
+      "Spesso lo vede?"
     ],
     "audio": "a96d15847f5b",
     "author": "Guybrush88",
@@ -76155,7 +76288,7 @@
     "audio": "d4482dd4b29a",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Mi pieza está en el cuarto piso.",
+    "es": "Mi habitación está en el cuarto piso.",
     "es_author": "IA (Claude)",
     "id": "s_422370",
     "it": "La mia camera è al quarto piano.",
@@ -76673,17 +76806,21 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Per farlo devi rischiare.",
+      "Per farlo devi correre dei rischi.",
+      "Per farlo bisogna rischiare."
+    ],
     "audio": "44d2182e9542",
     "author": "Pharamp",
     "cefr_estimate": "A2",
-    "es": "Para hacer eso, tienes que arriesgarte.",
-    "es_author": "Shishir",
-    "es_source_id": "2572",
+    "es": "Para hacer eso, hay que correr riesgos.",
+    "es_author": "IA (Claude)",
     "id": "s_4381",
     "it": "Per farlo, bisogna correre dei rischi.",
     "license": "CC BY 2.0 FR",
     "source_id": "4381",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "8c6955b25e41",
@@ -76766,6 +76903,13 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Non sono affatto nervoso.",
+      "Non sono affatto nervosa.",
+      "Non sono per niente nervoso.",
+      "Non sono per niente nervosa.",
+      "Non sono per nulla nervosa."
+    ],
     "audio": "7a4d75c3c439",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -78317,7 +78461,8 @@
   },
   {
     "alt_ia": [
-      "Sono dovuta andare lì ieri."
+      "Sono dovuta andare lì ieri.",
+      "Ho dovuto andare lì ieri."
     ],
     "audio": "7a327b2028c0",
     "author": "Guybrush88",
@@ -78332,7 +78477,8 @@
   },
   {
     "alt_ia": [
-      "Io sono dovuta andare lì ieri."
+      "Io sono dovuta andare lì ieri.",
+      "Io ho dovuto andare lì ieri."
     ],
     "audio": "aaee0a371bd5",
     "author": "Guybrush88",
@@ -78347,7 +78493,8 @@
   },
   {
     "alt_ia": [
-      "Io sono dovuto andare lì ieri."
+      "Io sono dovuto andare lì ieri.",
+      "Io ho dovuto andare lì ieri."
     ],
     "audio": "6a14297af8c8",
     "author": "Guybrush88",
@@ -80313,7 +80460,8 @@
   },
   {
     "alt_ia": [
-      "Sono dovuta andare al pronto soccorso."
+      "Sono dovuta andare al pronto soccorso.",
+      "Ho dovuto andare al pronto soccorso."
     ],
     "audio": "66e8817f2185",
     "author": "Guybrush88",
@@ -81101,7 +81249,7 @@
     "audio": "77f88e90d1a8",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
-    "es": "Él también sabe hablar francés.",
+    "es": "Él sabe hablar también francés.",
     "es_author": "IA (Claude)",
     "id": "s_5837498",
     "it": "Lui sa parlare anche il francese.",
@@ -81425,6 +81573,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tom ha dovuto tornare da Boston."
+    ],
     "audio": "481c4234a80b",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -81493,6 +81644,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Tom ha dovuto partire."
+    ],
     "audio": "d44771c5f3d1",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -84304,7 +84458,9 @@
   },
   {
     "alt_ia": [
-      "Improvvisamente sono diventato fortunato."
+      "Improvvisamente sono diventato fortunato.",
+      "Sono diventato fortunato all'improvviso.",
+      "Sono diventata fortunata all'improvviso."
     ],
     "audio": "b7ee333461df",
     "author": "Guybrush88",
@@ -89678,7 +89834,8 @@
   },
   {
     "alt_ia": [
-      "Non essendoci taxi, sono dovuta andare a piedi."
+      "Non essendoci taxi, sono dovuta andare a piedi.",
+      "Non essendoci taxi, ho dovuto andare a piedi."
     ],
     "audio": "3f245f144ef3",
     "author": "Guybrush88",
@@ -90168,14 +90325,13 @@
     "audio": "3fa3f565e0d3",
     "author": "Valdast",
     "cefr_estimate": "B1",
-    "es": "Él teme decirle a sus padres que es homosexual.",
-    "es_author": "baudelaire",
-    "es_source_id": "5962103",
+    "es": "Él teme decirles a sus padres que es homosexual.",
+    "es_author": "IA (Claude)",
     "id": "s_5962421",
     "it": "Lui ha paura di dire ai suoi genitori che è omosessuale.",
     "license": "CC BY 2.0 FR",
     "source_id": "5962421",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "ce79583a6d30",

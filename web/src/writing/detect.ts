@@ -148,8 +148,11 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_COMPARATIVE_DI",
-    run: (t) => all(new RegExp(`${B}(?:[Pp]iù|[Mm]eno)\\s+${L}+\\s+(che)\\s+(?:me|te|lui|lei|noi|voi|loro|\\p{Lu}${L}*)${E}`, "dgu"), t)
+    run: (t) => [...all(new RegExp(`${B}(?:[Pp]iù|[Mm]eno)\\s+${L}+\\s+(che)\\s+(?:me|te|lui|lei|noi|voi|loro|\\p{Lu}${L}*)${E}`, "dgu"), t)
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "di" })),
+      // Igualdad: «alta che me» → «alta come me». Lista corta de adjetivos: «che» tras otras palabras suele ser correcto.
+      ...all(new RegExp(`(?<!(?:[Pp]iù|[Mm]eno)\\s)${B}(?:alt|brav|simpatic|veloc|comod)[aeio]\\s+(che)\\s+(?:me|te|quell[oa]|(?:lui|lei|noi|voi|loro|\\p{Lu}${L}*)(?=\\s*[.!?,]|$))${E}`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "come" }))],
   },
   {
     code: "ERR_TENERE_AVERE",

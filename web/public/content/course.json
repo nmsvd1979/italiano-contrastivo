@@ -2155,7 +2155,7 @@
       "readings": [
         "rd_bargello"
       ],
-      "ficha_es": "Los números del 0 al 10: zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Del 11 al 16: undici, dodici, tredici, quattordici, quindici, sedici. Las decenas: venti, trenta, quaranta, cinquanta; y cento, mille (mil), con plural «mila» (duemila).\n\nEl español dice «veintiuno»; el italiano une las palabras: ventuno, ventidue, ventitré (con acento en tré). Y los números llevan acento en las formas compuestas con tre: ventitré, trentatré. La hora usa los mismos números: sono le otto.",
+      "ficha_es": "Los números del 0 al 10: zero, uno, due, tre, quattro, cinque, sei, sette, otto, nove, dieci. Del 11 al 16: undici, dodici, tredici, quattordici, quindici, sedici. Las decenas: venti, trenta, quaranta, cinquanta; y cento, mille (mil), con plural «mila» (duemila).\n\nComo en español (veintiuno), se escriben en una sola palabra: ventuno, ventidue, ventitré (con acento en tré). Y los números llevan acento en las formas compuestas con tre: ventitré, trentatré. La hora usa los mismos números: sono le otto.",
       "words": [
         {
           "form": "due",
@@ -5839,7 +5839,7 @@
         "ERR_CLITICO_MI_TI"
       ],
       "why_here": "Son los pronombres que más usas con personas cercanas (te quiero, me entiendes) y el español te tienta a escribir «te» y «me».",
-      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Para la tercera persona hay dos series. Objeto directo: lo, la, li, le (lo, la, los, las): Lo vedo. La conosco. Objeto indirecto: gli (a él, a ellos o a ellas) y le (a ella): Gli parlo. Le scrivo.",
+      "ficha_es": "Antes del verbo, los pronombres átonos de 1.ª y 2.ª persona son mi (me) y ti (te): Ti amo. Mi capisci? Non ti conosco. Mi sento bene.\n\nEl español escribe «me» y «te»; en italiano me y te existen, pero son los pronombres tónicos que van detrás de una preposición (con me, per te). Para la tercera persona hay dos series. Objeto directo: lo, la, li, le (lo, la, los, las): Lo vedo. La conosco. Objeto indirecto: gli (a él, a ellos o a ellas) y le (a ella, a usted): Gli parlo. Le scrivo.",
       "readings": [
         "rd_telefono"
       ],
@@ -8150,7 +8150,7 @@
         "ERR_GN_Z_SPELLING"
       ],
       "why_here": "Los sonidos que el español escribe distinto (gn, z), con palabras de comida y casa que ya conoces.",
-      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoqui», lasagne «lasaña», bagno «baño». Se escribe siempre gn, nunca ñ.\n\nLa z italiana suena [ts] (pizza, grazie, zio con [dz]): se parece a «ts», no a la «z» española de España ni a una simple «s». No se escribe «c» ante e, i: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.",
+      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoqui», lasagne «lasaña», bagno «baño». Se escribe siempre gn, nunca ñ.\n\nLa z italiana suena [ts] (pizza, grazie) o [dz] (zero); en «zio» se oyen las dos: se parece a «ts», no a la «z» española de España ni a una simple «s». Ese sonido no se escribe con «c»: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.",
       "words": [
         {
           "form": "gnocchi",
@@ -10994,7 +10994,7 @@
         "ERR_PIACERE_ACCORDO"
       ],
       "why_here": "Decir qué te gusta, con los artículos y el vocabulario ya vistos.",
-      "ficha_es": "Mi piace + singular (mi piace il gelato) y mi piacciono + plural (mi piacciono i gatti). El verbo concuerda con lo que gusta, no con quien siente: así funciona el español «me gusta / me gustan». Con un verbo, siempre piace: mi piace nuotare.\n\nPersonas: mi piace, ti piace, gli piace (a él, a ellos o a ellas), le piace (a ella), ci piace, vi piace. En lengua formal, para «a ellos» o «a ellas»: piace loro. «A me piace» enfatiza. No se dice «io piaccio il gelato».",
+      "ficha_es": "Mi piace + singular (mi piace il gelato) y mi piacciono + plural (mi piacciono i gatti). El verbo concuerda con lo que gusta, no con quien siente: así funciona el español «me gusta / me gustan». Con un verbo, siempre piace: mi piace nuotare.\n\nPersonas: mi piace, ti piace, gli piace (a él, a ellos o a ellas), le piace (a ella, a usted), ci piace, vi piace. En lengua formal, para «a ellos» o «a ellas»: piace loro. «A me piace» enfatiza. No se dice «io piaccio il gelato».",
       "readings": [
         "rd_ristorante2"
       ],
@@ -11768,49 +11768,49 @@
       "explanation_es": "En italiano las consonantes dobles se pronuncian más largas y cambian el significado: fato (destino) / fatto (hecho), sete (sed) / sette (siete), pala (pala) / palla (pelota), caro (querido) / carro (carro), pena / penna. Hay que mantener el cierre de la t, p, c, l, n, m, r, b, d y g más tiempo (casi el doble). En la app esta unidad practica las que la voz sintética pronuncia bien; no incluye la «ss» ni la «zz».",
       "parts": {
         "descubre": [
+          "a_f5e1d397",
           "s_1446016",
           "s_373873",
-          "s_4562309",
-          "s_2362996"
+          "s_4562309"
         ],
         "practica": [
+          "a_f5e1d397",
           "s_1446016",
           "s_373873",
           "s_4562309",
           "s_2362996",
           "s_3796401",
           "s_3796402",
-          "s_4641",
+          "s_5133701",
           "s_1701522",
           "s_3363404",
           "s_374039",
           "s_378681",
-          "s_13339312",
+          "s_511252",
           "s_375662",
           "s_391177",
           "s_4480656",
           "s_1389686",
           "s_5190524",
-          "s_623376",
+          "s_651073",
           "s_2917325",
           "s_520926",
           "s_2090461",
           "s_2887453",
           "s_1701472",
-          "s_930244",
+          "s_758824",
           "s_996844",
           "s_643191",
           "s_963675",
           "s_4243177",
-          "s_4333778",
+          "s_350994",
           "s_1451644",
           "s_3237227",
           "s_3375596",
           "s_1193498",
           "s_499903",
-          "s_8672395",
+          "s_14037442",
           "s_8890732",
-          "s_7766399",
           "s_11571774",
           "s_1310172",
           "s_4989467",
@@ -11825,27 +11825,33 @@
           "s_1966458"
         ],
         "escucha": [
-          "s_1446016",
-          "s_4641",
-          "s_375662",
-          "s_2917325",
-          "s_996844",
-          "s_3237227",
-          "s_7766399",
-          "s_5654821"
-        ],
-        "prueba": [
-          "s_5133701",
+          "a_f5e1d397",
+          "s_3796402",
           "s_511252",
           "s_651073",
           "s_758824",
-          "s_350994",
-          "s_14037442",
+          "s_1451644",
+          "s_8890732",
+          "s_5654821"
+        ],
+        "prueba": [
+          "s_4641",
+          "s_13339312",
+          "s_623376",
+          "s_930244",
+          "s_4333778",
+          "s_8672395",
           "s_691722",
           "s_2701565"
         ]
       },
       "divergences": [
+        {
+          "id": "a_f5e1d397",
+          "start": 0,
+          "end": 8,
+          "wrong": "Stanote"
+        },
         {
           "id": "s_1446016",
           "start": 11,
@@ -11863,12 +11869,6 @@
           "start": 3,
           "end": 12,
           "wrong": "rubineto"
-        },
-        {
-          "id": "s_2362996",
-          "start": 4,
-          "end": 13,
-          "wrong": "arivando"
         }
       ]
     },
@@ -15821,7 +15821,6 @@
           "s_885786",
           "s_3176285",
           "s_14083170",
-          "s_12124075",
           "s_2233939"
         ],
         "escucha": [
@@ -15987,7 +15986,7 @@
         "ERR_IMPERATIVO_VOI"
       ],
       "why_here": "Después del imperativo de tú: en clase, en casa o con amigos se habla a varios a la vez.",
-      "ficha_es": "El imperativo de voi es igual al presente de voi: parlate (hablen), aprite (abran), leggete (lean), venite (vengan), fate (hagan), andate (vayan), dite (digan).\n\nEl «ustedes» de América usa el subjuntivo: «¡Abran!», «¡Vengan!». Copiarlo da «Aprano!», «Vengano!», que en italiano es otra cosa (el mandato formal a varias personas, muy raro hoy). Con amigos, en familia o en clase va la forma de voi.\n\nNegativo: non + forma de voi: Non parlate! (¡No hablen!), Non toccate! (¡No toquen!).",
+      "ficha_es": "El imperativo de voi es igual al presente de voi: parlate (hablen), aprite (abran), leggete (lean), venite (vengan), fate (hagan), andate (vayan), dite (digan). Solo dos cambian: siate (sean), abbiate (tengan).\n\nEl «ustedes» de América usa el subjuntivo: «¡Abran!», «¡Vengan!». Copiarlo da «Aprano!», «Vengano!», que en italiano es otra cosa (el mandato formal a varias personas, muy raro hoy). Con amigos, en familia o en clase va la forma de voi.\n\nNegativo: non + forma de voi: Non parlate! (¡No hablen!), Non toccate! (¡No toquen!).",
       "readings": [
         "rd_in_classe_ragazzi"
       ],
@@ -17351,7 +17350,7 @@
           "form": "invece",
           "gender": "x",
           "num": "x",
-          "gloss": "en cambio",
+          "gloss": "en cambio; invece di: en vez de",
           "audio": "7a28c754ee82",
           "sieve": "opaca"
         },
@@ -17802,7 +17801,7 @@
           "form": "muro",
           "gender": "m",
           "num": "s",
-          "gloss": "la pared exterior, el muro",
+          "gloss": "el muro, la pared",
           "audio": "10f8e6ddbbb6",
           "art": "il",
           "sieve": "transparente"
@@ -17953,7 +17952,7 @@
         "ERR_TEMPO_FA_DA"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.\n\nError típico: *fa due anni → due anni fa; *in due giorni → fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio.\n\nTambién es correcto: ho studiato per due anni (pasado cerrado); la settimana passata.",
+      "ficha_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni). «In due giorni» dice cuánto se tarda: l'ho finito in due giorni.\n\nError típico: *fa due anni → due anni fa; *arrivo in due giorni → arrivo fra due giorni; *studio per due anni (con presente) → studio da due anni; sono due anni che studio.\n\nTambién es correcto: ho studiato per due anni (pasado cerrado); la settimana passata.",
       "words": [
         {
           "form": "soltanto",
@@ -18002,7 +18001,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni), no *in due giorni.",
+      "explanation_es": "En italiano «fa» va después del tiempo (due anni fa); el español pone «hace» antes (hace dos años). Para lo que dura hasta ahora se usa da (studio italiano da due anni) y para un plazo futuro, fra o tra (fra due giorni). «In due giorni» dice cuánto se tarda: l'ho finito in due giorni.",
       "parts": {
         "descubre": [
           "s_7703578",
@@ -20000,7 +19999,7 @@
         "ERR_CLITIC_DIRECT_INDIRECT"
       ],
       "why_here": "En la tienda y en el restaurante: «lo prendo», «gli telefono», «l'ho visto».",
-      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella».\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio).",
+      "ficha_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani.\n\nError típico: *gli vedo, *li dico, *le telefono a Marco → lo vedo, gli dico, gli telefono; lo ringrazio, la aiuto (directos), gli telefono, gli rispondo (indirectos).\n\nTambién es correcto: gli ho detto a Marco (coloquial); a me mi piace (coloquial: evítalo al escribir); Il libro l'ho letto (con el objeto delante, el pronombre es obligatorio).",
       "words": [
         {
           "form": "nemmeno",
@@ -20048,7 +20047,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, solo para «a ella».",
+      "explanation_es": "Los pronombres de objeto directo (lo, la) y los de objeto indirecto (gli, le) no se intercambian. Gli vale para «a él», «a ellos» y «a ellas»; le, para «a ella» y para «a usted», sea hombre o mujer: Signor Rossi, Le telefono domani.",
       "parts": {
         "descubre": [
           "s_5276996",
@@ -20834,54 +20833,59 @@
           "s_9156125",
           "s_11302023",
           "s_11302024",
-          "s_4049555",
+          "s_3591960",
           "s_4876290",
           "s_6890660",
           "s_8872104",
           "s_916627",
-          "s_1548309",
+          "s_916628",
           "s_2578618",
           "s_3591977",
           "s_4049557",
+          "s_916630",
           "s_916631",
-          "s_1240492",
           "s_2578620",
           "s_374440",
+          "s_585789",
           "s_2467562",
           "s_5797309",
-          "s_663540",
           "s_1117122",
+          "s_611876",
           "s_1701591",
           "s_399099",
           "s_6949974",
-          "s_1080041",
           "s_1167070",
+          "s_705810",
+          "a_b4bd51ba",
+          "a_c8850a9f",
           "s_1394655",
-          "s_627271",
           "s_1750942",
+          "a_71efded1",
           "s_425582",
-          "s_1652088",
+          "s_610182",
+          "a_983e1ce7",
+          "a_1bf39b4a",
           "s_619812"
         ],
         "escucha": [
           "s_1504749",
-          "s_3760046",
-          "s_11302023",
-          "s_6890660",
-          "s_2578618",
-          "s_1240492",
+          "s_10231935",
+          "s_3591960",
+          "s_916628",
+          "s_916631",
           "s_5797309",
-          "s_399099"
+          "s_6949974",
+          "s_1394655"
         ],
         "prueba": [
           "s_2488338",
-          "s_3591960",
-          "s_916628",
-          "s_916630",
-          "s_585789",
-          "s_611876",
-          "s_705810",
-          "s_610182"
+          "s_4049555",
+          "s_1548309",
+          "s_1240492",
+          "s_663540",
+          "s_1080041",
+          "s_627271",
+          "s_1652088"
         ]
       },
       "divergences": [
@@ -20969,11 +20973,10 @@
         },
         {
           "form": "entrambi",
-          "gender": "m",
-          "num": "p",
-          "gloss": "los dos, ambos",
+          "gender": "x",
+          "num": "x",
+          "gloss": "los dos, ambos (entrambi i fratelli, entrambe le sorelle)",
           "audio": "0ec8b6edda35",
-          "art": "gli",
           "sieve": "opaca"
         }
       ],
@@ -20996,25 +20999,29 @@
           "s_3532508",
           "s_1149144",
           "s_3299288",
-          "s_8021246",
+          "s_5641968",
           "s_12019615",
           "s_2793115",
           "s_3441884",
-          "s_1972149",
+          "s_428065",
+          "a_2cf64592",
           "s_6612148",
           "s_409588",
           "s_1074108",
           "s_620664",
           "s_1003978",
           "s_692920",
+          "s_2790845",
           "s_11744933",
-          "s_2844629",
           "s_962569",
+          "a_1e622506",
           "s_1798130",
-          "s_6632040",
+          "s_3133308",
           "s_6612942",
           "s_6613012",
+          "a_6d6118e3",
           "s_3133311",
+          "s_13050176",
           "s_1272886",
           "s_5504054",
           "s_376595",
@@ -21026,19 +21033,19 @@
           "s_1189446",
           "s_3299288",
           "s_3441884",
-          "s_1074108",
-          "s_11744933",
-          "s_6632040",
-          "s_1272886"
+          "s_409588",
+          "s_692920",
+          "a_1e622506",
+          "s_6613012"
         ],
         "prueba": [
           "s_781701",
-          "s_5641968",
-          "s_428065",
+          "s_8021246",
+          "s_1972149",
           "s_414477",
-          "s_2790845",
-          "s_3133308",
-          "s_13050176",
+          "s_2844629",
+          "s_6632040",
+          "a_e15e82ac",
           "s_5468068"
         ]
       },
@@ -21269,7 +21276,7 @@
           "form": "importare",
           "gender": "x",
           "num": "x",
-          "gloss": "importar",
+          "gloss": "importar (non importa: no importa)",
           "audio": "c28f43638ff6",
           "sieve": "transparente"
         },
@@ -22724,7 +22731,7 @@
         "ERR_FUTURO_RADICE"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover».\n\nTambién es correcto: quando arrivi ti chiamo (el presente con valor de futuro); se pioverà / se piove; vado a mangiare (con movimiento real: voy a comer); volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei).",
+      "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). Fare, dare y stare conservan la a: farò, darò, starò; farei, darei, starei. El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover».\n\nTambién es correcto: quando arrivi ti chiamo (el presente con valor de futuro); se pioverà / se piove; vado a mangiare (con movimiento real: voy a comer); volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei).",
       "productive": false,
       "words": [
         {
@@ -22789,7 +22796,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). El español dice «vendré»: en italiano es verrò.",
+      "explanation_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). Fare, dare y stare conservan la a: farò, darò, starò; farei, darei, starei. El español dice «vendré»: en italiano es verrò.",
       "parts": {
         "descubre": [
           "s_3565314",
@@ -23304,11 +23311,11 @@
           "form": "peccato",
           "gender": "m",
           "num": "s",
-          "gloss": "la pena (che peccato: qué lástima)",
+          "gloss": "el pecado; che peccato: qué lástima",
           "audio": "48a135890151",
           "art": "il",
           "sieve": "opaca",
-          "note": "«Peccato!» no es un insulto ni un pecado: es «qué lástima»",
+          "note": "Como exclamación, «Peccato!» es «¡qué lástima!»",
           "ff": true
         }
       ],

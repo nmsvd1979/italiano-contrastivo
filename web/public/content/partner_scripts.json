@@ -94,7 +94,7 @@
   "m02": {
    "listen_it": "Di' da dove vieni, dove abiti e quanti anni ha una persona della tua famiglia. Poi detta un numero di telefono inventato.",
    "you_es": "Te inscribes en un gimnasio. Da tu nombre, de dónde eres, tu edad y un teléfono inventado. Deletrea tu apellido.",
-   "partner_it": "Lavori alla reception di una palestra. Chiedi nome, cognome, età e telefono.",
+   "partner_it": "Lavori alla reception di una palestra. Chiedi nome, cognome, età e telefono. Dai del Lei.",
    "twist_it": "Hai scritto male il cognome: chiedi di dirlo lettera per lettera.",
    "change_es": "Cambien los papeles: ahora tú pides los datos.",
    "change_it": "Scambiatevi i ruoli: adesso i dati li dai tu.",
@@ -154,7 +154,7 @@
    ]
   },
   "m04": {
-   "listen_it": "Descrivi una persona della tua famiglia: com'è fuori e com'è di carattere. Non dire subito chi è.",
+   "listen_it": "Descrivi una persona della tua famiglia: com'è fisicamente e com'è di carattere. Non dire subito chi è.",
    "you_es": "Muestras una foto de tu familia. Presenta a tres personas y di cómo es cada una.",
    "partner_it": "Guarda la foto e fai domande: chi è, quanti anni ha, com'è.",
    "twist_it": "Confondi due persone: fatti correggere.",
@@ -187,7 +187,7 @@
    "listen_it": "Racconta la tua giornata tipo, con gli orari: quando ti alzi, quando mangi, quando vai a letto.",
    "you_es": "Buscan una hora para verse esta semana. Di qué haces cada día y a qué hora, hasta encontrar un momento libre.",
    "partner_it": "Anche tu hai una settimana piena. Di' quando puoi e quando no.",
-   "twist_it": "All'ultimo momento quel giorno non puoi: proponi un altro orario.",
+   "twist_it": "All'ultimo momento scopri che quel giorno non puoi: proponi un altro orario.",
    "change_es": "Ahora es domingo: cuenta qué haces ese día.",
    "change_it": "Adesso parlate della domenica.",
    "free_it": [
@@ -224,7 +224,7 @@
    "free_it": [
     "Che cosa vuoi fare sabato?",
     "Dove andiamo?",
-    "Perché?"
+    "Perché ti piace quel posto?"
    ],
    "help": [
     {
@@ -248,7 +248,7 @@
   "m07": {
    "listen_it": "Descrivi una casa o una città che conosci: che cosa c'è e dove si trova.",
    "you_es": "Estás en la calle y buscas la estación. Pregunta con «Lei» cómo llegar y repite el camino.",
-   "partner_it": "Passi per strada e conosci bene la zona. Spiega la strada.",
+   "partner_it": "Passi per strada e conosci bene la zona. Spiega come arrivarci. Dai del Lei.",
    "twist_it": "Una strada è chiusa: spiega un altro percorso.",
    "change_es": "Ahora estás en un hotel: pide una habitación y pregunta dónde está el baño.",
    "change_it": "Adesso lavori in un hotel: rispondi alle domande.",
@@ -325,30 +325,30 @@
      "es": "¿Cuánto cuesta?"
     },
     {
-     "it": "È troppo caro.",
-     "es": "Es demasiado caro."
+     "it": "È troppo cara.",
+     "es": "Es demasiado cara."
     },
     {
      "it": "Vorrei un chilo di mele.",
      "es": "Quisiera un kilo de manzanas."
     },
     {
-     "it": "Lo prendo, grazie.",
-     "es": "Me lo llevo, gracias."
+     "it": "La prendo, grazie.",
+     "es": "Me la llevo, gracias."
     }
    ]
   },
   "m10": {
    "listen_it": "Di' che tempo fa oggi e che lavoro fanno due persone della tua famiglia.",
    "you_es": "Estás en la farmacia. Di qué te duele y desde cuándo, y pregunta qué puedes tomar.",
-   "partner_it": "Lavori in farmacia. Fai due domande e dai un consiglio semplice.",
+   "partner_it": "Lavori in farmacia. Fai due domande e dai un consiglio semplice. Dai del Lei.",
    "twist_it": "La medicina che chiede è finita.",
    "change_es": "Ahora llamas al trabajo: di que hoy no puedes ir y por qué.",
-   "change_it": "Adesso rispondi al telefono dal lavoro.",
+   "change_it": "Adesso sei al lavoro e rispondi al telefono: ti chiama un collega che oggi non può venire.",
    "free_it": [
     "Che tempo fa oggi?",
     "Che lavoro vuoi fare?",
-    "Hai un animale?"
+    "Hai animali?"
    ],
    "help": [
     {
@@ -415,7 +415,7 @@
    "help": [
     {
      "it": "Pronto? Sono…",
-     "es": "¿Aló? Soy…"
+     "es": "¿Hola? Soy…"
     },
     {
      "it": "Vorrei parlare con…",
@@ -437,7 +437,7 @@
    "partner_it": "Chiedi quando, dove e con chi. Racconta anche tu qualcosa.",
    "twist_it": "Anche tu hai fatto una di quelle cose, ma è andata male: raccontalo.",
    "change_es": "Cuenta lo mismo, pero ahora fueron dos personas: «siamo andati…».",
-   "change_it": "Adesso chiedi che cosa avete fatto insieme.",
+   "change_it": "Adesso la storia è di due persone. Chiedi: «Che cosa avete fatto?»",
    "free_it": [
     "Che cosa hai già fatto oggi?",
     "Che cosa non hai ancora fatto questa settimana?",
@@ -466,7 +466,7 @@
    "listen_it": "Descrivi un posto della tua infanzia: com'era, chi c'era, che cosa facevate.",
    "you_es": "Muestras una foto de cuando eras niño o niña. Describe quién está y qué hacían.",
    "partner_it": "Guarda la foto e fai domande su com'era la vita allora.",
-   "twist_it": "Ricordi una cosa in modo diverso: di' come la ricordi tu.",
+   "twist_it": "Una cosa ti sembra strana: fai una domanda per capire meglio.",
    "change_es": "Ahora compara: cómo era tu barrio antes y cómo es hoy.",
    "change_it": "Adesso chiedi che cosa è cambiato.",
    "free_it": [
@@ -528,7 +528,7 @@
    "listen_it": "Parla di tre regali: a chi li hai fatti e perché. Usa i pronomi.",
    "you_es": "Hablan de un regalo para alguien que conocen. Decide qué comprar, dónde y quién lo compra, sin repetir los nombres.",
    "partner_it": "Non hai idee. Chiedi: «Dove lo compriamo?», «Quando glielo diamo?»",
-   "twist_it": "La persona ha già quella cosa.",
+   "twist_it": "Quella persona ce l'ha già.",
    "change_es": "Ahora no encuentras algo en casa: pregunta si lo ha visto.",
    "change_it": "Prima di' che non lo sai. Poi spiega dove l'hai visto.",
    "free_it": [
@@ -587,7 +587,7 @@
    ]
   },
   "a2m06": {
-   "listen_it": "Racconta una volta in cui hai avuto un problema in un ufficio, in banca o alla posta.",
+   "listen_it": "Racconta di una volta in cui hai avuto un problema in un ufficio, in banca o alla posta.",
    "you_es": "Vas a una oficina a pedir un certificado. Explica qué necesitas y pregunta horarios y documentos.",
    "partner_it": "Lavori allo sportello. Chiedi un documento. Dai del Lei.",
    "twist_it": "Manca un modulo e l'ufficio chiude tra dieci minuti.",
@@ -713,7 +713,7 @@
   "a2m10": {
    "listen_it": "Racconta com'è andata la settimana al lavoro o all'università e di' che cosa ne pensi.",
    "you_es": "Vas al médico. Explica qué te pasa, desde cuándo y qué has tomado, y pregunta qué hacer.",
-   "partner_it": "Visiti pazienti in uno studio medico. Fai quattro domande. Dai del Lei.",
+   "partner_it": "Lavori come medico. Fai quattro domande. Dai del Lei.",
    "twist_it": "Consigli una settimana di riposo, ma la persona ha un impegno importante.",
    "change_es": "Ahora opinan sobre un tema de la semana: di qué piensas y no estén de acuerdo.",
    "change_it": "Adesso non sei d'accordo: spiega perché.",

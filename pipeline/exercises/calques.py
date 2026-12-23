@@ -166,7 +166,13 @@ def _prep_article_contraction(it: str):
     return Calque("ERR_PREP_ARTICLE_CONTRACTION", m.start(1), m.end(1), m.group(1), wrong, "morphological")
 
 
+_IGUAL = re.compile(r"\b(?:alt|brav|simpatic|veloc|comod)\w (come|quanto) (?=(?:me|te|lui|lei|noi|voi|loro|quello|[A-Z]\w+)\b)")
+
+
 def _comparative_di(it: str):
+    same = _only(_IGUAL, it)   # igualdad: «alta come me», no «alta che me»
+    if same:
+        return Calque("ERR_COMPARATIVE_DI", same.start(1), same.end(1), same.group(1), "che", "different_word")
     m = _only(_COMP, it)
     return m and Calque("ERR_COMPARATIVE_DI", m.start(1), m.end(1), "di", "che", "l1_calque")
 

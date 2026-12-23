@@ -619,6 +619,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "No soy tan rápido como Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_1bf39b4a",
+    "it": "Non sono veloce come Marco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes dudas? Sí, tengo muchas.",
@@ -678,6 +700,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Es el chico más alto de la clase.",
+    "es_author": "IA (Claude)",
+    "id": "a_1e622506",
+    "it": "È il ragazzo più alto della classe.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -1030,6 +1074,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Es la ciudad más linda de Italia.",
+    "es_author": "IA (Claude)",
+    "id": "a_2cf64592",
+    "it": "È la città più bella d'Italia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -2577,6 +2643,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Eres la persona más amable de la oficina.",
+    "es_author": "IA (Claude)",
+    "id": "a_6d6118e3",
+    "it": "Sei la persona più gentile dell'ufficio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "¿Cuánto tiempo se necesita para la visita?",
@@ -2746,6 +2834,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Mi hermano es tan simpático como tú.",
+    "es_author": "IA (Claude)",
+    "id": "a_71efded1",
+    "it": "Mio fratello è simpatico come te.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -3501,6 +3611,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Esta mochila es tan cómoda como aquella.",
+    "es_author": "IA (Claude)",
+    "id": "a_983e1ce7",
+    "it": "Questo zaino è comodo quanto quello.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Cuántas clases tienes? Tengo cinco a la semana.",
@@ -3919,6 +4051,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Anna es alta como yo.",
+    "es_author": "IA (Claude)",
+    "id": "a_b4bd51ba",
+    "it": "Anna è alta come me.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "Para preparar la maleta se necesitan veinte minutos.",
@@ -4176,6 +4330,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Tú eres tan bueno como ella.",
+    "es_author": "IA (Claude)",
+    "id": "a_c8850a9f",
+    "it": "Tu sei bravo come lei.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -4704,6 +4880,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Este es el restaurante más caro de la zona.",
+    "es_author": "IA (Claude)",
+    "id": "a_e15e82ac",
+    "it": "Questo è il ristorante più caro della zona.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -11834,28 +12032,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Adelpa",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_IMPERATIVO_FORMA"
-    ],
-    "es": "Tómate tu tiempo antes de responder.",
-    "es_author": "Adelpa",
-    "es_source_id": "12124093",
-    "id": "s_12124075",
-    "it": "Prendi il tuo tempo prima di rispondere.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "12124075",
-    "tag_rules": {
-      "ERR_IMPERATIVO_FORMA": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -16854,20 +17030,21 @@
     "error_codes": [
       "ERR_FUTURO_RADICE"
     ],
-    "es": "Convendría que tomases precauciones.",
-    "es_author": "Seael",
-    "es_source_id": "13597920",
+    "es": "Deberías tomar precauciones.",
+    "es_author": "IA (Claude)",
     "id": "s_14028837",
     "it": "Dovresti prendere delle precauzioni.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14028837",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -17717,20 +17894,21 @@
     "error_codes": [
       "ERR_FUTURO_RADICE"
     ],
-    "es": "Sea lo que sea, allí estaremos.",
-    "es_author": "estambulista",
-    "es_source_id": "2766795",
+    "es": "De todos modos, allí estaremos.",
+    "es_author": "IA (Claude)",
     "id": "s_1471862",
     "it": "Noi ci saremo comunque.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1471862",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30055,20 +30233,21 @@
     "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
-    "es": "¡No quiero más volver a casa!",
-    "es_author": "alexmarcelo",
-    "es_source_id": "2924677",
+    "es": "¡Ya no quiero volver a casa!",
+    "es_author": "IA (Claude)",
     "id": "s_2825572",
     "it": "Io non voglio più tornare a casa!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2825572",
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -43593,14 +43772,14 @@
     "error_codes": [
       "ERR_DATE_ORARI"
     ],
-    "es": "Mi pieza está en el cuarto piso.",
+    "es": "Mi habitación está en el cuarto piso.",
     "es_author": "IA (Claude)",
     "id": "s_422370",
     "it": "La mia camera è al quarto piano.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -44643,20 +44822,21 @@
     "error_codes": [
       "ERR_BISOGNA"
     ],
-    "es": "Para hacer eso, tienes que arriesgarte.",
-    "es_author": "Shishir",
-    "es_source_id": "2572",
+    "es": "Para hacer eso, hay que correr riesgos.",
+    "es_author": "IA (Claude)",
     "id": "s_4381",
     "it": "Per farlo, bisogna correre dei rischi.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4381",
     "tag_rules": {
       "ERR_BISOGNA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -52137,14 +52317,14 @@
     "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
-    "es": "Él también sabe hablar francés.",
+    "es": "Él sabe hablar también francés.",
     "es_author": "IA (Claude)",
     "id": "s_5837498",
     "it": "Lui sa parlare anche il francese.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
