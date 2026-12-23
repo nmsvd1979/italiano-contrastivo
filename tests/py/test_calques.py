@@ -1,3 +1,4 @@
+import functools
 import glob
 import json
 import re
@@ -152,7 +153,9 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
     for f in glob.glob("content/sentences/*.json"):
         docs += json.load(open(f, encoding="utf8"))
     assert docs, "falta content/ (python -m pipeline export)"
-    corpus = " ".join(d["it"] for d in docs)
+    corpus = " ".join(d["it"] for d in docs).lower()
+    search = functools.cache(lambda pattern: re.search(pattern, corpus))   # la misma búsqueda se repite en miles de frases
+    sentences = {d["it"] for d in docs}   # conjunto: comparar contra la lista entera tardaba más de 2 minutos
     hits = 0
     for d in docs:
         for code in (c for c in calques.CALQUE_CODES if not c.startswith("ERR_VOC_") and c not in REGISTRO):  # en vocabulario la palabra sustituta es válida en otros contextos: la diferencia la marca el audio
@@ -162,7 +165,7 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
             hits += 1
             assert d["it"][c.start:c.end] == c.correct
             frag = d["it"][:c.start] + c.wrong + d["it"][c.end:]
-            assert frag not in [x["it"] for x in docs]
+            assert frag not in sentences
             after = re.match(r"\s*\S+", d["it"][c.end:])
             phrase = (c.wrong + (after.group(0) if after else "")).lower()
             if code == "ERR_COLLOCATION_CALQUE":   # «dato una mano» es válido: el calco es el verbo junto a su sustantivo
@@ -177,18 +180,18 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
                 phrase = (before.group(0).strip() + " " if before else "").lower() + phrase
             if code in ("ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI"):  # «aprano la» (congiuntivo) también es válido en medio de la frase; «apre la» / «non parli» solo son error como mandato al comienzo de la frase; en medio son «él abre» / «tú no hablas»
                 full = ("non " if code == "ERR_IMPERATIVO_NEG" else "") + phrase
-                assert not re.search(r"(?:^|[.!?]\s)" + re.escape(full) + r"[^.!?]*!", corpus.lower()), (code, full)   # solo cuenta como mandato (con «!»): «corre più veloce di me.» es declarativo válido
+                assert not search(r"(?:^|[.!?]\s)" + re.escape(full) + r"[^.!?]*!"), (code, full)   # solo cuenta como mandato (con «!»): «corre più veloce di me.» es declarativo válido
                 continue
             if code == "ERR_COMPARATIVE_DI":  # «che me» solo es calco tras «più/meno + adjetivo»; «prima che me lo scordi» es otra cosa
                 phrase = r"(?:più|meno) \w+ " + re.escape(phrase)
             if c.kind == "omission":  # «tua idea» está dentro de «la tua idea»: solo cuenta si no lleva artículo antes
-                bare = re.search(r"(?<!il )(?<!la )(?<!le )(?<!lo )(?<!i )(?<!gli )(?<!una )(?<!un )(?<!nel )(?<!del )(?<!al )(?<!dal )(?<!sul )(?<!col )(?<!più )(?<!è )(?<!sei )(?<!era )(?<!sono )" + re.escape(phrase), corpus.lower())  # «una mia amica», «nel nostro tè» y «non sei più mio amico» (uso predicativo) son correctos
+                bare = search(r"(?<!il )(?<!la )(?<!le )(?<!lo )(?<!i )(?<!gli )(?<!una )(?<!un )(?<!nel )(?<!del )(?<!al )(?<!dal )(?<!sul )(?<!col )(?<!più )(?<!è )(?<!sei )(?<!era )(?<!sono )" + re.escape(phrase))  # «una mia amica», «nel nostro tè» y «non sei più mio amico» (uso predicativo) son correctos
                 assert not bare, (code, phrase)
             else:
                 pattern = phrase if code == "ERR_COMPARATIVE_DI" else re.escape(phrase)
                 if code == "ERR_PERSONAL_A":  # «un messaggio a Tom» es un complemento indirecto correcto, no la «a» personal española
                     pattern = r"(?<!messaggio )(?<!scrivi )(?<!telefona )" + pattern
-                assert not re.search(r"(?<!\w)" + pattern + r"(?!\w)", corpus.lower()), (code, phrase)
+                assert not search(r"(?<!\w)" + pattern + r"(?!\w)"), (code, phrase)
     assert hits > 0
 
 
