@@ -23,22 +23,20 @@ function distance(a: string, b: string): number {
   }
   return d[a.length][b.length];
 }
+/** «Imparito» por «imparato»: la terminación del participio equivocada es gramática, no un descuido (docs/loop/ronda-04-profesor.md, I1). */
+const otherEnding = (mine: string, want: string): boolean => { const a = mine.match(/([aiu])t[oaie]$/), b = want.match(/([aiu])t[oaie]$/); return !!a && !!b && a[1] !== b[1]; };
 /**
  * ¿Es un descuido de ortografía y no otra palabra? Palabra larga (6 letras o más; de 9 o más se toleran 2 letras), mismo comienzo y mismo final (las dos últimas letras:
  * «cinese»/«cinesi» o «abito»/«abita» son gramática y NO se perdonan) y la diferencia solo en medio.
  */
 const slip = (mine: string, want: string): boolean =>
-  mine.length >= 6 && want.length >= 6 && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
+  mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
 const SUBJECT = /^(io|tu|noi|voi)\s+/;
 const clean = (s: string) =>
   joinSpelling(s.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/'\s+/g, "'").replace(/[.,;:!?¡¿«»"“”()]/g, " ").replace(/\s+/g, " ").trim()).replace(SUBJECT, "");
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
 
-const shared = (a: string, b: string) => {
-  const A = new Set(clean(a).split(" "));
-  return clean(b).split(" ").filter((w) => A.has(w)).length;
-};
 
 /**
  * Si la consigna en español nombra al sujeto («Él…», «Ella…»), poner u omitir «lui»/«lei» al comienzo no cambia el sentido: se tolera
@@ -61,7 +59,8 @@ const innerSubject = (s: string, es = ""): string =>
     .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && !NOT_BEFORE_SUBJECT.test(prev) ? "" : m)))
     .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (NOT_BEFORE_SUBJECT.test(prev) ? m : ""));
 
-export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
+export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string): WriteResult {
+  const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
   const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
   const third = thirdPerson(es);
@@ -77,11 +76,14 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
       if (aw.length !== mw.length) continue;
       const typos: [string, string][] = [];
       let all = true;
-      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && slip(fold(mw[i]), fold(w))) typos.push([mw[i], w]); else all = false; } });
+      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w))) typos.push([mw[i], w]); else all = false; } });
       if (all && typos.length > 0 && typos.length <= 2) return { result: "typo", best: a, typos };
     }
   }
-  const best = accepted.reduce((b, a) => (shared(answer, a) > shared(answer, b) ? a : b), accepted[0]);
+  // La guardada más parecida, contando también lo que sobra o falta: «Vive accanto di me» se compara con «Vive accanto a me» y no con «Vive di
+  // fianco a me», que llevaba a decir «sobra «accanto»» (docs/loop/ronda-04-profesor.md, G1). En empate gana la primera.
+  const near = (a: string) => { const m = alignWords(a, answer); return (2 * m.matched) / Math.max(1, m.original.length + m.mine.length); };
+  const best = accepted.reduce((b, a) => (near(a) > near(b) + 1e-9 ? a : b), accepted[0]);
   return { result: "wrong", best };
 }
 
@@ -102,13 +104,27 @@ export function writeHint(first: WriteResult, mine: string): string {
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
 /** ¿La versión escrita trae la forma de la lección? */
 export const hasTarget = (answer: string, target?: string): boolean => !!target && ` ${clean(answer)} `.includes(` ${clean(target)} `);
+const AUX = /^(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)$/;
+const LEI = /(?:^| )(?:come sta|si chiama|scusi|mi scusi)(?: |$)/, TU = /(?:^| )(?:come stai|ti chiami|scusa|scusami)(?: |$)/;
+const PLACE = "(?:accanto|di fronte|davanti|di fianco|a fianco|vicino|intorno|attorno)";
+/**
+ * La forma está, pero falla otra cosa que esa lección también enseña (docs/loop/ronda-04-profesor.md, I2): el trato en los saludos («Salve, come ti
+ * chiami?» a un «usted»), la persona del auxiliar en el pasado («ho comprato» por «compró») y la locución entera de lugar («in fronte al»).
+ */
+function missesLesson(answer: string, right: string, target: string, codes: readonly string[]): boolean {
+  const mine = clean(answer), good = clean(right), t = clean(target);
+  if (codes.includes("ERR_VOC_SALUTI")) return (LEI.test(good) && TU.test(mine)) || (TU.test(good) && LEI.test(mine));
+  if (codes.some((c) => /PARTICIP|_PP_|PASSATO|AUX/.test(c))) { const aux = good.split(" ").find((w) => AUX.test(w)); return !!aux && !mine.split(" ").includes(aux); }
+  if (codes.includes("ERR_SPAZIO_PREP") && !t.includes(" ")) { const at = (s: string) => new RegExp(`(?:^| )${PLACE} ${t}(?: |$)`).test(s); return at(good) && !at(mine); }
+  return false;
+}
 /**
  * ¿La respuesta demuestra lo que la lección enseña? Trae la forma en su sitio y al menos la mitad de la frase. Con formas de una o dos letras
  * («a», «si») se exige además una palabra vecina: solas aparecen en cualquier frase. En la prueba de una lección esto vale el punto, porque
  * reprobar los saludos por «è libero» no mide los saludos (docs/loop/ronda-02-principiante.md, G1).
  */
-export function showsTarget(answer: string, right: string, target?: string): boolean {
-  if (!hasTarget(answer, target)) return false;
+export function showsTarget(answer: string, right: string, target?: string, codes: readonly string[] = []): boolean {
+  if (!hasTarget(answer, target) || missesLesson(answer, right, target!, codes)) return false;
   const mine = clean(answer).split(" "), good = clean(right).split(" "), t = clean(target!).split(" ");
   const common = [...new Set(good)].filter((w) => mine.includes(w)).length;
   if (common * 2 < new Set(good).size) return false;

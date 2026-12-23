@@ -3,9 +3,11 @@ import { describe, expect, it } from "vitest";
 import { reserveParts, type ContentPack } from "../content/load";
 import { readItems } from "../test/realPack";
 import { detectErrors } from "../writing/detect";
-import { diagnose, mixedRegister, registerNote } from "./diagnose";
+import { diagnose, isCertain, mixedRegister, registerNote } from "./diagnose";
 import { lessonPractice, testItems } from "./steps";
 import { gradeWrite, showsTarget } from "./write";
+import type { VerbsDoc } from "./verbs";
+import verbsDoc from "../../public/content/verbs.json";
 
 /** Contenido real publicado (docs/loop/ronda-02-principiante.md: G1, I2, I4 e I6). */
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
@@ -115,4 +117,36 @@ it("«Lei» como sujeto de usted se puede poner u omitir también tras un saludo
   expect(gradeWrite("Scusi, Lei parla italiano?", ["Scusi, parla italiano?"], "Disculpe, ¿habla usted italiano?").result).toBe("ok");
   expect(gradeWrite("Lei come si chiama?", ["Lui come si chiama?"], "¿Cómo se llama él?").result).toBe("wrong");
   expect(gradeWrite("Vengo con parla", ["Vengo con Lei parla"], "Vengo con usted").result).toBe("wrong");
+});
+
+describe("ronda 4, profesor", () => {
+  const doc = verbsDoc as unknown as VerbsDoc;
+  it("G1: se compara con la versión aceptada más parecida, y el error es la preposición", () => {
+    const g = gradeWrite("Vive accanto di me", ["Vive di fianco a me.", "Vive accanto a me."], "Vive a mi lado.");
+    expect(g).toEqual({ result: "wrong", best: "Vive accanto a me." });
+    expect(diagnose("Vive accanto di me", g.best, { verbs: doc }).filter(isCertain)[0]).toContain("tras «accanto» va «a», no «di»");
+    expect(diagnose("Il bar è in fronte al cinema", "Il bar è di fronte al cinema.", { verbs: doc })[0]).toContain("di fronte a");
+    expect(diagnose("Ho imparito molto", "Ho imparato molto.", { verbs: doc })[0]).toContain("«-ato»");
+  });
+  it("I1: un participio mal formado no es un descuido de ortografía", () => {
+    for (const [bad, good] of [["imparito", "imparato"], ["ricevito", "ricevuto"], ["lavorito", "lavorato"]]) expect(gradeWrite(`Ho ${bad} molto`, [`Ho ${good} molto`]).result, bad).toBe("wrong");
+    expect(gradeWrite("Ho deceso di partire", ["Ho deciso di partire"], undefined, false, "deciso").result).toBe("wrong");
+    expect(gradeWrite("Ho rubatto la macchina", ["Ho rubato la macchina"], undefined, false, "rubato").result).toBe("wrong");
+    expect(gradeWrite("Ho rubato la machina", ["Ho rubato la macchina"], undefined, false, "rubato").result).toBe("typo");
+  });
+  it("I2: no se da por bueno lo que la lección enseña si falla el trato, la persona del auxiliar o la locución", () => {
+    expect(showsTarget("Salve, come ti chiami?", "Salve, come si chiama?", "Salve", ["ERR_VOC_SALUTI"])).toBe(false);
+    expect(showsTarget("Salve, come chiama?", "Salve, come si chiama?", "Salve", ["ERR_VOC_SALUTI"])).toBe(true);
+    expect(showsTarget("Ho comprato una macchina nuova", "Ha comprato una macchina nuova.", "comprato", ["ERR_PARTICIPIO_ES"])).toBe(false);
+    expect(showsTarget("Ha comprato un coche nuova", "Ha comprato una macchina nuova.", "comprato", ["ERR_PARTICIPIO_ES"])).toBe(true);
+    expect(showsTarget("Il bar è in fronte al cinema", "Il bar è di fronte al cinema.", "al", ["ERR_SPAZIO_PREP"])).toBe(false);
+    expect(showsTarget("Il bar è davanti al cinema", "Il bar è di fronte al cinema.", "al", ["ERR_SPAZIO_PREP"])).toBe(true);
+  });
+  it("I3: errores que se saben con seguridad aunque lo de la lección esté bien", () => {
+    const sure = (a: string, b: string) => diagnose(a, b, { verbs: doc }).filter(isCertain);
+    expect(sure("Non ho risposto la sua email", "Non ho risposto alla sua email.")[0]).toContain("Falta la preposición");
+    expect(sure("Ho deciso continuare a studiare", "Ho deciso di continuare a studiare.")[0]).toContain("«di»");
+    expect(sure("Non ho letto tutti le sue novelle", "Non ho letto tutte le sue novelle.")[0]).toContain("Concordancia");
+    expect(sure("Sto soltanto guardando, grazie", "Sto solo guardando, grazie.")).toEqual([]);
+  });
 });

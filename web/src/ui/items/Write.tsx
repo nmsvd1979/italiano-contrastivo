@@ -5,7 +5,7 @@ import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
 import { useRun } from "../kit/RunContext";
 import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
-import { diagnose, isCertain, lessonError } from "../../state/diagnose";
+import { diagnose, isCertain, isFormError, lessonError } from "../../state/diagnose";
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
@@ -42,13 +42,15 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
   const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, item.accepted_it[0], diag).some(isCertain);
+  /** Lo que escribiste no es italiano: la IA no puede darlo por bueno, ni ahora ni por haberlo aprobado antes. */
+  const malformed = (said: string) => detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isFormError);
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
-  const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es, strict);
+  const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))], item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target);
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
@@ -58,7 +60,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     try {
       const verdict = await checkCached(item.source_es, item.accepted_it, said);
       if (!alive.current || current.current !== said) return;   // la opinión es de otra versión
-      if (verdict.verdict === "correcta" && detectErrors(said).length > 0) { setAi({ error: "La IA no vio el error, pero la app sí lo reconoce." }); return; }
+      if (verdict.verdict === "correcta" && malformed(said)) { setAi({ error: "La IA no vio el error, pero la app sí lo reconoce." }); return; }
       setAi({ verdict });
       if (verdict.verdict === "correcta") { rememberAiAccepted(item.source_es, value); accept(); }
     } catch (e) {
@@ -74,7 +76,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // (revisión 2026-12-21). Sin IA o si falla, vale la comparación con las respuestas guardadas, como antes.
   // En la práctica se pregunta antes de decir «todavía no» si la versión se parece y la app no reconoce un error: ahí puede ser válida.
   // En la prueba de una lección no hace falta si lo enseñado está bien: ya cuenta.
-  const judges = loadAi() && !(run.theme && !fix && showsTarget(value, item.accepted_it[0], item.target)) && ((!!budget && !GAVE_UP.test(value)) || (!fix && looksSimilar(value, item.accepted_it[0]) && (hasTarget(value, item.target) || !known(value))));
+  const judges = loadAi() && !(run.theme && !fix && showsTarget(value, item.accepted_it[0], item.target, item.target_error_codes)) && ((!!budget && !GAVE_UP.test(value)) || (!fix && looksSimilar(value, item.accepted_it[0]) && (hasTarget(value, item.target) || !known(value))));
   // En la lección de reflexivos la glosa no regala el pronombre que se pregunta («rade = afeita», sin «si rade = se afeita»).
   const glossFor = (es: string) => ((item.target_error_codes ?? []).some((c) => c.startsWith("ERR_RIFLESSIVO")) ? es.replace(/\s*\((?:mi|ti|si|ci|vi) [^)]*\)/g, "") : es);
   const [judging, setJudging] = useState(false);
@@ -89,9 +91,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       setJudging(true);
       const said = value;
       const opinion = checkCached(item.source_es, item.accepted_it, said).then((verdict) => {
-        const accepted = verdict.verdict === "correcta" && !detectErrors(said).length;
+        const accepted = verdict.verdict === "correcta" && !malformed(said);
         if (accepted) rememberAiAccepted(item.source_es, said);
         if (!alive.current || current.current !== said) return false;   // ya siguió o está escribiendo otra versión: la respuesta tardía no interrumpe
+        if (verdict.verdict === "correcta" && !accepted) { setAi({ error: "La IA no vio el error, pero la app sí lo reconoce." }); return false; }
         setAi({ verdict });
         if (accepted) { run.onOverride?.(); setOverride(true); setGraded(g); }
         return accepted;

@@ -121,6 +121,7 @@ const auxOf = (participle: string, doc: VerbsDoc): string | undefined => {
 export function participleNote(w: string, r: string, verbs?: VerbsDoc): string | undefined {
   const m = r.match(/^(.+)(at|it|ut)([oaie])$/), d = m && w.match(/^(.+)(ad|id|ud)([oaie])$/);
   if (m && d && d[1] === m[1]) return `Participio: terminaste en «-${d[2]}${d[3]}», como en español. En italiano es «-${m[2]}${m[3]}», con «t».`;
+  if (/at[oaie]$/.test(r) && /(?:it|ut)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3)) return "Participio: los verbos en «-are» lo forman con «-ato».";
   if (/ut[oaie]$/.test(r) && /(?:id|it)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3)) return "Participio: los verbos en «-ere» no lo forman con «-ido» ni «-ito», sino con «-uto».";
   if (/(?:at|it|ut|ad|id|ud)[oaie]$/.test(w) && !/(?:at|it|ut)[oaie]$/.test(r) && w[0] === r[0]) {
     const v = verbs?.verbs.find((x) => x.participio && x.participio.slice(0, -1) === r.slice(0, -1) && /[oaie]$/.test(r) && x.participio.length === r.length);
@@ -160,9 +161,17 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     return DEFINITE.has(r) === DEFINITE.has(w)
       ? `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra (lo/gli ante s + consonante, z, gn; l' ante vocal).`
       : `Artículo: aquí va «${r}», no «${w}».`;
+  // Tras «accanto», «di fronte», «davanti»… va siempre «a»: esto se sabe sin preguntar a la IA (docs/loop/ronda-04-profesor.md, G1).
+  if (PREPS.has(r) && PREPS.has(w) && prepBase(r) === "a" && prepBase(w) === "di" && /^(accanto|fronte|davanti|fianco|intorno|attorno|vicino)$/.test(at.prev ?? "") && !(at.prev === "fianco" && at.prev2 === "a"))
+    return `Lugar: tras «${at.prev2 === "di" ? "di " : ""}${at.prev}» va «a», no «di»: «${at.prev} ${r}».`;
+  if (w === "in" && r === "di" && next === "fronte") return "Lugar: «enfrente de» se dice «di fronte a», no «in fronte».";
   if (PREPS.has(r) && PREPS.has(w)) return prepBase(r) === prepBase(w)
     ? `La preposición («${prepBase(r)}») es la misma, pero aquí va ${r === prepBase(r) ? "sin artículo" : w === prepBase(w) ? "unida a su artículo" : "unida a otro artículo"}: «${r}», no «${w}».`
     : `Preposición: aquí va «${r}», no «${w}». Las preposiciones no se traducen palabra por palabra desde el español.`;
+  // «Rispondere la» por «rispondere alla»: falta la preposición, no el artículo. («Il lunedì» y «al lunedì» valen las dos: con «al» no se afirma.)
+  if (DEFINITE.has(w) && w !== "il" && PREPS.has(r) && prepBase(r) !== r && FUSED[`${prepBase(r)} ${w}`] === r) return `Falta la preposición: «${r}» es «${prepBase(r)}» + «${w}».`;
+  if (/^tutt[oaie]$/.test(w) && /^tutt[oaie]$/.test(r) && next && DEFINITE.has(next)) return `Concordancia: «${r} ${next}…», no «${w}». «Tutto» cambia con la palabra a la que acompaña.`;
+  if (/^[mts]e$/.test(w) && r === `${w[0]}i`) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
   if (PRONOUNS.has(r) && PRONOUNS.has(w) && !(both(r) && !afterPronoun && !isVerb(next))) return `Pronombre: aquí va «${r}», no «${w}».`;
   const hw = idx?.get(w), hr = idx?.get(r);
   if (hr && !(noun(w) && noun(r))) {
@@ -211,7 +220,14 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo)/.test(cause);
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español)/.test(cause);
+
+/**
+ * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
+ * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
+ */
+export const isFormError = (cause: string): boolean =>
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español)/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -286,6 +302,8 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
       if (causes.every(Boolean)) { for (const c of causes) if (out.length < 3) out.push(c!); continue; }
     }
     if (one && optional(h.del[0] ?? h.ins[0], h.del.length ? a[a.indexOf(h.del[0]) - 1] : b[h.at - 1], next)) continue;   // las dos formas valen
+    // «Ho deciso continuare»: estos verbos piden «di» antes de otro verbo.
+    if (one && h.ins[0] === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(b[h.at - 1] ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push(`Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).`); continue; }
     if (!h.del.length) out.push(isArticle(h.ins[0]) ? `Falta el artículo: «${h.ins[0]}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` : `Falta «${h.ins.join(" ")}».`);
     else if (!h.ins.length) out.push(one && h.del[0] === "a" ? (next && names.has(next) ? "Sobra la «a»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»)." : "Sobra la «a».") : isArticle(h.del[0]) ? `Sobra el artículo «${h.del[0]}».` : `Sobra «${h.del.join(" ")}».`);
     else out.push(`Escribiste «${h.del.join(" ")}»; la respuesta de la app dice «${h.ins.join(" ")}».`);

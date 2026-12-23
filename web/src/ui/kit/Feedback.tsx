@@ -34,8 +34,8 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
   const rule = vocab && lessonCard ? (card ? `${card.rows[0][1]}: ${card.rows[0][2] ?? card.rows[0][0]}` : undefined) : card?.lead ?? ruleText ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   const diag = useDiagnoseCtx();
   const target = right ?? speak;
-  const all = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
-  const causes = differs ? all.filter(isCertain) : all;   // sin certeza no se llama error a una diferencia (docs/loop/ronda-01-profesor.md, G1)
+  const all = (!ok || partial) && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
+  const causes = differs || partial ? all.filter(isCertain) : all;   // sin certeza no se llama error a una diferencia (docs/loop/ronda-01-profesor.md, G1)
   const soft = !ok && !!differs && !causes.length;
   const askAi = !ok && !noAi && lang === "it" && !!es && !!speak && typeof said === "string" && !!said.trim() && !!loadAi();
   // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
@@ -55,7 +55,7 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
         <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
-        {partial && said && <p className="why">Cuenta como acierto. Mira lo que cambia en el resto de la frase:</p>}
+        {partial && said && <p className="why">{causes.length ? "Cuenta como acierto, pero el resto de la frase tiene un error:" : "Cuenta como acierto. El resto no es como la frase guardada: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
         {partial && said && answer && (
           <dl className="cmp">
             <dt>Escribiste</dt><dd lang={lang}>{said}</dd>
@@ -77,6 +77,12 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
             <h3>Tu error</h3>
             <p>{keepEndings(causes[0])}</p>
           </section>
+        )}
+        {partial && !causes.length && es && speak && typeof said === "string" && loadAi() && (
+          <details className="fb-more" onToggle={(e) => setMore((e.currentTarget as HTMLDetailsElement).open)}>
+            <summary>¿Mi versión es correcta?</summary>
+            {more && <AiExplain es={es} refs={[speak]} answer={said} />}
+          </details>
         )}
         {soft && <p className="why">La forma de la lección la usaste bien. Cambia otra parte: puede ser otra forma de decirlo o un error que la app no reconoce.</p>}
         {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}

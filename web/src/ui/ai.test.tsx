@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { AiError, checkAnswer, DEFAULT_AI_URL, loadAi, markFragments, saveAi, savedAi, setAiOff } from "../state/ai";
+import { rememberAiAccepted } from "../state/aiAccepted";
 import { memoryStore } from "../state/store";
 import { Write } from "./items/Write";
 import { RunProvider } from "./kit/RunContext";
@@ -140,6 +141,21 @@ describe("«Escribe en italiano» con la IA", () => {
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(true);
     expect(f).toHaveBeenCalledTimes(1);
+  });
+  it("la IA no puede aprobar una forma que no es italiano, ni vale si la aprobó antes («ho imparito»)", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", reply({ verdict: "correcta", explanation: "Muy bien." }));
+    const it2 = { ...item, id: "w9", source_es: "Hoy he aprendido una lección.", accepted_it: ["Oggi ho imparato una lezione."] } as WriteItem;
+    rememberAiAccepted(it2.source_es, "Oggi ho imparito una lezione.");
+    const onAnswer = vi.fn();
+    render(<Write item={it2} onAnswer={onAnswer} />);
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Oggi ho imparito una lezione." } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(await screen.findByText(/Participio: los verbos en/)).toBeTruthy();
+    await waitFor(() => expect(screen.queryByText(/La IA está revisando/)).toBeNull());
+    expect(screen.queryByText("¡Correcto!")).toBeNull();
+    fireEvent.click(screen.getByText("Continuar"));
+    expect(onAnswer).toHaveBeenCalledWith(false);
   });
 });
 

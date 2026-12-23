@@ -85,7 +85,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       {state.phase === "closing" && (
         <section>
           <ScoreRing correct={correct} total={total} />
-          <h2>{correct === total ? "La regla ya te sale" : "Vas entendiendo la regla"}</h2>
+          <h2>{correct === total ? "La regla ya te sale" : correct * 2 >= total ? "Vas entendiendo la regla" : "La regla todavía cuesta"}</h2>
           <p>{correct === total ? "Ahora úsala con más frases." : "Es normal fallar aquí. En la práctica la usas con más frases."}</p>
           {saveError && <p role="alert" className="alert">No se pudo guardar. Inténtalo de nuevo.</p>}
           <div className="actions-bottom"><button type="button" className="primary block" onClick={finish}>Seguir</button></div>
