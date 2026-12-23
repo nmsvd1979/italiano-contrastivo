@@ -74,7 +74,7 @@ const answerWrong = (text: string) => {
 describe("«Escribe en italiano» con la IA", () => {
   it("con la IA apagada no aparece el botón", () => {
     render(<Write item={item} onAnswer={() => undefined} />);
-    answerWrong("Vivo a Roma.");
+    answerWrong("Risiedo a Roma.");
     expect(screen.queryByText(/Que lo revise la IA/)).toBeNull();
     expect(screen.getByText(/enciéndela en Progreso › Ajustes/)).toBeTruthy();   // dice que existe y dónde se enciende
     expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
@@ -84,9 +84,9 @@ describe("«Escribe en italiano» con la IA", () => {
     const f = reply({ verdict: "correcta", explanation: "Vivere también vale." }); vi.stubGlobal("fetch", f);
     const onAnswer = vi.fn();
     render(<Write item={item} onAnswer={onAnswer} />);
-    answerWrong("Vivo a Roma.");
+    answerWrong("Risiedo a Roma.");
     await screen.findByText(/tu versión es correcta/);
-    expect(JSON.parse(f.mock.calls[0][1].body)).toEqual({ es: "Vivo en Roma.", refs: ["Abito a Roma."], answer: "Vivo a Roma." });
+    expect(JSON.parse(f.mock.calls[0][1].body)).toEqual({ es: "Vivo en Roma.", refs: ["Abito a Roma."], answer: "Risiedo a Roma." });
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(true);
   });
@@ -106,7 +106,7 @@ describe("«Escribe en italiano» con la IA", () => {
     saveAi(CFG);
     vi.stubGlobal("fetch", vi.fn().mockRejectedValue(new TypeError("Failed to fetch")));
     render(<Write item={item} onAnswer={() => undefined} />);
-    answerWrong("Vivo a Roma.");
+    answerWrong("Risiedo a Roma.");
     await screen.findByText(/No pude conectar/);
     expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
   });
@@ -129,12 +129,12 @@ describe("«Escribe en italiano» con la IA", () => {
     saveAi(CFG);
     const f = reply({ verdict: "correcta", explanation: "Vivere también vale." }); vi.stubGlobal("fetch", f);
     render(<Write item={item} onAnswer={() => undefined} />);
-    answerWrong("Vivo a Roma.");
+    answerWrong("Risiedo a Roma.");
     await screen.findByText(/tu versión es correcta/);
     cleanup();
     const onAnswer = vi.fn();
     render(<Write item={item} onAnswer={onAnswer} />);
-    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Vivo a Roma." } });
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Risiedo a Roma." } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.queryByText(/Que lo revise la IA/)).toBeNull();
     fireEvent.click(screen.getByText("Continuar"));
@@ -175,14 +175,12 @@ describe("un solo comodín", () => {
     answerWrong("Buongiorno.");
     expect(screen.queryByText(/también es correcta/)).toBeNull();
   });
-  it("con la IA encendida en una prueba, el comodín pregunta primero a la IA; si dice «incorrecta», puedes aceptarla igual", async () => {
+  it("con la IA encendida en una prueba, se le pregunta antes de corregir, sin gastar el comodín; si dice «incorrecta», puedes aceptarla igual", async () => {
     saveAi(CFG);
     vi.stubGlobal("fetch", reply({ verdict: "incorrecta", explanation: "Con ciudades se usa «a»." }));
     const onAnswer = vi.fn();
     render(<RunProvider value={{ overrides: { left: 1, use: () => undefined } }}><Write item={item} onAnswer={onAnswer} /></RunProvider>);
     answerWrong("Vivo in Roma.");
-    expect(screen.queryByText(/ve un posible error/)).toBeNull();   // en la prueba no analiza solo
-    fireEvent.click(screen.getByText("Mi versión también es correcta"));
     await screen.findByText(/ve un posible error/);
     fireEvent.click(screen.getByText("Aceptarla igual: mi versión también es correcta"));
     fireEvent.click(screen.getByText("Continuar"));

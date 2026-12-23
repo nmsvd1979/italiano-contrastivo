@@ -138,7 +138,7 @@ describe("fluidez: releer y reescuchar", () => {
     const store = memoryStore();
     const unit = pack.course.units.find((u) => (u.readings ?? []).length && readings.find((r: { id: string; sentences: { audio?: string }[] }) => r.id === u.readings![0])?.sentences.every((s: { audio?: string }) => s.audio))!;
     const { rerender } = render(<SpeakingScreen pack={pack} store={store} />);
-    expect(screen.getByText(/lecturas de las unidades que completes/)).toBeTruthy();
+    expect(screen.getByText(/lecturas de las lecciones que completes/)).toBeTruthy();
     await store.putUnit({ unitId: unit.id, completed: true } as never);
     cleanup();
     render(<SpeakingScreen pack={pack} store={store} />);

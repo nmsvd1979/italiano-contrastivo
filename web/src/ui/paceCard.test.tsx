@@ -33,11 +33,10 @@ describe("«Tu ritmo» en Progreso", () => {
     render1([{ date: "2026-12-10", reviewsDone: 0, capsulesDone: [], seconds: { foco: 3600 } }]);   // 0,25 h por semana en 4 semanas → décadas
     expect(screen.getByRole("region", { name: "Tu ritmo" }).textContent).toMatch(/serían unos \d+ años/);
   });
-  it("sin estudio todavía: dice qué verás, pero la meta se ve igual", () => {
+  it("sin estudio todavía no hay tarjeta: una línea dice qué se verá", () => {
     render1([]);
-    const card = screen.getByRole("region", { name: "Tu ritmo" });
-    expect(card.textContent).toContain("Cuando estudies");
-    expect(card.textContent).toContain("harían falta");
+    expect(screen.queryByRole("region", { name: "Tu ritmo" })).toBeNull();
+    expect(screen.getByText(/Cuando estudies unos días.*tu ritmo/)).toBeTruthy();
   });
 });
 

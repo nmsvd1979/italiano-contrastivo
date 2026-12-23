@@ -20,11 +20,11 @@ const show = (units: UnitProgress[] = [], days: DayProgress[] = [], modules = mo
   render(<ProgressScreen week={{}} days={days} today={TODAY} modules={modules} weak={{ spots: [], attempts: 0, evaluated: 0 }} />);
 
 describe("pantalla Progreso", () => {
-  it("sin datos: «Ya sabes hacer» en cero y el calendario explica cómo se llena", () => {
+  it("sin datos: «Ya sabes hacer» en cero y una sola línea dice qué más aparecerá", () => {
     show();
     expect(screen.getByRole("heading", { name: "Ya sabes hacer" })).toBeTruthy();
     expect(screen.getByText(`0 de ${TOTAL} comprobados`)).toBeTruthy();
-    expect(screen.getByText(/Cuando estudies, aquí verás tu constancia/)).toBeTruthy();
+    expect(screen.getByText(/Cuando estudies unos días.*tu constancia/)).toBeTruthy();
   });
   it("un módulo completado con la prueba de cierre se rotula «módulo completado»", () => {
     const cierre: UnitProgress = { ...emptyProgress(moduleProgressId(mods[0].id)), completed: true, done: { cierre: "x" } };
@@ -65,7 +65,7 @@ describe("pantalla Progreso", () => {
     expect(screen.getByText(/autoevaluación/)).toBeTruthy();
     expect(screen.getByText(/hablante nativo/)).toBeTruthy();
     expect(screen.getByText(/pronunciación/)).toBeTruthy();   // la prueba de cierre no la evalúa
-    expect(screen.getByText(/Lo que más te cuesta/)).toBeTruthy();
+    expect(screen.getByText(/lo que más te cuesta/)).toBeTruthy();
   });
   it("Ajustes y Acerca de siguen y se pueden tocar (≥ 44 px)", () => {
     show();
@@ -88,12 +88,12 @@ describe("casillas del Cierre", () => {
 });
 
 describe("Progreso: colección de sellos", () => {
-  it("hay un sello por módulo y solo el completado está ganado", () => {
+  it("hay un sello por módulo del nivel en curso y solo el completado está ganado", () => {
     const cierre: UnitProgress = { ...emptyProgress(moduleProgressId(mods[0].id)), completed: true, done: { cierre: "x" } };
     const units = [...mods[0].units.map((id) => ({ ...emptyProgress(id), completed: true, testBest: 1, mastery: "prueba" as const })), cierre];
     show(units);
     const grid = screen.getByRole("list", { name: "Sellos de los módulos" });
-    expect(grid.querySelectorAll("li")).toHaveLength(mods.length);   // todos los módulos, también los de A2 (su sello dice «de A2»)
+    expect(grid.querySelectorAll("li")).toHaveLength(mods.filter((m) => m.level === "A1").length);   // los de A2 aparecen al llegar a A2
     expect(grid.querySelectorAll('[data-earned="true"]')).toHaveLength(1);
     expect(screen.getByRole("img", { name: "Sello del módulo 1, ganado" })).toBeTruthy();
     expect(screen.getByRole("img", { name: "Sello del módulo 2, pendiente" })).toBeTruthy();

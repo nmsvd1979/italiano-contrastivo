@@ -14,7 +14,7 @@ describe("cierre de sesión", () => {
     expect(screen.getByText("6")).toBeTruthy();
     expect(screen.getByText("palabras nuevas hoy")).toBeTruthy();
     expect(screen.getByText(/Fallaste 3 ejercicios a la primera/)).toBeTruthy();
-    expect(screen.getByText("Hoy practicaste")).toBeTruthy();
+    expect(screen.getByText("Quédate con esto")).toBeTruthy();
     expect(screen.getByText("mi").tagName).toBe("MARK");
   });
   it("sin fallos no menciona fallos; sin puntuación muestra el anillo de ✓", () => {

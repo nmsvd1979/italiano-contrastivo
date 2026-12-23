@@ -1,11 +1,13 @@
-import { type ReactNode, useEffect, useRef } from "react";
+import { type ReactNode, useEffect, useRef, useState } from "react";
 import { useRun } from "./RunContext";
 import { playCue } from "../../state/sound";
 import { SpeakButton } from "../SpeakButton";
-import { useDiagnoseCtx, useRuleFor } from "./RulesContext";
-import { diagnose } from "../../state/diagnose";
+import { RuleCard } from "./RuleCard";
+import { useCardFor, useDiagnoseCtx, useRuleFor } from "./RulesContext";
+import { diagnose, isCertain } from "../../state/diagnose";
 import type { Seg } from "./diff";
 import { AiExplain } from "../AiExplain";
+import { loadAi } from "../../state/ai";
 
 /** `glue`: lo que se pone entre segmentos (un espacio para palabras; nada para una frase con el hueco rellenado). */
 export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => (
@@ -14,17 +16,25 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
 
 /**
  * Hoja inferior de corrección. Al acertar, confirmación breve. Al fallar: «Dijiste» (tachado) frente a «Se dice» (con lo que cambia
- * resaltado), la traducción al español, la respuesta en voz alta (suena sola; se repite o se oye lenta), el porqué y LA REGLA a la
- * vista (no plegada), «Ver ficha» si hay ficha y el aviso de que volverá.
- * Al fallar un ejercicio en italiano con respuesta tuya y traducción, la IA explica el error (`noAi`: el ejercicio lo hace por su cuenta).
+ * resaltado), la traducción al español, la respuesta en voz alta (suena sola; se repite o se oye lenta), una sola explicación a la vista y el
+ * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, answer, said, right, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, differs, answer, said, right, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
-  const rule = useRuleFor(codes) ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
+  const card = useCardFor(codes);
+  const ruleText = useRuleFor(codes);
+  const rule = card?.lead ?? ruleText ?? run.why;   // la regla del tema del propio ejercicio; si no la hay, la del bloque
   const diag = useDiagnoseCtx();
   const target = right ?? speak;
-  const causes = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
+  const all = !ok && lang === "it" && typeof said === "string" && target ? diagnose(said, target, diag) : [];
+  const causes = differs ? all.filter(isCertain) : all;   // sin certeza no se llama error a una diferencia (docs/loop/ronda-01-profesor.md, G1)
+  const soft = !ok && !!differs && !causes.length;
+  const askAi = !ok && !noAi && lang === "it" && !!es && !!speak && typeof said === "string" && !!said.trim() && !!loadAi();
+  // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
+  // mismo cuatro veces y tapaba el ejercicio (docs/loop/ronda-01-disenador.md, I2). La IA se consulta solo si se abre.
+  const [more, setMore] = useState(false);
+  const folded = !ok && (causes.length > 1 || (causes.length > 0 && !!(why || rule)) || !!card || !!run.fichaHref || (askAi && !!(causes.length || rule || why)));
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // El foco pasa al resultado: el lector de pantalla lo lee al aparecer y el foco no se queda en un botón que ya no está.
@@ -33,12 +43,12 @@ export function Feedback({ ok, answer, said, right, why, extra, lang = "it", spe
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
+        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así"}</p>
         {ok && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
-            <dt>Dijiste</dt><dd lang={lang}><del>{said}</del></dd>
-            <dt>Se dice</dt><dd lang={lang} className="answer">{answer}</dd>
+            <dt>Dijiste</dt><dd lang={lang}>{soft ? said : <del>{said}</del>}</dd>
+            <dt>{soft ? "Guardada" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
           </dl>
         )}
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}
@@ -47,19 +57,24 @@ export function Feedback({ ok, answer, said, right, why, extra, lang = "it", spe
         {causes.length > 0 && (
           <section className="fb-why" aria-label="Tu error">
             <h3>Tu error</h3>
-            {causes.length === 1 ? <p>{causes[0]}</p> : <ul>{causes.map((c) => <li key={c}>{c}</li>)}</ul>}
+            <p>{causes[0]}</p>
           </section>
         )}
-        {!ok && why && <p className="why">{why}</p>}
+        {soft && <p className="why">La forma de la lección la usaste bien. Lo que cambia es otra parte, y el italiano a veces admite las dos.</p>}
+        {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}
         {extra}
-        {!ok && !noAi && lang === "it" && es && speak && typeof said === "string" && said.trim() && <AiExplain es={es} refs={[speak]} answer={said} />}
-        {!ok && rule && (
-          <section className="fb-rule" aria-label="La regla">
-            <h3>La regla</h3>
-            <p>{rule}</p>
-          </section>
+        {!ok && rule && !causes.length && !soft && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><p>{rule}</p></section>}
+        {askAi && !folded && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
+        {folded && (
+          <details className="fb-more" onToggle={(e) => setMore((e.currentTarget as HTMLDetailsElement).open)}>
+            <summary>¿Por qué?</summary>
+            {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{c}</li>)}</ul>}
+            {why && causes.length > 0 && <p className="why">{why}</p>}
+            {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={!causes.length} /></section>}
+            {askAi && more && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
+            {run.fichaHref && <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a>}
+          </details>
         )}
-        {!ok && run.fichaHref && <div className="acts"><a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a></div>}
         {!ok && run.requeue && <p className="again">Este ejercicio volverá al final para que lo repases.</p>}
         <button type="button" className="primary" onClick={onContinue}>Continuar</button>
       </div>

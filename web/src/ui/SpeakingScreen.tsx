@@ -105,7 +105,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
       )}
       <h2>Fluidez: releer y reescuchar</h2>
       {fluent.length === 0
-        ? <p><small>Aparecen aquí las lecturas de las unidades que completes. La fluidez se entrena con lo que ya entiendes.</small></p>
+        ? <p><small>Aparecen aquí las lecturas de las lecciones que completes. La fluidez se entrena con lo que ya entiendes.</small></p>
         : <><p><small>Tres pasadas de una lectura que ya conoces: despacio, normal y rápido, con cada vez menos apoyo.</small></p>
           {(() => {
             const row = (r: (typeof fluent)[number]) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => setView({ kind: "fluency", reading: r })}>Empezar</button></li>;

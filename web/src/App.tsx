@@ -179,7 +179,7 @@ export function App() {
   return (
     <AudioProvider pack={ready.pack} index={ready.audio} words={ready.words}>
     <AttemptsProvider store={ready.store}>
-    <RulesProvider capsules={ready.pack.capsules} verbs={ready.pack.verbs} glosses={glossesOf(ready.pack)}>
+    <RulesProvider capsules={ready.pack.capsules} units={ready.pack.course.units} verbs={ready.pack.verbs} glosses={glossesOf(ready.pack)}>
       <UpdateBanner />
       {isPreview() && (
         <p role="status" className="banner">

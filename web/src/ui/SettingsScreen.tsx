@@ -137,7 +137,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
           <li><a href="#/prueba-dictado"><span>Prueba técnica del dictado<small>Para saber si el iPhone puede comprobar tu pronunciación</small></span></a></li>
         </ul>
         <h3>Modo de prueba</h3>
-        <p>Para revisar el contenido sin esperar a desbloquearlo: abre todas las unidades y todos los pasos, y guarda el avance en un lugar aparte. Tu progreso real no cambia.</p>
+        <p>Para revisar el contenido sin esperar a desbloquearlo: abre todas las lecciones y todos los pasos, y guarda el avance en un lugar aparte. Tu progreso real no cambia.</p>
         <p>
           <button type="button" onClick={() => { setPreview(!isPreview()); window.location.reload(); }}>{isPreview() ? "Salir del modo de prueba" : "Activar el modo de prueba"}</button>{" "}
           {isPreview() && <button type="button" onClick={async () => { if (window.confirm("Se borra solo el avance del modo de prueba. ¿Continuar?")) { await store.clearAll(); window.location.reload(); } }}>Reiniciar la prueba</button>}

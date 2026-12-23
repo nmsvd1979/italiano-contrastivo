@@ -41,6 +41,8 @@ export type Manifest = {
   sentences_used: number;
   translation_kind: Record<string, number>;
 };
+/** La regla de la lección en una tabla corta, y la tarea de «Ahora tú» con un modelo (scripts/tarjetas_regla.py). Texto escrito por la IA. */
+export type LessonCard = { lead: string; head: string[]; rows: string[][]; trap: { wrong: string; right: string } | null; say: string | null; model: { it: string; es: string } | null };
 export type Unit = {
   id: string; level: string; title: string; goal_es: string; why_here: string; codes: string[]; status: "active"; explanation_es: string;
   parts: { descubre: string[]; practica: string[]; escucha: string[]; prueba: string[]; /** Frases apartadas de la práctica al cargar: solo las ven el Cierre del módulo y el hito. */ reserva?: string[] };
@@ -52,6 +54,8 @@ export type Unit = {
   ficha_es?: string;
   /** false = solo se reconoce (no se escribe ni se exige en la prueba, el Cierre y el hito de escritura). Por defecto, se produce. */
   productive?: boolean;
+  /** Se une al cargar desde lesson_cards.json. */
+  card?: LessonCard;
 };
 export type ReadingSentence = { id: string; it: string; es: string; audio?: string; speaker?: string };
 export type ReadingQuestion = { prompt_es: string; options: string[]; answer: number; evidence?: number };
@@ -219,7 +223,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts, lessonCards] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -241,6 +245,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<IntonationClip[]>(fetcher, base, "intonation.json").catch((): IntonationClip[] => []),
     getJson<ListeningLinks | null>(fetcher, base, "listening_links.json").catch((): ListeningLinks | null => null),
     getJson<PartnerScripts | null>(fetcher, base, "partner_scripts.json").catch((): PartnerScripts | null => null),
+    getJson<Record<string, LessonCard>>(fetcher, base, "lesson_cards.json").catch((): Record<string, LessonCard> => ({})),
   ]);
   for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
@@ -254,6 +259,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
+  for (const u of course.units) if (lessonCards[u.id]) u.card = lessonCards[u.id];
   const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);

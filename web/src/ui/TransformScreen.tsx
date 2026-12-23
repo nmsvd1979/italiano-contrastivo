@@ -32,7 +32,7 @@ export function TransformScreen({ pack, store, seed = Date.now() }: { pack: Cont
   const done = i >= round.length;
   useStrandTimer(store, "foco", round.length > 0 && !done);
   if (!units) return <main><p role="status">Cargando…</p></main>;
-  if (round.length === 0) return <main><p>Todavía no hay frases para transformar en las unidades que tienes abiertas. Aparecen al avanzar en la ruta.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
+  if (round.length === 0) return <main><p>Todavía no hay frases para transformar en las lecciones que tienes abiertas. Aparecen al avanzar en la ruta.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (done) {
     return (
       <main className="center">

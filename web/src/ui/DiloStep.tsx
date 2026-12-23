@@ -3,6 +3,7 @@ import type { ContentPack, PackSentence, Unit } from "../content/load";
 import { ownTextProblem, PROBLEM_ES } from "../state/ownText";
 import type { Store } from "../state/store";
 import { AiCorrection } from "./CorrectionPanel";
+import { RuleCard } from "./kit/RuleCard";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
@@ -26,9 +27,10 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
   const [text, setText] = useState("");
   const [sent, setSent] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
-  const models = diloModels(unit, pack);
+  const models = unit.card?.model ? [{ id: "model", ...unit.card.model }] : diloModels(unit, pack);
   const level = (unit.level.slice(0, 2) === "A2" ? "A2" : unit.level.slice(0, 2) === "B1" ? "B1" : "A1") as "A1" | "A2" | "B1";
-  const task = `Dos frases propias con el tema de la lección: ${unit.title}. ${unit.goal_es}`;
+  const card = unit.card;
+  const task = card?.say ?? `Dos frases propias con el tema de la lección: ${unit.title}. ${unit.goal_es}`;
   const check = () => {
     const p = ownTextProblem(text, pack);
     if (p === "español" || p === "irreconocible") { setProblem(PROBLEM_ES[p]); return; }
@@ -39,12 +41,13 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
     <div className="dilo">
       <FocusHead progress={sent ? 1 : 0.5} exitHref={exitHref} />
       <h2>Ahora tú</h2>
-      <p>Escribe <strong>dos frases tuyas</strong>, en italiano, con lo de esta lección. Que sean verdad para ti: tu nombre, tu casa, tu día.</p>
-      <p className="es-line">{unit.goal_es}</p>
+      {card?.say
+        ? <div className="ask"><p className="es">{card.say}</p></div>
+        : <><p>Escribe <strong>dos frases tuyas</strong>, en italiano, con lo de esta lección.</p><p className="es-line">{unit.goal_es}</p></>}
       {!sent && (
         <details className="ficha">
           <summary><strong>Recordar la regla</strong></summary>
-          <p>{unit.explanation_es}</p>
+          <RuleCard card={card} text={unit.explanation_es} />
         </details>
       )}
       <textarea lang="it" rows={4} value={text} readOnly={sent} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} aria-label="Tus frases en italiano"
@@ -54,7 +57,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       {sent && (
         <section aria-label="Modelo">
           <h3>Compara con un modelo</h3>
-          <p><small>No hay una sola respuesta. Mira si usaste la forma de la lección como en estas frases:</small></p>
+          <p><small>No hay una sola respuesta. Mira si usaste la forma de la lección como aquí:</small></p>
           <ul className="models">
             {models.map((m) => (
               <li key={m.id}><p className="big" lang="it">{m.it}</p><p className="es-line">{m.es}</p><SpeakButton text={m.it} /></li>

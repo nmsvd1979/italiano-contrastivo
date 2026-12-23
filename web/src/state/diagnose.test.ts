@@ -34,7 +34,7 @@ describe("«Tu error»: el error concreto", () => {
   it("lo que falta, lo que sobra, la «a» personal y el orden", () => {
     expect(d("Mio libro è qui.", "Il mio libro è qui.")[0]).toMatch(/^Falta el artículo: «il»/);
     expect(d("Vedo a Maria.", "Vedo Maria.")[0]).toMatch(/«a» personal/);
-    expect(d("Bene sto.", "Sto bene.")[0]).toMatch(/^Las palabras están bien, pero el orden no/);
+    expect(d("Bene sto.", "Sto bene.")[0]).toMatch(/^Son las mismas palabras en otro orden/);
   });
   it("igual o vacío: nada; muy distinto: no inventa una causa", () => {
     expect(d("Sto bene.", "sto bene")).toEqual([]);

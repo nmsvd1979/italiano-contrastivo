@@ -34,6 +34,14 @@ export function nextStep(p: UnitProgress, unit?: Unit): StepId | null {
   return stepsFor(unit).find((s) => needed(p, s)) ?? null;
 }
 
+/** Tras terminar `step`, el paso que falta: tras reprobar la prueba y rehacer la práctica se vuelve a la prueba, no a «Ahora tú», que ya está hecho. */
+export function followingStep(p: UnitProgress, step: StepId, unit: Unit): StepId | undefined {
+  const steps = stepsFor(unit);
+  if (!steps.includes(step)) return undefined;   // la práctica extra no lleva a ningún paso
+  const rest = steps.slice(steps.indexOf(step) + 1);
+  return rest.find((s) => needed(p, s)) ?? rest[0];
+}
+
 /** Unidad opcional (vocabulario ampliado): no cuenta para el examen de hito ni bloquea las demás. */
 export const isOptional = (unit: Unit): boolean => unit.level.endsWith("+");
 

@@ -17,7 +17,7 @@ export function UnitStrip({ view }: { view: UnitView }) {
   const steps = unitStepStates(view);
   const cols = steps.length <= 5 ? steps.length : Math.ceil(steps.length / 2); // en dos filas iguales cuando son muchos, para que las etiquetas no se partan
   return (
-    <ol className="ustrip" aria-label="Pasos de la unidad" style={{ "--cols": cols } as CSSProperties}>
+    <ol className="ustrip" aria-label="Pasos de la lección" style={{ "--cols": cols } as CSSProperties}>
       {steps.map((s) => {
         const inner = <><i aria-hidden="true" /><span>{s.label}<span className="sr"> · {STATE_TEXT[s.state]}</span></span></>;
         return (

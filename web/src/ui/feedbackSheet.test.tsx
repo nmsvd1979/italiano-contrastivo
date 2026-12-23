@@ -21,11 +21,12 @@ describe("hoja de corrección", () => {
     expect(within(sheet).getByText("Se dice")).toBeTruthy();
     expect(sheet.querySelector("mark")?.textContent).toBe("ho");
   });
-  it("el porqué del ejercicio está a la vista, sin desplegar nada", () => {
+  it("a la vista va una sola explicación (tu error); el porqué general queda en «¿Por qué?»", () => {
     show({});
     fail();
     const why = screen.getByText(/error típico de hispanohablantes/);
-    expect(why.closest("details")).toBeNull();
+    expect(why.closest("details")).not.toBeNull();
+    expect(screen.getByLabelText("Tu error").closest("details")).toBeNull();
   });
   it("«Ver ficha» aparece con fichaHref y apunta a ella; sin fichaHref no aparece", () => {
     show({ fichaHref: "#/unidad/u01" });
@@ -45,11 +46,11 @@ describe("hoja de corrección", () => {
     expect(screen.queryByRole("link", { name: "Ver ficha" })).toBeNull();
     expect(screen.queryByLabelText("La regla")).toBeNull();
   });
-  it("la regla de la unidad se ve sin tocar nada (no queda plegada)", () => {
+  it("con el error ya explicado, la regla de la unidad queda a un toque, en «¿Por qué?»", () => {
     show({ why: "El español usa tener; el italiano avere." });
     fail();
     const rule = screen.getByLabelText("La regla");
-    expect(rule.closest("details")).toBeNull();
+    expect(rule.closest("details")?.querySelector("summary")?.textContent).toBe("¿Por qué?");
     expect(rule.textContent).toContain("El español usa tener");
   });
 });

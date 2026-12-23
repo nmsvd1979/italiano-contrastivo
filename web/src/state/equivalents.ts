@@ -36,7 +36,20 @@ const MONEY: string[][] = [["i", "il"], ["dei", "del"], ["ai", "al"], ["nei", "n
 const QUANTITY_BEFORE = /(?:^|\s)(?:molt|tant|poc|poch|tropp|quant|abbastanz)[oaie]\s+$/iu;
 const PLURAL_VERB = /^\s+(?:non\s+)?(?:sono|erano|hanno|possono|servono|bastano|mancano|vanno|vengono|fanno)(?!\p{L})/iu;
 
+const LANGS: [string, string][] = [["italiano", "l'italiano"], ["inglese", "l'inglese"], ["spagnolo", "lo spagnolo"], ["francese", "il francese"], ["tedesco", "il tedesco"], ["portoghese", "il portoghese"], ["russo", "il russo"], ["cinese", "il cinese"], ["giapponese", "il giapponese"], ["arabo", "l'arabo"], ["esperanto", "l'esperanto"], ["latino", "il latino"], ["greco", "il greco"], ["coreano", "il coreano"]];
+const LIVE: [string, string][] = [["vivo", "abito"], ["vivi", "abiti"], ["vive", "abita"], ["viviamo", "abitiamo"], ["vivete", "abitate"], ["vivono", "abitano"], ["vivere", "abitare"], ["vivevo", "abitavo"], ["vivevi", "abitavi"], ["viveva", "abitava"], ["vivevamo", "abitavamo"], ["vivevate", "abitavate"], ["vivevano", "abitavano"]];
+const NEAR = /(?:davanti|di fronte|intorno|attorno|vicino|accanto|di fianco)\s+$/i;
+
 const RULES: Rule[] = [
+  // Variantes que la revisión de la ronda 1 encontró rechazadas (docs/loop/ronda-01-profesor.md, G1).
+  { es: /./, sets: LANGS, when: (c) => /(?:^|\s)(?:parl|studi|impar)\p{L}*\s+(?:(?:bene|anche|solo|molto bene|un po')\s+)?$/iu.test(c.before) },
+  { es: /\bviv/i, sets: LIVE, when: (c) => /^\s+(?:a|ad|in|qui|qua|lì|là|vicino|accanto|di fianco|di fronte|davanti|con|da|al|alla|nel|nella|nell'|sopra|sotto)(?![\p{L}])/iu.test(c.after) },
+  { es: /\bcasas?\b/i, sets: [["a casa mia", "alla mia casa"], ["a casa tua", "alla tua casa"], ["a casa sua", "alla sua casa"], ["a casa nostra", "alla nostra casa"], ["a casa vostra", "alla vostra casa"]], when: (c) => NEAR.test(c.before) },
+  { es: /\bjunt[oa]s\b/i, sets: [["insieme", "assieme"]] },
+  { es: /\bcorreos?\b|\be-?mails?\b|\bmails?\b/i, sets: [["una e-mail", "un'e-mail", "una email", "un'email", "una mail"], ["la e-mail", "l'e-mail", "la email", "l'email", "la mail"]] },
+  { es: /\bnormalmente\b|\bpor lo general\b|\bgeneralmente\b/i, sets: [["di solito", "normalmente", "solitamente", "generalmente"]] },
+  { es: /\btodos los días\b|\bcada día\b/iu, sets: [["ogni giorno", "tutti i giorni"]] },
+  { es: /\btodas las mañanas\b|\bcada mañana\b/iu, sets: [["ogni mattina", "tutte le mattine"]] },
   { es: /./, sets: [["tra", "fra"]] },
   { es: /\bmuch[oa]s?\b/i, sets: [["molto", "tanto"], ["molta", "tanta"], ["molti", "tanti"], ["molte", "tante"]], when: (c) => !/\bmuy\b|\btant[oa]s?\b/i.test(c.es) && !COMPARATIVE.test(c.after) && !/\btant[oaie]\b.*\bquant[oaie]\b/i.test(c.it) },
   { es: /\bahora\b/i, sets: [["adesso", "ora"]], when: (c) => !/\bhoras?\b/i.test(c.es) && !/['’]\s*$/.test(c.before) && !/\bogni\s+$/i.test(c.before) },
@@ -72,8 +85,7 @@ const RULES: Rule[] = [
   { es: /\bempleados\b/i, sets: [["dipendenti", "impiegati"]] },
   { es: /\bempleado\b/i, sets: [["dipendente", "impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) && !/['’]\s*$/.test(c.before) },
   { es: /\bfrente a\b|\ben frente\b|\bdelante de\b/i, sets: [["davanti", "di fronte"]], when: (c) => /^\s+(?:a|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) && !/\b(?:file|passat[oaie])\s+$/i.test(c.before) },
-  { es: /\bjunto a\b/i, sets: [["vicino", "accanto"]] },
-  { es: /\bal lado\b|\ba mi lado\b/i, sets: [["accanto", "di fianco"]] },
+  { es: /\bal lado\b|\ba mi lado\b|\bjunto a\b/i, sets: [["accanto", "di fianco", "vicino"]], when: (c) => /^\s+(?:a|ad|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) },
   { es: /\ben mi opinión(?!\p{L})/iu, sets: [["secondo me", "per me", "a mio parere", "a mio avviso"]] },
   { es: /\bcreo\b/i, sets: [["penso", "credo"]], when: (c) => /^\s+(?:di|che)\b/i.test(c.after) },
   // «Disculpe» / «Disculpa»: con o sin el pronombre. El trato no se toca: «scusa» no vale por «scusi».
@@ -100,12 +112,27 @@ const capital = (like: string, s: string) => (/^\p{Lu}(?!\p{Lu})/u.test(like) ? 
 const MAX = 24;
 
 /**
+ * «Una macchina nuova» y «una nuova macchina»: nuovo, piccolo y bellissimo van a los dos lados sin cambiar lo que se entiende en A1–A2. Solo
+ * cuando el artículo no cambia al moverlos («un amico nuovo» → «un nuovo amico» sí vale; «uno zaino nuovo» → «un nuovo zaino», no se toca).
+ */
+export function adjectiveOrder(it: string): string | undefined {
+  const adj = "(?:nuov|piccol|bellissim)[oaie]", det = "(?:un|una|la|le|i|il|mia|mio|sua|suo|tua|tuo|dei|delle)";
+  const after = new RegExp(`(?<!\\p{L})(${det}) (\\p{Ll}+) (${adj})(?!\\p{L})`, "iu"), before = new RegExp(`(?<!\\p{L})(${det}) (${adj}) (\\p{Ll}+)(?!\\p{L})`, "iu");
+  const special = (n: string) => /^(?:s[^aeiou]|z|gn|ps)/i.test(n);
+  const m = after.exec(it) ?? before.exec(it);
+  if (!m || special(m[2]) || special(m[3]) || (/^(?:una|la|i|il)$/i.test(m[1]) && /^[aeiou]/i.test(m[3]))) return undefined;
+  return it.slice(0, m.index) + `${m[1]} ${m[3]} ${m[2]}` + it.slice(m.index + m[0].length);
+}
+
+/**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
  */
 export function equivalents(it: string, es: string | undefined): string[] {
   const out = [it];
   if (!es) return out;
+  const moved = adjectiveOrder(it);
+  if (moved) out.push(moved);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
     for (const rule of RULES) {
       if (!rule.es.test(es)) continue;

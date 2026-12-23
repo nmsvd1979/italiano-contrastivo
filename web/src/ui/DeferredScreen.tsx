@@ -8,10 +8,10 @@ import { fromItems, ItemRunner, type RunResult } from "./ItemRunner";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
 const verdict = (pct: number) =>
-  pct >= 80 ? "Lo recuerdas bien: lo que aprendiste sigue ahí." : pct >= 60 ? "Se te escapan algunos puntos. Repásalos en las unidades de abajo." : "Se está perdiendo bastante. Conviene repasar estas unidades antes de seguir.";
+  pct >= 80 ? "Lo recuerdas bien: lo que aprendiste sigue ahí." : pct >= 60 ? "Se te escapan algunos puntos. Repásalos en las lecciones de abajo." : "Se está perdiendo bastante. Conviene repasar estas unidades antes de seguir.";
 
 /**
- * Prueba diferida: 10 frases escritas desde el español, de unidades que terminaste hace 14 días o más. Sin pista ni segundo intento: mide lo que
+ * Prueba diferida: 10 frases escritas desde el español, de lecciones que terminaste hace 14 días o más. Sin pista ni segundo intento: mide lo que
  * queda en la memoria. Cuenta solo el primer intento; con pocas frases es una muestra, no un diagnóstico.
  */
 export function DeferredScreen({ pack, store }: { pack: ContentPack; store: Store }) {
@@ -23,7 +23,7 @@ export function DeferredScreen({ pack, store }: { pack: ContentPack; store: Stor
   }, [store, pack]);
   if (!list) return <p>Cargando…</p>;
   if (list.length === 0) {
-    return <main><h1>Prueba diferida</h1><p>Todavía no hay unidades con {DEFERRED_AFTER_DAYS} días o más desde que las terminaste. Cuando las haya, aquí te preguntaré qué recuerdas.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+    return <main><h1>Prueba diferida</h1><p>Todavía no hay lecciones con {DEFERRED_AFTER_DAYS} días o más desde que las terminaste. Cuando las haya, aquí te preguntaré qué recuerdas.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
   }
   if (result) {
     const pct = Math.round((100 * result.correct) / Math.max(1, result.total));

@@ -28,7 +28,7 @@ describe("Progreso: lo que más te cuesta", () => {
   });
   it("sin datos suficientes lo dice y no inventa nada", () => {
     progress({ spots: [], attempts: 2, evaluated: 0 });
-    expect(screen.getByText(/Todavía no hay datos suficientes/)).toBeTruthy();
+    expect(screen.getByText(/Cuando estudies unos días.*lo que más te cuesta/)).toBeTruthy();
     expect(screen.queryByRole("link", { name: "Practicar esto" })).toBeNull();
   });
   it("con datos y sin temas débiles lo dice", () => {
@@ -37,7 +37,7 @@ describe("Progreso: lo que más te cuesta", () => {
   });
   it("con muchos intentos repartidos en temas que no llegan a 5 no dice que no hay temas débiles", () => {
     progress({ spots: [], attempts: 12, evaluated: 0 });
-    expect(screen.getByText(/Todavía no hay datos suficientes/)).toBeTruthy();
+    expect(screen.getByText(/Cuando estudies unos días.*lo que más te cuesta/)).toBeTruthy();
     expect(screen.queryByText(/Ningún tema por debajo/)).toBeNull();
   });
   it("el porcentaje no redondea hacia arriba un tema débil (79,7 % se ve como 79 %)", () => {
@@ -45,7 +45,7 @@ describe("Progreso: lo que más te cuesta", () => {
     expect(screen.getByText("79 %")).toBeTruthy();
   });
   it("explica cómo se calcula", () => {
-    progress({ spots: [], attempts: 0, evaluated: 0 });
+    progress({ spots: [], attempts: 40, evaluated: 2 });
     expect(screen.getByText(/primer intento/)).toBeTruthy();
     expect(screen.getByText(/21 días/)).toBeTruthy();
   });

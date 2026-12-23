@@ -35,12 +35,12 @@ describe("tarjeta de contraste", () => {
     expect(screen.getByText(/Mal escrito \(no sonaría igual\)/)).toBeTruthy();
     expect(screen.queryByText(/Error típico de hispanohablantes/)).toBeNull();
   });
-  it("en unidades de vocabulario no llama «error típico» a otra palabra", () => {
+  it("en unidades de vocabulario solo muestra la frase: otra palabra en su lugar no es un error típico", () => {
     const u = unit({ codes: ["ERR_VOC_SALUTI"] });
     const data = contrastCards(u, pack, 1)[0];
     expect(data.vocab).toBe(true);
     render(<ContrastCard data={data} />);
-    expect(screen.getByText(/no es un error sino otra palabra/)).toBeTruthy();
+    expect(screen.queryByText(/otra palabra/)).toBeNull();
     expect(screen.queryByText(/Error típico/)).toBeNull();
     expect(document.querySelector(".contrast del")).toBeNull();   // otra palabra no se tacha como error
   });

@@ -83,7 +83,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <div className="route-head">
         {byModules
           ? <p><b>{ms.done} de {ms.total} módulos completados</b> <small>({done} de {total} lecciones)</small></p>
-          : <p>{done} de {total} unidades completadas. Cada unidad tiene varios pasos; la siguiente se abre cuando apruebas la prueba (80 % o más).</p>}
+          : <p>{done} de {total} lecciones completadas. Cada lección tiene varios pasos; la siguiente se abre cuando apruebas la prueba (80 % o más).</p>}
         <progress max={byModules ? ms.total : total} value={byModules ? ms.done : done} aria-label={byModules ? "Módulos completados" : "Unidades completadas"} />
       </div>
       {pack.course.levels.map((level) => {
@@ -92,7 +92,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
         if (!units.length && !planned.length) return null;
         const hours = (
           <small>
-            En la app hoy: {units.length} {units.length === 1 ? "unidad" : "unidades"}
+            En la app hoy: {units.length} {units.length === 1 ? "lección" : "lecciones"}
             {units.length ? ` (${formatDuration(units.reduce((t, v) => t + stepsFor(v.unit).reduce((a, s) => a + stepSeconds(v.unit, s, pack, samples), 0), 0))} de pasos según tiempos supuestos que se ajustan a los tuyos; sin contar repasos)` : ""}.
             Referencia para llegar al nivel: {level.guided_hours} (Cambridge, para quien aprende inglés; no hay una cifra medida para hispanohablantes con italiano).
           </small>
@@ -119,7 +119,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                 const doneHere = mine.filter((m) => m.state === "completed").length;
                 return (
                   <details className="level-fold">
-                    <summary><h2>{level.title}</h2><small>{mine.length ? `${doneHere} de ${mine.length} módulos` : units.length ? `${units.length} ${units.length === 1 ? "unidad" : "unidades"}` : "Próximamente"}</small></summary>
+                    <summary><h2>{level.title}</h2><small>{mine.length ? `${doneHere} de ${mine.length} módulos` : units.length ? `${units.length} ${units.length === 1 ? "lección" : "lecciones"}` : "Próximamente"}</small></summary>
                     {list}
                   </details>
                 );
@@ -178,7 +178,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
             if (!units.length && !pack.course.planned.some((p) => p.level === level.id)) return null;
             return (
               <p key={level.id}><small>
-                {level.title}. En la app hoy: {units.length} {units.length === 1 ? "unidad" : "unidades"}
+                {level.title}. En la app hoy: {units.length} {units.length === 1 ? "lección" : "lecciones"}
                 {units.length ? ` (${formatDuration(units.reduce((t, v) => t + stepsFor(v.unit).reduce((a, st) => a + stepSeconds(v.unit, st, pack, samples), 0), 0))} de pasos según tiempos supuestos que se ajustan a los tuyos; sin contar repasos)` : ""}.
                 Referencia para llegar al nivel: {level.guided_hours} (Cambridge, para quien aprende inglés; no hay una cifra medida para hispanohablantes con italiano).
               </small></p>

@@ -23,7 +23,7 @@ export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: 
       <p>Unas 600 frases suenan con <strong>voz humana</strong>: grabaciones de Tatoeba del usuario NM1 (CC BY 4.0), recomprimidas para la app. Se usan en el dictado con voz humana de cada módulo y, cuando el texto coincide, en lugar de la voz sintética. No sabemos si NM1 es hablante nativo. Otras 10 frases suenan con voces de voluntarios de Common Voice (CC0), que tampoco están verificadas como nativas. Lista completa: <a href={`${import.meta.env.BASE_URL ?? "./"}audio/ATTRIBUZIONI-voz-humana.md`}>Atribuciones de la voz humana</a>.</p>
       <h2>Atribuciones</h2>
       <p>Las oraciones provienen de Tatoeba (tatoeba.org) bajo la licencia CC BY 2.0 FR.</p>
-      <p>La letra del italiano es Fraunces, de The Fraunces Project Authors (Undercase Type), bajo la licencia SIL Open Font License 1.1: <a href={`${import.meta.env.BASE_URL ?? "./"}fonts/Fraunces-OFL.txt`}>texto de la licencia</a>.</p>
+      <p>El italiano va en la letra Literata (The Literata Project Authors) y el español en Atkinson Hyperlegible Next (Braille Institute of America), las dos bajo la licencia SIL Open Font License 1.1: <a href={`${import.meta.env.BASE_URL ?? "./"}fonts/Literata-OFL.txt`}>licencia de Literata</a> y <a href={`${import.meta.env.BASE_URL ?? "./"}fonts/Atkinson-OFL.txt`}>licencia de Atkinson</a>.</p>
       {readings.length > 0 && (
         <>
           <h2>Lecturas y diálogos</h2>

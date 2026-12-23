@@ -85,7 +85,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
       <main className="focus">
         <RunProvider value={{ why: pack.capsules.find((c) => c.target_error_codes[0] === code)?.explanation.text_es }}>
           <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-          <p className="runner-meta">Práctica de unidades anteriores · {i + 1} de {queue.length}</p>
+          <p className="runner-meta">Práctica de lecciones anteriores · {i + 1} de {queue.length}</p>
           <ItemView key={`${entry.filler.id}-${i}`} item={fillerShown(entry.filler, i, sentenceIndex)} onAnswer={(c) => { void trackAttempt(store, entry.filler, c, now ?? new Date()); void advance(); }} />
         </RunProvider>
       </main>

@@ -20,7 +20,7 @@ export function ScoreRing({ correct, total }: { correct: number; total: number }
 
 /**
  * Lo que dejó la sesión, con datos que la app ya guarda: aciertos a la primera, minutos de estudio de hoy, palabras nuevas de hoy,
- * un ejemplo real del contraste practicado y cuántos ejercicios se fallaron (esos cuentan para «Lo que más te cuesta»).
+ * un ejemplo del contraste de la lección y cuántos ejercicios se fallaron (esos cuentan para «Lo que más te cuesta»).
  * No hay puntos ni premios: solo qué pasó.
  */
 export function SessionSummary({ correct, total, daySeconds, newWords, fixed }: { correct?: number; total?: number; daySeconds?: number; newWords?: number; fixed?: ContrastData }) {
@@ -38,7 +38,7 @@ export function SessionSummary({ correct, total, daySeconds, newWords, fixed }: 
       )}
       {fixed && (
         <div className="fixed">
-          <h3>Hoy practicaste</h3>
+          <h3>Quédate con esto</h3>
           <p className="es">{fixed.es}</p>
           <p className="itx" lang="it">{fixed.before}<mark>{fixed.changed}</mark>{fixed.after}</p>
         </div>

@@ -11,12 +11,12 @@ const write = (n: number): Item => ({ id: `w${n}`, type: "translate_es_it", sour
 const type = (text: string) => { fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: text } }); fireEvent.click(screen.getByText("Comprobar")); };
 
 describe("writeHint", () => {
-  it("muestra la primera palabra y el largo de las demás, sin dar la respuesta", () => {
-    expect(writeHint(gradeWrite("tengo fame", ["Ho fame."]))).toBe("Pista: «Ho ____».");
-    expect(writeHint(gradeWrite("sono andato a casa", ["Sono andato a casa."]))).toBe("Pista: «Sono ______ __ ____».");
+  it("deja lo que ya estaba bien y tapa lo que falla; si nada coincide, da la primera palabra", () => {
+    expect(writeHint(gradeWrite("tengo fame", ["Ho fame."]), "tengo fame")).toBe("Pista: «__ fame».");
+    expect(writeHint(gradeWrite("mi chiamo", ["Sono andato a casa."]), "mi chiamo")).toBe("Pista: «Sono ______ __ ____».");
   });
   it("si solo falla el acento, lo dice", () => {
-    expect(writeHint(gradeWrite("perche", ["Perché."]))).toMatch(/acento/);
+    expect(writeHint(gradeWrite("perche", ["Perché."]), "perche")).toMatch(/acento/);
   });
 });
 
@@ -26,7 +26,7 @@ describe("Escribir en la práctica: pista y segundo intento", () => {
     render(<ItemRunner items={fromItems([write(1)])} requeueWrong onFinish={onFinish} />);
     type("tengo fame");
     expect(screen.getByText(/Todavía no\./)).toBeTruthy();
-    expect(screen.getByText(/Pista: «Ho ____»/)).toBeTruthy();
+    expect(screen.getByText(/Pista: «__ fame»/)).toBeTruthy();
     expect(screen.queryByText("Continuar")).toBeNull();                 // aún no hay hoja de corrección
     expect(screen.queryByText("Se dice")).toBeNull();
     // segundo intento correcto

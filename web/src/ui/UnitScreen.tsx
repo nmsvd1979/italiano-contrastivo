@@ -20,10 +20,10 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
   return (
     <main className="unit" data-tone={module ? toneOf(modules.indexOf(module)) : undefined}>
       <p><a className="tap" href={module ? `#/modulo/${module.id}` : "#/ruta"} style={{ textDecoration: "none" }}>‹ {module ? module.title : "Ruta"}</a></p>
-      <p><small>{unit.level} · Unidad {view.index + 1}</small></p>
+      <p><small>{unit.level} · Lección {view.index + 1}</small></p>
       <h1 lang="it">{unit.title}</h1>
       <p>{unit.goal_es}</p>
-      {view.state === "locked" && <p role="status">Esta unidad se abre cuando completes la anterior.</p>}
+      {view.state === "locked" && <p role="status">Esta lección se abre cuando completes la anterior.</p>}
       <UnitStrip view={view} />
       {cards.length > 0 && (
         <section aria-label="Contraste">
@@ -32,8 +32,8 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
         </section>
       )}
       {unit.ficha_es && (
-        <details className="ficha" open={progress.done.descubre === undefined}>
-          <summary><strong>Explicación de la unidad</strong></summary>
+        <details className="ficha">
+          <summary><strong>Explicación completa</strong></summary>
           {unit.ficha_es.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
         </details>
       )}

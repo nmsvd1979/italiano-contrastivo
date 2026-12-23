@@ -127,7 +127,7 @@ describe("pantallas de la ruta con el contenido real", () => {
     const store = memoryStore();
     await finishTest(store, U1, 10, 10, NOW);
     render(<RouteScreen views={unitViews(pack.course, await store.allUnits())} pack={pack} />);
-    expect(screen.getByText(new RegExp(`1 de ${TOTAL} unidades completadas`))).toBeTruthy();
+    expect(screen.getByText(new RegExp(`1 de ${TOTAL} lecciones completadas`))).toBeTruthy();
     expect(screen.getByText("Completada")).toBeTruthy();
     expect(screen.getByText(/Siguiente: (Palabras|Ejemplos)/)).toBeTruthy();
     expect(screen.getAllByText("Se abre al completar la anterior").length).toBe(TOTAL - 2);

@@ -23,7 +23,7 @@ describe("DeferredScreen", () => {
   it("es una pantalla concentrada: sin barra de pestañas encima del botón «Comprobar»", () => expect(isFocusRoute("#/diferida")).toBe(true));
   it("sin unidades de 14 días, lo explica y no pregunta nada", async () => {
     render(<DeferredScreen pack={pack} store={memoryStore()} />);
-    expect(await screen.findByText(/Todavía no hay unidades/)).toBeTruthy();
+    expect(await screen.findByText(/Todavía no hay lecciones/)).toBeTruthy();
   });
 
   it("20 frases escritas sin pista (dos por unidad con 10 unidades); al terminar, el resultado, las unidades para repasar y el registro del día", async () => {

@@ -1,5 +1,6 @@
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
+import { alignWords } from "./align";
 import { equivalents, joinSpelling } from "./equivalents";
 
 /**
@@ -49,11 +50,15 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : undefined;
 };
 
+/** El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
+const innerSubject = (s: string): string =>
+  s.replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
+
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
   const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
   const third = thirdPerson(es);
-  const norm = (s: string) => (third ? clean(s).replace(third, "") : clean(s));
+  const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s));
   const mine = norm(answer);
   for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
   for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };
@@ -75,19 +80,23 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
 
 /**
  * Pista tras un primer intento fallido: no da la respuesta, solo ayuda a reconstruirla. Si las palabras eran las correctas y fallaba el
- * acento, lo dice; si no, muestra la primera palabra y el largo de las demás («Ho ___ ______»).
+ * acento, lo dice; si no, deja a la vista lo que ya estaba bien y tapa solo lo que falla («Mi ______ alle sette»). Si nada coincide, da la
+ * primera palabra.
  */
-export function writeHint(first: WriteResult): string {
+export function writeHint(first: WriteResult, mine: string): string {
   if (first.result === "accent") return "Las palabras son las correctas, pero falta o sobra un acento.";
-  const [head, ...rest] = first.best.split(/\s+/).filter(Boolean);
-  const blanks = rest.map((w) => "_".repeat(Math.max(2, w.replace(/[^\p{L}\p{N}]/gu, "").length)));
-  return `Pista: «${[head, ...blanks].join(" ")}».`;
+  const segs = alignWords(first.best, mine).original;
+  const none = segs.every((s) => s.changed);
+  const shown = segs.map((s, i) => (!s.changed || (none && i === 0) ? s.text : "_".repeat(Math.max(2, s.text.replace(/[^\p{L}\p{N}]/gu, "").length))));
+  return `Pista: «${shown.join(" ").replace(/[.]$/, "")}».`;
 }
 
-export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][] };
+export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
+/** ¿La versión escrita trae la forma de la lección? */
+export const hasTarget = (answer: string, target?: string): boolean => !!target && ` ${clean(answer)} `.includes(` ${clean(target)} `);
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
-export const writeItemOf = (s: PackSentence, code?: string): WriteItem =>
-  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}) }) as WriteItem;
+export const writeItemOf = (s: PackSentence, code?: string, target?: string): WriteItem =>
+  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}), ...(target ? { target } : {}) }) as WriteItem;
 
 /**
  * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir

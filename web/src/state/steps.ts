@@ -33,6 +33,11 @@ const unitItems = (unit: Unit, pack: ContentPack, sentenceIds: string[]): Map<st
   }
   return map;
 };
+/** La forma que la lección enseña en cada frase: la respuesta de su ejercicio de completar. */
+const targetOf = (items: Item[] | undefined): string | undefined => {
+  const gap = items?.find((x) => x.type === "cloze") as { answers?: string[] } | undefined;
+  return gap?.answers?.[0];
+};
 /** Mínimo de ejercicios de una tanda de práctica aunque haya que repetir oración (unidades con muy pocas frases). */
 export const PRACTICE_MIN = 10;
 /** Clave para reconocer oraciones casi iguales: sin el pronombre sujeto inicial, sin mayúsculas ni puntuación. */
@@ -58,7 +63,7 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
     // Antes la ficha decía «solo reconocer» y la práctica hacía producir (diagnóstico 2026-12-17, C-3). Quedan elegir y ordenar.
     for (const [id, list] of bySentence) bySentence.set(id, list.filter((x) => x.type !== "cloze"));
   } else {
-    for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0])); } // producir: escribir la frase entera desde el español
+    for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0], targetOf(list))); } // producir: escribir la frase entera desde el español
   }
   for (const list of bySentence.values()) list.sort((a, b) => (ORDER[a.type ?? ""] ?? 9) - (ORDER[b.type ?? ""] ?? 9));
   // Secuencia completa: en cada vuelta cada oración aporta un tipo distinto (elección → hueco → orden), sin repetir ítems.
@@ -115,6 +120,13 @@ export function arrangePractice(items: Item[], order: PracticeOrder = "trenzado"
   return [...braid(tier(0, 0), tier(1, 1)), ...braid(tier(2, 2), tier(3, 3)), ...tier(4, 99)];
 }
 
+/** Práctica de la lección según las veces que se intentó la prueba: tras reprobar se practica con otras frases u otro tipo de ejercicio, no con los mismos en el mismo orden. */
+export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0): Item[] {
+  if (tries % 2 === 0) return practiceItems(unit, pack);
+  const other = practiceItems(unit, pack, {}, undefined, 2);
+  return other.length >= PRACTICE_MIN ? other : practiceItems(unit, pack);
+}
+
 /** Dictados de la práctica de la lección: las primeras frases de escucha de la unidad. */
 export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[] => dictationSentences(unit, pack).slice(0, DICTATIONS_IN_PRACTICE);
 
@@ -122,7 +134,8 @@ export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[
 export function testItems(unit: Unit, pack: ContentPack): Item[] {
   if (unit.productive === false) return recognitionItems(unit, pack);   // lo que solo se reconoce (lecciones [A]) se prueba eligiendo, no escribiendo
   const idx = sentenceIndex(pack);
-  return unit.parts.prueba.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0]));
+  const own = unitItems(unit, pack, unit.parts.prueba);
+  return unit.parts.prueba.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
 }
 
 const reservedCache = new WeakMap<object, Set<string>>();
@@ -145,7 +158,8 @@ export const rotate = <T,>(xs: T[], k: number): T[] => (xs.length ? xs.map((_, i
 /** Frases de la reserva (apartadas de la práctica al cargar), para escribirlas desde el español: solo las ven el Cierre y el hito. */
 export function reserveItems(unit: Unit, pack: ContentPack): Item[] {
   const idx = sentenceIndex(pack);
-  return (unit.parts.reserva ?? []).map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0]));
+  const own = unitItems(unit, pack, unit.parts.reserva ?? []);
+  return (unit.parts.reserva ?? []).map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
 }
 
 /** Elección (reconocimiento) de las frases de la reserva. */

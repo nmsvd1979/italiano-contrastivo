@@ -1,8 +1,9 @@
-import type { Course } from "../content/load";
+import type { Course, LessonCard } from "../content/load";
+import { RuleCard } from "./kit/RuleCard";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
-export type Topic = { code: string; title: string; goal: string; rule: string; /** La explicación completa de la unidad (ficha), plegada. */ ficha?: string; /** Dos o tres frases de muestra, con audio. */ examples?: { it: string; es: string }[] };
+export type Topic = { code: string; title: string; goal: string; rule: string; card?: LessonCard; /** La explicación completa de la unidad (ficha), plegada. */ ficha?: string; /** Dos o tres frases de muestra, con audio. */ examples?: { it: string; es: string }[] };
 
 /** Los temas (códigos de error) que se van a practicar, con su título, los ejemplos y la regla de su unidad. Máximo `max`; sin repetir. */
 export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
@@ -10,7 +11,7 @@ export function topicsOf(codes: string[], course: Course, max = 4): Topic[] {
   for (const code of codes) {
     if (out.some((t) => t.code === code) || out.length >= max) continue;
     const u = course.units.find((x) => x.codes[0] === code);
-    if (u) out.push({ code, title: u.title, goal: u.goal_es, rule: u.explanation_es, ficha: u.ficha_es });
+    if (u) out.push({ code, title: u.title, goal: u.goal_es, rule: u.explanation_es, card: u.card, ficha: u.ficha_es });
   }
   return out;
 }
@@ -31,13 +32,13 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/", fo
             <details className="fold-rule">
               <summary>Repasar la regla</summary>
               <p className="goal">{t.goal}</p>
-              <p>{t.rule}</p>
+              <RuleCard card={t.card} text={t.rule} />
               {t.ficha?.split("\n\n").map((p, i) => <p key={i}>{p}</p>)}
             </details>
           ) : (
             <>
               <p className="goal">{t.goal}</p>
-              <p>{t.rule}</p>
+              <RuleCard card={t.card} text={t.rule} />
               {t.ficha && (
                 <details className="fold-rule">
                   <summary>Leer la explicación completa</summary>

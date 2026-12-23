@@ -10,11 +10,11 @@ const unit = (code: string) => ({ id: "u01", codes: [code], divergences: [{ id: 
 const show = (code: string) => render(<NoticeStep unit={unit(code)} pack={pack} onFinish={() => undefined} />);
 
 describe("«Descubre»: qué dice bajo el ejemplo", () => {
-  it("en vocabulario no llama «error típico» a otra palabra", () => {
+  it("en vocabulario no pone otra palabra en su lugar: daba frases sin sentido («Grazie? C'è nessuno?»)", () => {
     show("ERR_VOC_SALUTI");
-    expect(screen.getByText(/No es lo mismo/)).toBeTruthy();
+    expect(screen.queryByText(/No es lo mismo/)).toBeNull();
     expect(screen.queryByText(/Error típico/)).toBeNull();
-    expect(screen.getByText("Buongiorno, tu sei Ana?").tagName).not.toBe("DEL");
+    expect(screen.queryByText("Buongiorno, tu sei Ana?")).toBeNull();
   });
   it("en gramática sigue diciendo «Error típico de hispanohablantes» con la forma tachada", () => {
     show("ERR_PRESENT_ESSERE_AVERE");

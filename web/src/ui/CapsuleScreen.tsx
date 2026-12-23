@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Capsule } from "../generated/capsule";
-import type { PackSentence } from "../content/load";
+import type { LessonCard, PackSentence } from "../content/load";
 import { withProduction } from "../state/capsuleProduction";
 import { type CapsuleState, initialState, next, score, toProgress, type CapsuleEvent } from "../state/capsuleMachine";
 import { afterCapsule, closeCapsule, normalizeDay } from "../state/session";
@@ -9,9 +9,10 @@ import { ItemView } from "./items/ItemView";
 import { Translate, type TranslateItem } from "./items/Translate";
 import { FocusHead } from "./kit/FocusHead";
 import { RunProvider } from "./kit/RunContext";
+import { RuleCard } from "./kit/RuleCard";
 import { SpeakButton } from "./SpeakButton";
 
-export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples }: { capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
+export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples, card }: { /** La regla en tabla. */ card?: LessonCard; capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
   /** Dentro de una lección no se pide el intento «sin ayuda»: la frase ya se vio con su traducción en los ejemplos (docs/loop/ronda-00-profesor.md, I5). */ skipTrigger?: boolean;
   /** Ejemplos con audio que acompañan la regla. */ examples?: { it: string; es: string }[]; /** Las oraciones del paquete: con ellas, la mitad de la práctica se pide escribiendo (sin ellas, solo reconocimiento). */ sentences?: PackSentence[] }) {
   const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);
@@ -62,13 +63,13 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
   const progress = state.phase === "trigger" ? 0.05 : state.phase === "explanation" ? 0.2 : state.phase === "retrieval" ? 0.3 + 0.6 * (state.index / Math.max(1, total2)) : state.phase === "closing" ? 0.95 : 1;
   return (
     <Wrapper className={embedded ? undefined : "focus"}>
-      <RunProvider value={{ why: capsule.explanation.text_es, retry: true }}>
+      <RunProvider value={{ why: card?.lead ?? capsule.explanation.text_es, retry: true }}>
       <FocusHead progress={progress} exitHref={exitHref} />
       {state.phase === "trigger" && <Translate item={capsule.trigger as TranslateItem} onDone={() => advance({ type: "continue" })} />}
       {state.phase === "explanation" && (
         <section>
           <h2>{skipTrigger ? "La regla" : "Explicación"}</h2>
-          <p>{capsule.explanation.text_es}</p>
+          <RuleCard card={card} text={capsule.explanation.text_es} />
           {examples?.length ? <div className="prelesson"><ul className="examples">{examples.map((e) => <li key={e.it}><span lang="it">{e.it}</span><small>{e.es}</small><SpeakButton text={e.it} /></li>)}</ul></div> : null}
           <div className="actions-bottom"><button type="button" className="primary block" onClick={() => advance({ type: "continue" })}>Entendido</button></div>
         </section>

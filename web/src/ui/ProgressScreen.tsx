@@ -24,6 +24,9 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
   const can = canDoSummary(modules);
   const cal = fourWeeks(days, today);
   const trend = deferredTrend(days);
+  const level = modules.find((m) => m.state === "current")?.module.level ?? modules[0]?.module.level;
+  // Cada sección aparece con su primer dato: el primer día esto eran cinco pantallas de ceros (docs/loop/ronda-01-disenador.md, I5).
+  const waiting = [weak.evaluated === 0 && "lo que más te cuesta", trend.length === 0 && "lo que recuerdas al cabo de unas semanas", cal.studiedDays === 0 && "tu constancia", !(pace && pace.totalHours > 0) && "tu ritmo"].filter((x): x is string => !!x);
   return (
     <main>
       <div className="top"><h1>Progreso</h1><a className="tap" href="#/ajustes">Ajustes</a></div>
@@ -34,7 +37,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
           <progress max={can.total} value={can.checked} aria-label="«Sé hacer» comprobados con la prueba de cierre" />
           {(can.marked > 0 || can.skipped > 0) && <p><small>No cuentan como comprobados: {can.marked > 0 ? `${can.marked} marcados por ti` : ""}{can.marked > 0 && can.skipped > 0 ? " y " : ""}{can.skipped > 0 ? `${can.skipped} saltados con la prueba de ubicación` : ""}.</small></p>}
           <ul className="sealgrid" aria-label="Sellos de los módulos">
-            {modules.map((m) => <li key={m.module.id}><Stamp index={m.index} number={m.number} earned={m.state === "completed"} size="sm" label={m.module.level === "A1" ? undefined : `Sello del módulo ${m.number} de ${m.module.level}, ${m.state === "completed" ? "ganado" : "pendiente"}`} /><small>{m.module.level === "A1" ? m.number : `${m.module.level}·${m.number}`}</small></li>)}
+            {modules.filter((m) => m.module.level === level || m.state === "completed").map((m) => <li key={m.module.id}><Stamp index={m.index} number={m.number} earned={m.state === "completed"} size="sm" label={m.module.level === "A1" ? undefined : `Sello del módulo ${m.number} de ${m.module.level}, ${m.state === "completed" ? "ganado" : "pendiente"}`} /><small>{m.module.level === "A1" ? m.number : `${m.module.level}·${m.number}`}</small></li>)}
           </ul>
           {(() => {
             // Solo el nivel en curso a la vista; los demás niveles, plegados en una fila.
@@ -61,7 +64,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
               {others.length > 0 && <details className="how"><summary>Otros niveles ({[...new Set(others.map((g) => g.level))].join(", ")})</summary>{others.map(group)}</details>}
             </>;
           })()}
-          <p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba de cierre: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p>
+          <details className="fine"><summary>Qué cuenta como comprobado</summary><p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba de cierre: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p></details>
         </section>
       )}
       {words && words.total > 0 && (
@@ -69,11 +72,11 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
           <h2>Tus palabras</h2>
           <p className="figure"><b aria-hidden="true">{words.started}</b><span aria-hidden="true">de {words.total} palabras del curso</span><span className="sr">{words.started} de {words.total} palabras del curso</span></p>
           <progress max={words.total} value={words.started} aria-label="Palabras del curso que ya entraron a tu repaso" />
-          <p><small>{words.started === 0 ? "Entran al terminar el paso «Palabras» de cada unidad." : `${words.firm} ya las repasaste al menos dos veces. Haberlas visto no es saberlas: el repaso es el que las fija.`}</small></p>
+          <p><small>{words.started === 0 ? "Entran al terminar el paso «Palabras» de cada lección." : `${words.firm} ya las repasaste al menos dos veces. Haberlas visto no es saberlas: el repaso es el que las fija.`}</small></p>
           <p><a className="tap" href="#/verbos">Verbos: tablas de conjugación y práctica</a></p>
         </section>
       )}
-      <section aria-label="Lo que más te cuesta">
+      {weak.evaluated > 0 && <section aria-label="Lo que más te cuesta">
         <h2>Lo que más te cuesta</h2>
         {weak.spots.length > 0 ? (
           <>
@@ -88,17 +91,12 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
             </ul>
             <p><a className="button primary" href="#/debiles">Practicar esto</a></p>
           </>
-        ) : weak.evaluated === 0
-          ? <p><small>Todavía no hay datos suficientes: un tema aparece cuando llevas al menos 5 intentos en él.</small></p>
-          : <p>Ningún tema por debajo del 80 % en las últimas 3 semanas.</p>}
+        ) : <p>Ningún tema por debajo del 80 % en las últimas 3 semanas.</p>}
         <p><small>Cuenta solo tu primer intento en cada ejercicio, de los últimos 21 días.</small></p>
-      </section>
-      <section aria-label="Pruebas diferidas">
+      </section>}
+      {trend.length > 0 && <section aria-label="Pruebas diferidas">
         <h2>Lo que recuerdas</h2>
-        {trend.length === 0
-          ? <p><small>Cuando una unidad lleve {DEFERRED_AFTER_DAYS} días terminada, Hoy te propondrá 10 frases escritas de unidades antiguas: así se ve qué queda en la memoria, no solo lo que acabas de estudiar.</small></p>
-          : (
-            <>
+        <>
               <ul className="weaklist">
                 {trend.slice(-6).reverse().map((t) => (
                   <li key={t.date}>
@@ -108,23 +106,21 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
                   </li>
                 ))}
               </ul>
-              <p><small>Pruebas diferidas: frases escritas desde el español, de unidades terminadas hace {DEFERRED_AFTER_DAYS} días o más. Cada una es una muestra pequeña.</small></p>
-            </>
-          )}
-      </section>
-      <section aria-label="Constancia">
+              <p><small>Pruebas diferidas: frases escritas desde el español, de lecciones terminadas hace {DEFERRED_AFTER_DAYS} días o más. Cada una es una muestra pequeña.</small></p>
+        </>
+      </section>}
+      {cal.studiedDays > 0 && <section aria-label="Constancia">
         <h2>Últimas 4 semanas</h2>
-        {cal.studiedDays === 0
-          ? <p><small>Cuando estudies, aquí verás tu constancia.</small></p>
-          : <p><b>{cal.studiedDays} {cal.studiedDays === 1 ? "día" : "días"} de estudio{cal.seconds > 0 ? ` · ${total(cal.seconds)} en total` : ""}</b></p>}
+        <p><b>{cal.studiedDays} {cal.studiedDays === 1 ? "día" : "días"} de estudio{cal.seconds > 0 ? ` · ${total(cal.seconds)} en total` : ""}</b></p>
         <div className="cal" aria-hidden="true">
           {DOW.map((l) => <span key={l} className="dow">{l}</span>)}
           {cal.cells.map((c) => <i key={c.date} data-level={c.level} data-future={c.future ? "true" : undefined} />)}
         </div>
         <p className="cal-key"><span><i aria-hidden="true" />menos de 10 min</span><span><i aria-hidden="true" />10 min o más</span></p>
-      </section>
-      {pace && <PaceCard pace={pace} />}
-      <WeekCard week={week} />
+      </section>}
+      {pace && pace.totalHours > 0 && <PaceCard pace={pace} />}
+      {cal.studiedDays > 0 && <WeekCard week={week} />}
+      {waiting.length > 0 && <p className="note"><small>Cuando estudies unos días, aquí también verás {waiting.length > 1 ? `${waiting.slice(0, -1).join(", ")} y ${waiting.at(-1)}` : waiting[0]}.</small></p>}
       <p><a className="tap" href="#/practicar">Práctica extra (opcional): hablar, escribir y repasar más</a></p>
       <p><a className="tap" href="#/acerca">Acerca de la app, licencias y revisión del contenido</a></p>
       {children}

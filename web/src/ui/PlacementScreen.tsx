@@ -57,10 +57,10 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
         {result.stopped && <p>Llevas tres módulos seguidos por estudiar: lo que sigue va después, para que empieces por ahí.</p>}
         {result.mastered.length ? (
           <>
-            <p>Ya sabes {result.mastered.length} {result.mastered.length === 1 ? "unidad" : "unidades"}; quedan completadas y volverán en tus repasos:</p>
+            <p>Ya sabes {result.mastered.length} {result.mastered.length === 1 ? "lección" : "lecciones"}; quedan completadas y volverán en tus repasos:</p>
             <ul>{result.mastered.map((u) => <li key={u.id}>{u.title}</li>)}</ul>
           </>
-        ) : <p>Ninguna unidad salió sabida: empiezas desde el principio, que es lo normal.</p>}
+        ) : <p>Ninguna lección salió sabida: empiezas desde el principio, que es lo normal.</p>}
         <h2>Por módulo</h2>
         <ul>{result.classes.map((c) => <li key={c.module.id}>{c.module.title}: {c.klass === "sabe" ? "sabes" : c.klass === "a_medias" ? "a medias" : "por estudiar"}</li>)}</ul>
         {result.start && <p>Empiezas en: <strong>{result.start.level} · {result.start.title}</strong>.</p>}

@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
@@ -14,7 +14,7 @@ const compactJson = () => {
   return {
     name: "compact-json",
     apply: "build" as const,
-    configResolved(c: { root: string; build: { outDir: string } }) { outDir = join(c.root, c.build.outDir); },
+    configResolved(c: { root: string; build: { outDir: string } }) { outDir = resolve(c.root, c.build.outDir); },
     writeBundle() {
       for (const dir of ["content", "audio"]) for (const f of readdirSync(join(outDir, dir)).filter((x) => x.endsWith(".json"))) {
         const path = join(outDir, dir, f);
@@ -41,7 +41,7 @@ export default defineConfig({
         start_url: "./",
         scope: "./",
         background_color: "#fbfaf7",
-        theme_color: "#1b4965",
+        theme_color: "#f4f1e8",
         icons: [
           { src: "icon-192.png", sizes: "192x192", type: "image/png" },
           { src: "icon-512.png", sizes: "512x512", type: "image/png" },

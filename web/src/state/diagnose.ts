@@ -161,6 +161,35 @@ function explainPair(w: string, r: string, at: Place, ctx: DiagnoseCtx): string 
   return `«${w}» no va aquí: se dice «${r}»${g ? ` (${g})` : ""}.`;
 }
 
+/** Sujeto o artículo ante un idioma: ponerlos o no, las dos formas son italiano correcto. No se dice que falten ni que sobren. */
+const OPTIONAL_SUBJECT = new Set(["io", "tu", "noi", "voi", "lui", "lei", "loro"]);
+const LANGUAGE = /^(italiano|inglese|spagnolo|francese|tedesco|portoghese|russo|cinese|giapponese|arabo|esperanto|latino|greco|coreano)$/;
+const optional = (one: string, prev?: string, next?: string): boolean =>
+  (OPTIONAL_SUBJECT.has(one) && !!next && !/^(con|per|di|da|a|su|tra|fra|come)$/.test(prev ?? "")) || (ARTICLES.has(one) && !!next && LANGUAGE.test(next) && /^(parl|studi|impar)/.test(prev ?? ""));
+
+/** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
+export const isCertain = (cause: string): boolean =>
+  /^(Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo)/.test(cause);
+
+/** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
+const LESSON_SLIPS: Record<string, Record<string, string>> = {
+  ERR_RIFLESSIVO_PRONOME: { me: "mi", te: "ti", se: "si", nos: "ci", os: "vi" },
+  ERR_CLITICO_MI_TI: { me: "mi", te: "ti" },
+  ERR_SPAZIO_PREP: { di: "a", de: "a", del: "al", dello: "allo", della: "alla", "dell'": "all'", dei: "ai", degli: "agli", delle: "alle" },
+};
+type Slip = { target?: string; codes?: readonly string[]; trap?: { wrong: string; right: string } | null };
+/** El error que la lección enseña a evitar («se» por «si», «accanto di» por «accanto a»), dicho por su nombre. `target`: la forma que va en la frase. */
+export function lessonError(said: string, { target, codes, trap }: Slip): string | undefined {
+  if (!target) return undefined;
+  const mine = words(said), t = words(target);
+  if (` ${mine.join(" ")} `.includes(` ${t.join(" ")} `)) return undefined;
+  const slips = (codes ?? []).flatMap((c) => Object.entries(LESSON_SLIPS[c] ?? {}));
+  const w = words(trap?.wrong ?? ""), r = words(trap?.right ?? "");
+  if (w.length === r.length) w.forEach((x, i) => { if (x !== r[i]) slips.push([x, r[i]]); });
+  const hit = slips.find(([from, to]) => t.length === 1 && to === t[0] && mine.includes(from));
+  return hit && `Es justo lo de esta lección: del español sale «${hit[0]}», pero en italiano es «${hit[1]}».`;
+}
+
 /**
  * Las causas del error, de una a tres frases. Vacío si las respuestas son iguales. Para una respuesta muy distinta (menos de un tercio
  * de las palabras en común) no se inventa una causa: se dice que no se parece.
@@ -168,7 +197,7 @@ function explainPair(w: string, r: string, at: Place, ctx: DiagnoseCtx): string 
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
   const a = words(said), b = words(right);
   if (!a.length || a.join(" ") === b.join(" ")) return [];
-  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return [`Las palabras están bien, pero el orden no: en italiano se dice «${right.trim()}».`];
+  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return [`Son las mismas palabras en otro orden. Lo habitual aquí es «${right.trim()}».`];
   // alineación en orden (subsecuencia común más larga) → tramos de diferencia
   const dp: number[][] = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
@@ -200,6 +229,7 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
       const causes = h.del.map((w, k) => causeOf(w, h.ins[k], place(k), ctx));
       if (causes.every(Boolean)) { for (const c of causes) if (out.length < 3) out.push(c!); continue; }
     }
+    if (one && optional(h.del[0] ?? h.ins[0], h.del.length ? a[a.indexOf(h.del[0]) - 1] : b[h.at - 1], next)) continue;   // las dos formas valen
     if (!h.del.length) out.push(isArticle(h.ins[0]) ? `Falta el artículo: «${h.ins[0]}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` : `Falta «${h.ins.join(" ")}».`);
     else if (!h.ins.length) out.push(one && h.del[0] === "a" ? (next && names.has(next) ? "Sobra la «a»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»)." : "Sobra la «a».") : isArticle(h.del[0]) ? `Sobra el artículo «${h.del[0]}».` : `Sobra «${h.del.join(" ")}».`);
     else out.push(`Escribiste «${h.del.join(" ")}»; se dice «${h.ins.join(" ")}».`);

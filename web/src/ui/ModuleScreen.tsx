@@ -94,7 +94,6 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
             );
           })}
         </ul>
-        <small>Si aciertas 90 % o más en la primera práctica, la segunda es opcional.</small>
       </>
     ) },
     texts || links ? { id: "textos", title: links ? (texts ? "Video y textos" : "Video") : MODULE_STEP_LABEL.textos, strand: "entrada", state: texts ? stateOf("textos") : seen > 0 ? "done" : "todo", href: texts?.open ? `#/modulo/${module.id}/textos` : undefined, body: (
