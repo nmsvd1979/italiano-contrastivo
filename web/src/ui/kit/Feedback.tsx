@@ -5,6 +5,7 @@ import { SpeakButton } from "../SpeakButton";
 import { RuleCard } from "./RuleCard";
 import { useCardFor, useDiagnoseCtx, useRuleFor } from "./RulesContext";
 import { diagnose, isCertain } from "../../state/diagnose";
+import { keepEndings } from "./ending";
 import type { Seg } from "./diff";
 import { AiExplain } from "../AiExplain";
 import { loadAi } from "../../state/ai";
@@ -20,7 +21,7 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, title, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, title, mine, partial, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; /** Lo aceptaste tú con el comodín: la app no afirma que sea correcto. */ mine?: boolean; /** Encabezado propio, cuando «No es así» no describe lo que pasó. */ title?: string; /** Cuenta como acierto porque lo de la lección está bien, aunque otra parte no coincide: se muestra la diferencia sin llamarla fallo. */ partial?: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
   const card = useCardFor(codes);
   const ruleText = useRuleFor(codes);
@@ -44,7 +45,7 @@ export function Feedback({ ok, title, partial, differs, answer, said, right, why
   return (
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
-        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
+        <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
         {partial && said && <p className="why">Cuenta como acierto. Mira lo que cambia en el resto de la frase:</p>}
         {partial && said && answer && (
           <dl className="cmp">
@@ -65,7 +66,7 @@ export function Feedback({ ok, title, partial, differs, answer, said, right, why
         {causes.length > 0 && (
           <section className="fb-why" aria-label="Tu error">
             <h3>Tu error</h3>
-            <p>{causes[0]}</p>
+            <p>{keepEndings(causes[0])}</p>
           </section>
         )}
         {soft && <p className="why">La forma de la lección la usaste bien. Cambia otra parte: puede ser otra forma de decirlo o un error que la app no reconoce.</p>}
@@ -77,7 +78,7 @@ export function Feedback({ ok, title, partial, differs, answer, said, right, why
         {folded && (
           <details className="fb-more" onToggle={(e) => setMore((e.currentTarget as HTMLDetailsElement).open)}>
             <summary>¿Por qué?</summary>
-            {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{c}</li>)}</ul>}
+            {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{keepEndings(c)}</li>)}</ul>}
             {why && causes.length > 0 && <p className="why">{why}</p>}
             {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={!causes.length} /></section>}
             {foldAnalysis && analysis}

@@ -49,7 +49,7 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
                 <VerbTable verb={v!} tense={spec.tense} doc={pack.verbs!} />
               </div>
             ))}
-            <p><small>Estos verbos vuelven en el repaso para conjugarlos. <a href="#/verbos">Todos los verbos</a> · Formas: {pack.verbs.source.name}.</small></p>
+            <p><small>Estos verbos vuelven en el repaso para conjugarlos. <a className="tap" href="#/verbos">Todos los verbos</a> · Formas: {pack.verbs.source.name}.</small></p>
           </details>
         ) : null;
       })()}

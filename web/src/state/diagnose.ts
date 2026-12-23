@@ -196,7 +196,7 @@ function explainPair(w: string, r: string, at: Place, ctx: DiagnoseCtx): string 
   const cause = causeOf(w, r, at, ctx);
   if (cause) return cause;
   const g = ctx.gloss?.(r);
-  return `La frase guardada dice «${r}»${g ? ` (${g})` : ""}, no «${w}».`;   // sin causa segura no se afirma que tu palabra esté mal: puede ser un sinónimo
+  return `La respuesta de la app dice «${r}»${g ? ` (${g})` : ""}, no «${w}».`;   // sin causa segura no se afirma que tu palabra esté mal: puede ser un sinónimo
 }
 
 /** Sujeto o artículo ante un idioma: ponerlos o no, las dos formas son italiano correcto. No se dice que falten ni que sobren. */
@@ -239,7 +239,7 @@ export function lessonError(said: string, { target, codes, trap, verbs }: Slip):
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
   const a = words(said), b = words(right);
   if (!a.length || a.join(" ") === b.join(" ")) return [];
-  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return [`Son las mismas palabras en otro orden. Lo habitual aquí es «${right.trim()}».`];
+  if ([...a].sort().join(" ") === [...b].sort().join(" ")) return ["Son las mismas palabras en otro orden: lo marcado va en otro lugar."];
   // alineación en orden (subsecuencia común más larga) → tramos de diferencia
   const dp: number[][] = Array.from({ length: a.length + 1 }, () => new Array(b.length + 1).fill(0));
   for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
@@ -274,7 +274,7 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
     if (one && optional(h.del[0] ?? h.ins[0], h.del.length ? a[a.indexOf(h.del[0]) - 1] : b[h.at - 1], next)) continue;   // las dos formas valen
     if (!h.del.length) out.push(isArticle(h.ins[0]) ? `Falta el artículo: «${h.ins[0]}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` : `Falta «${h.ins.join(" ")}».`);
     else if (!h.ins.length) out.push(one && h.del[0] === "a" ? (next && names.has(next) ? "Sobra la «a»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»)." : "Sobra la «a».") : isArticle(h.del[0]) ? `Sobra el artículo «${h.del[0]}».` : `Sobra «${h.del.join(" ")}».`);
-    else out.push(`Escribiste «${h.del.join(" ")}»; la frase guardada dice «${h.ins.join(" ")}».`);
+    else out.push(`Escribiste «${h.del.join(" ")}»; la respuesta de la app dice «${h.ins.join(" ")}».`);
   }
   return out;
 }

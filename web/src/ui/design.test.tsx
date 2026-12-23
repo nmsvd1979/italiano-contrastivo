@@ -61,16 +61,16 @@ describe("escucha y elige", () => {
 });
 
 describe("modo concentrado", () => {
-  it("la barra sube con el acierto y se estanca con el error", () => {
+  it("la barra avanza con cada ejercicio y lo fallado vuelve aparte", () => {
     render(<ItemRunner items={fromItems([choice(1), choice(2)])} requeueWrong onFinish={() => undefined} />);
     const now = () => Number(screen.getByRole("progressbar").getAttribute("aria-valuenow"));
     expect(now()).toBe(0);
     fireEvent.click(screen.getByText("Io ho fame."));
     fireEvent.click(screen.getByText("Continuar"));
     expect(now()).toBe(50);
-    fireEvent.click(screen.getByText("Io tengo fame.")); // falla el 2.º: no avanza
+    fireEvent.click(screen.getByText("Io tengo fame.")); // falla el 2.º: también avanza
     fireEvent.click(screen.getByText("Continuar"));
-    expect(now()).toBe(50);
+    expect(now()).toBe(100);
     expect(screen.getByText("Repaso 1 / 1")).toBeTruthy(); // vuelve al final, aparte
   });
   it("tiene salida (×) a donde se indica y felicita cada 5 aciertos seguidos", () => {

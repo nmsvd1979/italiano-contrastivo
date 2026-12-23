@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
+import { keepEndings } from "../kit/ending";
 import { useRun } from "../kit/RunContext";
 import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { diagnose, isCertain, lessonError } from "../../state/diagnose";
@@ -47,6 +48,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c));
   const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es)], item.source_es, strict);
+  const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
   const askAi = async () => {
@@ -110,7 +112,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
-        <p className="note retry" role="status"><strong>Todavía no.</strong> {lesson(firstTry.said) ?? ""} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
+        <p className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(lesson(firstTry.said) ?? "")} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
       )}
       {graded === null ? (
         <div className="actions-bottom">
@@ -118,7 +120,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={ok} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
+        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
@@ -134,10 +136,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
                 {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
-                {looksSimilar(value, graded.best) && !(ai && "busy" in ai) && (
+                {looksSimilar(value, graded.best) && !known(value) && !(ai && "busy" in ai) && (
                   <p>{loadAi() && ai === null
                     ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
-                    : <button type="button" onClick={accept}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
+                    : <button type="button" onClick={() => { setByMe(true); accept(); }}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
                   <br /><small>Solo hay una respuesta guardada y a veces el italiano admite otra{loadAi() && ai === null ? ": la IA la revisa primero" : ": tú decides"}.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
                 )}
               </>)}

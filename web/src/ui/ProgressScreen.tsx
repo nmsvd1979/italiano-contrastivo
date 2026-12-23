@@ -118,7 +118,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
         </div>
         <p className="cal-key"><span><i aria-hidden="true" />menos de 10 min</span><span><i aria-hidden="true" />10 min o más</span></p>
       </section>}
-      {pace && pace.totalHours > 0 && <PaceCard pace={pace} />}
+      {pace && pace.totalHours > 0 && <PaceCard pace={pace} today={today} />}
       {cal.studiedDays > 0 && <WeekCard week={week} />}
       {waiting.length > 0 && <p className="note"><small>Cuando estudies unos días, aquí también verás {waiting.length > 1 ? `${waiting.slice(0, -1).join(", ")} y ${waiting.at(-1)}` : waiting[0]}.</small></p>}
       <p><a className="tap" href="#/practicar">Práctica extra (opcional): hablar, escribir y repasar más</a></p>
@@ -134,21 +134,22 @@ const span = (months: number) => (months >= 36 ? `unos ${Math.round(months / 12)
 const hm = (hours: number) => { const m = Math.round(hours * 60); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; };
 
 /** «Tu ritmo»: horas reales de estudio frente a la referencia del nivel y a la meta de B2 en 18–24 meses. La referencia no es una cifra medida para ti. */
-function PaceCard({ pace }: { pace: Pace }) {
+function PaceCard({ pace, today }: { pace: Pace; today: string }) {
   const { goal, level } = pace;
+  const early = !pace.since || Date.parse(today) - Date.parse(pace.since) < 14 * 86_400_000;   // con pocos días, la proyección daba «unos 288 años»
   return (
     <section aria-label="Tu ritmo">
       <h2>Tu ritmo</h2>
       <p>{pace.totalHours > 0
         ? <><b>{hm(pace.totalHours)}</b> de estudio activo en la app{pace.since ? <> desde el {new Date(`${pace.since}T12:00:00`).toLocaleDateString("es", { day: "numeric", month: "long" })}</> : ""}. En las últimas 4 semanas, {num(pace.recentPerWeek)} h por semana.</>
         : <small>Cuando estudies, aquí verás tus horas reales y las que harían falta para tu meta.</small>}</p>
-      {pace.read.readings > 0 && <p>En «Leer más»: <b>{pace.read.words.toLocaleString("es")} palabras leídas</b> en {pace.read.readings} {pace.read.readings === 1 ? "lectura" : "lecturas"}. <a href="#/leer">Leer otra</a></p>}
-      {pace.read.readings === 0 && pace.totalHours > 0 && <p><small>Leer mucho texto fácil también cuenta: prueba <a href="#/leer">Leer más</a>.</small></p>}
+      {pace.read.readings > 0 && <p>En «Leer más»: <b>{pace.read.words.toLocaleString("es")} palabras leídas</b> en {pace.read.readings} {pace.read.readings === 1 ? "lectura" : "lecturas"}. <a className="tap" href="#/leer">Leer otra</a></p>}
+      {pace.read.readings === 0 && pace.totalHours > 0 && <p><small>Leer mucho texto fácil también cuenta: prueba <a className="tap" href="#/leer">Leer más</a>.</small></p>}
       {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
       {goal && (
         <p>Para llegar a {goal.id} (≈ {goal.refHours} h de referencia; el FSI da 600–750 h de clase para el italiano){" "}
           {goal.needs.map((n, i) => <span key={n.months}>{i > 0 ? " y " : ""}en {n.months} meses harían falta unas <b>{num(n.hoursPerWeek)} h por semana</b> (≈ {Math.round(n.minutesPerDay)} min al día)</span>)}.
-          {goal.monthsAtRecentPace !== undefined && <> A tu ritmo de las últimas 4 semanas serían {span(goal.monthsAtRecentPace)}.</>}</p>
+          {!early && goal.monthsAtRecentPace !== undefined && <> A tu ritmo de las últimas 4 semanas serían {span(goal.monthsAtRecentPace)}.</>}</p>
       )}
       <p><small>La guía de Hoy son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
     </section>

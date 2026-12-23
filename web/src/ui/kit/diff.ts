@@ -5,7 +5,23 @@ export type { Seg };
 
 const strip = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}']/gu, "");
 
+/** Palabras que siguen en su sitio al comparar dos órdenes (la secuencia común más larga): las demás son las que hay que mover. */
+export function inPlace(mine: readonly string[], right: readonly string[]): { mine: Set<number>; right: Set<number> } {
+  const dp = Array.from({ length: mine.length + 1 }, () => new Array<number>(right.length + 1).fill(0));
+  for (let i = mine.length - 1; i >= 0; i--) for (let j = right.length - 1; j >= 0; j--) dp[i][j] = mine[i] === right[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  const out = { mine: new Set<number>(), right: new Set<number>() };
+  for (let i = 0, j = 0; i < mine.length && j < right.length;) {
+    if (mine[i] === right[j]) { out.mine.add(i++); out.right.add(j++); } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++;
+  }
+  return out;
+}
 export function diffWords(correct: string, chosen: string): Seg[] {
+  const right = joinSpelling(correct).split(/\s+/).filter(Boolean), mine = joinSpelling(chosen).split(/\s+/).filter(Boolean);
+  const rk = right.map(strip), mk = mine.map(strip);
+  if ([...rk].sort().join(" ") === [...mk].sort().join(" ")) {   // las mismas palabras: se marca lo que va en otro lugar
+    const ok = inPlace(mk, rk).right;
+    return right.map((text, i) => ({ text, changed: !ok.has(i) }));
+  }
   const have = new Map<string, number>();
   for (const w of joinSpelling(chosen).split(/\s+/).filter(Boolean)) have.set(strip(w), (have.get(strip(w)) ?? 0) + 1);
   return joinSpelling(correct).split(/\s+/).filter(Boolean).map((w) => {

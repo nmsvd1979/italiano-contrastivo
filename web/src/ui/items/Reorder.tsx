@@ -11,6 +11,13 @@ import { checkCached } from "../AiExplain";
 import { AI_WAIT_MS } from "./Write";
 import { useRun } from "../kit/RunContext";
 
+/** ¿Tu orden es el guardado con un solo bloque movido? Más desorden que eso no es «otro orden posible». */
+export function oneBlockMoved(mine: readonly string[], right: readonly string[]): boolean {
+  const pairs = right.slice(1).map((w, i) => `${right[i]} ${w}`);
+  const have = mine.slice(1).map((w, i) => `${mine[i]} ${w}`);
+  return pairs.filter((p) => !have.includes(p)).length <= 3 && !/^(?:ho|hai|ha|abbiamo|avete|hanno|a|di|da|in|con|su|per|il|lo|la|i|gli|le|un|una|e|che|non|mi|ti|si|ci|vi)$/i.test(mine.at(-1) ?? "");
+}
+
 export type ReorderItem = Extract<Item, { type?: "reorder" }>;
 
 /**
@@ -23,6 +30,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const [chosen, setChosen] = useState<number[]>([]);
   const [result, setResult] = useState<boolean | null>(null);
   const [override, setOverride] = useState(false);
+  const [byMe, setByMe] = useState(false);
   const run = useRun();
   const sentence = useSentenceOf((item as ReorderItem & { sentence_id?: string }).sentence_id);
   const budget = run.overrides;
@@ -73,11 +81,11 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
-        <Feedback ok={result || override} answer={result ? undefined : <Marked segs={diffWords(written(item.answer), written(built))} />}
+        <Feedback ok={result || override} mine={byMe} answer={result ? undefined : override ? written(item.answer) : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
-          extra={!result && !override && !refused ? (budget && budget.left <= 0
+          extra={!result && !override && !refused && oneBlockMoved(built, item.answer) ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
-            : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setOverride(true); }}>Mi orden también es correcto</button><br />
+            : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setByMe(true); setOverride(true); }}>Mi orden también es correcto</button><br />
               <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : undefined}
           onContinue={() => onAnswer(result || override)} />
       )}

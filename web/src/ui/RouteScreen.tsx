@@ -57,7 +57,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
       <li key={m.module.id} className="mod-row" data-state={m.state}>
         <Stamp index={m.index} earned={m.state === "completed"} size="sm" />
         <span className="label">
-          {m.state === "locked" ? <strong>{m.module.title}</strong> : <a href={`#/modulo/${m.module.id}`}><strong>{m.module.title}</strong></a>}
+          {m.state === "locked" ? <strong>{m.number}. {m.module.title}</strong> : <a href={`#/modulo/${m.module.id}`}><strong>{m.number}. {m.module.title}</strong></a>}
           <small>{m.state === "completed" ? `Completado${m.byPlacement ? " (por la prueba de ubicación)" : ""}` : m.state === "current" ? `En curso · ${m.module.can_do_es[0]}` : m.module.can_do_es[0]}</small>
         </span>
       </li>
