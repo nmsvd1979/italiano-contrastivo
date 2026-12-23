@@ -108,3 +108,7 @@ Tres revisores IA y un verificador (`docs/revision-simulada-a1-a2-2026-12-22.md`
 - **Resueltas por esa revisión:** 38, 47, 57, 58 (en parte: sigue mezclando cine y bicicleta), 60 y la segunda mitad de la 54. Se retiraron 6 frases poco naturales (`content/audits/2026-12-22-revision-simulada-frases.json`).
 - **«Mi sono slogata il collo mentre dormivo» (s_2457609)**: el verificador no pudo decidir si *slogarsi il collo* es natural o si lo normal es *mi è venuto il torcicollo*. Se dejó.
 - **«Il mio zaino non ha nessuna tasca» (rd_a2m05_a, frase 7)**: réplica nueva, escrita para que el diálogo tenga sentido; ningún revisor la vio todavía.
+
+## Guiones de «Con tu pareja» (2026-12-22)
+
+- **Los 22 guiones de `web/public/content/partner_scripts.json` los escribió una IA** y ninguna persona nativa los ha revisado. La app lo dice en la pantalla. Lo más útil es que tu pareja lea las instrucciones en italiano una vez, dentro de una sesión.

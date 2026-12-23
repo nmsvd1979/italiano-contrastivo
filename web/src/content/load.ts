@@ -124,7 +124,18 @@ export type TransformPair = { id: string; from: string; to: string; unit: string
 export type StressWord = { it: string; es: string; right: [string, string, string]; wrong: [string, string, string]; note_es?: string; audio: string };
 export type MinimalPair = { id: string; a: string; b: string; gloss_a: string; gloss_b: string; kind: string; clips: { voice: string; a: string; b: string }[] };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
+/** Un enlace externo de escucha o video. La app no copia el audio: solo abre la página. */
+export type ListeningLink = { id: string; title: string; url: string; source: string };
+export type ModuleLinks = { /** Semanas orientativas del módulo. */ weeks: number; /** «Avanzas cuando puedes…»: la meta del módulo. */ goal_es: string; listen: ListeningLink[]; video: ListeningLink[]; again: ListeningLink[]; help: ListeningLink[]; /** Por qué no hay video, si no lo hay. */ no_video_es?: string };
+export type ListeningLinks = { checked: string; /** Cuentos con audio para el sábado. */ story?: ListeningLink; modules: Record<string, ModuleLinks> };
+/** Guion de los 30 minutos con la pareja (`partner_scripts.json`). */
+export type PartnerScript = { listen_it: string; you_es: string; partner_it: string; twist_it: string; change_es: string; change_it: string; free_it: string[]; help: { it: string; es: string }[] };
+export type PartnerScripts = { authored: boolean; review: string; parts: { id: string; title: string; minutes: number }[]; pairs: [string, string][]; modules: Record<string, PartnerScript> };
+
 export type ContentPack = {
+  /** Escucha real por módulo (enlaces). Sin el archivo, el módulo simplemente no los muestra. */
+  links?: ListeningLinks | null;
+  partnerScripts?: PartnerScripts | null;
   course: Course;
   readings?: Reading[];
   /** Ejercicios derivados de cada lectura (texto del libro): traducir, ordenar y completar. */
@@ -208,7 +219,7 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
-  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation] = await Promise.all([
+  const [capsules, itemParts, lexemes, sentences, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, newWords, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts] = await Promise.all([
     getJson<Capsule[]>(fetcher, base, "capsules.json"),
     Promise.all(itemFiles.map((f) => getJson<Record<string, Item[]>>(fetcher, base, f))),   // un archivo por nivel: ninguno pasa el tope por archivo del precache
     getJson<Lexeme[]>(fetcher, base, "lexemes.json"),
@@ -228,6 +239,8 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<VerbsDoc | undefined>(fetcher, base, "verbs.json").catch((): VerbsDoc | undefined => undefined),
     getJson<ContentPack["speakingAnswers"]>(fetcher, base, "speaking_answers.json").catch((): ContentPack["speakingAnswers"] => undefined),
     getJson<IntonationClip[]>(fetcher, base, "intonation.json").catch((): IntonationClip[] => []),
+    getJson<ListeningLinks | null>(fetcher, base, "listening_links.json").catch((): ListeningLinks | null => null),
+    getJson<PartnerScripts | null>(fetcher, base, "partner_scripts.json").catch((): PartnerScripts | null => null),
   ]);
   for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
   const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
@@ -241,7 +254,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
-  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation };
+  const pack: ContentPack = { capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);
   return pack;

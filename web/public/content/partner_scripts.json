@@ -1,0 +1,745 @@
+{
+ "_comment": "Guiones de «Con tu pareja» (30 minutos por semana). Texto escrito por una IA: ninguna persona nativa lo ha revisado.",
+ "authored": true,
+ "review": "needs_review",
+ "parts": [
+  {
+   "id": "escuchar",
+   "title": "Escuchar",
+   "minutes": 5
+  },
+  {
+   "id": "rol",
+   "title": "Juego de rol",
+   "minutes": 7
+  },
+  {
+   "id": "correcciones",
+   "title": "Correcciones",
+   "minutes": 3
+  },
+  {
+   "id": "cambio",
+   "title": "Otra vez, con un cambio",
+   "minutes": 5
+  },
+  {
+   "id": "libre",
+   "title": "Conversación libre",
+   "minutes": 8
+  },
+  {
+   "id": "cierre",
+   "title": "Cierre",
+   "minutes": 2
+  }
+ ],
+ "pairs": [
+  [
+   "pala",
+   "palla"
+  ],
+  [
+   "nono",
+   "nonno"
+  ],
+  [
+   "sete",
+   "sette"
+  ],
+  [
+   "copia",
+   "coppia"
+  ],
+  [
+   "capello",
+   "cappello"
+  ],
+  [
+   "note",
+   "notte"
+  ]
+ ],
+ "modules": {
+  "m01": {
+   "listen_it": "Presentati: di' come ti chiami, dove abiti e come stai. Parla piano e ripeti due volte.",
+   "you_es": "Se acaban de conocer. Saluda con «Lei», di tu nombre, pregunta el suyo y cómo está. Al final, despídete.",
+   "partner_it": "È il vostro primo incontro. Dai del Lei e rispondi con frasi brevi.",
+   "twist_it": "Non hai capito il nome: chiedi di ripeterlo.",
+   "change_es": "Ahora se conocen en una fiesta: usa «tu».",
+   "change_it": "Adesso siete a una festa: datevi del tu.",
+   "free_it": [
+    "Come stai oggi?",
+    "Come va la settimana?"
+   ],
+   "help": [
+    {
+     "it": "Mi chiamo…",
+     "es": "Me llamo…"
+    },
+    {
+     "it": "E Lei, come si chiama?",
+     "es": "Y usted, ¿cómo se llama?"
+    },
+    {
+     "it": "Può ripetere, per favore?",
+     "es": "¿Puede repetir, por favor?"
+    },
+    {
+     "it": "Arrivederci!",
+     "es": "¡Hasta luego!"
+    }
+   ]
+  },
+  "m02": {
+   "listen_it": "Di' da dove vieni, dove abiti e quanti anni ha una persona della tua famiglia. Poi detta un numero di telefono inventato.",
+   "you_es": "Te inscribes en un gimnasio. Da tu nombre, de dónde eres, tu edad y un teléfono inventado. Deletrea tu apellido.",
+   "partner_it": "Lavori alla reception di una palestra. Chiedi nome, cognome, età e telefono.",
+   "twist_it": "Hai scritto male il cognome: chiedi di dirlo lettera per lettera.",
+   "change_es": "Cambien los papeles: ahora tú pides los datos.",
+   "change_it": "Scambiatevi i ruoli: adesso i dati li dai tu.",
+   "free_it": [
+    "Dove abita la tua famiglia?",
+    "Che lingue parli?",
+    "Quanti anni hanno i tuoi amici?"
+   ],
+   "help": [
+    {
+     "it": "Come si scrive?",
+     "es": "¿Cómo se escribe?"
+    },
+    {
+     "it": "Ho … anni.",
+     "es": "Tengo … años."
+    },
+    {
+     "it": "Abito a…",
+     "es": "Vivo en…"
+    },
+    {
+     "it": "Può ripetere il numero?",
+     "es": "¿Puede repetir el número?"
+    }
+   ]
+  },
+  "m03": {
+   "listen_it": "Prendi cinque oggetti in casa. Di' che cosa sono e di che colore sono.",
+   "you_es": "Estás en clase y te faltan cosas. Pide tres objetos y pregunta cómo se llama uno que no conoces.",
+   "partner_it": "Insegni italiano. Rispondi e mostra gli oggetti.",
+   "twist_it": "Uno degli oggetti non c'è: offri qualcos'altro.",
+   "change_es": "Pide lo mismo de otro color.",
+   "change_it": "Di' che ci sono due colori e chiedi quale preferisce.",
+   "free_it": [
+    "Che cosa c'è sul tavolo?",
+    "Di che colore è la tua borsa?",
+    "Che cosa studi questa settimana?"
+   ],
+   "help": [
+    {
+     "it": "Come si dice … in italiano?",
+     "es": "¿Cómo se dice … en italiano?"
+    },
+    {
+     "it": "Che cos'è questo?",
+     "es": "¿Qué es esto?"
+    },
+    {
+     "it": "Non capisco.",
+     "es": "No entiendo."
+    },
+    {
+     "it": "Puoi ripetere, per favore?",
+     "es": "¿Puedes repetir, por favor?"
+    }
+   ]
+  },
+  "m04": {
+   "listen_it": "Descrivi una persona della tua famiglia: com'è fuori e com'è di carattere. Non dire subito chi è.",
+   "you_es": "Muestras una foto de tu familia. Presenta a tres personas y di cómo es cada una.",
+   "partner_it": "Guarda la foto e fai domande: chi è, quanti anni ha, com'è.",
+   "twist_it": "Confondi due persone: fatti correggere.",
+   "change_es": "Ahora describe a un amigo tuyo, sin foto.",
+   "change_it": "Adesso non c'è la foto: fai più domande.",
+   "free_it": [
+    "Chi è la persona più simpatica della tua famiglia?",
+    "Come stai oggi: hai sonno, hai fame?"
+   ],
+   "help": [
+    {
+     "it": "Questa è mia madre.",
+     "es": "Esta es mi madre."
+    },
+    {
+     "it": "Si chiama… e ha … anni.",
+     "es": "Se llama… y tiene … años."
+    },
+    {
+     "it": "È alto e simpatico.",
+     "es": "Es alto y simpático."
+    },
+    {
+     "it": "No, questo è mio fratello.",
+     "es": "No, este es mi hermano."
+    }
+   ]
+  },
+  "m05": {
+   "listen_it": "Racconta la tua giornata tipo, con gli orari: quando ti alzi, quando mangi, quando vai a letto.",
+   "you_es": "Buscan una hora para verse esta semana. Di qué haces cada día y a qué hora, hasta encontrar un momento libre.",
+   "partner_it": "Anche tu hai una settimana piena. Di' quando puoi e quando no.",
+   "twist_it": "All'ultimo momento quel giorno non puoi: proponi un altro orario.",
+   "change_es": "Ahora es domingo: cuenta qué haces ese día.",
+   "change_it": "Adesso parlate della domenica.",
+   "free_it": [
+    "A che ora ti alzi domani?",
+    "Che cosa fai la sera?",
+    "Quando è il tuo compleanno?"
+   ],
+   "help": [
+    {
+     "it": "A che ora?",
+     "es": "¿A qué hora?"
+    },
+    {
+     "it": "Mi alzo alle sette.",
+     "es": "Me levanto a las siete."
+    },
+    {
+     "it": "Il lunedì lavoro.",
+     "es": "Los lunes trabajo."
+    },
+    {
+     "it": "Che cosa stai facendo adesso?",
+     "es": "¿Qué estás haciendo ahora?"
+    }
+   ]
+  },
+  "m06": {
+   "listen_it": "Di' che cosa ti piace fare nel tempo libero e che cosa vuoi fare questo fine settimana.",
+   "you_es": "Propón un plan para el sábado. Pregunta qué quiere hacer, dónde y a qué hora.",
+   "partner_it": "Hai voglia di uscire, ma non sai che cosa fare.",
+   "twist_it": "Quel giorno devi lavorare: rifiuta e spiega perché.",
+   "change_es": "Ahora la propuesta la recibes tú: di que no con un motivo y ofrece otra cosa.",
+   "change_it": "Adesso proponi tu qualcosa di diverso.",
+   "free_it": [
+    "Che cosa vuoi fare sabato?",
+    "Dove andiamo?",
+    "Perché?"
+   ],
+   "help": [
+    {
+     "it": "Vuoi andare al cinema?",
+     "es": "¿Quieres ir al cine?"
+    },
+    {
+     "it": "Mi dispiace, non posso.",
+     "es": "Lo siento, no puedo."
+    },
+    {
+     "it": "D'accordo!",
+     "es": "¡De acuerdo!"
+    },
+    {
+     "it": "Forse domani.",
+     "es": "Quizás mañana."
+    }
+   ]
+  },
+  "m07": {
+   "listen_it": "Descrivi una casa o una città che conosci: che cosa c'è e dove si trova.",
+   "you_es": "Estás en la calle y buscas la estación. Pregunta con «Lei» cómo llegar y repite el camino.",
+   "partner_it": "Passi per strada e conosci bene la zona. Spiega la strada.",
+   "twist_it": "Una strada è chiusa: spiega un altro percorso.",
+   "change_es": "Ahora estás en un hotel: pide una habitación y pregunta dónde está el baño.",
+   "change_it": "Adesso lavori in un hotel: rispondi alle domande.",
+   "free_it": [
+    "Che cosa c'è vicino a casa tua?",
+    "Come vai al lavoro o all'università?",
+    "Che cosa c'è nella tua camera?"
+   ],
+   "help": [
+    {
+     "it": "Scusi, dov'è la stazione?",
+     "es": "Disculpe, ¿dónde está la estación?"
+    },
+    {
+     "it": "A destra o a sinistra?",
+     "es": "¿A la derecha o a la izquierda?"
+    },
+    {
+     "it": "È lontano?",
+     "es": "¿Está lejos?"
+    },
+    {
+     "it": "Può ripetere, per favore?",
+     "es": "¿Puede repetir, por favor?"
+    }
+   ]
+  },
+  "m08": {
+   "listen_it": "Racconta che cosa mangi di solito in un giorno e che cosa non ti piace.",
+   "you_es": "Pide para comer, haz una pregunta y elige otra cosa si no hay. Después pide la cuenta.",
+   "partner_it": "Lavori in un ristorante e servi ai tavoli. Dai del Lei.",
+   "twist_it": "Il piatto ordinato è finito.",
+   "change_es": "Ahora es un bar: pides de pie y pagas primero en la caja.",
+   "change_it": "Adesso è un bar: prima si paga alla cassa.",
+   "free_it": [
+    "Che cosa mangiamo stasera?",
+    "Qual è il tuo piatto preferito?",
+    "Hai fame?"
+   ],
+   "help": [
+    {
+     "it": "Vorrei…",
+     "es": "Quisiera…"
+    },
+    {
+     "it": "Che cosa mi consiglia?",
+     "es": "¿Qué me recomienda?"
+    },
+    {
+     "it": "Il conto, per favore.",
+     "es": "La cuenta, por favor."
+    },
+    {
+     "it": "Può ripetere, per favore?",
+     "es": "¿Puede repetir, por favor?"
+    }
+   ]
+  },
+  "m09": {
+   "listen_it": "Racconta che cosa hai nell'armadio: vestiti, colori, che cosa ti piace di più.",
+   "you_es": "Compras una camisa. Pregunta el precio, pide otra talla y decide.",
+   "partner_it": "Lavori in un negozio di vestiti. Dai del Lei.",
+   "twist_it": "La taglia giusta c'è solo in un altro colore.",
+   "change_es": "Ahora estás en el mercado: compra tres cosas y di cuánto quieres.",
+   "change_it": "Adesso vendi frutta e verdura al mercato.",
+   "free_it": [
+    "Che cosa devi comprare questa settimana?",
+    "Quanto costa un caffè dove abiti?",
+    "Spendi troppo?"
+   ],
+   "help": [
+    {
+     "it": "Quanto costa?",
+     "es": "¿Cuánto cuesta?"
+    },
+    {
+     "it": "È troppo caro.",
+     "es": "Es demasiado caro."
+    },
+    {
+     "it": "Vorrei un chilo di mele.",
+     "es": "Quisiera un kilo de manzanas."
+    },
+    {
+     "it": "Lo prendo, grazie.",
+     "es": "Me lo llevo, gracias."
+    }
+   ]
+  },
+  "m10": {
+   "listen_it": "Di' che tempo fa oggi e che lavoro fanno due persone della tua famiglia.",
+   "you_es": "Estás en la farmacia. Di qué te duele y desde cuándo, y pregunta qué puedes tomar.",
+   "partner_it": "Lavori in farmacia. Fai due domande e dai un consiglio semplice.",
+   "twist_it": "La medicina che chiede è finita.",
+   "change_es": "Ahora llamas al trabajo: di que hoy no puedes ir y por qué.",
+   "change_it": "Adesso rispondi al telefono dal lavoro.",
+   "free_it": [
+    "Che tempo fa oggi?",
+    "Che lavoro vuoi fare?",
+    "Hai un animale?"
+   ],
+   "help": [
+    {
+     "it": "Mi fa male la testa.",
+     "es": "Me duele la cabeza."
+    },
+    {
+     "it": "Ho la febbre.",
+     "es": "Tengo fiebre."
+    },
+    {
+     "it": "Che cosa posso prendere?",
+     "es": "¿Qué puedo tomar?"
+    },
+    {
+     "it": "Oggi non posso venire.",
+     "es": "Hoy no puedo ir."
+    }
+   ]
+  },
+  "m11": {
+   "listen_it": "Racconta che cosa hai fatto ieri, dalla mattina alla sera.",
+   "you_es": "Vuelves de un fin de semana fuera. Cuenta adónde fuiste, qué hiciste y qué comiste.",
+   "partner_it": "Fai domande sul fine settimana: dove, quando, con chi.",
+   "twist_it": "Non ci credi: chiedi altri particolari.",
+   "change_es": "Ahora explica a tu pareja cómo hacer un café, con órdenes.",
+   "change_it": "Adesso segui le istruzioni. Se una manca, chiedi: «E poi?»",
+   "free_it": [
+    "Che cosa hai fatto oggi?",
+    "Dove sei andato o andata sabato?",
+    "Hai visto un bel film?"
+   ],
+   "help": [
+    {
+     "it": "Sono andato a… / Sono andata a…",
+     "es": "Fui a…"
+    },
+    {
+     "it": "Ho mangiato…",
+     "es": "Comí…"
+    },
+    {
+     "it": "Poi…",
+     "es": "Después…"
+    },
+    {
+     "it": "Apri… Prendi…",
+     "es": "Abre… Toma…"
+    }
+   ]
+  },
+  "m12": {
+   "listen_it": "Fai finta di lasciare un messaggio in segreteria: chi sei, perché chiami, a che ora richiami.",
+   "you_es": "Llamas para pedir una hora. Preséntate, di qué día puedes y anota la hora. Siéntense de espaldas.",
+   "partner_it": "Rispondi al telefono di uno studio medico. Dai del Lei.",
+   "twist_it": "La persona che cerca non c'è: proponi di lasciare un messaggio.",
+   "change_es": "Ahora estás en correos: quieres mandar un paquete.",
+   "change_it": "Adesso lavori all'ufficio postale.",
+   "free_it": [
+    "A chi devi telefonare questa settimana?",
+    "Usi molto il telefono?",
+    "Perché studi l'italiano?"
+   ],
+   "help": [
+    {
+     "it": "Pronto? Sono…",
+     "es": "¿Aló? Soy…"
+    },
+    {
+     "it": "Vorrei parlare con…",
+     "es": "Quisiera hablar con…"
+    },
+    {
+     "it": "Posso lasciare un messaggio?",
+     "es": "¿Puedo dejar un mensaje?"
+    },
+    {
+     "it": "Può parlare più piano, per favore?",
+     "es": "¿Puede hablar más despacio, por favor?"
+    }
+   ]
+  },
+  "a2m01": {
+   "listen_it": "Racconta una giornata andata male: tre cose che sono successe.",
+   "you_es": "Cuenta tu semana: qué hiciste, adónde fuiste y qué no has hecho todavía.",
+   "partner_it": "Chiedi quando, dove e con chi. Racconta anche tu qualcosa.",
+   "twist_it": "Anche tu hai fatto una di quelle cose, ma è andata male: raccontalo.",
+   "change_es": "Cuenta lo mismo, pero ahora fueron dos personas: «siamo andati…».",
+   "change_it": "Adesso chiedi che cosa avete fatto insieme.",
+   "free_it": [
+    "Che cosa hai già fatto oggi?",
+    "Che cosa non hai ancora fatto questa settimana?",
+    "Sei mai stato o stata a Roma?"
+   ],
+   "help": [
+    {
+     "it": "Non ho ancora…",
+     "es": "Todavía no he…"
+    },
+    {
+     "it": "Ci siamo divertiti.",
+     "es": "Nos divertimos."
+    },
+    {
+     "it": "Che cosa è successo?",
+     "es": "¿Qué pasó?"
+    },
+    {
+     "it": "Come si dice…?",
+     "es": "¿Cómo se dice…?"
+    }
+   ]
+  },
+  "a2m02": {
+   "listen_it": "Descrivi un posto della tua infanzia: com'era, chi c'era, che cosa facevate.",
+   "you_es": "Muestras una foto de cuando eras niño o niña. Describe quién está y qué hacían.",
+   "partner_it": "Guarda la foto e fai domande su com'era la vita allora.",
+   "twist_it": "Ricordi una cosa in modo diverso: di' come la ricordi tu.",
+   "change_es": "Ahora compara: cómo era tu barrio antes y cómo es hoy.",
+   "change_it": "Adesso chiedi che cosa è cambiato.",
+   "free_it": [
+    "Che cosa ti piaceva mangiare a dieci anni?",
+    "Com'era la tua scuola?",
+    "Da quanto tempo studi l'italiano?"
+   ],
+   "help": [
+    {
+     "it": "Da piccolo… / Da piccola…",
+     "es": "De niño… / De niña…"
+    },
+    {
+     "it": "C'era… / C'erano…",
+     "es": "Había…"
+    },
+    {
+     "it": "Ogni estate andavamo…",
+     "es": "Todos los veranos íbamos…"
+    },
+    {
+     "it": "Dieci anni fa…",
+     "es": "Hace diez años…"
+    }
+   ]
+  },
+  "a2m03": {
+   "listen_it": "Racconta un episodio divertente. A metà fermati e chiedi: «Secondo te, che cosa è successo dopo?»",
+   "you_es": "Cuenta algo raro que te pasó: dónde estabas, qué hacías y qué pasó de repente.",
+   "partner_it": "Reagisci: «Davvero?», «E poi?». Fai almeno tre domande.",
+   "twist_it": "Non hai capito una parte: chiedi di raccontarla con altre parole.",
+   "change_es": "Cuenta la misma historia en la mitad del tiempo.",
+   "change_it": "Adesso hai fretta: chiedi solo le cose importanti.",
+   "free_it": [
+    "Qual è stato il momento più bello della settimana?",
+    "Quando ti sei arrabbiato o arrabbiata l'ultima volta?",
+    "Che cosa facevi quando ti ho telefonato?"
+   ],
+   "help": [
+    {
+     "it": "All'improvviso…",
+     "es": "De repente…"
+    },
+    {
+     "it": "Mentre camminavo…",
+     "es": "Mientras caminaba…"
+    },
+    {
+     "it": "Mi sono reso conto che… / Mi sono resa conto che…",
+     "es": "Me di cuenta de que…"
+    },
+    {
+     "it": "Alla fine…",
+     "es": "Al final…"
+    }
+   ]
+  },
+  "a2m04": {
+   "listen_it": "Parla di tre regali: a chi li hai fatti e perché. Usa i pronomi.",
+   "you_es": "Hablan de un regalo para alguien que conocen. Decide qué comprar, dónde y quién lo compra, sin repetir los nombres.",
+   "partner_it": "Non hai idee. Chiedi: «Dove lo compriamo?», «Quando glielo diamo?»",
+   "twist_it": "La persona ha già quella cosa.",
+   "change_es": "Ahora no encuentras algo en casa: pregunta si lo ha visto.",
+   "change_it": "Prima di' che non lo sai. Poi spiega dove l'hai visto.",
+   "free_it": [
+    "Chi hai visto questa settimana?",
+    "Quanti caffè bevi al giorno?",
+    "Che cosa dobbiamo comprare?"
+   ],
+   "help": [
+    {
+     "it": "Lo compro io.",
+     "es": "Lo compro yo."
+    },
+    {
+     "it": "Non l'ho visto.",
+     "es": "No lo he visto."
+    },
+    {
+     "it": "Le piace…? / Gli piace…?",
+     "es": "¿A ella le gusta…? / ¿A él le gusta…?"
+    },
+    {
+     "it": "Ne vorrei due.",
+     "es": "Quisiera dos (de eso)."
+    }
+   ]
+  },
+  "a2m05": {
+   "listen_it": "Confronta due negozi, due città o due piatti che conosci. Di' quale preferisci.",
+   "you_es": "Quieres comprar un teléfono. Compara dos modelos, pregunta y explica por qué eliges uno.",
+   "partner_it": "Lavori in un negozio. Presenta due modelli diversi. Dai del Lei.",
+   "twist_it": "Il modello scelto costa più di quanto dice il cartello.",
+   "change_es": "Ahora comparan dos departamentos para vivir.",
+   "change_it": "Adesso cercate casa: tu preferisci l'altra e spieghi perché.",
+   "free_it": [
+    "È meglio vivere in città o in campagna?",
+    "Qual è il miglior ristorante che conosci?",
+    "Che cosa hai comprato di recente?"
+   ],
+   "help": [
+    {
+     "it": "È più grande di…",
+     "es": "Es más grande que…"
+    },
+    {
+     "it": "Preferisco quello che…",
+     "es": "Prefiero el que…"
+    },
+    {
+     "it": "Costa meno.",
+     "es": "Cuesta menos."
+    },
+    {
+     "it": "Qual è il migliore?",
+     "es": "¿Cuál es el mejor?"
+    }
+   ]
+  },
+  "a2m06": {
+   "listen_it": "Racconta una volta in cui hai avuto un problema in un ufficio, in banca o alla posta.",
+   "you_es": "Vas a una oficina a pedir un certificado. Explica qué necesitas y pregunta horarios y documentos.",
+   "partner_it": "Lavori allo sportello. Chiedi un documento. Dai del Lei.",
+   "twist_it": "Manca un modulo e l'ufficio chiude tra dieci minuti.",
+   "change_es": "Ahora llamas por una habitación que se alquila: pregunta dónde está, cuánto cuesta y qué incluye.",
+   "change_it": "Adesso affitti una stanza: una cosa dell'annuncio non è più vera.",
+   "free_it": [
+    "Che cosa ti piace del tuo quartiere?",
+    "Che cosa non si può fare nel tuo palazzo?",
+    "In che anno sei nato o nata?"
+   ],
+   "help": [
+    {
+     "it": "Che documenti servono?",
+     "es": "¿Qué documentos se necesitan?"
+    },
+    {
+     "it": "A che ora aprite?",
+     "es": "¿A qué hora abren?"
+    },
+    {
+     "it": "Si trova di fronte a…",
+     "es": "Está enfrente de…"
+    },
+    {
+     "it": "Come posso risolvere?",
+     "es": "¿Cómo puedo resolverlo?"
+    }
+   ]
+  },
+  "a2m07": {
+   "listen_it": "Di' che cosa farai nei prossimi mesi e che cosa vorresti fare.",
+   "you_es": "Invita a tu pareja a hacer algo el fin de semana. Acuerden día, hora y qué harán si llueve.",
+   "partner_it": "Ti piace l'idea, ma hai un impegno. Trova una soluzione.",
+   "twist_it": "Le previsioni danno pioggia: cambiate programma.",
+   "change_es": "Ahora rechaza tú una invitación, con cortesía y un motivo.",
+   "change_it": "Adesso inviti tu. Insisti una volta.",
+   "free_it": [
+    "Che cosa faresti con un mese libero?",
+    "Se domani piove, che cosa facciamo?",
+    "Che film vorresti vedere?"
+   ],
+   "help": [
+    {
+     "it": "Ti va di…?",
+     "es": "¿Tienes ganas de…?"
+    },
+    {
+     "it": "Mi piacerebbe, ma…",
+     "es": "Me gustaría, pero…"
+    },
+    {
+     "it": "Se piove, restiamo a casa.",
+     "es": "Si llueve, nos quedamos en casa."
+    },
+    {
+     "it": "Facciamo domenica?",
+     "es": "¿Lo hacemos el domingo?"
+    }
+   ]
+  },
+  "a2m08": {
+   "listen_it": "Spiega come si prepara un piatto semplice, un passo alla volta.",
+   "you_es": "Explica a tu pareja una receta tuya, paso a paso, y pídele dos favores mientras cocinan.",
+   "partner_it": "Segui le istruzioni e chiedi le quantità.",
+   "twist_it": "Manca un ingrediente: chiedi con che cosa si può sostituire.",
+   "change_es": "Ahora se lo explicas con «Lei» a una persona que no conoces.",
+   "change_it": "Adesso datevi del Lei.",
+   "free_it": [
+    "Che consiglio mi dai per dormire meglio?",
+    "Come festeggiate il Natale nella tua famiglia?",
+    "Mi aiuti con una cosa?"
+   ],
+   "help": [
+    {
+     "it": "Mi puoi aiutare?",
+     "es": "¿Me puedes ayudar?"
+    },
+    {
+     "it": "Prendi… e mettilo…",
+     "es": "Toma… y ponlo…"
+    },
+    {
+     "it": "Non toccarlo!",
+     "es": "¡No lo toques!"
+    },
+    {
+     "it": "Mi scusi, mi dia…",
+     "es": "Disculpe, deme…"
+    }
+   ]
+  },
+  "a2m09": {
+   "listen_it": "Racconta un viaggio con un problema: un treno perso, un albergo sbagliato, una valigia.",
+   "you_es": "Tu tren se canceló. Explica el problema en la boletería, cambia el pasaje y pregunta cuánto se tarda.",
+   "partner_it": "Lavori in biglietteria. Dai del Lei.",
+   "twist_it": "Il prossimo treno costa di più e arriva tardi.",
+   "change_es": "Ahora estás en el hotel: la habitación no es la que reservaste.",
+   "change_it": "Adesso lavori alla reception: la prenotazione non si trova.",
+   "free_it": [
+    "Dove vorresti andare in vacanza?",
+    "Quanto ci metti per andare al lavoro o all'università?",
+    "Che cosa ti manca quando viaggi?"
+   ],
+   "help": [
+    {
+     "it": "Vorrei cambiare il biglietto.",
+     "es": "Quisiera cambiar el pasaje."
+    },
+    {
+     "it": "Quanto ci vuole?",
+     "es": "¿Cuánto se tarda?"
+    },
+    {
+     "it": "Ho prenotato una camera.",
+     "es": "Reservé una habitación."
+    },
+    {
+     "it": "C'è un problema.",
+     "es": "Hay un problema."
+    }
+   ]
+  },
+  "a2m10": {
+   "listen_it": "Racconta com'è andata la settimana al lavoro o all'università e di' che cosa ne pensi.",
+   "you_es": "Vas al médico. Explica qué te pasa, desde cuándo y qué has tomado, y pregunta qué hacer.",
+   "partner_it": "Visiti pazienti in uno studio medico. Fai quattro domande. Dai del Lei.",
+   "twist_it": "Consigli una settimana di riposo, ma la persona ha un impegno importante.",
+   "change_es": "Ahora opinan sobre un tema de la semana: di qué piensas y no estén de acuerdo.",
+   "change_it": "Adesso non sei d'accordo: spiega perché.",
+   "free_it": [
+    "Secondo te, è meglio lavorare da casa?",
+    "Che cosa sai fare bene?",
+    "Che cosa farai quando finirai gli studi?"
+   ],
+   "help": [
+    {
+     "it": "Secondo me…",
+     "es": "En mi opinión…"
+    },
+    {
+     "it": "Non sono d'accordo, perché…",
+     "es": "No estoy de acuerdo, porque…"
+    },
+    {
+     "it": "Mi fa male da due giorni.",
+     "es": "Me duele desde hace dos días."
+    },
+    {
+     "it": "Che cosa mi consiglia?",
+     "es": "¿Qué me recomienda?"
+    }
+   ]
+  }
+ }
+}

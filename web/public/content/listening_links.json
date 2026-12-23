@@ -1,0 +1,978 @@
+{
+ "_comment": "Enlaces externos por módulo (docs/plan-de-estudio-a1-a2.md §6 y §7). Solo enlaces: la app no copia el audio. Nadie los escuchó al elegirlos: el nivel es el que declara cada sitio.",
+ "checked": "2026-12-22",
+ "story": {
+  "id": "cuentos",
+  "title": "Un cuento con audio de Storybooks",
+  "url": "https://www.storybookscanada.ca/stories/it/",
+  "source": "Storybooks Canada"
+ },
+ "modules": {
+  "m01": {
+   "weeks": 1,
+   "goal_es": "presentarte 30 segundos, con «tu» y con «Lei»",
+   "listen": [
+    {
+     "id": "m01-a1",
+     "title": "Saludar",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/salutare/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m01-a2",
+     "title": "Presentarse",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/presentarsi/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m01-v1",
+     "title": "Presentarse en la calle",
+     "url": "https://youtu.be/ieyLUxtwch4",
+     "source": "Super Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "m01-r1",
+     "title": "L'alfabeto",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    },
+    {
+     "id": "m01-r2",
+     "title": "Piacere!",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m01-h1",
+     "title": "La pronunciación del italiano",
+     "url": "https://youtu.be/R02TRxefMvc",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m02": {
+   "weeks": 2,
+   "goal_es": "dar tus datos y anotar un teléfono de oído",
+   "listen": [
+    {
+     "id": "m02-a1",
+     "title": "Unidad 1: presentarse, origen y edad",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-1/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m02-a2",
+     "title": "De dónde eres",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-nazionalita-provenienza/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m02-a3",
+     "title": "La edad",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-eta/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m02-v1",
+     "title": "Presentarse",
+     "url": "https://youtu.be/9YA95RUUiR8",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m02-r1",
+     "title": "I numeri",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m02-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m03": {
+   "weeks": 2,
+   "goal_es": "nombrar 15 cosas con su artículo y pedir que repitan",
+   "listen": [
+    {
+     "id": "m03-a1",
+     "title": "Videolección 3",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-3/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m03-a2",
+     "title": "Videolección 4",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-4/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [],
+   "again": [
+    {
+     "id": "m03-r1",
+     "title": "I colori",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    },
+    {
+     "id": "m03-r2",
+     "title": "Gli articoli",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m03-h1",
+     "title": "La letra C",
+     "url": "https://youtu.be/cKmIUjNbX4Y",
+     "source": "Italianeando"
+    },
+    {
+     "id": "m03-h2",
+     "title": "La letra G",
+     "url": "https://youtu.be/r7kVPFjkHHY",
+     "source": "Italianeando"
+    }
+   ],
+   "no_video_es": "Los audios de este módulo ya son videolecciones: no hace falta otro video."
+  },
+  "m04": {
+   "weeks": 2,
+   "goal_es": "describir a tres personas",
+   "listen": [
+    {
+     "id": "m04-a1",
+     "title": "Unidad 4: la familia y las profesiones",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-4/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m04-v1",
+     "title": "La familia",
+     "url": "https://youtu.be/XyapX7HhoJM",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m04-r1",
+     "title": "Maschile e femminile",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m04-h1",
+     "title": "Los posesivos",
+     "url": "https://youtu.be/dSaL-DU5hV4",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m05": {
+   "weeks": 2,
+   "goal_es": "contar tu día durante un minuto, con horas",
+   "listen": [
+    {
+     "id": "m05-a1",
+     "title": "Videolección 5",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-5/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m05-a2",
+     "title": "Videolección 24",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-24/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m05-v1",
+     "title": "La rutina diaria",
+     "url": "https://youtu.be/F4XWtchHCx8",
+     "source": "Super Easy Italian"
+    },
+    {
+     "id": "m05-v2",
+     "title": "Un día en la vida de Matteo",
+     "url": "https://youtu.be/6NhdY1yIrKo",
+     "source": "Super Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "m05-r1",
+     "title": "La mia giornata",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m05-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m06": {
+   "weeks": 2,
+   "goal_es": "proponer, aceptar y rechazar un plan",
+   "listen": [
+    {
+     "id": "m06-a1",
+     "title": "Unidad 3: el tiempo libre",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-3/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m06-v1",
+     "title": "Decir lo que te gusta",
+     "url": "https://youtu.be/LD4UoO1wyoM",
+     "source": "Super Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "m06-r1",
+     "title": "Ti va di venire?",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m06-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m07": {
+   "weeks": 2,
+   "goal_es": "describir tu casa y seguir una dirección de oído",
+   "listen": [
+    {
+     "id": "m07-a1",
+     "title": "Unidad 6: en la habitación",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-6/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m07-a2",
+     "title": "Unidad 7: por la ciudad",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-7/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m07-a3",
+     "title": "Pedir y dar direcciones",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-chiedere-dare-informazioni/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m07-v1",
+     "title": "La casa",
+     "url": "https://youtu.be/QLOwFazevZc",
+     "source": "Super Easy Italian"
+    },
+    {
+     "id": "m07-v2",
+     "title": "¿Está lejos el museo?",
+     "url": "https://youtu.be/7kkVgSHvSOk",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m07-r1",
+     "title": "Questa è la mia casa",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    },
+    {
+     "id": "m07-r2",
+     "title": "All'hotel",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m07-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m08": {
+   "weeks": 2,
+   "goal_es": "pedir, preguntar y pagar sin guion",
+   "listen": [
+    {
+     "id": "m08-a1",
+     "title": "Unidad 2: pedir algo de comer",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-2/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m08-a2",
+     "title": "Unidad 12: en el restaurante",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-12/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m08-v1",
+     "title": "Bar y restaurante",
+     "url": "https://youtu.be/gDBprkNkXM0",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m08-r1",
+     "title": "Al bar",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m08-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m09": {
+   "weeks": 2,
+   "goal_es": "comprar con talla y cantidad, y entender el precio de oído",
+   "listen": [
+    {
+     "id": "m09-a1",
+     "title": "Unidad 11: hacer compras",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-11/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m09-a2",
+     "title": "Ir de compras",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-shopping/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m09-v1",
+     "title": "En el mercado",
+     "url": "https://youtu.be/W9ecfj5N0Vo",
+     "source": "Super Easy Italian"
+    },
+    {
+     "id": "m09-v2",
+     "title": "Las cantidades",
+     "url": "https://youtu.be/4giZCjOpW5M",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m09-r1",
+     "title": "Al mercato",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m09-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m10": {
+   "weeks": 2,
+   "goal_es": "decir qué te duele y en qué trabajas",
+   "listen": [
+    {
+     "id": "m10-a1",
+     "title": "Unidad 9: qué tiempo hace",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-9/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m10-a2",
+     "title": "Las profesiones",
+     "url": "https://oneworlditaliano.com/ascolto-italiano/dialoghi/dialogo-professioni/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m10-a3",
+     "title": "En la farmacia",
+     "url": "https://onlineitalianclub.com/italian-conversation-42-shopping-farmacia/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "m10-v1",
+     "title": "Dolores y molestias",
+     "url": "https://youtu.be/MgPBaYc_2Gs",
+     "source": "Super Easy Italian"
+    },
+    {
+     "id": "m10-v2",
+     "title": "Con el médico",
+     "url": "https://youtu.be/1DKFNvzkyco",
+     "source": "ALMA Edizioni"
+    }
+   ],
+   "again": [
+    {
+     "id": "m10-r1",
+     "title": "Le stagioni",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m10-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "m11": {
+   "weeks": 2,
+   "goal_es": "contar tu fin de semana durante un minuto",
+   "listen": [
+    {
+     "id": "m11-a1",
+     "title": "Unidad 8: esperando a Veronica",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-8/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m11-a2",
+     "title": "Videolección 21",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-21/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "m11-a3",
+     "title": "Videolección 23",
+     "url": "https://oneworlditaliano.com/corsi-italiano/video-corso/lezione-23/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [],
+   "again": [
+    {
+     "id": "m11-r1",
+     "title": "Cos'hai fatto ieri?",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m11-h1",
+     "title": "El passato prossimo",
+     "url": "https://youtu.be/SSUrFszdbB4",
+     "source": "Italianeando"
+    }
+   ],
+   "no_video_es": "No encontré un video corto en italiano para este tema: usa la ayuda en español y los audios."
+  },
+  "m12": {
+   "weeks": 1,
+   "goal_es": "pedir una hora y dejar un mensaje",
+   "listen": [
+    {
+     "id": "m12-a1",
+     "title": "Unidad 13: al teléfono",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-13/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [
+    {
+     "id": "m12-v1",
+     "title": "Una llamada (difícil: usa los subtítulos)",
+     "url": "https://youtu.be/ulBAMdIrCz8",
+     "source": "L-Pack"
+    }
+   ],
+   "again": [
+    {
+     "id": "m12-r1",
+     "title": "Los episodios que más te costaron",
+     "url": "https://podcasts.apple.com/cl/podcast/italiano-bello-corso-ditaliano-a1/id1550036213",
+     "source": "Italiano Bello"
+    }
+   ],
+   "help": [
+    {
+     "id": "m12-h1",
+     "title": "Las reglas en español: Italianeando A1",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdULd-ePyXG-JRgiOzVnMQe0o",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m01": {
+   "weeks": 2,
+   "goal_es": "contar tu semana en 90 segundos, eligiendo bien «essere» o «avere»",
+   "listen": [
+    {
+     "id": "a2m01-a1",
+     "title": "Una giornata brutta",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/new-free-a2-level-italian-listening-exercises-58/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m01-a2",
+     "title": "Una gita a Roma",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/new-free-a2-level-italian-listening-exercises-88/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m01-v1",
+     "title": "¿Qué hiciste ayer?",
+     "url": "https://youtu.be/ZTOV1aCoUKI",
+     "source": "Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m01-r1",
+     "title": "13: Lettera dal caffè",
+     "url": "https://www.podcastitaliano.com/podcast-episode/13-lettera-dal-caffe",
+     "source": "Podcast Italiano"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m01-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m02": {
+   "weeks": 2,
+   "goal_es": "describir tu infancia",
+   "listen": [
+    {
+     "id": "a2m02-a1",
+     "title": "Unidad 16: en el parque",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-16/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "a2m02-a2",
+     "title": "Vita da piccola",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-1/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m02-v1",
+     "title": "Ti ricordi com'era?",
+     "url": "https://youtu.be/Qj3_pHX_qrM",
+     "source": "Loescher"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m02-r1",
+     "title": "21: Lettera dal treno",
+     "url": "https://www.podcastitaliano.com/podcast-episode/21-lettera-dal-treno",
+     "source": "Podcast Italiano"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m02-h1",
+     "title": "El imperfetto",
+     "url": "https://youtu.be/OnLo-OtIzR0",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m03": {
+   "weeks": 2,
+   "goal_es": "contar una anécdota de dos minutos, con lo que pasaba y lo que pasó",
+   "listen": [
+    {
+     "id": "a2m03-a1",
+     "title": "Unidad 19: el carnaval",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-19/",
+     "source": "One World Italiano"
+    },
+    {
+     "id": "a2m03-a2",
+     "title": "Viaggio a Parigi",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-2/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m03-v1",
+     "title": "¿Cómo se conocieron?",
+     "url": "https://youtu.be/xIF_X3f1r6M",
+     "source": "Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m03-r1",
+     "title": "Episodio 12",
+     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
+     "source": "Podcast Italiano"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m03-h1",
+     "title": "Passato prossimo o imperfetto",
+     "url": "https://youtu.be/Hht15Rf97gE",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m04": {
+   "weeks": 2,
+   "goal_es": "hablar de un regalo sin repetir los nombres",
+   "listen": [
+    {
+     "id": "a2m04-a1",
+     "title": "Unidad 18: conversar",
+     "url": "https://oneworlditaliano.com/corsi-italiano/corso-viaggio-italia/unita-18/",
+     "source": "One World Italiano"
+    }
+   ],
+   "video": [],
+   "again": [
+    {
+     "id": "a2m04-r1",
+     "title": "Episodio 14",
+     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
+     "source": "Podcast Italiano"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m04-h1",
+     "title": "Los pronombres indirectos",
+     "url": "https://youtu.be/xJY3pBmyPD4",
+     "source": "Italianeando"
+    }
+   ],
+   "no_video_es": "No encontré un video corto en italiano para este tema: usa la ayuda en español y el audio."
+  },
+  "a2m05": {
+   "weeks": 2,
+   "goal_es": "elegir entre dos cosas y explicar por qué",
+   "listen": [
+    {
+     "id": "a2m05-a1",
+     "title": "Fare la spesa",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-5/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m05-a2",
+     "title": "Comprare una SIM e uno smartphone",
+     "url": "https://onlineitalianclub.com/italian-conversation-26-comprare-una-sim-e-uno-smartphone/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m05-v1",
+     "title": "Comparar cosas",
+     "url": "https://youtu.be/pMuI9y2eAiw",
+     "source": "Super Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m05-r1",
+     "title": "Episodio 15",
+     "url": "https://open.spotify.com/show/7etEyYB7O3BcGXlEPC3mOo",
+     "source": "Podcast Italiano"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m05-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m06": {
+   "weeks": 2,
+   "goal_es": "resolver un trámite con un problema inesperado",
+   "listen": [
+    {
+     "id": "a2m06-a1",
+     "title": "En correos: un paquete",
+     "url": "https://onlineitalianclub.com/italian-conversation-16-ufficio-postale-mandarericevere-un-pacco/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m06-a2",
+     "title": "Alquilar una habitación",
+     "url": "https://onlineitalianclub.com/italian-conversation-57-in-viaggio-affitare-una-stanza/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m06-a3",
+     "title": "Problemas y reclamos",
+     "url": "https://onlineitalianclub.com/italian-conversation-25-problemi-reclami/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m06-v1",
+     "title": "En una oficina",
+     "url": "https://youtu.be/77zjMa7RgWM",
+     "source": "L-Pack"
+    },
+    {
+     "id": "a2m06-v2",
+     "title": "Buscar casa",
+     "url": "https://youtu.be/eaaFuucps7E",
+     "source": "L-Pack"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m06-r1",
+     "title": "Un episodio corto que ya conozcas",
+     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
+     "source": "Stefano y Mascia"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m06-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m07": {
+   "weeks": 2,
+   "goal_es": "organizar un plan y cambiarlo con «se…»",
+   "listen": [
+    {
+     "id": "a2m07-a1",
+     "title": "Invitar a alguien",
+     "url": "https://onlineitalianclub.com/italian-conversation-49-contesti-sociali-invitare-qualcuno/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m07-a2",
+     "title": "Rechazar una invitación",
+     "url": "https://onlineitalianclub.com/italian-conversation-50-contesti-sociali-rifiutare-un-invito/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m07-v1",
+     "title": "Hablar del futuro",
+     "url": "https://youtu.be/PcRKQ9fv2l4",
+     "source": "Super Easy Italian"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m07-r1",
+     "title": "Un episodio corto que ya conozcas",
+     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
+     "source": "Stefano y Mascia"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m07-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m08": {
+   "weeks": 2,
+   "goal_es": "pedir un favor y explicar una receta",
+   "listen": [
+    {
+     "id": "a2m08-a1",
+     "title": "Pedir direcciones",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-3/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [],
+   "again": [
+    {
+     "id": "a2m08-r1",
+     "title": "Un episodio corto que ya conozcas",
+     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
+     "source": "Stefano y Mascia"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m08-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ],
+   "no_video_es": "No encontré un buen video para este tema: practica con los juegos de rol de la app."
+  },
+  "a2m09": {
+   "weeks": 2,
+   "goal_es": "reservar, reclamar y cambiar un pasaje",
+   "listen": [
+    {
+     "id": "a2m09-a1",
+     "title": "En la boletería de la estación",
+     "url": "https://onlineitalianclub.com/italian-conversation-52-in-viaggio-alla-biglietteria-della-stazione/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m09-a2",
+     "title": "En el hotel",
+     "url": "https://onlineitalianclub.com/hotel-madrelingua-ascolto-a2/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m09-a3",
+     "title": "Hacer reservas",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-8/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m09-v1",
+     "title": "Transporte público",
+     "url": "https://youtu.be/rugKKwV3zAg",
+     "source": "L-Pack"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m09-r1",
+     "title": "Un episodio corto que ya conozcas",
+     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
+     "source": "Stefano y Mascia"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m09-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  },
+  "a2m10": {
+   "weeks": 2,
+   "goal_es": "explicar un problema de salud y dar tu opinión",
+   "listen": [
+    {
+     "id": "a2m10-a1",
+     "title": "En el médico",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-4/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m10-a2",
+     "title": "Buscar trabajo",
+     "url": "https://onlineitalianclub.com/free-italian-exercises-and-resources/online-italian-course-pre-intermediate-level-a2/italian-listenings-with-transcripts-level-a2-listening-6/",
+     "source": "OnlineItalianClub"
+    },
+    {
+     "id": "a2m10-a3",
+     "title": "Dar tu opinión",
+     "url": "https://onlineitalianclub.com/italian-conversation-48-contesti-sociali-esprimere-la-propria-opinione/",
+     "source": "OnlineItalianClub"
+    }
+   ],
+   "video": [
+    {
+     "id": "a2m10-v1",
+     "title": "Una entrevista de trabajo",
+     "url": "https://youtu.be/uMYqaEN9VbY",
+     "source": "L-Pack"
+    }
+   ],
+   "again": [
+    {
+     "id": "a2m10-r1",
+     "title": "Un episodio corto que ya conozcas",
+     "url": "https://open.spotify.com/show/7oIv8jIBAxH5U11CoaIU7r",
+     "source": "Stefano y Mascia"
+    }
+   ],
+   "help": [
+    {
+     "id": "a2m10-h1",
+     "title": "Las reglas en español: Italianeando A2",
+     "url": "https://www.youtube.com/playlist?list=PLNdL9GF6UdUKnohm39Gb92KTaRmyed9f1",
+     "source": "Italianeando"
+    }
+   ]
+  }
+ }
+}
