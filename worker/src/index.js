@@ -30,6 +30,9 @@ const NO_INVENTED_RULES = "No inventes reglas. Si el error es solo de ortografí
 /** Ronda 1 del loop: la IA dijo «siempre «studiare tedesco», sin artículo» y poco después lo contrario. */
 const VALID_VARIANTS = "Son variantes igual de correctas; nunca las marques como error: el pronombre sujeto puesto u omitido; «casa mia» y «la mia casa»; «vivere» y «abitare»; los idiomas con o sin artículo tras parlare, studiare e imparare («parla inglese», «parla l'inglese»); «una macchina nuova» y «una nuova macchina»; «insieme» y «assieme»; «vicino a», «accanto a» y «di fianco a»; «tra» y «fra»; «una mail», «un'email» y «una e-mail». No escribas «siempre» ni «nunca» al explicar una regla.";
 
+/** Ronda 3 del loop: la IA aprobó tres veces «Ci vediamo pronto» como «totalmente correcta». */
+const FALSE_FRIENDS = "Cuidado con las palabras italianas que existen pero no significan lo que parecen en español; son error si se usan con el sentido español: «pronto» es «listo» (el «pronto» del español es «presto»), «salire» es «subir» (salir = uscire), «guardare» es «mirar», «burro» es «mantequilla», «largo» es «ancho» (largo = lungo), «subire» es «sufrir», «imbarazzata» es «avergonzada».";
+
 const CHECK_SYSTEM = [
   "Eres un evaluador estricto de italiano para una app de aprendizaje.",
   "Decide si la RESPUESTA del alumno es una traducción correcta al italiano de la FRASE EN ESPAÑOL.",
@@ -48,6 +51,7 @@ const CHECK_SYSTEM = [
   "«tip» dice CÓMO NO VOLVER A FALLAR, en una frase: una regla corta, un contraste con el español o un ejemplo breve en italiano.",
   NO_INVENTED_RULES,
   VALID_VARIANTS,
+  FALSE_FRIENDS,
   'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","ok":"qué parte de la respuesta sí está bien, una frase (vacío si nada)","issues":[{"kind":"error|sobra|cambia el sentido|falta","fragment":"...","fix":"...","note":"...","why":"...","tip":"..."}],"correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
 ].join("\n");
 
