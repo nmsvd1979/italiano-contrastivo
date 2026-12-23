@@ -4,6 +4,14 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-23 (85) — Loop hasta la mejor versión de A1–A2: seis rondas medidas y la séptima construida (sin publicar)
+**Pedido del usuario:** retomar el loop y seguir hasta terminar. Plan: `planes/2026-12-23-loop-mejor-version.md`. Termina con dos rondas seguidas sin nada grave ni importante según `docs/loop/vara.md`.
+**Hecho:** cada ronda la miden tres lectores simulados (principiante, profesor, diseñador) que no saben qué cambió. Graves e importantes en total: ronda 3, 3 y 10; ronda 4, 1 y 6; ronda 5, 2 y 3; ronda 6, 3 y 6. Detalle en `docs/loop/ronda-NN.md`.
+**Decisiones:** la app nombra sola los errores típicos y la IA no puede aprobar lo que la app sabe que está mal; si no reconoce ningún error y la IA no responde, dice «Tu versión es distinta» en vez de «no es así».
+**Sin probar:** iPhone, audios nuevos, hablante nativo. Los lectores son IA, no alumnos reales. El Worker cambiado está sin desplegar.
+**Ojo:** la app pesa 15,94 MB de 16: casi no cabe contenido nuevo.
+**Siguiente paso:** medir la ronda 7. Al cerrar, pedir permiso para desplegar el Worker y publicar.
+
 ## 2026-12-22 (84) — Plan de estudio A1–A2 dentro de la app y dos rondas de revisión simulada (publicado el 2026-12-23)
 **Pedido del usuario:** meter el plan de estudio completo en la app y revisarla como alumno, docente y nativo hasta que lo deje en A2. Plan: `planes/2026-12-22-ajuste-a1-a2-segun-informe.md`.
 **Hecho (commits locales desde 33a2faa):** «Hoy» de 15, 45 o 75 minutos, Escucha con enlaces externos, módulo nuevo, sesión «Con tu pareja» con 22 guiones, examen A2 con dos versiones, 500 palabras de A2 y aviso antes del examen. La segunda ronda corrigió: textos en español aceptados en el examen, examen que se perdía al cerrar, nivel aprobado sin hablar, «le» = a usted, «gli entrambi», respuestas correctas rechazadas y repaso que paraba a los 3 minutos.

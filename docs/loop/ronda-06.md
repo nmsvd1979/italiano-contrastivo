@@ -10,3 +10,15 @@
 
 ## Sin comprobar
 iPhone (sobre todo la pista con el teclado abierto), audio, hablante nativo. El Worker cambiado sigue sin desplegar. Peso: 15,93 MB de 16.
+
+## Medición (tres lectores simulados, sin saber qué cambió)
+| Medida | Principiante | Profesor | Diseñador |
+|---|---|---|---|
+| Graves | 2 | 1 | 0 |
+| Importantes | 1 | 4 | 1 |
+| Notas | A1=0, A2=3, A3≈18 (todos 503 de la IA), B1=2, B2=2, B4=3, E1=4, E2=2 | B1=1, B4=3; B3 4,6 (mín. 4), C1 4,4 (mín. 4), C2 4,6 (mín. 4) | A1=0, A2=2, A3=3; F1–F5 = 4, F6 = 3; F7 = 0 zonas |
+
+- **Graves:** la IA aprobó «ciao» con usted y quedó guardado; «felicitazioni» tachada; «a fianco di» dada por error con una razón falsa.
+- **Importantes:** calcos evidentes sin reconocer («hasta», «me vado», «no ho»); la prueba no cumplía lo que prometía; «no es así» cuando la IA no respondía; «tra loro» rechazada; un orden imposible se podía dar por bueno.
+
+La ronda no quedó limpia. En esta medición la IA externa falló casi siempre: lo medido es sobre todo la app sola. Informes: `ronda-06-principiante.md`, `ronda-06-profesor.md`, `ronda-06-disenador.md`. Lo que se hizo: `ronda-07.md`.
