@@ -102,3 +102,10 @@ describe("ronda 3 del loop: explicaciones que no eran verdad", () => {
   });
   it("«Come sta Lei?» vale por «Come sta?»", () => expect(gradeWrite("Salve. Come sta Lei?", ["Salve. Come sta?"], "Hola. ¿Cómo está usted?").result).toBe("ok"));
 });
+
+it("«Lei si sveglia…» vale si la consigna no dice quién; «Lei ho fame» no", () => {
+  expect(gradeWrite("Lei si sveglia a mezzogiorno", ["Si sveglia a mezzogiorno."], "Se despierta a mediodía.").result).toBe("ok");
+  expect(gradeWrite("Lei ho fame", ["Ho fame."], "Tengo hambre.").result).toBe("wrong");
+  expect(gradeWrite("Lei si sveglia presto", ["Lui si sveglia presto."], "Él se despierta temprano.").result).toBe("wrong");
+});
+it("«A dopo» vale por «hasta luego»", () => expect(gradeWrite("A dopo", ["arrivederci"], "hasta luego (al despedirse)").result).toBe("ok"));

@@ -1,4 +1,5 @@
 import { detectErrors } from "../writing/detect";
+import type { VerbsDoc } from "./verbs";
 import { mixedRegister } from "./diagnose";
 
 /**
@@ -16,7 +17,14 @@ const B = "(?<![\\p{L}'’])", E = "(?![\\p{L}])";
 const re = (s: string) => new RegExp(`${B}${s}${E}`, "giu");
 const TO_A: Record<string, string> = { di: "a", del: "al", dello: "allo", della: "alla", dei: "ai", degli: "agli", delle: "alle" };
 
-export function ownNotes(text: string): string[] {
+/** El participio italiano de un «-ado / -ido» español, solo si se sabe: «mangiado» → mangiato, «vendido» → venduto. Nunca se inventa («vendito»). */
+function participleOf(stem: string, end: string, last: string, verbs?: VerbsDoc): string | undefined {
+  const s = stem.toLowerCase(), inf = verbs?.verbs.find((v) => (end === "ad" ? [`${s}are`] : [`${s}ire`, `${s}ere`]).includes(v.inf));
+  if (inf?.participio) return /o$/.test(inf.participio) ? inf.participio.slice(0, -1) + last : inf.participio;
+  return end === "ad" ? `${s}at${last}` : undefined;   // los verbos en -are son regulares; los demás, solo con la tabla
+}
+
+export function ownNotes(text: string, verbs?: VerbsDoc): string[] {
   const out: string[] = [];
   const say = (bad: string, good: string, why: string) => out.push(`Escribiste «${bad}»: se dice «${good}». ${why}`);
   const register = mixedRegister(text);
@@ -24,7 +32,10 @@ export function ownNotes(text: string): string[] {
   if (/\bbuonanotte\b[^\n]{0,40}\bcome (?:stai|sta|va|state)\b/i.test(text)) out.push("«Buonanotte» es para despedirse antes de dormir. Para saludar de noche y preguntar cómo está, se dice «buonasera».");
   for (const m of text.matchAll(re("(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:(?:già|non|sempre|anche)\\s+)?(\\p{L}{2,}?)(ad|id|ud)([oaie])"))) {
     const word = m[2] + m[3] + m[4];
-    if (!NOT_PARTICIPLE.test(word)) say(word, `${m[2]}${m[3][0]}t${m[4]}`, `En italiano el participio lleva «t», no «d».`);
+    if (NOT_PARTICIPLE.test(word)) continue;
+    const good = participleOf(m[2], m[3].toLowerCase(), m[4], verbs);
+    if (good) say(word, good, m[3].toLowerCase() === "ad" ? "En italiano el participio lleva «t», no «d»." : /[iu]t[oaie]$/.test(good) ? "Los verbos en -ire terminan en «-ito» y muchos en -ere, en «-uto»." : "Este participio tiene una forma propia.");
+    else out.push(`Escribiste «${word}»: en italiano el participio no termina en «-${m[3]}${m[4]}». Es «-ito» (verbos en -ire), «-uto» (muchos en -ere) o una forma propia: búscala en «Verbos».`);
   }
   for (const m of text.matchAll(re("(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m[0], good, "Este participio tiene una forma propia."); }

@@ -121,6 +121,7 @@ const auxOf = (participle: string, doc: VerbsDoc): string | undefined => {
 export function participleNote(w: string, r: string, verbs?: VerbsDoc): string | undefined {
   const m = r.match(/^(.+)(at|it|ut)([oaie])$/), d = m && w.match(/^(.+)(ad|id|ud)([oaie])$/);
   if (m && d && d[1] === m[1]) return `Participio: terminaste en «-${d[2]}${d[3]}», como en español. En italiano es «-${m[2]}${m[3]}», con «t».`;
+  if (/ut[oaie]$/.test(r) && /(?:id|it)[oaie]$/.test(w) && w.slice(0, -3) === r.slice(0, -3)) return "Participio: los verbos en «-ere» no lo forman con «-ido» ni «-ito», sino con «-uto».";
   if (/(?:at|it|ut|ad|id|ud)[oaie]$/.test(w) && !/(?:at|it|ut)[oaie]$/.test(r) && w[0] === r[0]) {
     const v = verbs?.verbs.find((x) => x.participio && x.participio.slice(0, -1) === r.slice(0, -1) && /[oaie]$/.test(r) && x.participio.length === r.length);
     if (v) return `Participio: «${v.inf}» no sigue la regla, tiene una forma propia que hay que aprender.`;

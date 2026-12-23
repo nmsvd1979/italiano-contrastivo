@@ -42,12 +42,14 @@ const shared = (a: string, b: string) => {
 
 /**
  * Si la consigna en español nombra al sujeto («Él…», «Ella…»), poner u omitir «lui»/«lei» al comienzo no cambia el sentido: se tolera
- * (auditoría 2026-11-25: «Él no sabe tocar…» → «Non sa suonare…» marcaba error al escribir «Lui non sa…»). Sin esa pista no se tolera.
+ * (auditoría 2026-11-25: «Él no sabe tocar…» → «Non sa suonare…» marcaba error al escribir «Lui non sa…»). 
  */
 const thirdPerson = (es?: string): RegExp | undefined => {
-  const words = new Set((es ?? "").toLowerCase().normalize("NFC").split(/[^\p{L}]+/u));
+  if (!es) return undefined;
+  const words = new Set(es.toLowerCase().normalize("NFC").split(/[^\p{L}]+/u));
   const p = [words.has("él") ? "lui" : "", words.has("ella") ? "lei" : ""].filter(Boolean);
-  return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : undefined;
+  // Sin «él» ni «ella» en la consigna («Se despierta a mediodía») puede ser cualquiera de los dos, siempre que siga un verbo de esa persona.
+  return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : /^(?:lui|lei)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|ne)\s+)*(?:ha|è|può|\p{L}{2,}[ae])(?:\s|$))/u;
 };
 
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */

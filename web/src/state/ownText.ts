@@ -7,7 +7,7 @@ import type { ContentPack } from "../content/load";
  */
 export type OwnTextProblem = "español" | "irreconocible" | "repetido";
 type Counts = { it: Map<string, number>; es: Map<string, number> };
-const MIN_ITALIAN = 0.3, MIN_DISTINCT = 0.4, MIN_WORDS = 8;
+const MIN_ITALIAN = 0.3, MIN_DISTINCT = 0.4, MIN_WORDS = 8, MIN_KNOWN = 0.6;
 
 const fold = (t: string): string[] => t.toLowerCase().replace(/ñ/g, "\u0001").normalize("NFD").replace(/\p{M}/gu, "").replace(/\u0001/g, "ñ").split(/[^a-zñ]+/).filter((w) => w.length > 1);
 const cache = new WeakMap<object, Counts>();
@@ -29,7 +29,9 @@ export function ownTextProblem(text: string, pack: Pick<ContentPack, "sentences"
   const italian = words.filter((w) => n(it, w) > 3 * n(es, w)).length, spanish = words.filter((w) => n(es, w) > 3 * n(it, w)).length;
   if (spanish > italian) return "español";
   if (new Set(words).size / words.length < MIN_DISTINCT) return "repetido";
-  return italian / words.length < MIN_ITALIAN ? "irreconocible" : null;
+  // «cara», «la» y «mi» existen en las dos lenguas: con ellas no se decide, pero tampoco vuelven irreconocible una frase italiana.
+  const known = words.filter((w) => n(it, w) > 0).length;
+  return italian / words.length < MIN_ITALIAN && !(italian > spanish && known / words.length >= MIN_KNOWN) ? "irreconocible" : null;
 }
 export const PROBLEM_ES: Record<OwnTextProblem, string> = {
   español: "Este texto parece escrito en español. Escríbelo en italiano, aunque sea con frases cortas: si no, este paso no cuenta.",

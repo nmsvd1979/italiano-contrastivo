@@ -21,3 +21,4 @@ it("nota la repetición y lo que no es ningún idioma; no molesta mientras se em
   expect(ownTextProblem("asdf qwer zxcv tyui ghjk bnmo plok wert yuio", pack)).toBe("irreconocible");
   expect(ownTextProblem("El otro día", pack)).toBeNull();
 });
+it("palabras que existen en las dos lenguas no vuelven irreconocible una frase italiana", () => expect(ownTextProblem("Mi lavo la cara e mi vestisco alle otto", pack)).toBeNull());

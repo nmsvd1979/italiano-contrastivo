@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 import sentences from "../../public/content/sentences.json";
+import verbs from "../../public/content/verbs.json";
+import type { VerbsDoc } from "./verbs";
 import cards from "../../public/content/lesson_cards.json";
 import { diagnose, lessonError } from "./diagnose";
 import { ownNotes } from "./ownNotes";
@@ -12,6 +14,20 @@ describe("«Ahora tú»: la app avisa del error de la lección sin IA", () => {
   it("ninguna oración del paquete ni modelo de lección sale marcada", () => {
     for (const s of sentences as { it: string }[]) expect(ownNotes(s.it), s.it).toEqual([]);
     for (const c of Object.values(cards as unknown as Record<string, { model?: { it: string } }>)) if (c?.model) expect(ownNotes(c.model.it), c.model.it).toEqual([]);
+  });
+});
+
+describe("nunca sugiere un participio inventado (docs/loop/ronda-03-profesor.md)", () => {
+  const doc = verbs as unknown as VerbsDoc;
+  it.each([["vendido", "venduto"], ["ricevido", "ricevuto"], ["bevido", "bevuto"], ["chiedido", "chiesto"], ["dormido", "dormito"], ["finido", "finito"], ["mangiado", "mangiato"]])("%s", (bad, good) => {
+    const n = ownNotes(`Ieri ho ${bad}.`, doc).join(" ");
+    expect(n.match(/se dice «(.+?)»/)?.[1] ?? good).toBe(good);
+  });
+  it("todo participio que sugiere está en la tabla de verbos", () => {
+    for (const v of doc.verbs) for (const e of ["ado", "ido"]) {
+      const m = ownNotes(`Ho ${v.inf.slice(0, -3)}${e} ieri.`, doc).join(" ").match(/se dice «(.+?)»/);
+      if (m && !(e === "ado" && !v.inf.endsWith("are"))) expect(doc.verbs.map((x) => x.participio), `${v.inf} ${e} → ${m[1]}`).toContain(m[1]);
+    }
   });
 });
 
