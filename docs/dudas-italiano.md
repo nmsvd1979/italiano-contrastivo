@@ -133,3 +133,6 @@ Reglas escritas por una IA en `web/src/state/equivalents.ts`, sin revisión de u
 - **«ospite» = «invitato»**, **«dipendente» = «impiegato»**, **«minestra» = «zuppa»**, **«mappa» = «cartina»**: ¿sin matiz que las separe en A1–A2?
 - **«Ciao» por «Arrivederci»** cuando el español dice «Adiós» o «Hasta luego» sin usted.
 - **«blu» = «azzurro»** para «azul» (bandera, flor, cuaderno, vestidos): en `content/alt_revisadas.json`.
+
+## Sinónimos aceptados para palabras sueltas (2026-12-23, ronda 7 del loop)
+Escritos por una IA, sin revisión de un hablante nativo (`web/src/state/synonyms.ts`). Solo sirven para aceptar, no se enseñan. Los menos seguros: «l'idioma» por «lingua», «il pasto» por «cibo», «il farmaco» por «medicina», «la banchina» por «binario», «l'allegria» por «gioia», «l'abitudine» por «costume».
