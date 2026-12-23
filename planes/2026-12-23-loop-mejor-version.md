@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-23 14:40
+Última actualización: 2026-12-23 15:16
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -51,5 +51,5 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
 - 2026-12-23 11:05 · Ronda 0 cerrada. Partida: lección de 106 ejercicios y 51 min de mediana en A1, rachas de 15 iguales; profesor 3,0 / 2,8 / 2,6; ganas de seguir 2 de 5; diseño 2,3 de 5; 6 graves (rechaza italiano correcto, explicación falsa del error, regla falsa de la IA, orden al revés, mal primer día, reprobar no muestra el resultado). Las capturas quedan fuera de git por peso (39 MB).
 - 2026-12-23 12:50 · Ronda 1 cerrada (3 graves) y ronda 2 construida. El computador se apagó a mitad de la ronda 2; se retomó desde los archivos sin perder trabajo. Cambian dos decisiones anteriores: la regla se abre con «¿Por qué?» al fallar y la IA revisa antes de calificar. Nada publicado; el Worker nuevo espera permiso.
-- 2026-12-23 14:40 · Ronda 2 medida (2 graves) y ronda 3 construida: la prueba mide lo enseñado, el dictado no perdona la forma de la lección y «Ahora tú» avisa sin IA. Nada publicado.
-- 2026-12-23 16:00 · Ronda 3 medida (3 graves, uno introducido en ella) y ronda 4 construida. Nada publicado.
+- 2026-12-23 14:17 · Ronda 2 medida (2 graves) y ronda 3 construida: la prueba mide lo enseñado, el dictado no perdona la forma de la lección y «Ahora tú» avisa sin IA. Nada publicado.
+- 2026-12-23 15:16 · Ronda 3 medida (3 graves, uno introducido en ella) y ronda 4 construida. Nada publicado.
