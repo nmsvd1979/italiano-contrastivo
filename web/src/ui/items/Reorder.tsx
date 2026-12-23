@@ -9,6 +9,7 @@ import { loadAi } from "../../state/ai";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 import { checkCached } from "../AiExplain";
 import { AI_WAIT_MS } from "./Write";
+import { impossibleOrder } from "../../state/order";
 import { useRun } from "../kit/RunContext";
 
 /** ¿Tu orden es el guardado con un solo bloque movido? Más desorden que eso no es «otro orden posible». */
@@ -44,11 +45,12 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const [refused, setRefused] = useState(false);   // la IA vio un error en tu orden
   const alive = useRef(true);
   useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
+  const never = impossibleOrder(built, item.answer);
   const check = async () => {
     const mine = written(built), es = prompt?.[2];
-    if (same(item.answer) || (item.alt_answers ?? []).some(same) || (end === "?" && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && aiAccepted(es).includes(mine))) { setResult(true); return; }
+    if (same(item.answer) || (item.alt_answers ?? []).some(same) || (end === "?" && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && !never && aiAccepted(es).includes(mine))) { setResult(true); return; }
     // Las fichas son las correctas: solo cambia el orden, y a veces el italiano admite otro. Se pregunta antes de decir que no, unos segundos como mucho.
-    if (es && loadAi()) {
+    if (es && !never && loadAi()) {
       setJudging(true);
       const opinion = checkCached(es, [written(item.answer)], mine).then((v) => v.verdict, () => "dudosa" as const);
       const said = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
@@ -81,12 +83,12 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
-        <Feedback ok={result || override} mine={byMe} answer={result ? undefined : override ? written(item.answer) : <Marked segs={diffWords(written(item.answer), written(built))} />}
+        <Feedback ok={result || override} mine={byMe} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
-          extra={!result && !override && !refused && oneBlockMoved(built, item.answer) ? (budget && budget.left <= 0
+          extra={!result && !override && !refused && !never && oneBlockMoved(built, item.answer) ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setByMe(true); setOverride(true); }}>Mi orden también es correcto</button><br />
-              <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : undefined}
+              <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : override ? <p><small>La frase guardada: <span lang="it">{written(item.answer)}</span></small></p> : undefined}
           onContinue={() => onAnswer(result || override)} />
       )}
     </div>
