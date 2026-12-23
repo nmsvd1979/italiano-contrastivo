@@ -61,7 +61,7 @@ export function SpeakItem({ sentence, onAnswer }: { sentence: PackSentence; onAn
         <button type="button" onClick={() => void play(1)}><Icon name="voz" /> Escuchar</button>
         <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>Lento</button>
       </p>
-      {phase === "listen" && <div className="actions-bottom"><button type="button" className="primary block" onClick={() => void start()}><Icon name="mic" /> Grabarme</button></div>}
+      {phase === "listen" && <div className="actions-bottom"><button type="button" className="primary block" onClick={() => void start()}><Icon name="mic" /> Grabarme</button><button type="button" className="block" onClick={() => setPhase("review")}>Repetirla sin grabar</button></div>}
       {phase === "recording" && <div className="actions-bottom"><button type="button" className="primary block" onClick={() => rec.current?.stop()}>⏹ Terminar</button></div>}
       {phase === "review" && (
         <div className="feedback" role="status" data-state="correct">

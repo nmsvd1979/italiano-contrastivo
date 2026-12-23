@@ -90,7 +90,7 @@ def jugar(page, clave, medir, tope=45):
           }
           const c = by(/^Comprobar/i); if (c) { c.click(); return 'comprueba'; }
           if (next) { next.click(); return 'sigue'; }
-          const opts = all('main button:not([aria-label]), main [role=radio]').filter((b) => !/^(Escuchar|Más lento|▶|Salir|Pausa|Grabar|Deshacer|Borrar|¿)/i.test((b.innerText || '').trim()) && !b.closest('.bar,.focus-head,nav,details'));
+          const opts = all('main button:not([aria-label]), main [role=radio]').filter((b) => !/^(Escuchar|Más lento|▶|Salir|Pausa|Lento|Oír|Deshacer|Borrar|¿Por qué\?|¿Está bien igual)/i.test((b.innerText || '').trim()) && !b.closest('.bar,.focus-head,nav,details'));
           if (opts.length) { opts[(n * 7) % opts.length].click(); return 'elige'; }
           const a = all('main a.button')[0]; return a ? 'fin' : 'nada';
         }""", [n, clave])

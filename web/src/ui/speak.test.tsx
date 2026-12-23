@@ -62,3 +62,11 @@ describe("escuchar y repetir", () => {
     expect(stopTrack).toHaveBeenCalled();
   });
 });
+
+it("se puede repetir sin grabar, y seguir", () => {
+  const onAnswer = vi.fn();
+  render(<SpeakItem sentence={sentence} onAnswer={onAnswer} />);
+  fireEvent.click(screen.getByText("Repetirla sin grabar"));
+  fireEvent.click(screen.getByText("Bien"));
+  expect(onAnswer).toHaveBeenCalledWith(true);
+});
