@@ -1,5 +1,5 @@
 # Plan: llevar el plan de estudio A1–A2 a la app
-Estado: activo
+Estado: pausado
 Última actualización: 2026-12-23
 Objetivo: que «Hoy», cada módulo de A1 y A2 y «Con tu pareja» guíen el plan de estudio aprobado, sin perder el progreso guardado.
 Terminado cuando: las tareas 0a a 10, 15 y 16 y la 13 están «hecha» o «hecha, sin probar», con comprobación y commit; el usuario hizo la tarea 11 en su iPhone; `pytest`, `npm --prefix web test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Las tareas 12 y 14 son una segunda etapa y no bloquean este cierre. B1 tiene plan propio.
@@ -79,3 +79,4 @@ La lectura de A2 con fuente real (7e del plan 2026-12-20) sigue abierta: la escu
 - 2026-12-22 23:00 · Segunda ronda de simulaciones y verificador: graves corregidos (docs/revision-simulada-a1-a2-2026-12-22.md). Última suite completa: Python 1.739 pasan y 1 falla, corregida después y vuelta a pasar junto a sus pruebas vecinas; web 2.550 pasan; tipos sin errores; compilación y capturas a 375 px bien. Se hallaron y guardaron 289 audios que faltaban en los commits anteriores. Falta que el usuario decida el ritmo (42 semanas anunciadas en los módulos, unas 72 medidas) y dé permiso para publicar.
 - 2026-12-23 · El usuario decide mostrar el tiempo real: semanas por módulo de 42 a 73 en total (A1 43, A2 30), según la simulación. Falta su permiso y copia de seguridad para publicar.
 - 2026-12-23 · Publicado (250505f) tras un primer intento frenado por el tope de peso sin conexión. Falta la tarea 11 (iPhone, usuario).
+- 2026-12-23 10:31 · Pausado: el usuario abre el plan `planes/2026-12-23-loop-mejor-version.md`. Aquí solo quedan la tarea 11 (iPhone, usuario) y la segunda etapa (12 y 14).

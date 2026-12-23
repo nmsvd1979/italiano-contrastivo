@@ -1,0 +1,48 @@
+# Plan: loop para la mejor versión de la app (A1 y A2)
+Estado: activo
+Última actualización: 2026-12-23 10:31
+Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
+Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
+Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
+
+## Lo que dijo el usuario (2026-12-23)
+- Casi no ha usado la app.
+- No le convence: el método, no termina de entender la materia, se repite mucho, no es dinámica, hay fallos y la interfaz se ve básica y hecha por encima. Es contenido, forma de enseñar y forma de mostrarlo.
+- Libertad total en el diseño: no hace falta aprobar maquetas antes; se muestran capturas de antes y después.
+- Sin tope de rondas.
+
+## Reglas de este loop
+- **Nada se publica sin permiso.** Un push a `main` publica la app. Los commits quedan locales.
+- **El progreso guardado no se toca.** Una copia de seguridad antigua debe seguir restaurándose.
+- **Todo gratis.** Sin servicios de pago ni cambios que cuesten dinero.
+- **Italiano nuevo:** primero fuente abierta; si lo escribe la IA va en `scripts/autorales.py`, marcado `authored`, con dos auditores y dudas en `docs/dudas-italiano.md`. Nada se presenta como revisado por un nativo.
+- **Misma vara en cada ronda.** Las medidas de la ronda 0 no se cambian para que un resultado se vea mejor; si hay que cambiarlas, se anota por qué y se vuelve a medir la base.
+- **Quien revisa no sabe qué se cambió.** Los lectores de cada ronda reciben la app, no la lista de arreglos.
+- **En lo grande, dos caminos.** Se prueban dos alternativas y se elige con la vara.
+- **Límite declarado:** los lectores simulados no son alumnos reales; el uso del usuario vale más.
+
+## Orden
+1. Forma de la lección (explicación, repetición, variedad, ritmo), en A1.
+2. Diseño completo sobre esa forma.
+3. Llevar a A2 lo que funcionó.
+Los fallos que impiden avanzar se arreglan en cada ronda.
+
+## Cada ronda (tarea repetida)
+1. Medir con la vara: principiante, profesor de italiano y diseñador, independientes.
+2. Elegir los problemas que más pesan.
+3. Probar dos caminos en lo grande.
+4. Construir, correr las tres suites y tomar capturas de antes y después.
+5. Commit local, `docs/loop/ronda-NN.md`, línea en el Registro y, si es relevante, CONTINUIDAD.md.
+
+## Preguntas para el usuario
+- (vacío)
+
+## Tareas
+| # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
+|---|-------|-------------------|------------|----------|--------------|--------|------|
+| 0 | Ronda 0: recorrer A1 como principiante a 375 px, con capturas, y fijar la vara con sus valores de partida | docs/loop/vara.md, docs/loop/ronda-00.md, docs/loop/capturas/ | - | no | la app compilada se recorre de verdad en el navegador; cada medida tiene valor de partida y forma de repetirla | en curso | Partida: faf5948 |
+| 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) | por definir tras la ronda 0 | 0 | no | vara medida de nuevo; suites, tipos y compilación | pendiente | |
+| 2 | Rondas siguientes: se agregan aquí, una fila por ronda | por definir | 1 | no | igual que la ronda 1 | pendiente | |
+
+## Registro
+- 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
