@@ -955,6 +955,7 @@ label.chip:has(input:focus-visible) { outline: 3px solid color-mix(in srgb, var(
 /* Ronda 4 (docs/loop/ronda-04-disenador.md): elegida ≠ resuelta al emparejar; la semana cabe en su tarjeta; enlaces de Progreso con alto de dedo. */
 .match .options button[aria-pressed="true"]:not(:disabled) { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); background: var(--card); font-weight: 600; }
 .match .options button:disabled[data-state="correct"] { border-color: transparent; color: var(--muted); }
+.match .options button[data-state="wrong"] { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); background: var(--bad-bg); }   /* la ficha tocada, no solo el aviso de abajo */
 .match-missed { margin: 0 0 var(--sp3); padding-left: 18px; }
 .wkstrip { margin-inline: -8px; }
 ul.week small a { display: flex; align-items: center; min-height: 44px; }

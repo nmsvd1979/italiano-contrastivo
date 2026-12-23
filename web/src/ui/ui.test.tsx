@@ -175,7 +175,7 @@ describe("CapsuleScreen", () => {
     const store = memoryStore();
     await store.putCapsuleProgress({ capsuleId: "cap_err_tenere_avere", phase: "retrieval", answers: { r1: true, r2: false } });
     render(<CapsuleScreen capsule={cap()} store={store} now={NOW} />);
-    expect(await screen.findByText(/Práctica: 3 de 4/)).toBeTruthy();
+    expect(await screen.findByText(/Prueba la regla: 3 de 4/)).toBeTruthy();
   });
 });
 

@@ -90,7 +90,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
             <button key={name} type="button" data-state={today.week[i]} aria-pressed={shown === i} aria-label={`${name}${today.week[i] === "done" ? ", estudiaste" : i === today.today ? ", hoy" : ""}`} onClick={() => setShown(i)}><i aria-hidden="true" />{name[0]}</button>
           ))}
         </div>
-        <p><b>{WEEKDAYS[shown]}{shown === today.today ? ", hoy" : ""}</b><br /><small>{WEEK_HINT[shown]}</small></p>
+        <p><b>{WEEKDAYS[shown]}{shown === today.today ? ", hoy" : ""}</b><br /><small>{shown === today.today && rows.length > 0 ? `${rows.map((r) => r.label).join(", ")}.` : WEEK_HINT[shown]}</small></p>
         {shown === 6 && today.focus && <p><a className="button block" href={`#/pareja/${today.focus.id}`}>Ver el guion</a></p>}
       </section>
       <p><small>Si un día no puedes, sigue con el plan del día siguiente. Nada se acumula.</small></p>

@@ -97,7 +97,12 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
             Referencia para llegar al nivel: {level.guided_hours} (Cambridge, para quien aprende inglés; no hay una cifra medida para hispanohablantes con italiano).
           </small>
         );
-        const plannedRows = planned.map((p) => (
+        const plannedRows = planned.length > 1 ? (
+          <li className="mod-row" data-state="planned">
+            <span className="n" aria-hidden="true">·</span>
+            <details className="label"><summary>Temas sin lección propia ({planned.length})</summary><ul>{planned.map((p) => <li key={p.title}><strong>{p.title}</strong> <small>(próximamente)</small> <small>{p.reason}</small></li>)}</ul></details>
+          </li>
+        ) : planned.map((p) => (
           <li key={p.title} className="mod-row" data-state="planned">
             <span className="n" aria-hidden="true">·</span>
             <span className="label"><strong>{p.title}</strong> <small>(próximamente)</small><small>{p.reason}</small></span>
@@ -159,7 +164,8 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                   </li>
                 );
               })()}
-              {planned.map((p) => (
+              {planned.length > 1 ? <li data-state="planned"><span className="node" aria-hidden="true">⋯</span><details className="label"><summary>Temas sin lección propia ({planned.length})</summary><ul>{planned.map((p) => <li key={p.title}><strong>{p.title}</strong> <small>(próximamente)</small><small>{p.reason}</small></li>)}</ul></details></li>
+                : planned.map((p) => (
                 <li key={p.title} data-state="planned">
                   <span className="node" aria-hidden="true">⋯</span>
                   <span className="label"><strong>{p.title}</strong> <small>(próximamente)</small><small>{p.reason}</small></span>

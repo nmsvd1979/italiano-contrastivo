@@ -23,7 +23,7 @@ describe("CapsuleScreen con producción", () => {
     await store.putCapsuleProgress({ capsuleId: c.id, phase: "retrieval", answers: { [c.retrieval[0].id]: true } });
     const target = sentences.find((s) => s.id === (c.retrieval[1] as { sentence_id: string }).sentence_id)!;
     render(<CapsuleScreen capsule={c} store={store} now={NOW} sentences={sentences} />);
-    expect(await screen.findByText(/Práctica: 2 de 6/)).toBeTruthy();
+    expect(await screen.findByText(/Prueba la regla: 2 de 6/)).toBeTruthy();
     expect(screen.getByText("Escribe en italiano")).toBeTruthy();
     expect(screen.getByText(target.es)).toBeTruthy();
     // un fallo → pista, sin respuesta
@@ -36,7 +36,7 @@ describe("CapsuleScreen con producción", () => {
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText("¡Correcto!")).toBeTruthy();
     fireEvent.click(screen.getByText("Continuar"));
-    expect(await screen.findByText(/Práctica: 3 de 6/)).toBeTruthy();
+    expect(await screen.findByText(/Prueba la regla: 3 de 6/)).toBeTruthy();
     expect((await store.getCapsuleProgress(c.id))?.answers[`write_${target.id}`]).toBe(false);
   });
 
@@ -45,7 +45,7 @@ describe("CapsuleScreen con producción", () => {
     const store = memoryStore();
     await store.putCapsuleProgress({ capsuleId: c.id, phase: "retrieval", answers: { [c.retrieval[0].id]: true } });
     render(<CapsuleScreen capsule={c} store={store} now={NOW} />);
-    expect(await screen.findByText(/Práctica: 2 de 6/)).toBeTruthy();
+    expect(await screen.findByText(/Prueba la regla: 2 de 6/)).toBeTruthy();
     expect(screen.queryByText("Escribe en italiano")).toBeNull();
   });
 });

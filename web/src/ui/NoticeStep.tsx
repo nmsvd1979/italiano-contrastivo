@@ -55,7 +55,7 @@ export function NoticeStep({ unit, pack, onFinish, exitHref = "#/" }: { unit: Un
       {picked !== null && (
         <div className="feedback" role="status" data-state={picked === q.answer ? "correct" : "wrong"}>
           <div>
-            <p className="head">{picked === q.answer ? "¡Correcto!" : `Significa: «${q.sentence.es}».`}</p>
+            <p className="head">{picked === q.answer ? "¡Correcto!" : `Significa: «${q.sentence.es.replace(/\.$/, "")}».`}</p>
             <button type="button" className="primary" onClick={next}>{i + 1 >= cards.length + questions.length ? "Terminar" : "Continuar"}</button>
           </div>
         </div>

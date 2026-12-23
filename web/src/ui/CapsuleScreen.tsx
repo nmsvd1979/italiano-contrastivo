@@ -77,7 +77,7 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       )}
       {state.phase === "retrieval" && (
         <section>
-          <h2>Práctica: {state.index + 1} de {total}</h2>
+          <h2>Prueba la regla: {state.index + 1} de {total}</h2>
           <ItemView key={capsule.retrieval[state.index].id} item={capsule.retrieval[state.index]}
             onAnswer={(c) => advance({ type: "answer", itemId: capsule.retrieval[state.index].id, correct: c })} />
         </section>
