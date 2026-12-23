@@ -61,6 +61,8 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
     }
     setResult(false);
   };
+  /** Son sus palabras en otro orden y la app no reconoce que sea imposible: no puede afirmar que esté mal (docs/loop/ronda-07-profesor.md, I3). */
+  const unsure = result === false && !override && !refused && !never && oneBlockMoved(built, item.answer);
   return (
     <div className="item">
       <div className="ask">
@@ -83,9 +85,9 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
-        <Feedback ok={result || override} mine={byMe} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
+        <Feedback ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
-          extra={!result && !override && !refused && !never && oneBlockMoved(built, item.answer) ? (budget && budget.left <= 0
+          extra={unsure ? (budget && budget.left <= 0
             ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setByMe(true); setOverride(true); }}>Mi orden también es correcto</button><br />
               <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : override ? <p><small>La frase guardada: <span lang="it">{written(item.answer)}</span></small></p> : undefined}

@@ -52,6 +52,14 @@ export function ownNotes(text: string, verbs?: VerbsDoc): string[] {
     say(m[0], `${m[1]} ${art === "il" ? "al" : art === "i" ? "ai" : art === "gli" ? "agli" : `al${art}`}`, `Tras «${m[1].toLowerCase()}» va «a», que se junta con el artículo.`);
   }
   for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di(?!\\s+(?:il|lo|la|i|gli|le)(?![\\p{L}]))|del|dello|della|dei|degli|delle)"))) say(m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
+  // «Vicino di casa» es el vecino; ante un pronombre, siempre es el lugar.
+  for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
   for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.found.trim(), e.suggestion, e.message); else out.push(`Sobra «${e.found.trim()}». ${e.message}`);
   return [...new Set(out)].slice(0, 3);
+}
+
+/** Lo mismo para una respuesta de un ejercicio: solo los errores de forma («Escribiste «davanti di»: se dice…») que no estén también en la frase guardada. */
+export function slipNotes(said: string, right: string, verbs?: VerbsDoc): string[] {
+  const inRight = right.toLowerCase();
+  return ownNotes(said, verbs).filter((n) => { const bad = n.match(/^Escribiste «([^»]+)»: /)?.[1].toLowerCase(); return !!bad && !inRight.includes(bad); });
 }

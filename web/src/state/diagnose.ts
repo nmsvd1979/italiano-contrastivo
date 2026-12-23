@@ -10,6 +10,7 @@ import { formal } from "./equivalents";
 import type { VerbsDoc } from "./verbs";
 import { formsOf, type AnyTense } from "./verbs";
 import { joinSpelling } from "./equivalents";
+import { slipNotes } from "./ownNotes";
 
 export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined };
 
@@ -243,14 +244,14 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo|Saludo|Despedida)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo|Saludo|Despedida)/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -280,6 +281,13 @@ export function lessonError(said: string, { target, codes, trap, verbs }: Slip):
  * de las palabras en común) no se inventa una causa: se dice que no se parece.
  */
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
+  const causes = compare(said, right, ctx);
+  if (!causes.length || causes.some(isCertain)) return causes;
+  // La comparación no da con una causa segura. Antes de culpar a un sinónimo («bus» por «autobus»), se miran los errores que se ven en la frase
+  // sola, sin saber la respuesta: «davanti di casa», «ho inviado» (docs/loop/ronda-07-profesor.md, I1 e I2).
+  return [...slipNotes(said, right, ctx.verbs), ...causes].slice(0, 3);
+}
+function compare(said: string, right: string, ctx: DiagnoseCtx): string[] {
   const a = words(said), b = words(right);
   if (!a.length || a.join(" ") === b.join(" ")) return [];
   if ([...a].sort().join(" ") === [...b].sort().join(" ")) return ["Son las mismas palabras en otro orden: lo marcado va en otro lugar."];

@@ -32,7 +32,7 @@ describe("ronda 6, profesor", () => {
     ["Laura no ha dormito.", "Laura non ha dormito.", /^Negación/],
     ["Ha scelto un libro molto largo.", "Ha scelto un libro molto lungo.", /^Falso amigo/],
     ["Mi vado a dormire.", "Vado a dormire.", /«andare» no lleva pronombre/],
-    ["Vado a la spiaggia.", "Vado alla spiaggia.", /se juntan en una sola palabra/],
+    ["Vado a la spiaggia.", "Vado alla spiaggia.", /«a la»: se dice «alla»\. El italiano funde/],
     ["Ti ho mandato un e-mail.", "Ti ho mandato una e-mail.", /un'e-mail/],
   ])("«%s»: dice la causa", (said, right, why) => { const c = diagnose(said, right, ctx); expect(c[0]).toMatch(why); });
   it("en «Ahora tú» también", () => {

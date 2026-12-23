@@ -1,0 +1,100 @@
+// Barrido completo de A1–A2 (docs/loop/barrido/): saca lo que ve quien estudia en cada lección y pasa respuestas por la corrección real.
+// Solo corre a pedido, dentro de web/:
+//   BARRIDO_EXPORTAR=carpeta npx vitest run src/test/barrido.test.tsx         → un .md por lección y por módulo
+//   BARRIDO_RESPUESTAS=entrada.json BARRIDO_SALIDA=salida.json npx vitest run src/test/barrido.test.tsx
+//     entrada: [{ "k": "u37|write_s_1", "r": "lo escrito", "ok": true }]  (ok: ¿es italiano correcto para esa consigna?)
+import { act, cleanup, fireEvent, render } from "@testing-library/react";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import type { ContentPack, Unit } from "../content/load";
+import type { Item } from "../generated/item";
+import { setAiOff } from "../state/ai";
+import { personHint } from "../state/write";
+import { answerSteps, dialogueSteps, keyPhrases, phraseSteps } from "../state/phraseLesson";
+import { lessonPractice, meaningQuestions, noticeCards, practiceDictations, practiceItems, testItems, unitSentences } from "../state/steps";
+import { fromItems, ItemRunner } from "../ui/ItemRunner";
+import { glossesOf, RulesProvider, tongueOf } from "../ui/kit/RulesContext";
+import { readItems } from "./realPack";
+
+const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
+function load(): ContentPack {
+  const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"), course: read("course.json"), readings: read("readings.json"), readingItems: read("reading_items.json"), readingWords: read("reading_words.json"), speaking: read("speaking.json"), speakingAnswers: read("speaking_answers.json"), wordCards: read("word_cards.json"), verbs: read("verbs.json"), testTargets: read("test_targets.json") } as unknown as ContentPack;
+  const words = read("new_words.json"), cards = read("lesson_cards.json");
+  for (const s of pack.sentences) if (words[s.id]) s.new_words = words[s.id];
+  for (const u of pack.course.units) if (cards[u.id]) u.card = cards[u.id];
+  return pack;
+}
+const units = (pack: ContentPack): Unit[] => { const inModule = new Set((pack.course.modules ?? []).flatMap((m) => m.units)); return pack.course.units.filter((u) => inModule.has(u.id) && /^A[12]/.test(u.level)); };
+/** Todo lo que puede preguntar una lección, con su clave. La prueba, en sus dos versiones (primer intento y tras reprobar). */
+const asked = (u: Unit, pack: ContentPack): { prueba: Item[]; practica: Item[]; extra: Item[]; regla: Item[] } => {
+  const uniq = (xs: Item[]) => [...new Map(xs.map((i) => [i.id, i])).values()];
+  const tries = u.words?.length ? Math.ceil(u.words.length / 4) + 1 : 2;
+  return {
+    regla: (pack.capsules.find((c) => c.target_error_codes[0] === u.codes[0])?.retrieval ?? []) as Item[],
+    practica: uniq([...lessonPractice(u, pack, 0), ...lessonPractice(u, pack, 1)]), extra: uniq(practiceItems(u, pack, {}, undefined, 2)),
+    prueba: uniq(Array.from({ length: Math.max(2, tries) }, (_, n) => testItems(u, pack, n)).flat()),
+  };
+};
+const line = (u: Unit, i: Item): string => {
+  const x = i as unknown as Record<string, unknown> & { new_words?: [string, string][]; accepted_it?: string[]; options?: { text: string; correct: boolean }[]; answers?: string[]; answer?: string[]; alt_answers?: string[][] };
+  const help = x.new_words?.length ? ` · AYUDA: ${x.new_words.map((w) => w.join("=")).join(", ")}` : "", k = `[${u.id}|${i.id}]`;
+  if (i.type === "translate_es_it") return `${k} ESCRIBIR «${x.source_es}» ${personHint(x.source_es as string, x.accepted_it!)} → ${x.accepted_it!.join(" / ")}${x.target ? ` · forma evaluada: ${x.target}` : ""}${help}`;
+  if (i.type === "choice_l1_distractor") return `${k} ELEGIR ${x.prompt_es} → ${x.options!.map((o) => (o.correct ? "✓" : "✗") + o.text).join(" | ")}`;
+  if (i.type === "cloze") return `${k} HUECO «${x.text}» (${x.hint_es ?? "sin español"}) → ${x.answers!.join(" / ")}`;
+  if (i.type === "reorder") return `${k} ORDENAR ${x.prompt_es} → ${x.answer!.join(" ")}${x.alt_answers?.length ? ` / ${x.alt_answers.map((a) => a.join(" ")).join(" / ")}` : ""}`;
+  return `${k} ${i.type} ${JSON.stringify(x).slice(0, 300)}`;
+};
+
+describe.skipIf(!process.env.BARRIDO_EXPORTAR)("barrido · exportar", () => {
+  it("un archivo por lección y por módulo, en el orden de la ruta", () => {
+    const dir = process.env.BARRIDO_EXPORTAR!, pack = load(), byId = new Map(units(pack).map((u) => [u.id, u])), S = new Map(pack.sentences.map((s) => [s.id, s]));
+    mkdirSync(dir, { recursive: true });
+    let n = 0;
+    for (const m of pack.course.modules ?? []) {
+      const r = pack.readings?.find((x) => x.id === m.entry_reading), dump = (t: string, o: unknown) => `\n## ${t}\n${typeof o === "string" ? o : JSON.stringify(o, null, 0)}`;
+      const texts = [m.entry_reading, ...((m as { extra_readings?: string[] }).extra_readings ?? [])].map((id) => pack.readings?.find((x) => x.id === id)).filter(Boolean) as NonNullable<ContentPack["readings"]>;
+      const ph = keyPhrases(m, r, pack.speaking), sp = pack.speaking as unknown as { roleplays: { id: string }[]; tasks: { id: string }[] };
+      writeFileSync(`${dir}/${m.id}.md`, [`# Módulo ${m.id} · ${m.level} · ${m.title}`, dump("Metas y tareas", { ...m, title: undefined }),
+        ...texts.map((t) => dump(`Texto ${t.id} «${t.title}» (${(t as { kind?: string }).kind ?? "lectura"})`, t.sentences.map((s) => `- ${(s as { speaker?: string }).speaker ?? ""} ${s.it} = ${s.es}`).join("\n") + `\nPREGUNTAS: ${JSON.stringify((t as { questions?: unknown }).questions ?? [])}`)),
+        dump("Frases clave y diálogo", [...phraseSteps(ph, r), ...dialogueSteps(r), ...answerSteps(m, pack.speaking, pack.speakingAnswers)].filter((s) => s.kind !== "card").map((s) => "- " + JSON.stringify(s)).join("\n")),
+        dump("Juegos de rol", sp.roleplays.filter((x) => ((m as { roleplays?: string[] }).roleplays ?? []).includes(x.id))), dump("Tareas orales", sp.tasks.filter((x) => ((m as { tasks?: string[] }).tasks ?? []).includes(x.id))),
+      ].join("\n"));
+      for (const id of m.units) {
+        const u = byId.get(id); if (!u) continue; n++;
+        const a = asked(u, pack), cards = noticeCards(u, pack);
+        writeFileSync(`${dir}/${id}.md`, [`# ${id} · lección ${n} de la ruta · ${u.level} · módulo ${m.id} · ${u.title}`, `Meta: ${u.goal_es}`, `Explicación: ${u.explanation_es}`, `Ficha: ${u.ficha_es}`, `Tarjeta de la regla y «Ahora tú»: ${JSON.stringify(u.card ?? null)}`,
+          ...(u.words?.length ? [`\n## Palabras\n${u.words.map((w) => { const c = pack.wordCards?.[w.form], ex = c?.ex ? S.get(c.ex) : undefined; return `- ${w.art ?? ""} ${w.form} = ${w.gloss}${w.note ? ` (nota: ${w.note})` : ""}${c?.e ? ` ${c.e}` : ""}${ex ? ` · ${ex.it} = ${ex.es}` : ""}`; }).join("\n")}`] : []),
+          `\n## Ejemplos (lo que se muestra; tachado = error típico)\n${cards.map((c) => `- ${c.sentence.it} = ${c.sentence.es} · tachado: ${c.sentence.it.slice(0, c.start)}${c.wrong}${c.sentence.it.slice(c.end)}`).join("\n")}\n${meaningQuestions(cards, unitSentences(u, pack)).map((q) => `- PREGUNTA ${q.sentence.it} → ${q.options.map((o, k) => (k === q.answer ? "✓" : "✗") + o).join(" | ")}`).join("\n")}`,
+          `\n## Ejercicios de la regla\n${a.regla.map((i) => line(u, i)).join("\n")}`, `\n## Práctica\n${a.practica.map((i) => line(u, i)).join("\n")}\nDICTADOS: ${practiceDictations(u, pack).map((s) => `${s.it} = ${s.es}`).join(" | ")}`,
+          `\n## Práctica extra (opcional)\n${a.extra.filter((i) => !a.practica.some((p) => p.id === i.id)).map((i) => line(u, i)).join("\n")}`, `\n## Prueba\n${a.prueba.map((i) => line(u, i)).join("\n")}`].join("\n"));
+      }
+    }
+    expect(n).toBe(byId.size);
+  });
+});
+
+describe.skipIf(!process.env.BARRIDO_RESPUESTAS)("barrido · veredictos de la app", () => {
+  it("escribe cada respuesta en el ejercicio de verdad, sin IA, y anota lo que se ve", async () => {
+    setAiOff(true);
+    const pack = load(), index = new Map<string, { item: Item; prueba: boolean }>();
+    for (const u of units(pack)) { const a = asked(u, pack); for (const i of [...a.regla, ...a.practica, ...a.extra]) index.set(`${u.id}|${i.id}`, { item: i, prueba: false }); for (const i of a.prueba) index.set(`${u.id}|${i.id}`, { item: i, prueba: true }); }
+    const input = JSON.parse(readFileSync(process.env.BARRIDO_RESPUESTAS!, "utf8")) as { k: string; r: string }[], out: unknown[] = [];
+    const glosses = glossesOf(pack), tongue = tongueOf(pack);
+    for (const row of input) {
+      const hit = index.get(row.k);
+      if (!hit) { out.push({ ...row, app: "clave desconocida" }); continue; }
+      const { container, queryByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([hit.item])} theme={hit.prueba} overrideBudget={hit.prueba ? 1 : undefined} onFinish={() => undefined} /></RulesProvider>);
+      const box = container.querySelector("textarea, input[type=text], input:not([type])");
+      if (!box) { out.push({ ...row, app: "no es de escribir" }); cleanup(); continue; }
+      fireEvent.change(box, { target: { value: row.r } });
+      await act(async () => { const b = queryByText("Comprobar"); if (b) fireEvent.click(b); });
+      const sheet = container.querySelector(".feedback");
+      const head = sheet?.querySelector(".head")?.textContent?.replace(/^[✓✕]/, "") ?? "", ok = sheet?.getAttribute("data-state") === "correct";
+      const see = [...(sheet?.querySelectorAll(".fb-why p, .why, .note, .fb-why ~ .fb-more li") ?? [])].map((x) => x.textContent).join(" · ");
+      out.push({ ...row, app: !sheet ? "sin corrección" : ok && head.startsWith("¡Correcto") ? "correcto" : ok ? "cuenta" : head.startsWith("Tu versión") ? "distinta" : "mal", dice: see, boton: /Mi versión también/.test(sheet?.textContent ?? "") });
+      cleanup();
+    }
+    writeFileSync(process.env.BARRIDO_SALIDA!, JSON.stringify(out, null, 0));
+    expect(out.length).toBe(input.length);
+  }, 3_600_000);
+});

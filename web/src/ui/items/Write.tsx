@@ -25,6 +25,11 @@ export function looksSimilar(said: string, right: string): boolean {
   return common > 0 && common * 3 >= Math.max(a.length, b.size);
 }
 
+/** «Alla fine della strada» trae «alla», pero no «in fondo alla»: una palabra corta de la lección solo cuenta junto a la que la acompaña. */
+const usedInPlace = (said: string, right: string, target?: string): boolean => {
+  const ws = (t: string) => t.toLowerCase().normalize("NFC").split(/[^\p{L}'’]+/u).filter(Boolean), r = ws(right), i = r.indexOf((target ?? "").toLowerCase());
+  return !target || target.length > 5 || i < 1 || ws(said).join(" ").includes(`${r[i - 1]} ${r[i]}`) || (i + 1 < r.length && ws(said).join(" ").includes(`${r[i]} ${r[i + 1]}`));
+};
 /** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
 export const AI_WAIT_MS = 4000;
 /** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
@@ -153,7 +158,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? (diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
-          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target)}
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
