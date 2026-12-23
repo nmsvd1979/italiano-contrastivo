@@ -67,4 +67,5 @@ describe("«Hablaba» puede ser yo o él, pero el sujeto escrito manda", () => {
   const both = ["Parlavo con lui.", "Parlava con lui."];
   it.each(["Parlavo con lui.", "Parlava con lui.", "Io parlavo con lui."])("vale: %s", (said) => expect(gradeWrite(said, both, "Hablaba con él.").result).toBe("ok"));
   it("«Io parlava» no vale y se compara con «Parlavo»", () => expect(gradeWrite("Io parlava con lui.", both, "Hablaba con él.")).toEqual({ result: "wrong", best: "Parlavo con lui." }));
+  it("tampoco en medio: «quando io era»", () => { expect(gradeWrite("Quando io era qui, nuotava.", ["Quando era qui, nuotava."], "Cuando ella estaba aquí, nadaba.").result).toBe("wrong"); expect(gradeWrite("Quando io ero qui, nuotavo.", ["Quando ero qui, nuotavo."], "Cuando yo estaba aquí, nadaba.").result).toBe("ok"); });
 });

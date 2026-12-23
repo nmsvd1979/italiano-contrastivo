@@ -79,15 +79,19 @@ const fitsSubject = (answer: string, stored: string): boolean => {
   const verb = /^(?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*(\p{L}+)/iu.exec(stored.trim())?.[1].toLowerCase() ?? "";
   return !said || !/(?:[aei]v(?:[oia]|amo|ate)|r(?:ei|esti|ebbe|emmo|este)|^er[oia])$/.test(verb) || WITH_SUBJECT[said].test(verb);
 };
+/** «Quando io era qui»: el sujeto escrito y su verbo no van juntos, en cualquier parte de la frase. No tras «e» («mio fratello ed io parlavamo»). */
+const clash = (answer: string): boolean =>
+  [...answer.toLowerCase().matchAll(/(?<!\p{L})(?<!\b(?:e|ed|o|di|a|da|per|con|che|come)\s)(io|tu|noi|voi)\s+((?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*\p{L}+)/gu)].some((m) => !fitsSubject(m[0], m[2]));
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string, /** ¿La palabra escrita existe en italiano o es del español? Entonces no es un descuido: «pulizia» no es «polizia». */ tongue?: (w: string) => "it" | "es" | undefined, /** Se pregunta una palabra suelta: solo se perdona la consonante doble. */ single = false): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
   const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a)), accepted = fitting.length ? fitting : forms;
   const third = thirdPerson(es);
   const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s), es);
   const mine = norm(answer);
-  for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
-  for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };
-  if (!strictSpelling) {
+  const off = clash(answer);
+  if (!off) for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
+  if (!off) for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };
+  if (!strictSpelling && !off) {
     // Un descuido de ortografía en una palabra larga no es no saber la frase: se acepta, diciendo cuál era (en los temas de ortografía, no).
     const mw = mine.split(" ");
     for (const a of accepted) {
