@@ -36,13 +36,13 @@ export function AiExplain({ es, refs, answer }: { es: string; refs: string[]; an
   if (!loadAi()) return null;
   if (!state) return <p className="note" role="status">La IA está analizando tu respuesta: qué falló, por qué y cómo mejorarlo…</p>;
   if ("error" in state) return <p className="note" role="alert"><small>La IA no pudo explicar este error: {state.error}</small> <button type="button" className="mini" onClick={() => setAttempt((n) => n + 1)}>Reintentar</button></p>;
-  return <AiAnalysis verdict={state.verdict} answer={answer} canOverride={false} />;
+  return <AiAnalysis verdict={state.verdict} answer={answer} />;
 }
 
 const KIND_LABEL: Record<CheckIssue["kind"], string> = { error: "Error", sobra: "Sobra", "cambia el sentido": "Cambia el sentido", falta: "Falta" };
 
 /** El análisis de la IA: tu frase con las partes marcadas, qué está bien y, por cada problema, cómo queda bien. */
-export function AiAnalysis({ verdict: v, answer, canOverride = true }: { verdict: CheckVerdict; answer: string; canOverride?: boolean }) {
+export function AiAnalysis({ verdict: v, answer }: { verdict: CheckVerdict; answer: string }) {
   const issues = v.issues ?? [];
   const inAnswer = issues.filter((e) => e.kind !== "falta");
   const marks = new Map(inAnswer.map((e, i) => [i, issues.indexOf(e)]));
@@ -65,7 +65,7 @@ export function AiAnalysis({ verdict: v, answer, canOverride = true }: { verdict
         </ol>
       )}
       {v.correction && <p>Así quedaría: <span lang="it">«{v.correction}»</span></p>}
-      <p><small>Es una IA, no un nativo: puede equivocarse{canOverride && v.verdict !== "correcta" ? ". Si crees que está bien, usa «Mi versión también es correcta»" : ""}.</small></p>
+      <p><small>Es una IA, no un nativo: puede equivocarse.</small></p>
     </div>
   );
 }

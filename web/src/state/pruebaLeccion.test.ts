@@ -2,7 +2,8 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { reserveParts, type ContentPack } from "../content/load";
 import { readItems } from "../test/realPack";
-import { mixedRegister } from "./diagnose";
+import { detectErrors } from "../writing/detect";
+import { diagnose, mixedRegister, registerNote } from "./diagnose";
 import { lessonPractice, testItems } from "./steps";
 import { gradeWrite, showsTarget } from "./write";
 
@@ -82,4 +83,22 @@ describe("saludos: otras formas habituales también valen, y el trato se respeta
     ["Hola, señora. (trato formal)", "Salve, signora.", "Ciao, signora."],
     ["Adiós, profesor. (trato formal)", "Arrivederci, professore.", "Ciao, professore."],
   ])("%s: %s no es %s", (es, stored, mine) => expect(gradeWrite(mine, [stored], es).result).toBe("wrong"));
+});
+
+describe("ronda 3 del loop: explicaciones que no eran verdad", () => {
+  it("«ciao» solo falla por el trato si la frase es de usted", () => {
+    expect(registerNote("Ciao", "Buonasera", "Buonasera, Marco. Come stai?")).toBeUndefined();
+    expect(registerNote("Ciao", "Buonasera", "Buonasera a tutti.")).toBeUndefined();
+    expect(registerNote("Ciao", "Buonasera", "Buonasera, signora. Come sta?")).toMatch(/confianza/);
+  });
+  it("una palabra movida no «falta»: se nombra el error real y el orden", () => {
+    const d = diagnose("Solo sto guardando, gratzie.", "Sto solo guardando, grazie.").join(" ");
+    expect(d).not.toMatch(/Falta|Sobra/); expect(d).toMatch(/gratzie/); expect(d).toMatch(/Orden/);
+  });
+  it("«estai» nombra la «e» del español", () => expect(diagnose("Come estai oggi?", "Come stai oggi?")[0]).toMatch(/no se pone «e»/));
+  it("«ci vediamo pronto» se reconoce sin IA; «è pronto» y «pronto?» son correctos", () => {
+    for (const t of ["Ci vediamo pronto.", "A pronto!", "Torno pronto."]) expect(detectErrors(t)[0]?.suggestion, t).toBe("presto");
+    for (const t of ["Il caffè è pronto.", "Pronto, chi parla?", "Vado al pronto soccorso.", "Sono pronto per uscire."]) expect(detectErrors(t), t).toEqual([]);
+  });
+  it("«Come sta Lei?» vale por «Come sta?»", () => expect(gradeWrite("Salve. Come sta Lei?", ["Salve. Come sta?"], "Hola. ¿Cómo está usted?").result).toBe("ok"));
 });

@@ -949,3 +949,5 @@ label.chip:has(input:focus-visible) { outline: 3px solid color-mix(in srgb, var(
 /* Ronda 4 del loop */
 .feedback dl.cmp dd, .feedback .answer { line-height: 1.6; }
 .built button, .bank button { min-width: 44px; }
+/* Solo el botón de seguir va pegado al pie de la hoja: el de la IA, dentro del texto, tapaba su propio resultado. */
+.feedback section button.primary { position: static; box-shadow: none; width: auto; }

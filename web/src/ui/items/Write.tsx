@@ -8,6 +8,7 @@ import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
 import { diagnose, isCertain, lessonError } from "../../state/diagnose";
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
+import { detectErrors } from "../../writing/detect";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -40,7 +41,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const diag = useDiagnoseCtx();
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
-  const known = (said: string) => !!lesson(said) || diagnose(said, item.accepted_it[0], diag).some(isCertain);
+  const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, item.accepted_it[0], diag).some(isCertain);
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
@@ -53,8 +54,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
   const askAi = async () => {
     setAi({ busy: true });
+    const said = value;
     try {
-      const verdict = await checkCached(item.source_es, item.accepted_it, value);
+      const verdict = await checkCached(item.source_es, item.accepted_it, said);
+      if (!alive.current || current.current !== said) return;   // la opinión es de otra versión
+      if (verdict.verdict === "correcta" && detectErrors(said).length > 0) { setAi({ error: "La IA no vio el error, pero la app sí lo reconoce." }); return; }
       setAi({ verdict });
       if (verdict.verdict === "correcta") { rememberAiAccepted(item.source_es, value); accept(); }
     } catch (e) {
@@ -85,7 +89,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       setJudging(true);
       const said = value;
       const opinion = checkCached(item.source_es, item.accepted_it, said).then((verdict) => {
-        const accepted = verdict.verdict === "correcta";
+        const accepted = verdict.verdict === "correcta" && !detectErrors(said).length;
         if (accepted) rememberAiAccepted(item.source_es, said);
         if (!alive.current || current.current !== said) return false;   // ya siguió o está escribiendo otra versión: la respuesta tardía no interrumpe
         setAi({ verdict });
@@ -105,7 +109,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     <div className="item">
       {fix
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
-        : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
+        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Qué se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${glossFor(es)}`}</span>)}</p>
       )}

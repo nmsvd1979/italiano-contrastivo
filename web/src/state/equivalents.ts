@@ -14,7 +14,7 @@ export const joinSpelling = (s: string): string =>
 /** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
 const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;
 /** El español trata de usted: ahí «ciao» y «scusa» no sirven. */
-const formal = (es: string, it: string): boolean => /\busted\b|trato formal/i.test(es) || /\bcome (?:sta|si chiama)\b/i.test(it) || TITLE.test(it);
+export const formal = (es: string, it: string): boolean => /\busted\b|trato formal/i.test(es) || /\bcome (?:sta|si chiama)\b/i.test(it) || TITLE.test(it);
 
 type Ctx = { es: string; it: string; before: string; after: string; from: string; to: string };
 type Rule = {

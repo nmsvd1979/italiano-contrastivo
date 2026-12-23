@@ -52,7 +52,7 @@ const thirdPerson = (es?: string): RegExp | undefined => {
 
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
 const innerSubject = (s: string): string =>
-  s.replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
+  s.replace(/(^|\s)(come (?:sta|si chiama)|di dov'è) lei(?=\s|$)/gu, "$1$2").replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (/^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/.test(prev) ? m : ""));
 
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
@@ -87,6 +87,7 @@ export function writeHint(first: WriteResult, mine: string): string {
   if (first.result === "accent") return "Las palabras son las correctas, pero falta o sobra un acento.";
   const segs = alignWords(first.best, mine).original;
   const none = segs.every((s) => s.changed);
+  if (segs.every((s) => !s.changed)) return "Pista: tienes todas las palabras; sobra alguna o va en otro orden.";
   const shown = segs.map((s, i) => (!s.changed || (none && i === 0) ? s.text : "_".repeat(Math.max(2, s.text.replace(/[^\p{L}\p{N}]/gu, "").length))));
   return `Pista: «${shown.join(" ").replace(/[.]$/, "")}».`;
 }

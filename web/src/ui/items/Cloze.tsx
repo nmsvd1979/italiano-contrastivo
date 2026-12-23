@@ -21,6 +21,9 @@ export function clozeHint(answer: string): string {
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
 }
 
+/** Saludos que caben en el mismo hueco: de oído solo vale el que suena. */
+const SALUTI = /^(?:ciao|salve|buon\s?giorno|buona\s?sera)$/i;
+
 export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct: boolean) => void }) {
   const [value, setValue] = useState("");
   const [result, setResult] = useState<boolean | null>(null);
@@ -36,7 +39,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
   const check = () => {
     const ok = gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0]) ?? (listen ? undefined : lessonError(value, { target: item.answers[0], codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0], item.text.replace("___", item.answers[0]), item.hint_es) ?? (listen && SALUTI.test(value.trim()) ? `Aquí también se podría decir «${value.trim()}», pero en el audio suena otra palabra. Escúchalo de nuevo.` : undefined) ?? (listen ? undefined : lessonError(value, { target: item.answers[0], codes: item.target_error_codes, trap: card?.trap, verbs }))); return; }
     setResult(ok);
   };
   return (

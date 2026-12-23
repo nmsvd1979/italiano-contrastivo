@@ -180,7 +180,7 @@ describe("un solo comodín", () => {
     vi.stubGlobal("fetch", reply({ verdict: "incorrecta", explanation: "Con ciudades se usa «a»." }));
     const onAnswer = vi.fn();
     render(<RunProvider value={{ overrides: { left: 1, use: () => undefined } }}><Write item={item} onAnswer={onAnswer} /></RunProvider>);
-    answerWrong("Vivo in Roma.");
+    answerWrong("Vivo dentro Roma.");
     await screen.findByText(/ve un posible error/);
     fireEvent.click(screen.getByText("Aceptarla igual: mi versión también es correcta"));
     fireEvent.click(screen.getByText("Continuar"));

@@ -75,7 +75,7 @@ function afterCopula(before: string): boolean {
   return w.length > 0 && COPULA.has(w[w.length - 1]);
 }
 
-type Hit = { start: number; end: number; suggestion: string };
+type Hit = { start: number; end: number; suggestion: string; message?: string };
 type Rule = { code: WritingError["code"]; run: (text: string) => Hit[] };
 
 const all = (re: RegExp, text: string) => [...text.matchAll(re)];
@@ -301,6 +301,11 @@ const LEAKS = new Map<string, string>([
 const UNO_OK = new Set(["alla", "alle", "allo", "agli", "anche", "ancora", "oppure", "ogni", "entro", "invece", "almeno", "intanto"]);
 const EXTRA_RULES: Rule[] = [
   {
+    code: "ERR_LEXICAL_LEAK",         // «ci vediamo pronto» → presto. «Sono pronto», «Pronto?» y «pronto soccorso» son italiano correcto.
+    run: (t) => all(new RegExp(`${B}(?:(?:vediamo|vedremo|sentiamo|sentiremo|vediate|torno|torni|torna|tornerò|vengo|verrò|scrivo|scrivi|scrivimi|rispondi|finisco|guarisci)|a)\\s+(pronto)${E}(?!\\s+(?:soccorso|per|a)${E})`, "dgiu"), t)
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("presto", m[1]), message: "Falso amigo: «pronto» en italiano es «listo». El «pronto» del español se dice «presto»." })),
+  },
+  {
     code: "ERR_INDEFINITE_ARTICLE",   // «uno amico» → un amico: «uno» solo ante s + consonante, z, gn, ps (el resto ya lo ve ERR_ARTICLE_ALLOMORPH)
     run: (t) => all(new RegExp(`${B}([Uu]no)\\s+([aeiouàèéìòù]${L}{3,})`, "dgu"), t).filter((m) => !UNO_OK.has(m[2].toLowerCase()))
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("un", m[1]) })),
@@ -333,7 +338,7 @@ export function detectErrors(text: string): WritingError[] {
   const out: WritingError[] = [];
   for (const rule of [...RULES, ...A2_RULES, ...EXTRA_RULES]) {
     for (const h of rule.run(text)) {
-      out.push({ code: rule.code, start: h.start, end: h.end, found: text.slice(h.start, h.end), suggestion: h.suggestion, message: explanations[rule.code] });
+      out.push({ code: rule.code, start: h.start, end: h.end, found: text.slice(h.start, h.end), suggestion: h.suggestion, message: h.message ?? explanations[rule.code] });
     }
   }
   // Dos reglas pueden ver el mismo tramo («un zaino», «sto d'accordo»): queda la primera, para no aplicar la corrección dos veces.

@@ -6,6 +6,7 @@
  * Regla de oro (2026-12-23): solo se nombra una causa que se puede SABER con las dos frases a la vista. «Scusi» por «Scusa» decía
  * «concuerda en género y número», y era el trato. Una causa falsa enseña mal: ante la duda se dice qué va y qué no, sin porqué.
  */
+import { formal } from "./equivalents";
 import type { VerbsDoc } from "./verbs";
 import { formsOf, type AnyTense } from "./verbs";
 import { joinSpelling } from "./equivalents";
@@ -62,9 +63,10 @@ const TU_FORM = new Set(["scusa", "scusami"]);
 const LEI_FORM = new Set(["scusi", "mi scusi"]);
 const FOR_ALL = new Set(["salve", "buongiorno", "buonasera", "arrivederci"]);
 /** ¿Lo que falló es el trato (tú / usted)? Entonces se dice; si no, nada. Lo usan «Tu error» y la pista del hueco. */
-export function registerNote(said: string, right: string): string | undefined {
+/** `sentence`: la frase entera. «Buonasera, Marco. Come stai?» es de tú: ahí «ciao» no falla por el trato (docs/loop/ronda-03-principiante.md, G1). */
+export function registerNote(said: string, right: string, sentence = right, es = ""): string | undefined {
   const w = words(said).join(" "), r = words(right).join(" ");
-  if (w === "ciao" && FOR_ALL.has(r)) return "Trato: «ciao» es de confianza (tú). Con usted se usa otro saludo.";
+  if (w === "ciao" && FOR_ALL.has(r) && formal(es, sentence)) return "Trato: «ciao» es de confianza (tú). Con usted se usa otro saludo.";
   if (TU_FORM.has(w) && LEI_FORM.has(r)) return `Trato: «${w}» es de tú; aquí se habla de usted (Lei).`;
   if (LEI_FORM.has(w) && TU_FORM.has(r)) return `Trato: «${w}» es de usted (Lei); aquí se habla de tú.`;
   return undefined;
@@ -100,7 +102,7 @@ const prepBase = (p: string): string =>
   /^(a|al|allo|alla|all'|ai|agli|alle)$/.test(p) ? "a" : /^(di|del|dello|della|dell'|dei|degli|delle)$/.test(p) ? "di" : /^(da|dal|dallo|dalla|dall'|dai|dagli|dalle)$/.test(p) ? "da"
     : /^(in|nel|nello|nella|nell'|nei|negli|nelle)$/.test(p) ? "in" : /^(su|sul|sullo|sulla|sull'|sui|sugli|sulle)$/.test(p) ? "su" : p;
 
-type Place = { prev?: string; prev2?: string; next?: string; /** La frase correcta es una pregunta. */ question: boolean };
+type Place = { prev?: string; prev2?: string; next?: string; /** La frase correcta es una pregunta. */ question: boolean; /** La frase correcta entera. */ sentence?: string };
 const persons = (hits: VerbHit[]): string => [...new Set(hits.map((h) => h.person))].map((p) => PERSON_ES[p]).join(", o ");
 /**
  * «Guarda» y «guardi» son presente (él / tú) y también imperativo (tú / usted), justo al revés: al comienzo de una frase que no pregunta no se
@@ -144,7 +146,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       : !rAcc && wAcc ? `Sobra el acento: se escribe «${r}», sin tilde.${r === "e" ? " «E» es «y»; «è», con acento, es «es»." : ""}`
       : `El acento va distinto: «${r}» (no «${w}»).`;
   }
-  const trato = registerNote(w, r);
+  const trato = registerNote(w, r, at.sentence);
   if (trato) return trato;
   const idx = ctx.verbs ? verbIndex(ctx.verbs) : undefined;
   const noun = (x: string) => ALSO_NOUN.has(x) || !!ctx.gloss?.(x);
@@ -185,6 +187,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     const agrees = !hr && !INVARIABLE.has(r) && !(r.endsWith("e") && ctx.gloss?.(r)) && !!at.prev && (ESSERE.has(at.prev) || (ADVERB.has(at.prev) && !!at.prev2 && ESSERE.has(at.prev2)));
     return `Terminación: «${r}», no «${w}».${agrees ? " Concuerda en género y número con el sujeto de «essere»." : ""}`;
   }
+  if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: en italiano no se pone «e» antes de «s» + consonante: «${r}», no «${w}».`;
   const participle = participleNote(w, r, ctx.verbs);
   if (participle) return `${participle} Se dice «${r}».`;
   if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && distance(w, r) <= (r.length >= 8 ? 2 : 1)) return `Ortografía: se escribe «${r}» (escribiste «${w}»).`;
@@ -258,12 +261,22 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   }
   close();
   const out: string[] = [];
+  // Una palabra que está en tu frase, pero en otro sitio, no «falta» ni «sobra»: se movió.
+  const moved = hunks.flatMap((h) => h.del).filter((w) => hunks.some((h) => h.ins.includes(w)));
+  if (moved.length) {
+    for (const h of hunks) {
+      h.del = h.del.filter((w) => !moved.includes(w));
+      while (h.ins.length && moved.includes(h.ins[0])) { h.ins.shift(); h.at++; }
+      h.ins = h.ins.filter((w) => !moved.includes(w));
+    }
+    hunks.splice(0, hunks.length, ...hunks.filter((h) => h.del.length + h.ins.length > 0));
+  }
   for (const h of hunks) {
     if (out.length >= 3) break;
-    const place = (k: number): Place => ({ prev: b[h.at + k - 1], prev2: b[h.at + k - 2], next: b[h.at + k + 1], question });
+    const place = (k: number): Place => ({ prev: b[h.at + k - 1], prev2: b[h.at + k - 2], next: b[h.at + k + 1], question, sentence: right });
     const next = b[h.at + h.ins.length], one = h.del.length + h.ins.length === 1;
     const isArticle = (x: string) => one && ARTICLES.has(x) && !!next && !(PRONOUNS.has(x) && ctx.verbs && verbIndex(ctx.verbs).has(next) && !ctx.gloss?.(next));
-    const trato = registerNote(h.del.join(" "), h.ins.join(" "));
+    const trato = registerNote(h.del.join(" "), h.ins.join(" "), right);
     if (trato) { out.push(trato); continue; }
     if (h.del.length === 1 && h.ins.length === 1) { out.push(explainPair(h.del[0], h.ins[0], place(0), ctx)); continue; }
     if (h.del.length === h.ins.length && h.del.length <= 3) {
@@ -276,5 +289,6 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
     else if (!h.ins.length) out.push(one && h.del[0] === "a" ? (next && names.has(next) ? "Sobra la «a»: en italiano no hay «a» personal (vedo Maria, no «vedo a Maria»)." : "Sobra la «a».") : isArticle(h.del[0]) ? `Sobra el artículo «${h.del[0]}».` : `Sobra «${h.del.join(" ")}».`);
     else out.push(`Escribiste «${h.del.join(" ")}»; la respuesta de la app dice «${h.ins.join(" ")}».`);
   }
+  if (moved.length && out.length < 3) out.push(`Orden: «${[...new Set(moved)].join("» y «")}» va en otro lugar de la frase.`);
   return out;
 }

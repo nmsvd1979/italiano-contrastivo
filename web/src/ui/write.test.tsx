@@ -89,26 +89,33 @@ describe("prueba de unidad: comodín limitado", () => {
     const items = [mk("s1", "Ho fame.", "Tengo hambre."), mk("s2", "Ho sete.", "Tengo sed.")].map((item) => ({ id: item.id, kind: "translate" as const, item }));
     const finished: boolean[][] = [];
     render(<ItemRunner items={items} overrideBudget={1} onFinish={(r) => finished.push(r.answers)} />);
-    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Io tengo fame" } });
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho appetito" } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText(/Te queda 1 comodín en esta prueba/)).toBeTruthy();
     fireEvent.click(screen.getByText("Mi versión también es correcta"));
     fireEvent.click(screen.getByText("Continuar"));
-    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Io tengo sete" } });
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho molta sete" } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText(/Ya usaste el comodín de esta prueba/)).toBeTruthy();
     expect(screen.queryByText("Mi versión también es correcta")).toBeNull();
     fireEvent.click(screen.getByText("Continuar"));
     expect(finished).toEqual([[true, false]]);
   });
+  it("un error que la app reconoce no se puede aceptar", () => {
+    const items = [mk("s1", "Ho fame.", "Tengo hambre.")].map((item) => ({ id: item.id, kind: "translate" as const, item }));
+    render(<ItemRunner items={items} overrideBudget={1} onFinish={() => undefined} />);
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Tengo fame" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    expect(screen.queryByText("Mi versión también es correcta")).toBeNull();
+  });
   it("en la práctica (sin presupuesto) el botón no se agota", () => {
     const items = [mk("s1", "Ho fame.", "Tengo hambre."), mk("s2", "Ho sete.", "Tengo sed.")].map((item) => ({ id: item.id, kind: "translate" as const, item }));
     render(<ItemRunner items={items} onFinish={() => undefined} />);
-    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Tengo fame" } });
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho appetito" } });
     fireEvent.click(screen.getByText("Comprobar"));
     fireEvent.click(screen.getByText("Mi versión también es correcta"));
     fireEvent.click(screen.getByText("Continuar"));
-    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Tengo sete" } });
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho molta sete" } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
   });

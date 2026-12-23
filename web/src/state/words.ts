@@ -72,10 +72,10 @@ export const RULE_TEXT: Record<string, string> = {
   "cion-zione": "-ción → -zione", "dad-ta": "-dad → -tà", "ch-tt": "ch → tt (noche → notte)", "ll-chi": "ll → chi (llave → chiave)", "ll-pi": "ll → pi (llano → piano)",
   "fl-fi": "fl → fi (flor → fiore)", "pl-pi": "pl → pi", "ie-e": "ie → e (tierra → terra)", "ue-o": "ue → o (puerta → porta)", "ue-uo": "ue → uo (fuego → fuoco)",
   "n-gn": "ñ → gn (montaña → montagna)", "j-gli": "j → gli (hijo → figlio)", "j-cchi": "j → cchi (ojo → occhio)", "h-f": "h → f (hacer → fare)", "u-o": "u → o (dulce → dolce)",
-  "x-s": "x → s (examen → esame)", "doble": "consonante doble en italiano (taza → tazza)", "inf-e": "-ar/-er/-ir → -are/-ere/-ire", "otro": "otra correspondencia",
+  "x-s": "x → s (examen → esame)", "doble": "consonante doble en italiano (taza → tazza)", "inf-e": "-ar/-er/-ir → -are/-ere/-ire",
 };
 export const sieveText = (w: { sieve?: Sieve; rule?: string }): string =>
-  w.sieve === "regular" ? `${SIEVE_LABEL.regular}${w.rule ? `: ${RULE_TEXT[w.rule] ?? w.rule}` : ""}` : w.sieve ? SIEVE_LABEL[w.sieve] : "";
+  w.sieve === "regular" ? `${SIEVE_LABEL.regular}${w.rule && RULE_TEXT[w.rule] ? `: ${RULE_TEXT[w.rule]}` : ""}` : w.sieve ? SIEVE_LABEL[w.sieve] : "";
 
 /**
  * Tipo léxico de la tarjeta: calibra FSRS (parecidas = intervalos largos; falso amigo = cortos). Solo cuenta como cognado la palabra

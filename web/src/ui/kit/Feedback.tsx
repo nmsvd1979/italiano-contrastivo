@@ -35,7 +35,8 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
   // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
   // mismo cuatro veces y tapaba el ejercicio (docs/loop/ronda-01-disenador.md, I2). La IA se consulta solo si se abre.
   const [more, setMore] = useState(false);
-  const foldAnalysis = !ok && !!analysis && causes.length > 0;
+  const foldAnalysis = !ok && !!analysis && causes.length > 0 && isCertain(causes[0]);   // sin causa segura, lo de la IA explica mejor y va a la vista
+  const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
   const folded = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || !!card || !!run.fichaHref || (askAi && !!(causes.length || rule || why)));
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -63,7 +64,7 @@ export function Feedback({ ok, title, mine, partial, differs, answer, said, righ
         {!ok && !said && answer && <p className="answer" lang={lang}>{answer}</p>}
         {es && <p className="fb-es"><span>Significa</span> {es}</p>}
         {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
-        {causes.length > 0 && (
+        {causes.length > 0 && !vague && (
           <section className="fb-why" aria-label="Tu error">
             <h3>Tu error</h3>
             <p>{keepEndings(causes[0])}</p>

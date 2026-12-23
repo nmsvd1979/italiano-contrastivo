@@ -136,7 +136,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                     return (
                       <span className="wordcard" role="status">
                         <strong lang="it">{picked1.w}</strong> — {w.g}
-                        <small> · {w.k === "regular" ? `cambio regular${w.r ? `: ${RULE_TEXT[w.r] ?? w.r}` : ""}` : w.k === "transparente" ? "se parece al español" : "opaca: hay que aprenderla"}</small>
+                        <small> · {w.k === "regular" ? `cambio regular${w.r && RULE_TEXT[w.r] ? `: ${RULE_TEXT[w.r]}` : ""}` : w.k === "transparente" ? "se parece al español" : "opaca: hay que aprenderla"}</small>
                         {w.ff && <small className="note"> · ⚠ Falso amigo{w.n ? `: ${w.n}` : ""}</small>}
                         {!w.ff && w.n && <small> · {w.n}</small>}
                       </span>
@@ -180,7 +180,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               <p className="why">{model.es}</p>
               {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
               <p className="why">No hace falta que sea igual, sino que diga lo mismo.{loadAi() ? " Abajo, la IA revisa tu italiano." : " Compara tú."}</p>
-              {loadAi() && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} auto title="Tu respuesta, revisada con IA" />}
+              {loadAi() && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} seen={warnings.length > 0} auto title="Tu respuesta, revisada con IA" />}
               <div className="acts">
                 <button type="button" className="primary" onClick={() => advance(true)}>Dije lo mismo</button>
                 <button type="button" onClick={() => advance(false)}>No lo tenía</button>
@@ -203,7 +203,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
       </ul>
       {picked !== null && (
         <Feedback ok={ok} answer={question.evidence !== undefined ? reading.sentences[question.evidence].it : undefined}
-          why={ok ? undefined : "Mira la frase del texto que responde a la pregunta."} onContinue={next} />
+          why={ok ? undefined : question.evidence !== undefined && reading.sentences[question.evidence].es ? `En español: «${reading.sentences[question.evidence].es}» Ahí está la respuesta: ${question.options[question.answer]}` : `La respuesta es: ${question.options[question.answer]}`} onContinue={next} />
       )}
     </div>
   );

@@ -52,7 +52,7 @@ describe("nunca una causa que no se puede saber", () => {
       expect(d(said, right)[0]).toMatch(/^Trato:.*usted/);
       expect(d(said, right).join(" ")).not.toMatch(/género/);
     }
-    expect(registerNote("Ciao", "Salve")).toMatch(/confianza/);
+    expect(registerNote("Ciao", "Salve", "Salve, signora.")).toMatch(/confianza/);
     expect(registerNote("Bene", "Male")).toBeUndefined();
   });
   it("imperativos: no afirma persona ni concordancia", () => {
