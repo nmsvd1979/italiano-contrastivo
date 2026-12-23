@@ -11,3 +11,12 @@
 
 ## Sin comprobar
 iPhone, audio y hablante nativo. Los sinónimos y equivalencias los escribió una IA (dudas en `docs/dudas-italiano.md`). El Worker cambiado sigue sin desplegar. Peso: 15,94 MB de 16.
+
+## Medición (con el recorrido antiguo)
+| Lector | Graves | Importantes | Menores |
+|---|---|---|---|
+| Diseñador | 0 | 0 | 6 |
+| Principiante | 0 | 2 | 12 |
+| Profesor | 0 | 3 | 9 |
+
+No sale limpia: 5 importantes. Informes en `ronda-07-disenador.md`, `ronda-07-principiante.md` y `ronda-07-profesor.md`. La IA externa respondió 503 en casi todas las consultas.

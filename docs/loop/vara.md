@@ -9,7 +9,14 @@ Se mide igual en cada ronda. No se cambia para que un número se vea mejor; si h
 - `scripts/loop/navegar.py` con un perfil nuevo y vacío por lector y por ronda (nunca el progreso real del usuario), a 375 × 812.
 - Capturas en `docs/loop/capturas/ronda-NN/`.
 
-## Recorrido fijo
+## Cambio de la ronda 8 (2026-12-23), y por qué
+El usuario señaló que cada ronda encontraba cosas que se podían haber visto antes. Era cierto: el recorrido fijo miraba 5 lecciones de 127, y siempre las mismas. Desde la ronda 8:
+- **Barrido completo** (ronda 8; se repite solo lo que cambie): las 127 lecciones y los 22 módulos leídos enteros, unas 14.700 respuestas escritas por revisores pasadas por la corrección real (`web/src/test/barrido.test.tsx`), segunda opinión a ciegas, y todas las pantallas recorridas por programa (`scripts/loop/recorrer.py`) en claro, oscuro y a 320 px.
+- **Lecciones sorteadas en cada ronda:** el profesor recibe 8 distintas y el principiante empieza en un módulo distinto. El sorteo sale de `python3 scripts/loop/sorteo.py NN` (NN = número de ronda) y no repite lecciones de rondas anteriores.
+- **El diseñador** ve doce pantallas: seis de las fijas (para comparar) y seis sorteadas.
+- La ronda 8 es la nueva base: es más exigente, así que sus cifras no se comparan con las de las rondas 0 a 7. La gravedad y la condición de cierre no cambian.
+
+## Recorrido fijo (rondas 0 a 7)
 - **Principiante:** desde cero, «Hoy» → módulo 1 de A1 completo hasta donde llegue en 150 acciones: Entrada, la primera lección entera (todos sus pasos) y el inicio de la segunda.
 - **Profesor:** las mismas cinco lecciones siempre: primera lección del módulo 1, una del módulo 5 (rutina), la del passato prossimo del módulo 11, y dos de A2 (la primera de a2m01 y una de a2m06). Mira explicación, orden, ejercicios y el italiano.
 - **Diseñador:** doce pantallas fijas, en claro y oscuro: Hoy, Ruta, módulo 1, Entrada, tarjeta de palabra, explicación de una lección, un ejercicio antes de responder, acierto, error, fin de lección, Progreso y Práctica extra.

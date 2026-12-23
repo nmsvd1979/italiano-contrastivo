@@ -66,7 +66,7 @@ def rutas(solo):
     return [x for x in dict.fromkeys(r) if not solo or any(f"/{s}" == x[-len(s) - 1:] or f"/{s}/" in x for s in solo)]
 
 
-def jugar(page, clave, medir, tope=160):
+def jugar(page, clave, medir, tope=45):
     """Avanza por el paso tocando lo que haya. Devuelve cuántas pantallas vio y si llegó al final."""
     antes, quieto, inicio = "", 0, page.url.split("#")[-1]
     for n in range(tope):
@@ -94,7 +94,7 @@ def jugar(page, clave, medir, tope=160):
           if (opts.length) { opts[(n * 7) % opts.length].click(); return 'elige'; }
           const a = all('main a.button')[0]; return a ? 'fin' : 'nada';
         }""", [n, clave])
-        page.wait_for_timeout(60)
+        page.wait_for_timeout(25)
         medir()
         if page.url.split("#")[-1] != inicio:
             return n, "terminó y siguió a " + page.url.split("#")[-1]
@@ -105,7 +105,7 @@ def jugar(page, clave, medir, tope=160):
 
 def main():
     from playwright.sync_api import sync_playwright
-    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--tema", default="claro"); p.add_argument("--jugar", action="store_true"); p.add_argument("--ancho", type=int, default=375); p.add_argument("--solo", default=""); p.add_argument("--sin-red", action="store_true")
+    p = argparse.ArgumentParser(); p.add_argument("salida"); p.add_argument("--tema", default="claro"); p.add_argument("--jugar", action="store_true"); p.add_argument("--ancho", type=int, default=375); p.add_argument("--solo", default=""); p.add_argument("--sin-red", action="store_true"); p.add_argument("--parte", default="0/1", help="i/n: reparte la lista entre n procesos")
     a = p.parse_args(); solo = [x for x in a.solo.split(",") if x]
     clave = respuestas() if a.jugar else {}
     hallado, finales, errores = defaultdict(list), {}, []
@@ -120,7 +120,8 @@ def main():
         page.on("pageerror", lambda e: errores.append("EXCEPCION " + str(e)))
         page.goto(URL); page.wait_for_load_state("networkidle"); page.wait_for_timeout(1500)
         if a.sin_red: ctx.set_offline(True)
-        lista, t0 = rutas(solo), time.time()
+        i0, n0 = map(int, a.parte.split('/')); lista, t0 = rutas(solo)[i0::n0], time.time()
+        if a.jugar: lista = [r for r in lista if r.count('/') >= 3 and '/texto/' not in r]
         for i, r in enumerate(lista):
             def medir():
                 for tipo, sel, txt, extra in page.evaluate(MEDIR):
@@ -132,7 +133,7 @@ def main():
             except Exception as e:
                 hallado[("fallo_recorrido", str(e).split("\n")[0][:160])].append((r, "", ""))
                 page.goto(URL); page.wait_for_timeout(800)
-            if i % 100 == 0: print(f"{i}/{len(lista)} · {time.time() - t0:.0f} s", flush=True)
+            if i % (20 if a.jugar else 100) == 0: print(f"{i}/{len(lista)} · {time.time() - t0:.0f} s", flush=True)
         b.close()
     filas = sorted(({"tipo": k[0], "donde": k[1], "veces": len(v), "pantallas": len({x[0] for x in v}), "ejemplos": list(dict.fromkeys(v))[:4]} for k, v in hallado.items()), key=lambda x: (x["tipo"], -x["pantallas"]))
     json.dump({"tema": a.tema, "ancho": a.ancho, "recorridas": len(lista), "hallazgos": filas, "finales": finales}, open(a.salida, "w"), ensure_ascii=False, indent=1)
