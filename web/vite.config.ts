@@ -1,3 +1,5 @@
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
@@ -6,11 +8,28 @@ import { VitePWA } from "vite-plugin-pwa";
 const BUILD_ID = (process.env.GITHUB_SHA ?? "local").slice(0, 7);
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
+/** Quita espacios y saltos de línea de los JSON publicados (≈1,7 MB menos en el teléfono); los de `public/` siguen legibles. Va antes de VitePWA, que calcula las huellas. */
+const compactJson = () => {
+  let outDir = "";
+  return {
+    name: "compact-json",
+    apply: "build" as const,
+    configResolved(c: { root: string; build: { outDir: string } }) { outDir = join(c.root, c.build.outDir); },
+    writeBundle() {
+      for (const dir of ["content", "audio"]) for (const f of readdirSync(join(outDir, dir)).filter((x) => x.endsWith(".json"))) {
+        const path = join(outDir, dir, f);
+        writeFileSync(path, JSON.stringify(JSON.parse(readFileSync(path, "utf8"))));
+      }
+    },
+  };
+};
+
 export default defineConfig({
   base: "./",
   define: { __BUILD_ID__: JSON.stringify(BUILD_ID), __BUILD_DATE__: JSON.stringify(BUILD_DATE) },
   plugins: [
     react(),
+    compactJson(),
     VitePWA({
       registerType: "autoUpdate",
       includeAssets: ["apple-touch-icon.png"],
