@@ -55,7 +55,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       <textarea lang="it" rows={4} value={text} readOnly={sent} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} aria-label="Tus frases en italiano"
         placeholder="Scrivi qui…" onChange={(e) => { setText(e.target.value); setProblem(null); }} />
       {problem && <p role="alert" className="alert">{problem}</p>}
-      {!sent && <p><small>Nadie te pone nota aquí. Después comparas con un modelo.</small></p>}
+      {!sent && <p><small>{text.trim() && words(text) < DILO_MIN_WORDS ? `Escribe al menos ${DILO_MIN_WORDS} palabras para seguir.` : "Nadie te pone nota aquí. Después comparas con un modelo."}</small></p>}
       {sent && (
         <section aria-label="Modelo">
           {notes.length > 0 && <div className="note retry" role="status"><strong>Fíjate en esto:</strong><ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul></div>}
