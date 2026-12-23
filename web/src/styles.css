@@ -963,6 +963,7 @@ ul.week small a { display: flex; align-items: center; min-height: 44px; }
 main.fin section[aria-label="La regla"] { text-align: left; }
 
 /* Ronda 6 (docs/loop/ronda-06-disenador.md): se nota que la hoja sigue bajo «Continuar»; etiquetas de la ruta con aire; aviso de la IA discreto. */
+.feedback > div > button.primary { margin-top: 28px; }   /* el degradado de encima no debe apagar la última línea */
 .feedback button.primary::before { content: ""; position: absolute; left: -10px; right: -10px; bottom: calc(100% + 10px); height: 22px; background: linear-gradient(to top, var(--fb-bg), transparent); pointer-events: none; }
 .ai-off { color: var(--muted); }
 ol.strip { gap: 7px; }

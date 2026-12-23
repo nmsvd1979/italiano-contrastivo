@@ -11,8 +11,9 @@ import { AiExplain } from "../AiExplain";
 import { loadAi } from "../../state/ai";
 
 /** `glue`: lo que se pone entre segmentos (un espacio para palabras; nada para una frase con el hueco rellenado). */
+/** Lo que cambia, marcado. Si cambia todo, la marca no señala nada: va sin ella. */
 export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => (
-  <>{segs.map((s, i) => (s.changed ? <mark key={i}>{s.text}</mark> : <span key={i}>{s.text}</span>)).reduce<ReactNode[]>((a, n, i) => (i ? [...a, glue, n] : [n]), [])}</>
+  <>{segs.map((s, i) => (s.changed && (segs.length < 2 || segs.some((x) => !x.changed)) ? <mark key={i}>{s.text}</mark> : <span key={i}>{s.text}</span>)).reduce<ReactNode[]>((a, n, i) => (i ? [...a, glue, n] : [n]), [])}</>
 );
 
 /**
