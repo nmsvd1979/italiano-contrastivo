@@ -15,3 +15,6 @@ biblioteca/**/*
 !biblioteca/**/INDEX.md
 !biblioteca/INDEX.md
 !biblioteca/README.md
+
+# Capturas del loop de mejora: evidencia local, pesada
+docs/loop/capturas/

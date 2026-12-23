@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-23 10:31
+Última actualización: 2026-12-23 11:05
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -40,9 +40,10 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 0 | Ronda 0: recorrer A1 como principiante a 375 px, con capturas, y fijar la vara con sus valores de partida | docs/loop/vara.md, docs/loop/ronda-00.md, docs/loop/capturas/ | - | no | la app compilada se recorre de verdad en el navegador; cada medida tiene valor de partida y forma de repetirla | en curso | Partida: faf5948 |
-| 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) | por definir tras la ronda 0 | 0 | no | vara medida de nuevo; suites, tipos y compilación | pendiente | |
+| 0 | Ronda 0: recorrer A1 como principiante a 375 px, con capturas, y fijar la vara con sus valores de partida | docs/loop/vara.md, docs/loop/ronda-00.md, docs/loop/capturas/ | - | no | la app compilada se recorre de verdad en el navegador; cada medida tiene valor de partida y forma de repetirla | hecha | Partida: faf5948. Comprobado: app compilada recorrida en el navegador por tres lectores; cada medida de la vara tiene valor de partida en docs/loop/ronda-00.md; medida D por programa. Sin comprobar: iPhone y audio |
+| 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) y graves 1, 2, 4 y 6 de la ronda 0; antes, arreglar la herramienta de recorrido | web/src/state/steps.ts, course.ts, web/src/ui/StepScreen.tsx y pantallas de pasos; scripts/loop/ | 0 | no | vara medida de nuevo; suites, tipos y compilación | pendiente | |
 | 2 | Rondas siguientes: se agregan aquí, una fila por ronda | por definir | 1 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
+- 2026-12-23 11:05 · Ronda 0 cerrada. Partida: lección de 106 ejercicios y 51 min de mediana en A1, rachas de 15 iguales; profesor 3,0 / 2,8 / 2,6; ganas de seguir 2 de 5; diseño 2,3 de 5; 6 graves (rechaza italiano correcto, explicación falsa del error, regla falsa de la IA, orden al revés, mal primer día, reprobar no muestra el resultado). Las capturas quedan fuera de git por peso (39 MB).
