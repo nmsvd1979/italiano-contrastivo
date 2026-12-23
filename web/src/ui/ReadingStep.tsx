@@ -105,13 +105,13 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
             : <button type="button" onClick={stopAll}>⏹ Detener · frase {playing + 1} de {reading.sentences.length}</button>}{" "}
           <label className="chip"><input type="checkbox" checked={slow} onChange={(e) => setSlow(e.target.checked)} /> Más lento</label>
           {Object.keys(words).length > 0 && !hideTranslation && (
-            <label className="chip"><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> <span className="sr-only">Ver qué palabras se parecen al español</span><span aria-hidden="true">Palabras</span></label>
+            <label className="chip"><input type="checkbox" checked={layer} onChange={(e) => { setLayer(e.target.checked); setPicked1(null); }} /> <span className="sr-only">Ver qué palabras se parecen al español</span><span aria-hidden="true">¿Se parecen al español?</span></label>
           )}
         </p>}
         {listenOnly && reading.sentences.length >= 20 && <p className="note"><small>Escucha larga, como en el examen: óyela entera <strong>dos veces</strong> antes de pasar a las preguntas. La primera para la idea general; la segunda para los detalles.</small></p>}
         {noVoice && <NoVoiceNote>{listenOnly ? "Mientras tanto se muestra el texto para que puedas seguir." : null}</NoVoiceNote>}
         {!reading.table && <p className="rd-hint">{listenOnly ? "Solo escucha: el texto no se muestra. Puedes oírlo las veces que quieras y luego responde." : hideTranslation ? "Toca el altavoz para oír una frase. Aquí no hay traducción: se trata de entender el texto." : layer ? "Toca una palabra para ver qué es y cómo se parece al español; «Traducción» muestra la frase." : (chat ? "Escúchalo primero sin mirar la traducción. Toca una frase para oírla y ver qué significa." : "Escúchalo primero sin mirar la traducción; luego toca una frase para oírla y ver qué significa.")}</p>}
-        {layer && <p><small>Se colorea cada palabra según cuánto se parece a su equivalente en español: <span className="tok" data-k="transparente">verde</span> se parece al español · <span className="tok" data-k="regular">punteada</span> cambio regular · <span className="tok" data-k="opaca">sombreada</span> opaca (hay que aprenderla). Clasificado por IA, sin revisar por un nativo.</small></p>}
+        {layer && <p><small><span className="tok" data-k="transparente">Se parece</span> · <span className="tok" data-k="regular">cambia un poco</span> · <span className="tok" data-k="opaca">hay que aprenderla</span>. Clasificado por IA.</small></p>}
         <div className={chat ? "reading chat" : "reading"}>
           {reading.sentences.map((s, i) => (
             <div key={s.id} className="line" data-side={chat && s.speaker ? sideOf(s.speaker) : undefined} data-playing={playing === i ? "true" : undefined}>
@@ -121,8 +121,10 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               {layer ? (
                 <>
                   <span className="sentence-tokens" lang="it">
-                    {s.it.split(/([A-Za-zÀ-ÖØ-öø-ÿ]+)/).map((part, k) => {
-                      const w = words[part.toLowerCase()];
+                    {s.it.split(/([A-Za-zÀ-ÖØ-öø-ÿ]+)/).map((part, k, parts) => {
+                      const name = /^\p{Lu}/u.test(part) && k > 1 && !/[.!?:«"]\s*$/.test(parts[k - 1]);   // «Rossi»: un nombre no es una palabra que haya que aprender
+                      const found = words[part.toLowerCase()];
+                      const w = name && found?.k === "opaca" ? undefined : found;
                       return k % 2 === 1 && w
                         ? <button key={k} type="button" className="tok" data-k={w.k} aria-pressed={picked1?.i === i && picked1.w === part.toLowerCase()} onClick={() => setPicked1({ i, w: part.toLowerCase() })}>{part}</button>
                         : <span key={k}>{part}</span>;

@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { Item } from "../generated/item";
 import { setAiOff } from "../state/ai";
@@ -115,6 +115,32 @@ describe("Escribir en el examen (sin comodín): la IA decide si tu versión es v
     expect(screen.getByRole("alert").textContent).toMatch(/IA/);
     fireEvent.click(screen.getByText("Continuar"));
     expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 0, total: 1 });
+  });
+  it("si la IA tarda, a los 4 segundos se ve el resultado y se puede seguir; si llega con «correcta», cuenta como acierto", async () => {
+    vi.useFakeTimers();
+    try {
+      let answer!: (r: Response) => void;
+      vi.stubGlobal("fetch", vi.fn(() => new Promise<Response>((r) => { answer = r; })));
+      setAiOff(false);
+      const onFinish = exam();
+      type("Sono affamato");
+      await act(async () => { await vi.advanceTimersByTimeAsync(3900); });
+      expect(screen.queryByText("Continuar")).toBeNull();
+      await act(async () => { await vi.advanceTimersByTimeAsync(200); });
+      expect(screen.getByText("Se dice")).toBeTruthy();
+      expect(screen.getByText(/Puedes seguir sin esperar/)).toBeTruthy();
+      await act(async () => { answer(new Response(JSON.stringify({ verdict: "correcta", explanation: "Es otra forma válida.", issues: [] }), { status: 200 })); await vi.advanceTimersByTimeAsync(10); });
+      expect(screen.getByText("¡Correcto!")).toBeTruthy();
+      fireEvent.click(screen.getByText("Continuar"));
+      expect(onFinish.mock.calls[0][0]).toMatchObject({ correct: 1, total: 1 });
+    } finally { vi.useRealTimers(); }
+  });
+  it("«non lo so» no espera a la IA", async () => {
+    const fetchMock = aiSays("incorrecta");
+    exam();
+    type("Non lo so");
+    await waitFor(() => expect(screen.getByText("Se dice")).toBeTruthy());
+    expect(fetchMock).not.toHaveBeenCalled();
   });
   it("una respuesta idéntica a la guardada no gasta consulta a la IA", async () => {
     const fetchMock = aiSays("correcta");

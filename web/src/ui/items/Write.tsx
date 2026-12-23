@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { gradeWrite, hasTarget, personHint, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
@@ -21,6 +21,11 @@ export function looksSimilar(said: string, right: string): boolean {
   const common = new Set(a.filter((w) => b.has(w))).size;
   return common > 0 && common * 3 >= Math.max(a.length, b.size);
 }
+
+/** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
+const AI_WAIT_MS = 4000;
+/** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
+const GAVE_UP = /^\W*(?:non (?:lo )?so|no (?:lo )?s[eé]|boh|x+)?\W*$/i;
 
 export function Write({ item, onAnswer, allowOverride = true }: { item: WriteItem; onAnswer: (correct: boolean) => void; allowOverride?: boolean }) {
   const [value, setValue] = useState("");
@@ -57,22 +62,30 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   // una traducción correcta que no es la guardada. Si la IA está encendida, ella decide antes de corregir; solo «correcta» cuenta como acierto
   // (revisión 2026-12-21). Sin IA o si falla, vale la comparación con las respuestas guardadas, como antes.
   // En la práctica se pregunta antes de decir «todavía no» solo si la versión trae la forma de la lección: ahí es probable que sea válida.
-  const judges = loadAi() && (!!budget || (hasTarget(value, item.target) && looksSimilar(value, item.accepted_it[0])));
+  const judges = loadAi() && ((!!budget && !GAVE_UP.test(value)) || (hasTarget(value, item.target) && looksSimilar(value, item.accepted_it[0])));
   const [judging, setJudging] = useState(false);
+  const alive = useRef(true);
+  useEffect(() => { alive.current = true; return () => { alive.current = false; }; }, []);
+  const current = useRef(value);
+  current.current = value;
   const check = async () => {
     const g = grade();
     if (g.result === "wrong" && judges) {
       setJudging(true);
-      let accepted = false;
-      try {
-        const verdict = await checkCached(item.source_es, item.accepted_it, value);
+      const said = value;
+      const opinion = checkCached(item.source_es, item.accepted_it, said).then((verdict) => {
+        const accepted = verdict.verdict === "correcta";
+        if (accepted) rememberAiAccepted(item.source_es, said);
+        if (!alive.current || current.current !== said) return false;   // ya siguió o está escribiendo otra versión: la respuesta tardía no interrumpe
         setAi({ verdict });
-        if (verdict.verdict === "correcta") { accepted = true; rememberAiAccepted(item.source_es, value); run.onOverride?.(); setOverride(true); }
-      } catch (e) {
-        setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." });
-      }
+        if (accepted) { run.onOverride?.(); setOverride(true); setGraded(g); }
+        return accepted;
+      }, (e) => { if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
+      const accepted = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
+      if (!alive.current) return;
       setJudging(false);
-      if (accepted) { setGraded(g); return; }
+      if (accepted === true) return;
+      if (accepted === "tarda") setAi({ busy: true });
     }
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
@@ -80,7 +93,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   return (
     <div className="item">
       {fix
-        ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="es" lang="it"><del>{fix}</del></p><p className="es-line">Quiere decir: {item.source_es}</p></div>
+        ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Palabras que aún no viste</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${es}`}</span>)}</p>
@@ -88,7 +101,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
-        <p className="note" role="status"><strong>Todavía no.</strong> {lessonError(firstTry.said, { target: item.target, codes: item.target_error_codes, trap: card?.trap }) ?? ""} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
+        <p className="note retry" role="status"><strong>Todavía no.</strong> {lessonError(firstTry.said, { target: item.target, codes: item.target_error_codes, trap: card?.trap }) ?? ""} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
       )}
       {graded === null ? (
         <div className="actions-bottom">
@@ -101,23 +114,21 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           said={ok ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? "Lo marcado es lo que tu versión no tenía." : undefined}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
+          analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
-            {ai && "busy" in ai && !budget && <p className="note" role="status">La IA está analizando tu frase…</p>}
-            {ai && "verdict" in ai && <AiAnalysis verdict={ai.verdict} answer={value} />}
+            {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && <p role="alert" className="alert">{ai.error}</p>}
             {graded.result === "wrong" && allowOverride && !override && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
                 {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
-                {looksSimilar(value, graded.best) && (
+                {looksSimilar(value, graded.best) && !(ai && "busy" in ai) && (
                   <p>{loadAi() && ai === null
                     ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
-                    : ai && "busy" in ai
-                      ? <button type="button" disabled>La IA está revisando…</button>
-                      : <button type="button" onClick={accept}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
+                    : <button type="button" onClick={accept}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}
                   <br /><small>Solo hay una respuesta guardada y a veces el italiano admite otra{loadAi() && ai === null ? ": la IA la revisa primero" : ": tú decides"}.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>
                 )}
               </>)}

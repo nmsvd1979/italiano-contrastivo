@@ -123,13 +123,11 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
   const module = modules[moduleIndex];
   const tone = module ? toneOf(moduleIndex) : undefined;
   if (step === "prueba") {
-    const pct = Math.round(((done.correct ?? 0) / Math.max(1, done.total ?? 1)) * 100);
-    const score = `Acertaste ${done.correct} de ${done.total} (${pct} %).`;
     if (!done.passed) return (
       <main className="center fin" data-tone={tone}>
         <h1>{resultTitle(done.correct ?? 0, done.total ?? 0, false, "")}</h1>
         <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} />
-        <p>{score} Hacen falta 80 % o más. Mira lo que falló, practica con otros ejercicios y vuelve a la prueba.</p>
+        <p>Hacen falta 80 % o más. Mira lo que falló, practica con otros ejercicios y vuelve a la prueba.</p>
         <FailedReview unit={unit} pack={pack} failed={done.failed ?? []} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 2 }} href={`#/unidad/${unit.id}/practica`}>Practicar otra vez</a>

@@ -10,6 +10,7 @@ import { Translate, type TranslateItem } from "./items/Translate";
 import { FocusHead } from "./kit/FocusHead";
 import { RunProvider } from "./kit/RunContext";
 import { RuleCard } from "./kit/RuleCard";
+import { ScoreRing } from "./kit/SessionSummary";
 import { SpeakButton } from "./SpeakButton";
 
 export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples, card }: { /** La regla en tabla. */ card?: LessonCard; capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
@@ -83,11 +84,11 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       )}
       {state.phase === "closing" && (
         <section>
-          <h2>Resultado</h2>
-          <p>Acertaste {correct} de {total}.</p>
-          <p><small>Este tema volverá en tus repasos.</small></p>
+          <ScoreRing correct={correct} total={total} />
+          <h2>{correct === total ? "La regla ya te sale" : "Vas entendiendo la regla"}</h2>
+          <p>{correct === total ? "Ahora úsala con más frases." : "Es normal fallar aquí. En la práctica la usas con más frases."}</p>
           {saveError && <p role="alert" className="alert">No se pudo guardar. Inténtalo de nuevo.</p>}
-          <div className="actions-bottom"><button type="button" className="primary block" onClick={finish}>Terminar</button></div>
+          <div className="actions-bottom"><button type="button" className="primary block" onClick={finish}>Seguir</button></div>
         </section>
       )}
       {state.phase === "done" && (

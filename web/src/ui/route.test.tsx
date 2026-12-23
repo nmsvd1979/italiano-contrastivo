@@ -197,10 +197,10 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(screen.getByText("Comprobar"));
       fireEvent.click(await screen.findByText("Continuar"));
     }
-    expect(await screen.findByText(/Acertaste 0 de/)).toBeTruthy();
+    expect(await screen.findByLabelText(/^0 de \d+ a la primera/)).toBeTruthy();
     await new Promise((r) => setTimeout(r, 50));   // la pantalla vuelve a leer el progreso tras guardar: la nota debe seguir ahí
     expect(screen.queryByText(/Todavía no puedes hacer este paso/)).toBeNull();
-    expect(screen.getByText(/Acertaste 0 de/)).toBeTruthy();
+    expect(screen.getByLabelText(/^0 de \d+ a la primera/)).toBeTruthy();
   });
 
   it("Prueba contestada bien: completa la unidad y avisa que se abrió la siguiente", async () => {

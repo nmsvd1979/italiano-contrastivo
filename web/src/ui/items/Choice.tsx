@@ -31,17 +31,17 @@ export function Choice({ item, onAnswer }: { item: ChoiceItem; onAnswer: (correc
   const italianOptions = !sentence || right.text.trim() === sentence.it.trim();
   const es = !item.listen && italianOptions ? sentence?.es : undefined;
   // Si todas las falsas son errores de forma («Vado a Londra» / «Vado in Londra»), la traducción no hace falta para decidir y a veces
-  // delata la respuesta («Voy a Londres»): se muestra al responder. Si alguna falsa es italiano válido con otro sentido (otra palabra,
+  // delata la respuesta («Voy a Londres»): se muestra al responder, en la hoja. Si alguna falsa es italiano válido con otro sentido (otra palabra,
   // otro tiempo), el español es lo que decide y se muestra desde el principio.
   const formOnly = item.options.every((o) => o.correct || FORM_KINDS.has(o.distractor_kind ?? ""));
-  const showEs = !!es && (!formOnly || answered);
+  const showEs = !!es && !formOnly;   // si se guardó por eso, sale en «Significa» de la hoja
   const chosen = answered ? item.options[picked] : null;
   return (
     <div className="item">
       <div className="ask">
         {showEs
-          ? <><p className="eyebrow">{item.prompt_es}</p><p className="eyebrow">{formOnly ? "Significa" : "Quieres decir"}</p><p className="es">{es}</p></>
-          : <p className="es">{item.prompt_es}</p>}
+          ? <><p className="eyebrow">{item.prompt_es}</p><p className="eyebrow">Quieres decir</p><p className="es">{es}</p></>
+          : <p className="ask-q">{item.prompt_es}</p>}
         {item.listen && <p><SpeakButton text={right.text} autoPlayAlways /></p>}
       </div>
       <ul className="options">

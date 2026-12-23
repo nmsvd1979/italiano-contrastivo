@@ -61,7 +61,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
   /** Si un paso obligatorio aún no se puede abrir, se dice qué falta. */
   const waits = (id: ModuleNext) => {
     const k = view.steps.findIndex((s) => s.id === id), s = view.steps[k];
-    return !s.open && !s.done && !locked && k > 0 ? <small>Se abre cuando termines «{MODULE_STEP_LABEL[view.steps[k - 1].id]}».</small> : null;
+    return !s.open && !s.done && !locked && k > 0 ? <small>Se abre cuando termines lo anterior.</small> : null;
   };
   const time = (id: ModuleStepId) => `${formatDuration(MODULE_STEP_SECONDS[id])}${core(id)?.done ? " · repetir" : ""}`;
   const texts = core("textos");

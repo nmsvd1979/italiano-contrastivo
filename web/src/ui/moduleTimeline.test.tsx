@@ -116,7 +116,7 @@ describe("etapas que todavía no se pueden abrir", () => {
     const stages = screen.getAllByRole("listitem").filter((li) => li.classList.contains("st"));
     const cierre = stages[stages.length - 1];
     expect(within(cierre).queryByRole("link")).toBeNull();
-    expect(within(cierre).getByText(/^Se abre cuando termines «.+»\.$/)).toBeTruthy();
+    expect(within(cierre).getByText(/^Se abre cuando termines lo anterior\.$/)).toBeTruthy();
     const entrada = stages[0];
     expect(within(entrada).getByRole("link")).toBeTruthy();
     expect(within(entrada).queryByText(/Se abre cuando/)).toBeNull();

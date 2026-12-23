@@ -20,7 +20,7 @@ export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => 
  * aviso de que volverá. «¿Por qué?» abre lo demás: otras causas, la regla, la IA y la ficha (`noAi`: el ejercicio consulta la IA por su cuenta).
  * `speak`: la frase en italiano que se lee. `es`: lo que significa. `codes`: códigos de error del ejercicio (para buscar su regla).
  */
-export function Feedback({ ok, differs, answer, said, right, why, extra, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
+export function Feedback({ ok, differs, answer, said, right, why, extra, analysis, lang = "it", speak, es, codes, noAi, onContinue }: { ok: boolean; answer?: ReactNode; said?: ReactNode; /** Tu versión trae la forma de la lección: lo que cambia es otra cosa, y no se afirma que esté mal. */ differs?: boolean; /** La respuesta correcta en texto, para explicar el error concreto (por defecto, `speak`). */ right?: string; why?: string; extra?: ReactNode; /** Lo que dijo la IA de tu versión: a la vista si es la única explicación; si ya se nombró tu error, dentro de «¿Por qué?». */ analysis?: ReactNode; lang?: "it" | "es"; speak?: string; es?: string; codes?: readonly string[]; noAi?: boolean; onContinue: () => void }) {
   const run = useRun();
   const card = useCardFor(codes);
   const ruleText = useRuleFor(codes);
@@ -34,7 +34,8 @@ export function Feedback({ ok, differs, answer, said, right, why, extra, lang = 
   // A la vista va UNA explicación, la más concreta que haya (tu error → la regla → la IA). El resto queda en «¿Por qué?»: antes la hoja repetía lo
   // mismo cuatro veces y tapaba el ejercicio (docs/loop/ronda-01-disenador.md, I2). La IA se consulta solo si se abre.
   const [more, setMore] = useState(false);
-  const folded = !ok && (causes.length > 1 || (causes.length > 0 && !!(why || rule)) || !!card || !!run.fichaHref || (askAi && !!(causes.length || rule || why)));
+  const foldAnalysis = !ok && !!analysis && causes.length > 0;
+  const folded = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || !!card || !!run.fichaHref || (askAi && !!(causes.length || rule || why)));
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
   useEffect(() => { run.onCheck?.(ok); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // El foco pasa al resultado: el lector de pantalla lo lee al aparecer y el foco no se queda en un botón que ya no está.
@@ -62,6 +63,7 @@ export function Feedback({ ok, differs, answer, said, right, why, extra, lang = 
         )}
         {soft && <p className="why">La forma de la lección la usaste bien. Lo que cambia es otra parte, y el italiano a veces admite las dos.</p>}
         {!ok && why && !causes.length && !soft && <p className="why">{why}</p>}
+        {analysis && !foldAnalysis && analysis}
         {extra}
         {!ok && rule && !causes.length && !soft && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><p>{rule}</p></section>}
         {askAi && !folded && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
@@ -71,6 +73,7 @@ export function Feedback({ ok, differs, answer, said, right, why, extra, lang = 
             {causes.length > 1 && <ul>{causes.slice(1).map((c) => <li key={c}>{c}</li>)}</ul>}
             {why && causes.length > 0 && <p className="why">{why}</p>}
             {rule && (causes.length > 0 || card) && <section className="fb-rule" aria-label="La regla"><h3>La regla</h3><RuleCard card={card} text={rule} brief={!causes.length} /></section>}
+            {foldAnalysis && analysis}
             {askAi && more && <AiExplain es={es!} refs={[speak!]} answer={said as string} />}
             {run.fichaHref && <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a>}
           </details>

@@ -25,7 +25,7 @@ describe("ejercicios de significado (las opciones están en español)", () => {
   });
   it("la consigna, que lleva la frase italiana, se lee en grande y no como rótulo", () => {
     inPack(<ItemView item={meaning} onAnswer={() => undefined} />);
-    expect(screen.getByText(/qué significa «ciao»/).classList.contains("es")).toBe(true);
+    expect(screen.getByText(/qué significa «ciao»/).classList.contains("ask-q")).toBe(true);
   });
   it("la corrección no marca el español como italiano", () => {
     inPack(<ItemView item={meaning} onAnswer={() => undefined} />);

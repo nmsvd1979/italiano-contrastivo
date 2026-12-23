@@ -29,7 +29,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
       <h2>Mi nivel</h2>
       <p className="muted">Anota aquí el resultado de un examen oficial (lo haces fuera de la app). El diagnóstico guarda su propio resumen.</p>
 
-      <div className="card" style={{ marginBottom: 12 }}>
+      <details className="card" style={{ marginBottom: 12 }}><summary>Anotar un examen oficial</summary>
         <label style={{ display: "block", marginBottom: 8 }}>Examen
           <input value={examen} onChange={(e) => setExamen(e.target.value)} style={{ display: "block", width: "100%", minHeight: 44 }} />
         </label>
@@ -45,7 +45,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
         ))}
         <button type="button" className="primary block" onClick={() => void save()}>Guardar resultado</button>
         {saved && <p className="muted" role="status">Guardado.</p>}
-      </div>
+      </details>
 
       {records === null ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
         <ul>

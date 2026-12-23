@@ -25,10 +25,10 @@ describe("frase en español al centro", () => {
   it("Choice con errores de forma guarda la traducción hasta que respondes (podía delatar la respuesta)", () => {
     const { container } = inPack(<ItemView item={choice()} onAnswer={() => undefined} />);
     expect(screen.queryByText("¿Tú eres Tom?")).toBeNull();
-    expect(screen.getByText("¿Cuál es la frase correcta en italiano?").classList.contains("es")).toBe(true);
+    expect(screen.getByText("¿Cuál es la frase correcta en italiano?").classList.contains("ask-q")).toBe(true);
     fireEvent.click(screen.getByRole("button", { name: "Tu siete Tom?" }));
-    expect(ask(container).textContent).toContain("Significa");
-    expect(screen.getAllByText("¿Tú eres Tom?").some((e) => e.closest(".ask"))).toBe(true);   // en la pregunta y, abajo, en «Significa» de la hoja
+    expect(ask(container).textContent).not.toContain("Significa");   // una sola vez, en la hoja
+    expect(screen.getByText("¿Tú eres Tom?").closest(".feedback")).not.toBeNull();
   });
   it("Choice sin sentence_id, con frase ausente o sin proveedor se ve como hoy", () => {
     const sinId = inPack(<ItemView item={choice({ sentence_id: undefined })} onAnswer={() => undefined} />);
@@ -72,11 +72,11 @@ describe("frase en español al centro", () => {
 });
 
 describe("«Corrige el error»", () => {
-  it("muestra la frase con el error tachada, lo que quiere decir, y corrige como al escribir", () => {
+  it("muestra la frase con el error sin tacharla (hay que encontrarlo), lo que quiere decir, y corrige como al escribir", () => {
     const fix = { ...base, id: "fix_s1", type: "translate_es_it", source_es: "¿Tú eres Tom?", accepted_it: ["Tu sei Tom?"], fix_wrong: "Tu siete Tom?" } as unknown as Item;
     const { container } = render(<ItemView item={fix} onAnswer={() => undefined} />);
     expect(ask(container).textContent).toContain("Esta frase tiene un error");
-    expect(container.querySelector(".ask del")!.textContent).toBe("Tu siete Tom?");
+    expect(container.querySelector(".ask .tofix")!.textContent).toBe("Tu siete Tom?");
     expect(ask(container).textContent).toContain("Quiere decir: ¿Tú eres Tom?");
     fireEvent.change(screen.getByLabelText("La frase corregida"), { target: { value: "Tu sei Tom?" } });
     fireEvent.click(screen.getByText("Comprobar"));

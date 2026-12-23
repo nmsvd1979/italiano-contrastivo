@@ -49,7 +49,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         </p>
       </div>
       {retried && result === null && (
-        <p className="note" role="status"><strong>Todavía no.</strong> {trato ?? clozeHint(item.answers[0])} Prueba otra vez.</p>
+        <p className="note retry" role="status"><strong>Todavía no.</strong> {trato ?? clozeHint(item.answers[0])} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">
