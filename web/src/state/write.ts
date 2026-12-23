@@ -216,7 +216,7 @@ export function fitsHint(es: string, accepted: readonly string[]): string[] {
 }
 
 export function personHint(es: string, it: readonly string[]): string {
-  if (/\bustedes\b/i.test(es)) return it.some((x) => usesVoi(x) || /(?<!\p{L})(?:voi|vi|vostr[oaie]|\p{L}+(?:ate|ete|ite))(?!\p{L})/iu.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
+  if (/\bustedes\b/i.test(es)) return it.some((x) => usesVoi(x) || /(?<!\p{L})(?:voi|vi|vostr[oaie]|\p{L}+(?:ate|ete|ite|rvi))(?!\p{L})/iu.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
   if (/\(usted\)/i.test(es)) return "";   // la frase ya lo aclara
   if (/\busted\b/i.test(es)) return "(usted = Lei)";
   // «¿Cómo están hoy?» puede ser «ellos» o «ustedes»: si la respuesta es de voi, se dice (revisión simulada 2026-12-22).

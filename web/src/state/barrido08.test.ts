@@ -69,3 +69,5 @@ describe("«Hablaba» puede ser yo o él, pero el sujeto escrito manda", () => {
   it("«Io parlava» no vale y se compara con «Parlavo»", () => expect(gradeWrite("Io parlava con lui.", both, "Hablaba con él.")).toEqual({ result: "wrong", best: "Parlavo con lui." }));
   it("tampoco en medio: «quando io era»", () => { expect(gradeWrite("Quando io era qui, nuotava.", ["Quando era qui, nuotava."], "Cuando ella estaba aquí, nadaba.").result).toBe("wrong"); expect(gradeWrite("Quando io ero qui, nuotavo.", ["Quando ero qui, nuotavo."], "Cuando yo estaba aquí, nadaba.").result).toBe("ok"); });
 });
+
+it("el artículo de otra palabra no se impone a la tuya: «gli impiegati» no debe ser «i impiegati»", () => { expect(text("gli impiegati", "i dipendenti")).not.toMatch(/delante de «impiegati» va «i»/); expect(text("gli gatti", "i gatti")).toMatch(/va «i», no «gli»/); });

@@ -11,5 +11,6 @@ const word = (unitId: string, form: string) => {
 };
 describe("la aclaración entre paréntesis manda (barrido de la ronda 8)", () => {
   it.each([["u32", "grigia", "grigio"], ["u121", "coraggiosa", "coraggioso"]])("%s: «%s» no acepta «%s»", (u, ask, other) => expect(word(u, ask)).not.toContain(other));
+  it("«ringraziarvi» es de voi", () => expect(personHint("No sabemos cómo agradecerles a ustedes.", ["Non sappiamo come ringraziarvi."])).toBe("(ustedes = voi)"));
   it("«(usted)» no se repite", () => { expect(personHint("¡Pregúntele a un policía! (usted)", ["Chieda a un poliziotto!"])).toBe(""); expect(personHint("¿Usted fuma?", ["Lei fuma?"])).toBe("(usted = Lei)"); });
 });

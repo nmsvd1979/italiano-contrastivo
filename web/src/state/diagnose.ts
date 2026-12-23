@@ -171,6 +171,9 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (/^e-?mail$/.test(next ?? "") && ARTICLES.has(r) && ARTICLES.has(w)) return "Artículo: delante de «e-mail», que es femenino, va «una e-mail» o «un'e-mail».";
   if (ARTICLES.has(r) && ARTICLES.has(w) && next && !(both(r) && pronounHere)) {
     if (DEFINITE.has(r) !== DEFINITE.has(w)) return `Artículo: aquí va «${r}», no «${w}».`;
+    // «gli impiegati» por «i dipendenti»: el artículo de la respuesta es el de otra palabra, y con la tuya sonaría mal.
+    const long = /^(?:[aeiouàèéìòù]|s[^aeiou]|z|gn|ps|x|y)/.test(next);
+    if ((/^(?:il|i)$/.test(r) && long) || (/^(?:lo|gli|uno)$/.test(r) && !long)) return `Artículo: la respuesta de la app lleva «${r}» porque usa otra palabra, no «${next}».`;
     if (at.sameNext === false) return `Artículo: con «${next}» va «${r}», no «${w}».`;   // cambió también el sustantivo
     if (r === "un'") return `Artículo: «${next}» es femenino y empieza por vocal: va «un'», con apóstrofo («un'${next}»)${w === "una" ? "" : "; «un» y «uno» son masculinos"}.`;
     if (r === "l'" && /^(?:il|lo|la)$/.test(w)) return `Artículo: delante de vocal, «il», «lo» y «la» se vuelven «l'»: «l'${next}».`;
