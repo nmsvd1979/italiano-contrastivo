@@ -30,8 +30,12 @@ const otherEnding = (mine: string, want: string): boolean => { const a = mine.ma
  * ¿Es un descuido de ortografía y no otra palabra? Palabra larga (6 letras o más; de 9 o más se toleran 2 letras), mismo comienzo y mismo final (las dos últimas letras:
  * «cinese»/«cinesi» o «abito»/«abita» son gramática y NO se perdonan) y la diferencia solo en medio.
  */
+/** «Pagado» por «pagando», «utilizzamo» por «utilizziamo», «tornarò» por «tornerò»: es la forma del verbo, no un descuido (barrido de la ronda 8). */
+const otherForm = (mine: string, want: string): boolean =>
+  (/[ai]d[oaie]$/.test(mine) && !/[ai]d[oaie]$/.test(want)) || (/iamo$/.test(want) && !/iamo$/.test(mine)) || (/er(?:o|ai|a|emo|ete|anno)$/.test(want) && /ar(?:o|ai|a|emo|ete|anno)$/.test(mine));
+const doubles = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 const slip = (mine: string, want: string): boolean =>
-  mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
+  mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && !otherForm(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
 const SUBJECT = /^(io|tu|noi|voi)\s+/;
 const clean = (s: string) =>
@@ -62,7 +66,7 @@ const innerSubject = (s: string, es = ""): string =>
 
 /** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
 const NEAR_ENOUGH = 0.7;
-export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string): WriteResult {
+export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string, /** ¿La palabra escrita existe en italiano o es del español? Entonces no es un descuido: «pulizia» no es «polizia». */ tongue?: (w: string) => "it" | "es" | undefined, /** Se pregunta una palabra suelta: solo se perdona la consonante doble. */ single = false): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
   // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
   const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
@@ -79,7 +83,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
       if (aw.length !== mw.length) continue;
       const typos: [string, string][] = [];
       let all = true;
-      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w))) typos.push([mw[i], w]); else all = false; } });
+      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w)) && !(tongue?.(mw[i]) && doubles(mw[i]) !== doubles(w)) && (!single || doubles(fold(mw[i])) === doubles(fold(w)))) typos.push([mw[i], w]); else all = false; } });
       if (all && typos.length > 0 && typos.length <= 2) return { result: "typo", best: a, typos };
     }
   }

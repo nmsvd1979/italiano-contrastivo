@@ -8,8 +8,12 @@
  */
 
 /** Saludos que el italiano admite en una o en dos palabras («arrivederci» no: solo se escribe junto) y «dove è», que es «dov'è» sin apóstrofo. */
+const UNITS = ["zero", "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "undici", "dodici", "tredici", "quattordici", "quindici", "sedici", "diciassette", "diciotto", "diciannove"];
+const TENS = ["", "", "venti", "trenta", "quaranta", "cinquanta", "sessanta", "settanta", "ottanta", "novanta"];
+/** 2–100 en palabras: «alle 9» es «alle nove». El 1 no, porque cambia (uno, una, un). */
+const numberWord = (n: number): string => n < 20 ? UNITS[n] : n === 100 ? "cento" : n % 10 === 0 ? TENS[n / 10] : `${/^[18]$/.test(String(n % 10)) ? TENS[Math.floor(n / 10)].slice(0, -1) : TENS[Math.floor(n / 10)]}${n % 10 === 3 ? "tré" : UNITS[n % 10]}`;
 export const joinSpelling = (s: string): string =>
-  s.replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è");
+  s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è");
 
 /** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
 const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;
@@ -203,6 +207,7 @@ const normal = (s: string) => joinSpelling(s.normalize("NFC").replace(/[’`´]/
  */
 export function gapAccepts(text: string, answers: readonly string[], value: string, es?: string): boolean {
   const fill = (v: string) => normal(text.replace("___", () => v.trim()));
+  if (/^\s*\d+\s*$/.test(value) && !answers.some((a) => /\d/.test(a))) return false;   // si lo que falta es el número, se pide en palabras
   const mine = fill(value);
   return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
 }
