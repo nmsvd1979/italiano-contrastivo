@@ -169,7 +169,7 @@ describe("flujo completo de una unidad en la interfaz", () => {
     fireEvent.click(await screen.findByText("Continuar"));
   };
 
-  it("Ejemplos: tarjetas y preguntas de significado llevan a «Paso completado», sin escribir nada", async () => {
+  it("Ejemplos: tarjetas y preguntas de significado llevan directo al paso que sigue, sin escribir nada", async () => {
     const store = memoryStore();
     await finishModuleStep(store, pack.course.modules![0].id, "entrada", NOW);   // la Entrada del módulo abre sus lecciones
     for (const s of stepsFor(pack.course.units[0])) { if (s === "descubre") break; await finishStep(store, U1, s, NOW); }   // lo que va antes (Palabras, si la lección las tiene)
@@ -180,7 +180,8 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(first);
       fireEvent.click(screen.getByText(/Continuar|Terminar/));
     }
-    await screen.findByText("Paso completado ✓");
+    const steps = stepsFor(pack.course.units[0]);
+    await waitFor(() => expect(location.hash).toBe(`#/unidad/${U1}/${steps[steps.indexOf("descubre") + 1]}`));
     expect(document.querySelector("input, textarea")).toBeNull();
     expect((await store.getUnit(U1))?.done.descubre).toBeTruthy();
   });
@@ -214,7 +215,10 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(screen.getByText("Comprobar"));
       fireEvent.click(await screen.findByText("Continuar"));
     }
-    await screen.findByText("¡Unidad completada!");
+    await screen.findByText("¡Lección completada!");
+    expect(screen.getByLabelText("Lo que ya puedes decir").querySelectorAll("li").length).toBeGreaterThan(0);
+    const next = pack.course.units[1];
+    await waitFor(() => expect(screen.getByRole("link", { name: new RegExp("^Siguiente: ") }).getAttribute("href")).toBe(`#/unidad/${next.id}`));
     const views = unitViews(pack.course, await store.allUnits());
     expect(views[0].state).toBe("completed");
     expect(views[1].state).toBe("current");

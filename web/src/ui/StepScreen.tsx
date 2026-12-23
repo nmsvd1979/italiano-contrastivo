@@ -14,7 +14,7 @@ import { CapsuleScreen } from "./CapsuleScreen";
 import { fromDictations, fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
 import { DiloStep } from "./DiloStep";
 import { contrastCards } from "./kit/ContrastCard";
-import { SessionSummary } from "./kit/SessionSummary";
+import { ScoreRing, SessionSummary } from "./kit/SessionSummary";
 import { STRAND_OF_STEP } from "../state/strands";
 import { toneOf } from "./kit/ModuleMotif";
 import { totalSeconds } from "../state/strands";
@@ -57,7 +57,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   const view = views.find((v) => v.unit.id === unitId);
   if (!view || !allStepsFor(view.unit).includes(step)) return <main><p>Esa unidad o paso no existe.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
   // El resultado va primero: al reprobar la prueba hay que rehacer la práctica, y este paso deja de estar permitido justo cuando hay que mostrar la nota.
-  if (done) return <StepDone view={view} step={step} done={done} pack={pack} store={store} />;
+  if (done) return <StepDone views={views} view={view} step={step} done={done} pack={pack} store={store} />;
   if (!canDoStep(view, step)) return <EmptyState title="Todavía no puedes hacer este paso" body="Completa antes los anteriores." action={{ href: `#/unidad/${unitId}`, label: "Ver la unidad" }} />;
   const { unit } = view;
   const now = () => new Date();
@@ -70,6 +70,9 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
       await finishStep(store, unitId, step, now(), r);
       if (step === "palabras") await addWordCards(store, unit, now()); // las palabras estudiadas pasan al repaso espaciado
       await addVerbCards(store, unitId, pack.verbs, now()); // los verbos de una unidad de verbos pasan al repaso («conjuga»); no se duplican
+      const following = stepsFor(unit)[stepsFor(unit).indexOf(step) + 1];
+      // Sin nota que mostrar, se pasa directo al paso que sigue: una pantalla de «Paso completado» entre cada dos cortaba la lección.
+      if (!r && stepsFor(unit).includes(step) && following) { location.hash = `#/unidad/${unitId}/${following}`; return; }
       setDone(r ? { correct: r.correct, total: r.total } : {});
     }
   };
@@ -98,7 +101,15 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   );
 }
 
-function StepDone({ view, step, done, pack, store }: { view: UnitView; step: StepId; done: Done; pack: ContentPack; store: Store }) {
+/** Lo que sigue al aprobar: la próxima lección abierta del módulo o, si ya no quedan, el módulo (sus textos, hablar y escribir). */
+export function afterLesson(unitId: string, module: { id: string; units: string[] } | undefined, views: UnitView[]): { href: string; label: string } {
+  if (!module) return { href: "#/ruta", label: "Ver la ruta" };
+  const from = module.units.indexOf(unitId);
+  const next = [...module.units.slice(from + 1), ...module.units.slice(0, from)].map((id) => views.find((v) => v.unit.id === id)).find((v) => v && v.state !== "completed" && v.state !== "locked");
+  return next ? { href: `#/unidad/${next.unit.id}`, label: `Siguiente: ${next.unit.title}` } : { href: `#/modulo/${module.id}`, label: "Seguir con el módulo" };
+}
+
+function StepDone({ views, view, step, done, pack, store }: { views: UnitView[]; view: UnitView; step: StepId; done: Done; pack: ContentPack; store: Store }) {
   const { unit } = view;
   const steps = stepsFor(unit);
   const nextStep: StepId | undefined = steps.includes(step) ? steps[steps.indexOf(step) + 1] : undefined;   // la práctica extra no lleva a ningún paso
@@ -107,25 +118,52 @@ function StepDone({ view, step, done, pack, store }: { view: UnitView; step: Ste
   useEffect(() => {
     store.getDay(localDate(new Date())).then((d) => setDay({ seconds: totalSeconds(d?.seconds ?? {}), newWords: d?.newWords ?? 0 })).catch(() => undefined);
   }, [store]);
-  const moduleIndex = (pack.course.modules ?? []).findIndex((m) => m.units.includes(unit.id));
-  const tone = moduleIndex >= 0 ? toneOf(moduleIndex) : undefined;
-  const summary = <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} fixed={contrastCards(unit, pack, 1)[0]} />;
+  const modules = pack.course.modules ?? [];
+  const moduleIndex = modules.findIndex((m) => m.units.includes(unit.id));
+  const module = modules[moduleIndex];
+  const tone = module ? toneOf(moduleIndex) : undefined;
   if (step === "prueba") {
     const pct = Math.round(((done.correct ?? 0) / Math.max(1, done.total ?? 1)) * 100);
-    return (
+    const score = `Acertaste ${done.correct} de ${done.total} (${pct} %).`;
+    if (!done.passed) return (
       <main className="center fin" data-tone={tone}>
-        {summary}
-        <h1>{resultTitle(done.correct ?? 0, done.total ?? 0, !!done.passed, "¡Unidad completada!")}</h1>
-        <p>Acertaste {done.correct} de {done.total} ({pct} %). {done.passed ? "Desbloqueaste la siguiente unidad." : "Hacen falta 80 % o más. Vuelve a la práctica: lo que falles se repite, y luego reintentas la prueba."}</p>
-        <div className="actions-bottom"><a className="button primary block" href={done.passed ? "#/ruta" : `#/unidad/${unit.id}`}>{done.passed ? "Ver la ruta" : "Volver a la unidad"}</a></div>
+        <h1>{resultTitle(done.correct ?? 0, done.total ?? 0, false, "")}</h1>
+        <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} />
+        <p>{score} Hacen falta 80 % o más. Repite la práctica, que es corta: lo que falles vuelve a salir, y después intentas la prueba otra vez.</p>
+        <div className="actions-bottom" style={{ gap: 10 }}>
+          <a className="button primary" style={{ flex: 2 }} href={`#/unidad/${unit.id}/practica`}>Repetir la práctica</a>
+          <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
+        </div>
+      </main>
+    );
+    const go = afterLesson(unit.id, module, views);
+    const inModule = module?.units.map((id) => views.find((v) => v.unit.id === id)).filter((v): v is UnitView => !!v) ?? [];
+    const lessonsDone = inModule.filter((v) => v.state === "completed" || v.unit.id === unit.id).length;
+    return (
+      <main className="center fin win" data-tone={tone}>
+        <ScoreRing correct={done.correct ?? 0} total={done.total ?? 0} />
+        <h1>¡Lección completada!</h1>
+        <section className="learned" aria-label="Lo que ya puedes decir">
+          <h2>Ya puedes decir</h2>
+          <ul>{contrastCards(unit, pack, 3).map((c) => <li key={c.id}><span lang="it">{c.before}<mark>{c.changed}</mark>{c.after}</span><small>{c.es}</small></li>)}</ul>
+        </section>
+        {inModule.length > 0 && (
+          <div className="lessons-done">
+            <p><small>{lessonsDone} de {inModule.length} lecciones de «{module!.title}»</small></p>
+            <progress value={lessonsDone} max={inModule.length} aria-label="Lecciones del módulo" />
+          </div>
+        )}
+        <div className="actions-bottom" style={{ gap: 10 }}>
+          <a className="button primary" style={{ flex: 3 }} href={go.href}>{go.label}</a>
+          <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
+        </div>
       </main>
     );
   }
   return (
     <main className="center fin" data-tone={tone}>
-      {summary}
       <h1>Paso completado ✓</h1>
-      {done.total !== undefined && <p>Acertaste {done.correct} de {done.total} a la primera.</p>}
+      <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} fixed={contrastCards(unit, pack, 1)[0]} />
       {nextStep ? (
         <p>Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
       ) : null}
