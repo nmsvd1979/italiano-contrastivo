@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { readPack } from "../test/realPack";
 import { tongueOf } from "../ui/kit/RulesContext";
 import { diagnose, isCertain, isFormError } from "./diagnose";
+import { ownNotes } from "./ownNotes";
 import { gradeWord, gradeWrite } from "./write";
 import { testItems } from "./steps";
 import { synonymsOf } from "./synonyms";
@@ -11,6 +12,34 @@ import type { ContentPack } from "../content/load";
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { ...readPack(), verbs: read("verbs.json"), readingWords: read("reading_words.json"), testTargets: read("test_targets.json") } as ContentPack;
 const ctx = { verbs: pack.verbs, tongue: tongueOf(pack) };
+
+describe("ronda 6, profesor", () => {
+  it.each([
+    ["La farmacia è a fianco della banca.", "La farmacia è accanto alla banca.", "La farmacia está al lado del banco."],
+    ["La farmacia è di fianco alla banca.", "La farmacia è accanto alla banca.", "La farmacia está al lado del banco."],
+    ["Viveva a fianco di suo zio.", "Viveva accanto a suo zio.", "Él vivía al lado de su tío."],
+    ["Si è seduta al mio fianco.", "Si è seduta accanto a me.", "Se sentó a mi lado."],
+    ["Ero seduta al suo fianco.", "Ero seduta di fianco a lei.", "Yo estaba sentada al lado de ella."],
+    ["Si fa la barba tutti i giorni.", "Lui si rade quotidianamente.", "Él se afeita a diario."],
+    ["Salve, qual è il Suo nome?", "Salve, come si chiama?", "Hola, ¿cómo se llama usted?"],
+    ["Mi sono seduto tra loro.", "Mi sono seduto in mezzo a loro.", "Me senté entre ellos."],
+  ])("«%s» vale", (said, stored, es) => expect(gradeWrite(said, [stored], es).result).toBe("ok"));
+  it("lo mezclado no vale", () => {
+    for (const bad of ["La farmacia è accanto della banca.", "La farmacia è a fianco dalla banca."]) expect(gradeWrite(bad, ["La farmacia è accanto alla banca."], "La farmacia está al lado del banco.").result).toBe("wrong");
+  });
+  it.each([
+    ["Laura no ha dormito.", "Laura non ha dormito.", /^Negación/],
+    ["Ha scelto un libro molto largo.", "Ha scelto un libro molto lungo.", /^Falso amigo/],
+    ["Mi vado a dormire.", "Vado a dormire.", /«andare» no lleva pronombre/],
+    ["Vado a la spiaggia.", "Vado alla spiaggia.", /se juntan en una sola palabra/],
+    ["Ti ho mandato un e-mail.", "Ti ho mandato una e-mail.", /un'e-mail/],
+  ])("«%s»: dice la causa", (said, right, why) => { const c = diagnose(said, right, ctx); expect(c[0]).toMatch(why); });
+  it("en «Ahora tú» también", () => {
+    expect(ownNotes("No ho dormito bene.", pack.verbs)[0]).toContain("non ho"); expect(ownNotes("No, ho dormito male.", pack.verbs)).toEqual([]);
+    expect(ownNotes("Ieri no ho dormito bene.", pack.verbs)[0]).toContain("non ho");
+    expect(ownNotes("Mi vado al lavoro.", pack.verbs)[0]).toContain("no lleva pronombre");
+  });
+});
 
 describe("ronda 6, principiante", () => {
   it.each([

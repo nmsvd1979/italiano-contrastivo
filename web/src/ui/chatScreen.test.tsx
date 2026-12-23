@@ -43,7 +43,7 @@ describe("conversar con la IA", () => {
   it("si la IA falla, lo dice y ofrece reintentar", async () => {
     vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ error: "La IA no está disponible ahora." }), { status: 503 })));
     render(<ChatScreen pack={pack} store={memoryStore()} moduleId="m01" />);
-    expect(await screen.findByText(/La IA no está disponible ahora/)).toBeTruthy();
+    expect(await screen.findByText(/La IA no respondió ahora/)).toBeTruthy();
     expect(screen.getByRole("button", { name: "Reintentar" })).toBeTruthy();
   });
   it("con la IA apagada no envía nada y explica cómo encenderla", () => {

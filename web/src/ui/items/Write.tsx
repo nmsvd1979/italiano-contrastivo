@@ -43,6 +43,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
   const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || [item.accepted_it[0], gradeWrite(said, item.accepted_it, item.source_es).best].some((r) => diagnose(said, r, diag).some(isCertain));
+  /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */
+  const noIdea = (said: string, right: string) => !known(said) && looksSimilar(said, right) && diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
   /** Lo que escribiste no es italiano: la IA no puede darlo por bueno, ni ahora ni por haberlo aprobado antes. */
   const malformed = (said: string) => detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isFormError);
   /** Lo que se le manda a la IA: la consigna con su aclaración de persona, para que no apruebe «si alzano» cuando se pidió «voi». */
@@ -115,7 +117,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     }
     // La forma de la lección está, la app no reconoce ningún error y no se pudo preguntar a la IA: no se dice «todavía no» de algo que puede estar
     // bien. Se muestra la diferencia y decide quien escribe (docs/loop/ronda-05-profesor.md, I2).
-    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && showsTarget(value, g.best, item.target, item.target_error_codes);
+    // Lo mismo si se le preguntó a la IA y no contestó: la app no sabe si está mal, así que no lo afirma (docs/loop/ronda-06-profesor.md, I3).
+    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && (showsTarget(value, g.best, item.target, item.target_error_codes) || (judges && noIdea(value, g.best)));
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };
@@ -138,11 +141,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && hasTarget(value, item.target) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
+        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && (hasTarget(value, item.target) || noIdea(value, graded.best)) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best}
           why={graded.result === "accent" ? "Las palabras son las correctas: lo que falta es el acento (en italiano cambia la palabra o su pronunciación)." : graded.result === "wrong" ? (diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
-          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
@@ -155,7 +158,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
                 {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
-                {looksSimilar(value, graded.best) && !known(value) && !(ai && "busy" in ai) && (
+                {(looksSimilar(value, graded.best) || hasTarget(value, item.target)) && !known(value) && !(ai && "busy" in ai) && (
                   <p>{loadAi() && ai === null
                     ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
                     : <button type="button" onClick={() => { setByMe(true); accept(); }}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}

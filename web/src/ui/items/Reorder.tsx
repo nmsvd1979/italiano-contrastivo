@@ -48,7 +48,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const never = impossibleOrder(built, item.answer);
   const check = async () => {
     const mine = written(built), es = prompt?.[2];
-    if (same(item.answer) || (item.alt_answers ?? []).some(same) || (end === "?" && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && !never && aiAccepted(es).includes(mine))) { setResult(true); return; }
+    if (same(item.answer) || (item.alt_answers ?? []).some(same) || ((end === "?" || es) && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && !never && aiAccepted(es).includes(mine))) { setResult(true); return; }
     // Las fichas son las correctas: solo cambia el orden, y a veces el italiano admite otro. Se pregunta antes de decir que no, unos segundos como mucho.
     if (es && !never && loadAi()) {
       setJudging(true);

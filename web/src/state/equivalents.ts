@@ -106,8 +106,16 @@ const RULES: Rule[] = [
   { es: /\blas doce\b|\bmediodía\b/i, sets: [["a mezzogiorno", "alle dodici"]] },
   { es: /\bsentad/i, sets: [["ero seduto", "stavo seduto"], ["ero seduta", "stavo seduta"], ["eri seduto", "stavi seduto"], ["eri seduta", "stavi seduta"], ["era seduto", "stava seduto"], ["era seduta", "stava seduta"]] },
   { es: /hasta luego/i, sets: [["arrivederci", "a dopo"], ["arrivederci", "a più tardi"]], when: (c) => c.from === "arrivederci" && startsClause(c.before) },
-  { es: /\blado\b|\bjunto a\b/i, sets: ["me", "te", "lui", "lei", "noi", "voi", "loro"].map((p) => [`accanto a ${p}`, `di fianco a ${p}`, `a fianco di ${p}`, `a fianco a ${p}`]) },
+  { es: /\blado\b|\bjunto a\b/i, sets: [["accanto a", "di fianco a", "a fianco di", "a fianco a"]], when: (c) => !/^\s+(?:il|lo|la|i|gli|le|l['’])(?!\p{L})/iu.test(c.after) },
   { es: /cómo est[áa]s(?!\p{L})/iu, sets: [["come stai", "come va"]], when: (c) => /^\s*\?/.test(c.after) },
+  // «A fianco di» y «di fianco a» existen las dos, también con artículo; «al mio fianco» = «accanto a me» (docs/loop/ronda-06-profesor.md, G1).
+  { es: /\blado\b|\bjunto a\b/i, sets: [["al", "del"], ["allo", "dello"], ["alla", "della"], ["ai", "dei"], ["agli", "degli"], ["alle", "delle"]].map(([a, d]) => [`accanto ${a}`, `di fianco ${a}`, `a fianco ${d}`, `a fianco ${a}`]) },
+  { es: /\blado\b|\bjunto a\b/i, sets: [["me", "mio"], ["te", "tuo"], ["lui", "suo"], ["lei", "suo"], ["noi", "nostro"], ["voi", "vostro"]].flatMap(([p, m]) => ["accanto", "di fianco"].map((x) => [`${x} a ${p}`, `al ${m} fianco`])), when: (c) => !/^al/i.test(c.from) },
+  { es: /\bentre\b/i, sets: ["noi", "voi", "loro"].map((p) => [`in mezzo a ${p}`, `tra ${p}`]), when: (c) => c.from.startsWith("in mezzo") },
+  { es: /\bafeit/i, sets: [["mi rado", "mi faccio la barba"], ["ti radi", "ti fai la barba"], ["si rade", "si fa la barba"], ["ci radiamo", "ci facciamo la barba"], ["vi radete", "vi fate la barba"], ["si radono", "si fanno la barba"]], when: (c) => c.from.includes("rad") && !/^\s+la barba/i.test(c.after) },
+  { es: /\bse llama usted\b/i, sets: [["come si chiama", "qual è il suo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
+  { es: /\bte llamas\b/i, sets: [["come ti chiami", "qual è il tuo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
+  { es: /\ba diario\b/i, sets: [["quotidianamente", "ogni giorno", "tutti i giorni"]] },
   // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
   { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
   { es: /\bhola\b/i, sets: [["salve", "buongiorno"]], when: (c) => c.from === "salve" && startsClause(c.before) && formal(c.es, c.it) },

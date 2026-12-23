@@ -37,6 +37,8 @@ export function ownNotes(text: string, verbs?: VerbsDoc): string[] {
     if (good) say(word, good, m[3].toLowerCase() === "ad" ? "En italiano el participio lleva «t», no «d»." : /[iu]t[oaie]$/.test(good) ? "Los verbos en -ire terminan en «-ito» y muchos en -ere, en «-uto»." : "Este participio tiene una forma propia.");
     else out.push(`Escribiste «${word}»: en italiano el participio no termina en «-${m[3]}${m[4]}». Es «-ito» (verbos en -ire), «-uto» (muchos en -ere) o una forma propia: búscala en «Verbos».`);
   }
+  for (const m of text.matchAll(re("no\\s+(ho|hai|ha|abbiamo|avete|hanno|sono|è|mi|ti|si|ci|vi|lo|la|vado|voglio|posso|so|mangio|parlo|capisco)"))) say(m[0], `non ${m[1]}`, "Delante del verbo va «non»; «no» solo se usa suelto, para responder.");
+  for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
   for (const m of text.matchAll(re("(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m[0], good, "Este participio tiene una forma propia."); }
   // «Me sveglio», «te piace»: el pronombre español. «Per me», «secondo te», «me lo» son italiano correcto.

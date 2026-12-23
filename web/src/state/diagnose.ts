@@ -139,6 +139,9 @@ const fusedNote = (mine: string[], r: string): string | undefined => {
   return hit && `En italiano «${hit[0].replace(" ", "» y «")}» se juntan en una sola palabra.`;
 };
 
+/** Falsos amigos que se confunden al escribir: lo que sale del español → lo que va. Solo cuenta si la respuesta era justo la otra palabra. */
+const FALSE_PAIR: Record<string, string> = { largo: "lungo", larga: "lunga", larghi: "lunghi", larghe: "lunghe", salire: "uscire", salgo: "esco", sali: "esci", sale: "esce", saliamo: "usciamo", salite: "uscite", salgono: "escono", vaso: "bicchiere", vasi: "bicchieri", officina: "ufficio", pronto: "presto", burro: "asino", carta: "lettera" };
+const GO = /^(?:vado|vai|va|andiamo|andate|vanno)$/;
 /** La causa de un par «escribiste X / va Y» de una palabra, o nada si no se puede saber. */
 function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | undefined {
   const { next } = at;
@@ -157,6 +160,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   const both = (x: string) => ARTICLES.has(x) && PRONOUNS.has(x);
   // «Me lo scordi», «non la vedo»: tras un pronombre o «non» tampoco es artículo, aunque el verbo no esté en las tablas.
   const afterPronoun = !!at.prev && /^(me|te|se|ce|ve|mi|ti|si|ci|vi|non|io|tu|lui|lei|noi|voi)$/.test(at.prev);
+  if (/^e-?mail$/.test(next ?? "") && ARTICLES.has(r) && ARTICLES.has(w)) return "Artículo: delante de «e-mail», que es femenino, va «una e-mail» o «un'e-mail».";
   if (ARTICLES.has(r) && ARTICLES.has(w) && next && !(both(r) && (afterPronoun || isVerb(next))))
     return DEFINITE.has(r) === DEFINITE.has(w)
       ? `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra (lo/gli ante s + consonante, z, gn; l' ante vocal).`
@@ -172,6 +176,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (DEFINITE.has(w) && w !== "il" && PREPS.has(r) && prepBase(r) !== r && FUSED[`${prepBase(r)} ${w}`] === r) return `Falta la preposición: «${r}» es «${prepBase(r)}» + «${w}».`;
   if (/^tutt[oaie]$/.test(w) && /^tutt[oaie]$/.test(r) && next && DEFINITE.has(next)) return `Concordancia: «${r} ${next}…», no «${w}». «Tutto» cambia con la palabra a la que acompaña.`;
   if (w === "si" && r === "vi") return "Pronombre: «si» es de ellos (loro) o de usted; con «voi» va «vi».";
+  if (w === "no" && r === "non") return "Negación: delante del verbo va «non», no «no». «No» solo se usa suelto, para responder.";
+  if (FALSE_PAIR[w] === r) return `Falso amigo: «${w}» existe, pero no significa eso. Aquí va «${r}».`;
   if (ctx.tongue?.(w) === "es") return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
   if (w === "como" && r === "come") return "Ortografía: «como» es español; en italiano es «come».";
   if (/^[mts]e$/.test(w) && r === `${w[0]}i`) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
@@ -225,14 +231,14 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe)/.test(cause);
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: delante|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Sobra la «a»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: del español|Palabra del español|Forma que no existe|Negación|Falso amigo)/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»)/.test(cause);
+  /^(Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: delante|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación)/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -320,6 +326,10 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
     if (one && h.ins[0] === "di" && /^(decis|cercat|finit|smess|sperat|dimenticat|decid|cerc|smett|sper|dimentic)/.test(b[h.at - 1] ?? "") && /(are|ere|ire|rsi)$/.test(next ?? "")) { out.push(`Falta la preposición: tras este verbo va «di» antes de otro verbo («di ${next}»).`); continue; }
     // «Me vado a dormire»: el pronombre del español que en italiano no va. «Me lo dai» y «per me» son otra cosa.
     if (one && /^(?:me|te)$/.test(h.del[0] ?? "") && next && ctx.verbs && verbIndex(ctx.verbs).has(next)) { out.push(`Pronombre: del español sale «${h.del[0]}», pero en italiano aquí no va: «${next}».`); continue; }
+    if (one && /^(?:mi|ti|si|ci|vi)$/.test(h.del[0] ?? "") && GO.test(next ?? "")) { out.push(`Pronombre: del español sale «${h.del[0]} ${next}», pero «andare» no lleva pronombre: «${next}».`); continue; }
+    // «A la» por «alla», aunque alrededor falle algo más.
+    const joined = h.ins.map((r) => fusedNote(h.del, r)).find(Boolean);
+    if (joined) { out.push(joined); continue; }
     const spanish = h.del.find((w) => ctx.tongue?.(w) === "es");
     if (spanish) { out.push(`Palabra del español: «${spanish}» no es italiano.${h.ins.length ? ` Aquí va «${h.ins.join(" ")}».` : ""}`); continue; }
     if (!h.del.length) out.push(isArticle(h.ins[0]) ? `Falta el artículo: «${h.ins[0]}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` : `Falta «${h.ins.join(" ")}».`);

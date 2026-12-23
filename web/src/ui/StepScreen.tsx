@@ -35,7 +35,7 @@ const HOWTO: Partial<Record<StepId, string[]>> = {
   practica: ["Son unos 15 ejercicios, más los que falles, y van de menos a más: primero eliges y completas; después ordenas y escribes la frase entera.", "Entre medio hay tres dictados cortos.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
   practica2: ["Práctica de más, opcional: otras frases de la lección, con los mismos tipos de ejercicio.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
   escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
-  prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la lección. Una vez por prueba puedes dar por buena una respuesta que la app no reconoció.", "Si lo de la lección está bien, cuenta, aunque falle otra parte de la frase. Las palabras que aún no viste aparecen como ayuda."],
+  prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la lección. Una vez por prueba puedes dar por buena una respuesta que la app no reconoció.", "Si lo de la lección está bien y la frase se parece a la guardada, cuenta, aunque falle otra parte. Las palabras que aún no viste aparecen como ayuda."],
 };
 /** Unidades que solo se reconocen: no se escribe, se elige. */
 const HOWTO_RECOGNISE: Partial<Record<StepId, string[]>> = {
