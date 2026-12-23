@@ -62,7 +62,7 @@ def test_toda_palabra_de_ayuda_en_una_prueba_trae_su_significado():
         for i in u["parts"]["prueba"]:
             assert all(gloss for _, gloss in new.get(i, [])), (u["id"], SENTENCES[i]["it"], new[i])
     help_of = {s["it"]: dict(map(tuple, new.get(i, []))) for i, s in SENTENCES.items()}
-    assert help_of["No, grazie. Sono pieno."]["pieno"] == "lleno"
+    assert help_of["Sto solo guardando, grazie."]["sto"] == "estoy"
     assert any(w in h for h in help_of.values() for w in ("che", "ci", "ne", "dove"))   # también las palabras de función traen ayuda
 
 

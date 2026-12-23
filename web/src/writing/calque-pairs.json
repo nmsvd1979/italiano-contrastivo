@@ -2916,11 +2916,6 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
-    "correct": "Ciao Paul. Occupato come al solito?",
-    "wrong": "Ciao Paul. Occupato come a il solito?"
-  },
-  {
-    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Io vengo dal Giappone.",
     "wrong": "Io vengo da il Giappone."
   },

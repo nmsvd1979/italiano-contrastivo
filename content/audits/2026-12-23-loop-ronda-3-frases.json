@@ -1,0 +1,206 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "escritas por la IA; otro auditor de IA revisó las 23: ningún error de italiano, 11 consignas o respuestas por precisar (aplicado); no es revisión de un hablante nativo",
+ "motivo": "la primera lección (saludos) se practicaba y probaba con frases sobre huevos, pollo o Rossini (docs/loop/ronda-02-principiante.md, G1); en Tatoeba no había frases de buonasera, prego, auguri ni benvenuto aptas",
+ "nuevas": [
+  {
+   "it": "Buonasera, signora. Come sta?",
+   "es": "Buenas noches, señora. ¿Cómo está? (al llegar)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buonasera a tutti.",
+   "es": "Buenas noches a todos. (al llegar)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buonasera, Marco. Come stai?",
+   "es": "Buenas noches, Marco. ¿Cómo estás? (al llegar)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buonanotte, mamma.",
+   "es": "Buenas noches, mamá. (antes de dormir)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buonanotte, a domani.",
+   "es": "Buenas noches, hasta mañana. (antes de dormir)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Arrivederci, professore.",
+   "es": "Adiós, profesor. (trato formal)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Arrivederci, signora. A domani.",
+   "es": "Adiós, señora. Hasta mañana. (trato formal)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Grazie mille, signora.",
+   "es": "Muchas gracias, señora.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Grazie, Anna. A domani.",
+   "es": "Gracias, Anna. Hasta mañana.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Prego, signora.",
+   "es": "De nada, señora.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Prego, Anna.",
+   "es": "De nada, Anna.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Scusa, Marco.",
+   "es": "Disculpa, Marco.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Scusi, signora.",
+   "es": "Disculpe, señora.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ciao, Anna. A domani!",
+   "es": "Chao, Anna. ¡Hasta mañana!",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Ciao a tutti!",
+   "es": "¡Hola a todos!",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buongiorno, professoressa.",
+   "es": "Buenos días, profesora.",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Buongiorno, signora. Come sta?",
+   "es": "Buenos días, señora. ¿Cómo está?",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Salve, signora.",
+   "es": "Hola, señora. (trato formal)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Tanti auguri, Anna!",
+   "es": "¡Muchas felicidades, Anna! (en su cumpleaños)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Auguri, nonno!",
+   "es": "¡Felicidades, abuelo! (en su cumpleaños)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Complimenti, Marco!",
+   "es": "¡Felicitaciones, Marco! (por un logro)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  },
+  {
+   "it": "Arrivederci, dottore.",
+   "es": "Adiós, doctor. (trato formal)",
+   "codigo": "ERR_VOC_SALUTI",
+   "nivel": "A1"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_12226086",
+   "it": "Ho già un piatto, grazie.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_12701068",
+   "it": "Grazie, ma non bevo più.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_1711122",
+   "it": "Scusi, dove sono le uova?",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_1969143",
+   "it": "Grazie, va tutto bene lì.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_3101862",
+   "it": "Mi scusi. Dove sono le uova?",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_3423488",
+   "it": "Scusa, ma non mi piace Rossini.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_5041050",
+   "it": "Ciao, sono nuova su Tatoeba.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_524339",
+   "it": "Salve, io sono Sepideh.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_616050",
+   "it": "No, grazie. Sono incinta.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_754982",
+   "it": "No, grazie. Sono pieno.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_836536",
+   "it": "Ciao Paul. Occupato come al solito?",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "s_1004011",
+   "it": "Grazie, Mike. Non mi piace il pollo.",
+   "nota": "no practica un saludo o pide algo ajeno a la primera lección"
+  },
+  {
+   "id": "a_5b6072a2",
+   "it": "Complimenti, professoressa!",
+   "nota": "situación poco frecuente; «Complimenti, Marco!» ya practica la palabra"
+  }
+ ]
+}

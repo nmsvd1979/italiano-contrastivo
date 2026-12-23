@@ -13,7 +13,7 @@
     "buenos días"
    ],
    [
-    "Desde la tarde",
+    "Desde media tarde (la hora varía según la región)",
     "buonasera",
     "buenas tardes, buenas noches"
    ],
@@ -28,9 +28,14 @@
     "hola, chao"
    ],
    [
+    "Si no sabes si tratar de tú",
+    "salve",
+    "hola"
+   ],
+   [
     "Al irse, con cualquier persona",
     "arrivederci",
-    "hasta luego"
+    "adiós, hasta luego"
    ],
    [
     "A un amigo (tú)",
@@ -45,17 +50,17 @@
    [
     "Para agradecer y responder",
     "grazie, prego",
-    "gracias, de nada"
+    "gracias, de nada (o «adelante»)"
    ]
   ],
   "trap": {
-   "wrong": "Buonanotte, Ana! Come stai?",
-   "right": "Buonasera, Ana! Come stai?"
+   "wrong": "Buonanotte, Anna! Come stai?",
+   "right": "Buonasera, Anna! Come stai?"
   },
   "say": "Son las ocho de la noche y entra tu profesora: salúdala y pregúntale cómo está.",
   "model": {
-   "it": "Buonasera, signora! Come sta?",
-   "es": "¡Buenas noches, señora! ¿Cómo está?"
+   "it": "Buonasera, professoressa! Come sta?",
+   "es": "¡Buenas noches, profesora! ¿Cómo está?"
   }
  },
  "u60": {

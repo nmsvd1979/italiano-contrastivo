@@ -1693,7 +1693,7 @@
 "r": "ll-chi"
 },
 "chiamano": {
-"g": "se llaman",
+"g": "llaman (si chiamano = se llaman)",
 "k": "regular",
 "r": "ll-chi"
 },
@@ -7301,7 +7301,7 @@
 "k": "transparente"
 },
 "rado": {
-"g": "me afeito",
+"g": "afeito (mi rado = me afeito)",
 "k": "opaca"
 },
 "raffreddore": {
@@ -8790,7 +8790,7 @@
 "k": "opaca"
 },
 "sveglio": {
-"g": "despierto / me despierto",
+"g": "despierto (mi sveglio = me despierto)",
 "k": "opaca"
 },
 "sven": {

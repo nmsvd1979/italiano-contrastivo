@@ -1772,13 +1772,18 @@
     "para negar",
     "non + ho, hai, ha…",
     "Non ho capito."
+   ],
+   [
+    "ir, venir, llegar…",
+    "con «sono», no con «ho»",
+    "Sono andato a casa. (próxima lección)"
    ]
   ],
   "trap": {
    "wrong": "Ho mangiado la pizza.",
    "right": "Ho mangiato la pizza."
   },
-  "say": "Di dos cosas que hiciste ayer, con «ho».",
+  "say": "Di dos cosas que comiste, compraste o viste ayer, con «ho».",
   "model": {
    "it": "Ieri ho lavorato e poi ho guardato la televisione.",
    "es": "Ayer trabajé y después vi la televisión."

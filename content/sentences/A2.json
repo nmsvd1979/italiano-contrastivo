@@ -5942,28 +5942,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Gracias, Mike. No me gusta el pollo.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4459624",
-    "id": "s_1004011",
-    "it": "Grazie, Mike. Non mi piace il pollo.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1004011",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "carlosalberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",

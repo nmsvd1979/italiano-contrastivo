@@ -153,6 +153,18 @@ def spread_forms(items: list[dict], code: str) -> list[dict]:
     return [g[k] for k in range(max(map(len, order), default=0)) for g in order if k < len(g)]
 
 
+def _test_by_word(rest: list[dict], code: str, level: str, late: frozenset[str], n_test: int) -> set[int]:
+    """Prueba de una lección de vocabulario: una frase por palabra del tema, empezando por las que tienen más frases (así la palabra también se
+    practica). Repartida solo por dificultad, la de saludos preguntaba tres veces «grazie» y ningún «ciao» ni «buonasera»
+    (docs/loop/ronda-02-principiante.md, G1)."""
+    groups: dict[str, list[int]] = {}
+    for i, s in enumerate(rest):
+        if test_rank(s, level) == 0 and s["id"] not in late:   # las de un nivel más solo completan, como en las demás lecciones
+            groups.setdefault(_target_form(code, s), []).append(i)
+    words = sorted((g for g in groups.values() if len(g) >= 2), key=len, reverse=True)   # con una sola frase no quedaría ninguna para practicarla
+    return {g[len(g) // 2] for g in words[:n_test]}
+
+
 def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset()) -> dict:
     """`usable` viene de la más fácil a la más difícil. «Descubre» = las más fáciles; la prueba (reservada) se reparte
     de forma pareja por todo el resto (solo entre las aptas para prueba), para medir la dificultad real de la unidad y no solo su extremo más duro."""
@@ -160,8 +172,10 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
     usable = [s for s in usable if s["id"] not in late] + [s for s in usable if s["id"] in late]   # `late`: usan algo que aún no se enseñó
     rest = usable[DISCOVER_SIZE:]
     picked: set[int] = set()
+    if codes[0] in vocab.VOCAB_CODES:
+        picked = _test_by_word(rest, codes[0], level, late, n_test)
     for rank in (0, 1):  # primero se reparte entre las A1; si no alcanzan, se completa con A2
-        eligible = [i for i, s in enumerate(rest) if test_rank(s, level) == rank and s["id"] not in late]
+        eligible = [i for i, s in enumerate(rest) if i not in picked and test_rank(s, level) == rank and s["id"] not in late]
         want = min(n_test - len(picked), len(eligible))
         if want > 0:
             step = len(eligible) / want

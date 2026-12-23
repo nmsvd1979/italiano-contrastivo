@@ -1,0 +1,42 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "un auditor de IA independiente; no es revisión de un hablante nativo",
+ "veredictos": [
+  {
+   "id": "a_c7985a87",
+   "it": "Buonasera, signora. Come sta?",
+   "es": "Buenas noches, señora. ¿Cómo está? (al llegar)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_bc5fe7a9",
+   "it": "Buonasera, Marco. Come stai?",
+   "es": "Buenas noches, Marco. ¿Cómo estás? (al llegar)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_1d56ff10",
+   "it": "Arrivederci, professore.",
+   "es": "Adiós, profesor. (trato formal)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_3e60b2ca",
+   "it": "Arrivederci, signora. A domani.",
+   "es": "Adiós, señora. Hasta mañana. (trato formal)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_409a55a0",
+   "it": "Arrivederci, dottore.",
+   "es": "Adiós, doctor. (trato formal)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  },
+  {
+   "id": "a_6bca9a0c",
+   "it": "Salve, signora.",
+   "es": "Hola, señora. (trato formal)",
+   "nota": "la consigna deja claro qué saludo se pide (auditor independiente, 2026-12-23)"
+  }
+ ]
+}

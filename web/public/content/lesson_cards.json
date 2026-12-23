@@ -3580,8 +3580,8 @@
   ],
   "lead": "«Buonasera» es para saludar desde la tarde; «buonanotte» solo se dice al despedirse para ir a dormir.",
   "model": {
-   "es": "¡Buenas noches, señora! ¿Cómo está?",
-   "it": "Buonasera, signora! Come sta?"
+   "es": "¡Buenas noches, profesora! ¿Cómo está?",
+   "it": "Buonasera, professoressa! Come sta?"
   },
   "rows": [
    [
@@ -3590,7 +3590,7 @@
     "buenos días"
    ],
    [
-    "Desde la tarde",
+    "Desde media tarde (la hora varía según la región)",
     "buonasera",
     "buenas tardes, buenas noches"
    ],
@@ -3605,9 +3605,14 @@
     "hola, chao"
    ],
    [
+    "Si no sabes si tratar de tú",
+    "salve",
+    "hola"
+   ],
+   [
     "Al irse, con cualquier persona",
     "arrivederci",
-    "hasta luego"
+    "adiós, hasta luego"
    ],
    [
     "A un amigo (tú)",
@@ -3622,13 +3627,13 @@
    [
     "Para agradecer y responder",
     "grazie, prego",
-    "gracias, de nada"
+    "gracias, de nada (o «adelante»)"
    ]
   ],
   "say": "Son las ocho de la noche y entra tu profesora: salúdala y pregúntale cómo está.",
   "trap": {
-   "right": "Buonasera, Ana! Come stai?",
-   "wrong": "Buonanotte, Ana! Come stai?"
+   "right": "Buonasera, Anna! Come stai?",
+   "wrong": "Buonanotte, Anna! Come stai?"
   }
  },
  "u38": {
@@ -4857,9 +4862,14 @@
     "para negar",
     "non + ho, hai, ha…",
     "Non ho capito."
+   ],
+   [
+    "ir, venir, llegar…",
+    "con «sono», no con «ho»",
+    "Sono andato a casa. (próxima lección)"
    ]
   ],
-  "say": "Di dos cosas que hiciste ayer, con «ho».",
+  "say": "Di dos cosas que comiste, compraste o viste ayer, con «ho».",
   "trap": {
    "right": "Ho mangiato la pizza.",
    "wrong": "Ho mangiado la pizza."
@@ -6686,7 +6696,7 @@
    [
     "florero, maceta / vaso de beber",
     "il vaso / il bicchiere",
-    "I fiori sono nel vaso."
+    "Ecco un vaso di fiori."
    ],
    [
     "suave, blando",

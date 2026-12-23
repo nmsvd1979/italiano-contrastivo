@@ -47,6 +47,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "¡Felicidades, abuelo! (en su cumpleaños)",
+    "es_author": "IA (Claude)",
+    "id": "a_045178a4",
+    "it": "Auguri, nonno!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenas noches, mamá. (antes de dormir)",
+    "es_author": "IA (Claude)",
+    "id": "a_103de6b2",
+    "it": "Buonanotte, mamma.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PARTICIPIO_ES"
     ],
     "es": "Recibí un mensaje.",
@@ -113,6 +157,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "¡Felicitaciones, Marco! (por un logro)",
+    "es_author": "IA (Claude)",
+    "id": "a_192a6934",
+    "it": "Complimenti, Marco!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "En la pescadería el pescado es fresco.",
@@ -135,6 +201,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Adiós, profesor. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_1d56ff10",
+    "it": "Arrivederci, professore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Chao, Anna. ¡Hasta mañana!",
+    "es_author": "IA (Claude)",
+    "id": "a_1eedce25",
+    "it": "Ciao, Anna. A domani!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "En la tabaquería compro sellos.",
@@ -150,6 +260,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Disculpe, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_2b8f1744",
+    "it": "Scusi, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Gracias, Anna. Hasta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "a_2cb49b60",
+    "it": "Grazie, Anna. A domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -201,6 +355,72 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Adiós, señora. Hasta mañana. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_3e60b2ca",
+    "it": "Arrivederci, signora. A domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Adiós, doctor. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_409a55a0",
+    "it": "Arrivederci, dottore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenas noches a todos. (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_4108b11f",
+    "it": "Buonasera a tutti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "Mi madre trabaja en una perfumería.",
@@ -216,6 +436,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Muchas gracias, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_43088d60",
+    "it": "Grazie mille, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -245,6 +487,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Hola, señora. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_6bca9a0c",
+    "it": "Salve, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PARTICIPIO_ES"
     ],
     "es": "Vendió el auto.",
@@ -260,6 +524,94 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PARTICIPIO_ES": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "¡Muchas felicidades, Anna! (en su cumpleaños)",
+    "es_author": "IA (Claude)",
+    "id": "a_71e27452",
+    "it": "Tanti auguri, Anna!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "De nada, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_92e31a3d",
+    "it": "Prego, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenos días, profesora.",
+    "es_author": "IA (Claude)",
+    "id": "a_9b386613",
+    "it": "Buongiorno, professoressa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenas noches, hasta mañana. (antes de dormir)",
+    "es_author": "IA (Claude)",
+    "id": "a_9ea3a0d9",
+    "it": "Buonanotte, a domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -355,6 +707,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "¡Hola a todos!",
+    "es_author": "IA (Claude)",
+    "id": "a_b401f7fe",
+    "it": "Ciao a tutti!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "De nada, Anna.",
+    "es_author": "IA (Claude)",
+    "id": "a_b445f00b",
+    "it": "Prego, Anna.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "Compro un pastel en la pastelería.",
@@ -399,6 +795,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenas noches, Marco. ¿Cómo estás? (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_bc5fe7a9",
+    "it": "Buonasera, Marco. Come stai?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NEGOZI"
     ],
     "es": "La papelería vende bolígrafos y cuadernos.",
@@ -414,6 +832,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenas noches, señora. ¿Cómo está? (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_c7985a87",
+    "it": "Buonasera, signora. Come sta?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Buenos días, señora. ¿Cómo está?",
+    "es_author": "IA (Claude)",
+    "id": "a_c7dff9ae",
+    "it": "Buongiorno, signora. Come sta?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -590,6 +1052,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_SALUTI"
+    ],
+    "es": "Disculpa, Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_fe0f980b",
+    "it": "Scusa, Marco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_SALUTI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -9883,29 +10367,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "Nadialene",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Ya tengo un plato, gracias.",
-    "es_author": "IA (Claude)",
-    "id": "s_12226086",
-    "it": "Ho già un piatto, grazie.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "12226086",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -11869,28 +12330,6 @@
     "source_id": "1269997",
     "tag_rules": {
       "ERR_VOC_CORPO": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Adelpa",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Gracias, pero ya no bebo.",
-    "es_author": "Adelpa",
-    "es_source_id": "12701072",
-    "id": "s_12701068",
-    "it": "Grazie, ma non bevo più.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "12701068",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -22785,29 +23224,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "alexmarcelo",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Disculpe, ¿dónde están los huevos?",
-    "es_author": "IA (Claude)",
-    "id": "s_1711122",
-    "it": "Scusi, dove sono le uova?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1711122",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -24646,29 +25062,6 @@
     "source_id": "1966537",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Gracias, allá todo va bien.",
-    "es_author": "IA (Claude)",
-    "id": "s_1969143",
-    "it": "Grazie, va tutto bene lì.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1969143",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -39305,29 +39698,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Disculpe. ¿Dónde están los huevos?",
-    "es_author": "IA (Claude)",
-    "id": "s_3101862",
-    "it": "Mi scusi. Dove sono le uova?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3101862",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_PRONOME_TONICO"
     ],
     "es": "Estoy totalmente en desacuerdo contigo.",
@@ -43191,28 +43561,6 @@
     "source_id": "3421963",
     "tag_rules": {
       "ERR_VOC_NUMERI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Perdona pero no me gusta Rossini.",
-    "es_author": "gianich73",
-    "es_source_id": "3423610",
-    "id": "s_3423488",
-    "it": "Scusa, ma non mi piace Rossini.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3423488",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
     },
     "translation_kind": "direct"
   },
@@ -66220,28 +66568,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Hola, soy nueva en Tatoeba.",
-    "es_author": "Adelpa",
-    "es_source_id": "12009715",
-    "id": "s_5041050",
-    "it": "Ciao, sono nuova su Tatoeba.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5041050",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_AVVERBI"
     ],
     "es": "Tenemos una larga jornada mañana.",
@@ -67799,29 +68125,6 @@
       "ERR_VOC_INTERROG": "capsule_calque"
     },
     "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Hola, yo soy Sepideh.",
-    "es_author": "IA (Claude)",
-    "id": "s_524339",
-    "it": "Salve, io sono Sepideh.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "524339",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
   },
   {
     "author": "Adelpa",
@@ -74417,28 +74720,6 @@
       "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "rado",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "No, gracias. Estoy embarazada.",
-    "es_author": "Shishir",
-    "es_source_id": "543449",
-    "id": "s_616050",
-    "it": "No, grazie. Sono incinta.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "616050",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "rado",
@@ -81510,30 +81791,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "No gracias. Estoy lleno.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1387024",
-    "id": "s_754982",
-    "it": "No, grazie. Sono pieno.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "754982",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
     "es": "Me gusta sacar fotos.",
@@ -84201,29 +84458,6 @@
     "source_id": "836019",
     "tag_rules": {
       "ERR_INDEFINITI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_SALUTI"
-    ],
-    "es": "Hola, Paul. ¿Ocupado como siempre?",
-    "es_author": "IA (Claude)",
-    "id": "s_836536",
-    "it": "Ciao Paul. Occupato come al solito?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "836536",
-    "tag_rules": {
-      "ERR_VOC_SALUTI": "capsule_calque"
     },
     "translation_kind": "llm"
   },

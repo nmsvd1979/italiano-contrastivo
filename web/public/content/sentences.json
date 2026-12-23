@@ -24,6 +24,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d77880c9dc2c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¡Felicidades, abuelo! (en su cumpleaños)",
+    "es_author": "IA (Claude)",
+    "id": "a_045178a4",
+    "it": "Auguri, nonno!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "2ec513bdbab0",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenas noches, mamá. (antes de dormir)",
+    "es_author": "IA (Claude)",
+    "id": "a_103de6b2",
+    "it": "Buonanotte, mamma.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "7e5888327055",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -60,6 +84,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "b867ce34f304",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¡Felicitaciones, Marco! (por un logro)",
+    "es_author": "IA (Claude)",
+    "id": "a_192a6934",
+    "it": "Complimenti, Marco!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "293641708d03",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -72,6 +108,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "505c92489fd3",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Adiós, profesor. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_1d56ff10",
+    "it": "Arrivederci, professore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "342333b8e3c6",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Chao, Anna. ¡Hasta mañana!",
+    "es_author": "IA (Claude)",
+    "id": "a_1eedce25",
+    "it": "Ciao, Anna. A domani!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "be307deacda9",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -79,6 +139,30 @@
     "es_author": "IA (Claude)",
     "id": "a_2b4b3fab",
     "it": "In tabaccheria compro i francobolli.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7f7529a8520a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Disculpe, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_2b8f1744",
+    "it": "Scusi, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9ef9fb2b6aa9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Gracias, Anna. Hasta mañana.",
+    "es_author": "IA (Claude)",
+    "id": "a_2cb49b60",
+    "it": "Grazie, Anna. A domani.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -108,6 +192,42 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "f92c52f9380b",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Adiós, señora. Hasta mañana. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_3e60b2ca",
+    "it": "Arrivederci, signora. A domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "817754e5ca13",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Adiós, doctor. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_409a55a0",
+    "it": "Arrivederci, dottore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "81638c2de8e7",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenas noches a todos. (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_4108b11f",
+    "it": "Buonasera a tutti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "a07171f62970",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -115,6 +235,18 @@
     "es_author": "IA (Claude)",
     "id": "a_41512322",
     "it": "Mia madre lavora in una profumeria.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "db6be8ee24ff",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Muchas gracias, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_43088d60",
+    "it": "Grazie mille, signora.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -132,6 +264,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "367164bcc13f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Hola, señora. (trato formal)",
+    "es_author": "IA (Claude)",
+    "id": "a_6bca9a0c",
+    "it": "Salve, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "fd5d391ed196",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -139,6 +283,54 @@
     "es_author": "IA (Claude)",
     "id": "a_6e3fe72a",
     "it": "Ha venduto la macchina.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "16ca7d2af79f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¡Muchas felicidades, Anna! (en su cumpleaños)",
+    "es_author": "IA (Claude)",
+    "id": "a_71e27452",
+    "it": "Tanti auguri, Anna!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "850527ab0b4a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "De nada, señora.",
+    "es_author": "IA (Claude)",
+    "id": "a_92e31a3d",
+    "it": "Prego, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bb66e0179965",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenos días, profesora.",
+    "es_author": "IA (Claude)",
+    "id": "a_9b386613",
+    "it": "Buongiorno, professoressa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "3a9a2d76ab7b",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenas noches, hasta mañana. (antes de dormir)",
+    "es_author": "IA (Claude)",
+    "id": "a_9ea3a0d9",
+    "it": "Buonanotte, a domani.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -192,6 +384,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "1744effdd482",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "¡Hola a todos!",
+    "es_author": "IA (Claude)",
+    "id": "a_b401f7fe",
+    "it": "Ciao a tutti!",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d13f59318398",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "De nada, Anna.",
+    "es_author": "IA (Claude)",
+    "id": "a_b445f00b",
+    "it": "Prego, Anna.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "0545b40de78a",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -216,6 +432,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "33502dc8a972",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenas noches, Marco. ¿Cómo estás? (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_bc5fe7a9",
+    "it": "Buonasera, Marco. Come stai?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "e829b595905e",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -223,6 +451,30 @@
     "es_author": "IA (Claude)",
     "id": "a_be300b56",
     "it": "La cartoleria vende penne e quaderni.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e30ad6bf9f03",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenas noches, señora. ¿Cómo está? (al llegar)",
+    "es_author": "IA (Claude)",
+    "id": "a_c7985a87",
+    "it": "Buonasera, signora. Come sta?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "d24ee0e8ac24",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Buenos días, señora. ¿Cómo está?",
+    "es_author": "IA (Claude)",
+    "id": "a_c7dff9ae",
+    "it": "Buongiorno, signora. Come sta?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -323,6 +575,18 @@
     "es_author": "IA (Claude)",
     "id": "a_f5e1d397",
     "it": "Stanotte fa freddo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "2aa8f1f05bea",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "es": "Disculpa, Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_fe0f980b",
+    "it": "Scusa, Marco.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -5607,18 +5871,6 @@
     "translation_kind": "direct"
   },
   {
-    "audio": "8be490a841ab",
-    "author": "Nadialene",
-    "cefr_estimate": "A1",
-    "es": "Ya tengo un plato, gracias.",
-    "es_author": "IA (Claude)",
-    "id": "s_12226086",
-    "it": "Ho già un piatto, grazie.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "12226086",
-    "translation_kind": "llm"
-  },
-  {
     "audio": "c97a17c06090",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -6812,19 +7064,6 @@
     "it": "La statua non ha la testa.",
     "license": "CC BY 2.0 FR",
     "source_id": "1269997",
-    "translation_kind": "direct"
-  },
-  {
-    "audio": "0ff111800b67",
-    "author": "Adelpa",
-    "cefr_estimate": "A1",
-    "es": "Gracias, pero ya no bebo.",
-    "es_author": "Adelpa",
-    "es_source_id": "12701072",
-    "id": "s_12701068",
-    "it": "Grazie, ma non bevo più.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "12701068",
     "translation_kind": "direct"
   },
   {
@@ -13563,21 +13802,6 @@
   },
   {
     "alt_ia": [
-      "Mi scusi, dove sono le uova?"
-    ],
-    "audio": "ff092aba3abc",
-    "author": "alexmarcelo",
-    "cefr_estimate": "A1",
-    "es": "Disculpe, ¿dónde están los huevos?",
-    "es_author": "IA (Claude)",
-    "id": "s_1711122",
-    "it": "Scusi, dove sono le uova?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1711122",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Mi serve una busta."
     ],
     "audio": "cb314f047a5b",
@@ -14723,21 +14947,6 @@
     "it": "Io so nuotare.",
     "license": "CC BY 2.0 FR",
     "source_id": "1966537",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Grazie, va tutto bene là."
-    ],
-    "audio": "b94ef814b8da",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Gracias, allá todo va bien.",
-    "es_author": "IA (Claude)",
-    "id": "s_1969143",
-    "it": "Grazie, va tutto bene lì.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1969143",
     "translation_kind": "llm"
   },
   {
@@ -23424,21 +23633,6 @@
   },
   {
     "alt_ia": [
-      "Scusi. Dove sono le uova?"
-    ],
-    "audio": "794e37ddbd11",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Disculpe. ¿Dónde están los huevos?",
-    "es_author": "IA (Claude)",
-    "id": "s_3101862",
-    "it": "Mi scusi. Dove sono le uova?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "3101862",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
       "Sono totalmente in disaccordo con te."
     ],
     "audio": "eb1389b36d9d",
@@ -25737,22 +25931,6 @@
     "it": "Sono bellissimi tutti e quattro.",
     "license": "CC BY 2.0 FR",
     "source_id": "3421963",
-    "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Scusami, ma non mi piace Rossini."
-    ],
-    "audio": "5a628a191133",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Perdona pero no me gusta Rossini.",
-    "es_author": "gianich73",
-    "es_source_id": "3423610",
-    "id": "s_3423488",
-    "it": "Scusa, ma non mi piace Rossini.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "3423488",
     "translation_kind": "direct"
   },
   {
@@ -37342,19 +37520,6 @@
     "translation_kind": "llm"
   },
   {
-    "audio": "27c1ed69a9ea",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hola, soy nueva en Tatoeba.",
-    "es_author": "Adelpa",
-    "es_source_id": "12009715",
-    "id": "s_5041050",
-    "it": "Ciao, sono nuova su Tatoeba.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "5041050",
-    "translation_kind": "direct"
-  },
-  {
     "alt_ia": [
       "Domani abbiamo una lunga giornata."
     ],
@@ -38190,21 +38355,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "524147",
     "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Ciao, sono Sepideh."
-    ],
-    "audio": "b06c5148a06d",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hola, yo soy Sepideh.",
-    "es_author": "IA (Claude)",
-    "id": "s_524339",
-    "it": "Salve, io sono Sepideh.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "524339",
-    "translation_kind": "llm"
   },
   {
     "audio": "c4320dbf8ffd",
@@ -41785,19 +41935,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "6156965",
     "translation_kind": "llm"
-  },
-  {
-    "audio": "c582d176c1e5",
-    "author": "rado",
-    "cefr_estimate": "A1",
-    "es": "No, gracias. Estoy embarazada.",
-    "es_author": "Shishir",
-    "es_source_id": "543449",
-    "id": "s_616050",
-    "it": "No, grazie. Sono incinta.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "616050",
-    "translation_kind": "direct"
   },
   {
     "audio": "2b1f130d3fe0",
@@ -46058,22 +46195,6 @@
     "translation_kind": "direct"
   },
   {
-    "alt_ia": [
-      "No, grazie. Sono sazio."
-    ],
-    "audio": "6d9585198618",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "No gracias. Estoy lleno.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1387024",
-    "id": "s_754982",
-    "it": "No, grazie. Sono pieno.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "754982",
-    "translation_kind": "direct"
-  },
-  {
     "alt": [
       "A me piace fare foto."
     ],
@@ -47767,21 +47888,6 @@
     "it": "Posso fare qualche domanda?",
     "license": "CC BY 2.0 FR",
     "source_id": "836019",
-    "translation_kind": "llm"
-  },
-  {
-    "alt_ia": [
-      "Sei occupato come sempre?"
-    ],
-    "audio": "c35fd3b97ed0",
-    "author": "Guybrush88",
-    "cefr_estimate": "A1",
-    "es": "Hola, Paul. ¿Ocupado como siempre?",
-    "es_author": "IA (Claude)",
-    "id": "s_836536",
-    "it": "Ciao Paul. Occupato come al solito?",
-    "license": "CC BY 2.0 FR",
-    "source_id": "836536",
     "translation_kind": "llm"
   },
   {
@@ -54948,19 +55054,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1003986",
     "translation_kind": "llm"
-  },
-  {
-    "audio": "d70faddfead1",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Gracias, Mike. No me gusta el pollo.",
-    "es_author": "cueyayotl",
-    "es_source_id": "4459624",
-    "id": "s_1004011",
-    "it": "Grazie, Mike. Non mi piace il pollo.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1004011",
-    "translation_kind": "direct"
   },
   {
     "audio": "55305c70389f",

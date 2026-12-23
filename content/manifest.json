@@ -2,7 +2,7 @@
   "authors": {
     "ACB": 1,
     "AYDYL84": 9,
-    "Adelpa": 53,
+    "Adelpa": 52,
     "BEASY8": 6,
     "Balamax": 2,
     "Bethanielle": 5,
@@ -17,10 +17,10 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 4,
     "Gloria7": 2,
-    "Guybrush88": 4602,
+    "Guybrush88": 4594,
     "Hachiko": 1,
     "Heracleum": 45,
-    "IA (Claude)": 291,
+    "IA (Claude)": 313,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -30,7 +30,6 @@
     "LucyDee": 1,
     "Luiaard": 1,
     "MB86": 1,
-    "Nadialene": 1,
     "Nox": 2,
     "Nuel": 24,
     "PVTranslator": 1,
@@ -67,7 +66,7 @@
     "al_ex_an_der": 26,
     "alberto": 2,
     "alesimpa": 2,
-    "alexmarcelo": 53,
+    "alexmarcelo": 52,
     "aliceinwire": 1,
     "amweingarten": 1,
     "antilope": 5,
@@ -135,7 +134,7 @@
     "petrus6": 1,
     "phiz": 2,
     "piuccio": 1,
-    "rado": 81,
+    "rado": 80,
     "radu107": 1,
     "remod": 6,
     "riccioberto": 200,
@@ -297,7 +296,7 @@
     "ERR_VOC_PREPOSIZIONI": 69,
     "ERR_VOC_QUANTITA": 50,
     "ERR_VOC_SALUTE": 32,
-    "ERR_VOC_SALUTI": 42,
+    "ERR_VOC_SALUTI": 52,
     "ERR_VOC_SCIENZA": 73,
     "ERR_VOC_SCUOLA": 37,
     "ERR_VOC_SERVIZI": 38,
@@ -372,17 +371,17 @@
     "s_9981034"
   ],
   "levels": {
-    "A1": 3968,
-    "A2": 2862,
+    "A1": 3979,
+    "A2": 2861,
     "B1": 200,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7011,
+    "llm-audit": 7021,
     "me": 26
   },
   "translation_kind": {
-    "direct": 2870,
-    "llm": 4167
+    "direct": 2864,
+    "llm": 4183
   }
 }

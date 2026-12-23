@@ -4263,13 +4263,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "0ff111800b67",
-    "sha1": "0ff111800b67593d928b2cbdb60bdcaa93c18daf",
-    "text": "Grazie, ma non bevo più.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "0ffa36964fdf",
     "sha1": "0ffa36964fdf8682a01ec6997b60f9db6c52b73c",
     "text": "I soldi possono comprare la felicità?",
@@ -6118,6 +6111,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "16ca7d2af79f",
+    "sha1": "16ca7d2af79f4541490fea50fd0e4aa44fc8870e",
+    "text": "Tanti auguri, Anna!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "16d6b6f11ccf",
     "sha1": "16d6b6f11ccf2e8529f22c56d200dee93e2d1cc4",
     "text": "Sfortunatamente, Nancy aveva ragione.",
@@ -6219,6 +6219,13 @@
     "id": "173ba8b94f6f",
     "sha1": "173ba8b94f6f0510a5b00132be3d65a6f81e8e8d",
     "text": "Posso mostrarvi i documenti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "1744effdd482",
+    "sha1": "1744effdd4823b83ca9865c99e19466aa2347942",
+    "text": "Ciao a tutti!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -10927,13 +10934,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "27c1ed69a9ea",
-    "sha1": "27c1ed69a9eae94dd984619c81621f2275d5f6ba",
-    "text": "Ciao, sono nuova su Tatoeba.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "27c265b50a65",
     "sha1": "27c265b50a65a1a7c43a00392a07106fa981c931",
     "text": "La nave sta per affondare!",
@@ -11714,6 +11714,13 @@
     "id": "2aa84ca9c0b1",
     "sha1": "2aa84ca9c0b18818b8f7c72620d3a24e6e6f07eb",
     "text": "curiosità",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2aa8f1f05bea",
+    "sha1": "2aa8f1f05bea7f90346279a12dc1e992b38d3e9d",
+    "text": "Scusa, Marco.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -12799,6 +12806,13 @@
     "id": "2ebf9f4dbac9",
     "sha1": "2ebf9f4dbac9785d07da9b17cf4e697b4e59ac3d",
     "text": "Questa frase non ha senso.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "2ec513bdbab0",
+    "sha1": "2ec513bdbab0ec1c4e479b112a61c4ee4745ffc3",
+    "text": "Buonanotte, mamma.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14014,6 +14028,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "33502dc8a972",
+    "sha1": "33502dc8a972fa7b533bcbdb4a4954a31fa67ee3",
+    "text": "Buonasera, Marco. Come stai?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "3350b4f227a5",
     "sha1": "3350b4f227a520a54ccbbbd2ba5b6181400935aa",
     "text": "Sono a Londra.",
@@ -14262,6 +14283,13 @@
     "id": "3422035b6c0f",
     "sha1": "3422035b6c0f1e3a10297c0a4aa358a298d3661d",
     "text": "Il nostro capo è difficile da accontentare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "342333b8e3c6",
+    "sha1": "342333b8e3c6fbfffd9456ca65482881e34d3c98",
+    "text": "Ciao, Anna. A domani!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -14815,6 +14843,13 @@
     "id": "36675b6a3f98",
     "sha1": "36675b6a3f98e8d9b870aa741319823d5348a8db",
     "text": "A Firenze, sabato mattina. Il treno parte alle otto.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "367164bcc13f",
+    "sha1": "367164bcc13fffc8851737ead40ee963a26eb7a9",
+    "text": "Salve, signora.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -15823,6 +15858,13 @@
     "id": "3a97e379b572",
     "sha1": "3a97e379b572a649142c32f96ef69105892aac93",
     "text": "E quando vi vedete?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "3a9a2d76ab7b",
+    "sha1": "3a9a2d76ab7b4506491027a6361295b3122e9dd0",
+    "text": "Buonanotte, a domani.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -21819,6 +21861,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "505c92489fd3",
+    "sha1": "505c92489fd377af8e59a7036b0a24b0007bbf06",
+    "text": "Arrivederci, professore.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "505cf9f493e5",
     "sha1": "505cf9f493e5044437556f7b63477e5bea268b20",
     "text": "alcol",
@@ -24748,13 +24797,6 @@
     "id": "5a5d5b859e34",
     "sha1": "5a5d5b859e342db9fe91ea0f3f3f1eccce156050",
     "text": "Dovresti darlo a Tom.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "5a628a191133",
-    "sha1": "5a628a1911334b6c91d94932260c11211488f00a",
-    "text": "Scusa, ma non mi piace Rossini.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30121,13 +30163,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "6d9585198618",
-    "sha1": "6d95851986184a42077c9e9c3bf97dec97752cd7",
-    "text": "No, grazie. Sono pieno.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "6d99cfbeb989",
     "sha1": "6d99cfbeb9897ce89fef488890cea7444fda4855",
     "text": "Io sono disoccupato.",
@@ -33439,13 +33474,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "794e37ddbd11",
-    "sha1": "794e37ddbd11922d6c3b8293de2bc4692297346a",
-    "text": "Mi scusi. Dove sono le uova?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "79570e9e6104",
     "sha1": "79570e9e6104b8077d16c51a14f0040d7a278e63",
     "text": "Di cosa sei preoccupato?",
@@ -35119,6 +35147,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7f7529a8520a",
+    "sha1": "7f7529a8520a77a9231da4171a6f5e99637a39a1",
+    "text": "Scusi, signora.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7f76156cb690",
     "sha1": "7f76156cb690838db90383236a884f2af9a2cc4c",
     "text": "L'aperitivo ci piace in spiaggia.",
@@ -35574,6 +35609,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "81638c2de8e7",
+    "sha1": "81638c2de8e7ee0f8274c9d89b27052998579470",
+    "text": "Buonasera a tutti.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "816410b149b7",
     "sha1": "816410b149b78e4ec215d724f2e86131750de01c",
     "text": "Il caffè arriva dopo il pasto.",
@@ -35598,6 +35640,13 @@
     "id": "817363a0a48c",
     "sha1": "817363a0a48c7f573f53c598e530c070db53dedb",
     "text": "È in ansia per la sua sicurezza.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "817754e5ca13",
+    "sha1": "817754e5ca1326c515ec80e7f4e06300a4f2d947",
+    "text": "Arrivederci, dottore.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36487,6 +36536,13 @@
     "id": "8502ffc2c7ab",
     "sha1": "8502ffc2c7ab1d2c9fa75ce9311ff59b61fb1f32",
     "text": "Scriva, signore, il suo nome qui.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "850527ab0b4a",
+    "sha1": "850527ab0b4ac8dfcdd9ef7190782b35f5add9f6",
+    "text": "Prego, signora.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -38433,13 +38489,6 @@
     "id": "8bd982d41dd5",
     "sha1": "8bd982d41dd5983824fb942789d338af5dc05b55",
     "text": "La scuola inizia alle nove.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "8be490a841ab",
-    "sha1": "8be490a841ab98d5eb6eb89dd62a02fcf55afd5e",
-    "text": "Ho già un piatto, grazie.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -43883,6 +43932,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "9ef9fb2b6aa9",
+    "sha1": "9ef9fb2b6aa9c14d39f4d3f48d0377b1e7fe5416",
+    "text": "Grazie, Anna. A domani.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "9f003e8bfcba",
     "sha1": "9f003e8bfcba4cf7118e5975b0a18800a54c2428",
     "text": "È mio padre. Si chiama Giorgio. È molto simpatico.",
@@ -48433,13 +48489,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "b06c5148a06d",
-    "sha1": "b06c5148a06d75a8e7b4676b5a2e3ddc6b194d26",
-    "text": "Salve, io sono Sepideh.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "b07864e26a42",
     "sha1": "b07864e26a42ecbbdcdecee8963a5c5a26f28fce",
     "text": "Prendiamo un'altra birra.",
@@ -50708,6 +50757,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "b867ce34f304",
+    "sha1": "b867ce34f3040dd96d86ebdb007862c4083436b0",
+    "text": "Complimenti, Marco!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "b8742a768eba",
     "sha1": "b8742a768eba63f0f26870c31ec02ec658093eb6",
     "text": "Siamo stati a casa ieri sera.",
@@ -50909,13 +50965,6 @@
     "text": "Va bene. Tengo il telefono acceso. Ciao!",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
-  },
-  {
-    "id": "b94ef814b8da",
-    "sha1": "b94ef814b8dac7d10f64715770fddaabc5dc2574",
-    "text": "Grazie, va tutto bene lì.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
   },
   {
     "id": "b95a00553f80",
@@ -51523,6 +51572,13 @@
     "id": "bb6601835026",
     "sha1": "bb6601835026d2b3b613fd037d73ee2123f71f6d",
     "text": "Quelli sono dei regali.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "bb66e0179965",
+    "sha1": "bb66e0179965a6fd600564260c0054503222e2e5",
+    "text": "Buongiorno, professoressa.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -53655,13 +53711,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "c35fd3b97ed0",
-    "sha1": "c35fd3b97ed0e17b8cd6b8f943b68c864ba0f606",
-    "text": "Ciao Paul. Occupato come al solito?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "c363ed063027",
     "sha1": "c363ed0630270aceed054c6fbf3bbc04f01d40f3",
     "text": "Ora sta cenando.",
@@ -54281,13 +54330,6 @@
     "id": "c580c6f74acb",
     "sha1": "c580c6f74acbde7730612eccbcd7c7616063cc61",
     "text": "Dov'è la classe di Tom?",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "c582d176c1e5",
-    "sha1": "c582d176c1e5bd7ccde99d42c5e69ce202300f6f",
-    "text": "No, grazie. Sono incinta.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -57428,6 +57470,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d13f59318398",
+    "sha1": "d13f59318398af2a4c437f5d3cec7cb237e5568f",
+    "text": "Prego, Anna.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d1401b1fdf93",
     "sha1": "d1401b1fdf93bde479c99325b9084da700422aa4",
     "text": "Non lasciare la spazzatura fuori dalla porta.",
@@ -59003,13 +59052,6 @@
     "license": "CC0 1.0"
   },
   {
-    "id": "d70faddfead1",
-    "sha1": "d70faddfead19376bd55a532b38cb5889fe2732c",
-    "text": "Grazie, Mike. Non mi piace il pollo.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
     "id": "d72155ac97e9",
     "sha1": "d72155ac97e98c1b08a66e9161b6320771b50d50",
     "text": "Dove si può telefonare?",
@@ -59118,6 +59160,13 @@
     "id": "d776aaf89dbd",
     "sha1": "d776aaf89dbd77176429988957f8c082d1dfcc52",
     "text": "Certo. Alla cassa, prego.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "d77880c9dc2c",
+    "sha1": "d77880c9dc2cd5bf18d7a33dbb89d355094b1a63",
+    "text": "Auguri, nonno!",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -60196,6 +60245,13 @@
     "id": "db6a6f787997",
     "sha1": "db6a6f7879971479bc0738562d6488fce3214907",
     "text": "Fai attenzione a dove cammini.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "db6be8ee24ff",
+    "sha1": "db6be8ee24ffe8bfede4780c9e98830d6a4b0c65",
+    "text": "Grazie mille, signora.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -62149,6 +62205,13 @@
     "id": "e307996be654",
     "sha1": "e307996be654df3e82686ba2b0c27b4151ed0caf",
     "text": "cinese",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e30ad6bf9f03",
+    "sha1": "e30ad6bf9f03e991f48c3d7acebb8a563170ec05",
+    "text": "Buonasera, signora. Come sta?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -68159,6 +68222,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "f92c52f9380b",
+    "sha1": "f92c52f9380bd34592c0f66488b4c12f38511711",
+    "text": "Arrivederci, signora. A domani.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "f92cefbe61cc",
     "sha1": "053fde8807bc053dc2f597f8b78c6666735c64c3",
     "text": "No, grazie. Ho già una sciarpa.",
@@ -69653,13 +69723,6 @@
     "id": "fef7e32ef027",
     "sha1": "fef7e32ef027863f6096beebb058b6071cf49ced",
     "text": "Tutti sono arrivati in classe in orario.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "ff092aba3abc",
-    "sha1": "ff092aba3abc41cd3acf812dc000caf5e509a019",
-    "text": "Scusi, dove sono le uova?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
