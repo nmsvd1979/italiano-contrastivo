@@ -9,6 +9,7 @@ $PY -m pipeline export | tail -1
 $PY -m pipeline capsules | tail -1
 $PY -m pipeline readings | tail -1
 $PY scripts/autorales.py respuestas
+$PY scripts/formas_prueba.py
 $PY scripts/palabras_nuevas.py | tail -1
 $PY scripts/tarjetas_palabras.py | tail -1
 $PY scripts/tarjetas_regla.py | tail -1
