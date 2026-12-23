@@ -2,7 +2,8 @@
 import { readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { describe, expect, it } from "vitest";
-import { ContentError, loadContent, validatePack } from "./load";
+import type { Item } from "../generated/item";
+import { ContentError, loadContent, validatePack, withDefaults } from "./load";
 
 const dir = join(__dirname, "../../public/content");
 const read = (name: string) => readFileSync(join(dir, name), "utf8");
@@ -63,4 +64,9 @@ describe("loadContent", () => {
     const fetcher = async () => new Response("no", { status: 404 });
     await expect(loadContent(fetcher, "/")).rejects.toBeInstanceOf(ContentError);
   });
+});
+
+it("repone los campos que la compilación quita por valer lo mismo en todos los ejercicios", () => {
+  const out = withDefaults({ X: [{ id: "a" }, { id: "b", review_status: "needs_review", requires_server: true }] as unknown as Item[] });
+  expect(out.X.map((x) => [x.review_status, x.requires_server])).toEqual([["validated", false], ["needs_review", true]]);
 });

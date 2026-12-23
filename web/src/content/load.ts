@@ -222,6 +222,12 @@ async function getJson<T>(fetcher: Fetcher, base: string, file: string): Promise
   }
 }
 
+/** Repone los campos que al compilar se quitan por valer lo mismo en todos los ejercicios (vite.config.ts). */
+export function withDefaults(byKey: Record<string, Item[]>): Record<string, Item[]> {
+  for (const items of Object.values(byKey)) for (const x of items) { x.requires_server ??= false; x.review_status ??= "validated"; }
+  return byKey;
+}
+
 export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: string = import.meta.env.BASE_URL ?? "/"): Promise<ContentPack> {
   const manifest = await getJson<Manifest>(fetcher, base, "manifest.json");
   const itemFiles = manifest.item_files ? Object.values(manifest.item_files) : ["items_by_code.json"];
@@ -251,7 +257,8 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<Record<string, string>>(fetcher, base, "test_targets.json").catch((): Record<string, string> => ({})),
   ]);
   for (const x of sentences) if (newWords[x.id]) x.new_words = newWords[x.id];
-  const itemsByCode: Record<string, Item[]> = Object.assign({}, ...itemParts);
+  withDefaults(readingItems);
+  const itemsByCode: Record<string, Item[]> = withDefaults(Object.assign({}, ...itemParts));
   if (!Array.isArray(manifest.capsules)) throw new ContentError("El manifiesto del contenido está incompleto.");
   if (!Array.isArray(course.units) || !Array.isArray(course.levels)) throw new ContentError("La ruta del curso está incompleta.");
   const known = new Set(sentences.map((x) => x.id));

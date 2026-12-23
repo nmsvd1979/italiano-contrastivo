@@ -18,7 +18,9 @@ const compactJson = () => {
     writeBundle() {
       for (const dir of ["content", "audio"]) for (const f of readdirSync(join(outDir, dir)).filter((x) => x.endsWith(".json"))) {
         const path = join(outDir, dir, f);
-        writeFileSync(path, JSON.stringify(JSON.parse(readFileSync(path, "utf8"))));
+        // Los campos que valen lo mismo en todos los ejercicios no viajan (≈1 MB): los repone withDefaults() al cargar.
+        const same = /^(?:items_.*|reading_items)\.json$/.test(f) ? (k: string, v: unknown) => ((k === "requires_server" && v === false) || (k === "review_status" && v === "validated") ? undefined : v) : undefined;
+        writeFileSync(path, JSON.stringify(JSON.parse(readFileSync(path, "utf8")), same));
       }
     },
   };
