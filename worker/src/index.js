@@ -27,6 +27,9 @@ const LEVELS = ["A1", "A2", "B1", "B2"];
 /** Ronda 0 del loop (2026-12-23): al corregir «grazie» la IA inventó que /ts/ entre vocales «se escribe con zz». Mejor sin porqué que con uno falso. */
 const NO_INVENTED_RULES = "No inventes reglas. Si el error es solo de ortografía o una letra mal puesta, en «why» di «Es una falta de ortografía» y en «tip» solo cómo se escribe la palabra: no afirmes reglas generales de pronunciación, de letras dobles ni de acentos. Si no estás seguro del porqué, deja «why» y «tip» vacíos.";
 
+/** Ronda 1 del loop: la IA dijo «siempre «studiare tedesco», sin artículo» y poco después lo contrario. */
+const VALID_VARIANTS = "Son variantes igual de correctas; nunca las marques como error: el pronombre sujeto puesto u omitido; «casa mia» y «la mia casa»; «vivere» y «abitare»; los idiomas con o sin artículo tras parlare, studiare e imparare («parla inglese», «parla l'inglese»); «una macchina nuova» y «una nuova macchina»; «insieme» y «assieme»; «vicino a», «accanto a» y «di fianco a»; «tra» y «fra»; «una mail», «un'email» y «una e-mail». No escribas «siempre» ni «nunca» al explicar una regla.";
+
 const CHECK_SYSTEM = [
   "Eres un evaluador estricto de italiano para una app de aprendizaje.",
   "Decide si la RESPUESTA del alumno es una traducción correcta al italiano de la FRASE EN ESPAÑOL.",
@@ -44,6 +47,7 @@ const CHECK_SYSTEM = [
   "«why» explica POR QUÉ pasó, en una frase: qué del español llevó al error (calco, falso amigo, preposición, essere/avere, género) o qué regla del italiano no se cumplió.",
   "«tip» dice CÓMO NO VOLVER A FALLAR, en una frase: una regla corta, un contraste con el español o un ejemplo breve en italiano.",
   NO_INVENTED_RULES,
+  VALID_VARIANTS,
   'Responde SOLO con JSON: {"verdict":"correcta|incorrecta|dudosa","explanation":"una o dos frases en español neutro, tuteando","ok":"qué parte de la respuesta sí está bien, una frase (vacío si nada)","issues":[{"kind":"error|sobra|cambia el sentido|falta","fragment":"...","fix":"...","note":"...","why":"...","tip":"..."}],"correction":"la respuesta del alumno corregida, solo si es incorrecta"}',
 ].join("\n");
 
@@ -62,7 +66,7 @@ const chatSystem = (level, situation, goals) => [
   "   Si una forma es correcta, NO es error aunque haya otra más frecuente (por ejemplo, «trenta anni» y «trent'anni» valen las dos).",
   "   «fragment» copia EXACTAMENTE las palabras del mensaje del alumno; «fix» cómo queda bien; «why» POR QUÉ pasó (qué del español lo llevó ahí o qué regla no se cumplió), una frase en español neutro, tuteando; «tip» CÓMO NO VOLVER A FALLAR, una frase.",
   "   Si no hay errores, errors vacío. Si es el inicio (no hay mensaje del alumno), errors vacío.",
-  `   ${NO_INVENTED_RULES}`,
+  `   ${NO_INVENTED_RULES} ${VALID_VARIANTS}`,
   "4. «corrected»: el último mensaje del alumno con solo esos errores corregidos (vacío si no hay errores).",
   "5. «done»: true solo si la situación terminó de forma natural (por ejemplo, ya se despidieron).",
   'Responde SOLO con JSON: {"reply":"...","reply_es":"...","errors":[{"fragment":"...","fix":"...","why":"...","tip":"..."}],"corrected":"...","done":false}',
