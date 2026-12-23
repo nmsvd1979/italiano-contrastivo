@@ -233,11 +233,14 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   if (minutes === 15) rows = [...(exam.length ? exam : rep.length ? rep : lesson(8)), ...listen("reoir", 7)];
   else {
     const lessonMin = shape.lesson ? shape.lesson + extra : 0;
-    rows = [...(shape.review ? rep : []), ...(shape.listen ? listen(...shape.listen) : []), ...(lessonMin ? lesson(lessonMin) : exam), ...shape.use.flatMap(([u, m]) => useRow(u, u === "ia" && minutes === 75 ? m + 15 : m))];
+    // Antes de terminar la primera lección, la lección va primero: abrir la app y encontrar un audio real sin texto como primer paso
+    // desanima a quien aún no sabe decir «ciao» (ronda 0 del loop, grave 5). Después el orden es el del plan: oír y luego estudiar.
+    const heard = shape.listen ? listen(...shape.listen) : [], studied = lessonMin ? lesson(lessonMin) : exam;
+    rows = [...(shape.review ? rep : []), ...(start ? [...studied, ...heard] : [...heard, ...studied]), ...shape.use.flatMap(([u, m]) => useRow(u, u === "ia" && minutes === 75 ? m + 15 : m))];
     if (minutes === 75) {
       if (shape === WEEK_SHAPE[6]) rows = [...rep, ...rows, ...(exam.length ? [] : lesson(22 + extra))];
       else if (!start && !shape.use.some(([u]) => u === "ia")) rows.push(...useRow("ia", 15));
-      else if (start) rows = [...rep, ...listen("nuevo", 15), ...lesson(37 + extra)];
+      else if (start) rows = [...rep, ...lesson(37 + extra), ...listen("nuevo", 15)];
       rows.push(...listen("facil", 15));
     }
   }

@@ -17,8 +17,8 @@ const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexeme
 const vocab = course.units.find((u) => u.words?.length)!;
 
 describe("paso «Palabras»", () => {
-  it("solo las unidades de vocabulario lo tienen, justo después de «Descubre»", () => {
-    expect(stepsFor(vocab).slice(0, 2)).toEqual(["descubre", "palabras"]);
+  it("solo las unidades de vocabulario lo tienen, y va primero: las palabras se presentan antes de usarlas", () => {
+    expect(stepsFor(vocab).slice(0, 2)).toEqual(["palabras", "descubre"]);
     const grammar = course.units.find((u) => !u.words?.length)!;
     expect(stepsFor(grammar)).not.toContain("palabras");
   });

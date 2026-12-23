@@ -3,6 +3,13 @@ import { gradeWrite, personHint, writeItemOf } from "./write";
 
 const OK = ["Io ho fame."];
 describe("gradeWrite", () => {
+  it("acepta otra grafía y las palabras equivalentes, si el español las admite", () => {
+    expect(gradeWrite("Buon giorno, signora", ["Buongiorno, signora."]).result).toBe("ok");
+    expect(gradeWrite("Salve, sono Tom", ["Ciao, sono Tom."], "Hola, soy Tom.").result).toBe("ok");
+    expect(gradeWrite("Però non ho denaro", ["Ma non ho soldi."], "Pero no tengo dinero.").result).toBe("ok");
+    expect(gradeWrite("Ciao, come si chiama?", ["Salve, come si chiama?"], "Hola, ¿cómo se llama usted?").result).toBe("wrong");
+    expect(gradeWrite("Salve, sono Tom", ["Ciao, sono Tom."]).result).toBe("wrong");   // sin el español (dictado) no se sabe
+  });
   it("acepta lo que no cambia el sentido: mayúsculas, puntuación y apóstrofo con espacio", () => {
     expect(gradeWrite("io ho fame", OK).result).toBe("ok");
     expect(gradeWrite("Io ho fame!", OK).result).toBe("ok");

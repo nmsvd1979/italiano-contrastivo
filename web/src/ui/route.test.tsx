@@ -129,7 +129,7 @@ describe("pantallas de la ruta con el contenido real", () => {
     render(<RouteScreen views={unitViews(pack.course, await store.allUnits())} pack={pack} />);
     expect(screen.getByText(new RegExp(`1 de ${TOTAL} unidades completadas`))).toBeTruthy();
     expect(screen.getByText("Completada")).toBeTruthy();
-    expect(screen.getByText(/Siguiente: Descubre/)).toBeTruthy();
+    expect(screen.getByText(/Siguiente: (Palabras|Ejemplos)/)).toBeTruthy();
     expect(screen.getAllByText("Se abre al completar la anterior").length).toBe(TOTAL - 2);
     expect(screen.getByText(pack.course.planned.find((x) => x.level === "A1")!.title)).toBeTruthy(); // la primera unidad A1 aún «próximamente»
     expect(screen.getAllByText(/próximamente/).length).toBe(pack.course.planned.length);
@@ -137,7 +137,7 @@ describe("pantallas de la ruta con el contenido real", () => {
   it("la unidad lista sus pasos en una tira y solo ofrece entrar al siguiente", async () => {
     const views = unitViews(pack.course, []);
     render(<UnitScreen view={views[0]} pack={pack} />);
-    for (const s of ["Descubre", "Regla", "Práctica", "Escucha", "Prueba"]) expect(screen.getAllByText(new RegExp(`^${s}`)).length).toBeGreaterThan(0);
+    for (const s of ["Ejemplos", "Regla", "Práctica", "Ahora tú", "Prueba"]) expect(screen.getAllByText(new RegExp(`^${s}`)).length).toBeGreaterThan(0);
     expect(screen.getAllByRole("link", { name: /^Empezar · / }).length).toBe(1);
   });
   it("un paso que no toca todavía no se abre", async () => {
@@ -169,9 +169,10 @@ describe("flujo completo de una unidad en la interfaz", () => {
     fireEvent.click(await screen.findByText("Continuar"));
   };
 
-  it("Descubre (bloque de lectura): tarjetas, preguntas de significado y reconstrucción llevan a «Paso completado»", async () => {
+  it("Ejemplos: tarjetas y preguntas de significado llevan a «Paso completado», sin escribir nada", async () => {
     const store = memoryStore();
     await finishModuleStep(store, pack.course.modules![0].id, "entrada", NOW);   // la Entrada del módulo abre sus lecciones
+    for (const s of stepsFor(pack.course.units[0])) { if (s === "descubre") break; await finishStep(store, U1, s, NOW); }   // lo que va antes (Palabras, si la lección las tiene)
     render(<StepScreen unitId={U1} step="descubre" pack={pack} store={store} />);
     for (let i = 0; i < 4; i++) fireEvent.click(await screen.findByText("Siguiente"));
     for (let q = 0; q < 2; q++) {
@@ -179,11 +180,26 @@ describe("flujo completo de una unidad en la interfaz", () => {
       fireEvent.click(first);
       fireEvent.click(screen.getByText(/Continuar|Terminar/));
     }
-    const items = reconstructionItems(pack.course.units[0], pack);
-    expect(await screen.findByText(`1 / ${items.length}`)).toBeTruthy();
-    for (const item of items) await solve(item);
     await screen.findByText("Paso completado ✓");
+    expect(document.querySelector("input, textarea")).toBeNull();
     expect((await store.getUnit(U1))?.done.descubre).toBeTruthy();
+  });
+
+  it("reprobar la prueba muestra la nota, no «Todavía no puedes hacer este paso»", async () => {
+    const store = memoryStore();
+    let p = emptyProgress(U1);
+    for (const s of stepsFor(pack.course.units[0]).filter((x) => x !== "prueba")) p = markStep(p, s, NOW);
+    await store.putUnit(p);
+    render(<StepScreen unitId={U1} step="prueba" pack={pack} store={store} />);
+    for (let i = 0; i < testItems(pack.course.units[0], pack).length; i++) {
+      fireEvent.change(await screen.findByLabelText("Tu traducción"), { target: { value: "zzz" } });
+      fireEvent.click(screen.getByText("Comprobar"));
+      fireEvent.click(await screen.findByText("Continuar"));
+    }
+    expect(await screen.findByText(/Acertaste 0 de/)).toBeTruthy();
+    await new Promise((r) => setTimeout(r, 50));   // la pantalla vuelve a leer el progreso tras guardar: la nota debe seguir ahí
+    expect(screen.queryByText(/Todavía no puedes hacer este paso/)).toBeNull();
+    expect(screen.getByText(/Acertaste 0 de/)).toBeTruthy();
   });
 
   it("Prueba contestada bien: completa la unidad y avisa que se abrió la siguiente", async () => {

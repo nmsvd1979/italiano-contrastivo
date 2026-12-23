@@ -28,24 +28,76 @@ export function keyPhrases(module: CourseModule, reading: Reading | undefined, s
 }
 
 const rotate = <T,>(xs: T[], k: number): T[] => xs.map((_, i) => xs[(i + k) % xs.length]);
+/** Casi la misma frase («Cosa prendi?» / «Tu cosa prendi?»): una contiene a la otra o comparten casi todas las palabras. No puede ser la «falsa». */
+export function nearSame(a: string, b: string): boolean {
+  const A = new Set(norm(a).split(/\s+/)), B = new Set(norm(b).split(/\s+/));
+  const common = [...A].filter((w) => B.has(w)).length;
+  return common === Math.min(A.size, B.size) || common / Math.max(A.size, B.size) >= 0.75;
+}
 function options(right: string, pool: string[], k: number): string[] {
-  const others = rotate([...new Set(pool)].filter((x) => x !== right), k).slice(0, 2);
+  const all = [...new Set(pool)].filter((x) => x !== right), clear = all.filter((x) => !nearSame(x, right));
+  const others = rotate(clear.length >= 2 ? clear : all, k).slice(0, 2);
   return rotate([right, ...others], k % (others.length + 1));
 }
+
+const GREETING = /^(ciao|salve|buongiorno|buonasera|buon pomeriggio|pronto)(?!\p{L})/iu;
+/** Para qué sirve una línea dentro de una conversación. Dos líneas que sirven para lo mismo se pueden cambiar una por otra. */
+const USES: [string, RegExp][] = [
+  ["saludo", GREETING],
+  ["despedida", /(?<!\p{L})(arrivederci|a (?:presto|dopo|domani|più tardi|stasera|sabato|lunedì)|ci vediamo|buona (?:giornata|serata|notte)|ciao)(?!\p{L})/iu],
+  ["gracias", /(?<!\p{L})(grazie|prego|figurati)(?!\p{L})/iu],
+  ["cómo estás", /(?<!\p{L})(bene|benissimo|male|così così)(?!\p{L})/iu],
+  ["aceptar", /^(sì|certo|certamente|va bene|ok|d'accordo|volentieri|perfetto|ottimo|benissimo|bene|ecco|subito|perché no|buona idea)(?!\p{L})/iu],
+  ["no", /^(no|purtroppo|mi dispiace|non)(?!\p{L})/iu],
+  ["pedir", /(?<!\p{L})(per favore|vorrei|per me)(?!\p{L})/iu],
+  ["pregunta", /\?/],
+];
+const usesOf = (it: string) => new Set(USES.filter(([, re]) => re.test(it)).map(([n]) => n));
+
+/**
+ * ¿Lo que se acaba de decir deja una sola clase de respuesta? Sí tras una pregunta y en las parejas cerradas (grazie → prego, adiós → adiós).
+ * Tras una frase cualquiera caben muchas, y elegir «la del texto» sería adivinar.
+ */
+const asksForReply = (before: string, reply: string): boolean => {
+  if (/\?/.test(before)) return true;
+  const b = usesOf(before), r = usesOf(reply);
+  return (b.has("gracias") && /(?<!\p{L})(prego|figurati)(?!\p{L})/iu.test(reply)) || (b.has("despedida") && !b.has("saludo") && r.has("despedida"));
+};
 
 /** «Completa el diálogo»: se ve lo que dice una persona y se elige qué responde la otra (la línea real del texto, entre tres del mismo texto). */
 export function dialogueSteps(reading: Reading | undefined): PhraseStep[] {
   if (!reading || reading.kind !== "dialogo") return [];
   const s = reading.sentences, out: PhraseStep[] = [];
   for (let i = 1; i < s.length && out.length < DIALOGUE_MAX; i++) {
-    if (!s[i].speaker || s[i].speaker === s[i - 1].speaker || words(s[i].it) > 9) continue;
-    // Las falsas son líneas del mismo texto lejos de esta (a 3 o más turnos): cerca podrían servir también de respuesta.
-    const far = s.filter((x, j) => Math.abs(j - i) >= 3 && norm(x.it) !== norm(s[i].it) && words(x.it) <= 9).map((x) => x.it);
+    const before = s[i - 1], right = s[i];
+    if (!right.speaker || !before.speaker || right.speaker === before.speaker || words(right.it) > 9 || !asksForReply(before.it, right.it)) continue;
+    // Las falsas son líneas del mismo texto lejos de esta (a 3 o más turnos) y que sirven para otra cosa: «Abbastanza bene, grazie» y «Non c'è
+    // male, grazie» responden las dos a «Come sta?», y marcar una como error era falso (simulación 2026-12-23).
+    // Tampoco vale una línea que en el texto contesta a la misma clase de pregunta («Cosa prendi?» y «Tu cosa prendi?»).
+    const uses = usesOf(right.it), asked = asks(before.it);
+    const sameQuestion = (j: number) => j > 0 && /\?/.test(before.it) && /\?/.test(s[j - 1].it) && !asked.has("sí o no") && [...asks(s[j - 1].it)].some((k) => asked.has(k));
+    const far = s.filter((x, j) => Math.abs(j - i) >= 3 && words(x.it) <= 9 && !nearSame(x.it, right.it) && !nearSame(x.it, before.it) && !sameQuestion(j) && ![...usesOf(x.it)].some((u) => uses.has(u))).map((x) => x.it);
     if (new Set(far).size < 2) continue;
-    out.push({ kind: "dialogue", context: s.slice(Math.max(0, i - 2), i).map((x) => ({ speaker: x.speaker, it: x.it })), speaker: s[i].speaker, right: { it: s[i].it, es: s[i].es }, options: options(s[i].it, far, i) });
+    out.push({ kind: "dialogue", context: s.slice(Math.max(0, i - 2), i).map((x) => ({ speaker: x.speaker, it: x.it })), speaker: right.speaker, right: { it: right.it, es: right.es }, options: options(right.it, far, i) });
     i++;   // no se pregunta por dos turnos seguidos
   }
   return out;
+}
+
+/** Qué pide una pregunta: dos que piden lo mismo aceptan las mismas respuestas («Cosa fai la sera?» y «Cosa fai nel tempo libero?»). */
+export function asks(q: string): Set<string> {
+  const t = norm(q).replace(/\s+/g, " "), out = new Set<string>();
+  const add = (k: string, re: RegExp) => { if (re.test(t)) out.add(k); };
+  add("qué", /(?<!\p{L})(cosa|che|quale|quali|qual|com'?era|cosè)(?!\p{L})/u);
+  add("cómo", /(?<!\p{L})(come|comè|comera|comeri)(?!\p{L})/u);
+  add("dónde", /(?<!\p{L})(dove|dovè)(?!\p{L})/u);
+  add("quién", /(?<!\p{L})(chi)(?!\p{L})/u);
+  add("cuándo", /(?<!\p{L})(quando|a che ora|che ora|che ore)(?!\p{L})/u);
+  add("cuánto", /(?<!\p{L})(quanto|quanta|quanti|quante)(?!\p{L})/u);
+  add("por qué", /(?<!\p{L})(perché)(?!\p{L})/u);
+  add("qué", /(?<!\p{L})(fai|fate|facevi|farai|hai fatto|ti piace|ti piaceva)(?!\p{L})/u);
+  if (/(?<!\p{L})come(?!\p{L})/u.test(t) && /(?<!\p{L})(era|sono|è|eri)(?!\p{L})/u.test(t)) out.add("qué");
+  return out.size ? out : new Set(["sí o no"]);
 }
 
 /**
@@ -61,9 +113,11 @@ export function answerSteps(module: CourseModule, speaking: Speaking | null | un
   const bank = (speaking?.interview?.questions ?? []).filter((q) => answers[q.id]);
   const distractors = (q: InterviewQuestion) => {
     const words = content(q.it);
-    const safe = (from: InterviewQuestion[]) => from.filter((o) => o.id !== q.id && ![...content(answers[o.id].it)].some((w) => words.has(w))).map((o) => answers[o.id].it);
+    const mine = asks(q.it);   // y si su pregunta pide lo mismo que esta, su respuesta también valdría
+    if (/(?<!\p{L})(fai|farai|fatto|facevi|fare)(?!\p{L})/iu.test(q.it)) { mine.add("dónde"); mine.add("quién"); }   // «¿Qué harás?» se contesta también con adónde vas o con quién
+    const safe = (from: InterviewQuestion[]) => from.filter((o) => o.id !== q.id && ![...asks(o.it)].some((k) => mine.has(k)) && ![...content(answers[o.id].it)].some((w) => words.has(w))).map((o) => answers[o.id].it);
     const own = safe(qs);
-    return own.length >= 2 ? own : safe(bank);   // si el módulo tiene pocas preguntas «seguras», se toman del banco entero
+    return own.length >= 2 ? own : safe(bank.filter((o) => o.module.startsWith("a2") === module.id.startsWith("a2")));   // si el módulo tiene pocas preguntas «seguras», se toman del banco de su nivel
   };
   const picked = [...qs.slice(from), ...qs.slice(0, from)].slice(0, ANSWERS_MAX);   // primero las que aún no salieron; se completa con las primeras
   return picked.map((q, i) => ({ kind: "answer", question: { it: q.it, es: q.es }, right: { it: answers[q.id].it, es: answers[q.id].es }, options: options(answers[q.id].it, distractors(q), from + i + 1) }));

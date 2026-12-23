@@ -14,8 +14,8 @@ const view = (over: Partial<UnitView> = {}): UnitView => ({
 
 describe("tira de pasos de la unidad", () => {
   it("unitStepStates marca hecho, actual y pendiente", () => {
-    expect(unitStepStates(view()).map((s) => s.state)).toEqual(["done", "current", "todo", "todo", "todo", "todo"]);
-    expect(unitStepStates(view()).map((s) => s.id)).toEqual(["descubre", "capsula", "practica", "escucha", "practica2", "prueba"]);
+    expect(unitStepStates(view()).map((s) => s.state)).toEqual(["done", "current", "todo", "todo", "todo"]);
+    expect(unitStepStates(view()).map((s) => s.id)).toEqual(["descubre", "capsula", "practica", "dilo", "prueba"]);
   });
   it("la prueba se llama «Prueba» en la tira", () => {
     expect(STEP_SHORT.prueba).toBe("Prueba");
@@ -23,24 +23,24 @@ describe("tira de pasos de la unidad", () => {
   });
   it("los pasos abiertos son enlaces al paso y los cerrados no", () => {
     render(<UnitStrip view={view()} />);
-    expect(screen.getByRole("link", { name: /^Descubre/ }).getAttribute("href")).toBe("#/unidad/u01/descubre");
+    expect(screen.getByRole("link", { name: /^Ejemplos/ }).getAttribute("href")).toBe("#/unidad/u01/descubre");
     expect(screen.getByRole("link", { name: /^Regla/ }).getAttribute("href")).toBe("#/unidad/u01/capsula");
     expect(screen.queryByRole("link", { name: /^Práctica/ })).toBeNull();
   });
   it("cada paso dice su estado además del color", () => {
     render(<UnitStrip view={view()} />);
-    expect(screen.getByRole("link", { name: /^Descubre.*hecho/ })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /^Ejemplos.*hecho/ })).toBeTruthy();
     expect(screen.getByRole("link", { name: /^Regla.*toca ahora/ })).toBeTruthy();
-    expect(screen.getByText("Escucha").closest("li")?.textContent).toMatch(/pendiente/);
+    expect(screen.getByText("Ahora tú").closest("li")?.textContent).toMatch(/pendiente/);
   });
   it("una unidad completada deja repetir todos sus pasos", () => {
-    render(<UnitStrip view={view({ state: "completed", next: null, progress: { ...emptyProgress("u01"), completed: true, done: { descubre: "x", capsula: "x", practica: "x", escucha: "x", practica2: "x", prueba: "x" } } })} />);
-    expect(screen.getAllByRole("link")).toHaveLength(6);
+    render(<UnitStrip view={view({ state: "completed", next: null, progress: { ...emptyProgress("u01"), completed: true, done: { descubre: "x", capsula: "x", practica: "x", dilo: "x", prueba: "x" } } })} />);
+    expect(screen.getAllByRole("link")).toHaveLength(5);
   });
   it("reparte los pasos en filas iguales para que las etiquetas no se partan", () => {
     const cols = (u: Unit) => { const { container } = render(<UnitStrip view={view({ unit: u })} />); const v = (container.querySelector("ol") as HTMLElement).style.getPropertyValue("--cols"); cleanup(); return v; };
     const full = { ...unit, words: [{ form: "a" }], readings: ["rd"] } as unknown as Unit;
-    expect(cols(unit)).toBe("3");   // 6 pasos → 3 + 3
-    expect(cols(full)).toBe("4");   // 8 pasos → 4 + 4
+    expect(cols(unit)).toBe("5");   // 5 pasos → una fila
+    expect(cols(full)).toBe("4");   // 7 pasos → 4 + 3
   });
 });

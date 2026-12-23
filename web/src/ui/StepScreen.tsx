@@ -3,15 +3,16 @@ import { EmptyState, Loading } from "./kit/EmptyState";
 import { matchSet } from "../state/match";
 import type { Unit } from "../content/load";
 import type { ContentPack } from "../content/load";
-import { canDoStep, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
+import { allStepsFor, canDoStep, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
 import { moduleViews } from "../state/modules";
 import { finishStep, finishTest } from "../state/progress";
 import { addVerbCards, addWordCards } from "../state/words";
-import { practiceItems, readingOf, reconstructionItems, stepSeconds, testItems, voiceItems } from "../state/steps";
+import { practiceDictations, practiceItems, readingOf, stepSeconds, testItems, voiceItems } from "../state/steps";
 import type { StepId, Store } from "../state/store";
 import { formatDuration, loadSamples } from "../state/timing";
 import { CapsuleScreen } from "./CapsuleScreen";
-import { fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
+import { fromDictations, fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
+import { DiloStep } from "./DiloStep";
 import { contrastCards } from "./kit/ContrastCard";
 import { SessionSummary } from "./kit/SessionSummary";
 import { STRAND_OF_STEP } from "../state/strands";
@@ -28,9 +29,8 @@ import { introSeen, markIntroSeen } from "../state/intro";
 
 /** Qué se pide en cada paso, dicho antes de empezar (mini clase): así no se descubre con cada error. */
 const HOWTO: Partial<Record<StepId, string[]>> = {
-  capsula: ["Primero traduces una frase tú solo, para ver qué harías sin ayuda.", "Después lees la regla y la practicas con unos pocos ejercicios.", "Al corregir, la frase suena sola y ves qué significa."],
-  practica: ["Vas de menos a más: elegir, completar un hueco, ordenar las palabras y, al final, escribir la frase entera.", "Cada frase sale una sola vez en esta tanda.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final.", "Si una palabra aún no la viste, aparece como ayuda bajo la frase."],
-  practica2: ["Son las mismas frases de la unidad con otro tipo de ejercicio: ahora te toca producir más.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
+  practica: ["Son pocos ejercicios y van de menos a más: primero eliges y completas; después ordenas y escribes la frase entera.", "Entre medio hay tres dictados cortos.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
+  practica2: ["Práctica de más, opcional: otras frases de la lección, con los mismos tipos de ejercicio.", "Si fallas al completar o al escribir, recibes una pista y un segundo intento; lo fallado vuelve al final."],
   escucha: ["Dictado: escuchas una frase y la escribes. Puedes repetirla y oírla más lento.", "Después repites frases en voz alta, imitando el ritmo."],
   prueba: ["Escribes en italiano frases que no viste en la práctica. Sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad. Tienes un comodín si tu versión también es correcta.", "Las palabras que aún no viste aparecen como ayuda: lo que se mide es el tema de la unidad."],
 };
@@ -40,14 +40,13 @@ const HOWTO_RECOGNISE: Partial<Record<StepId, string[]>> = {
   practica2: ["Son frases de la misma lección con otro ejercicio. Solo se pide reconocer: no escribes la frase entera."],
   prueba: ["Reconoces la forma correcta en frases que no viste en la práctica, sin pistas ni segundo intento.", "Necesitas 80 % para aprobar la unidad."],
 };
-const HEADING: Partial<Record<StepId, string>> = { capsula: "Antes de la regla", practica: "Antes de practicar", practica2: "Antes de la segunda práctica", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
+const HEADING: Partial<Record<StepId, string>> = { practica: "Antes de practicar", practica2: "Antes de la práctica extra", escucha: "Antes de escuchar y hablar", prueba: "Antes de la prueba" };
 
 type Done = { passed?: boolean; correct?: number; total?: number };
 
 export function StepScreen({ unitId, step, pack, store }: { unitId: string; step: StepId; pack: ContentPack; store: Store }) {
   const [views, setViews] = useState<UnitView[] | null>(null);
   const [done, setDone] = useState<Done | null>(null);
-  const [phase, setPhase] = useState<"notice" | "rebuild">("notice");
   const today = localDate(new Date());
   const [intro, setIntro] = useState(() => !!HOWTO[step] && !introSeen(`paso:${unitId}:${step}`, today));
   useStrandTimer(store, STRAND_OF_STEP[step], done === null);
@@ -56,12 +55,13 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   }, [store, pack, done]);
   if (!views) return <Loading />;
   const view = views.find((v) => v.unit.id === unitId);
-  if (!view || !stepsFor(view.unit).includes(step)) return <main><p>Esa unidad o paso no existe.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
+  if (!view || !allStepsFor(view.unit).includes(step)) return <main><p>Esa unidad o paso no existe.</p><p><a className="button" href="#/ruta">Ir a la ruta</a></p></main>;
+  // El resultado va primero: al reprobar la prueba hay que rehacer la práctica, y este paso deja de estar permitido justo cuando hay que mostrar la nota.
+  if (done) return <StepDone view={view} step={step} done={done} pack={pack} store={store} />;
   if (!canDoStep(view, step)) return <EmptyState title="Todavía no puedes hacer este paso" body="Completa antes los anteriores." action={{ href: `#/unidad/${unitId}`, label: "Ver la unidad" }} />;
   const { unit } = view;
   const now = () => new Date();
 
-  if (done) return <StepDone view={view} step={step} done={done} pack={pack} store={store} />;
   const finish = async (r?: RunResult) => {
     if (step === "prueba" && r) {
       const res = await finishTest(store, unitId, r.correct, r.total, now());
@@ -85,16 +85,12 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   }
   return (
     <main className="focus" data-tone={moduleIndex >= 0 ? toneOf(moduleIndex) : undefined}>
-      {step === "descubre" && phase === "notice" && (
-        <NoticeStep unit={unit} pack={pack} exitHref={exit} onFinish={() => (reconstructionItems(unit, pack, samples).length ? setPhase("rebuild") : void finish())} />
-      )}
-      {step === "descubre" && phase === "rebuild" && (
-        <ItemRunner {...run} persistKey={`${unitId}:descubre`} items={fromItems(reconstructionItems(unit, pack, samples))} requeueWrong onFinish={(r) => void finish(r)} />
-      )}
+      {step === "descubre" && <NoticeStep unit={unit} pack={pack} exitHref={exit} onFinish={() => void finish()} />}
       {step === "palabras" && <WordsStep unit={unit} exitHref={exit} cards={pack.wordCards} sentences={pack.sentences} onFinish={() => void finish()} />}
       {step === "lectura" && readingOf(unit, pack) && <ReadingStep reading={readingOf(unit, pack)!} words={pack.readingWords} exitHref={exit} learnerLevel={unit.level} onFinish={() => void finish()} />}
-      {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
-      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica`} items={withMatch(unit, 0, fromItems(practiceItems(unit, pack, samples)))} requeueWrong onFinish={(r) => void finish(r)} />}
+      {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded skipTrigger examples={ruleExamples(unit, pack)} exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
+      {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica`} items={withMatch(unit, 0, withDictations(fromItems(practiceItems(unit, pack, samples)), fromDictations(practiceDictations(unit, pack))))} requeueWrong onFinish={(r) => void finish(r)} />}
+      {step === "dilo" && <DiloStep unit={unit} pack={pack} store={store} exitHref={exit} onFinish={() => void finish()} />}
       {step === "practica2" && <ItemRunner {...run} persistKey={`${unitId}:practica2`} items={withMatch(unit, 1, fromItems(practiceItems(unit, pack, samples, undefined, 2)))} requeueWrong onFinish={(r) => void finish(r)} />}
       {step === "escucha" && <ItemRunner {...run} persistKey={`${unitId}:escucha`} items={fromVoice(voiceItems(unit, pack, samples))} onFinish={(r) => void finish(r)} />}
       {step === "prueba" && <ItemRunner {...run} persistKey={`${unitId}:prueba`} overrideBudget={1} items={fromItems(testItems(unit, pack))} onFinish={(r) => void finish(r)} />}
@@ -105,9 +101,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
 function StepDone({ view, step, done, pack, store }: { view: UnitView; step: StepId; done: Done; pack: ContentPack; store: Store }) {
   const { unit } = view;
   const steps = stepsFor(unit);
-  const after = steps[steps.indexOf(step) + 1];
-  const optional = after === "practica2" && !!view.progress.practica2Optional && !view.progress.done.practica2;
-  const nextStep = optional ? steps[steps.indexOf(after) + 1] : after;
+  const nextStep: StepId | undefined = steps.includes(step) ? steps[steps.indexOf(step) + 1] : undefined;   // la práctica extra no lleva a ningún paso
   const samples = loadSamples();
   const [day, setDay] = useState<{ seconds: number; newWords: number } | null>(null);
   useEffect(() => {
@@ -135,13 +129,25 @@ function StepDone({ view, step, done, pack, store }: { view: UnitView; step: Ste
       {nextStep ? (
         <p>Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
       ) : null}
-      {optional && <p><small>La segunda práctica es opcional: acertaste 90 % o más en la primera. <a href={`#/unidad/${unit.id}/practica2`}>Hacerla igual</a></small></p>}
       <div className="actions-bottom" style={{ gap: 10 }}>
         {nextStep && <a className="button primary" style={{ flex: 1 }} href={`#/unidad/${unit.id}/${nextStep}`}>Seguir</a>}
         <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>
       </div>
     </main>
   );
+}
+
+/** Los dictados de la práctica van repartidos (tras el 4.º, el 8.º y el último ejercicio), no en un bloque aparte. */
+export function withDictations(items: RunItem[], dictations: RunItem[]): RunItem[] {
+  const out = [...items];
+  dictations.forEach((d, k) => out.splice(Math.min(out.length, 4 * (k + 1) + k), 0, d));
+  return out;
+}
+
+/** Dos ejemplos con audio para la pantalla de la regla: los de «Ejemplos» que la persona acaba de ver. */
+function ruleExamples(unit: Unit, pack: ContentPack): { it: string; es: string }[] {
+  const byId = new Map(pack.sentences.map((x) => [x.id, x]));
+  return unit.parts.descubre.slice(0, 2).map((id) => byId.get(id)).filter((x) => !!x && !!x.es).map((x) => ({ it: x!.it, es: x!.es }));
 }
 
 /** En las unidades de vocabulario, la práctica empieza con un «Empareja» de 4 palabras (otras en la segunda tanda). */

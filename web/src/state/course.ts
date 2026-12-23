@@ -2,17 +2,27 @@ import type { Course, Unit } from "../content/load";
 import { isPreview } from "./preview";
 import type { StepId, UnitProgress } from "./store";
 
-export const STEPS: StepId[] = ["descubre", "palabras", "lectura", "capsula", "practica", "escucha", "practica2", "prueba"];
-/** Los pasos de una unidad: «Lectura» solo si tiene un texto asignado y «Palabras» solo si es de vocabulario (lista de palabras del tema). */
-export const stepsFor = (unit?: Unit): StepId[] => (unit ? STEPS.filter((s) => (s !== "lectura" || (!!unit.readings?.length && !unit.reading_is_entry)) && (s !== "palabras" || !!unit.words?.length)) : STEPS);
+/**
+ * La lección (forma del 2026-12-23, ronda 1 del loop): palabras → ejemplos → regla → una práctica corta y mezclada → «Ahora tú» → prueba.
+ * Antes eran ocho pasos y unos 100 ejercicios, con 15 huecos para escribir antes de enseñar nada (docs/loop/ronda-00.md).
+ */
+export const STEPS: StepId[] = ["palabras", "descubre", "lectura", "capsula", "practica", "dilo", "prueba"];
+/** Práctica de más, fuera de la lección: nunca hace falta para avanzar. La repetición en días distintos la dan el repaso y el refuerzo. */
+export const EXTRA_STEPS: StepId[] = ["escucha", "practica2"];
+const applies = (unit: Unit, s: StepId): boolean =>
+  (s !== "lectura" || (!!unit.readings?.length && !unit.reading_is_entry)) && (s !== "palabras" || !!unit.words?.length) && (s !== "dilo" || unit.productive !== false);
+/** Los pasos de una lección: «Lectura» solo si tiene un texto asignado, «Palabras» solo si es de vocabulario y «Ahora tú» solo si la lección pide producir. */
+export const stepsFor = (unit?: Unit): StepId[] => (unit ? STEPS.filter((s) => applies(unit, s)) : STEPS);
+/** Los pasos de la lección más los de práctica extra (para saber si una dirección existe). */
+export const allStepsFor = (unit?: Unit): StepId[] => [...stepsFor(unit), ...EXTRA_STEPS];
 export const STEP_LABEL: Record<StepId, string> = {
-  descubre: "Descubre", palabras: "Palabras", lectura: "Lectura", capsula: "Regla", practica: "Práctica", escucha: "Escucha", practica2: "Práctica 2", prueba: "Prueba de la unidad",
+  descubre: "Ejemplos", palabras: "Palabras", lectura: "Lectura", capsula: "Regla", practica: "Práctica", dilo: "Ahora tú", escucha: "Dictado y voz", practica2: "Más práctica", prueba: "Prueba de la lección",
 };
 export const PASS_RATIO = 0.8;
 /** Con esto o más al primer intento en la primera práctica, la segunda es opcional. Criterio propio, no medido. */
 export const SKIP_PRACTICE2_RATIO = 0.9;
 /** Si hoy hace falta este paso para seguir: la segunda práctica deja de hacer falta cuando la primera salió con 90 % o más. */
-export const needed = (p: UnitProgress, s: StepId) => !p.done[s] && !(s === "practica2" && p.practica2Optional);
+export const needed = (p: UnitProgress, s: StepId) => !p.done[s] && !EXTRA_STEPS.includes(s);
 /** Cierra la primera práctica: decide si la segunda es opcional. Repetirla no lo cambia, y si ya fallaste la prueba de la lección hacen falta las dos. */
 export const applyPractice = (p: UnitProgress, correct: number, total: number): UnitProgress => ({ ...p, practica2Optional: !p.tries && total > 0 && correct / total >= SKIP_PRACTICE2_RATIO });
 
@@ -52,6 +62,7 @@ export function canDoStep(view: UnitView, step: StepId): boolean {
   if (view.preview) return true; // modo de prueba: cualquier paso de cualquier unidad
   if (view.state === "locked") return false;
   if (view.state === "completed") return true;
+  if (EXTRA_STEPS.includes(step)) return !!view.progress.done.practica;   // la práctica extra se abre al terminar la práctica de la lección
   const steps = stepsFor(view.unit);
   const idx = steps.indexOf(step);
   return idx >= 0 && steps.slice(0, idx).every((s) => !needed(view.progress, s));
@@ -72,13 +83,13 @@ export function applyTest(p: UnitProgress, correct: number, total: number, now: 
   if (ratio >= PASS_RATIO) {
     return { passed: true, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: { ...p.done, prueba: now.toISOString() }, completed: true, completedAt: now.toISOString(), mastery: p.mastery === "ubicacion" ? "ubicacion" : "prueba" } };
   }
-  const { practica: _a, practica2: _b, prueba: _t, ...rest } = p.done;  // hay que rehacer las dos tandas de práctica
+  const { practica: _a, practica2: _b, prueba: _t, ...rest } = p.done;  // hay que rehacer la práctica
   return { passed: false, progress: { ...p, tries: (p.tries ?? 0) + 1, testBest: best, done: rest, practica2Optional: false } };
 }
 
 export function masterByPlacement(p: UnitProgress, now: Date): UnitProgress {
   const at = now.toISOString();
-  return { ...p, done: Object.fromEntries(STEPS.map((s) => [s, at])), testBest: 1, completed: true, completedAt: at, mastery: "ubicacion" };
+  return { ...p, done: Object.fromEntries([...STEPS, ...EXTRA_STEPS].map((s) => [s, at])), testBest: 1, completed: true, completedAt: at, mastery: "ubicacion" };
 }
 
 export function summary(views: UnitView[]): { done: number; total: number; current?: UnitView } {

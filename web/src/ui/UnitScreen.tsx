@@ -1,5 +1,5 @@
 import type { ContentPack } from "../content/load";
-import { canDoStep, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
+import { canDoStep, EXTRA_STEPS, STEP_LABEL, stepsFor, type UnitView } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
 import { ContrastCard, contrastCards } from "./kit/ContrastCard";
@@ -53,7 +53,10 @@ export function UnitScreen({ view, pack }: { view: UnitView; pack: ContentPack }
           </details>
         ) : null;
       })()}
-      <p><small>Por qué aquí: {unit.why_here} Unidad completa: {formatDuration(total)} repartidos en {stepsFor(unit).length} pasos que puedes hacer en días distintos.</small></p>
+      <p><small>Por qué aquí: {unit.why_here} Lección completa: {formatDuration(total)} en {stepsFor(unit).length} pasos.</small></p>
+      {!!progress.done.practica && (
+        <p><small>Práctica extra, opcional: {EXTRA_STEPS.map((s, i) => <span key={s}>{i > 0 && " · "}<a href={`#/unidad/${unit.id}/${s}`}>{STEP_LABEL[s]}</a></span>)}</small></p>
+      )}
       {progress.testBest !== null && <p><small>Mejor nota en la prueba: {Math.round(progress.testBest * 100)} %.</small></p>}
       {next && (
         <div className="actions-bottom above-tabs">

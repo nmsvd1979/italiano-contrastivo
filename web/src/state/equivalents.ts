@@ -1,0 +1,137 @@
+/**
+ * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
+ * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
+ * Aquí viven esas equivalencias, una sola vez, para todos los ejercicios donde se escribe (huecos, traducir, lecturas).
+ *
+ * Solo sirven para ACEPTAR: no se enseñan. Cada regla exige la palabra española que la hace válida («dinero» → soldi / denaro) y, si hace
+ * falta, el lugar de la frase. Escritas por una IA (2026-12-23), sin revisión de un hablante nativo: ante la duda, la regla no está.
+ */
+
+/** Saludos que el italiano admite en una o en dos palabras. «Arrivederci» no: solo se escribe junto. */
+export const joinSpelling = (s: string): string =>
+  s.replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2");
+
+/** El español trata de usted: ahí «ciao» y «scusa» no sirven. */
+const formal = (es: string, it: string): boolean => /\busted\b/i.test(es) || /\bcome (?:sta|si chiama)\b/i.test(it);
+
+type Ctx = { es: string; it: string; before: string; after: string; from: string; to: string };
+type Rule = {
+  /** Lo que tiene que decir el español. */
+  es: RegExp;
+  /** Formas intercambiables. Cada lista es un juego: masculino con masculino, plural con plural. */
+  sets: string[][];
+  when?: (c: Ctx) => boolean;
+};
+
+const ARTICLE_BEFORE = /(?:^|[\s'(«"])(?:il|lo|la|i|gli|le|un|uno|una|del|dello|della|dei|degli|delle|al|allo|alla|ai|agli|alle|nel|nello|nella|nei|negli|nelle|sul|sullo|sulla|sui|sugli|sulle|dal|dallo|dalla|dai|dagli|dalle|quel|quello|quella|quei|quegli|quelle|molti|molte|pochi|poche|tanti|tante|miei|tuoi|suoi)\s+$/iu;
+const startsClause = (before: string) => /(?:^|[.,;:!?«"]\s*)$/.test(before);
+/** Tras «molto» va un comparativo o un adverbio: «molto meglio» es «mucho mejor», pero «tanto meglio» es «mejor así». */
+const COMPARATIVE = /^\s+(?:di\s+)?(?:più|meno|meglio|peggio|maggior|minor|miglior|peggior|spesso|presto|prima|dopo)/iu;
+
+/** «la macchina» y «l'auto»: al cambiar la palabra cambia también el artículo que la precede. */
+const FEMININE: [string, string][] = [["la ", "l'"], ["una ", "un'"], ["della ", "dell'"], ["alla ", "all'"], ["nella ", "nell'"], ["sulla ", "sull'"], ["dalla ", "dall'"], ["quella ", "quell'"]];
+const withArticle = (consonant: string, vowel: string): string[][] => FEMININE.map(([c, v]) => [c + consonant, v + vowel]);
+/** «i soldi» es plural y «il denaro» singular: cambia lo que va delante; si después viene el verbo, también cambiaría, y no se toca. */
+const MONEY: string[][] = [["i", "il"], ["dei", "del"], ["ai", "al"], ["nei", "nel"], ["sui", "sul"], ["dai", "dal"], ["quei", "quel"], ["molti", "molto"], ["tanti", "tanto"], ["troppi", "troppo"], ["pochi", "poco"]].map(([p, s]) => [`${p} soldi`, `${s} denaro`]);
+const QUANTITY_BEFORE = /(?:^|\s)(?:molt|tant|poc|poch|tropp|quant|abbastanz)[oaie]\s+$/iu;
+const PLURAL_VERB = /^\s+(?:non\s+)?(?:sono|erano|hanno|possono|servono|bastano|mancano|vanno|vengono|fanno)(?!\p{L})/iu;
+
+const RULES: Rule[] = [
+  { es: /./, sets: [["tra", "fra"]] },
+  { es: /\bmuch[oa]s?\b/i, sets: [["molto", "tanto"], ["molta", "tanta"], ["molti", "tanti"], ["molte", "tante"]], when: (c) => !/\bmuy\b|\btant[oa]s?\b/i.test(c.es) && !COMPARATIVE.test(c.after) && !/\btant[oaie]\b.*\bquant[oaie]\b/i.test(c.it) },
+  { es: /\bahora\b/i, sets: [["adesso", "ora"]], when: (c) => !/\bhoras?\b/i.test(c.es) && !/['’]\s*$/.test(c.before) && !/\bogni\s+$/i.test(c.before) },
+  { es: /(?<!\p{L})(aquí|acá)(?!\p{L})/iu, sets: [["qui", "qua"]] },
+  { es: /\bpero\b/i, sets: [["ma", "però"]], when: (c) => !/\bsino\b/i.test(c.es) && (c.from === "ma" ? !/^\s*(?:che|no|dai|come|certo)\b/i.test(c.after) : startsClause(c.before)) },
+  { es: /\bautos?\b|\bautomóvil\b|\bcoche\b|\bcarro\b/i, sets: [["macchina", "auto"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !/['’]\s*$/.test(c.before) },
+  { es: /\bempresa\b/i, sets: [["azienda", "impresa"]] },
+  { es: /\bempresa\b/i, sets: [["azienda", "ditta"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !/['’]\s*$/.test(c.before) },
+  { es: /\bempresa\b/i, sets: withArticle("ditta", "azienda") },
+  { es: /\bautos?\b|\bautomóvil\b|\bcoche\b|\bcarro\b/i, sets: withArticle("macchina", "auto") },
+  { es: /\bmapa\b/i, sets: [["mappa", "cartina"]] },
+  { es: /\brefrigerador\b|\bnevera\b/i, sets: [["frigorifero", "frigo"]] },
+  { es: /\bbicicleta\b|\bbici\b/i, sets: [["bicicletta", "bici"]] },
+  { es: /\bbicicletas\b|\bbicis\b/i, sets: [["biciclette", "bici"]] },
+  { es: /\bfotos\b|\bfotografías\b/i, sets: [["foto", "fotografie"]] },
+  { es: /\bfoto\b|\bfotografía\b/i, sets: [["foto", "fotografia"]] },
+  { es: /\btele(visión)?\b/i, sets: [["televisione", "tv"]] },
+  { es: /\bllamada\b/i, sets: [["chiamata", "telefonata"]] },
+  { es: /\bdinero\b/i, sets: [["soldi", "denaro"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !(QUANTITY_BEFORE.test(c.before) && !/abbastanza\s+$/i.test(c.before)) && !PLURAL_VERB.test(c.after) && !/\bne\b/i.test(c.after) },
+  { es: /\bdinero\b/i, sets: MONEY, when: (c) => !PLURAL_VERB.test(c.after) },
+  { es: /\bsopa\b/i, sets: [["minestra", "zuppa"]] },
+  { es: /\bayuntamiento\b/i, sets: [["municipio", "comune"]] },
+  { es: /\bmédico\b|\bdoctor\b/i, sets: [["medico", "dottore"]], when: (c) => c.to === "medico" ? !/,\s*$/.test(c.before) && !/^,/.test(c.after) && !/^\s*$/.test(c.before) : !/\bcertificato\s+$/i.test(c.before) && !/^\s+di\s+professione/i.test(c.after) },
+  { es: /\bbolígrafo\b|\blapicera\b/i, sets: [["penna", "biro"]] },
+  { es: /\bbilletera\b|\bcartera\b/i, sets: [["portafoglio", "portafogli"]] },
+  { es: /\bcelular\b|\bmóvil\b/i, sets: [["telefono", "cellulare", "telefonino"]] },
+  { es: /\bhotel\b/i, sets: [["albergo", "hotel"]], when: (c) => !/\p{Lu}\p{L}*\s+$/u.test(c.before) && !/^\s+\p{Lu}/u.test(c.after) },
+  { es: /\bhabitación\b|\bcuarto\b/i, sets: [["stanza", "camera"]], when: (c) => c.from === "stanza" || ARTICLE_BEFORE.test(c.before) },
+  { es: /\btranquil[oa]s?\b|\bcalmad[oa]s?\b/i, sets: [["calmo", "tranquillo"], ["calma", "tranquilla"], ["calmi", "tranquilli"], ["calme", "tranquille"]], when: (c) => !ARTICLE_BEFORE.test(c.before) },
+  { es: /\borgullos[oa]s?\b/i, sets: [["orgoglioso", "fiero"], ["orgogliosa", "fiera"], ["orgogliosi", "fieri"], ["orgogliose", "fiere"]], when: (c) => /^\s+(?:di|del|dello|della|dell['’]|dei|degli|delle)/i.test(c.after) },
+  { es: /\binvitados\b/i, sets: [["ospiti", "invitati"]], when: (c) => c.from === "ospiti" },
+  { es: /\binvitado\b/i, sets: [["ospite", "invitato"]], when: (c) => c.from === "ospite" },
+  { es: /\bempleados\b/i, sets: [["dipendenti", "impiegati"]] },
+  { es: /\bempleado\b/i, sets: [["dipendente", "impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) && !/['’]\s*$/.test(c.before) },
+  { es: /\bfrente a\b|\ben frente\b|\bdelante de\b/i, sets: [["davanti", "di fronte"]], when: (c) => /^\s+(?:a|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) && !/\b(?:file|passat[oaie])\s+$/i.test(c.before) },
+  { es: /\bjunto a\b/i, sets: [["vicino", "accanto"]] },
+  { es: /\bal lado\b|\ba mi lado\b/i, sets: [["accanto", "di fianco"]] },
+  { es: /\ben mi opinión(?!\p{L})/iu, sets: [["secondo me", "per me", "a mio parere", "a mio avviso"]] },
+  { es: /\bcreo\b/i, sets: [["penso", "credo"]], when: (c) => /^\s+(?:di|che)\b/i.test(c.after) },
+  // «Disculpe» / «Disculpa»: con o sin el pronombre. El trato no se toca: «scusa» no vale por «scusi».
+  { es: /\bdisculpe\b|\bperdone\b/i, sets: [["scusi", "mi scusi"]], when: (c) => startsClause(c.before) },
+  { es: /\bdisculpa\b|\bperdona\b/i, sets: [["scusa", "scusami"]], when: (c) => startsClause(c.before) },
+  // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
+  { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
+  { es: /\bhola\b/i, sets: [["salve", "buongiorno"]], when: (c) => c.from === "salve" && startsClause(c.before) && formal(c.es, c.it) },
+  { es: /(?<!\p{L})(?:adiós|hasta luego|chao)(?!\p{L})/iu, sets: [["arrivederci", "ciao"]], when: (c) => c.from === "arrivederci" && startsClause(c.before) && !formal(c.es, c.it) },
+  // Preguntas.
+  { es: /¿[^?]*\bqué(?!\p{L})|\blo que\b/iu, sets: [["cosa", "che cosa"]], when: (c) => !/\bche\s+$/i.test(c.before) && !ARTICLE_BEFORE.test(c.before) && /^\s/.test(c.after) && !/\b(?:qualche|qualunque|qualsiasi|ogni|stessa|altra)\s+$/i.test(c.before) },
+  { es: /¿[^?]*\bqué(?!\p{L})/iu, sets: [["cosa", "che"]], when: (c) => c.from === "cosa" && !/\bche\s+$/i.test(c.before) && !ARTICLE_BEFORE.test(c.before) && /^\s+(?!non\b)/.test(c.after) && /\?/.test(c.after) && !/\b(?:qualche|qualunque|qualsiasi|ogni|stessa|altra)\s+$/i.test(c.before) },
+  { es: /¿\s*por qué(?!\p{L})/iu, sets: [["perché", "come mai"]], when: (c) => /^\W*$/.test(c.before) && /\?/.test(c.after) && !/^\s+\p{L}+(?:are|ere|ire|rsi)(?!\p{L})/iu.test(c.after) && !/^\s+non\s+(?:ci\s+|lo\s+|la\s+)?(?:\p{L}+iamo|vieni|viene|venite|esci|esce|uscite)(?!\p{L})/iu.test(c.after) },
+  // «Hay que» + infinitivo.
+  { es: /\bhay que\b/i, sets: [["bisogna", "occorre", "è necessario"]] },
+  { es: /\bhay que\b/i, sets: [["bisogna", "si deve"]], when: (c) => /^\s+\p{L}+(?:re|r)(?!\p{L})/iu.test(c.after) && !/^\s+\p{L}+si(?!\p{L})/iu.test(c.after) && !/\b(?:i|gli|le|dei|degli|delle|tutti|tutte|quali|meno|due|tre)\b/i.test(c.it) },
+  { es: /\bhabía que\b/i, sets: [["bisognava", "occorreva", "era necessario"]] },
+  { es: /\bhabrá que\b/i, sets: [["bisognerà", "occorrerà", "sarà necessario"]] },
+  { es: /\balgun[oa]s\b/i, sets: [["dei", "alcuni"], ["degli", "alcuni"], ["delle", "alcune"]], when: (c) => c.to.startsWith("alcun") && /\b(?:ho|hai|ha|abbiamo|avete|hanno|sono|ancora|vorrei|voglio|compro)\s+$/i.test(c.before) },
+];
+
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const capital = (like: string, s: string) => (/^\p{Lu}(?!\p{Lu})/u.test(like) ? s[0].toUpperCase() + s.slice(1) : s);
+const MAX = 24;
+
+/**
+ * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
+ * Sin español no hay con qué decidir y se devuelve solo la frase.
+ */
+export function equivalents(it: string, es: string | undefined): string[] {
+  const out = [it];
+  if (!es) return out;
+  for (let i = 0; i < out.length && out.length < MAX; i++) {
+    for (const rule of RULES) {
+      if (!rule.es.test(es)) continue;
+      for (const set of rule.sets) for (const from of set) {
+        for (const m of out[i].matchAll(new RegExp(`(?<![\\p{L}])${esc(from)}(?![\\p{L}])`, "giu"))) {
+          const before = out[i].slice(0, m.index), after = out[i].slice(m.index + m[0].length);
+          for (const to of set) {
+            if (to === from || (rule.when && !rule.when({ es, it: out[i], before, after, from, to }))) continue;
+            const next = before + capital(m[0], to) + after;
+            if (out.length < MAX && !out.some((s) => s.toLowerCase() === next.toLowerCase())) out.push(next);
+          }
+        }
+      }
+    }
+  }
+  return out;
+}
+
+const normal = (s: string) => joinSpelling(s.normalize("NFC").replace(/[’`´]/g, "'").replace(/\s+/g, " ").trim()).toLowerCase();
+
+/**
+ * ¿Lo escrito en el hueco es correcto? Se compara la FRASE completa, no la palabra suelta: así valen las equivalencias que dependen de lo
+ * que hay alrededor. Sin `es` (los huecos de escucha: hay que escribir lo que se oyó) solo se admite otra grafía de lo mismo.
+ */
+export function gapAccepts(text: string, answers: readonly string[], value: string, es?: string): boolean {
+  const fill = (v: string) => normal(text.replace("___", () => v.trim()));
+  const mine = fill(value);
+  return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
+}

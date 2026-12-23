@@ -6,10 +6,10 @@ import { useSentenceOf } from "../../audio/AudioContext";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useRun } from "../kit/RunContext";
 import { personHint } from "../../state/write";
+import { gapAccepts } from "../../state/equivalents";
+import { registerNote } from "../../state/diagnose";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
-
-const norm = (s: string) => s.trim().replace(/\s+/g, " ").replace(/’/g, "'").toLowerCase();
 
 /** Pista para el segundo intento: no dice la palabra, solo cómo empieza y cuánto mide (si es muy corta, ni eso: sería regalarla). */
 export function clozeHint(answer: string): string {
@@ -22,6 +22,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const [value, setValue] = useState("");
   const [result, setResult] = useState<boolean | null>(null);
   const [retried, setRetried] = useState(false);
+  const [trato, setTrato] = useState<string>();   // el primer intento falló solo en el trato: la pista lo dice
   const run = useRun();
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
@@ -29,8 +30,8 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
   const check = () => {
-    const ok = item.answers.some((a) => norm(a) === norm(value));
-    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); return; }
+    const ok = gapAccepts(item.text, item.answers, value, listen ? undefined : item.hint_es);   // de oído vale solo lo que se oyó
+    if (!ok && run.retry && !retried) { run.onCheck?.(false); setRetried(true); setTrato(registerNote(value, item.answers[0])); return; }
     setResult(ok);
   };
   return (
@@ -46,7 +47,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
         </p>
       </div>
       {retried && result === null && (
-        <p className="note" role="status"><strong>Todavía no.</strong> {clozeHint(item.answers[0])} Prueba otra vez.</p>
+        <p className="note" role="status"><strong>Todavía no.</strong> {trato ?? clozeHint(item.answers[0])} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">

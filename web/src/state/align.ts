@@ -1,3 +1,5 @@
+import { joinSpelling } from "./equivalents";
+
 /** Un tramo de texto marcado como cambiado o no (lo usan la alineación y el resaltado de diferencias en la interfaz). */
 export type Seg = { text: string; changed: boolean };
 
@@ -7,7 +9,7 @@ export type Seg = { text: string; changed: boolean };
  * Se comparan minúsculas y sin puntuación, pero con acentos: «e» y «è» son palabras distintas.
  */
 const key = (w: string) => w.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "");
-const tokens = (s: string) => s.split(/\s+/).filter((w) => key(w));
+const tokens = (s: string) => joinSpelling(s).split(/\s+/).filter((w) => key(w));
 
 export type Alignment = {
   original: Seg[];  // el texto de referencia; `changed` = palabra que no escribiste (o no en su sitio)

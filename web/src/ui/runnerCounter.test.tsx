@@ -7,6 +7,7 @@ import { setPreview } from "../state/preview";
 import { memoryStore } from "../state/store";
 import { fromItems, ItemRunner } from "./ItemRunner";
 import { StepScreen } from "./StepScreen";
+import { practiceItems } from "../state/steps";
 
 import { readItems } from "../test/realPack";
 afterEach(() => { cleanup(); localStorage.clear(); });
@@ -90,12 +91,11 @@ describe("«Ver ficha» desde el ejercicio", () => {
     setPreview(true);   // modo de prueba: todos los pasos abiertos
     const U1 = pack.course.units.find((u) => !u.codes[0].startsWith("ERR_VOC_"))!.id;   // las de vocabulario empiezan con «Empareja»
     render(<StepScreen unitId={U1} step="practica" pack={pack} store={memoryStore()} />);
-    for (let i = 0; i < 8 && !screen.queryByRole("link", { name: "Ver ficha" }); i++) {
-      const option = (await screen.findAllByRole("button")).find((b) => b.closest("ul.options"));
-      if (!option) break;
-      fireEvent.click(option);
-      if (!screen.queryByRole("link", { name: "Ver ficha" })) fireEvent.click(screen.getByText("Continuar"));
-    }
+    const start = await screen.findByText(/^(Empezar|1 \/ \d+)$/);   // la mini clase «Antes de practicar», si sale
+    if (start.textContent === "Empezar") fireEvent.click(start);
+    // El primer ejercicio es de elegir: se falla a propósito para que aparezca la hoja de corrección.
+    const first = practiceItems(pack.course.units.find((u) => u.id === U1)!, pack)[0] as unknown as { options: { text: string; correct: boolean }[] };
+    fireEvent.click(await screen.findByText(first.options.find((o) => !o.correct)!.text));
     await waitFor(() => expect(screen.getByRole("link", { name: "Ver ficha" }).getAttribute("href")).toBe(`#/unidad/${U1}`));
   });
 });

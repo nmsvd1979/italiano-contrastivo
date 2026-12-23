@@ -135,7 +135,8 @@ def load_glosses() -> dict[str, str]:
                 if len(bits) >= 4:
                     glosses.setdefault(bits[0].lower(), bits[3])
     for form, w in json.loads((CONTENT / "reading_words.json").read_text(encoding="utf8")).items():
-        glosses[form.lower()] = w["g"]
+        if not w["g"].endswith("(nombre)"):   # «Novella» era una persona de una lectura: la glosa del nombre no vale para la palabra común
+            glosses[form.lower()] = w["g"]
     return glosses
 
 

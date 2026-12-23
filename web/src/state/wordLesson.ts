@@ -27,10 +27,15 @@ export function lessonGroups(words: Word[], size = GROUP_SIZE): Word[][] {
   return out;
 }
 
+/** Los sentidos de una glosa: «hola o chao (informal)» → hola, chao. */
+const senses = (g: string): string[] => g.toLowerCase().replace(/\([^)]*\)/g, " ").split(/\s*[/,;]\s*|\s+o\s+/).map((x) => x.trim().replace(/^(?:el|la|los|las|un|una)\s+/, "")).filter(Boolean);
+/** ¿Dos glosas comparten un sentido? («hola o chao (informal)» y «hola (neutro)»). Juntas, las dos opciones serían correctas. */
+export const sameSense = (a: string, b: string): boolean => { const B = new Set(senses(b)); return senses(a).some((x) => B.has(x)); };
+
 const rotate = <T,>(xs: T[], k: number): T[] => xs.map((_, i) => xs[(i + k) % xs.length]);
 /** Tres opciones: la buena y dos del propio grupo (o del resto de la unidad), en un orden que depende de la posición. */
-function options(right: string, pool: string[], k: number): string[] {
-  const others = rotate([...new Set(pool)].filter((x) => x !== right), k).slice(0, 2);
+function options(right: string, pool: string[], k: number, clash: (a: string, b: string) => boolean = () => false): string[] {
+  const others = rotate([...new Set(pool)].filter((x) => x !== right && !clash(x, right)), k).slice(0, 2);
   return rotate([right, ...others], k % (others.length + 1));
 }
 
@@ -40,7 +45,7 @@ export function groupSteps(group: Word[], all: Word[]): LessonStep[] {
   const match: LessonStep[] = distinct.length >= 3 ? [{ kind: "match", pairs: distinct.map((w) => [w.form, shortGloss(w.gloss)]) }] : [];
   const glosses = [...group, ...all].map((w) => shortGloss(w.gloss)), forms = [...group, ...all].map((w) => w.form);
   const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0
-    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1) }
+    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1, sameSense) }
     : { kind: "listen", word, options: options(word.form, forms, i + 1) }));
   return [...cards, ...match, ...quiz];
 }
@@ -65,6 +70,6 @@ export function recognitionStep(form: string, reps: number, units: Unit[]): Extr
   if (!unit || !word || (unit.words?.length ?? 0) < 3) return null;
   const at = unit.words!.indexOf(word), near = [...unit.words!.slice(at + 1), ...unit.words!.slice(0, at)];
   return reps === 0
-    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), near.map((w) => shortGloss(w.gloss)), at + 1) }
+    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), near.map((w) => shortGloss(w.gloss)), at + 1, sameSense) }
     : { kind: "listen", word, options: options(word.form, near.map((w) => w.form), at + 1) };
 }

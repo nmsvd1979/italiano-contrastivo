@@ -64,9 +64,10 @@ describe("la semana tipo", () => {
   it("ninguna fila se repite en ninguna combinación", () => {
     for (let i = 0; i < 7; i++) for (const m of [15, 45, 75] as const) for (const u of [[], midway()]) { const p = ids(run(dateAt(i), m, { units: u })); expect(new Set(p).size, `${i} ${m}`).toBe(p.length); expect(p.length).toBeGreaterThan(0); }
   });
-  it("el primer día, sea cual sea, es entrar al módulo y oír: no pide hablar ni escribir sin haber estudiado nada", () => {
-    for (let i = 0; i < 7; i++) expect(ids(run(dateAt(i), 45, { units: [], cards: [], days: [] }))).toEqual(["escucha-nuevo", "leccion"]);
-    expect(run(MONDAY, 45, { units: [], cards: [], days: [] }).rows[1].href).toBe("#/modulo/m01/entrada");
+  it("el primer día, sea cual sea, es entrar al módulo y después oír: la lección va antes del audio real, y no pide hablar ni escribir sin haber estudiado nada", () => {
+    for (let i = 0; i < 7; i++) expect(ids(run(dateAt(i), 45, { units: [], cards: [], days: [] }))).toEqual(["leccion", "escucha-nuevo"]);
+    expect(run(MONDAY, 45, { units: [], cards: [], days: [] }).rows[0].href).toBe("#/modulo/m01/entrada");
+    expect(ids(run(MONDAY, 75, { units: [], cards: [], days: [] })).slice(0, 2)).toEqual(["leccion", "escucha-nuevo"]);
   });
   it("recién abierto un módulo, se habla y se escucha sobre el anterior; con una lección hecha, sobre el nuevo", () => {
     const fresh = midway().slice(0, -1);
@@ -167,37 +168,43 @@ describe("lo que se guarda (opcional: no cambia lo anterior)", () => {
   });
 });
 
-describe("la segunda práctica es opcional con 90 % o más", () => {
+describe("la práctica extra (dictado y voz, más práctica) nunca hace falta para avanzar", () => {
   const unit = pack.course.units.find((u) => u.id === mods[0].units[0])!;
   const until = (score: { correct: number; total: number }) => async () => {
     const store = memoryStore();
-    for (const s of ["descubre", "palabras", "lectura", "capsula"] as const) await finishStep(store, unit.id, s, at(MONDAY));
+    for (const s of ["palabras", "descubre", "lectura", "capsula"] as const) await finishStep(store, unit.id, s, at(MONDAY));
     await finishStep(store, unit.id, "practica", at(MONDAY), score);
-    await finishStep(store, unit.id, "escucha", at(MONDAY));
     return { store, p: (await store.getUnit(unit.id))! };
   };
-  it("con 90 % pasa a la prueba; con 89 %, no", async () => {
-    expect(nextStep((await until({ correct: 9, total: 10 })()).p, unit)).toBe("prueba");
-    expect(nextStep((await until({ correct: 89, total: 100 })()).p, unit)).toBe("practica2");
+  it("tras la práctica viene «Ahora tú» y luego la prueba, con cualquier nota", async () => {
+    for (const score of [{ correct: 9, total: 10 }, { correct: 1, total: 10 }]) {
+      const { store, p } = await until(score)();
+      expect(nextStep(p, unit)).toBe("dilo");
+      await finishStep(store, unit.id, "dilo", at(MONDAY));
+      expect(nextStep((await store.getUnit(unit.id))!, unit)).toBe("prueba");
+    }
   });
-  it("se puede hacer igual, y la prueba está abierta", async () => {
+  it("la práctica extra se abre al terminar la práctica y no antes", async () => {
     const { p } = await until({ correct: 10, total: 10 })();
     const v = unitViews({ ...pack.course, units: [unit] }, [p], false)[0];
     expect(canDoStep(v, "practica2")).toBe(true);
-    expect(canDoStep(v, "prueba")).toBe(true);
+    expect(canDoStep(v, "escucha")).toBe(true);
+    expect(canDoStep(v, "prueba")).toBe(false);   // falta «Ahora tú»
+    const fresh = unitViews({ ...pack.course, units: [unit] }, [emptyProgress(unit.id)], false)[0];
+    expect(canDoStep(fresh, "practica2")).toBe(false);
   });
-  it("si fallas la prueba vuelve a hacer falta, aunque la repitas con 100 %", async () => {
+  it("si fallas la prueba hay que rehacer la práctica, no la práctica extra", async () => {
     const { store } = await until({ correct: 10, total: 10 })();
+    await finishStep(store, unit.id, "dilo", at(MONDAY));
     await finishTest(store, unit.id, 1, 10, at(MONDAY));
+    expect(nextStep((await store.getUnit(unit.id))!, unit)).toBe("practica");
     await finishStep(store, unit.id, "practica", at(MONDAY), { correct: 10, total: 10 });
-    expect(nextStep((await store.getUnit(unit.id))!, unit)).toBe("practica2");
-  });
-  it("repetir la práctica no quita ni da la opción, y una lección de antes no cambia", async () => {
-    const { store } = await until({ correct: 10, total: 10 })();
-    await finishStep(store, unit.id, "practica", at(MONDAY), { correct: 1, total: 10 });
     expect(nextStep((await store.getUnit(unit.id))!, unit)).toBe("prueba");
+  });
+  it("una lección a medias con la forma anterior sigue: lo hecho vale y lo que era obligatorio ya no bloquea", async () => {
     const old = { ...emptyProgress(unit.id), done: { descubre: "x", palabras: "x", lectura: "x", capsula: "x", practica: "x", escucha: "x" } };
-    expect(nextStep(old, unit)).toBe("practica2");
+    expect(nextStep(old, unit)).toBe("dilo");
     expect(applyTest(applyPractice(emptyProgress(unit.id), 10, 10), 10, 10, at(MONDAY)).progress.completed).toBe(true);
   });
 });
+

@@ -122,3 +122,14 @@ El verificador pidió un nativo real para estas; se dejaron como estaban, salvo 
 - **«Gli italiani mangiano sempre degli spaghetti»** (s_2436763): ¿o «gli spaghetti»?
 - **«Dovete fare attenzione a nuotare in mare»** (s_1012387): ¿o «quando nuotate»?
 - **Frases nuevas escritas por la IA:** las 10 de `content/audits/2026-12-22-segunda-ronda-frases.json`.
+
+## Respuestas equivalentes que la app acepta (2026-12-23)
+
+Reglas escritas por una IA en `web/src/state/equivalents.ts`, sin revisión de un hablante nativo. Solo sirven para aceptar respuestas; no se enseñan. Las menos seguras:
+
+- **«molto» = «tanto»** para «mucho» («Ho tanti libri»): ¿siempre equivalentes en una frase suelta?
+- **«davanti a» = «di fronte a»** («Ti aspettano di fronte alla porta»): ¿vale para «delante de»?
+- **«perché» = «come mai»** en preguntas; se excluyó «perché non…?» cuando es una propuesta.
+- **«ospite» = «invitato»**, **«dipendente» = «impiegato»**, **«minestra» = «zuppa»**, **«mappa» = «cartina»**: ¿sin matiz que las separe en A1–A2?
+- **«Ciao» por «Arrivederci»** cuando el español dice «Adiós» o «Hasta luego» sin usted.
+- **«blu» = «azzurro»** para «azul» (bandera, flor, cuaderno, vestidos): en `content/alt_revisadas.json`.

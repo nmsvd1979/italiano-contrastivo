@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA.",
  "a_001145d9": [
   "È un'ora che cerco Chiara."
  ],
@@ -590,7 +590,9 @@
   "Non lo vedo da più di un anno."
  ],
  "s_1012605": [
-  "Le piacciono i vestiti blu."
+  "Le piacciono i vestiti blu.",
+  "A lei piacciono i vestiti azzurri.",
+  "Le piacciono i vestiti azzurri."
  ],
  "s_1012690": [
   "Non ho tempo ora."
@@ -843,7 +845,8 @@
   "Il foglio è bianco."
  ],
  "s_1067268": [
-  "La loro bicicletta è blu."
+  "La loro bicicletta è blu.",
+  "La sua bicicletta è azzurra."
  ],
  "s_1067464": [
   "Loro sono d'accordo?"
@@ -2068,7 +2071,9 @@
   "È il loro DVD?"
  ],
  "s_12953748": [
-  "I fiori blu fioriscono meglio."
+  "I fiori blu fioriscono meglio.",
+  "I fiori azzurri sbocciano meglio.",
+  "I fiori azzurri fioriscono meglio."
  ],
  "s_1297195": [
   "Ho visto tantissimi concerti.",
@@ -4017,7 +4022,8 @@
  ],
  "s_2433370": [
   "Mi piace il blu.",
-  "Mi piace l'azzurro."
+  "Mi piace l'azzurro.",
+  "A me piace l'azzurro."
  ],
  "s_2433446": [
   "Mi piace questo.",
@@ -4036,7 +4042,8 @@
   "Io avevo necessità di spazio."
  ],
  "s_2437683": [
-  "Voglio gli occhi azzurri!"
+  "Voglio gli occhi azzurri!",
+  "Io voglio gli occhi azzurri!"
  ],
  "s_2440715": [
   "So ciò che ho fatto."
@@ -5794,7 +5801,8 @@
   "Scendete giù da lì."
  ],
  "s_3625664": [
-  "Il telefono blu è sopra il tavolo."
+  "Il telefono blu è sopra il tavolo.",
+  "Il telefono azzurro è sul tavolo."
  ],
  "s_3626001": [
   "Voi credete ai dischi volanti?"
@@ -8712,7 +8720,8 @@
   "Da tre anni studia il francese."
  ],
  "s_6609111": [
-  "È blu questo quaderno?"
+  "È blu questo quaderno?",
+  "Questo quaderno è azzurro?"
  ],
  "s_6612148": [
   "La mia amica migliore è islandese."
@@ -10864,5 +10873,17 @@
  "a_f5e1d397": [
   "Questa notte fa freddo.",
   "Stasera fa freddo."
+ ],
+ "s_10060197": [
+  "Il fiore è azzurro."
+ ],
+ "s_10461736": [
+  "La bandiera è azzurra."
+ ],
+ "s_524163": [
+  "Abbiamo degli stivali verdi, blu e gialli."
+ ],
+ "s_7824015": [
+  "Non ho letto tutti i suoi racconti."
  ]
 }

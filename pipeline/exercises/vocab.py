@@ -92,9 +92,23 @@ def find_vocab(code: str, it: str):
     if m.group(0)[0].isupper():
         repl = repl[0].upper() + repl[1:]
     others = [x for x in entries if x.gloss != e.gloss]
-    d1 = _pick(others, it + "1").gloss
-    d2 = _pick([x for x in others if x.gloss != d1], it + "2").gloss
+    d1 = _other_meaning(others, it + "1", e.gloss)
+    d2 = _other_meaning([x for x in others if x.gloss != d1], it + "2", e.gloss)
     return m.start(), m.end(), m.group(0), repl, e.gloss, (d1, d2)
+
+
+def _senses(gloss: str) -> set[str]:
+    """Los sentidos de una glosa: «hola o chao (informal)» → {hola, chao}."""
+    parts = re.split(r"\s*[/,;]\s*|\s+o\s+", re.sub(r"\([^)]*\)", " ", gloss.lower()))
+    return {re.sub(r"^(?:el|la|los|las|un|una)\s+", "", p.strip()) for p in parts if p.strip()}
+
+
+def _other_meaning(others: list[Entry], key: str, gloss: str) -> str:
+    """Una glosa falsa que de verdad lo sea: «hola (neutro)» no puede ser la incorrecta de «hola o chao (informal)» (2026-12-23)."""
+    first = _pick(others, key).gloss
+    if not _senses(first) & _senses(gloss):
+        return first
+    return _pick([x for x in others if not _senses(x.gloss) & _senses(gloss)], key).gloss
 
 
 def _substitutes(entries: list[Entry], e: Entry, it: str, start: int) -> list[Entry]:

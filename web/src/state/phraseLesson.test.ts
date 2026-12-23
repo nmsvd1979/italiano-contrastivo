@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { Course, Reading, Speaking } from "../content/load";
-import { answerSteps, dialogueSteps, keyPhrases, phraseSteps, PHRASES_MAX } from "./phraseLesson";
+import { answerSteps, asks, dialogueSteps, keyPhrases, nearSame, phraseSteps, PHRASES_MAX } from "./phraseLesson";
 
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const course: Course = read("course.json"), readings: Reading[] = read("readings.json"), speaking: Speaking = read("speaking.json");
@@ -34,6 +34,20 @@ describe("frases clave del módulo", () => {
       expect(r.sentences[at - 1].it).toBe(s.context[s.context.length - 1].it);
       expect(r.sentences[at - 1].speaker).not.toBe(s.speaker);
     }
+  });
+  it("«Come sta?» no marca como error otra respuesta que también vale (Non c'è male / Abbastanza bene)", () => {
+    const state = /\b(bene|benissimo|male)\b/i;
+    let checked = 0;
+    for (const m of course.modules!) for (const s of dialogueSteps(entry(m.id))) {
+      if (s.kind !== "dialogue") continue;
+      const wrong = s.options.filter((o) => o !== s.right.it), last = s.context[s.context.length - 1];
+      checked++;
+      expect(last.speaker, `${m.id}: ${last.it}`).toBeTruthy();   // tras el narrador no hay qué responder
+      expect(wrong.some((o) => nearSame(o, s.right.it) || nearSame(o, last.it)), `${m.id}: ${s.right.it}`).toBe(false);
+      if (state.test(s.right.it)) expect(wrong.filter((o) => state.test(o)), `${m.id}: ${s.right.it}`).toEqual([]);
+      if (/grazie/i.test(s.right.it)) expect(wrong.filter((o) => /grazie/i.test(o)), `${m.id}: ${s.right.it}`).toEqual([]);
+    }
+    expect(checked).toBeGreaterThan(35);
   });
   it("mide: cuántos módulos tienen lección de frases", () => {
     const withLesson = course.modules!.filter((m) => phraseSteps(keyPhrases(m, entry(m.id), speaking), entry(m.id)).length > 0);
@@ -72,6 +86,15 @@ describe("pregunta → respuesta", () => {
       for (const o of st.options.filter((x) => x !== st.right.it)) { checked++; expect([...words(o)].some((w) => q.has(w)), o).toBe(false); }
     }
     expect(checked).toBeGreaterThan(20);
+  });
+  it("ninguna opción incorrecta viene de una pregunta que pide lo mismo", () => {
+    const from = new Map<string, string[]>();
+    for (const q of speaking.interview!.questions) from.set(answers[q.id].it, [...(from.get(answers[q.id].it) ?? []), q.it]);
+    for (const m of course.modules!) for (const at of [0, 3]) for (const st of answerSteps(m, speaking, answers, at)) {
+      if (st.kind !== "answer") continue;
+      const mine = asks(st.question.it);
+      for (const o of st.options.filter((x) => x !== st.right.it)) expect(from.get(o)!.some((q) => ![...asks(q)].some((k) => mine.has(k))), `${st.question.it} / ${o}`).toBe(true);
+    }
   });
   it("el calentamiento del Cierre trae 3 preguntas y empieza por las que la Entrada no mostró", () => {
     for (const m of course.modules!) {

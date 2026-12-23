@@ -8,8 +8,8 @@ import { FocusHead } from "./kit/FocusHead";
 
 /** Qué hacer en cada caso (plan de estudio §5) y los minutos que propone la semana. */
 const HOW: Record<ListenMode, { title: string; minutes: number; steps: string[] }> = {
-  nuevo: { title: "Audio nuevo", minutes: 15, steps: ["Óyelo entero sin mirar el texto.", "Óyelo otra vez con pausas.", "Óyelo leyendo en italiano, si la página trae el texto.", "Óyelo una última vez sin texto y di en italiano una frase que lo resuma."] },
-  segundo: { title: "Segundo audio", minutes: 12, steps: ["Óyelo dos veces sin mirar el texto.", "Óyelo leyendo en italiano, si la página trae el texto.", "Di en italiano una frase que lo resuma."] },
+  nuevo: { title: "Audio nuevo", minutes: 15, steps: ["Óyelo entero sin mirar el texto.", "Óyelo otra vez con pausas.", "Óyelo leyendo en italiano, si la página trae el texto.", "Óyelo una última vez sin texto y di en voz alta lo que reconociste: una palabra o una frase en italiano basta."] },
+  segundo: { title: "Segundo audio", minutes: 12, steps: ["Óyelo dos veces sin mirar el texto.", "Óyelo leyendo en italiano, si la página trae el texto.", "Di en voz alta lo que reconociste: una palabra o una frase en italiano basta."] },
   video: { title: "Video", minutes: 12, steps: ["Míralo con subtítulos en italiano, si los tiene.", "Si una escena no se entiende, repítela.", "Usa subtítulos en español solo para esa escena."] },
   dictado: { title: "Reoír y dictado", minutes: 7, steps: ["Óyelo una vez sin texto.", "Elige dos frases, óyelas por partes y escríbelas.", "Compáralas con el texto y repite solo donde perdiste la palabra."] },
   repetir: { title: "Repetir encima del audio", minutes: 7, steps: ["Elige de 20 a 60 segundos que ya entiendas.", "Habla encima del audio, imitando el ritmo.", "Repítelo tres veces y corrige una sola cosa cada vez."] },

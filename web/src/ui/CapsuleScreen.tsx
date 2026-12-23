@@ -9,16 +9,19 @@ import { ItemView } from "./items/ItemView";
 import { Translate, type TranslateItem } from "./items/Translate";
 import { FocusHead } from "./kit/FocusHead";
 import { RunProvider } from "./kit/RunContext";
+import { SpeakButton } from "./SpeakButton";
 
-export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences }: { capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string; /** Las oraciones del paquete: con ellas, la mitad de la práctica se pide escribiendo (sin ellas, solo reconocimiento). */ sentences?: PackSentence[] }) {
+export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples }: { capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
+  /** Dentro de una lección no se pide el intento «sin ayuda»: la frase ya se vio con su traducción en los ejemplos (docs/loop/ronda-00-profesor.md, I5). */ skipTrigger?: boolean;
+  /** Ejemplos con audio que acompañan la regla. */ examples?: { it: string; es: string }[]; /** Las oraciones del paquete: con ellas, la mitad de la práctica se pide escribiendo (sin ellas, solo reconocimiento). */ sentences?: PackSentence[] }) {
   const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);
   const capsule = useMemo(() => (sentences ? withProduction(published, byId) : published), [published, byId, sentences]);
   const [state, setState] = useState<CapsuleState | null>(null);
   const [saveError, setSaveError] = useState(false);
   const busy = useRef(false); // un segundo toque mientras se guarda no debe registrar dos veces
   useEffect(() => {
-    store.getCapsuleProgress(capsule.id).then((saved) => setState(initialState(capsule, saved)));
-  }, [capsule, store]);
+    store.getCapsuleProgress(capsule.id).then((saved) => { const s = initialState(capsule, saved); setState(skipTrigger && s.phase === "trigger" ? { ...s, phase: "explanation" } : s); });
+  }, [capsule, store, skipTrigger]);
   if (!state) return <p>Cargando…</p>;
 
   const advance = async (e: CapsuleEvent) => {
@@ -64,8 +67,9 @@ export function CapsuleScreen({ capsule: published, store, now, embedded = false
       {state.phase === "trigger" && <Translate item={capsule.trigger as TranslateItem} onDone={() => advance({ type: "continue" })} />}
       {state.phase === "explanation" && (
         <section>
-          <h2>Explicación</h2>
+          <h2>{skipTrigger ? "La regla" : "Explicación"}</h2>
           <p>{capsule.explanation.text_es}</p>
+          {examples?.length ? <div className="prelesson"><ul className="examples">{examples.map((e) => <li key={e.it}><span lang="it">{e.it}</span><small>{e.es}</small><SpeakButton text={e.it} /></li>)}</ul></div> : null}
           <div className="actions-bottom"><button type="button" className="primary block" onClick={() => advance({ type: "continue" })}>Entendido</button></div>
         </section>
       )}

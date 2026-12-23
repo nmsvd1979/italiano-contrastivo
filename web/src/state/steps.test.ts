@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
-import { PRACTICE_MIN, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
+import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
 import { readItems } from "../test/realPack";
@@ -14,29 +14,24 @@ const pack = {
 const sid = (i: Item) => (i as Item & { sentence_id: string }).sentence_id;
 
 describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con el contenido real", (_id, unit) => {
-  it("la práctica 1 llega a ≈10 min, la 2 a lo que queda, sin repetir ítems entre las dos", () => {
+  it("la práctica es corta (hasta 12 ejercicios), no repite frase ni ejercicio, y la práctica extra trae otros", () => {
     const a = practiceItems(unit, pack), b = practiceItems(unit, pack, {}, undefined, 2);
-    const secs = (xs: typeof a) => xs.reduce((s, i) => s + estimateSeconds(kindOf(i)), 0);
+    expect(a.length).toBeGreaterThan(0);
+    expect(a.length).toBeLessThanOrEqual(PRACTICE_MAX);
+    expect(b.length).toBeLessThanOrEqual(PRACTICE_MAX);
     expect(new Set(a.map((i) => i.id)).size).toBe(a.length);
-    // Una tanda no repite oración (salvo el mínimo de las unidades con muy pocas frases): si usó todas las de la unidad, dura lo que el contenido da.
+    // Una tanda no repite oración (salvo el mínimo de las unidades con muy pocas frases).
     const ids = a.map(sid).filter(Boolean);
     if (a.length > PRACTICE_MIN) expect(new Set(ids).size).toBe(ids.length);
-    const all = new Set(unit.parts.practica.map((id) => sameSentenceKey(pack.sentences.find((x) => x.id === id)!.it))).size;
-    if (new Set(ids).size < all) expect(secs(a)).toBeGreaterThanOrEqual((unit.productive === false ? 6.5 : 9.5) * 60);   // lo que solo se reconoce no trae huecos ni escritura: su práctica es más corta
     if (unit.productive === false) expect([...a, ...b].some((i) => i.type === "cloze" || i.type === "translate_es_it")).toBe(false);
-    expect(secs(a)).toBeLessThanOrEqual(11.5 * 60);
     expect(a.some((i) => b.some((j) => j.id === i.id))).toBe(false);
-    expect(secs(b)).toBeLessThanOrEqual(11.5 * 60); // la tanda 2 es lo que queda: con ≈25 oraciones por unidad no da para 10 min (lo muestra el auditor)
     expect([...a, ...b].every((i) => i.type === "cloze_text" || unit.parts.practica.includes(sid(i)))).toBe(true);   // los relatos no son una frase de la unidad
+    expect(practiceDictations(unit, pack).length).toBeLessThanOrEqual(DICTATIONS_IN_PRACTICE);
   });
-  it("el bloque de lectura (Descubre + reconstrucción) llena ≈7 min y reconstruye solo con huecos primero", () => {
+  it("«Ejemplos» solo muestra y pregunta el significado: no se escribe antes de la regla y dura menos de 3 min", () => {
     const s = stepSeconds(unit, "descubre", pack);
-    expect(s).toBeGreaterThanOrEqual(6.3 * 60);
-    expect(s).toBeLessThanOrEqual(7.7 * 60);
-    const items = reconstructionItems(unit, pack);
-    expect(new Set(items.map((i) => i.id)).size).toBe(items.length);
-    const types = items.map((i) => i.type);
-    expect(types[0]).toBe(unit.codes[0] === "ERR_PERSONAL_A" ? types[0] : "cloze");
+    expect(s).toBeGreaterThan(0);
+    expect(s).toBeLessThanOrEqual(3 * 60);
   });
   it("el bloque de voz llena ≈12 min con 6 dictados y frases para repetir distintas a las del dictado", () => {
     const s = stepSeconds(unit, "escucha", pack);
@@ -49,10 +44,17 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     expect(shadowSentences(unit, pack).every((x) => !!x.audio)).toBe(true);
     expect(v.filter((x) => x.kind === "shadow").length).toBeLessThanOrEqual(SHADOWS_IN_VOICE);   // el sombreo es poco: nadie corrige la pronunciación
   });
-  it("la práctica va de reconocer a producir (elección → hueco → orden)", () => {
-    const rank = { choice_l1_distractor: 0, cloze: 1, reorder: 2 } as Record<string, number>;
-    const ranks = practiceItems(unit, pack).map((i) => rank[i.type ?? ""]);
-    expect(ranks).toEqual([...ranks].sort((a, b) => a - b));
+  it("la práctica va de menos a más sin rachas largas: en «bloques» va ordenada por tipo; en «trenzado» alterna tipos vecinos", () => {
+    const rank = (i: { type?: string }) => ({ choice_l1_distractor: 0, cloze: 1, reorder: 2, translate_es_it: 3 } as Record<string, number>)[i.type ?? ""] ?? 9;
+    const blocks = practiceItems(unit, pack, {}, undefined, 1, "bloques").map(rank);
+    expect(blocks).toEqual([...blocks].sort((x, y) => x - y));
+    const braided = practiceItems(unit, pack).map(rank);
+    expect([...braided].sort((x, y) => x - y)).toEqual(blocks);   // los mismos ejercicios, en otro orden
+    const longest = (xs: number[]) => xs.reduce((acc, x, i) => { const run = i > 0 && xs[i - 1] === x ? acc.run + 1 : 1; return { run, max: Math.max(acc.max, run) }; }, { run: 0, max: 0 }).max;
+    expect(longest(braided)).toBeLessThanOrEqual(longest(blocks));
+    // Lo fácil (elegir, completar) no va después de lo difícil (ordenar, escribir).
+    const firstHard = braided.findIndex((r) => r >= 2), lastEasy = braided.map((r) => r <= 1).lastIndexOf(true);
+    if (firstHard >= 0 && lastEasy >= 0) expect(lastEasy).toBeLessThan(firstHard);
   });
   it("la prueba es escribir en italiano cada oración reservada (sin opciones), y ninguna aparece en la práctica", () => {
     const test = testItems(unit, pack);

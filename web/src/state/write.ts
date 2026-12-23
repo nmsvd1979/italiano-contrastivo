@@ -1,5 +1,6 @@
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
+import { equivalents, joinSpelling } from "./equivalents";
 
 /**
  * Corrección de «Escribe en italiano». Compara con la traducción guardada, que es UNA de varias posibles: por eso se tolera lo que no
@@ -30,7 +31,7 @@ const slip = (mine: string, want: string): boolean =>
 
 const SUBJECT = /^(io|tu|noi|voi)\s+/;
 const clean = (s: string) =>
-  s.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/'\s+/g, "'").replace(/[.,;:!?¡¿«»"“”()]/g, " ").replace(/\s+/g, " ").trim().replace(SUBJECT, "");
+  joinSpelling(s.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/'\s+/g, "'").replace(/[.,;:!?¡¿«»"“”()]/g, " ").replace(/\s+/g, " ").trim()).replace(SUBJECT, "");
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
 
 const shared = (a: string, b: string) => {
@@ -48,7 +49,9 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : undefined;
 };
 
-export function gradeWrite(answer: string, accepted: string[], es?: string, strictSpelling = false): WriteResult {
+export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false): WriteResult {
+  // Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates.
+  const accepted = [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
   const third = thirdPerson(es);
   const norm = (s: string) => (third ? clean(s).replace(third, "") : clean(s));
   const mine = norm(answer);

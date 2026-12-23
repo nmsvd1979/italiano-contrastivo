@@ -41,7 +41,7 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
 | 0 | Ronda 0: recorrer A1 como principiante a 375 px, con capturas, y fijar la vara con sus valores de partida | docs/loop/vara.md, docs/loop/ronda-00.md, docs/loop/capturas/ | - | no | la app compilada se recorre de verdad en el navegador; cada medida tiene valor de partida y forma de repetirla | hecha | Partida: faf5948. Comprobado: app compilada recorrida en el navegador por tres lectores; cada medida de la vara tiene valor de partida en docs/loop/ronda-00.md; medida D por programa. Sin comprobar: iPhone y audio |
-| 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) y graves 1, 2, 4 y 6 de la ronda 0; antes, arreglar la herramienta de recorrido | web/src/state/steps.ts, course.ts, web/src/ui/StepScreen.tsx y pantallas de pasos; scripts/loop/ | 0 | no | vara medida de nuevo; suites, tipos y compilación | pendiente | |
+| 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) y graves 1, 2, 4 y 6 de la ronda 0; antes, arreglar la herramienta de recorrido | web/src/state/steps.ts, course.ts, web/src/ui/StepScreen.tsx y pantallas de pasos; scripts/loop/ | 0 | no | vara medida de nuevo; suites, tipos y compilación | en curso | Partida: 642c9fd |
 | 2 | Rondas siguientes: se agregan aquí, una fila por ronda | por definir | 1 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro

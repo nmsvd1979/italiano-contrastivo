@@ -45,7 +45,7 @@ describe("ficha de la lección", () => {
     const done = { ...v, state: "completed" as const, next: null, progress: { ...v.progress, completed: true, done: Object.fromEntries(STEPS.map((s) => [s, iso])) } };
     render(<UnitScreen view={done} pack={pack} />);
     expect(screen.queryByRole("link", { name: /^Empezar/ })).toBeNull();
-    expect(screen.getByRole("link", { name: /^Descubre.*hecho/ })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /^Ejemplos.*hecho/ })).toBeTruthy();
   });
   it("una unidad bloqueada lo dice y no ofrece botón ni pasos abiertos", () => {
     const v = first();

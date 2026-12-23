@@ -839,3 +839,9 @@ ul.fixes li { margin: 0 0 var(--sp3); }
 .pair .actions-bottom .dock .primary { flex: 2; }
 main.pair .primary { background: var(--c, var(--accent)); border-color: var(--c, var(--accent)); color: var(--on-tone); }
 button.link { background: transparent; border: 0; padding: 0; min-height: 44px; color: var(--accent); font-weight: 500; }
+
+/* «Ahora tú»: producción propia al final de la lección (ronda 1 del loop) */
+.dilo textarea { width: 100%; min-height: 7.5rem; font-size: 1.125rem; }
+.dilo .models { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .75rem; }
+.dilo .models li { padding: .75rem 1rem; border: 1px solid var(--line, rgba(0, 0, 0, .12)); border-radius: 14px; }
+.dilo .models .big { margin: 0 0 .15rem; }

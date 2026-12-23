@@ -4,7 +4,7 @@ import type { StepId } from "./store";
 import type { Kind, Samples } from "./timing";
 import { estimateSeconds } from "./timing";
 
-import { TARGET_MINUTES } from "./targets";
+import { DILO_SECONDS, TARGET_MINUTES } from "./targets";
 import { writeItemOf } from "./write";
 
 export const PRACTICE_TARGET_SECONDS = TARGET_MINUTES.practica * 60; // cada tanda de práctica
@@ -15,7 +15,10 @@ export const DICTATIONS_IN_VOICE = 6;
 /** Frases para repetir en voz alta (sombreo): pocas. Nadie corrige la pronunciación y el dictado es lo que más rinde en este paso; la fluidez se entrena en el módulo. */
 export const SHADOWS_IN_VOICE = 6;
 export const TEST_ITEMS = 10;
-export const PRACTICE_MAX = 40;
+/** Ejercicios de una tanda de práctica. Eran hasta 40 (≈ 22 de mediana, más 15 huecos antes y otra tanda igual después): docs/loop/ronda-00.md. */
+export const PRACTICE_MAX = 12;
+/** Dictados que van dentro de la práctica de la lección (el bloque de 6 dictados y 6 repeticiones pasó a práctica extra). */
+export const DICTATIONS_IN_PRACTICE = 3;
 
 export const kindOf = (item: Item): Kind =>
   item.type === "choice_l1_distractor" ? "choice" : item.type === "cloze" ? "cloze" : item.type === "reorder" ? "reorder" : "translate";
@@ -41,7 +44,7 @@ const ORDER: Record<string, number> = { choice_l1_distractor: 0, cloze: 1, reord
  * Práctica: da vueltas por las oraciones de la unidad; en cada vuelta toma un tipo de ejercicio distinto por oración
  * (elección → hueco → orden) hasta llegar al tiempo objetivo. Sin repetir ítems.
  */
-export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = {}, targetSeconds = PRACTICE_TARGET_SECONDS, part: 1 | 2 = 1): Item[] {
+export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = {}, targetSeconds = PRACTICE_TARGET_SECONDS, part: 1 | 2 = 1, order: PracticeOrder = "trenzado"): Item[] {
   const sentences = sentenceIndex(pack);
   // Dos oraciones casi iguales («Io ho uno zio ricco» / «Ho uno zio ricco») cuentan como una: se practica solo la primera.
   const seenText = new Set<string>();
@@ -94,9 +97,26 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
   };
   const first = take(0);
   const chosen = part === 1 ? first : take(first.length);
-  // Andamiaje: de reconocer (elección) a recordar (hueco) y a producir (orden); dentro de cada tipo se conserva el orden.
-  return chosen.map((it, i) => ({ it, i })).sort((a, b) => (ORDER[a.it.type ?? ""] ?? 9) - (ORDER[b.it.type ?? ""] ?? 9) || a.i - b.i).map((x) => x.it);
+  return arrangePractice(chosen, order);
 }
+
+export type PracticeOrder = "bloques" | "trenzado";
+/**
+ * Orden de una tanda. «bloques»: todos los de elegir, luego todos los huecos, luego ordenar y al final escribir (como era). «trenzado»:
+ * igual de menos a más, pero alternando dos tipos vecinos (elegir/hueco en la primera mitad, ordenar/escribir en la segunda), para que no
+ * salgan más de dos ejercicios iguales seguidos. Se midieron los dos caminos en la ronda 1 del loop (docs/loop/ronda-01.md).
+ */
+export function arrangePractice(items: Item[], order: PracticeOrder = "trenzado"): Item[] {
+  const rank = (it: Item) => ORDER[it.type ?? ""] ?? 9;
+  const sorted = items.map((it, i) => ({ it, i })).sort((a, b) => rank(a.it) - rank(b.it) || a.i - b.i).map((x) => x.it);
+  if (order === "bloques") return sorted;
+  const tier = (lo: number, hi: number) => sorted.filter((it) => rank(it) >= lo && rank(it) <= hi);
+  const braid = (a: Item[], b: Item[]) => { const out: Item[] = []; for (let i = 0; i < Math.max(a.length, b.length); i++) { if (a[i]) out.push(a[i]); if (b[i]) out.push(b[i]); } return out; };
+  return [...braid(tier(0, 0), tier(1, 1)), ...braid(tier(2, 2), tier(3, 3)), ...tier(4, 99)];
+}
+
+/** Dictados de la práctica de la lección: las primeras frases de escucha de la unidad. */
+export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[] => dictationSentences(unit, pack).slice(0, DICTATIONS_IN_PRACTICE);
 
 /** Prueba de la unidad: escribir en italiano cada oración reservada (no están en la práctica), desde el español. Sin opciones: no se puede acertar adivinando. */
 export function testItems(unit: Unit, pack: ContentPack): Item[] {
@@ -262,7 +282,8 @@ export function stepSeconds(unit: Unit, step: StepId, pack: ContentPack, samples
   const t = (k: Kind, n = 1) => estimateSeconds(k, samples) * n;
   const sum = (items: Item[]) => items.reduce((s, it) => s + estimateSeconds(kindOf(it), samples), 0);
   switch (step) {
-    case "descubre": return t("notice", unit.parts.descubre.length) + t("choice", 2) + sum(reconstructionItems(unit, pack, samples));
+    case "descubre": return t("notice", unit.parts.descubre.length) + t("choice", 2);   // solo mirar ejemplos y dos preguntas de significado: ya no se escribe antes de la regla
+    case "dilo": return DILO_SECONDS;
     case "palabras": return t("flashcard", unit.words?.length ?? 0);
     case "lectura": {
       const r = readingOf(unit, pack);
@@ -272,7 +293,7 @@ export function stepSeconds(unit: Unit, step: StepId, pack: ContentPack, samples
       const cap = pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0]);
       return t("translate") + 20 + (cap?.retrieval.reduce((s, it) => s + estimateSeconds(kindOf(it as Item), samples), 0) ?? 0);
     }
-    case "practica": return sum(practiceItems(unit, pack, samples, PRACTICE_TARGET_SECONDS, 1));
+    case "practica": return sum(practiceItems(unit, pack, samples, PRACTICE_TARGET_SECONDS, 1)) + t("dictation", practiceDictations(unit, pack).length);
     case "practica2": return sum(practiceItems(unit, pack, samples, PRACTICE_TARGET_SECONDS, 2));
     case "escucha": return voiceItems(unit, pack, samples).reduce((a, v) => a + estimateSeconds(v.kind, samples), 0);
     case "prueba": return sum(testItems(unit, pack));

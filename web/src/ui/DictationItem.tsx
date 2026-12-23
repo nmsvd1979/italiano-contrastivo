@@ -1,3 +1,4 @@
+import { joinSpelling } from "../state/equivalents";
 import { Icon } from "./kit/Icon";
 import { useState } from "react";
 import { useSay } from "../audio/AudioContext";
@@ -6,7 +7,7 @@ import { diffWords } from "./kit/diff";
 import type { PackSentence } from "../content/load";
 
 const strip = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "");
-const clean = (s: string) => s.toLowerCase().replace(/[’`´]/g, "'").replace(/[.,;:!?¿¡"«»()\-–—]/g, " ").replace(/\s+/g, " ").trim();
+const clean = (s: string) => joinSpelling(s.toLowerCase().replace(/[’`´]/g, "'").replace(/[.,;:!?¿¡"«»()\-–—]/g, " ").replace(/\s+/g, " ").trim());
 
 function distance(a: string, b: string): number {
   const prev = Array.from({ length: b.length + 1 }, (_, j) => j);

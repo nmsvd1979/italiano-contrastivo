@@ -441,6 +441,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Il fiore è azzurro."
+    ],
     "audio": "770cd7c60038",
     "author": "carlosalberto",
     "cefr_estimate": "A1",
@@ -561,7 +564,9 @@
   },
   {
     "alt_ia": [
-      "Le piacciono i vestiti blu."
+      "Le piacciono i vestiti blu.",
+      "A lei piacciono i vestiti azzurri.",
+      "Le piacciono i vestiti azzurri."
     ],
     "audio": "44f2ad9473e0",
     "author": "Guybrush88",
@@ -1296,6 +1301,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "La bandiera è azzurra."
+    ],
     "audio": "43eef1c2ebc4",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -1684,7 +1692,8 @@
   },
   {
     "alt_ia": [
-      "La loro bicicletta è blu."
+      "La loro bicicletta è blu.",
+      "La sua bicicletta è azzurra."
     ],
     "audio": "dbdd470da987",
     "author": "Guybrush88",
@@ -7433,7 +7442,9 @@
   },
   {
     "alt_ia": [
-      "I fiori blu fioriscono meglio."
+      "I fiori blu fioriscono meglio.",
+      "I fiori azzurri sbocciano meglio.",
+      "I fiori azzurri fioriscono meglio."
     ],
     "audio": "4848593977a5",
     "author": "carlosalberto",
@@ -17415,7 +17426,8 @@
   {
     "alt_ia": [
       "Mi piace il blu.",
-      "Mi piace l'azzurro."
+      "Mi piace l'azzurro.",
+      "A me piace l'azzurro."
     ],
     "audio": "29fc76631bf7",
     "author": "Guybrush88",
@@ -17509,7 +17521,8 @@
   },
   {
     "alt_ia": [
-      "Voglio gli occhi azzurri!"
+      "Voglio gli occhi azzurri!",
+      "Io voglio gli occhi azzurri!"
     ],
     "audio": "c6288f328919",
     "author": "Guybrush88",
@@ -27583,7 +27596,8 @@
   },
   {
     "alt_ia": [
-      "Il telefono blu è sopra il tavolo."
+      "Il telefono blu è sopra il tavolo.",
+      "Il telefono azzurro è sul tavolo."
     ],
     "audio": "7701e484c190",
     "author": "Guybrush88",
@@ -43004,7 +43018,8 @@
   },
   {
     "alt_ia": [
-      "È blu questo quaderno?"
+      "È blu questo quaderno?",
+      "Questo quaderno è azzurro?"
     ],
     "audio": "b42743521628",
     "author": "Guybrush88",
@@ -79239,6 +79254,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Abbiamo degli stivali verdi, blu e gialli."
+    ],
     "audio": "53a633ac00d9",
     "author": "Pharamp",
     "cefr_estimate": "A2",
@@ -85702,6 +85720,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Non ho letto tutti i suoi racconti."
+    ],
     "audio": "ffb10305cb1d",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
