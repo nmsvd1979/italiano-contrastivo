@@ -22,3 +22,15 @@ iPhone, audio nuevo (21 clips sin escuchar), un hablante nativo. El Worker cambi
 
 ## Pendiente conocido
 Rachas de 13 ejercicios del mismo tipo en lecciones de vocabulario (tarjetas de palabras). 122 de 956 frases de prueba piden una forma no mostrada tal cual; muchas son patrones abiertos.
+
+## Medición (tres lectores simulados, sin saber qué cambió)
+| Medida | Principiante | Profesor | Diseñador |
+|---|---|---|---|
+| Graves | 1 | 1 | 0 |
+| Importantes | 8 | 4 | 2 |
+| Notas | A1=0, A2=2, B1=7, B2=5, B4=1+1, E1=3, E2=2 | B1=6, B4=3; B3 4,2 (mín. 4), C1 3,8 (mín. 3), C2 3,6 (mín. 3) | F1–F6 = 4, 4, 4, 3, 3, 3; F7 = 1 patrón |
+
+- **Grave (principiante):** la prueba de la primera lección no medía los saludos y se reprobaba por errores ajenos al tema.
+- **Grave (profesor):** el dictado daba por bueno «dormido» en vez de «dormito» y «Scusa» en vez de «Scusi».
+
+Informes: `ronda-02-principiante.md`, `ronda-02-profesor.md`, `ronda-02-disenador.md`. Lo que se hizo con cada hallazgo: `ronda-03.md`.
