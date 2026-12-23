@@ -966,3 +966,4 @@ main.fin section[aria-label="La regla"] { text-align: left; }
 .ai-off { color: var(--muted); }
 ol.strip { gap: 7px; }
 ol.strip li { flex: 1 0 min-content; font-size: 11.5px; }   /* el ancho sale de la palabra más larga: ninguna etiqueta toca a la siguiente */
+main.center .actions-bottom[style] { display: flex; }   /* «Ver las lecciones» y «Ver el módulo» se tocaban */

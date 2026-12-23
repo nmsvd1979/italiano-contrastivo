@@ -97,7 +97,7 @@ const RULES: Rule[] = [
   { es: /\bgracias\b/i, sets: [["grazie mille", "mille grazie", "molte grazie", "tante grazie", "grazie tante"]] },
   { es: /\bde nada\b/i, sets: [["prego", "di niente", "di nulla", "non c'è di che"]], when: (c) => startsClause(c.before) },
   { es: /cumpleaños/i, sets: [["tanti auguri", "auguri", "buon compleanno", "tanti auguri di buon compleanno"]], when: (c) => startsClause(c.before) },
-  { es: /\bfelicitaciones\b|\bfelicito\b/i, sets: [["complimenti", "congratulazioni"]], when: (c) => startsClause(c.before) },
+  { es: /\bfelicitaciones\b|\bfelicito\b/i, sets: [["complimenti", "congratulazioni", "felicitazioni"]], when: (c) => startsClause(c.before) },
   { es: /(?<!\p{L})(?:adiós|hasta luego)(?!\p{L})/iu, sets: [["arrivederci", "arrivederla"]], when: (c) => startsClause(c.before) && formal(c.es, c.it) },
   // Variantes rechazadas en la ronda 2 (docs/loop/ronda-02-profesor.md, I3).
   { es: /dónde est/i, sets: [["dov'è", "dove si trova"], ["dove sono", "dove si trovano"]] },
@@ -107,6 +107,7 @@ const RULES: Rule[] = [
   { es: /\bsentad/i, sets: [["ero seduto", "stavo seduto"], ["ero seduta", "stavo seduta"], ["eri seduto", "stavi seduto"], ["eri seduta", "stavi seduta"], ["era seduto", "stava seduto"], ["era seduta", "stava seduta"]] },
   { es: /hasta luego/i, sets: [["arrivederci", "a dopo"], ["arrivederci", "a più tardi"]], when: (c) => c.from === "arrivederci" && startsClause(c.before) },
   { es: /\blado\b|\bjunto a\b/i, sets: ["me", "te", "lui", "lei", "noi", "voi", "loro"].map((p) => [`accanto a ${p}`, `di fianco a ${p}`, `a fianco di ${p}`, `a fianco a ${p}`]) },
+  { es: /cómo est[áa]s(?!\p{L})/iu, sets: [["come stai", "come va"]], when: (c) => /^\s*\?/.test(c.after) },
   // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
   { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
   { es: /\bhola\b/i, sets: [["salve", "buongiorno"]], when: (c) => c.from === "salve" && startsClause(c.before) && formal(c.es, c.it) },

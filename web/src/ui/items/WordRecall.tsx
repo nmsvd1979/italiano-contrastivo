@@ -5,7 +5,7 @@ import { gradeWord, type WordGrade } from "../../state/write";
 import { Feedback } from "../kit/Feedback";
 
 const MESSAGE: Record<WordGrade["result"], string> = {
-  ok: "", sin_articulo: "Te faltó el artículo: en italiano el sustantivo se aprende con él.", acento: "Casi: revisa el acento.",
+  ok: "", sin_articulo: "Te faltó el artículo: en italiano el sustantivo se aprende con él.", acento: "Casi: revisa el acento.", sinonimo: "También se dice así. Aquí repasas la palabra de la lección.",
   articulo: "La palabra es esa, pero el artículo no: ojo con el género (no siempre coincide con el español).", wrong: "",
 };
 

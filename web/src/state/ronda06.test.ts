@@ -1,0 +1,45 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+import { readPack } from "../test/realPack";
+import { tongueOf } from "../ui/kit/RulesContext";
+import { diagnose, isCertain, isFormError } from "./diagnose";
+import { gradeWord, gradeWrite } from "./write";
+import { testItems } from "./steps";
+import { synonymsOf } from "./synonyms";
+import type { ContentPack } from "../content/load";
+
+const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
+const pack = { ...readPack(), verbs: read("verbs.json"), readingWords: read("reading_words.json"), testTargets: read("test_targets.json") } as ContentPack;
+const ctx = { verbs: pack.verbs, tongue: tongueOf(pack) };
+
+describe("ronda 6, principiante", () => {
+  it.each([
+    ["Ciao, come si chiama Lei?", "Salve, come si chiama?", /ciao/],
+    ["Hasta domani.", "A domani.", /hasta/],
+    ["Me vado a dormire, buonanotte.", "Vado a dormire, buonanotte.", /«me»/],
+  ])("«%s»: la app lo reconoce y la IA no puede aprobarlo", (said, right, why) => {
+    const c = diagnose(said, right, ctx);
+    expect(c.join(" ")).toMatch(why); expect(c.some(isCertain)).toBe(true); expect(c.some(isFormError)).toBe(true);
+  });
+  it("«Come stano oggi?»: la forma no existe", () => {
+    const c = diagnose("Come stano oggi?", "Come state oggi?", ctx);
+    expect(c[0]).toMatch(/^Forma que no existe/); expect(c.some(isCertain)).toBe(true);
+  });
+  it("de lo que también es italiano no se dice que sea español", () => {
+    for (const w of ["tarde", "loro", "calle", "domani", "canta", "Marco", "Luis"]) expect(ctx.tongue(w), w).not.toBe("es");
+    for (const w of ["hasta", "gracias", "mañana", "dónde"]) expect(ctx.tongue(w), w).toBe("es");
+  });
+  it("ninguna alternativa guardada recibe «español», «me sobra» ni «no existe»", () => {
+    const bad = pack.sentences.flatMap((s) => [...(s.alt ?? []), ...(s.alt_ia ?? [])].flatMap((a) => diagnose(a, s.it, ctx).filter((c) => /^(?:Palabra del español|Forma que no existe|Pronombre: del español sale «(?:me|te)», pero en italiano aquí no va)/.test(c)).map((c) => `${a} | ${c}`)));
+    expect(bad).toEqual([]);
+  });
+  it("«felicitazioni» vale por «complimenti», suelta, en el repaso y en frase", () => {
+    const u = pack.course.units.find((x) => x.id === "u37")!;
+    const words = [0, 1, 2, 3].flatMap((n) => testItems(u, pack, n)).filter((i) => i.id === "word_u37_complimenti") as unknown as { accepted_it: string[]; source_es: string }[];
+    expect(words.length).toBeGreaterThan(0);
+    expect(gradeWrite("Felicitazioni", words[0].accepted_it, words[0].source_es).result).toBe("ok");
+    expect(gradeWord("felicitazioni", "complimenti").result).toBe("sinonimo");
+    expect(gradeWord("lo sbaglio", "errore", "l'").result).toBe("sinonimo");
+    expect(synonymsOf("constructor")).toEqual([]);
+  });
+});

@@ -14,7 +14,7 @@ import { buildInfo } from "./pwa";
 import { MODULE_ID, moduleViews, type ModuleStepId } from "./state/modules";
 import { UpdateBanner } from "./ui/UpdateBanner";
 import { AttemptsProvider } from "./ui/kit/AttemptsContext";
-import { glossesOf, RulesProvider } from "./ui/kit/RulesContext";
+import { glossesOf, RulesProvider, tongueOf } from "./ui/kit/RulesContext";
 import { AboutScreen } from "./ui/AboutScreen";
 import { CapsuleScreen } from "./ui/CapsuleScreen";
 import { SettingsScreen } from "./ui/SettingsScreen";
@@ -179,7 +179,7 @@ export function App() {
   return (
     <AudioProvider pack={ready.pack} index={ready.audio} words={ready.words}>
     <AttemptsProvider store={ready.store}>
-    <RulesProvider capsules={ready.pack.capsules} units={ready.pack.course.units} verbs={ready.pack.verbs} glosses={glossesOf(ready.pack)}>
+    <RulesProvider capsules={ready.pack.capsules} units={ready.pack.course.units} verbs={ready.pack.verbs} glosses={glossesOf(ready.pack)} tongue={tongueOf(ready.pack)}>
       <UpdateBanner />
       {isPreview() && (
         <p role="status" className="banner">

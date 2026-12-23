@@ -51,7 +51,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
+  // En los saludos lo que se enseña es la frase entera: «Hasta domani» y «Come stano?» no la demuestran aunque lleven la palabra pedida.
+  const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma que no existe)/.test(c));
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes) && !notItalian(value, graded.best);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const grade = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target);
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
@@ -144,9 +146,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{w}</span>»</span>)}.</p>}
+            {item.id.startsWith("word_") && graded.result === "ok" && graded.best.replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") !== item.accepted_it[0].replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
-            {ai && "error" in ai && !lesson(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}
+            {ai && "error" in ai && !known(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}
             {graded.result === "wrong" && !themeOk && allowOverride && !override && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta" && !budget) && (budget && budget.left <= 0
               ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
               : <>

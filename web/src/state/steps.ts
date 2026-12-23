@@ -1,3 +1,4 @@
+import { synonymsOf } from "./synonyms";
 import type { ContentPack, PackSentence, Unit } from "../content/load";
 import type { Item } from "../generated/item";
 import type { StepId } from "./store";
@@ -149,7 +150,7 @@ function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   const word = (w: { art?: string; form: string }) => (w.art ? `${w.art}${w.art.endsWith("'") ? "" : " "}${w.form}` : w.form);
   return rotate(left, tries * TEST_WORDS).slice(0, TEST_WORDS).map((w) => ({
     id: `word_${unit.id}_${w.form}`, type: "translate_es_it", source_es: w.gloss, requires_server: false, review_status: "validated", target_error_codes: [unit.codes[0]],
-    accepted_it: [...new Set(unit.words!.filter((x) => plain(x.gloss ?? "") === plain(w.gloss!)).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form]))],
+    accepted_it: [...new Set(unit.words!.filter((x) => plain(x.gloss ?? "") === plain(w.gloss!)).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form])), ...synonymsOf(w.form)],
   } as unknown as Item));
 }
 /**
