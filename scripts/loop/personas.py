@@ -55,6 +55,7 @@ TURNO = r"""([k, bien, fin]) => {
     }
     const c = by(/^(Comprobar|Ver la respuesta|Ver la frase|Comparar|Ya está|Listo)/i); if (c) { c.click(); return ['comprueba', '']; }
   }
+  const vacias = all('main input').filter((b) => !b.readOnly && !b.value); if (box && vacias.length) { vacias.forEach((b) => set(b, 'cane')); return ['escribe', 'varias']; }
   const bank = all('main .bank button');
   if (bank.length) {
     if (!bien || !it) { bank[0].click(); return ['ficha', '']; }
@@ -114,9 +115,9 @@ class Persona:
     def fin(self): self.b.close(); return {"errores": self.errores, "pasos": self.pasos, "prueba": self.prueba}
 
 
-def leccion(x, k, bien):
+def leccion(x, k, bien, desde=""):
     """Toda la primera lección desde Hoy, por el botón principal."""
-    x.ir(""); x.foto("hoy")
+    x.ir(""); x.foto("hoy"); x.ir(desde)
     x.jugar(k, bien, r"/unidad/u\w+/palabras|/unidad/u\w+/(descubre|capsula)")
     x.foto("empieza-leccion")
 
@@ -131,6 +132,7 @@ def main():
             if quien in ("nueva", "reprueba", "vuelve"):
                 x = Persona(pw, quien, a.carpeta); leccion(x, k, True)
                 mal = quien == "reprueba"
+                if mal: x.jugar(k, True, r"/prueba$")
                 x.jugar(k, (lambda r: not (mal and r.endswith("/prueba"))), r"^/?$|/ruta$" if not mal else r"^/?$|/ruta$|/practica$", fin="" if not mal else r"^(Practicar|Repasar|Volver a)")
                 x.foto("despues-de-la-prueba"); texto = x.p.inner_text("main")[:600]
                 x.ir(""); x.foto("hoy-despues"); r = {"final": texto, "hoy": x.p.inner_text("main")[:700], "guardado": x.db()}
@@ -139,7 +141,7 @@ def main():
                     r["hoy_20_dias"] = x.p.inner_text("main")[:900]
                 out[quien] = {**r, **x.fin()}
             if quien == "copia" and a.vieja:
-                x = Persona(pw, "copia-vieja", a.carpeta, a.vieja); leccion(x, k, True); x.jugar(k, True, r"^/?$|/ruta$"); antes = x.db()
+                x = Persona(pw, "copia-vieja", a.carpeta, a.vieja); leccion(x, k, True, "modulo/m01/entrada"); x.jugar(k, True, r"^/?$|/ruta$"); antes = x.db()
                 x.ir("ajustes"); x.foto("ajustes")
                 with x.p.expect_download() as d: x.p.get_by_role("button", name=re.compile("Guardar copia")).click()
                 f = os.path.join(a.carpeta, "copia.json"); d.value.save_as(f); viejo = x.fin()

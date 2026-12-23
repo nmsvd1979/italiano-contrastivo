@@ -61,3 +61,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-23 16:46 · Ronda 5 medida (2 graves, 3 importantes; no limpia) y ronda 6 construida. Nada publicado.
 - 2026-12-23 17:40 · Ronda 6 medida (3 graves, 6 importantes; no limpia) y ronda 7 construida. Nada publicado.
 - 2026-12-23 19:45 · Ronda 7 medida (0 graves, 5 importantes). El usuario pide una revisión completa y con más agentes, no una muestra; aprueba el plan («dale»). Cambia la vara (anotado en docs/loop/vara.md): barrido de todo, segunda opinión a ciegas y lecciones sorteadas en cada ronda.
+- 2026-12-23 21:40 · El usuario: da lo mismo que la app sin conexión pase los 16 MB. Si vuelve a pasar, se sube el tope de `web/scripts/check-precache.mjs` (hoy pesa 15,3 MB).
