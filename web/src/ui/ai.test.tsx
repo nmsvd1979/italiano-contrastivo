@@ -159,6 +159,26 @@ describe("«Escribe en italiano» con la IA", () => {
   });
 });
 
+describe("si la IA no responde, no se dice «todavía no» de algo que puede estar bien (docs/loop/ronda-05-profesor.md, I2)", () => {
+  const i3 = { ...item, id: "w8", source_es: "Miren hacia delante, por favor.", accepted_it: ["Guardate davanti a voi, per favore."], target: "a", target_error_codes: ["ERR_SPAZIO_PREP"] } as WriteItem;
+  const write = async (text: string) => {
+    saveAi(CFG); vi.stubGlobal("fetch", reply({ error: "sin cuota" }, 503));
+    render(<RunProvider value={{ retry: true, onCheck: () => undefined } as never}><Write item={i3} onAnswer={() => undefined} /></RunProvider>);
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: text } });
+    fireEvent.click(screen.getByText("Comprobar"));
+  };
+  it("otro orden con la forma de la lección: se muestra la diferencia y se puede aceptar", async () => {
+    await write("Per favore, guardate davanti a voi.");
+    expect(await screen.findByText("Tu versión es distinta")).toBeTruthy();
+    expect(screen.queryByText(/Todavía no/)).toBeNull();
+    expect(screen.getByText("Mi versión también es correcta")).toBeTruthy();
+  });
+  it("con el error de la lección sigue dando una pista", async () => {
+    await write("Guardate davanti di voi, per favore.");
+    expect(await screen.findByText(/Todavía no/)).toBeTruthy();
+  });
+});
+
 describe("«Corregir con IA» en un texto propio", () => {
   it("primero muestra dónde están los errores y la pista; la solución, al pedirla; y se guardan para el repaso", async () => {
     saveAi(CFG);

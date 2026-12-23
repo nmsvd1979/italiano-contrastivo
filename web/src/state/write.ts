@@ -139,7 +139,7 @@ export function showsTarget(answer: string, right: string, target?: string, code
 
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */
 export const writeItemOf = (s: PackSentence, code?: string, target?: string): WriteItem =>
-  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])], sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}), ...(target ? { target } : {}) }) as WriteItem;
+  ({ id: `write_${s.id}`, type: "translate_es_it", source_es: s.es, accepted_it: fitsHint(s.es, [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), sentence_id: s.id, requires_server: false, review_status: "validated", ...(code ? { target_error_codes: [code] } : {}), ...(s.new_words?.length ? { new_words: s.new_words } : {}), ...(target ? { target } : {}) }) as WriteItem;
 
 /**
  * «Corrige el error»: se ve la frase con el error típico del hispanohablante y hay que escribirla bien. Es el mismo ejercicio de escribir
@@ -177,11 +177,20 @@ export function gradeWord(answer: string, form: string, art?: string): WordGrade
  * y «usted» con Lei. Sale de la respuesta guardada, así no contradice lo que se corrige. Vacía si no hace falta.
  */
 /** Palabras en -ate, -ete, -ite que no son un verbo de «voi». */
-const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete"]);
+const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete", "pulite", "bagnate", "spalancate", "incrociate", "matite"]);
 /** ¿La frase italiana habla de «voi»? (forma de voi, o vostro); «siamo state» y «sono andate» son participios, no «voi». */
 const usesVoi = (it: string): boolean =>
   [...it.toLowerCase().matchAll(/(?<!\p{L})(voi|vostr[oaie]|\p{L}+(?:ate|ete|ite)(?:vi|mi|lo|la|li|le|ci|ne|gli)?)(?!\p{L})/gu)]
-    .some((m) => !NOT_VOI.has(m[1]) && !/(?:sono|siamo|erano|eravamo|essere)\s+(?:\p{L}+\s+)?$/u.test(it.toLowerCase().slice(0, m.index)));
+    .some((m) => !NOT_VOI.has(m[1]) && !/(?:sono|siamo|erano|eravamo|essere|ho|hai|ha|abbiamo|hanno)\s+(?:\p{L}+\s+)?$/u.test(it.toLowerCase().slice(0, m.index)));
+
+/**
+ * Las respuestas que valen según la aclaración que se muestra. Si dice «(ustedes = voi)», «si alzano» ya no es otra traducción posible: es justo el
+ * calco que la lección quiere evitar, y se aceptaba con «¡Correcto!» (docs/loop/ronda-05-profesor.md, G1).
+ */
+export function fitsHint(es: string, accepted: readonly string[]): string[] {
+  const rest = accepted.slice(1);
+  return [...accepted.slice(0, 1), ...(personHint(es, accepted) === "(ustedes = voi)" && usesVoi(accepted[0]) ? rest.filter((x) => usesVoi(x) || /(?<!\p{L})vi(?!\p{L})/iu.test(x)) : rest)];
+}
 
 export function personHint(es: string, it: readonly string[]): string {
   if (/\bustedes\b/i.test(es)) return it.some((x) => /\bvoi\b|\b\p{L}+(?:ate|ete|ite|avate|evate|ivate)\b/u.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";

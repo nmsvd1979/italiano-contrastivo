@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -45,13 +45,15 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || [item.accepted_it[0], gradeWrite(said, item.accepted_it, item.source_es).best].some((r) => diagnose(said, r, diag).some(isCertain));
   /** Lo que escribiste no es italiano: la IA no puede darlo por bueno, ni ahora ni por haberlo aprobado antes. */
   const malformed = (said: string) => detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isFormError);
+  /** Lo que se le manda a la IA: la consigna con su aclaración de persona, para que no apruebe «si alzano» cuando se pidió «voi». */
+  const asked = [item.source_es, personHint(item.source_es, item.accepted_it)].filter(Boolean).join(" ");
   const budget = run.overrides;   // en la prueba de unidad: un comodín por prueba
   const exact = graded?.result === "ok" || graded?.result === "typo" || override;
   const retried = firstTry !== null;
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
   const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
-  const grade = () => gradeWrite(value, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))], item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target);
+  const grade = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target);
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
@@ -59,7 +61,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     setAi({ busy: true });
     const said = value;
     try {
-      const verdict = await checkCached(item.source_es, item.accepted_it, said);
+      const verdict = await checkCached(asked, item.accepted_it, said);
       if (!alive.current || current.current !== said) return;   // la opinión es de otra versión
       if (verdict.verdict === "correcta" && malformed(said)) { setAi({ error: "La IA no vio el error, pero la app sí lo reconoce." }); return; }
       setAi({ verdict });
@@ -88,10 +90,12 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const ok = exact || themeOk;
   const check = async () => {
     const g = grade();
+    let opinionless = true;   // la IA no opinó: apagada, sin conexión o demasiado lenta
     if (g.result === "wrong" && judges) {
       setJudging(true);
       const said = value;
-      const opinion = checkCached(item.source_es, item.accepted_it, said).then((verdict) => {
+      let failed = false;
+      const opinion = checkCached(asked, item.accepted_it, said).then((verdict) => {
         const accepted = verdict.verdict === "correcta" && !malformed(said);
         if (accepted) rememberAiAccepted(item.source_es, said);
         if (!alive.current || current.current !== said) return false;   // ya siguió o está escribiendo otra versión: la respuesta tardía no interrumpe
@@ -99,14 +103,18 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         setAi({ verdict });
         if (accepted) { run.onOverride?.(); setOverride(true); setGraded(g); }
         return accepted;
-      }, (e) => { if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
+      }, (e) => { failed = true; if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
       const accepted = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
       if (!alive.current) return;
       setJudging(false);
       if (accepted === true) return;
       if (accepted === "tarda") setAi({ busy: true });
+      else if (accepted === false) opinionless = failed;
     }
-    if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
+    // La forma de la lección está, la app no reconoce ningún error y no se pudo preguntar a la IA: no se dice «todavía no» de algo que puede estar
+    // bien. Se muestra la diferencia y decide quien escribe (docs/loop/ronda-05-profesor.md, I2).
+    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && showsTarget(value, g.best, item.target, item.target_error_codes);
+    if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };
   return (

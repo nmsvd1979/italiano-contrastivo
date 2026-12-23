@@ -16,8 +16,10 @@ import { lessonError, registerNote } from "../../state/diagnose";
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
 /** Pista para el segundo intento: no dice la palabra, solo cómo empieza y cuánto mide (si es muy corta, ni eso: sería regalarla). */
-export function clozeHint(answer: string): string {
-  const a = answer.trim(), words = a.split(/\s+/);
+export function clozeHint(answer: string, said = ""): string {
+  const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
+  // Si lo escrito ya cumple la pista («ricevito» por «ricevuto»), se dice dónde está la diferencia.
+  if (words.length === 1 && a.length > 3 && s.length === a.length && s[0]?.toLowerCase() === a[0].toLowerCase()) return s.slice(-3).toLowerCase() === a.slice(-3).toLowerCase() ? "Empieza y termina bien: revisa las letras del medio." : "Empieza bien y tiene las letras justas: revisa el final.";
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
 }
@@ -64,7 +66,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
-        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0]))} Prueba otra vez.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(trato ?? pronounHint(value, item.answers[0]) ?? clozeHint(item.answers[0], value))} Prueba otra vez.</p>
       )}
       {result === null ? (
         <div className="actions-bottom">

@@ -171,6 +171,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   // «Rispondere la» por «rispondere alla»: falta la preposición, no el artículo. («Il lunedì» y «al lunedì» valen las dos: con «al» no se afirma.)
   if (DEFINITE.has(w) && w !== "il" && PREPS.has(r) && prepBase(r) !== r && FUSED[`${prepBase(r)} ${w}`] === r) return `Falta la preposición: «${r}» es «${prepBase(r)}» + «${w}».`;
   if (/^tutt[oaie]$/.test(w) && /^tutt[oaie]$/.test(r) && next && DEFINITE.has(next)) return `Concordancia: «${r} ${next}…», no «${w}». «Tutto» cambia con la palabra a la que acompaña.`;
+  if (w === "si" && r === "vi") return "Pronombre: «si» es de ellos (loro) o de usted; con «voi» va «vi».";
   if (w === "como" && r === "come") return "Ortografía: «como» es español; en italiano es «come».";
   if (/^[mts]e$/.test(w) && r === `${w[0]}i`) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
   if (PRONOUNS.has(r) && PRONOUNS.has(w) && !(both(r) && !afterPronoun && !isVerb(next))) return `Pronombre: aquí va «${r}», no «${w}».`;

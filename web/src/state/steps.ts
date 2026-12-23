@@ -63,7 +63,7 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
     // Antes la ficha decía «solo reconocer» y la práctica hacía producir (diagnóstico 2026-12-17, C-3). Quedan elegir y ordenar.
     for (const [id, list] of bySentence) bySentence.set(id, list.filter((x) => x.type !== "cloze"));
   } else {
-    for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0], targetOf(list))); } // producir: escribir la frase entera desde el español
+    for (const [id, list] of bySentence) { const sen = sentences.get(id); if (sen) list.push(writeItemOf(sen, unit.codes[0], targetOf(list) ?? pack.testTargets?.[`${unit.codes[0]}|${id}`])); } // producir: escribir la frase entera desde el español
   }
   for (const list of bySentence.values()) list.sort((a, b) => (ORDER[a.type ?? ""] ?? 9) - (ORDER[b.type ?? ""] ?? 9));
   // Secuencia completa: en cada vuelta cada oración aporta un tipo distinto (elección → hueco → orden), sin repetir ítems.
@@ -167,7 +167,7 @@ export function testItems(unit: Unit, pack: ContentPack, tries = 0): Item[] {
     ids = [...spare, ...[...ids].reverse()].slice(0, ids.length);
   }
   const own = unitItems(unit, pack, ids);
-  const sentences = ids.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
+  const sentences = ids.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id)) ?? pack.testTargets?.[`${unit.codes[0]}|${x.id}`]));
   return [...testWords(unit, sentences, tries), ...sentences];
 }
 
@@ -192,7 +192,7 @@ export const rotate = <T,>(xs: T[], k: number): T[] => (xs.length ? xs.map((_, i
 export function reserveItems(unit: Unit, pack: ContentPack): Item[] {
   const idx = sentenceIndex(pack);
   const own = unitItems(unit, pack, unit.parts.reserva ?? []);
-  return (unit.parts.reserva ?? []).map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id))));
+  return (unit.parts.reserva ?? []).map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id)) ?? pack.testTargets?.[`${unit.codes[0]}|${x.id}`]));
 }
 
 /** Elección (reconocimiento) de las frases de la reserva. */

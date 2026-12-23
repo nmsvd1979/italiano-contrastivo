@@ -7,9 +7,9 @@
  * falta, el lugar de la frase. Escritas por una IA (2026-12-23), sin revisión de un hablante nativo: ante la duda, la regla no está.
  */
 
-/** Saludos que el italiano admite en una o en dos palabras. «Arrivederci» no: solo se escribe junto. */
+/** Saludos que el italiano admite en una o en dos palabras («arrivederci» no: solo se escribe junto) y «dove è», que es «dov'è» sin apóstrofo. */
 export const joinSpelling = (s: string): string =>
-  s.replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2");
+  s.replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è");
 
 /** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
 const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;

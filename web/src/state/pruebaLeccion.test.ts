@@ -5,14 +5,14 @@ import { readItems } from "../test/realPack";
 import { detectErrors } from "../writing/detect";
 import { diagnose, isCertain, mixedRegister, registerNote } from "./diagnose";
 import { lessonPractice, testItems } from "./steps";
-import { gradeWrite, showsTarget } from "./write";
+import { fitsHint, gradeWrite, personHint, showsTarget, writeItemOf } from "./write";
 import type { VerbsDoc } from "./verbs";
 import verbsDoc from "../../public/content/verbs.json";
 
 /** Contenido real publicado (docs/loop/ronda-02-principiante.md: G1, I2, I4 e I6). */
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"), sentences: read("sentences.json"), manifest: read("manifest.json"),
-  course: read("course.json"), readings: read("readings.json"), readingItems: read("reading_items.json") } as ContentPack;
+  course: read("course.json"), readings: read("readings.json"), readingItems: read("reading_items.json"), testTargets: read("test_targets.json") } as ContentPack;
 reserveParts(pack.course, pack.sentences);
 const units = pack.course.units.filter((u) => u.level !== "B1");
 type W = { source_es?: string; id: string; sentence_id?: string; target?: string; accepted_it?: string[] };
@@ -154,4 +154,27 @@ describe("ronda 4, profesor", () => {
 it("ronda 5: en un error se muestra la respuesta enseñada, salvo que otra aceptada se parezca de verdad", () => {
   expect(gradeWrite("a presto", ["arrivederci"], "hasta luego (al despedirse)").best).toBe("arrivederci");
   expect(gradeWrite("Scusi, dove è il bagno?", ["Scusa, dov'è il bagno?"], "Disculpa, ¿dónde está el baño?").best).toBe("Scusa, dov'è il bagno?");
+});
+
+describe("ronda 5, profesor", () => {
+  it("G1: si la consigna aclara «ustedes = voi», la forma de «loro» no vale", () => {
+    const bad = pack.sentences.map((s) => writeItemOf(s)).filter((i) => personHint(i.source_es, i.accepted_it) === "(ustedes = voi)" && i.accepted_it.some((x) => /^(?:a che ora si alzano|hanno un appuntamento|possono venire)/i.test(x)));
+    expect(bad).toEqual([]);
+    expect(fitsHint("¿A qué hora se levantan?", ["A che ora vi alzate?", "A che ora si alzano?"])).toEqual(["A che ora vi alzate?"]);
+    expect(fitsHint("Ustedes se quedaron.", ["Voi siete rimasti.", "Voi siete rimaste."])).toHaveLength(2);
+    expect(personHint("Debes mantener limpios tus zapatos.", ["Devi tenerti pulite le scarpe."])).toBe("");
+    expect(personHint("Las avisé.", ["Le ho avvisate."])).toBe("");
+  });
+  it("I1: una diferencia fuera de la lección no suspende («bus», «in aereo»)", () => {
+    const items = testItems(pack.course.units.find((u) => u.id === "u93")!, pack, 0) as ReturnType<typeof writeItemOf>[];
+    for (const [a, start] of [["Il bus si ferma di fronte a casa mia.", "L'autobus si ferma"], ["Ma era seduto accanto a te in aereo?", "Ma era seduto"]]) {
+      const i = items.find((x) => x.accepted_it[0].startsWith(start))!, g = gradeWrite(a, i.accepted_it, i.source_es, false, i.target);
+      expect(showsTarget(a, g.best, i.target, i.target_error_codes), a).toBe(true);
+    }
+  });
+});
+
+it("«Scusi, dove è…» por «Scusa, dov'è…»: el error es el trato", () => {
+  expect(diagnose("Scusi, dove è il bagno?", "Scusa, dov'è il bagno?")[0]).toContain("es de usted");
+  expect(gradeWrite("Scusa, dove è il bagno?", ["Scusa, dov'è il bagno?"]).result).toBe("ok");
 });
