@@ -1,0 +1,120 @@
+{
+  "id": "rd_a2hito_corso",
+  "title": "Corso di cucina",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Aviso de un curso escrito por la IA; examen de nivel de A2, versión B.",
+  "sentences": [
+    {
+      "id": "rd_a2hito_corso_00",
+      "it": "Il centro culturale organizza un corso di cucina italiana.",
+      "es": "El centro cultural organiza un curso de cocina italiana."
+    },
+    {
+      "id": "rd_a2hito_corso_01",
+      "it": "Le lezioni sono il martedì e il giovedì sera, alle sette.",
+      "es": "Las clases son los martes y los jueves por la noche, a las siete."
+    },
+    {
+      "id": "rd_a2hito_corso_02",
+      "it": "Il corso comincia il tre marzo e dura sei settimane.",
+      "es": "El curso empieza el tres de marzo y dura seis semanas."
+    },
+    {
+      "id": "rd_a2hito_corso_03",
+      "it": "In ogni gruppo ci sono al massimo dodici persone.",
+      "es": "En cada grupo hay doce personas como máximo."
+    },
+    {
+      "id": "rd_a2hito_corso_04",
+      "it": "Il corso costa novanta euro, ingredienti compresi.",
+      "es": "El curso cuesta noventa euros, con los ingredientes incluidos."
+    },
+    {
+      "id": "rd_a2hito_corso_05",
+      "it": "Gli studenti pagano quindici euro in meno.",
+      "es": "Los estudiantes pagan quince euros menos."
+    },
+    {
+      "id": "rd_a2hito_corso_06",
+      "it": "Non devi portare niente: anche il grembiule lo diamo noi.",
+      "es": "No tienes que llevar nada: también el delantal lo damos nosotros."
+    },
+    {
+      "id": "rd_a2hito_corso_07",
+      "it": "Alla fine di ogni lezione mangiamo tutti insieme.",
+      "es": "Al final de cada clase comemos todos juntos."
+    },
+    {
+      "id": "rd_a2hito_corso_08",
+      "it": "Per partecipare, scrivi un'e-mail entro il venti febbraio.",
+      "es": "Para participar, escribe un correo antes del veinte de febrero."
+    },
+    {
+      "id": "rd_a2hito_corso_09",
+      "it": "Se perdi una lezione, puoi recuperarla il sabato mattina.",
+      "es": "Si pierdes una clase, puedes recuperarla el sábado por la mañana."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué días hay clase?",
+      "options": [
+        "Los martes y los jueves",
+        "Los sábados por la mañana",
+        "Todos los días de marzo"
+      ],
+      "answer": 0,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cuánto paga un estudiante por el curso?",
+      "options": [
+        "Quince euros",
+        "Noventa euros",
+        "Setenta y cinco euros"
+      ],
+      "answer": 2,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Qué hay que llevar?",
+      "options": [
+        "Un delantal",
+        "Nada",
+        "Los ingredientes"
+      ],
+      "answer": 1,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Qué hacen al terminar cada clase?",
+      "options": [
+        "Limpian la cocina",
+        "Comen todos juntos",
+        "Escriben un correo"
+      ],
+      "answer": 1,
+      "evidence": 7
+    },
+    {
+      "prompt_es": "¿Qué puede hacer quien falta a una clase?",
+      "options": [
+        "Recuperarla un sábado",
+        "Pagar menos",
+        "Repetir el curso"
+      ],
+      "answer": 0,
+      "evidence": 9
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "exam": true
+}

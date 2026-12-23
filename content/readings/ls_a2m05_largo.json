@@ -300,5 +300,6 @@
     }
   ],
   "translation": "IA (Claude), sin revisar por un hablante nativo",
-  "listen": true
+  "listen": true,
+  "exam": true
 }

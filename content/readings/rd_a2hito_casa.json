@@ -1,0 +1,125 @@
+{
+  "id": "rd_a2hito_casa",
+  "title": "Una casa nuova",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Relato en pasado escrito por la IA; examen de nivel de A2, versión B.",
+  "sentences": [
+    {
+      "id": "rd_a2hito_casa_00",
+      "it": "L'anno scorso Davide abitava in un paese con i genitori.",
+      "es": "El año pasado Davide vivía en un pueblo con sus padres."
+    },
+    {
+      "id": "rd_a2hito_casa_01",
+      "it": "Ogni mattina prendeva il treno per andare al lavoro in città.",
+      "es": "Todas las mañanas tomaba el tren para ir al trabajo en la ciudad."
+    },
+    {
+      "id": "rd_a2hito_casa_02",
+      "it": "Era sempre stanco e la sera non usciva mai.",
+      "es": "Siempre estaba cansado y por la noche no salía nunca."
+    },
+    {
+      "id": "rd_a2hito_casa_03",
+      "it": "A settembre ha trovato un appartamento vicino all'ufficio.",
+      "es": "En septiembre encontró un departamento cerca de la oficina."
+    },
+    {
+      "id": "rd_a2hito_casa_04",
+      "it": "È piccolo, ma costa meno degli altri e ha un balcone.",
+      "es": "Es pequeño, pero cuesta menos que los otros y tiene un balcón."
+    },
+    {
+      "id": "rd_a2hito_casa_05",
+      "it": "Il giorno del trasloco pioveva e l'ascensore era rotto.",
+      "es": "El día de la mudanza llovía y el ascensor estaba roto."
+    },
+    {
+      "id": "rd_a2hito_casa_06",
+      "it": "Per fortuna tre amici lo hanno aiutato con i mobili.",
+      "es": "Por suerte, tres amigos lo ayudaron con los muebles."
+    },
+    {
+      "id": "rd_a2hito_casa_07",
+      "it": "Poi hanno mangiato per terra, perché non c'erano le sedie.",
+      "es": "Después comieron en el suelo, porque no había sillas."
+    },
+    {
+      "id": "rd_a2hito_casa_08",
+      "it": "Adesso Davide si alza alle otto e va al lavoro a piedi.",
+      "es": "Ahora Davide se levanta a las ocho y va al trabajo a pie."
+    },
+    {
+      "id": "rd_a2hito_casa_09",
+      "it": "La domenica torna al paese e pranza con i suoi genitori.",
+      "es": "Los domingos vuelve al pueblo y almuerza con sus padres."
+    },
+    {
+      "id": "rd_a2hito_casa_10",
+      "it": "Vorrebbe prendere un cane, ma prima deve chiedere al proprietario.",
+      "es": "Quisiera tener un perro, pero antes tiene que preguntarle al dueño."
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Cómo iba Davide al trabajo el año pasado?",
+      "options": [
+        "A pie",
+        "En auto",
+        "En tren"
+      ],
+      "answer": 2,
+      "evidence": 1
+    },
+    {
+      "prompt_es": "¿Cómo es el departamento nuevo?",
+      "options": [
+        "Más barato que los otros",
+        "Más grande que los otros",
+        "Está lejos de la oficina"
+      ],
+      "answer": 0,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Qué pasó el día de la mudanza?",
+      "options": [
+        "Hacía mucho calor",
+        "No funcionaba el ascensor",
+        "No llegó nadie a ayudar"
+      ],
+      "answer": 1,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Por qué comieron en el suelo?",
+      "options": [
+        "Porque era tarde",
+        "Porque llovía",
+        "Porque faltaban las sillas"
+      ],
+      "answer": 2,
+      "evidence": 7
+    },
+    {
+      "prompt_es": "¿Qué tiene que hacer antes de tener un perro?",
+      "options": [
+        "Preguntarle al dueño",
+        "Volver al pueblo",
+        "Cambiarse de casa"
+      ],
+      "answer": 0,
+      "evidence": 10
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "exam": true
+}

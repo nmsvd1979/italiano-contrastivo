@@ -3,6 +3,7 @@ import type { Item } from "../generated/item";
 import { emptyProgress } from "./course";
 import type { UnitProgress } from "./store";
 import { recognitionItems, reserveAllItems, rotate } from "./steps";
+import { linksHeard, moduleProgressId } from "./modules";
 import { writeItemOf } from "./write";
 
 /**
@@ -13,12 +14,27 @@ import { writeItemOf } from "./write";
  * mezcla elegir, completar y ordenar), y la parte oral exige cumplir la mitad de la rúbrica. A2 suma un texto propio de 70–90 palabras.
  */
 export type Part = "lex" | "gram" | "write" | "listen" | "read";
+/** Un texto propio del examen: palabras, minutos y una consigna por intento. */
+export type ExamText = { title: string; min: number; max: number; minutes: number; prompts: string[] };
 /** Tamaño del examen de cada nivel. `min` = preguntas mínimas por parte para que la parte cuente: una parte con menos no se aprueba sola (A1 no exige mínimos: se mantiene como estaba). */
-export type HitoSize = { lex: number; total: number; write: number; listen: number; listenWords: number; writeWords: number; min: Partial<Record<Part, number>>; /** Texto propio: entre `min` y `max` palabras (solo A2; A1 no lo pide). */ text?: { min: number; max: number } };
+export type HitoSize = { lex: number; total: number; write: number; listen: number; listenWords: number; writeWords: number; min: Partial<Record<Part, number>>; /** Texto propio: entre `min` y `max` palabras (solo A2; A1 no lo pide). */ texts?: ExamText[] };
+/** Como en las pruebas de A2 de CILS y PLIDA, dos textos: un mensaje breve y uno más largo. Los minutos son criterio propio. */
+const A2_TEXTS: ExamText[] = [
+  { title: "Un mensaje", min: 30, max: 50, minutes: 15, prompts: [
+    "Escríbele un mensaje a Marta: no puedes ir a su cena. Discúlpate, explica por qué y propón otro día.",
+    "Escríbele al dueño de tu departamento: algo de la casa no funciona. Explica qué pasa y desde cuándo, y pregunta cuándo puede venir. Trátalo de «Lei».",
+    "Luca llega mañana a tu ciudad. Escríbele cómo llegar desde la estación hasta tu casa y qué van a hacer el primer día.",
+  ] },
+  { title: "Un texto", min: 70, max: 90, minutes: 25, prompts: [
+    "Cuenta cómo fue tu último fin de semana o un viaje: qué hiciste, con quién estuviste y cómo era el lugar. Usa el passato prossimo para lo que hiciste y el imperfetto para describir.",
+    "Escríbele a un amigo italiano cómo era tu casa o tu barrio cuando eras pequeño/a y qué hacías allí. Cierra contando qué haces ahora.",
+    "Cuenta un día que te salió muy bien o muy mal: qué pasó, qué decidiste hacer y cómo terminó.",
+  ] },
+];
 const SIZES: Record<string, HitoSize> = {
   A1: { lex: 0.35, total: 40, write: 12, listen: 6, listenWords: 9, writeWords: 10, min: {} },
   // A2 sigue el examen CILS A2: más escucha (dos escuchas de examen además de los dictados) y producción de frases con passato prossimo e imperfetto.
-  A2: { lex: 0.25, total: 40, write: 14, listen: 6, listenWords: 12, writeWords: 12, min: { lex: 8, gram: 24, write: 12, listen: 14, read: 12 }, text: { min: 70, max: 90 } },
+  A2: { lex: 0.25, total: 40, write: 14, listen: 6, listenWords: 12, writeWords: 12, min: { lex: 8, gram: 24, write: 12, listen: 14, read: 12 }, texts: A2_TEXTS },
 };
 export const hitoOf = (level: string): HitoSize => SIZES[level] ?? SIZES.A1;
 export const HITO = { A1: { lex: SIZES.A1.lex, total: SIZES.A1.total }, WRITE: SIZES.A1.write, LISTEN: SIZES.A1.listen, PASS_GLOBAL: 0.65, PASS_PART: 0.6, PASS_ORAL: 0.5, /** Errores típicos que el detector puede dejar en el texto final (con más, no cuenta: se corrige y se vuelve a revisar). */ TEXT_MAX_ERRORS: 2 } as const;
@@ -60,14 +76,28 @@ export function mixedPool(cands: Item[], k: number, attempt: number): Item[] {
   return out;
 }
 
+/**
+ * Qué frases puede usar este intento. Con dos versiones (A2), las frases de cada parte de cada unidad se reparten una y una, y cada versión solo usa las
+ * suyas: así dos intentos seguidos no comparten ninguna, tampoco entre partes distintas (elegir, escribir, dictado). Sin versiones, todas.
+ */
+function inForm(pack: ContentPack, level: string, attempt: number): (sentenceId: string) => boolean {
+  const n = FORMS[level]?.length;
+  if (!n) return () => true;
+  const form = new Map<string, number>();
+  for (const u of levelUnits(pack, level)) for (const ids of Object.values(u.parts)) { let k = 0; for (const id of ids ?? []) if (!form.has(id)) form.set(id, k++ % n); }
+  return (id) => (form.get(id) ?? attempt % n) === attempt % n;
+}
+/** Vuelta dentro de la misma versión: el tercer intento repite versión, pero gira las frases. */
+const turnOf = (level: string, attempt: number) => Math.floor(attempt / (FORMS[level]?.length ?? 1));
+
 /** Elige ítems de las pruebas de las unidades del nivel, de a uno por unidad y por vuelta, respetando la ponderación. */
 export function milestoneItems(pack: ContentPack, level = "A1", attempt = 0): MilestoneItems {
   const size = hitoOf(level);
-  const units = levelUnits(pack, level);
+  const units = levelUnits(pack, level), mine = inForm(pack, level, attempt), turn = turnOf(level, attempt);
   const want = { lex: Math.round(size.total * size.lex), gram: size.total - Math.round(size.total * size.lex) };
   const out: MilestoneItems = { items: [], parts: [] };
   for (const part of ["gram", "lex"] as const) {
-    const all = units.filter((u) => partOf(u) === part).map((u, k) => mixedPool([...reserveAllItems(u, pack), ...recognitionItems(u, pack)], k, attempt)).filter((p) => p.length);   // primero frases de la reserva (que no viste practicando)
+    const all = units.filter((u) => partOf(u) === part).map((u, k) => mixedPool([...reserveAllItems(u, pack), ...recognitionItems(u, pack)].filter((i) => mine(sentenceOf(i))), k, turn)).filter((p) => p.length);   // primero frases de la reserva (que no viste practicando)
     // Si hay más unidades que preguntas, se toman unidades repartidas a lo largo de TODA la ruta (no solo las primeras); si hay menos, se da otra vuelta.
     const pools = all.length > want[part] ? Array.from({ length: want[part] }, (_, i) => all[Math.floor(((i + 0.5) * all.length) / want[part])]) : all;
     for (let round = 0; out.parts.filter((p) => p === part).length < want[part] && round < 12; round++) {
@@ -95,40 +125,57 @@ export function milestoneWriteItems(pack: ContentPack, level = "A1", used: Set<s
   const sentences = new Map(pack.sentences.map((s) => [s.id, s]));
   const size = hitoOf(level);
   const units = levelUnits(pack, level).filter((u) => u.productive !== false);   // lo que solo se reconoce no se pide escrito
+  const mine = inForm(pack, level, attempt), turn = turnOf(level, attempt);
   const out: Item[] = [];
   for (const u of spreadUnits(units, size.write, 0.5)) {
-    const s = [...rotate(u.parts.reserva ?? [], attempt), ...rotate(u.parts.prueba, attempt)].map((id) => sentences.get(id)).find((x): x is PackSentence => !!x && !used.has(x.id) && x.it.split(/\s+/).length <= size.writeWords);
+    const s = [...rotate((u.parts.reserva ?? []).filter(mine), turn), ...rotate(u.parts.prueba.filter(mine), turn)].map((id) => sentences.get(id)).find((x): x is PackSentence => !!x && !used.has(x.id) && x.it.split(/\s+/).length <= size.writeWords);
     if (s) { out.push(writeItemOf(s, u.codes[0])); used.add(s.id); }
   }
   return out;
 }
 
 /** Escucha: dictados de oraciones de «Escucha» de unidades repartidas (otras unidades y otras frases que las de producción). */
-export function milestoneListenSentences(pack: ContentPack, level = "A1", used: Set<string> = new Set()): PackSentence[] {
+export function milestoneListenSentences(pack: ContentPack, level = "A1", used: Set<string> = new Set(), attempt = 0): PackSentence[] {
   const sentences = new Map(pack.sentences.map((s) => [s.id, s]));
   const out: PackSentence[] = [];
-  const size = hitoOf(level);
-  for (const u of spreadUnits(levelUnits(pack, level), size.listen, 0.15)) {
-    const s = u.parts.escucha.map((id) => sentences.get(id)).find((x): x is PackSentence => !!x && !!x.audio && !used.has(x.id) && x.it.split(/\s+/).length <= size.listenWords);
+  const size = hitoOf(level), mine = inForm(pack, level, attempt), turn = turnOf(level, attempt);
+  const units = levelUnits(pack, level), first = spreadUnits(units, size.listen, 0.15);
+  for (const u of [...first, ...units.filter((x) => !first.includes(x))]) {   // si una unidad no tiene frase que sirva, la reemplaza otra
+    if (out.length >= size.listen) break;
+    const s = rotate(u.parts.escucha.filter(mine), turn).map((id) => sentences.get(id)).find((x): x is PackSentence => !!x && !!x.audio && !used.has(x.id) && x.it.split(/\s+/).length <= size.listenWords);
     if (s) { out.push(s); used.add(s.id); }
   }
   return out;
 }
 
-/** Lecturas NO vistas del examen (ninguna unidad las usa): un texto y un documento, sin traducción. */
-export const milestoneReadings = (pack: ContentPack, level = "A1"): Reading[] =>
-  (pack.readings ?? []).filter((r) => r.exam && !r.listen && r.level === level).sort((a, b) => a.id.localeCompare(b.id));
-
+/** Dos versiones del examen de A2 sin textos ni audios en común: se alternan en cada intento, así que el tercero vuelve a la primera. */
+const FORMS: Record<string, { listen: string[]; read: string[] }[]> = {
+  A2: [
+    { listen: ["ls_a2hito_01", "ls_a2hito_03", "ls_a2m05_largo"], read: ["rd_a2hito_relato", "rd_a2hito_email", "rd_a2hito_avviso"] },
+    { listen: ["ls_a2hito_02", "ls_a2hito_04", "ls_a2m10_largo"], read: ["rd_a2hito_casa", "rd_a2hito_albergo", "rd_a2hito_corso"] },
+  ],
+};
+const examTexts = (pack: ContentPack, level: string, attempt: number, kind: "listen" | "read"): Reading[] => {
+  const forms = FORMS[level];
+  const all = (pack.readings ?? []).filter((r) => r.exam && !!r.listen === (kind === "listen") && r.level === level);
+  if (!forms) return all.sort((a, b) => a.id.localeCompare(b.id));
+  return forms[attempt % forms.length][kind].map((id) => all.find((r) => r.id === id)).filter((r): r is Reading => !!r);
+};
+/** Lecturas NO vistas del examen (ninguna unidad las usa), sin traducción. */
+export const milestoneReadings = (pack: ContentPack, level = "A1", attempt = 0): Reading[] => examTexts(pack, level, attempt, "read");
 /** Comprensión auditiva: diálogos de examen que solo se escuchan (el texto no se ve) y se responden con preguntas. Cuentan en la parte «escuchar». */
-export const milestoneListening = (pack: ContentPack, level = "A1"): Reading[] =>
-  (pack.readings ?? []).filter((r) => r.exam && r.listen && r.level === level).sort((a, b) => a.id.localeCompare(b.id));
+export const milestoneListening = (pack: ContentPack, level = "A1", attempt = 0): Reading[] => examTexts(pack, level, attempt, "listen");
 
-/** Tarea oral del hito: una del nivel que cambia con cada intento (se autoevalúa con su rúbrica). */
+/** Tareas orales reservadas para el examen: no se muestran en «Hablar», para que lleguen sin haberlas visto. */
+export const isExamTask = (t: { id: string }): boolean => /^ht_\w*hito_/.test(t.id);
+/** Tarea oral del examen: una distinta por intento. Si el nivel tiene tareas reservadas (A2), solo esas. */
 export const milestoneOralTask = (pack: ContentPack, level = "A1", attempt = 0): SpeakingTask | undefined => {
-  const tasks = (pack.speaking?.tasks ?? []).filter((t) => t.level === level);
+  const mine = (pack.speaking?.tasks ?? []).filter((t) => t.level === level), reserved = mine.filter(isExamTask);
+  const tasks = reserved.length ? reserved : mine;
   return tasks.length ? tasks[attempt % tasks.length] : undefined;
 };
 
+export type MilestoneScore = ReturnType<typeof scoreMilestone>;
 export function scoreMilestone(parts: Part[], answers: boolean[], level = "A1") {
   const tally = (p: Part) => ({ correct: answers.filter((a, i) => a && parts[i] === p).length, total: parts.filter((x) => x === p).length });
   const lex = tally("lex"), gram = tally("gram"), write = tally("write"), listen = tally("listen"), read = tally("read");
@@ -139,18 +186,9 @@ export function scoreMilestone(parts: Part[], answers: boolean[], level = "A1") 
   return { lex, gram, write, listen, read, total, passed };
 }
 
-/** Consignas del texto propio (A2): una distinta por intento. Piden lo que el nivel debe poder hacer: contar en pasado y describir. */
-const TEXT_PROMPTS: Record<string, string[]> = {
-  A2: [
-    "Cuenta cómo fue tu último fin de semana o un viaje: qué hiciste, con quién estuviste y cómo era el lugar. Usa el passato prossimo para lo que hiciste y el imperfetto para describir.",
-    "Escríbele a un amigo italiano cómo era tu casa o tu barrio cuando eras pequeño/a y qué hacías allí. Cierra contando qué haces ahora.",
-    "Cuenta un día que te salió muy bien o muy mal: qué pasó, qué decidiste hacer y cómo terminó.",
-  ],
-};
-export const milestoneTextPrompt = (level = "A1", attempt = 0): string | undefined => {
-  const list = TEXT_PROMPTS[level];
-  return hitoOf(level).text && list ? list[attempt % list.length] : undefined;
-};
+/** Los textos de este intento, con su consigna. */
+export const milestoneTexts = (level = "A1", attempt = 0): (Omit<ExamText, "prompts"> & { prompt: string })[] =>
+  (hitoOf(level).texts ?? []).map(({ prompts, ...t }) => ({ ...t, prompt: prompts[attempt % prompts.length] }));
 /** Rúbrica del texto (autoevaluación), inspirada en los criterios de las pruebas CILS (adecuación, coherencia, léxico, corrección); no es la rúbrica oficial. */
 export const TEXT_RUBRIC_ES = [
   "Respondí a todo lo que pedía la consigna: no me quedé a medias.",
@@ -158,21 +196,44 @@ export const TEXT_RUBRIC_ES = [
   "Usé palabras en italiano que conozco, sin dejar palabras en español.",
   "Revisé los verbos (sono / ho + participio, imperfetto) y los artículos antes de terminar.",
 ];
-export type TextResult = { words: number; errors: number; checked: number; total: number };
-/** El texto cuenta si tiene las palabras pedidas, no deja más de 2 errores típicos detectados y cumples la mitad de la rúbrica. */
-export const textPassed = (r: TextResult, level = "A1"): boolean => {
-  const t = hitoOf(level).text;
-  return !!t && r.words >= t.min && r.errors <= HITO.TEXT_MAX_ERRORS && r.total > 0 && r.checked / r.total >= HITO.PASS_ORAL;
-};
+/** Lo que quedó al entregar: se entrega una sola vez. `late` = pasaste el tiempo sugerido (se informa, no reprueba). */
+export type TextResult = { words: number; errors: number; checked: number; total: number; min: number; late?: boolean };
+/** El texto cuenta si tiene las palabras pedidas, no tiene más de 2 errores típicos detectados al entregarlo y cumples la mitad de la rúbrica. */
+export const textPassed = (r: TextResult): boolean => r.words >= r.min && r.errors <= HITO.TEXT_MAX_ERRORS && r.total > 0 && r.checked / r.total >= HITO.PASS_ORAL;
 
-/** La parte oral es autoevaluación: se pasa cumpliendo la mitad de la rúbrica. */
-export const oralPassed = (checked: number, total: number): boolean => total > 0 && checked / total >= HITO.PASS_ORAL;
+/** Quién valoró la parte oral: tu pareja (0, 1 o 2 puntos por criterio) o tú (casillas). */
+export type Oral = { checked: number; total: number; by: "pareja" | "yo" };
+/** Con tu pareja hace falta el 60 % de los puntos, como en las demás partes; si te evalúas tú, la mitad de la rúbrica. */
+export const oralPassed = (o: { checked: number; total: number; by?: Oral["by"] }): boolean => o.total > 0 && o.checked / o.total >= (o.by === "pareja" ? HITO.PASS_PART : HITO.PASS_ORAL);
+/** Lo que valora tu pareja, en italiano. Criterio propio, inspirado en lo que miran CILS y PLIDA (cumplir la tarea, hacerse entender, extensión, corrección); no es una rúbrica oficial. */
+export const PARTNER_RUBRIC_IT = [
+  "Ha risposto a quello che ho chiesto.",
+  "Ho capito senza dover chiedere di ripetere.",
+  "Ha detto più di una frase per risposta.",
+  "Gli errori non mi hanno impedito di capire.",
+];
 
 export const milestoneProgress = (prev: UnitProgress | undefined, level: string, score: number, passed: boolean, now: Date): UnitProgress => {
   const p = prev ?? emptyProgress(hitoId(level));
-  return { ...p, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
+  return { ...p, pendingOral: undefined, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
 };
 
 /** El examen se abre al completar todas las unidades del nivel (las de sus módulos, si los tiene) o en modo de prueba. */
 export const milestoneOpen = (pack: ContentPack, done: Set<string>, level = "A1", preview = false): boolean =>
   preview || levelUnits(pack, level).every((u) => done.has(u.id));
+
+/** Lo que te falta antes del examen y no se ve en las notas: audios reales sin oír, módulos sin sesión con tu pareja y prácticas habladas sin grabar. Avisa; no bloquea. */
+export type BeforeExam = { audios: { heard: number; total: number }; noPartner: number; modules: number; unvoiced: number };
+export function beforeExam(pack: ContentPack, units: UnitProgress[], level: string): BeforeExam | null {
+  const mods = (pack.course.modules ?? []).filter((m) => m.level === level);
+  const at = (id: string) => units.find((u) => u.unitId === moduleProgressId(id));
+  const out: BeforeExam = { audios: { heard: 0, total: 0 }, noPartner: 0, modules: mods.length, unvoiced: 0 };
+  for (const m of mods) {
+    const p = at(m.id), links = pack.links?.modules[m.id]?.listen ?? [];
+    out.audios.total += links.length;
+    out.audios.heard += p ? linksHeard(links, p) : 0;
+    if (pack.partnerScripts?.modules[m.id] && !(p?.sessions ?? []).length) out.noPartner += 1;
+    out.unvoiced += Object.keys(p?.done ?? {}).filter((k) => k.startsWith("sinvoz:")).length;
+  }
+  return out.audios.heard < out.audios.total || out.noPartner || out.unvoiced ? out : null;
+}

@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
-import { hitoOf, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOralTask, milestoneReadings, milestoneWriteItems, scoreMilestone, type Part } from "./milestone";
+import { hitoOf, isExamTask, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOralTask, milestoneReadings, milestoneWriteItems, scoreMilestone, type Part } from "./milestone";
 import { readPack } from "../test/realPack";
 
 /** Examen de nivel de A2 con el contenido real: lo que pide el plan (reconocimiento 40 + relato, 14 escritas, dictados + 4 escuchas de examen, 3 lecturas no vistas, tarea oral). */
@@ -33,10 +33,35 @@ describe("hito de A2", () => {
     expect(write.length).toBeGreaterThanOrEqual(hitoOf("A2").min.write ?? 12);
     expect(milestoneListenSentences(pack, "A2", new Set()).length).toBeGreaterThanOrEqual(6);
   });
-  it("hay 3 lecturas no vistas, 4 escuchas de examen y una tarea oral", () => {
-    expect(milestoneReadings(pack, "A2")).toHaveLength(3);
-    expect(milestoneListening(pack, "A2")).toHaveLength(4);   // eran 2; el examen CILS A2 tiene 4 pruebas de escucha
-    expect(milestoneOralTask(pack, "A2", 0)).toBeTruthy();
+  it("cada versión trae 3 lecturas y 3 escuchas no vistas, y una tarea oral reservada", () => {
+    for (const a of [0, 1]) {
+      expect(milestoneReadings(pack, "A2", a)).toHaveLength(3);
+      expect(milestoneListening(pack, "A2", a)).toHaveLength(3);
+      expect(isExamTask(milestoneOralTask(pack, "A2", a)!)).toBe(true);
+    }
+    expect(new Set([0, 1, 2, 3].map((a) => milestoneOralTask(pack, "A2", a)!.id)).size).toBe(4);
+  });
+  it("dos intentos seguidos no comparten nada: ni frases, ni dictados, ni textos, ni audios, ni oral", () => {
+    const material = (a: number) => {
+      const rec = milestoneItems(pack, "A2", a);
+      const used = new Set(rec.items.map((i) => (i as { sentence_id?: string }).sentence_id).filter((x): x is string => !!x));
+      const write = milestoneWriteItems(pack, "A2", used, a);
+      const listen = milestoneListenSentences(pack, "A2", used, a);
+      return [...rec.items.map((i) => (i as { sentence_id?: string }).sentence_id ?? i.id), ...write.map((i) => (i as { sentence_id?: string }).sentence_id ?? i.id), ...listen.map((s) => s.id),
+        ...milestoneReadings(pack, "A2", a).map((r) => r.id), ...milestoneListening(pack, "A2", a).map((r) => r.id), milestoneOralTask(pack, "A2", a)!.id];
+    };
+    for (const a of [0, 1, 2]) { const next = new Set(material(a + 1)); expect(material(a).filter((x) => next.has(x)), `intentos ${a + 1} y ${a + 2}`).toEqual([]); }
+  });
+  it("las cuatro primeras veces el examen sale completo: 40 de reconocimiento, 14 escritas y 6 dictados", () => {
+    for (const a of [0, 1, 2, 3]) {
+      const rec = milestoneItems(pack, "A2", a);
+      const used = new Set(rec.items.map((i) => (i as { sentence_id?: string }).sentence_id).filter((x): x is string => !!x));
+      expect([rec.items.length, milestoneWriteItems(pack, "A2", used, a).length, milestoneListenSentences(pack, "A2", used, a).length], `intento ${a + 1}`).toEqual([41, 14, 6]);
+    }
+  });
+  it("ningún material del examen aparece en un módulo", () => {
+    const inModules = new Set(pack.course.modules!.flatMap((m) => [m.entry_reading, ...(m.extra_readings ?? []), ...((m as { speaking?: string[] }).speaking ?? [])]));
+    for (const a of [0, 1, 2, 3]) for (const id of [...milestoneReadings(pack, "A2", a), ...milestoneListening(pack, "A2", a), milestoneOralTask(pack, "A2", a)!].map((x) => x.id)) expect(inModules.has(id), id).toBe(false);
   });
   it("con todo bien el examen se aprueba y cada parte supera su mínimo de preguntas", () => {
     const rec = milestoneItems(pack, "A2", 0);

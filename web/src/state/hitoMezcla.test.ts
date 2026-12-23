@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
-import { HITO, hitoOf, milestoneItems, milestoneTextPrompt, mixedPool, scoreMilestone, textPassed, TEXT_RUBRIC_ES, type Part } from "./milestone";
+import { HITO, hitoOf, milestoneItems, milestoneTexts, mixedPool, scoreMilestone, textPassed, TEXT_RUBRIC_ES, type Part } from "./milestone";
 import { readPack } from "../test/realPack";
 
 /** El hito con el contenido real: nada de aprobar adivinando. Elegir entre 2 opciones da 50 % al azar; completar y ordenar, casi 0. */
@@ -54,26 +54,26 @@ describe("mixedPool", () => {
   it("si no hay del tipo que toca, usa el que haya", () => expect(mixedPool([item("c", "choice_l1_distractor", "s1")], 0, 0).map((i) => i.id)).toEqual(["c"]));
 });
 
-describe("el texto propio de A2", () => {
-  it("A2 pide 70–90 palabras y A1 no pide texto", () => {
-    expect(hitoOf("A2").text).toEqual({ min: 70, max: 90 });
-    expect(hitoOf("A1").text).toBeUndefined();
-    expect(milestoneTextPrompt("A1")).toBeUndefined();
+describe("los textos propios de A2", () => {
+  it("A2 pide un mensaje de 30–50 palabras y un texto de 70–90, con tiempo; A1 no pide texto", () => {
+    expect(milestoneTexts("A2").map((t) => [t.min, t.max, t.minutes])).toEqual([[30, 50, 15], [70, 90, 25]]);
+    expect(milestoneTexts("A1")).toEqual([]);
   });
-  it("la consigna cambia con cada intento y pide pasado (passato prossimo / imperfetto) o describir", () => {
-    const ps = [0, 1, 2].map((a) => milestoneTextPrompt("A2", a)!);
-    expect(new Set(ps).size).toBe(3);
-    expect(milestoneTextPrompt("A2", 3)).toBe(ps[0]);
+  it("las dos consignas cambian con cada intento", () => {
+    for (const k of [0, 1]) {
+      const ps = [0, 1, 2].map((a) => milestoneTexts("A2", a)[k].prompt);
+      expect(new Set(ps).size).toBe(3);
+      expect(milestoneTexts("A2", 3)[k].prompt).toBe(ps[0]);
+    }
   });
   it("hay una rúbrica de 4 criterios", () => expect(TEXT_RUBRIC_ES).toHaveLength(4));
-  it("cuenta si tiene las palabras, ≤ 2 errores detectados y la mitad de la rúbrica", () => {
-    const ok = { words: 75, errors: 1, checked: 3, total: 4 };
-    expect(textPassed(ok, "A2")).toBe(true);
-    expect(textPassed({ ...ok, words: 69 }, "A2")).toBe(false);          // corto
-    expect(textPassed({ ...ok, errors: 3 }, "A2")).toBe(false);          // errores típicos sin corregir
-    expect(textPassed({ ...ok, checked: 1 }, "A2")).toBe(false);         // rúbrica
-    expect(textPassed({ ...ok, checked: 2 }, "A2")).toBe(true);          // justo la mitad
-    expect(textPassed(ok, "A1")).toBe(false);                            // A1 no tiene texto
+  it("cuenta si tiene las palabras, ≤ 2 errores al entregar y la mitad de la rúbrica; pasarse del tiempo se informa pero no reprueba", () => {
+    const ok = { words: 75, errors: 1, checked: 3, total: 4, min: 70 };
+    expect(textPassed(ok)).toBe(true);
+    expect(textPassed({ ...ok, words: 69 })).toBe(false);
+    expect(textPassed({ ...ok, errors: 3 })).toBe(false);
+    expect(textPassed({ ...ok, checked: 1 })).toBe(false);
+    expect(textPassed({ ...ok, checked: 2, late: true })).toBe(true);
   });
 });
 

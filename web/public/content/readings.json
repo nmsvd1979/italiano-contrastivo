@@ -6742,6 +6742,7 @@
         "evidence": 32
       }
     ],
+    "exam": true,
     "listen": true,
     "authored": true,
     "sentences": [
@@ -8578,6 +8579,7 @@
         "evidence": 26
       }
     ],
+    "exam": true,
     "listen": true,
     "authored": true,
     "sentences": [
@@ -10949,6 +10951,147 @@
     ]
   },
   {
+    "id": "rd_a2hito_albergo",
+    "title": "Un'e-mail all'albergo",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué le gustó a Elena del hotel?",
+        "options": [
+          "La calefacción",
+          "El personal",
+          "El desayuno"
+        ],
+        "answer": 1,
+        "evidence": 2
+      },
+      {
+        "prompt_es": "¿Qué problema hubo la primera noche?",
+        "options": [
+          "La habitación estaba sucia",
+          "Había mucho ruido",
+          "Hacía frío en la habitación"
+        ],
+        "answer": 2,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Cuándo llegó el técnico?",
+        "options": [
+          "Nunca",
+          "Al día siguiente",
+          "Enseguida"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Por qué no desayunaron?",
+        "options": [
+          "Porque era muy caro",
+          "Porque no les gustaba",
+          "Porque salían muy temprano"
+        ],
+        "answer": 2,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Qué pide Elena sobre el libro?",
+        "options": [
+          "Que lo guarden hasta que vuelva",
+          "Que lo tiren",
+          "Que se lo manden a casa"
+        ],
+        "answer": 2,
+        "evidence": 9
+      }
+    ],
+    "exam": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2hito_albergo_00",
+        "it": "Gentile signora Conti,",
+        "es": "Estimada señora Conti:",
+        "audio": "bca452c81ae2"
+      },
+      {
+        "id": "rd_a2hito_albergo_01",
+        "it": "la settimana scorsa abbiamo passato tre notti nel Suo albergo.",
+        "es": "La semana pasada pasamos tres noches en su hotel.",
+        "audio": "50039af35484"
+      },
+      {
+        "id": "rd_a2hito_albergo_02",
+        "it": "La camera era pulita e il personale è stato molto gentile.",
+        "es": "La habitación estaba limpia y el personal fue muy amable.",
+        "audio": "a07fa48d21f4"
+      },
+      {
+        "id": "rd_a2hito_albergo_03",
+        "it": "Purtroppo abbiamo avuto un problema.",
+        "es": "Por desgracia, tuvimos un problema.",
+        "audio": "1d6afbc5d2fa"
+      },
+      {
+        "id": "rd_a2hito_albergo_04",
+        "it": "La prima notte la camera era molto fredda.",
+        "es": "La primera noche la habitación estaba muy fría.",
+        "audio": "60bc440999c0"
+      },
+      {
+        "id": "rd_a2hito_albergo_05",
+        "it": "L'ho detto subito, ma il tecnico è arrivato il giorno dopo.",
+        "es": "Lo dije enseguida, pero el técnico llegó al día siguiente.",
+        "audio": "d6ee53239693"
+      },
+      {
+        "id": "rd_a2hito_albergo_06",
+        "it": "Non abbiamo mai fatto colazione, perché uscivamo molto presto.",
+        "es": "No desayunamos nunca, porque salíamos muy temprano.",
+        "audio": "7aefca562327"
+      },
+      {
+        "id": "rd_a2hito_albergo_07",
+        "it": "Può restituirci i soldi della colazione? Sono trentasei euro.",
+        "es": "¿Puede devolvernos el dinero del desayuno? Son treinta y seis euros.",
+        "audio": "ac51b953fd9f"
+      },
+      {
+        "id": "rd_a2hito_albergo_08",
+        "it": "Credo anche di aver dimenticato in camera un libro verde.",
+        "es": "También creo que olvidé un libro verde en la habitación.",
+        "audio": "1a06ad9cc8df"
+      },
+      {
+        "id": "rd_a2hito_albergo_09",
+        "it": "Se lo trova, può mandarlo a casa mia?",
+        "es": "Si lo encuentra, ¿puede mandarlo a mi casa?",
+        "audio": "91f4bad82906"
+      },
+      {
+        "id": "rd_a2hito_albergo_10",
+        "it": "Aspetto una Sua risposta.",
+        "es": "Espero su respuesta.",
+        "audio": "dba9541691a6"
+      },
+      {
+        "id": "rd_a2hito_albergo_11",
+        "it": "Cordiali saluti, Elena Ferri",
+        "es": "Atentamente, Elena Ferri",
+        "audio": "7eaf25c9cbd3"
+      }
+    ]
+  },
+  {
     "id": "rd_a2hito_avviso",
     "title": "Regole della biblioteca",
     "level": "A2",
@@ -11074,6 +11217,270 @@
         "it": "Per ogni domanda, chiedi in biblioteca.",
         "es": "Para cualquier duda, pregunta en la biblioteca.",
         "audio": "9d0a90a5a5fa"
+      }
+    ]
+  },
+  {
+    "id": "rd_a2hito_casa",
+    "title": "Una casa nuova",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Cómo iba Davide al trabajo el año pasado?",
+        "options": [
+          "En tren",
+          "A pie",
+          "En auto"
+        ],
+        "answer": 0,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cómo es el departamento nuevo?",
+        "options": [
+          "Está lejos de la oficina",
+          "Más grande que los otros",
+          "Más barato que los otros"
+        ],
+        "answer": 2,
+        "evidence": 4
+      },
+      {
+        "prompt_es": "¿Qué pasó el día de la mudanza?",
+        "options": [
+          "No llegó nadie a ayudar",
+          "No funcionaba el ascensor",
+          "Hacía mucho calor"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Por qué comieron en el suelo?",
+        "options": [
+          "Porque faltaban las sillas",
+          "Porque llovía",
+          "Porque era tarde"
+        ],
+        "answer": 0,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿Qué tiene que hacer antes de tener un perro?",
+        "options": [
+          "Cambiarse de casa",
+          "Volver al pueblo",
+          "Preguntarle al dueño"
+        ],
+        "answer": 2,
+        "evidence": 10
+      }
+    ],
+    "exam": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2hito_casa_00",
+        "it": "L'anno scorso Davide abitava in un paese con i genitori.",
+        "es": "El año pasado Davide vivía en un pueblo con sus padres.",
+        "audio": "c5200e4474d0"
+      },
+      {
+        "id": "rd_a2hito_casa_01",
+        "it": "Ogni mattina prendeva il treno per andare al lavoro in città.",
+        "es": "Todas las mañanas tomaba el tren para ir al trabajo en la ciudad.",
+        "audio": "d50b385c4263"
+      },
+      {
+        "id": "rd_a2hito_casa_02",
+        "it": "Era sempre stanco e la sera non usciva mai.",
+        "es": "Siempre estaba cansado y por la noche no salía nunca.",
+        "audio": "8c125b682c1b"
+      },
+      {
+        "id": "rd_a2hito_casa_03",
+        "it": "A settembre ha trovato un appartamento vicino all'ufficio.",
+        "es": "En septiembre encontró un departamento cerca de la oficina.",
+        "audio": "5e9c07198342"
+      },
+      {
+        "id": "rd_a2hito_casa_04",
+        "it": "È piccolo, ma costa meno degli altri e ha un balcone.",
+        "es": "Es pequeño, pero cuesta menos que los otros y tiene un balcón.",
+        "audio": "58e24b2f6afb"
+      },
+      {
+        "id": "rd_a2hito_casa_05",
+        "it": "Il giorno del trasloco pioveva e l'ascensore era rotto.",
+        "es": "El día de la mudanza llovía y el ascensor estaba roto.",
+        "audio": "f50f45425962"
+      },
+      {
+        "id": "rd_a2hito_casa_06",
+        "it": "Per fortuna tre amici lo hanno aiutato con i mobili.",
+        "es": "Por suerte, tres amigos lo ayudaron con los muebles.",
+        "audio": "4b91852f46cf"
+      },
+      {
+        "id": "rd_a2hito_casa_07",
+        "it": "Poi hanno mangiato per terra, perché non c'erano le sedie.",
+        "es": "Después comieron en el suelo, porque no había sillas.",
+        "audio": "ff91fbfceec6"
+      },
+      {
+        "id": "rd_a2hito_casa_08",
+        "it": "Adesso Davide si alza alle otto e va al lavoro a piedi.",
+        "es": "Ahora Davide se levanta a las ocho y va al trabajo a pie.",
+        "audio": "70d82a5d517a"
+      },
+      {
+        "id": "rd_a2hito_casa_09",
+        "it": "La domenica torna al paese e pranza con i suoi genitori.",
+        "es": "Los domingos vuelve al pueblo y almuerza con sus padres.",
+        "audio": "aa2ca37f986e"
+      },
+      {
+        "id": "rd_a2hito_casa_10",
+        "it": "Vorrebbe prendere un cane, ma prima deve chiedere al proprietario.",
+        "es": "Quisiera tener un perro, pero antes tiene que preguntarle al dueño.",
+        "audio": "17e18460b458"
+      }
+    ]
+  },
+  {
+    "id": "rd_a2hito_corso",
+    "title": "Corso di cucina",
+    "level": "A2",
+    "kind": "lectura",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué días hay clase?",
+        "options": [
+          "Los martes y los jueves",
+          "Los sábados por la mañana",
+          "Todos los días de marzo"
+        ],
+        "answer": 0,
+        "evidence": 1
+      },
+      {
+        "prompt_es": "¿Cuánto paga un estudiante por el curso?",
+        "options": [
+          "Setenta y cinco euros",
+          "Quince euros",
+          "Noventa euros"
+        ],
+        "answer": 0,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿Qué hay que llevar?",
+        "options": [
+          "Los ingredientes",
+          "Nada",
+          "Un delantal"
+        ],
+        "answer": 1,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Qué hacen al terminar cada clase?",
+        "options": [
+          "Escriben un correo",
+          "Comen todos juntos",
+          "Limpian la cocina"
+        ],
+        "answer": 1,
+        "evidence": 7
+      },
+      {
+        "prompt_es": "¿Qué puede hacer quien falta a una clase?",
+        "options": [
+          "Recuperarla un sábado",
+          "Repetir el curso",
+          "Pagar menos"
+        ],
+        "answer": 0,
+        "evidence": 9
+      }
+    ],
+    "exam": true,
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_a2hito_corso_00",
+        "it": "Il centro culturale organizza un corso di cucina italiana.",
+        "es": "El centro cultural organiza un curso de cocina italiana.",
+        "audio": "12ff42ec871c"
+      },
+      {
+        "id": "rd_a2hito_corso_01",
+        "it": "Le lezioni sono il martedì e il giovedì sera, alle sette.",
+        "es": "Las clases son los martes y los jueves por la noche, a las siete.",
+        "audio": "ba4919bbf70c"
+      },
+      {
+        "id": "rd_a2hito_corso_02",
+        "it": "Il corso comincia il tre marzo e dura sei settimane.",
+        "es": "El curso empieza el tres de marzo y dura seis semanas.",
+        "audio": "ae375fb38b4d"
+      },
+      {
+        "id": "rd_a2hito_corso_03",
+        "it": "In ogni gruppo ci sono al massimo dodici persone.",
+        "es": "En cada grupo hay doce personas como máximo.",
+        "audio": "b11ccb6374df"
+      },
+      {
+        "id": "rd_a2hito_corso_04",
+        "it": "Il corso costa novanta euro, ingredienti compresi.",
+        "es": "El curso cuesta noventa euros, con los ingredientes incluidos.",
+        "audio": "51e66677e227"
+      },
+      {
+        "id": "rd_a2hito_corso_05",
+        "it": "Gli studenti pagano quindici euro in meno.",
+        "es": "Los estudiantes pagan quince euros menos.",
+        "audio": "bbd4336128a8"
+      },
+      {
+        "id": "rd_a2hito_corso_06",
+        "it": "Non devi portare niente: anche il grembiule lo diamo noi.",
+        "es": "No tienes que llevar nada: también el delantal lo damos nosotros.",
+        "audio": "4ac689b5e8c4"
+      },
+      {
+        "id": "rd_a2hito_corso_07",
+        "it": "Alla fine di ogni lezione mangiamo tutti insieme.",
+        "es": "Al final de cada clase comemos todos juntos.",
+        "audio": "731208e7598e"
+      },
+      {
+        "id": "rd_a2hito_corso_08",
+        "it": "Per partecipare, scrivi un'e-mail entro il venti febbraio.",
+        "es": "Para participar, escribe un correo antes del veinte de febrero.",
+        "audio": "07e30d1bd74e"
+      },
+      {
+        "id": "rd_a2hito_corso_09",
+        "it": "Se perdi una lezione, puoi recuperarla il sabato mattina.",
+        "es": "Si pierdes una clase, puedes recuperarla el sábado por la mañana.",
+        "audio": "e8a9284c65ad"
       }
     ]
   },

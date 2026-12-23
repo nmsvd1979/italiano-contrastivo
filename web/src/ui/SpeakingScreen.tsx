@@ -2,6 +2,7 @@ import { Icon } from "./kit/Icon";
 import { useEffect, useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, Reading, RolePlay, Speaking, SpeakingTask } from "../content/load";
+import { isExamTask } from "../state/milestone";
 import { fluencyReadings, PASSES } from "../state/fluency";
 import { cappedSeconds, missingBefore, type Rating, ratingSummary, speakersOf, spell, turnsOf, voicePrompt } from "../state/speaking";
 import { addDaySeconds } from "../state/strands";
@@ -43,7 +44,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
     const shown = ready.length ? ready.slice(-4) : xs.slice(0, 3);
     return { shown, rest: xs.filter((x) => !shown.includes(x)) };
   };
-  const rps = shortList(sp.roleplays), tks = shortList(sp.tasks);
+  const rps = shortList(sp.roleplays), openTasks = sp.tasks.filter((t) => !isExamTask(t)), tks = shortList(openTasks);
   const hint = (after: string[]) => { const m = missingBefore(after, done); return m.length ? `Mejor después de: ${m.map(titleOf).join("; ")}.` : "Ya viste lo que necesita."; };
   return (
     <main>
@@ -92,7 +93,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         );
         return <>
           <ul className="library">{tks.shown.map(row)}</ul>
-          {tks.rest.length > 0 && <details className="how"><summary>Ver todas las tareas orales ({sp.tasks.length})</summary><ul className="library">{tks.rest.map(row)}</ul></details>}
+          {tks.rest.length > 0 && <details className="how"><summary>Ver todas las tareas orales ({openTasks.length})</summary><ul className="library">{tks.rest.map(row)}</ul></details>}
         </>;
       })()}
       {sp.phrases && (

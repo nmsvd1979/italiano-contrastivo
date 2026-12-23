@@ -37,7 +37,8 @@ export function looksSpanish(t: string): boolean {
 }
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed }: {
+export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false }: {
+  /** Examen: se entrega una sola vez y la corrección aparece después, no mientras escribes. */ exam?: boolean;
   store: Store; prompt_es?: string; onChecked?: () => void;
   /** Mensaje en italiano que se contesta (con su traducción a pedido) y qué debe hacer la respuesta (plan de mejoras 2.19). */
   message?: { from: string; it: string; es: string }; checklist?: string[];
@@ -60,10 +61,11 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       {checklist && checklist.length > 0 && (
         <div><p><small>Antes de revisar, comprueba que tu respuesta:</small></p><ul>{checklist.map((c) => <li key={c}>{c}</li>)}</ul></div>
       )}
-      <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>
+      {exam ? <p><small>Sin diccionario ni ayudas. Se entrega una sola vez; después verás los errores que detecte la app. El texto no se guarda.</small></p>
+      : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
-      <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim()} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: spanish ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !spanish) onChecked?.(); }}>Revisar</button>
+      <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); setChecked(null); onReviewed?.(null); }} />
+      <button type="button" disabled={!text.trim() || (exam && (checked !== null || spanish || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: spanish ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !spanish) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
       {(onChecked || onReviewed) && spanish && <p role="status"><small>Este texto parece escrito en español. Escríbelo en italiano, aunque sea con frases cortas: si no, este paso no cuenta.</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && (
@@ -83,7 +85,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
           <p><small>Revisión automática con reglas propias: cubre solo {DETECTED_KINDS} tipos de error típicos del español y puede equivocarse.</small></p>
         </section>
       )}
-      {text.trim() && <CorrectionPanel text={text} store={store} />}
+      {text.trim() && (!exam || checked !== null) && <CorrectionPanel text={text} store={store} />}
     </section>
   );
 }

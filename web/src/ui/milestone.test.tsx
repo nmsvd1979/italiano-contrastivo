@@ -100,9 +100,11 @@ describe("examen de hito A1", () => {
     expect(scoreMilestone(parts, parts.map((p, i) => (p === "gram" ? true : i - 40 < 8))).passed).toBe(true);    // 8 de 12 = 67 %
   });
   it("la parte oral es autoevaluación: pide la mitad de la rúbrica", () => {
-    expect(oralPassed(2, 4)).toBe(true);
-    expect(oralPassed(1, 4)).toBe(false);
-    expect(oralPassed(0, 0)).toBe(false);
+    expect(oralPassed({ checked: 2, total: 4 })).toBe(true);
+    expect(oralPassed({ checked: 1, total: 4 })).toBe(false);
+    expect(oralPassed({ checked: 0, total: 0 })).toBe(false);
+    expect(oralPassed({ checked: 4, total: 8, by: "pareja" })).toBe(false);   // con tu pareja, el 60 %
+    expect(oralPassed({ checked: 5, total: 8, by: "pareja" })).toBe(true);
   });
   it("con tarea oral, el examen termina en la rúbrica y solo aprueba si cumples la mitad", async () => {
     const withOral = { ...pack, speaking } as ContentPack;

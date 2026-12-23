@@ -1,35 +1,35 @@
-import { useState } from "react";
-import { hitoOf, TEXT_RUBRIC_ES, textPassed, type TextResult } from "../state/milestone";
+import { useRef, useState } from "react";
+import { HITO, milestoneTexts, TEXT_RUBRIC_ES, textPassed, type TextResult } from "../state/milestone";
 import type { Store } from "../state/store";
+import { ExamClock } from "./kit/ExamClock";
 import { OwnText } from "./WriteScreen";
 
 /**
- * Texto propio del examen de hito (A2): entre 70 y 90 palabras sobre una consigna. La app revisa los errores típicos del español, te deja corregirlos y
- * volver a revisar (también puedes pedir una corrección a una IA gratuita), y luego te autoevalúas con una rúbrica de 4 criterios. Cuenta si tiene las
- * palabras pedidas, deja como mucho 2 errores típicos detectados y cumples la mitad de la rúbrica.
+ * Un texto propio del examen de A2, con tiempo. Se entrega una sola vez: la app cuenta los errores típicos del español que tenía al entregarlo (corregir
+ * con la app delante mediría la corrección, no tu escritura) y luego te autoevalúas con una rúbrica de 4 criterios.
  */
-export function MilestoneText({ level, prompt, store, onDone }: { level: string; prompt: string; store: Store; onDone: (r: TextResult) => void }) {
-  const size = hitoOf(level).text!;
-  const [rev, setRev] = useState<{ words: number; errors: number } | null>(null);
+export function MilestoneText({ spec, index, count, store, onDone }: { spec: ReturnType<typeof milestoneTexts>[number]; index: number; count: number; store: Store; onDone: (r: TextResult) => void }) {
+  const started = useRef(Date.now());
+  const [sent, setSent] = useState<{ words: number; errors: number; late: boolean } | null>(null);
   const [checks, setChecks] = useState<boolean[]>(TEXT_RUBRIC_ES.map(() => false));
-  const ready = rev !== null && rev.words >= size.min;
-  const result: TextResult | null = ready ? { words: rev.words, errors: rev.errors, checked: checks.filter(Boolean).length, total: checks.length } : null;
+  const result: TextResult | null = sent && { ...sent, min: spec.min, checked: checks.filter(Boolean).length, total: checks.length };
   return (
     <main>
-      <p className="runner-meta">Parte escrita: tu propio texto</p>
-      <h1>Escribe un texto</h1>
-      <p>{prompt}</p>
-      <p><small>Entre {size.min} y {size.max} palabras. Pulsa «Revisar»: te marco los errores típicos del español; corrígelos y vuelve a revisar. Para que cuente, el texto debe quedar con {" "}2 errores detectados o menos.</small></p>
-      <OwnText store={store} minWords={size.min} onReviewed={setRev} />
-      {ready && (
+      <p className="runner-meta">Escribir · {index + 1} de {count}</p>
+      {!sent && <ExamClock startedAt={started.current} suggestedSecs={spec.minutes * 60} />}
+      <h1>{spec.title}</h1>
+      <p>{spec.prompt}</p>
+      <p><small>Entre {spec.min} y {spec.max} palabras, en unos {spec.minutes} minutos.</small></p>
+      <OwnText store={store} minWords={spec.min} exam onReviewed={(r) => { if (r) setSent({ ...r, late: Date.now() - started.current > spec.minutes * 60_000 }); }} />
+      {result && (
         <section aria-label="Autoevaluación del texto">
           <h2>Autoevaluación</h2>
           <p><small>Marca lo que sí cumpliste. Inspirada en los criterios de las pruebas CILS (no es la rúbrica oficial); la evalúas tú: la app no mide la calidad de tu italiano.</small></p>
           <ul className="options">
             {TEXT_RUBRIC_ES.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
           </ul>
-          <p role="status">{rev.errors > 0 ? `Se detectaron ${rev.errors} error${rev.errors === 1 ? "" : "es"} típico${rev.errors === 1 ? "" : "s"}. ` : "No se detectó ninguno de los errores que sé buscar. "}{result && textPassed(result, level) ? "Con esto el texto cuenta." : "Con esto el texto todavía no cuenta: revisa los errores o la rúbrica."}</p>
-          <div className="actions-bottom"><button type="button" className="primary block" onClick={() => onDone(result!)}>Seguir</button></div>
+          <p role="status">{result.errors > 0 ? `Tenía ${result.errors} ${result.errors === 1 ? "error típico" : "errores típicos"} al entregarlo. ` : "No se detectó ninguno de los errores que sé buscar. "}{textPassed(result) ? "Con esto el texto cuenta." : `Con esto el texto todavía no cuenta: hacen falta ${HITO.TEXT_MAX_ERRORS} errores o menos y la mitad de la rúbrica.`}</p>
+          <div className="actions-bottom"><button type="button" className="primary block" onClick={() => onDone(result)}>Seguir</button></div>
         </section>
       )}
     </main>

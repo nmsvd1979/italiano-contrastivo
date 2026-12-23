@@ -1,3 +1,4 @@
+import { isExamTask } from "../state/milestone";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
@@ -63,7 +64,7 @@ describe("pantalla Hablar", () => {
     render(<SpeakingScreen pack={pack} store={memoryStore()} />);
     expect(screen.getByText(/no mide tu pronunciación/)).toBeTruthy();
     expect(screen.getAllByRole("button", { name: "Practicar" }).length).toBe(speaking.roleplays.length);
-    expect(screen.getAllByRole("button", { name: "Empezar" }).length).toBe(speaking.tasks.length);
+    expect(screen.getAllByRole("button", { name: "Empezar" }).length).toBe(speaking.tasks.filter((t: { id: string }) => !isExamTask(t)).length);   // las del examen no se muestran antes
   });
   it("un juego de roles recorre los turnos, muestra el modelo al pedirlo y suma tiempo a «Escribir y hablar»", async () => {
     const store = memoryStore();

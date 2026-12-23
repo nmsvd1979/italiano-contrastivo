@@ -794,7 +794,7 @@ _r = dialog("ls_a2m05_largo", "Quanto costa la giacca?", [
         ("¿Qué opina Valentina de las tiendas grandes?", ["A menudo son más caras que en el mercado", "Siempre son más baratas que en el mercado", "Cuestan siempre lo mismo que en el mercado"], 0, 21),
         ("¿Cómo era el abrigo del mercado, comparado con la chaqueta de la tienda?", ["Más barato y más ligero que la chaqueta", "Más ligero y más caro que la chaqueta", "Igual de caro, pero más pesado"], 2, 25),
         ("¿Cuánto cuesta el bolso que compra Valentina?", ["Sesenta euros", "Diez euros", "Cincuenta euros"], 1, 32),
-    ], ESCUCHA_LARGA.format(m="a2m05"), listen=True)
+    ], ESCUCHA_LARGA.format(m="a2m05"), listen=True, exam=True)   # reservado para el examen de nivel de A2: ningún módulo lo usa
 _r["level"] = "A2"
 ESCUCHAS_LARGAS.append(_r)
 _r = dialog("ls_a2m10_largo", "Non mi sento bene", [
@@ -839,7 +839,7 @@ _r = dialog("ls_a2m10_largo", "Non mi sento bene", [
         ("¿Cómo encontró Marta su trabajo?", ["Lo encontró en un banco", "Solo llamó por teléfono", "Mandó muchos currículums y tuvo una entrevista"], 2, 20),
         ("¿Qué dejó de hacer Alessio el año pasado?", ["Ir al gimnasio", "Correr", "Fumar"], 2, 23),
         ("¿Qué decide Marta sobre correr el sábado?", ["Cree que sí, pero antes debe curarse", "Dice que no, porque trabaja", "Dice que sí, sin dudar"], 0, 26),
-    ], ESCUCHA_LARGA.format(m="a2m10"), listen=True)
+    ], ESCUCHA_LARGA.format(m="a2m10"), listen=True, exam=True)   # reservado para el examen de nivel de A2: ningún módulo lo usa
 _r["level"] = "A2"
 ESCUCHAS_LARGAS.append(_r)
 ITEMS += ESCUCHAS_LARGAS

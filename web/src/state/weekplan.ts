@@ -3,6 +3,7 @@ import type { Card } from "../generated/card";
 import { needed, STEP_LABEL, stepsFor } from "./course";
 import { DIFERIDA_KEY, DEFERRED_SIZE } from "./deferred";
 import { HABLA_KEY, REFUERZO_KEY } from "./dayplan";
+import { milestoneTexts } from "./milestone";
 import { audioKey, MODULE_STEP_LABEL, MODULE_STEP_SECONDS, moduleProgressId, salidaKey, type ModuleStepId } from "./modules";
 import { isNewWord, REVIEW_CAP, type TodayPlan } from "./session";
 import { stepSeconds } from "./steps";
@@ -46,6 +47,13 @@ export const WEEK_SHAPE: DayShape[] = [
   { review: 8, listen: ["cuento", 12], lesson: 0, use: [["contar", 10], ["reescribir", 15]] },
   { review: 0, lesson: 0, use: [["pareja", 30]] },
 ];
+
+/** Qué queda del examen y cuánto toma: entero, desde un texto o solo la parte oral. `texts`: textos ya entregados de un examen a medias. */
+const examRest = (level: string, texts?: number) => {
+  if (texts === undefined) return { subtitle: "La prueba de todo el nivel", minutes: level === "A2" ? 120 : 45 };
+  const left = milestoneTexts(level).slice(texts);
+  return { subtitle: left.length ? "Lo dejaste a medias: faltan textos y la parte oral" : "Te falta la parte oral, con tu pareja", minutes: 10 + left.reduce((n, t) => n + t.minutes, 0) };
+};
 
 const dayNumber = (date: string) => { const [y, m, d] = date.split("-").map(Number); return Date.UTC(y, m - 1, d) / 86_400_000; };
 /** Días seguidos sin estudiar justo antes de `today` (0 si estudiaste ayer o si aún no empiezas). */
@@ -190,7 +198,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     return one(use, again ? "Escribirlo otra vez" : "Escribir", again ? "El texto de la semana pasada, sin mirarlo" : "Un mensaje tuyo sobre el módulo", inModule && !done.has(WRITE_KEY) ? `#/modulo/${focus.id}/salida` : `#/escribir/${focus.id}`, done.has(WRITE_KEY) ? WRITE_KEY : key);
   };
   const exam: WeekRow[] = plan.milestone && !plan.milestone.passed && !plan.unit && !plan.module
-    ? [{ id: "examen", label: `Examen de nivel ${plan.milestone.level}`, subtitle: "La prueba de todo el nivel", minutes: 30, href: `#/hito/${plan.milestone.level}`, done: false }] : [];
+    ? [{ id: "examen", label: `Examen de nivel ${plan.milestone.level}`, ...examRest(plan.milestone.level, byId.get(`hito:${plan.milestone.level}`)?.pendingOral?.texts.length), href: `#/hito/${plan.milestone.level}`, done: false }] : [];
   /** El bloque de lección: refuerzo y prueba diferida le quitan minutos el día en que tocan, no se suman. */
   const lesson = (m: number): WeekRow[] => {
     if (exam.length) return exam;

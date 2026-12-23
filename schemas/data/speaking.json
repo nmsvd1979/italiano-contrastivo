@@ -1247,6 +1247,98 @@
    ]
   },
   {
+   "id": "ht_a2hito_03",
+   "title": "Una cena a casa",
+   "function_es": "Organizar algo con otra persona y contar una vez anterior",
+   "level": "A2",
+   "minutes": 3,
+   "after": [
+    "u107"
+   ],
+   "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+   },
+   "intro_es": "Conversación de unos 3 minutos. Organizan juntos una cena: propón, pregunta y pónganse de acuerdo.",
+   "questions": [
+    {
+     "it": "Quando possiamo fare la cena? Io venerdì non posso.",
+     "es": "¿Cuándo podemos hacer la cena? Yo el viernes no puedo."
+    },
+    {
+     "it": "Chi invitiamo? Perché proprio loro?",
+     "es": "¿A quién invitamos? ¿Por qué justamente a ellos?"
+    },
+    {
+     "it": "Che cosa cuciniamo? Un amico non mangia carne.",
+     "es": "¿Qué cocinamos? Un amigo no come carne."
+    },
+    {
+     "it": "Com'è andata l'ultima cena con i tuoi amici?",
+     "es": "¿Cómo estuvo la última cena con tus amigos?"
+    },
+    {
+     "it": "Chi compra che cosa? Dividiamo la spesa?",
+     "es": "¿Quién compra qué? ¿Nos repartimos las compras?"
+    }
+   ],
+   "adaptation": "Tarea del examen de hito de A2 escrita por la IA; sin revisión de un nativo.",
+   "checklist_es": [
+    "Respondí todas las preguntas, cada una con frases completas.",
+    "No leí: hablé de corrido, aunque con pausas.",
+    "Usé pasado (avere/essere e imperfetto) y futuro simple donde correspondía.",
+    "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+   ]
+  },
+  {
+   "id": "ht_a2hito_04",
+   "title": "Un viaggio insieme",
+   "function_es": "Contar un viaje, comparar y elegir con otra persona",
+   "level": "A2",
+   "minutes": 3,
+   "after": [
+    "u107"
+   ],
+   "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+   },
+   "intro_es": "Conversación de unos 3 minutos. Cuenta un viaje que hiciste y elijan juntos el próximo.",
+   "questions": [
+    {
+     "it": "Qual è il viaggio più bello che hai fatto? Con chi sei andato/a?",
+     "es": "¿Cuál es el viaje más lindo que has hecho? ¿Con quién fuiste?"
+    },
+    {
+     "it": "Com'era il posto? Che cosa facevi ogni giorno?",
+     "es": "¿Cómo era el lugar? ¿Qué hacías cada día?"
+    },
+    {
+     "it": "Hai avuto qualche problema? Che cosa hai fatto?",
+     "es": "¿Tuviste algún problema? ¿Qué hiciste?"
+    },
+    {
+     "it": "Preferisci il mare o la montagna? Perché?",
+     "es": "¿Prefieres el mar o la montaña? ¿Por qué?"
+    },
+    {
+     "it": "Dove andremo la prossima volta? Come ci arriviamo?",
+     "es": "¿Adónde iremos la próxima vez? ¿Cómo llegamos?"
+    }
+   ],
+   "adaptation": "Tarea del examen de hito de A2 escrita por la IA; sin revisión de un nativo.",
+   "checklist_es": [
+    "Respondí todas las preguntas, cada una con frases completas.",
+    "No leí: hablé de corrido, aunque con pausas.",
+    "Usé pasado (avere/essere e imperfetto) y futuro simple donde correspondía.",
+    "Me escuché: la pronunciación y las dobles sonaron como en el modelo."
+   ]
+  },
+  {
    "id": "ht_a2m02",
    "title": "Cuenta cómo era tu infancia",
    "function_es": "Describir cómo eran las cosas antes con imperfetto",

@@ -1,0 +1,130 @@
+{
+  "id": "rd_a2hito_albergo",
+  "title": "Un'e-mail all'albergo",
+  "level": "A2",
+  "kind": "lectura",
+  "authored": true,
+  "source": {
+    "book": "Texto escrito por la IA (Claude) para esta app",
+    "authors": "Claude (IA), a pedido del usuario",
+    "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+    "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+  },
+  "adaptation": "Correo formal escrito por la IA; examen de nivel de A2, versión B.",
+  "sentences": [
+    {
+      "id": "rd_a2hito_albergo_00",
+      "it": "Gentile signora Conti,",
+      "es": "Estimada señora Conti:"
+    },
+    {
+      "id": "rd_a2hito_albergo_01",
+      "it": "la settimana scorsa abbiamo passato tre notti nel Suo albergo.",
+      "es": "La semana pasada pasamos tres noches en su hotel."
+    },
+    {
+      "id": "rd_a2hito_albergo_02",
+      "it": "La camera era pulita e il personale è stato molto gentile.",
+      "es": "La habitación estaba limpia y el personal fue muy amable."
+    },
+    {
+      "id": "rd_a2hito_albergo_03",
+      "it": "Purtroppo abbiamo avuto un problema.",
+      "es": "Por desgracia, tuvimos un problema."
+    },
+    {
+      "id": "rd_a2hito_albergo_04",
+      "it": "La prima notte la camera era molto fredda.",
+      "es": "La primera noche la habitación estaba muy fría."
+    },
+    {
+      "id": "rd_a2hito_albergo_05",
+      "it": "L'ho detto subito, ma il tecnico è arrivato il giorno dopo.",
+      "es": "Lo dije enseguida, pero el técnico llegó al día siguiente."
+    },
+    {
+      "id": "rd_a2hito_albergo_06",
+      "it": "Non abbiamo mai fatto colazione, perché uscivamo molto presto.",
+      "es": "No desayunamos nunca, porque salíamos muy temprano."
+    },
+    {
+      "id": "rd_a2hito_albergo_07",
+      "it": "Può restituirci i soldi della colazione? Sono trentasei euro.",
+      "es": "¿Puede devolvernos el dinero del desayuno? Son treinta y seis euros."
+    },
+    {
+      "id": "rd_a2hito_albergo_08",
+      "it": "Credo anche di aver dimenticato in camera un libro verde.",
+      "es": "También creo que olvidé un libro verde en la habitación."
+    },
+    {
+      "id": "rd_a2hito_albergo_09",
+      "it": "Se lo trova, può mandarlo a casa mia?",
+      "es": "Si lo encuentra, ¿puede mandarlo a mi casa?"
+    },
+    {
+      "id": "rd_a2hito_albergo_10",
+      "it": "Aspetto una Sua risposta.",
+      "es": "Espero su respuesta."
+    },
+    {
+      "id": "rd_a2hito_albergo_11",
+      "it": "Cordiali saluti, Elena Ferri",
+      "es": "Atentamente, Elena Ferri"
+    }
+  ],
+  "questions": [
+    {
+      "prompt_es": "¿Qué le gustó a Elena del hotel?",
+      "options": [
+        "El desayuno",
+        "El personal",
+        "La calefacción"
+      ],
+      "answer": 1,
+      "evidence": 2
+    },
+    {
+      "prompt_es": "¿Qué problema hubo la primera noche?",
+      "options": [
+        "La habitación estaba sucia",
+        "Había mucho ruido",
+        "Hacía frío en la habitación"
+      ],
+      "answer": 2,
+      "evidence": 4
+    },
+    {
+      "prompt_es": "¿Cuándo llegó el técnico?",
+      "options": [
+        "Al día siguiente",
+        "Enseguida",
+        "Nunca"
+      ],
+      "answer": 0,
+      "evidence": 5
+    },
+    {
+      "prompt_es": "¿Por qué no desayunaron?",
+      "options": [
+        "Porque era muy caro",
+        "Porque salían muy temprano",
+        "Porque no les gustaba"
+      ],
+      "answer": 1,
+      "evidence": 6
+    },
+    {
+      "prompt_es": "¿Qué pide Elena sobre el libro?",
+      "options": [
+        "Que lo tiren",
+        "Que lo guarden hasta que vuelva",
+        "Que se lo manden a casa"
+      ],
+      "answer": 2,
+      "evidence": 9
+    }
+  ],
+  "translation": "IA (Claude), sin revisar por un hablante nativo",
+  "exam": true
+}
