@@ -4552,7 +4552,7 @@
         ],
         "end": ".",
         "id": "it_reorder_a_1685ccf4_ERR_PARTICIPIO_ES",
-        "prompt_es": "Ordena las palabras: «Ya terminamos la clase.»",
+        "prompt_es": "Ordena las palabras: «Hemos terminado la clase.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_1685ccf4",

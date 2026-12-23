@@ -1783,7 +1783,7 @@
    "wrong": "Ho mangiado la pizza.",
    "right": "Ho mangiato la pizza."
   },
-  "say": "Di dos cosas que comiste, compraste o viste ayer, con «ho».",
+  "say": "Di dos cosas que comiste, compraste o estudiaste ayer, con «ho».",
   "model": {
    "it": "Ieri ho mangiato la pizza e ho comprato un libro.",
    "es": "Ayer comí pizza y compré un libro."
