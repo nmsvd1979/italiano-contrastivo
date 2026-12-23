@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-23 15:16
+Última actualización: 2026-12-23 16:04
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -44,8 +44,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 1 | Ronda 1: forma de la lección en A1 (dos caminos, elegir con la vara) y graves 1, 2, 4 y 6 de la ronda 0; antes, arreglar la herramienta de recorrido | web/src/state/steps.ts, course.ts, web/src/ui/StepScreen.tsx y pantallas de pasos; scripts/loop/ | 0 | no | vara medida de nuevo; suites, tipos y compilación | hecha | Partida: 642c9fd. Commits 3912e87, 862c488, 7908915. Medida: 48/42 ejercicios y 26/23 min por lección (antes 106/99 y 51/48). Tres lectores: 3 graves, ver docs/loop/ronda-01.md. Sin comprobar: iPhone y audio |
 | 2 | Ronda 2: graves e importantes de la ronda 1, tarjeta de la regla y diseño «Testo a fronte», en A1 y A2 | content/, pipeline/exercises/, web/src/, worker/src/index.js | 1 | no | igual que la ronda 1 | hecha | Partida: 7908915. Commits b773a77 a 2cdbab1. Medida: 2 graves y 14 importantes entre los tres lectores (con repetidos), ver docs/loop/ronda-02.md. Sin comprobar: iPhone y audio |
 | 3 | Ronda 3: graves e importantes de la ronda 2 | content/, pipeline/exercises/course.py, web/src/ | 2 | no | igual que la ronda 1 | hecha | Partida: 9112704. Commits 0512a5f, 95e4d92, 47454a0. Medida: 3 graves y 10 importantes entre los tres lectores (con repetidos), ver docs/loop/ronda-03.md. Sin comprobar: iPhone y audio |
-| 4 | Ronda 4: graves e importantes de la ronda 3 | web/src/, content/, worker/src/index.js, pipeline/tts/ | 3 | no | igual que la ronda 1 | en curso | Partida: 1930d1e. Construida. Falta la medición de los tres lectores |
-| 5 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 4 | no | igual que la ronda 1 | pendiente | |
+| 4 | Ronda 4: graves e importantes de la ronda 3 | web/src/, content/, worker/src/index.js, pipeline/tts/ | 3 | no | igual que la ronda 1 | hecha | Partida: 1930d1e. Medida: 1 grave y 6 importantes, ver docs/loop/ronda-04.md. Sin comprobar: iPhone y audio |
+| 5 | Ronda 5: graves e importantes de la ronda 4 | web/src/, content/, scripts/palabras_nuevas.py | 4 | no | igual que la ronda 1 | en curso | Partida: 6cfc03d. Construida. Falta la medición de los tres lectores |
+| 6 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 5 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -53,3 +54,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-23 12:50 · Ronda 1 cerrada (3 graves) y ronda 2 construida. El computador se apagó a mitad de la ronda 2; se retomó desde los archivos sin perder trabajo. Cambian dos decisiones anteriores: la regla se abre con «¿Por qué?» al fallar y la IA revisa antes de calificar. Nada publicado; el Worker nuevo espera permiso.
 - 2026-12-23 14:17 · Ronda 2 medida (2 graves) y ronda 3 construida: la prueba mide lo enseñado, el dictado no perdona la forma de la lección y «Ahora tú» avisa sin IA. Nada publicado.
 - 2026-12-23 15:16 · Ronda 3 medida (3 graves, uno introducido en ella) y ronda 4 construida. Nada publicado.
+- 2026-12-23 16:04 · Ronda 4 medida (1 grave, 6 importantes; no limpia) y ronda 5 construida. Nada publicado.
