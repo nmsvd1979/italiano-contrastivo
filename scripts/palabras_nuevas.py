@@ -57,7 +57,7 @@ def shown_in_practice(unit: dict, kept: set[str]) -> list[str]:
     return [i for i in unit["parts"].get("practica", []) if i not in seen and i not in kept][:PRACTICE_SHOWN]
 
 
-def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None, missing: list | None = None) -> dict[str, list[list]]:
+def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, extra: dict[str, str] | None = None, missing: list | None = None, entries: dict[str, set[str]] | None = None) -> dict[str, list[list]]:
     extra = extra or {}
     by_id = {s["id"]: s for s in sentences}
     used = [i for u in course["units"] for part in u["parts"].values() for i in part]
@@ -95,6 +95,10 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
         kept = reserve(u, by_id) if all("it" in by_id[i] for i in parts.get("practica", [])) else set()
         shown = shown_in_practice(u, kept) + parts.get("escucha", [])[:DICTATIONS_SHOWN]
         practised = base | {k for sid in shown for k in keys(sid)}
+        # Las formas de verbo, mientras no se enseñe a conjugar, solo cuentan como vistas si salieron en Descubre o en una lección anterior: qué frases
+        # de la práctica le tocan a cada persona varía («state», «vado»: docs/loop/ronda-04-principiante.md, I3).
+        met_before = met | taught | {t.text.lower() for sid in parts.get("descubre", []) for t in docs[sid]} | (entries or {}).get(u["id"], set())
+        palatal = any("PALATAL" in c for c in u.get("codes", []))   # ahí se pregunta cómo se escribe: una forma con c o g sería la respuesta
         met |= taught | {k for sid in parts.get("descubre", []) + shown for k in every(sid)}
         for part in ("practica", "escucha", "prueba"):
             for sid in parts.get(part, []):
@@ -120,6 +124,11 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                     if gloss is None and pos == "VERB" and word == form and (base_gloss := glosses.get(lemma) or extra.get(lemma)):
                         gloss = f"de {lemma}: {base_gloss}"
                     new.append([word, gloss])
+                for t in docs[sid] if not conjugates else []:
+                    form = t.text.lower()
+                    if t.pos_ in ("VERB", "AUX") and form not in listed and form not in aim | target(u, sid) and form not in met_before and not (palatal and re.search("[cg]", form)) and (gloss := extra.get(form) or glosses.get(form)):
+                        listed.add(form)
+                        new.insert(0, [form, gloss])
                 # Lo que el filtro de arriba no mira: palabras cortas o de función nunca vistas y formas que spaCy lematiza mal, si hay glosa.
                 for t in docs[sid] if asked else []:
                     form = t.text.lower()
@@ -161,7 +170,11 @@ def main() -> None:
     course = json.loads((CONTENT / "course.json").read_text(encoding="utf8"))
     sentences = json.loads((CONTENT / "sentences.json").read_text(encoding="utf8"))
     missing: list[tuple[str, str, str, str]] = []
-    out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in json.loads(GLOSSES_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}, missing)
+    # Las palabras del texto de Entrada de cada módulo y sus frases clave ya se vieron al llegar a sus lecciones (el «è» de «c'è» no cuenta como «è»).
+    texts = {r["id"]: {w.lower() for x in r["sentences"] for w in re.findall(r"(?<!['’])[^\W\d_]+", x["it"])} for r in json.loads((CONTENT / "readings.json").read_text(encoding="utf8"))}
+    groups = {g["id"]: {w.lower() for p in g["items"][:6] for w in re.findall(r"(?<!['’])[^\W\d_]+", p["it"])} for g in (json.loads((CONTENT / "speaking.json").read_text(encoding="utf8")).get("phrases") or {}).get("groups", [])}
+    entries = {uid: texts.get(m.get("entry_reading"), set()).union(*(groups.get(g, set()) for g in m.get("phrase_groups", []))) for m in course["modules"] for uid in m["units"]}
+    out = build(course, sentences, load_glosses(), get_nlp(), {k: v for k, v in json.loads(GLOSSES_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}, missing, entries)
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf8")
     if "--medir" in sys.argv:
         for level in ("A1", "A2"):
