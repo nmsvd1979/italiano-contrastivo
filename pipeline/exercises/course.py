@@ -3,6 +3,7 @@ La prueba usa oraciones reservadas (no aparecen en Práctica); todo es determini
 import functools
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 import yaml
@@ -13,6 +14,7 @@ from pipeline.exercises import vocab
 from pipeline.exercises.calques import find_calque
 from pipeline.exercises.capsules import usable_sentences
 from pipeline.exercises.difficulty import grammar_load
+from pipeline.exercises.promised import PROMISED, promised_form
 
 TEST_SIZE = 6
 LARGE_TEST_SIZE = 8   # unidades con suficientes oraciones: una prueba de 6 frases deja pasar demasiado por azar o autoaprobación
@@ -32,6 +34,7 @@ A2_B1_MAX_WORDS = 10   # una frase que el estimador marca B1 solo entra a una un
 ALLOW_BY_CODE = {
     "ERR_FUTURO_RADICE": {"condizionale"},
     "ERR_CONDIZIONALE_PERSONA": {"condizionale"},
+    "ERR_VOC_VORREI": {"condizionale"},   # «vorremmo» se enseña ahí como fórmula de cortesía
     "ERR_IMPERATIVO_LEI": {"imperativo_formale"},
     "ERR_CLITIC_CI": {"combinati"},
 }
@@ -106,7 +109,7 @@ def fit_for_level(s: dict, level: str, code: str | None = None) -> bool:
         return False
     if _IMPF_ARE.search(s["it"]):         # «portava», «abbreviavano»: el prefiltro solo conoce el imperfetto de una lista de verbos
         return False
-    return not (italian_issue(s["it"], "A1") or spanish_issue(s.get("es")) or length_issue(s["it"], s.get("es")))
+    return not (italian_issue(s["it"], "A1", ALLOW_BY_CODE.get(code or "", set())) or spanish_issue(s.get("es")) or length_issue(s["it"], s.get("es")))
 
 
 def test_rank(s: dict, level: str) -> int | None:
@@ -165,11 +168,100 @@ def _test_by_word(rest: list[dict], code: str, level: str, late: frozenset[str],
     return {g[len(g) // 2] for g in words[:n_test]}
 
 
-def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset()) -> dict:
+FIRST_SESSION = 24   # ejercicios que hace casi todo el mundo; el segundo intento de la prueba toma las últimas frases de la práctica
+
+
+def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
+    """Forma prometida → sus frases, en el orden de `PROMISED`."""
+    found = [(promised_form(code, s["it"]), s) for s in items]
+    return {name: group for name, _ in PROMISED.get(code, ()) if (group := [s for f, s in found if f == name])}
+
+
+def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: list[dict] = (), sole: frozenset[str] = frozenset()) -> list[dict]:
+    """Cambia lo mínimo de `chosen` (una prueba) para que pregunte cada forma que promete la meta y que ninguna ocupe más de la mitad si hay otras.
+    `spare`: frases que se pueden usar en su lugar. De cada forma queda siempre alguna para practicarla, en `spare` o en `practised` («Descubre»)."""
+    if code not in PROMISED:
+        return chosen
+    out, spare = list(chosen), list(spare)
+    kept = Counter(promised_form(code, s["it"]) for s in practised)
+    key = lambda s: promised_form(code, s["it"]) or "otra: " + _target_form(code, s)   # noqa: E731
+
+    def swap(name: str, victims: list[dict]) -> None:
+        old = victims[-1]
+        fine = [s for s in groups[name] if s["id"] not in sole] or groups[name]
+        new = fine[len(fine) // 2]
+        out[out.index(old)] = new
+        spare[spare.index(new)] = old
+
+    for name, _ in PROMISED[code]:
+        groups = _by_form(spare, code)
+        if any(key(s) == name for s in out) or not groups.get(name) or len(groups[name]) + kept[name] < 2:
+            continue
+        count = Counter(map(key, out))
+        extra = [s for s in out if key(s).startswith("otra: ") or count[key(s)] > 1]
+        if not extra:
+            break
+        swap(name, [s for s in extra if count[key(s)] == max(count[key(x)] for x in extra)])
+    while True:
+        count, groups = Counter(map(key, out)), _by_form(spare, code)
+        top, n = count.most_common(1)[0]
+        others = [f for f, g in groups.items() if f != top and len(g) + kept[f] >= 2 and count[f] + 1 < n]
+        if n <= max(2, len(out) // 2) or not others:
+            return out
+        swap(min(others, key=lambda f: count[f]), [s for s in out if key(s) == top])
+
+
+def promised_first(pool: list[dict], code: str, late: frozenset[str], n_test: int) -> list[dict]:
+    """Práctica en la que cada forma prometida sale dos veces (o las que haya) entre los primeros ejercicios, y en la que las últimas frases, que son
+    el segundo intento de la prueba, también las cubren."""
+    if code not in PROMISED:
+        return pool
+    head, rest = pool[:DISCOVER_SIZE], pool[DISCOVER_SIZE:]
+    seen = Counter(promised_form(code, s["it"]) for s in head)
+    room = FIRST_SESSION - DISCOVER_SIZE
+    groups = _by_form([s for s in rest if s["id"] not in late], code)
+    per_form = 2 if 2 * len(groups) <= room else 1
+    must = [g[k] for k in range(per_form) for f, g in groups.items() if k < len(g) and seen[f] + k < per_form]
+    window = rest[:room]
+    missing = [s for s in must if s not in window]
+    if missing:
+        keep = [s for s in window if s in must]
+        window = [s for s in window if s in must or (len(keep) + len(missing) < room and not keep.append(s))]
+        for k, s in enumerate(missing):   # repartidas, no todas al final
+            window.insert(min(len(window), 1 + k * max(2, room // len(missing))), s)
+    used = {s["id"] for s in window}
+    after = [s for s in rest if s["id"] not in used]
+    ready = [s for s in after if s["id"] not in late]
+    if len(ready) > n_test:
+        tail = cover_promised(ready[-n_test:], ready[:-n_test], code, head + window)
+        last = {s["id"] for s in tail}
+        after = [s for s in after if s["id"] not in last] + tail
+    return head + window + after
+
+
+def _es_key(s: dict) -> str:
+    return " ".join(re.findall(r"\w+", (s.get("es") or s["id"]).lower()))
+
+
+def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset(), sole: frozenset[str] = frozenset()) -> dict:
     """`usable` viene de la más fácil a la más difícil. «Descubre» = las más fáciles; la prueba (reservada) se reparte
     de forma pareja por todo el resto (solo entre las aptas para prueba), para medir la dificultad real de la unidad y no solo su extremo más duro."""
     n_test = LARGE_TEST_SIZE if len(usable) >= LARGE_UNIT else TEST_SIZE
     usable = [s for s in usable if s["id"] not in late] + [s for s in usable if s["id"] in late]   # `late`: usan algo que aún no se enseñó
+    if codes[0] in PROMISED:   # los ejemplos del comienzo muestran formas distintas: con las cuatro más cortas, «un» se gastaba entero ahí
+        first, forms = [], set()
+        for s in usable:
+            form = promised_form(codes[0], s["it"]) if s["id"] not in late else None
+            if form and form not in forms and len(first) < DISCOVER_SIZE:
+                first.append(s)
+                forms.add(form)
+        lead = {s["id"] for s in first}
+        many = Counter(promised_form(codes[0], s["it"]) for s in usable)
+        others = [s for s in usable if s["id"] not in lead]
+        others.sort(key=lambda s: many[promised_form(codes[0], s["it"])] <= 3)   # lo que se repite completa los ejemplos; lo escaso queda para la prueba
+        take = DISCOVER_SIZE - len(first)
+        filler = {s["id"] for s in others[:take]}
+        usable = first + others[:take] + [s for s in usable if s["id"] not in lead and s["id"] not in filler]
     rest = usable[DISCOVER_SIZE:]
     picked: set[int] = set()
     if codes[0] in vocab.VOCAB_CODES:
@@ -180,16 +272,54 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
         if want > 0:
             step = len(eligible) / want
             picked |= {eligible[int(step * k + step / 2)] for k in range(want)}
-    test = [s for i, s in enumerate(rest) if i in picked]
-    pool = usable[:DISCOVER_SIZE] + [s for i, s in enumerate(rest) if i not in picked]
+    test, taken = [], set()
+    fallback = [i for i, s in enumerate(rest) if i not in picked and test_rank(s, level) == 0 and s["id"] not in late]
+    for i in sorted(picked):   # dos frases con el mismo español («Tengo hambre»: Ho fame / Io ho fame) son la misma pregunta
+        if _es_key(rest[i]) in taken:
+            near = [j for j in sorted(fallback, key=lambda j: abs(j - i)) if _es_key(rest[j]) not in taken and _target_form(codes[0], rest[j]) == _target_form(codes[0], rest[i])]
+            if near:
+                i = near[0]
+                fallback.remove(i)
+        taken.add(_es_key(rest[i]))
+        test.append(rest[i])
+    ids = {s["id"] for s in test}
+    if codes[0] in PROMISED:   # `sole`: la única frase de la lección con una palabra que se enseña; si va a la prueba, la tarjeta se queda sin ejemplo
+        spare = [s for s in rest if s["id"] not in ids | sole and test_rank(s, level) == 0 and s["id"] not in late]
+        for k, s in enumerate(test):
+            same = [x for x in spare if s["id"] in sole and _target_form(codes[0], x) == _target_form(codes[0], s) and _es_key(x) not in taken]
+            if same:
+                test[k] = same[len(same) // 2]
+                taken.add(_es_key(test[k]))
+                spare.remove(test[k])
+        ids = {s["id"] for s in test}
+    test = cover_promised(test, [s for s in rest if s["id"] not in ids and test_rank(s, level) is not None and s["id"] not in late], codes[0], usable[:DISCOVER_SIZE], sole)
+    ids = {s["id"] for s in test}
+    pool = usable[:DISCOVER_SIZE] + [s for s in rest if s["id"] not in ids]
     # «Mi sveglio alle sei» y «Io mi sveglio alle sei» son la misma frase: si una está en la prueba, la otra no se practica (la prueba dice que son nuevas).
-    asked = {same_sentence(s["it"]) for s in test}
-    unseen = [s for s in pool if same_sentence(s["it"]) not in asked]
-    repeats = [s for s in pool if same_sentence(s["it"]) in asked][: max(0, PRACTICE_POOL_MIN - len(unseen))]   # solo si faltan frases, y al final
+    # Si solo coinciden en español («Ho fame» / «Io ho fame»), la otra queda para después de la primera tanda.
+    asked, asked_es = {same_sentence(s["it"]) for s in test}, {_es_key(s) for s in test}
+    known = {s["id"] for s in pool if same_sentence(s["it"]) in asked}
+    unseen, twins, met = [], [], set()
+    for s in pool:
+        if s["id"] in known:
+            continue
+        (twins if _es_key(s) in met | asked_es else unseen).append(s)   # la segunda con el mismo español no repite la pregunta en la misma tanda
+        met.add(_es_key(s))
+    repeats = [s for s in pool if s["id"] in known][: max(0, PRACTICE_POOL_MIN - len(unseen) - len(twins))]   # solo si faltan frases, y al final
     pool = unseen
     ready = spread_forms([s for s in pool if s["id"] not in late and (test_rank(s, level) or 0) == 0], codes[0])
     first = {s["id"] for s in ready}
-    pool = ready + spread_forms([s for s in pool if s["id"] not in first and s["id"] not in late], codes[0]) + [s for s in pool if s["id"] in late] + repeats
+    if codes[0] in PROMISED:   # se conservan delante, en el mismo orden
+        opening = [s for s in usable[:DISCOVER_SIZE] if s["id"] in {x["id"] for x in unseen}]
+        lead = {s["id"] for s in opening}
+        ready = opening + [s for s in ready if s["id"] not in lead]
+        first |= lead
+    pool = ready + spread_forms([s for s in pool if s["id"] not in first and s["id"] not in late], codes[0])
+    like_test = [s for s in twins if _es_key(s) in asked_es]   # al final, las que en español coinciden con la prueba
+    behind = [s for s in twins if _es_key(s) not in asked_es] + [s for s in unseen if s["id"] in late] + like_test + repeats
+    pool = promised_first(pool, codes[0], late, n_test)
+    cut = len(pool) - n_test if len(pool) >= FIRST_SESSION + n_test else len(pool)   # si alcanzan, el segundo intento no lleva repetidas ni frases adelantadas
+    pool = pool[:cut] + behind + pool[cut:]
     step = max(1, len(pool) // LISTEN_SIZE)
     listen = [pool[i] for i in range(0, len(pool), step)][:LISTEN_SIZE]
     return {
@@ -304,11 +434,21 @@ def before_passato(units: list[dict], modules: list[dict]) -> set[str]:
     return set(order[: order.index(PASSATO_UNIT)]) if PASSATO_UNIT in order else set()
 
 
+def _sole_carriers(items: list[dict], taught: set[str]) -> frozenset[str]:
+    """Frases que son las únicas de la lección con alguna palabra que el curso enseña."""
+    where: dict[str, list[str]] = {}
+    for s in items:
+        for w in taught & set(re.findall(r"[^\W\d_]+", s["it"].lower())):
+            where.setdefault(w, []).append(s["id"])
+    return frozenset(ids[0] for ids in where.values() if len(ids) == 1)
+
+
 def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     """Devuelve el curso para la app. Una unidad sin oraciones suficientes baja a `planned` con la razón (nunca se inventa)."""
     raw = load_course()
     units, planned = [], [dict(p) for p in raw["planned"]]
     early = before_passato(raw["units"], raw.get("modules", []))
+    taught = {w["form"].lower() for u in raw["units"] for w in u.get("words", [])} | {e.form.lower() for t in vocab.topics().values() for e in t if e.target}
     for u in raw["units"]:
         # Se evitan los nombres repetidos (Tom, Mary), que llegaban al 9 % de la práctica de A2 y al 4,8 % de la de A1. Solo si la unidad
         # conserva al menos A2_MIN_SENTENCES frases sin ellos; si no, se queda como estaba. A1 se reabrió a propósito el 2026-12-17 (plan de mejoras, 2.12).
@@ -322,7 +462,7 @@ def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
             continue
         code = u["codes"][0]
         late = frozenset(s["id"] for s in usable[code] if u["id"] in early and _AVERE_PP.search(s["it"]))
-        parts = assign_parts(usable[code], u["codes"], u["level"], late)
+        parts = assign_parts(usable[code], u["codes"], u["level"], late, _sole_carriers(usable[code], taught))
         by_id = {s["id"]: s for s in usable[code]}
         from pipeline.tts.ids import clip_id
         verbal = code in ("ERR_VOC_VORREI",)  # formas verbales: sin género ni número que mostrar

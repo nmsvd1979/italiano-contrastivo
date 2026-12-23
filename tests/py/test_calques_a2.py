@@ -84,7 +84,7 @@ POSITIVOS = [
     ("ERR_SE_SI", "Non esco se piove.", "se", "si"),
     ("ERR_BISOGNA", "Bisogna studiare molto.", "Bisogna", "C'è che"),
     ("ERR_BISOGNA", "Bisognava partire presto.", "Bisognava", "C'era che"),
-    ("ERR_STARE_PER", "Il treno sta per partire.", "per", "a punto di"),
+    ("ERR_STARE_PER", "Il treno sta per partire.", "sta per", "sta a punto di"),
     ("ERR_SAPERE_CONOSCERE", "So nuotare.", "So", "Conosco"),
     ("ERR_SAPERE_CONOSCERE", "Sai dov'è la stazione?", "Sai", "Conosci"),
     ("ERR_SPAZIO_PREP", "La banca è di fronte a la stazione.", "a", "di"),
@@ -160,7 +160,7 @@ VALIDAS = [
     ("ERR_REFLEXIVE_AUX", "Mi sono dovuto alzare presto."),     # modal + reflexivo: dos formas válidas
     ("ERR_TEMPO_FA_DA", "Ho studiato per due anni."),           # per + pasado cerrado
     ("ERR_TEMPO_FA_DA", "Che cosa fa tuo padre?"),
-    ("ERR_MANCARE", "Mi manchi."),                                      # sin artículo detrás no se sabe el número
+    ("ERR_MANCARE", "Ci manchi."),                                      # sin artículo detrás no se sabe el número
     ("ERR_MANCARE", "Manca il pane."),                                  # «faltar» concuerda igual en español: no es el calco
     ("ERR_COLLOCATION_CALQUE", "Presta attenzione."),
     ("ERR_COLLOCATION_CALQUE", "Ho fatto una passeggiata e mi sono reso conto dell'ora."),   # dos patrones: ambiguo

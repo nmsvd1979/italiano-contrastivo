@@ -161,7 +161,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "B1",
-    "explanation_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.",
+    "explanation_es": "Ci reemplaza un lugar con a, in o su (Roma? Ci vado domani: voy allí mañana) y «a + algo» con verbos como pensare (Ci penso: pienso en eso). El español no tiene una palabra equivalente. Con el tiempo hay dos frases fijas: ci vuole un'ora, ci vogliono due ore (se tarda, hace falta) y ci metto un'ora (yo tardo).",
     "example_wrong": "Penso a questo",
     "example_right": "Ci penso",
     "detectors": [
@@ -288,7 +288,7 @@
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).",
+    "explanation_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).",
     "example_wrong": "Dipende di te",
     "example_right": "Dipende da te",
     "detectors": [
@@ -428,7 +428,7 @@
     "category": "PHONETIC",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "Gli suena como una «ll» fuerte, algo alargada entre vocales (figlio se lee casi «fillo»). Muchos hispanohablantes la dicen «li» (filio) o separan la g y la l.",
+    "explanation_es": "Gli no suena como la «ll» de la mayoría de Latinoamérica («y»). Es una l larga, con la lengua pegada al paladar, parecida a «li» dicho en un solo golpe: figlio. La g no suena. Muchos hispanohablantes dicen «filio» o «fiyo», o separan la g y la l.",
     "example_wrong": "famiglia pronunciada con /li/",
     "example_right": "famiglia /faˈmiʎ.ʎa/",
     "detectors": [

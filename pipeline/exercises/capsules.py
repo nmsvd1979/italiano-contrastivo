@@ -153,7 +153,8 @@ def build_pack(content_dir: Path, out_dir: Path) -> dict:
             if code in VOCAB_CODES:  # vocabulario: además, el significado de la palabra del tema
                 for i, s in enumerate(usable):
                     hit = find_vocab(code, s["it"])
-                    items_by_code[code].append(build_meaning(s, hit[2], code, hit[4], hit[5], seed=i))
+                    if hit:   # las frases que preguntan otra cosa («a destra», «ceno») no traen una sola palabra del tema
+                        items_by_code[code].append(build_meaning(s, hit[2], code, hit[4], hit[5], seed=i))
             used |= {s["id"] for s in usable}
     ordered = [caps[c] for c in curriculum_order([catalog[c] for c in caps])]
 

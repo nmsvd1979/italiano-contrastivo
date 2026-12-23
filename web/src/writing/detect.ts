@@ -139,7 +139,7 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_PREP_ARTICLE_CONTRACTION",
-    run: (t) => all(new RegExp(`${B}(a|in|su|da|di)\\s+(?:(${ART.join("|")})\\s+(?=${L})|(l['’])(?=${L}))`, "dgiu"), t)
+    run: (t) => all(new RegExp(`${B}(a|in|su|da|di)\\s+(?:(${ART.join("|")})\\s+(?=${L}|\\d)|(l['’])(?=${L}))`, "dgiu"), t)
       .map((m) => {
         const g = m[2] ? 2 : 3;
         const art = norm(m[g].toLowerCase());
@@ -158,7 +158,7 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_TENERE_AVERE",
-    run: (t) => all(new RegExp(`${B}([Tt]engo|[Tt]ieni|[Tt]iene|[Tt]eniamo|[Tt]enete|[Tt]engono)\\s+(?:(?:molt[oa]|tant[oa]|poc[oa]|un\\s+po['’]\\s+di)\\s+)?(?:fame|sete|sonno|paura|ragione|fretta|(?:\\d+|${NUM_WORDS})\\s+anni|(freddo|caldo))${E}`, "dgu"), t)
+    run: (t) => all(new RegExp(`${B}([Tt]engo|[Tt]ieni|[Tt]iene|[Tt]eniamo|[Tt]enete|[Tt]engono)\\s+(?:(?:molt[oa]|tant[oa]|poc[oa]|un\\s+po['’]\\s+di)\\s+)?(?:fame|sete|sonno|paura|ragione|fretta|(?:\\d+|${NUM_WORDS})\\s+anni|(?:vent|trent|quarant|cinquant|sessant|settant|ottant|novant)['’]anni|(freddo|caldo))${E}`, "dgu"), t)
       // «tieni caldo il bambino», «il cappotto tiene caldo», «lo tengo caldo»: tenere + caldo/freddo = mantener. Solo se marca con sujeto persona (1.ª/2.ª persona, o lui/lei/loro delante), sin pronombre átono ni objeto detrás: «tengo freddo», «Lei non tiene caldo?».
       .filter((m) => !m[2] || (personalSubject(m[1], t.slice(0, span(m, 1)[0])) && !/^\s+\p{L}/u.test(t.slice(span(m, 2)[1]))))
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(TENERE[m[1].toLowerCase() as keyof typeof TENERE], m[1]) }))

@@ -1,5 +1,5 @@
 {
- "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código. 2026-12-23: 114 más del barrido completo de la ronda 8.",
+ "_nota": "Respuestas correctas que la clave no traía, confirmadas por dos revisores (revisión A1/A2, 2026-12-15). Por id de ejercicio; las aplica pipeline/exercises/items.py al generar. Reglas generales (quello/ciò, abitare/vivere) en el mismo archivo de código. 2026-12-23: 114 más del barrido completo de la ronda 8. `_sin_hueco`: huecos que no se hacen porque piden una palabra que nadie enseñó; `_pistas`: qué se añade al español del hueco.",
  "it_cloze_s_1520394_ERR_VOC_INTERROG": [
   "che cosa"
  ],
@@ -99,9 +99,6 @@
  "it_cloze_s_5580079_ERR_DOVERE_PASSATO": [
   "Ho dovuto"
  ],
- "it_cloze_s_3557710_ERR_DOVERE_PASSATO": [
-  "ho dovuto"
- ],
  "it_cloze_a_983e1ce7_ERR_COMPARATIVE_DI": [
   "come"
  ],
@@ -200,12 +197,6 @@
  "it_cloze_s_1538943_ERR_C_G_PALATAL": [
   "semplice"
  ],
- "it_cloze_s_10540720_ERR_SC_PALATAL": [
-  "alternative"
- ],
- "it_cloze_s_10540721_ERR_SC_PALATAL": [
-  "alternative"
- ],
  "it_cloze_s_11949804_ERR_SC_PALATAL": [
   "Comprende"
  ],
@@ -226,7 +217,8 @@
  ],
  "it_cloze_s_644717_ERR_PP_AUSILIARE": [
   "Sei mai stato",
-  "Sei mai stata"
+  "Sei mai stata",
+  "Sei già stata"
  ],
  "it_cloze_s_10249854_ERR_REFLEXIVE_AUX": [
   "Io mi sono"
@@ -289,9 +281,6 @@
  ],
  "it_cloze_s_664308_ERR_PRIMA_DI": [
   "dopo pranzo"
- ],
- "it_cloze_s_1082281_ERR_CLITIC_DIRECT_INDIRECT": [
-  "Io la"
  ],
  "it_cloze_s_1510822_ERR_CLITIC_DIRECT_INDIRECT": [
   "A lui"
@@ -381,9 +370,6 @@
  "it_cloze_s_5520809_ERR_PRESENT_ERE_IRE": [
   "proviamo"
  ],
- "it_cloze_s_1333588_ERR_GLI_PALATAL": [
-  "clown"
- ],
  "it_cloze_s_3298422_ERR_GLI_PALATAL": [
   "magnifico",
   "stupendo"
@@ -419,5 +405,50 @@
  ],
  "it_cloze_s_5692705_ERR_STARE_GERUNDIO": [
   "Io sto"
- ]
+ ],
+ "it_cloze_s_621056_ERR_OPINIONE": [
+  "Per me",
+  "A mio parere"
+ ],
+ "it_cloze_s_11255668_ERR_OPINIONE": [
+  "Per me",
+  "A mio parere"
+ ],
+ "it_cloze_s_14031086_ERR_AVVERBI_MENTE": [
+  "specialmente"
+ ],
+ "_sin_hueco": [
+  "it_cloze_s_11710149_ERR_AVVERBI_MENTE",
+  "it_cloze_s_1333588_ERR_GLI_PALATAL",
+  "it_cloze_s_1472973_ERR_GN_Z_SPELLING",
+  "it_cloze_s_4562309_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_1701522_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_963675_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_8376999_ERR_PLURAL_FORMA",
+  "it_cloze_s_2433190_ERR_PLURAL_FORMA",
+  "it_cloze_s_10540721_ERR_SC_PALATAL",
+  "it_cloze_s_10540720_ERR_SC_PALATAL",
+  "it_cloze_s_1805304_ERR_SC_PALATAL",
+  "it_cloze_s_9059195_ERR_SC_PALATAL",
+  "it_cloze_s_4383741_ERR_SC_PALATAL",
+  "it_cloze_s_995972_ERR_SC_PALATAL",
+  "it_cloze_s_1467605_ERR_GLI_PALATAL",
+  "it_cloze_s_3796401_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_3796402_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_3237227_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_11571774_ERR_CONSONANTE_DOPPIA",
+  "it_cloze_s_14037442_ERR_CONSONANTE_DOPPIA"
+ ],
+ "_pistas": {
+  "it_cloze_s_1505705_ERR_PARTITIVO": "lenzuola: femenino en plural",
+  "it_cloze_s_350854_ERR_C_G_PALATAL": "giocare: jugar (io gioco, tu giochi)",
+  "it_cloze_s_3622810_ERR_SC_PALATAL": "scendere: bajar (io scendo, tu scendi)",
+  "it_cloze_s_5884991_ERR_SC_PALATAL": "scegliere: elegir (voi scegliete)",
+  "it_cloze_s_2810522_ERR_SC_PALATAL": "crescere: crecer, subir",
+  "it_cloze_s_1017019_ERR_GN_Z_SPELLING": "insegnare: enseñar",
+  "it_cloze_s_3622808_ERR_SC_PALATAL": "scendere: bajar (io scendo)",
+  "it_cloze_s_3622809_ERR_SC_PALATAL": "scendere: bajar (usted; io scendo)",
+  "it_cloze_s_7063016_ERR_SC_PALATAL": "riuscire: lograr (io riesco)",
+  "it_cloze_s_1191467_ERR_GLI_PALATAL": "togliere: quitar"
+ }
 }

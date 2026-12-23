@@ -327,170 +327,170 @@
   {
    "it": "Io non voglio più tornare a casa!",
    "correct": "non voglio più",
-   "wrong": "non voglio ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Da quando Marco è a dieta non mangia più dolci.",
    "correct": "non mangia più",
-   "wrong": "non mangia ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non mangia",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   },
   {
    "it": "Io non bevo più.",
    "correct": "non bevo più",
-   "wrong": "non bevo ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non bevo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non ho più forze.",
    "correct": "Non ho più",
-   "wrong": "Non ho ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non ho",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non vive più qui.",
    "correct": "Non vive più",
-   "wrong": "Non vive ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non vive",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non abita più qui.",
    "correct": "Non abita più",
-   "wrong": "Non abita ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non abita",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Tom non lavora più.",
    "correct": "non lavora più",
-   "wrong": "non lavora ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non lavora",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non lavora più qua.",
    "correct": "Non lavora più",
-   "wrong": "Non lavora ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non lavora",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non hanno più vino.",
    "correct": "Non hanno più",
-   "wrong": "Non hanno ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non hanno",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non lavoro più qua.",
    "correct": "Non lavoro più",
-   "wrong": "Non lavoro ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non lavoro",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non lavoro più qui.",
    "correct": "Non lavoro più",
-   "wrong": "Non lavoro ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non lavoro",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non bevo più birra.",
    "correct": "Non bevo più",
-   "wrong": "Non bevo ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non bevo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "A me non importa più.",
    "correct": "non importa più",
-   "wrong": "non importa ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non importa",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non vado più in moto.",
    "correct": "Non vado più",
-   "wrong": "Non vado ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non vado",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non può più camminare.",
    "correct": "Non può più",
-   "wrong": "Non può ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non può",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non abito più con lei.",
    "correct": "Non abito più",
-   "wrong": "Non abito ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non abito",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non posso più lavorare.",
    "correct": "Non posso più",
-   "wrong": "Non posso ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non posso",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Lui non lavora più qui.",
    "correct": "non lavora più",
-   "wrong": "non lavora ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non lavora",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non voglio più giocare.",
    "correct": "Non voglio più",
-   "wrong": "Non voglio ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non voglio più parlare.",
    "correct": "Non voglio più",
-   "wrong": "Non voglio ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non voglio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non beve più.",
    "correct": "Non beve più",
-   "wrong": "Non beve ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non beve",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non piove più.",
    "correct": "Non piove più",
-   "wrong": "Non piove ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non piove",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non torno più.",
    "correct": "Non torno più",
-   "wrong": "Non torno ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non torno",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non sei più mio amico.",
    "correct": "Non sei più mio amico",
-   "wrong": "Non sei ancora mio amico",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non sei mio amico",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Sei già stato a Parigi?",
@@ -502,44 +502,44 @@
   {
    "it": "Non sei più un bambino.",
    "correct": "Non sei più un bambino",
-   "wrong": "Non sei ancora un bambino",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non sei un bambino",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non sei più una bambina.",
    "correct": "Non sei più una bambina",
-   "wrong": "Non sei ancora una bambina",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non sei una bambina",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non sono più vegetariano.",
    "correct": "Non sono più vegetariano",
-   "wrong": "Non sono ancora vegetariano",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non sono vegetariano",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Tom non vive più a Boston.",
    "correct": "non vive più a Boston",
-   "wrong": "non vive ancora a Boston",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non vive a Boston",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non ho più tempo per nulla.",
    "correct": "Non ho più tempo",
-   "wrong": "Non ho ancora tempo",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non ho tempo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Non ricordo più il suo nome.",
    "correct": "Non ricordo più",
-   "wrong": "Non ricordo ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "Già non ricordo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Sei già stato in Italia prima?",
@@ -551,9 +551,9 @@
   {
    "it": "Noi non lavoriamo più per Tom.",
    "correct": "non lavoriamo più",
-   "wrong": "non lavoriamo ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non lavoriamo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Ho già finito il lavoro.",
@@ -572,16 +572,16 @@
   {
    "it": "Sono vegetariana da un anno: non mangio più carne.",
    "correct": "non mangio più",
-   "wrong": "non mangio ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non mangio",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   },
   {
    "it": "Mia sorella ha smesso: non studia più francese.",
    "correct": "non studia più",
-   "wrong": "non studia ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non studia",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   },
   {
    "it": "Il film è già finito.",
@@ -600,9 +600,9 @@
   {
    "it": "Dobbiamo andare: non abbiamo più tempo.",
    "correct": "non abbiamo più",
-   "wrong": "non abbiamo ancora",
-   "kind": "aspect_mismatch",
-   "audit2": "ok"
+   "wrong": "già non abbiamo",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_PP_VS_IMPERFETTO": [
@@ -615,10 +615,10 @@
   },
   {
    "it": "Contavo sempre i passi mentre salivo.",
-   "correct": "Contavo",
-   "wrong": "Ho contato",
+   "correct": "mentre salivo",
+   "wrong": "mentre sono salito",
    "kind": "tense_mismatch",
-   "audit2": "ok"
+   "audit2": "misma-ia"
   },
   {
    "it": "Parlava mentre camminava.",
@@ -2222,9 +2222,9 @@
   {
    "it": "Quanto ci vuole?",
    "correct": "ci vuole",
-   "wrong": "vuole",
-   "kind": "omission",
-   "audit2": "ok"
+   "wrong": "si demora",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
   },
   {
    "it": "Quanto ci vuole in macchina?",

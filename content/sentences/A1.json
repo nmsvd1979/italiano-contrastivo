@@ -157,6 +157,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_TRASPORTI"
+    ],
+    "es": "Voy al trabajo en tren.",
+    "es_author": "IA (Claude)",
+    "id": "a_176f7cff",
+    "it": "Vado al lavoro in treno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_TRASPORTI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "¡Felicitaciones, Marco! (por un logro)",
@@ -194,6 +216,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CUCINA"
+    ],
+    "es": "Almuerzo a la una.",
+    "es_author": "IA (Claude)",
+    "id": "a_1cc5a0f5",
+    "it": "Pranzo all'una.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CUCINA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -355,6 +399,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CONNETTIVI"
+    ],
+    "es": "Ceno y luego salgo.",
+    "es_author": "IA (Claude)",
+    "id": "a_3e0e40f6",
+    "it": "Ceno e poi esco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CONNETTIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Adiós, señora. Hasta mañana. (trato formal)",
@@ -465,6 +531,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_TEMPO"
+    ],
+    "es": "Es el segundo día.",
+    "es_author": "IA (Claude)",
+    "id": "a_530afabf",
+    "it": "È il secondo giorno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_TEMPO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NAZIONALITA"
     ],
     "es": "Tom apenas habla francés.",
@@ -480,6 +568,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NAZIONALITA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_TEMPO"
+    ],
+    "es": "Es la tercera semana.",
+    "es_author": "IA (Claude)",
+    "id": "a_6412e743",
+    "it": "È la terza settimana.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_TEMPO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Ese estudiante es italiano.",
+    "es_author": "IA (Claude)",
+    "id": "a_6b51eeb7",
+    "it": "Quello studente è italiano.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -553,6 +685,94 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIREZIONI"
+    ],
+    "es": "El bar está a la izquierda.",
+    "es_author": "IA (Claude)",
+    "id": "a_7d3c54f4",
+    "it": "Il bar è a sinistra.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DIREZIONI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
+    "es": "Es una equivocación.",
+    "es_author": "IA (Claude)",
+    "id": "a_83d9b053",
+    "it": "È uno sbaglio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "authored",
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIREZIONI"
+    ],
+    "es": "La farmacia está a la derecha.",
+    "es_author": "IA (Claude)",
+    "id": "a_848f3e4d",
+    "it": "La farmacia è a destra.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DIREZIONI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esa mochila es mía.",
+    "es_author": "IA (Claude)",
+    "id": "a_8d70a7aa",
+    "it": "Quello zaino è mio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "De nada, señora.",
@@ -612,6 +832,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_SALUTI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_VORREI"
+    ],
+    "es": "Quisiéramos la cuenta, por favor.",
+    "es_author": "IA (Claude)",
+    "id": "a_a14388b2",
+    "it": "Vorremmo il conto, per favore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_VORREI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -795,6 +1037,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_TEMPO"
+    ],
+    "es": "Hoy es primero de mayo.",
+    "es_author": "IA (Claude)",
+    "id": "a_b9589b40",
+    "it": "Oggi è il primo maggio.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_TEMPO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_SALUTI"
     ],
     "es": "Buenas noches, Marco. ¿Cómo estás? (al llegar)",
@@ -898,6 +1162,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_NEGOZI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CONNETTIVI"
+    ],
+    "es": "Como mientras leo.",
+    "es_author": "IA (Claude)",
+    "id": "a_d498b161",
+    "it": "Mangio mentre leggo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -1128,20 +1414,21 @@
     "error_codes": [
       "ERR_VOC_FAMILIA"
     ],
-    "es": "Mi abuelo es un trabajador incansable.",
-    "es_author": "hayastan",
-    "es_source_id": "1002818",
+    "es": "Mi abuelo es un obrero incansable.",
+    "es_author": "IA (Claude)",
     "id": "s_1000571",
     "it": "Mio nonno è un operaio instancabile.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1000571",
     "tag_rules": {
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -1545,6 +1832,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_VOC_COLORI"
     ],
     "es": "La flor es azul.",
@@ -1558,6 +1846,7 @@
     "source": "tatoeba",
     "source_id": "10060197",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_VOC_COLORI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -1630,7 +1919,7 @@
     "error_codes": [
       "ERR_PP_VS_IMPERFETTO"
     ],
-    "es": "Siempre contaba los pasos mientras subía.",
+    "es": "Yo siempre contaba los pasos mientras subía.",
     "es_author": "IA (Claude)",
     "id": "s_10082500",
     "it": "Contavo sempre i passi mentre salivo.",
@@ -1673,7 +1962,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
+      "ERR_COLLOCATION_CALQUE",
+      "ERR_VOC_TEMPOLIBERO"
     ],
     "es": "¿Vamos a dar un paseo?",
     "es_author": "IA (Claude)",
@@ -1687,7 +1977,8 @@
     "source": "tatoeba",
     "source_id": "1008460",
     "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+      "ERR_COLLOCATION_CALQUE": "capsule_calque",
+      "ERR_VOC_TEMPOLIBERO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -1719,7 +2010,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_INDEFINITE_ARTICLE"
+      "ERR_INDEFINITE_ARTICLE",
+      "ERR_TEMPO_FA_DA"
     ],
     "es": "Estaré de vuelta en una hora.",
     "es_author": "enteka",
@@ -1732,7 +2024,8 @@
     "source": "tatoeba",
     "source_id": "1008747",
     "tag_rules": {
-      "ERR_INDEFINITE_ARTICLE": "capsule_calque"
+      "ERR_INDEFINITE_ARTICLE": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -1953,7 +2246,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Madrid.",
+    "es": "Vengo de Madrid.",
     "es_author": "IA (Claude)",
     "id": "s_10148782",
     "it": "Io vengo da Madrid.",
@@ -4095,7 +4388,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Ella siempre está haciendo algo.",
+    "es": "Ella siempre hace algo.",
     "es_author": "IA (Claude)",
     "id": "s_10768746",
     "it": "Lei fa sempre qualcosa.",
@@ -4389,7 +4682,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Él es de París.",
+    "es": "Él viene de París.",
     "es_author": "IA (Claude)",
     "id": "s_1082483",
     "it": "Lui viene da Parigi.",
@@ -4591,32 +4884,11 @@
     "translation_kind": "direct"
   },
   {
-    "author": "dnnywld",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_PRESENT_ERE_IRE"
-    ],
-    "es": "Viven bastante aislados.",
-    "es_author": "saverius",
-    "es_source_id": "10831891",
-    "id": "s_10831886",
-    "it": "Loro vivono abbastanza in isolamento.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "10831886",
-    "tag_rules": {
-      "ERR_PRESENT_ERE_IRE": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TEMPO_FA_DA",
       "ERR_VOC_TEMPO"
     ],
     "es": "Me voy de vacaciones por dos meses.",
@@ -4630,6 +4902,7 @@
     "source": "tatoeba",
     "source_id": "1083201",
     "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas",
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -4848,7 +5121,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRONOME_TONICO"
+      "ERR_PRONOME_TONICO",
+      "ERR_VOC_TEMPOLIBERO"
     ],
     "es": "Quiero jugar al tenis contigo.",
     "es_author": "Shishir",
@@ -4861,7 +5135,8 @@
     "source": "tatoeba",
     "source_id": "10877220",
     "tag_rules": {
-      "ERR_PRONOME_TONICO": "capsule_calque"
+      "ERR_PRONOME_TONICO": "capsule_calque",
+      "ERR_VOC_TEMPOLIBERO": "metas"
     },
     "translation_kind": "direct"
   },
@@ -5163,9 +5438,34 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esos estudiantes son coreanos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1098245",
+    "it": "Quegli studenti sono coreani.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1098245",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_NATURA"
     ],
-    "es": "Estamos en el bosque.",
+    "es": "Estamos en el bosque grande.",
     "es_author": "IA (Claude)",
     "id": "s_1098362",
     "it": "Siamo nella foresta.",
@@ -5338,7 +5638,9 @@
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
     "es": "Mi padre es médico.",
     "es_author": "Shishir",
     "es_source_id": "483521",
@@ -5351,7 +5653,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1101898",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -6388,6 +6692,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_CONNETTIVI"
+    ],
+    "es": "Escribo y luego leo.",
+    "es_author": "IA (Claude)",
+    "id": "s_11155264",
+    "it": "Scrivo e poi leggo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11155264",
+    "tag_rules": {
+      "ERR_VOC_CONNETTIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_TEMPO"
     ],
     "es": "En julio nadamos.",
@@ -6977,6 +7305,30 @@
     "source_id": "1125787",
     "tag_rules": {
       "ERR_PRIMA_DI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
+    "es": "Veo un ratón.",
+    "es_author": "IA (Claude)",
+    "id": "s_11259620",
+    "it": "Vedo un topo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11259620",
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -8400,29 +8752,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_NEGOZI"
-    ],
-    "es": "Venden libros de texto en la librería.",
-    "es_author": "IA (Claude)",
-    "id": "s_11706699",
-    "it": "Vendono libri di testo alla libreria.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "11706699",
-    "tag_rules": {
-      "ERR_VOC_NEGOZI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_PRESENT_IRREGULAR_2"
     ],
     "es": "¿Bebes cerveza o vino?",
@@ -8779,7 +9108,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_CHIAMARSI"
+      "ERR_CHIAMARSI",
+      "ERR_VOC_DIMOSTRATIVI"
     ],
     "es": "¿Cómo se llama ese pájaro?",
     "es_author": "IA (Claude)",
@@ -8794,31 +9124,10 @@
     "source": "tatoeba",
     "source_id": "1176187",
     "tag_rules": {
-      "ERR_CHIAMARSI": "capsule_calque"
+      "ERR_CHIAMARSI": "capsule_calque",
+      "ERR_VOC_DIMOSTRATIVI": "metas"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Rovo",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_ANIMALI"
-    ],
-    "es": "Los tábanos alteran a los caballos.",
-    "es_author": "Seael",
-    "es_source_id": "11949889",
-    "id": "s_11770374",
-    "it": "I tafani eccitano i cavalli.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "11770374",
-    "tag_rules": {
-      "ERR_VOC_ANIMALI": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -8984,14 +9293,14 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "¿Echas de menos a tus padres?",
+    "es": "¿Extrañas a tus padres?",
     "es_author": "IA (Claude)",
     "id": "s_11822369",
     "it": "Ti mancano i tuoi genitori?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -9584,20 +9893,21 @@
     "error_codes": [
       "ERR_SC_PALATAL"
     ],
-    "es": "Entiende cómo te sientes.",
-    "es_author": "saverius",
-    "es_source_id": "11950408",
+    "es": "Él entiende cómo te sientes.",
+    "es_author": "IA (Claude)",
     "id": "s_11949804",
     "it": "Capisce come ti senti.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "11949804",
     "tag_rules": {
       "ERR_SC_PALATAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -9845,6 +10155,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CONSONANTE_DOPPIA",
       "ERR_VOC_ABITI"
     ],
     "es": "No me gusta este sombrero.",
@@ -9858,6 +10169,7 @@
     "source": "tatoeba",
     "source_id": "1203630",
     "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "metas",
       "ERR_VOC_ABITI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -9944,7 +10256,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "¿No echas de menos a tu madre?",
+    "es": "¿No extrañas a tu madre?",
     "es_author": "IA (Claude)",
     "id": "s_12069073",
     "it": "Non ti manca tua madre?",
@@ -10305,6 +10617,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CONSONANTE_DOPPIA",
       "ERR_VOC_ABITI"
     ],
     "es": "Este sombrero es mío.",
@@ -10318,6 +10631,7 @@
     "source": "tatoeba",
     "source_id": "1221313",
     "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "metas",
       "ERR_VOC_ABITI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -10533,20 +10847,21 @@
     "error_codes": [
       "ERR_VOC_ABITI"
     ],
-    "es": "Ésta es una bonita chaqueta.",
-    "es_author": "saverius",
-    "es_source_id": "12316122",
+    "es": "Esta es una bonita chaqueta.",
+    "es_author": "IA (Claude)",
     "id": "s_12311936",
     "it": "Questa è una bella giacca.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "12311936",
     "tag_rules": {
       "ERR_VOC_ABITI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Rovo",
@@ -10964,6 +11279,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Esos ojos lo dicen todo.",
+    "es_author": "IA (Claude)",
+    "id": "s_1246186",
+    "it": "Quegli occhi dicono tutto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1246186",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
     "es": "Él está muy ocupado ahora.",
@@ -10988,7 +11327,7 @@
     "error_codes": [
       "ERR_VOC_DIREZIONI"
     ],
-    "es": "Sigan derecho.",
+    "es": "Sigan yendo derecho.",
     "es_author": "IA (Claude)",
     "id": "s_1246546",
     "it": "Continuate ad andare dritto.",
@@ -11009,6 +11348,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_VOC_CLIMA"
     ],
     "es": "Hace un poco de frío.",
@@ -11024,6 +11364,7 @@
     "source": "tatoeba",
     "source_id": "1246550",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_VOC_CLIMA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -12515,7 +12856,9 @@
     "author": "ValentinaM",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_TENERE_AVERE"
+    ],
     "es": "No tengo sueño.",
     "es_author": "marcelostockle",
     "es_source_id": "1272323",
@@ -12526,7 +12869,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1272326",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_TENERE_AVERE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -13042,6 +13387,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_FALSI_CITTA",
       "ERR_VOC_IMPIEGO"
     ],
     "es": "Él trabaja en una fábrica.",
@@ -13057,6 +13403,7 @@
     "source": "tatoeba",
     "source_id": "1278514",
     "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas",
       "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -13203,7 +13550,7 @@
     "error_codes": [
       "ERR_VOC_SERVIZI"
     ],
-    "es": "¿Dónde está la taquilla?",
+    "es": "¿Dónde está la boletería?",
     "es_author": "IA (Claude)",
     "id": "s_1282681",
     "it": "Dove si trova la biglietteria?",
@@ -14135,28 +14482,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_VOC_CIBO"
-    ],
-    "es": "No bebo agua.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1497814",
-    "id": "s_1308196",
-    "it": "Io non bevo dell'acqua.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1308196",
-    "tag_rules": {
-      "ERR_VOC_CIBO": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "zhou24",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_AVVERBI"
     ],
     "es": "Ella siempre compra ropa costosa.",
@@ -14429,20 +14754,21 @@
     "error_codes": [
       "ERR_VOC_CULTURA"
     ],
-    "es": "Tengo el vídeo.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1289489",
+    "es": "Tengo el video.",
+    "es_author": "IA (Claude)",
     "id": "s_1311375",
     "it": "Io ho il video.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1311375",
     "tag_rules": {
       "ERR_VOC_CULTURA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -14812,6 +15138,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_VOC_SCUOLA"
     ],
     "es": "¿Cuál es la palabra?",
@@ -14825,6 +15152,7 @@
     "source": "tatoeba",
     "source_id": "1318413",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_VOC_SCUOLA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -15310,13 +15638,13 @@
     "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
-    "es": "Yo le temo a la oscuridad.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1155880",
+    "es": "Yo les temo a las tinieblas.",
+    "es_author": "IA (Claude)",
     "id": "s_1325776",
     "it": "Io ho paura delle tenebre.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -15325,7 +15653,7 @@
     "tag_rules": {
       "ERR_PREP_ARTICLE_CONTRACTION": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -15963,6 +16291,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "Estas manzanas son pequeñas.",
+    "es_author": "IA (Claude)",
+    "id": "s_13303009",
+    "it": "Queste mele sono piccole.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13303009",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_PLURAL_FORMA"
     ],
     "es": "¿Comes manzanas?",
@@ -16217,7 +16569,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
     "es": "Yo canto cuando cocino.",
     "es_author": "IA (Claude)",
@@ -16231,7 +16584,8 @@
     "source": "tatoeba",
     "source_id": "13333758",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -17595,6 +17949,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_FALSI_CITTA",
       "ERR_VOC_IMPIEGO"
     ],
     "es": "Mi padre trabaja en una fábrica.",
@@ -17608,6 +17963,7 @@
     "source": "tatoeba",
     "source_id": "1393709",
     "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas",
       "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -18090,20 +18446,21 @@
     "error_codes": [
       "ERR_VOC_CIBO"
     ],
-    "es": "Es pequeño el pan.",
-    "es_author": "cueyayotl",
-    "es_source_id": "3521837",
+    "es": "El pan es pequeño.",
+    "es_author": "IA (Claude)",
     "id": "s_14033742",
     "it": "Il pane è piccolo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14033742",
     "tag_rules": {
       "ERR_VOC_CIBO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -18327,6 +18684,55 @@
       "ERR_CHIAMARSI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_C_G_PALATAL"
+    ],
+    "es": "Yo no sé nada acerca de Japón.",
+    "es_author": "IA (Claude)",
+    "id": "s_14084555",
+    "it": "Non so niente sul Giappone.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14084555",
+    "tag_rules": {
+      "ERR_C_G_PALATAL": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_TRASPORTI"
+    ],
+    "es": "¿Vas a pie?",
+    "es_author": "IA (Claude)",
+    "id": "s_1415128",
+    "it": "Vai a piedi?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1415128",
+    "tag_rules": {
+      "ERR_VOC_TRASPORTI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "nowtatoeba",
@@ -19200,6 +19606,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_TRASPORTI"
     ],
     "es": "Está en el tren.",
@@ -19214,6 +19621,7 @@
     "source": "tatoeba",
     "source_id": "1490161",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -19658,24 +20066,26 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TENERE_AVERE",
       "ERR_VOC_SALUTE"
     ],
-    "es": "¡Tengo sueño!",
-    "es_author": "jorgearestrepo",
-    "es_source_id": "862253",
+    "es": "¡Yo tengo sueño!",
+    "es_author": "IA (Claude)",
     "id": "s_1513462",
     "it": "Io ho sonno!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1513462",
     "tag_rules": {
+      "ERR_TENERE_AVERE": "metas",
       "ERR_VOC_SALUTE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -20267,13 +20677,13 @@
     "error_codes": [
       "ERR_VOC_SERVIZI"
     ],
-    "es": "Tengo un sello muy antiguo.",
-    "es_author": "Shishir",
-    "es_source_id": "1332500",
+    "es": "Tengo una estampilla muy antigua.",
+    "es_author": "IA (Claude)",
     "id": "s_1536187",
     "it": "Ho un francobollo molto vecchio.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -20282,7 +20692,7 @@
     "tag_rules": {
       "ERR_VOC_SERVIZI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -20517,7 +20927,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
     "es": "Como fruta porque tengo hambre.",
     "es_author": "IA (Claude)",
@@ -20531,7 +20942,8 @@
     "source": "tatoeba",
     "source_id": "1544956",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -20732,7 +21144,7 @@
     "error_codes": [
       "ERR_COMPARATIVE_DI"
     ],
-    "es": "Corre más fuerte que yo.",
+    "es": "Corre más rápido que yo.",
     "es_author": "IA (Claude)",
     "id": "s_1548309",
     "it": "Corre più forte di me.",
@@ -21744,7 +22156,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_RIFLESSIVO_PRONOME"
+      "ERR_RIFLESSIVO_PRONOME",
+      "ERR_VOC_FALSI_CITTA"
     ],
     "es": "Él se levanta temprano.",
     "es_author": "jayefes65",
@@ -21759,7 +22172,8 @@
     "source": "tatoeba",
     "source_id": "1636882",
     "tag_rules": {
-      "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
+      "ERR_RIFLESSIVO_PRONOME": "capsule_calque",
+      "ERR_VOC_FALSI_CITTA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -21806,6 +22220,30 @@
     "source_id": "1645159",
     "tag_rules": {
       "ERR_STARE_GERUNDIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CUCINA"
+    ],
+    "es": "Almorzamos al mediodía.",
+    "es_author": "IA (Claude)",
+    "id": "s_1645889",
+    "it": "Pranziamo a mezzogiorno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1645889",
+    "tag_rules": {
+      "ERR_VOC_CUCINA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -22412,13 +22850,13 @@
       "ERR_GEMINATE_SPELLING",
       "ERR_PREP_FIXED_GOV"
     ],
-    "es": "Yo soy de Noruega.",
-    "es_author": "quarzoliquido",
-    "es_source_id": "483142",
+    "es": "Yo vengo de Noruega.",
+    "es_author": "IA (Claude)",
     "id": "s_1680620",
     "it": "Io vengo dalla Norvegia.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -22429,7 +22867,7 @@
       "ERR_GEMINATE_SPELLING": "geminata_ortografia",
       "ERR_PREP_FIXED_GOV": "preposizione_governo_fisso"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23204,6 +23642,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TENERE_AVERE",
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "Tengo hambre y sed.",
@@ -23219,6 +23658,7 @@
     "source": "tatoeba",
     "source_id": "1710302",
     "tag_rules": {
+      "ERR_TENERE_AVERE": "metas",
       "ERR_VOC_CONNETTIVI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -24504,7 +24944,9 @@
     "author": "sixtynine",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
     "es": "Necesito leche.",
     "es_author": "IA (Claude)",
     "id": "s_1867236",
@@ -24516,7 +24958,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1867236",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PARTITIVO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -25330,14 +25774,14 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "¿Vienes seguido por aquí?",
+    "es": "¿Vienes aquí a menudo?",
     "es_author": "IA (Claude)",
     "id": "s_1992551",
     "it": "Tu vieni qui spesso?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -27038,14 +27482,14 @@
     "error_codes": [
       "ERR_VOC_CUCINA"
     ],
-    "es": "Es hora de almuerzo.",
+    "es": "Es la hora del almuerzo.",
     "es_author": "IA (Claude)",
     "id": "s_2126412",
     "it": "È ora di pranzo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -27294,20 +27738,21 @@
     "error_codes": [
       "ERR_ARTICLE_ALLOMORPH"
     ],
-    "es": "¿Puedes andar con los ojos cerrados?",
-    "es_author": "Shishir",
-    "es_source_id": "2160361",
+    "es": "¿Puedes caminar con los ojos cerrados?",
+    "es_author": "IA (Claude)",
     "id": "s_2160405",
     "it": "Puoi camminare con gli occhi chiusi?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2160405",
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Sirio60",
@@ -27362,6 +27807,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TENERE_AVERE",
       "ERR_VOC_ANIMALI"
     ],
     "es": "El gato tiene veinte años.",
@@ -27375,6 +27821,7 @@
     "source": "tatoeba",
     "source_id": "2168544",
     "tag_rules": {
+      "ERR_TENERE_AVERE": "metas",
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -27406,6 +27853,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_PRESENT_ESSERE_AVERE"
     ],
     "es": "Ustedes tienen todo.",
@@ -27420,6 +27868,7 @@
     "source": "tatoeba",
     "source_id": "2169733",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -27848,6 +28297,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE",
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Ellos están bien.",
@@ -27863,6 +28313,7 @@
     "source": "tatoeba",
     "source_id": "2191601",
     "tag_rules": {
+      "ERR_ESSERE_STARE": "metas",
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -28286,7 +28737,7 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "Están a la hora.",
+    "es": "Ustedes llegan a tiempo.",
     "es_author": "IA (Claude)",
     "id": "s_2218526",
     "it": "Siete in orario.",
@@ -28309,7 +28760,7 @@
     "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
-    "es": "Está a la hora.",
+    "es": "Está a tiempo.",
     "es_author": "IA (Claude)",
     "id": "s_2218528",
     "it": "È in orario.",
@@ -28401,7 +28852,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
+      "ERR_COLLOCATION_CALQUE",
+      "ERR_VOC_TEMPOLIBERO"
     ],
     "es": "Salimos a dar un paseo.",
     "es_author": "IA (Claude)",
@@ -28415,7 +28867,8 @@
     "source": "tatoeba",
     "source_id": "2222702",
     "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+      "ERR_COLLOCATION_CALQUE": "capsule_calque",
+      "ERR_VOC_TEMPOLIBERO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -28490,6 +28943,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_VOC_CARATTERE"
     ],
     "es": "Es un poco tímido.",
@@ -28504,6 +28958,7 @@
     "source": "tatoeba",
     "source_id": "2250740",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_VOC_CARATTERE": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -29159,7 +29614,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Sapporo.",
+    "es": "Vengo de Sapporo.",
     "es_author": "IA (Claude)",
     "id": "s_2394502",
     "it": "Io vengo da Sapporo.",
@@ -29182,7 +29637,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Tokio.",
+    "es": "Vengo de Tokio.",
     "es_author": "IA (Claude)",
     "id": "s_2394512",
     "it": "Io vengo da Tokyo.",
@@ -29205,7 +29660,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Malta.",
+    "es": "Vengo de Malta.",
     "es_author": "IA (Claude)",
     "id": "s_2394545",
     "it": "Io vengo da Malta.",
@@ -29220,6 +29675,30 @@
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH"
+    ],
+    "es": "Amo el queso.",
+    "es_author": "Adelpa",
+    "es_source_id": "11749360",
+    "id": "s_2394677",
+    "it": "Amo il formaggio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2394677",
+    "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -29385,7 +29864,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_GENERE_ES"
+      "ERR_GENERE_ES",
+      "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "El mapa está en la pared.",
     "es_author": "IA (Claude)",
@@ -29399,7 +29879,8 @@
     "source": "tatoeba",
     "source_id": "2422698",
     "tag_rules": {
-      "ERR_GENERE_ES": "capsule_calque"
+      "ERR_GENERE_ES": "capsule_calque",
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas"
     },
     "translation_kind": "llm"
   },
@@ -29976,20 +30457,21 @@
     "error_codes": [
       "ERR_VOC_COLORI"
     ],
-    "es": "Éste libro es rojo.",
-    "es_author": "HikkiSakura",
-    "es_source_id": "2454612",
+    "es": "Este libro es rojo.",
+    "es_author": "IA (Claude)",
     "id": "s_2448486",
     "it": "Questo libro è rosso.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2448486",
     "tag_rules": {
       "ERR_VOC_COLORI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -30138,7 +30620,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "De verdad echo de menos los viejos tiempos.",
+    "es": "De verdad extraño los viejos tiempos.",
     "es_author": "IA (Claude)",
     "id": "s_2459434",
     "it": "Mi mancano davvero i vecchi tempi.",
@@ -30693,6 +31175,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_VOC_ANIMALI"
     ],
     "es": "El perro es tuyo.",
@@ -30706,6 +31189,7 @@
     "source": "tatoeba",
     "source_id": "2507180",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -31014,6 +31498,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PLURALE_CO_CA",
       "ERR_VOC_CORPO"
     ],
     "es": "Ella tiene los dientes blancos.",
@@ -31029,6 +31514,7 @@
     "source": "tatoeba",
     "source_id": "2514878",
     "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas",
       "ERR_VOC_CORPO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -31576,9 +32062,34 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR"
+      "ERR_VOC_SALUTE"
     ],
-    "es": "Estamos leyendo.",
+    "es": "Tiene gripe.",
+    "es_author": "IA (Claude)",
+    "id": "s_2528183",
+    "it": "Ha l'influenza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2528183",
+    "tag_rules": {
+      "ERR_VOC_SALUTE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PRESENT_IRREGULAR",
+      "ERR_STARE_GERUNDIO"
+    ],
+    "es": "Nosotros estamos leyendo.",
     "es_author": "IA (Claude)",
     "id": "s_2529607",
     "it": "Noi stiamo leggendo.",
@@ -31590,7 +32101,8 @@
     "source": "tatoeba",
     "source_id": "2529607",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR": "capsule_calque",
+      "ERR_STARE_GERUNDIO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -31762,6 +32274,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_IGIENE"
     ],
     "es": "Estoy en la ducha.",
@@ -31776,6 +32289,7 @@
     "source": "tatoeba",
     "source_id": "2552654",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_IGIENE": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -32201,7 +32715,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Boston.",
+    "es": "Vengo de Boston.",
     "es_author": "IA (Claude)",
     "id": "s_2559977",
     "it": "Io vengo da Boston.",
@@ -32340,7 +32854,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mi familia.",
+    "es": "Extraño a mi familia.",
     "es_author": "IA (Claude)",
     "id": "s_2560872",
     "it": "Mi manca la mia famiglia.",
@@ -32575,14 +33089,14 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mis hijos.",
+    "es": "Extraño a mis hijos.",
     "es_author": "IA (Claude)",
     "id": "s_2565313",
     "it": "Mi mancano i miei bambini.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -32599,14 +33113,14 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mis niñas.",
+    "es": "Extraño a mis niñas.",
     "es_author": "IA (Claude)",
     "id": "s_2565314",
     "it": "Mi mancano le mie bambine.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -33017,14 +33531,14 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Tú estás ahí.",
+    "es": "Tú te quedas ahí.",
     "es_author": "IA (Claude)",
     "id": "s_2584087",
     "it": "Tu stai lì.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -33041,14 +33555,14 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Ustedes están ahí.",
+    "es": "Ustedes se quedan ahí.",
     "es_author": "IA (Claude)",
     "id": "s_2584089",
     "it": "Voi state lì.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -34168,6 +34682,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_VOC_BAR"
     ],
     "es": "Bebe té.",
@@ -34183,6 +34698,7 @@
     "source": "tatoeba",
     "source_id": "2696943",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_VOC_BAR": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -34887,7 +35403,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo mucho de menos a mi madre.",
+    "es": "Extraño mucho a mi madre.",
     "es_author": "IA (Claude)",
     "id": "s_2719080",
     "it": "Mi manca molto mia madre.",
@@ -34931,22 +35447,25 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_PRESENT_MODAL"
     ],
-    "es": "¡Quiero pizza!",
-    "es_author": "Aether",
-    "es_source_id": "3530900",
+    "es": "¡Yo quiero pizza!",
+    "es_author": "IA (Claude)",
     "id": "s_2722184",
     "it": "Io voglio della pizza!",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2722184",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_PRESENT_MODAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -35069,7 +35588,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_POSSESSIVE_ARTICLE"
+      "ERR_POSSESSIVE_ARTICLE",
+      "ERR_SAPERE_CONOSCERE"
     ],
     "es": "No conozco a mis vecinos.",
     "es_author": "hayastan",
@@ -35082,7 +35602,8 @@
     "source": "tatoeba",
     "source_id": "2729180",
     "tag_rules": {
-      "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
+      "ERR_POSSESSIVE_ARTICLE": "capsule_calque",
+      "ERR_SAPERE_CONOSCERE": "metas"
     },
     "translation_kind": "direct"
   },
@@ -35115,6 +35636,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_ESSERE_STARE"
     ],
     "es": "El hombre está enfermo.",
@@ -35129,6 +35651,7 @@
     "source": "tatoeba",
     "source_id": "2733201",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_ESSERE_STARE": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -35760,7 +36283,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_ESSERE_AVERE"
+      "ERR_PRESENT_ESSERE_AVERE",
+      "ERR_TENERE_AVERE"
     ],
     "es": "¿Tú tienes hambre?",
     "es_author": "IA (Claude)",
@@ -35775,7 +36299,8 @@
     "source": "tatoeba",
     "source_id": "2797603",
     "tag_rules": {
-      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque",
+      "ERR_TENERE_AVERE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -35808,6 +36333,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_VOC_DIREZIONI"
     ],
     "es": "¿Cuál es tu dirección?",
@@ -35823,6 +36349,7 @@
     "source": "tatoeba",
     "source_id": "2798311",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_VOC_DIREZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -35834,20 +36361,21 @@
     "error_codes": [
       "ERR_VOC_NAZIONALITA"
     ],
-    "es": "Tom es un inmigrante mejicano.",
-    "es_author": "marcelostockle",
-    "es_source_id": "3006046",
+    "es": "Tom es un inmigrante mexicano.",
+    "es_author": "IA (Claude)",
     "id": "s_2798859",
     "it": "Tom è un immigrato messicano.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2798859",
     "tag_rules": {
       "ERR_VOC_NAZIONALITA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -36913,7 +37441,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mi hermanita.",
+    "es": "Extraño a mi hermanita.",
     "es_author": "IA (Claude)",
     "id": "s_2858194",
     "it": "Mi manca la mia sorellina.",
@@ -38082,6 +38610,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_VORREI"
+    ],
+    "es": "Quisiéramos otra botella de vino.",
+    "es_author": "IA (Claude)",
+    "id": "s_2947101",
+    "it": "Vorremmo un'altra bottiglia di vino.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2947101",
+    "tag_rules": {
+      "ERR_VOC_VORREI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA",
       "ERR_VOC_QUANTITA"
     ],
     "es": "Ella tiene pocas amigas.",
@@ -38097,6 +38650,7 @@
     "source": "tatoeba",
     "source_id": "2948066",
     "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas",
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -38265,9 +38819,10 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR_2"
+      "ERR_PRESENT_IRREGULAR_2",
+      "ERR_TEMPO_FA_DA"
     ],
-    "es": "Salgo en una hora.",
+    "es": "Yo salgo dentro de una hora.",
     "es_author": "IA (Claude)",
     "id": "s_2969468",
     "it": "Io esco fra un'ora.",
@@ -38279,7 +38834,8 @@
     "source": "tatoeba",
     "source_id": "2969468",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR_2": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -38549,7 +39105,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Ella echa mucho de menos a su familia.",
+    "es": "Ella extraña mucho a su familia.",
     "es_author": "IA (Claude)",
     "id": "s_2993686",
     "it": "Le manca molto la sua famiglia.",
@@ -39122,7 +39678,7 @@
     "error_codes": [
       "ERR_IMPERATIVO_FORMA"
     ],
-    "es": "Ven a decírmelo en mi pieza.",
+    "es": "Ven a decírmelo en mi habitación.",
     "es_author": "IA (Claude)",
     "id": "s_3025682",
     "it": "Vieni a dirmelo nella mia camera.",
@@ -39558,6 +40114,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TEMPO_FA_DA",
       "ERR_VOC_NUMERI"
     ],
     "es": "Vivo aquí desde hace cinco años.",
@@ -39571,6 +40128,7 @@
     "source": "tatoeba",
     "source_id": "3083457",
     "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas",
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -40717,7 +41275,7 @@
     "error_codes": [
       "ERR_VOC_PREPOSIZIONI"
     ],
-    "es": "¿Soy de Roma?",
+    "es": "¿Ellos son de Roma?",
     "es_author": "IA (Claude)",
     "id": "s_3230255",
     "it": "Sono di Roma?",
@@ -40796,28 +41354,6 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3235351",
-    "tag_rules": {
-      "ERR_INDEFINITE_ARTICLE": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "carlosalberto",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_INDEFINITE_ARTICLE"
-    ],
-    "es": "Juan es un alumno muy malo.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3235411",
-    "id": "s_3235456",
-    "it": "Juan è uno studente molto cattivo.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3235456",
     "tag_rules": {
       "ERR_INDEFINITE_ARTICLE": "capsule_calque"
     },
@@ -40946,7 +41482,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_ESSERE_AVERE"
+      "ERR_PRESENT_ESSERE_AVERE",
+      "ERR_TENERE_AVERE"
     ],
     "es": "Tú tienes sed.",
     "es_author": "IA (Claude)",
@@ -40961,7 +41498,8 @@
     "source": "tatoeba",
     "source_id": "3251789",
     "tag_rules": {
-      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
+      "ERR_PRESENT_ESSERE_AVERE": "capsule_calque",
+      "ERR_TENERE_AVERE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -41178,7 +41716,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "De verdad echo de menos a mi novia.",
+    "es": "De verdad extraño a mi novia.",
     "es_author": "IA (Claude)",
     "id": "s_3261849",
     "it": "Mi manca davvero la mia ragazza.",
@@ -41642,22 +42180,25 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR"
+      "ERR_PRESENT_IRREGULAR",
+      "ERR_STARE_GERUNDIO"
     ],
-    "es": "Están hablando de música.",
-    "es_author": "Seael",
-    "es_source_id": "3677267",
+    "es": "Ellos están hablando de música.",
+    "es_author": "IA (Claude)",
     "id": "s_3306088",
     "it": "Loro stanno parlando di musica.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3306088",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR": "capsule_calque",
+      "ERR_STARE_GERUNDIO": "metas"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -42195,14 +42736,14 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Soy de Kioto.",
+    "es": "Vengo de Kioto.",
     "es_author": "IA (Claude)",
     "id": "s_3340812",
     "it": "Io vengo da Kyoto.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -42331,7 +42872,9 @@
     "author": "bailujia",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH"
+    ],
     "es": "El error es mío.",
     "es_author": "IA (Claude)",
     "id": "s_3347247",
@@ -42344,7 +42887,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3347247",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -42397,6 +42942,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_VOC_BAR"
     ],
     "es": "El té está caliente.",
@@ -42411,6 +42957,7 @@
     "source": "tatoeba",
     "source_id": "3350600",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_VOC_BAR": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -42538,6 +43085,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE",
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Nosotros estamos bien.",
@@ -42552,6 +43100,7 @@
     "source": "tatoeba",
     "source_id": "3353575",
     "tag_rules": {
+      "ERR_ESSERE_STARE": "metas",
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -43523,6 +44072,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_NATURA"
     ],
     "es": "Vivimos en la Tierra.",
@@ -43538,6 +44088,7 @@
     "source": "tatoeba",
     "source_id": "3420531",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_NATURA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -43663,20 +44214,21 @@
     "error_codes": [
       "ERR_VOC_CITTA"
     ],
-    "es": "El aperitivo nos gusta en la playa.",
-    "es_author": "carlosalberto",
-    "es_source_id": "3430985",
+    "es": "Nos gusta el aperitivo en la playa.",
+    "es_author": "IA (Claude)",
     "id": "s_3430568",
     "it": "L'aperitivo ci piace in spiaggia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3430568",
     "tag_rules": {
       "ERR_VOC_CITTA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -43849,14 +44401,14 @@
     "error_codes": [
       "ERR_VOC_FRUTTA"
     ],
-    "es": "¿Te gustan los porotos, verdad?",
+    "es": "Te gustan los frijoles, ¿verdad?",
     "es_author": "IA (Claude)",
     "id": "s_3437336",
     "it": "Ti piacciono i fagioli, vero?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -44030,22 +44582,25 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR_2"
+      "ERR_PRESENT_IRREGULAR_2",
+      "ERR_TEMPO_FA_DA"
     ],
-    "es": "Salgo en diez minutos.",
-    "es_author": "gianich73",
-    "es_source_id": "3473925",
+    "es": "Yo salgo dentro de diez minutos.",
+    "es_author": "IA (Claude)",
     "id": "s_3473741",
     "it": "Io esco tra dieci minuti.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3473741",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR_2": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -44421,7 +44976,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mis padres.",
+    "es": "Extraño a mis padres.",
     "es_author": "IA (Claude)",
     "id": "s_3498978",
     "it": "Mi mancano i miei genitori.",
@@ -45102,7 +45657,9 @@
     "author": "martin",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_AVVERBI_PASSATO"
+    ],
     "es": "Todavía no estoy listo.",
     "es_author": "IA (Claude)",
     "id": "s_351263",
@@ -45115,7 +45672,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "351263",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_AVVERBI_PASSATO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -46262,6 +46821,26 @@
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
+    "error_codes": [],
+    "es": "¿Qué pelota es blanca?",
+    "es_author": "IA (Claude)",
+    "id": "s_3565383",
+    "it": "Quale palla è bianca?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3565383",
+    "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
     "error_codes": [
       "ERR_VOC_NUMERI"
     ],
@@ -46702,7 +47281,7 @@
     "error_codes": [
       "ERR_COLLOCATION_CALQUE"
     ],
-    "es": "¡Ten cuidado! Viene un coche.",
+    "es": "¡Ten cuidado! Viene un auto.",
     "es_author": "IA (Claude)",
     "id": "s_3589590",
     "it": "Fai attenzione! Sta arrivando una macchina.",
@@ -46725,7 +47304,7 @@
     "error_codes": [
       "ERR_COLLOCATION_CALQUE"
     ],
-    "es": "¡Tengan cuidado! Viene un coche.",
+    "es": "¡Tengan cuidado! Viene un auto.",
     "es_author": "IA (Claude)",
     "id": "s_3589591",
     "it": "Fate attenzione! Sta arrivando una macchina.",
@@ -47073,6 +47652,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_OGGETTI"
     ],
     "es": "¿Qué hay en la caja?",
@@ -47088,6 +47668,7 @@
     "source": "tatoeba",
     "source_id": "3615600",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -47495,7 +48076,7 @@
     "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
-    "es": "¿Tú quieres hacerla?",
+    "es": "¿Tú quieres hacerla? (la torta)",
     "es_author": "IA (Claude)",
     "id": "s_3637343",
     "it": "Tu vuoi farla?",
@@ -48131,7 +48712,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
     "es": "Tengo un perro.",
     "es_author": "Alpha",
     "es_source_id": "755342",
@@ -48142,7 +48725,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "373495",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -48211,6 +48796,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_PLURAL_FORMA"
     ],
     "es": "Amo a los gatos.",
@@ -48225,6 +48811,7 @@
     "source": "tatoeba",
     "source_id": "373502",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_PLURAL_FORMA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -48493,7 +49080,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
     "es": "¿Cómo está tu madre?",
     "es_author": "IA (Claude)",
     "id": "s_373655",
@@ -48506,7 +49095,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "373655",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -48552,6 +49143,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_RELATIVO_CHE",
       "ERR_VOC_CITTA"
     ],
     "es": "Kobe es la ciudad que prefiero.",
@@ -48567,6 +49159,7 @@
     "source": "tatoeba",
     "source_id": "373678",
     "tag_rules": {
+      "ERR_RELATIVO_CHE": "metas",
       "ERR_VOC_CITTA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -49100,7 +49693,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
     "es": "¿Quieres azúcar?",
     "es_author": "IA (Claude)",
     "id": "s_373852",
@@ -49112,7 +49707,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "373852",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PARTITIVO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -49456,7 +50053,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
     "es": "Mi padre es alto.",
     "es_author": "IA (Claude)",
     "id": "s_374000",
@@ -49468,7 +50067,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374000",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -49791,6 +50392,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_INDEFINITE_ARTICLE",
       "ERR_VOC_ANIMALI"
     ],
     "es": "Hay un gato.",
@@ -49804,6 +50406,7 @@
     "source": "tatoeba",
     "source_id": "374218",
     "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas",
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -49959,7 +50562,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_TEMPOLIBERO"
+    ],
     "es": "Me gusta jugar al tenis.",
     "es_author": "IA (Claude)",
     "id": "s_374321",
@@ -49971,7 +50576,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374321",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_TEMPOLIBERO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -50158,7 +50765,7 @@
     "error_codes": [
       "ERR_COMPARATIVE_DI"
     ],
-    "es": "Es más pequeña que Tokyo.",
+    "es": "Es más pequeña que Tokio.",
     "es_author": "IA (Claude)",
     "id": "s_374440",
     "it": "È più piccola di Tokyo.",
@@ -50178,7 +50785,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
     "es": "Soy un hombre.",
     "es_author": "IA (Claude)",
     "id": "s_374464",
@@ -50191,7 +50800,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374464",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -50362,7 +50973,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_ACCENT_TRANSFER"
+    ],
     "es": "¿Cuál es tu libro?",
     "es_author": "IA (Claude)",
     "id": "s_374527",
@@ -50375,7 +50988,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374527",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -50732,27 +51347,32 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
-    "es": "Él tiene ocho años.",
-    "es_author": "Shishir",
-    "es_source_id": "596273",
+    "error_codes": [
+      "ERR_TENERE_AVERE"
+    ],
+    "es": "Tiene ocho años.",
+    "es_author": "IA (Claude)",
     "id": "s_374688",
     "it": "Ha otto anni.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374688",
-    "tag_rules": {},
-    "translation_kind": "direct"
+    "tag_rules": {
+      "ERR_TENERE_AVERE": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TENERE_AVERE",
       "ERR_VOC_NUMERI"
     ],
     "es": "Tengo dieciocho años.",
@@ -50768,6 +51388,7 @@
     "source": "tatoeba",
     "source_id": "374689",
     "tag_rules": {
+      "ERR_TENERE_AVERE": "metas",
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -50898,7 +51519,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
     "es": "Conozco a su familia.",
     "es_author": "IA (Claude)",
     "id": "s_375298",
@@ -50910,7 +51533,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "375298",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -51245,7 +51870,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_SAPERE_CONOSCERE"
+    ],
     "es": "Conozco al chico.",
     "es_author": "IA (Claude)",
     "id": "s_375670",
@@ -51258,7 +51885,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "375670",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_SAPERE_CONOSCERE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -51328,6 +51957,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CONSONANTE_DOPPIA",
       "ERR_VOC_QUANTITA"
     ],
     "es": "Tengo mucha sed.",
@@ -51341,6 +51971,7 @@
     "source": "tatoeba",
     "source_id": "375680",
     "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "metas",
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -51795,7 +52426,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
     "es": "Es una sorpresa.",
     "es_author": "Shishir",
     "es_source_id": "2758",
@@ -51806,7 +52439,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "376618",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -52050,6 +52685,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE",
       "ERR_VOC_FAMILIA"
     ],
     "es": "Mis padres son ancianos.",
@@ -52063,6 +52699,7 @@
     "source": "tatoeba",
     "source_id": "377190",
     "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas",
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -52349,20 +52986,21 @@
     "error_codes": [
       "ERR_VOC_CASA"
     ],
-    "es": "Vamos a ir a mi casa.",
-    "es_author": "DarkHollow",
-    "es_source_id": "4340937",
+    "es": "Vamos a mi casa.",
+    "es_author": "IA (Claude)",
     "id": "s_3776429",
     "it": "Andiamo a casa mia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3776429",
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -52529,6 +53167,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_PRESENT_IRREGULAR_2"
     ],
     "es": "Tú sabes todo.",
@@ -52544,6 +53183,7 @@
     "source": "tatoeba",
     "source_id": "3781189",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -52684,7 +53324,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH"
+    ],
     "es": "El amor es ciego.",
     "es_author": "IA (Claude)",
     "id": "s_378150",
@@ -52696,7 +53338,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "378150",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -53073,7 +53717,7 @@
     "error_codes": [
       "ERR_VOC_TRASPORTI"
     ],
-    "es": "Éste es mi auto.",
+    "es": "Este es mi auto.",
     "es_author": "IA (Claude)",
     "id": "s_378847",
     "it": "Questa è la mia macchina.",
@@ -53114,6 +53758,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_INDEFINITE_ARTICLE",
       "ERR_VOC_TRASPORTI"
     ],
     "es": "Tengo un auto.",
@@ -53129,6 +53774,7 @@
     "source": "tatoeba",
     "source_id": "378850",
     "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas",
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -53509,7 +54155,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
     "es": "Quiero agua.",
     "es_author": "IA (Claude)",
     "id": "s_379646",
@@ -53522,7 +54170,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "379646",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PARTITIVO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -53656,6 +54306,30 @@
       "ERR_VOC_SCUOLA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CORPO"
+    ],
+    "es": "Tengo los brazos cansados.",
+    "es_author": "IA (Claude)",
+    "id": "s_3797125",
+    "it": "Ho le braccia stanche.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3797125",
+    "tag_rules": {
+      "ERR_VOC_CORPO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -54697,14 +55371,14 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Él echa de menos a su familia.",
+    "es": "Él extraña a su familia.",
     "es_author": "IA (Claude)",
     "id": "s_383301",
     "it": "Gli manca la sua famiglia.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -54874,6 +55548,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_GLI_PALATAL"
+    ],
+    "es": "Soy la esposa de Tom.",
+    "es_author": "IA (Claude)",
+    "id": "s_3838570",
+    "it": "Sono la moglie di Tom.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3838570",
+    "tag_rules": {
+      "ERR_GLI_PALATAL": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_UFFICI"
     ],
     "es": "Necesito la firma de Tom.",
@@ -54983,6 +55681,30 @@
       "ERR_PREP_ARTICLE_CONTRACTION": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CIBO"
+    ],
+    "es": "No bebo agua.",
+    "es_author": "IA (Claude)",
+    "id": "s_3840285",
+    "it": "Io non bevo acqua.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3840285",
+    "tag_rules": {
+      "ERR_VOC_CIBO": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "valealb",
@@ -55220,13 +55942,13 @@
     "error_codes": [
       "ERR_VOC_CASA"
     ],
-    "es": "Ésa es su casa.",
-    "es_author": "darinmex",
-    "es_source_id": "674842",
+    "es": "Esa es su casa.",
+    "es_author": "IA (Claude)",
     "id": "s_385339",
     "it": "Quella è casa sua.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -55235,7 +55957,7 @@
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -55876,20 +56598,21 @@
     "error_codes": [
       "ERR_PARTITIVO"
     ],
-    "es": "Tenemos visitas.",
-    "es_author": "hayastan",
-    "es_source_id": "2595762",
+    "es": "Tenemos visitantes.",
+    "es_author": "IA (Claude)",
     "id": "s_3881917",
     "it": "Abbiamo dei visitatori.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3881917",
     "tag_rules": {
       "ERR_PARTITIVO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -56625,28 +57348,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "Pharamp",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_C_G_PALATAL"
-    ],
-    "es": "Comiendo se abre el apetito.",
-    "es_author": "felipeselles",
-    "es_source_id": "862778",
-    "id": "s_393847",
-    "it": "L'appetito vien mangiando.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "393847",
-    "tag_rules": {
-      "ERR_C_G_PALATAL": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A1",
@@ -56698,9 +57399,7 @@
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_EMOZIONI"
-    ],
+    "error_codes": [],
     "es": "Estoy tranquila.",
     "es_author": "IA (Claude)",
     "id": "s_3953810",
@@ -56712,9 +57411,7 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3953810",
-    "tag_rules": {
-      "ERR_VOC_EMOZIONI": "capsule_calque"
-    },
+    "tag_rules": {},
     "translation_kind": "llm"
   },
   {
@@ -56929,6 +57626,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_FALSI_CASA"
     ],
     "es": "La sábana está sobre la cama.",
@@ -56943,6 +57641,7 @@
     "source": "tatoeba",
     "source_id": "3966902",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_FALSI_CASA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -57631,9 +58330,7 @@
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_GLI_PALATAL"
-    ],
+    "error_codes": [],
     "es": "Tu mujer no te ama más.",
     "es_author": "hayastan",
     "es_source_id": "4050780",
@@ -57644,9 +58341,7 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4024799",
-    "tag_rules": {
-      "ERR_GLI_PALATAL": "capsule_calque"
-    },
+    "tag_rules": {},
     "translation_kind": "direct"
   },
   {
@@ -57727,7 +58422,7 @@
     "error_codes": [
       "ERR_IMPERATIVO_PRONOMI"
     ],
-    "es": "Pásame la pala.",
+    "es": "Dame la pala.",
     "es_author": "IA (Claude)",
     "id": "s_4043130",
     "it": "Dammi la pala.",
@@ -57770,7 +58465,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_ESSERE_STARE"
+      "ERR_ESSERE_STARE",
+      "ERR_VOC_FALSI_CITTA"
     ],
     "es": "No está embarazada.",
     "es_author": "IA (Claude)",
@@ -57784,7 +58480,8 @@
     "source": "tatoeba",
     "source_id": "4047627",
     "tag_rules": {
-      "ERR_ESSERE_STARE": "capsule_calque"
+      "ERR_ESSERE_STARE": "capsule_calque",
+      "ERR_VOC_FALSI_CITTA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -57906,7 +58603,9 @@
     "author": "shoras",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_TEMPOLIBERO"
+    ],
     "es": "¡Juguemos al fútbol!",
     "es_author": "IA (Claude)",
     "id": "s_409370",
@@ -57918,7 +58617,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "409370",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_TEMPOLIBERO": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -57993,20 +58694,21 @@
     "error_codes": [
       "ERR_VOC_ABITI"
     ],
-    "es": "Ésta no es mi bolsa.",
-    "es_author": "darinmex",
-    "es_source_id": "727558",
+    "es": "Este no es mi bolso.",
+    "es_author": "IA (Claude)",
     "id": "s_409513",
     "it": "Questa non è la mia borsa.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "409513",
     "tag_rules": {
       "ERR_VOC_ABITI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -58078,7 +58780,7 @@
     "error_codes": [
       "ERR_POSSESSIVE_SPELLING"
     ],
-    "es": "Ninguno de los autos es mío.",
+    "es": "Ninguno de los autos es el mío.",
     "es_author": "IA (Claude)",
     "id": "s_409594",
     "it": "Nessuna delle automobili è la mia.",
@@ -58544,6 +59246,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CONSONANTE_DOPPIA"
+    ],
+    "es": "Este es mi abuelo.",
+    "es_author": "IA (Claude)",
+    "id": "s_4140830",
+    "it": "Questo è mio nonno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4140830",
+    "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_UFFICI"
     ],
     "es": "¿Dónde puedo encontrar un cajero automático?",
@@ -58997,6 +59724,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_VOC_PARENTI"
     ],
     "es": "Tenemos invitados.",
@@ -59011,6 +59739,7 @@
     "source": "tatoeba",
     "source_id": "4179805",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_VOC_PARENTI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -59133,22 +59862,25 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR"
+      "ERR_PRESENT_IRREGULAR",
+      "ERR_STARE_GERUNDIO"
     ],
-    "es": "Están abriendo la ventana.",
-    "es_author": "don_ramon",
-    "es_source_id": "5117016",
+    "es": "Ellos están abriendo la ventana.",
+    "es_author": "IA (Claude)",
     "id": "s_4196837",
     "it": "Loro stanno aprendo la finestra.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4196837",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR": "capsule_calque",
+      "ERR_STARE_GERUNDIO": "metas"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -59809,13 +60541,13 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Necesito lavar los platos.",
-    "es_author": "ecorralest101",
-    "es_source_id": "13714381",
+    "es": "Tengo que lavar los platos.",
+    "es_author": "IA (Claude)",
     "id": "s_4243177",
     "it": "Devo lavare i piatti.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -59824,7 +60556,7 @@
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -59958,30 +60690,6 @@
     "source_id": "425711",
     "tag_rules": {},
     "translation_kind": "llm"
-  },
-  {
-    "author": "Pharamp",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_C_G_PALATAL"
-    ],
-    "es": "Yo no sé nada acerca de Japón.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1296482",
-    "id": "s_425756",
-    "it": "Non conosco niente sul Giappone.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "425756",
-    "tag_rules": {
-      "ERR_C_G_PALATAL": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -60344,7 +61052,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_INDEFINITE_ARTICLE"
+      "ERR_INDEFINITE_ARTICLE",
+      "ERR_VOC_CARATTERE"
     ],
     "es": "Tiene un auto extranjero.",
     "es_author": "IA (Claude)",
@@ -60359,7 +61068,8 @@
     "source": "tatoeba",
     "source_id": "427926",
     "tag_rules": {
-      "ERR_INDEFINITE_ARTICLE": "capsule_calque"
+      "ERR_INDEFINITE_ARTICLE": "capsule_calque",
+      "ERR_VOC_CARATTERE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -60877,14 +61587,14 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos la universidad.",
+    "es": "Extraño la universidad.",
     "es_author": "IA (Claude)",
     "id": "s_4367289",
     "it": "Mi manca l'università.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -61435,7 +62145,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PARTICIPLE_AGREEMENT"
+      "ERR_PARTICIPLE_AGREEMENT",
+      "ERR_TEMPO_FA_DA"
     ],
     "es": "Estuvimos aquí dos días.",
     "es_author": "IA (Claude)",
@@ -61449,7 +62160,8 @@
     "source": "tatoeba",
     "source_id": "4415930",
     "tag_rules": {
-      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -62000,6 +62712,30 @@
       "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIMOSTRATIVI"
+    ],
+    "es": "¿Quiénes son esos hombres?",
+    "es_author": "IA (Claude)",
+    "id": "s_4463618",
+    "it": "Chi sono quegli uomini?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4463618",
+    "tag_rules": {
+      "ERR_VOC_DIMOSTRATIVI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -63307,20 +64043,45 @@
     "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
-    "es": "¡Bajen!",
+    "es": "¡Bajen acá!",
     "es_author": "IA (Claude)",
     "id": "s_4560476",
     "it": "Venite giù!",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4560476",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_DIREZIONI"
+    ],
+    "es": "Gira a la derecha.",
+    "es_author": "IA (Claude)",
+    "id": "s_4561130",
+    "it": "Gira a destra.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4561130",
+    "tag_rules": {
+      "ERR_VOC_DIREZIONI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -63907,7 +64668,7 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "¿Eres de Boston?",
+    "es": "¿Vienes de Boston?",
     "es_author": "IA (Claude)",
     "id": "s_4611040",
     "it": "Tu vieni da Boston?",
@@ -64395,34 +65156,10 @@
     "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
-    "es": "¿Cuántos amigos de verdad tienes?",
-    "es_author": "saverius",
-    "es_source_id": "4652846",
+    "es": "¿Cuántos amigos íntimos tienes?",
+    "es_author": "IA (Claude)",
     "id": "s_4651773",
     "it": "Quanti amici stretti hai?",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "4651773",
-    "tag_rules": {
-      "ERR_PLURALE_CO_CA": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_DIMOSTRATIVI"
-    ],
-    "es": "¿Dónde puedo colocar estas cervezas?",
-    "es_author": "IA (Claude)",
-    "id": "s_4652716",
-    "it": "Dove posso posizionare queste birre?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
       "llm",
@@ -64430,9 +65167,9 @@
     ],
     "review_status": "validated",
     "source": "tatoeba",
-    "source_id": "4652716",
+    "source_id": "4651773",
     "tag_rules": {
-      "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
+      "ERR_PLURALE_CO_CA": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -64577,7 +65314,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PARTICIPLE_AGREEMENT"
+      "ERR_PARTICIPLE_AGREEMENT",
+      "ERR_TEMPO_FA_DA"
     ],
     "es": "Estuvimos juntos un año.",
     "es_author": "IA (Claude)",
@@ -64591,7 +65329,8 @@
     "source": "tatoeba",
     "source_id": "4698298",
     "tag_rules": {
-      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -64716,20 +65455,21 @@
     "error_codes": [
       "ERR_PRESENT_MODAL"
     ],
-    "es": "No queremos ésta.",
-    "es_author": "saverius",
-    "es_source_id": "10799458",
+    "es": "No queremos esta.",
+    "es_author": "IA (Claude)",
     "id": "s_4703335",
     "it": "Noi non vogliamo questa.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4703335",
     "tag_rules": {
       "ERR_PRESENT_MODAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -65269,20 +66009,21 @@
     "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
-    "es": "Ése es mi diccionario.",
-    "es_author": "Shishir",
-    "es_source_id": "473454",
+    "es": "Ese es mi diccionario.",
+    "es_author": "IA (Claude)",
     "id": "s_475682",
     "it": "Quello è il mio dizionario.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "475682",
     "tag_rules": {
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -65313,6 +66054,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_PRESENT_IRREGULAR_2"
     ],
     "es": "Nosotros sabemos todo.",
@@ -65327,6 +66069,7 @@
     "source": "tatoeba",
     "source_id": "4765836",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_PRESENT_IRREGULAR_2": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -65552,6 +66295,30 @@
     "source_id": "4813430",
     "tag_rules": {
       "ERR_VOC_IGIENE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_ANIMALI"
+    ],
+    "es": "Los caballos comen hierba.",
+    "es_author": "IA (Claude)",
+    "id": "s_4813695",
+    "it": "I cavalli mangiano l'erba.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4813695",
+    "tag_rules": {
+      "ERR_VOC_ANIMALI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -66474,6 +67241,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TENERE_AVERE",
       "ERR_VOC_NUMERI"
     ],
     "es": "Tiene diecisiete años.",
@@ -66489,6 +67257,7 @@
     "source": "tatoeba",
     "source_id": "5030703",
     "tag_rules": {
+      "ERR_TENERE_AVERE": "metas",
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -66681,7 +67450,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_PARTITIVO"
+    ],
     "es": "¿Hay azúcar?",
     "es_author": "Shishir",
     "es_source_id": "506027",
@@ -66692,7 +67463,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "506016",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PARTITIVO": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -67504,7 +68277,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mi gato.",
+    "es": "Extraño a mi gato.",
     "es_author": "IA (Claude)",
     "id": "s_5161282",
     "it": "Mi manca il mio gatto.",
@@ -67527,7 +68300,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Echo de menos a mi gata.",
+    "es": "Extraño a mi gata.",
     "es_author": "IA (Claude)",
     "id": "s_5161283",
     "it": "Mi manca la mia gatta.",
@@ -67730,7 +68503,9 @@
     "author": "Pharamp",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_INDEFINITE_ARTICLE"
+    ],
     "es": "Tengo un libro.",
     "es_author": "Espi",
     "es_source_id": "526959",
@@ -67741,7 +68516,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "519544",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -67795,7 +68572,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PRESENT_IRREGULAR"
+      "ERR_PRESENT_IRREGULAR",
+      "ERR_VOC_TRASPORTI"
     ],
     "es": "Ella va a la escuela a pie.",
     "es_author": "IA (Claude)",
@@ -67809,7 +68587,8 @@
     "source": "tatoeba",
     "source_id": "520740",
     "tag_rules": {
-      "ERR_PRESENT_IRREGULAR": "capsule_calque"
+      "ERR_PRESENT_IRREGULAR": "capsule_calque",
+      "ERR_VOC_TRASPORTI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -68408,6 +69187,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ESSERE_STARE",
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Ustedes están bien.",
@@ -68423,6 +69203,7 @@
     "source": "tatoeba",
     "source_id": "5285160",
     "tag_rules": {
+      "ERR_ESSERE_STARE": "metas",
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -68502,6 +69283,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_PLURAL_FORMA"
     ],
     "es": "Amo los juegos.",
@@ -68516,6 +69298,7 @@
     "source": "tatoeba",
     "source_id": "5285442",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_PLURAL_FORMA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -69450,6 +70233,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ARTICLE_ALLOMORPH",
       "ERR_PLURAL_FORMA"
     ],
     "es": "Amo a los niños.",
@@ -69465,6 +70249,7 @@
     "source": "tatoeba",
     "source_id": "5348174",
     "tag_rules": {
+      "ERR_ARTICLE_ALLOMORPH": "metas",
       "ERR_PLURAL_FORMA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -69701,6 +70486,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_TEMPOLIBERO",
       "ERR_VOC_VORREI"
     ],
     "es": "Quiero jugar al fútbol.",
@@ -69714,6 +70500,7 @@
     "source": "tatoeba",
     "source_id": "5384317",
     "tag_rules": {
+      "ERR_VOC_TEMPOLIBERO": "metas",
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -69857,6 +70644,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATE",
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "Estoy aquí para ayudar.",
@@ -69872,6 +70660,7 @@
     "source": "tatoeba",
     "source_id": "5393657",
     "tag_rules": {
+      "ERR_SUBORDINATE": "metas",
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -70950,7 +71739,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
     "es": "Estoy feliz porque está aquí.",
     "es_author": "IA (Claude)",
@@ -70964,7 +71754,8 @@
     "source": "tatoeba",
     "source_id": "5511482",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -71517,20 +72308,21 @@
     "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
-    "es": "Hablad conmigo, por favor.",
-    "es_author": "Seael",
-    "es_source_id": "10323450",
+    "es": "Hablen conmigo, por favor.",
+    "es_author": "IA (Claude)",
     "id": "s_5597361",
     "it": "Parlate con me, per favore.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "5597361",
     "tag_rules": {
       "ERR_IMPERATIVO_VOI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Hachiko",
@@ -72882,7 +73674,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_PLURALE_CO_CA"
+      "ERR_PLURALE_CO_CA",
+      "ERR_TEMPO_FA_DA"
     ],
     "es": "Somos amigos desde hace tres años.",
     "es_author": "baudelaire",
@@ -72895,7 +73688,8 @@
     "source": "tatoeba",
     "source_id": "5792139",
     "tag_rules": {
-      "ERR_PLURALE_CO_CA": "capsule_calque"
+      "ERR_PLURALE_CO_CA": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -72998,6 +73792,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_INDEFINITE_ARTICLE",
       "ERR_VOC_TRASPORTI"
     ],
     "es": "Tengo una barca.",
@@ -73011,6 +73806,7 @@
     "source": "tatoeba",
     "source_id": "5829282",
     "tag_rules": {
+      "ERR_INDEFINITE_ARTICLE": "metas",
       "ERR_VOC_TRASPORTI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -73396,28 +74192,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "Valdast",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_GLI_PALATAL"
-    ],
-    "es": "El espíritu del demonio se despierta.",
-    "es_author": "baudelaire",
-    "es_source_id": "5930963",
-    "id": "s_5932215",
-    "it": "Lo spirito del demonio si risveglia.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "5932215",
-    "tag_rules": {
-      "ERR_GLI_PALATAL": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -73645,6 +74419,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATE",
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "Estoy aquí para aprender.",
@@ -73659,6 +74434,7 @@
     "source": "tatoeba",
     "source_id": "5992964",
     "tag_rules": {
+      "ERR_SUBORDINATE": "metas",
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -73906,6 +74682,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TEMPO_FA_DA",
       "ERR_VOC_NUMERI"
     ],
     "es": "Llevamos tres años estudiando inglés.",
@@ -73919,6 +74696,7 @@
     "source": "tatoeba",
     "source_id": "603418",
     "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas",
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -74366,13 +75144,13 @@
     "error_codes": [
       "ERR_GLI_PALATAL"
     ],
-    "es": "Se me rompió la botella.",
-    "es_author": "lukaszpp",
-    "es_source_id": "456408",
+    "es": "Mi botella se rompió.",
+    "es_author": "IA (Claude)",
     "id": "s_610158",
     "it": "La mia bottiglia si è rotta.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -74381,15 +75159,13 @@
     "tag_rules": {
       "ERR_GLI_PALATAL": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CLIMA"
-    ],
+    "error_codes": [],
     "es": "Hoy hace un calor horrible.",
     "es_author": "tatoerique",
     "es_source_id": "347023",
@@ -74400,9 +75176,7 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "610262",
-    "tag_rules": {
-      "ERR_VOC_CLIMA": "capsule_calque"
-    },
+    "tag_rules": {},
     "translation_kind": "direct"
   },
   {
@@ -74703,7 +75477,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
+      "ERR_COLLOCATION_CALQUE",
+      "ERR_VOC_TEMPOLIBERO"
     ],
     "es": "Quiero dar un paseo.",
     "es_author": "IA (Claude)",
@@ -74717,7 +75492,8 @@
     "source": "tatoeba",
     "source_id": "6156965",
     "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
+      "ERR_COLLOCATION_CALQUE": "capsule_calque",
+      "ERR_VOC_TEMPOLIBERO": "metas"
     },
     "translation_kind": "llm"
   },
@@ -74842,6 +75618,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATE",
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "Como para vivir.",
@@ -74856,6 +75633,7 @@
     "source": "tatoeba",
     "source_id": "6173357",
     "tag_rules": {
+      "ERR_SUBORDINATE": "metas",
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -75462,22 +76240,25 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE",
       "ERR_VOC_FAMILIA"
     ],
-    "es": "Ésta es mi hermana.",
-    "es_author": "Shishir",
-    "es_source_id": "972997",
+    "es": "Esta es mi hermana.",
+    "es_author": "IA (Claude)",
     "id": "s_632220",
     "it": "Questa è mia sorella.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "632220",
     "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas",
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -75625,13 +76406,13 @@
     "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
-    "es": "Ella necesita de nuestra ayuda.",
-    "es_author": "hayastan",
-    "es_source_id": "962814",
+    "es": "Ella necesita nuestra ayuda.",
+    "es_author": "IA (Claude)",
     "id": "s_634292",
     "it": "Lei ha bisogno del nostro aiuto.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -75640,7 +76421,7 @@
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -75807,6 +76588,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_DATE_ORARI",
       "ERR_VOC_TEMPO"
     ],
     "es": "Es el tres de octubre.",
@@ -75821,6 +76603,7 @@
     "source": "tatoeba",
     "source_id": "635666",
     "tag_rules": {
+      "ERR_DATE_ORARI": "metas",
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -75938,7 +76721,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_CE_AGREEMENT"
+      "ERR_CE_AGREEMENT",
+      "ERR_PREP_ARTICLE_CONTRACTION"
     ],
     "es": "Hay un gato sobre la silla.",
     "es_author": "Shishir",
@@ -75953,7 +76737,8 @@
     "source": "tatoeba",
     "source_id": "641855",
     "tag_rules": {
-      "ERR_CE_AGREEMENT": "capsule_calque"
+      "ERR_CE_AGREEMENT": "capsule_calque",
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas"
     },
     "translation_kind": "direct"
   },
@@ -75961,7 +76746,9 @@
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_CONSONANTE_DOPPIA"
+    ],
     "es": "Ella tiene siete hijos.",
     "es_author": "IA (Claude)",
     "id": "s_643156",
@@ -75974,7 +76761,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "643156",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_CONSONANTE_DOPPIA": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -75984,13 +76773,13 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Éste es nuestro principal objetivo.",
-    "es_author": "Shishir",
-    "es_source_id": "639727",
+    "es": "Este es nuestro principal objetivo.",
+    "es_author": "IA (Claude)",
     "id": "s_643191",
     "it": "Questo è il nostro obiettivo principale.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -75999,7 +76788,7 @@
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -76053,20 +76842,21 @@
     "error_codes": [
       "ERR_VOC_AVVERBI"
     ],
-    "es": "¿Por qué siempre está somnolienta?",
-    "es_author": "saverius",
-    "es_source_id": "10805133",
+    "es": "¿Por qué está siempre tan somnolienta?",
+    "es_author": "IA (Claude)",
     "id": "s_6451514",
     "it": "Perché è sempre così assonnata?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "6451514",
     "tag_rules": {
       "ERR_VOC_AVVERBI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -76226,28 +77016,6 @@
     "translation_kind": "direct"
   },
   {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_LAVORO"
-    ],
-    "es": "Él tiene habilidad para el trabajo manual.",
-    "es_author": "hayastan",
-    "es_source_id": "968685",
-    "id": "s_651167",
-    "it": "Ha dell'abilità nel lavoro manuale.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "651167",
-    "tag_rules": {
-      "ERR_VOC_LAVORO": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "rado",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -76315,6 +77083,31 @@
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_ESSERE_STARE"
+    ],
+    "es": "Estoy bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_653767",
+    "it": "Sto bene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "653767",
+    "tag_rules": {
+      "ERR_ESSERE_STARE": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -76501,28 +77294,6 @@
       "ERR_PRESENT_ESSERE_AVERE": "capsule_calque"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "rado",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_ORA_ES"
-    ],
-    "es": "Son las dieciocho y cuarto.",
-    "es_author": "MondCivitano",
-    "es_source_id": "656212",
-    "id": "s_656301",
-    "it": "Sono le diciotto e un quarto.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "656301",
-    "tag_rules": {
-      "ERR_ORA_ES": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -76757,6 +77528,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_TEMPO_FA_DA",
       "ERR_VOC_NUMERI"
     ],
     "es": "Estudia francés desde hace tres años.",
@@ -76770,6 +77542,7 @@
     "source": "tatoeba",
     "source_id": "6606234",
     "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas",
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -76976,6 +77749,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_VOC_FAMILIA"
     ],
     "es": "Esta chica viene de Japón.",
@@ -76991,6 +77765,7 @@
     "source": "tatoeba",
     "source_id": "662876",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_VOC_FAMILIA": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -77182,6 +77957,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_VOC_FALSI_CASA"
     ],
     "es": "¿Quieres sopa?",
@@ -77197,6 +77973,7 @@
     "source": "tatoeba",
     "source_id": "664362",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_VOC_FALSI_CASA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -78485,6 +79262,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA",
       "ERR_VOC_CIBO"
     ],
     "es": "Deberías comer más fruta.",
@@ -78498,6 +79276,7 @@
     "source": "tatoeba",
     "source_id": "691473",
     "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "metas",
       "ERR_VOC_CIBO": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -79167,14 +79946,14 @@
     "error_codes": [
       "ERR_CLITICO_MI_TI"
     ],
-    "es": "Te quiero (cariño).",
+    "es": "Te quiero. (a un amigo o a un familiar)",
     "es_author": "IA (Claude)",
     "id": "s_701203",
     "it": "Ti voglio bene.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -79452,6 +80231,30 @@
     "source": "tatoeba",
     "source_id": "704153",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
+      "ERR_VOC_CUCINA"
+    ],
+    "es": "Siempre cenamos en casa.",
+    "es_author": "IA (Claude)",
+    "id": "s_7047708",
+    "it": "Ceniamo sempre a casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7047708",
+    "tag_rules": {
+      "ERR_VOC_CUCINA": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -82271,7 +83074,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_CHIAMARSI"
+      "ERR_CHIAMARSI",
+      "ERR_VOC_DIMOSTRATIVI"
     ],
     "es": "¿Cómo se llama ese animal?",
     "es_author": "IA (Claude)",
@@ -82285,7 +83089,8 @@
     "source": "tatoeba",
     "source_id": "7670790",
     "tag_rules": {
-      "ERR_CHIAMARSI": "capsule_calque"
+      "ERR_CHIAMARSI": "capsule_calque",
+      "ERR_VOC_DIMOSTRATIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -82859,13 +83664,13 @@
     "error_codes": [
       "ERR_VOC_ANIMALI"
     ],
-    "es": "¿Acaso es un lobo?",
-    "es_author": "marcelostockle",
-    "es_source_id": "3379085",
+    "es": "¿Ese es un lobo?",
+    "es_author": "IA (Claude)",
     "id": "s_7794216",
     "it": "È un lupo quello?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -82874,7 +83679,7 @@
     "tag_rules": {
       "ERR_VOC_ANIMALI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -83086,6 +83891,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_TENERE_AVERE"
     ],
     "es": "Tienes sed, ¿quieres agua?",
@@ -83101,6 +83907,7 @@
     "source": "tatoeba",
     "source_id": "781162",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_TENERE_AVERE": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -83195,30 +84002,6 @@
     "source_id": "7841178",
     "tag_rules": {
       "ERR_VOC_PARENTI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_NUMERI"
-    ],
-    "es": "Tiene veinte niños.",
-    "es_author": "IA (Claude)",
-    "id": "s_7849359",
-    "it": "Ha venti bambini.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "multi_translation",
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "7849359",
-    "tag_rules": {
-      "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "llm"
   },
@@ -83488,7 +84271,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
     "es": "Lo hace cuando está triste.",
     "es_author": "Seael",
@@ -83501,7 +84285,8 @@
     "source": "tatoeba",
     "source_id": "7997698",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "direct"
   },
@@ -83624,13 +84409,13 @@
     "error_codes": [
       "ERR_VOC_CASA"
     ],
-    "es": "El gato está abajo de la mesa.",
-    "es_author": "cueyayotl",
-    "es_source_id": "3224964",
+    "es": "El gato está debajo de la mesa.",
+    "es_author": "IA (Claude)",
     "id": "s_801732",
     "it": "Il gatto è sotto il tavolo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -83639,7 +84424,7 @@
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -84166,6 +84951,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_DATE_ORARI",
       "ERR_VOC_TEMPO"
     ],
     "es": "Hoy es primero de septiembre.",
@@ -84180,6 +84966,7 @@
     "source": "tatoeba",
     "source_id": "822438",
     "tag_rules": {
+      "ERR_DATE_ORARI": "metas",
       "ERR_VOC_TEMPO": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -84260,6 +85047,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_STARE_GERUNDIO",
       "ERR_VOC_SERVIZI"
     ],
     "es": "Estamos llamando a la policía.",
@@ -84274,6 +85062,7 @@
     "source": "tatoeba",
     "source_id": "8247926",
     "tag_rules": {
+      "ERR_STARE_GERUNDIO": "metas",
       "ERR_VOC_SERVIZI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -84466,6 +85255,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PREP_ARTICLE_CONTRACTION",
       "ERR_PRESENT_IRREGULAR"
     ],
     "es": "Yo vengo de Japón.",
@@ -84481,6 +85271,7 @@
     "source": "tatoeba",
     "source_id": "836586",
     "tag_rules": {
+      "ERR_PREP_ARTICLE_CONTRACTION": "metas",
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -84949,21 +85740,23 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_PARTITIVO",
       "ERR_VOC_BAR"
     ],
-    "es": "Bebe jugo.",
+    "es": "Él bebe jugo.",
     "es_author": "IA (Claude)",
     "id": "s_8498488",
     "it": "Beve del succo.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8498488",
     "tag_rules": {
+      "ERR_PARTITIVO": "metas",
       "ERR_VOC_BAR": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -85567,7 +86360,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
     "es": "Tomo agua porque tengo sed.",
     "es_author": "IA (Claude)",
@@ -85581,7 +86375,8 @@
     "source": "tatoeba",
     "source_id": "866131",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -85774,7 +86569,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Ella echa de menos a su ex.",
+    "es": "Ella extraña a su ex.",
     "es_author": "IA (Claude)",
     "id": "s_8693744",
     "it": "Le manca il suo ex.",
@@ -85797,7 +86592,7 @@
     "error_codes": [
       "ERR_MANCARE"
     ],
-    "es": "Ella echa de menos a su ex.",
+    "es": "Ella extraña a su ex.",
     "es_author": "IA (Claude)",
     "id": "s_8693745",
     "it": "Le manca la sua ex.",
@@ -86018,28 +86813,6 @@
     "translation_kind": "llm"
   },
   {
-    "author": "riccioberto",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
-      "ERR_VOC_CORPO"
-    ],
-    "es": "De repente la estrechó entre sus brazos.",
-    "es_author": "qdii",
-    "es_source_id": "610530",
-    "id": "s_876751",
-    "it": "Improvvisamente la strinse tra le braccia.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "876751",
-    "tag_rules": {
-      "ERR_VOC_CORPO": "capsule_calque"
-    },
-    "translation_kind": "direct"
-  },
-  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
@@ -86092,20 +86865,21 @@
     "error_codes": [
       "ERR_PIACERE_ACCORDO"
     ],
-    "es": "¿Les gusta el risotto al azafrán?",
-    "es_author": "hayastan",
-    "es_source_id": "1359519",
+    "es": "¿A ustedes les gusta el risotto al azafrán?",
+    "es_author": "IA (Claude)",
     "id": "s_877384",
     "it": "Vi piace il risotto allo zafferano?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "877384",
     "tag_rules": {
       "ERR_PIACERE_ACCORDO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -86227,6 +87001,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_ORA_ES",
       "ERR_VOC_CONNETTIVI"
     ],
     "es": "Es la una y media.",
@@ -86240,6 +87015,7 @@
     "source": "tatoeba",
     "source_id": "8803542",
     "tag_rules": {
+      "ERR_ORA_ES": "metas",
       "ERR_VOC_CONNETTIVI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -86581,6 +87357,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_VOC_DIREZIONI"
+    ],
+    "es": "Gira a la izquierda.",
+    "es_author": "IA (Claude)",
+    "id": "s_890986",
+    "it": "Gira a sinistra.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "890986",
+    "tag_rules": {
+      "ERR_VOC_DIREZIONI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A1",
+    "error_codes": [
       "ERR_VOC_CULTURA"
     ],
     "es": "¿Por qué quiere ser actor?",
@@ -86744,7 +87545,7 @@
     "error_codes": [
       "ERR_CHIAMARSI"
     ],
-    "es": "¿Cómo se llama tu profesor?",
+    "es": "¿Cómo se llama tu maestro? (de primaria)",
     "es_author": "IA (Claude)",
     "id": "s_8939332",
     "it": "Come si chiama il tuo maestro?",
@@ -87222,29 +88023,6 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_STARE_GERUNDIO"
-    ],
-    "es": "¡Sí, ya voy!",
-    "es_author": "IA (Claude)",
-    "id": "s_906044",
-    "it": "Sì, sto venendo!",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "906044",
-    "tag_rules": {
-      "ERR_STARE_GERUNDIO": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A1",
-    "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
     "es": "Tiene muchos pasatiempos.",
@@ -87355,9 +88133,10 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
-      "ERR_SUBORDINATA_ES"
+      "ERR_SUBORDINATA_ES",
+      "ERR_VOC_CONNETTIVI"
     ],
-    "es": "Cuando duermo, todo está bien.",
+    "es": "Cuando duermo, todo va bien.",
     "es_author": "IA (Claude)",
     "id": "s_9155885",
     "it": "Quando dormo, va tutto bene.",
@@ -87369,7 +88148,8 @@
     "source": "tatoeba",
     "source_id": "9155885",
     "tag_rules": {
-      "ERR_SUBORDINATA_ES": "capsule_calque"
+      "ERR_SUBORDINATA_ES": "capsule_calque",
+      "ERR_VOC_CONNETTIVI": "metas"
     },
     "translation_kind": "llm"
   },
@@ -87568,20 +88348,21 @@
     "error_codes": [
       "ERR_VOC_CASA"
     ],
-    "es": "Vive en el apartamento pegado al suyo.",
-    "es_author": "saverius",
-    "es_source_id": "10799287",
+    "es": "Vive en el apartamento al lado del suyo.",
+    "es_author": "IA (Claude)",
     "id": "s_9180675",
     "it": "Vive nell'appartamento accanto al suo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "9180675",
     "tag_rules": {
       "ERR_VOC_CASA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -88529,7 +89310,9 @@
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_VOC_FALSI_CITTA"
+    ],
     "es": "Me despierto temprano.",
     "es_author": "IA (Claude)",
     "id": "s_967260",
@@ -88541,7 +89324,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "967260",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_VOC_FALSI_CITTA": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -89175,13 +89960,13 @@
     "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
-    "es": "Somos verdaderamente buenas.",
-    "es_author": "Seael",
-    "es_source_id": "13469090",
+    "es": "Somos de verdad muy buenas.",
+    "es_author": "IA (Claude)",
     "id": "s_9724190",
     "it": "Siamo davvero molto buone.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -89190,7 +89975,7 @@
     "tag_rules": {
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -89245,20 +90030,21 @@
     "error_codes": [
       "ERR_VOC_CULTURA"
     ],
-    "es": "Laura está viendo el telediario.",
-    "es_author": "hundo",
-    "es_source_id": "976582",
+    "es": "Laura está viendo el noticiero.",
+    "es_author": "IA (Claude)",
     "id": "s_976528",
     "it": "Laura sta seguendo il telegiornale.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "976528",
     "tag_rules": {
       "ERR_VOC_CULTURA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -89376,7 +90162,9 @@
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_POSSESSIVE_ARTICLE"
+    ],
     "es": "¿Dónde está tu hermano?",
     "es_author": "melissa83",
     "es_source_id": "871995",
@@ -89389,7 +90177,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "978308",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_POSSESSIVE_ARTICLE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -89493,20 +90283,21 @@
     "error_codes": [
       "ERR_VOC_DIMOSTRATIVI"
     ],
-    "es": "¿Tienes cosas que hacer esta noche?",
-    "es_author": "hundo",
-    "es_source_id": "980369",
+    "es": "¿Tienes compromisos para esta noche?",
+    "es_author": "IA (Claude)",
     "id": "s_980362",
     "it": "Hai degli impegni per questa sera?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "980362",
     "tag_rules": {
       "ERR_VOC_DIMOSTRATIVI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",

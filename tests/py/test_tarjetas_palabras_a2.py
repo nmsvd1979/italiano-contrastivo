@@ -27,6 +27,5 @@ def test_cada_leccion_de_a2_trae_a_lo_mas_ocho_palabras_si_no_es_de_vocabulario(
 def test_los_homografos_se_ilustran_con_el_sentido_que_se_ensena():
     ex = lambda f: SENTENCES[CARDS[f]["ex"]].lower()  # noqa: E731
     assert "io gioco" not in ex("gioco")
-    assert "ha stretto" not in ex("stretto")
-    for form, wrong in (("salutare", "nero"), ("legge", "legge prima"), ("invito", "inviti?")):
+    for form, wrong in (("stretto", "ha stretto"), ("salutare", "nero"), ("legge", "legge prima"), ("invito", "inviti?")):
         assert "ex" not in CARDS.get(form, {}) or wrong not in ex(form), form

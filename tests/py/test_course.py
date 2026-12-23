@@ -133,7 +133,7 @@ def test_pruebas_a1_del_paquete_sin_b1():
         if u["level"] == "A1":
             levels = [lv[i] for i in u["parts"]["prueba"]]
             assert all(x in ("A1", "A2") for x in levels), u["id"]
-            if "A2" in levels:   # A2 solo para completar: la unidad no tenía frases A1 suficientes fuera de «Descubre»
+            if levels.count("A2") > 2:   # hasta dos por practicar una forma que promete la meta (barrido de la ronda 8); más, solo para completar: la unidad no tenía frases A1 suficientes fuera de «Descubre»
                 pool = [i for i in u["parts"]["practica"] + u["parts"]["prueba"] if i not in u["parts"]["descubre"]]
                 assert sum(lv[i] == "A1" for i in pool) < len(u["parts"]["prueba"]), u["id"]
 

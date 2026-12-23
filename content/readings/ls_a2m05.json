@@ -15,8 +15,8 @@
   "sentences": [
     {
       "id": "ls_a2m05_00",
-      "it": "Cerco un regalo per Chiara. Che cosa dici?",
-      "es": "Busco un regalo para Chiara. ¿Qué dices?",
+      "it": "Cerco un regalo per Chiara. Hai qualche idea?",
+      "es": "Busco un regalo para Chiara. ¿Tienes alguna idea?",
       "speaker": "Sara"
     },
     {
@@ -40,7 +40,7 @@
     {
       "id": "ls_a2m05_04",
       "it": "Chiara ha già qualche borsa. Non ha nessuna sciarpa.",
-      "es": "Chiara ya tiene algún bolso. No tiene ninguna bufanda.",
+      "es": "Chiara ya tiene algunos bolsos. No tiene ninguna bufanda.",
       "speaker": "Sara"
     },
     {
@@ -130,7 +130,7 @@
       "options": [
         "Un bolso",
         "Una bufanda",
-        "Ningún bolso"
+        "Dulces"
       ],
       "answer": 1,
       "evidence": 4

@@ -1069,8 +1069,8 @@
    ],
    [
     "tener cuidado con algo",
-    "fare attenzione a",
-    "Fai attenzione alle macchine."
+    "fare attenzione a (a veces con)",
+    "Fai attenzione alle macchine. Fai attenzione con quel coltello."
    ],
    [
     "tener cuidado de no…",
@@ -1200,7 +1200,7 @@
    "yo, tú, él o ella",
    "nosotros, ustedes, ellos"
   ],
-  "lead": "«So» con otro verbo dice lo que sabes hacer: «so nuotare», sé nadar. Este y otros cuatro verbos no siguen la regla.",
+  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere y otros cuatro verbos no siguen la regla.",
   "model": {
    "es": "Sé cocinar y en la mañana bebo café.",
    "it": "So cucinare e la mattina bevo il caffè."
@@ -1382,6 +1382,11 @@
     "cuando termine (yo)",
     "quando finirò",
     "Quando finirò, ti chiamerò."
+   ],
+   [
+    "cuando haya terminado (yo)",
+    "quando avrò finito",
+    "Quando avrò finito, ti chiamerò."
    ],
    [
     "cuando puedas",
@@ -2408,7 +2413,7 @@
    "Volere / potere",
    "Dovere"
   ],
-  "lead": "Después de querer, poder y deber, el otro verbo va sin cambiar, terminado en -re: «voglio mangiare».",
+  "lead": "Después de querer, poder y deber, el otro verbo termina en -re: «voglio mangiare». Con pronombre pierde la -e: «farlo».",
   "model": {
    "es": "Quiero salir, pero esta noche tengo que estudiar.",
    "it": "Voglio uscire, ma stasera devo studiare."
@@ -2480,7 +2485,7 @@
    ],
    [
     "cia, cio, gia, gio",
-    "igual de suave; la i casi no suena",
+    "igual de suave; la i no se pronuncia",
     "ciao, giorno"
    ],
    [
@@ -2529,7 +2534,7 @@
    ],
    [
     "scia, scio",
-    "«sha», «sho»; la i casi no suena",
+    "«sha», «sho»; la i no se pronuncia",
     "fascia, sciopero"
    ],
    [
@@ -3649,14 +3654,9 @@
   },
   "rows": [
    [
-    "este, esta",
-    "questo, questa",
-    "questo libro, questa casa"
-   ],
-   [
-    "estos, estas",
-    "questi, queste",
-    "questi libri, queste case"
+    "este, esta; estos, estas",
+    "questo, questa; questi, queste",
+    "questo libro, queste case"
    ],
    [
     "ese, aquel (como il)",
@@ -3692,6 +3692,11 @@
     "esas, aquellas (como le)",
     "quelle",
     "quelle case"
+   ],
+   [
+    "solo, sin nombre: ese, esa, esos, esas",
+    "quello, quella, quelli, quelle",
+    "Quello è mio."
    ]
   ],
   "say": "Estás en una tienda: di que compras una cosa que está cerca y otra que está lejos.",
@@ -4483,7 +4488,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "Almorzar y cenar tienen verbo propio: pranzo all'una (almuerzo a la una), ceno alle otto (ceno a las ocho).",
+  "lead": "Almorzar y cenar tienen verbo propio: pranzo a mezzogiorno (almuerzo al mediodía), ceno alle otto (ceno a las ocho).",
   "model": {
    "es": "Almuerzo a la una y ceno a las ocho y media.",
    "it": "Pranzo all'una e ceno alle otto e mezza."
@@ -4497,7 +4502,7 @@
    [
     "almuerzo (yo)",
     "pranzo",
-    "Pranzo all'una."
+    "Pranzo a mezzogiorno."
    ],
    [
     "la cena",
@@ -5255,7 +5260,7 @@
   "say": "Estás en una pizzería: pide con amabilidad algo de comer y algo de beber.",
   "trap": {
    "right": "Vorrei un caffè, per favore.",
-   "wrong": "Vorrei un caffè, per favor."
+   "wrong": "Quisiera un caffè, per favore."
   }
  },
  "u66": {
@@ -5271,8 +5276,8 @@
   },
   "rows": [
    [
-    "-o → -i",
-    "libro → libri, amico → amici",
+    "-o → -i; -io → una sola i",
+    "libro → libri, viaggio → viaggi",
     "Ho due libri."
    ],
    [
@@ -5289,6 +5294,11 @@
     "-ca, -ga → -che, -ghe",
     "amica → amiche",
     "Ho tre amiche."
+   ],
+   [
+    "-co, -go → -chi, -ghi (pero amico → amici)",
+    "gioco → giochi, lago → laghi",
+    "Amo i giochi."
    ],
    [
     "-cia, -gia tras consonante → -ce, -ge",
@@ -6847,9 +6857,9 @@
     "La camera è al settimo piano."
    ],
    [
-    "octavo a décimo",
-    "ottavo, nono, decimo",
-    "L'ufficio è al nono piano."
+    "octavo a décimo (all' ante vocal)",
+    "all'ottavo, al nono, al decimo",
+    "L'ufficio è all'ottavo piano."
    ]
   ],
   "say": "Di en qué año naciste, en qué piso vives y a qué hora sales de casa.",
@@ -6975,7 +6985,10 @@
    "Condicional (yo)"
   ],
   "lead": "«Hablaré» y «hablaría» tienen el mismo comienzo: «parler-». Cambia el final: -ò para lo que harás, -ei para lo que harías.",
-  "model": null,
+  "model": {
+   "es": "Mañana iré a la playa y volveré a casa a las ocho.",
+   "it": "Domani andrò al mare e tornerò a casa alle otto."
+  },
   "rows": [
    [
     "hablar (parlare: la a pasa a e)",
@@ -7023,7 +7036,7 @@
     "sarebbe, andrebbe, potrebbe"
    ]
   ],
-  "say": null,
+  "say": "Di adónde irás mañana y a qué hora volverás a casa.",
   "trap": {
    "right": "Domani andrò a Roma.",
    "wrong": "Domani anderò a Roma."

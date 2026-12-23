@@ -1,0 +1,1596 @@
+{
+ "ERR_TENERE_AVERE": [
+  {
+   "it": "Ho diciotto anni.",
+   "correct": "Ho",
+   "wrong": "Tengo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ha otto anni.",
+   "correct": "Ha",
+   "wrong": "Tiene",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ha diciassette anni.",
+   "correct": "Ha",
+   "wrong": "Tiene",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il gatto ha vent'anni.",
+   "correct": "ha",
+   "wrong": "tiene",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_ARTICLE_ALLOMORPH": [
+  {
+   "it": "Amo il formaggio.",
+   "correct": "il",
+   "wrong": "lo",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Il cane è tuo.",
+   "correct": "Il",
+   "wrong": "Lo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il fiore è blu.",
+   "correct": "Il",
+   "wrong": "Lo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il tè è caldo.",
+   "correct": "Il",
+   "wrong": "Lo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'amore è cieco.",
+   "correct": "L'",
+   "wrong": "Il ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'uomo è malato.",
+   "correct": "L'",
+   "wrong": "Il ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'errore è mio.",
+   "correct": "L'",
+   "wrong": "Il ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Amo i gatti.",
+   "correct": "i gatti",
+   "wrong": "gli gatti",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Amo i bambini.",
+   "correct": "i bambini",
+   "wrong": "gli bambini",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Amo i giochi.",
+   "correct": "i giochi",
+   "wrong": "gli giochi",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_INDEFINITE_ARTICLE": [
+  {
+   "it": "Vedo un topo.",
+   "correct": "un",
+   "wrong": "uno",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ho un cane.",
+   "correct": "un",
+   "wrong": "uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho un libro.",
+   "correct": "un",
+   "wrong": "uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "C'è un gatto.",
+   "correct": "un",
+   "wrong": "uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono un uomo.",
+   "correct": "un",
+   "wrong": "uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho una macchina.",
+   "correct": "una macchina",
+   "wrong": "un'macchina",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vorrei una mela.",
+   "correct": "una mela",
+   "wrong": "un'mela",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho una barca.",
+   "correct": "una barca",
+   "wrong": "un'barca",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È una sorpresa.",
+   "correct": "una sorpresa",
+   "wrong": "un'sorpresa",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_POSSESSIVE_ARTICLE": [
+  {
+   "it": "Mio padre è alto.",
+   "correct": "Mio",
+   "wrong": "Il mio",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mio padre è medico.",
+   "correct": "Mio",
+   "wrong": "Il mio",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Questa è mia sorella.",
+   "correct": "mia",
+   "wrong": "la mia",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dov'è tuo fratello?",
+   "correct": "tuo",
+   "wrong": "il tuo",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come sta tua madre?",
+   "correct": "tua",
+   "wrong": "la tua",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mia madre sta meglio.",
+   "correct": "Mia",
+   "wrong": "La mia",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "I miei genitori sono anziani.",
+   "correct": "I miei",
+   "wrong": "Miei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_ORA_ES": [
+  {
+   "it": "È l'una e mezza.",
+   "correct": "È l'una",
+   "wrong": "Sono le una",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È l'una meno venticinque.",
+   "correct": "È l'una",
+   "wrong": "Sono le una",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_AVVERBI_PASSATO": [
+  {
+   "it": "Sono appena tornato.",
+   "correct": "appena",
+   "wrong": "apena",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Mi sono appena alzato.",
+   "correct": "appena",
+   "wrong": "apena",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho appena fatto colazione.",
+   "correct": "appena",
+   "wrong": "apena",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho appena letto questo libro.",
+   "correct": "appena",
+   "wrong": "apena",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non ho mai giocato a golf.",
+   "correct": "mai",
+   "wrong": "nunca",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Sei mai stato in Asia?",
+   "correct": "mai",
+   "wrong": "alguna volta",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Sei mai stato in India?",
+   "correct": "mai",
+   "wrong": "alguna volta",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non è ancora arrivato.",
+   "correct": "ancora",
+   "wrong": "anchora",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non sono ancora pronto.",
+   "correct": "ancora",
+   "wrong": "anchora",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non ho ancora pranzato.",
+   "correct": "ancora",
+   "wrong": "anchora",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_CE_IMPERFETTO": [
+  {
+   "it": "C'è stato un incidente.",
+   "correct": "C'è stato",
+   "wrong": "Ha stato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci sono stati due incidenti.",
+   "correct": "Ci sono stati",
+   "wrong": "Hanno stato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci sono stati cinque incendi la scorsa notte.",
+   "correct": "Ci sono stati",
+   "wrong": "Hanno stato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "C'è stata una festa ieri sera.",
+   "correct": "C'è stata",
+   "wrong": "Ha stato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ieri c'è stato il sole.",
+   "correct": "c'è stato",
+   "wrong": "ha stato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_TEMPO_FA_DA": [
+  {
+   "it": "Lo conosco da un anno.",
+   "correct": "da un anno",
+   "wrong": "fa un anno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vivo qui da cinque anni.",
+   "correct": "da cinque anni",
+   "wrong": "fa cinque anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siamo amici da tre anni.",
+   "correct": "da tre anni",
+   "wrong": "fa tre anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Studiamo inglese da tre anni.",
+   "correct": "da tre anni",
+   "wrong": "fa tre anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Studia il francese da tre anni.",
+   "correct": "da tre anni",
+   "wrong": "fa tre anni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Torno tra un'ora.",
+   "correct": "tra un'ora",
+   "wrong": "dentro di un'ora",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Io esco fra un'ora.",
+   "correct": "fra un'ora",
+   "wrong": "dentro di un'ora",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Io esco tra dieci minuti.",
+   "correct": "tra dieci minuti",
+   "wrong": "dentro di dieci minuti",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Vado in vacanza per due mesi.",
+   "correct": "per",
+   "wrong": "durante",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siamo stati qui per due giorni.",
+   "correct": "per",
+   "wrong": "durante",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siamo stati insieme per un anno.",
+   "correct": "per",
+   "wrong": "durante",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  {
+   "it": "L'ho vista una settimana fa.",
+   "correct": "vista",
+   "wrong": "viste",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "L'ho incontrata un'ora fa.",
+   "correct": "incontrata",
+   "wrong": "incontrate",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "L'ho sentita mentre cantava.",
+   "correct": "sentita",
+   "wrong": "sentite",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "L'ho incontrata tre giorni fa.",
+   "correct": "incontrata",
+   "wrong": "incontrate",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "La chiave l'ho messa in borsa.",
+   "correct": "messa",
+   "wrong": "messo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_RELATIVO_CHE": [
+  {
+   "it": "Kobe è la città che preferisco.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ecco la mappa che sta cercando.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho un amico che mi ama.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lei è la donna che amo.",
+   "correct": "che",
+   "wrong": "chi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_DATE_ORARI": [
+  {
+   "it": "Sono nato nel 1995.",
+   "correct": "nel",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siamo arrivati in Italia nel 2020.",
+   "correct": "nel",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È il tre ottobre.",
+   "correct": "il tre ottobre",
+   "wrong": "il tre de ottobre",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Oggi è il primo settembre.",
+   "correct": "il primo",
+   "wrong": "il uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lavora dalle nove alle cinque e mezza.",
+   "correct": "dalle nove",
+   "wrong": "da nove",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il negozio è aperto dalle nove alle sei.",
+   "correct": "dalle nove",
+   "wrong": "da nove",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_SI_IMPERSONALE": [
+  {
+   "it": "Qui si vendono vestiti e calzature.",
+   "correct": "si vendono",
+   "wrong": "si vende",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non si vendono francobolli in questo negozio.",
+   "correct": "si vendono",
+   "wrong": "si vende",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vietato nuotare.",
+   "correct": "Vietato nuotare",
+   "wrong": "Vietato nuotando",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Vietato fumare.",
+   "correct": "Vietato fumare",
+   "wrong": "Vietato fumando",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_IMPERATIVO_PRONOMI": [
+  {
+   "it": "Falla quando hai tempo.",
+   "correct": "Falla",
+   "wrong": "Fala",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Digli la verità.",
+   "correct": "Digli",
+   "wrong": "Digi",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vacci domani.",
+   "correct": "Vacci",
+   "wrong": "Vaci",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Datemi le chiavi.",
+   "correct": "Datemi",
+   "wrong": "Datime",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non farlo.",
+   "correct": "farlo",
+   "wrong": "fallo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non dirlo.",
+   "correct": "dirlo",
+   "wrong": "dillo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Chiamami se trovi qualcosa.",
+   "correct": "Chiamami",
+   "wrong": "Chiamame",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dalle questa lettera quando viene.",
+   "correct": "Dalle",
+   "wrong": "Dale",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_ACCENT_TRANSFER": [
+  {
+   "it": "È un po' timido.",
+   "correct": "po'",
+   "wrong": "pò",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Fa un po' freddo.",
+   "correct": "po'",
+   "wrong": "pò",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vorrei un po' di vino.",
+   "correct": "po'",
+   "wrong": "pò",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Qual è la parola?",
+   "correct": "Qual è",
+   "wrong": "Qual'è",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Qual è il tuo libro?",
+   "correct": "Qual è",
+   "wrong": "Qual'è",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Qual è il tuo indirizzo?",
+   "correct": "Qual è",
+   "wrong": "Qual'è",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È stato bellissimo.",
+   "correct": "bellissimo",
+   "wrong": "belissimo",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tu sai tutto.",
+   "correct": "tutto",
+   "wrong": "tuto",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Noi sappiamo tutto.",
+   "correct": "tutto",
+   "wrong": "tuto",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voi avete tutto.",
+   "correct": "tutto",
+   "wrong": "tuto",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CLITIC_CI": [
+  {
+   "it": "Io ci vado ogni anno.",
+   "correct": "ci vado",
+   "wrong": "mi vado",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lui ci va ogni giorno.",
+   "correct": "ci va",
+   "wrong": "si va",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci penso ogni giorno.",
+   "correct": "Ci penso",
+   "wrong": "Penso ci",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non ci pensi troppo.",
+   "correct": "ci pensi",
+   "wrong": "pensi ci",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_OPINIONE": [
+  {
+   "it": "Penso di sì.",
+   "correct": "di sì",
+   "wrong": "che sì",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Credo di no.",
+   "correct": "di no",
+   "wrong": "che no",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Spero di sì.",
+   "correct": "di sì",
+   "wrong": "che sì",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_SUBORDINATE": [
+  {
+   "it": "Mangio per vivere.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono qui per aiutare.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono qui per imparare.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Piove, per questo resto a casa.",
+   "correct": "per questo",
+   "wrong": "perché",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È per questo che siamo qui.",
+   "correct": "per questo",
+   "wrong": "perché",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_ESSERE_STARE": [
+  {
+   "it": "Voi state bene.",
+   "correct": "state",
+   "wrong": "siete",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Noi stiamo bene.",
+   "correct": "stiamo",
+   "wrong": "siamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Loro stanno bene.",
+   "correct": "stanno",
+   "wrong": "sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sto bene.",
+   "correct": "Sto",
+   "wrong": "Sono",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_COLLOCATION_CALQUE": [
+  {
+   "it": "Mi sono reso conto dell'errore.",
+   "correct": "reso",
+   "wrong": "dato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ti rendi conto del problema?",
+   "correct": "rendi",
+   "wrong": "dai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi rendo conto che è difficile da credere.",
+   "correct": "rendo",
+   "wrong": "do",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_MANCARE": [
+  {
+   "it": "Anche tu mi manchi!",
+   "correct": "manchi",
+   "wrong": "manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi manchi così tanto.",
+   "correct": "manchi",
+   "wrong": "manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi manchi.",
+   "correct": "Mi manchi",
+   "wrong": "Mi manci",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ti manco?",
+   "correct": "Ti manco",
+   "wrong": "Ti mancho",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Anche voi mi mancate!",
+   "correct": "mancate",
+   "wrong": "manco",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CONDIZIONALE_PERSONA": [
+  {
+   "it": "Dovresti andare a scuola.",
+   "correct": "Dovresti",
+   "wrong": "Doveresti",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Dovresti mangiare più frutta.",
+   "correct": "Dovresti",
+   "wrong": "Doveresti",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Potrebbe farmi un favore?",
+   "correct": "Potrebbe",
+   "wrong": "Poterebbe",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Il tempo non potrebbe essere migliore.",
+   "correct": "potrebbe",
+   "wrong": "potrei",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dovremmo essere amici.",
+   "correct": "Dovremmo",
+   "wrong": "Doveremmo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Lui vorrebbe un caffè.",
+   "correct": "vorrebbe",
+   "wrong": "vorrei",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vorrebbe venire?",
+   "correct": "Vorrebbe",
+   "wrong": "Vorrebe",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Vorremmo un tavolo per due.",
+   "correct": "Vorremmo",
+   "wrong": "Vorrebbemo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_SAPERE_CONOSCERE": [
+  {
+   "it": "Conosco il ragazzo.",
+   "correct": "Conosco",
+   "wrong": "So",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Conosco la sua famiglia.",
+   "correct": "Conosco",
+   "wrong": "So",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Allora conosci Silvia?",
+   "correct": "conosci",
+   "wrong": "sai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non conosco i miei vicini.",
+   "correct": "conosco",
+   "wrong": "so",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Conosci i genitori della sposa?",
+   "correct": "Conosci",
+   "wrong": "Sai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PARTITIVO": [
+  {
+   "it": "Beve del tè.",
+   "correct": "del",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Beve del succo.",
+   "correct": "del",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voglio dell'acqua.",
+   "correct": "dell'",
+   "wrong": "di ",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Hai sete, vuoi dell'acqua?",
+   "correct": "dell'",
+   "wrong": "di ",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "C'è dello zucchero?",
+   "correct": "dello",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vuoi dello zucchero?",
+   "correct": "dello",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vuoi della minestra?",
+   "correct": "della",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Io voglio della pizza!",
+   "correct": "della",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi serve del latte.",
+   "correct": "del",
+   "wrong": "di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PLURALE_CO_CA": [
+  {
+   "it": "Lei ha poche amiche.",
+   "correct": "poche",
+   "wrong": "poce",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono stanche.",
+   "correct": "stanche",
+   "wrong": "stance",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Conosco due medici tedeschi.",
+   "correct": "tedeschi",
+   "wrong": "tedesci",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono ragazzi simpatici.",
+   "correct": "simpatici",
+   "wrong": "simpatichi",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le camicie bianche sono care.",
+   "correct": "bianche",
+   "wrong": "biance",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_DIMOSTRATIVI": [
+  {
+   "it": "Ho comprato quell'auto.",
+   "correct": "quell'",
+   "wrong": "quel ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come si chiama quell'uccello?",
+   "correct": "quell'",
+   "wrong": "quel ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come si chiama quell'animale?",
+   "correct": "quell'",
+   "wrong": "quel ",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quello studente è italiano.",
+   "correct": "Quello",
+   "wrong": "Quel",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quello zaino è mio.",
+   "correct": "Quello",
+   "wrong": "Quel",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quegli studenti sono coreani.",
+   "correct": "Quegli",
+   "wrong": "Quei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Chi sono quegli uomini?",
+   "correct": "quegli",
+   "wrong": "quei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quegli occhi dicono tutto.",
+   "correct": "Quegli",
+   "wrong": "Quei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_TRASPORTI": [
+  {
+   "it": "Vai ad aspettare in macchina.",
+   "correct": "in macchina",
+   "wrong": "in la macchina",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Abbiamo intenzione di andare in treno.",
+   "correct": "in treno",
+   "wrong": "nel treno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vado al lavoro in treno.",
+   "correct": "in treno",
+   "wrong": "nel treno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vai a piedi?",
+   "correct": "a piedi",
+   "wrong": "a piede",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lei va a scuola a piedi.",
+   "correct": "a piedi",
+   "wrong": "a piede",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_TEMPOLIBERO": [
+  {
+   "it": "Voglio giocare a calcio.",
+   "correct": "a calcio",
+   "wrong": "il calcio",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Mi piace giocare a tennis.",
+   "correct": "a tennis",
+   "wrong": "al tennis",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voglio giocare a tennis con te.",
+   "correct": "a tennis",
+   "wrong": "al tennis",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Giochiamo a calcio!",
+   "correct": "a calcio",
+   "wrong": "il calcio",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Voglio fare una passeggiata.",
+   "correct": "fare",
+   "wrong": "dare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Andiamo a fare una passeggiata?",
+   "correct": "fare",
+   "wrong": "dare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Usciamo a fare una passeggiata.",
+   "correct": "fare",
+   "wrong": "dare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_TEMPO": [
+  {
+   "it": "Oggi è il primo settembre.",
+   "correct": "il primo",
+   "wrong": "il uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Oggi è il primo maggio.",
+   "correct": "il primo",
+   "wrong": "il uno",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È il secondo giorno.",
+   "correct": "secondo",
+   "wrong": "segundo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È la terza settimana.",
+   "correct": "terza",
+   "wrong": "tercera",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_DIREZIONI": [
+  {
+   "it": "Continuate ad andare dritto.",
+   "correct": "dritto",
+   "wrong": "diretto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La farmacia è a destra.",
+   "correct": "a destra",
+   "wrong": "a la destra",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gira a destra.",
+   "correct": "a destra",
+   "wrong": "a la destra",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gira a sinistra.",
+   "correct": "a sinistra",
+   "wrong": "a la sinistra",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il bar è a sinistra.",
+   "correct": "a sinistra",
+   "wrong": "a la sinistra",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_CUCINA": [
+  {
+   "it": "Io ceno alle sette e un quarto.",
+   "correct": "ceno",
+   "wrong": "cena",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ceniamo sempre a casa.",
+   "correct": "Ceniamo",
+   "wrong": "Cenamos",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Pranziamo a mezzogiorno.",
+   "correct": "Pranziamo",
+   "wrong": "Pranzamos",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Pranzo all'una.",
+   "correct": "Pranzo",
+   "wrong": "Pranzio",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_CONSONANTE_DOPPIA": [
+  {
+   "it": "Lei ha sette figli.",
+   "correct": "sette",
+   "wrong": "sete",
+   "kind": "omission",
+   "audit2": "otra-ia",
+   "listen": true
+  },
+  {
+   "it": "Ho molta sete.",
+   "correct": "sete",
+   "wrong": "sette",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia",
+   "listen": true
+  },
+  {
+   "it": "Questo è mio nonno.",
+   "correct": "nonno",
+   "wrong": "nono",
+   "kind": "omission",
+   "audit2": "otra-ia",
+   "listen": true
+  },
+  {
+   "it": "Sto aiutando mio nonno.",
+   "correct": "nonno",
+   "wrong": "nono",
+   "kind": "omission",
+   "audit2": "otra-ia",
+   "listen": true
+  },
+  {
+   "it": "Questo cappello è mio.",
+   "correct": "cappello",
+   "wrong": "cappelo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria",
+   "listen": true
+  },
+  {
+   "it": "Non mi piace questo cappello.",
+   "correct": "cappello",
+   "wrong": "cappelo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria",
+   "listen": true
+  }
+ ],
+ "ERR_VOC_VORREI": [
+  {
+   "it": "Vorremmo il conto, per favore.",
+   "correct": "Vorremmo",
+   "wrong": "Vorrebbemo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Vorremmo un'altra bottiglia di vino.",
+   "correct": "Vorremmo",
+   "wrong": "Vorrebbemo",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_VOC_CONNETTIVI": [
+  {
+   "it": "Sono felice perché è qui.",
+   "correct": "perché",
+   "wrong": "porque",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Bevo acqua perché ho sete.",
+   "correct": "perché",
+   "wrong": "porque",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mangio frutta perché ho fame.",
+   "correct": "perché",
+   "wrong": "porque",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Io canto quando cucino.",
+   "correct": "quando",
+   "wrong": "cuando",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lo fa quando è triste.",
+   "correct": "quando",
+   "wrong": "cuando",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quando dormo, va tutto bene.",
+   "correct": "Quando",
+   "wrong": "Cuando",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Scrivo e poi leggo.",
+   "correct": "poi",
+   "wrong": "luego",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ceno e poi esco.",
+   "correct": "poi",
+   "wrong": "luego",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mangio mentre leggo.",
+   "correct": "mentre",
+   "wrong": "mientras",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_FALSI_CITTA": [
+  {
+   "it": "Mi sveglio presto.",
+   "correct": "presto",
+   "wrong": "temprano",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Lui si alza presto.",
+   "correct": "presto",
+   "wrong": "temprano",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Lo chiamo quando torno in ufficio.",
+   "correct": "ufficio",
+   "wrong": "uficcio",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "È in ufficio.",
+   "correct": "ufficio",
+   "wrong": "uficcio",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non è incinta.",
+   "correct": "incinta",
+   "wrong": "embarazzata",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Lei è incinta.",
+   "correct": "incinta",
+   "wrong": "embarazzata",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Lui lavora in una fabbrica.",
+   "correct": "fabbrica",
+   "wrong": "fabrica",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Mio padre lavora in una fabbrica.",
+   "correct": "fabbrica",
+   "wrong": "fabrica",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_VOC_VIAGGIO": [
+  {
+   "it": "Posso prenotare un volo per Chicago?",
+   "correct": "prenotare",
+   "wrong": "reservare",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Vorrei prenotare per domani sera alle sei.",
+   "correct": "prenotare",
+   "wrong": "riservare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Bisogna prenotare un tavolo per sabato sera.",
+   "correct": "prenotare",
+   "wrong": "reservare",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_VOC_CARATTERE": [
+  {
+   "it": "Qui sono straniero.",
+   "correct": "straniero",
+   "wrong": "estraniero",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_VOC_CULTURA": [
+  {
+   "it": "Lo spettacolo è lunedì.",
+   "correct": "spettacolo",
+   "wrong": "espettacolo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quando comincia lo spettacolo?",
+   "correct": "spettacolo",
+   "wrong": "espettacolo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho visto la prima puntata.",
+   "correct": "puntata",
+   "wrong": "episodia",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La nuova puntata esce domani.",
+   "correct": "puntata",
+   "wrong": "episodia",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai per scaricare il suo nuovo album?",
+   "correct": "scaricare",
+   "wrong": "discaricare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Puoi scaricare questo video?",
+   "correct": "scaricare",
+   "wrong": "discaricare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PREP_FIXED_GOV": [
+  {
+   "it": "Smetti di leggere.",
+   "correct": "Smetti di",
+   "wrong": "Lascia di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Smetta di leggere.",
+   "correct": "Smetta di",
+   "wrong": "Lasci di",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ]
+}

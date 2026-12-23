@@ -1,0 +1,195 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "dos sesiones de IA (barrido de la ronda 8); sin hablante nativo",
+ "nuevas": [],
+ "de_tatoeba": [
+  {
+   "id": "s_14084555",
+   "it": "Non so niente sul Giappone.",
+   "es": "Yo no sé nada acerca de Japón.",
+   "codigo": "ERR_C_G_PALATAL",
+   "nivel": "A1"
+  },
+  {
+   "id": "s_3840285",
+   "it": "Io non bevo acqua.",
+   "es": "No bebo agua.",
+   "codigo": "ERR_VOC_CIBO",
+   "nivel": "A1"
+  },
+  {
+   "id": "s_3797125",
+   "it": "Ho le braccia stanche.",
+   "es": "Tengo los brazos cansados.",
+   "codigo": "ERR_VOC_CORPO",
+   "nivel": "A1"
+  },
+  {
+   "id": "s_4813695",
+   "it": "I cavalli mangiano l'erba.",
+   "es": "Los caballos comen hierba.",
+   "codigo": "ERR_VOC_ANIMALI",
+   "nivel": "A1"
+  },
+  {
+   "id": "s_13303009",
+   "it": "Queste mele sono piccole.",
+   "es": "Estas manzanas son pequeñas.",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "nivel": "A1"
+  },
+  {
+   "id": "s_867731",
+   "it": "Lui sa parlare giapponese.",
+   "es": "Él sabe hablar japonés.",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "nivel": "A2"
+  },
+  {
+   "id": "s_378821",
+   "it": "Sì, sto arrivando!",
+   "es": "¡Sí, ya voy!",
+   "codigo": "ERR_STARE_GERUNDIO",
+   "nivel": "A2"
+  },
+  {
+   "id": "s_3838570",
+   "it": "Sono la moglie di Tom.",
+   "es": "Soy la esposa de Tom.",
+   "codigo": "ERR_GLI_PALATAL",
+   "nivel": "A1"
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "s_1948370",
+   "nota": "«Monofisismo» no es vocabulario de A1"
+  },
+  {
+   "id": "s_2282212",
+   "nota": "Sin contexto no se sabe a qué se refiere «questa»"
+  },
+  {
+   "id": "s_3043754",
+   "nota": "Pide el subjuntivo «piaccia», que no es de A2"
+  },
+  {
+   "id": "s_3484295",
+   "nota": "«Pure» y «quando le pare» no se enseñan"
+  },
+  {
+   "id": "s_12399537",
+   "nota": "Repite s_12399538 en la misma prueba"
+  },
+  {
+   "id": "s_3557710",
+   "nota": "Pide el gerundio «non essendoci», muy por encima del nivel"
+  },
+  {
+   "id": "s_2584485",
+   "nota": "Repite s_5276923 en la misma prueba"
+  },
+  {
+   "id": "s_12612659",
+   "nota": "Al clasificar, lo normal es sin partitivo"
+  },
+  {
+   "id": "s_2605057",
+   "nota": "Para saber un idioma lo natural es «sa parlare giapponese», sin «in»"
+  },
+  {
+   "id": "s_10831886",
+   "nota": "«Abbastanza in isolamento» no es natural"
+  },
+  {
+   "id": "s_393847",
+   "nota": "Pide un gerundio («mangiando») en la tercera lección"
+  },
+  {
+   "id": "s_425756",
+   "nota": "Con «niente su…» se dice «non so», no «non conosco»"
+  },
+  {
+   "id": "s_5932215",
+   "nota": "«Risveglia» y «demonio»: inútil para A1"
+  },
+  {
+   "id": "s_1308196",
+   "nota": "En frase negativa no se usa el partitivo"
+  },
+  {
+   "id": "s_876751",
+   "nota": "Pide «strinse», pretérito remoto irregular, en A1"
+  },
+  {
+   "id": "s_11770374",
+   "nota": "«Eccitare» no es natural aquí"
+  },
+  {
+   "id": "s_651167",
+   "nota": "«Ha dell'abilità» es poco natural"
+  },
+  {
+   "id": "s_4652716",
+   "nota": "Nadie dice «posizionare» unas cervezas"
+  },
+  {
+   "id": "s_11706699",
+   "nota": "«Alla libreria» contradice la tarjeta: se dice «in libreria»"
+  },
+  {
+   "id": "s_3235456",
+   "nota": "«Cattivo» dicho de un alumno es un calco"
+  },
+  {
+   "id": "s_656301",
+   "nota": "Con el reloj de 24 horas se dicen los minutos: «le diciotto e quindici»"
+  },
+  {
+   "id": "s_14083170",
+   "nota": "«Porta asciugamani» se escribe en una palabra"
+  },
+  {
+   "id": "s_906044",
+   "nota": "Para «¡Ya voy!» se dice «Sto arrivando»"
+  },
+  {
+   "id": "s_624959",
+   "nota": "«Ho guardato intorno a me» no es natural: «mi sono guardato intorno»"
+  },
+  {
+   "id": "s_2700885",
+   "nota": "Un programa se instala «sul computer»"
+  },
+  {
+   "id": "s_2191280",
+   "nota": "«Loro sono andate» queda sin lugar; «se fueron» es «sono andate via»"
+  },
+  {
+   "id": "s_7849359",
+   "nota": "«Ha venti bambini» es casi lo mismo que «tiene veinte hijos» y salía como opción falsa"
+  }
+ ],
+ "veredictos": [
+  {
+   "id": "s_1339117",
+   "v": "drop_alt",
+   "alt": "Quel muro è molto freddo."
+  },
+  {
+   "id": "s_1507861",
+   "v": "drop_alt",
+   "alt": "Vi piace l'inglese, vero?"
+  },
+  {
+   "id": "s_1507861",
+   "v": "drop_alt",
+   "alt": "Le piace l'inglese, vero?"
+  },
+  {
+   "id": "s_14025249",
+   "v": "drop_alt",
+   "alt": "Capisco quello che dici ma non lo condivido."
+  }
+ ]
+}

@@ -9,6 +9,7 @@ from functools import cache
 from pathlib import Path
 
 from pipeline.exercises.calques import Calque
+from pipeline.exercises.orders import natural_orders
 
 
 def item_id(kind: str, sentence_id: str, code: str) -> str:
@@ -36,6 +37,16 @@ def _extra() -> dict[str, list[str]]:
     if not EXTRA_FILE.exists():
         return {}
     return {k: v for k, v in json.loads(EXTRA_FILE.read_text(encoding="utf8")).items() if not k.startswith("_")}
+
+
+@cache
+def _cloze_notes() -> tuple[dict[str, str], frozenset[str]]:
+    """(`_pistas`: qué añadir a la pista de un hueco cuya palabra nadie enseñó, `_sin_hueco`: huecos que no se pueden responder y no se hacen).
+    El hueco no muestra la ayuda de palabras nuevas, y «El grifo está cerrado» no permite escribir «rubinetto» (barrido de la ronda 8)."""
+    if not EXTRA_FILE.exists():
+        return {}, frozenset()
+    data = json.loads(EXTRA_FILE.read_text(encoding="utf8"))
+    return data.get("_pistas", {}), frozenset(data.get("_sin_hueco", []))
 
 
 def _with_extra(item: dict, key: str) -> dict:
@@ -166,7 +177,8 @@ def _choice_prompt(calque: Calque) -> str:
     if calque.listen:
         return "Escucha la frase y elige cómo se escribe."
     # Con otra palabra del tema («gatto» / «cane») las dos frases son italiano correcto: se pregunta cuál dice lo del español.
-    if calque.kind == "different_word":
+    # «Non piove ancora» («todavía no llueve») también: solo lo descarta lo que se quiere decir.
+    if calque.kind in ("different_word", "aspect_mismatch"):
         return "¿Cuál dice esto en italiano?"
     from pipeline.exercises.focus import FOCUS
     focus = FOCUS.get(calque.code)   # dónde mirar, sin decir la regla
@@ -211,8 +223,13 @@ def build_cloze(sentence: dict, calque: Calque) -> dict | None:
         answers.append("ciò")
     if hint_gives_answer(sentence["es"], answers):   # «Mi piace il ___ brasiliano» con la pista «Me gusta el clima…»: se copia sin saber italiano
         return None
-    return _with_extra({**_base("cloze", sentence, calque.code), "type": "cloze",
-                        "text": it[:calque.start] + "___" + it[calque.end:], "answers": answers, "hint_es": sentence["es"]}, "answers")
+    hints, unanswerable = _cloze_notes()
+    base = _base("cloze", sentence, calque.code)
+    if base["id"] in unanswerable:
+        return None
+    hint = f"{sentence['es']} · {hints[base['id']]}" if base["id"] in hints else sentence["es"]
+    return _with_extra({**base, "type": "cloze",
+                        "text": it[:calque.start] + "___" + it[calque.end:], "answers": answers, "hint_es": hint}, "answers")
 
 
 _WORD = re.compile(r"[^\W\d_]+")
@@ -320,6 +337,20 @@ def attested_orders(sentences: list[dict], proper=None) -> dict[tuple[str, ...],
     return {k: v for k, v in out.items() if len(v) > 1}
 
 
+def _same_tokens(words: list[str], answer: list[str]) -> list[str] | None:
+    """`words` escrito con las fichas de `answer`, o None si no son las mismas palabras. No cuentan la mayúscula ni la coma: «A Londra tutto è caro»
+    y «Oggi fa molto caldo, no?» no se reconocían porque la ficha era «a» o «oggi,»."""
+    key = lambda w: w.lower().rstrip(",").replace("’", "'")   # noqa: E731
+    left, out = list(answer), []
+    for w in words:
+        token = next((t for t in left if t == w), None) or next((t for t in left if key(t) == key(w)), None)
+        if token is None:
+            return None
+        left.remove(token)
+        out.append(token)
+    return None if left else out
+
+
 def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=None, orders: dict | None = None, alts: list[str] | None = None) -> dict | None:
     parts = reorder_parts(sentence["it"], proper)
     if not parts:
@@ -335,8 +366,10 @@ def build_reorder(sentence: dict, seed: int, code: str | None = None, proper=Non
     # Las traducciones que ya se aceptan al escribir valen también al ordenar, si usan las mismas fichas («Ieri ho conosciuto Ken»).
     for text in alts or []:
         other = reorder_parts(text, proper)
-        if other and sorted(other[0]) == sorted(answer) and other[0] != answer and other[0] not in alt:
-            alt.append(other[0])
+        order = _same_tokens(other[0], answer) if other else None
+        if order and order != answer and order not in alt:
+            alt.append(order)
+    alt += [o for o in natural_orders(answer) if o not in alt]
     return {**_base("reorder", sentence, code), "type": "reorder",
             "prompt_es": f"Ordena las palabras: «{sentence['es']}»", "tokens": tokens, "answer": answer, "end": end,
             **({"alt_answers": alt} if alt else {})}
@@ -357,9 +390,9 @@ _GLOSS_NOTE = re.compile(r"\s*\((?:no |eso ).*\)$")   # «ancho (no es «largo»
 def build_meaning(sentence: dict, correct_text: str, code: str, gloss: str, others: tuple[str, str], seed: int) -> dict:
     """Vocabulario: «¿qué significa X?» con la glosa correcta y dos de otras palabras del tema (errores por construcción).
     Si la palabra es un falso amigo, una de las dos falsas es lo que el hispanohablante cree que significa (burro → «el burro»)."""
-    from pipeline.exercises.vocab import traps
-    gloss = _GLOSS_NOTE.sub("", gloss)
-    others = tuple(_GLOSS_NOTE.sub("", g) for g in others)
+    from pipeline.exercises.vocab import gloss_in, still_wrong, traps
+    gloss = _GLOSS_NOTE.sub("", gloss_in(correct_text, sentence.get("es", ""), gloss))
+    others = tuple(_GLOSS_NOTE.sub("", g) for g in still_wrong(others, gloss, code))
     trap = traps().get(correct_text.lower())
     wrong = [{"text": g, "correct": False, "error_code": code, "distractor_kind": "different_word"} for g in others if g != gloss]
     if trap and trap != gloss:

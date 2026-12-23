@@ -132,7 +132,7 @@
    ],
    [
     "cia, cio, gia, gio",
-    "igual de suave; la i casi no suena",
+    "igual de suave; la i no se pronuncia",
     "ciao, giorno"
    ],
    [
@@ -445,8 +445,8 @@
   ],
   "rows": [
    [
-    "-o → -i",
-    "libro → libri, amico → amici",
+    "-o → -i; -io → una sola i",
+    "libro → libri, viaggio → viaggi",
     "Ho due libri."
    ],
    [
@@ -463,6 +463,11 @@
     "-ca, -ga → -che, -ghe",
     "amica → amiche",
     "Ho tre amiche."
+   ],
+   [
+    "-co, -go → -chi, -ghi (pero amico → amici)",
+    "gioco → giochi, lago → laghi",
+    "Amo i giochi."
    ],
    [
     "-cia, -gia tras consonante → -ce, -ge",
@@ -613,7 +618,7 @@
    ],
    [
     "scia, scio",
-    "«sha», «sho»; la i casi no suena",
+    "«sha», «sho»; la i no se pronuncia",
     "fascia, sciopero"
    ],
    [
@@ -705,14 +710,9 @@
   ],
   "rows": [
    [
-    "este, esta",
-    "questo, questa",
-    "questo libro, questa casa"
-   ],
-   [
-    "estos, estas",
-    "questi, queste",
-    "questi libri, queste case"
+    "este, esta; estos, estas",
+    "questo, questa; questi, queste",
+    "questo libro, queste case"
    ],
    [
     "ese, aquel (como il)",
@@ -748,6 +748,11 @@
     "esas, aquellas (como le)",
     "quelle",
     "quelle case"
+   ],
+   [
+    "solo, sin nombre: ese, esa, esos, esas",
+    "quello, quella, quelli, quelle",
+    "Quello è mio."
    ]
   ],
   "trap": {
@@ -1778,7 +1783,7 @@
   }
  },
  "u111": {
-  "lead": "«So» con otro verbo dice lo que sabes hacer: «so nuotare», sé nadar. Este y otros cuatro verbos no siguen la regla.",
+  "lead": "«So» viene de «sapere» (saber): «so nuotare», sé nadar. Sapere y otros cuatro verbos no siguen la regla.",
   "head": [
    "Verbo",
    "yo, tú, él o ella",
@@ -1822,7 +1827,7 @@
   }
  },
  "u17": {
-  "lead": "Después de querer, poder y deber, el otro verbo va sin cambiar, terminado en -re: «voglio mangiare».",
+  "lead": "Después de querer, poder y deber, el otro verbo termina en -re: «voglio mangiare». Con pronombre pierde la -e: «farlo».",
   "head": [
    "Persona",
    "Volere / potere",

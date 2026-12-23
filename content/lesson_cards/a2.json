@@ -747,8 +747,8 @@
    ],
    [
     "tener cuidado con algo",
-    "fare attenzione a",
-    "Fai attenzione alle macchine."
+    "fare attenzione a (a veces con)",
+    "Fai attenzione alle macchine. Fai attenzione con quel coltello."
    ],
    [
     "tener cuidado de no…",
@@ -1509,9 +1509,9 @@
     "La camera è al settimo piano."
    ],
    [
-    "octavo a décimo",
-    "ottavo, nono, decimo",
-    "L'ufficio è al nono piano."
+    "octavo a décimo (all' ante vocal)",
+    "all'ottavo, al nono, al decimo",
+    "L'ufficio è all'ottavo piano."
    ]
   ],
   "trap": {
@@ -1756,8 +1756,11 @@
    "wrong": "Domani anderò a Roma.",
    "right": "Domani andrò a Roma."
   },
-  "say": null,
-  "model": null
+  "say": "Di adónde irás mañana y a qué hora volverás a casa.",
+  "model": {
+   "it": "Domani andrò al mare e tornerò a casa alle otto.",
+   "es": "Mañana iré a la playa y volveré a casa a las ocho."
+  }
  },
  "u115": {
   "lead": "«Yo querría» y «él querría» no son iguales en italiano: «io vorrei», pero «lui vorrebbe».",
@@ -2805,6 +2808,11 @@
     "cuando termine (yo)",
     "quando finirò",
     "Quando finirò, ti chiamerò."
+   ],
+   [
+    "cuando haya terminado (yo)",
+    "quando avrò finito",
+    "Quando avrò finito, ti chiamerò."
    ],
    [
     "cuando puedas",

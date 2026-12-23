@@ -156,7 +156,7 @@
 "r": "doble"
 },
 "affittasi": {
-"g": "se arrienda / se alquila",
+"g": "se alquila",
 "k": "opaca"
 },
 "affitti": {
@@ -522,6 +522,10 @@
 "g": "nombre propio",
 "k": "transparente"
 },
+"anzi": {
+"g": "al contrario, es más",
+"k": "opaca"
+},
 "anziani": {
 "g": "ancianos",
 "k": "transparente"
@@ -560,6 +564,10 @@
 },
 "appunti": {
 "g": "apuntes",
+"k": "opaca"
+},
+"appunto": {
+"g": "nota, apunte",
 "k": "opaca"
 },
 "apre": {
@@ -2245,9 +2253,9 @@
 "k": "opaca"
 },
 "contorni": {
+"ff": true,
 "g": "guarniciones",
 "k": "opaca",
-"ff": true,
 "n": "no son «contornos»"
 },
 "contorno": {
@@ -2514,9 +2522,9 @@
 "k": "opaca"
 },
 "data": {
+"ff": true,
 "g": "fecha",
 "k": "opaca",
-"ff": true,
 "n": "no es «dato»"
 },
 "dato": {
@@ -2737,6 +2745,10 @@
 },
 "dimenticato": {
 "g": "olvidado",
+"k": "opaca"
+},
+"dimentico": {
+"g": "olvido (dimenticare)",
 "k": "opaca"
 },
 "dimmi": {
@@ -4377,9 +4389,9 @@
 "k": "transparente"
 },
 "larghe": {
+"ff": true,
 "g": "anchas",
 "k": "opaca",
-"ff": true,
 "n": "no es «largas»: eso es lunghe"
 },
 "largo": {
@@ -4604,6 +4616,10 @@
 },
 "libero": {
 "g": "libre",
+"k": "transparente"
+},
+"libreria": {
+"g": "librería",
 "k": "transparente"
 },
 "libri": {
@@ -5343,9 +5359,9 @@
 "n": "falso amigo: morbido es suave, no «mórbido»"
 },
 "morbido": {
+"ff": true,
 "g": "suave",
 "k": "opaca",
-"ff": true,
 "n": "no es «mórbido»"
 },
 "mozzarella": {
@@ -6197,7 +6213,7 @@
 "r": "j-gli"
 },
 "patate": {
-"g": "papas / patatas",
+"g": "papas",
 "k": "transparente"
 },
 "patio": {

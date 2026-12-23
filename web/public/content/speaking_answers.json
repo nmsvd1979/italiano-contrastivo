@@ -882,7 +882,7 @@
   "review": "needs_review"
  },
  "iq_ht_a2m08_2": {
-  "it": "Prima accendi la macchina, poi metti il caffè e premi il bottone.",
+  "it": "Prima accendi la macchina, poi metti il caffè e premi il tasto.",
   "es": "Primero enciendes la máquina, luego pones el café y aprietas el botón.",
   "authored": true,
   "review": "needs_review"
@@ -1020,8 +1020,8 @@
   "review": "needs_review"
  },
  "iq_ht_a2m10_4": {
-  "it": "Sono d'accordo con l'idea di studiare ogni giorno, ma non con chi dice che il lavoro è tutto.",
-  "es": "Estoy de acuerdo con estudiar cada día, pero no con quien dice que el trabajo lo es todo.",
+  "it": "No, non sono d'accordo. Secondo me l'italiano è più utile, perché voglio vivere in Italia.",
+  "es": "No, no estoy de acuerdo. En mi opinión el italiano es más útil, porque quiero vivir en Italia.",
   "authored": true,
   "review": "needs_review"
  },

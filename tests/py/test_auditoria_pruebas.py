@@ -8,7 +8,7 @@ SENTS = {s["id"]: s for s in json.loads((ROOT / "web/public/content/sentences.js
 
 
 # Precisadas de nuevo por una auditoría posterior (content/audits/2026-12-23-loop-ronda-4-espanol.json).
-LATER = {v["id"] for v in json.loads((ROOT / "content/audits/2026-12-23-loop-ronda-4-espanol.json").read_text(encoding="utf8"))["veredictos"]}
+LATER = {v["id"] for f in ("ronda-4", "ronda-8") for v in json.loads((ROOT / f"content/audits/2026-12-23-loop-{f}-espanol.json").read_text(encoding="utf8"))["veredictos"]}
 
 
 def test_las_rechazadas_no_estan_en_el_paquete():

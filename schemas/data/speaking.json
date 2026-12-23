@@ -564,7 +564,7 @@
   {
    "id": "rp_a2m05_c",
    "title": "Buscar un piso",
-   "function_es": "Comparar pisos y pedir precio, visita y piso.",
+   "function_es": "Comparar departamentos y preguntar el precio, cuándo se puede visitar y en qué piso está.",
    "reading": "rd_a2m05_c",
    "from": 0,
    "to": 10,
@@ -751,8 +751,8 @@
    "checklist_es": [
     "Respondí todas las preguntas, cada una con una frase completa (sujeto + verbo).",
     "No leí: hablé de corrido, aunque con pausas.",
-    "Cuidé lo que ya estudié: artículos (il/la), posesivos con artículo, género distinto del español.",
-    "Me escuché y las palabras con ci/ce/chi/che y las consonantes dobles sonaron como en el modelo."
+    "Cuidé lo que ya estudié: «mi chiamo», «sono» y «ho», y la nacionalidad en masculino o femenino.",
+    "Me escuché y las palabras con ci/ce/chi/che sonaron como en el modelo."
    ]
   },
   {
@@ -831,7 +831,7 @@
     },
     {
      "it": "Com'è la vostra casa?",
-     "es": "¿Cómo es su casa?"
+     "es": "¿Cómo es la casa de ustedes?"
     }
    ],
    "adaptation": "Se omitió «Che attività fanno queste persone?» (necesita vocabulario de A2).",
@@ -1683,11 +1683,11 @@
     },
     {
      "it": "Che ne pensi di fare una gita il fine settimana?",
-     "es": "¿Qué piensas de hacer un paseo el fin de semana?"
+     "es": "¿Qué te parece hacer una excursión el fin de semana?"
     },
     {
-     "it": "Con quale opinione sei d'accordo? Con quale no? Perché?",
-     "es": "¿Con qué opinión estás de acuerdo? ¿Con cuál no? ¿Por qué?"
+     "it": "Marco dice: «Secondo me l'inglese è più utile dell'italiano». Sei d'accordo con lui? Perché?",
+     "es": "Marco dice: «En mi opinión, el inglés es más útil que el italiano». ¿Estás de acuerdo con él? ¿Por qué?"
     }
    ],
    "adaptation": "Tarea escrita por la IA para este módulo, apoyada en las estructuras del programa CILS/PLIDA A2; sin revisión de un nativo.",
@@ -1938,6 +1938,70 @@
     ]
    },
    {
+    "id": "ph_routine",
+    "title": "Contar tu rutina",
+    "source": {
+     "book": "Leggiamo (Long Beach City College)",
+     "authors": "Rossella Pescatori y colaboradores",
+     "license": "CC BY-NC 4.0",
+     "url": "https://lbcc.pressbooks.pub/leggiamo/chapter/3-1-il-quotidiano-e-la-routine/",
+     "chapter": "La routine quotidiana"
+    },
+    "missing_es": "Son frases del texto de entrada del módulo; algunas son partes de frases más largas.",
+    "items": [
+     {
+      "it": "Di solito mi sveglio presto.",
+      "es": "Normalmente me despierto temprano."
+     },
+     {
+      "it": "Mi lavo la faccia.",
+      "es": "Me lavo la cara."
+     },
+     {
+      "it": "Mi alzo molto presto.",
+      "es": "Me levanto muy temprano."
+     },
+     {
+      "it": "Faccio una doccia.",
+      "es": "Me doy una ducha."
+     },
+     {
+      "it": "Mi guardo allo specchio quando mi preparo e mi vesto.",
+      "es": "Me miro en el espejo cuando me arreglo y me visto."
+     },
+     {
+      "it": "No, non mi trucco mai.",
+      "es": "No, nunca me maquillo."
+     }
+    ]
+   },
+   {
+    "id": "ph_medico",
+    "title": "Decir qué te pasa",
+    "source": {
+     "book": "Texto escrito por la IA (Claude) para esta app",
+     "authors": "Claude (IA), a pedido del usuario",
+     "license": "Texto propio del proyecto, sin revisión de un hablante nativo",
+     "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+     "chapter": "Dal medico"
+    },
+    "missing_es": "Texto escrito por la IA para esta app, sin revisión de un hablante nativo.",
+    "items": [
+     {
+      "it": "Ho mal di testa e ho la febbre.",
+      "es": "Me duele la cabeza y tengo fiebre."
+     },
+     {
+      "it": "Da quanti giorni?",
+      "es": "¿Desde hace cuántos días?"
+     },
+     {
+      "it": "Da due giorni.",
+      "es": "Desde hace dos días."
+     }
+    ]
+   },
+   {
     "id": "ph_tempo",
     "title": "El tiempo y las estaciones",
     "source": {
@@ -2132,6 +2196,44 @@
      {
       "it": "Ha un prezzo abbordabile.",
       "es": "Tiene un precio accesible."
+     }
+    ]
+   },
+   {
+    "id": "ph_telefono",
+    "title": "Llamar por teléfono",
+    "source": {
+     "book": "Texto escrito por la IA (Claude) para esta app",
+     "authors": "Claude (IA), a pedido del usuario",
+     "license": "Texto propio del proyecto, sin revisión de un hablante nativo",
+     "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+     "chapter": "Al telefono: lasciare un messaggio"
+    },
+    "missing_es": "Texto escrito por la IA para esta app, sin revisión de un hablante nativo.",
+    "items": [
+     {
+      "it": "Vorrei parlare con il dottor Bianchi.",
+      "es": "Quisiera hablar con el doctor Bianchi."
+     },
+     {
+      "it": "Pronto, studio Bianchi, buongiorno.",
+      "es": "Aló, consulta Bianchi, buenos días."
+     },
+     {
+      "it": "Mi può richiamare domani mattina?",
+      "es": "¿Me puede devolver la llamada mañana en la mañana?"
+     },
+     {
+      "it": "Certo. Come si scrive il Suo cognome?",
+      "es": "Claro. ¿Cómo se escribe su apellido?"
+     },
+     {
+      "it": "Vuole lasciare un messaggio?",
+      "es": "¿Quiere dejar un mensaje?"
+     },
+     {
+      "it": "Grazie mille. Arrivederci!",
+      "es": "Muchas gracias. ¡Hasta luego!"
      }
     ]
    }

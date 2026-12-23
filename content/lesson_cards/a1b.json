@@ -742,7 +742,7 @@
    ]
   ],
   "trap": {
-   "wrong": "Vorrei un caffè, per favor.",
+   "wrong": "Quisiera un caffè, per favore.",
    "right": "Vorrei un caffè, per favore."
   },
   "say": "Estás en una pizzería: pide con amabilidad algo de comer y algo de beber.",
@@ -919,7 +919,7 @@
   }
  },
  "u52": {
-  "lead": "Almorzar y cenar tienen verbo propio: pranzo all'una (almuerzo a la una), ceno alle otto (ceno a las ocho).",
+  "lead": "Almorzar y cenar tienen verbo propio: pranzo a mezzogiorno (almuerzo al mediodía), ceno alle otto (ceno a las ocho).",
   "head": [
    "Español",
    "Italiano",
@@ -934,7 +934,7 @@
    [
     "almuerzo (yo)",
     "pranzo",
-    "Pranzo all'una."
+    "Pranzo a mezzogiorno."
    ],
    [
     "la cena",

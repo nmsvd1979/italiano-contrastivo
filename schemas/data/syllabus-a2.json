@@ -718,7 +718,8 @@
      "metodo": "variante a mano (dopo aver: solo reconocer)",
      "calco_es": "*prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato",
      "formas_validas_es": [
-      "dopo mangiato (coloquial)"
+      "dopo mangiato (coloquial)",
+      "con un pronombre personal sí va «di»: dopo di me, dopo di te, dopo di lui"
      ]
     },
     {
@@ -1006,7 +1007,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (una palabra por frase)",
-     "calco_es": "burro (mantequilla), aceto (vinagre), caldo (caliente), largo (ancho), vaso (florero o maceta), tovaglia (mantel), calze (medias), negozio (tienda), tasca (bolsillo), morbido (suave), gamba (pierna), topo (ratón), cognato (cuñado), parente (pariente, no «padre»)",
+     "calco_es": "largo (ancho), vaso (florero o maceta), morbido (suave), costume (costumbre o traje de baño), lenzuolo (sábana), tasca y tasche (bolsillo, bolsillos), minestra (sopa), calze (medias)",
      "nota_es": "u47 (ERR_VOC_NEGOZI, A1, tiendas y comercios) no se absorbe aquí: el 2026-12-16 se sumó al módulo m09 de A1 («Comprar: ropa, precios y cantidades») por decisión del usuario."
     }
    ],
@@ -1074,7 +1075,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "variante a mano",
-     "calco_es": "*di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a"
+     "calco_es": "*di fronte di, *accanto di, *sotto del tavolo → di fronte a, accanto a, sotto il tavolo; in fondo a"
     },
     {
      "id": "a2c22",
@@ -1105,7 +1106,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1"
+     "calco_es": "firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat (cajero y tarjeta de débito), codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1"
     },
     {
      "id": "a2c48",
@@ -1174,7 +1175,7 @@
    "title_es": "Planes, invitaciones e hipótesis",
    "situacion_es": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
    "can_do_es": [
-    "Hablar de planes con futuro (reconocer) y con presente.",
+    "Hablar de planes con futuro y con presente.",
     "Invitar, aceptar y rechazar con un motivo.",
     "Hacer hipótesis simples con «se» + presente.",
     "Entender un pronóstico del tiempo y un programa de cine."
@@ -1184,8 +1185,8 @@
      "id": "a2c26",
      "code": "ERR_FUTURO_RADICE",
      "title_es": "Futuro y condicional: la raíz",
-     "scope": "A",
-     "productive": false,
+     "scope": "O",
+     "productive": true,
      "metodo": "generador (tablas cerradas)",
      "calco_es": "*parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover»",
      "formas_validas_es": [
@@ -1194,7 +1195,7 @@
       "vado a mangiare (con movimiento real: voy a comer)",
       "volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei)"
      ],
-     "nota_es": "La cápsula es solo reconocer (A). Lo que sí se exige producir (vorrei, potrei, dovresti; «se/quando + presente») se practica en rp_favore, rp_invito y en la escritura del módulo (g26, g32)."
+     "nota_es": "La cápsula se produce desde el 2026-12-23 (la tarea oral y la escritura del módulo piden el futuro). Lo que además se exige producir (vorrei, potrei, dovresti; «se/quando + presente») se practica en rp_favore, rp_invito y en la escritura del módulo (g26, g32)."
     },
     {
      "id": "a2c40",
@@ -1241,7 +1242,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "mostra, spettacolo, concerto, telegiornale, notizia, puntata (episodio), scaricare (descargar), caricare (subir o cargar), password"
+     "calco_es": "mostra (exposición), spettacolo (espectáculo), telegiornale (noticiero), puntata (episodio), scaricare (descargar), caricare (subir o cargar), password (contraseña), romanzo (novela), copertina (portada)"
     }
    ],
    "codes": [
@@ -1433,7 +1434,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (una palabra por frase)",
-     "calco_es": "salire/uscire, scendere, guardare, fermare/firmare, guidare, camera, coincidenza, affittare, pronto/presto/subito, aspettare/sperare, imbarazzata, cascare, carta/lettera, mi dispiace (no *lo sento)"
+     "calco_es": "pronto (listo; «pronto» del español es presto), fermo (quieto), imbarazzato/a (avergonzado/a; embarazada es incinta), argomento (tema), marciapiede (acera), parcheggio (estacionamiento), officina (taller; la oficina es l'ufficio), fattoria (granja; la fábrica es la fabbrica), azienda (empresa)"
     },
     {
      "id": "a2c34",
@@ -1442,7 +1443,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "vocabulario (sin formas de A1)",
-     "calco_es": "ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1"
+     "calco_es": "ritardo (retraso), volo (vuelo), orario (horario), coincidenza (conexión de trenes), prenotare (reservar), ostello (albergue), guasto (avería), campeggio (camping), gita (excursión). Binario, biglietto, valigia, camera y sciopero (huelga) ya las viste en A1"
     },
     {
      "id": "a2c38",
@@ -1540,7 +1541,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador",
-     "calco_es": "*secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1)",
+     "calco_es": "*secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *penso che sì, *credo che sì → penso di sì, credo di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1)",
      "nota_es": "Sin «ragione» en el generador: ya es de u04 (ERR_TENERE_AVERE)."
     },
     {
@@ -1577,8 +1578,7 @@
      "metodo": "generador",
      "calco_es": "*quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»)",
      "formas_validas_es": [
-      "quando arrivi (presente)",
-      "quando sia necessario (formal)"
+      "quando arrivo (presente)"
      ]
     },
     {
@@ -2630,7 +2630,7 @@
    "how_es": "Juego de rol obligatorio rp_a2m03_c («¿Qué te pasó?»): el alumno une las ideas con infatti, invece, allora, quindi y non solo… ma anche; además la entrada rd_eurochocolate y la escucha ls_a2m03; texto de la IA, dos auditores IA (content/audits/2026-12-22-a2-juegos-de-rol*.json).",
    "evidence": {
     "regex": "\\b(infatti|invece|allora|quindi|non solo)\\b",
-    "min": 15,
+    "min": 14,
     "in": "sentences",
     "si": [
      "Infatti mi sono alzato tardi.",

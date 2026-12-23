@@ -444,14 +444,14 @@ def bisogna(it: str):
 
 # ── ERR_STARE_PER: sto per uscire → *sto a punto di uscire (calco de «estoy a punto de») ────────────────────────────────────────
 # «essere sul punto di» sí existe; «stare a punto di» no.
-_STARE_PER = re.compile(r"\b(?:sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava|stavamo|stavate|stavano) (per) (?:\w+(?:are|ere|ire|arsi|ersi|irsi|armi|ermi|irmi|arti|erti|irti|arci|erci|irci))\b", re.I)
+_STARE_PER = re.compile(r"\b((sto|stai|sta|stiamo|state|stanno|stavo|stavi|stava|stavamo|stavate|stavano) per) (?:\w+(?:are|ere|ire|arsi|ersi|irsi|armi|ermi|irmi|arti|erti|irti|arci|erci|irci))\b", re.I)
 
 
 def stare_per(it: str):
     m = _only(_STARE_PER, it)
     if m and re.search(r"\bnon\b", it[: m.start()], re.I):
         return None   # «non ti sto per tradire» = no voy a (intención), no inminencia
-    return m and _mk("ERR_STARE_PER", m, 1, "a punto di", "l1_calque")
+    return m and _mk("ERR_STARE_PER", m, 1, f"{m.group(2)} a punto di", "l1_calque")   # con el verbo: tachar solo «per» dejaba «Sto a punto di» sin sentido
 
 
 # ── ERR_SAPERE_CONOSCERE: so nuotare / sai dov'è → *conosco nuotare / *conosci dov'è ────────────────────────────────────────────

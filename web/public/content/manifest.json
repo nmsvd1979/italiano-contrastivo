@@ -133,17 +133,17 @@
     "ERR_ACCENT_TRANSFER": {
       "capsule": true,
       "reason": null,
-      "usable": 42
+      "usable": 52
     },
     "ERR_ARTICLE_ALLOMORPH": {
       "capsule": true,
       "reason": null,
-      "usable": 44
+      "usable": 53
     },
     "ERR_AUX_ESSERE": {
       "capsule": true,
       "reason": null,
-      "usable": 46
+      "usable": 45
     },
     "ERR_AVVERBI_MENTE": {
       "capsule": true,
@@ -153,7 +153,7 @@
     "ERR_AVVERBI_PASSATO": {
       "capsule": true,
       "reason": null,
-      "usable": 38
+      "usable": 48
     },
     "ERR_BISOGNA": {
       "capsule": true,
@@ -168,7 +168,7 @@
     "ERR_CE_IMPERFETTO": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 53
     },
     "ERR_CHIAMARSI": {
       "capsule": true,
@@ -188,7 +188,7 @@
     "ERR_CLITIC_CI": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 50
     },
     "ERR_CLITIC_DIRECT_INDIRECT": {
       "capsule": true,
@@ -203,7 +203,7 @@
     "ERR_COLLOCATION_CALQUE": {
       "capsule": true,
       "reason": null,
-      "usable": 63
+      "usable": 66
     },
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
@@ -218,7 +218,7 @@
     "ERR_CONDIZIONALE_PERSONA": {
       "capsule": true,
       "reason": null,
-      "usable": 42
+      "usable": 50
     },
     "ERR_CONGIUNTIVO_OPINION": {
       "capsule": true,
@@ -228,27 +228,27 @@
     "ERR_CONSONANTE_DOPPIA": {
       "capsule": true,
       "reason": null,
-      "usable": 61
+      "usable": 67
     },
     "ERR_C_G_PALATAL": {
       "capsule": true,
       "reason": null,
-      "usable": 82
+      "usable": 81
     },
     "ERR_DATE_ORARI": {
       "capsule": true,
       "reason": null,
-      "usable": 74
+      "usable": 80
     },
     "ERR_DOVERE_PASSATO": {
       "capsule": true,
       "reason": null,
-      "usable": 70
+      "usable": 69
     },
     "ERR_ESSERE_STARE": {
       "capsule": true,
       "reason": null,
-      "usable": 35
+      "usable": 39
     },
     "ERR_FUTURO_RADICE": {
       "capsule": true,
@@ -263,7 +263,7 @@
     "ERR_GLI_PALATAL": {
       "capsule": true,
       "reason": null,
-      "usable": 59
+      "usable": 58
     },
     "ERR_GN_Z_SPELLING": {
       "capsule": true,
@@ -273,12 +273,12 @@
     "ERR_IMPERATIVO_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 33
+      "usable": 32
     },
     "ERR_IMPERATIVO_LEI": {
       "capsule": true,
       "reason": null,
-      "usable": 106
+      "usable": 104
     },
     "ERR_IMPERATIVO_NEG": {
       "capsule": true,
@@ -288,7 +288,7 @@
     "ERR_IMPERATIVO_PRONOMI": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 57
     },
     "ERR_IMPERATIVO_VOI": {
       "capsule": true,
@@ -303,7 +303,7 @@
     "ERR_INDEFINITE_ARTICLE": {
       "capsule": true,
       "reason": null,
-      "usable": 38
+      "usable": 47
     },
     "ERR_INDEFINITI": {
       "capsule": true,
@@ -313,12 +313,12 @@
     "ERR_MANCARE": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 52
     },
     "ERR_OPINIONE": {
       "capsule": true,
       "reason": null,
-      "usable": 64
+      "usable": 67
     },
     "ERR_ORA_ES": {
       "capsule": true,
@@ -333,17 +333,17 @@
     "ERR_PARTICIPLE_AGREEMENT": {
       "capsule": true,
       "reason": null,
-      "usable": 78
+      "usable": 77
     },
     "ERR_PARTICIPLE_AGREEMENT_CLITIC": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 48
     },
     "ERR_PARTITIVO": {
       "capsule": true,
       "reason": null,
-      "usable": 56
+      "usable": 65
     },
     "ERR_PERSONAL_A": {
       "capsule": true,
@@ -358,7 +358,7 @@
     "ERR_PLURALE_CO_CA": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 52
     },
     "ERR_PLURAL_FORMA": {
       "capsule": true,
@@ -368,7 +368,7 @@
     "ERR_POSSESSIVE_ARTICLE": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 52
     },
     "ERR_POSSESSIVE_SPELLING": {
       "capsule": true,
@@ -393,7 +393,7 @@
     "ERR_PREP_ARTICLE_CONTRACTION": {
       "capsule": true,
       "reason": null,
-      "usable": 37
+      "usable": 46
     },
     "ERR_PREP_FIXED_GOV": {
       "capsule": true,
@@ -403,7 +403,7 @@
     "ERR_PREP_PLACE": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 44
     },
     "ERR_PRESENT_ARE": {
       "capsule": true,
@@ -413,7 +413,7 @@
     "ERR_PRESENT_ERE_IRE": {
       "capsule": true,
       "reason": null,
-      "usable": 72
+      "usable": 71
     },
     "ERR_PRESENT_ESSERE_AVERE": {
       "capsule": true,
@@ -458,7 +458,7 @@
     "ERR_RELATIVO_CHE": {
       "capsule": true,
       "reason": null,
-      "usable": 46
+      "usable": 50
     },
     "ERR_RIFLESSIVO_PRONOME": {
       "capsule": true,
@@ -468,7 +468,7 @@
     "ERR_SAPERE_CONOSCERE": {
       "capsule": true,
       "reason": null,
-      "usable": 87
+      "usable": 92
     },
     "ERR_SC_PALATAL": {
       "capsule": true,
@@ -483,17 +483,17 @@
     "ERR_SI_IMPERSONALE": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 50
     },
     "ERR_SPAZIO_PREP": {
       "capsule": true,
       "reason": null,
-      "usable": 49
+      "usable": 48
     },
     "ERR_STARE_GERUNDIO": {
       "capsule": true,
       "reason": null,
-      "usable": 39
+      "usable": 43
     },
     "ERR_STARE_PER": {
       "capsule": true,
@@ -508,17 +508,17 @@
     "ERR_SUBORDINATE": {
       "capsule": true,
       "reason": null,
-      "usable": 53
+      "usable": 58
     },
     "ERR_TEMPO_FA_DA": {
       "capsule": true,
       "reason": null,
-      "usable": 47
+      "usable": 58
     },
     "ERR_TENERE_AVERE": {
       "capsule": true,
       "reason": null,
-      "usable": 40
+      "usable": 49
     },
     "ERR_VOC_ABITI": {
       "capsule": true,
@@ -558,7 +558,7 @@
     "ERR_VOC_CARATTERE": {
       "capsule": true,
       "reason": null,
-      "usable": 40
+      "usable": 45
     },
     "ERR_VOC_CASA": {
       "capsule": true,
@@ -578,7 +578,7 @@
     "ERR_VOC_CLIMA": {
       "capsule": true,
       "reason": null,
-      "usable": 36
+      "usable": 35
     },
     "ERR_VOC_COLORI": {
       "capsule": true,
@@ -593,7 +593,7 @@
     "ERR_VOC_CONNETTIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 40
     },
     "ERR_VOC_CORPO": {
       "capsule": true,
@@ -603,12 +603,12 @@
     "ERR_VOC_CUCINA": {
       "capsule": true,
       "reason": null,
-      "usable": 39
+      "usable": 43
     },
     "ERR_VOC_CULTURA": {
       "capsule": true,
       "reason": null,
-      "usable": 49
+      "usable": 57
     },
     "ERR_VOC_DENARO": {
       "capsule": true,
@@ -618,12 +618,12 @@
     "ERR_VOC_DIMOSTRATIVI": {
       "capsule": true,
       "reason": null,
-      "usable": 39
+      "usable": 47
     },
     "ERR_VOC_DIREZIONI": {
       "capsule": true,
       "reason": null,
-      "usable": 49
+      "usable": 53
     },
     "ERR_VOC_EMOZIONI": {
       "capsule": true,
@@ -638,7 +638,7 @@
     "ERR_VOC_FALSI_CITTA": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 60
     },
     "ERR_VOC_FAMILIA": {
       "capsule": true,
@@ -658,7 +658,7 @@
     "ERR_VOC_IMPIEGO": {
       "capsule": true,
       "reason": null,
-      "usable": 84
+      "usable": 83
     },
     "ERR_VOC_INTERROG": {
       "capsule": true,
@@ -668,7 +668,7 @@
     "ERR_VOC_LAVORO": {
       "capsule": true,
       "reason": null,
-      "usable": 33
+      "usable": 32
     },
     "ERR_VOC_NATURA": {
       "capsule": true,
@@ -683,12 +683,12 @@
     "ERR_VOC_NEGOZI": {
       "capsule": true,
       "reason": null,
-      "usable": 34
+      "usable": 33
     },
     "ERR_VOC_NUMERI": {
       "capsule": true,
       "reason": null,
-      "usable": 82
+      "usable": 81
     },
     "ERR_VOC_OGGETTI": {
       "capsule": true,
@@ -698,7 +698,7 @@
     "ERR_VOC_PARENTI": {
       "capsule": true,
       "reason": null,
-      "usable": 108
+      "usable": 109
     },
     "ERR_VOC_POLITICA": {
       "capsule": true,
@@ -718,7 +718,7 @@
     "ERR_VOC_SALUTE": {
       "capsule": true,
       "reason": null,
-      "usable": 32
+      "usable": 33
     },
     "ERR_VOC_SALUTI": {
       "capsule": true,
@@ -743,17 +743,17 @@
     "ERR_VOC_TEMPO": {
       "capsule": true,
       "reason": null,
-      "usable": 83
+      "usable": 86
     },
     "ERR_VOC_TEMPOLIBERO": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 38
     },
     "ERR_VOC_TRASPORTI": {
       "capsule": true,
       "reason": null,
-      "usable": 35
+      "usable": 38
     },
     "ERR_VOC_UFFICI": {
       "capsule": true,
@@ -763,12 +763,12 @@
     "ERR_VOC_VIAGGIO": {
       "capsule": true,
       "reason": null,
-      "usable": 59
+      "usable": 65
     },
     "ERR_VOC_VORREI": {
       "capsule": true,
       "reason": null,
-      "usable": 66
+      "usable": 68
     }
   },
   "item_files": {
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 3979,
-    "A2": 2861,
-    "B1": 200,
+    "A1": 4000,
+    "A2": 2913,
+    "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7021,
-    "me": 26
+    "llm-audit": 7092,
+    "me": 24
   },
-  "sentences_used": 6372,
+  "sentences_used": 6471,
   "translation_kind": {
-    "direct": 2690,
-    "llm": 3682
+    "direct": 2592,
+    "llm": 3879
   }
 }

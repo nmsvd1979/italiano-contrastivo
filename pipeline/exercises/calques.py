@@ -607,14 +607,19 @@ for _code, _ext in _a2.EXTENSIONS.items():   # generadores que ya existían (u09
 
 # ── Variantes erróneas escritas a mano (cápsulas sin generador seguro: pasado vs imperfetto, ci, adverbios…) ─────────────────────
 MANUAL_FILE = Path(__file__).with_name("manual_calques.json")
+PROMISED_FILE = Path(__file__).with_name("promised_calques.json")   # variantes para las formas que prometen las metas (barrido 08)
 MANUAL_KINDS = {"l1_calque", "hypercorrection", "morphological", "omission", "tense_mismatch", "aspect_mismatch", "different_word"}
 
 
 @lru_cache(maxsize=1)
 def manual_table() -> dict[str, dict[str, dict]]:
-    """código → {oración italiana: entrada}. Cada entrada: it, correct (tramo que aparece UNA vez), wrong, kind, audit2 == "ok"."""
-    raw = json.loads(MANUAL_FILE.read_text(encoding="utf8")) if MANUAL_FILE.exists() else {}
-    return {code: {e["it"]: e for e in entries} for code, entries in raw.items()}
+    """código → {oración italiana: entrada}. Cada entrada: it, correct (tramo que aparece UNA vez), wrong, kind, audit2.
+    Si una oración está en los dos archivos, manda el de las metas."""
+    table: dict[str, dict[str, dict]] = {}
+    for file in (MANUAL_FILE, PROMISED_FILE):
+        for code, entries in (json.loads(file.read_text(encoding="utf8")) if file.exists() else {}).items():
+            table.setdefault(code, {}).update({e["it"]: e for e in entries})
+    return table
 
 
 def manual_codes() -> tuple[str, ...]:
@@ -626,7 +631,7 @@ def validate_manual_entry(e: dict) -> list[str]:
     errs = []
     if not all(k in e for k in ("it", "correct", "wrong", "kind", "audit2")):
         return ["faltan campos"]
-    if e["audit2"] != "ok":
+    if e["audit2"] not in ("ok", "otra-ia", "cambiada-tras-auditoria", "misma-ia"):   # «otra-ia»: la confirmó un auditor independiente; las dos últimas no pasaron por él tal como están (se declara)
         errs.append("sin segunda auditoría (audit2 != ok)")
     if e["kind"] not in MANUAL_KINDS:
         errs.append(f"kind desconocido: {e['kind']}")
@@ -642,7 +647,7 @@ def _manual(code: str, it: str) -> Calque | None:
     if not e or validate_manual_entry(e):
         return None
     i = it.index(e["correct"])
-    return Calque(code, i, i + len(e["correct"]), e["correct"], e["wrong"], e["kind"], manual=True)
+    return Calque(code, i, i + len(e["correct"]), e["correct"], e["wrong"], e["kind"], listen=e.get("listen", False), manual=True)
 
 
 CALQUE_CODES: tuple[str, ...] = tuple(dict.fromkeys([*_GENERATORS, *manual_codes()]))

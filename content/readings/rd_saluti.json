@@ -9,12 +9,12 @@
     "url": "https://pressbooks.uiowa.edu/piacere/chapter/2-i-saluti/",
     "license": "CC BY-NC-SA 4.0"
   },
-  "adaptation": "Se quitaron las glosas en inglés y las listas de vocabulario; se tomaron solo las dos conversaciones.",
+  "adaptation": "Se quitaron las glosas en inglés y las listas de vocabulario; se tomaron solo las dos conversaciones. «Buon giorno» se escribe en una palabra, como en la lección.",
   "translation": "IA (Claude), sin revisar por un hablante nativo",
   "sentences": [
     {
       "id": "rd_saluti_00",
-      "it": "Buon giorno, Professor Rossi, come sta?",
+      "it": "Buongiorno, professor Rossi, come sta?",
       "es": "Buenos días, profesor Rossi, ¿cómo está?",
       "speaker": "Prof. Bianchi"
     },

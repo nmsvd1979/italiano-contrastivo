@@ -897,7 +897,7 @@
    ],
    "writing": {
     "texto_es": "Escribe un texto de 40 a 60 palabras sobre un viaje que hiciste o quieres hacer: cómo llegas, cuánto tiempo ci vuole o ci metti y dónde te alojas. Usa al menos 3 veces «ci» de lugar o de tiempo (ci vado, ci vuole, ci metto, ci sono stato).",
-    "mensaje_es": "Escribe un mensaje de 25 a 50 palabras a un hotel: reserva una camera para dos noches, pregunta si el desayuno está incluido y a qué hora puedes llegar. Usa un trato formal (Lei)."
+    "mensaje_es": "Escribe un mensaje de 25 a 50 palabras a un hotel: reserva una habitación para dos noches, pregunta si el desayuno está incluido y a qué hora puedes llegar. Usa un trato formal (Lei)."
    },
    "roleplays": [
     {
@@ -1055,11 +1055,11 @@
      },
      {
       "it": "Che ne pensi di fare una gita il fine settimana?",
-      "es": "¿Qué piensas de hacer un paseo el fin de semana?"
+      "es": "¿Qué te parece hacer una excursión el fin de semana?"
      },
      {
-      "it": "Con quale opinione sei d'accordo? Con quale no? Perché?",
-      "es": "¿Con qué opinión estás de acuerdo? ¿Con cuál no? ¿Por qué?"
+      "it": "Marco dice: «Secondo me l'inglese è più utile dell'italiano». Sei d'accordo con lui? Perché?",
+      "es": "Marco dice: «En mi opinión, el inglés es más útil que el italiano». ¿Estás de acuerdo con él? ¿Por qué?"
      }
     ]
    },

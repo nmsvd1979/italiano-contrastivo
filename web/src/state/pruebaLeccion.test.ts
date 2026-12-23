@@ -166,9 +166,9 @@ describe("ronda 5, profesor", () => {
     expect(personHint("Las avisé.", ["Le ho avvisate."])).toBe("");
   });
   it("I1: una diferencia fuera de la lección no suspende («bus», «in aereo»)", () => {
-    const items = testItems(pack.course.units.find((u) => u.id === "u93")!, pack, 0) as ReturnType<typeof writeItemOf>[];
+    const target = { "L'autobus si ferma": "di fronte a", "Ma era seduto": "accanto a" } as Record<string, string>;
     for (const [a, start] of [["Il bus si ferma di fronte a casa mia.", "L'autobus si ferma"], ["Ma era seduto accanto a te in aereo?", "Ma era seduto"]]) {
-      const i = items.find((x) => x.accepted_it[0].startsWith(start))!, g = gradeWrite(a, i.accepted_it, i.source_es, false, i.target);
+      const i = writeItemOf(pack.sentences.find((s) => s.it.startsWith(start))!, "ERR_SPAZIO_PREP", target[start]), g = gradeWrite(a, i.accepted_it, i.source_es, false, i.target);
       expect(showsTarget(a, g.best, i.target, i.target_error_codes), a).toBe(true);
     }
   });

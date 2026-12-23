@@ -15,7 +15,7 @@
   "sentences": [
     {
       "id": "rd_eurochocolate_00",
-      "it": "Ciao Giulia! Allora, com'era il weekend a Perugia?",
+      "it": "Ciao Giulia! Allora, com'è andato il weekend a Perugia?",
       "es": "¡Hola Giulia! Entonces, ¿cómo fue el fin de semana en Perugia?",
       "speaker": "Marco"
     },
@@ -57,8 +57,8 @@
     },
     {
       "id": "rd_eurochocolate_07",
-      "it": "No, non pioveva. Infatti c'era un bel sole.",
-      "es": "No, no llovía. De hecho había un lindo sol.",
+      "it": "No, non pioveva. Anzi, c'era un bel sole.",
+      "es": "No, no llovía. Al contrario, había un lindo sol.",
       "speaker": "Giulia"
     },
     {

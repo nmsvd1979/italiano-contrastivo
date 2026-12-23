@@ -1,0 +1,2099 @@
+{
+ "_nota": "Frases para que cada lección practique y evalúe lo que promete su meta (barrido 08). Las eligió, tradujo o escribió una IA y las revisó otra IA independiente («otra-ia»). Lo marcado «cambiada-tras-auditoria» o «misma-ia» no pasó por esa segunda revisión tal como quedó. Ningún hablante nativo las revisó.",
+ "etiquetar": [
+  {
+   "id": "s_1513462",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Io ho sonno!",
+   "es": "¡Yo tengo sueño!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1710302",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Ho fame e sete.",
+   "es": "Tengo hambre y sed.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2797603",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Tu hai fame?",
+   "es": "¿Tú tienes hambre?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3251789",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Tu hai sete.",
+   "es": "Tú tienes sed.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1272326",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Non ho sonno.",
+   "es": "No tengo sueño.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374689",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Ho diciotto anni.",
+   "es": "Tengo dieciocho años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374688",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Ha otto anni.",
+   "es": "Tiene ocho años.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_5030703",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Ha diciassette anni.",
+   "es": "Tiene diecisiete años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2168544",
+   "codigo": "ERR_TENERE_AVERE",
+   "it": "Il gatto ha vent'anni.",
+   "es": "El gato tiene veinte años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2507180",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Il cane è tuo.",
+   "es": "El perro es tuyo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_10060197",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Il fiore è blu.",
+   "es": "La flor es azul.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3350600",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Il tè è caldo.",
+   "es": "El té está caliente.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_378150",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "L'amore è cieco.",
+   "es": "El amor es ciego.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2733201",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "L'uomo è malato.",
+   "es": "El hombre está enfermo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3347247",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "L'errore è mio.",
+   "es": "El error es mío.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_373502",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Amo i gatti.",
+   "es": "Amo a los gatos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5348174",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Amo i bambini.",
+   "es": "Amo a los niños.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5285442",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Amo i giochi.",
+   "es": "Amo los juegos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_373495",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Ho un cane.",
+   "es": "Tengo un perro.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_519544",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Ho un libro.",
+   "es": "Tengo un libro.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374218",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "C'è un gatto.",
+   "es": "Hay un gato.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374464",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Sono un uomo.",
+   "es": "Soy un hombre.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_378850",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Ho una macchina.",
+   "es": "Tengo un auto.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3569833",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Vorrei una mela.",
+   "es": "Quisiera una manzana.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5829282",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Ho una barca.",
+   "es": "Tengo una barca.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_376618",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "È una sorpresa.",
+   "es": "Es una sorpresa.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374000",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Mio padre è alto.",
+   "es": "Mi padre es alto.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1101898",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Mio padre è medico.",
+   "es": "Mi padre es médico.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_632220",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Questa è mia sorella.",
+   "es": "Esta es mi hermana.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_978308",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Dov'è tuo fratello?",
+   "es": "¿Dónde está tu hermano?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_373655",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Come sta tua madre?",
+   "es": "¿Cómo está tu madre?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_781701",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "Mia madre sta meglio.",
+   "es": "Mi madre está mejor.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_377190",
+   "codigo": "ERR_POSSESSIVE_ARTICLE",
+   "it": "I miei genitori sono anziani.",
+   "es": "Mis padres son ancianos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_836586",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Io vengo dal Giappone.",
+   "es": "Yo vengo de Japón.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_662876",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Questa ragazza viene dal Giappone.",
+   "es": "Esta chica viene de Japón.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3615600",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Che c'è nella scatola?",
+   "es": "¿Qué hay en la caja?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2552654",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Sono nella doccia.",
+   "es": "Estoy en la ducha.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2422698",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "La mappa è sul muro.",
+   "es": "El mapa está en la pared.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3966902",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Il lenzuolo è sul letto.",
+   "es": "La sábana está sobre la cama.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1490161",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "È sul treno.",
+   "es": "Está en el tren.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_12569777",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "La mappa è sulla parete.",
+   "es": "El mapa está en la pared.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_641855",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "C'è un gatto sulla sedia.",
+   "es": "Hay un gato sobre la silla.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3420531",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "it": "Viviamo sulla Terra.",
+   "es": "Vivimos en la Tierra.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2927168",
+   "codigo": "ERR_PRESENT_ERE_IRE",
+   "it": "Lei apre la porta.",
+   "es": "Ella abre la puerta.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_8803542",
+   "codigo": "ERR_ORA_ES",
+   "it": "È l'una e mezza.",
+   "es": "Es la una y media.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_12656242",
+   "codigo": "ERR_ORA_ES",
+   "it": "È l'una meno venticinque.",
+   "es": "Es la una menos veinticinco.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2529607",
+   "codigo": "ERR_STARE_GERUNDIO",
+   "it": "Noi stiamo leggendo.",
+   "es": "Nosotros estamos leyendo.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3306088",
+   "codigo": "ERR_STARE_GERUNDIO",
+   "it": "Loro stanno parlando di musica.",
+   "es": "Ellos están hablando de música.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_4196837",
+   "codigo": "ERR_STARE_GERUNDIO",
+   "it": "Loro stanno aprendo la finestra.",
+   "es": "Ellos están abriendo la ventana.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_8247926",
+   "codigo": "ERR_STARE_GERUNDIO",
+   "it": "Stiamo chiamando la polizia.",
+   "es": "Estamos llamando a la policía.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1287482",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Sono appena tornato.",
+   "es": "Acabo de volver.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_949486",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Mi sono appena alzato.",
+   "es": "Acabo de levantarme.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1541093",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Ho appena fatto colazione.",
+   "es": "Acabo de desayunar.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1019236",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Ho appena letto questo libro.",
+   "es": "Acabo de leer este libro. (acabo de… = ho appena…)",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1265834",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Non ho mai giocato a golf.",
+   "es": "Nunca he jugado al golf.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_7045755",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Sei mai stato in Asia?",
+   "es": "¿Has estado alguna vez en Asia?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2102525",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Sei mai stato in India?",
+   "es": "¿Has estado en la India alguna vez?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_694337",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Non è ancora arrivato.",
+   "es": "Todavía no ha llegado.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_351263",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Non sono ancora pronto.",
+   "es": "Todavía no estoy listo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_826582",
+   "codigo": "ERR_AVVERBI_PASSATO",
+   "it": "Non ho ancora pranzato.",
+   "es": "Todavía no he almorzado.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1350098",
+   "codigo": "ERR_CE_IMPERFETTO",
+   "it": "C'è stato un incidente.",
+   "es": "Hubo un accidente.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1082281",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Lo conosco da un anno.",
+   "es": "Lo conozco desde hace un año.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3083457",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Vivo qui da cinque anni.",
+   "es": "Vivo aquí desde hace cinco años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5792139",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Siamo amici da tre anni.",
+   "es": "Somos amigos desde hace tres años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_603418",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Studiamo inglese da tre anni.",
+   "es": "Llevamos tres años estudiando inglés.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_6606234",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Studia il francese da tre anni.",
+   "es": "Estudia francés desde hace tres años.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1008747",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Torno tra un'ora.",
+   "es": "Vuelvo dentro de una hora.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2969468",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Io esco fra un'ora.",
+   "es": "Yo salgo dentro de una hora.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3473741",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Io esco tra dieci minuti.",
+   "es": "Yo salgo dentro de diez minutos.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1083201",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Vado in vacanza per due mesi.",
+   "es": "Me voy de vacaciones por dos meses.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4415930",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Siamo stati qui per due giorni.",
+   "es": "Estuvimos aquí dos días.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4698298",
+   "codigo": "ERR_TEMPO_FA_DA",
+   "it": "Siamo stati insieme per un anno.",
+   "es": "Estuvimos juntos un año.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1794215",
+   "codigo": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+   "it": "L'ho vista una settimana fa.",
+   "es": "La vi hace una semana.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1114020",
+   "codigo": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+   "it": "L'ho incontrata un'ora fa.",
+   "es": "Me encontré con ella hace una hora.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_716387",
+   "codigo": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+   "it": "L'ho sentita mentre cantava.",
+   "es": "La oí mientras ella cantaba.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1546924",
+   "codigo": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+   "it": "L'ho incontrata tre giorni fa.",
+   "es": "Me encontré con ella hace tres días.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_373678",
+   "codigo": "ERR_RELATIVO_CHE",
+   "it": "Kobe è la città che preferisco.",
+   "es": "Kobe es la ciudad que prefiero.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5946802",
+   "codigo": "ERR_RELATIVO_CHE",
+   "it": "Ecco la mappa che sta cercando.",
+   "es": "Aquí está el mapa que está buscando.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_635666",
+   "codigo": "ERR_DATE_ORARI",
+   "it": "È il tre ottobre.",
+   "es": "Es el tres de octubre.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_822438",
+   "codigo": "ERR_DATE_ORARI",
+   "it": "Oggi è il primo settembre.",
+   "es": "Hoy es primero de septiembre.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_10150117",
+   "codigo": "ERR_DATE_ORARI",
+   "it": "Lavora dalle nove alle cinque e mezza.",
+   "es": "Trabaja desde las nueve hasta las cinco y media.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_12139455",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "it": "Qui si vendono vestiti e calzature.",
+   "es": "Aquí se venden ropa y calzado.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3640876",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Fallo quando hai tempo.",
+   "es": "Hazlo cuando tengas tiempo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3640877",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Falla quando hai tempo.",
+   "es": "Hazla cuando tengas tiempo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_11722020",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Chiamami se trovi qualcosa.",
+   "es": "Llámame si encuentras algo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3961214",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Dalle questa lettera quando viene.",
+   "es": "Dale esta carta cuando venga. (a ella)",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2250740",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "È un po' timido.",
+   "es": "Es un poco tímido.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1246550",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Fa un po' freddo.",
+   "es": "Hace un poco de frío.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3262493",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Vorrei un po' di vino.",
+   "es": "Quisiera un poco de vino.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1318413",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Qual è la parola?",
+   "es": "¿Cuál es la palabra?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374527",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Qual è il tuo libro?",
+   "es": "¿Cuál es tu libro?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2798311",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Qual è il tuo indirizzo?",
+   "es": "¿Cuál es tu dirección?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1272886",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "È stato bellissimo.",
+   "es": "Fue hermosísimo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3781189",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Tu sai tutto.",
+   "es": "Tú sabes todo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4765836",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Noi sappiamo tutto.",
+   "es": "Nosotros sabemos todo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2169733",
+   "codigo": "ERR_ACCENT_TRANSFER",
+   "it": "Voi avete tutto.",
+   "es": "Ustedes tienen todo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1664661",
+   "codigo": "ERR_CLITIC_CI",
+   "it": "Non ci pensi troppo.",
+   "es": "No piense demasiado en eso.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_6173357",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Mangio per vivere.",
+   "es": "Como para vivir.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5393657",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Sono qui per aiutare.",
+   "es": "Estoy aquí para ayudar.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5992964",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Sono qui per imparare.",
+   "es": "Estoy aquí para aprender.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5285160",
+   "codigo": "ERR_ESSERE_STARE",
+   "it": "Voi state bene.",
+   "es": "Ustedes están bien.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3353575",
+   "codigo": "ERR_ESSERE_STARE",
+   "it": "Noi stiamo bene.",
+   "es": "Nosotros estamos bien.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2191601",
+   "codigo": "ERR_ESSERE_STARE",
+   "it": "Loro stanno bene.",
+   "es": "Ellos están bien.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1125710",
+   "codigo": "ERR_MANCARE",
+   "it": "Anche tu mi manchi!",
+   "es": "¡Yo también te extraño!",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3637742",
+   "codigo": "ERR_MANCARE",
+   "it": "Mi manchi così tanto.",
+   "es": "Te extraño tanto.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1125711",
+   "codigo": "ERR_MANCARE",
+   "it": "Anche voi mi mancate!",
+   "es": "¡A ustedes también los extraño!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_538861",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Dovresti andare a scuola.",
+   "es": "Deberías ir al colegio.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_691473",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Dovresti mangiare più frutta.",
+   "es": "Deberías comer más fruta.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1099793",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Potrebbe farmi un favore?",
+   "es": "¿Podría hacerme un favor?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_14042031",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Il tempo non potrebbe essere migliore.",
+   "es": "El tiempo no podría estar mejor.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4188634",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Dovremmo essere amici.",
+   "es": "Deberíamos ser amigos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_375670",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "it": "Conosco il ragazzo.",
+   "es": "Conozco al chico.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_375298",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "it": "Conosco la sua famiglia.",
+   "es": "Conozco a su familia.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "a_0b25eac6",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "it": "Allora conosci Silvia?",
+   "es": "Entonces, ¿conoces a Silvia?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2729180",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "it": "Non conosco i miei vicini.",
+   "es": "No conozco a mis vecinos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_10880014",
+   "codigo": "ERR_SAPERE_CONOSCERE",
+   "it": "Conosci i genitori della sposa?",
+   "es": "¿Conoces a los padres de la novia?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2696943",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Beve del tè.",
+   "es": "Bebe té.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_8498488",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Beve del succo.",
+   "es": "Bebe jugo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_379646",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Voglio dell'acqua.",
+   "es": "Quiero agua.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_781162",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Hai sete, vuoi dell'acqua?",
+   "es": "Tienes sed, ¿quieres agua?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_506016",
+   "codigo": "ERR_PARTITIVO",
+   "it": "C'è dello zucchero?",
+   "es": "¿Hay azúcar?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_373852",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Vuoi dello zucchero?",
+   "es": "¿Quieres azúcar?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_664362",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Vuoi della minestra?",
+   "es": "¿Quieres sopa?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2722184",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Io voglio della pizza!",
+   "es": "¡Yo quiero pizza!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1867236",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Mi serve del latte.",
+   "es": "Necesito leche.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4179805",
+   "codigo": "ERR_PARTITIVO",
+   "it": "Abbiamo degli ospiti.",
+   "es": "Tenemos invitados.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_13631750",
+   "codigo": "ERR_PLURALE_CO_CA",
+   "it": "I gatti bianchi sono belli.",
+   "es": "Los gatos blancos son bellos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2514878",
+   "codigo": "ERR_PLURALE_CO_CA",
+   "it": "Lei ha i denti bianchi.",
+   "es": "Ella tiene los dientes blancos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_377272",
+   "codigo": "ERR_PLURALE_CO_CA",
+   "it": "Eravamo molto stanchi.",
+   "es": "Estábamos muy cansados.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2948066",
+   "codigo": "ERR_PLURALE_CO_CA",
+   "it": "Lei ha poche amiche.",
+   "es": "Ella tiene pocas amigas.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1003133",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Ho comprato quell'auto.",
+   "es": "Compré ese auto.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1176187",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Come si chiama quell'uccello?",
+   "es": "¿Cómo se llama ese pájaro?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_7670790",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Come si chiama quell'animale?",
+   "es": "¿Cómo se llama ese animal?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2020018",
+   "codigo": "ERR_VOC_TRASPORTI",
+   "it": "Vai ad aspettare in macchina.",
+   "es": "Ve a esperar en el auto.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4918210",
+   "codigo": "ERR_VOC_TRASPORTI",
+   "it": "Abbiamo intenzione di andare in treno.",
+   "es": "Tenemos la intención de ir en tren.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_520740",
+   "codigo": "ERR_VOC_TRASPORTI",
+   "it": "Lei va a scuola a piedi.",
+   "es": "Ella va a la escuela a pie.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5384317",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Voglio giocare a calcio.",
+   "es": "Quiero jugar al fútbol.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_374321",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Mi piace giocare a tennis.",
+   "es": "Me gusta jugar al tenis.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_10877220",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Voglio giocare a tennis con te.",
+   "es": "Quiero jugar al tenis contigo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_409370",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Giochiamo a calcio!",
+   "es": "¡Juguemos al fútbol!",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_6156965",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Voglio fare una passeggiata.",
+   "es": "Quiero dar un paseo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1008460",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Andiamo a fare una passeggiata?",
+   "es": "¿Vamos a dar un paseo?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2222702",
+   "codigo": "ERR_VOC_TEMPOLIBERO",
+   "it": "Usciamo a fare una passeggiata.",
+   "es": "Salimos a dar un paseo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_822438",
+   "codigo": "ERR_VOC_TEMPO",
+   "it": "Oggi è il primo settembre.",
+   "es": "Hoy es primero de septiembre.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1246546",
+   "codigo": "ERR_VOC_DIREZIONI",
+   "it": "Continuate ad andare dritto.",
+   "es": "Sigan yendo derecho.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3663120",
+   "codigo": "ERR_VOC_CUCINA",
+   "it": "Io ceno alle sette e un quarto.",
+   "es": "Yo ceno a las siete y cuarto.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_643156",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Lei ha sette figli.",
+   "es": "Ella tiene siete hijos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_375680",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Ho molta sete.",
+   "es": "Tengo mucha sed.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3860754",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Sto aiutando mio nonno.",
+   "es": "Estoy ayudando a mi abuelo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1221313",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Questo cappello è mio.",
+   "es": "Este sombrero es mío.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1203630",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Non mi piace questo cappello.",
+   "es": "No me gusta este sombrero.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5511482",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Sono felice perché è qui.",
+   "es": "Estoy feliz porque está aquí.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_866131",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Bevo acqua perché ho sete.",
+   "es": "Tomo agua porque tengo sed.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1544956",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Mangio frutta perché ho fame.",
+   "es": "Como fruta porque tengo hambre.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_13333758",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Io canto quando cucino.",
+   "es": "Yo canto cuando cocino.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_7997698",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Lo fa quando è triste.",
+   "es": "Lo hace cuando está triste.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_9155885",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Quando dormo, va tutto bene.",
+   "es": "Cuando duermo, todo va bien.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_967260",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Mi sveglio presto.",
+   "es": "Me despierto temprano.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1636882",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Lui si alza presto.",
+   "es": "Él se levanta temprano.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3937917",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Lo chiamo quando torno in ufficio.",
+   "es": "Lo llamo cuando regreso a la oficina.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4047627",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Non è incinta.",
+   "es": "No está embarazada.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1278514",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Lui lavora in una fabbrica.",
+   "es": "Él trabaja en una fábrica.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1393709",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Mio padre lavora in una fabbrica.",
+   "es": "Mi padre trabaja en una fábrica.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4433",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "C'è un ostello della gioventù qui vicino?",
+   "es": "¿Hay algún albergue juvenil cerca de aquí?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2028577",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "Posso prenotare un volo per Chicago?",
+   "es": "¿Puedo reservar un vuelo a Chicago?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1564787",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "Vorrei prenotare per domani sera alle sei.",
+   "es": "Quisiera reservar para mañana a las seis de la tarde.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "a_ac11a1be",
+   "codigo": "ERR_VOC_VIAGGIO",
+   "it": "Bisogna prenotare un tavolo per sabato sera.",
+   "es": "Hay que reservar una mesa para el sábado por la noche.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_427926",
+   "codigo": "ERR_VOC_CARATTERE",
+   "it": "Ha un'auto straniera.",
+   "es": "Tiene un auto extranjero.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_8782534",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Stai per scaricare il suo nuovo album?",
+   "es": "¿Estás a punto de descargar su nuevo álbum?",
+   "auditoria": "otra-ia"
+  }
+ ],
+ "validar": [
+  {
+   "id": "s_2394677",
+   "codigo": "ERR_ARTICLE_ALLOMORPH",
+   "it": "Amo il formaggio.",
+   "es": "Amo el queso.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_11259620",
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "it": "Vedo un topo.",
+   "es": "Veo un ratón.",
+   "nivel": "A1",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_4486413",
+   "codigo": "ERR_CE_IMPERFETTO",
+   "it": "Ci sono stati cinque incendi la scorsa notte.",
+   "es": "Hubo cinco incendios anoche.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_10717874",
+   "codigo": "ERR_CE_IMPERFETTO",
+   "it": "Ieri c'è stato il sole.",
+   "es": "Ayer hubo sol.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4726755",
+   "codigo": "ERR_RELATIVO_CHE",
+   "it": "Ho un amico che mi ama.",
+   "es": "Tengo un amigo que me ama.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_11612555",
+   "codigo": "ERR_RELATIVO_CHE",
+   "it": "Lei è la donna che amo.",
+   "es": "Ella es la mujer que amo.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2710578",
+   "codigo": "ERR_DATE_ORARI",
+   "it": "Il negozio è aperto dalle nove alle sei.",
+   "es": "La tienda está abierta de nueve a seis.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3629097",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "it": "Non si vendono francobolli in questo negozio.",
+   "es": "En esta tienda no se venden estampillas.",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2834912",
+   "codigo": "ERR_SI_IMPERSONALE",
+   "it": "Vietato nuotare.",
+   "es": "Prohibido nadar. (cartel)",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4538607",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Datemi le chiavi.",
+   "es": "Denme las llaves.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1588624",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Non farlo.",
+   "es": "¡No lo hagas!",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2883521",
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "it": "Non dirlo.",
+   "es": "No lo digas.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4504942",
+   "codigo": "ERR_CLITIC_CI",
+   "it": "Io ci vado ogni anno.",
+   "es": "Yo voy allí todos los años.",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_5573775",
+   "codigo": "ERR_CLITIC_CI",
+   "it": "Lui ci va ogni giorno.",
+   "es": "Él va allí todos los días.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5992526",
+   "codigo": "ERR_CLITIC_CI",
+   "it": "Ci penso ogni giorno.",
+   "es": "Pienso en eso todos los días.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_3375434",
+   "codigo": "ERR_OPINIONE",
+   "it": "Spero di sì.",
+   "es": "Espero que sí.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1512427",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "È per questo che siamo qui.",
+   "es": "Es por eso que estamos aquí.",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_653767",
+   "codigo": "ERR_ESSERE_STARE",
+   "it": "Sto bene.",
+   "es": "Estoy bien.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4230242",
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "it": "Mi rendo conto che è difficile da credere.",
+   "es": "Me doy cuenta de que es difícil de creer.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4378",
+   "codigo": "ERR_MANCARE",
+   "it": "Mi manchi.",
+   "es": "Te extraño.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_8225729",
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "it": "Vorrebbe venire?",
+   "es": "¿Quisiera venir?",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2191363",
+   "codigo": "ERR_PLURALE_CO_CA",
+   "it": "Sono stanche.",
+   "es": "Ellas están cansadas.",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1098245",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quegli studenti sono coreani.",
+   "es": "Esos estudiantes son coreanos.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4463618",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Chi sono quegli uomini?",
+   "es": "¿Quiénes son esos hombres?",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1246186",
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "it": "Quegli occhi dicono tutto.",
+   "es": "Esos ojos lo dicen todo.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1415128",
+   "codigo": "ERR_VOC_TRASPORTI",
+   "it": "Vai a piedi?",
+   "es": "¿Vas a pie?",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4561130",
+   "codigo": "ERR_VOC_DIREZIONI",
+   "it": "Gira a destra.",
+   "es": "Gira a la derecha.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_890986",
+   "codigo": "ERR_VOC_DIREZIONI",
+   "it": "Gira a sinistra.",
+   "es": "Gira a la izquierda.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_7047708",
+   "codigo": "ERR_VOC_CUCINA",
+   "it": "Ceniamo sempre a casa.",
+   "es": "Siempre cenamos en casa.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1645889",
+   "codigo": "ERR_VOC_CUCINA",
+   "it": "Pranziamo a mezzogiorno.",
+   "es": "Almorzamos al mediodía.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4140830",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "it": "Questo è mio nonno.",
+   "es": "Este es mi abuelo.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2947101",
+   "codigo": "ERR_VOC_VORREI",
+   "it": "Vorremmo un'altra bottiglia di vino.",
+   "es": "Quisiéramos otra botella de vino.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_11155264",
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "it": "Scrivo e poi leggo.",
+   "es": "Escribo y luego leo.",
+   "nivel": "A1",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2934854",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "È in ufficio.",
+   "es": "Está en la oficina.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1565163",
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "it": "Lei è incinta.",
+   "es": "Ella está embarazada.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_11629074",
+   "codigo": "ERR_VOC_CARATTERE",
+   "it": "Sono straniera.",
+   "es": "Soy extranjera.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_1302688",
+   "codigo": "ERR_VOC_CARATTERE",
+   "it": "Qui sono straniero.",
+   "es": "Aquí soy extranjero.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_5328529",
+   "codigo": "ERR_VOC_CARATTERE",
+   "it": "È la mia vicina.",
+   "es": "Es mi vecina.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_438928",
+   "codigo": "ERR_VOC_CARATTERE",
+   "it": "È la nostra vicina.",
+   "es": "Es nuestra vecina.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_4095338",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "La mostra è aperta al pubblico?",
+   "es": "¿La exposición está abierta al público?",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_11867859",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Lo spettacolo è lunedì.",
+   "es": "El espectáculo es el lunes.",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_726448",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Quando comincia lo spettacolo?",
+   "es": "¿Cuándo empieza el espectáculo?",
+   "nivel": "A2",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_10871532",
+   "codigo": "ERR_VOC_CULTURA",
+   "it": "Puoi scaricare questo video?",
+   "es": "¿Puedes descargar este video?",
+   "nivel": "A2",
+   "auditoria": "otra-ia"
+  },
+  {
+   "id": "s_2528183",
+   "codigo": "ERR_VOC_SALUTE",
+   "it": "Ha l'influenza.",
+   "es": "Tiene gripe.",
+   "nivel": "A1",
+   "auditoria": "cambiada-tras-auditoria"
+  }
+ ],
+ "nuevas": [
+  {
+   "codigo": "ERR_CE_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Ci sono stati due incidenti.",
+   "es": "Hubo dos accidentes.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_CE_IMPERFETTO",
+   "nivel": "A2",
+   "it": "C'è stata una festa ieri sera.",
+   "es": "Anoche hubo una fiesta.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_PARTICIPLE_AGREEMENT_CLITIC",
+   "nivel": "A2",
+   "it": "La chiave l'ho messa in borsa.",
+   "es": "La llave la puse en el bolso.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Sono nato nel 1995.",
+   "es": "Nací en 1995.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_DATE_ORARI",
+   "nivel": "A2",
+   "it": "Siamo arrivati in Italia nel 2020.",
+   "es": "Llegamos a Italia en 2020.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_SI_IMPERSONALE",
+   "nivel": "A2",
+   "it": "Vietato fumare.",
+   "es": "Prohibido fumar. (cartel)",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "nivel": "A2",
+   "it": "Digli la verità.",
+   "es": "Dile la verdad. (a él)",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_IMPERATIVO_PRONOMI",
+   "nivel": "A2",
+   "it": "Vacci domani.",
+   "es": "Ve allí mañana.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_OPINIONE",
+   "nivel": "A2",
+   "it": "Penso di sì.",
+   "es": "Pienso que sí.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "codigo": "ERR_OPINIONE",
+   "nivel": "A2",
+   "it": "Credo di no.",
+   "es": "Creo que no.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_SUBORDINATE",
+   "nivel": "A2",
+   "it": "Piove, per questo resto a casa.",
+   "es": "Llueve, por eso me quedo en casa.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "nivel": "A2",
+   "it": "Mi sono reso conto dell'errore.",
+   "es": "Me di cuenta del error.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "nivel": "A2",
+   "it": "Ti rendi conto del problema?",
+   "es": "¿Te das cuenta del problema?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_MANCARE",
+   "nivel": "A2",
+   "it": "Ti manco?",
+   "es": "¿Me extrañas?",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "nivel": "A2",
+   "it": "Lui vorrebbe un caffè.",
+   "es": "Él quisiera un café.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_CONDIZIONALE_PERSONA",
+   "nivel": "A2",
+   "it": "Vorremmo un tavolo per due.",
+   "es": "Quisiéramos una mesa para dos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_PLURALE_CO_CA",
+   "nivel": "A2",
+   "it": "Conosco due medici tedeschi.",
+   "es": "Conozco a dos médicos alemanes.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_PLURALE_CO_CA",
+   "nivel": "A2",
+   "it": "Sono ragazzi simpatici.",
+   "es": "Son chicos simpáticos.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_PLURALE_CO_CA",
+   "nivel": "A2",
+   "it": "Le camicie bianche sono care.",
+   "es": "Las camisas blancas son caras.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "nivel": "A1",
+   "it": "Quello studente è italiano.",
+   "es": "Ese estudiante es italiano.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_DIMOSTRATIVI",
+   "nivel": "A1",
+   "it": "Quello zaino è mio.",
+   "es": "Esa mochila es mía.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_TRASPORTI",
+   "nivel": "A1",
+   "it": "Vado al lavoro in treno.",
+   "es": "Voy al trabajo en tren.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_TEMPO",
+   "nivel": "A1",
+   "it": "Oggi è il primo maggio.",
+   "es": "Hoy es primero de mayo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_TEMPO",
+   "nivel": "A1",
+   "it": "È il secondo giorno.",
+   "es": "Es el segundo día.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_TEMPO",
+   "nivel": "A1",
+   "it": "È la terza settimana.",
+   "es": "Es la tercera semana.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "La farmacia è a destra.",
+   "es": "La farmacia está a la derecha.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_DIREZIONI",
+   "nivel": "A1",
+   "it": "Il bar è a sinistra.",
+   "es": "El bar está a la izquierda.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CUCINA",
+   "nivel": "A1",
+   "it": "Pranzo all'una.",
+   "es": "Almuerzo a la una.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VORREI",
+   "nivel": "A1",
+   "it": "Vorremmo il conto, per favore.",
+   "es": "Quisiéramos la cuenta, por favor.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "nivel": "A1",
+   "it": "Ceno e poi esco.",
+   "es": "Ceno y luego salgo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CONNETTIVI",
+   "nivel": "A1",
+   "it": "Mangio mentre leggo.",
+   "es": "Como mientras leo.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "nivel": "A2",
+   "it": "Ho perso la coincidenza a Bologna.",
+   "es": "Perdí la conexión en Bolonia. (de trenes)",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_FALSI_CITTA",
+   "nivel": "A2",
+   "it": "La coincidenza per Siena parte alle nove.",
+   "es": "La conexión a Siena sale a las nueve. (de trenes)",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VIAGGIO",
+   "nivel": "A2",
+   "it": "C'è un guasto al treno.",
+   "es": "Hay una avería en el tren.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VIAGGIO",
+   "nivel": "A2",
+   "it": "L'ascensore ha un guasto.",
+   "es": "El ascensor tiene una avería.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_VIAGGIO",
+   "nivel": "A2",
+   "it": "Dormiamo in un ostello.",
+   "es": "Dormimos en un albergue juvenil.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CULTURA",
+   "nivel": "A2",
+   "it": "La mostra è molto bella.",
+   "es": "La exposición es muy linda.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CULTURA",
+   "nivel": "A2",
+   "it": "Ho visto la prima puntata.",
+   "es": "Vi el primer episodio.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CULTURA",
+   "nivel": "A2",
+   "it": "La nuova puntata esce domani.",
+   "es": "El nuevo episodio sale mañana.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_CULTURA",
+   "nivel": "A2",
+   "it": "La copertina del libro è rossa.",
+   "es": "La portada del libro es roja.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_EMOZIONI",
+   "nivel": "A2",
+   "it": "Mi piace la calma.",
+   "es": "Me gusta la calma.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_VOC_PARENTI",
+   "nivel": "A2",
+   "it": "Gli invitati sono arrivati.",
+   "es": "Los invitados llegaron.",
+   "auditoria": "otra-ia"
+  },
+  {
+   "codigo": "ERR_INDEFINITE_ARTICLE",
+   "nivel": "A1",
+   "it": "È uno sbaglio.",
+   "es": "Es una equivocación.",
+   "auditoria": "cambiada-tras-auditoria"
+  }
+ ],
+ "quitar": [
+  {
+   "id": "s_3953810",
+   "codigo": "ERR_VOC_EMOZIONI",
+   "nota": "«calma» es aquí adjetivo (tranquila), no el sustantivo «la calma»"
+  },
+  {
+   "id": "s_610262",
+   "codigo": "ERR_VOC_CLIMA",
+   "nota": "la lección enseña «fa caldo»; «è caldo» para el tiempo la contradice"
+  },
+  {
+   "id": "s_1272068",
+   "codigo": "ERR_PREP_PLACE",
+   "nota": "passato remoto pasivo: por encima de A1"
+  },
+  {
+   "id": "s_529375",
+   "codigo": "ERR_AUX_ESSERE",
+   "nota": "«andarsene»: dos pronombres que la lección no explica"
+  },
+  {
+   "id": "s_4024799",
+   "codigo": "ERR_GLI_PALATAL",
+   "nota": "pide «ti ama», que se enseña en la lección siguiente"
+  },
+  {
+   "id": "s_4043130",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nota": "retirada tras la segunda auditoría"
+  },
+  {
+   "id": "s_3565383",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nota": "retirada tras la segunda auditoría"
+  },
+  {
+   "id": "s_737650",
+   "codigo": "ERR_CONSONANTE_DOPPIA",
+   "nota": "retirada tras la segunda auditoría"
+  },
+  {
+   "id": "s_781701",
+   "codigo": "ERR_ESSERE_STARE",
+   "nota": "retirada tras la segunda auditoría"
+  },
+  {
+   "id": "s_3533200",
+   "codigo": "ERR_PARTITIVO",
+   "nota": "retirada tras la segunda auditoría"
+  },
+  {
+   "id": "s_1269471",
+   "codigo": "ERR_PREP_ARTICLE_CONTRACTION",
+   "nota": "retirada tras la segunda auditoría"
+  }
+ ],
+ "espanol": [
+  {
+   "id": "s_4486413",
+   "it": "Ci sono stati cinque incendi la scorsa notte.",
+   "es": "Hubo cinco incendios anoche."
+  },
+  {
+   "id": "s_2584087",
+   "it": "Tu stai lì.",
+   "es": "Tú te quedas ahí."
+  },
+  {
+   "id": "s_2584089",
+   "it": "Voi state lì.",
+   "es": "Ustedes se quedan ahí."
+  },
+  {
+   "id": "s_1513462",
+   "it": "Io ho sonno!",
+   "es": "¡Yo tengo sueño!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2191363",
+   "it": "Sono stanche.",
+   "es": "Ellas están cansadas.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_632220",
+   "it": "Questa è mia sorella.",
+   "es": "Esta es mi hermana.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1003133",
+   "it": "Ho comprato quell'auto.",
+   "es": "Compré ese auto.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3629097",
+   "it": "Non si vendono francobolli in questo negozio.",
+   "es": "En esta tienda no se venden estampillas.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3473741",
+   "it": "Io esco tra dieci minuti.",
+   "es": "Yo salgo dentro de diez minutos.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2529607",
+   "it": "Noi stiamo leggendo.",
+   "es": "Nosotros estamos leyendo.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_9155885",
+   "it": "Quando dormo, va tutto bene.",
+   "es": "Cuando duermo, todo va bien.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_5946802",
+   "it": "Ecco la mappa che sta cercando.",
+   "es": "Aquí está el mapa que está buscando.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_726448",
+   "it": "Quando comincia lo spettacolo?",
+   "es": "¿Cuándo empieza el espectáculo?",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1564787",
+   "it": "Vorrei prenotare per domani sera alle sei.",
+   "es": "Quisiera reservar para mañana a las seis de la tarde.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1546924",
+   "it": "L'ho incontrata tre giorni fa.",
+   "es": "Me encontré con ella hace tres días.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2722184",
+   "it": "Io voglio della pizza!",
+   "es": "¡Yo quiero pizza!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3306088",
+   "it": "Loro stanno parlando di musica.",
+   "es": "Ellos están hablando de música.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "a_76bb054c",
+   "it": "Penso di sì.",
+   "es": "Pienso que sí.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1114020",
+   "it": "L'ho incontrata un'ora fa.",
+   "es": "Me encontré con ella hace una hora.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1125711",
+   "it": "Anche voi mi mancate!",
+   "es": "¡A ustedes también los extraño!",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_716387",
+   "it": "L'ho sentita mentre cantava.",
+   "es": "La oí mientras ella cantaba.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1246546",
+   "it": "Continuate ad andare dritto.",
+   "es": "Sigan yendo derecho.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_8225729",
+   "it": "Vorrebbe venire?",
+   "es": "¿Quisiera venir?",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_3961214",
+   "it": "Dalle questa lettera quando viene.",
+   "es": "Dale esta carta cuando venga. (a ella)",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_1512427",
+   "it": "È per questo che siamo qui.",
+   "es": "Es por eso que estamos aquí.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_4504942",
+   "it": "Io ci vado ogni anno.",
+   "es": "Yo voy allí todos los años.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "a_83d9b053",
+   "it": "È uno sbaglio.",
+   "es": "Es una equivocación.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2969468",
+   "it": "Io esco fra un'ora.",
+   "es": "Yo salgo dentro de una hora.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_7496433",
+   "it": "Una volta, c'era un ponte qua.",
+   "es": "Antiguamente había un puente aquí.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2422698",
+   "it": "La mappa è sul muro.",
+   "es": "El mapa está en la pared.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_4196837",
+   "it": "Loro stanno aprendo la finestra.",
+   "es": "Ellos están abriendo la ventana.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_2528183",
+   "it": "Ha l'influenza.",
+   "es": "Tiene gripe.",
+   "auditoria": "cambiada-tras-auditoria"
+  },
+  {
+   "id": "s_374688",
+   "it": "Ha otto anni.",
+   "es": "Tiene ocho años.",
+   "auditoria": "cambiada-tras-auditoria"
+  }
+ ]
+}

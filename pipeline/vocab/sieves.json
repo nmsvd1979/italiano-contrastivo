@@ -39,7 +39,7 @@
  },
  "albergo": {
   "k": "opaca",
-  "n": "Recuerda a 'albergue', pero en el curso es 'hotel'"
+  "n": "Parece «albergue», pero es «hotel»; el albergue juvenil es «l'ostello»"
  },
  "albero": {
   "k": "regular",
@@ -59,15 +59,15 @@
  },
  "americana": {
   "k": "transparente",
-  "n": "La glosa es 'estadounidense', pero se reconoce por 'americano'"
+  "n": "«Americana» se usa por «estadounidense»; también existe «statunitense»"
  },
  "americani": {
   "k": "transparente",
-  "n": "La glosa es 'estadounidense', pero se reconoce por 'americano'"
+  "n": "«Americani» se usa por «estadounidenses»; también existe «statunitensi»"
  },
  "americano": {
   "k": "transparente",
-  "n": "La glosa es 'estadounidense', pero se reconoce por 'americano'"
+  "n": "«Americano» se usa por «estadounidense»; también existe «statunitense»"
  },
  "amica": {
   "k": "transparente"
@@ -97,7 +97,7 @@
  },
  "angolo": {
   "k": "opaca",
-  "n": "Parece 'ángulo' pero en el curso es 'esquina'"
+  "n": "También es «ángulo» y «rincón»"
  },
  "animale": {
   "k": "transparente"
@@ -226,7 +226,7 @@
  "basso": {
   "k": "regular",
   "r": "otro",
-  "n": "j→ss: bajo/basso"
+  "n": "bajo→basso: j→ss"
  },
  "bella": {
   "k": "transparente"
@@ -278,7 +278,8 @@
   "k": "opaca"
  },
  "binario": {
-  "k": "opaca"
+  "k": "opaca",
+  "n": "En los avisos equivale a nuestro «andén 3»: binario 3"
  },
  "bionda": {
   "k": "opaca"
@@ -402,7 +403,7 @@
  },
  "candela": {
   "k": "opaca",
-  "n": "Existe 'candela' en español con otro sentido; aquí es vela"
+  "n": "Es la vela; no es «fuego» ni «lumbre»"
  },
  "cane": {
   "k": "opaca"
@@ -417,7 +418,7 @@
  "capelli": {
   "k": "regular",
   "r": "otro",
-  "n": "p/v→b: cabello, cabra, caballo"
+  "n": "cabello→capelli: b→p; va en plural"
  },
  "cappello": {
   "k": "opaca"
@@ -431,7 +432,7 @@
  "capra": {
   "k": "regular",
   "r": "otro",
-  "n": "p/v→b: cabello, cabra, caballo"
+  "n": "cabra→capra: b→p"
  },
  "carne": {
   "k": "transparente"
@@ -471,7 +472,7 @@
  "cavallo": {
   "k": "regular",
   "r": "otro",
-  "n": "p/v→b: cabello, cabra, caballo"
+  "n": "caballo→cavallo: b→v"
  },
  "cellulare": {
   "k": "transparente"
@@ -640,7 +641,7 @@
  },
  "cosa": {
   "k": "opaca",
-  "n": "Se parece a 'cosa' pero en el curso significa 'qué'"
+  "n": "En preguntas es «qué» (Cosa fai?); fuera de ellas también es «cosa» (una cosa bella)"
  },
  "cravatta": {
   "k": "regular",
@@ -862,7 +863,8 @@
  },
  "festa": {
   "k": "regular",
-  "r": "ie-e"
+  "r": "ie-e",
+  "n": "«È festa» también es «es feriado»"
  },
  "figli": {
   "k": "regular",
@@ -1156,7 +1158,8 @@
   "n": "ensalada→insalata (en-→in-, d→t)"
  },
  "insegnante": {
-  "k": "opaca"
+  "k": "opaca",
+  "n": "Vale para hombre y mujer: un insegnante, un'insegnante"
  },
  "intelligente": {
   "k": "regular",
@@ -1344,7 +1347,7 @@
  },
  "materia": {
   "k": "transparente",
-  "n": "En Chile «materia» también es la asignatura o el contenido; la glosa usa «asignatura»."
+  "n": "Es la asignatura; también la materia, como en español"
  },
  "matita": {
   "k": "opaca"
@@ -1354,7 +1357,7 @@
  },
  "medicina": {
   "k": "opaca",
-  "n": "Existe «medicina» en español; la glosa del curso es «remedio» (en italiano «medicina» también es remedio, parentesco claro)."
+  "n": "Es el remedio; también la carrera o la ciencia, como en español"
  },
  "medico": {
   "k": "transparente"
@@ -1458,7 +1461,7 @@
  },
  "nave": {
   "k": "opaca",
-  "n": "Existe «nave» en español (embarcación grande), pero la glosa es «barco»."
+  "n": "La nave es un barco grande; la barca, un bote"
  },
  "nazione": {
   "k": "regular",
@@ -1561,7 +1564,7 @@
  },
  "onda": {
   "k": "transparente",
-  "n": "En español «onda» existe, pero la glosa es «ola» (ola de mar); «onda» se usa más para ondas de radio o de sonido."
+  "n": "Es la ola del mar; también la onda de radio o de sonido"
  },
  "operaio": {
   "k": "opaca"
@@ -1905,7 +1908,8 @@
   "k": "transparente"
  },
  "quello": {
-  "k": "transparente"
+  "k": "transparente",
+  "n": "También va solo, sin nombre: Quello è mio (ese es mío)"
  },
  "questa": {
   "k": "transparente"
@@ -2105,7 +2109,7 @@
  "sessanta": {
   "k": "regular",
   "r": "otro",
-  "n": "-anta = -enta: sessanta = sesenta"
+  "n": "sesenta→sessanta: -enta→-anta, s doble"
  },
  "sete": {
   "k": "regular",
@@ -2115,7 +2119,7 @@
  "settanta": {
   "k": "regular",
   "r": "otro",
-  "n": "-anta = -enta: settanta = setenta"
+  "n": "setenta→settanta: -enta→-anta, t doble"
  },
  "sette": {
   "k": "regular",
@@ -2393,7 +2397,7 @@
  },
  "torta": {
   "k": "opaca",
-  "n": "en Chile 'torta' también se usa; la glosa del curso es 'pastel'"
+  "n": "Es el pastel dulce, no un pan relleno"
  },
  "tosse": {
   "k": "transparente"
@@ -2486,7 +2490,7 @@
  "vacanze": {
   "k": "regular",
   "r": "otro",
-  "n": "vacaciones→vacanze: -ciones→-nze"
+  "n": "Va en plural, como en español; no sigue la regla -ciones→-zioni"
  },
  "valigia": {
   "k": "opaca"
@@ -2510,7 +2514,7 @@
  "venerdì": {
   "k": "regular",
   "r": "otro",
-  "n": "viernes→venerdì: ie→e, -s→-dì"
+  "n": "viernes→venerdì: ie→e, -es→-dì"
  },
  "venti": {
   "k": "transparente"
@@ -2692,11 +2696,11 @@
  },
  "tra": {
   "k": "transparente",
-  "n": "tra = entre"
+  "n": "Con tiempo es «dentro de»: tra un'ora = dentro de una hora"
  },
  "fra": {
   "k": "transparente",
-  "n": "fra = entre"
+  "n": "Con tiempo es «dentro de»: fra un'ora = dentro de una hora"
  },
  "senza": {
   "k": "transparente",
@@ -2823,7 +2827,7 @@
  "argomento": {
   "k": "regular",
   "r": "u-o",
-  "n": "argumento→argomento: u→o",
+  "n": "En una discusión también es «argumento, razón»; el argumento de una película es «la trama»",
   "ff": true
  },
  "arrivo": {
@@ -2846,7 +2850,8 @@
   "k": "opaca"
  },
  "bancomat": {
-  "k": "opaca"
+  "k": "opaca",
+  "n": "También es la tarjeta de débito: pagare con il bancomat"
  },
  "brocca": {
   "k": "opaca"
@@ -2877,7 +2882,7 @@
  "coincidenza": {
   "k": "regular",
   "r": "otro",
-  "n": "coincidencia→coincidenza: -cia→-za",
+  "n": "También es «coincidencia», como en español",
   "ff": true
  },
  "comune": {
@@ -2911,7 +2916,7 @@
  "fattoria": {
   "k": "regular",
   "r": "otro",
-  "n": "factoría→fattoria: ct→tt",
+  "n": "No es «factoría»: la fábrica es «la fabbrica»",
   "ff": true
  },
  "fermo": {
@@ -2932,7 +2937,7 @@
  "frontiera": {
   "k": "regular",
   "r": "otro",
-  "n": "frontera→frontiera: o→ie"
+  "n": "frontera→frontiera: e→ie"
  },
  "gelosa": {
   "k": "regular",
@@ -2955,13 +2960,13 @@
  "imbarazzata": {
   "k": "regular",
   "r": "otro",
-  "n": "embarazada→imbarazzata: em→im, z doble",
+  "n": "Se parece a «embarazada», pero es «avergonzada»; embarazada es «incinta»",
   "ff": true
  },
  "imbarazzato": {
   "k": "regular",
   "r": "otro",
-  "n": "embarazado→imbarazzato: em→im, z doble",
+  "n": "Se parece a «embarazado», pero es «avergonzado»",
   "ff": true
  },
  "impiegato": {
@@ -3008,7 +3013,7 @@
  "officina": {
   "k": "regular",
   "r": "doble",
-  "n": "oficina→officina: f doble",
+  "n": "La f es doble; la oficina es «l'ufficio»",
   "ff": true
  },
  "orario": {
@@ -3207,7 +3212,7 @@
  "spaventato": {
   "k": "regular",
   "r": "otro",
-  "n": "espantado→spaventato: es→s, p→v"
+  "n": "espantado→spaventato: es→s, -anta-→-aventa-"
  },
  "spaventata": {
   "k": "regular",
@@ -3351,7 +3356,7 @@
  "sorriso": {
   "k": "regular",
   "r": "otro",
-  "n": "sonrisa→sorriso: n→r"
+  "n": "sonrisa→sorriso: nr→rr y es masculino"
  },
  "curiosità": {
   "k": "regular",
@@ -3405,9 +3410,8 @@
   "k": "opaca"
  },
  "cugini": {
-  "k": "regular",
-  "r": "otro",
-  "n": "primo→cugino: p→c, m→g"
+  "k": "opaca",
+  "n": "No se parece a «primos»: en italiano «primo» es «primero»"
  },
  "gemello": {
   "k": "transparente"
@@ -3456,7 +3460,7 @@
  "vedova": {
   "k": "regular",
   "r": "otro",
-  "n": "viuda→vedova: iu→ed"
+  "n": "viuda→vedova: vi→ve, u→o"
  },
  "orfano": {
   "k": "regular",
@@ -3511,7 +3515,7 @@
  "erede": {
   "k": "regular",
   "r": "otro",
-  "n": "heredero→erede: h→∅, d→∅"
+  "n": "heredero→erede: sin h y sin -ro"
  },
  "cerimonia": {
   "k": "transparente"
@@ -3555,7 +3559,7 @@
  "femmina": {
   "k": "regular",
   "r": "otro",
-  "n": "hembra→femmina: -mbra→-mmina"
+  "n": "Para decir «mujer» se usa «donna»; «femmina» se dice de una bebé, de una hija o de un animal"
  },
  "governo": {
   "k": "regular",
@@ -3653,7 +3657,7 @@
  "regina": {
   "k": "regular",
   "r": "otro",
-  "n": "reina→regina: i→g"
+  "n": "reina→regina: ei→egi"
  },
  "re": {
   "k": "regular",
@@ -3666,7 +3670,7 @@
  "disoccupato": {
   "k": "regular",
   "r": "otro",
-  "n": "desocupado→disoccupato: des→dis, p→cc"
+  "n": "desocupado→disoccupato: des→dis, c→cc"
  },
  "disoccupata": {
   "k": "regular",
@@ -3690,7 +3694,7 @@
  "impiegata": {
   "k": "regular",
   "r": "otro",
-  "n": "empleada→impiegata: e→i, l→g"
+  "n": "empleada→impiegata: em→im, pl→pi, -ada→-ata"
  },
  "dipendente": {
   "k": "opaca"
@@ -3767,12 +3771,12 @@
  "infermiere": {
   "k": "regular",
   "r": "otro",
-  "n": "enfermero→infermiere: e→i"
+  "n": "enfermero→infermiere: en→in, -ero→-iere"
  },
  "ingegnere": {
   "k": "regular",
   "r": "otro",
-  "n": "ingeniero→ingegnere: i→e"
+  "n": "ingeniero→ingegnere: ni→gn, -ero→-ere"
  },
  "autista": {
   "k": "opaca"
@@ -3851,7 +3855,7 @@
  "spazio": {
   "k": "regular",
   "r": "otro",
-  "n": "espacio→spazio: c→zz"
+  "n": "espacio→spazio: sin e, c→z"
  },
  "razzo": {
   "k": "opaca"
@@ -4089,7 +4093,8 @@
   "k": "transparente"
  },
  "improvviso": {
-  "k": "opaca"
+  "k": "opaca",
+  "n": "«De repente» es «all'improvviso»"
  },
  "sigaretta": {
   "k": "opaca"
@@ -4714,11 +4719,37 @@
  "gola": {
   "k": "opaca",
   "ff": true,
-  "n": "No es la gula: es la garganta"
+  "n": "Casi siempre es la garganta; también puede ser la gula"
  },
  "guarire": {
   "k": "opaca",
   "ff": true,
   "n": "No es guarecerse: es curarse"
+ },
+ "caricare": {
+  "k": "opaca",
+  "n": "También es «cargar»: caricare il telefono"
+ },
+ "guasto": {
+  "k": "opaca",
+  "n": "No es «gasto»: el gasto es «la spesa»"
+ },
+ "ostello": {
+  "k": "opaca"
+ },
+ "puntata": {
+  "k": "opaca",
+  "n": "También es «apuesta» en los juegos"
+ },
+ "quegli": {
+  "k": "opaca",
+  "n": "Plural de «quello»: quegli studenti, quegli uomini"
+ },
+ "annullare": {
+  "k": "opaca"
+ },
+ "bisogno": {
+  "k": "opaca",
+  "n": "«Necesitar» es «avere bisogno di», siempre con «di»: ho bisogno di amici"
  }
 }

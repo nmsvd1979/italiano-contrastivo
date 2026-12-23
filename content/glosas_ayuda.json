@@ -1,5 +1,5 @@
 {
- "_nota": "Glosas de la ayuda «Palabras que aún no viste»: palabras de las frases de prueba y de cierre que no estaban en ninguna lista. Escritas por una IA (2026-12-22) según el sentido que tienen en esas frases; sin revisión de un nativo. Las usa scripts/palabras_nuevas.py. Ampliadas el 2026-12-23 (ronda 2 del loop) con las palabras de las frases que se piden escribir y que nadie había enseñado.",
+ "_nota": "Glosas de la ayuda «Palabras que aún no viste»: palabras de las frases de prueba y de cierre que no estaban en ninguna lista. Escritas por una IA (2026-12-22) según el sentido que tienen en esas frases; sin revisión de un nativo. Las usa scripts/palabras_nuevas.py. Ampliadas el 2026-12-23 (ronda 2 del loop) con las palabras de las frases que se piden escribir y que nadie había enseñado. 2026-12-23 (ronda 8): `_por_frase` da la glosa que vale en esa frase y `_expresiones` la de varias palabras juntas.",
  "mio": "mi, mío",
  "da": "desde, de",
  "pieno": "lleno",
@@ -1018,5 +1018,469 @@
  "sporche": "sucias",
  "state": "están (voi)",
  "sento": "siento (mi sento = me siento)",
- "cercato": "buscado (cercato di = intentado)"
+ "cercato": "buscado (cercato di = intentado)",
+ "marocco": "Marruecos",
+ "algeria": "Argelia",
+ "norvegia": "Noruega",
+ "galles": "Gales",
+ "singapore": "Singapur",
+ "napoli": "Nápoles",
+ "londra": "Londres",
+ "milano": "Milán",
+ "spagna": "España",
+ "germania": "Alemania",
+ "ungheria": "Hungría",
+ "inghilterra": "Inglaterra",
+ "giappone": "Japón",
+ "cina": "China",
+ "venezia": "Venecia",
+ "francia": "Francia",
+ "firenze": "Florencia",
+ "parigi": "París",
+ "torino": "Turín",
+ "svizzera": "Suiza",
+ "grecia": "Grecia",
+ "egitto": "Egipto",
+ "brasile": "Brasil",
+ "_por_frase": {
+  "s_1126958": {
+   "ho perso": "perdí",
+   "corona": "corona"
+  },
+  "s_2719440": {
+   "hai distrutto": "has destruido",
+   "nemici": "enemigos"
+  },
+  "s_1687767": {
+   "uova": "huevos (l'uovo, le uova: femenino en plural)",
+   "alcune": "algunas",
+   "nella": "en la",
+   "scatola": "caja"
+  },
+  "s_2399430": {
+   "influenza": "influencia"
+  },
+  "s_1325776": {
+   "tenebre": "tinieblas"
+  },
+  "s_1127638": {
+   "alberi": "árboles",
+   "crescono": "crecen",
+   "fino al": "hasta el",
+   "cielo": "cielo"
+  },
+  "s_388782": {
+   "altri": "los demás, otros",
+   "fai": "haces",
+   "braccia": "brazos (le braccia: femenino)",
+   "incrociate": "cruzados"
+  },
+  "s_10819798": {
+   "bloccati": "atascados"
+  },
+  "s_2874865": {
+   "leggetelo": "léanlo"
+  },
+  "s_886422": {
+   "calmi": "tranquilos",
+   "comportatevi bene": "pórtense bien"
+  },
+  "s_10149271": {
+   "sbadigliando": "bostezando (sbadigliare)",
+   "stanco": "cansado"
+  },
+  "s_617605": {
+   "risparmiando": "ahorrando (risparmiare)",
+   "estero": "extranjero"
+  },
+  "s_2458149": {
+   "non fumi": "no fume (usted)",
+   "in servizio": "de servicio"
+  },
+  "s_3640880": {
+   "la faccia": "hágala (usted)"
+  },
+  "s_5846822": {
+   "togliti": "quítate",
+   "cappello": "sombrero"
+  },
+  "s_14036525": {
+   "vestita leggera": "desabrigada",
+   "ti prenderai il raffreddore": "te vas a resfriar"
+  },
+  "s_12946238": {
+   "modellare": "moldear",
+   "argilla": "arcilla",
+   "ammorbidirla": "ablandarla (ammorbidire)"
+  },
+  "s_1548309": {
+   "correre forte": "correr rápido"
+  },
+  "s_425582": {
+   "bravo a": "bueno para",
+   "insegnare": "enseñar"
+  },
+  "s_13907296": {
+   "mi mostri": "muéstreme (usted)"
+  },
+  "s_3043028": {
+   "ha stretto la mano": "dio la mano"
+  },
+  "s_3009687": {
+   "gestita": "dirigida",
+   "straniero": "extranjero"
+  },
+  "s_1397432": {
+   "fulmini": "rayos"
+  },
+  "s_2268212": {
+   "edificio": "edificio",
+   "uscite": "salidas",
+   "lati": "lados"
+  },
+  "s_3881917": {
+   "visitatori": "visitantes"
+  },
+  "s_14031086": {
+   "beh": "bueno (al empezar a hablar)",
+   "gamberi": "camarones"
+  },
+  "s_5347746": {
+   "utili": "útiles"
+  },
+  "s_5334494": {
+   "magri": "delgados"
+  },
+  "s_5334496": {
+   "magre": "delgadas"
+  },
+  "s_5399318": {
+   "ricordo": "recuerdo (ricordare)",
+   "esattamente": "exactamente"
+  },
+  "s_3626001": {
+   "ufo": "ovnis",
+   "credete agli": "creen en los"
+  },
+  "s_5252118": {
+   "ingannarti": "engañarte (ingannare)"
+  },
+  "s_1016644": {
+   "veniamo": "venimos",
+   "dalla francia": "de Francia"
+  },
+  "s_1680620": {
+   "vengo dalla": "vengo de",
+   "norvegia": "Noruega"
+  },
+  "s_13435159": {
+   "francese": "francés"
+  },
+  "s_544917": {
+   "dodici": "doce",
+   "numero": "número",
+   "pari": "par"
+  },
+  "s_11949804": {
+   "senti": "sientes"
+  },
+  "s_2696922": {
+   "riesce a": "logra",
+   "farlo": "hacerlo"
+  },
+  "s_3410486": {
+   "pelle": "piel",
+   "liscia": "lisa"
+  },
+  "s_1343993": {
+   "crede": "cree",
+   "babbo natale": "Papá Noel"
+  },
+  "s_610158": {
+   "si è rotta": "se rompió"
+  },
+  "s_365723": {
+   "guida": "maneja, conduce"
+  },
+  "s_9180675": {
+   "nell'appartamento": "en el apartamento",
+   "accanto al": "al lado del"
+  },
+  "s_2860619": {
+   "prossima": "próxima",
+   "scendi": "te bajas (scendere)"
+  },
+  "s_977440": {
+   "piuttosto": "más bien",
+   "cara": "cara (de precio)"
+  },
+  "s_2771720": {
+   "ci rimane": "nos queda"
+  },
+  "s_3377406": {
+   "mi sposo": "me caso"
+  },
+  "s_10254991": {
+   "della stessa": "de la misma",
+   "altezza": "estatura",
+   "metro": "metro"
+  },
+  "s_3421963": {
+   "bellissimi": "hermosos, hermosísimos"
+  },
+  "s_4577451": {
+   "pezzo": "pedazo",
+   "torta": "torta (pastel)"
+  },
+  "s_399699": {
+   "dell'ufficio": "de la oficina"
+  },
+  "s_980362": {
+   "impegni": "compromisos",
+   "sera": "noche"
+  },
+  "s_2603600": {
+   "lo sai che": "sabes que"
+  },
+  "a_63a85c9c": {
+   "appena": "apenas"
+  },
+  "s_1132479": {
+   "si parla": "se habla",
+   "singapore": "Singapur"
+  },
+  "s_12764320": {
+   "fiore": "flor",
+   "emana": "despide (emanare)",
+   "intenso": "intenso"
+  },
+  "s_11292168": {
+   "ho bisogno di": "necesito"
+  },
+  "s_10766213": {
+   "dimentico": "olvido (yo)",
+   "spesso": "a menudo"
+  },
+  "s_1176187": {
+   "quell'uccello": "ese pájaro"
+  },
+  "s_5704041": {
+   "mammifero": "mamífero",
+   "enorme": "enorme",
+   "elefante": "elefante",
+   "quel": "ese, aquel"
+  },
+  "s_7831484": {
+   "quella": "esa, aquella"
+  },
+  "s_1831112": {
+   "banane": "plátanos",
+   "deliziose": "deliciosos (delizioso)"
+  },
+  "s_3287523": {
+   "non ce n'è bisogno": "no hace falta"
+  },
+  "s_7596197": {
+   "insegnare": "dar clases, enseñar",
+   "galles": "Gales"
+  },
+  "s_11396129": {
+   "leggete": "lean (ustedes)"
+  },
+  "s_5423555": {
+   "biglietti": "boletos"
+  },
+  "s_8737899": {
+   "a tom piace": "a Tom le gusta"
+  },
+  "s_6719614": {
+   "andando giù": "bajando (lo normal: «scendendo»)"
+  },
+  "s_6719615": {
+   "andando giù": "bajando (lo normal: «scendendo»)"
+  },
+  "s_3180098": {
+   "aspettavo": "esperaba (aspettarsi)",
+   "fotomontaggio": "fotomontaje"
+  },
+  "s_3534491": {
+   "stavo sognando": "estaba soñando (stavo + -ando)"
+  },
+  "s_7823087": {
+   "di cui": "de la que, cuyo"
+  },
+  "s_2987087": {
+   "farci un esempio": "darnos un ejemplo"
+  },
+  "s_378130": {
+   "opera": "ópera"
+  },
+  "s_5184519": {
+   "cerchi": "intente (usted; de cercare)"
+  },
+  "s_11090207": {
+   "scelga": "elija (usted)"
+  },
+  "s_7063016": {
+   "riesce": "logra"
+  },
+  "s_13593538": {
+   "pesci": "peces"
+  },
+  "s_1065017": {
+   "carta": "papel"
+  },
+  "s_11611739": {
+   "versi": "versos"
+  },
+  "s_13976565": {
+   "aspetto": "apariencia"
+  },
+  "s_1685669": {
+   "pronto": "listo"
+  },
+  "s_2433244": {
+   "piani": "planes"
+  },
+  "s_2560216": {
+   "posta in arrivo": "correo recibido"
+  },
+  "s_2729180": {
+   "vicini": "vecinos"
+  },
+  "s_383014": {
+   "sono": "es (la hora)"
+  },
+  "s_390103": {
+   "hai": "tienes"
+  },
+  "s_5994731": {
+   "bravi": "buenos"
+  },
+  "s_658416": {
+   "pezzi": "piezas"
+  },
+  "s_765181": {
+   "collega": "une",
+   "strada": "carretera"
+  },
+  "s_7803047": {
+   "fa": "es"
+  },
+  "s_890913": {
+   "provo": "trato (de)"
+  },
+  "s_9708151": {
+   "ora": "ahora"
+  },
+  "s_977762": {
+   "portare": "usar, llevar"
+  },
+  "s_989675": {
+   "tira vento": "hace viento"
+  },
+  "s_14049591": {
+   "marce": "podridas"
+  },
+  "s_3110654": {
+   "fa": "da"
+  },
+  "s_380223": {
+   "sul": "sobre el, sobre la",
+   "tavolo": "mesa"
+  },
+  "s_11030586": {
+   "nel": "en el",
+   "mondo": "mundo"
+  },
+  "s_1086143": {
+   "giardino": "jardín",
+   "fiori": "flores"
+  },
+  "s_2023105": {
+   "avete": null
+  },
+  "s_2023101": {
+   "hai": null
+  },
+  "s_3497075": {
+   "entrata": null,
+   "entrare": "entrar"
+  },
+  "s_3373104": {
+   "sole": "solas"
+  },
+  "s_2620002": {
+   "sta facendo": "está haciendo"
+  },
+  "s_13149227": {
+   "contrario": "contrario (a)",
+   "contratto": null
+  }
+ },
+ "_expresiones": {
+  "a quanto pare": "por lo visto, aparentemente",
+  "andare d'accordo": "llevarse bien",
+  "vado d'accordo": "me llevo bien",
+  "sulla luna": "a la luna",
+  "nel paese": "en el pueblo",
+  "facciamo colazione": "desayunamos",
+  "ti toglie il fiato": "te deja sin aliento",
+  "mi manca": "extraño a (mi manca Ana = extraño a Ana)",
+  "tutti e quattro": "los cuatro",
+  "si parla": "se habla",
+  "ti voglio bene": "te quiero (con cariño)",
+  "ho bisogno di": "necesito",
+  "ho bisogno del": "necesito",
+  "ho bisogno della": "necesito",
+  "ho bisogno dei": "necesito",
+  "ho bisogno delle": "necesito",
+  "ho bisogno dell'": "necesito",
+  "ho bisogno d'": "necesito",
+  "hai bisogno di": "necesitas",
+  "hai bisogno del": "necesitas",
+  "hai bisogno della": "necesitas",
+  "hai bisogno dei": "necesitas",
+  "hai bisogno delle": "necesitas",
+  "hai bisogno dell'": "necesitas",
+  "hai bisogno d'": "necesitas",
+  "ha bisogno di": "necesita",
+  "ha bisogno del": "necesita",
+  "ha bisogno della": "necesita",
+  "ha bisogno dei": "necesita",
+  "ha bisogno delle": "necesita",
+  "ha bisogno dell'": "necesita",
+  "ha bisogno d'": "necesita",
+  "abbiamo bisogno di": "necesitamos",
+  "abbiamo bisogno del": "necesitamos",
+  "abbiamo bisogno della": "necesitamos",
+  "abbiamo bisogno dei": "necesitamos",
+  "abbiamo bisogno delle": "necesitamos",
+  "abbiamo bisogno dell'": "necesitamos",
+  "abbiamo bisogno d'": "necesitamos",
+  "avete bisogno di": "necesitan (ustedes)",
+  "avete bisogno del": "necesitan (ustedes)",
+  "avete bisogno della": "necesitan (ustedes)",
+  "avete bisogno dei": "necesitan (ustedes)",
+  "avete bisogno delle": "necesitan (ustedes)",
+  "avete bisogno dell'": "necesitan (ustedes)",
+  "avete bisogno d'": "necesitan (ustedes)",
+  "hanno bisogno di": "necesitan (ellos)",
+  "hanno bisogno del": "necesitan (ellos)",
+  "hanno bisogno della": "necesitan (ellos)",
+  "hanno bisogno dei": "necesitan (ellos)",
+  "hanno bisogno delle": "necesitan (ellos)",
+  "hanno bisogno dell'": "necesitan (ellos)",
+  "hanno bisogno d'": "necesitan (ellos)",
+  "fare colazione": "desayunar",
+  "ho perso": "perdí",
+  "mi mancano": "extraño a (varios)"
+ },
+ "cenare": "cenar",
+ "colpa": "culpa",
+ "coreani": "coreanos",
+ "democratico": "democrático",
+ "pasto": "comida (del día)",
+ "ricco": "rico",
+ "scuro": "oscuro"
 }

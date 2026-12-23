@@ -393,20 +393,21 @@
     "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT"
     ],
-    "es": "Nos hemos quedado atascados en un ascensor durante una hora.",
-    "es_author": "saverius",
-    "es_source_id": "10822407",
+    "es": "Estuvimos atascados en el ascensor durante una hora.",
+    "es_author": "IA (Claude)",
     "id": "s_10819798",
     "it": "Siamo stati bloccati nell'ascensore per un'ora.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "10819798",
     "tag_rules": {
       "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Bethanielle",
@@ -714,14 +715,14 @@
     "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
-    "es": "No sabemos cómo agradecerles lo suficiente.",
+    "es": "No sabemos cómo agradecerles lo suficiente a ustedes.",
     "es_author": "IA (Claude)",
     "id": "s_1269451",
     "it": "Non sappiamo come ringraziarvi abbastanza.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -757,9 +758,7 @@
     "author": "ValentinaM",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_PREP_PLACE"
-    ],
+    "error_codes": [],
     "es": "La estatua fue construida en Francia.",
     "es_author": "Khelm",
     "es_source_id": "1891620",
@@ -770,9 +769,7 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1272068",
-    "tag_rules": {
-      "ERR_PREP_PLACE": "capsule_calque"
-    },
+    "tag_rules": {},
     "translation_kind": "direct"
   },
   {
@@ -1032,20 +1029,21 @@
     "error_codes": [
       "ERR_SE_SI"
     ],
-    "es": "Si sale tan desabrigada, se va a resfriar.",
-    "es_author": "umano",
-    "es_source_id": "4353360",
+    "es": "Si sales tan desabrigada, te vas a resfriar.",
+    "es_author": "IA (Claude)",
     "id": "s_14036525",
     "it": "Se esci vestita così leggera, ti prenderai il raffreddore.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14036525",
     "tag_rules": {
       "ERR_SE_SI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -1206,28 +1204,6 @@
       "ERR_PLURAL_VOWEL": "plurale_vocale"
     },
     "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_PREP_ARTICLE_CONTRACTION"
-    ],
-    "es": "África del Norte adopta el monofisismo en señal de protesta.",
-    "es_author": "hayastan",
-    "es_source_id": "2585640",
-    "id": "s_1948370",
-    "it": "L'Africa del Nord adotta il monofisismo in segno di protesta.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1948370",
-    "tag_rules": {
-      "ERR_PREP_ARTICLE_CONTRACTION": "capsule_calque"
-    },
-    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -2069,29 +2045,6 @@
   },
   {
     "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_IMPERATIVO_LEI"
-    ],
-    "es": "Lea lo que le guste. (usted)",
-    "es_author": "IA (Claude)",
-    "id": "s_3043754",
-    "it": "Legga qualunque cosa le piaccia.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3043754",
-    "tag_rules": {
-      "ERR_IMPERATIVO_LEI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
@@ -2212,20 +2165,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Me esperaba un nuevo fotomontaje.",
-    "es_author": "saverius",
-    "es_source_id": "10086946",
+    "es": "Yo me esperaba un fotomontaje nuevo.",
+    "es_author": "IA (Claude)",
     "id": "s_3180098",
     "it": "Mi aspettavo un nuovo fotomontaggio.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "3180098",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -2594,29 +2548,6 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
-      "ERR_IMPERATIVO_LEI"
-    ],
-    "es": "Pase por mi casa cuando quiera. (usted)",
-    "es_author": "IA (Claude)",
-    "id": "s_3484295",
-    "it": "Faccia pure un salto a casa mia quando le pare.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "3484295",
-    "tag_rules": {
-      "ERR_IMPERATIVO_LEI": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.6,
-    "cefr_estimate": "B1",
-    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "Tom piensa que yo amo a Mary.",
@@ -2637,48 +2568,26 @@
   },
   {
     "author": "Guybrush88",
-    "cefr_confidence": 0.9,
+    "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
     "error_codes": [
-      "ERR_DOVERE_PASSATO"
+      "ERR_AUX_ESSERE"
     ],
-    "es": "Como no había taxis, tuve que ir a pie.",
+    "es": "Esta es mi amiga Rachel. Fuimos juntos a la secundaria.",
     "es_author": "IA (Claude)",
-    "id": "s_3557710",
-    "it": "Non essendoci taxi, sono dovuto andare a piedi.",
+    "id": "s_3585064",
+    "it": "Questa è la mia amica Rachel. Siamo andati alle superiori assieme.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
       "llm"
     ],
     "review_status": "validated",
     "source": "tatoeba",
-    "source_id": "3557710",
-    "tag_rules": {
-      "ERR_DOVERE_PASSATO": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.6,
-    "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_AUX_ESSERE"
-    ],
-    "es": "Esta es mi amiga Rachel, fuimos al instituto juntos.",
-    "es_author": "Shishir",
-    "es_source_id": "2808",
-    "id": "s_3585064",
-    "it": "Questa è la mia amica Rachel. Siamo andati alle superiori assieme.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [],
-    "review_status": "validated",
-    "source": "tatoeba",
     "source_id": "3585064",
     "tag_rules": {
       "ERR_AUX_ESSERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3341,20 +3250,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Ésta es la ciudad de la que te hablé.",
-    "es_author": "Shishir",
-    "es_source_id": "449823",
+    "es": "Esta es la ciudad de la que te hablaba.",
+    "es_author": "IA (Claude)",
     "id": "s_4628",
     "it": "Ecco la città di cui ti parlavo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4628",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3560,9 +3470,7 @@
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "B1",
-    "error_codes": [
-      "ERR_AUX_ESSERE"
-    ],
+    "error_codes": [],
     "es": "Ella se marchó.",
     "es_author": "hundo",
     "es_source_id": "957010",
@@ -3573,9 +3481,7 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "529375",
-    "tag_rules": {
-      "ERR_AUX_ESSERE": "capsule_calque"
-    },
+    "tag_rules": {},
     "translation_kind": "direct"
   },
   {
@@ -4125,7 +4031,7 @@
     "error_codes": [
       "ERR_STARE_PER"
     ],
-    "es": "Su paciencia estaba a punto de agotarse.",
+    "es": "La paciencia de ellos estaba a punto de agotarse.",
     "es_author": "IA (Claude)",
     "id": "s_623373",
     "it": "La loro pazienza stava per finire.",
@@ -4555,20 +4461,21 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Ella cantaba una canción cuyo nombre no lo sé.",
-    "es_author": "gianich73",
-    "es_source_id": "7824064",
+    "es": "Ella cantaba una canción cuyo nombre no sé.",
+    "es_author": "IA (Claude)",
     "id": "s_7823087",
     "it": "Lei cantava una canzone di cui non so il nome.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "7823087",
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

@@ -205,7 +205,9 @@
       "tasks": [
         "ht_settimana"
       ],
-      "phrase_groups": [],
+      "phrase_groups": [
+        "ph_routine"
+      ],
       "library": "leggiamo",
       "library_task_es": "Lee en Leggiamo el capítulo de la rutina y subraya los verbos reflexivos.",
       "writing_es": "Escribe 4 frases sobre tu semana: qué haces cada día y a qué hora.",
@@ -399,6 +401,7 @@
         "ht_lavoro"
       ],
       "phrase_groups": [
+        "ph_medico",
         "ph_tempo"
       ],
       "library": "plida-a1",
@@ -464,7 +467,9 @@
         "rp_posta"
       ],
       "tasks": [],
-      "phrase_groups": [],
+      "phrase_groups": [
+        "ph_telefono"
+      ],
       "extra_readings": [
         "doc_biglietto",
         "doc_etichetta",
@@ -747,7 +752,7 @@
       "level": "A2",
       "title": "Planes, invitaciones e hipótesis",
       "can_do_es": [
-        "Hablar de planes con futuro (reconocer) y con presente.",
+        "Hablar de planes con futuro y con presente.",
         "Invitar, aceptar y rechazar con un motivo.",
         "Hacer hipótesis simples con «se» + presente.",
         "Entender un pronóstico del tiempo y un programa de cine."
@@ -872,7 +877,7 @@
       "library": "wordreference",
       "library_task_es": "Busca en WordReference 3 palabras del viaje que parezcan españolas y comprueba si son falsos amigos; escribe una frase tuya con cada una.",
       "writing_es": "Responde al hotel en 40 a 60 palabras, de usted (Lei).",
-      "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un hotel: reserva una camera para dos noches, pregunta si el desayuno está incluido y a qué hora puedes llegar. Usa un trato formal (Lei).",
+      "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un hotel: reserva una habitación para dos noches, pregunta si el desayuno está incluido y a qué hora puedes llegar. Usa un trato formal (Lei).",
       "extra_readings": [
         "ls_a2m09",
         "doc_a2m09_orario",
@@ -960,7 +965,7 @@
         "ERR_CHIAMARSI"
       ],
       "why_here": "Lo primero que dices al conocer a alguien, junto a los saludos.",
-      "ficha_es": "Para presentarte: Mi chiamo Ana (me llamo Ana), Sono cilena, Ho venti anni, Piacere (mucho gusto). Para preguntar el nombre a un amigo: Come ti chiami?; a una persona que tratas de usted: Come si chiama?\n\nChiamarsi es un verbo reflexivo: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. El español usa me, te, se, nos, os: «me chiamo» o «come te chiami» no existen en italiano. Otra forma es Il mio nome è… (mi nombre es…). Fuente: Leggiamo (LBCC), capítulo «Presentarsi».",
+      "ficha_es": "Para presentarte: Mi chiamo Ana (me llamo Ana), Sono cilena, Ho vent'anni, Piacere (mucho gusto). Para preguntar el nombre a un amigo: Come ti chiami?; a una persona que tratas de usted: Come si chiama?\n\nChiamarsi es un verbo reflexivo: mi chiamo, ti chiami, si chiama, ci chiamiamo, vi chiamate, si chiamano. El español usa me, te, se, nos, os: «me chiamo» o «come te chiami» no existen en italiano. Otra forma es Il mio nome è… (mi nombre es…). Fuente: Leggiamo (LBCC), capítulo «Presentarsi».",
       "readings": [
         "rd_saluti"
       ]
@@ -1097,7 +1102,7 @@
         "ERR_VOC_NAZIONALITA"
       ],
       "why_here": "Decir de dónde eres y qué idiomas hablas, con essere y los adjetivos ya vistos.",
-      "ficha_es": "Las nacionalidades y los idiomas se escriben con minúscula en italiano: sono cileno, parlo spagnolo, è italiana. Cambian como los adjetivos: italiano/italiana/italiani/italiane. Las terminadas en -e (francese, inglese, giapponese, cinese) valen para masculino y femenino.\n\nEl idioma es masculino y suele llevar artículo: l'italiano è bello; con in no lo lleva (scrivo in italiano) y con parlare es opcional (parlo italiano, parlo l'italiano).",
+      "ficha_es": "Las nacionalidades y los idiomas se escriben con minúscula en italiano: sono cileno, parlo spagnolo, è italiana. Cambian como los adjetivos: italiano/italiana/italiani/italiane. Las terminadas en -e (francese, inglese, giapponese, cinese) valen para masculino y femenino.\n\nEl idioma es masculino y suele llevar artículo: l'italiano è bello; con in no lo lleva (scrivo in italiano) y con parlare es opcional (parlo italiano, parlo l'italiano).\n\nPara deletrear tu nombre, el alfabeto italiano se dice así: a, bi, ci, di, e, effe, gi, acca, i, elle, emme, enne, o, pi, cu, erre, esse, ti, u, vu (o vi), zeta. Para las letras de palabras extranjeras: i lunga (j), cappa (k), doppia vu (w), ics (x), ipsilon (y). «Luis» se deletrea: elle, u, i, esse.",
       "readings": [
         "rd_descriviamo"
       ]
@@ -1221,7 +1226,7 @@
           "form": "fascia",
           "gender": "f",
           "num": "s",
-          "gloss": "la banda"
+          "gloss": "la faja, la franja, la venda"
         },
         {
           "form": "scimmia",
@@ -1340,7 +1345,7 @@
         "ERR_PRESENT_IRREGULAR"
       ],
       "why_here": "Verbos de uso diario que no siguen la regla y se aprenden como bloques.",
-      "ficha_es": "Cuatro verbos muy usados e irregulares: andare (vado, vai, va, andiamo, andate, vanno), fare (faccio, fai, fa, facciamo, fate, fanno), stare (sto, stai, sta, stiamo, state, stanno), venire (vengo, vieni, viene, veniamo, venite, vengono).\n\nStare sirve para «estar» en la salud y en estar + gerundio (sto mangiando), y essere para el resto. Fare entra en muchas expresiones: fare colazione (desayunar), fare una doccia, fa caldo (hace calor).",
+      "ficha_es": "Cuatro verbos muy usados e irregulares: andare (vado, vai, va, andiamo, andate, vanno), fare (faccio, fai, fa, facciamo, fate, fanno), stare (sto, stai, sta, stiamo, state, stanno), venire (vengo, vieni, viene, veniamo, venite, vengono).\n\nStare sirve para «estar» en la salud (sto bene), en estar + gerundio (sto mangiando) y para quedarse o alojarse en un lugar (sto da mia zia; state lì = quédense ahí). Para decir dónde está algo o alguien se usa essere: siamo a casa, voi siete lì. Fare entra en muchas expresiones: fare colazione (desayunar), fare una doccia, fa caldo (hace calor).",
       "readings": [
         "rd_stasera"
       ]
@@ -1377,12 +1382,12 @@
       "id": "u20",
       "level": "A1",
       "title": "Sonidos: gli (figlio, famiglia)",
-      "goal_es": "Gli suena como una «ll» bien marcada (figlio, famiglia, meglio); no es «gl» ni «li».",
+      "goal_es": "Gli suena como una l larga con la lengua pegada al paladar (figlio, famiglia, meglio); no es «gl» ni «li».",
       "codes": [
         "ERR_GLI_PALATAL"
       ],
       "why_here": "Tercer sonido que el español no tiene como tal; aparece en palabras de familia y cotidianas.",
-      "ficha_es": "gli se pronuncia como la «ll» del español de España (llave) o la «lli» de «million» en inglés: una l palatal, larga y suave (figlio, famiglia, moglie, voglio). No se lee «gli» como «gui-li» ni como una simple «l».\n\nSe escribe gli solo ante vocal en estas palabras; el artículo «gli» (gli amici) se pronuncia igual. Escucha y repite despacio: tu oído para esta combinación es el que más ayuda a escribir bien.",
+      "ficha_es": "gli se pronuncia como la «ll» del español de España (llave) o la «lli» de «million» en inglés: una l palatal, larga y suave (figlio, famiglia, moglie, voglio). No se lee «gli» como «gui-li» ni como una simple «l».\n\nDelante de a, e, o se escribe gli + vocal (famiglia, moglie, figlio); si el sonido va con i, basta gli (figli, gli amici). Escucha y repite despacio: tu oído para esta combinación es el que más ayuda a escribir bien.",
       "words": [
         {
           "form": "figlio",
@@ -1499,7 +1504,7 @@
       "readings": [
         "rd_david"
       ],
-      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes y cambian de forma (un bel libro, un buon amico, un gran libro)."
+      "ficha_es": "El adjetivo concuerda en género y número con el sustantivo: un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte. Los adjetivos terminados en -e valen para los dos géneros: un uomo grande, una donna grande (plural: grandi).\n\nEn italiano el adjetivo suele ir después del sustantivo (una casa nuova), pero bello, buono, grande, piccolo, vecchio y nuovo van muchas veces antes. De ellos, bello, buono y a veces grande cambian de forma (un bel libro, un buon amico, un gran libro). Con «casa» también se dice casa mia, casa tua, sin artículo: Casa tua è grande."
     },
     {
       "id": "u32",
@@ -1527,7 +1532,7 @@
       "readings": [
         "rd_dovesei"
       ],
-      "ficha_es": "Palabras para preguntar: dove (dónde), quando (cuándo), perché (por qué y porque), come (cómo), chi (quién), quanto/a/i/e (cuánto), quale (cuál), cosa o che cosa (qué).\n\nOjo: «perché» sirve para preguntar (¿por qué?) y para responder (porque). «Che cosa» y «cosa» equivalen a «qué»; «quale» concuerda solo en número (quali). En las preguntas de sí o no la voz suele subir al final: Maria abita a Roma? Con dove, quando, come… suele bajar, y el sujeto va casi siempre después del verbo: Dove abita Maria?"
+      "ficha_es": "Palabras para preguntar: dove (dónde), quando (cuándo), perché (por qué y porque), come (cómo), chi (quién), quanto/a/i/e (cuánto), quale (cuál), cosa o che cosa (qué).\n\nOjo: «perché» sirve para preguntar (¿por qué?) y para responder (porque). «Che cosa» y «cosa» equivalen a «qué»; «quale» concuerda solo en número (quali). En las preguntas de sí o no la voz suele subir al final: Maria abita a Roma? Con dove, quando, come… suele bajar, y el sujeto va casi siempre después del verbo: Dove abita Maria? Al hablar también se pone al principio para destacarlo: Lui come si chiama? (¿Y él cómo se llama?)"
     },
     {
       "id": "u38",
@@ -1580,7 +1585,7 @@
       "readings": [
         "rd_faccende"
       ],
-      "ficha_es": "El español usa «tener» con hambre, sed, frío, calor, sueño, miedo y años; el italiano usa avere, no tenere: ho fame, ho sete, ho freddo, ho caldo, ho sonno, ho paura, ho venti anni.\n\n«Tenere» existe pero significa «sostener, mantener» (tieni la porta). Así que «tengo hambre» es «ho fame» y no «tengo fame». Este es el calco más frecuente al hablar de estados físicos."
+      "ficha_es": "El español usa «tener» con hambre, sed, frío, calor, sueño, miedo y años; el italiano usa avere, no tenere: ho fame, ho sete, ho freddo, ho caldo, ho sonno, ho paura, ho vent'anni.\n\n«Tenere» existe pero significa «sostener, mantener» (tieni la porta). Así que «tengo hambre» es «ho fame» y no «tengo fame». Este es el calco más frecuente al hablar de estados físicos."
     },
     {
       "id": "u25",
@@ -1661,7 +1666,7 @@
         "ERR_GN_Z_SPELLING"
       ],
       "why_here": "Los sonidos que el español escribe distinto (gn, z), con palabras de comida y casa que ya conoces.",
-      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoqui», lasagne «lasaña», bagno «baño». Se escribe siempre gn, nunca ñ.\n\nLa z italiana suena [ts] (pizza, grazie) o [dz] (zero); en «zio» se oyen las dos: se parece a «ts», no a la «z» española de España ni a una simple «s». Ese sonido no se escribe con «c»: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.",
+      "ficha_es": "El grupo gn suena como la ñ española: gnocchi se pronuncia «ñoki» (con la k más larga), lasagne «lasañe», bagno «baño». Se escribe siempre gn, nunca ñ.\n\nLa z italiana suena [ts] (pizza, grazie) o [dz] (zero); en «zio» se oyen las dos: se parece a «ts», no a la «z» española de España ni a una simple «s». Ese sonido no se escribe con «c»: grazie, pazienza (no «gracie», no «pacienza»). La doble zz es más larga: pizza, no «piza». En esta unidad escuchas una frase y eliges cómo se escribe. La voz es sintética: sus fonemas se comprobaron (gn → ɲ, z → ts/dz), pero un nativo no la verificó.\n\nEn las frases sale mucho «avere bisogno di» (necesitar), siempre con «di»: ho bisogno di amici, non abbiamo bisogno di una scala.",
       "words": [
         {
           "form": "gnocchi",
@@ -1697,7 +1702,7 @@
           "form": "insegnante",
           "gender": "x",
           "num": "x",
-          "gloss": "el profesor"
+          "gloss": "el profesor, la profesora"
         },
         {
           "form": "pizza",
@@ -1758,6 +1763,12 @@
           "gender": "f",
           "num": "s",
           "gloss": "la montaña"
+        },
+        {
+          "form": "bisogno",
+          "gender": "m",
+          "num": "s",
+          "gloss": "la necesidad"
         }
       ]
     },
@@ -1773,7 +1784,7 @@
       "readings": [
         "rd_casa"
       ],
-      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es la mesa; la «tavola» es la mesa puesta para comer. «Piano» es el piso: al secondo piano (en el segundo piso)."
+      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es el mueble (la mesa); la «tavola» es la mesa puesta para comer. Con «casa» (y a menudo con «camera») el posesivo va detrás y sin artículo cuando es «mi casa» como hogar: a casa mia, casa sua, in camera mia. También es correcto «la mia casa». «Piano» es el piso: al secondo piano (en el segundo piso)."
     },
     {
       "id": "u03",
@@ -1840,7 +1851,7 @@
         "ERR_PRONOME_TONICO"
       ],
       "why_here": "Después de las preposiciones ya vistas, para hablar de ti y de mí.",
-      "ficha_es": "Después de una preposición (con, per, da, di, a, senza, su, tra, fra) el italiano usa los pronombres tónicos: me, te, lui, lei, noi, voi, loro. Con el pronombre de «yo» y «tú» no se usan io y tu: con me, per te, da me, a te, senza di te.\n\nEl español junta la preposición en «conmigo» y «contigo»; el italiano las separa: con me, con te. Con lui, lei, noi, voi y loro el pronombre es igual que el de sujeto (con lui, per noi). También se usan para dar énfasis tras el verbo: Cerco proprio te. Fuente: Piacere! (Univ. de Iowa), capítulo «I pronomi tonici».",
+      "ficha_es": "Después de una preposición (con, per, da, di, a, senza, su, tra, fra) el italiano usa los pronombres tónicos: me, te, lui, lei, noi, voi, loro. Con el pronombre de «yo» y «tú» no se usan io y tu: con me, per te, da me, a te. Con su, dietro, dopo y senza se pone además «di»: su di te, dietro di te, dopo di te, senza di te.\n\nEl español junta la preposición en «conmigo» y «contigo»; el italiano las separa: con me, con te. Con lui, lei, noi, voi y loro el pronombre es igual que el de sujeto (con lui, per noi). También se usan para dar énfasis tras el verbo: Cerco proprio te. Fuente: Piacere! (Univ. de Iowa), capítulo «I pronomi tonici».",
       "readings": [
         "rd_regalo"
       ]
@@ -1863,7 +1874,7 @@
       "id": "u64",
       "level": "A1",
       "title": "Consonantes dobles (fato / fatto, sete / sette)",
-      "goal_es": "Las consonantes dobles se pronuncian más largas y cambian el significado: fato / fatto, caro / carro, pala / palla.",
+      "goal_es": "Las consonantes dobles se pronuncian más largas y cambian el significado: sete (sed) / sette (siete).",
       "codes": [
         "ERR_CONSONANTE_DOPPIA"
       ],
@@ -1916,7 +1927,7 @@
           "form": "carro",
           "gender": "m",
           "num": "s",
-          "gloss": "el carro"
+          "gloss": "la carreta (no el auto)"
         },
         {
           "form": "pena",
@@ -2067,7 +2078,7 @@
       "id": "u33",
       "level": "A1",
       "title": "Vocabulario: el tiempo y el clima",
-      "goal_es": "Pioggia, sole, vento, neve, nuvola… y «fa caldo», «fa freddo» (con fare), como en tener hambre se usa avere.",
+      "goal_es": "Pioggia, sole, vento, neve, nuvola… y «fa caldo», «fa freddo» con fare (pero «tengo calor» es «ho caldo», con avere).",
       "codes": [
         "ERR_VOC_CLIMA"
       ],
@@ -2290,7 +2301,7 @@
         "ERR_VOC_TRASPORTI"
       ],
       "why_here": "Moverte por la ciudad y viajar, con las preposiciones de lugar ya vistas.",
-      "ficha_es": "Transportes y viaje: treno, autobus, aereo, macchina, bicicletta, biglietto, fermata, binario, nave, valigia, passaporto, viaggio, traffico. Se viaja in treno, in autobus, in macchina, in aereo (con «in»), pero a piedi.\n\n«Biglietto» es el boleto o la entrada. «Macchina» es el auto (también «automobile»). «Il treno parte dal binario 3»: el binario es el andén."
+      "ficha_es": "Transportes y viaje: treno, autobus, aereo, macchina, bicicletta, biglietto, fermata, binario, nave, valigia, passaporto, viaggio, traffico. Se viaja in treno, in autobus, in macchina, in aereo (con «in»), pero a piedi.\n\n«Biglietto» es el boleto o la entrada. «Macchina» es el auto (también «automobile»). «Il treno parte dal binario 3»: el binario es la vía; en los avisos equivale a nuestro «andén 3»."
     },
     {
       "id": "u43",
@@ -2356,7 +2367,7 @@
         "ERR_VOC_NATURA"
       ],
       "why_here": "Describir el paisaje, con el clima y la ciudad ya vistos.",
-      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es un bosque pequeño y «foresta», uno grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el campo y también el campo deportivo."
+      "ficha_es": "La naturaleza: bosco, collina, valle, erba, foglia, pietra, sabbia, onda, campo, terra, sentiero, cascata, deserto, foresta, roccia, vulcano, fuoco. «Bosco» es el bosque en general y «foresta», uno muy grande y espeso.\n\n«Terra» es la tierra y también el suelo. «Campo» es el campo y también el campo deportivo."
     },
     {
       "id": "u52",
@@ -2389,7 +2400,7 @@
         "ERR_PLURAL_FORMA"
       ],
       "why_here": "Casi todo lo que cuentas con más de una cosa necesita plural, y el español hace el plural con -s: es el calco más probable («i libros»).",
-      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s.\n\nCasos frecuentes: -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i después de consonante (arancia → arance) y la conservan después de vocal (camicia → camicie). Los nombres con tilde y los acortados o extranjeros no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
+      "ficha_es": "Cómo se forma el plural: los nombres en -o cambian a -i (libro → libri, amico → amici); los de -a, a -e (casa → case, ragazza → ragazze); los de -e, a -i (studente → studenti, nome → nomi). Nunca se agrega -s. Los en -io llevan una sola i (viaggio → viaggi, dubbio → dubbi).\n\nCasos frecuentes: -co y -go suelen cambiar a -chi y -ghi (gioco → giochi, lago → laghi), pero amico → amici; -ca y -ga cambian a -che y -ghe (amica → amiche, riga → righe); -cia y -gia pierden la i después de consonante (arancia → arance) y la conservan después de vocal (camicia → camicie). Los nombres con tilde y los acortados o extranjeros no cambian: la città → le città, il caffè → i caffè, il bar → i bar.\n\nEl artículo también cambia: il → i, lo → gli, la → le: i libri, gli studenti, le case.",
       "readings": [
         "rd_passatempi"
       ]
@@ -2501,7 +2512,7 @@
       "id": "u108",
       "level": "A1",
       "title": "Cómo estás: sono stanco (no «sto stanco»)",
-      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare sobre todo en sto bene, sto mangiando y algunas frases fijas.",
+      "goal_es": "El «estar» del español con un estado es essere en italiano: sono stanco, è malata, siamo d'accordo; stare en sto bene, sta male.",
       "codes": [
         "ERR_ESSERE_STARE"
       ],
@@ -2537,7 +2548,7 @@
       "id": "u75",
       "level": "A2",
       "title": "Participios que el español no anticipa",
-      "goal_es": "Participios que el español no anticipa",
+      "goal_es": "Decir participios irregulares: preso, messo, chiuso, letto, deciso, chiesto, scelto, risposto, speso.",
       "codes": [
         "ERR_PP_PARTICIPI_IRREG"
       ],
@@ -2586,7 +2597,7 @@
       "id": "u76",
       "level": "A2",
       "title": "¿Avere o essere?",
-      "goal_es": "¿Avere o essere?",
+      "goal_es": "Elegir entre «ho» y «sono» al contar lo que pasó: ho dormito, sono stato.",
       "codes": [
         "ERR_PP_AUSILIARE"
       ],
@@ -2635,7 +2646,7 @@
       "id": "u77",
       "level": "A2",
       "title": "Reflexivos en pasado",
-      "goal_es": "Reflexivos en pasado",
+      "goal_es": "Contar lo que te pasó con reflexivos: mi sono alzato, ci siamo divertiti (con essere, no «mi ho»).",
       "codes": [
         "ERR_REFLEXIVE_AUX"
       ],
@@ -2684,7 +2695,7 @@
       "id": "u78",
       "level": "A2",
       "title": "Già, non… ancora, appena, non… più, mai",
-      "goal_es": "Già, non… ancora, appena, non… più, mai",
+      "goal_es": "Decir ya, todavía no, recién, ya no y nunca: già, non… ancora, appena, non… più, mai.",
       "codes": [
         "ERR_AVVERBI_PASSATO"
       ],
@@ -2727,7 +2738,7 @@
       "id": "u79",
       "level": "A2",
       "title": "Imperfetto: formas y personas",
-      "goal_es": "Imperfetto: formas y personas",
+      "goal_es": "Contar cómo eras y qué hacías antes: ero, avevo, giocavo.",
       "codes": [
         "ERR_IMPERFETTO_FORMA"
       ],
@@ -2770,7 +2781,7 @@
       "id": "u80",
       "level": "A2",
       "title": "C'era, c'erano, c'è stato",
-      "goal_es": "C'era, c'erano, c'è stato",
+      "goal_es": "Decir qué había y qué hubo: c'era, c'erano, c'è stato.",
       "codes": [
         "ERR_CE_IMPERFETTO"
       ],
@@ -2819,7 +2830,7 @@
       "id": "u81",
       "level": "A2",
       "title": "Hace…, desde…, en…: fa, da, per, fra, scorso",
-      "goal_es": "Hace…, desde…, en…: fa, da, per, fra, scorso",
+      "goal_es": "Decir hace cuánto, desde cuándo y dentro de cuánto: due anni fa, da due anni, fra due giorni.",
       "codes": [
         "ERR_TEMPO_FA_DA"
       ],
@@ -2862,18 +2873,18 @@
       "id": "u82",
       "level": "A2",
       "title": "Vocabulario: carácter y relaciones",
-      "goal_es": "Vocabulario: carácter y relaciones",
+      "goal_es": "Describir el carácter de una persona y tus relaciones.",
       "codes": [
         "ERR_VOC_CARATTERE"
       ],
       "why_here": "La infancia, un lugar antes y ahora, costumbres de antes.",
-      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia; también se dice «il mio ragazzo», «la mia ragazza»), straniero/a (extranjero), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: *gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche."
+      "ficha_es": "Cómo es una persona y cómo te relacionas: timido, curioso, geloso (celoso), sincero, tranquillo, fidanzato/a (el novio o la novia; también se dice «il mio ragazzo», «la mia ragazza»), straniero/a (extranjero, extranjera), vicina (vecina). Los adjetivos concuerdan: timido, timida.\n\nError típico: *gente simpatici, *case grande → gente simpatica, case grandi; simpatico → simpatici, simpatica → simpatiche."
     },
     {
       "id": "u83",
       "level": "A2",
       "title": "Trama y fondo: passato prossimo o imperfetto",
-      "goal_es": "Trama y fondo: passato prossimo o imperfetto",
+      "goal_es": "Elegir entre passato prossimo (lo que pasó) e imperfetto (el fondo o la costumbre) al contar: mentre dormivo, è suonato il telefono.",
       "codes": [
         "ERR_PP_VS_IMPERFETTO"
       ],
@@ -2922,12 +2933,12 @@
       "id": "u84",
       "level": "A2",
       "title": "Prima di + infinitivo, dopo + sustantivo",
-      "goal_es": "Prima di + infinitivo, dopo + sustantivo (solo reconocer)",
+      "goal_es": "Reconocer prima di + infinitivo y dopo + sustantivo: prima di uscire, dopo cena.",
       "codes": [
         "ERR_PRIMA_DI"
       ],
       "why_here": "Algo que te pasó, contado con trama y fondo (dónde, cuándo, con quién, cómo fue).",
-      "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial).",
+      "ficha_es": "Antes de un infinitivo se usa prima di (prima di uscire), no *prima uscire ni *prima de. Con un sustantivo, dopo + sustantivo (dopo cena); dopo aver + participio es la forma completa.\n\nError típico: *prima uscire / *prima de uscire → prima di uscire; *dopo di mangiare → dopo mangiato (coloquial) / dopo aver mangiato.\n\nTambién es correcto: dopo mangiato (coloquial); con un pronombre personal sí va «di»: dopo di me, dopo di te, dopo di lui.",
       "productive": false,
       "words": [
         {
@@ -2972,7 +2983,7 @@
       "id": "u85",
       "level": "A2",
       "title": "Lo/la/li/le o gli/le: el verbo decide",
-      "goal_es": "Lo/la/li/le o gli/le: el verbo decide",
+      "goal_es": "Elegir entre lo, la, li, le y gli, le según el verbo: lo chiamo, gli telefono.",
       "codes": [
         "ERR_CLITIC_DIRECT_INDIRECT"
       ],
@@ -3015,7 +3026,7 @@
       "id": "u86",
       "level": "A2",
       "title": "El pronombre pegado: farlo, vederla",
-      "goal_es": "El pronombre pegado: farlo, vederla",
+      "goal_es": "Pegar el pronombre al infinitivo: farlo, vederla, o ponerlo antes del modal: lo posso fare.",
       "codes": [
         "ERR_CLITICO_POSIZIONE"
       ],
@@ -3070,7 +3081,7 @@
       "id": "u120",
       "level": "A2",
       "title": "Saber o conocer: so nuotare, conosco Roma",
-      "goal_es": "Saber o conocer: so nuotare, conosco Roma",
+      "goal_es": "Decir qué sabes hacer y a quién o qué conoces: so nuotare, conosco Roma.",
       "codes": [
         "ERR_SAPERE_CONOSCERE"
       ],
@@ -3119,7 +3130,7 @@
       "id": "u87",
       "level": "A2",
       "title": "L'ho vista, li ho comprati",
-      "goal_es": "L'ho vista, li ho comprati",
+      "goal_es": "Hacer concordar el participio con lo, la, li, le: l'ho vista, li ho comprati.",
       "codes": [
         "ERR_PARTICIPLE_AGREEMENT_CLITIC"
       ],
@@ -3162,7 +3173,7 @@
       "id": "u88",
       "level": "A2",
       "title": "Ne de cantidad",
-      "goal_es": "Ne de cantidad (solo reconocer)",
+      "goal_es": "Ne de cantidad: reconocerlo y usarlo en respuestas cortas (Quanti fratelli hai? Ne ho due).",
       "codes": [
         "ERR_CLITIC_NE"
       ],
@@ -3206,7 +3217,7 @@
       "id": "u89",
       "level": "A2",
       "title": "Meglio o migliore; -issimo",
-      "goal_es": "Meglio o migliore; -issimo",
+      "goal_es": "Comparar con migliore y meglio, peggiore y peggio, y decir «muy» con -issimo: bellissimo.",
       "codes": [
         "ERR_COMPARATIVO_IRREG"
       ],
@@ -3255,7 +3266,7 @@
       "id": "u90",
       "level": "A2",
       "title": "Qualche + singular, dei, qualcosa di",
-      "goal_es": "Qualche + singular, dei, qualcosa di",
+      "goal_es": "Decir «algunos» con qualche + singular o con dei, y «algo de» con qualcosa di: qualche libro, qualcosa di buono.",
       "codes": [
         "ERR_INDEFINITI"
       ],
@@ -3298,7 +3309,7 @@
       "id": "u91",
       "level": "A2",
       "title": "Quello che y el relativo «che»",
-      "goal_es": "Quello che y el relativo «che»",
+      "goal_es": "Unir frases con quello che (lo que) y con che (que): quello che dici, il libro che leggo.",
       "codes": [
         "ERR_RELATIVO_CHE"
       ],
@@ -3353,23 +3364,23 @@
       "id": "u92",
       "level": "A2",
       "title": "Falsos amigos I: casa, comida y compras",
-      "goal_es": "Falsos amigos I: casa, comida y compras",
+      "goal_es": "Reconocer y usar palabras de la casa, la comida y las compras que engañan: largo (ancho), vaso (florero), morbido (suave).",
       "codes": [
         "ERR_VOC_FALSI_CASA"
       ],
       "why_here": "Elegir entre dos cosas en una tienda: ropa, precios, preferencias.",
-      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nPalabras de la unidad: burro (mantequilla), aceto (vinagre), caldo (caliente), largo (ancho), vaso (florero o maceta), tovaglia (mantel), calze (medias), negozio (tienda), tasca (bolsillo), morbido (suave), gamba (pierna), topo (ratón), cognato (cuñado), parente (pariente, no «padre»)."
+      "ficha_es": "Palabras de la casa, la ropa y la comida que se parecen al español pero significan otra cosa: largo es «ancho» (lo largo es lungo), vaso es el florero o la maceta (el vaso de beber es bicchiere), morbido es «suave», minestra es «sopa», tasca es «bolsillo», calze son «medias», costume es la costumbre o el traje de baño, tenda es la tienda de campaña o la cortina.\n\nPalabras de la unidad: largo (ancho), vaso (florero o maceta), morbido (suave), costume (costumbre o traje de baño), lenzuolo (sábana), tasca y tasche (bolsillo, bolsillos), minestra (sopa), calze (medias)."
     },
     {
       "id": "u93",
       "level": "A2",
       "title": "Situar: di fronte a, accanto a, in fondo a",
-      "goal_es": "Situar: di fronte a, accanto a, in fondo a",
+      "goal_es": "Decir dónde está algo: di fronte a, accanto a, in fondo a.",
       "codes": [
         "ERR_SPAZIO_PREP"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *al lato di, *debajo di il → di fronte a, accanto a, sotto il; in fondo a.",
+      "ficha_es": "Las locuciones de lugar llevan a: di fronte a, accanto a, in fondo a, davanti a (no *di fronte di, *accanto di).\n\nError típico: *di fronte di, *accanto di, *sotto del tavolo → di fronte a, accanto a, sotto il tavolo; in fondo a.",
       "words": [
         {
           "form": "fronte",
@@ -3413,12 +3424,12 @@
       "id": "u94",
       "level": "A2",
       "title": "Fechas, años y horarios",
-      "goal_es": "Fechas, años y horarios",
+      "goal_es": "Decir la fecha, el año y el horario: il 3 maggio, nel 2020, dalle nove alle sei.",
       "codes": [
         "ERR_DATE_ORARI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Con los pisos se usa al: al terzo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
+      "ficha_es": "Con los pisos se usa al, y all' ante vocal: al terzo piano, all'ottavo piano (no *nel terzo piano). Con los años, nel: nel 2020 (no *in 2020). Con el día del mes va el número sin «de»: il 3 maggio; el primero es il primo maggio.\n\nError típico: *in 2020 → nel 2020; *il 3 di maggio → il 3 maggio; *a las 8 → alle 8; *de 9 a 5 → dalle 9 alle 5; *nel terzo piano → al terzo piano; ordinales hasta décimo (primo, secondo, terzo… ; il primo maggio).",
       "words": [
         {
           "form": "piano",
@@ -3462,7 +3473,7 @@
       "id": "u95",
       "level": "A2",
       "title": "«Si» impersonal y carteles",
-      "goal_es": "«Si» impersonal y carteles (solo reconocer)",
+      "goal_es": "Reconocer «si» impersonal (si parla, si vendono) y los carteles (vietato, permesso).",
       "codes": [
         "ERR_SI_IMPERSONALE"
       ],
@@ -3518,24 +3529,23 @@
       "id": "u96",
       "level": "A2",
       "title": "Vocabulario: oficinas y banco (solo lo que no está en A1)",
-      "goal_es": "Vocabulario: oficinas y banco (solo lo que no está en A1)",
+      "goal_es": "Hablar de oficinas, banco y trámites: firma, multa, patente, appuntamento.",
       "codes": [
         "ERR_VOC_UFFICI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (cajero), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat, codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1."
+      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat (cajero y tarjeta de débito), codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1."
     },
     {
       "id": "u97",
       "level": "A2",
       "title": "Futuro y condicional: la raíz",
-      "goal_es": "Futuro y condicional: la raíz (solo reconocer)",
+      "goal_es": "Decir lo que harás y lo que harías con la raíz correcta: andrò, verrò, sarò, potrei.",
       "codes": [
         "ERR_FUTURO_RADICE"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
       "ficha_es": "Futuro y condicional comparten la raíz: parlerò / parlerei (los verbos en -are cambian la -a- por -e-, no *parlarò) y varios verbos tienen raíz propia: andrò, verrò, potrò, saprò, vedrò, dovrò, avrò, sarò (no *anderò, *venirò, *esserò). Fare, dare y stare conservan la a: farò, darò, starò; farei, darei, starei. El español dice «vendré»: en italiano es verrò.\n\nError típico: *parlarò, *parlaría → parlerò, parlerei; *vendrò → verrò; *anderò, *poterò → andrò, potrò; vorremmo (querríamos) no es vorremo (querremos); «va a llover» → pioverà (no *va a piovere); sta per piovere es «está a punto de llover».\n\nTambién es correcto: quando arrivi ti chiamo (el presente con valor de futuro); se pioverà / se piove; vado a mangiare (con movimiento real: voy a comer); volerò y volerei (son de volare: volaré, volaría; «querría» es vorrei).",
-      "productive": false,
       "words": [
         {
           "form": "comunque",
@@ -3732,12 +3742,12 @@
       "id": "u98",
       "level": "A2",
       "title": "Verbos con preposición: smettere di, cercare di, pensare a",
-      "goal_es": "Verbos con preposición: smettere di, cercare di, pensare a",
+      "goal_es": "Usar la preposición que pide cada verbo: smettere di fumare, cercare di capire, pensare a te.",
       "codes": [
         "ERR_PREP_FIXED_GOV"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Régimen preposicional fijo que no coincide con el español: dipendere da (depender de), venire da (venir de), essere interessato a (interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
+      "ficha_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
       "words": [
         {
           "form": "peso",
@@ -3787,18 +3797,18 @@
       "id": "u99",
       "level": "A2",
       "title": "Vocabulario: cultura, medios y tecnología",
-      "goal_es": "Vocabulario: cultura, medios y tecnología",
+      "goal_es": "Hablar de cultura, medios y tecnología: mostra, spettacolo, puntata, romanzo, scaricare.",
       "codes": [
         "ERR_VOC_CULTURA"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nPalabras de la unidad: mostra, spettacolo, concerto, telegiornale, notizia, puntata (episodio), scaricare (descargar), caricare (subir o cargar), password."
+      "ficha_es": "Cultura, medios y tecnología: mostra (exposición), romanzo (novela), personaggio, copertina (portada), statua, album, video, programma, telegiornale (noticiero), pubblicità, password (contraseña), stampante (impresora), attore. Las que se parecen al español: programma, video, album; mostra no es «muestra» sino «exposición».\n\nPalabras de la unidad: mostra (exposición), spettacolo (espectáculo), telegiornale (noticiero), puntata (episodio), scaricare (descargar), caricare (subir o cargar), password (contraseña), romanzo (novela), copertina (portada)."
     },
     {
       "id": "u100",
       "level": "A2",
       "title": "Imperativo tu/voi con pronombres: dammi, fallo, parlate",
-      "goal_es": "Imperativo tu/voi con pronombres: dammi, fallo, parlate",
+      "goal_es": "Pedir y mandar con el pronombre pegado: dammi, dimmi, fallo; y en negativo: non farlo.",
       "codes": [
         "ERR_IMPERATIVO_PRONOMI"
       ],
@@ -3908,7 +3918,7 @@
       "id": "u102",
       "level": "A2",
       "title": "Acentos y dobles de A2",
-      "goal_es": "Acentos y dobles de A2",
+      "goal_es": "Escribir bien los acentos, los apóstrofos y las dobles más comunes: perché, più, un po', qual è, bellissimo.",
       "codes": [
         "ERR_ACCENT_TRANSFER"
       ],
@@ -3957,12 +3967,12 @@
       "id": "u103",
       "level": "A2",
       "title": "Ci de lugar, ci vuole, ci metto",
-      "goal_es": "Ci de lugar, ci vuole, ci metto (solo reconocer)",
+      "goal_es": "Decir cuánto se tarda con ci vuole, ci vogliono y ci metto, y decir «allí» y «en eso» con ci (ci vado, ci penso).",
       "codes": [
         "ERR_CLITIC_CI"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Ci sustituye complementos de lugar con a/in/su y de 'pensare a'; el español no tiene un clítico equivalente.\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
+      "ficha_es": "Ci reemplaza un lugar con a, in o su (Roma? Ci vado domani: voy allí mañana) y «a + algo» con verbos como pensare (Ci penso: pienso en eso). El español no tiene una palabra equivalente. Con el tiempo hay dos frases fijas: ci vuole un'ora, ci vogliono due ore (se tarda, hace falta) y ci metto un'ora (yo tardo).\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
       "words": [
         {
           "form": "circa",
@@ -4006,34 +4016,34 @@
       "id": "u104",
       "level": "A2",
       "title": "Falsos amigos II: ciudad, viaje y acciones",
-      "goal_es": "Falsos amigos II: ciudad, viaje y acciones",
+      "goal_es": "Reconocer y usar palabras de la ciudad y el viaje que engañan: pronto y presto, officina y ufficio, fattoria y fabbrica.",
       "codes": [
         "ERR_VOC_FALSI_CITTA"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Palabras de la ciudad, el viaje y las acciones que engañan: pronto es «listo» (lo pronto es presto), imbarazzato/a es «avergonzado» (embarazada es incinta), officina es «taller» (oficina es ufficio), argomento es «tema», fattoria es «granja», coincidenza es el enlace entre trenes, azienda es «empresa», marciapiede es «acera», parcheggio es «estacionamiento».\n\nPalabras de la unidad: salire/uscire, scendere, guardare, fermare/firmare, guidare, camera, coincidenza, affittare, pronto/presto/subito, aspettare/sperare, imbarazzata, cascare, carta/lettera, mi dispiace (no *lo sento)."
+      "ficha_es": "Palabras de la ciudad, el viaje y las acciones que engañan: pronto es «listo» (lo pronto es presto), imbarazzato/a es «avergonzado» (embarazada es incinta), officina es «taller» (oficina es ufficio), argomento es «tema», fattoria es «granja», coincidenza es el enlace entre trenes, azienda es «empresa» (no «hacienda»). Además, dos palabras útiles de la ciudad: marciapiede (acera) y parcheggio (estacionamiento).\n\nPalabras de la unidad: pronto (listo; «pronto» del español es presto), fermo (quieto), imbarazzato/a (avergonzado/a; embarazada es incinta), argomento (tema), marciapiede (acera), parcheggio (estacionamiento), officina (taller; la oficina es l'ufficio), fattoria (granja; la fábrica es la fabbrica), azienda (empresa)."
     },
     {
       "id": "u105",
       "level": "A2",
       "title": "Vocabulario: viaje y alojamiento",
-      "goal_es": "Vocabulario: viaje y alojamiento",
+      "goal_es": "Hablar de un viaje y del alojamiento: volo, ritardo, guasto, ostello, prenotare.",
       "codes": [
         "ERR_VOC_VIAGGIO"
       ],
       "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
-      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio, atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida, gita (excursión corta), turisti, voli. Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo, volo, orario, sciopero (huelga), coincidenza, prenotare (reservar), ostello, guasto (avería), reception. Binario, biglietto, valigia y camera ya las viste en A1."
+      "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio (paso; dare un passaggio = llevar a alguien en auto), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida (guía), gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo (retraso), volo (vuelo), orario (horario), coincidenza (conexión de trenes), prenotare (reservar), ostello (albergue), guasto (avería), campeggio (camping), gita (excursión). Binario, biglietto, valigia, camera y sciopero (huelga) ya las viste en A1."
     },
     {
       "id": "u106",
       "level": "A2",
       "title": "Opinar sin congiuntivo: secondo me, penso di sì",
-      "goal_es": "Opinar sin congiuntivo: secondo me, penso di sì",
+      "goal_es": "Dar tu opinión y decir si estás de acuerdo: secondo me, sono d'accordo, penso di sì.",
       "codes": [
         "ERR_OPINIONE"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.\n\nError típico: *secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *creo que sí → penso di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1).",
+      "ficha_es": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.\n\nError típico: *secondo io → secondo me; *sto d'accordo, *di accordo → sono d'accordo; *credo che ho ragione (mismo sujeto) → credo di avere ragione; *penso che sì, *credo che sì → penso di sì, credo di sì; penso che è se oye al hablar, pero la norma pide penso che sia (el congiuntivo: lo verás en B1).",
       "words": [
         {
           "form": "questione",
@@ -4083,7 +4093,7 @@
       "id": "u107",
       "level": "A2",
       "title": "Perché: una palabra y con tilde (no «per che»)",
-      "goal_es": "Perché: una palabra y con tilde (no «per che»)",
+      "goal_es": "Escribir perché en una sola palabra y con tilde, y distinguirlo de per questo (por eso) y per + infinitivo (para).",
       "codes": [
         "ERR_SUBORDINATE"
       ],
@@ -4132,12 +4142,12 @@
       "id": "u114",
       "level": "A2",
       "title": "Quando + futuro: quando sarò grande",
-      "goal_es": "Quando + futuro: quando sarò grande",
+      "goal_es": "Hablar del futuro con quando + futuro: quando sarò grande, vivrò in campagna.",
       "codes": [
         "ERR_QUANDO_FUTURO"
       ],
       "why_here": "El día a día adulto: tu trabajo o estudios y un colega, el médico o la farmacia, un anuncio de casa; y decir qué piensas y por qué.",
-      "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivi (presente); quando sia necessario (formal).",
+      "ficha_es": "En español, después de «cuando» con valor de futuro va el subjuntivo: cuando tenga tiempo, cuando sea grande. En italiano va el futuro: Quando avrò tempo, leggerò questo libro. Quando sarò grande, vivrò in campagna. Quando andrete a Venezia, prendete il vaporetto. En la conversación también se usa el presente si el futuro es cercano (Ti chiamo quando arrivo); lo que no se dice es el congiuntivo. En las preguntas y en «non so quando…» el español también usa futuro (¿cuándo volverás?, no sé cuándo vendrá): ahí no hay calco.\n\nError típico: *quando sia grande → quando sarò grande; *quando andiate → quando andrete (el español pone subjuntivo tras «cuando»).\n\nTambién es correcto: quando arrivo (presente).",
       "words": [
         {
           "form": "finalmente",
@@ -4181,7 +4191,7 @@
       "id": "u109",
       "level": "A2",
       "title": "Colocaciones: rendersi conto, fare una passeggiata",
-      "goal_es": "Colocaciones: rendersi conto, fare una passeggiata",
+      "goal_es": "Decir combinaciones fijas que no se traducen palabra por palabra: rendersi conto, fare una passeggiata, fare attenzione.",
       "codes": [
         "ERR_COLLOCATION_CALQUE"
       ],
@@ -4230,7 +4240,7 @@
       "id": "u110",
       "level": "A2",
       "title": "Mancare: extrañar al revés",
-      "goal_es": "Mancare: extrañar al revés",
+      "goal_es": "Decir a quién extrañas y quién te extraña: mi manchi, mi mancano i miei amici.",
       "codes": [
         "ERR_MANCARE"
       ],
@@ -4290,7 +4300,7 @@
         "ERR_BISOGNA"
       ],
       "why_here": "En viajes y trámites hay reglas: bisogna prenotare, bisogna timbrare il biglietto.",
-      "ficha_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo: «c'è» solo dice que algo está.\n\nError típico: *C'è che prenotare → Bisogna prenotare; *c'era che → bisognava.\n\nTambién es correcto: Si deve prenotare; Non c'è che dire (frase hecha).",
+      "ficha_es": "«Hay que» se dice «bisogna» + infinitivo (bisogna studiare, bisognava partire presto); también «si deve». No existe *«c'è che» + infinitivo. (Oirás también «c'è da fare»: hay cosas que hacer.)\n\nError típico: *C'è che prenotare → Bisogna prenotare; *c'era che → bisognava.\n\nTambién es correcto: Si deve prenotare; Non c'è che dire (frase hecha).",
       "words": [
         {
           "form": "rischio",
@@ -4321,12 +4331,6 @@
           "gender": "x",
           "num": "x",
           "gloss": "apagar"
-        },
-        {
-          "form": "prenotare",
-          "gender": "x",
-          "num": "x",
-          "gloss": "reservar"
         },
         {
           "form": "togliere",
@@ -4395,7 +4399,7 @@
       "id": "u121",
       "level": "A2",
       "title": "Vocabulario: emociones y sentimientos",
-      "goal_es": "Vocabulario: emociones y sentimientos",
+      "goal_es": "Decir cómo te sientes: arrabbiato, preoccupato, deluso, orgoglioso.",
       "codes": [
         "ERR_VOC_EMOZIONI"
       ],
@@ -4406,7 +4410,7 @@
       "id": "u122",
       "level": "A2",
       "title": "Vocabulario: familia y celebraciones",
-      "goal_es": "Vocabulario: familia y celebraciones",
+      "goal_es": "Hablar de la familia y las celebraciones: nipote, cugini, parenti, sposi, matrimonio.",
       "codes": [
         "ERR_VOC_PARENTI"
       ],
@@ -4417,7 +4421,7 @@
       "id": "u123",
       "level": "A2",
       "title": "Vocabulario: instituciones y vida política",
-      "goal_es": "Vocabulario: instituciones y vida política",
+      "goal_es": "Hablar de las instituciones y la vida cívica: governo, sindaco, cittadino.",
       "codes": [
         "ERR_VOC_POLITICA"
       ],
@@ -4428,18 +4432,18 @@
       "id": "u124",
       "level": "A2",
       "title": "Vocabulario: trabajo y empleo",
-      "goal_es": "Vocabulario: trabajo y empleo",
+      "goal_es": "Hablar del trabajo y el empleo: colloquio, collega, riunione, dipendente.",
       "codes": [
         "ERR_VOC_IMPIEGO"
       ],
       "why_here": "Contar tu experiencia y opinar sobre el trabajo: entrevista, jefe, colegas, sueldo, carrera.",
-      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. Cuidado: «lavori» como nombre son las obras; pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico."
+      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico."
     },
     {
       "id": "u125",
       "level": "A2",
       "title": "Vocabulario: tecnología y ciencia",
-      "goal_es": "Vocabulario: tecnología y ciencia",
+      "goal_es": "Hablar de tecnología y ciencia: ricerca, scoperta, esperimento, batteria.",
       "codes": [
         "ERR_VOC_SCIENZA"
       ],
@@ -4455,7 +4459,7 @@
         "ERR_AVVERBI_MENTE"
       ],
       "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
-      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los terminados en -e después de otra consonante la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente. Dos excepciones: leggero → leggermente, violento → violentemente.\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente.",
+      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente. Dos excepciones: leggero → leggermente, violento → violentemente.\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente.",
       "words": [
         {
           "form": "motivo",

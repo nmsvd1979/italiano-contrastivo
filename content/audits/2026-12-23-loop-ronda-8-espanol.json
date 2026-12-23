@@ -1,0 +1,1392 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "dos sesiones de IA (hallazgos del barrido de la ronda 8, confirmados por una segunda); sin hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_3133310",
+   "it": "Qual è il nome del vostro migliore amico?",
+   "es": "¿Cuál es el nombre del mejor amigo de ustedes?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_409594",
+   "it": "Nessuna delle automobili è la mia.",
+   "es": "Ninguno de los autos es el mío.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1325776",
+   "it": "Io ho paura delle tenebre.",
+   "es": "Yo les temo a las tinieblas.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2160405",
+   "it": "Puoi camminare con gli occhi chiusi?",
+   "es": "¿Puedes caminar con los ojos cerrados?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3236013",
+   "it": "Usiamo gli articoli più in spagnolo che in altre lingue.",
+   "es": "En español usamos los artículos más que en otros idiomas.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3585064",
+   "it": "Questa è la mia amica Rachel. Siamo andati alle superiori assieme.",
+   "es": "Esta es mi amiga Rachel. Fuimos juntos a la secundaria.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10819798",
+   "it": "Siamo stati bloccati nell'ascensore per un'ora.",
+   "es": "Estuvimos atascados en el ascensor durante una hora.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "a_59a7eaf0",
+   "it": "Ascolti, signora, questa musica.",
+   "es": "Escuche esta música, señora. (usted)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1543091",
+   "it": "Non posso dirti esattamente quanto ci vorrà.",
+   "es": "No puedo decirte exactamente cuánto tiempo se tardará.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_12019645",
+   "it": "La partenza è adesso.",
+   "es": "La salida es ahora.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2685233",
+   "it": "Questo aereo è in orario?",
+   "es": "¿Este avión va a tiempo?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2218526",
+   "it": "Siete in orario.",
+   "es": "Ustedes llegan a tiempo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13529355",
+   "it": "Quel treno è in orario.",
+   "es": "Ese tren va a tiempo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3075000",
+   "it": "Lui è sempre in orario.",
+   "es": "Él siempre es puntual.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2218528",
+   "it": "È in orario.",
+   "es": "Está a tiempo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_934996",
+   "it": "Il treno è sempre in orario.",
+   "es": "El tren siempre va a tiempo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1183012",
+   "it": "Perché sei arrabbiata con lui?",
+   "es": "¿Por qué estás enojada con él?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2900404",
+   "it": "Perché non volevi andare a Boston?",
+   "es": "¿Por qué no querías ir a Boston?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3642670",
+   "it": "Io sto solo andando a fare una passeggiata.",
+   "es": "Solo estoy yendo a dar un paseo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5597361",
+   "it": "Parlate con me, per favore.",
+   "es": "Hablen conmigo, por favor.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4560476",
+   "it": "Venite giù!",
+   "es": "¡Bajen acá!",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2458149",
+   "it": "Non fumi quando è in servizio.",
+   "es": "No fume cuando esté de servicio. (usted)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3640880",
+   "it": "La faccia quando ha tempo.",
+   "es": "Hágala cuando tenga tiempo. (usted)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4141060",
+   "it": "Io dovrei leggere il libro.",
+   "es": "Yo debería leer el libro.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2772804",
+   "it": "Io vorrei una tazza di caffè.",
+   "es": "Yo quisiera una taza de café.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2727696",
+   "it": "Io farei qualsiasi cosa per te.",
+   "es": "Yo haría cualquier cosa por ti.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2900415",
+   "it": "Io farei qualsiasi cosa per ottenere un lavoro.",
+   "es": "Yo haría cualquier cosa por conseguir un trabajo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5898774",
+   "it": "Io preferirei prendere un caffè.",
+   "es": "Yo preferiría tomar un café.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3403839",
+   "it": "Io dovrei finire di disfare la valigia.",
+   "es": "Yo debería terminar de deshacer la maleta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3783819",
+   "it": "Dovevo parlare con Tom.",
+   "es": "Yo tenía que hablar con Tom.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_14036525",
+   "it": "Se esci vestita così leggera, ti prenderai il raffreddore.",
+   "es": "Si sales tan desabrigada, te vas a resfriar.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "a_57412954",
+   "it": "All'ufficio postale bisogna portare un documento d'identità.",
+   "es": "En la oficina de correos hay que llevar un documento de identidad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_623373",
+   "it": "La loro pazienza stava per finire.",
+   "es": "La paciencia de ellos estaba a punto de agotarse.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1548309",
+   "it": "Corre più forte di me.",
+   "es": "Corre más rápido que yo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_374440",
+   "it": "È più piccola di Tokyo.",
+   "es": "Es más pequeña que Tokio.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_425582",
+   "it": "Lui è più bravo di me a insegnare.",
+   "es": "Él es mejor que yo para enseñar.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_997732",
+   "it": "Non sapevamo quale macchina comprare.",
+   "es": "No sabíamos qué auto comprar.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1269451",
+   "it": "Non sappiamo come ringraziarvi abbastanza.",
+   "es": "No sabemos cómo agradecerles lo suficiente a ustedes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13907296",
+   "it": "Mi mostri i suoi documenti!",
+   "es": "¡Muéstreme sus documentos! (usted)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3009687",
+   "it": "Quella ditta è gestita da uno straniero.",
+   "es": "Esa empresa es dirigida por un extranjero.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1397432",
+   "it": "Ci sono dei fulmini.",
+   "es": "Hay rayos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3881917",
+   "it": "Abbiamo dei visitatori.",
+   "es": "Tenemos visitantes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_14031086",
+   "it": "Beh, non mi piacciono particolarmente i gamberi.",
+   "es": "Bueno, no me gustan particularmente los camarones.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_7532235",
+   "it": "Ha finalmente pagato il suo affitto.",
+   "es": "Por fin ha pagado su alquiler.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5141551",
+   "it": "Lui si arrabbia molto facilmente.",
+   "es": "Él se enoja muy fácilmente.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2038698",
+   "it": "Fa terribilmente caldo questa mattina.",
+   "es": "Hace un calor terrible esta mañana.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2477514",
+   "it": "L'uomo ha finalmente confessato.",
+   "es": "El hombre por fin confesó.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3102449",
+   "it": "Lunedì la sua condizione è leggermente migliorata.",
+   "es": "El lunes su condición mejoró ligeramente.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_409646",
+   "it": "Generalmente, gli uomini sono più alti delle donne.",
+   "es": "Generalmente los hombres son más altos que las mujeres.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4651773",
+   "it": "Quanti amici stretti hai?",
+   "es": "¿Cuántos amigos íntimos tienes?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11789256",
+   "it": "Ora ho sedici anni e tutti i miei amici guidano.",
+   "es": "Ahora tengo dieciséis años y todos mis amigos manejan.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1993864",
+   "it": "Lui vive completamente da solo nei boschi.",
+   "es": "Él vive completamente solo en los bosques.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2584089",
+   "it": "Voi state lì.",
+   "es": "Ustedes se quedan ahí.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2584087",
+   "it": "Tu stai lì.",
+   "es": "Tú te quedas ahí.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10768746",
+   "it": "Lei fa sempre qualcosa.",
+   "es": "Ella siempre hace algo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1992551",
+   "it": "Tu vieni qui spesso?",
+   "es": "¿Vienes aquí a menudo?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3637343",
+   "it": "Tu vuoi farla?",
+   "es": "¿Tú quieres hacerla? (la torta)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1680620",
+   "it": "Io vengo dalla Norvegia.",
+   "es": "Yo vengo de Noruega.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11949804",
+   "it": "Capisce come ti senti.",
+   "es": "Él entiende cómo te sientes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_610158",
+   "it": "La mia bottiglia si è rotta.",
+   "es": "Mi botella se rompió.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1000571",
+   "it": "Mio nonno è un operaio instancabile.",
+   "es": "Mi abuelo es un obrero incansable.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_14033742",
+   "it": "Il pane è piccolo.",
+   "es": "El pan es pequeño.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3776429",
+   "it": "Andiamo a casa mia.",
+   "es": "Vamos a mi casa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_801732",
+   "it": "Il gatto è sotto il tavolo.",
+   "es": "El gato está debajo de la mesa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_9180675",
+   "it": "Vive nell'appartamento accanto al suo.",
+   "es": "Vive en el apartamento al lado del suyo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1005627",
+   "it": "Il suo negozio è sempre pieno di clienti.",
+   "es": "Su tienda está siempre llena de clientes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3430568",
+   "it": "L'aperitivo ci piace in spiaggia.",
+   "es": "Nos gusta el aperitivo en la playa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_7794216",
+   "it": "È un lupo quello?",
+   "es": "¿Ese es un lobo?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_409513",
+   "it": "Questa non è la mia borsa.",
+   "es": "Este no es mi bolso.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8498488",
+   "it": "Beve del succo.",
+   "es": "Él bebe jugo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_980362",
+   "it": "Hai degli impegni per questa sera?",
+   "es": "¿Tienes compromisos para esta noche?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_9724190",
+   "it": "Siamo davvero molto buone.",
+   "es": "Somos de verdad muy buenas.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_6451514",
+   "it": "Perché è sempre così assonnata?",
+   "es": "¿Por qué está siempre tan somnolienta?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_877384",
+   "it": "Vi piace il risotto allo zafferano?",
+   "es": "¿A ustedes les gusta el risotto al azafrán?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2798859",
+   "it": "Tom è un immigrato messicano.",
+   "es": "Tom es un inmigrante mexicano.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3437336",
+   "it": "Ti piacciono i fagioli, vero?",
+   "es": "Te gustan los frijoles, ¿verdad?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_475682",
+   "it": "Quello è il mio dizionario.",
+   "es": "Ese es mi diccionario.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2448486",
+   "it": "Questo libro è rosso.",
+   "es": "Este libro es rojo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1098362",
+   "it": "Siamo nella foresta.",
+   "es": "Estamos en el bosque grande.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2126412",
+   "it": "È ora di pranzo.",
+   "es": "Es la hora del almuerzo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11229822",
+   "it": "L'aeroporto si trova a nord della città.",
+   "es": "El aeropuerto está al norte de la ciudad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8939332",
+   "it": "Come si chiama il tuo maestro?",
+   "es": "¿Cómo se llama tu maestro? (de primaria)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2233939",
+   "it": "Metti la copertina sul piccolo, fa freddo.",
+   "es": "Ponle la mantita al pequeño, que hace frío.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3025682",
+   "it": "Vieni a dirmelo nella mia camera.",
+   "es": "Ven a decírmelo en mi habitación.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_634292",
+   "it": "Lei ha bisogno del nostro aiuto.",
+   "es": "Ella necesita nuestra ayuda.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2551350",
+   "it": "Non andare dentro.",
+   "es": "No vayas adentro.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3230255",
+   "it": "Sono di Roma?",
+   "es": "¿Ellos son de Roma?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_701203",
+   "it": "Ti voglio bene.",
+   "es": "Te quiero. (a un amigo o a un familiar)",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1282681",
+   "it": "Dove si trova la biglietteria?",
+   "es": "¿Dónde está la boletería?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1536187",
+   "it": "Ho un francobollo molto vecchio.",
+   "es": "Tengo una estampilla muy antigua.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5688443",
+   "it": "È stato un sogno?",
+   "es": "¿Fue un sueño?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4243177",
+   "it": "Devo lavare i piatti.",
+   "es": "Tengo que lavar los platos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3034461",
+   "it": "Parlavo con l'ambasciatore polacco.",
+   "es": "Yo hablaba con el embajador polaco.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4582580",
+   "it": "Io ero deluso.",
+   "es": "Yo estaba decepcionado.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_794354",
+   "it": "Non studiavo allora.",
+   "es": "Yo no estudiaba entonces.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10771719",
+   "it": "Quando era qui, nuotava al mattino.",
+   "es": "Cuando ella estaba aquí, nadaba por la mañana.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1083492",
+   "it": "Diceva di sì con la testa, ma non ascoltava.",
+   "es": "Él decía que sí con la cabeza, pero no escuchaba.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3180098",
+   "it": "Mi aspettavo un nuovo fotomontaggio.",
+   "es": "Yo me esperaba un fotomontaje nuevo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3534491",
+   "it": "Io non stavo sognando.",
+   "es": "Yo no estaba soñando.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4628",
+   "it": "Ecco la città di cui ti parlavo.",
+   "es": "Esta es la ciudad de la que te hablaba.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_7823087",
+   "it": "Lei cantava una canzone di cui non so il nome.",
+   "es": "Ella cantaba una canción cuyo nombre no sé.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3835502",
+   "it": "Ho chiuso l'affare un'ora fa.",
+   "es": "Cerré el trato hace una hora.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_384576",
+   "it": "A volte è esitante prima di rispondere.",
+   "es": "A veces está indeciso antes de responder.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1082281",
+   "it": "Lo conosco da un anno.",
+   "es": "Lo conozco desde hace un año.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1535149",
+   "it": "A volte lo vedo al club.",
+   "es": "A veces lo veo en el club.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3358367",
+   "it": "Le piace New York?",
+   "es": "¿Le gusta Nueva York?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3608373",
+   "it": "Chi non li conosce?",
+   "es": "¿Quién no los conoce?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_967672",
+   "it": "Quando lo vedo, penso a mio nonno.",
+   "es": "Cuando lo veo, pienso en mi abuelo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_991605",
+   "it": "Debbie! Puoi sentirmi?",
+   "es": "¡Debbie! ¿Puedes oírme?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1539492",
+   "it": "Li ho visti giocare a baseball.",
+   "es": "Los vi jugar al béisbol.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_719303",
+   "it": "Lei fuma moltissimo.",
+   "es": "Ella fuma muchísimo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_934491",
+   "it": "Qualche anno fa sono stato in Romania.",
+   "es": "Hace unos años estuve en Rumania.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_14025249",
+   "it": "Capisco quello che dici ma non sono d'accordo.",
+   "es": "Comprendo lo que dices, pero no estoy de acuerdo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3203481",
+   "it": "Tutto ciò che possiamo fare è aspettarlo.",
+   "es": "Todo lo que podemos hacer es esperarlo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_385056",
+   "it": "Crede a tutto quello che dico.",
+   "es": "Él cree todo lo que digo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_717786",
+   "it": "Non mi avete dato ciò che ho chiesto.",
+   "es": "No me dieron lo que pedí.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2414781",
+   "it": "L'ufficio del dottore è al secondo piano.",
+   "es": "La consulta del doctor está en el segundo piso.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4865172",
+   "it": "Noi partiremo appena smette di piovere.",
+   "es": "Nos iremos apenas deje de llover.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1311375",
+   "it": "Io ho il video.",
+   "es": "Tengo el video.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_976528",
+   "it": "Laura sta seguendo il telegiornale.",
+   "es": "Laura está viendo el noticiero.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10082500",
+   "it": "Contavo sempre i passi mentre salivo.",
+   "es": "Yo siempre contaba los pasos mientras subía.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11988001",
+   "it": "Non sapevo cosa volevo.",
+   "es": "Yo no sabía lo que quería.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1287741",
+   "it": "Io parlavo di te.",
+   "es": "Yo hablaba de ti.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13302247",
+   "it": "Giocavo a tennis.",
+   "es": "Yo jugaba al tenis.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13546444",
+   "it": "Dovevo finire il lavoro ieri.",
+   "es": "Yo tenía que terminar el trabajo ayer.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13889974",
+   "it": "Ero davvero depresso.",
+   "es": "Yo estaba realmente deprimido.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1570978",
+   "it": "Io preferirei la carne al pesce.",
+   "es": "Yo preferiría la carne al pescado.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1626744",
+   "it": "Dovevo vedere un dottore ieri.",
+   "es": "Yo tenía que ver a un médico ayer.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1740531",
+   "it": "Io potrei avere torto.",
+   "es": "Yo podría estar equivocado.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1881063",
+   "it": "Mangiavo tutti i giorni al buffet del ristorante.",
+   "es": "Yo comía todos los días en el buffet del restaurante.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2041917",
+   "it": "Pensavo di essere da solo.",
+   "es": "Yo pensaba que estaba solo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2168474",
+   "it": "Dovevo dire la verità.",
+   "es": "Yo tenía que decir la verdad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2365376",
+   "it": "Dovevo andare a casa a cambiarmi.",
+   "es": "Yo tenía que ir a casa a cambiarme.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2378745",
+   "it": "Io preferirei non uscire stasera.",
+   "es": "Yo preferiría no salir esta noche.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2564361",
+   "it": "Io non dovrei bere.",
+   "es": "Yo no debería beber.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2565317",
+   "it": "Potrei non laurearmi.",
+   "es": "Yo podría no graduarme.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2594457",
+   "it": "Non sapevo cosa dirgli.",
+   "es": "Yo no sabía qué decirle.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2596277",
+   "it": "Dovevo andare a Boston.",
+   "es": "Yo tenía que ir a Boston.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2727685",
+   "it": "Io farei qualunque cosa per voi.",
+   "es": "Yo haría cualquier cosa por ustedes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3525747",
+   "it": "Io preferirei abitare da solo in campagna.",
+   "es": "Yo preferiría vivir solo en el campo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3535287",
+   "it": "Non ero delusa.",
+   "es": "Yo no estaba decepcionada.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3743109",
+   "it": "Io dovrei essere lì per le due e mezza.",
+   "es": "Yo debería estar allí para las dos y media.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3786062",
+   "it": "Io potrei scrivere un libro.",
+   "es": "Yo podría escribir un libro.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3790392",
+   "it": "Io dovrei studiare il francese.",
+   "es": "Yo debería estudiar francés.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3797194",
+   "it": "Lo stavo per usare.",
+   "es": "Yo estaba a punto de usarlo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_384473",
+   "it": "Stavo per uscire quando ha suonato il telefono.",
+   "es": "Yo estaba a punto de salir cuando sonó el teléfono.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_388799",
+   "it": "Ero in ritardo a scuola.",
+   "es": "Yo iba tarde a la escuela.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4048204",
+   "it": "Io preferirei non andare.",
+   "es": "Yo preferiría no ir.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4073980",
+   "it": "Non lo sapevo che lavoravi qui.",
+   "es": "Yo no sabía que trabajabas aquí.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4273080",
+   "it": "Io preferirei vivere da sola.",
+   "es": "Yo preferiría vivir sola.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4428393",
+   "it": "Io potrei dirgli tutto.",
+   "es": "Yo podría contarle todo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4820692",
+   "it": "Io ero troppo impegnato per scriverti.",
+   "es": "Yo estaba demasiado ocupado para escribirte.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5213768",
+   "it": "Io potrei provare a farlo.",
+   "es": "Yo podría intentar hacerlo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5230101",
+   "it": "Io non dovrei ridere.",
+   "es": "Yo no debería reírme.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5346155",
+   "it": "Io ero furiosa.",
+   "es": "Yo estaba furiosa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5869700",
+   "it": "Io dovrei andare a Boston.",
+   "es": "Yo debería ir a Boston.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_653813",
+   "it": "Ero offeso dalla sua risposta.",
+   "es": "Yo estaba ofendido por su respuesta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_653814",
+   "it": "Ero offesa dalla sua risposta.",
+   "es": "Yo estaba ofendida por su respuesta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_714585",
+   "it": "Ti stavo per scrivere, ma ero troppo occupato.",
+   "es": "Yo estaba a punto de escribirte, pero estaba demasiado ocupado.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_7727915",
+   "it": "Io dovrei essere più prudente.",
+   "es": "Yo debería ser más prudente.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_833459",
+   "it": "Non avevo il coraggio di dirgli la verità.",
+   "es": "Yo no tenía el valor de decirle la verdad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_839329",
+   "it": "Dovevo studiare l'inglese.",
+   "es": "Yo tenía que estudiar inglés.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_9922165",
+   "it": "Sapevo nuotare molto bene quando ero un bambino.",
+   "es": "Yo sabía nadar muy bien cuando era niño.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1461885",
+   "it": "Chi dovrei informare?",
+   "es": "¿A quién debería informar yo?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5468074",
+   "it": "Perché dovrei aiutarti?",
+   "es": "¿Por qué debería ayudarte yo?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_409538",
+   "it": "Non sapevo dove prendere l'autobus.",
+   "es": "Yo no sabía dónde tomar el autobús.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10802387",
+   "it": "Non sapeva come ringraziarla.",
+   "es": "Él no sabía cómo darle las gracias.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_13625149",
+   "it": "Sorrideva con tristezza.",
+   "es": "Él sonreía con tristeza.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1529219",
+   "it": "Non sapeva cosa fare.",
+   "es": "Él no sabía qué hacer.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3677887",
+   "it": "Dovrebbe prendersi una vacanza.",
+   "es": "Él debería tomarse unas vacaciones.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3760081",
+   "it": "Doveva restare a letto.",
+   "es": "Él tenía que quedarse en cama.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_629456",
+   "it": "Doveva lavorare anche alla domenica.",
+   "es": "Él tenía que trabajar también los domingos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_612180",
+   "it": "Parlava mentre camminava.",
+   "es": "Él hablaba mientras caminaba.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_6397684",
+   "it": "Dovrebbe davvero parlare con loro.",
+   "es": "Él de veras debería hablar con ellos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8466609",
+   "it": "Era seduto accanto a me.",
+   "es": "Él estaba sentado a mi lado.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8466610",
+   "it": "Era seduto di fianco a me.",
+   "es": "Él estaba sentado al lado mío.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3134245",
+   "it": "Viveva accanto a suo zio.",
+   "es": "Él vivía al lado de su tío.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10148782",
+   "it": "Io vengo da Madrid.",
+   "es": "Vengo de Madrid.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2394502",
+   "it": "Io vengo da Sapporo.",
+   "es": "Vengo de Sapporo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2394512",
+   "it": "Io vengo da Tokyo.",
+   "es": "Vengo de Tokio.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2394545",
+   "it": "Io vengo da Malta.",
+   "es": "Vengo de Malta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2559977",
+   "it": "Io vengo da Boston.",
+   "es": "Vengo de Boston.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3340812",
+   "it": "Io vengo da Kyoto.",
+   "es": "Vengo de Kioto.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4611040",
+   "it": "Tu vieni da Boston?",
+   "es": "¿Vienes de Boston?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1082483",
+   "it": "Lui viene da Parigi.",
+   "es": "Él viene de París.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4703335",
+   "it": "Noi non vogliamo questa.",
+   "es": "No queremos esta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_632220",
+   "it": "Questa è mia sorella.",
+   "es": "Esta es mi hermana.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_385339",
+   "it": "Quella è casa sua.",
+   "es": "Esa es su casa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_12311936",
+   "it": "Questa è una bella giacca.",
+   "es": "Esta es una bonita chaqueta.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_643191",
+   "it": "Questo è il nostro obiettivo principale.",
+   "es": "Este es nuestro principal objetivo.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_378847",
+   "it": "Questa è la mia macchina.",
+   "es": "Este es mi auto.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_9437957",
+   "it": "So che ti mancano i tuoi amici.",
+   "es": "Sé que extrañas a tus amigos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8693745",
+   "it": "Le manca la sua ex.",
+   "es": "Ella extraña a su ex.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4367289",
+   "it": "Mi manca l'università.",
+   "es": "Extraño la universidad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2993686",
+   "it": "Le manca molto la sua famiglia.",
+   "es": "Ella extraña mucho a su familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2565314",
+   "it": "Mi mancano le mie bambine.",
+   "es": "Extraño a mis niñas.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2459434",
+   "it": "Mi mancano davvero i vecchi tempi.",
+   "es": "De verdad extraño los viejos tiempos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5161282",
+   "it": "Mi manca il mio gatto.",
+   "es": "Extraño a mi gato.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2565313",
+   "it": "Mi mancano i miei bambini.",
+   "es": "Extraño a mis hijos.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_8693744",
+   "it": "Le manca il suo ex.",
+   "es": "Ella extraña a su ex.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3261849",
+   "it": "Mi manca davvero la mia ragazza.",
+   "es": "De verdad extraño a mi novia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_383301",
+   "it": "Gli manca la sua famiglia.",
+   "es": "Él extraña a su familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11822369",
+   "it": "Ti mancano i tuoi genitori?",
+   "es": "¿Extrañas a tus padres?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2560872",
+   "it": "Mi manca la mia famiglia.",
+   "es": "Extraño a mi familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2858194",
+   "it": "Mi manca la mia sorellina.",
+   "es": "Extraño a mi hermanita.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_5161283",
+   "it": "Mi manca la mia gatta.",
+   "es": "Extraño a mi gata.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10044577",
+   "it": "Ci mancano davvero le nostre mogli.",
+   "es": "De verdad extrañamos a nuestras esposas.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2719080",
+   "it": "Mi manca molto mia madre.",
+   "es": "Extraño mucho a mi madre.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_12069073",
+   "it": "Non ti manca tua madre?",
+   "es": "¿No extrañas a tu madre?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3498978",
+   "it": "Mi mancano i miei genitori.",
+   "es": "Extraño a mis padres.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2556098",
+   "it": "A me manca mia moglie.",
+   "es": "Extraño a mi esposa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2560873",
+   "it": "A me manca la mia famiglia.",
+   "es": "Extraño a mi familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2719081",
+   "it": "A me manca molto mia madre.",
+   "es": "Extraño mucho a mi madre.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2856386",
+   "it": "A Tom manca sua moglie.",
+   "es": "Tom extraña a su esposa.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2858196",
+   "it": "A me manca la mia sorellina.",
+   "es": "Extraño a mi hermanita.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_2920736",
+   "it": "A lui manca molto la sua famiglia.",
+   "es": "Él extraña mucho a su familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3261850",
+   "it": "Mi manca davvero la mia fidanzata.",
+   "es": "De verdad extraño a mi novia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3498979",
+   "it": "A me mancano i miei genitori.",
+   "es": "Extraño a mis padres.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_4367290",
+   "it": "A me manca l'università.",
+   "es": "Extraño la universidad.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10665403",
+   "it": "A lei manca la sua famiglia.",
+   "es": "Ella extraña a su familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_12852122",
+   "it": "A Mary manca suo marito.",
+   "es": "Mary extraña a su marido.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_10665401",
+   "it": "Le manca la sua famiglia.",
+   "es": "Ella extraña a su familia.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3441780",
+   "it": "Pensavo a te!",
+   "es": "¡Yo pensaba en ti!",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1339969",
+   "it": "Ma era seduto in aereo di fianco a te?",
+   "es": "¿Pero él estaba sentado en el avión a tu lado?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3589590",
+   "it": "Fai attenzione! Sta arrivando una macchina.",
+   "es": "¡Ten cuidado! Viene un auto.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_3589591",
+   "it": "Fate attenzione! Sta arrivando una macchina.",
+   "es": "¡Tengan cuidado! Viene un auto.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_1082001",
+   "it": "Perché è arrabbiata?",
+   "es": "¿Por qué está enojada?",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_618233",
+   "it": "Si è arrabbiata.",
+   "es": "Ella se enojó.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_672113",
+   "it": "Lei portava gli occhiali.",
+   "es": "Ella llevaba lentes.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_11737408",
+   "it": "Pensate in grande!",
+   "es": "¡Piensen a lo grande!",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  },
+  {
+   "id": "s_424374",
+   "it": "Tutti lo chiamano Mac.",
+   "es": "Todos lo llaman Mac.",
+   "nota": "barrido de la ronda 8: persona aclarada, español neutro o traducción que dice lo mismo que el italiano"
+  }
+ ]
+}

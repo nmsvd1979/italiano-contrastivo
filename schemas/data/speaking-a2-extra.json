@@ -103,7 +103,7 @@
   {
    "id": "rp_a2m05_c",
    "title": "Buscar un piso",
-   "function_es": "Comparar pisos y pedir precio, visita y piso.",
+   "function_es": "Comparar departamentos y preguntar el precio, cuándo se puede visitar y en qué piso está.",
    "reading": "rd_a2m05_c",
    "from": 0,
    "to": 10,

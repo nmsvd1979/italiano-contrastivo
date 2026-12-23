@@ -97,10 +97,35 @@ def find_vocab(code: str, it: str):
     return m.start(), m.end(), m.group(0), repl, e.gloss, (d1, d2)
 
 
+# Glosas del mismo tema que en español quieren decir lo mismo: una no puede ser la opción falsa de la otra («el auto» / «el automóvil»).
+_SAME = {w: group[0] for group in (
+    ("auto", "automóvil"), ("autos", "automóviles"), ("pero", "sin embargo"), ("después", "luego"), ("habitación", "dormitorio"), ("esposa", "mujer"),
+    ("médico", "doctor"), ("bosque", "bosque grande"), ("tienda", "tienda pequeña"), ("niño", "chico"), ("niña", "chica"), ("oficio", "profesión"),
+    ("empresa", "empresa pequeña", "firma"), ("empleado", "dependiente"), ("mucho", "mucha", "muchos", "muchas", "tanto", "tanta", "tantos", "tantas", "muy"),
+    ("poco", "poca", "pocos", "pocas"), ("demasiado", "demasiada", "demasiados", "demasiadas")) for w in group}
+# Palabras con más de un sentido: el que tiene en la frase se reconoce por su español. «È molto dolce» es «muy», no «mucho».
+_IN_SENTENCE = (("molto", r"\bmuy\b", "muy"), ("tanto", r"\bmuy\b", "muy"), ("tanto", r"\btan\b", "tan"), ("troppo", r"\bdemasiado\b", "demasiado"),
+                ("tanti", r"\bmuchos\b", "muchos (tantos)"), ("tante", r"\bmuchas\b", "muchas (tantas)"), ("tanta", r"\bmucha\b", "mucha (tanta)"),
+                ("tanto", r"\bmucho\b", "mucho (tanto)"), ("da", r"\bdesde\b|\bhace\b", "desde"), ("da", r"\bde\b", "de, desde (un lugar)"), ("medicina", r"\bmedicina\b", "la medicina"))
+
+
+def gloss_in(word: str, es: str, gloss: str) -> str:
+    """La glosa de la palabra con el sentido que tiene en esa frase."""
+    return next((g for w, pattern, g in _IN_SENTENCE if w == word.lower() and re.search(pattern, es, re.IGNORECASE)), gloss)
+
+
 def _senses(gloss: str) -> set[str]:
     """Los sentidos de una glosa: «hola o chao (informal)» → {hola, chao}."""
     parts = re.split(r"\s*[/,;]\s*|\s+o\s+", re.sub(r"\([^)]*\)", " ", gloss.lower()))
-    return {re.sub(r"^(?:el|la|los|las|un|una)\s+", "", p.strip()) for p in parts if p.strip()}
+    bare = {re.sub(r"^(?:el|la|los|las|un|una)\s+", "", p.strip()) for p in parts if p.strip()}
+    return {_SAME.get(w, w) for w in bare}
+
+
+def still_wrong(others: tuple[str, ...], gloss: str, code: str) -> tuple[str, ...]:
+    """Las glosas falsas, cambiando las que en esta frase serían correctas: en «Dipende da te» «da» es «de», así que «de» no puede ser la falsa."""
+    out = [g for g in others if not _senses(g) & _senses(gloss)]
+    spare = [e.gloss for e in topics().get(code, []) if e.target and e.gloss not in others and not _senses(e.gloss) & _senses(gloss)]
+    return tuple(out + spare[:len(others) - len(out)])
 
 
 def _other_meaning(others: list[Entry], key: str, gloss: str) -> str:

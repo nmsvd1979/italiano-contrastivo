@@ -1,4 +1,5 @@
-"""Aplica a la base de autoría las frases de un archivo de content/audits/: `nuevas` (escritas por la IA, ya auditadas; quedan con un solo código) y
+"""Aplica a la base de autoría las frases de un archivo de content/audits/: `nuevas` (escritas por la IA, ya auditadas; quedan con un solo código),
+`de_tatoeba` (frases reales que ya estaban en la base sin revisar y entran con un solo código) y
 `rechazadas` (salen del curso). Idempotente. Uso: .venv/bin/python scripts/frases_loop_apply.py content/audits/ARCHIVO.json"""
 import json
 import sys
@@ -24,6 +25,17 @@ for r in audit.get("nuevas", []):
         continue
     store.upsert(auth, "sentences", {**doc, "error_codes": [r["codigo"]], "tag_rules": {r["codigo"]: "loop"}})
     batch.record_decision(auth, doc["id"], {"action": "approve", "tags": {r["codigo"]: True}, "cefr": r["nivel"], "reason": "frase propia auditada (loop)"}, reviewer="llm-audit")
+    added += 1
+for r in audit.get("de_tatoeba", []):
+    doc = json.loads(auth.execute("SELECT body FROM sentences WHERE id=?", (r["id"],)).fetchone()[0])
+    if doc["review_status"] == "validated" and doc.get("translation_kind") != "pivot":
+        continue
+    if doc["it"] != r["it"] or not find_calque(r["codigo"], r["it"]):
+        raise SystemExit(f"{r['id']}: no es «{r['it']}» o no muestra {r['codigo']}")
+    if doc["es"] != r["es"] or doc.get("translation_kind") == "pivot":   # español corregido, o que llegó por el inglés y no se exporta: se escribe de nuevo desde el italiano
+        doc = {**{k: v for k, v in doc.items() if k not in ("es_source_id", "pivot_via")}, "es": r["es"], "translation_kind": "llm", "es_author": "IA (Claude)", "qa_flags": sorted(set(doc.get("qa_flags", [])) | {"llm"})}
+    store.upsert(auth, "sentences", {**doc, "error_codes": [r["codigo"]], "tag_rules": {r["codigo"]: "loop"}})
+    batch.record_decision(auth, r["id"], {"action": "approve", "tags": {r["codigo"]: True}, "cefr": r["nivel"], "translation_ok": True, "reason": "frase de Tatoeba que reemplaza a una retirada (loop)"}, reviewer="llm-audit")
     added += 1
 for r in audit.get("rechazadas", []):
     status = auth.execute("SELECT json_extract(body, '$.review_status') FROM sentences WHERE id=?", (r["id"],)).fetchone()[0]

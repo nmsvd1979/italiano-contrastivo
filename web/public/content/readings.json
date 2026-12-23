@@ -222,7 +222,7 @@
         "options": [
           "Focaccia.",
           "Pizza con dos tipos de queso.",
-          "Pasta al pesto con patatas."
+          "Pasta al pesto con papas."
         ],
         "answer": 0
       },
@@ -307,7 +307,7 @@
   },
   {
     "id": "doc_a2m04_nota",
-    "title": "Nota a un compañero de piso",
+    "title": "Nota a un compañero de departamento",
     "level": "A2",
     "kind": "lectura",
     "source": {
@@ -1779,7 +1779,7 @@
         "prompt_es": "¿Quién entra gratis al museo?",
         "options": [
           "Los niños menores de diez años",
-          "Todos los domingos, porque el museo es gratis",
+          "Todo el mundo, los domingos",
           "Los turistas"
         ],
         "answer": 0,
@@ -1935,7 +1935,7 @@
       {
         "id": "doc_a2m09_email_01",
         "it": "La ringraziamo per la prenotazione.",
-        "es": "Le agradecemos por la reserva.",
+        "es": "Le agradecemos la reserva.",
         "audio": "40409a3d20c5"
       },
       {
@@ -2110,7 +2110,7 @@
     "translation": "IA (Claude), sin revisar por un hablante nativo",
     "questions": [
       {
-        "prompt_es": "¿Cuánto cuesta el arriendo al mes?",
+        "prompt_es": "¿Cuánto cuesta el alquiler al mes?",
         "options": [
           "750 euros",
           "570 euros",
@@ -2309,7 +2309,7 @@
     "translation": "IA (Claude), sin revisar por un hablante nativo",
     "questions": [
       {
-        "prompt_es": "¿Qué se arrienda?",
+        "prompt_es": "¿Qué se alquila?",
         "options": [
           "Una casa",
           "Un departamento entero",
@@ -3206,7 +3206,7 @@
         "options": [
           "Pasta y una ensalada",
           "Pizza y vino",
-          "Pescado al horno con patatas"
+          "Pescado al horno con papas"
         ],
         "answer": 0,
         "evidence": 2
@@ -6037,10 +6037,10 @@
       },
       {
         "id": "ls_a2m02_06",
-        "it": "E i negozi? C'erano come oggi?",
-        "es": "¿Y las tiendas? ¿Había como hoy?",
+        "it": "E i negozi? Erano come oggi?",
+        "es": "¿Y las tiendas? ¿Eran como hoy?",
         "speaker": "Elena",
-        "audio": "88fda119e691"
+        "audio": "fb896658ae48"
       },
       {
         "id": "ls_a2m02_07",
@@ -6090,7 +6090,7 @@
       {
         "id": "ls_a2m02_13",
         "it": "Sono contento. Vengo a trovarti fra una settimana.",
-        "es": "Me alegro. Voy a visitarte en una semana.",
+        "es": "Me alegro. Voy a visitarte dentro de una semana.",
         "speaker": "Paolo",
         "audio": "2d8a78190218",
         "voice": 2
@@ -6181,10 +6181,10 @@
       },
       {
         "id": "ls_a2m03_02",
-        "it": "Di solito mi svegliavo alle sei. Ieri ho dormito fino alle sette.",
-        "es": "Normalmente me despertaba a las seis, pero ayer dormí hasta las siete.",
+        "it": "Di solito mi sveglio alle sei. Ieri ho dormito fino alle sette.",
+        "es": "Normalmente me despierto a las seis, pero ayer dormí hasta las siete.",
         "speaker": "Marco",
-        "audio": "e66bfd713e9b"
+        "audio": "283b1de586fa"
       },
       {
         "id": "ls_a2m03_03",
@@ -6505,7 +6505,7 @@
         "options": [
           "Un bolso",
           "Una bufanda",
-          "Ningún bolso"
+          "Dulces"
         ],
         "answer": 1,
         "evidence": 4
@@ -6536,10 +6536,10 @@
     "sentences": [
       {
         "id": "ls_a2m05_00",
-        "it": "Cerco un regalo per Chiara. Che cosa dici?",
-        "es": "Busco un regalo para Chiara. ¿Qué dices?",
+        "it": "Cerco un regalo per Chiara. Hai qualche idea?",
+        "es": "Busco un regalo para Chiara. ¿Tienes alguna idea?",
         "speaker": "Sara",
-        "audio": "575e5b9f5e62"
+        "audio": "ad4a375f1c59"
       },
       {
         "id": "ls_a2m05_01",
@@ -6567,7 +6567,7 @@
       {
         "id": "ls_a2m05_04",
         "it": "Chiara ha già qualche borsa. Non ha nessuna sciarpa.",
-        "es": "Chiara ya tiene algún bolso. No tiene ninguna bufanda.",
+        "es": "Chiara ya tiene algunos bolsos. No tiene ninguna bufanda.",
         "speaker": "Sara",
         "audio": "7889162f242f"
       },
@@ -9396,7 +9396,7 @@
         "prompt_es": "¿A qué hora se ven el miércoles?",
         "options": [
           "A las cuatro y media",
-          "A las tres y media, cuando sales del trabajo",
+          "A las tres y media, cuando Luca sale del trabajo",
           "A las seis de la tarde, cuando termina el trabajo"
         ],
         "answer": 0,
@@ -9927,10 +9927,10 @@
       },
       {
         "id": "ls_m06_largo_29",
-        "it": "Sì, volentieri! Il gelato è buono qui.",
-        "es": "¡Sí, con gusto! El helado es bueno aquí.",
+        "it": "Sì, volentieri! Il gelato è buono lì.",
+        "es": "¡Sí, con gusto! El helado es bueno allí.",
         "speaker": "Davide",
-        "audio": "4a477d615db7",
+        "audio": "4fc00cca9e75",
         "voice": 2
       },
       {
@@ -10890,10 +10890,10 @@
       },
       {
         "id": "ls_m12_largo_25",
-        "it": "Perfetto. Scrivo un messaggio per ricordarlo.",
-        "es": "Perfecto. Escribo un mensaje para acordarme.",
+        "it": "Perfetto. Scrivo un appunto, così non lo dimentico.",
+        "es": "Perfecto. Escribo una nota, así no se me olvida.",
         "speaker": "Andrea",
-        "audio": "13b42520c291",
+        "audio": "545becf26497",
         "voice": 2
       },
       {
@@ -19071,10 +19071,10 @@
     "sentences": [
       {
         "id": "rd_eurochocolate_00",
-        "it": "Ciao Giulia! Allora, com'era il weekend a Perugia?",
+        "it": "Ciao Giulia! Allora, com'è andato il weekend a Perugia?",
         "es": "¡Hola Giulia! Entonces, ¿cómo fue el fin de semana en Perugia?",
         "speaker": "Marco",
-        "audio": "914539d1018b"
+        "audio": "fe6a8a9be312"
       },
       {
         "id": "rd_eurochocolate_01",
@@ -19123,10 +19123,10 @@
       },
       {
         "id": "rd_eurochocolate_07",
-        "it": "No, non pioveva. Infatti c'era un bel sole.",
-        "es": "No, no llovía. De hecho había un lindo sol.",
+        "it": "No, non pioveva. Anzi, c'era un bel sole.",
+        "es": "No, no llovía. Al contrario, había un lindo sol.",
         "speaker": "Giulia",
-        "audio": "1ae0894eee74",
+        "audio": "d8281e1f26cd",
         "voice": 2
       },
       {
@@ -20608,7 +20608,7 @@
       {
         "id": "rd_infanzia_10",
         "it": "Avevamo una bicicletta e andavamo spesso al parco.",
-        "es": "Teníamos una bicicleta y íbamos a menudo al parque.",
+        "es": "Teníamos una bicicleta e íbamos a menudo al parque.",
         "audio": "4821a8fb4515"
       },
       {
@@ -21321,9 +21321,9 @@
       },
       {
         "id": "rd_miastoria_02",
-        "it": "Il sabato lavoro in un negozio di libri.",
+        "it": "Il sabato lavoro in una libreria.",
         "es": "Los sábados trabajo en una librería.",
-        "audio": "e57f22675b47"
+        "audio": "edfd656879ff"
       },
       {
         "id": "rd_miastoria_03",
@@ -23211,7 +23211,7 @@
         "prompt_es": "¿Qué hace Tommaso apenas se despierta?",
         "options": [
           "Sale a correr",
-          "Toma desayuno",
+          "Desayuna",
           "Va al baño y se lava la cara"
         ],
         "answer": 2,
@@ -23453,10 +23453,10 @@
     "sentences": [
       {
         "id": "rd_saluti_00",
-        "it": "Buon giorno, Professor Rossi, come sta?",
+        "it": "Buongiorno, professor Rossi, come sta?",
         "es": "Buenos días, profesor Rossi, ¿cómo está?",
         "speaker": "Prof. Bianchi",
-        "audio": "7eab80d73eb2"
+        "audio": "e248e3de6c60"
       },
       {
         "id": "rd_saluti_01",
@@ -25435,7 +25435,7 @@
       {
         "id": "rd_viaggio_14",
         "it": "Ho noleggiato una macchina e ho passato una settimana al mare a Castiglione della Pescaia.",
-        "es": "Arrendé un auto y pasé una semana en el mar en Castiglione della Pescaia.",
+        "es": "Alquilé un auto y pasé una semana en el mar en Castiglione della Pescaia.",
         "audio": "cc60a5f56500"
       },
       {

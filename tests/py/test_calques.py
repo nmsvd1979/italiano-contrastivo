@@ -160,19 +160,21 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
     for d in docs:
         for code in (c for c in calques.CALQUE_CODES if not c.startswith("ERR_VOC_") and c not in REGISTRO):  # en vocabulario la palabra sustituta es válida en otros contextos: la diferencia la marca el audio
             c = find_calque(code, d["it"])
-            if not c:
+            if not c or c.kind == "different_word":   # «ti manco» frente a «mi manchi»: las dos existen, como en vocabulario; las separa el español
                 continue
             hits += 1
             assert d["it"][c.start:c.end] == c.correct
             frag = d["it"][:c.start] + c.wrong + d["it"][c.end:]
             assert frag not in sentences
+            if c.manual and code in ("ERR_PARTITIVO", "ERR_SAPERE_CONOSCERE", "ERR_CONSONANTE_DOPPIA", "ERR_POSSESSIVE_ARTICLE"):
+                continue   # escritas para esa frase entera: «so la risposta», «una tazza di tè» y «dei miei genitori» son correctas; «so la sua famiglia» no
             after = re.match(r"\s*\S+", d["it"][c.end:])
             phrase = (c.wrong + (after.group(0) if after else "")).lower()
             if code == "ERR_COLLOCATION_CALQUE":   # «dato una mano» es válido: el calco es el verbo junto a su sustantivo
                 phrase = (c.wrong + re.match(r".*?\b(?:conto|passeggiat[ae]|attenzione)\b", d["it"][c.end:]).group(0)).lower()
-            if code == "ERR_MANCARE":   # «mi mancano davvero» es válido: el calco es el verbo con el determinante que fija el número
+            if code == "ERR_MANCARE" and not c.manual:   # «mi mancano davvero» es válido: el calco es el verbo con el determinante que fija el número
                 phrase = (c.wrong + re.match(r"(?:\s+(?:molto|tanto|davvero|ancora))?\s+\S+", d["it"][c.end:]).group(0)).lower()
-            if code == "ERR_ESSERE_STARE":  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no
+            if code == "ERR_ESSERE_STARE" and not c.manual:  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no
                 phrase = (c.wrong + d["it"][c.end:c.end + len(calques._ESSERE_STATE.match(d["it"], c.start).group(0)) - len(c.correct)]).lower()
             if code in NEW_CODES:  # su calco solo es error dentro de su contexto («siamo stato», «che è», «il mi»): se busca con la palabra anterior
                 n = 2 if code.startswith("ERR_PRESENT_") or code in ("ERR_CONGIUNTIVO_OPINION", "ERR_IMPERFETTO_FORMA") else 1  # presente e imperfetto: pronombre + (non) + verbo («io non sapeva» es error; «lui non sapeva», no); «che è successo» es válido tras «quello» (se mira también el verbo de opinión)

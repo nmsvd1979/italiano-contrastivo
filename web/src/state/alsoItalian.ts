@@ -14,5 +14,5 @@ export const ALSO_ITALIAN = new Set(`
   perder pero personal pesar pescar pese pie pila pilotar plano plaza pone ponga pongan pongo preparar presente prestar primaria principal programa propina pueblo quieto rara rata
   realmente recuperar red regalarle regalaste registro repentino resiste respirar restaurante roca romper rostro rota roto salgan salir saliste saltar salvar sana sanar sea sean
   secreto seguir sello sentir significar sin sino siria sol son sonar subir tal tarda tardan tardar tarde tardo temprano tener tenerlo tenga tengan terminar terminaron termine tina
-  tokio tomo tonta tonto tormenta uniforme usando usar usarlo vaca validar valor van variar vela vender vengan venir verme verte visitar viva vivido volar votar
+  episodio aviso venda indeciso tokio tomo tonta tonto tormenta uniforme usando usar usarlo vaca validar valor van variar vela vender vengan venir verme verte visitar viva vivido volar votar
 `.trim().split(/\s+/));
