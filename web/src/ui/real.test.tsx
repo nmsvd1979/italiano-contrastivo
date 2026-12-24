@@ -22,7 +22,8 @@ describe("Italiano real", () => {
     render(<RealScreen pack={pack} store={store} />);
     await waitFor(() => expect(screen.getByText("Qué hacer:")).toBeTruthy());
     fireEvent.click(screen.getByText("20 min"));
-    fireEvent.click(screen.getByText(/Hecho · registrar 20 min/));
+    fireEvent.click(screen.getByText(/Ya lo hice · registrar 20 min/));
+    expect(await screen.findByText("Registrado")).toBeTruthy();
     await waitFor(async () => {
       const day = await store.getDay(localDate(new Date()));
       expect(day.stepsDone).toContain(EXTERNA_KEY);

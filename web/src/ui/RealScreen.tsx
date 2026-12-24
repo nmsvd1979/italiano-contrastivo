@@ -19,6 +19,8 @@ export function RealScreen({ pack, store, id }: { pack: ContentPack; store: Stor
   const library = pack.library ?? [];
   const [own, setOwn] = useState<string | null>(null);
   const [minutes, setMinutes] = useState(EXTERNA_MINUTES);
+  const [opened, setOpened] = useState(false);   // primero se abre; registrar es lo que sigue
+  const [done, setDone] = useState(false);
   useEffect(() => {
     void store.allUnits().then((u) => setOwn(currentView(moduleViews(pack.course, u).units)?.unit.level.replace("+", "") ?? "A1")).catch(() => setOwn("A1"));
   }, [pack, store]);
@@ -30,8 +32,17 @@ export function RealScreen({ pack, store, id }: { pack: ContentPack; store: Stor
   const finish = async () => {
     await addDaySeconds(store, r.strand, minutes * 60);
     await finishExterna(store, new Date());
-    window.location.hash = "#/";
+    setDone(true);
   };
+  if (done) {
+    return (
+      <main className="center fin">
+        <h1>Registrado</h1>
+        <p role="status">{minutes} min de italiano real suman a «{STRAND_LABEL[r.strand]}».</p>
+        <div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div>
+      </main>
+    );
+  }
   return (
     <main className="focus">
       <FocusHead progress={0} exitHref="#/" />
@@ -44,13 +55,19 @@ export function RealScreen({ pack, store, id }: { pack: ContentPack; store: Stor
         </div>
         <p><strong>Qué hacer:</strong> {r.task}</p>
         {r.warning && <p className="note"><small>⚠ {r.warning}</small></p>}
-        <p><a className="button block" href={r.url} target="_blank" rel="noopener noreferrer">Abrir el recurso ↗</a></p>
+        {opened && <p><a className="button block" href={r.url} target="_blank" rel="noopener noreferrer">Abrirlo otra vez ↗</a></p>}
+        <p><a className="tap" href="#/practicar">Prefiero otro recurso</a></p>
         <p><small>¿Cuánto le dedicaste? Suma a «{STRAND_LABEL[r.strand]}».</small></p>
         <div role="group" aria-label="Minutos" style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>{MINUTES.map((m) => <button key={m} type="button" className={minutes === m ? "level primary" : "level"} aria-pressed={minutes === m} onClick={() => setMinutes(m)}>{m} min</button>)}</div>
         <p><small>La app no es dueña de este contenido ni lo revisó un nativo.</small></p>
       </div>
       <div className="actions-bottom">
-        <button type="button" className="primary block" onClick={() => void finish()}>Hecho · registrar {minutes} min y volver a Hoy</button>
+        {opened
+          ? <button type="button" className="primary block" onClick={() => void finish()}>Hecho · registrar {minutes} min</button>
+          : <>
+              <a className="button primary block" href={r.url} target="_blank" rel="noopener noreferrer" onClick={() => setOpened(true)}>Abrir el recurso ↗</a>
+              <button type="button" className="block" onClick={() => void finish()}>Ya lo hice · registrar {minutes} min</button>
+            </>}
       </div>
     </main>
   );
