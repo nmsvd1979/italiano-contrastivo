@@ -4,6 +4,13 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-24 (86) — Loop: rondas 8 y 9 corregidas, ronda 10 en medición (sin publicar)
+**Hecho:** ronda 8 (barrido completo; 3 graves, 6 importantes) y ronda 9 (3 graves, 12 importantes), todos corregidos. Detalle en `docs/loop/ronda-08.md` y `ronda-09.md`.
+**Decisiones:** la app nombra los errores típicos por su causa con un diccionario propio (`web/src/state/typicalErrors.ts`, `lexicon/`); la IA no puede aprobar un falso amigo ni el error que la lección enseña, y se descarta si «corrige» con la misma frase; «Ahora tú» reconoce el «No digas» de cualquier tarjeta; el examen guarda la nota y dice qué repasar.
+**Comprobado:** pruebas web, raíz y Python, compilación (15,73 MB) y pantallas en Chrome a 375 px.
+**Sin probar:** iPhone, audios nuevos, hablante nativo. El Worker cambiado sigue sin desplegar.
+**Siguiente paso:** cerrar la ronda 10. El loop termina con dos rondas seguidas sin graves ni importantes; después, pedir permiso para desplegar el Worker y publicar.
+
 ## 2026-12-23 (85) — Loop hasta la mejor versión de A1–A2: seis rondas medidas y la séptima construida (sin publicar)
 **Pedido del usuario:** retomar el loop y seguir hasta terminar. Plan: `planes/2026-12-23-loop-mejor-version.md`. Termina con dos rondas seguidas sin nada grave ni importante según `docs/loop/vara.md`.
 **Hecho:** cada ronda la miden tres lectores simulados (principiante, profesor, diseñador) que no saben qué cambió. Graves e importantes en total: ronda 3, 3 y 10; ronda 4, 1 y 6; ronda 5, 2 y 3; ronda 6, 3 y 6. Detalle en `docs/loop/ronda-NN.md`.
