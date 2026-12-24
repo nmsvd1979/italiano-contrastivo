@@ -734,6 +734,7 @@
       "function_es": "Presentarte",
       "level": "A1",
       "minutes": 3,
+      "speak_min": 1,
       "after": [
         "u60",
         "u13"
@@ -787,6 +788,7 @@
       "function_es": "Describir personas",
       "level": "A1",
       "minutes": 4,
+      "speak_min": 2,
       "after": [
         "u41",
         "u45"
@@ -835,6 +837,7 @@
       "function_es": "Hablar de tu familia y tu casa",
       "level": "A1",
       "minutes": 4,
+      "speak_min": 2,
       "after": [
         "u21"
       ],
@@ -882,6 +885,7 @@
       "function_es": "Hablar de tu rutina",
       "level": "A1",
       "minutes": 5,
+      "speak_min": 2,
       "after": [
         "u59",
         "u25"
@@ -930,6 +934,7 @@
       "function_es": "Describir un lugar y dónde está todo",
       "level": "A1",
       "minutes": 5,
+      "speak_min": 2,
       "after": [
         "u24",
         "u57"
@@ -978,6 +983,7 @@
       "function_es": "Hablar de tu trabajo",
       "level": "A1",
       "minutes": 3,
+      "speak_min": 1,
       "after": [
         "u29"
       ],
@@ -1025,6 +1031,7 @@
       "function_es": "Contar lo que hiciste",
       "level": "A1",
       "minutes": 3,
+      "speak_min": 1,
       "after": [
         "u58"
       ],

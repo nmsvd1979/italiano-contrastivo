@@ -291,7 +291,7 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
       {phase === "speak" && (
         <>
           <p role="status">{rec.phase === "recording" ? "Grabando… habla todo lo que puedas." : rec.problem ?? "Habla en voz alta."}</p>
-          <SpeakClock startedAt={started.current} targetMinutes={task.minutes} />
+          <SpeakClock startedAt={started.current} targetMinutes={task.speak_min ?? task.minutes} />
           <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { const recording = rec.phase === "recording"; if (recording) rec.stop(); void finish(recording); }}>Terminé</button></div>
         </>
       )}
@@ -301,13 +301,13 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
           {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
           <SpokenFeedback audio={rec.blob ?? null} level={(task.level === "A2" ? "A2" : "A1")} task={task.title} store={store} />
           <h2>Autoevaluación</h2>
-          <Rubric3 />
+          <Rubric3 recorded={!!rec.url} />
           <p><small>Escúchate y marca lo que sí cumpliste. No hay nota automática: sirve para ver qué repetir.</small></p>
           <ul className="options">
             {task.checklist_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
           </ul>
           <p role="status">Cumpliste {checks.filter(Boolean).length} de {checks.length}. Se sumaron {minutes} min a «Escribir y hablar».</p>
-          {spokenSecs > 0 && <p role="status">Hablaste {clock(spokenSecs)}; la tarea pide unos {task.minutes} min{spokenSecs < task.minutes * 60 * 0.6 ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</p>}
+          {spokenSecs > 0 && <p role="status">Hablaste {clock(spokenSecs)}; la tarea pide unos {task.speak_min ?? task.minutes} min{spokenSecs < (task.speak_min ?? task.minutes) * 60 * 0.6 ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</p>}
           <details>
             <summary>Practicar con una IA gratuita en modo de voz</summary>
             <p><small>Pega este encargo en la app gratuita de ChatGPT, Gemini o Claude y usa su modo de voz. La IA puede equivocarse al corregir: tómalo como una segunda opinión, no como verdad.</small></p>
@@ -327,11 +327,11 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
 
 /** Tres criterios fijos para escucharte con referencia (como los de CILS, sin nota automática de pronunciación; diagnóstico G-4, tarea 3.4). */
 export const RUBRIC3 = ["Sabía qué decir: no me quedé en blanco.", "Lo dije en italiano, sin pasar al español.", "Alguien que habla italiano me entendería."] as const;
-export function Rubric3() {
+export function Rubric3({ recorded = true }: { recorded?: boolean }) {
   const [vals, setVals] = useState<(string | null)[]>(RUBRIC3.map(() => null));
   return (
     <fieldset className="rubric">
-      <legend>Escucha tu grabación y responde</legend>
+      <legend>{recorded ? "Escucha tu grabación y responde" : "Recuerda cómo te salió y responde"}</legend>
       {RUBRIC3.map((c, i) => (
         <div key={c} role="radiogroup" aria-label={c}>
           <p>{c}</p>

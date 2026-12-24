@@ -88,7 +88,7 @@ export type Resource = {
 export type SpeakingQuestion = { it: string; es: string; audio?: string };
 export type RolePlay = { id: string; title: string; function_es: string; reading: string; from: number; to: number; after: string[]; goal_es: string };
 export type SpeakingTask = {
-  id: string; title: string; function_es: string; level: string; minutes: number; after: string[]; intro_es: string; adaptation: string;
+  id: string; title: string; function_es: string; level: string; minutes: number; /** Cuánto hay que hablar, si es menos que la tarea entera («habla unos 60 segundos»). */ speak_min?: number; after: string[]; intro_es: string; adaptation: string;
   source: { book: string; authors: string; url: string; license: string; chapter: string };
   questions: SpeakingQuestion[]; checklist_es: string[];
 };
