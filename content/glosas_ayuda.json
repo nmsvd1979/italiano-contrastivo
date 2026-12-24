@@ -1155,12 +1155,14 @@
    "magre": "delgadas"
   },
   "s_5399318": {
-   "ricordo": "recuerdo (ricordare)",
+   "ricordare": "recordar",
+   "ricordo": null,
    "esattamente": "exactamente"
   },
   "s_3626001": {
-   "ufo": "ovnis",
-   "credete agli": "creen en los"
+   "credere a": "creer en",
+   "credete agli": null,
+   "ufo": "ovnis"
   },
   "s_5252118": {
    "ingannarti": "engañarte (ingannare)"
@@ -1300,17 +1302,20 @@
    "andando giù": "bajando (lo normal: «scendendo»)"
   },
   "s_3180098": {
-   "aspettavo": "esperaba (aspettarsi)",
+   "aspettarsi": "esperarse",
+   "aspettavo": null,
    "fotomontaggio": "fotomontaje"
   },
   "s_3534491": {
-   "stavo sognando": "estaba soñando (stavo + -ando)"
+   "sognare": "soñar",
+   "stavo sognando": null
   },
   "s_7823087": {
    "di cui": "de la que, cuyo"
   },
   "s_2987087": {
-   "farci un esempio": "darnos un ejemplo"
+   "fare un esempio": "dar un ejemplo",
+   "farci un esempio": null
   },
   "s_378130": {
    "opera": "ópera"
@@ -1461,6 +1466,60 @@
   },
   "s_664362": {
    "minestra": null
+  },
+  "s_2565314": {
+   "mi mancano": null
+  },
+  "s_1315627": {
+   "mi manca": null
+  },
+  "s_5161282": {
+   "mi manca": null
+  },
+  "s_3498978": {
+   "mi mancano": null
+  },
+  "s_5161283": {
+   "mi manca": null
+  },
+  "s_2459434": {
+   "mi mancano": null
+  },
+  "s_2719080": {
+   "mi manca": null
+  },
+  "s_2858194": {
+   "mi manca": null
+  },
+  "s_3366195": {
+   "mi manca": null
+  },
+  "s_3261849": {
+   "mi manca": null
+  },
+  "s_1301484": {
+   "mi manca": null
+  },
+  "s_1362615": {
+   "mi manca": null
+  },
+  "s_2556097": {
+   "mi manca": null
+  },
+  "s_3261850": {
+   "mi manca": null
+  },
+  "s_2560872": {
+   "mi manca": null
+  },
+  "s_4367289": {
+   "mi manca": null
+  },
+  "s_2565313": {
+   "mi mancano": null
+  },
+  "s_5355899": {
+   "provare a": "intentar, tratar de"
   }
  },
  "_expresiones": {

@@ -57,3 +57,14 @@ def test_el_archivo_publicado_solo_nombra_oraciones_de_la_ruta():
     used = {i for u in course["units"] for part in u["parts"].values() for i in part}
     assert out and set(out) <= used
     assert all(1 <= len(v) <= palabras_nuevas.MAX_PER_SENTENCE for v in out.values())
+
+
+def test_del_verbo_evaluado_se_da_el_infinitivo_y_nunca_la_forma(monkeypatch):
+    from pipeline.exercises import calques
+    monkeypatch.setattr(calques, "find_calque", lambda code, it: type("Hit", (), {"start": it.index("vola"), "end": it.index("vola") + 4})())
+    sentences = [{"id": "b", "it": "Lo struzzo vola."}, {"id": "e", "it": "volare"}]
+    def help_in(code):
+        course = {"modules": [{"units": ["u15"]}], "units": [{"id": "u15", "level": "A1", "codes": [code], "parts": {"descubre": [], "practica": [], "escucha": [], "prueba": ["b"]}}]}
+        return [w for w, _ in palabras_nuevas.build(course, sentences, {"volare": "volar"}, Nlp())["b"]]
+    assert "volare" in help_in("ERR_PRESENT_ERE_IRE") and "vola" not in help_in("ERR_PRESENT_ERE_IRE")
+    assert "volare" not in help_in("ERR_SAPERE_CONOSCERE")   # ahí se pregunta qué verbo va

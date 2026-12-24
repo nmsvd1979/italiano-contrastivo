@@ -33,6 +33,10 @@ PRACTICE_SHOWN, DICTATIONS_SHOWN = 12, 3
 # Hasta esta unidad no se ha enseñado a conjugar: la ayuda da la forma que va en la frase («chiami»), no el infinitivo.
 VERBS_TAUGHT_AT = "u15"
 RESERVE_SIZE, RESERVE_MAX_WORDS = 5, 9   # iguales a web/src/content/load.ts
+# Lecciones que evalúan la FORMA del verbo: del verbo que nadie enseñó se da el infinitivo («chiedere = pedir»), que no es la respuesta. En las que
+# evalúan qué verbo va (sapere o conoscere, avere o tenere) no, porque ahí sí lo sería (docs/loop/ronda-09-principiante.md, importante 2).
+FORM_CODES = {"ERR_PRESENT_ERE_IRE", "ERR_PRESENT_IRREGULAR", "ERR_PRESENT_IRREGULAR_2", "ERR_RIFLESSIVO_PRONOME", "ERR_STARE_GERUNDIO", "ERR_PARTICIPIO_ES", "ERR_AUX_ESSERE", "ERR_PP_PARTICIPI_IRREG",
+              "ERR_REFLEXIVE_AUX", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_VOI", "ERR_IMPERATIVO_LEI", "ERR_IMPERFETTO_FORMA", "ERR_FUTURO_RADICE", "ERR_CONDIZIONALE_PERSONA", "ERR_QUANDO_FUTURO"}
 LEVEL_RANK = {"A1": 0, "A2": 1, "B1": 2, "B2": 3}
 GLOSSES_FILE = ROOT / "content" / "glosas_ayuda.json"
 
@@ -151,7 +155,8 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                 new, listed = [], set()
                 aim = target(u, sid) if writes else set()
                 for lemma, form, pos in content(sid):
-                    if lemma in ref or form in ref or form in aim:
+                    gives_infinitive = conjugates and pos == "VERB" and lemma != form and u.get("codes", [""])[0] in FORM_CODES
+                    if lemma in ref or form in ref or (form in aim and not gives_infinitive):
                         continue
                     if pos == "VERB":
                         if not INFINITIVE.search(lemma) or lemma not in real:
@@ -165,7 +170,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                     gloss = glosses.get(word) or (None if pos == "VERB" else glosses.get(form)) or extra.get(word) or extra.get(form)
                     if gloss is None and pos == "VERB" and word == form and (base_gloss := glosses.get(lemma) or extra.get(lemma)):
                         gloss = f"de {lemma}: {base_gloss}"
-                    new.append([word, fitted(word, form, gloss, sid)])
+                    new.append([word, gloss if form in aim else fitted(word, form, gloss, sid)])   # la del infinitivo, no la de la forma («leggere = leer», no «leo»)
                 # Un participio irregular no se deduce del infinitivo («perdere» → «perso»): se da la forma, con el verbo del que viene.
                 for t in docs[sid] if writes else []:
                     form, lemma = t.text.lower(), t.lemma_.lower()
