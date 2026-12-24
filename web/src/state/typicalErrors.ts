@@ -44,7 +44,7 @@ const UN: Record<string, [string, string, string]> = { ms: ["un", "uno", "un"], 
 const QUEL: Record<string, [string, string, string]> = { ms: ["quel", "quello", "quell'"], mp: ["quei", "quegli", "quegli"], fs: ["quella", "quella", "quell'"], fp: ["quelle", "quelle", "quelle"] };
 const FUSE: Record<string, string> = { a: "a", da: "da", di: "de", in: "ne", su: "su" };
 type Det = { set: "def" | "un" | "quel" | "four"; g?: Gender; n: Num; prep?: string; stem?: string };
-const DETS = new Map<string, Det>();
+export const DETS = new Map<string, Det>();
 for (const [k, forms] of Object.entries(DEF)) for (const f of new Set(forms)) {
   const add = (w: string, prep?: string) => DETS.set(w, { set: "def", g: f === "l'" ? undefined : (k[0] as Gender), n: k[1] as Num, prep });
   add(f);
@@ -75,7 +75,7 @@ const TENERE = /^(?:tengo|tieni|tiene|teniamo|tenete|tengono|tenev\p{L}+|terr\p{
 const ADV = /^(?:non|molto|così|più|meno|troppo|sempre|già|tanto|poco|proprio|davvero|ancora|appena|mai|abbastanza|piuttosto|quasi|anche|tutt[oaie]|stat[oaie]|veramente|completamente|totalmente|ora|adesso|oggi|assai)$/;
 const CLITIC = /^(?:mi|ti|si|ci|vi|lo|la|l'|li|le|gli|ne|me|te|se|ce|ve)$/;
 /** Tras «essere», estas no concuerdan o son otra cosa: «siamo solo in due», «è vicino al fiume», «è tutto vero». */
-const FIXED = /^(?:davanti|dietro|accanto|parecchio|solo|sol[aie]|vicino|lontano|certo|proprio|molto|poco|tanto|quanto|tutt[oaie]|primo|mezzo|circa|bene|male|meglio|peggio|d'accordo|contro|sotto|sopra|dentro|fuori|presto|tardi|insieme|vero|forse|ogni|altr[oaie]|quell[oaie]|quest[oaie]|un[oa]?|qualche|nostr[oaie]|vostr[oaie]|mi[aeo]|miei|tu[aeo]|tuoi|su[aeo]|suoi|incluso|escluso|compreso|chiaro|giusto|ovvio|strano|bell[oaie]|brutto|buono|mezzogiorno|esatto|sicuro|tale|quale|fatto|detto|stato|tenere|a|da|di|in|ex|blu|rosa|viola|sud|nord|est|ovest|parte|colpa|domani|sabato)$/;
+export const FIXED = /^(?:davanti|dietro|accanto|parecchio|solo|sol[aie]|vicino|lontano|certo|proprio|molto|poco|tanto|quanto|tutt[oaie]|primo|mezzo|circa|bene|male|meglio|peggio|d'accordo|contro|sotto|sopra|dentro|fuori|presto|tardi|insieme|vero|forse|ogni|altr[oaie]|quell[oaie]|quest[oaie]|un[oa]?|qualche|nostr[oaie]|vostr[oaie]|mi[aeo]|miei|tu[aeo]|tuoi|su[aeo]|suoi|incluso|escluso|compreso|chiaro|giusto|ovvio|strano|bell[oaie]|brutto|buono|mezzogiorno|esatto|sicuro|tale|quale|fatto|detto|stato|tenere|a|da|di|in|ex|blu|rosa|viola|sud|nord|est|ovest|parte|colpa|domani|sabato)$/;
 const NUMBER = new Map<string, number>(Array.from({ length: 100 }, (_, k) => [numberWord(k + 1).normalize("NFC"), k + 1]));
 NUMBER.set("ventitre", 23); NUMBER.delete("uno");
 const TIME_UNIT = /^(?:second|minut|or|giorn|settiman|mes|ann|secol|temp)\p{L}*$/u;

@@ -1,0 +1,106 @@
+import { DETS, FIXED } from "./typicalErrors";
+import { adjOf, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
+import { formsOf, type VerbsDoc } from "./verbs";
+import { verbIndex } from "./verbForms";
+
+/**
+ * Reglas generales para un texto propio: valen con cualquier palabra porque preguntan al diccionario de la app, no a una lista de frases. Salen de
+ * estropear a propósito el modelo de cada lección (docs/loop/ronda-11.md): «Ahora tú» no veía «sono trent'anni», «io parla», «pero» ni «vorei».
+ * Ninguna frase ni lectura de la app debe salir marcada (ronda11profesor.test.ts).
+ */
+export type Rule = { start: number; bad: string; good: string; why: string };
+
+/** Palabras españolas que no existen en italiano (o casi: «pero» es el peral) y se escapan sin darse cuenta. */
+const SPANISH: Record<string, string> = {
+  el: "il", los: "i, gli", las: "le", y: "e", pero: "ma", mas: "più", "más": "più", hoy: "oggi", ayer: "ieri", "mañana": "domani, mattina", ahora: "adesso", "aquí": "qui", aqui: "qui", "allí": "lì", como: "come", "cómo": "come", cuando: "quando", "cuándo": "quando", porque: "perché", donde: "dove", "dónde": "dove",
+  "también": "anche", tambien: "anche", siempre: "sempre", muy: "molto", mucho: "molto", mucha: "molta", muchos: "molti", muchas: "molte", "qué": "che cosa", que: "che", quien: "chi", "quién": "chi", con_el: "con il", por: "per", para: "per", sin: "senza", bien: "bene", hay: "c'è, ci sono", soy: "sono", estoy: "sto, sono", eres: "sei", "está": "sta, è", "están": "stanno, sono", somos: "siamo", yo: "io", "él": "lui", ella: "lei", nosotros: "noi", ellos: "loro", ellas: "loro",
+  voy: "vado", quiero: "voglio", puedo: "posso", hago: "faccio", tiene: "ha", gracias: "grazie", hola: "ciao", nada: "niente", algo: "qualcosa", pan: "pane", casi: "quasi", todos: "tutti", todo: "tutto", todas: "tutte", hermano: "fratello", hermana: "sorella", amigo: "amico", amiga: "amica", trabajo: "lavoro", noche: "sera, notte", tarde: "pomeriggio, tardi", entonces: "allora", "después": "dopo", despues: "dopo", mientras: "mentre", gusta: "piace", gustan: "piacciono",
+};
+delete SPANISH.con_el; delete SPANISH.tiene; delete SPANISH.pan;   // «tiene la mano», «pan di Spagna»: también son italiano
+const CLIT = "(?:mi|ti|si|ci|vi|lo|la|li|le|gli|ne)", PERSON: Record<string, number> = { io: 0, tu: 1, lui: 2, lei: 2, noi: 3, voi: 4, loro: 5 };
+const lower = (s: string) => s.toLowerCase();
+const NUMBERS = /^(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|\p{L}+dici|venti\p{L}*)$/u;
+/** «No dai!», «no guarda»: ahí «no» es la respuesta y el verbo, una llamada. */
+const CALLS = /^(?:dai|scus[ai]|sent[ai]|guard[ai]|aspett[ai]|grazie|sai|vedi|dico|basta|pare|sembra)$/;
+/** Adjetivos de todos los días que el diccionario trae también como nombre («il piccolo», «il rosso»): pegados a la cosa, son adjetivos. */
+const EVERYDAY = /^(?:piccol|simpatic|antipatic|bell|brutt|ross|bianc|ner|giall|italian|spagnol|stanc|vecchi|nuov|buon|cattiv|alt|bass|lung|cort)h?[oaie]$/;
+const keepCase = (bad: string, good: string) => (/^\p{Lu}/u.test(bad) ? good[0].toUpperCase() + good.slice(1) : good);
+const TO_AVERE: Record<string, string> = { sono: "ho", sei: "hai", siamo: "abbiamo", siete: "avete" }, TO_ESSERE: Record<string, string> = { ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono" };
+const KIND = (g?: "m" | "f", n?: "s" | "p") => [g === "f" ? "femenino" : g === "m" ? "masculino" : "", n === "p" ? "plural" : n === "s" ? "singular" : ""].filter(Boolean).join(" ");
+
+/** La palabra existe si se dobla una consonante, si se quita una doble o si se acentúa la vocal final. */
+export function respell(w: string): { good: string; why: string } | undefined {
+  if (w.length < 4 || isItalian(w)) return undefined;
+  const twice = [...w].flatMap((c, i) => (i > 0 && /[bcdfglmnprstvz]/.test(c) && c !== w[i - 1] && c !== w[i + 1] && /[aeiouàèéìòù]/.test(w[i - 1]) && /[aeiouàèéìòùhlr]/.test(w[i + 1] ?? "") ? [w.slice(0, i) + c + w.slice(i)] : [])).filter(isItalian);
+  if (twice.length === 1) return { good: twice[0], why: "Lleva consonante doble, y se oye más larga." };
+  const once = [...w.matchAll(/([bcdfglmnprstvz])\1/g)].map((m) => w.slice(0, m.index) + w.slice(m.index + 1)).filter(isItalian);
+  if (once.length === 1) return { good: once[0], why: "Aquí la consonante es simple." };
+  const accent = ({ a: ["à"], e: ["è", "é"], i: ["ì"], o: ["ò"], u: ["ù"] } as Record<string, string[]>)[w.slice(-1)]?.map((v) => w.slice(0, -1) + v).filter((x) => tagsOf(x).length > 0 || isItalian(x));
+  return !twice.length && accent?.length === 1 ? { good: accent[0], why: "Le falta el acento de la última vocal." } : undefined;
+}
+
+/** `tongue`: en qué idioma conoce la app una palabra («zafferano» no está en el diccionario, pero sí en sus frases). */
+export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) => "it" | "es" | undefined): Rule[] {
+  const out: Rule[] = [], add = (start: number, bad: string, good: string, why: string) => out.push({ start, bad, good: keepCase(bad, good), why });
+  const persons = (w: string) => [...verbForms(w).filter((v) => v.tense !== "s").map((v) => ({ inf: v.inf, p: v.person })), ...((verbs && verbIndex(verbs).get(w)) ?? []).map((v) => ({ inf: v.inf, p: v.person }))];
+  /** Solo sustantivo: «porta» y «lavoro» también son verbos, y ahí no se afirma nada. */
+  const pureNoun = (w: string) => { const n = nounOf(w); return n && !isVerbForm(w) && !persons(w).length && !adjOf(w) && !isInfinitive(w) && !/^(?:insieme|dopo|cosa|sai|dire|era|ere)$/.test(w) ? n : undefined; };
+  /** Tras «un» o «questo» un verbo solo cabe en tercera persona («uno parla»): «libro» y «panino» son la cosa. */
+  const nounAfter = (w: string) => (adjOf(w) || isInfinitive(w) || [...verbForms(w).filter((v) => v.tense !== "s").map((v) => v.person), ...((verbs && verbIndex(verbs).get(w)) ?? []).map((v) => v.person)].some((p) => p === 2 || p === 5) ? undefined : nounOf(w));
+  const all = (s: string, flags = "giu") => text.matchAll(new RegExp(s, flags));
+  for (const m of all("(?<![\\p{L}'’])\\p{L}+(?![\\p{L}])")) {
+    const w = lower(m[0]), good = Object.hasOwn(SPANISH, w) ? SPANISH[w] : undefined, before = lower(text.slice(0, m.index).match(/(\p{L}+)['’]?\s+$/u)?.[1] ?? "");
+    if (!good || (/^\p{Lu}/u.test(m[0]) && !/(?:^|[.!?:]\s*)$/.test(text.slice(0, m.index))) || (w === "pero" && /^(?:il|un|del|al|dal|sul|nel)$/.test(before)) || (w === "sin" && /^\s+d/.test(text.slice(m.index + m[0].length))) || (w === "como" && /^(?:a|di|da|lago|per)$/.test(before))) continue;
+    out.push({ start: m.index, bad: m[0], good: keepCase(m[0], good.split(",")[0]), why: `«${m[0]}» es español${good.includes(",") ? `: según el caso, ${good.split(", ").map((x) => `«${x}»`).join(" o ")}` : ""}.` });
+  }
+  // «No fumo», «no c'è»: sin coma detrás, «no» niega al verbo. A mitad de frase («un no costa poco») solo se afirma si no puede ser un nombre.
+  for (const m of all(`(?<![\\p{L}'’])(no)\\s+(?:(c['’](?:è|era|erano))|(?:${CLIT}\\s+)?(\\p{L}+))(?!\\p{L})`)) {
+    const w = lower(m[3] ?? ""), starts = /(?:^|[.!?;:]\s*|(?<!\p{L})(?:e|ma|perché)\s)$/iu.test(text.slice(0, m.index));
+    if (/(?<!\p{L})(?:o|di|che|un|il|del|al)\s+$/iu.test(text.slice(0, m.index)) || CALLS.test(w)) continue;
+    if (m[2] || (persons(w).length && (starts || !nounOf(w)))) add(m.index, m[1], "non", "Delante del verbo va «non»; «no» solo se usa suelto, para responder.");
+  }
+  // «Sono sete», «sono trent'anni»: hambre, sed, sueño y edad van con «avere».
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})ci\\s)(sono|sei|siamo|siete)\\s+(?:(?:molt[oa]|tant[oa]|così|sempre|già|anche)\\s+)?(fame|sete|sonno|fretta|ragione|torto|paura|voglia)(?!\\p{L})")) add(m.index, m[1], TO_AVERE[lower(m[1])], `«Tener ${({ fame: "hambre", sete: "sed", sonno: "sueño", fretta: "prisa", ragione: "razón", torto: "la culpa", paura: "miedo", voglia: "ganas" } as Record<string, string>)[lower(m[2])]}» va con «avere».`);
+  for (const m of all("(?<=^|[.!?,]\\s*|(?<!\\p{L})(?:io|e|ma|tu)\\s)(sono|sei)(?=\\s+(?:vent|trent|quarant|cinquant|sessant|settant|ottant|novant)['’]anni\\s*(?:[.!?,]|$|e(?!\\p{L})))")) add(m.index, m[1], TO_AVERE[lower(m[1])], "La edad se dice con «avere»: «ho vent'anni».");
+  // «Mia sorella ha alta»: ser y estar son «essere».
+  for (const m of all("(?<![\\p{L}'’])(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:(?:molto|così|troppo|tanto|un po['’]|sempre)\\s+)?(\\p{L}+)(?=\\s*(?:[.,!?]|$|(?:e|ma)(?!\\p{L})))")) {
+    const w = lower(m[2]);
+    if (adjOf(w)?.kind === "A" && adjOf(w)!.g && !tagsOf(w).some((t) => /^[MFP]/.test(t)) && !FIXED.test(w) && !DETS.has(w) && !/(?:[aiu]t|[rstn]t|s|rt)[oaie]$/.test(w)) add(m.index, m[1], TO_ESSERE[lower(m[1])], "«Ser» y «estar» son «essere»; «avere» es «tener».");
+  }
+  // «Io parla», «tu parlo»: cada persona tiene su forma.
+  for (const m of all(`(?<=^|[.!?,;:]\\s*|(?<!\\p{L})(?:e|ma|perché|quando|se|anche)\\s)(io|tu|lui|lei|noi|voi|loro)\\s+(?:non\\s+)?(?:${CLIT}\\s+)?(\\p{L}+)(?!\\p{L})(?!['’])`)) {
+    const w = lower(m[2]), who = PERSON[lower(m[1])], hits = persons(w);
+    if (!hits.length || hits.some((h) => h.p === who) || (hits.some((h) => h.p > 2) && /(?<!\p{L})e\s+$/iu.test(text.slice(0, m.index))) || (verbForms(w).some((v) => v.person === who) && (lower(m[1]) === "lei" || /(?<!\p{L})(?:che|se|benché|sebbene|perché)(?!\p{L})/iu.test(text.slice(0, m.index)))) || nounOf(w) || (adjOf(w) && !hits.some((h) => /are$/.test(h.inf))) || new RegExp(`^${CLIT}$`).test(w)) continue;
+    const hit = verbs && verbIndex(verbs).get(w)?.find((h) => h.tense !== "passato"), verb = hit && verbs.verbs.find((v) => v.inf === hit.inf), good = hit && verb ? formsOf(verb, hit.tense, verbs.verbs)[who] : undefined;
+    if (good) add(m.index + m[0].length - m[2].length, m[2], good, `Con «${lower(m[1])}» va esa forma de «${hits[0].inf}».`);
+  }
+  // Una letra de más o de menos: la palabra no existe, y con una consonante doble o un acento sí. Hace falta saber qué palabras trae la app.
+  if (tongue) for (const m of all("(?<![\\p{L}\\d-])(?:\\p{Ll}{4,}|(?<=^|[.!?]\\s+)\\p{Lu}\\p{Ll}{3,})(?![\\p{L}'’-])", "gu")) { const w = lower(m[0]), fix = tongue(w) ? undefined : respell(w); if (fix) add(m.index, m[0], fix.good, fix.why); }
+  // Una sola letra donde van dos, en palabras cortas que el diccionario tiene por otra cosa.
+  for (const m of all("(?<![\\p{L}'’])(quelo|quela|quele|dami|dimi|fami|dela|dele|nela|nele|sula|sule|dala|fano|dano|stano|vano|sano|oto)(?![\\p{L}'’])")) { const w = lower(m[1]); if (w !== "sano" && w !== "vano") add(m.index, m[1], w.replace(/([lmnt])([aeio])$/, "$1$1$2"), "Lleva consonante doble, y se oye más larga."); }
+  for (const m of all("(?<![\\p{L}'’])(ala|ale)\\s+(?=(\\p{Ll}+))", "gu")) if (nounOf(m[2])?.g === "f" || (m[1] === "ale" && NUMBERS.test(m[2]))) add(m.index, m[1], m[1] === "ala" ? "alla" : "alle", "«A» + «la» se junta con dos eles.");
+  for (const m of all("(?<=(?<!\\p{L})(?:\\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|\\p{L}+(?:dici|nta|nti|ntuno|ntun|ntidue|ntitré|quattro|cinque|sei|sette|nove))\\s+)(ani)(?!\\p{L})")) add(m.index, m[1], "anni", "«Anni» son los años; «ani», con una ene, es otra cosa.");
+  for (const m of all("(?<![\\p{L}'’])(poso)(?=\\s+(\\p{L}+))")) if (isInfinitive(lower(m[2]))) add(m.index, m[1], "posso", "Lleva dos eses; con una, es «poso», otro verbo.");
+  // «E me lavo», «e me fa male»: tras «e» también va «mi».
+  for (const m of all("(?<=(?<!\\p{L})e\\s)(me|te)\\s+(fa\\s+male|fanno\\s+male|chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti)(?!\\p{L})")) if (!/(?<!\p{L})(?:a|per|con|tra|fra|di|da)\s+\p{L}+\s+e\s+$/iu.test(text.slice(0, m.index))) add(m.index, m[1], `${lower(m[1])[0]}i`, `El pronombre es «${lower(m[1])[0]}i», no «${lower(m[1])}».`);
+  for (const m of all("(?<![\\p{L}'’])(quant[aie])(?=\\s+cost(?:a|ano)\\s+(?:il|lo|la|i|gli|le|quest|quel|l['’]))")) add(m.index, m[1], "quanto", "Delante de «costa» o «costano», «quanto» no cambia.");
+  // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
+  for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
+    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (det?.set === "un" || /^(?:il|i|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
+    if (!det?.g || !det.n || !n?.n || det.stem === "tutt" || (det.g === "m" && det.n === "s" && /^(?:molt|tant|poc|tropp|quant|altr)/.test(lower(m[1])))) continue;
+    if (lower(m[1]) === "uno" && n.g === "m" && n.n === "s" && !/^(?:s[^aeiou]|z|gn|ps|pn|x|y|i[aeou])/.test(w)) { add(m.index, m[1], "un", "«Uno» solo va delante de s + consonante, z, gn o ps."); continue; }
+    if (det.g === n.g && det.n === n.n) continue;
+    const good = [...DETS].find(([x, d]) => d.set === det.set && d.stem === det.stem && d.prep === det.prep && d.g === n.g && d.n === n.n && (det.set !== "quel" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /^quel(?:lo|la|gli|le)$/ : /^[aeiou]/.test(w) ? /^quel(?:gli|le)$/ : /^que(?:l|lla|i|lle)$/).test(x)) && (det.set !== "def" || n.g === "f" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /(?:lo|gli)$/ : /^[aeiou]/.test(w) ? /gli$/ : /(?:il|[aeou]l|i)$(?<!gli)/).test(x)) && (det.set !== "un" || x === (n.g === "f" ? "una" : /^(?:s[^aeiou]|z|gn|ps)/.test(w) ? "uno" : "un")))?.[0];
+    if (good && !/['’]/.test(good)) add(m.index, m[1], good, `«${w}» es ${KIND(n.g, n.n)}.`);
+  }
+  // «Una camicia bianco»: el adjetivo pegado a su sustantivo.
+  for (const m of all("(?<!\\p{L})(\\p{Ll}+)(?=(\\s+)(\\p{Ll}+)(?![\\p{L}'’]))", "gu")) {
+    const w = m[3], at = m.index + m[1].length + m[2].length;
+    const n = pureNoun(m[1]), adj = adjOf(w);
+    if (!n?.n || adj?.kind !== "A" || FIXED.test(w) || DETS.has(w) || persons(w).length > 0 || isInfinitive(w) || /^(?:prim[ao]|dopo|fino|pure|dire|insieme|ros[ao]|blu|viola|dispari|pari|viv[oaie]|null[ao]|niente)$/.test(w) || /(?<!\p{L})(?:a|ad|in|di|da|con|per|su|tra|fra)\s+$/iu.test(text.slice(0, m.index)) || (!EVERYDAY.test(w) && tagsOf(w).some((t) => !/^A/.test(t)))) continue;
+    if ((!adj.g || adj.g === n.g) && (!adj.n || adj.n === n.n)) continue;
+    const good = inflect(w, `A${n.g}${n.n}`);
+    if (good && good !== w) add(at, w, good, `Va con «${m[1]}», que es ${KIND(n.g, n.n)}.`);
+  }
+  return out;
+}

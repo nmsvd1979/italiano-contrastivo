@@ -4,6 +4,7 @@ import { detectErrors, type WritingError } from "../writing/detect";
 import { loadDraft, ownTextProblem, PROBLEM_ES, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
 import { extraSlips } from "../state/ownNotes";
+import { tongueOf } from "./kit/RulesContext";
 import { CorrectionPanel } from "./CorrectionPanel";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReconstructPanel } from "./ReconstructPanel";
@@ -54,7 +55,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   const [text, setText] = useState(draft?.text ?? "");
   const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: detectErrors(draft.text) } : null));
-  const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs) : []), [checked, pack]);
+  const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs, pack && "course" in pack && "lexemes" in pack ? tongueOf(pack as ContentPack) : undefined) : []), [checked, pack]);
   return (
     <section>
       {message && (

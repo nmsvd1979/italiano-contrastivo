@@ -3,6 +3,7 @@ import type { VerbsDoc } from "./verbs";
 import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
 import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
+import { ownRules } from "./ownRules";
 import { verbIndex } from "./verbForms";
 
 /**
@@ -42,7 +43,7 @@ const spanishWords = (text: string, { rows = [], tongue }: OwnContext): Slip[] =
 });
 export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null, about: OwnContext = {}): string[] => {
   const touches = (s: Slip, o: Slip) => o.start !== undefined && s.start !== undefined && o.start < s.end! && s.start < o.end!;
-  const own = findSlips(text, verbs), free = freeSlips(text, verbs).filter((s) => !own.some((o) => touches(s, o))), found = [...free, ...own];
+  const own = findSlips(text, verbs), free = freeSlips(text, verbs, about.tongue).filter((s) => !own.some((o) => touches(s, o))), found = [...free, ...own];
   const all = [...found, ...spanishWords(text, about).filter((s) => !found.some((o) => touches(s, o)))];
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
   if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
@@ -50,9 +51,9 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   return [...new Set(copied ? [copied] : notes)].slice(0, 3);
 };
 /** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */
-export const extraSlips = (text: string, verbs?: VerbsDoc): { note: string; found?: string; good?: string }[] => {
+export const extraSlips = (text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): { note: string; found?: string; good?: string }[] => {
   const seen = detectErrors(text), out: Slip[] = [];
-  for (const s of [...freeSlips(text, verbs), ...findSlips(text, verbs, false)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
+  for (const s of [...freeSlips(text, verbs, tongue), ...findSlips(text, verbs, false)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
   return out.map((s) => ({ note: s.note, found: s.start === undefined ? undefined : text.slice(s.start, s.end), good: s.good }));
 };
 /** El «No digas» de la tarjeta, copiado en el texto propio: lo que cambia entre las dos frases, con una palabra a cada lado. */
@@ -68,7 +69,7 @@ export function trapFinder(trap?: { wrong: string; right: string } | null): (tex
   return (text) => { const mine = key(text); return bad.length > 1 && mine.includes(key(bad)) && !mine.includes(key(good)) ? note : undefined; };
 }
 /** Errores que solo se afirman en un texto propio, sin una respuesta con la que comparar. */
-function freeSlips(text: string, verbs?: VerbsDoc): Slip[] {
+function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): Slip[] {
   const out: Slip[] = [];
   if (/[¿¡]/.test(text)) out.push({ note: "En italiano no existen «¿» ni «¡»: el signo va solo al final." });
   if (/(?<!\p{L})(?:manco|manchi|manchiamo)\s+(?:molto\s+|tanto\s+)?(?:(?:il|lo|la|i|gli|le|mi[oa]|miei|mie|tu[oa]|tuoi|tue)(?!\p{L})|l['’])/iu.test(text)) out.push({ note: "«Mancare» va al revés que «extrañar»: el sujeto es quien no está. «Extraño a mi familia» es «mi manca la mia famiglia»." });
@@ -103,7 +104,7 @@ function freeSlips(text: string, verbs?: VerbsDoc): Slip[] {
   for (const m of text.matchAll(re("(conosco|conosci|conosce|conosciamo|conoscete|conoscono)\\s+(\\p{L}+)"))) if (isInfinitive(m[2].toLowerCase()) && !nounOf(m[2].toLowerCase())) say(m.index, m[1], ({ conosco: "so", conosci: "sai", conosce: "sa", conosciamo: "sappiamo", conoscete: "sapete", conoscono: "sanno" } as Record<string, string>)[m[1].toLowerCase()], "Saber hacer algo es «sapere»; «conoscere» es para personas y lugares.");
   for (const m of text.matchAll(/(?<!\p{L})([Tt]elefon(?:o|i|a|iamo|ate|ano))\s+(?=(?:mi[oa]|tu[oa]|su[oa])\s+(\p{L}+)|\p{Lu}\p{Ll}+)/gu)) if (!m[2] || nounOf(m[2].toLowerCase())) say(m.index, m[1], `${m[1]} a`, "«Telefonare» sí lleva «a» delante de la persona; «chiamare», no.");
   // «La mia amica Anna è timido»: el adjetivo con «essere» sigue al sujeto. Solo con el sujeto a la vista, al comienzo de la frase.
-  for (const m of text.matchAll(/(?:^|[.!?]\s+)(?:(?:[Ii]l|[Ll]a|[Ll]o|[Uu]n|[Uu]na|[Ll]['’])\s*)?(?:(?:[Mm]i|[Tt]u|[Ss]u|[Nn]ostr|[Vv]ostr)[oa]\s+)?(\p{Ll}+)\s+(?:\p{Lu}\p{Ll}+\s+)?(?:non\s+)?è\s+(?:(?:molto|così|troppo|sempre|davvero|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|e(?!\p{L})|ma(?!\p{L})))/gu)) {
+  for (const m of text.matchAll(/(?:^|[.!?]\s+)(?:(?:[Ii]l|[Ll]a|[Ll]o|[Uu]n|[Uu]na|[Ll]['’])\s*)?(?:(?:[Mm]i|[Tt]u|[Ss]u|[Nn]ostr|[Vv]ostr)[oa]\s+)?(\p{Ll}+)\s+(?:\p{Lu}\p{Ll}+\s+)?(?:non\s+)?è\s+(?:(?:molto|così|troppo|sempre|davvero|più|meno|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|e(?!\p{L})|di(?!\p{L})|ma(?!\p{L})))/gu)) {
     const n = nounOf(m[1].toLowerCase()), adj = adjOf(m[2]), end = m[2].slice(-1), want = n?.g === "f" ? "a" : "o", good = m[2].slice(0, -1) + want;
     if (n?.n === "s" && adj?.g && adj.kind === "A" && adj.g !== n.g && end !== want && adjOf(good)?.g === n.g && !/^(?:medic|tecnic|politic|music|critic|sindac|ministr|soldat|avvocat|architett|chirurg|psicolog|mit|capolavor|tutt|nient)o$/.test(m[2])) { const at = m.index + m[0].length - m[2].length; say(at, m[2], good, `Va con «${m[1]}», que es ${n.g === "f" ? "femenino" : "masculino"}.`); }
   }
@@ -112,6 +113,8 @@ function freeSlips(text: string, verbs?: VerbsDoc): Slip[] {
     const w = m[1].toLowerCase(), hit = [...((verbs && verbIndex(verbs).get(w)) ?? []).map((h) => ({ inf: h.inf, ok: h.tense === "presente" && h.person === 2 })), ...verbForms(w).map((h) => ({ inf: h.inf, ok: h.tense === "p" && h.person === 2 }))].find((h) => h.ok && !h.inf.endsWith("are"));
     if (hit && !/^\W*(?:signor|professor|dottor|direttor|avvocat)/iu.test(m[0])) out.push({ note: `Escribiste «${w}»: así es «él o ella». Para pedirle algo a un amigo, los verbos en -ere e -ire terminan en «-i»: «${w.slice(0, -1)}i».` });
   }
+  // Lo general, al final: lo de arriba explica mejor los casos que conoce.
+  for (const r of ownRules(text, verbs, tongue)) say(r.start, r.bad, r.good, r.why);
   return out;
 }
 function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {

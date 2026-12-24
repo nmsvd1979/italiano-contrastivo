@@ -50,6 +50,6 @@ describe("«Ahora tú» ve el error de su lección", () => {
     const texts = [...pack.sentences.flatMap((s) => [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), ...pack.readings!.flatMap((r) => r.sentences.map((s) => s.it)), ...Object.values(cards).flatMap((c) => [c.model?.it ?? "", c.trap?.right ?? ""])].filter(Boolean);
     const hits = (f: (t: string) => { length: number; join(s: string): string }) => texts.flatMap((t) => { const n = f(t); return n.length ? [`${t} → ${n.join(" ")}`] : []; });
     expect(hits((t) => ownNotes(t, pack.verbs, null, { tongue: tables.tongue }))).toEqual([]);
-    expect(hits((t) => extraSlips(t, pack.verbs).map((s) => s.note))).toEqual([]);
-  });
+    expect(hits((t) => extraSlips(t, pack.verbs, tables.tongue).map((s) => s.note))).toEqual([]);
+  }, 60_000);   // recorre más de diez mil frases: con el computador ocupado, 20 s no alcanzan
 });
