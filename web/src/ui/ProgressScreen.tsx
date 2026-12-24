@@ -46,7 +46,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
             const known = g.items.filter((i) => i.state !== "pendiente").length;
             return (
               <details key={g.moduleId} className="cando-group" open={g.state === "current"}>
-                <summary><span>{g.level === "A1" ? g.number : `${g.level} · ${g.number}`}. {g.title}</span><small>{known} de {g.items.length}</small></summary>
+                <summary><span>{g.level === "A1" ? g.number : `${g.level} · ${g.number}`}. {g.title}</span><small>{known} de {g.items.length}{known > 0 && g.items.every((i) => i.state === "pendiente" || i.state === "saltado") ? " · saltado" : ""}</small></summary>
                 <ul className="cando">
                   {g.items.map((i) => (
                     <li key={i.text} data-state={i.state}>

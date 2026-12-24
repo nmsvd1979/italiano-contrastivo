@@ -68,7 +68,7 @@ function useHash() {
     // Fundido corto entre pantallas donde el navegador lo admite (iOS 18+); en cualquier otro caso, cambio directo.
     const on = () => {
       const vt = (document as Document & { startViewTransition?: (cb: () => void) => unknown }).startViewTransition;
-      if (vt && !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) vt.call(document, () => flushSync(apply));
+      if (vt && !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) (vt.call(document, () => flushSync(apply)) as { ready?: Promise<unknown> } | undefined)?.ready?.catch(() => {});   // al cambiar muy rápido, el fundido anterior se cancela y no es un error
       else apply();
     };
     window.addEventListener("hashchange", on);

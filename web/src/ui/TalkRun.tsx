@@ -70,7 +70,7 @@ export function TalkRun({ topics, rounds, store, exitHref, onComplete }: { topic
     return (
       <main className="center">
         <h1>Tres rondas hechas</h1>
-        <p>Dijiste lo mismo en {rounds.map(label).join(", ")}. Si la última te salió con menos pausas que la primera, la fluidez está subiendo. Dentro de unos días repítelo con el tema de otro módulo.</p>
+        <p>Contaste lo mismo tres veces, con un tope de {rounds.map(label).join(", ")}. Si la última te salió con menos pausas que la primera, la fluidez está subiendo. Dentro de unos días repítelo con el tema de otro módulo.</p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={onComplete}>Seguir</button></div>
       </main>
     );
