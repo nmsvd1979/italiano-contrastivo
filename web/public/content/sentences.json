@@ -415,6 +415,7 @@
     "alt_ia": [
       "A sinistra c'è il bar.",
       "Il bar si trova a sinistra.",
+      "Il bar si trova sulla sinistra.",
       "Il bar è sulla sinistra."
     ],
     "audio": "81d18ce419ae",
@@ -444,6 +445,7 @@
     "alt_ia": [
       "A destra c'è la farmacia.",
       "La farmacia è sulla destra.",
+      "La farmacia si trova sulla destra.",
       "La farmacia si trova a destra."
     ],
     "audio": "df32f9d891a5",
