@@ -6174,6 +6174,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "165ec4725593",
+    "sha1": "165ec4725593396fa7c758c6bcb4c3d4bcf99774",
+    "text": "Mi dispiace! Hai la febbre?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1662a29a6a3a",
     "sha1": "1662a29a6a3a1f5c4165b9f5c1340f7f35f99c01",
     "text": "Non fatela uscire dopo il tramonto.",
@@ -8001,6 +8008,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "1ce2b1592d33",
+    "sha1": "1ce2b1592d33712ec9f532d01845adda20ea9354",
+    "text": "Fa freddo e piove.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1ce8bbab6147",
     "sha1": "1ce8bbab61475b90cc75994392d28b8508a5ad79",
     "text": "Questo ha qualche tasca in più.",
@@ -9075,6 +9089,13 @@
     "id": "20a153e54992",
     "sha1": "20a153e5499271bdd6b2a3231e77f26f7178b97b",
     "text": "Ho una prenotazione per…",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "20a1ded52058",
+    "sha1": "20a1ded5205854845be58096bb44b31c323e8339",
+    "text": "Pronto, Luca! Come stai?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -30282,6 +30303,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6b2f6a70956b",
+    "sha1": "4a39850a5419266227013212eb067de80209ceeb",
+    "text": "No, resto a casa. E tu, lavori?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "6b3f70352f1f",
     "sha1": "6b3f70352f1fcde238c91a58dba7059ca5af2a84",
     "text": "Ci sono 463 scalini, ma la vista dalla cupola è meravigliosa!",
@@ -37233,6 +37261,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "83daa6a1e1e5",
+    "sha1": "92507c6b571c30ab0df0f05c26664c27c599b010",
+    "text": "Grazie, Anna. A domani!",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "83e115538f89",
     "sha1": "83e115538f89b2b0c231154deccc28a9c2973497",
     "text": "Io sono piena.",
@@ -37455,6 +37490,13 @@
     "text": "Ho bisogno di amici.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "84b02ea572ed",
+    "sha1": "88f24c4ea35d54be4f5fdfb9e6ae1a859c52b915",
+    "text": "Che tempo fa?",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "84b17e7db5b5",
@@ -40876,6 +40918,13 @@
     "id": "90856de5d7b0",
     "sha1": "90856de5d7b0b52fab1aaf18c5507c88af4c3a20",
     "text": "Abbiamo intenzione di andare in treno.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "9086b5bcf017",
+    "sha1": "9086b5bcf01764d76de530df716ad23448f567f6",
+    "text": "Vai al lavoro oggi?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -48769,6 +48818,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "acdc4294aa53",
+    "sha1": "62eab71253274f87f7c02b5ef44981691b61ac22",
+    "text": "Sì, un po'. E mi fanno male le gambe.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
     "id": "ace1e0418494",
     "sha1": "ace1e0418494588356828f0614ed1adb518ced2d",
     "text": "Costa trentacinque euro.",
@@ -51455,6 +51511,13 @@
     "text": "Nessun lavoro è semplice.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "b66d541fabbe",
+    "sha1": "c3ccab62fc0e943e9b9069071b2c735671f9f83e",
+    "text": "Non sto bene. Mi fa male la testa.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "b66f9a6f2c7c",
@@ -54379,6 +54442,13 @@
     "id": "c11368782ae8",
     "sha1": "a9a6cf5e0b00c3d7360f48b2ea6f3299fb66ddc4",
     "text": "Sì, sono comodissime! Le prendo.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
+  },
+  {
+    "id": "c11573c64170",
+    "sha1": "87bcd6a5d67d82f3e5f508f161bc516b4985c78d",
+    "text": "Allora resto a letto con il mio gatto.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
   },
@@ -64078,6 +64148,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "e42ce5ddd4d0",
+    "sha1": "e42ce5ddd4d06a0e158ea958424aa9b4d08dea04",
+    "text": "Bravo! Bevi un tè caldo e dormi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "e438c7247c69",
     "sha1": "e438c7247c69af5f07e83c7e7e5ae63c3bc11524",
     "text": "Io parlavo di te.",
@@ -70437,6 +70514,13 @@
     "id": "fb33051e2ece",
     "sha1": "fb33051e2eceafc0c0c11ff22efc752e0fdcd8f8",
     "text": "Voi avete tempo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "fb34d04735f8",
+    "sha1": "fb34d04735f8229576ceeba7380f84a25dc567ac",
+    "text": "Sì, sono infermiera e oggi lavoro in ospedale.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

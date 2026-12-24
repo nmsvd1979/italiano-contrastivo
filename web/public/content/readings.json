@@ -5014,7 +5014,7 @@
   },
   {
     "id": "ls_a2hito_01",
-    "title": "Un viaggio a Firenze",
+    "title": "Due amici parlano di un viaggio",
     "level": "A2",
     "kind": "dialogo",
     "source": {
@@ -21743,6 +21743,164 @@
         "es": "Claro. En la caja, por favor.",
         "speaker": "Commessa",
         "audio": "d776aaf89dbd"
+      }
+    ]
+  },
+  {
+    "id": "rd_nonstobene",
+    "title": "Al telefono: oggi non sto bene",
+    "level": "A1",
+    "kind": "dialogo",
+    "source": {
+      "book": "Texto escrito por la IA (Claude) para esta app",
+      "authors": "Claude (IA), a pedido del usuario",
+      "url": "https://github.com/nmsvd1979/italiano-contrastivo",
+      "license": "Texto propio del proyecto, sin revisión de un hablante nativo"
+    },
+    "translation": "IA (Claude), sin revisar por un hablante nativo",
+    "questions": [
+      {
+        "prompt_es": "¿Qué le duele a Luca?",
+        "options": [
+          "La cabeza y las piernas",
+          "El estómago y los pies",
+          "La espalda y los dientes"
+        ],
+        "answer": 0,
+        "evidence": 3
+      },
+      {
+        "prompt_es": "¿Qué hace Luca hoy?",
+        "options": [
+          "Va al trabajo",
+          "Se queda en casa",
+          "Va al hospital"
+        ],
+        "answer": 1,
+        "evidence": 5
+      },
+      {
+        "prompt_es": "¿En qué trabaja Anna?",
+        "options": [
+          "Es enfermera",
+          "Es profesora",
+          "Es vendedora"
+        ],
+        "answer": 0,
+        "evidence": 6
+      },
+      {
+        "prompt_es": "¿Qué tiempo hace?",
+        "options": [
+          "Hay viento y nieva",
+          "Hace frío y llueve",
+          "Hace calor y hay sol"
+        ],
+        "answer": 1,
+        "evidence": 8
+      },
+      {
+        "prompt_es": "¿Con quién está Luca?",
+        "options": [
+          "Con Anna",
+          "Con su gato",
+          "Con su perro"
+        ],
+        "answer": 1,
+        "evidence": 9
+      }
+    ],
+    "authored": true,
+    "sentences": [
+      {
+        "id": "rd_nonstobene_00",
+        "it": "Pronto, Luca! Come stai?",
+        "es": "¡Hola, Luca! ¿Cómo estás?",
+        "speaker": "Anna",
+        "audio": "20a1ded52058"
+      },
+      {
+        "id": "rd_nonstobene_01",
+        "it": "Non sto bene. Mi fa male la testa.",
+        "es": "No estoy bien. Me duele la cabeza.",
+        "speaker": "Luca",
+        "audio": "b66d541fabbe",
+        "voice": 2
+      },
+      {
+        "id": "rd_nonstobene_02",
+        "it": "Mi dispiace! Hai la febbre?",
+        "es": "¡Lo siento! ¿Tienes fiebre?",
+        "speaker": "Anna",
+        "audio": "165ec4725593"
+      },
+      {
+        "id": "rd_nonstobene_03",
+        "it": "Sì, un po'. E mi fanno male le gambe.",
+        "es": "Sí, un poco. Y me duelen las piernas.",
+        "speaker": "Luca",
+        "audio": "acdc4294aa53",
+        "voice": 2
+      },
+      {
+        "id": "rd_nonstobene_04",
+        "it": "Vai al lavoro oggi?",
+        "es": "¿Vas al trabajo hoy?",
+        "speaker": "Anna",
+        "audio": "9086b5bcf017"
+      },
+      {
+        "id": "rd_nonstobene_05",
+        "it": "No, resto a casa. E tu, lavori?",
+        "es": "No, me quedo en casa. ¿Y tú, trabajas?",
+        "speaker": "Luca",
+        "audio": "6b2f6a70956b",
+        "voice": 2
+      },
+      {
+        "id": "rd_nonstobene_06",
+        "it": "Sì, sono infermiera e oggi lavoro in ospedale.",
+        "es": "Sí, soy enfermera y hoy trabajo en el hospital.",
+        "speaker": "Anna",
+        "audio": "fb34d04735f8"
+      },
+      {
+        "id": "rd_nonstobene_07",
+        "it": "Che tempo fa?",
+        "es": "¿Qué tiempo hace?",
+        "speaker": "Luca",
+        "audio": "84b02ea572ed",
+        "voice": 2
+      },
+      {
+        "id": "rd_nonstobene_08",
+        "it": "Fa freddo e piove.",
+        "es": "Hace frío y llueve.",
+        "speaker": "Anna",
+        "audio": "1ce2b1592d33"
+      },
+      {
+        "id": "rd_nonstobene_09",
+        "it": "Allora resto a letto con il mio gatto.",
+        "es": "Entonces me quedo en la cama con mi gato.",
+        "speaker": "Luca",
+        "audio": "c11573c64170",
+        "voice": 2
+      },
+      {
+        "id": "rd_nonstobene_10",
+        "it": "Bravo! Bevi un tè caldo e dormi.",
+        "es": "¡Muy bien! Toma un té caliente y duerme.",
+        "speaker": "Anna",
+        "audio": "e42ce5ddd4d0"
+      },
+      {
+        "id": "rd_nonstobene_11",
+        "it": "Grazie, Anna. A domani!",
+        "es": "Gracias, Anna. ¡Hasta mañana!",
+        "speaker": "Luca",
+        "audio": "83daa6a1e1e5",
+        "voice": 2
       }
     ]
   },

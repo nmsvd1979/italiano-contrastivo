@@ -2773,10 +2773,12 @@
   "La frase è corretta."
  ],
  "s_13185467": [
-  "Tom ha il naso a punta."
+  "Tom ha il naso a punta.",
+  "Tom ha un naso appuntito."
  ],
  "s_13185468": [
-  "Ha il naso a punta."
+  "Ha il naso a punta.",
+  "Ha un naso appuntito."
  ],
  "s_13186007": [
   "Vado di solito al parco."
@@ -3649,7 +3651,9 @@
   "Non posso dirle con precisione quanto tempo ci vorrà."
  ],
  "s_1545913": [
-  "Mancano quindici minuti alle due."
+  "Mancano quindici minuti alle due.",
+  "Sono le due meno un quarto.",
+  "È l'una e quarantacinque."
  ],
  "s_1545933": [
   "Mi serve la tua firma qui.",
@@ -3996,7 +4000,9 @@
   "Alle nove parte questo treno."
  ],
  "s_1708386": [
-  "Parto alle 4."
+  "Parto alle 4.",
+  "Esco alle quattro.",
+  "Esco alle 4."
  ],
  "s_1708387": [
   "Il nostro treno parte alle 8:30.",
@@ -4015,7 +4021,9 @@
   "Alle sei parte il treno."
  ],
  "s_1708391": [
-  "Parto alle 10."
+  "Parto alle 10.",
+  "Esco alle dieci.",
+  "Esco alle 10."
  ],
  "s_1709939": [
   "Che cosa si può dire?"
@@ -5006,7 +5014,9 @@
   "Ho dei compiti per casa."
  ],
  "s_2433244": [
-  "Ho dei programmi."
+  "Ho dei programmi.",
+  "Ho alcuni piani.",
+  "Ho alcuni programmi."
  ],
  "s_2433370": [
   "Mi piace il blu.",
@@ -8000,7 +8010,8 @@
   "Non ti posso dire la verità."
  ],
  "s_3830022": [
-  "Davo degli esempi."
+  "Davo degli esempi.",
+  "Facevo alcuni esempi."
  ],
  "s_383014": [
   "Scusi, che ora è?"
@@ -8707,7 +8718,8 @@
  ],
  "s_4209266": [
   "C'erano dei fiori là.",
-  "C'erano alcuni fiori lì."
+  "C'erano alcuni fiori lì.",
+  "C'erano alcuni fiori là."
  ],
  "s_4209267": [
   "C'erano dei fiori lì.",
@@ -15329,7 +15341,8 @@
   "Mangio cetrioli."
  ],
  "s_13373131": [
-  "Ci sono pesci."
+  "Ci sono pesci.",
+  "Ci sono alcuni pesci."
  ],
  "s_13429752": [
   "Hai fumetti?",
@@ -17986,7 +17999,8 @@
   "Sentite questo!"
  ],
  "s_4684154": [
-  "Ho qualche regalo."
+  "Ho qualche regalo.",
+  "Ho alcuni regali."
  ],
  "s_5230101": [
   "Non dovrei mettermi a ridere."
@@ -18036,5 +18050,30 @@
  "s_5393657": [
   "Io sono qui per aiutare.",
   "Sono qua per aiutare."
+ ],
+ "s_2457911": [
+  "Mary ha occhi grandi."
+ ],
+ "s_2514878": [
+  "Lei ha denti bianchi."
+ ],
+ "s_422360": [
+  "Lui ha gambe lunghe."
+ ],
+ "s_1415128": [
+  "Ci vai a piedi?"
+ ],
+ "s_1662994": [
+  "Tom sta firmando alcuni documenti."
+ ],
+ "s_2790807": [
+  "Sto per preparare alcuni hamburger."
+ ],
+ "s_6607744": [
+  "Vorrei alcune baguette."
+ ],
+ "s_1574725": [
+  "Ho ancora alcuni dubbi.",
+  "Ho ancora qualche dubbio."
  ]
 }

@@ -9300,7 +9300,8 @@
   },
   {
     "alt_ia": [
-      "Tom ha il naso a punta."
+      "Tom ha il naso a punta.",
+      "Tom ha un naso appuntito."
     ],
     "audio": "1032fc14a962",
     "author": "Adelpa",
@@ -9316,7 +9317,8 @@
   },
   {
     "alt_ia": [
-      "Ha il naso a punta."
+      "Ha il naso a punta.",
+      "Ha un naso appuntito."
     ],
     "audio": "3b3900794b64",
     "author": "Adelpa",
@@ -10338,7 +10340,8 @@
   },
   {
     "alt_ia": [
-      "Ci sono pesci."
+      "Ci sono pesci.",
+      "Ci sono alcuni pesci."
     ],
     "audio": "c96f09d3c5b2",
     "author": "Guybrush88",
@@ -11617,6 +11620,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ci vai a piedi?"
+    ],
     "audio": "40675a19570d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -19055,7 +19061,9 @@
   },
   {
     "alt_ia": [
-      "Ho dei programmi."
+      "Ho dei programmi.",
+      "Ho alcuni piani.",
+      "Ho alcuni programmi."
     ],
     "audio": "162b578fc534",
     "author": "Guybrush88",
@@ -19314,6 +19322,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mary ha occhi grandi."
+    ],
     "audio": "460173719392",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -19903,6 +19914,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Lei ha denti bianchi."
+    ],
     "audio": "bed34d395f2d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -36177,6 +36191,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Lui ha gambe lunghe."
+    ],
     "audio": "e8c17dc499b3",
     "author": "phiz",
     "cefr_estimate": "A1",
@@ -39232,7 +39249,8 @@
   },
   {
     "alt_ia": [
-      "Ho qualche regalo."
+      "Ho qualche regalo.",
+      "Ho alcuni regali."
     ],
     "audio": "df12288c1f64",
     "author": "Guybrush88",
@@ -68160,7 +68178,9 @@
   },
   {
     "alt_ia": [
-      "Mancano quindici minuti alle due."
+      "Mancano quindici minuti alle due.",
+      "Sono le due meno un quarto.",
+      "È l'una e quarantacinque."
     ],
     "audio": "dd28b7897278",
     "author": "Guybrush88",
@@ -68510,6 +68530,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ho ancora alcuni dubbi.",
+      "Ho ancora qualche dubbio."
+    ],
     "audio": "0c0f53f70d6c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -68978,6 +69002,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Tom sta firmando alcuni documenti."
+    ],
     "audio": "f18137bfb6f0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -69313,7 +69340,9 @@
   },
   {
     "alt_ia": [
-      "Parto alle 4."
+      "Parto alle 4.",
+      "Esco alle quattro.",
+      "Esco alle 4."
     ],
     "audio": "aa8bd6606609",
     "author": "alexmarcelo",
@@ -69393,7 +69422,9 @@
   },
   {
     "alt_ia": [
-      "Parto alle 10."
+      "Parto alle 10.",
+      "Esco alle dieci.",
+      "Esco alle 10."
     ],
     "audio": "fbf0707d60ea",
     "author": "alexmarcelo",
@@ -74985,6 +75016,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sto per preparare alcuni hamburger."
+    ],
     "audio": "c5af31106368",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -81206,7 +81240,8 @@
   },
   {
     "alt_ia": [
-      "Davo degli esempi."
+      "Davo degli esempi.",
+      "Facevo alcuni esempi."
     ],
     "audio": "01ce6466beba",
     "author": "Guybrush88",
@@ -83176,7 +83211,8 @@
   {
     "alt_ia": [
       "C'erano dei fiori là.",
-      "C'erano alcuni fiori lì."
+      "C'erano alcuni fiori lì.",
+      "C'erano alcuni fiori là."
     ],
     "audio": "015ff4802018",
     "author": "Guybrush88",
@@ -90871,6 +90907,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Vorrei alcune baguette."
+    ],
     "audio": "8da66e093bed",
     "author": "Guybrush88",
     "cefr_estimate": "A2",

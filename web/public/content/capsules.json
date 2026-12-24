@@ -12271,7 +12271,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Vai a piedi?"
+        "Vai a piedi?",
+        "Ci vai a piedi?"
       ],
       "id": "it_translate_s_1415128_ERR_VOC_TRASPORTI",
       "requires_server": false,

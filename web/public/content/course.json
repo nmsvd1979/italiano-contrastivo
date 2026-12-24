@@ -172,6 +172,7 @@
       "library_task_es": "Lee en Piacere! un capítulo corto sobre la familia y marca los posesivos.",
       "writing_es": "Escribe 4 frases sobre una persona de tu familia: cómo se llama, cómo es y qué hace.",
       "extra_readings": [
+        "rd_medici",
         "ls_m04",
         "vh_m04"
       ],
@@ -392,7 +393,7 @@
         "u43",
         "u51"
       ],
-      "entry_reading": "rd_medici",
+      "entry_reading": "rd_nonstobene",
       "roleplays": [
         "rp_meteo"
       ],

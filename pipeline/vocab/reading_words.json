@@ -1074,6 +1074,10 @@
 "g": "bebe / se toma",
 "k": "opaca"
 },
+"bevi": {
+"g": "toma, bebe",
+"k": "opaca"
+},
 "beviamo": {
 "g": "bebemos",
 "k": "regular",
@@ -2892,6 +2896,10 @@
 "g": "duerme",
 "k": "opaca"
 },
+"dormi": {
+"g": "duerme, duermes",
+"k": "opaca"
+},
 "dormire": {
 "g": "dormir",
 "k": "opaca"
@@ -3703,6 +3711,10 @@
 "g": "gramos",
 "k": "transparente"
 },
+"gambe": {
+"g": "piernas",
+"k": "opaca"
+},
 "ganci": {
 "g": "ganchos",
 "k": "opaca"
@@ -4185,6 +4197,10 @@
 "infatti": {
 "g": "de hecho",
 "k": "opaca"
+},
+"infermiera": {
+"g": "enfermera",
+"k": "transparente"
 },
 "infermieristica": {
 "g": "enfermería",
@@ -5791,6 +5807,10 @@
 },
 "orsini": {
 "g": "nombre propio",
+"k": "transparente"
+},
+"ospedale": {
+"g": "hospital",
 "k": "transparente"
 },
 "ossobuco": {
