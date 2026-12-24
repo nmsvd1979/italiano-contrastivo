@@ -17,14 +17,14 @@ export function passato(v: Verb, all: Verb[]): string[] {
   return aux.map((a, i) => `${a} ${stem}${i < 3 ? "o/a" : "i/e"}`);
 }
 
-export type DrillPrompt = { verb: Verb; tense: Tense; person: number; answer: string };
+export type DrillPrompt = { verb: Verb; tense: AnyTense; person: number; answer: string };
 /** Tanda de «conjuga»: `n` preguntas que rotan verbo y persona, sin repetir la misma casilla. `seed` cambia la tanda. */
-export function drill(verbs: Verb[], tense: Tense, n: number, seed: number): DrillPrompt[] {
+export function drill(verbs: Verb[], tense: AnyTense, n: number, seed: number, /** Para el passato hace falta la tabla entera (el auxiliar). */ all: Verb[] = verbs): DrillPrompt[] {
   const out: DrillPrompt[] = [];
   if (!verbs.length) return out;
   for (let k = 0; out.length < n && k < n * 4; k++) {
     const verb = verbs[(seed + k * 7) % verbs.length], person = (seed + k * 5 + Math.floor(k / 6)) % 6;
-    if (!out.some((p) => p.verb === verb && p.person === person)) out.push({ verb, tense, person, answer: verb.tenses[tense][person] });
+    if (!out.some((p) => p.verb === verb && p.person === person)) out.push({ verb, tense, person, answer: formsOf(verb, tense, all)[person] });
   }
   return out;
 }

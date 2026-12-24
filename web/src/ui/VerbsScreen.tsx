@@ -6,6 +6,10 @@ import { diagnose } from "../state/diagnose";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
+/** Verbos que van al revés, como «gustar»: el sujeto es la cosa. */
+const BACKWARDS = /^(?:piacere|mancare|servire|bastare|sembrare|interessare|dispiacere)$/;
+/** «sono andato/a» se lee «sono andato». */
+const spoken = (form: string) => form.replace(/([oi])\/[ae]$/, "$1");
 const TENSES: Tense[] = ["presente", "imperfetto", "futuro", "condizionale"];
 
 /** La tabla de un verbo: seis personas en el tiempo elegido; las formas irregulares del presente van marcadas. */
@@ -26,11 +30,13 @@ export function VerbTable({ verb, tense, doc }: { verb: Verb; tense: Tense | "pa
 export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
   const [open, setOpen] = useState<string | null>(null);
   const [tense, setTense] = useState<Tense | "passato">("presente");
-  const [practice, setPractice] = useState<{ verbs: Verb[]; tense: Tense; seed: number } | null>(null);
+  const [practice, setPractice] = useState<{ verbs: Verb[]; tense: AnyTense; seed: number } | null>(null);
+  const [find, setFind] = useState("");
   if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
-  if (practice) return <VerbDrill doc={doc} {...practice} onExit={() => setPractice(null)} />;
+  if (practice) return <VerbDrill key={practice.seed} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
   const verb = doc.verbs.find((v) => v.inf === open);
-  const drillTense: Tense = tense === "passato" ? "presente" : tense;
+  const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), wanted = plain(find.trim());
+  const matches = (v: Verb) => !wanted || plain(v.inf).includes(wanted) || plain(v.es).includes(wanted);
   return (
     <main>
       <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
@@ -45,17 +51,22 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
           <p>{verb.es} · {GROUP_LABEL[verb.group] ?? verb.group}{tense === "passato" && <> · con «{verb.aux}»</>}</p>
           <VerbTable verb={verb} tense={tense} doc={doc} />
           {tense === "presente" && verb.irregular?.length ? <p><small>Las formas marcadas no siguen la regla: hay que aprenderlas de memoria.</small></p> : null}
-          {tense === "passato" && verb.aux === "essere" && <p><small>Con «essere» el participio concuerda con quien hace la acción: «sono andato» (él), «sono andata» (ella).</small></p>}
-          <p><button type="button" className="primary block" onClick={() => setPractice({ verbs: [verb], tense: drillTense, seed: 0 })}>Practicar «{verb.inf}» ({TENSE_LABEL[drillTense]})</button></p>
+          {BACKWARDS.test(verb.inf) && <p><small>Se usa casi siempre en «lui/lei» y «loro», como «gustar» o «faltar»: <span lang="it">mi {verb.inf === "piacere" ? "piace il mare, mi piacciono i gatti" : verb.inf === "mancare" ? "manca la mia famiglia, mi mancano i miei amici" : `${verb.tenses.presente[2]}, mi ${verb.tenses.presente[5]}`}</span>.</small></p>}
+          {tense === "passato" && verb.aux === "essere" && (BACKWARDS.test(verb.inf)
+            ? <p><small>Con «essere» el participio concuerda con {verb.inf === "piacere" ? <>lo que gusta: «mi è piaciut<strong>o</strong> il film», «mi è piaciut<strong>a</strong> la pizza»</> : <>la cosa de la que se habla (el sujeto), no con «mi» o «ti»</>}.</small></p>
+            : <p><small>Con «essere» el participio concuerda con quien hace la acción: «sono andato» (él), «sono andata» (ella).</small></p>)}
+          <p><button type="button" className="primary block" onClick={() => setPractice({ verbs: [verb], tense, seed: 0 })}>Practicar «{verb.inf}» ({tense === "passato" ? "Passato prossimo" : TENSE_LABEL[tense]})</button></p>
         </section>
       )}
+      <p><input type="search" aria-label="Buscar un verbo en italiano o en español" placeholder="Busca: andare, comer…" value={find} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setFind(e.target.value)} style={{ width: "100%" }} /></p>
+      {wanted && !doc.verbs.some(matches) && <p role="status">Ese verbo no está entre los {doc.verbs.length}. Prueba con el infinitivo, en italiano o en español.</p>}
       {GROUP_ORDER.map((g) => {
-        const list = doc.verbs.filter((v) => v.group === g);
+        const group = doc.verbs.filter((v) => v.group === g), list = group.filter(matches);
         return list.length ? (
           <section key={g} aria-label={GROUP_LABEL[g]}>
             <h2>{GROUP_LABEL[g]}</h2>
-            <p><button type="button" onClick={() => setPractice({ verbs: list, tense: drillTense, seed: Math.floor(Date.now() / 1000) })}>Practicar este grupo ({TENSE_LABEL[drillTense]})</button></p>
-            <p className="chips">{list.map((v) => <button key={v.inf} type="button" lang="it" aria-pressed={open === v.inf} onClick={() => { setOpen(v.inf); window.scrollTo?.(0, 0); }}>{v.inf}</button>)}</p>
+            <p><button type="button" onClick={() => setPractice({ verbs: group, tense, seed: Math.floor(Date.now() / 1000) })}>Practicar este grupo ({tense === "passato" ? "Passato prossimo" : TENSE_LABEL[tense]})</button></p>
+            <p className="chips">{list.map((v) => <button key={v.inf} type="button" lang="it" aria-pressed={open === v.inf} onClick={() => { setOpen(v.inf); window.scrollTo?.(0, 0); }}>{v.inf}{wanted && <small lang="es"> · {v.es}</small>}</button>)}</p>
           </section>
         ) : null;
       })}
@@ -65,8 +76,8 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
 }
 
 /** «Conjuga»: ves el pronombre y el infinitivo y escribes la forma. Diez por tanda; al fallar se ve la forma y la tabla entera. */
-export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc: VerbsDoc; verbs: Verb[]; tense: Tense; seed: number; onExit: () => void; size?: number }) {
-  const prompts = useMemo(() => drill(verbs, tense, size, seed), [verbs, tense, size, seed]);
+export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }: { doc: VerbsDoc; verbs: Verb[]; tense: AnyTense; seed: number; onExit: () => void; onMore?: () => void; size?: number }) {
+  const prompts = useMemo(() => drill(verbs, tense, size, seed, doc.verbs), [verbs, tense, size, seed, doc]);
   const [i, setI] = useState(0);
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<boolean | null>(null);
@@ -78,17 +89,17 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc:
         <h1>{right === prompts.length ? "¡Todas bien!" : "Tanda terminada"}</h1>
         <p>Conjugaste bien {right} de {prompts.length}.</p>
         <MissedList items={missed} />
-        <div className="actions-bottom"><button type="button" className="primary block" onClick={onExit}>Volver a los verbos</button></div>
+        <div className="actions-bottom"><button type="button" className="primary block" onClick={onExit}>Volver a los verbos</button>{onMore && <button type="button" className="block" onClick={onMore}>Otra tanda</button>}</div>
       </main>
     );
   }
   const p = prompts[i];
-  const check = () => { const ok = sameForm(value, p.answer); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = tense === "passato" ? sameVerbForm(value, p.answer) : sameForm(value, p.answer); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
   return (
     <main className="focus">
-      <FocusHead progress={i / prompts.length} exitHref="#/verbos" />
+      <FocusHead progress={i / prompts.length} exitHref="#/verbos" onExit={onExit} />
       <div className="item">
-        <div className="ask"><p className="eyebrow">Conjuga en {TENSE_LABEL[tense].toLowerCase()}</p><p className="es" lang="it">{doc.persons[p.person]} · {p.verb.inf}</p><p><small>{p.verb.es}</small></p></div>
+        <div className="ask"><p className="eyebrow">Conjuga en {tenseName(tense)}</p><p className="es" lang="it">{doc.persons[p.person]} · {p.verb.inf}</p><p><small>{p.verb.es}</small></p></div>
         <input lang="it" aria-label="La forma conjugada" value={value} disabled={checked !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} style={{ width: "100%" }}
           onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && checked === null) check(); }} />
         {checked === null ? (
@@ -100,7 +111,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc:
               {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
               <p className="answer" lang="it">{doc.persons[p.person]} {p.answer}</p>
               {!checked && <VerbWhy given={value} answer={p.answer} doc={doc} />}
-              <p className="fb-listen"><SpeakButton text={p.answer} autoPlay /></p>
+              <p className="fb-listen"><SpeakButton text={spoken(p.answer)} autoPlay /></p>
               {!checked && <VerbTable verb={p.verb} tense={tense} doc={doc} />}
               <button type="button" className="primary" onClick={() => { setI(i + 1); setValue(""); setChecked(null); }}>Continuar</button>
             </div>
@@ -133,7 +144,7 @@ export function VerbRecall({ doc, verb, tense, person, onRate }: { doc: VerbsDoc
             {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
             <p className="answer" lang="it">{doc.persons[person]} {answer}</p>
             {!checked && <VerbWhy given={value} answer={answer} doc={doc} />}
-            <p className="fb-listen"><SpeakButton text={answer} autoPlay /></p>
+            <p className="fb-listen"><SpeakButton text={spoken(answer)} autoPlay /></p>
             {!checked && <VerbTable verb={verb} tense={tense} doc={doc} />}
             <button type="button" className="primary" onClick={() => onRate(checked ? 3 : 1)}>Continuar</button>
           </div>
