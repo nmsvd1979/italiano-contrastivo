@@ -236,7 +236,7 @@ export function gapAccepts(text: string, answers: readonly string[], value: stri
   return answers.some((a) => equivalents(text.replace("___", () => a.trim()), es).some((s) => normal(s) === mine));
 }
 
-const ELISION = /(?<![\p{L}'])(l|un|dell|all|nell|sull|dall|quest|quell|nessun|d)'(?=\p{L})(?!accordo)/gu;
+const ELISION = /(?<![\p{L}'])(l|un|dell|all|nell|sull|dall|quest|quell|nessun|d)'(?=\p{L})(?!ac+ordo)/gu;
 /** Palabras de una frase para compararla: minúsculas, sin puntuación y con el artículo apostrofado aparte («l'amica» = «l'» + «amica»). */
 export const wordsOf = (s: string): string[] =>
   joinSpelling(s.normalize("NFC").replace(/[’`´]/g, "'")).toLowerCase().replace(ELISION, "$1' ").split(/\s+/).map((w) => w.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, "")).filter(Boolean);

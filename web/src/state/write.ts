@@ -149,6 +149,13 @@ const PLACE = "(?:accanto|di fronte|davanti|di fianco|a fianco|vicino|intorno|at
 function missesLesson(answer: string, right: string, target: string, codes: readonly string[]): boolean {
   const mine = clean(answer), good = clean(right), t = clean(target);
   if (codes.includes("ERR_VOC_SALUTI")) return (LEI.test(good) && TU.test(mine)) || (TU.test(good) && LEI.test(mine));
+  if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )(di (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»
+  // «Dove ha messi?»: sin el pronombre no se ve con qué concuerda el participio. «Siete state pagati»: uno de los dos participios no concuerda.
+  if (codes.some((c) => /PARTICIPLE_AGREEMENT/.test(c))) {
+    const clitic = (s: string) => /(?:^| )(li |le |lo |la |l'|mi |ti |ci |vi )(?:ho|hai|ha|abbiamo|avete|hanno)(?: |$)/.exec(s)?.[1], gs = good.split(" "), ms = mine.split(" ");
+    if (codes.some((c) => /CLITIC/.test(c)) && clitic(good) && clitic(mine) !== clitic(good)) return true;
+    if (gs.some((w) => /(?:[aiu]t|[rst]t|s)[oaie]$/.test(w) && w.length > 4 && !ms.includes(w) && ms.some((m) => m.slice(0, -1) === w.slice(0, -1)))) return true;
+  }
   if (codes.some((c) => /PARTICIP|_PP_|PASSATO|AUX/.test(c))) { const aux = good.split(" ").find((w) => AUX.test(w)); return !!aux && !mine.split(" ").includes(aux); }
   if (codes.includes("ERR_SPAZIO_PREP") && !t.includes(" ")) { const at = (s: string) => new RegExp(`(?:^| )${PLACE} ${t}(?: |$)`).test(s); return at(good) && !at(mine); }
   return false;
@@ -175,19 +182,22 @@ export function showsTarget(answer: string, right: string, target?: string, code
 }
 
 /** Palabras de gramática que salen en cualquier frase: que falte una no dice nada de la lección. */
-const COMMON = new Set("una uno del dei gli che con per nel sul dal non mio mia tuo tua suo sua loro essere stare sono altra altro verbo cosa persona lugar una uomo donna plural singular".split(" "));
+const COMMON = new Set("una uno del dei gli che con per nel sul dal non mio mia tuo tua suo sua loro essere stare sono altra altro verbo persona lugar una uomo donna plural singular".split(" "));
 /**
  * ¿Falta algo de lo que la tabla de la lección enseña y que sí está en la respuesta? Con «Mai si arrendono» estaba «mai», y con «Non ho hambre»
  * estaba «ho», así que la app decía «lo de la lección está bien» (docs/loop/ronda-11-profesor.md, G1 e I1). «non … mai» pide además su orden,
  * con el verbo en medio. No dice que la frase esté mal: solo que no demuestra la lección.
  */
 export function missesRow(answer: string, right: string, rows: readonly (readonly (string | null | undefined)[])[] = []): boolean {
-  const ws = (s: string) => fold(clean(s)).split(" ").filter(Boolean), mine = ws(answer), good = ws(right);
+  const ws = (s: string) => fold(clean(s)).replace(/'/g, " ").split(" ").filter(Boolean), mine = ws(answer), good = ws(right);
   const inOrder = (x: string[], [p, q]: string[]) => { const i = x.indexOf(p), j = x.lastIndexOf(q); return i >= 0 && j > i + 1; };
   for (const cell of rows.map((r) => r[1] ?? "")) for (const part of cell.split(/[,/;]/)) {
     const two = /^\s*([\p{L}]+)\s*…\s*([\p{L}]+)\s*$/u.exec(part);
     if (two) { const pair = [fold(two[1].toLowerCase()), fold(two[2].toLowerCase())]; if (inOrder(good, pair) && !inOrder(mine, pair)) return true; continue; }
-    for (const w of ws(part.replace(/[…+()=→-]/g, " "))) if (w.length > 2 && !COMMON.has(w) && good.includes(w) && !mine.includes(w)) return true;
+    // Una expresión entera («ho la tosse», «di me», «fa caldo»): si está en la respuesta, tiene que estar en la tuya, también sus palabras cortas.
+    const all = ws(part.replace(/[…+()=→-]/g, " ")), at = good.findIndex((w, i) => w === all[0] && all.every((x) => good.slice(i, i + all.length + 1).includes(x)));
+    if (all.length > 1 && all.length < 5 && at >= 0) { let i = -1; for (const w of all) if (!/^(?:il|lo|la|i|gli|le|l|un|una|uno)$/.test(w) && (i = mine.indexOf(w, i + 1)) < 0) return true; }
+    for (const w of all) if (w.length > 2 && !COMMON.has(w) && (w !== "cosa" || !part.includes("+")) && good.includes(w) && !mine.includes(w)) return true;
   }
   return false;
 }

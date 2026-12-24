@@ -203,7 +203,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best} accepted={accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
-          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && usedInPlace(value, graded.best, item.target)}
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{inBest(w)}</span>»</span>)}.</p>}

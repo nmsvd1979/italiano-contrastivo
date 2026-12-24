@@ -2,6 +2,8 @@
 // Solo corre a pedido, dentro de web/:
 //   BARRIDO_EXPORTAR=carpeta npx vitest run src/test/barrido.test.tsx         → un .md por lección y por módulo
 //   BARRIDO_RESPUESTAS=entrada.json BARRIDO_SALIDA=salida.json npx vitest run src/test/barrido.test.tsx
+//   BARRIDO_ESTROPEAR=entrada.json npx vitest run src/test/barrido.test.tsx   → respuestas de cada prueba con la palabra de la lección mal, para pasarlas
+//     después con BARRIDO_RESPUESTAS: ninguna debería salir «correcto» o «cuenta» (salvo el sujeto omitido y una consonante doble en vocabulario)
 //     entrada: [{ "k": "u37|write_s_1", "r": "lo escrito", "ok": true }]  (ok: ¿es italiano correcto para esa consigna?)
 import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -97,4 +99,32 @@ describe.skipIf(!process.env.BARRIDO_RESPUESTAS)("barrido · veredictos de la ap
     writeFileSync(process.env.BARRIDO_SALIDA!, JSON.stringify(out, null, 0));
     expect(out.length).toBe(input.length);
   }, 3_600_000);
+});
+
+/** Palabras que salen en cualquier frase: estropearlas no prueba nada de la lección, salvo que sean justo la forma que se pide. */
+const COMMON = new Set("una uno un dei gli che con per nel sul dal non mio mia tuo tua suo sua loro essere stare sono il lo la i le l a di da in su al e è o si mi ti ci vi".split(" "));
+const OTHER: Record<string, string> = { ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono", sono: "ho", sei: "hai", "è": "ha", siamo: "abbiamo", siete: "avete", sto: "sono", stai: "sei", sta: "è", il: "el", lo: "il", gli: "i", le: "i", un: "uno", uno: "un", di: "a", a: "in", in: "a", da: "di", mi: "io", ti: "tu", si: "se", ci: "nos", non: "no" };
+describe.skipIf(!process.env.BARRIDO_ESTROPEAR)("barrido · estropear la palabra de la lección", () => {
+  it("una respuesta por cada manera de fallarla", () => {
+    const pack = load(), out: { k: string; r: string; t: string; it: string; es: string }[] = [];
+    for (const u of units(pack)) {
+      const rows = new Set((u.card?.rows ?? []).flatMap((r) => r[1].toLowerCase().match(/\p{L}+/gu) ?? []));
+      for (const i of asked(u, pack).prueba) {
+        if (i.type !== "translate_es_it") continue;
+        const right = i.accepted_it[0], word = i.id.startsWith("word_"), target = new Set(((i as { target?: string }).target ?? "").toLowerCase().split(/\s+/)), flat = (t: string) => t.toLowerCase().replace(/[^\p{L}' ]/gu, "").trim(), all = new Set(i.accepted_it.map(flat));
+        for (const m of right.matchAll(/\p{L}+/gu)) {
+          const w = m[0].toLowerCase(), end = w.slice(-1), vowel: Record<string, string[]> = { o: ["a", "i"], a: ["o", "e"], i: ["e", "o"], e: ["i", "a"] };
+          if (!target.has(w) && !((rows.has(w) || word) && !COMMON.has(w))) continue;
+          const tries: [string, string][] = [...(word ? [] : [["", "sin"] as [string, string]]), [w.replace(/([bcdfglmnprstvz])\1/, "$1"), "simple"], ...(w.length > 3 ? (vowel[end] ?? []).map((v) => [w.slice(0, -1) + v, "final"] as [string, string]) : []), [w.normalize("NFD").replace(/\p{M}/gu, ""), "acento"], [OTHER[w] ?? w, "otra"]];
+          for (const [x, t] of tries) {
+            if (x === w) continue;
+            const r = (right.slice(0, m.index) + (/^\p{Lu}/u.test(m[0]) && x ? x[0].toUpperCase() + x.slice(1) : x) + right.slice(m.index + m[0].length)).replace(/\s+/g, " ").replace(/ ([.,!?])/g, "$1").trim();
+            if (flat(r) && !all.has(flat(r))) out.push({ k: `${u.id}|${i.id}`, r, t, it: right, es: i.source_es });
+          }
+        }
+      }
+    }
+    writeFileSync(process.env.BARRIDO_ESTROPEAR!, JSON.stringify(out));
+    expect(out.length).toBeGreaterThan(1000);
+  }, 600_000);
 });
