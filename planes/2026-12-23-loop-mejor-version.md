@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-24 12:31
+Última actualización: 2026-12-24 19:10
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -51,8 +51,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 8 | Ronda 8: barrido completo (127 lecciones, 22 módulos, todas las pantallas), corregir por causa y medir con la vara nueva | web/src/, content/, pipeline/, scripts/loop/ | 7 | sí | igual que la ronda 1, más el barrido repetido | hecha | Partida: e21604f. Medida: 3 graves y 6 importantes, todos corregidos, ver docs/loop/ronda-08.md. Sin comprobar: iPhone y audio |
 | 9 | Ronda 9: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 8 | sí | igual que la ronda 1 | hecha | Commits 5996e3f, 7b68367, 6fc36b1, 23c706b, cfb4f0b. Medida: 3 graves y 12 importantes, corregidos, ver docs/loop/ronda-09.md. Comprobado: web 3.065, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
 | 10 | Ronda 10: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 9 | sí | igual que la ronda 1 | hecha | Commits d280535, 9935f46. Medida: 3 graves y 14 importantes, corregidos, ver docs/loop/ronda-10.md. Comprobado: web 3.110, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
-| 11 | Ronda 11: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 10 | sí | igual que la ronda 1 | en curso | Partida: 9935f46 |
-| 12 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 11 | no | igual que la ronda 1 | pendiente | |
+| 11 | Ronda 11: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 10 | sí | igual que la ronda 1 | hecha | Commits de b81edad a ef8117d. Medida: 2 graves y 9 importantes, corregidos, ver docs/loop/ronda-11.md. Barrido automático nuevo (6.799 respuestas). Comprobado: web 3.180, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
+| 12 | Ronda 12: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 11 | sí | igual que la ronda 1 | en curso | Partida: ef8117d |
+| 13 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 12 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -68,3 +69,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-24 09:55 · La sesión se cortó a mitad de la ronda 8 (3 graves, 6 importantes); se retomó desde los archivos sin perder trabajo y se cerró. Empieza la medición de la ronda 9. Nada publicado.
 - 2026-12-24 10:54 · Ronda 9 medida (3 graves, 12 importantes; no limpia) y corregida. Los tres graves venían de creerle a la IA externa. Empieza la ronda 10. Nada publicado.
 - 2026-12-24 12:31 · Ronda 10 medida (3 graves, 14 importantes; no limpia) y corregida. Los tres graves eran frases correctas rechazadas. Empieza la ronda 11. Nada publicado.
+- 2026-12-24 19:10 · Ronda 11 medida (2 graves, 9 importantes; no limpia) y corregida. Nuevo barrido automático que estropea la palabra de cada lección y busca dónde la app da el punto igual. Empieza la ronda 12. Nada publicado.
