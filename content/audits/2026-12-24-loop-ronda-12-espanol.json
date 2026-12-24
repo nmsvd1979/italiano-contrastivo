@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-24",
+  "auditores": "dos sesiones de IA (lector con papel de profesor, ronda 12 del loop, y quien aplica la corrección); sin hablante nativo",
+  "veredictos": [
+    {
+      "id": "s_370093",
+      "it": "Ho qualche libro inglese.",
+      "es": "Tengo algunos libros ingleses.",
+      "nota": "«libro inglese» es un libro inglés; «en inglés» sería «in inglese» (docs/loop/ronda-12-profesor.md, menor 10)"
+    }
+  ]
+}

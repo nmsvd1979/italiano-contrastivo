@@ -17484,7 +17484,9 @@
   },
   {
     "alt_ia": [
-      "È l'ora di pranzo."
+      "È l'ora di pranzo.",
+      "È l'ora del pranzo.",
+      "È ora del pranzo."
     ],
     "audio": "bed7f4ae5e2b",
     "author": "Guybrush88",
@@ -20186,7 +20188,10 @@
       "Funziona bene questa medicina.",
       "Questa medicina è efficace.",
       "Funziona bene questo farmaco.",
-      "Funziona bene questo medicinale."
+      "Funziona bene questo medicinale.",
+      "Questo medicamento funziona bene.",
+      "Questo medicinale è efficace.",
+      "Questo farmaco è efficace."
     ],
     "audio": "535e7bbb98b1",
     "author": "Guybrush88",
@@ -23959,6 +23964,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Dove sta il forno?",
+      "Dove si trova il forno?"
+    ],
     "audio": "bef38166268a",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -26072,7 +26081,8 @@
   },
   {
     "alt_ia": [
-      "Tom ha una tosse."
+      "Tom ha una tosse.",
+      "Tom ha tosse."
     ],
     "audio": "88e276302cbf",
     "author": "Guybrush88",
@@ -30501,12 +30511,16 @@
   },
   {
     "alt_ia": [
-      "Ho alcuni libri in inglese."
+      "Ho alcuni libri in inglese.",
+      "Ho qualche libro in inglese.",
+      "Ho dei libri in inglese.",
+      "Ho alcuni libri inglesi.",
+      "Ho dei libri inglesi."
     ],
     "audio": "be190afe526d",
     "author": "mimline",
     "cefr_estimate": "A1",
-    "es": "Tengo algunos libros en inglés.",
+    "es": "Tengo algunos libros ingleses.",
     "es_author": "IA (Claude)",
     "id": "s_370093",
     "it": "Ho qualche libro inglese.",
@@ -36834,6 +36848,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono cittadino romano."
+    ],
     "audio": "24a682ed9830",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -53935,7 +53952,9 @@
       "Qual è il loro cibo preferito?",
       "Il suo cibo preferito qual è?",
       "Il loro cibo preferito qual è?",
-      "Qual è il cibo che preferisce?"
+      "Qual è il cibo che preferisce?",
+      "Qual è il suo piatto preferito?",
+      "Qual è il loro piatto preferito?"
     ],
     "audio": "846cff3f1c9d",
     "author": "Guybrush88",
@@ -78257,7 +78276,11 @@
       "Cercherò di risolvere il problema a ogni costo.",
       "Cercherò di risolvere il problema a qualsiasi costo.",
       "Proverò a risolvere il problema a ogni costo.",
-      "Tenterò di risolvere il problema a ogni costo."
+      "Tenterò di risolvere il problema a ogni costo.",
+      "Cercherò di risolvere il problema a tutti i costi.",
+      "Cercherò di risolvere il problema costi quel che costi.",
+      "Proverò a risolvere il problema a tutti i costi.",
+      "Proverò a risolvere il problema ad ogni costo."
     ],
     "audio": "7d1d4a519336",
     "author": "martin",
@@ -88678,7 +88701,10 @@
   {
     "alt_ia": [
       "Digli di smettere di preoccuparsi.",
-      "Digli di smetterla di preoccuparsi."
+      "Digli di smetterla di preoccuparsi.",
+      "Di' loro che smettano di preoccuparsi.",
+      "Digli che smettano di preoccuparsi.",
+      "Di' loro che la smettano di preoccuparsi."
     ],
     "audio": "42b4c24bfea8",
     "author": "Guybrush88",

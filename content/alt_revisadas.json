@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo.",
  "a_001145d9": [
   "È un'ora che cerco Chiara.",
   "Sto cercando Chiara da un'ora.",
@@ -4670,7 +4670,9 @@
   "Adoro i viaggi."
  ],
  "s_2126412": [
-  "È l'ora di pranzo."
+  "È l'ora di pranzo.",
+  "È l'ora del pranzo.",
+  "È ora del pranzo."
  ],
  "s_2131159": [
   "Dammi un attimo."
@@ -5208,7 +5210,10 @@
   "Funziona bene questa medicina.",
   "Questa medicina è efficace.",
   "Funziona bene questo farmaco.",
-  "Funziona bene questo medicinale."
+  "Funziona bene questo medicinale.",
+  "Questo medicamento funziona bene.",
+  "Questo medicinale è efficace.",
+  "Questo farmaco è efficace."
  ],
  "s_2523788": [
   "Non c'è da mangiare.",
@@ -6414,7 +6419,8 @@
   "Ha della corrispondenza."
  ],
  "s_3190046": [
-  "Tom ha una tosse."
+  "Tom ha una tosse.",
+  "Tom ha tosse."
  ],
  "s_3192672": [
   "Lei è d'accordo.",
@@ -6923,7 +6929,11 @@
   "Cercherò di risolvere il problema a ogni costo.",
   "Cercherò di risolvere il problema a qualsiasi costo.",
   "Proverò a risolvere il problema a ogni costo.",
-  "Tenterò di risolvere il problema a ogni costo."
+  "Tenterò di risolvere il problema a ogni costo.",
+  "Cercherò di risolvere il problema a tutti i costi.",
+  "Cercherò di risolvere il problema costi quel che costi.",
+  "Proverò a risolvere il problema a tutti i costi.",
+  "Proverò a risolvere il problema ad ogni costo."
  ],
  "s_350465": [
   "Ogni volta che leggo questo libro scopro qualcosa di nuovo.",
@@ -7385,7 +7395,11 @@
   "Temono Tom."
  ],
  "s_370093": [
-  "Ho alcuni libri in inglese."
+  "Ho alcuni libri in inglese.",
+  "Ho qualche libro in inglese.",
+  "Ho dei libri in inglese.",
+  "Ho alcuni libri inglesi.",
+  "Ho dei libri inglesi."
  ],
  "s_373416": [
   "Non ho denaro."
@@ -16090,7 +16104,9 @@
   "Qual è il loro cibo preferito?",
   "Il suo cibo preferito qual è?",
   "Il loro cibo preferito qual è?",
-  "Qual è il cibo che preferisce?"
+  "Qual è il cibo che preferisce?",
+  "Qual è il suo piatto preferito?",
+  "Qual è il loro piatto preferito?"
  ],
  "s_1516106": [
   "La mia lingua mi piace.",
@@ -17108,7 +17124,10 @@
  ],
  "s_5796672": [
   "Digli di smettere di preoccuparsi.",
-  "Digli di smetterla di preoccuparsi."
+  "Digli di smetterla di preoccuparsi.",
+  "Di' loro che smettano di preoccuparsi.",
+  "Digli che smettano di preoccuparsi.",
+  "Di' loro che la smettano di preoccuparsi."
  ],
  "s_1565163": [
   "È in stato interessante.",
@@ -18082,5 +18101,12 @@
  "s_1574725": [
   "Ho ancora alcuni dubbi.",
   "Ho ancora qualche dubbio."
+ ],
+ "s_432980": [
+  "Sono cittadino romano."
+ ],
+ "s_2893529": [
+  "Dove sta il forno?",
+  "Dove si trova il forno?"
  ]
 }
