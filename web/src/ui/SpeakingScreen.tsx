@@ -1,5 +1,5 @@
 import { Icon } from "./kit/Icon";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, Reading, RolePlay, Speaking, SpeakingTask } from "../content/load";
 import { isExamTask } from "../state/milestone";
@@ -28,6 +28,14 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   const [view, setView] = useState<View>({ kind: "home" });
   const [done, setDone] = useState<Set<string>>(new Set());
   useEffect(() => { store.allUnits().then((u) => setDone(new Set(u.filter((x) => x.completed).map((x) => x.unitId)))).catch(() => undefined); }, [store]);
+  // Cada subpantalla se abre desde arriba y, al volver, la lista queda donde estaba (docs/loop/ronda-11-disenador.md, I1).
+  const at = useRef(0), opened = useRef(false);
+  const go = (v: View) => { at.current = window.scrollY; setView(v); };
+  useLayoutEffect(() => {
+    if (view.kind === "home" && !opened.current) return;
+    opened.current = true;
+    try { window.scrollTo(0, view.kind === "home" ? at.current : 0); } catch { /* sin ventana */ }
+  }, [view]);
   if (!sp) return <main><h1>Hablar</h1><p role="status">Todavía no hay prácticas de habla cargadas.</p></main>;
   const back = () => setView({ kind: "home" });
   if (view.kind === "roleplay") return <RolePlayRun rp={view.rp} reading={(pack.readings ?? []).find((r) => r.id === view.rp.reading)!} store={store} onExit={back} />;
@@ -59,7 +67,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         <>
           <h2>Decidir juntos</h2>
           <p><small>Como en la prueba oral: la otra persona dice qué días puede y tú propones uno en que puedan verse. Cambia cada vez.</small></p>
-          <p><button type="button" className="block" onClick={() => setView({ kind: "agenda" })}>¿Qué día nos vemos?</button></p>
+          <p><button type="button" className="block" onClick={() => go({ kind: "agenda" })}>¿Qué día nos vemos?</button></p>
         </>
       )}
       <h2>Conversar con la IA</h2>
@@ -73,7 +81,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
             <h3>{rp.title}</h3>
             <p><small>{rp.function_es} · {hint(rp.after)}</small></p>
             <p>{rp.goal_es}</p>
-            <button type="button" onClick={() => setView({ kind: "roleplay", rp })}>Practicar</button>
+            <button type="button" onClick={() => go({ kind: "roleplay", rp })}>Practicar</button>
           </li>
         );
         return <>
@@ -88,7 +96,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
           <li key={t.id}>
             <h3>{t.title}</h3>
             <p><small>{t.function_es} · ~{t.minutes} min · {hint(t.after)}</small></p>
-            <button type="button" onClick={() => setView({ kind: "task", task: t })}>Empezar</button>
+            <button type="button" onClick={() => go({ kind: "task", task: t })}>Empezar</button>
           </li>
         );
         return <>
@@ -100,7 +108,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         <>
           <h2>{sp.phrases.title}</h2>
           <p>Cómo pedir una aclaración y ser cortés: «Come si dice...?», «Cosa vuol dire...?» y otras.</p>
-          <p><button type="button" onClick={() => setView({ kind: "phrases" })}>Ver las frases</button></p>
+          <p><button type="button" onClick={() => go({ kind: "phrases" })}>Ver las frases</button></p>
         </>
       )}
       <h2>Fluidez: releer y reescuchar</h2>
@@ -108,7 +116,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
         ? <p><small>Aparecen aquí las lecturas de las lecciones que completes. La fluidez se entrena con lo que ya entiendes.</small></p>
         : <><p><small>Tres pasadas de una lectura que ya conoces: despacio, normal y rápido, con cada vez menos apoyo.</small></p>
           {(() => {
-            const row = (r: (typeof fluent)[number]) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => setView({ kind: "fluency", reading: r })}>Empezar</button></li>;
+            const row = (r: (typeof fluent)[number]) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => go({ kind: "fluency", reading: r })}>Empezar</button></li>;
             return <>
               <ul className="library">{fluent.slice(-4).map(row)}</ul>
               {fluent.length > 4 && <details className="how"><summary>Ver todas las lecturas ({fluent.length})</summary><ul className="library">{fluent.slice(0, -4).map(row)}</ul></details>}
@@ -116,7 +124,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
           })()}</>}
       <h2>Alfabeto y deletreo</h2>
       <p>Para decir «Come si scrive?» y que te entiendan al deletrear tu nombre.</p>
-      <p><button type="button" onClick={() => setView({ kind: "alphabet" })}>Abrir</button></p>
+      <p><button type="button" onClick={() => go({ kind: "alphabet" })}>Abrir</button></p>
     </main>
   );
 }
@@ -207,7 +215,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
                 <div className="bubble">
                   <p lang="it" className="it">{t.sentence.it}</p>
                   {rec.blob && <WhatISaid audio={rec.blob} model={t.sentence.it} es={t.sentence.es} />}
-                  <p className="rp-hear"><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Otra vez</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
+                  <p className="rp-hear"><button type="button" onClick={() => void player(t.sentence.it)}><Icon name="voz" /> Escuchar</button> <button type="button" aria-label="Escuchar más lento" onClick={() => void player(t.sentence.it, 0.7)}>Lento</button></p>
                 </div>
               </div>
             )}

@@ -41,7 +41,8 @@ export function AgendaRun({ agenda, onExit, seed: fixed }: { agenda: NonNullable
           <div>
             <p className="head">{picked === round.meet ? "¡Bien! Es el único día en que pueden verse." : `No era ese: el único día en que podían verse era ${day(round.meet).es} (${day(round.meet).it}).`}</p>
             <p lang="it">«{fill(agenda.propose, day(round.meet).it)}» — «{fill(agenda.agree, day(round.meet).it)}»</p>
-            <p><button type="button" className="primary" onClick={next}>Otra semana</button> <button type="button" onClick={onExit}>‹ Volver</button></p>
+            <p><button type="button" onClick={onExit}>‹ Volver</button></p>
+            <button type="button" className="primary" onClick={next}>Otra semana</button>
           </div>
         </div>
       )}

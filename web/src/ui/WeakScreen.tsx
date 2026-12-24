@@ -7,6 +7,7 @@ import { recentlyRight, weakItems, weakSpots, withWriting } from "../state/weak"
 import { fromItems, ItemRunner, type RunResult } from "./ItemRunner";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { PreLesson, topicsOf } from "./PreLesson";
+import { MissedList } from "./StepScreen";
 import { introSeen, markIntroSeen } from "../state/intro";
 
 /** Una tanda de hasta 10 ejercicios de los temas que más te cuestan (los de peor precisión en las últimas 3 semanas). */
@@ -23,13 +24,14 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
   }, [store, pack]);
   if (!items) return <p>Cargando…</p>;
   if (items.length === 0) {
-    return <main><p>No tienes puntos débiles ahora: ningún tema con al menos 5 intentos por debajo del 80 % en las últimas 3 semanas.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
+    return <main><h1>Lo que más te cuesta</h1><p>No tienes puntos débiles ahora: ningún tema con al menos 5 intentos está por debajo del 80 % en las últimas 3 semanas.</p><p><a className="button" href="#/">Volver a Hoy</a></p></main>;
   }
   if (result) {
     return (
       <main className="center">
         <h1>Tanda terminada</h1>
         <p>Acertaste {result.correct} de {result.total} a la primera. Cada intento cuenta para saber qué te cuesta menos con el tiempo.</p>
+        <MissedList items={items.filter((_, i) => result.answers[i] === false)} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 1 }} href="#/">Volver a Hoy</a>
           <a className="button" style={{ flex: 1 }} href="#/progreso">Ver Progreso</a>

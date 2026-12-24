@@ -1,6 +1,11 @@
 /** Ronda 11 del loop (docs/loop/ronda-11-principiante.md): respuestas correctas que la app tachaba. */
-import { cleanup, render, screen } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { readFileSync } from "node:fs";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import type { ContentPack } from "../content/load";
+import { memoryStore } from "../state/store";
+import { readPack } from "../test/realPack";
+import { SpeakingScreen } from "./SpeakingScreen";
 import { equivalents, gapAccepts } from "../state/equivalents";
 import { gradeWrite } from "../state/write";
 import { Cloze, clozeHint } from "./items/Cloze";
@@ -30,4 +35,18 @@ describe("huecos de varias palabras", () => {
     expect(clozeHint("Non beve più", "Non beva più")).toMatch(/revisa las demás/);
     expect(clozeHint("Non beve più", "Beve")).toMatch(/Son 3 palabras/);
   });
+});
+
+it("Hablar: cada subpantalla abre arriba y al volver la lista queda donde estaba (docs/loop/ronda-11-disenador.md, I1)", () => {
+  const scrollTo = vi.fn(); window.scrollTo = scrollTo as never;
+  const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
+  render(<SpeakingScreen pack={{ ...readPack(), speaking: read("speaking.json"), readings: read("readings.json") } as ContentPack} store={memoryStore()} />);
+  expect(scrollTo).not.toHaveBeenCalled();
+  for (const name of ["Ver las frases", "Abrir", "¿Qué día nos vemos?"]) {
+    Object.defineProperty(window, "scrollY", { value: 1975, configurable: true });
+    fireEvent.click(screen.getByRole("button", { name }));
+    expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
+    fireEvent.click(screen.getByRole("button", { name: "‹ Volver" }));
+    expect(scrollTo).toHaveBeenLastCalledWith(0, 1975);
+  }
 });
