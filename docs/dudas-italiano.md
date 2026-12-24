@@ -164,3 +164,8 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **Alternativas nuevas** en `content/alt_revisadas.json`; las menos seguras: «Firmerò più tardi il contratto», «Io mi alzo solitamente alle otto», «Solitamente io mi alzo alle otto», «Dalle questa lettera quando verrà», «Che vedi nella foto?», «Io non sarei sorpreso di questo».
 - **u107 (perché)** practica ahora «per questo» y «per + infinitivo» con cuatro frases de Tatoeba (`content/audits/2026-12-23-loop-ronda-8b-metas.json`). En el hueco de «per questo» también valen «perciò» y «quindi»: ¿siempre?
 - **Se dejaron como están**: «L'ascensore ha un guasto» (¿o «è guasto»?), «Io sto venendo» (¿o «sto arrivando»?) y «hanno un senso dell'umorismo» (¿o «il senso»?).
+
+## Ronda 10 del loop (2026-12-24)
+Escrito por una IA, sin segunda revisión ni hablante nativo.
+- **Diálogo «Al telefono: oggi non sto bene»** (`rd_nonstobene`, entrada del módulo 10): Pronto, Luca! Come stai? Non sto bene. Mi fa male la testa. Mi dispiace! Hai la febbre? Sì, un po'. E mi fanno male le gambe. Vai al lavoro oggi? No, resto a casa. E tu, lavori? Sì, sono infermiera e oggi lavoro in ospedale. Che tempo fa? Fa freddo e piove. Allora resto a letto con il mio gatto. Bravo! Bevi un tè caldo e dormi. Grazie, Anna. A domani!
+- **Alternativas nuevas** en `content/alt_revisadas.json`; las menos seguras: «Ci vai a piedi?» para «¿Vas a pie?» y «Esco alle quattro» para «Salgo a las cuatro» (sin contexto valen «esco» y «parto»).
