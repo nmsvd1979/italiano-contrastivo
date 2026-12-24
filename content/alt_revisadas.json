@@ -2339,7 +2339,9 @@
   "Le piacciono la geografia e la storia.",
   "Le piacciono geografia e storia.",
   "A lui piacciono la geografia e la storia.",
-  "A lei piacciono la geografia e la storia."
+  "A lei piacciono la geografia e la storia.",
+  "Gli piacciono geografia e storia.",
+  "La geografia e la storia gli piacciono."
  ],
  "s_1261696": [
   "Lui vuole una macchina nuova.",
@@ -2932,7 +2934,8 @@
   "La lettera è dentro alla busta."
  ],
  "s_1333588": [
-  "Io ho una fobia dei pagliacci."
+  "Io ho una fobia dei pagliacci.",
+  "Ho una fobia dei clown."
  ],
  "s_13338905": [
   "Le serve una borsa?",
@@ -3059,7 +3062,8 @@
   "C'è qualcuno che sa la password del portatile?",
   "C'è qualcuno che conosce la password del portatile?",
   "Qualcuno conosce la password del computer portatile?",
-  "C'è qualcuno che conosce la password del computer portatile?"
+  "C'è qualcuno che conosce la password del computer portatile?",
+  "Qualcuno conosce la password del laptop?"
  ],
  "s_13576911": [
   "Il mare mi piace."
@@ -4171,7 +4175,8 @@
  ],
  "s_1814093": [
   "Perché non pensa più a me?",
-  "Perché lui non pensa più a me?"
+  "Perché lui non pensa più a me?",
+  "Perché lei non pensa più a me?"
  ],
  "s_1816177": [
   "La telefonata è gratuita.",
@@ -6252,7 +6257,8 @@
  ],
  "s_3112004": [
   "Perché volevi parlarmi?",
-  "Perché mi volevi parlare?"
+  "Perché mi volevi parlare?",
+  "Come mai volevi parlare con me?"
  ],
  "s_3112095": [
   "Vogliono modificare la legge.",
@@ -8166,7 +8172,8 @@
   "Prendi questo medicinale se non ti senti bene.",
   "Prendi questa medicina se non stai bene.",
   "Se non ti senti bene, prendi questa medicina.",
-  "Prendi questo farmaco se non ti senti bene."
+  "Prendi questo farmaco se non ti senti bene.",
+  "Prenditi questa medicina se non ti senti bene."
  ],
  "s_387347": [
   "Non posso accettare il tuo dono."
@@ -9195,7 +9202,8 @@
  "s_4637368": [
   "Prendi dell'aspirina.",
   "Prendi un po' d'aspirina.",
-  "Prendi un po' di aspirina, dai."
+  "Prendi un po' di aspirina, dai.",
+  "Prenditi un po' di aspirina."
  ],
  "s_4639": [
   "Sono riuscita a entrare.",
@@ -9387,7 +9395,8 @@
  "s_4766467": [
   "Non c'è alcun pericolo.",
   "Non ci sono pericoli.",
-  "Non c'è pericolo."
+  "Non c'è pericolo.",
+  "Non c'è pericolo alcuno."
  ],
  "s_4777640": [
   "Non cambiate tema.",
@@ -10668,7 +10677,8 @@
   "Mi posso sedere vicino a te?",
   "Mi posso sedere accanto a te?",
   "Mi posso sedere di fianco a te?",
-  "Posso mettermi accanto a te?"
+  "Posso mettermi accanto a te?",
+  "Mi posso sedere al tuo fianco?"
  ],
  "s_633453": [
   "Però ti piace!",
@@ -11159,7 +11169,8 @@
   "L'elefante ha il naso lungo.",
   "Un elefante ha un lungo naso.",
   "Un elefante ha il naso lungo.",
-  "L'elefante ha un lungo naso."
+  "L'elefante ha un lungo naso.",
+  "Un elefante ha una lunga proboscide."
  ],
  "s_691870": [
   "La Luna gira attorno alla Terra."
@@ -12100,7 +12111,8 @@
   "Perché sei tanto forte?"
  ],
  "s_8011719": [
-  "Perché si sta fermando adesso?"
+  "Perché si sta fermando adesso?",
+  "Perché si ferma adesso?"
  ],
  "s_8011975": [
   "Perché questo è tanto difficile?"
@@ -12368,7 +12380,8 @@
  "s_8493251": [
   "Perché è tanto importante per te?",
   "Perché questo è così importante per te?",
-  "Perché questo è tanto importante per te?"
+  "Perché questo è tanto importante per te?",
+  "Perché è così importante questo per te?"
  ],
  "s_8498488": [
   "Beve succo.",
@@ -12681,7 +12694,8 @@
  "s_894175": [
   "I dolci piacciono anche a me.",
   "Anche a me i dolci piacciono.",
-  "Pure a me piacciono i dolci."
+  "Pure a me piacciono i dolci.",
+  "Anche a me piacciono i dolciumi."
  ],
  "s_894191": [
   "Come stai oggi?"
@@ -12966,7 +12980,8 @@
  "s_962569": [
   "Mi piacciono moltissimo tutti e due.",
   "Mi piacciono tantissimo entrambi.",
-  "Mi piacciono moltissimo entrambi."
+  "Mi piacciono moltissimo entrambi.",
+  "Mi piacciono tantissimo tutti e due."
  ],
  "s_963720": [
   "Mio padre ha soltanto quindici anni.",
@@ -13218,7 +13233,8 @@
  ],
  "s_995710": [
   "Non toccate il prato.",
-  "L'erba non toccatela."
+  "L'erba non toccatela.",
+  "Il prato non toccatelo."
  ],
  "s_995743": [
   "Ieri ho conosciuto Ken."
@@ -13644,7 +13660,8 @@
   "Metta l'uovo nell'acqua che bolle.",
   "Metta l'uovo in acqua che bolle.",
   "Metta l'uovo nell'acqua bollente.",
-  "Metta l'uovo nell'acqua che sta bollendo."
+  "Metta l'uovo nell'acqua che sta bollendo.",
+  "Metta l'uovo nell'acqua in ebollizione."
  ],
  "s_1417727": [
   "Mi porti con sé.",
@@ -14284,7 +14301,8 @@
   "Non disturbarmi quando sto studiando.",
   "Non mi disturbare mentre sto studiando.",
   "Quando sto studiando non mi disturbare.",
-  "Non mi disturbare quando studio."
+  "Non mi disturbare quando studio.",
+  "Quando studio non disturbarmi."
  ],
  "s_5511478": [
   "Sono contento perché sei qui.",
@@ -14593,7 +14611,8 @@
   "Se non puoi avere bambini, puoi sempre adottare.",
   "Se non puoi avere figli, puoi sempre adottarne.",
   "Puoi sempre adottare, se non puoi avere figli.",
-  "Se non puoi avere dei figli, puoi sempre adottare."
+  "Se non puoi avere dei figli, puoi sempre adottare.",
+  "Se non puoi avere figli, puoi sempre adottarli."
  ],
  "s_5314199": [
   "Se hai fame, mangia!"
@@ -14625,7 +14644,9 @@
   "Al museo bisogna lasciare lo zaino all'entrata."
  ],
  "a_159577f4": [
-  "Bisogna arrivare in ufficio alle otto e mezza."
+  "Bisogna arrivare in ufficio alle otto e mezza.",
+  "In ufficio bisogna arrivare alle otto e trenta.",
+  "In ufficio bisogna arrivare alle otto e mezzo."
  ],
  "a_160e8cef": [
   "Prima bisognava scrivere le lettere a mano.",
@@ -14692,7 +14713,8 @@
  "s_12946238": [
   "Per modellare l'argilla bisogna ammorbidirla prima con acqua.",
   "Per modellare l'argilla bisogna prima ammorbidirla con l'acqua.",
-  "Per modellare l'argilla si deve prima ammorbidirla con l'acqua."
+  "Per modellare l'argilla si deve prima ammorbidirla con l'acqua.",
+  "Bisogna ammorbidire prima l'argilla con l'acqua per modellarla."
  ],
  "s_2516984": [
   "Si doveva prendere una decisione."
@@ -16224,7 +16246,8 @@
  ],
  "s_4480656": [
   "New York è un'enorme città.",
-  "New York è una città grandissima."
+  "New York è una città grandissima.",
+  "New York è un'immensa città."
  ],
  "s_520926": [
   "È divertente giocare a baseball."
@@ -16564,7 +16587,8 @@
   "Non mi importa ciò che pensano.",
   "Non mi importa quello che loro pensano.",
   "Non m'importa ciò che pensano.",
-  "Non mi importa cosa pensano."
+  "Non mi importa cosa pensano.",
+  "Quello che pensano non mi importa."
  ],
  "s_2565087": [
   "Svuotatevi le tasche.",
@@ -17036,7 +17060,9 @@
  "s_2737820": [
   "Non ne sarei sorpreso.",
   "Io non sarei sorpreso di questo.",
-  "Non sarei sorpreso di questo."
+  "Non sarei sorpreso di questo.",
+  "Non ne sarei sorpresa.",
+  "Io non ne sarei sorpresa."
  ],
  "s_2222702": [
   "Siamo usciti a fare una passeggiata.",
@@ -17301,7 +17327,8 @@
   "Questo profumo mi piace."
  ],
  "s_3429301": [
-  "Noi siamo dei pigri."
+  "Noi siamo dei pigri.",
+  "Siamo dei pigroni."
  ],
  "s_978308": [
   "Tuo fratello dov'è?",
@@ -17453,7 +17480,8 @@
  ],
  "s_1512427": [
   "Noi siamo qui per questo.",
-  "Per questo siamo qui."
+  "Per questo siamo qui.",
+  "È per questo che siamo qua."
  ],
  "s_3074771": [
   "Sono arrabbiata perché mi hanno rubato la bicicletta."
@@ -17530,7 +17558,8 @@
   "Vengono da Roma?"
  ],
  "s_11722020": [
-  "Se trovi qualcosa chiamami."
+  "Se trovi qualcosa chiamami.",
+  "Telefonami se trovi qualcosa."
  ],
  "s_4001658": [
   "Per favore, chiamatemi se piove."
@@ -17668,7 +17697,8 @@
   "Mi sono resa conto dell'errore."
  ],
  "s_13954806": [
-  "Perché sono verdi le piante?"
+  "Perché sono verdi le piante?",
+  "Come mai le piante sono verdi?"
  ],
  "s_2562974": [
   "Ho orari flessibili.",
@@ -17991,5 +18021,18 @@
  ],
  "s_5289193": [
   "Sei agitata."
+ ],
+ "s_11737455": [
+  "Pensatemi."
+ ],
+ "s_872892": [
+  "La moglie di Alain è lei."
+ ],
+ "s_702487": [
+  "Lui non è statunitense."
+ ],
+ "s_5393657": [
+  "Io sono qui per aiutare.",
+  "Sono qua per aiutare."
  ]
 }

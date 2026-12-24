@@ -10235,7 +10235,8 @@
   },
   {
     "alt_ia": [
-      "Io ho una fobia dei pagliacci."
+      "Io ho una fobia dei pagliacci.",
+      "Ho una fobia dei clown."
     ],
     "audio": "9b8c7c34005b",
     "author": "Guybrush88",
@@ -27968,7 +27969,8 @@
   },
   {
     "alt_ia": [
-      "Noi siamo dei pigri."
+      "Noi siamo dei pigri.",
+      "Siamo dei pigroni."
     ],
     "audio": "6f2205101b46",
     "author": "Guybrush88",
@@ -37881,7 +37883,8 @@
     ],
     "alt_ia": [
       "New York è un'enorme città.",
-      "New York è una città grandissima."
+      "New York è una città grandissima.",
+      "New York è un'immensa città."
     ],
     "audio": "0c92182c9473",
     "author": "Guybrush88",
@@ -39066,7 +39069,8 @@
     "alt_ia": [
       "Prendi dell'aspirina.",
       "Prendi un po' d'aspirina.",
-      "Prendi un po' di aspirina, dai."
+      "Prendi un po' di aspirina, dai.",
+      "Prenditi un po' di aspirina."
     ],
     "audio": "f6c422ff0382",
     "author": "Guybrush88",
@@ -39730,7 +39734,8 @@
     "alt_ia": [
       "Non c'è alcun pericolo.",
       "Non ci sono pericoli.",
-      "Non c'è pericolo."
+      "Non c'è pericolo.",
+      "Non c'è pericolo alcuno."
     ],
     "audio": "e2f3e22ca7d6",
     "author": "Guybrush88",
@@ -41318,7 +41323,8 @@
       "Non disturbarmi quando sto studiando.",
       "Non mi disturbare mentre sto studiando.",
       "Quando sto studiando non mi disturbare.",
-      "Non mi disturbare quando studio."
+      "Non mi disturbare quando studio.",
+      "Quando studio non disturbarmi."
     ],
     "audio": "75e96ed38872",
     "author": "Pharamp",
@@ -42484,6 +42490,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Io sono qui per aiutare.",
+      "Sono qua per aiutare."
+    ],
     "audio": "6a25ae8461f6",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -47687,7 +47697,8 @@
       "L'elefante ha il naso lungo.",
       "Un elefante ha un lungo naso.",
       "Un elefante ha il naso lungo.",
-      "L'elefante ha un lungo naso."
+      "L'elefante ha un lungo naso.",
+      "Un elefante ha una lunga proboscide."
     ],
     "audio": "d3e26059b2b8",
     "author": "Pharamp",
@@ -48135,6 +48146,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Lui non è statunitense."
+    ],
     "audio": "da6a4f9cb2f0",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -52518,6 +52532,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "La moglie di Alain è lei."
+    ],
     "audio": "6d136d6be125",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -53090,7 +53107,8 @@
     "alt_ia": [
       "I dolci piacciono anche a me.",
       "Anche a me i dolci piacciono.",
-      "Pure a me piacciono i dolci."
+      "Pure a me piacciono i dolci.",
+      "Anche a me piacciono i dolciumi."
     ],
     "audio": "8cc4309d4573",
     "author": "riccioberto",
@@ -55062,7 +55080,8 @@
   {
     "alt_ia": [
       "Non toccate il prato.",
-      "L'erba non toccatela."
+      "L'erba non toccatela.",
+      "Il prato non toccatelo."
     ],
     "audio": "8dca8762f010",
     "author": "Guybrush88",
@@ -55545,7 +55564,9 @@
   },
   {
     "alt_ia": [
-      "Bisogna arrivare in ufficio alle otto e mezza."
+      "Bisogna arrivare in ufficio alle otto e mezza.",
+      "In ufficio bisogna arrivare alle otto e trenta.",
+      "In ufficio bisogna arrivare alle otto e mezzo."
     ],
     "audio": "9eaf198b7739",
     "author": "IA (Claude)",
@@ -62783,7 +62804,8 @@
   },
   {
     "alt_ia": [
-      "Se trovi qualcosa chiamami."
+      "Se trovi qualcosa chiamami.",
+      "Telefonami se trovi qualcosa."
     ],
     "audio": "d8f52e9b5d72",
     "author": "Guybrush88",
@@ -62843,7 +62865,8 @@
       "Metta l'uovo nell'acqua che bolle.",
       "Metta l'uovo in acqua che bolle.",
       "Metta l'uovo nell'acqua bollente.",
-      "Metta l'uovo nell'acqua che sta bollendo."
+      "Metta l'uovo nell'acqua che sta bollendo.",
+      "Metta l'uovo nell'acqua in ebollizione."
     ],
     "audio": "c18c385ffe40",
     "author": "Guybrush88",
@@ -62944,6 +62967,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Pensatemi."
+    ],
     "audio": "3e3c167b134e",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -64364,7 +64390,9 @@
       "Le piacciono la geografia e la storia.",
       "Le piacciono geografia e storia.",
       "A lui piacciono la geografia e la storia.",
-      "A lei piacciono la geografia e la storia."
+      "A lei piacciono la geografia e la storia.",
+      "Gli piacciono geografia e storia.",
+      "La geografia e la storia gli piacciono."
     ],
     "audio": "82757ce673fe",
     "author": "riccioberto",
@@ -66044,7 +66072,8 @@
       "C'è qualcuno che sa la password del portatile?",
       "C'è qualcuno che conosce la password del portatile?",
       "Qualcuno conosce la password del computer portatile?",
-      "C'è qualcuno che conosce la password del computer portatile?"
+      "C'è qualcuno che conosce la password del computer portatile?",
+      "Qualcuno conosce la password del laptop?"
     ],
     "audio": "5b99c871b0f5",
     "author": "Guybrush88",
@@ -66366,7 +66395,8 @@
   },
   {
     "alt_ia": [
-      "Perché sono verdi le piante?"
+      "Perché sono verdi le piante?",
+      "Come mai le piante sono verdi?"
     ],
     "audio": "e69b80ba2dd0",
     "author": "Adelpa",
@@ -66781,7 +66811,8 @@
       "Non mi importa ciò che pensano.",
       "Non mi importa quello che loro pensano.",
       "Non m'importa ciò che pensano.",
-      "Non mi importa cosa pensano."
+      "Non mi importa cosa pensano.",
+      "Quello che pensano non mi importa."
     ],
     "audio": "d96304446e09",
     "author": "unforgiven95",
@@ -67573,7 +67604,8 @@
   {
     "alt_ia": [
       "Noi siamo qui per questo.",
-      "Per questo siamo qui."
+      "Per questo siamo qui.",
+      "È per questo che siamo qua."
     ],
     "audio": "a5958b83c37f",
     "author": "Shadd",
@@ -69864,7 +69896,8 @@
   {
     "alt_ia": [
       "Perché non pensa più a me?",
-      "Perché lui non pensa più a me?"
+      "Perché lui non pensa più a me?",
+      "Perché lei non pensa più a me?"
     ],
     "audio": "761e2ff35038",
     "author": "Guybrush88",
@@ -76508,7 +76541,8 @@
   {
     "alt_ia": [
       "Perché volevi parlarmi?",
-      "Perché mi volevi parlare?"
+      "Perché mi volevi parlare?",
+      "Come mai volevi parlare con me?"
     ],
     "audio": "5c34f5d080e3",
     "author": "Guybrush88",
@@ -81565,7 +81599,8 @@
       "Prendi questo medicinale se non ti senti bene.",
       "Prendi questa medicina se non stai bene.",
       "Se non ti senti bene, prendi questa medicina.",
-      "Prendi questo farmaco se non ti senti bene."
+      "Prendi questo farmaco se non ti senti bene.",
+      "Prenditi questa medicina se non ti senti bene."
     ],
     "audio": "66c4a6deee11",
     "author": "Pharamp",
@@ -90203,7 +90238,8 @@
       "Mi posso sedere vicino a te?",
       "Mi posso sedere accanto a te?",
       "Mi posso sedere di fianco a te?",
-      "Posso mettermi accanto a te?"
+      "Posso mettermi accanto a te?",
+      "Mi posso sedere al tuo fianco?"
     ],
     "audio": "d722e872808c",
     "author": "Guybrush88",
@@ -93959,7 +93995,8 @@
   },
   {
     "alt_ia": [
-      "Perché si sta fermando adesso?"
+      "Perché si sta fermando adesso?",
+      "Perché si ferma adesso?"
     ],
     "audio": "06e2c35b667f",
     "author": "Guybrush88",
@@ -94628,7 +94665,8 @@
     "alt_ia": [
       "Perché è tanto importante per te?",
       "Perché questo è così importante per te?",
-      "Perché questo è tanto importante per te?"
+      "Perché questo è tanto importante per te?",
+      "Perché è così importante questo per te?"
     ],
     "audio": "d08585bf2077",
     "author": "Ricardo14",
@@ -96129,7 +96167,8 @@
     "alt_ia": [
       "Mi piacciono moltissimo tutti e due.",
       "Mi piacciono tantissimo entrambi.",
-      "Mi piacciono moltissimo entrambi."
+      "Mi piacciono moltissimo entrambi.",
+      "Mi piacciono tantissimo tutti e due."
     ],
     "audio": "d09d1e4684d6",
     "author": "riccioberto",
@@ -97280,7 +97319,8 @@
     "alt_ia": [
       "Per modellare l'argilla bisogna ammorbidirla prima con acqua.",
       "Per modellare l'argilla bisogna prima ammorbidirla con l'acqua.",
-      "Per modellare l'argilla si deve prima ammorbidirla con l'acqua."
+      "Per modellare l'argilla si deve prima ammorbidirla con l'acqua.",
+      "Bisogna ammorbidire prima l'argilla con l'acqua per modellarla."
     ],
     "audio": "159d9dde818d",
     "author": "saverius",
@@ -97648,7 +97688,9 @@
     "alt_ia": [
       "Non ne sarei sorpreso.",
       "Io non sarei sorpreso di questo.",
-      "Non sarei sorpreso di questo."
+      "Non sarei sorpreso di questo.",
+      "Non ne sarei sorpresa.",
+      "Io non ne sarei sorpresa."
     ],
     "audio": "40d2fec5f182",
     "author": "Guybrush88",
@@ -98095,7 +98137,8 @@
       "Se non puoi avere bambini, puoi sempre adottare.",
       "Se non puoi avere figli, puoi sempre adottarne.",
       "Puoi sempre adottare, se non puoi avere figli.",
-      "Se non puoi avere dei figli, puoi sempre adottare."
+      "Se non puoi avere dei figli, puoi sempre adottare.",
+      "Se non puoi avere figli, puoi sempre adottarli."
     ],
     "audio": "e43f0774c6e6",
     "author": "Pharamp",

@@ -18,9 +18,22 @@ Primera ronda con la vara nueva (`docs/loop/vara.md`): se revisó todo antes de 
 
 Cómo leerlo: 3.248 de las 14.769 respuestas ya no tienen su ejercicio (cambió), así que no se volvieron a medir. Casi todas las 18 que quedan ahora sí son errores, porque el español se precisó («Hablaba» → «Yo hablaba»).
 
+## Segunda lectura: todo lo que la ronda cambió
+Cuatro lectores nuevos leyeron las 4.372 líneas nuevas o cambiadas: **0 graves, 20 importantes, 80 menores** (el primer barrido tuvo 288 importantes). Se aplicaron 91, 2 ya estaban y 7 se rechazaron; de esos, 3 se arreglaron en pantalla. Escribieron 8.451 respuestas:
+
+| | Antes | Después |
+|---|---|---|
+| Correctas que la app daba por malas | 388 | 18 |
+| Correctas aceptadas sin reparos | 1.342 | 3.636 |
+| Errores aceptados sin aviso | 0 | 0 |
+
+«Después» no cuenta las 132 que el segundo juez rechazó o dejó en duda. De las 52 que no entraban se añadieron luego las que siguen siendo fieles al español.
+Ese juez dejó pasar 21 de 250 errores plantados (8 %): no es infalible. Solo entró lo que aprobaron dos revisores y cuyas palabras están en un diccionario italiano; las pocas que no estaban se miraron una por una.
+
 ## Recorridos completos (con progreso de verdad)
 `scripts/loop/personas.py` y `scripts/loop/copia_grande.py`, en navegadores limpios:
 - **Persona nueva:** de «Hoy» a aprobar la primera lección, siempre por el botón principal, sin tropiezos ni errores de consola.
+- **La que reprueba (0 de 12):** ve cada respuesta correcta, por qué no pasó y qué practicar; Hoy le ofrece seguir.
 - **La que vuelve:** 20 días después, Hoy ofrece repaso y repetir la última lección; nada acumulado.
 - **La que restaura:** una copia llena hecha con el contenido publicado (72 lecciones, 161 tarjetas, 8.000 respuestas), en formato 1 y 3, se restaura entera y las pantallas abren.
 
@@ -33,4 +46,4 @@ Cómo leerlo: 3.248 de las 14.769 respuestas ya no tienen su ejercicio (cambió)
 6. **Pantallas:** ficha errada marcada al emparejar, «Repetirla sin grabar», cuántas palabras faltan en «Ahora tú», teléfonos angostos, «Tu semana» igual al plan.
 
 ## Sin comprobar
-Nada fue revisado por un hablante nativo. El audio nuevo (159 clips) no se ha escuchado. No se probó en un iPhone.
+Nada fue revisado por un hablante nativo. El audio nuevo (162 clips) no se ha escuchado. No se probó en un iPhone.

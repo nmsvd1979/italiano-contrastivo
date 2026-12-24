@@ -982,3 +982,7 @@ main.center .actions-bottom[style] { display: flex; }   /* «Ver las lecciones»
   .rulecard table[data-cols="3"] tbody th { font-size: 14px; }
   .rulecard table[data-cols="3"] td b { font-size: 15px; }
 }
+/* 320 px: siete días de 44 px no caben en el ancho de Hoy; y una palabra larga («quest’appartamento») se parte antes que salirse. */
+@media (max-width: 350px) { .wkstrip button { min-width: 0; } }
+.reading .sentence { overflow-wrap: anywhere; }
+.library a, main a[href^="http"] { min-height: 44px; }
