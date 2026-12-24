@@ -2,6 +2,7 @@ import { DETS, FIXED } from "./typicalErrors";
 import { adjOf, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
 import { formsOf, type VerbsDoc } from "./verbs";
 import { verbIndex } from "./verbForms";
+import { ownVerbRules } from "./ownVerbRules";
 
 /**
  * Reglas generales para un texto propio: valen con cualquier palabra porque preguntan al diccionario de la app, no a una lista de frases. Salen de
@@ -14,7 +15,7 @@ export type Rule = { start: number; bad: string; good: string; why: string };
 const PLURALS: Record<string, string> = { uove: "uova", uovi: "uova", uovos: "uova", mane: "mani", manos: "mani", amichi: "amici", amice: "amiche", medichi: "medici", tedesci: "tedeschi", tedesce: "tedesche", bianci: "bianchi", biance: "bianche", stanci: "stanchi", stance: "stanche", lungi: "lunghi", lunge: "lunghe", simpatichi: "simpatici", simpatice: "simpatiche", parci: "parchi", uomi: "uomini", moglii: "mogli", studentesi: "studenti", cittadi: "città", lavore: "lavori" };
 /** Palabras españolas que no existen en italiano (o casi: «pero» es el peral) y se escapan sin darse cuenta. */
 const SPANISH: Record<string, string> = {
-  el: "il", los: "i, gli", las: "le", y: "e", pero: "ma", mas: "più", "más": "più", hoy: "oggi", ayer: "ieri", "mañana": "domani, mattina", ahora: "adesso", "aquí": "qui", aqui: "qui", "allí": "lì", como: "come", "cómo": "come", cuando: "quando", "cuándo": "quando", porque: "perché", donde: "dove", "dónde": "dove",
+  almorzo: "pranzo", almuerzo: "pranzo", desayuno: "colazione", el: "il", los: "i, gli", las: "le", y: "e", pero: "ma", mas: "più", "más": "più", hoy: "oggi", ayer: "ieri", "mañana": "domani, mattina", ahora: "adesso", "aquí": "qui", aqui: "qui", "allí": "lì", como: "come", "cómo": "come", cuando: "quando", "cuándo": "quando", porque: "perché", donde: "dove", "dónde": "dove",
   "también": "anche", tambien: "anche", siempre: "sempre", muy: "molto", mucho: "molto", mucha: "molta", muchos: "molti", muchas: "molte", "qué": "che cosa", que: "che", quien: "chi", "quién": "chi", con_el: "con il", por: "per", para: "per", sin: "senza", bien: "bene", hay: "c'è, ci sono", soy: "sono", estoy: "sto, sono", eres: "sei", "está": "sta, è", "están": "stanno, sono", somos: "siamo", yo: "io", "él": "lui", ella: "lei", nosotros: "noi", ellos: "loro", ellas: "loro",
   voy: "vado", quiero: "voglio", puedo: "posso", hago: "faccio", tiene: "ha", gracias: "grazie", hola: "ciao", nada: "niente", algo: "qualcosa", pan: "pane", casi: "quasi", todos: "tutti", todo: "tutto", todas: "tutte", hermano: "fratello", hermana: "sorella", amigo: "amico", amiga: "amica", trabajo: "lavoro", noche: "sera, notte", tarde: "pomeriggio, tardi", entonces: "allora", "después": "dopo", despues: "dopo", mientras: "mentre", gusta: "piace", gustan: "piacciono",
 };
@@ -25,7 +26,7 @@ const NUMBERS = /^(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dod
 /** «No dai!», «no guarda»: ahí «no» es la respuesta y el verbo, una llamada. */
 const CALLS = /^(?:dai|scus[ai]|sent[ai]|guard[ai]|aspett[ai]|grazie|sai|vedi|dico|basta|pare|sembra)$/;
 /** Adjetivos de todos los días que el diccionario trae también como nombre («il piccolo», «il rosso»): pegados a la cosa, son adjetivos. */
-const EVERYDAY = /^(?:piccol|simpatic|antipatic|bell|brutt|ross|bianc|ner|giall|italian|spagnol|stanc|vecchi|nuov|buon|cattiv|alt|bass|lung|cort)h?[oaie]$/;
+const EVERYDAY = /^(?:piccol|simpatic|antipatic|bell|brutt|ross|bianc|ner|giall|italian|spagnol|stanc|vecchi|nuov|buon|cattiv|alt|bass|lung|cort|sicur)h?[oaie]$/;
 /** Están en el diccionario como nombre, pero casi siempre son otra cosa («lo faccia», «fosse», «dopo»), o su género no es seguro («madrelingua»). */
 const NOT_SURE = /^(?:insieme|dopo|cosa|sai|dire|era|ere|faccia|voglia|fec[ei]|stia|dia|sia|foss[ei]|pers[ei]|chies[ei]|mise|misi|prese|presi|pene|dei|sette|bene|anime|camice|madrelingua|asciugamani|\p{L}+ista|chiave)$/u;
 const keepCase = (bad: string, good: string) => (/^\p{Lu}/u.test(bad) ? good[0].toUpperCase() + good.slice(1) : good);
@@ -52,7 +53,7 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   /** Solo sustantivo: «porta» y «lavoro» también son verbos, y ahí no se afirma nada. */
   const pureNoun = (w: string) => { const n = nounOf(w); return n && !isVerbForm(w) && !persons(w).length && !adjOf(w) && !isInfinitive(w) && !NOT_SURE.test(w) ? n : undefined; };
   /** Tras «un» o «questo» un verbo solo cabe en tercera persona («uno parla»): «libro» y «panino» son la cosa. */
-  const nounAfter = (w: string) => (adjOf(w) || isInfinitive(w) || NOT_SURE.test(w) || [...verbForms(w).filter((v) => v.tense !== "s").map((v) => v.person), ...((verbs && verbIndex(verbs).get(w)) ?? []).map((v) => v.person)].some((p) => p === 2 || p === 5) ? undefined : nounOf(w));
+  const nounAfter = (w: string) => ((adjOf(w) && !(adjOf(w)!.kind === "P" && adjOf(w)!.g === nounOf(w)?.g && adjOf(w)!.n === nounOf(w)?.n)) || isInfinitive(w) || NOT_SURE.test(w) || [...verbForms(w).filter((v) => v.tense !== "s").map((v) => v.person), ...((verbs && verbIndex(verbs).get(w)) ?? []).map((v) => v.person)].some((p) => p === 2 || p === 5) ? undefined : nounOf(w));
   const all = (s: string, flags = "giu") => text.matchAll(new RegExp(s, flags));
   for (const m of all("(?<![\\p{L}'’])\\p{L}+(?![\\p{L}])")) {
     const w = lower(m[0]), good = Object.hasOwn(SPANISH, w) ? SPANISH[w] : undefined, before = lower(text.slice(0, m.index).match(/(\p{L}+)['’]?\s+$/u)?.[1] ?? "");
@@ -112,5 +113,20 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
     const good = inflect(w, `A${n.g}${n.n}`);
     if (good && good !== w) add(at, w, good, `Va con «${m[1]}», que es ${KIND(n.g, n.n)}.`);
   }
+  for (const m of all("(?<!\\p{L})(qual)['’]\\s*(è|era)(?!\\p{L})")) add(m.index, m[0], `qual ${m[2]}`, "«Qual è» va sin apóstrofo.");
+  // «La cena è lista»: «lista» es una lista.
+  for (const m of all("(?<=(?<!\\p{L})(?:sono|sei|è|siamo|siete|era|erano|sarà)\\s+(?:(?:già|quasi|non|tutto)\\s+)?)(list[oaie])(?=\\s*(?:[.,!?]|$)|\\s+(?:il|lo|la|i|gli|le|per)(?!\\p{L})|\\s+l['’])")) add(m.index, m[1], `pront${lower(m[1]).slice(-1)}`, "«Listo» es «pronto»; «lista» en italiano es una lista.");
+  // «Sta pronta», «sto stanca»: el estado va con «essere».
+  for (const m of all("(?<![\\p{L}'’])(sto|stai|sta|stiamo|state|stanno)(?=\\s+(?:(?:molto|così|un po['’]|già|quasi|troppo)\\s+)?(?:pront|stanc|content|trist|felic|malat|arrabbiat|occupat|sporc|pulit|rott|vuot|pien|nervos|preoccupat|innamorat)[oaie](?!\\p{L}))")) if (lower(m[1]) !== "state" || /(?:^|[.!?,]\s*|(?<!\p{L})(?:voi|non)\s+)$/iu.test(text.slice(0, m.index))) add(m.index, m[1], ({ sto: "sono", stai: "sei", sta: "è", stiamo: "siamo", state: "siete", stanno: "sono" } as Record<string, string>)[lower(m[1])], "Cómo está alguien o algo va con «essere»; con «stare», solo «bene», «male» y pocas más.");
+  // «Nessun posto è sicura»: lo que se dice de una cosa concuerda con ella.
+  for (const m of all("(?<=^|[.!?]\\s*)(?:\\p{L}+\\s+|l['’]|un['’])(\\p{Ll}+)\\s+(?:non\\s+)?(?:è|era|sembra|sono|erano)\\s+(?:(?:molto|così|troppo|tanto|davvero|già|sempre|più)\\s+)?(\\p{Ll}+)(?=\\s*(?:[.!?]|$))", "gu")) {
+    const det = DETS.get(lower(m[0].match(/^\p{L}+/u)![0])), n = pureNoun(m[1]) ?? (det?.g === nounAfter(m[1])?.g ? nounAfter(m[1]) : undefined), adj = adjOf(m[2]), good = n?.n && adj?.kind === "A" && adj.g && adj.n && (EVERYDAY.test(m[2]) || !tagsOf(m[2]).some((t) => /^[MFP]/.test(t))) && (adj.g !== n.g || adj.n !== n.n) ? inflect(m[2], `A${n.g}${n.n}`) : undefined;
+    if ((det || /^nessun/i.test(m[0])) && good && good !== m[2] && !FIXED.test(m[2])) add(m.index + m[0].length - m[2].length, m[2], good, `Va con «${m[1]}», que es ${KIND(n!.g, n!.n)}.`);
+  }
+  // «C'è nessun pericolo»: sin pregunta, delante va «non».
+  for (const m of all("(?<![\\p{L}'’])(c['’]è|ci\\s+sono)(?=\\s+(?:nessun\\p{L}*|niente|nulla)(?!\\p{L})[^?]*(?:[.!]|$))")) if (!/(?<!\p{L})(?:non|né|se|quando|senza)\s+(?:\p{L}+\s+)?$/iu.test(text.slice(0, m.index)) && !/^[^.!]*\?/.test(text.slice(m.index))) add(m.index, m[1], `non ${lower(m[1])}`, "Si «nessuno», «niente» o «nulla» van detrás del verbo, delante va «non».");
+  for (const m of all("(?<![\\p{L}'’])(una|la|mia|tua|sua)\\s+direzione\\s+(?:di\\s+)?(?=(?:mail|e-?mail|posta|casa)(?!\\p{L}))")) add(m.index, m[0].trimEnd(), ({ una: "un indirizzo", la: "l'indirizzo", mia: "mio indirizzo", tua: "tuo indirizzo", sua: "suo indirizzo" } as Record<string, string>)[lower(m[1])], "La dirección de una casa o de un correo es «l'indirizzo»; «direzione» es el rumbo.");
+  for (const m of all("(?<=(?<!\\p{L})(?:ho|hai|ha|abbiamo|avete|hanno)\\s+(?:sempre\\s+|già\\s+)?)(la|il)\\s+(fame|sete|sonno|fretta|paura)(?=\\s*(?:[.,!?]|$))")) add(m.index, m[0], m[2], `«Tener ${({ fame: "hambre", sete: "sed", sonno: "sueño", fretta: "prisa", paura: "miedo" } as Record<string, string>)[lower(m[2])]}» va sin artículo, igual que en español.`);
+  for (const r of ownVerbRules(text)) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
   return out;
 }

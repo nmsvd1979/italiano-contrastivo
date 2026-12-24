@@ -2,23 +2,30 @@ import { ALSO_ITALIAN } from "../../state/alsoItalian";
 import { createContext, type ReactNode, useContext, useMemo } from "react";
 import type { Capsule } from "../../generated/capsule";
 import type { DiagnoseCtx } from "../../state/diagnose";
-import type { ContentPack, LessonCard } from "../../content/load";
+import type { ContentPack, LessonCard, Unit } from "../../content/load";
+import { lessonWords } from "../../state/lessonWords";
 import { formsOf, type VerbsDoc } from "../../state/verbs";
 
 const Ctx = createContext<Map<string, string>>(new Map());
 const CardCtx = createContext<Map<string, LessonCard>>(new Map());
 const DiagCtx = createContext<DiagnoseCtx>({});
+const NO_WORDS: ReadonlyMap<string, string[]> = new Map();
+const WordsCtx = createContext<ReadonlyMap<string, ReadonlyMap<string, string[]>>>(new Map());
 
 /** Da a la hoja de corrección la regla de cada código de error (el texto de su lección), para mostrarla donde el ejercicio no la trae. */
-export function RulesProvider({ capsules, units, verbs, glosses, tongue, children }: { capsules: Capsule[]; units?: { codes: string[]; card?: LessonCard }[]; verbs?: VerbsDoc; glosses?: Map<string, string>; tongue?: DiagnoseCtx["tongue"]; children: ReactNode }) {
+export function RulesProvider({ capsules, units, verbs, glosses, tongue, children }: { capsules: Capsule[]; units?: { codes: string[]; card?: LessonCard; words?: Unit["words"] }[]; verbs?: VerbsDoc; glosses?: Map<string, string>; tongue?: DiagnoseCtx["tongue"]; children: ReactNode }) {
   const rules = useMemo(() => new Map(capsules.map((c) => [c.target_error_codes[0], c.explanation.text_es])), [capsules]);
   const cards = useMemo(() => new Map((units ?? []).flatMap((u) => (u.card ? [[u.codes[0], u.card] as const] : []))), [units]);
+  const words = useMemo(() => new Map((units ?? []).filter((u) => u.codes[0]?.startsWith("ERR_VOC_")).map((u) => [u.codes[0], lessonWords(u)] as const)), [units]);
   const diag = useMemo<DiagnoseCtx>(() => ({ verbs, gloss: (w) => glosses?.get(w), tongue }), [verbs, glosses, tongue]);
-  return <Ctx.Provider value={rules}><CardCtx.Provider value={cards}><DiagCtx.Provider value={diag}>{children}</DiagCtx.Provider></CardCtx.Provider></Ctx.Provider>;
+  return <Ctx.Provider value={rules}><CardCtx.Provider value={cards}><WordsCtx.Provider value={words}><DiagCtx.Provider value={diag}>{children}</DiagCtx.Provider></WordsCtx.Provider></CardCtx.Provider></Ctx.Provider>;
 }
 
 /** Tablas de verbos y glosas para explicar el error concreto («Tu error»). */
 export const useDiagnoseCtx = (): DiagnoseCtx => useContext(DiagCtx);
+
+/** Las palabras de una lección de vocabulario, con su significado. */
+export const useLessonWords = (codes?: readonly string[]): ReadonlyMap<string, string[]> => useContext(WordsCtx).get(codes?.[0] ?? "") ?? NO_WORDS;
 
 /** La regla del primer código que tenga lección; `undefined` si no hay proveedor o ninguno la tiene. */
 export function useRuleFor(codes?: readonly string[]): string | undefined {
@@ -44,6 +51,20 @@ export function glossesOf(pack: { course: { units: { words?: { form: string; glo
   for (const u of pack.course.units) for (const w of u.words ?? []) if (!m.has(w.form.toLowerCase())) m.set(w.form.toLowerCase(), w.gloss);
   glossCache.set(pack, m);
   return m;
+}
+
+const italianCache = new WeakMap<object, Map<string, string>>();
+/** Palabra española → la italiana que enseña la app, solo si su significado es esa única palabra («alcalde» → sindaco). La primera que se enseña manda. */
+export function italianOf(pack: Parameters<typeof glossesOf>[0]): (w: string) => string | undefined {
+  let m = italianCache.get(pack);
+  if (!m) {
+    m = new Map();
+    const put = (it: string, es: string) => { const k = es.trim().toLowerCase().replace(/^(?:el|la|los|las|un|una)\s+/, ""); if (/^\p{L}{3,}$/u.test(k) && !m!.has(k)) m!.set(k, it); };
+    for (const u of pack.course.units) for (const w of u.words ?? []) put(w.form, w.gloss);
+    for (const l of pack.lexemes) put(l.form, l.gloss_es);
+    italianCache.set(pack, m);
+  }
+  return (w) => m!.get(w.toLowerCase());
 }
 
 const tongueCache = new WeakMap<object, NonNullable<DiagnoseCtx["tongue"]>>();

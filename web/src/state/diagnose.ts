@@ -9,7 +9,7 @@
 import { closeness, closest, distance, formal, likeness, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { slipsIn } from "./ownNotes";
-import { isVerbForm, nounOf } from "./lexicon";
+import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms } from "./lexicon";
 import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
@@ -45,6 +45,9 @@ export function registerNote(said: string, right: string, sentence = right, es =
   if (LEI_FORM.has(w) && TU_FORM.has(r)) return `Trato: «${w}» es de usted (Lei); aquí se habla de tú.`;
   return undefined;
 }
+
+/** «Smetti di leggere» por «smetta di leggere», «cerca» por «cerchi»: el pedido de tú donde va el de usted (docs/loop/ronda-12-profesor.md, menor 4). */
+const toUsted = (w: string, r: string): boolean => verbForms(r).some((v) => v.tense === "s" && v.person === 2 && !verbForms(r).some((x) => x.tense === "p" && x.person === 2) && verbForms(w).some((x) => x.inf === v.inf && x.tense === "p" && x.person === (/are$/.test(v.inf) ? 2 : 1)));
 
 const FORMAL_PERSON = /\b(signora|signore|signor|signorina|professore|professoressa|professor|dottore|dottoressa|dottor)\b/i;
 const TU_VERB = /\b(stai|scusa|sei|ti chiami|come ti|hai|vuoi|puoi|parli)\b/i;
@@ -152,8 +155,11 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       : !rAcc && wAcc ? `Sobra el acento: se escribe «${r}», sin tilde.${r === "e" ? " «E» es «y»; «è», con acento, es «es»." : ""}`
       : `El acento va hacia el otro lado: «${r}», no «${w}».`;
   }
+  const ger = gerundFix(w);
+  if (ger?.good === r) return `Forma del verbo: el gerundio es «${r}», no «${w}». ${GERUND_WHY(ger.inf, r)}`;
   const trato = registerNote(w, r, at.sentence);
   if (trato) return trato;
+  if (toUsted(w, r) && (!prev || prev === "non")) return `Trato: «${w}» es de tú; aquí se habla de usted (Lei): «${r}».`;
   const idx = ctx.verbs ? verbIndex(ctx.verbs) : undefined;
   const noun = (x: string) => ALSO_NOUN.has(x) || (!!ctx.gloss?.(x) && !(isVerbForm(x) && !nounOf(x)));
   const isVerb = (x?: string) => !!x && !!idx?.has(x) && !noun(x);
@@ -255,6 +261,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (ending) return ending;
   if (single(w) === single(r)) return r.length > w.length ? `Consonante doble: se escribe «${r}». En italiano la doble se pronuncia más larga y puede cambiar el significado.`
     : r.length < w.length ? `Aquí la consonante es simple: «${r}», no «${w}».` : `Las consonantes dobles van en otro lugar: «${r}», no «${w}».`;
+  // «Questo medicamento» por «questa medicina»: cambió la palabra, y con la tuya la terminación está bien (docs/loop/ronda-12-profesor.md, I6).
+  if (/^(?:quest|quell|nostr|vostr|mi|tu|su)[oaie]$/.test(w) && base(w) === base(r) && at.sameNext === false && !at.kinNext) return `La respuesta de la app lleva «${r}» porque usa otra palabra.`;
   const stem = r.length - 1;
   if (stem >= 3 && w.length === r.length && base(w) === base(r) && /[aeioàò]$/.test(r) && /[aeioàò]$/.test(w)) {
     // Solo tras «essere» se sabe que lo que cambia es la concordancia con el sujeto («la casa è bella»). Fuera de ahí puede ser el trato, la persona…
@@ -272,7 +280,7 @@ const cap = (w: string) => w[0].toUpperCase() + w.slice(1);
 
 /** La glosa de una palabra, sin sus aclaraciones entre paréntesis. «Quello che» es «lo que», no «aquel que». */
 const glossOf = (r: string, next: string | undefined, ctx: DiagnoseCtx): string => {
-  const g = r === "quello" && next === "che" ? "lo que, con «che»" : ctx.gloss?.(r)?.replace(/\s*\([^()]*\)/g, "").trim();
+  const g = r === "quello" && next === "che" ? "lo que, con «che»" : r === "dipendente" && /^d[ae]/.test(next ?? "") ? "adicto, con «da»" : ctx.gloss?.(r)?.replace(/\s*\([^()]*\)/g, "").trim();
   return g ? ` (${g})` : "";
 };
 
@@ -328,11 +336,18 @@ const UNSURE = " La app no sabe si lo tuyo también vale.";
  * dice que no se parece. Se compara con la respuesta aceptada más parecida (`ctx.accepted`), y `right` gana los empates.
  */
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
+  const seen = explain(said, right, ctx);
+  if (!seen.length || seen.some(isCertain)) return seen;
+  // Nada seguro al comparar: las reglas del texto propio («non capo», «la cena è lista») pueden ver el error en la frase sola.
+  const again = explain(said, right, ctx, true);
+  return again.some(isCertain) ? again : seen;
+}
+function explain(said: string, right: string, ctx: DiagnoseCtx, general = false): string[] {
   const all = [right, ...(ctx.accepted ?? [])], stuck = new RegExp(`[aeiu]r(?:${CLITIC})(?!\\p{L})`, "iu").test(said);
   const near = (t: string) => closest(t, stuck ? [...all, ...all.map(attached)] : all), ref = near(said);
   // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
   // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
-  const slips = compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs) : [];
+  const slips = compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [];
   const fix = (list: typeof slips): Note[] => {
     let text = said, end = Infinity;
     const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });

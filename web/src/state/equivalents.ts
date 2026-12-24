@@ -1,3 +1,4 @@
+import { conjugate } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -192,6 +193,13 @@ export function adverbOrder(it: string): string | undefined {
   return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;
 }
 
+/** «Está cenando» también se dice en presente: «Ora cena». Antes unas frases lo aceptaban y otras no (docs/loop/ronda-12-profesor.md, menor 11). */
+const STARE_NOW = ["sto", "stai", "sta", "stiamo", "state", "stanno"];
+export function presentOf(it: string, es: string): string | undefined {
+  const m = /(?<!\p{L})(sto|stai|sta|stiamo|state|stanno)\s+(\p{L}+[ae]ndo)(?!\p{L})/iu.exec(it);
+  const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
+  return m && verb ? it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + it.slice(m.index + m[0].length) : undefined;
+}
 /**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
@@ -205,6 +213,8 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (when) out.push(when);
   const adverb = adverbOrder(it);
   if (adverb) out.push(adverb);
+  const present = presentOf(it, es);
+  if (present) out.push(present);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
     for (const rule of RULES) {
       if (!rule.es.test(es)) continue;

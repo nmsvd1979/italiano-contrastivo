@@ -35,16 +35,20 @@ const IN_COURSE: Record<string, string> = { sono: "sto", sei: "stai", è: "sta",
 type Slip = { note: string; start?: number; end?: number; good?: string; code?: string };
 
 /** Lo que se sabe de la lección al revisar «Ahora tú»: sus temas, su tabla y en qué idioma está una palabra. */
-export type OwnContext = { codes?: readonly string[]; rows?: readonly (readonly (string | null | undefined)[])[]; tongue?: (w: string) => "it" | "es" | undefined };
+export type OwnContext = { codes?: readonly string[]; rows?: readonly (readonly (string | null | undefined)[])[]; tongue?: (w: string) => "it" | "es" | undefined; /** Cómo se dice en italiano una palabra española, si la app la enseña. */ italian?: (w: string) => string | undefined };
 /** «bebo», «sueño», «celoso»: palabras españolas que el italiano no tiene. Si la tabla de la lección trae la italiana, se dice cuál. */
-const spanishWords = (text: string, { rows = [], tongue }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<![\p{L}'’])\p{Ll}{3,}(?!\p{L})/gu)].filter((m) => !isItalian(m[0]) && tongue(m[0]) === "es").map((m) => {
-  const row = rows.find((r) => new RegExp(`(?<!\\p{L})${m[0]}(?!\\p{L})`, "iu").test(r[0] ?? ""));
-  return { note: `«${m[0]}» es español.${row?.[1] ? ` En la tabla de esta lección: «${row[1]}».` : " Búscala en italiano."}`, start: m.index, end: m.index + m[0].length };
+const spanishWords = (text: string, { rows = [], tongue, italian }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<!\p{L})\p{Ll}{3,}(?!\p{L})/gu)].filter((m) => !isItalian(m[0]) && tongue(m[0]) === "es").map((m) => {
+  const row = rows.find((r) => new RegExp(`(?<!\\p{L})${m[0]}(?!\\p{L})`, "iu").test(r[0] ?? "")), it = italian?.(m[0]);
+  return { note: `«${m[0]}» es español.${it ? ` En italiano es «${it}».` : row?.[1] ? ` En la tabla de esta lección: «${row[1]}».` : " Búscala en italiano."}`, start: m.index, end: m.index + m[0].length };
 });
+/** «Impuesti»: ni el diccionario ni la app la conocen. No se afirma que esté mal, pero callarlo parecía un visto bueno (docs/loop/ronda-12-profesor.md, I5). */
+const unknownWords = (text: string, { tongue }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<![\p{L}\d-])\p{Ll}{4,}(?![\p{L}\d'’-])/gu)].filter((m) => !isItalian(m[0]) && !tongue(m[0])).slice(0, 1)
+  .map((m) => ({ note: `«${m[0]}» no está en el diccionario de la app. Puede estar bien: revisa cómo se escribe.`, start: m.index, end: m.index + m[0].length }));
 export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null, about: OwnContext = {}): string[] => {
   const touches = (s: Slip, o: Slip) => o.start !== undefined && s.start !== undefined && o.start < s.end! && s.start < o.end!;
   const own = findSlips(text, verbs), free = freeSlips(text, verbs, about.tongue).filter((s) => !own.some((o) => touches(s, o))), found = [...free, ...own];
   const all = [...found, ...spanishWords(text, about).filter((s) => !found.some((o) => touches(s, o)))];
+  all.push(...unknownWords(text, about).filter((s) => !all.some((o) => touches(s, o))));
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
   if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
   // Varias palabras españolas van en un solo aviso: si no, ocupan los tres y tapan el error de gramática.
@@ -163,7 +167,7 @@ function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
   // «Vicino di casa» es el vecino; ante un pronombre, siempre es el lugar.
   for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m.index, m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
   if (detector) for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.start, e.found, e.suggestion, e.message, e.code); else out.push({ note: `Sobra «${e.found.trim()}». ${e.message}` });
-  for (const m of text.matchAll(re(`(${Object.keys(IN_COURSE).join("|")})(?=\\s+(?:sempre\\s+|ancora\\s+|già\\s+)?\\p{L}+(?:ando|endo)${E})`))) if (!NOT_GERUND.test(text.slice(m.index + m[0].length))) say(m.index, m[0], IN_COURSE[m[1].toLowerCase()], "Para lo que está pasando ahora se usa «stare» + gerundio, no «essere»: sto parlando.");
+  for (const m of text.matchAll(re(`(${Object.keys(IN_COURSE).join("|")})(?=\\s+(?:sempre\\s+|ancora\\s+|già\\s+)?\\p{L}+(?:ando|endo)${E})`))) if (!NOT_GERUND.test(text.slice(m.index + m[0].length))) say(m.index, m[0], /^sono$/i.test(m[1]) && /(?<!\p{L})(?:loro|(?:i|gli|le)\s+(?:(?:miei|tuoi|suoi|mie|tue|sue|nostr[ie]|vostr[ie])\s+)?\p{L}+)\s+(?:non\s+)?$/iu.test(text.slice(0, m.index)) ? "stanno" : IN_COURSE[m[1].toLowerCase()], "Para lo que está pasando ahora se usa «stare» + gerundio, no «essere»: sto parlando.");
   return out;
 }
 
@@ -176,12 +180,17 @@ const ABOUT_NOUN = new Set(["ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "
  * Lo mismo para una respuesta de un ejercicio: solo los errores de forma que no contradicen a ninguna respuesta aceptada. Cada uno trae la frase
  * ya arreglada en ese punto, para seguir comparando lo demás.
  */
-export function slipsIn(said: string, accepted: readonly string[], verbs?: VerbsDoc): { note: string; bad: string[]; start: number; end: number; good: string; /** Se ve mejor aquí que comparando: va antes. */ first: boolean }[] {
+export function slipsIn(said: string, accepted: readonly string[], verbs?: VerbsDoc, /** También con las reglas generales del texto propio. */ general = false): { note: string; bad: string[]; start: number; end: number; good: string; /** Se ve mejor aquí que comparando: va antes. */ first: boolean }[] {
   const all = accepted.map((a) => wordsOf(a.replace(/(?<!\p{L})a (me|te) /giu, (_m, w: string) => `a_${w} `))), has = (seq: string[]) => all.some((a) => ` ${a.join(" ")} `.includes(` ${seq.join(" ")} `));
-  return findSlips(said, verbs).flatMap(({ note, start, end, good, code }) => {
+  // «Loro sono parlando»: «sono» es «sto» o «stanno»; la respuesta dice cuál (docs/loop/ronda-12-profesor.md, I3).
+  const theirs = all.some((x) => x.includes("stanno")) && !all.some((x) => x.includes("sto"));
+  // Y los de las reglas generales («non capo», «dame il numero», «no sentiamo»), solo si el arreglo es lo que dice una respuesta (menores 6 y 7).
+  const found = findSlips(said, verbs), more = !general ? [] : ownRules(said, verbs).filter((r) => { const rest = said.slice(r.start + r.bad.length).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", before = said.slice(0, r.start).match(/[\p{L}'’]+\s+$/u)?.[0] ?? ""; return !found.some((s) => s.start !== undefined && s.start < r.start + r.bad.length && r.start < s.end!) && (has(wordsOf(r.good + rest)) || (!rest && has(wordsOf(before + r.good)))); })
+    .map((r): Slip => ({ note: `Escribiste «${r.bad}»: se dice «${r.good}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
+  return [...found, ...more].map((s) => (theirs && s.good === "sto" ? { ...s, good: "stanno", note: s.note.replace("«sto»", "«stanno»").replace("sto parlando", "stanno parlando") } : s)).flatMap(({ note, start, end, good, code }) => {
     if (start === undefined || end === undefined || good === undefined || code === "ERR_CE_AGREEMENT") return [];   // «c'erano un castello»: con la respuesta a la vista, typicalErrors dice además si es uno o varios
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];
-    if (has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
+    if (!more.some((m) => m.note === note && good.toLowerCase().endsWith(said.slice(start, end).toLowerCase())) && has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
     const fits = has(wordsOf(good + rest));
     if (!fits && code && NEEDS_ANSWER.has(code)) return [];
     if (!fits && code && ABOUT_NOUN.has(code) && !(noun && all.some((a) => a.includes(noun)) && all.every((a) => !a.includes(noun) || !isDeterminer(a[a.indexOf(noun) - 1] ?? "")))) return [];

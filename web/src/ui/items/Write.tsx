@@ -5,7 +5,8 @@ import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
 import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
-import { useCardFor, useDiagnoseCtx } from "../kit/RulesContext";
+import { useCardFor, useDiagnoseCtx, useLessonWords } from "../kit/RulesContext";
+import { mixUp } from "../../state/lessonWords";
 import { diagnose, isCertain, isFormError, lessonError } from "../../state/diagnose";
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
@@ -53,16 +54,18 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const fix = (item as WriteItem & { fix_wrong?: string }).fix_wrong;   // «Corrige el error»: la frase con el error típico a la vista
   const from = (item as WriteItem & { transform_from?: string }).transform_from;   // «Transformar»: la frase italiana de partida
   const tables = useDiagnoseCtx();
+  const lessonVocab = useLessonWords(item.target_error_codes);
   const accepted = useMemo(() => acceptedForms(item.accepted_it, item.source_es), [item]);
   const diag = useMemo(() => ({ ...tables, accepted, es: item.source_es }), [tables, accepted, item.source_es]);
   /** El error seguro que esta lección enseña a evitar («Non sei ridicolo», «C'è che…»): con él, traer la palabra pedida no demuestra nada. */
+  const swapped = (said: string, ref: string) => mixUp(said, ref, accepted, lessonVocab);
   /** Falla otra palabra de la tabla de esta misma lección («quanti diti» por «quante dita»): también es lo de la lección (docs/loop/ronda-10-principiante.md, I1). */
   const tableSlip = (said: string, ref: string) => {
     if (!(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return undefined;
     const ws = (t: string) => [...(t.toLowerCase().match(/\p{L}{4,}/gu) ?? [])] as string[], mine = ws(said), good = ws(ref);
     const missed = (card?.rows ?? []).flatMap((r) => ws(r[1])).filter((w) => good.includes(w) && !mine.includes(w));
     const wrong = diagnose(said, ref, diag).find((c) => { const f = c.match(/^Falso amigo: «([^»]+)»/)?.[1]; return !!f && (card?.rows ?? []).some((r) => ws(r[1]).some((w) => w.slice(0, -1) === f.slice(0, -1))); });
-    return wrong ?? (missed.length ? diagnose(said, ref, diag).find((c) => isCertain(c) && missed.some((w) => c.toLowerCase().includes(w))) : undefined);
+    return swapped(said, ref) ?? wrong ?? (missed.length ? diagnose(said, ref, diag).find((c) => isCertain(c) && missed.some((w) => c.toLowerCase().includes(w))) : undefined);
   };
   /** Trae la forma de la lección y todo lo demás que enseña su tabla y va en esta frase. */
   const showsTarget = (said: string, ref: string, target?: string, codes?: readonly string[]) => showsForm(said, ref, target, codes) && !missesRow(said, ref, card?.rows);
@@ -184,7 +187,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : from
         ? <div className="ask"><p className="eyebrow">Cambia esta frase</p><p className="es" lang="it">{from}</p><p className="es-line">para que diga: «{item.source_es}»{personHint(item.source_es, item.accepted_it) && ` ${personHint(item.source_es, item.accepted_it)}`}</p></div>
-        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
+        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}{(item.target_error_codes ?? []).includes("ERR_STARE_GERUNDIO") && /[ae]ndo(?!\p{L})/u.test(item.accepted_it[0]) && <p className="es-line">Dilo con «stare» y el gerundio.</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Ayuda</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${glossFor(es)}`}</span>)}</p>
       )}
@@ -203,6 +206,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best} accepted={accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
+          cause={exact ? undefined : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>

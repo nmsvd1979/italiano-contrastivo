@@ -52,6 +52,22 @@ export const inflect = (w: string, tag: string): string | undefined => {
   for (const e of entries(w)) if (e.tag[0] === tag[0] || (/[MF]/.test(e.tag[0]) && /[MF]/.test(tag[0]))) { const hit = e.ends.find(([, tags]) => tags.includes(tag)); if (hit) return e.stem + hit[0]; }
   return undefined;
 };
+/** Otra forma del mismo verbo: conjugate("cenando", "p2") → «cena». */
+export const conjugate = (w: string, tag: string): string | undefined => {
+  for (const e of entries(w)) if (/^(?:[gn]$|[pifcs]\d)/.test(e.tag)) { const hit = e.ends.filter(([end, tags]) => tags.includes(tag) && (tag !== "n" || /re$/.test(e.stem + end))).sort((a, b) => b[0].length - a[0].length)[0]; if (hit) return e.stem + hit[0]; }   // «dormono», no «dormon»
+  return undefined;
+};
+const OWN_GERUND: Record<string, string> = { dicendo: "dire", facendo: "fare", bevendo: "bere" };
+/** «cenendo» → «cenando», «tossando» → «tossendo»: el gerundio con la vocal del otro grupo de verbos. Nada si lo escrito existe o si el arreglo no. */
+export function gerundFix(w: string): { good: string; inf: string } | undefined {
+  const m = /^(\p{L}{2,}?)([ae])ndo$/u.exec(w);
+  if (!m || isItalian(w)) return undefined;
+  const good = `${m[1]}${m[2] === "a" ? "e" : "a"}ndo`;
+  if (!isItalian(good)) return undefined;
+  const inf = OWN_GERUND[good] ?? conjugate(good, "n") ?? (m[2] === "e" ? [`${m[1]}are`] : [`${m[1]}ere`, `${m[1]}ire`]).find((x) => inDictionary(x));
+  return inf ? { good, inf } : undefined;
+}
+export const GERUND_WHY = (inf: string, good: string): string => (/^(?:dire|fare|bere)$/.test(inf) ? `«${inf[0].toUpperCase() + inf.slice(1)}» hace «${good}».` : `«${inf[0].toUpperCase() + inf.slice(1)}» termina en «-${inf.slice(-3)}», y esos verbos hacen «-${good.slice(-4)}».`);
 /** El infinitivo del verbo de esta forma, con su persona y tiempo. */
 export const verbForms = (w: string): { inf: string; tense: string; person: number }[] =>
   entries(w).flatMap((e) => { const inf = /^[pifcs]\d$/.test(e.tag) ? e.ends.find(([end, tags]) => tags.includes("n") && /re$/.test(e.stem + end)) : undefined; return inf ? [{ inf: e.stem + inf[0], tense: e.tag[0], person: +e.tag[1] }] : []; });

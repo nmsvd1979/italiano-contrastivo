@@ -8,7 +8,7 @@
  */
 import { distance, likeness, numberWord, wordsOf } from "./equivalents";
 import { ALSO_SPANISH, FALSE_FRIENDS, GROUPS, numberEs } from "./falseFriends";
-import { adjOf, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
+import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
 import { verbIndex } from "./verbForms";
 import type { VerbsDoc } from "./verbs";
 
@@ -20,7 +20,7 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 const TAUGHT: Record<string, RegExp> = {
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
   "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-avere": /CE_AGREEMENT|CE_IMPERFETTO/, piace: /PIACERE/,
-  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/,
+  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/,
 };
 /** Errores que explican los demás de la frase: se dice la causa y no sus consecuencias, aunque la comparación haya nombrado esas palabras. */
 export const ROOT_CAUSES: ReadonlySet<string> = new Set(["mancare", "piace", "hay-avere"]);
@@ -181,6 +181,18 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     }
     if (/^necessit(?:o|i|a|iamo|ate|ano)$/.test(w) && esHas(/necesit/) && !anywhere(w) && / bisogno | serv/.test(right)) say("bisogno", `«Necesitar» se dice «avere bisogno di»: «ho bisogno di…». «${cap(w)}» suena a traducción del español.`, i, i, b.filter((r) => AVERE.test(r) || /^(?:bisogno|d[ie]\p{L}*|mi|serv\p{L}+)$/u.test(r)));
   }
+
+  // --- «Sta cenendo», «sta cena», «loro sono parlando»: lo que está pasando ahora (docs/loop/ronda-12-profesor.md, G1, I1 e I3)
+  const isGer = (w?: string) => !!w && /^\p{L}{2,}[ae]ndo$/u.test(w) && !/^(?:quando|mando|comando|bando|mondo|prendo|vendo|rendo|spendo|attendo|scendo|intendo|difendo|dipendo|offendo|stupendo|tremendo|orrendo)$/.test(w);
+  const now = all.find((x) => x.some((w, k) => STARE.test(w) && isGer(x[k + 1]))), nowAt = now ? now.findIndex((w, k) => STARE.test(w) && isGer(now[k + 1])) : -1;
+  a.forEach((w, i) => {
+    const fix = anywhere(w) ? undefined : gerundFix(w);
+    if (fix && (!now || now.includes(fix.good))) { say("gerund", `Forma del verbo: el gerundio es «${fix.good}», no «${w}». ${GERUND_WHY(fix.inf, fix.good)}`, i, i, [fix.good]); return; }
+    if (!now) return;
+    const sta = now[nowAt], ger = now[nowAt + 1], next = a[i + 1];
+    if (ESSERE.test(w) && isGer(next)) say("gerund", `Verbo equivocado: para lo que está pasando ahora se usa «stare», no «essere»: «${sta} ${ger}», no «${w} ${next}».`, i, i, [sta]);
+    else if (STARE.test(w) && next && !isGer(next) && !has(w, next) && (inf(next) || isVerbForm(next) || verbs_(next)) && next.slice(0, 2) === ger.slice(0, 2)) say("gerund", `Forma del verbo: detrás de «${w}» va el gerundio, la forma en «-ando» o «-endo»: «${sta} ${ger}», no «${w} ${next}».`, i + 1, i + 1, [ger]);
+  });
 
   // --- 2. Mandato negativo: «non» + una persona, donde la respuesta lleva el infinitivo
   const order = (x: string[]) => { const k = x.indexOf("non"); return k >= 0 && k <= 3 && !x.slice(0, k).some((w) => /^(?:io|tu|che|se)$/.test(w)) && (inf(x[k + 1]) || (CLITIC.test(x[k + 1] ?? "") && inf(x[k + 2]))); };
@@ -428,6 +440,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (w === "di" && next === "che" && /^(?:paura|conto|cred[oei]|pens[oia]|sicur[oa]|dic[oei]|sper[oia])$/.test(p) && !has("di", "che") && new RegExp(` ${p} che `).test(right)) { say("prep", `Sobra «di»: delante de «che» no se pone: «${p} che…».`, i); continue; }
     // «Dopo del pranzo»: el mismo error con el artículo pegado (docs/loop/ronda-10-profesor.md, I3).
     if (/^(?:del|dello|della|dell'|dei|degli|delle)$/.test(w) && p === "dopo" && next && / dopo /.test(right) && !has("dopo", w)) { const d = DETS.get(w), art = d?.g ? determiner({ ...d, prep: undefined }, d.g, d.n, next) ?? "" : "l'"; say("prima-di", `Sobra «di»: «después de» es solo «dopo», sin «di»: «dopo ${join(art, next)}», no «dopo ${join(w, next)}».`, i, i, [art, ""]); continue; }
+    if (w === "su" && next === "di" && /^pens/.test(p) && /^(?:me|te|lui|lei|noi|voi|loro|sé)$/.test(a[i + 2] ?? "") && !has("su", "di")) { const pre = b[b.lastIndexOf(a[i + 2]) - 1]; if (/^(?:a|di|da|con|per|in)$/.test(pre ?? "")) { say("prep", `Preposición: aquí va «${pre}», no «su di»: «${pre} ${a[i + 2]}».`, i, i + 1, [pre]); continue; } }
     if (w === "di" && p === "dopo" && next && !inf(next) && !/^(?:me|te|lui|lei|noi|voi|loro|che)$/.test(next) && / dopo /.test(right) && !has("dopo", "di")) { say("prep", `Sobra «di»: «después de» es solo «dopo»: «dopo ${next}».`, i); continue; }
     if (/^(?:di|del|dello|della|dell'|dei|degli|delle)$/.test(w) && p === "dietro" && next && !/^(?:me|te|lui|lei|noi|voi|loro)$/.test(next) && !has(p, w) && / dietro /.test(right)) { say("prep", `Sobra «di»: «detrás de» es solo «dietro» y el artículo: «${b[b.indexOf("dietro") + 1] ? `dietro ${join(b[b.indexOf("dietro") + 1], next)}` : "dietro"}».`, i, i, [b[b.indexOf("dietro") + 1] ?? ""]); continue; }
     if (w === "di" && /^cambi/.test(p) && /^(?:idea|argomento|lavoro|casa|tema)$/.test(next) && !has("di", next)) { say("prep", `Sobra «di»: en italiano se dice «${p} ${next}».`, i); continue; }
@@ -594,6 +607,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const r = near ?? (at(i) && !a.includes(at(i)) && !DETS.has(at(i)) && at(i).length > 2 && (a[i - 1] === b[pair[i] - 1] || a[i + 1] === b[pair[i] + 1]) ? at(i) : undefined);
     const inPlace = !!near && (a.length === 1 || a[i - 1] === b[b.indexOf(near) - 1] || a[i + 1] === b[b.indexOf(near) + 1]) && !(b[b.indexOf(near) - 1] === "in" && a[i - 1] !== "in");
     if (source && r && plain(source) === r && w !== r) say("spelling", `Ortografía: «${w}» no existe en italiano. Se escribe «${r}».`, i, i, [r]);
+    else if (/^refrigerator[ei]$/.test(w) && r) say("spanish", `«${w}» es el nombre técnico del aparato. El de la cocina se llama «${r}».`, i, i, [r]);
     else if (source && !(near && likeness(w, near) > likeness(w, plain(source)))) say("spanish", `Palabra del español: «${w}» no existe en italiano${plain(source) === plain(w) ? "" : `; sale de «${source}»`}.${r ? ` Aquí va «${r}».` : ""}`, i, i, r ? [r] : []);
     else if (/^(?:bevere|bevendo)$/.test(w) && b.includes("bere")) say("spelling", "El infinitivo de «bevo» es «bere», no «bevere».", i, i, ["bere"]);
     else if (r && near2 && /[aeiou]s?$/.test(w) && !/[jkwxy]/.test(w) && !(near && near.length > 3)) say("unknown", `«${w}» no existe en italiano. Aquí va «${r}».`, i, i, [r]);

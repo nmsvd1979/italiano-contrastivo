@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ownNotes } from "../state/ownNotes";
-import { tongueOf } from "./kit/RulesContext";
+import { italianOf, tongueOf } from "./kit/RulesContext";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, CourseModule } from "../content/load";
 import { AiError, type ChatError, chatTurn, loadAi, transcribeAudio, transcribeOn } from "../state/ai";
@@ -144,7 +144,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
     const fixes = msgs.map((m, k) => [m, k] as const).filter((x): x is readonly [Extract<Msg, { who: "me" }>, number] => x[0].who === "me" && !!x[0].corrected);
     const unseen = mine.filter((m) => !m.seen).length;
     // Lo que la app reconoce sola: si la IA no contestó, es la única revisión; si contestó y no vio nada, también se dice.
-    const own = mine.filter((m) => !m.corrected).map((m) => ({ it: m.it, notes: ownNotes(m.it, pack.verbs, null, { tongue: tongueOf(pack) }) })).filter((x) => x.notes.length > 0);
+    const own = mine.filter((m) => !m.corrected).map((m) => ({ it: m.it, notes: ownNotes(m.it, pack.verbs, null, { tongue: tongueOf(pack), italian: italianOf(pack) }) })).filter((x) => x.notes.length > 0);
     return (
       <main>
         <h1>Conversación terminada</h1>

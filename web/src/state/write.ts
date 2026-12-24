@@ -2,6 +2,7 @@ import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
+import { verbForms } from "./lexicon";
 import { closeness, equivalents, joinSpelling } from "./equivalents";
 
 /**
@@ -33,9 +34,18 @@ const otherEnding = (mine: string, want: string): boolean => { const a = mine.ma
 /** «Pagado» por «pagando», «utilizzamo» por «utilizziamo», «tornarò» por «tornerò»: es la forma del verbo, no un descuido (barrido de la ronda 8). */
 const otherForm = (mine: string, want: string): boolean =>
   (/[ai]d[oaie]$/.test(mine) && !/[ai]d[oaie]$/.test(want)) || (/iamo$/.test(want) && !/iamo$/.test(mine)) || (/er(?:o|ai|a|emo|ete|anno)$/.test(want) && /ar(?:o|ai|a|emo|ete|anno)$/.test(mine));
+/**
+ * «Cenendo» por «cenando», «parlevo» por «parlavo», «dormete» por «dormite»: la vocal de delante de la terminación dice de qué grupo es el verbo. Es
+ * gramática, no un descuido (docs/loop/ronda-12-profesor.md, G1: una prueba con los ocho gerundios mal formados daba 8 de 8).
+ */
+const VERB_TAIL = /^(?:ndo|v(?:[oia]|amo|ate|ano)|t[oaie]|r(?:e|o|a|ai|emo|ete|anno|ei|esti|ebbe|emmo|este|ebbero)|ss(?:i|e|imo|ero)|st[ei]|mmo|rono)$/;
+const otherVowel = (mine: string, want: string): boolean => {
+  const i = mine.length === want.length ? [...mine].findIndex((c, k) => c !== want[k]) : -1;
+  return i > 1 && /[aei]/.test(mine[i]) && /[aei]/.test(want[i]) && mine.slice(i + 1) === want.slice(i + 1) && VERB_TAIL.test(want.slice(i + 1));
+};
 const doubles = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 const slip = (mine: string, want: string): boolean =>
-  mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && !otherForm(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
+  mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && !otherForm(mine, want) && !otherVowel(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
 const SUBJECT = /^(io|tu|noi|voi)\s+/;
 const clean = (s: string) =>
@@ -55,7 +65,7 @@ const thirdPerson = (es?: string): RegExp | undefined => {
   return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : /^(?:lui|lei)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|ne)\s+)*(?:ha|è|può|\p{L}{2,}[ae])(?:\s|$))/u;
 };
 
-const NOT_BEFORE_SUBJECT = /^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|che|di)$/;
+const NOT_BEFORE_SUBJECT = /^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|sto|stai|sta|stiamo|state|stanno|ho|hai|ha|abbiamo|avete|hanno|che|di)$/;
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
 const innerSubject = (s: string, es = ""): string =>
   // «Lei» es «usted» (o «ella»): se puede poner u omitir en «come sta», «come si chiama»… y, si la consigna trata de usted, en cualquier parte como
@@ -66,8 +76,20 @@ const innerSubject = (s: string, es = ""): string =>
 
 /** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
 const NEAR_ENOUGH = 0.7;
+/**
+ * Si una respuesta guardada vale con «sono stato» y con «sono stata», el español no dice quién habla y las demás también valen con los dos: a una mujer
+ * se le tachaba «Alcuni anni fa sono stata» (docs/loop/ronda-12-profesor.md, I7).
+ */
+const OPEN = /(?<=(?<!\p{L})(?:sono|sei|siamo|siete|ero|eri|sarò|sarai|sarei|saresti|mi sono|ti sei)\s+(?:(?:già|appena|sempre|mai|molto|così|più|non)\s+)?)(\p{L}{2,}(?:t|s|n|r|c|d|l|v|p|z|g))([oaie])(?!\p{L})/u;
+const OTHER: Record<string, string> = { o: "a", a: "o", i: "e", e: "i" };
+const twinOf = (a: string): string | undefined => { const m = OPEN.exec(a); return m ? a.slice(0, m.index) + m[1] + OTHER[m[2]] + a.slice(m.index + m[0].length) : undefined; };
+export function bothGenders(stored: readonly string[]): string[] {
+  const twins = stored.map(twinOf);
+  if (!twins.some((t) => t && stored.includes(t))) return [...stored];
+  return [...stored, ...twins.filter((t): t is string => !!t && !stored.includes(t))];
+}
 /** Lo guardado y, si se sabe qué se quería decir, sus equivalentes (salve = ciao, ora = adesso…). Lo guardado va primero: gana los empates. */
-export const acceptedForms = (stored: readonly string[], es?: string): string[] => [...stored, ...stored.flatMap((a) => equivalents(a, es).slice(1))];
+export const acceptedForms = (stored: readonly string[], es?: string): string[] => { const all = bothGenders(stored); return [...all, ...all.flatMap((a) => equivalents(a, es).slice(1))]; };
 /** Terminaciones del imperfetto y del condicional que van con cada sujeto. */
 const WITH_SUBJECT: Record<string, RegExp> = { io: /(?:vo|rei|^ero)$/, tu: /(?:vi|resti)$/, lui: /(?:va|rebbe|^era)$/, lei: /(?:va|rebbe|^era)$/, noi: /(?:vamo|remmo)$/, voi: /(?:vate|reste)$/ };
 /**
@@ -149,6 +171,9 @@ const PLACE = "(?:accanto|di fronte|davanti|di fianco|a fianco|vicino|intorno|at
 function missesLesson(answer: string, right: string, target: string, codes: readonly string[]): boolean {
   const mine = clean(answer), good = clean(right), t = clean(target);
   if (codes.includes("ERR_VOC_SALUTI")) return (LEI.test(good) && TU.test(mine)) || (TU.test(good) && LEI.test(mine));
+  // «Sto ballare», «sta cena»: la lección es el gerundio, no solo «stare». «Tom è fame»: lo que se siente va con «avere» (docs/loop/ronda-12-profesor.md, I1 e I2).
+  if (codes.includes("ERR_STARE_GERUNDIO")) { const ger = good.split(" ").find((w) => /[ae]ndo$/.test(w)); if (ger ? !mine.split(" ").includes(ger) : !/[ae]ndo(?: |$)/.test(mine)) return true; }
+  if (codes.includes("ERR_VOC_SALUTE")) { const have = good.split(" ").find((w) => /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(w)); if (have && !mine.split(" ").includes(have)) return true; }
   if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )(di (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»
   // «Dove ha messi?»: sin el pronombre no se ve con qué concuerda el participio. «Siete state pagati»: uno de los dos participios no concuerda.
   if (codes.some((c) => /PARTICIPLE_AGREEMENT/.test(c))) {
@@ -258,10 +283,19 @@ export function fitsHint(es: string, accepted: readonly string[]): string[] {
   return [...accepted.slice(0, 1), ...(personHint(es, accepted) === "(ustedes = voi)" && usesVoi(accepted[0]) ? rest.filter((x) => usesVoi(x) || /(?<!\p{L})vi(?!\p{L})/iu.test(x)) : rest)];
 }
 
+/** «Smetta di leggere» por «Deje de leer»: un pedido a «usted» que la consigna no aclara. «Piensas en mí» termina en -s, y es de tú. */
+const formalOrder = (es: string, it: string): boolean => {
+  const verb = /^[^\p{L}]*(?:non\s+)?(?:(?:mi|si|ci|lo|la|li|le|gli|ne)\s+)*(\p{L}+)/iu.exec(it)?.[1].toLowerCase() ?? "", said = /^[^\p{L}]*(?:no\s+)?(?:(?:me|se|nos|lo|la|los|las|le|les)\s+)*(\p{L}+)/iu.exec(es)?.[1].toLowerCase() ?? "";
+  const hits = verbForms(verb);
+  return hits.some((h) => h.tense === "s" && h.person <= 2) && !hits.some((h) => h.tense === "p" && h.person === 2) && /[ea](?:me|se|nos|lo|la|le)?$/.test(said) && !/s$/.test(said);
+};
 export function personHint(es: string, it: readonly string[]): string {
   if (/\bustedes\b/i.test(es)) return it.some((x) => usesVoi(x) || /(?<!\p{L})(?:voi|vi|vostr[oaie]|\p{L}+(?:ate|ete|ite|rvi))(?!\p{L})/iu.test(x)) ? "(ustedes = voi)" : "(ustedes = loro)";
   if (/\(usted\)/i.test(es)) return "";   // la frase ya lo aclara
   if (/\busted\b/i.test(es)) return "(usted = Lei)";
+  // «Piense en mí», «Puedo mostrarles los documentos»: el español no dice a quién y la respuesta sí (docs/loop/ronda-12-profesor.md, B2 y menor 1).
+  if (/(?<!\p{L})(?:les(?=\s)|\p{L}+[aei]rles(?!\p{L}))/iu.test(es) && /(?<!\p{L})(?:vi|\p{L}+[aei]rvi)(?!\p{L})/iu.test(it[0] ?? "") && !/vosotr/i.test(es)) return "(les = a ustedes, voi)";
+  if (formalOrder(es, it[0] ?? "")) return "(usted = Lei)";
   // «¿Cómo están hoy?» puede ser «ellos» o «ustedes»: si la respuesta es de voi, se dice (revisión simulada 2026-12-22).
   if (it[0] && usesVoi(it[0]) && !/(?<!\p{L})vosotr[oa]s(?!\p{L})/iu.test(es)) return "(ustedes = voi)";
   // «Viven en una casa alquilada» y «No creo en su religión» también valen por ustedes y por ellos; si solo se acepta una lectura, se dice cuál
