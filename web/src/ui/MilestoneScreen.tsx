@@ -207,7 +207,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   if (phase === "run") {
     return (
       <main className="focus">
-        <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} />
+        <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} resumed={resumed.current} />
         <ItemRunner items={exam.run} exitHref="#/ruta" overrideBudget={0} persistKey={`hito:${level}:${tries}`} onFinish={async (r) => {
           readAcc.current = [];
           await checkpoint({ run: { parts: exam.parts, answers: r.answers } });
@@ -221,7 +221,8 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   if (phase === "read" && runDone) {
     return (
       <main className="focus">
-        <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} />
+        <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} resumed={resumed.current} />
+        <p className="runner-meta">Texto {readIdx + 1} de {readings.length} · {readings[readIdx].listenOnly ? "escuchar" : "leer"}</p>
         <ReadingStep key={readings[readIdx].r.id} reading={readings[readIdx].r} hideTranslation listenOnly={readings[readIdx].listenOnly} exitHref="#/ruta" onFinish={async (correct, total) => {
           readAcc.current.push(...Array.from({ length: total }, (_, i) => ({ part: readings[readIdx].part, ok: i < correct })));
           await checkpoint({ read: readAcc.current, readDone: readIdx + 1 });

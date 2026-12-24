@@ -235,7 +235,8 @@ button[data-state="wrong"] { border-color: var(--bad); background: var(--bad-bg)
 .built { border-bottom: 2px solid var(--line); margin-bottom: var(--sp3); }
 .built button, .bank button { font-size: 18px; font-weight: 400; min-height: 46px; padding: 8px 14px; }
 .bank button:disabled { opacity: .25; }
-.built .end { align-self: center; font-size: 22px; color: var(--muted); margin-left: calc(var(--sp1) * -1); }
+.built .end { align-self: center; font-size: 22px; color: var(--muted); }
+.built button + .end { margin-left: calc(var(--sp1) * -1); }
 
 .feedback { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; --fb-bg: var(--card); background: var(--card); color: var(--ink); padding: var(--sp4) 20px calc(var(--sp4) + env(safe-area-inset-bottom)); border-top: 3px solid var(--line); border-radius: 22px 22px 0 0; animation: sheet-in var(--dur) cubic-bezier(.3, 1.15, .5, 1); max-height: 62dvh; overflow-y: auto; box-shadow: 0 -10px 30px -18px color-mix(in srgb, var(--ink) 55%, transparent); }
 @keyframes sheet-in { from { transform: translateY(100%); } to { transform: none; } }
@@ -293,7 +294,10 @@ section > h2 + .contrast { border-top: 0; padding-top: var(--sp1); }
 .words .sieve { color: var(--muted); }
 .words .sieve.opaca { color: var(--accent); font-weight: 600; }
 table.doc { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin: 0 0 var(--sp4); }
-table.doc.wide { min-width: 520px; }   /* solo las tablas de muchas columnas (horario semanal) se desplazan de lado */
+table.doc.by-col th[scope="row"] { width: 30%; font-weight: 400; white-space: nowrap; }
+table.doc.by-col .group { background: var(--card); font-family: var(--serif); font-size: 1.05rem; }
+details.again { margin-top: var(--sp4); }
+details.again p { margin: 0 0 var(--sp2); font-family: var(--serif); font-size: 18px; }
 table.doc th, table.doc td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 table.doc thead th { background: var(--card); }
 
@@ -773,13 +777,14 @@ main.chat-ai { padding-bottom: 210px; }
 .chat-fix .now span[lang] { display: block; font-family: var(--serif); font-size: 17px; }
 .chat-err s { color: var(--muted); }
 .chat-err details { font-size: 14px; }
-.chat-input { display: flex; gap: var(--sp2); align-items: stretch; }
+.chat-input { display: flex; gap: var(--sp2); align-items: center; }
 .chat-input textarea { flex: 1; font-size: 17px; min-height: 52px; resize: none; }
 .chat-row { display: flex; gap: var(--sp2); }
 .chat-row button { flex: 1; min-height: 48px; }
 .chat-pick { list-style: none; padding: 0; display: grid; gap: var(--sp2); }
 .chat-fixes { list-style: none; padding: 0; }
 .chat-fixes li { padding: var(--sp2) 0; border-bottom: 1px solid var(--line); }
+.chat-fixes li:last-child { border-bottom: 0; }
 .chat-fixes .was { text-decoration: line-through; color: var(--muted); margin: 0; }
 .chat-fixes .now { font-family: var(--serif); font-size: 18px; margin: 2px 0 6px; }
 

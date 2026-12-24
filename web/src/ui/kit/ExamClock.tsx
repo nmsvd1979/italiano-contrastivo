@@ -11,10 +11,11 @@ export const clock = (secs: number): string => {
  * Cronómetro del examen: el de verdad tiene tiempo, y practicar sin él deja la sorpresa para el día. Solo informa (no corta el examen):
  * muestra lo que llevas frente al tiempo sugerido y avisa en rojo al pasarlo (revisión 2026-12-21, «simulacro con tiempos»).
  */
-export function ExamClock({ startedAt, suggestedSecs }: { startedAt: number; suggestedSecs: number }) {
+export function ExamClock({ startedAt, suggestedSecs, resumed = false }: { startedAt: number; suggestedSecs: number; /** Retomado: lo de antes no se midió, así que no se compara con el tiempo del examen. */ resumed?: boolean }) {
   const [now, setNow] = useState(() => Date.now());
   useEffect(() => { const id = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(id); }, []);
   const elapsed = (now - startedAt) / 1000;
+  if (resumed) return <p className="runner-meta" role="timer" aria-label="Tiempo del examen">Desde que lo retomaste: {clock(elapsed)}</p>;
   return (
     <p className="runner-meta" role="timer" aria-label="Tiempo del examen" data-over={elapsed > suggestedSecs ? "true" : undefined}>
       Tiempo: {clock(elapsed)} de unos {Math.round(suggestedSecs / 60)} min{elapsed > suggestedSecs ? " · te pasaste del tiempo sugerido" : ""}

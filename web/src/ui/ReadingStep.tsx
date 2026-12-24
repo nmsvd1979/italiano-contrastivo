@@ -21,6 +21,39 @@ const RANK: Record<string, number> = { A1: 0, "A1+": 0, A2: 1, B1: 2, B2: 3 };
 export const aboveLevel = (reading: Reading, learnerLevel?: string): boolean =>
   learnerLevel !== undefined && learnerLevel in RANK && reading.level in RANK && RANK[reading.level] > RANK[learnerLevel];
 
+/** Un documento (cartel, horario, formulario). Con muchas columnas no cabe en el teléfono y lo que quedaba fuera no se veía: va por bloques, uno por día (docs/loop/ronda-12-disenador.md, I3). */
+function DocTable({ table }: { table: NonNullable<Reading["table"]> }) {
+  if (table.head.length > 4) {
+    return (
+      <table className="doc by-col" lang="it">
+        {table.head.slice(1).map((h, c) => (
+          <tbody key={h}>
+            <tr><th scope="rowgroup" colSpan={2} className="group">{h}</th></tr>
+            {table.rows.filter((row) => row[c + 1]).map((row) => <tr key={row[0]}><th scope="row">{row[0]}</th><td>{row[c + 1]}</td></tr>)}
+          </tbody>
+        ))}
+      </table>
+    );
+  }
+  return (
+    <table className="doc" lang="it">
+      <thead><tr>{table.head.map((h, k) => <th key={k} scope="col">{h}</th>)}</tr></thead>
+      <tbody>{table.rows.map((row, r) => <tr key={r}>{row.map((c, k) => (k === 0 ? <th key={k} scope="row">{c}</th> : <td key={k}>{c}</td>))}</tr>)}</tbody>
+    </table>
+  );
+}
+
+/** El texto a mano mientras respondes: leer mide si entiendes, no si te lo sabes de memoria (docs/loop/ronda-12-disenador.md, I4). */
+function TextAgain({ reading }: { reading: Reading }) {
+  return (
+    <details className="how again">
+      <summary>Ver el texto</summary>
+      <h3 lang="it">{reading.title}</h3>
+      {reading.table ? <DocTable table={reading.table} /> : reading.sentences.map((s) => <p key={s.id} lang="it">{s.speaker && <strong>{s.speaker}: </strong>}{s.it}</p>)}
+    </details>
+  );
+}
+
 export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false }: {
   reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number) => void; exitHref?: string;
   /** Entrada del módulo: una de las preguntas se responde escribiendo en italiano y se compara con la frase del texto. */
@@ -84,14 +117,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
           <summary>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · fuente y traducción (IA, sin revisar por un nativo)</summary>
           <p><small>{reading.kind === "dialogo" ? "Diálogo" : reading.kind === "documento" ? "Documento" : "Lectura"} · {reading.authored ? "Texto escrito por la IA (Claude) para esta app: no es de un libro ni lo revisó un nativo." : `${reading.source.book} (${reading.source.authors}), ${reading.source.license}.${reading.adapted ? " Texto adaptado: con recortes o correcciones menores." : ""}`}{hideTranslation ? "" : " Traducción al español: IA, sin revisar por un nativo."}</small></p>
         </details>
-        {reading.table && (
-          <div style={{ overflowX: "auto" }}>
-            <table className={reading.table.head.length > 3 ? "doc wide" : "doc"} lang="it">
-              <thead><tr>{reading.table.head.map((h, k) => <th key={k} scope="col">{h}</th>)}</tr></thead>
-              <tbody>{reading.table.rows.map((row, r) => <tr key={r}>{row.map((c, k) => (k === 0 ? <th key={k} scope="row">{c}</th> : <td key={k}>{c}</td>))}</tr>)}</tbody>
-            </table>
-          </div>
-        )}
+        {reading.table && <DocTable table={reading.table} />}
         {reading.table && !hideTranslation && tableWords.length > 0 && (
           <details className="how">
             <summary>Ver qué significan las palabras difíciles</summary>
@@ -201,6 +227,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
           <li key={i}><button type="button" disabled={picked !== null} data-state={picked === null ? undefined : i === question.answer ? "correct" : i === picked ? "wrong" : undefined} onClick={() => setPicked(i)}>{o}</button></li>
         ))}
       </ul>
+      {!listenOnly && picked === null && <TextAgain reading={reading} />}
       {picked !== null && (
         <Feedback ok={ok} answer={question.evidence !== undefined ? reading.sentences[question.evidence].it : undefined}
           why={ok ? undefined : question.evidence !== undefined && reading.sentences[question.evidence].es ? `En español: «${reading.sentences[question.evidence].es}» Ahí está la respuesta: ${question.options[question.answer]}` : `La respuesta es: ${question.options[question.answer]}`} onContinue={next} />
