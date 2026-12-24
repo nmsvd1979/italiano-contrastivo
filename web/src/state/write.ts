@@ -159,6 +159,11 @@ function missesLesson(answer: string, right: string, target: string, codes: read
  * reprobar los saludos por «è libero» no mide los saludos (docs/loop/ronda-02-principiante.md, G1).
  */
 export function showsTarget(answer: string, right: string, target?: string, codes: readonly string[] = []): boolean {
+  // Sin «a» personal no hay palabra que buscar: se demuestra con el verbo y la persona pegados, «visto Giorgio» (docs/loop/ronda-11-profesor.md, I5).
+  if (!target && codes.includes("ERR_PERSONAL_A")) {
+    const who = [...right.matchAll(/(?<!\p{L})(\p{Ll}{2,})\s+(\p{Lu}\p{L}+)/gu)].find((m) => !/^(?:in|di|da|su|con|per|tra|fra|signora?|signor)$/.test(m[1])), mine = clean(answer).split(" "), good = [...new Set(clean(right).split(" "))];
+    return !!who && ` ${mine.join(" ")} `.includes(` ${who[1]} ${who[2].toLowerCase()} `) && good.filter((w) => mine.includes(w)).length * 2 >= good.length;
+  }
   if (!hasTarget(answer, target) || missesLesson(answer, right, target!, codes)) return false;
   const mine = clean(answer).split(" "), good = clean(right).split(" "), t = clean(target!).split(" ");
   const common = [...new Set(good)].filter((w) => mine.includes(w)).length;
@@ -167,6 +172,24 @@ export function showsTarget(answer: string, right: string, target?: string, code
   const at = good.findIndex((_, i) => t.every((w, k) => good[i + k] === w));
   const text = ` ${mine.join(" ")} `;
   return at < 0 || [[good[at - 1], ...t], [...t, good[at + t.length]]].some((x) => x.every(Boolean) && text.includes(` ${x.join(" ")} `));
+}
+
+/** Palabras de gramática que salen en cualquier frase: que falte una no dice nada de la lección. */
+const COMMON = new Set("una uno del dei gli che con per nel sul dal non mio mia tuo tua suo sua loro essere stare sono altra altro verbo cosa persona lugar una uomo donna plural singular".split(" "));
+/**
+ * ¿Falta algo de lo que la tabla de la lección enseña y que sí está en la respuesta? Con «Mai si arrendono» estaba «mai», y con «Non ho hambre»
+ * estaba «ho», así que la app decía «lo de la lección está bien» (docs/loop/ronda-11-profesor.md, G1 e I1). «non … mai» pide además su orden,
+ * con el verbo en medio. No dice que la frase esté mal: solo que no demuestra la lección.
+ */
+export function missesRow(answer: string, right: string, rows: readonly (readonly (string | null | undefined)[])[] = []): boolean {
+  const ws = (s: string) => fold(clean(s)).split(" ").filter(Boolean), mine = ws(answer), good = ws(right);
+  const inOrder = (x: string[], [p, q]: string[]) => { const i = x.indexOf(p), j = x.lastIndexOf(q); return i >= 0 && j > i + 1; };
+  for (const cell of rows.map((r) => r[1] ?? "")) for (const part of cell.split(/[,/;]/)) {
+    const two = /^\s*([\p{L}]+)\s*…\s*([\p{L}]+)\s*$/u.exec(part);
+    if (two) { const pair = [fold(two[1].toLowerCase()), fold(two[2].toLowerCase())]; if (inOrder(good, pair) && !inOrder(mine, pair)) return true; continue; }
+    for (const w of ws(part.replace(/[…+()=→-]/g, " "))) if (w.length > 2 && !COMMON.has(w) && good.includes(w) && !mine.includes(w)) return true;
+  }
+  return false;
 }
 
 /** Ítem de escritura armado desde una oración validada: el español de pista y el italiano como respuesta. */

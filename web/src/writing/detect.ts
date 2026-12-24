@@ -28,8 +28,10 @@ const PLACES = `(?:${CITIES}|${COUNTRIES})`;
 const POSS_KIN = "(?:mia|mio|tua|tuo|sua|suo|nostra|nostro|vostra|vostro)";
 const PEOPLE_VERBS = "[Vv]edo|[Vv]edi|[Vv]ede|[Cc]onosco|[Cc]onosci|[Cc]onosce|[Aa]mo|[Aa]mi|[Aa]ma|[Aa]spetto|[Aa]spetti|[Aa]spetta|[Cc]erco|[Cc]erchi|[Cc]erca|[Cc]hiamo|[Cc]hiami|[Cc]hiama";
 const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
+/** Familiares escritos con una sola consonante: «nono», «mama», «fratelo» (docs/loop/ronda-11-profesor.md, G2). */
+export const KIN_ONE = new Map([...KIN].map((w) => [w.replace(/([^aeiou])\1/g, "$1"), w] as const).filter(([one, w]) => one !== w));
 // Tras «casa mia», «amico mio»… el posesivo va pospuesto y sin artículo: si lo que sigue es verbo, pronombre, adverbio o nexo, no es un error.
-const AFTER_POSTPOSED = new Set(["a", "al", "alla", "alle", "ai", "agli", "allo", "in", "nel", "nella", "di", "del", "per", "con", "da", "dal", "dalla", "su", "sul", "tra", "fra", "verso", "dopo", "prima", "è", "era", "sono", "ha", "hanno", "e", "ed", "o", "ma", "che", "non", "mi", "ti", "si", "ci", "lo", "la", "li", "le", "ne", "ieri", "oggi", "domani", "ora", "adesso", "molto", "tanto", "sempre", "ancora", "anche", "già", "subito", "qui", "là", "lì", "stamattina", "stasera", "stanotte", "per", "con", "a", "di", "in", "da", "su", "tra", "fra", "se", "come", "quando", "dove", "poi", "però", "perché", "mai", "più", "meno", "vive", "abita", "sta", "va", "viene", "fa", "dice", "vuole", "può", "deve"]);
+const AFTER_POSTPOSED = new Set(["qual", "quale", "quali", "quanto", "dove", "a", "al", "alla", "alle", "ai", "agli", "allo", "in", "nel", "nella", "di", "del", "per", "con", "da", "dal", "dalla", "su", "sul", "tra", "fra", "verso", "dopo", "prima", "è", "era", "sono", "ha", "hanno", "e", "ed", "o", "ma", "che", "non", "mi", "ti", "si", "ci", "lo", "la", "li", "le", "ne", "ieri", "oggi", "domani", "ora", "adesso", "molto", "tanto", "sempre", "ancora", "anche", "già", "subito", "qui", "là", "lì", "stamattina", "stasera", "stanotte", "per", "con", "a", "di", "in", "da", "su", "tra", "fra", "se", "come", "quando", "dove", "poi", "però", "perché", "mai", "più", "meno", "vive", "abita", "sta", "va", "viene", "fa", "dice", "vuole", "può", "deve"]);
 // Sustantivos que llevan el posesivo detrás en frases hechas («a casa mia», «colpa tua», «mamma mia»): ahí el posesivo no pide artículo.
 const POSTNOUN = new Set(["casa", "colpa", "mamma", "dio", "cara", "caro", "amore", "affari", "fatti", "parte", "conto"]);
 const NUM_WORDS = "due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici|tredici|quattordici|quindici|sedici|diciassette|diciotto|diciannove|venti|ventuno|ventidue|ventitré|trenta|trentuno|quaranta|cinquanta|sessanta|settanta|ottanta|novanta|cento";
@@ -106,7 +108,14 @@ const RULES: Rule[] = [
     run: (t) => [
       ...all(new RegExp(`${B}([Cc]['’]è)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("ci sono", m[1]) })),
-      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}(?![^.!?;]*\\se\\s+(?:un|una|uno|due|tre|dei|degli|delle)${E})(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})`, "dgu"), t)
+      // «C'era molti alberi», «c'erano molta gente» (docs/loop/ronda-11-profesor.md, I6).
+      ...all(new RegExp(`${B}([Cc]['’]era)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'erano", m[1]) })),
+      ...all(new RegExp(`${B}([Cc]['’]erano|[Cc]i sono)\\s+(?:(?:molta|tanta|poca)${E}|(?:molta |tanta )?gente${E})`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(/^ci/i.test(m[1]) ? "c'è" : "c'era", m[1]) })),
+      ...all(new RegExp(`${B}([Cc]['’]erano)\\s+(?:un|una|uno)${E}(?![^.!?;]*\\se\\s+(?:un|una|uno|due|tre|dei|degli|delle)${E})(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})(?!\\s+po['’])`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'era", m[1]) })),
+      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}(?![^.!?;]*\\se\\s+(?:un|una|uno|due|tre|dei|degli|delle)${E})(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})(?!\\s+po['’])`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'è", m[1]) })),
     ],
   },
@@ -122,10 +131,11 @@ const RULES: Rule[] = [
       const [s] = span(m, 1);
       const w = m[1].toLowerCase();
       if (!/^(mio|mia|miei|mie|tuo|tua|tuoi|tue|suo|sua|suoi|sue|nostro|nostra|nostri|nostre|vostro|vostra|vostri|vostre)$/.test(w)) return false;
-      if (KIN.has(m[2].toLowerCase())) return false;
+      if (KIN.has(m[2].toLowerCase()) || KIN_ONE.has(m[2].toLowerCase())) return false;   // «mio nono» es «mio nonno» mal escrito, no un posesivo sin artículo
       if (afterCopula(t.slice(0, s))) return false;
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
+      if (p === "a" && /^(?:parere|avviso|giudizio|modo|nome|favore|carico|agio|tempo)$/.test(m[2].toLowerCase())) return false;   // «a mio parere», «a suo tempo»: frases hechas sin artículo
       if (p !== undefined && POSTNOUN.has(p)) return false;   // «a casa mia questo pomeriggio», «colpa mia»: posesivo pospuesto
       return !AFTER_POSTPOSED.has(m[2].toLowerCase());
     }).map((m) => {
@@ -264,6 +274,7 @@ const A2_RULES: Rule[] = [
       const a = m[1].toLowerCase(), w = m[2].toLowerCase();
       const impura = /^(s[^aeiouàèéìòù]|z|gn|ps|x)/.test(w);
       const vowel = /^[aeiouàèéìòù]/.test(w);
+      if (/^\p{Lu}{2,}$/u.test(m[2])) return [];   // «un SMS», «un MP3»: las siglas se leen letra a letra («esse…»)
       const [s] = span(m, 1);
       const e = span(m, 2)[0];
       const to = a === "il" ? (impura ? "lo " : vowel ? "l'" : null) : a === "i" ? (impura || vowel ? "gli " : null) : (impura ? "uno " : null);

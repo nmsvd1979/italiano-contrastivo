@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { acceptedForms, fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesRow, personHint, showsTarget as showsForm, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -64,6 +64,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     const wrong = diagnose(said, ref, diag).find((c) => { const f = c.match(/^Falso amigo: «([^»]+)»/)?.[1]; return !!f && (card?.rows ?? []).some((r) => ws(r[1]).some((w) => w.slice(0, -1) === f.slice(0, -1))); });
     return wrong ?? (missed.length ? diagnose(said, ref, diag).find((c) => isCertain(c) && missed.some((w) => c.toLowerCase().includes(w))) : undefined);
   };
+  /** Trae la forma de la lección y todo lo demás que enseña su tabla y va en esta frase. */
+  const showsTarget = (said: string, ref: string, target?: string, codes?: readonly string[]) => showsForm(said, ref, target, codes) && !missesRow(said, ref, card?.rows);
   const taughtSlip = (said: string) => {
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
     return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
@@ -100,8 +102,19 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const graded_ = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !vetoed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
+  /**
+   * En vocabulario se perdona una letra, menos en la palabra de la lección cuando lo escrito es la palabra española («tranquilo») o suena distinto
+   * («gheloso»): ahí no se sabe la palabra (docs/loop/ronda-11-profesor.md, I3).
+   */
+  const plain = (w: string) => w.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  const copied = (g: WriteResult) => {
+    if (g.result !== "typo" || !(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return false;
+    const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
+    return g.typos!.some(([m, w]) => (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
+  };
+  const checked = (): WriteResult => { const g = graded_(); return copied(g) ? { result: "wrong", best: g.best } : g; };
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
-  const grade = () => { const g = graded_(); return g.result === "wrong" && item.target && !hasTarget(g.best, item.target) && taughtSlip(value) ? { ...g, best: item.accepted_it[0] } : g; };
+  const grade = () => { const g = checked(); return g.result === "wrong" && item.target && !hasTarget(g.best, item.target) && taughtSlip(value) ? { ...g, best: item.accepted_it[0] } : g; };
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.

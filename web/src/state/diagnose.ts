@@ -10,7 +10,7 @@ import { closeness, closest, distance, formal, likeness, wordsOf } from "./equiv
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { slipsIn } from "./ownNotes";
 import { isVerbForm, nounOf } from "./lexicon";
-import { typicalErrors } from "./typicalErrors";
+import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
 export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[]; /** La consigna en español: dice el género, el número o la palabra que se pide. */ es?: string; /** Solo vale lo que se oyó (dictado) o la opción buena: no se duda de si lo tuyo también vale. */ exact?: boolean };
@@ -344,9 +344,9 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   // «la respuesta dice otra cosa» o «Terminación», queda la causa.
   const quoted = (n: Note) => n.of ?? [...n.text.matchAll(/«([^»]*)»/g)].flatMap((m) => words(m[1]));
   const sure = compared.filter((n) => isCertain(n.text)).flatMap(quoted);
-  const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => t.kind === "mancare" || !t.of.some((w) => sure.includes(w))) : [];
-  // Con «mancare» al revés, la persona y el pronombre también salen mal, pero son la consecuencia: se dice solo la causa.
-  const upside = new Set(typical.filter((t) => t.kind === "mancare").flatMap((t) => [...t.of, ...t.want]));
+  const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => ROOT_CAUSES.has(t.kind) || !t.of.some((w) => sure.includes(w))) : [];
+  // Con «mancare» al revés (o «noi piacciono», o «ha avuto» por «hubo»), la persona y el pronombre también salen mal, pero son la consecuencia: se dice solo la causa.
+  const upside = new Set(typical.filter((t) => ROOT_CAUSES.has(t.kind)).flatMap((t) => [...t.of, ...t.want]));
   const covered = new Set(typical.flatMap((t) => [...t.of, ...t.want]));
   const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !upside.size || (!/^Tu respuesta no se parece/.test(n.text) && !quoted(n).some((w) => upside.has(w)))).filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
   // «I voti» por «le note»: si la palabra es otra, su artículo no es un error aparte (docs/loop/ronda-10-profesor.md, I5).

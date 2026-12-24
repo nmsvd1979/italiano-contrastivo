@@ -5,6 +5,7 @@ import { ownNotes } from "../state/ownNotes";
 import type { Store } from "../state/store";
 import { AiCorrection } from "./CorrectionPanel";
 import { RuleCard } from "./kit/RuleCard";
+import { tongueOf } from "./kit/RulesContext";
 import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
@@ -33,7 +34,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
   const models = unit.card?.model ? [{ id: "model", ...unit.card.model }] : diloModels(unit, pack);
   const level = (unit.level.slice(0, 2) === "A2" ? "A2" : unit.level.slice(0, 2) === "B1" ? "B1" : "A1") as "A1" | "A2" | "B1";
   const card = unit.card;
-  const notes = sent ? ownNotes(text, pack.verbs, card?.trap) : [];
+  const notes = sent ? ownNotes(text, pack.verbs, card?.trap, { codes: unit.codes, rows: card?.rows, tongue: tongueOf(pack) }) : [];
   const task = card?.say ?? `Dos frases propias con el tema de la lección: ${unit.title}. ${unit.goal_es}`;
   const least = minWordsFor(card?.say);
   const check = () => {

@@ -1,8 +1,8 @@
-import { detectErrors } from "../writing/detect";
+import { detectErrors, KIN_ONE } from "../writing/detect";
 import type { VerbsDoc } from "./verbs";
 import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
-import { isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
+import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
 import { verbIndex } from "./verbForms";
 
 /**
@@ -33,8 +33,20 @@ const IN_COURSE: Record<string, string> = { sono: "sto", sei: "stai", è: "sta",
 /** Un error que se ve en la frase sola: el aviso y, si se sabe cómo queda, el tramo y su arreglo. */
 type Slip = { note: string; start?: number; end?: number; good?: string; code?: string };
 
-export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null): string[] => {
-  const own = findSlips(text, verbs), notes = [...freeSlips(text, verbs).filter((s) => s.start === undefined || !own.some((o) => o.start !== undefined && o.start < s.end! && s.start! < o.end!)), ...own].map((s) => s.note), copied = notes.length ? undefined : trapFinder(trap)(wordsOf(text));
+/** Lo que se sabe de la lección al revisar «Ahora tú»: sus temas, su tabla y en qué idioma está una palabra. */
+export type OwnContext = { codes?: readonly string[]; rows?: readonly (readonly (string | null | undefined)[])[]; tongue?: (w: string) => "it" | "es" | undefined };
+/** «bebo», «sueño», «celoso»: palabras españolas que el italiano no tiene. Si la tabla de la lección trae la italiana, se dice cuál. */
+const spanishWords = (text: string, { rows = [], tongue }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<![\p{L}'’])\p{Ll}{3,}(?!\p{L})/gu)].filter((m) => !isItalian(m[0]) && tongue(m[0]) === "es").map((m) => {
+  const row = rows.find((r) => new RegExp(`(?<!\\p{L})${m[0]}(?!\\p{L})`, "iu").test(r[0] ?? ""));
+  return { note: `«${m[0]}» es español.${row?.[1] ? ` En la tabla de esta lección: «${row[1]}».` : " Búscala en italiano."}`, start: m.index, end: m.index + m[0].length };
+});
+export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null, about: OwnContext = {}): string[] => {
+  const touches = (s: Slip, o: Slip) => o.start !== undefined && s.start !== undefined && o.start < s.end! && s.start < o.end!;
+  const own = findSlips(text, verbs), free = freeSlips(text, verbs).filter((s) => !own.some((o) => touches(s, o))), found = [...free, ...own];
+  const all = [...found, ...spanishWords(text, about).filter((s) => !found.some((o) => touches(s, o)))];
+  // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
+  if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
+  const notes = all.map((s) => s.note), copied = notes.length ? undefined : trapFinder(trap)(wordsOf(text));
   return [...new Set(copied ? [copied] : notes)].slice(0, 3);
 };
 /** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */
@@ -82,6 +94,18 @@ function freeSlips(text: string, verbs?: VerbsDoc): Slip[] {
     const f = /a$/i.test(m[1]); if (f === /a$/i.test(m[2])) continue;
     const g = nounOf((m[3] ?? "").toLowerCase())?.g, fem = g ? g === "f" : f, art = /^u/i.test(m[1]) ? (fem ? "una" : "un") : fem ? "la" : "il";
     say(m.index, `${m[1]} ${m[2]}`, `${/^\p{Lu}/u.test(m[1]) ? art[0].toUpperCase() + art.slice(1) : art} ${m[2].slice(0, -1)}${fem ? "a" : "o"}`, "El artículo y el posesivo llevan el género de la cosa, no el de la persona.");
+  }
+  // Errores del tema de una lección que «Ahora tú» dejaba pasar (docs/loop/ronda-11-profesor.md, G2 e I6).
+  for (const m of text.matchAll(/(?<!\p{L})((?:mi|tu|su|nostr|vostr)[oa])\s+(\p{L}+)(?!\p{L})(?!\s+(?:volta|sinfonia|giorno|edizione|posto|mese|ora))/giu)) { const kin = KIN_ONE.get(m[2].toLowerCase()); if (kin) say(m.index, m[0], `${m[1]} ${kin}`, "Falta la consonante doble, que en italiano suena más larga y cambia la palabra."); }
+  for (const m of text.matchAll(re("(ho|hai|ha|abbiamo|avete|hanno)\\s+(sete)(?=\\s+(\\p{L}+))"))) if (nounOf(m[3].toLowerCase())?.n === "p") say(m.index + m[0].length - m[2].length, m[2], "sette", "«Sete», con una te, es la sed; el número lleva dos.");
+  for (const m of text.matchAll(/(?<=^|[.!?;,]\s*)(mai)\s+(?:(?:io|tu|lui|lei|noi|voi|loro)\s+)?(?:(?:mi|ti|si|ci|vi|lo|la|li|le|ne|non)\s+)*(\p{L}+)(?=[^.!?]*(.?))/giu)) if (m[3] !== "?" && finite(m[2].toLowerCase())) out.push({ note: `«${m[0].trim()}»: «nunca» va en dos partes, «non» delante del verbo y «mai» detrás: «non ${m[2].toLowerCase()} mai».`, start: m.index, end: m.index + m[0].length });
+  for (const m of text.matchAll(/(?<!\p{L})(io|tu|lui|lei|noi|voi|loro)\s+mai\s+(\p{L}+)(?=[^.!?]*(.?))/giu)) if (m[3] !== "?" && finite(m[2].toLowerCase()) && !/(?<!\p{L})(?:non|né)(?!\p{L})/iu.test(text.slice(0, m.index))) out.push({ note: `«${m[0].trim()}»: «nunca» va en dos partes, «non» delante del verbo y «mai» detrás: «${m[1]} non ${m[2].toLowerCase()} mai».`, start: m.index, end: m.index + m[0].length });
+  for (const m of text.matchAll(re("(conosco|conosci|conosce|conosciamo|conoscete|conoscono)\\s+(\\p{L}+)"))) if (isInfinitive(m[2].toLowerCase()) && !nounOf(m[2].toLowerCase())) say(m.index, m[1], ({ conosco: "so", conosci: "sai", conosce: "sa", conosciamo: "sappiamo", conoscete: "sapete", conoscono: "sanno" } as Record<string, string>)[m[1].toLowerCase()], "Saber hacer algo es «sapere»; «conoscere» es para personas y lugares.");
+  for (const m of text.matchAll(/(?<!\p{L})([Tt]elefon(?:o|i|a|iamo|ate|ano))\s+(?=(?:mi[oa]|tu[oa]|su[oa])\s+(\p{L}+)|\p{Lu}\p{Ll}+)/gu)) if (!m[2] || nounOf(m[2].toLowerCase())) say(m.index, m[1], `${m[1]} a`, "«Telefonare» sí lleva «a» delante de la persona; «chiamare», no.");
+  // «La mia amica Anna è timido»: el adjetivo con «essere» sigue al sujeto. Solo con el sujeto a la vista, al comienzo de la frase.
+  for (const m of text.matchAll(/(?:^|[.!?]\s+)(?:(?:[Ii]l|[Ll]a|[Ll]o|[Uu]n|[Uu]na|[Ll]['’])\s*)?(?:(?:[Mm]i|[Tt]u|[Ss]u|[Nn]ostr|[Vv]ostr)[oa]\s+)?(\p{Ll}+)\s+(?:\p{Lu}\p{Ll}+\s+)?(?:non\s+)?è\s+(?:(?:molto|così|troppo|sempre|davvero|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|e(?!\p{L})|ma(?!\p{L})))/gu)) {
+    const n = nounOf(m[1].toLowerCase()), adj = adjOf(m[2]), end = m[2].slice(-1), want = n?.g === "f" ? "a" : "o", good = m[2].slice(0, -1) + want;
+    if (n?.n === "s" && adj?.g && adj.kind === "A" && adj.g !== n.g && end !== want && adjOf(good)?.g === n.g && !/^(?:medic|tecnic|politic|music|critic|sindac|ministr|soldat|avvocat|architett|chirurg|psicolog|mit|capolavor|tutt|nient)o$/.test(m[2])) { const at = m.index + m[0].length - m[2].length; say(at, m[2], good, `Va con «${m[1]}», que es ${n.g === "f" ? "femenino" : "masculino"}.`); }
   }
   // «Marco, apre la porta!»: a un amigo, los verbos en -ere e -ire terminan en «-i».
   for (const m of text.matchAll(/(?:^|[.!?]\s+)\p{Lu}\p{Ll}+,\s+(?:per favore,\s+)?(\p{L}+e)(?!\p{L})[^.!?]*!/gu)) {
@@ -150,7 +174,7 @@ const ABOUT_NOUN = new Set(["ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "
 export function slipsIn(said: string, accepted: readonly string[], verbs?: VerbsDoc): { note: string; bad: string[]; start: number; end: number; good: string; /** Se ve mejor aquí que comparando: va antes. */ first: boolean }[] {
   const all = accepted.map((a) => wordsOf(a.replace(/(?<!\p{L})a (me|te) /giu, (_m, w: string) => `a_${w} `))), has = (seq: string[]) => all.some((a) => ` ${a.join(" ")} `.includes(` ${seq.join(" ")} `));
   return findSlips(said, verbs).flatMap(({ note, start, end, good, code }) => {
-    if (start === undefined || end === undefined || good === undefined) return [];
+    if (start === undefined || end === undefined || good === undefined || code === "ERR_CE_AGREEMENT") return [];   // «c'erano un castello»: con la respuesta a la vista, typicalErrors dice además si es uno o varios
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];
     if (has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
     const fits = has(wordsOf(good + rest));
