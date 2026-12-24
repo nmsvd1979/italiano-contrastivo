@@ -8,6 +8,7 @@
  */
 import { closeness, closest, distance, formal, likeness, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
+import { formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
 import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms } from "./lexicon";
 import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
@@ -340,7 +341,10 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   if (!seen.length || seen.some(isCertain)) return seen;
   // Nada seguro al comparar: las reglas del texto propio («non capo», «la cena è lista») pueden ver el error en la frase sola.
   const again = explain(said, right, ctx, true);
-  return again.some(isCertain) ? again : seen;
+  if (again.some(isCertain)) return again;
+  // Una sola palabra distinta, y es otra forma de la misma: se sabe qué forma es.
+  const all = [right, ...(ctx.accepted ?? [])], forms = formErrors(said, closest(said, all), all);
+  return forms.length ? [...forms.map((f) => f.text), ...seen.filter((s) => !forms.some((f) => f.of.some((w) => s.toLowerCase().includes(`«${w}»`))))].slice(0, 3) : seen;
 }
 function explain(said: string, right: string, ctx: DiagnoseCtx, general = false): string[] {
   const all = [right, ...(ctx.accepted ?? [])], stuck = new RegExp(`[aeiu]r(?:${CLITIC})(?!\\p{L})`, "iu").test(said);

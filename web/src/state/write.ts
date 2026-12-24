@@ -2,7 +2,7 @@ import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
-import { verbForms } from "./lexicon";
+import { adjOf, nounOf, verbForms } from "./lexicon";
 import { closeness, equivalents, joinSpelling } from "./equivalents";
 
 /**
@@ -41,7 +41,9 @@ const otherForm = (mine: string, want: string): boolean =>
 const VERB_TAIL = /^(?:ndo|v(?:[oia]|amo|ate|ano)|t[oaie]|r(?:e|o|a|ai|emo|ete|anno|ei|esti|ebbe|emmo|este|ebbero)|ss(?:i|e|imo|ero)|st[ei]|mmo|rono)$/;
 const otherVowel = (mine: string, want: string): boolean => {
   const i = mine.length === want.length ? [...mine].findIndex((c, k) => c !== want[k]) : -1;
-  return i > 1 && /[aei]/.test(mine[i]) && /[aei]/.test(want[i]) && mine.slice(i + 1) === want.slice(i + 1) && VERB_TAIL.test(want.slice(i + 1));
+  const tail = want.slice(i + 1);
+  if (i <= 1 || mine.slice(i + 1) !== tail) return false;
+  return (/[aei]/.test(mine[i]) && /[aei]/.test(want[i]) && VERB_TAIL.test(tail)) || (tail === "no" && /[aeo]/.test(mine[i]) && /[ao]/.test(want[i]));   // «costono» por «costano»
 };
 const doubles = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 const slip = (mine: string, want: string): boolean =>
@@ -103,12 +105,16 @@ const fitsSubject = (answer: string, stored: string): boolean => {
 };
 /** «Quando io era qui»: el sujeto escrito y su verbo no van juntos, en cualquier parte de la frase. No tras «e» («mio fratello ed io parlavamo»). */
 const clash = (answer: string): boolean =>
-  [...answer.toLowerCase().matchAll(/(?<!\p{L})(?<!\b(?:e|ed|o|di|a|da|per|con|che|come)\s)(io|tu|noi|voi)\s+((?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*\p{L}+)/gu)].some((m) => !fitsSubject(m[0], m[2]));
+  [...answer.toLowerCase().matchAll(/(?<!\p{L})(?<!\b(?:e|ed|o|di|a|da|per|con|che|come)\s)(io|tu|noi|voi)\s+((?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*\p{L}+)/gu)].some((m) => !fitsSubject(m[0], m[2]))
+  // «Lui è arrivata»: con «È arrivata» entre las respuestas, salía correcta. «Lei è arrivato» no se mira: puede ser usted.
+  || [...answer.toLowerCase().matchAll(/(?<!\p{L})lui\s+(?:non\s+)?(?:si\s+)?(?:è|era|sarà|sembra)\s+(?:(?:già|molto|più|così|sempre|appena|stat[oa])\s+)?(\p{L}+)/gu)].some((m) => adjOf(m[1])?.g === "f" && !nounOf(m[1]));
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string, /** ¿La palabra escrita existe en italiano o es del español? Entonces no es un descuido: «pulizia» no es «polizia». */ tongue?: (w: string) => "it" | "es" | undefined, /** Se pregunta una palabra suelta: solo se perdona la consonante doble. */ single = false): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
   const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a)), accepted = fitting.length ? fitting : forms;
   const third = thirdPerson(es);
-  const norm = (s: string) => innerSubject(third ? clean(s).replace(third, "") : clean(s), es);
+  // «Far colazione» y «fare colazione», «aver detto» y «avere detto» son lo mismo.
+  const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e");
+  const norm = (s: string) => innerSubject(full(third ? clean(s).replace(third, "") : clean(s)), es);
   const mine = norm(answer);
   const off = clash(answer);
   if (!off) for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };

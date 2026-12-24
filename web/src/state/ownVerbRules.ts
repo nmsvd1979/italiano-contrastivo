@@ -36,7 +36,7 @@ const ISC_END: Record<string, [string, number]> = { o: ["isco", 0], i: ["isci", 
 const PERSON: Record<string, number[]> = { io: [0], tu: [1], lui: [2], lei: [2], loro: [5] };
 
 /** Qué preposición pide cada verbo delante de otro. */
-const NEEDS: Record<string, "di" | "a"> = {
+export const NEEDS: Record<string, "di" | "a"> = {
   smettere: "di", cercare: "di", finire: "di", sperare: "di", decidere: "di", dimenticare: "di", evitare: "di", credere: "di", pensare: "di",
   riuscire: "a", provare: "a", cominciare: "a", iniziare: "a", continuare: "a", imparare: "a", aiutare: "a", andare: "a", venire: "a",
 };

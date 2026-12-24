@@ -28,7 +28,7 @@ describe("«Tu error»: el error concreto", () => {
   it("acento, doble, terminación, ortografía", () => {
     expect(d("Lui e stanco.", "Lui è stanco.")[0]).toMatch(/^Falta el acento: se escribe «è»/);
     expect(d("Ho sete e fame.", "Ho sette e fame.")[0]).toMatch(/^Consonante doble: se escribe «sette»/);
-    expect(d("La casa è bello.", "La casa è bella.")[0]).toMatch(/^Terminación: «bella»/);
+    expect(d("La casa è bello.", "La casa è bella.")[0]).toBe("Concordancia: «casa» es femenino singular: «bella», no «bello».");
     expect(d("Prendo il trano.", "Prendo il treno.")[0]).toMatch(/^Ortografía: se escribe «treno»/);
   });
   it("lo que falta, lo que sobra, la «a» personal y el orden", () => {
@@ -60,7 +60,7 @@ describe("nunca una causa que no se puede saber", () => {
     expect(d("Scrivi il suo nome.", "Scriva il suo nome.")[0]).toBe("Terminación: «scriva», no «scrivi».");
   });
   it("concordancia solo tras «essere»", () => {
-    expect(d("La casa è bello.", "La casa è bella.")[0]).toMatch(/Concuerda en género y número/);
+    expect(d("Sei bello.", "Sei bella.")[0]).toMatch(/Concuerda en género y número/);
     expect(d("Ho qualche amici.", "Ho qualche amico.")[0]).toBe("Terminación: «amico», no «amici».");
   });
   it("otra palabra no es una falta de ortografía", () => {

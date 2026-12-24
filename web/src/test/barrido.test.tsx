@@ -4,6 +4,8 @@
 //   BARRIDO_RESPUESTAS=entrada.json BARRIDO_SALIDA=salida.json npx vitest run src/test/barrido.test.tsx
 //   BARRIDO_ESTROPEAR=entrada.json npx vitest run src/test/barrido.test.tsx   → respuestas de cada prueba con la palabra de la lección mal, para pasarlas
 //     después con BARRIDO_RESPUESTAS: ninguna debería salir «correcto» o «cuenta» (salvo el sujeto omitido y una consonante doble en vocabulario)
+//   BARRIDO_GRAMATICA=entrada.json npx vitest run src/test/barrido.test.tsx  → errores de gramática en CUALQUIER palabra de la frase (persona, infinitivo,
+//     grupo del verbo, essere/avere, artículo, género, número, preposición, otra palabra de la lección). Ninguno debería salir «correcto» sin aviso
 //     entrada: [{ "k": "u37|write_s_1", "r": "lo escrito", "ok": true }]  (ok: ¿es italiano correcto para esa consigna?)
 import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -12,6 +14,9 @@ import type { ContentPack, Unit } from "../content/load";
 import type { Item } from "../generated/item";
 import { setAiOff } from "../state/ai";
 import { personHint } from "../state/write";
+import { adjOf, conjugate, inflect, nounOf, tagsOf, verbForms } from "../state/lexicon";
+import { lessonWords } from "../state/lessonWords";
+import { sameSense } from "../state/wordLesson";
 import { answerSteps, dialogueSteps, keyPhrases, phraseSteps } from "../state/phraseLesson";
 import { lessonPractice, meaningQuestions, noticeCards, practiceDictations, practiceItems, testItems, unitSentences } from "../state/steps";
 import { fromItems, ItemRunner } from "../ui/ItemRunner";
@@ -126,5 +131,46 @@ describe.skipIf(!process.env.BARRIDO_ESTROPEAR)("barrido · estropear la palabra
     }
     writeFileSync(process.env.BARRIDO_ESTROPEAR!, JSON.stringify(out));
     expect(out.length).toBeGreaterThan(1000);
+  }, 600_000);
+});
+
+const SWAP: Record<string, [string, string]> = { nel: ["in il", "junta"], nella: ["in la", "junta"], al: ["a il", "junta"], alla: ["a la", "junta"], del: ["di il", "junta"], della: ["di la", "junta"], dal: ["da il", "junta"], sul: ["su il", "junta"], il: ["la", "artículo"], la: ["il", "artículo"], i: ["le", "artículo"], le: ["i", "artículo"], un: ["una", "artículo"], una: ["un", "artículo"], lo: ["il", "artículo"], gli: ["i", "artículo"], di: ["de", "preposición"], a: ["in", "preposición"], in: ["a", "preposición"], da: ["di", "preposición"], per: ["por", "preposición"], con: ["", "preposición"] };
+describe.skipIf(!process.env.BARRIDO_GRAMATICA)("barrido · gramática", () => {
+  it("errores de estudiante en cualquier palabra de la frase", () => {
+    const pack = load(), out: { k: string; r: string; t: string; it: string; es: string; de: string; a: string }[] = [], AUX = ["ho", "hai", "ha", "abbiamo", "avete", "hanno"], ESS = ["sono", "sei", "è", "siamo", "siete", "sono"], STA = ["sto", "stai", "sta", "stiamo", "state", "stanno"];
+    for (const u of units(pack)) {
+      const vocab = lessonWords(u);
+      for (const i of asked(u, pack).prueba) {
+        if (i.type !== "translate_es_it" || i.id.startsWith("word_")) continue;
+        const right = i.accepted_it[0], flat = (t: string) => t.toLowerCase().replace(/[^\p{L}' ]/gu, " ").replace(/\s+/g, " ").trim(), all = new Set(i.accepted_it.map(flat));
+        for (const m of right.matchAll(/(?<![\p{L}'’])\p{L}+(?![\p{L}'’])/gu)) {
+          const w = m[0].toLowerCase(), tries: [string | undefined, string][] = [];
+          if (/^\p{Lu}/u.test(m[0]) && m.index > 0) continue;
+          const v = verbForms(w).find((x) => x.tense !== "s"), n = nounOf(w), adj = adjOf(w);
+          const aux = AUX.indexOf(w), ess = ESS.indexOf(w), sta = STA.indexOf(w);
+          if (aux >= 0) tries.push([ESS[aux], "essere/avere"], [["tengo", "tieni", "tiene", "teniamo", "tenete", "tengono"][aux], "tenere"], [AUX[(aux + 2) % 6], "persona"]);
+          else if (ess >= 0) tries.push([AUX[ess], "essere/avere"], [STA[ess], "stare"], [ESS[(ess + 1) % 5], "persona"]);
+          else if (sta >= 0) tries.push([ESS[sta], "stare"], [STA[(sta + 2) % 6], "persona"]);
+          else if (SWAP[w]) tries.push(SWAP[w]);
+          else if (/^\p{L}{2,}[ae]ndo$/u.test(w) && tagsOf(w).includes("g")) tries.push([w.replace(/([ae])ndo$/, (_x, c: string) => (c === "a" ? "endo" : "ando")), "gerundio"], [conjugate(w, "n"), "infinitivo"], [conjugate(w, "p2"), "gerundio"]);
+          else if (v && !n) {
+            tries.push([v.inf, "infinitivo"], [conjugate(w, `${v.tense}${(v.person + 2) % 6}`), "persona"], [conjugate(w, `${v.tense}${v.person === 0 ? 2 : 0}`), "persona"]);
+            const g = v.tense === "p" ? w.replace(/iamo$/, "amo").replace(/ete$/, "ite").replace(/ono$/, "eno").replace(/ano$/, "ono").replace(/ate$/, "ete") : w;
+            tries.push([g, "grupo"]);
+          } else if (tagsOf(w).includes("n")) tries.push([conjugate(w, "p0"), "conjugado"], [w.slice(0, -1), "sin e"]);
+          else if (adj?.g && adj.n) tries.push([inflect(w, `${tagsOf(w).find((t) => /^[AP]/.test(t))?.[0] ?? "A"}${adj.g === "m" ? "f" : "m"}${adj.n}`) ?? w.replace(/[oaie]$/, (c) => ({ o: "a", a: "o", i: "e", e: "i" })[c]!), "concordancia"]);
+          else if (n?.n && vocab.has(w)) { const other = [...vocab].find(([x, g]) => x !== w && nounOf(x)?.g === n.g && nounOf(x)?.n === n.n && !g.some((y) => vocab.get(w)!.some((z) => sameSense(y, z)))); if (other) tries.push([other[0], "otra palabra"]); }
+          else if (n?.n && w.length > 3) tries.push([inflect(w, `${n.g.toUpperCase()}${n.n === "s" ? "p" : "s"}`), "número"]);
+          for (const [x, t] of tries) {
+            if (x === undefined || x === w) continue;
+            const r = (right.slice(0, m.index) + (/^\p{Lu}/u.test(m[0]) && x ? x[0].toUpperCase() + x.slice(1) : x) + right.slice(m.index + m[0].length)).replace(/\s+/g, " ").replace(/ ([.,!?])/g, "$1").trim();
+            if (!all.has(flat(r))) out.push({ k: `${u.id}|${i.id}`, r, t, it: right, es: i.source_es, de: w, a: x });
+          }
+        }
+      }
+    }
+    const seen = new Set<string>(), some = out.filter((x) => { const k = `${x.k}|${x.t}`; if (seen.has(k)) return false; seen.add(k); return true; });   // un error de cada tipo por ejercicio
+    writeFileSync(process.env.BARRIDO_GRAMATICA!, JSON.stringify(some));
+    expect(some.length).toBeGreaterThan(1000);
   }, 600_000);
 });
