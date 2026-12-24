@@ -231,5 +231,10 @@ export function personHint(es: string, it: readonly string[]): string {
   if (/\busted\b/i.test(es)) return "(usted = Lei)";
   // «¿Cómo están hoy?» puede ser «ellos» o «ustedes»: si la respuesta es de voi, se dice (revisión simulada 2026-12-22).
   if (it[0] && usesVoi(it[0]) && !/(?<!\p{L})vosotr[oa]s(?!\p{L})/iu.test(es)) return "(ustedes = voi)";
+  // «Viven en una casa alquilada» y «No creo en su religión» también valen por ustedes y por ellos; si solo se acepta una lectura, se dice cuál
+  // (docs/loop/ronda-09-principiante.md, importante 1). La hora («Son las dos») y «Faltan dos días» no dejan duda: ahí ninguna respuesta lleva «loro».
+  if (!/(?<!\p{L})(?:ell[oa]s|vosotr[oa]s)(?!\p{L})/iu.test(es) && it.some((x) => /^(?:non )?loro (?!due|tre)/i.test(x)) && !it.some(usesVoi)) return "(ellos = loro)";
+  const bare = es.replace(/\([^)]*\)/g, "");
+  if (/(?<!\p{L})sus?(?!\p{L})/iu.test(bare) && !/(?<!\p{L})(?:él|ell[oa]s?)(?!\p{L})/iu.test(es) && it.some((x) => /(?<!\p{L})(?:su[oae]|suoi)(?!\p{L})/iu.test(x)) && !it.some((x) => /(?<!\p{L})loro(?!\p{L})/iu.test(x))) return "(su = de una sola persona)";
   return "";
 }
