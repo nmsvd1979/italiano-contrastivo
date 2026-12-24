@@ -47,7 +47,9 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   const all = [...found, ...spanishWords(text, about).filter((s) => !found.some((o) => touches(s, o)))];
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
   if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
-  const notes = all.map((s) => s.note), copied = notes.length ? undefined : trapFinder(trap)(wordsOf(text));
+  // Varias palabras españolas van en un solo aviso: si no, ocupan los tres y tapan el error de gramática.
+  const spanish = all.filter((s) => s.good && / es español[.:]/.test(s.note)), grouped = spanish.length > 1 ? `Hay palabras en español: ${spanish.map((s) => `«${text.slice(s.start, s.end)}» es «${s.good}»`).join("; ")}.` : undefined;
+  const notes = grouped ? [...all.filter((s) => !spanish.includes(s)).map((s) => s.note).slice(0, 2), grouped] : all.map((s) => s.note), copied = notes.length ? undefined : trapFinder(trap)(wordsOf(text));
   return [...new Set(copied ? [copied] : notes)].slice(0, 3);
 };
 /** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */

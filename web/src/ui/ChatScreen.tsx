@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from "react";
+import { ownNotes } from "../state/ownNotes";
+import { tongueOf } from "./kit/RulesContext";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, CourseModule } from "../content/load";
 import { AiError, type ChatError, chatTurn, loadAi, transcribeAudio, transcribeOn } from "../state/ai";
@@ -11,7 +13,7 @@ import { Icon } from "./kit/Icon";
 import { useRecorder } from "./recorder";
 import { stopSay } from "./speech";
 
-type Msg = { who: "ai"; it: string; es: string } | { who: "me"; it: string; errors: ChatError[]; corrected?: string };
+type Msg = { who: "ai"; it: string; es: string } | { who: "me"; it: string; errors: ChatError[]; corrected?: string; /** La IA contestó, así que lo revisó. Sin respuesta nadie lo miró. */ seen?: boolean };
 const SUGGEST_END = 12;   // tras 12 mensajes tuyos se propone cerrar: una conversación corta y frecuente rinde más que una eterna
 
 /**
@@ -23,7 +25,7 @@ export function ChatScreen({ pack, store, moduleId }: { pack: ContentPack; store
   const modules = pack.course.modules ?? [];
   const module = moduleId ? modules.find((m) => m.id === moduleId) : undefined;
   if (!module) return <ChatPicker modules={modules} />;
-  return <ChatRun key={module.id} module={module} store={store} />;
+  return <ChatRun key={module.id} module={module} store={store} pack={pack} />;
 }
 
 function ChatPicker({ modules }: { modules: CourseModule[] }) {
@@ -61,7 +63,7 @@ function OtherAi({ module, store, level }: { module: CourseModule; store: Store;
   );
 }
 
-function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
+function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; pack: ContentPack }) {
   const level = module.level === "A2" ? "A2" : "A1";
   const player = usePlayer();
   const rec = useRecorder();
@@ -84,7 +86,7 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
       const r = await chatTurn({ level, situation: module.title, goals: module.can_do_es, history: history.map((m) => ({ who: m.who, it: m.it })) });
       const last = history[history.length - 1];
       const next = [...history];
-      if (last?.who === "me") next[next.length - 1] = { ...last, errors: r.errors ?? [], corrected: r.corrected };
+      if (last?.who === "me") next[next.length - 1] = { ...last, errors: r.errors ?? [], corrected: r.corrected, seen: true };
       next.push({ who: "ai", it: r.reply, es: r.reply_es });
       setMsgs(next);
       if (r.done) setOver(true);
@@ -117,7 +119,8 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
     void ask([...msgs, { who: "me", it, errors: [] }]);
   };
   const finish = () => {
-    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); if (msgs.some((m) => m.who === "me")) void finishChat(store, new Date()); }
+    if (!msgs.some((m) => m.who === "me")) { stopSay(); window.location.hash = `#/modulo/${module.id}`; return; }   // sin escribir nada no hay resumen ni minutos
+    if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); void finishChat(store, new Date()); }
     stopSay(); setEnded(true);
   };
   const save = async (k: number, m: Extract<Msg, { who: "me" }>) => {
@@ -139,10 +142,15 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
   }
   if (ended) {
     const fixes = msgs.map((m, k) => [m, k] as const).filter((x): x is readonly [Extract<Msg, { who: "me" }>, number] => x[0].who === "me" && !!x[0].corrected);
+    const unseen = mine.filter((m) => !m.seen).length;
+    // Lo que la app reconoce sola: si la IA no contestó, es la única revisión; si contestó y no vio nada, también se dice.
+    const own = mine.filter((m) => !m.corrected).map((m) => ({ it: m.it, notes: ownNotes(m.it, pack.verbs, null, { tongue: tongueOf(pack) }) })).filter((x) => x.notes.length > 0);
     return (
       <main>
         <h1>Conversación terminada</h1>
-        <p>Escribiste o dijiste {mine.length} {mine.length === 1 ? "mensaje" : "mensajes"}; {fixes.length ? `la IA corrigió ${fixes.length}.` : "la IA no vio errores."}</p>
+        <p>Escribiste o dijiste {mine.length} {mine.length === 1 ? "mensaje" : "mensajes"}.{" "}
+          {unseen === mine.length ? (mine.length === 1 ? "La IA no respondió: no lo revisó." : "La IA no respondió: no revisó ninguno.")
+            : <>{fixes.length ? `La IA corrigió ${fixes.length}.` : "La IA no vio errores."}{unseen > 0 && ` ${unseen === 1 ? "Uno quedó" : `${unseen} quedaron`} sin revisar, porque no respondió.`}</>}</p>
         <p><small>Se sumaron ~{Math.max(1, Math.round(cappedSeconds(gaps.current) / 60))} min a «Escribir y hablar».</small></p>
         {fixes.length > 0 && <h2>Lo que conviene repasar</h2>}
         <ul className="chat-fixes">
@@ -154,6 +162,13 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
             </li>
           ))}
         </ul>
+        {own.length > 0 && (
+          <section aria-label="Lo que vio la app">
+            <h2>Lo que vio la app, sin IA</h2>
+            <ul className="chat-fixes">{own.map((x, k) => <li key={k}><p lang="it">{x.it}</p>{x.notes.map((n) => <p key={n}><small>{n}</small></p>)}</li>)}</ul>
+          </section>
+        )}
+        {unseen > 0 && own.length === 0 && <p><small>La app tampoco reconoce errores ahí, pero solo conoce los más típicos: no significa que esté bien.</small></p>}
         <div className="actions-bottom">
           <a className="button primary block" href={`#/modulo/${module.id}`}>Volver al módulo</a>
         </div>
@@ -197,7 +212,7 @@ function ChatRun({ module, store }: { module: CourseModule; store: Store }) {
         {busy === "ai" && <div className="line" data-side="l" role="status"><span className="speaker">IA</span><div className="bubble"><span className="es">Escribiendo…</span></div></div>}
         <div ref={end} />
       </div>
-      {rec.problem && <p role="alert" className="alert">{rec.problem.replace(": dilo en voz alta igualmente", "")}: escríbelo.</p>}
+      {rec.problem && <p role="alert" className="alert">{rec.problem.replace(/: dilo en voz alta igualmente\.?/, "").replace(/\.$/, "")}. Escríbelo.</p>}
       {problem && <p role="alert" className="alert">{problem} {busy === null && msgs[msgs.length - 1]?.who !== "ai" && <button type="button" className="mini" onClick={() => void ask(msgs)}>Reintentar</button>}</p>}
       <div className="actions-bottom">
         <div className="rp-dock">
