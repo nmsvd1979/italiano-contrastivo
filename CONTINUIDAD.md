@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-24 (89) — Loop: ronda 12 corregida, ronda 13 en medición (sin publicar)
+**Hecho:** ronda 12 (1 grave, 15 importantes), todos corregidos. Detalle en `docs/loop/ronda-12.md`.
+**Decisiones:** la app explica errores de cualquier palabra, no solo la de la lección (`web/src/state/formErrors.ts`, `ownVerbRules.ts`, `lessonWords.ts`), y calla si no está segura; en la prueba no suma lo que contradice la lección aunque la palabra pedida esté bien (`missesLesson` en `write.ts`). Barrido de gramática: `BARRIDO_GRAMATICA` en `web/src/test/barrido.test.tsx`.
+**Comprobado:** pruebas web (3.353), raíz (29) y Python (1.887), compilación (15,81 MB de 16) y pantallas en Chrome a 375 px.
+**Pendiente:** ronda 13 y siguientes hasta dos limpias; publicar y desplegar el Worker solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-24 (88) — Loop: ronda 11 corregida, ronda 12 en medición (sin publicar)
 **Hecho:** ronda 11 (2 graves, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-11.md`.
 **Decisiones:** para sumar en la prueba hace falta todo lo que enseña la tabla de la lección y va en la frase (`missesRow` en `web/src/state/write.ts`); en vocabulario no se perdona la palabra española ni la que suena distinto; `ROOT_CAUSES` (`typicalErrors.ts`) dice la causa y calla sus consecuencias; «Ahora tú» recibe la tabla y los temas de su lección. Barrido automático: `BARRIDO_ESTROPEAR` en `web/src/test/barrido.test.tsx`.

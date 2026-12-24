@@ -175,3 +175,7 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **Alternativas nuevas** en `content/alt_revisadas.json`: «Prima c'era un ponte qui» y «Prima qui c'era un ponte» para «Antiguamente había un puente aquí»; «C'era qualche fiore lì / qui» para «Había algunas flores…». Las menos seguras: «Nella strada c'era molta gente» y «Per la strada c'erano molte persone» (lo habitual es «per strada» o «in strada»).
 - **Se quitó** la alternativa «Sarai il mio genero»: con un familiar en singular el posesivo va sin artículo («mio genero»).
 - **«Banco»** se glosa ahora como «pupitre, mostrador»; el de sentarse es «panchina».
+
+## Ronda 12 del loop (2026-12-24)
+Escrito por una IA, sin segunda revisión ni hablante nativo.
+- **22 alternativas nuevas** en `content/alt_revisadas.json`. Las menos seguras: «Tom ha tosse» (lo habitual es «ha la tosse»), «Digli che smettano di preoccuparsi» (para «diles», en el habla), «Questo medicamento funziona bene» (hoy se dice más «medicina» o «farmaco») y «Dove sta il forno?» (uso del sur).
