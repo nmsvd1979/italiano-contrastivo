@@ -118,9 +118,9 @@ export async function finishSalidaPart(store: Store, module: import("../content/
 }
 
 /** Registra la prueba de cierre del módulo; con 80 % o más el módulo queda completado y se abre el siguiente. */
-export async function finishModuleTest(store: Store, moduleId: string, correct: number, total: number, now: Date): Promise<{ progress: UnitProgress; passed: boolean }> {
+export async function finishModuleTest(store: Store, moduleId: string, correct: number, total: number, now: Date, missed: string[] = []): Promise<{ progress: UnitProgress; passed: boolean }> {
   const r = applyModuleTest(await load(store, moduleProgressId(moduleId)), correct, total, now);
-  await store.putUnit(r.progress);
+  await store.putUnit({ ...r.progress, lastExam: { at: now.toISOString(), total: total ? correct / total : 0, passed: r.passed, missed } });
   await bumpDay(store, `${moduleProgressId(moduleId)}:cierre`, now);
   return r;
 }

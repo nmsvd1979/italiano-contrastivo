@@ -119,6 +119,9 @@ describe("pantallas de módulo", () => {
       expect(await screen.findByText(right ? "¡Módulo completado!" : "Todavía no")).toBeTruthy();
       expect(!!screen.queryByRole("img", { name: "Sello del módulo 1, ganado" })).toBe(right);
       expect(!!screen.queryByRole("region", { name: "Ya sabes hacer" })).toBe(right);
+      // Al fallar dice qué lecciones repasar, con enlace, y deja reintentar (docs/loop/ronda-10-disenador.md, I1).
+      expect(!!screen.queryByRole("region", { name: "Lo que más fallaste" })).toBe(!right);
+      if (!right) { expect(screen.getByRole("link", { name: "Repasar la primera" }).getAttribute("href")).toMatch(/^#\/unidad\/u/); expect(screen.getByRole("button", { name: "Reintentar" })).toBeTruthy(); expect(screen.getByText(/frases que fallaron/)).toBeTruthy(); }
       const after = moduleViews(pack.course, await store.allUnits(), false).modules;
       expect(after[0].state).toBe(right ? "completed" : "current");
       expect(after[1].state).toBe(right ? "current" : "locked");

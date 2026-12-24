@@ -20,7 +20,7 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 const TAUGHT: Record<string, RegExp> = {
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
   "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/,
-  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/,
+  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/,
 };
 /** Cómo empieza cada explicación si el texto no trae ya su etiqueta: por ella se sabe que es un error seguro (`isCertain`). */
 const LABEL: Record<string, string> = {
@@ -30,7 +30,7 @@ const LABEL: Record<string, string> = {
 const LABELLED = /^(?:(?:Falta|Sobra) (?:«[^»]+»|la «a»|la «a» delante|el artículo|el segundo «[^»]+»|la preposición «[^»]+»): |Ortografía|Verbo equivocado|Expresión|Mandato negativo|Concordancia|Artículo: |Forma corta|Participio|Pronombre: |Número|Palabra del español|Falso amigo|Significado|Auxiliar|Negación|Orden de las palabras|Preposición: |Conjugación de|Relativo|Tiempo: |Comparación|Trato|Bien o bueno|Forma del verbo)/;
 export const isTaught = (kind: string, codes: readonly string[] = []): boolean => codes.some((c) => TAUGHT[kind]?.test(c));
 
-const VOWEL = /^[aeiouàèéìòù]/, LONG = /^(?:s[^aeiouàèéìòù]|z|gn|ps|pn|x|y)/;
+const VOWEL = /^h?[aeiouàèéìòù]/, LONG = /^(?:s[^aeiouàèéìòù]|z|gn|ps|pn|x|y)/;
 const fits = (next: string): "v" | "l" | "c" => (VOWEL.test(next) ? "v" : LONG.test(next) ? "l" : "c");
 const DEF: Record<string, [string, string, string]> = { ms: ["il", "lo", "l'"], mp: ["i", "gli", "gli"], fs: ["la", "la", "l'"], fp: ["le", "le", "le"] };   // consonante, s + consonante, vocal
 const UN: Record<string, [string, string, string]> = { ms: ["un", "uno", "un"], fs: ["una", "una", "un'"] };
@@ -317,6 +317,13 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       else if (a[v] === "mancano" && d.n === "s") say("mancare", `Concordancia: es uno solo el que falta: «manca ${next}…», no «mancano ${next}…».`, v, v, ["manca"]);
     }
   }
+  // «Mi fa male i denti»: el verbo concuerda con lo que duele (docs/loop/ronda-10-principiante.md, I1).
+  for (let i = 0; i + 2 < a.length; i++) {
+    const d = DETS.get(a[i + 2]);
+    if (a[i + 1] !== "male" || !/^f(?:a|anno)$/.test(a[i]) || d?.set !== "def" || d.prep || has(a[i], "male", a[i + 2]) || / (?:e|ed|o) /.test(` ${a.slice(i + 2).join(" ")} `)) continue;
+    if (a[i] === "fa" && d.n === "p") say("male", `Concordancia: duelen varios: «fanno male ${a[i + 2]}…», no «fa male ${a[i + 2]}…».`, i, i, ["fanno"]);
+    else if (a[i] === "fanno" && d.n === "s") say("male", `Concordancia: duele uno solo: «fa male ${a[i + 2]}…», no «fanno male ${a[i + 2]}…».`, i, i, ["fa"]);
+  }
   // «Davanti la casa»: a la palabra de lugar le falta su preposición.
   for (let i = 0; i + 1 < a.length; i++) {
     const w = a[i], d = DETS.get(a[i + 1]), r = b[b.indexOf(w) + 1] ?? "", p = /^lontan[oaie]$/.test(w) ? "da" : "a";
@@ -390,11 +397,13 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (!pw) continue;
     // «Di che»: tras «paura», «rendersi conto»… la frase empieza con «che» solo.
     if (w === "di" && next === "che" && /^(?:paura|conto|cred[oei]|pens[oia]|sicur[oa]|dic[oei]|sper[oia])$/.test(p) && !has("di", "che") && new RegExp(` ${p} che `).test(right)) { say("prep", `Sobra «di»: delante de «che» no se pone: «${p} che…».`, i); continue; }
+    // «Dopo del pranzo»: el mismo error con el artículo pegado (docs/loop/ronda-10-profesor.md, I3).
+    if (/^(?:del|dello|della|dell'|dei|degli|delle)$/.test(w) && p === "dopo" && next && / dopo /.test(right) && !has("dopo", w)) { const d = DETS.get(w), art = d?.g ? determiner({ ...d, prep: undefined }, d.g, d.n, next) ?? "" : "l'"; say("prima-di", `Sobra «di»: «después de» es solo «dopo», sin «di»: «dopo ${join(art, next)}», no «dopo ${join(w, next)}».`, i, i, [art, ""]); continue; }
     if (w === "di" && p === "dopo" && next && !inf(next) && !/^(?:me|te|lui|lei|noi|voi|loro|che)$/.test(next) && / dopo /.test(right) && !has("dopo", "di")) { say("prep", `Sobra «di»: «después de» es solo «dopo»: «dopo ${next}».`, i); continue; }
     if (/^(?:di|del|dello|della|dell'|dei|degli|delle)$/.test(w) && p === "dietro" && next && !/^(?:me|te|lui|lei|noi|voi|loro)$/.test(next) && !has(p, w) && / dietro /.test(right)) { say("prep", `Sobra «di»: «detrás de» es solo «dietro» y el artículo: «${b[b.indexOf("dietro") + 1] ? `dietro ${join(b[b.indexOf("dietro") + 1], next)}` : "dietro"}».`, i, i, [b[b.indexOf("dietro") + 1] ?? ""]); continue; }
     if (w === "di" && /^cambi/.test(p) && /^(?:idea|argomento|lavoro|casa|tema)$/.test(next) && !has("di", next)) { say("prep", `Sobra «di»: en italiano se dice «${p} ${next}».`, i); continue; }
     // «Vedo a Maria», «chiamare alla polizia»
-    if (pw === "a" && next && (TRANSITIVE.test(p) || (TRANSITIVE.test(a[i - 2] ?? "") && /^(?:più|sempre|anche)$/.test(p))) && !inf(next) && !all.some((x) => x.some((y, k) => y === next && (x[k - 1] === "a" || DETS.get(x[k - 1])?.prep === "a"))) && b.includes(next) && !/(?:l[oaie]|[mtscv]i)$/.test(p) && !GROUPS.at(-1)!.some(([m]) => m === next)) {
+    if (pw === "a" && next && (TRANSITIVE.test(p) || (TRANSITIVE.test(a[i - 2] ?? "") && /^(?:più|sempre|anche)$/.test(p))) && !inf(next) && !all.some((x) => !(x.includes("bene") && !a.includes("bene")) && x.some((y, k) => y === next && (x[k - 1] === "a" || DETS.get(x[k - 1])?.prep === "a"))) && b.includes(next) && !/(?:l[oaie]|[mtscv]i)$/.test(p) && !GROUPS.at(-1)!.some(([m]) => m === next)) {
       const d = DETS.get(w), good = d?.prep && d.g ? determiner({ ...d, prep: undefined }, d.g, d.n, next) : w === "all'" ? "l'" : "";
       say("a-personal", `Sobra la «a»: en italiano la persona a la que ves, llamas o quieres va sin «a»${good ? `: «${p} ${join(good, next)}», no «${w}»` : `: «${p} ${next}»`}.`, i, i, [good ?? ""]); continue;
     }

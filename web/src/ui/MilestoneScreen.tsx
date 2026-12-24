@@ -23,7 +23,7 @@ type Result = ReturnType<typeof scoreMilestone> & { oral: Oral | null; texts: Te
 const VERSION_NOTE = "las frases serán otras";
 
 /** Las lecciones que fallaste, con su enlace: tres a la vista y el resto plegado. */
-function Missed({ ids, pack }: { ids: string[]; pack: ContentPack }) {
+export function Missed({ ids, pack }: { ids: string[]; pack: ContentPack }) {
   const rows = ids.map((id) => pack.course.units.find((u) => u.id === id)).filter((u) => !!u);
   if (!rows.length) return null;
   const list = (xs: typeof rows) => <ul className="missed">{xs.map((u) => <li key={u!.id}><a className="tap" href={`#/unidad/${u!.id}`}>{u!.title}</a></li>)}</ul>;
@@ -233,7 +233,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     );
   }
   if (phase === "text") {
-    return <MilestoneText key={textIdx} spec={texts[textIdx]} index={textIdx} count={texts.length} store={store} pack={pack} draftKey={draftKey(textIdx)} onDone={(t) => {
+    return <MilestoneText key={textIdx} level={level as "A1" | "A2"} spec={texts[textIdx]} index={textIdx} count={texts.length} store={store} pack={pack} draftKey={draftKey(textIdx)} onDone={(t) => {
       textRes.current = [...textRes.current, t];
       void checkpoint({});
       if (textIdx + 1 < texts.length) { setTextIdx(textIdx + 1); return; }

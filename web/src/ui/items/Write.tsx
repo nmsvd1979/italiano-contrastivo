@@ -56,9 +56,17 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const accepted = useMemo(() => acceptedForms(item.accepted_it, item.source_es), [item]);
   const diag = useMemo(() => ({ ...tables, accepted, es: item.source_es }), [tables, accepted, item.source_es]);
   /** El error seguro que esta lección enseña a evitar («Non sei ridicolo», «C'è che…»): con él, traer la palabra pedida no demuestra nada. */
+  /** Falla otra palabra de la tabla de esta misma lección («quanti diti» por «quante dita»): también es lo de la lección (docs/loop/ronda-10-principiante.md, I1). */
+  const tableSlip = (said: string, ref: string) => {
+    if (!(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return undefined;
+    const ws = (t: string) => [...(t.toLowerCase().match(/\p{L}{4,}/gu) ?? [])] as string[], mine = ws(said), good = ws(ref);
+    const missed = (card?.rows ?? []).flatMap((r) => ws(r[1])).filter((w) => good.includes(w) && !mine.includes(w));
+    const wrong = diagnose(said, ref, diag).find((c) => { const f = c.match(/^Falso amigo: «([^»]+)»/)?.[1]; return !!f && (card?.rows ?? []).some((r) => ws(r[1]).some((w) => w.slice(0, -1) === f.slice(0, -1))); });
+    return wrong ?? (missed.length ? diagnose(said, ref, diag).find((c) => isCertain(c) && missed.some((w) => c.toLowerCase().includes(w))) : undefined);
+  };
   const taughtSlip = (said: string) => {
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
-    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]);
+    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
   };
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
@@ -68,7 +76,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */
   const noIdea = (said: string, right: string) => {
     if (known(said)) return false;
-    if (looksSimilar(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
+    if (looksSimilar(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Verbo: la respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
     // No se parece, pero es una frase hecha solo de palabras italianas: puede ser otra manera de decirlo.
     const words = said.match(/\p{L}+/gu) ?? [];
     return words.length >= 3 && enough(said, right) && !!diag.tongue && words.every((w) => /^\p{Lu}/u.test(w) || diag.tongue!(w) === "it");
@@ -131,11 +139,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const monthNote = exact && graded ? capitalNote(value, graded.best) : undefined;
   const check = async () => {
     const g = grade();
-    let opinionless = true;   // la IA no opinó: apagada, sin conexión o demasiado lenta
     if (g.result === "wrong" && judges) {
       setJudging(true);
       const said = value;
-      let failed = false;
       const opinion = checkCached(asked, item.accepted_it, said).then((verdict) => {
         const accepted = verdict.verdict === "correcta" && !vetoed(said);
         if (accepted) rememberAiAccepted(item.source_es, said);
@@ -144,18 +150,18 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         setAi({ verdict });
         if (accepted) { run.onOverride?.(); setOverride(true); setGraded(g); }
         return accepted;
-      }, (e) => { failed = true; if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
+      }, (e) => { if (alive.current && current.current === said) setAi({ error: e instanceof AiError ? e.message : "No se pudo consultar a la IA." }); return false; });
       const accepted = await Promise.race([opinion, new Promise<"tarda">((r) => setTimeout(() => r("tarda"), AI_WAIT_MS))]);
       if (!alive.current) return;
       setJudging(false);
       if (accepted === true) return;
       if (accepted === "tarda") setAi({ busy: true });
-      else if (accepted === false) opinionless = failed;
     }
     // La forma de la lección está, la app no reconoce ningún error y no se pudo preguntar a la IA: no se dice «todavía no» de algo que puede estar
     // bien. Se muestra la diferencia y decide quien escribe (docs/loop/ronda-05-profesor.md, I2).
     // Lo mismo si se le preguntó a la IA y no contestó: la app no sabe si está mal, así que no lo afirma (docs/loop/ronda-06-profesor.md, I3).
-    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && (showsTarget(value, g.best, formIn(g.best), item.target_error_codes) || (judges && noIdea(value, g.best)));
+    // Tampoco basta con que la IA vea un error: marcó 1 de cada 3 frases que estaban bien, y tachó «Ha un naso appuntito» (docs/loop/ronda-10-principiante.md, G1).
+    const unsure = g.result === "wrong" && !fix && !known(value) && (showsTarget(value, g.best, formIn(g.best), item.target_error_codes) || (judges && noIdea(value, g.best)));
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };
@@ -180,7 +186,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best)) && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta")}
+        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best))}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best} accepted={accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
@@ -194,7 +200,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && !known(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}
-            {graded.result === "wrong" && !themeOk && allowOverride && !override && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta" && !budget) && (budget && budget.left <= 0
+            {graded.result === "wrong" && !themeOk && allowOverride && !override && (budget && budget.left <= 0
               ? (budget.total > 0 && <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>)   // en el examen no hay comodín: no se habla de él
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}

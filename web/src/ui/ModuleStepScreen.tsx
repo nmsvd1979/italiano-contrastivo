@@ -26,6 +26,8 @@ import { talkRounds, talkTopics } from "../state/fluency";
 import { InterviewRun } from "./InterviewRun";
 import { resultTitle } from "../state/resultTitle";
 import { OwnText } from "./WriteScreen";
+import { Missed } from "./MilestoneScreen";
+import { missedUnits } from "../state/milestone";
 
 type Mode = { kind: "menu" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "interview" } | { kind: "write" } | { kind: "phrases" };
 
@@ -66,7 +68,7 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de entrada de este módulo.</p></main>;
   const first = view.units.find((u) => u.state !== "completed");
-  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las lecciones: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={first && { href: `#/unidad/${first.unit.id}`, label: "Empezar la primera lección" }} />;
+  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación y sus frases clave. Ahora vienen las lecciones, con las palabras y las reglas de este tema." exit={exit} next={first && { href: `#/unidad/${first.unit.id}`, label: "Empezar la primera lección" }} />;
   const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
   // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
   if (phrases) return <main className="focus"><PhraseLesson steps={phrases} exitHref={exit} onFinish={finish} /></main>;
@@ -184,7 +186,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       await store.putUnit(setCanDo(p, module.can_do_es[i], on, new Date()));
     }).catch(() => undefined);
   };
-  const [res, setRes] = useState<{ passed: boolean; correct: number; total: number } | null>(null);
+  const [res, setRes] = useState<{ passed: boolean; correct: number; total: number; missed: string[]; wrong: { es: string; it: string }[] } | null>(null);
   const items = useMemo(() => moduleTestItems(view, pack, view.progress.tries ?? 0), [pack, view.module.id, view.progress.tries]);
   useStrandTimer(store, "salida", phase === "test");
   const lib = (pack.library ?? []).find((r) => r.id === module.library);
@@ -201,6 +203,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
             <p><button type="button" onClick={() => setPhase("warmup")}>{warmed ? "Repetir el calentamiento" : "Hacer el calentamiento"}</button></p>
           </section>
         )}
+        {!view.progress.completed && view.progress.lastExam && <Missed ids={view.progress.lastExam.missed} pack={pack} />}
         <h2>¿Qué sabes hacer ya?</h2>
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>
@@ -213,8 +216,10 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
     return (
       <main className="focus">
         <ItemRunner items={fromItems(items)} exitHref={exit} overrideBudget={0} onFinish={async (r: RunResult) => {
-          const out = await finishModuleTest(store, module.id, r.correct, r.total, new Date());
-          setRes({ passed: out.passed, correct: r.correct, total: r.total });
+          const missed = missedUnits(pack, module.level, fromItems(items), r.answers);
+          const out = await finishModuleTest(store, module.id, r.correct, r.total, new Date(), missed);
+          const wrong = items.flatMap((x, i) => { const w = x as { source_es?: string; accepted_it?: string[] }; return r.answers[i] === false && w.source_es && w.accepted_it ? [{ es: w.source_es, it: w.accepted_it[0] }] : []; });
+          setRes({ passed: out.passed, correct: r.correct, total: r.total, missed, wrong });
           setPhase("result");
           onDone();
         }} />
@@ -227,7 +232,9 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       {res && !res.passed && <ScoreRing correct={res.correct} total={res.total} />}
       {res?.passed && <div className="award"><Stamp index={view.index} earned size="lg" fresh label={`Sello del módulo ${view.number}${view.module.level === "A1" ? "" : ` de ${view.module.level}`}, ganado`} /></div>}
       <h1>{resultTitle(res?.correct ?? 0, res?.total ?? 0, !!res?.passed, "¡Módulo completado!")}</h1>
-      <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa las lecciones que más te costaron y reintenta cuando quieras."}</p>
+      <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa lo que más fallaste y reintenta cuando quieras."}</p>
+      {res && <Missed ids={res.missed} pack={pack} />}
+      {res && res.wrong.length > 0 && <details className="how"><summary>{res.wrong.length === 1 ? "La frase que falló" : `Las ${res.wrong.length} frases que fallaron`}</summary><ul className="models">{res.wrong.map((w) => <li key={w.es}><p className="big" lang="it">{w.it}</p><p className="es-line">{w.es}</p></li>)}</ul></details>}
       {res?.passed && (
         <section className="cando-done" aria-label="Ya sabes hacer">
           <h2>Ya sabes hacer</h2>
@@ -237,8 +244,11 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       )}
       {res?.passed && lib && <p><small>Sugerencia de 10 minutos: {module.library_task_es} (<a href={lib.url} target="_blank" rel="noopener noreferrer">{lib.title}</a>)</small></p>}
       <div className="actions-bottom" style={{ gap: 10 }}>
-        <a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver la ruta</a>
-        <a className="button" style={{ flex: 1 }} href={exit}>Ver el módulo</a>
+        {res && !res.passed
+          ? <><a className="button primary" style={{ flex: 1 }} href={res.missed[0] ? `#/unidad/${res.missed[0]}` : exit}>{res.missed[0] ? "Repasar la primera" : "Ver el módulo"}</a>
+            <button type="button" style={{ flex: 1 }} onClick={() => { setRes(null); setPhase("checklist"); }}>Reintentar</button></>
+          : <><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver la ruta</a>
+            <a className="button" style={{ flex: 1 }} href={exit}>Ver el módulo</a></>}
       </div>
     </main>
   );

@@ -6,7 +6,8 @@ import { readPack } from "../test/realPack";
 import { glossesOf, tongueOf } from "../ui/kit/RulesContext";
 import { diagnose } from "./diagnose";
 import { wordsOf } from "./equivalents";
-import { ownNotes, trapIn } from "./ownNotes";
+import { detectErrors } from "../writing/detect";
+import { extraSlips, ownNotes, trapFinder } from "./ownNotes";
 import { taughtError } from "./typicalErrors";
 import { acceptedForms, gradeWrite } from "./write";
 
@@ -61,9 +62,21 @@ describe("«Ahora tú» nombra el error de la lección sin IA", () => {
   it("reconoce el «No digas» de cualquier tarjeta, y ninguna frase ni modelo de la app lo contiene", () => {
     const traps = Object.entries(cards).filter(([, c]) => c.trap);
     const texts = [...pack.sentences.map((s) => s.it), ...traps.flatMap(([, c]) => (c.model ? [c.model.it] : []))].map(wordsOf);
-    expect(traps.flatMap(([id, { trap }]) => texts.filter((t) => trapIn(t, trap)).map((t) => `${id}: ${trap!.wrong} | ${t.join(" ")}`))).toEqual([]);
+    expect(traps.flatMap(([id, { trap }]) => texts.filter(trapFinder(trap)).map((t) => `${id}: ${trap!.wrong} | ${t.join(" ")}`))).toEqual([]);
     const silent = traps.filter(([, { trap }]) => ownNotes(trap!.wrong, pack.verbs, trap).length === 0).map(([id, { trap }]) => `${id}: ${trap!.wrong} / ${trap!.right}`);
     expect(silent).toEqual([]);
   });
   it("ninguna frase de la app recibe un aviso con las tablas puestas", () => expect(pack.sentences.filter((s) => ownNotes(s.it, pack.verbs).length).map((s) => s.it)).toEqual([]));
+});
+
+describe("«Mi propio texto» reconoce los errores típicos de las lecciones (docs/loop/ronda-10-disenador.md, I2)", () => {
+  const see = (t: string) => [...detectErrors(t).map((e) => e.suggestion ?? ""), ...extraSlips(t, pack.verbs).map((s) => s.good ?? s.note)].join(" | ");
+  it.each([
+    ["Io me chiamo Ana.", "mi chiamo"], ["Me chiamo Ana e sono di Lima.", "Mi chiamo"], ["Ciao, sono Ana. Tu come te chiami?", "ti chiami"], ["Il cane se chiama Ken.", "si chiama"], ["Te amo.", "Ti amo"],
+    ["Sono 20 anni.", "Ho"], ["Mi piace i libri.", "piacciono"], ["Sono de Lima.", "di"], ["La casa es grande y difficile.", "è"], ["Mi piacciono la pizza.", "piace"],
+  ])("%s", (text, good) => expect(see(text)).toContain(good));
+  it("no marca nada en ninguna frase ni lectura de la app, ni en frases correctas parecidas", () => {
+    const texts = [...pack.sentences.map((s) => s.it), ...(pack.readings ?? read("readings.json")).flatMap((r: { sentences: { it: string }[] }) => r.sentences.map((s) => s.it)), "Per me va bene.", "Non so se chiama Marco.", "Sono venti anni che vivo qui.", "Me lo dai?", "Secondo te è vero?", "Mi piace la pizza.", "Vieni con me domani."];
+    expect(texts.flatMap((t) => { const x = extraSlips(t, pack.verbs); return x.length ? [`${t} → ${x.map((s) => s.note).join(" ")}`] : []; })).toEqual([]);
+  });
 });

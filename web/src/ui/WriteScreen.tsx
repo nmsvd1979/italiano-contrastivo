@@ -1,8 +1,9 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import type { ContentPack } from "../content/load";
-import { DETECTED_KINDS, detectErrors, type WritingError } from "../writing/detect";
+import { detectErrors, type WritingError } from "../writing/detect";
 import { loadDraft, ownTextProblem, PROBLEM_ES, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
+import { extraSlips } from "../state/ownNotes";
 import { CorrectionPanel } from "./CorrectionPanel";
 import { useStrandTimer } from "./kit/useStrandTimer";
 import { ReconstructPanel } from "./ReconstructPanel";
@@ -38,10 +39,11 @@ export function looksSpanish(t: string): boolean {
 }
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false, pack, draftKey }: {
-  /** Con el contenido a mano se comprueba que el texto esté en italiano (no en español ni con la misma palabra repetida). */ pack?: Pick<ContentPack, "sentences" | "readings">;
+export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false, pack, draftKey, afterSent, level }: {
+  /** Con el contenido a mano se comprueba que el texto esté en italiano (no en español ni con la misma palabra repetida). */ pack?: Pick<ContentPack, "sentences" | "readings"> & { verbs?: ContentPack["verbs"] };
   /** Guarda el borrador en este teléfono con esta clave, para no perderlo si se cierra la app. */ draftKey?: string;
   /** Examen: se entrega una sola vez y la corrección aparece después, no mientras escribes. */ exam?: boolean;
+  /** Va justo después de entregar, antes de las correcciones. */ afterSent?: ReactNode; /** Nivel del texto, para el encargo a otra IA. */ level?: "A1" | "A2" | "B1";
   store: Store; prompt_es?: string; onChecked?: () => void;
   /** Mensaje en italiano que se contesta (con su traducción a pedido) y qué debe hacer la respuesta (plan de mejoras 2.19). */
   message?: { from: string; it: string; es: string }; checklist?: string[];
@@ -52,6 +54,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   const [text, setText] = useState(draft?.text ?? "");
   const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: detectErrors(draft.text) } : null));
+  const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs) : []), [checked, pack]);
   return (
     <section>
       {message && (
@@ -69,13 +72,14 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); if (draftKey) saveDraft(draftKey, { text: e.target.value }); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
+      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
       {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
+      {checked && afterSent}
       {checked && (
-        <section aria-live="polite">
-          {checked.errors.length === 0 ? (
-            <p><strong>Revisión limitada: no te puedo decir si está bien.</strong> Solo busco {DETECTED_KINDS} tipos de error y en tu texto no vi ninguno de ellos. La gramática en general no la reviso: para eso usa «Corregir con IA».</p>
+        <section aria-live="polite" style={{ marginTop: 16 }}>
+          {checked.errors.length + extra.length === 0 ? (
+            <p><strong>Revisión limitada: no te puedo decir si está bien.</strong> Solo busco los errores más típicos del español y en tu texto no vi ninguno de ellos. La gramática en general no la reviso: para eso usa «Corregir con IA».</p>
           ) : (
             <ul>
               {checked.errors.map((e) => (
@@ -84,12 +88,18 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
                   <p>{e.message}</p>
                 </li>
               ))}
+              {extra.map((e) => (
+                <li key={e.note}>
+                  {e.found && <><strong lang="it">«{e.found}»</strong> → <strong lang="it">{e.good}</strong></>}
+                  <p>{e.found ? e.note.replace(/^Escribiste «[^»]*»: se dice «[^»]*»\. /, "") : e.note}</p>
+                </li>
+              ))}
             </ul>
           )}
-          <p><small>Revisión automática con reglas propias: cubre solo {DETECTED_KINDS} tipos de error típicos del español y puede equivocarse.</small></p>
+          <p><small>Revisión automática con reglas propias: cubre solo los errores más típicos del español y puede equivocarse.</small></p>
         </section>
       )}
-      {text.trim() && (!exam || checked !== null) && <CorrectionPanel text={text} store={store} />}
+      {text.trim() && (!exam || checked !== null) && <CorrectionPanel text={text} store={store} defaultLevel={level} />}
     </section>
   );
 }

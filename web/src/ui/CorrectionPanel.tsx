@@ -4,7 +4,6 @@ import { fixCard, fixesFromCorrection } from "../state/fixes";
 import type { Store } from "../state/store";
 import { buildCorrectionPrompt, extractCorrected, LEVELS, type Level } from "../state/correctionPrompt";
 import { Marked } from "./kit/Feedback";
-import { DETECTED_KINDS } from "../writing/detect";
 import { AiError, correctText, loadAi, markFragments, type Correction } from "../state/ai";
 import { ownNotes } from "../state/ownNotes";
 
@@ -44,16 +43,16 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
     {loadAi() && <AiCorrection text={text} level={level} task={task} store={store} />}
     <section aria-label="Pedir corrección">
       <h2>{loadAi() ? "O pídela a otra IA" : "Pedir una corrección más completa"}</h2>
-      <p>La revisión de arriba solo busca {DETECTED_KINDS} tipos de error. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
+      <p>La revisión de arriba solo busca los errores más típicos. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
       <label htmlFor="corr-level">Tu nivel</label>
       <select id="corr-level" value={level} onChange={(e) => setLevel(e.target.value as Level)}>{LEVELS.map((l) => <option key={l}>{l}</option>)}</select>
       <label htmlFor="corr-task">¿Qué querías lograr? (opcional)</label>
       <input id="corr-task" value={task} onChange={(e) => setTask(e.target.value)} placeholder="p. ej. presentarme a un compañero" style={{ width: "100%" }} />
-      <p><button type="button" className="primary" onClick={() => void copy()}>Copiar el encargo</button>{" "}
+      <p style={{ marginTop: 12 }}><button type="button" className="primary" onClick={() => void copy()}>Copiar el encargo</button>{" "}
         {copied === "ok" && <small role="status">Copiado. Pégalo en la IA.</small>}
         {copied === "fail" && <small role="alert">No pude copiar solo: selecciona el texto de abajo y cópialo.</small>}</p>
       <details><summary>Ver el encargo</summary><pre className="prompt" aria-label="Encargo">{prompt}</pre></details>
-      <p>Abrir: {AIS.map(([name, url], i) => <span key={name}>{i > 0 && " · "}<a href={url} target="_blank" rel="noopener noreferrer">{name}</a></span>)}</p>
+      <p>Abrir: {AIS.map(([name, url], i) => <span key={name}>{i > 0 && " · "}<a className="tap" href={url} target="_blank" rel="noopener noreferrer">{name}</a></span>)}</p>
 
       <label htmlFor="corr-reply">Pega aquí la respuesta de la IA</label>
       <textarea id="corr-reply" rows={5} value={reply} onChange={(e) => { setReply(e.target.value); setSaved(null); }} />

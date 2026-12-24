@@ -86,6 +86,16 @@ describe("examen de hito A2: texto propio", () => {
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A2"))).toMatchObject({ completed: true });
   });
 
+  it("sin autoevaluación el botón lo dice y no pasa de largo (docs/loop/ronda-10-disenador.md, I3)", async () => {
+    await toText();
+    writeText(GOOD);
+    fireEvent.click(await screen.findByRole("button", { name: "Falta tu autoevaluación" }));
+    expect(screen.getByRole("alert").textContent).toMatch(/no cuenta para aprobar/);
+    expect(screen.getByRole("region", { name: "Autoevaluación del texto" })).toBeTruthy();
+    fireEvent.click(screen.getAllByRole("checkbox")[0]);
+    expect(screen.getByRole("button", { name: "Seguir" })).toBeTruthy();
+  });
+
   it("con 5 errores típicos sin corregir el texto no cuenta y el examen no se aprueba aunque todo lo demás salga bien", async () => {
     const store = await toText();
     writeText(BAD);

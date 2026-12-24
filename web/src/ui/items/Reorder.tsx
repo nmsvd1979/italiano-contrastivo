@@ -87,7 +87,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
-        <Feedback ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
+        <Feedback orderOnly ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
           extra={unsure ? (budget && budget.left <= 0
             ? <p><small>{budget.total > 0 ? "Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo." : "En esta prueba solo cuenta el orden guardado."}</small></p>

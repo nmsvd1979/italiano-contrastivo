@@ -349,9 +349,11 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   const upside = new Set(typical.filter((t) => t.kind === "mancare").flatMap((t) => [...t.of, ...t.want]));
   const covered = new Set(typical.flatMap((t) => [...t.of, ...t.want]));
   const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !upside.size || (!/^Tu respuesta no se parece/.test(n.text) && !quoted(n).some((w) => upside.has(w)))).filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
+  // «I voti» por «le note»: si la palabra es otra, su artículo no es un error aparte (docs/loop/ronda-10-profesor.md, I5).
+  const swapped = notes.flatMap((n) => n.text.match(/^Falso amigo: .*Aquí va «([^»]+)»/)?.[1] ?? []), told = notes.filter((n) => !swapped.some((w) => n.text.startsWith(`Artículo: con «${w}»`)));
   // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
   const rank = (n: Note) => (!isCertain(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
-  const firm = notes.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = notes.filter((n) => n.maybe);
+  const firm = told.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = told.filter((n) => n.maybe);
   const doubts = [...new Set(maybe.filter((n) => words(n.maybe!).every((w) => mine.includes(w))).map((n) => `«${n.maybe}»`))];
   // Si solo se sabe el artículo, porque cambió la palabra, primero va la palabra.
   if (maybe.length && firm.length && firm.every((n) => rank(n) === 1)) return [...maybe, ...firm].slice(0, 3).map((n) => n.text);
@@ -507,7 +509,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
     const [w] = del, after = a[i + 1];
     // «Me vado a dormire»: el pronombre del español que en italiano no va. «Me lo dai» y «per me» son otra cosa.
     if (one && /^(?:me|te)$/.test(w) && next && after === next && idx?.has(next)) { out.push({ of: del, text: `Pronombre: del español sale «${w}», pero en italiano aquí no va: «${next}».` }); return; }
-    if (one && /^(?:mi|ti|si|ci|vi)$/.test(w) && a[i + 1] === next && GO.test(next ?? "")) { out.push({ of: del, text: `Pronombre: del español sale «${w} ${next}», pero «andare» no lleva pronombre: «${next}».` }); return; }
+    if (one && /^(?:mi|ti|si)$/.test(w) && a[i + 1] === next && GO.test(next ?? "")) { out.push({ of: del, text: `Pronombre: del español sale «${w} ${next}», pero «andare» no lleva pronombre: «${next}».` }); return; }
     const spanish = del.find((x) => ctx.tongue?.(x) === "es" || SPANISH_SHORT.has(x));
     if (spanish) { out.push({ of: del, text: UNOS.test(spanish) ? UNOS_NOTE : `Palabra del español: «${spanish}» no es italiano.` }); return; }
     if ((moved.has(w) || (phrase && words(phrase).includes(w))) && one) return;

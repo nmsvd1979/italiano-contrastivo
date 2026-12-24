@@ -25,6 +25,8 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^tocc(?:o|hi|a|hiamo|ate|ano|are|ando|at[oaie]|ava\p{L}*)$/u, "tocar con la mano", /to[cq]/, /^suon/],
   [/^suon(?:o|i|a|iamo|ate|ano|are|ando|at[oaie]|ava\p{L}*)$/u, "tocar un instrumento o sonar", /j(?:ue|u)g/, /^gioc/],
   [/^guard(?:o|i|a|iamo|ate|ano|are)$/, "mirar", /gu[aá]rd/, /^(?:tieni|tenga|tenete|tenere|conserv\p{L}*|mett\p{L}*)$/u],
+  [/^vot[oi]$/, "la nota de un examen", /notas?/, /^(?:not[ae]|appunt[oi])$/],
+  [/^consult[ae]$/, "un órgano consultivo", /consulta/, /^(?:visit[ae]|uffici[o]?|studi[o]?|ambulatori[o]?)$/],
   [/^padri$/, "solo los papás, en masculino", /padres/, /^genitori$/],
   [/^travagli[oaie]$/, "un parto o un sufrimiento", /trabaj/, /^lavor/],
   [/^fattori[ae]$/, "una granja", /empresa|fábrica/, /^(?:aziend|ditt|fabbric|impres)/],

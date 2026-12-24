@@ -106,7 +106,7 @@ const RULES: Rule[] = [
     run: (t) => [
       ...all(new RegExp(`${B}([Cc]['’]è)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("ci sono", m[1]) })),
-      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})`, "dgu"), t)
+      ...all(new RegExp(`${B}([Cc]i sono)\\s+(?:un|una|uno)${E}(?![^.!?;]*\\se\\s+(?:un|una|uno|due|tre|dei|degli|delle)${E})(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'è", m[1]) })),
     ],
   },
@@ -300,7 +300,7 @@ const LEAKS = new Map<string, string>([
   ["cuchillo", "coltello"], ["queso", "formaggio"], ["llave", "chiave"], ["manzana", "mela"], ["lluvia", "pioggia"], ["hijo", "figlio"], ["hija", "figlia"],
 ]);
 // Tras «uno», palabras con vocal inicial que no son un sustantivo («uno alla volta», «uno o l'altro», «uno anche»).
-const UNO_OK = new Set(["alla", "alle", "allo", "agli", "anche", "ancora", "oppure", "ogni", "entro", "invece", "almeno", "intanto"]);
+const UNO_OK = new Set(["alla", "alle", "allo", "agli", "anche", "ancora", "oppure", "ogni", "entro", "invece", "almeno", "intanto", "ieri", "oggi", "adesso"]);
 const EXTRA_RULES: Rule[] = [
   {
     code: "ERR_LEXICAL_LEAK",         // «ci vediamo pronto» → presto. «Sono pronto», «Pronto?» y «pronto soccorso» son italiano correcto.

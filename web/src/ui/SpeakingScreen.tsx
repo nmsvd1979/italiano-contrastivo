@@ -246,6 +246,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
 export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTask; store: Store; onExit: () => void; onComplete?: (checked: number, total: number, recorded: boolean) => void }) {
   const player = usePlayer();
   const rec = useRecorder();
+  useEffect(() => { try { window.scrollTo(0, 0); } catch { /* sin ventana */ } }, []);   // se abría a media página
   const [phase, setPhase] = useState<"prep" | "speak" | "check">("prep");
   const [checks, setChecks] = useState<boolean[]>(task.checklist_es.map(() => false));
   const [copied, setCopied] = useState<"ok" | "fail" | null>(null);

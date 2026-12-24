@@ -9,6 +9,8 @@ import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 
 export const DILO_MIN_WORDS = 4;
+/** «Escribe dos palabras: una que suene…» se cumple con dos (docs/loop/ronda-10-profesor.md, I4). */
+export const minWordsFor = (say?: string | null): number => (/^Escribe dos palabras/.test(say ?? "") ? 2 : DILO_MIN_WORDS);
 const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
 
 /** Dos frases de la lección, cortas, como modelo para comparar DESPUÉS de escribir (antes sería copiar). */
@@ -33,6 +35,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
   const card = unit.card;
   const notes = sent ? ownNotes(text, pack.verbs, card?.trap) : [];
   const task = card?.say ?? `Dos frases propias con el tema de la lección: ${unit.title}. ${unit.goal_es}`;
+  const least = minWordsFor(card?.say);
   const check = () => {
     const p = ownTextProblem(text, pack);
     if (p === "español" || p === "irreconocible") { setProblem(PROBLEM_ES[p]); return; }
@@ -55,10 +58,11 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       <textarea lang="it" rows={4} value={text} readOnly={sent} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} aria-label="Tus frases en italiano"
         placeholder="Scrivi qui…" onChange={(e) => { setText(e.target.value); setProblem(null); }} />
       {problem && <p role="alert" className="alert">{problem}</p>}
-      {!sent && <p><small>{text.trim() && words(text) < DILO_MIN_WORDS ? `Escribe al menos ${DILO_MIN_WORDS} palabras para seguir.` : "Nadie te pone nota aquí. Después comparas con un modelo."}</small></p>}
+      {!sent && <p><small>{text.trim() && words(text) < least ? `Escribe al menos ${least} palabras para seguir.` : "Nadie te pone nota aquí. Después comparas con un modelo."}</small></p>}
       {sent && (
         <section aria-label="Modelo">
           {notes.length > 0 && <div className="note retry" role="status"><strong>Fíjate en esto:</strong><ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul></div>}
+          {notes.length === 0 && <p role="status"><small>La app no vio ninguno de los errores que conoce, pero no revisa toda la frase.</small></p>}
           <h3>Compara con un modelo</h3>
           <p><small>No hay una sola respuesta. Mira si usaste la forma de la lección como aquí:</small></p>
           <ul className="models">
@@ -72,7 +76,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       <div className="actions-bottom">
         {sent
           ? <button type="button" className="primary block" onClick={onFinish}>Seguir a la prueba</button>
-          : <button type="button" className="primary block" disabled={words(text) < DILO_MIN_WORDS} onClick={check}>Listo</button>}
+          : <button type="button" className="primary block" disabled={words(text) < least} onClick={check}>Listo</button>}
       </div>
     </div>
   );
