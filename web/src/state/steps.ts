@@ -146,7 +146,8 @@ export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0, failed:
 }
 
 /** Dictados de la práctica de la lección: las primeras frases de escucha de la unidad. */
-export const practiceDictations = (unit: Unit, pack: ContentPack): PackSentence[] => dictationSentences(unit, pack).slice(0, DICTATIONS_IN_PRACTICE);
+/** Al repetir la práctica tras fallar la prueba salen otros: ya se sabían de memoria (docs/loop/ronda-12-principiante.md, menor 3). */
+export const practiceDictations = (unit: Unit, pack: ContentPack, tries = 0): PackSentence[] => rotate(dictationSentences(unit, pack), tries * DICTATIONS_IN_PRACTICE).slice(0, DICTATIONS_IN_PRACTICE);
 
 /** Palabras sueltas que completan la prueba de una lección de vocabulario. */
 export const TEST_WORDS = 4;

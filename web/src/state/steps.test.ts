@@ -5,7 +5,7 @@ import type { Item } from "../generated/item";
 import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, lessonPractice, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, TEST_WORDS, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
-import { readItems } from "../test/realPack";
+import { readItems, readPack as readRealPack } from "../test/realPack";
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = {
   capsules: read("capsules.json"), itemsByCode: readItems(), lexemes: read("lexemes.json"),
@@ -27,6 +27,8 @@ describe.each(pack.course.units.map((u) => [u.id, u] as const))("unidad %s con e
     expect(a.some((i) => b.some((j) => j.id === i.id))).toBe(false);
     expect([...a, ...b].every((i) => i.type === "cloze_text" || unit.parts.practica.includes(sid(i)))).toBe(true);   // los relatos no son una frase de la unidad
     expect(practiceDictations(unit, pack).length).toBeLessThanOrEqual(DICTATIONS_IN_PRACTICE);
+    const real = readRealPack(), first = new Set(practiceDictations(real.course.units[0], real).map((x) => x.id));   // con ocho dictados, el segundo intento trae otros
+    expect(practiceDictations(real.course.units[0], real, 1).some((x) => first.has(x.id))).toBe(false);
   });
   it("«Ejemplos» solo muestra y pregunta el significado: no se escribe antes de la regla y dura menos de 3 min", () => {
     const s = stepSeconds(unit, "descubre", pack);
