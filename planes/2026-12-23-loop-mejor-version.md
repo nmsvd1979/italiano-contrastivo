@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-23 19:45
+Última actualización: 2026-12-24 09:55
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -48,8 +48,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 5 | Ronda 5: graves e importantes de la ronda 4 | web/src/, content/, scripts/palabras_nuevas.py | 4 | no | igual que la ronda 1 | hecha | Partida: 6cfc03d. Medida: 2 graves y 3 importantes, ver docs/loop/ronda-05.md. Sin comprobar: iPhone y audio |
 | 6 | Ronda 6: graves e importantes de la ronda 5 | web/src/, scripts/, web/public/content/ | 5 | no | igual que la ronda 1 | hecha | Medida: 3 graves y 6 importantes, ver docs/loop/ronda-06.md. Sin comprobar: iPhone y audio |
 | 7 | Ronda 7: graves e importantes de la ronda 6 | web/src/, content/, web/public/content/ | 6 | no | igual que la ronda 1 | hecha | Medida: 0 graves y 5 importantes, ver docs/loop/ronda-07.md. Sin comprobar: iPhone y audio |
-| 8 | Ronda 8: barrido completo (127 lecciones, 22 módulos, todas las pantallas), corregir por causa y medir con la vara nueva | web/src/, content/, pipeline/, scripts/loop/ | 7 | sí | igual que la ronda 1, más el barrido repetido | en curso | Partida: e21604f |
-| 9 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 8 | no | igual que la ronda 1 | pendiente | |
+| 8 | Ronda 8: barrido completo (127 lecciones, 22 módulos, todas las pantallas), corregir por causa y medir con la vara nueva | web/src/, content/, pipeline/, scripts/loop/ | 7 | sí | igual que la ronda 1, más el barrido repetido | hecha | Partida: e21604f. Medida: 3 graves y 6 importantes, todos corregidos, ver docs/loop/ronda-08.md. Sin comprobar: iPhone y audio |
+| 9 | Ronda 9: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 8 | sí | igual que la ronda 1 | en curso | |
+| 10 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 9 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -62,3 +63,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-23 17:40 · Ronda 6 medida (3 graves, 6 importantes; no limpia) y ronda 7 construida. Nada publicado.
 - 2026-12-23 19:45 · Ronda 7 medida (0 graves, 5 importantes). El usuario pide una revisión completa y con más agentes, no una muestra; aprueba el plan («dale»). Cambia la vara (anotado en docs/loop/vara.md): barrido de todo, segunda opinión a ciegas y lecciones sorteadas en cada ronda.
 - 2026-12-23 21:40 · El usuario: da lo mismo que la app sin conexión pase los 16 MB. Si vuelve a pasar, se sube el tope de `web/scripts/check-precache.mjs` (hoy pesa 15,3 MB).
+- 2026-12-24 09:55 · La sesión se cortó a mitad de la ronda 8 (3 graves, 6 importantes); se retomó desde los archivos sin perder trabajo y se cerró. Empieza la medición de la ronda 9. Nada publicado.

@@ -45,5 +45,16 @@ Ese juez dejó pasar 21 de 250 errores plantados (8 %): no es infalible. Solo en
 5. **«Errores típicos» que no lo eran:** 53 de los nuevos los detectó un segundo auditor; se cambiaron.
 6. **Pantallas:** ficha errada marcada al emparejar, «Repetirla sin grabar», cuántas palabras faltan en «Ahora tú», teléfonos angostos, «Tu semana» igual al plan.
 
+## Medición de los tres lectores
+| Lector | Graves | Importantes | Menores |
+|---|---|---|---|
+| Diseñador | 2 | 2 | 9 |
+| Principiante | 1 | 2 | 11 |
+| Profesor | 0 | 2 | 12 |
+
+No sale limpia. Los 3 graves (la pregunta cambiaba sola en Oído y Transformar; «gli» rechazado sin decir de quién se habla) y los 6 importantes quedaron corregidos el 2026-12-24.
+- **I1 e I2 del profesor:** `typicalErrors.ts` reconoce la causa del error (mandato negativo, «c'è che», concordancia, auxiliar, falsos amigos…) con un diccionario de 387.000 palabras (`lexicon/`, Morph-it!). Si es el error que la lección enseña a evitar, no suma ni se puede dar por bueno.
+- **Comprobado:** los errores del profesor, repetidos en los ejercicios reales sin IA, salen mal y con su causa; «c'è sessanta secondi» cuenta en la lección de números, pero nombra el error. De 3.088 respuestas guardadas probadas en su ejercicio, las 3.088 se aceptan. Ninguna oración del paquete recibe un error falso.
+
 ## Sin comprobar
 Nada fue revisado por un hablante nativo. El audio nuevo (162 clips) no se ha escuchado. No se probó en un iPhone.
