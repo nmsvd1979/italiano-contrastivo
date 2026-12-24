@@ -989,3 +989,4 @@ body:has(main.focus) .tabbar { display: none; }   /* practicando no hay barra: n
 ::placeholder { color: var(--muted); opacity: 1; }
 .verbcard h2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp3); }
 .verbcard h2 .speak, .verbcard h2 .speak * { font-family: var(--sans, inherit); font-weight: 400; }
+.ask > .es + p:has(> button) { padding-top: var(--sp3); }

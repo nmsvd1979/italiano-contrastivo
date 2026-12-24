@@ -93,7 +93,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
           <button type="button" className="primary block" disabled={vals.some((v) => !v.trim())} onClick={check}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi noRule answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, written)} /> : sentence.it} said={verdict === "wrong" ? written : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi noRule exact answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, written)} /> : sentence.it} said={verdict === "wrong" ? written : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );
@@ -126,7 +126,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
           <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it, (w) => !!gloss?.(w)))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi noRule answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi noRule exact answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );

@@ -10,6 +10,8 @@ import { diagnose, isCertain, isFormError, lessonError } from "../../state/diagn
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
+import { capitalNote, taughtError } from "../../state/typicalErrors";
+import { closest } from "../../state/equivalents";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -52,8 +54,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const from = (item as WriteItem & { transform_from?: string }).transform_from;   // «Transformar»: la frase italiana de partida
   const tables = useDiagnoseCtx();
   const accepted = useMemo(() => acceptedForms(item.accepted_it, item.source_es), [item]);
-  const diag = useMemo(() => ({ ...tables, accepted }), [tables, accepted]);
-  const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs });
+  const diag = useMemo(() => ({ ...tables, accepted, es: item.source_es }), [tables, accepted, item.source_es]);
+  /** El error seguro que esta lección enseña a evitar («Non sei ridicolo», «C'è che…»): con él, traer la palabra pedida no demuestra nada. */
+  const taughtSlip = (said: string) => taughtError(said, closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted]), accepted, diag, item.target_error_codes, card?.trap);
+  const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
   const known = (said: string) => !!lesson(said) || detectErrors(said).length > 0 || diagnose(said, gradeWrite(said, item.accepted_it, item.source_es).best, diag).some(isCertain);
   /** Trae la forma de la lección y no le falta casi toda la frase («Grazie, tante» no es otra forma de decir «Solo estoy mirando, gracias»). */
@@ -80,7 +84,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
   const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const grade = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
@@ -117,6 +121,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const current = useRef(value);
   current.current = value;
   const ok = exact || themeOk;
+  const monthNote = exact && graded ? capitalNote(value, graded.best) : undefined;
   const check = async () => {
     const g = grade();
     let opinionless = true;   // la IA no opinó: apagada, sin conexión o demasiado lenta
@@ -178,6 +183,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{inBest(w)}</span>»</span>)}.</p>}
             {item.id.startsWith("word_") && graded.result === "ok" && graded.best.replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") !== item.accepted_it[0].replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {!item.id.startsWith("word_") && graded.result === "ok" && item.target && !hasTarget(graded.best, item.target) && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
+            {monthNote && <p className="note">{monthNote}</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && !known(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}

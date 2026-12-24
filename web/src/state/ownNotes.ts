@@ -80,7 +80,7 @@ const ABOUT_NOUN = new Set(["ERR_ARTICLE_ALLOMORPH", "ERR_INDEFINITE_ARTICLE", "
  * ya arreglada en ese punto, para seguir comparando lo demás.
  */
 export function slipsIn(said: string, accepted: readonly string[], verbs?: VerbsDoc): { note: string; bad: string[]; start: number; end: number; good: string; /** Se ve mejor aquí que comparando: va antes. */ first: boolean }[] {
-  const all = accepted.map((a) => wordsOf(a)), has = (seq: string[]) => all.some((a) => ` ${a.join(" ")} `.includes(` ${seq.join(" ")} `));
+  const all = accepted.map((a) => wordsOf(a.replace(/(?<!\p{L})a (me|te) /giu, (_m, w: string) => `a_${w} `))), has = (seq: string[]) => all.some((a) => ` ${a.join(" ")} `.includes(` ${seq.join(" ")} `));
   return findSlips(said, verbs).flatMap(({ note, start, end, good, code }) => {
     if (start === undefined || end === undefined || good === undefined) return [];
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];

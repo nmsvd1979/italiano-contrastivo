@@ -9,9 +9,11 @@
 import { closeness, closest, distance, formal, likeness, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { slipsIn } from "./ownNotes";
+import { isVerbForm, nounOf } from "./lexicon";
+import { typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
-export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[] };
+export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[]; /** La consigna en español: dice el género, el número o la palabra que se pide. */ es?: string; /** Solo vale lo que se oyó (dictado) o la opción buena: no se duda de si lo tuyo también vale. */ exact?: boolean };
 
 const PERSON_ES = ["yo (io)", "tú (tu)", "él o ella, y también usted (lui / lei / Lei)", "nosotros (noi)", "ustedes / vosotros (voi)", "ellos (loro)"];
 const TENSE_ES: Record<AnyTense, string> = { presente: "presente", imperfetto: "imperfetto", futuro: "futuro", condizionale: "condicional", passato: "passato prossimo" };
@@ -153,7 +155,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   const trato = registerNote(w, r, at.sentence);
   if (trato) return trato;
   const idx = ctx.verbs ? verbIndex(ctx.verbs) : undefined;
-  const noun = (x: string) => ALSO_NOUN.has(x) || !!ctx.gloss?.(x);
+  const noun = (x: string) => ALSO_NOUN.has(x) || (!!ctx.gloss?.(x) && !(isVerbForm(x) && !nounOf(x)));
   const isVerb = (x?: string) => !!x && !!idx?.has(x) && !noun(x);
   const base = (x: string) => x.slice(0, -1);
   // «Os vi», «el libro», «une foto»: palabras cortas del español.
@@ -282,14 +284,14 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: tras|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida)/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida|Mandato negativo|Relativo: |Comparación: |Orden de las palabras|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -337,7 +339,14 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
     return [...used.reverse().map((s) => ({ text: s.note })), ...compare(text, near(text), ctx)];
   };
   const first = slips.filter((s) => s.first), seen = fix(first).filter((n) => isCertain(n.text)).flatMap((n) => n.of ?? []);
-  const notes = fix(slips.filter((s) => s.first || !s.bad.some((w) => seen.includes(w))));
+  const compared = fix(slips.filter((s) => s.first || !s.bad.some((w) => seen.includes(w))));
+  // Los errores típicos, por su causa (typicalErrors.ts). Si la comparación ya nombró con certeza algo de esas palabras, queda lo suyo; si solo dijo
+  // «la respuesta dice otra cosa» o «Terminación», queda la causa.
+  const quoted = (n: Note) => n.of ?? [...n.text.matchAll(/«([^»]*)»/g)].flatMap((m) => words(m[1]));
+  const sure = compared.filter((n) => isCertain(n.text)).flatMap(quoted);
+  const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => !t.of.some((w) => sure.includes(w))) : [];
+  const covered = new Set(typical.flatMap((t) => [...t.of, ...t.want]));
+  const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
   // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
   const rank = (n: Note) => (!isCertain(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
   const firm = notes.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = notes.filter((n) => n.maybe);
@@ -347,7 +356,8 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   // Con el error ya nombrado, lo demás se resume: puede ser otra forma de decirlo y no se culpa a cada palabra.
   const texts = firm.length && maybe.length ? [...firm.map((n) => n.text).slice(0, doubts.length ? 2 : 3), ...(doubts.length ? [`También cambia ${doubts.join(", ")}: la app no sabe si eso vale.`] : [])] : [...firm, ...maybe].map((n) => n.text);
   const names = properNames(ref);
-  return [...new Set(texts)].slice(0, 3).map((t) => (names.size ? t.replace(/«([^»]*)»/g, (_m, q: string) => `«${q.replace(/\p{L}+/gu, (w) => names.get(w) ?? w)}»`) : t));
+  const plainly = (t: string) => (ctx.exact ? t.replace(UNSURE, "").replace(": la app no sabe si eso vale.", ".") : t);
+  return [...new Set(texts)].slice(0, 3).map(plainly).map((t) => (names.size ? t.replace(/«([^»]*)»/g, (_m, q: string) => `«${q.replace(/\p{L}+/gu, (w) => names.get(w) ?? w)}»`) : t));
 }
 /** «terra» → «Terra»: los nombres propios de la respuesta se nombran con su mayúscula. */
 function properNames(right: string): Map<string, string> {

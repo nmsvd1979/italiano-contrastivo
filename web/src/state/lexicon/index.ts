@@ -1,0 +1,88 @@
+/**
+ * Diccionario italiano dentro de la app (Morph-it!, ver generar.py): si una palabra existe y qué forma es. Con él se puede afirmar «eso no es
+ * italiano» o «modulo es masculino» sin preguntarle a la IA. Se prepara la primera vez que hace falta.
+ */
+import { MORPH } from "./morph";
+import { DIGITS, WORDS } from "./words";
+
+let nodes: string[] | undefined;
+/** Recorre el autómata letra por letra: cada nodo es «'» si ahí termina una palabra, y luego letra + número del nodo siguiente. */
+function inDictionary(w: string): boolean {
+  nodes ??= WORDS.split(" ");
+  let node = nodes[0];
+  for (const c of w) {
+    let k = node.indexOf(c);
+    if (k < 0) return false;
+    let n = 0;
+    for (k++; k < node.length && DIGITS.includes(node[k]); k++) n = n * DIGITS.length + DIGITS.indexOf(node[k]);
+    node = nodes[n];
+  }
+  return node[0] === "'";
+}
+/** El verbo sin el pronombre pegado: «vederla» → «vedere», «leggetelo» → «leggete», «dimmi» → «di'». */
+const STUCK = /^(.+?)(?:(?:glie|me|te|se|ce|ve)(?:lo|la|li|le|ne)|mi|ti|si|ci|vi|lo|la|li|le|ne|gli)$/;
+const SHORT_ORDER = /^(?:di|da|fa|sta|va)(?:m|t|l|c|n)(?:m?[ie]|t?[ie]|l?[aoie]|c?[ie]|n?e)(?:lo|la|li|le|ne)?$|^(?:di|da|fa|sta|va)(?:gli|glie(?:lo|la|li|le|ne))$/;
+export function isItalian(word: string): boolean {
+  const w = word.toLowerCase().normalize("NFC").replace(/'$/, "");
+  if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w)) return true;
+  const base = STUCK.exec(w)?.[1];
+  return !!base && base.length > 2 && ((/[aeio]r$|ur$/.test(base) && (inDictionary(`${base}e`) || inDictionary(`${base}re`))) || (/[aeiou]$/.test(base) && !/[aeiou]re$/.test(base) && inDictionary(base)));
+}
+
+/** Etiquetas: M/F + s/p (sustantivo), A + m/f + s/p (adjetivo), P + m/f + s/p (participio), p/i/f/c/s + persona 0-5 (verbo), n (infinitivo), g (gerundio). */
+type Entry = { tag: string; ends: [string, string[]][]; stem: string };
+let morph: Map<string, Entry[]> | undefined;
+const entries = (w: string): Entry[] => {
+  if (!morph) {
+    morph = new Map();
+    for (const line of MORPH.split("\n")) {
+      const [sig, stems] = line.split("|"), ends = sig.split(",").map((x): [string, string[]] => { const [end, tags] = x.split(":"); return [end, tags.split("/")]; });
+      for (const stem of stems.split(" ")) for (const [end, tags] of ends) {
+        const key = stem + end, list = morph.get(key) ?? [];
+        for (const tag of tags) list.push({ tag, ends, stem });
+        morph.set(key, list);
+      }
+    }
+  }
+  return morph.get(w) ?? [];
+};
+export const tagsOf = (w: string): string[] => entries(w).map((e) => e.tag);
+/** La misma palabra en otra forma: inflect("puliti", "Afp") → «pulite». */
+export const inflect = (w: string, tag: string): string | undefined => {
+  for (const e of entries(w)) if (e.tag[0] === tag[0] || (/[MF]/.test(e.tag[0]) && /[MF]/.test(tag[0]))) { const hit = e.ends.find(([, tags]) => tags.includes(tag)); if (hit) return e.stem + hit[0]; }
+  return undefined;
+};
+/** El infinitivo del verbo de esta forma, con su persona y tiempo. */
+export const verbForms = (w: string): { inf: string; tense: string; person: number }[] =>
+  entries(w).flatMap((e) => { const inf = /^[pifcs]\d$/.test(e.tag) ? e.ends.find(([end, tags]) => tags.includes("n") && /re$/.test(e.stem + end)) : undefined; return inf ? [{ inf: e.stem + inf[0], tense: e.tag[0], person: +e.tag[1] }] : []; });
+
+export type Gender = "m" | "f";
+export type Num = "s" | "p";
+/** Género y número de un sustantivo, si son seguros: «fine» o «capitale» tienen dos géneros y no se dice nada. `n` falta si no cambia («città»). */
+export function nounOf(w: string): { g: Gender; n?: Num } | undefined {
+  if (/iere$/.test(w) && w.length > 5) return undefined;   // «cassiere» es el cajero y las cajeras
+  const t = tagsOf(w).filter((x) => /^[MF]/.test(x)), g = new Set(t.map((x) => x[0])), n = new Set(t.map((x) => x[1]));
+  return g.size === 1 ? { g: [...g][0].toLowerCase() as Gender, n: n.size === 1 ? ([...n][0] as Num) : undefined } : undefined;
+}
+/** Participios que la tabla no trae: los de verbos irregulares, por su raíz, y los regulares si existe el infinitivo («uscito» ← «uscire»). */
+const PARTICIPLE = /^(?:fatt|dett|lett|scritt|vist|mess|pres|chius|apert|mort|nat|rimast|rispost|chiest|success|pers|cors|decis|divis|sces|spes|offert|scopert|rott|vint|pint|dipint|spint|tolt|scelt|accolt|sces|promess|permess|perdut|volut|dovut|potut|stat|sedut|tenut|bevut|vissut|conclus|distrutt|tradott|condott|iscritt|descritt|appres|sorpres|compres|incins|fritt|cott|accort|spars|rimess|smess|ammess|commess|soffert|espress|pers)[oaie]$/;
+const participle = (w: string): boolean => {
+  if (PARTICIPLE.test(w)) return true;
+  const m = /^(.{2,})([aiu])t[oaie]$/.exec(w);
+  return !!m && inDictionary(`${m[1]}${m[2]}to`) && (m[2] === "a" ? inDictionary(`${m[1]}are`) : m[2] === "i" ? inDictionary(`${m[1]}ire`) : inDictionary(`${m[1]}ere`) || inDictionary(`${m[1].replace(/i$/, "")}ere`) || inDictionary(`${m[1]}ire`));
+};
+/** Género y número de un adjetivo o participio («facile» no dice el género). Nada si no lo es. */
+export function adjOf(w: string): { g?: Gender; n?: Num; kind: "A" | "P" } | undefined {
+  const t = tagsOf(w).filter((x) => /^[AP]/.test(x));
+  if (!t.length) return participle(w) ? { g: /[oi]$/.test(w) ? "m" : "f", n: /[oa]$/.test(w) ? "s" : "p", kind: "P" } : undefined;
+  const g = new Set(t.map((x) => x[1])), n = new Set(t.map((x) => x[2]));
+  return { g: g.size === 1 ? ([...g][0] as Gender) : undefined, n: n.size === 1 ? ([...n][0] as Num) : undefined, kind: t.some((x) => x[0] === "A") ? "A" : "P" };
+}
+export const isVerbForm = (w: string): boolean => tagsOf(w).some((x) => /^[pifcs]\d$/.test(x));
+/** ¿Es un infinitivo, solo o con el pronombre pegado? «Mare» y «cellulare» terminan igual y no lo son. */
+export function isInfinitive(w: string): boolean {
+  if (tagsOf(w).includes("n") || /^(?:ri)?(?:essere|avere|fare|dire|stare|dare|andare|bere|sapere|potere|dovere|volere|venire|tenere|piacere|uscire)$/.test(w)) return true;
+  if (/^[MFA]/.test(tagsOf(w)[0] ?? "")) return false;
+  const base = STUCK.exec(w)?.[1];
+  return (/(?:[aei]re|rre)$/.test(w) && w.length > 4 && inDictionary(w)) || (!!base && /[aeiou]r$/.test(base) && base.length > 2 && !tagsOf(w).length && (inDictionary(`${base}e`) || inDictionary(`${base}re`)));
+}
