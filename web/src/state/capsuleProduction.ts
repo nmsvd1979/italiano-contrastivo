@@ -8,7 +8,7 @@ import { fixableWrong, fixItemOf, writeItemOf } from "./write";
  * práctica se piden escribiendo la misma frase desde el español (o, si tocaba elegir, corrigiendo la frase con el error típico). Se arma al vuelo, sin tocar el contenido publicado: es una función de la lección
  * y de las oraciones, así que siempre sale igual y un avance a medias se puede retomar. Una frase sin traducción se deja como estaba.
  */
-export function withProduction(c: Capsule, sentences: Map<string, PackSentence>): Capsule {
+export function withProduction(c: Capsule, sentences: Map<string, PackSentence>, /** Palabras de la regla (vocabulario): ocupan tres de los seis lugares. */ words: Item[] = []): Capsule {
   const code = c.target_error_codes[0];
   const retrieval = c.retrieval.map((it, i) => {
     if (i % 2 === 0) return it;
@@ -18,6 +18,9 @@ export function withProduction(c: Capsule, sentences: Map<string, PackSentence>)
     const wrong = fixableWrong(it as Item);
     return wrong ? fixItemOf(s, code, wrong) : writeItemOf(s, code);
   });
+  const at = [1, 2, 4].filter((i) => i < retrieval.length), kept = JSON.stringify(retrieval.filter((_, i) => !at.includes(i))).toLowerCase();
+  const fresh = words.filter((w) => !(w as { accepted_it?: string[] }).accepted_it?.some((a) => new RegExp(`(?<!\\p{L})${a.toLowerCase()}(?!\\p{L})`, "u").test(kept)));
+  at.forEach((i, k) => { if (fresh[k]) retrieval[i] = fresh[k] as (typeof retrieval)[number]; });
   return { ...c, retrieval } as Capsule;
 }
 

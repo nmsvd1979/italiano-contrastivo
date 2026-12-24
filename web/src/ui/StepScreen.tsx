@@ -8,7 +8,7 @@ import { allStepsFor, canDoStep, followingStep, STEP_LABEL, stepsFor, type UnitV
 import { moduleViews } from "../state/modules";
 import { finishStep, finishTest } from "../state/progress";
 import { addVerbCards, addWordCards } from "../state/words";
-import { lessonPractice, practiceDictations, practiceItems, readingOf, stepSeconds, testItems, voiceItems } from "../state/steps";
+import { lessonPractice, practiceDictations, practiceItems, readingOf, ruleItems, stepSeconds, testItems, voiceItems } from "../state/steps";
 import type { StepId, Store } from "../state/store";
 import { formatDuration, loadSamples } from "../state/timing";
 import { CapsuleScreen } from "./CapsuleScreen";
@@ -96,7 +96,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
       {step === "descubre" && <NoticeStep unit={unit} pack={pack} exitHref={exit} onFinish={() => void finish()} />}
       {step === "palabras" && <WordsStep unit={unit} exitHref={exit} cards={pack.wordCards} sentences={pack.sentences} onFinish={() => void finish()} />}
       {step === "lectura" && readingOf(unit, pack) && <ReadingStep reading={readingOf(unit, pack)!} words={pack.readingWords} exitHref={exit} learnerLevel={unit.level} onFinish={() => void finish()} />}
-      {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded skipTrigger card={unit.card} examples={unit.card ? undefined : ruleExamples(unit, pack)} exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
+      {step === "capsula" && <CapsuleScreen capsule={pack.capsules.find((c) => c.target_error_codes[0] === unit.codes[0])!} store={store} embedded skipTrigger card={unit.card} words={ruleItems(unit)} examples={unit.card ? undefined : ruleExamples(unit, pack)} exitHref={exit} sentences={unit.productive === false ? undefined : pack.sentences} onComplete={() => void finish()} />}
       {step === "practica" && <ItemRunner {...run} persistKey={`${unitId}:practica${view.progress.tries ? `:${view.progress.tries}` : ""}`} items={withMatch(unit, (view.progress.tries ?? 0) % 2, withDictations(fromItems(lessonPractice(unit, pack, view.progress.tries, failedSentences(unitId))), fromDictations(practiceDictations(unit, pack))))} requeueWrong onFinish={(r) => void finish(r)} />}
       {step === "dilo" && <DiloStep unit={unit} pack={pack} store={store} exitHref={exit} onFinish={() => void finish()} />}
       {step === "practica2" && <ItemRunner {...run} persistKey={`${unitId}:practica2`} items={withMatch(unit, 1, fromItems(practiceItems(unit, pack, samples, undefined, 2)))} requeueWrong onFinish={(r) => void finish(r)} />}
@@ -148,7 +148,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
         <h1>¡Lección completada!</h1>
         <section className="learned" aria-label="Lo que ya puedes decir">
           <h2>Ya puedes decir</h2>
-          <ul>{contrastCards(unit, pack, 3).map((c) => <li key={c.id}><span lang="it">{c.before}<mark>{c.changed}</mark>{c.after}</span><small>{c.es}</small></li>)}</ul>
+          <ul>{unit.card?.model && <li><span lang="it">{unit.card.model.it}</span><small>{unit.card.model.es}</small></li>}{contrastCards(unit, pack, unit.card?.model ? 2 : 3).map((c) => <li key={c.id}><span lang="it">{c.before}<mark>{c.changed}</mark>{c.after}</span><small>{c.es}</small></li>)}</ul>
         </section>
         {inModule.length > 0 && (
           <div className="lessons-done">

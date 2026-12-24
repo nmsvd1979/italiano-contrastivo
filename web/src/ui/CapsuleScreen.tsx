@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Capsule } from "../generated/capsule";
+import type { Item } from "../generated/item";
 import type { LessonCard, PackSentence } from "../content/load";
 import { withProduction } from "../state/capsuleProduction";
 import { type CapsuleState, initialState, next, score, toProgress, type CapsuleEvent } from "../state/capsuleMachine";
@@ -13,11 +14,11 @@ import { RuleCard } from "./kit/RuleCard";
 import { ScoreRing } from "./kit/SessionSummary";
 import { SpeakButton } from "./SpeakButton";
 
-export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples, card }: { /** La regla en tabla. */ card?: LessonCard; capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
+export function CapsuleScreen({ capsule: published, store, now, embedded = false, onComplete, exitHref = "#/", sentences, skipTrigger = false, examples, card, words }: { /** Palabras que la regla anuncia: se piden escribir. */ words?: Item[]; /** La regla en tabla. */ card?: LessonCard; capsule: Capsule; store: Store; now?: Date; embedded?: boolean; onComplete?: () => void; exitHref?: string;
   /** Dentro de una lección no se pide el intento «sin ayuda»: la frase ya se vio con su traducción en los ejemplos (docs/loop/ronda-00-profesor.md, I5). */ skipTrigger?: boolean;
   /** Ejemplos con audio que acompañan la regla. */ examples?: { it: string; es: string }[]; /** Las oraciones del paquete: con ellas, la mitad de la práctica se pide escribiendo (sin ellas, solo reconocimiento). */ sentences?: PackSentence[] }) {
   const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);
-  const capsule = useMemo(() => (sentences ? withProduction(published, byId) : published), [published, byId, sentences]);
+  const capsule = useMemo(() => (sentences ? withProduction(published, byId, words) : published), [published, byId, sentences, words]);
   const [state, setState] = useState<CapsuleState | null>(null);
   const [saveError, setSaveError] = useState(false);
   const busy = useRef(false); // un segundo toque mientras se guarda no debe registrar dos veces

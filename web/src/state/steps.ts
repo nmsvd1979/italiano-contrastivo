@@ -6,6 +6,7 @@ import type { Kind, Samples } from "./timing";
 import { estimateSeconds } from "./timing";
 
 import { DILO_SECONDS, TARGET_MINUTES } from "./targets";
+import { askGloss } from "./words";
 import { writeItemOf } from "./write";
 
 export const PRACTICE_TARGET_SECONDS = TARGET_MINUTES.practica * 60; // cada tanda de práctica
@@ -154,16 +155,39 @@ const plain = (t: string) => t.toLowerCase().replace(/\([^)]*\)/g, "").trim();
 /** La aclaración entre paréntesis manda: «estadounidense (femenino)» pide «americana», no «americano» (barrido de la ronda 8). «Otra forma de tra» no distingue nada. */
 const aside = (t: string) => t.toLowerCase().match(/\(([^)]*)\)/)?.[1] ?? "";
 const sameGloss = (asked: string, other: string) => plain(asked) === plain(other) && (!aside(asked) || /otra forma/.test(aside(asked)) || aside(asked) === aside(other));
-/** Palabras de la lección que ninguna frase de la prueba pide: se preguntan sueltas («de nada» → prego). Otras en cada intento. */
+type Word = NonNullable<Unit["words"]>[number];
+const withArticle = (w: Word) => (w.art ? `${w.art}${w.art.endsWith("'") ? "" : " "}${w.form}` : w.form);
+/** Una palabra de la lección, para escribirla desde el español. */
+const wordItem = (unit: Unit, w: Word): Item => ({
+  id: `word_${unit.id}_${w.form}`, type: "translate_es_it", source_es: askGloss(w.gloss ?? ""), requires_server: false, review_status: "validated", target_error_codes: [unit.codes[0]],
+  accepted_it: [...new Set(unit.words!.filter((x) => sameGloss(w.gloss!, x.gloss ?? "")).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [withArticle(x), x.form])), ...synonymsOf(w.form)],
+} as unknown as Item);
+/**
+ * Lo que la regla de una lección de vocabulario anuncia: primero las palabras de su frase principal («burro» es mantequilla) y luego una por fila de
+ * la tabla. Sin esto se aprobaba la comida sin haber escrito nunca «burro» ni «torta» (docs/loop/ronda-12-principiante.md, I1).
+ */
+export function ruleWords(unit: Unit): { lead: Word[]; rows: Word[] } {
+  if (!isVocab(unit) || !unit.card || unit.productive === false) return { lead: [], rows: [] };
+  const tokens = (t: string) => t.toLowerCase().normalize("NFC").match(/\p{L}+/gu) ?? [], byForm = (t: string) => unit.words!.find((w) => w.gloss && w.form.toLowerCase() === t);
+  const pick = (texts: string[]) => [...new Set(texts.map(byForm).filter((w): w is Word => !!w))];
+  const lead = pick([...(unit.card.lead ?? "").matchAll(/«([^»]+)»/g)].flatMap((m) => tokens(m[1]))).filter((w) => w.form.length > 2);
+  const rows = unit.card.rows.map((r) => pick(tokens(r[1] ?? "")).find((w) => !lead.includes(w))).filter((w): w is Word => !!w);
+  return { lead, rows: [...new Set(rows)] };
+}
+const ruleCache = new WeakMap<Unit, Item[]>();
+/** Para «Prueba la regla»: las palabras de la regla, escritas desde el español. Siempre la misma lista para la misma lección: si cambiara, el paso empezaría de nuevo. */
+export function ruleItems(unit: Unit): Item[] {
+  let hit = ruleCache.get(unit);
+  if (!hit) { const { lead, rows } = ruleWords(unit); hit = [...lead, ...rows].map((w) => wordItem(unit, w)); ruleCache.set(unit, hit); }
+  return hit;
+}
+/** Palabras de la lección que ninguna frase de la prueba pide: se preguntan sueltas («de nada» → prego). Las de la regla van siempre (hasta dos); las demás cambian en cada intento. */
 function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   if (!isVocab(unit)) return [];
   const used = new Set(asked.map((x) => ((x as { target?: string }).target ?? "").toLowerCase()));
   const left = unit.words!.filter((w) => w.gloss && !used.has(w.form.toLowerCase()));
-  const word = (w: { art?: string; form: string }) => (w.art ? `${w.art}${w.art.endsWith("'") ? "" : " "}${w.form}` : w.form);
-  return rotate(left, tries * TEST_WORDS).slice(0, TEST_WORDS).map((w) => ({
-    id: `word_${unit.id}_${w.form}`, type: "translate_es_it", source_es: w.gloss, requires_server: false, review_status: "validated", target_error_codes: [unit.codes[0]],
-    accepted_it: [...new Set(unit.words!.filter((x) => sameGloss(w.gloss!, x.gloss ?? "")).sort((a, b) => Number(b === w) - Number(a === w)).flatMap((x) => [word(x), x.form])), ...synonymsOf(w.form)],
-  } as unknown as Item));
+  const key = ruleWords(unit).lead.filter((w) => left.includes(w)), always = rotate(key, tries * 2).slice(0, 2), rest = left.filter((w) => !always.includes(w));
+  return [...always, ...rotate(rest, tries * (TEST_WORDS - always.length)).slice(0, TEST_WORDS - always.length)].map((w) => wordItem(unit, w));
 }
 /**
  * Prueba de la unidad: escribir en italiano frases que no están en la práctica, desde el español. Sin opciones: no se puede acertar adivinando.
@@ -177,7 +201,10 @@ export function testItems(unit: Unit, pack: ContentPack, tries = 0): Item[] {
   if (tries % 2 === 1) {
     const practised = new Set([...practiceItems(unit, pack), ...practiceItems(unit, pack, {}, undefined, 2)].map((x) => (x as { sentence_id?: string }).sentence_id));
     const spare = unit.parts.practica.filter((id) => !practised.has(id) && !unit.parts.descubre.includes(id)).slice(-ids.length);
-    ids = [...spare, ...[...ids].reverse()].slice(0, ids.length);
+    // Si la práctica usó todas, hasta la mitad vuelve de las que solo se eligieron, completaron u ordenaron: con las mismas ocho se aprobaba de memoria (docs/loop/ronda-12-principiante.md, menor 2).
+    const written = new Set([...practiceItems(unit, pack), ...practiceItems(unit, pack, {}, undefined, 2)].filter((x) => x.type === "translate_es_it").map((x) => (x as { sentence_id?: string }).sentence_id));
+    const again = unit.parts.practica.filter((id) => !spare.includes(id) && !written.has(id) && !unit.parts.descubre.includes(id) && !ids.includes(id)).slice(0, Math.max(0, Math.floor(ids.length / 2) - spare.length));
+    ids = [...spare, ...again, ...[...ids].reverse()].slice(0, ids.length);
   }
   const own = unitItems(unit, pack, ids);
   const sentences = ids.map((id) => idx.get(id)).filter((x): x is PackSentence => !!x).map((x) => writeItemOf(x, unit.codes[0], targetOf(own.get(x.id)) ?? pack.testTargets?.[`${unit.codes[0]}|${x.id}`]));

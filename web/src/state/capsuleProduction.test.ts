@@ -40,6 +40,10 @@ describe("withProduction: la mitad de la práctica de la lección se pide escrib
     sinEs.set(sid, { ...sentences.get(sid)!, es: "" });
     expect(withProduction(c, sinEs).retrieval[1]).toBe(c.retrieval[1]);
     expect(withProduction(c, new Map()).retrieval).toEqual(c.retrieval);
+    // Con palabras de la regla, tres de los seis ejercicios son esas; el total no cambia, para poder retomar un paso a medias.
+    const words = ["burro", "torta", "latte", "uovo"].map((w) => ({ id: `word_${w}`, type: "translate_es_it", source_es: w, accepted_it: [w] })) as unknown as Item[], mixed = withProduction(c, sentences, words).retrieval;
+    expect(mixed.length).toBe(c.retrieval.length);
+    expect(mixed.filter((i) => i.id.startsWith("word_")).length).toBe(3);
   });
   it("los ids no se repiten dentro de la lección", () => {
     for (const c of capsules) expect(new Set(withProduction(c, sentences).retrieval.map((i) => i.id)).size).toBe(c.retrieval.length);

@@ -10,6 +10,8 @@ import { verbIndex } from "./verbForms";
  */
 export type Rule = { start: number; bad: string; good: string; why: string };
 
+/** Plurales inventados siguiendo la regla de siempre: «due uove», «gli amichi», «le mane». */
+const PLURALS: Record<string, string> = { uove: "uova", uovi: "uova", uovos: "uova", mane: "mani", manos: "mani", amichi: "amici", amice: "amiche", medichi: "medici", tedesci: "tedeschi", tedesce: "tedesche", bianci: "bianchi", biance: "bianche", stanci: "stanchi", stance: "stanche", lungi: "lunghi", lunge: "lunghe", simpatichi: "simpatici", simpatice: "simpatiche", parci: "parchi", uomi: "uomini", moglii: "mogli", studentesi: "studenti", cittadi: "città", lavore: "lavori" };
 /** Palabras españolas que no existen en italiano (o casi: «pero» es el peral) y se escapan sin darse cuenta. */
 const SPANISH: Record<string, string> = {
   el: "il", los: "i, gli", las: "le", y: "e", pero: "ma", mas: "più", "más": "più", hoy: "oggi", ayer: "ieri", "mañana": "domani, mattina", ahora: "adesso", "aquí": "qui", aqui: "qui", "allí": "lì", como: "come", "cómo": "come", cuando: "quando", "cuándo": "quando", porque: "perché", donde: "dove", "dónde": "dove",
@@ -82,6 +84,10 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   if (tongue) for (const m of all("(?<![\\p{L}\\d-])(?:\\p{Ll}{4,}|(?<=^|[.!?]\\s+)\\p{Lu}\\p{Ll}{3,})(?![\\p{L}'’-])", "gu")) { const w = lower(m[0]), fix = tongue(w) ? undefined : respell(w, (x) => tongue(x) === "it"); if (fix && (w === m[0] || tongue(fix.good) === "it")) add(m.index, m[0], fix.good, fix.why); }
   // Una sola letra donde van dos, en palabras cortas que el diccionario tiene por otra cosa.
   for (const m of all("(?<![\\p{L}'’])(quelo|quela|quele|dami|dimi|fami|dela|dele|nela|nele|sula|sule|dala|fano|dano|stano|vano|sano|oto)(?![\\p{L}'’])")) { const w = lower(m[1]); if (w !== "sano" && w !== "vano") add(m.index, m[1], w.replace(/([lmnt])([aeio])$/, "$1$1$2"), "Lleva consonante doble, y se oye más larga."); }
+  for (const m of all("(?<![\\p{L}'’])\\p{L}+(?!\\p{L})")) { const good = Object.hasOwn(PLURALS, lower(m[0])) ? PLURALS[lower(m[0])] : undefined; if (good && (lower(m[0]) !== "lungi" || !/^\s+da(?:l|llo|lla|ll|i|gli|lle)?(?!\p{L})/u.test(text.slice(m.index + m[0].length)))) add(m.index, m[0], good, "Este plural tiene una forma propia."); }
+  // «Un poco de pane», «mangio pan»: la cantidad y el pan, a medio traducir.
+  for (const m of all("(?<!\\p{L})(un\\s+)?poco\\s+(?:de|di)(?=\\s+\\p{L})")) if (m[1] || /de$/i.test(m[0])) { if (/de$/i.test(m[0])) add(m.index, m[0], "un po' di", "«Un poco de» se dice «un po' di»."); }
+  for (const m of all("(?<![\\p{L}'’])(pan)(?!\\p{L})(?!\\s+(?:di|bauletto|carré|grattato|dolce|pepato|bagnato|per\\s+focaccia)(?!\\p{L}))", "gu")) add(m.index, m[1], "pane", "«Pan» es español.");
   for (const m of all("(?<![\\p{L}'’])(ala|ale)\\s+(?=(\\p{Ll}+))", "gu")) if (nounOf(m[2])?.g === "f" || (m[1] === "ale" && NUMBERS.test(m[2]))) add(m.index, m[1], m[1] === "ala" ? "alla" : "alle", "«A» + «la» se junta con dos eles.");
   for (const m of all("(?<=(?<!\\p{L})(?:\\d+|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|\\p{L}+(?:dici|nta|nti|ntuno|ntun|ntidue|ntitré|quattro|cinque|sei|sette|nove))\\s+)(ani)(?!\\p{L})")) add(m.index, m[1], "anni", "«Anni» son los años; «ani», con una ene, es otra cosa.");
   for (const m of all("(?<![\\p{L}'’])(poso)(?=\\s+(\\p{L}+))")) if (isInfinitive(lower(m[2]))) add(m.index, m[1], "posso", "Lleva dos eses; con una, es «poso», otro verbo.");
