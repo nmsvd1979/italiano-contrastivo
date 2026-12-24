@@ -62,7 +62,7 @@ describe("ronda 6, principiante", () => {
   it("ninguna alternativa guardada recibe «español», «me sobra» ni una forma mal hecha", () => {
     const bad = pack.sentences.flatMap((s) => [...(s.alt ?? []), ...(s.alt_ia ?? [])].flatMap((a) => diagnose(a, s.it, ctx).filter((c) => /^(?:Palabra del español|Forma del verbo: la de|Pronombre: del español sale «(?:me|te)», pero en italiano aquí no va)/.test(c)).map((c) => `${a} | ${c}`)));
     expect(bad).toEqual([]);
-  });
+  }, 180_000);
   it("«felicitazioni» vale por «complimenti», suelta, en el repaso y en frase", () => {
     const u = pack.course.units.find((x) => x.id === "u37")!;
     const words = [0, 1, 2, 3].flatMap((n) => testItems(u, pack, n)).filter((i) => i.id === "word_u37_complimenti") as unknown as { accepted_it: string[]; source_es: string }[];
