@@ -108,9 +108,12 @@ const clash = (answer: string): boolean =>
   [...answer.toLowerCase().matchAll(/(?<!\p{L})(?<!\b(?:e|ed|o|di|a|da|per|con|che|come)\s)(io|tu|noi|voi)\s+((?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne)\s+)*\p{L}+)/gu)].some((m) => !fitsSubject(m[0], m[2]))
   // «Lui è arrivata»: con «È arrivata» entre las respuestas, salía correcta. «Lei è arrivato» no se mira: puede ser usted.
   || [...answer.toLowerCase().matchAll(/(?<!\p{L})lui\s+(?:non\s+)?(?:si\s+)?(?:è|era|sarà|sembra)\s+(?:(?:già|molto|più|così|sempre|appena|stat[oa])\s+)?(\p{L}+)/gu)].some((m) => adjOf(m[1])?.g === "f" && !nounOf(m[1]));
+/** «Lui è arrivata» se compara con «Lui è arrivato», no con «Lei è arrivata»: el sujeto es el que escribiste. */
+const subjectOf = (s: string): string | undefined => /^[^\p{L}]*(lui|lei)(?!\p{L})/iu.exec(s)?.[1].toLowerCase();
+const otherSubject = (answer: string, a: string): boolean => { const mine = subjectOf(answer), its = subjectOf(a); return !!mine && !!its && mine !== its; };
 export function gradeWrite(answer: string, stored: string[], es?: string, strictSpelling = false, /** Lo que la lección evalúa: ahí una letra mal no se perdona. */ taught?: string, /** ¿La palabra escrita existe en italiano o es del español? Entonces no es un descuido: «pulizia» no es «polizia». */ tongue?: (w: string) => "it" | "es" | undefined, /** Se pregunta una palabra suelta: solo se perdona la consonante doble. */ single = false): WriteResult {
   const strictWords = new Set(taught ? fold(clean(taught)).split(" ") : []);
-  const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a)), accepted = fitting.length ? fitting : forms;
+  const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a) && !otherSubject(answer, a)), accepted = fitting.length ? fitting : forms;
   const third = thirdPerson(es);
   // «Far colazione» y «fare colazione», «aver detto» y «avere detto» son lo mismo.
   const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e");
@@ -136,7 +139,8 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   // guardada, que es la que se enseñó («a presto» no debe enseñar «a dopo» en vez de «arrivederci»: docs/loop/ronda-05-principiante.md, I1).
   // Una palabra casi igual cuenta casi entera: «Beve suco» se parece a «Beve succo», no a «Beve del succo» (barrido de la ronda 8).
   const near = (a: string) => closeness(answer, a);
-  const best = accepted.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), accepted[0]);
+  const mates = off && subjectOf(answer) ? accepted.filter((a) => subjectOf(a) === subjectOf(answer)) : [], pool = mates.length ? mates : accepted;
+  const best = pool.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), pool[0]);
   return { result: "wrong", best };
 }
 
@@ -178,6 +182,8 @@ function missesLesson(answer: string, right: string, target: string, codes: read
   const mine = clean(answer), good = clean(right), t = clean(target);
   if (codes.includes("ERR_VOC_SALUTI")) return (LEI.test(good) && TU.test(mine)) || (TU.test(good) && LEI.test(mine));
   // «Sto ballare», «sta cena»: la lección es el gerundio, no solo «stare». «Tom è fame»: lo que se siente va con «avere» (docs/loop/ronda-12-profesor.md, I1 e I2).
+  // «Guardate a la lavagna», «voglio di la pizza»: la preposición sin juntar es la lección, aunque la palabra pedida sea otra de la frase (barrido de gramática).
+  if (codes.some((c) => c === "ERR_PREP_ARTICLE_CONTRACTION" || c === "ERR_PARTITIVO") && /(?:^| )(?:a|di|da|in|su) (?:il|lo|la|i|gli|le|l') ?\p{L}/u.test(mine) && !/(?:^| )(?:a|di|da|in|su) (?:il|lo|la|i|gli|le|l') ?\p{L}/u.test(good)) return true;
   if (codes.includes("ERR_STARE_GERUNDIO")) { const ger = good.split(" ").find((w) => /[ae]ndo$/.test(w)); if (ger ? !mine.split(" ").includes(ger) : !/[ae]ndo(?: |$)/.test(mine)) return true; }
   if (codes.includes("ERR_VOC_SALUTE")) { const have = good.split(" ").find((w) => /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(w)); if (have && !mine.split(" ").includes(have)) return true; }
   if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )(di (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»

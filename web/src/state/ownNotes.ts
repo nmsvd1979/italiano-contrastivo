@@ -190,7 +190,7 @@ export function slipsIn(said: string, accepted: readonly string[], verbs?: Verbs
   return [...found, ...more].map((s) => (theirs && s.good === "sto" ? { ...s, good: "stanno", note: s.note.replace("«sto»", "«stanno»").replace("sto parlando", "stanno parlando") } : s)).flatMap(({ note, start, end, good, code }) => {
     if (start === undefined || end === undefined || good === undefined || code === "ERR_CE_AGREEMENT") return [];   // «c'erano un castello»: con la respuesta a la vista, typicalErrors dice además si es uno o varios
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];
-    if (!more.some((m) => m.note === note && good.toLowerCase().endsWith(said.slice(start, end).toLowerCase())) && has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
+    if (!more.some((m) => m.note === note) && has(wordsOf(said.slice(start, end) + (code || wordsOf(said.slice(start, end)).length === 1 ? rest : "")))) return [];
     const fits = has(wordsOf(good + rest));
     if (!fits && code && NEEDS_ANSWER.has(code)) return [];
     if (!fits && code && ABOUT_NOUN.has(code) && !(noun && all.some((a) => a.includes(noun)) && all.every((a) => !a.includes(noun) || !isDeterminer(a[a.indexOf(noun) - 1] ?? "")))) return [];

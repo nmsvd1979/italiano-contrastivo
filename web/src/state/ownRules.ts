@@ -123,6 +123,11 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
     const det = DETS.get(lower(m[0].match(/^\p{L}+/u)![0])), n = pureNoun(m[1]) ?? (det?.g === nounAfter(m[1])?.g ? nounAfter(m[1]) : undefined), adj = adjOf(m[2]), good = n?.n && adj?.kind === "A" && adj.g && adj.n && (EVERYDAY.test(m[2]) || !tagsOf(m[2]).some((t) => /^[MFP]/.test(t))) && (adj.g !== n.g || adj.n !== n.n) ? inflect(m[2], `A${n.g}${n.n}`) : undefined;
     if ((det || /^nessun/i.test(m[0])) && good && good !== m[2] && !FIXED.test(m[2])) add(m.index + m[0].length - m[2].length, m[2], good, `Va con «${m[1]}», que es ${KIND(n!.g, n!.n)}.`);
   }
+  // «Lui è arrivata», «lui è stanca».
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})a\\s)[Ll]ui\\s+(?:non\\s+)?(?:si\\s+)?(?:è|era|sarà|sembra)\\s+(?:(?:già|molto|più|così|sempre|appena|un po['’]|stat[oa])\\s+)?(\\p{Ll}+a)(?![\\p{L}'’])", "gu")) {
+    const w = m[1], adj = adjOf(w), good = w.replace(/a$/, "o");
+    if (adj?.g === "f" && adj.n === "s" && adjOf(good)?.g === "m" && (EVERYDAY.test(w) || !nounOf(w))) add(m.index + m[0].length - w.length, w, good, "Con «lui» va en masculino.");
+  }
   // «C'è nessun pericolo»: sin pregunta, delante va «non».
   for (const m of all("(?<![\\p{L}'’])(c['’]è|ci\\s+sono)(?=\\s+(?:nessun\\p{L}*|niente|nulla)(?!\\p{L})[^?]*(?:[.!]|$))")) if (!/(?<!\p{L})(?:non|né|se|quando|senza)\s+(?:\p{L}+\s+)?$/iu.test(text.slice(0, m.index)) && !/^[^.!]*\?/.test(text.slice(m.index))) add(m.index, m[1], `non ${lower(m[1])}`, "Si «nessuno», «niente» o «nulla» van detrás del verbo, delante va «non».");
   for (const m of all("(?<![\\p{L}'’])(una|la|mia|tua|sua)\\s+direzione\\s+(?:di\\s+)?(?=(?:mail|e-?mail|posta|casa)(?!\\p{L}))")) add(m.index, m[0].trimEnd(), ({ una: "un indirizzo", la: "l'indirizzo", mia: "mio indirizzo", tua: "tuo indirizzo", sua: "suo indirizzo" } as Record<string, string>)[lower(m[1])], "La dirección de una casa o de un correo es «l'indirizzo»; «direzione» es el rumbo.");

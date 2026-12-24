@@ -338,7 +338,7 @@ const UNSURE = " La app no sabe si lo tuyo también vale.";
  */
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
   const seen = explain(said, right, ctx);
-  if (!seen.length || seen.some(isCertain)) return seen;
+  if (seen.some(isCertain)) return seen;
   // Nada seguro al comparar: las reglas del texto propio («non capo», «la cena è lista») pueden ver el error en la frase sola.
   const again = explain(said, right, ctx, true);
   if (again.some(isCertain)) return again;
@@ -351,7 +351,7 @@ function explain(said: string, right: string, ctx: DiagnoseCtx, general = false)
   const near = (t: string) => closest(t, stuck ? [...all, ...all.map(attached)] : all), ref = near(said);
   // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
   // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
-  const slips = compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [];
+  const slips = general || compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [];
   const fix = (list: typeof slips): Note[] => {
     let text = said, end = Infinity;
     const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });
