@@ -67,9 +67,9 @@ export function recentlyRight(days: DayProgress[], today: string): Set<string> {
 /**
  * Una tanda de ejercicios de los puntos débiles: reparte por turnos entre ellos (el más débil primero), hasta `max`. UNA sola vez cada
  * oración (si no, la misma frase salía elegida, escrita y ordenada en la misma tanda) y, mientras haya otras, sin las que acertaste esta
- * semana. Cada tema empieza en una posición que depende de `seed` (la fecha y la hora de la tanda), para que no sea siempre la misma.
+ * semana. Tampoco dos frases casi iguales («non può / non possono andare a casa…»), mientras haya otras. Cada tema empieza en una posición que depende de `seed` (la fecha y la hora de la tanda), para que no sea siempre la misma.
  */
-export function weakItems(spots: WeakSpot[], pack: Pick<ContentPack, "itemsByCode"> & Partial<Pick<ContentPack, "course">>, seed: string, max = 10, rested: Set<string> = new Set()): Item[] {
+export function weakItems(spots: WeakSpot[], pack: Pick<ContentPack, "itemsByCode"> & Partial<Pick<ContentPack, "course" | "sentences">>, seed: string, max = 10, rested: Set<string> = new Set()): Item[] {
   const sentenceOf = (i: Item) => (i as Item & { sentence_id?: string }).sentence_id ?? i.id;
   const pools = spots.map((s) => {
     const all = withoutReserve((pack.itemsByCode[s.code] ?? []).filter((i) => TYPES.has(i.type ?? "")), pack.course);
@@ -81,11 +81,12 @@ export function weakItems(spots: WeakSpot[], pack: Pick<ContentPack, "itemsByCod
   });
   const out: Item[] = [];
   const seen = new Set<string>();
-  const sentences = new Set<string>();
-  for (let round = 0; out.length < max && pools.some((p) => round < p.length); round++) {
+  const sentences = new Set<string>(), texts = new Map((pack.sentences ?? []).map((s) => [s.id, new Set(s.it.toLowerCase().match(/\p{L}+/gu) ?? [])]));
+  const alike = (item: Item) => { const a = texts.get(sentenceOf(item)); return !!a && [...sentences].some((id) => { const b = texts.get(id); if (!b) return false; const both = [...a].filter((w) => b.has(w)).length; return both / (a.size + b.size - both) >= 0.5; }); };
+  for (const strict of [true, false]) for (let round = 0; out.length < max && pools.some((p) => round < p.length); round++) {
     for (const p of pools) {
       const item = p[round];
-      if (item && !seen.has(item.id) && !sentences.has(sentenceOf(item)) && out.length < max) { seen.add(item.id); sentences.add(sentenceOf(item)); out.push(item); }
+      if (item && !seen.has(item.id) && !sentences.has(sentenceOf(item)) && !(strict && alike(item)) && out.length < max) { seen.add(item.id); sentences.add(sentenceOf(item)); out.push(item); }
     }
   }
   return out;

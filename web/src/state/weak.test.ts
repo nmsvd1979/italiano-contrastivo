@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { ContentPack, Course } from "../content/load";
 import type { Item } from "../generated/item";
 import type { DayProgress } from "./store";
+import { readPack } from "../test/realPack";
 import { recentlyRight, WEAK_ACCURACY, WEAK_MIN_ATTEMPTS, weakItems, weakSpots } from "./weak";
 
 const TODAY = "2026-11-24";
@@ -67,6 +68,14 @@ describe("ejercicios de los puntos débiles", () => {
     expect(new Set(out.map((i) => i.id)).size).toBe(10);
     expect((out[0] as { target_error_codes: string[] }).target_error_codes[0]).toBe("ERR_A");
     expect((out[1] as { target_error_codes: string[] }).target_error_codes[0]).toBe("ERR_B");
+  });
+  it("no junta frases casi iguales en una tanda (docs/loop/ronda-11-disenador.md, M6)", () => {
+    const real = readPack(), it2 = new Map(real.sentences.map((x) => [x.id, new Set(x.it.toLowerCase().match(/\p{L}+/gu))])), twins: string[] = [];
+    for (const code of real.course.units.flatMap((u) => u.codes)) for (const seed of ["a", "b"]) {
+      const sets = weakItems([spot(code)], real, seed).flatMap((i) => it2.get((i as { sentence_id?: string }).sentence_id ?? "") ?? []);
+      if (sets.length === 10) sets.forEach((x, i) => sets.slice(0, i).forEach((y) => { const both = [...x].filter((w) => y.has(w)).length; if (both / (x.size + y.size - both) >= 0.5) twins.push(`${code}: ${[...x].join(" ")} / ${[...y].join(" ")}`); }));
+    }
+    expect(twins).toEqual([]);
   });
   it("solo usa tipos permitidos y devuelve los que haya si son menos de 10", () => {
     const out = weakItems([spot("ERR_C")], pack, TODAY);

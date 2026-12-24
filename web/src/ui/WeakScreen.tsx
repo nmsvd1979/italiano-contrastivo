@@ -40,8 +40,9 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
     );
   }
   const today = localDate(new Date());
-  if (intro && !introSeen("refuerzo", today)) {
-    const topics = topicsOf(items.flatMap((i) => (i as { target_error_codes?: string[] }).target_error_codes?.slice(0, 1) ?? []), pack.course, 2);
+  const codes = [...new Set(items.flatMap((i) => (i as { target_error_codes?: string[] }).target_error_codes?.slice(0, 1) ?? []))].sort(), kind = `refuerzo:${codes.join("+")}`;   // la regla vuelve a salir si la tanda es de otro tema
+  if (intro && !introSeen(kind, today)) {
+    const topics = topicsOf(codes, pack.course, 2);
     if (topics.length) {
       return <PreLesson heading="Lo que más te cuesta" topics={topics}
         howto={[
@@ -49,7 +50,7 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
           "Si fallas, te damos una pista y un segundo intento al momento (en escribir y completar); la nota cuenta solo el primer intento.",
           "Lo que fallas vuelve una vez al final de la tanda. Un tema sale de esta lista cuando esta semana lo aciertas (5 intentos o más, 80 % o más).",
         ]}
-        onStart={() => { markIntroSeen("refuerzo", today); setIntro(false); }} />;
+        onStart={() => { markIntroSeen(kind, today); setIntro(false); }} />;
     }
   }
   return <main className="focus"><ItemRunner items={fromItems(items)} requeueWrong exitHref="#/" onFinish={(r) => { setResult(r); void finishRefuerzo(store, new Date()).catch(() => undefined); }} /></main>;
