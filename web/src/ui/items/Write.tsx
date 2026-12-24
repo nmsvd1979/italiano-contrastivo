@@ -184,7 +184,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : from
         ? <div className="ask"><p className="eyebrow">Cambia esta frase</p><p className="es" lang="it">{from}</p><p className="es-line">para que diga: «{item.source_es}»{personHint(item.source_es, item.accepted_it) && ` ${personHint(item.source_es, item.accepted_it)}`}</p></div>
-        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Qué se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
+        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Ayuda</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && ` = ${glossFor(es)}`}</span>)}</p>
       )}

@@ -24,7 +24,9 @@ export function diffWords(correct: string, chosen: string): Seg[] {
   }
   const have = new Map<string, number>();
   for (const w of joinSpelling(chosen).split(/\s+/).filter(Boolean)) have.set(strip(w), (have.get(strip(w)) ?? 0) + 1);
-  return joinSpelling(correct).split(/\s+/).filter(Boolean).map((w) => {
+  const noSubject = /^(?:io|tu|noi|voi)$/.test(rk[0] ?? "") && !/^(?:io|tu|lui|lei|noi|voi|loro)$/.test(mk[0] ?? "");   // el sujeto se puede omitir: no es lo que falló
+  return joinSpelling(correct).split(/\s+/).filter(Boolean).map((w, i) => {
+    if (i === 0 && noSubject) return { text: w, changed: false };
     const k = strip(w), n = have.get(k) ?? 0;
     if (n > 0) { have.set(k, n - 1); return { text: w, changed: false }; }
     return { text: w, changed: true };

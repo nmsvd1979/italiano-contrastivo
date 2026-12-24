@@ -27,13 +27,13 @@ export function NoticeStep({ unit, pack, onFinish, exitHref = "#/" }: { unit: Un
     return (
       <div>
         {head}
-        <h2>Fíjate ({i + 1} de {cards.length})</h2>
+        <h2>{unit.codes[0].startsWith("ERR_VOC_") ? "Mira la palabra marcada" : "Fíjate en lo marcado"} ({i + 1} de {cards.length})</h2>
         <div className="ask">
           <p className="big" lang="it">{sentence.it.slice(0, start)}<mark>{sentence.it.slice(start, end)}</mark>{sentence.it.slice(end)}</p>
           <p className="es-line">{sentence.es}</p>
         </div>
         {!unit.codes[0].startsWith("ERR_VOC_") && (   // en vocabulario no hay error típico: cambiar una palabra por otra daba frases sin sentido
-          <p><small>{SOUND_CODES.has(unit.codes[0]) ? "Así no se escribe (no sonaría igual)" : "Error típico de hispanohablantes"}: <del lang="it">{faulty}</del></small></p>)}
+          <p><small>{SOUND_CODES.has(unit.codes[0]) ? "Así no se escribe (no sonaría igual)" : /^piacciono$/i.test(wrong) ? "Así no" /* en español tampoco se dice «me gustan esto»: no es un error típico */ : "Error típico de hispanohablantes"}: <del lang="it">{faulty}</del></small></p>)}
         <SpeakButton text={sentence.it} />
         <div className="actions-bottom"><button type="button" className="primary block" onClick={next}>Siguiente</button></div>
       </div>

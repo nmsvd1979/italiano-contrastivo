@@ -284,6 +284,7 @@ section > h2 + .contrast { border-top: 0; padding-top: var(--sp1); }
 .tok[data-k="transparente"] { border-bottom: 2px solid var(--ok); }
 .tok[data-k="regular"] { border-bottom: 2px dotted var(--accent); }
 .tok[data-k="opaca"] { background: var(--accent-soft); }
+.reading.chat .line[data-side="r"] .tok[data-k="opaca"] { background: var(--card); }   /* el globo ya es de ese verde: la marca no se veía */
 .tok[aria-pressed="true"] { outline: 2px solid var(--accent); }
 .sentence-tokens { font-family: var(--serif); font-size: 20px; line-height: 1.7; }
 .wordcard { display: block; margin: 4px 6px 8px; padding: 8px 12px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-s); font-size: var(--t-sm); }

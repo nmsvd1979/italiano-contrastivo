@@ -34,8 +34,9 @@ export const sameSense = (a: string, b: string): boolean => { const B = new Set(
 
 const rotate = <T,>(xs: T[], k: number): T[] => xs.map((_, i) => xs[(i + k) % xs.length]);
 /** Tres opciones: la buena y dos del propio grupo (o del resto de la unidad), en un orden que depende de la posición. */
-function options(right: string, pool: string[], k: number, clash: (a: string, b: string) => boolean = () => false): string[] {
-  const others = rotate([...new Set(pool)].filter((x) => x !== right && !clash(x, right)), k).slice(0, 2);
+function options(right: string, pool: string[], k: number, clash: (a: string, b: string) => boolean = () => false, /** Las del grupo, si alcanzan: con palabras ya estudiadas de otro grupo, la única nueva era siempre la buena (docs/loop/ronda-12-principiante.md, menor 4). */ near: string[] = []): string[] {
+  const fit = (xs: string[]) => [...new Set(xs)].filter((x) => x !== right && !clash(x, right)), own = fit(near);
+  const others = rotate(own.length >= 2 ? own : fit(pool), k).slice(0, 2);
   return rotate([right, ...others], k % (others.length + 1));
 }
 
@@ -45,8 +46,8 @@ export function groupSteps(group: Word[], all: Word[]): LessonStep[] {
   const match: LessonStep[] = distinct.length >= 3 ? [{ kind: "match", pairs: distinct.map((w) => [w.form, shortGloss(w.gloss)]) }] : [];
   const glosses = [...group, ...all].map((w) => shortGloss(w.gloss)), forms = [...group, ...all].map((w) => w.form);
   const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0
-    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1, sameSense) }
-    : { kind: "listen", word, options: options(word.form, forms, i + 1) }));
+    ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1, sameSense, group.map((w) => shortGloss(w.gloss))) }
+    : { kind: "listen", word, options: options(word.form, forms, i + 1, undefined, group.map((w) => w.form)) }));
   // En otro orden que las tarjetas: si no, se acertaba «escucha y elige» sin escuchar (docs/loop/ronda-07-principiante.md, M5).
   const turned = rotate(quiz, 2), mixed = turned.map((_, i) => turned[i % 2 === 0 ? Math.min(i + 1, turned.length - 1) : i - 1]);
   return [...cards, ...match, ...mixed];

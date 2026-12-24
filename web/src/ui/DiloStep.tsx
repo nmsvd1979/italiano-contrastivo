@@ -62,7 +62,7 @@ export function DiloStep({ unit, pack, store, exitHref, onFinish }: { unit: Unit
       {!sent && <p><small>{text.trim() && words(text) < least ? `Escribe al menos ${least} palabras para seguir.` : "Nadie te pone nota aquí. Después comparas con un modelo."}</small></p>}
       {sent && (
         <section aria-label="Modelo">
-          {notes.length > 0 && <div className="note retry" role="status"><strong>Fíjate en esto:</strong><ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul></div>}
+          {notes.length > 0 && <div className="note retry" role="status"><strong>Fíjate en esto:</strong><ul>{notes.map((n) => <li key={n}>{n}</li>)}</ul><p><button type="button" onClick={() => setSent(false)}>Corregir mi frase</button></p></div>}
           {notes.length === 0 && <p role="status"><small>La app no vio ninguno de los errores que conoce, pero no revisa toda la frase.</small></p>}
           <h3>Compara con un modelo</h3>
           <p><small>No hay una sola respuesta. Mira si usaste la forma de la lección como aquí:</small></p>

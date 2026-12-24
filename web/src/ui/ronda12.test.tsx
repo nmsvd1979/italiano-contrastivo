@@ -11,6 +11,9 @@ import { ReadingStep } from "./ReadingStep";
 import { RealScreen } from "./RealScreen";
 import { VerbsScreen } from "./VerbsScreen";
 import { ExamClock } from "./kit/ExamClock";
+import { DiloStep } from "./DiloStep";
+import { diffWords } from "./kit/diff";
+import { groupSteps } from "../state/wordLesson";
 
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { ...readPack(), verbs: read("verbs.json"), readings: read("readings.json"), readingWords: read("reading_words.json"), lexemes: read("lexemes.json"), library: read("library.json") } as unknown as ContentPack;
@@ -116,5 +119,30 @@ describe("Italiano real", () => {
     fireEvent.click(link);
     fireEvent.click(screen.getByRole("button", { name: /Hecho · registrar 10 min/ }));
     expect(await screen.findByText(/10 min de italiano real suman/)).toBeTruthy();
+  });
+});
+
+describe("Lo que encontró el principiante (docs/loop/ronda-12-principiante.md)", () => {
+  const unit = pack.course.units.find((u) => u.id === "u22")!;
+  it("en «Ahora tú» se puede corregir la frase después del aviso", () => {
+    render(<DiloStep unit={unit} pack={pack} store={memoryStore()} exitHref="#/" onFinish={() => {}} />);
+    const box = screen.getByLabelText("Tus frases en italiano") as HTMLTextAreaElement;
+    fireEvent.change(box, { target: { value: "A colazione mangio due uove." } });
+    fireEvent.click(screen.getByRole("button", { name: "Listo" }));
+    expect(screen.getByText(/«uova»/)).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: "Corregir mi frase" }));
+    expect(box.readOnly).toBe(false);
+    fireEvent.change(box, { target: { value: "A colazione mangio due uova." } });
+    fireEvent.click(screen.getByRole("button", { name: "Listo" }));
+    expect(screen.queryByText(/«uova»/)).toBeNull();
+  });
+  it("omitir «io» no se marca como error", () => {
+    const marked = (right: string, mine: string) => diffWords(right, mine).filter((x) => x.changed).map((x) => x.text);
+    expect(marked("Io non bevo acqua.", "Non bevo aqua.")).toEqual(["acqua."]);
+    expect(marked("Tu non bevi acqua.", "Io non bevi acqua.")).toEqual(["Tu"]);
+  });
+  it("las opciones de cada pregunta salen del mismo grupo de palabras", () => {
+    const words = unit.words!, group = words.slice(5, 10);
+    for (const st of groupSteps(group, words)) if (st.kind === "listen") for (const o of st.options) expect(group.map((w) => w.form)).toContain(o);
   });
 });

@@ -73,7 +73,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
   return (
     <section className="item">
       <div className="ask">
-        <p className="eyebrow">Escucha la frase y escribe las palabras que faltan.</p>
+        <p className="eyebrow">Escucha la frase y escribe {blanks.length === 1 ? "la palabra que falta" : "las palabras que faltan"}.</p>
         <p className="speak">
           <button type="button" onClick={() => void play(1)}><Icon name="voz" /> Escuchar</button>
           <button type="button" aria-label="Escuchar más lento" onClick={() => void play(0.7)}>Lento</button>
