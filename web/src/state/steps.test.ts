@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
-import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, TEST_WORDS, testItems, unitSentences, voiceItems } from "./steps";
+import { DICTATIONS_IN_PRACTICE, PRACTICE_MAX, PRACTICE_MIN, practiceDictations, sameSentenceKey, dictationSentences, kindOf, lessonPractice, meaningQuestions, noticeCards, practiceItems, reconstructionItems, shadowSentences, SHADOWS_IN_VOICE, stepSeconds, TEST_WORDS, testItems, unitSentences, voiceItems } from "./steps";
 import { estimateSeconds } from "./timing";
 
 import { readItems } from "../test/realPack";
@@ -124,5 +124,14 @@ describe("práctica sin repetir oración", () => {
     const unit = pack.course.units.find((u) => u.id === "u55")!;
     const first = practiceItems(unit, pack)[0];
     expect(unit.parts.descubre).not.toContain(sid(first));
+  });
+});
+
+describe("la práctica siempre pide escribir", () => {
+  // Tras reprobar, lo fallado iba delante y se cortaba el final de la tanda: ninguna de las 125 lecciones volvía a pedir una frase entera.
+  it.each(pack.course.units.filter((u) => u.productive !== false).map((u) => [u.id, u] as const))("%s", (_, u) => {
+    const writes = (items: Item[]) => items.filter((x) => x.type === "translate_es_it").length;
+    expect(writes(lessonPractice(u, pack, 0))).toBeGreaterThan(0);
+    expect(writes(lessonPractice(u, pack, 1, u.parts.prueba.slice(0, 3)))).toBeGreaterThan(0);
   });
 });

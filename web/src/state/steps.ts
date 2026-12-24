@@ -103,6 +103,14 @@ export function practiceItems(unit: Unit, pack: ContentPack, samples: Samples = 
   };
   const first = take(0);
   const chosen = part === 1 ? first : take(first.length);
+  // Toda tanda pide escribir alguna frase entera: si por azar no tocó, entra una que no salga en la otra tanda, en lugar del último de elegir.
+  const isWrite = (it: Item) => it.type === "translate_es_it";
+  if (unit.productive !== false && !chosen.some(isWrite)) {
+    const other = part === 1 ? take(first.length) : first;
+    const w = seq.find((it) => isWrite(it) && !other.includes(it) && !chosen.some((c) => sid(c) === sid(it)));
+    const at = chosen.map((it) => it.type).lastIndexOf("choice_l1_distractor");
+    if (w && at >= 0) chosen[at] = w;
+  }
   return arrangePractice(chosen, order);
 }
 
@@ -128,7 +136,8 @@ export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0, failed:
     const own = unitItems(unit, pack, failed);
     const redo = failed.flatMap((id) => { const list = own.get(id) ?? []; return [list.find((x) => x.type === "cloze"), list.find((x) => x.type === "reorder")].filter((x): x is Item => !!x); }).slice(0, 6);
     const rest = lessonPractice(unit, pack, tries).filter((x) => !redo.includes(x));
-    return [...redo, ...rest].slice(0, Math.max(PRACTICE_MAX, redo.length));
+    // La tanda va de fácil a difícil: se recorta por el principio (elegir). Cortando el final se perdían siempre los de escribir la frase entera (docs/loop/ronda-08-profesor.md, menor 8).
+    return [...redo, ...rest.slice(-Math.max(1, PRACTICE_MAX - redo.length))];
   }
   if (tries % 2 === 0) return practiceItems(unit, pack);
   const other = practiceItems(unit, pack, {}, undefined, 2);
