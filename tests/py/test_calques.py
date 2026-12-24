@@ -147,7 +147,8 @@ NEW_CODES = set(calques_a2.GENERATORS) | {"ERR_ARTICLE_ALLOMORPH", "ERR_POSSESSI
 REGISTRO = {"ERR_IMPERATIVO_LEI", "ERR_PARTICIPLE_AGREEMENT", "ERR_PARTICIPLE_AGREEMENT_CLITIC", "ERR_PP_VS_IMPERFETTO", "ERR_AVVERBI_PASSATO", "ERR_CLITIC_NE", "ERR_CLITIC_CI"}   # «ho molti.» sin «ne» es válido si el nombre está dicho antes
 
 
-def test_ningun_calco_aparece_en_el_corpus_validado():
+@pytest.mark.parametrize("parte", range(4))   # en cuatro partes para que scripts/pruebas_py.sh las corra a la vez; juntas son todas las frases
+def test_ningun_calco_aparece_en_el_corpus_validado(parte):
     """Evidencia de que cada «wrong» es error por construcción: ningún hablante del corpus validado lo usa."""
     docs = []
     for f in glob.glob("content/sentences/*.json"):
@@ -157,7 +158,7 @@ def test_ningun_calco_aparece_en_el_corpus_validado():
     search = functools.cache(lambda pattern: re.search(pattern, corpus))   # la misma búsqueda se repite en miles de frases
     sentences = {d["it"] for d in docs}   # conjunto: comparar contra la lista entera tardaba más de 2 minutos
     hits = 0
-    for d in docs:
+    for d in docs[parte::4]:
         for code in (c for c in calques.CALQUE_CODES if not c.startswith("ERR_VOC_") and c not in REGISTRO):  # en vocabulario la palabra sustituta es válida en otros contextos: la diferencia la marca el audio
             c = find_calque(code, d["it"])
             if not c or c.kind == "different_word":   # «ti manco» frente a «mi manchi»: las dos existen, como en vocabulario; las separa el español
