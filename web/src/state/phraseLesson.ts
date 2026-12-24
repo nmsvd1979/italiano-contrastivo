@@ -23,7 +23,8 @@ export function keyPhrases(module: CourseModule, reading: Reading | undefined, s
   const out: Phrase[] = [];
   const add = (p: Phrase) => { if (p.it && p.es && !out.some((x) => norm(x.it) === norm(p.it))) out.push({ it: p.it, es: p.es }); };
   for (const g of speaking?.phrases?.groups ?? []) if (module.phrase_groups.includes(g.id)) for (const p of g.items) if (out.length < 6) add(p);
-  if (reading && reading.kind !== "documento") for (const s of reading.sentences) if (out.length < PHRASES_MAX && words(s.it) >= 2 && words(s.it) <= LINE_MAX_WORDS) add(s);
+  const full = out.length >= 6;   // con el cuadro completo, las líneas del narrador («Carlo non ha una sorella») no ayudan a la situación
+  if (reading && reading.kind !== "documento") for (const s of reading.sentences) if (out.length < PHRASES_MAX && words(s.it) >= 2 && words(s.it) <= LINE_MAX_WORDS && (s.speaker || !full)) add(s);
   return out;
 }
 

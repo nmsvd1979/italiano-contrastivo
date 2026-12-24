@@ -11,7 +11,7 @@ it.each([
   ["non lo so di", "di lo non so"],
 ])("«%s» no existe", (mine, right) => expect(impossibleOrder(w(mine), w(right))).toBe(true));
 it.each([
-  ["ieri ho dormito", "ho dormito ieri"], ["ho sempre mangiato qui", "sempre ho mangiato qui"], ["solo cinquanta persone sono venute", "sono venute solo cinquanta persone"],
+  ["ieri ho dormito", "ho dormito ieri"], ["i gatti hanno due occhi soltanto", "i gatti hanno soltanto due occhi"], ["ho sempre mangiato qui", "sempre ho mangiato qui"], ["solo cinquanta persone sono venute", "sono venute solo cinquanta persone"],
 ])("«%s» puede ser", (mine, right) => expect(impossibleOrder(w(mine), w(right))).toBe(false));
 it("ningún orden atestiguado del paquete se da por imposible", () => {
   const bad = Object.values(readItems()).flat().flatMap((i) => (i.type === "reorder" ? (i.alt_answers ?? []).filter((a) => impossibleOrder(a, i.answer) || impossibleOrder(i.answer, a)).map((a) => a.join(" ") + " | " + i.answer.join(" ")) : []));

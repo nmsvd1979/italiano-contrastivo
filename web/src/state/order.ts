@@ -4,6 +4,8 @@
  */
 const AUX = /^(?:ho|hai|ha|abbiamo|avete|hanno)$/;
 const PARTICIPLE = /(?:[aiu]t|tt|rt|st|s|lt|nt)o$/;
+/** Acaban igual que un participio y no lo son: «hai il numero sbagliato», «hanno due occhi soltanto», «ho fame, molto». */
+const NOT_PARTICIPLE = /^(?:sbagliato|soltanto|tanto|quanto|molto|tutto|questo|spesso|adesso|stesso|presto|certo)$/;
 const BETWEEN = /^(?:non|già|mai|sempre|ancora|appena|anche|almeno|solo|più|proprio|quasi|spesso|subito|finalmente|tutto|tutti|tutte|niente|nulla|molto|bene|male|\p{L}+mente)$/u;
 const CLITIC = /^(?:mi|ti|ci|vi|si|ne|m'|t'|l'|c'|v'|s')$/;
 const ARTICLE = /^(?:il|lo|i|gli|un|uno|una|un')$/;   // «la» y «le» también son pronombres
@@ -17,7 +19,7 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
     if (!once(w)) return false;
     const mineNext = next(m, w);
     // «Ho mangiato»: entre el auxiliar y el participio solo cabe un adverbio, y el participio no va antes.
-    if (AUX.test(w) && PARTICIPLE.test(r[i + 1] ?? "") && r[i + 1] !== "sbagliato") {   // «hai il numero sbagliato» existe: ahí es adjetivo
+    if (AUX.test(w) && PARTICIPLE.test(r[i + 1] ?? "") && !NOT_PARTICIPLE.test(r[i + 1])) {
  const a = m.indexOf(w), p = m.indexOf(r[i + 1]); return p < a || m.slice(a + 1, p).some((x) => !BETWEEN.test(x)); }
     if (CLITIC.test(w)) return mineNext !== r[i + 1];   // pegado a su verbo
     if (w === "non") return mineNext === undefined || (mineNext !== r[i + 1] && !BETWEEN.test(mineNext) && !BETWEEN.test(r[i + 1] ?? ""));   // «non sempre ha ragione» sí existe
