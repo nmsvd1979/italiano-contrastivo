@@ -135,7 +135,8 @@ const RULES: Rule[] = [
       if (afterCopula(t.slice(0, s))) return false;
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
-      if (p === "a" && /^(?:parere|avviso|giudizio|modo|nome|favore|carico|agio|tempo)$/.test(m[2].toLowerCase())) return false;   // «a mio parere», «a suo tempo»: frases hechas sin artículo
+      if (p === "a" && /^(?:umile|modesto)?(?:parere|avviso|giudizio|modo|nome|favore|carico|agio|tempo|disposizione|umile|modesto|volta)$/.test(m[2].toLowerCase())) return false;
+      if ((p === "in" && /^(?:compagnia|presenza|assenza|difesa)$/i.test(m[2])) || (p === "con" && /^(?:rammarico|sorpresa|gran|grande|piacere)$/i.test(m[2])) || /^(?:dio|car[oaie]|signor[ei])$/i.test(m[2]) || (p !== undefined && /^(?:solo|sola|soli|sole|stess[oaie])$/.test(p))) return false;   // «in sua compagnia», «con mia sorpresa», «mio Dio», «gli stessi tuoi problemi»   // «a mio parere», «a suo tempo»: frases hechas sin artículo
       if (p !== undefined && POSTNOUN.has(p)) return false;   // «a casa mia questo pomeriggio», «colpa mia»: posesivo pospuesto
       return !AFTER_POSTPOSED.has(m[2].toLowerCase());
     }).map((m) => {
@@ -274,7 +275,7 @@ const A2_RULES: Rule[] = [
       const a = m[1].toLowerCase(), w = m[2].toLowerCase();
       const impura = /^(s[^aeiouàèéìòù]|z|gn|ps|x)/.test(w);
       const vowel = /^[aeiouàèéìòù]/.test(w);
-      if (/^\p{Lu}{2,}$/u.test(m[2])) return [];   // «un SMS», «un MP3»: las siglas se leen letra a letra («esse…»)
+      if (/^(?:\p{Lu}{2,}|sms|mms|mp3)$/u.test(m[2])) return [];   // «un SMS», «un MP3»: las siglas se leen letra a letra («esse…»)
       const [s] = span(m, 1);
       const e = span(m, 2)[0];
       const to = a === "il" ? (impura ? "lo " : vowel ? "l'" : null) : a === "i" ? (impura || vowel ? "gli " : null) : (impura ? "uno " : null);
@@ -335,6 +336,7 @@ const EXTRA_RULES: Rule[] = [
   {
     code: "ERR_ESSERE_STARE",         // «sto stanco», «stiamo d'accordo» → sono stanco, siamo d'accordo
     run: (t) => all(new RegExp(`${B}(sto|stai|sta|stiamo|state|stanno)\\s+(?:(?:molto|tanto|troppo|un po['’])\\s+)?(?:${STATES})${E}`, "dgiu"), t)
+      .filter((m) => m[1].toLowerCase() !== "state" || !/(?:siete|sono|siamo|ess(?:er|ere|endo)|sar\p{L}+|er(?:a|ano|avate|avamo)|foss\p{L}+)\s+(?:mai\s+|già\s+|sempre\s+)?$/iu.test(t.slice(0, span(m, 1)[0])))   // «siete state occupate»: ahí es el participio
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(STARE[m[1].toLowerCase() as keyof typeof STARE], m[1]) })),
   },
 ];
