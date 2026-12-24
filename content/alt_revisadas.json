@@ -5254,7 +5254,8 @@
   "C'erano alcuni fiori qui.",
   "Qui c'erano dei fiori.",
   "C'erano fiori qui.",
-  "Qui c'erano alcuni fiori."
+  "Qui c'erano alcuni fiori.",
+  "C'era qualche fiore qui."
  ],
  "s_2555913": [
   "C'erano dei fiori qui.",
@@ -5664,7 +5665,10 @@
   "In strada c'era molta gente.",
   "Per strada c'erano molte persone.",
   "Per la strada c'era molta gente.",
-  "C'era tanta gente per strada."
+  "C'era tanta gente per strada.",
+  "Nella strada c'era molta gente.",
+  "Nella strada c'erano molte persone.",
+  "Per la strada c'erano molte persone."
  ],
  "s_2780107": [
   "Sei venuto qui solo?",
@@ -8725,7 +8729,9 @@
   "C'erano dei fiori lì.",
   "C'erano alcuni fiori là.",
   "Lì c'erano dei fiori.",
-  "Lì c'erano alcuni fiori."
+  "Lì c'erano alcuni fiori.",
+  "C'era qualche fiore lì.",
+  "Lì c'era qualche fiore."
  ],
  "s_4210287": [
   "C'erano piranha nel fiume.",
@@ -11676,7 +11682,9 @@
   "Un tempo qui c'era un ponte.",
   "Una volta qua c'era un ponte.",
   "C'era un ponte qui una volta.",
-  "Anticamente c'era un ponte qui."
+  "Anticamente c'era un ponte qui.",
+  "Prima c'era un ponte qui.",
+  "Prima qui c'era un ponte."
  ],
  "s_7496792": [
   "Qui c'era un ponte."
@@ -12958,7 +12966,6 @@
   "Nella foto tutti sorridono."
  ],
  "s_949665": [
-  "Sarai il mio genero.",
   "Diventerai mio genero."
  ],
  "s_950172": [
