@@ -20,12 +20,12 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 const TAUGHT: Record<string, RegExp> = {
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
   "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/,
-  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/,
+  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/,
 };
 /** Cómo empieza cada explicación si el texto no trae ya su etiqueta: por ella se sabe que es un error seguro (`isCertain`). */
 const LABEL: Record<string, string> = {
   "hay-que": "Verbo equivocado", "tener-que": "Verbo equivocado", bisogno: "Verbo equivocado", tenere: "Verbo equivocado", "essere-avere": "Verbo equivocado", "essere-stare": "Verbo equivocado", hay: "Verbo equivocado", "hay-num": "Concordancia", saber: "Verbo equivocado",
-  number: "Número", weather: "Verbo equivocado", conto: "Expresión", spanish: "Expresión", mezza: "Expresión", primo: "Expresión", prep: "Expresión", "prima-di": "Expresión", spelling: "Ortografía", unknown: "Ortografía",
+  mancare: "Expresión", number: "Número", weather: "Verbo equivocado", conto: "Expresión", spanish: "Expresión", mezza: "Expresión", primo: "Expresión", prep: "Expresión", "prima-di": "Expresión", spelling: "Ortografía", unknown: "Ortografía",
 };
 const LABELLED = /^(?:(?:Falta|Sobra) (?:«[^»]+»|la «a»|la «a» delante|el artículo|el segundo «[^»]+»|la preposición «[^»]+»): |Ortografía|Verbo equivocado|Expresión|Mandato negativo|Concordancia|Artículo: |Forma corta|Participio|Pronombre: |Número|Palabra del español|Falso amigo|Significado|Auxiliar|Negación|Orden de las palabras|Preposición: |Conjugación de|Relativo|Tiempo: |Comparación|Trato|Bien o bueno|Forma del verbo)/;
 export const isTaught = (kind: string, codes: readonly string[] = []): boolean => codes.some((c) => TAUGHT[kind]?.test(c));
@@ -257,7 +257,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       }
     }
     // «Ella», «nosotras» o una respuesta que solo admite el femenino: lo pide la consigna.
-    if (r && es && !subject && !a.slice(0, i).some((x) => nounOf(x) && !/^(?:oggi|ieri)$/.test(x))) {
+    if (r && es && !subject && !a.slice(0, i).some((x, k) => (nounOf(x) && !/^(?:oggi|ieri)$/.test(x)) || (DETS.get(x)?.set === "def" && k + 1 < i && !CLITIC.test(a[k + 1])))) {
       const want = adjOf(r);
       if (want?.g === "f" && adj.g === "m" && want.n === adj.n) {
         const who = femaleWord(es);
@@ -302,7 +302,26 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (/^(?:me|te|lui|lei|noi|voi|loro)$/.test(w) && p === "a" && CLITIC.test(a[i + 1] === "non" ? a[i + 2] ?? "" : x) && /^(?:piac|manc)/.test(a[i + 1] === "non" ? a[i + 3] ?? "" : a[i + 2] ?? "") && !texts.some((t) => t.includes(` a ${w} ${x} `))) { const c = a[i + 1] === "non" ? i + 2 : i + 1; say("doble", `Sobra «${a[c]}»: en italiano se dice «a ${w}» o «${a[c]}», pero no los dos juntos.`, c); }
   }
   // «Lei manca»: a quién le falta va con «a» o con el pronombre.
-  if (/^(?:lui|lei)$/.test(a[0]) && /^(?:manca|mancano|piace|piacciono)$/.test(a[1] ?? "") && / (?:a l[ue]i|gli|le) (?:non |gli |le )?(?:manc|piac)/.test(right) && !has(a[0], a[1])) say("mancare", `Falta la preposición «a»: la persona no es el sujeto de «${a[1]}». Va «a ${a[0]} ${a[1]}» o «${a[0] === "lui" ? "gli" : "le"} ${a[1]}».`, 0, 0, ["a", "gli", "le", a[0]]);
+  if (/^(?:lui|lei)$/.test(a[0]) && /^(?:manca|mancano|piace|piacciono)$/.test(a[1] ?? "") && / (?:a l[ue]i|gli|le) (?:non |gli |le )?(?:manc|piac)/.test(right) && !texts.some((t) => t.startsWith(` ${a[0]} ${a[1]} `))) say("mancare", `Falta la preposición «a»: la persona no es el sujeto de «${a[1]}». Va «a ${a[0]} ${a[1]}» o «${a[0] === "lui" ? "gli" : "le"} ${a[1]}».`, 0, 0, ["a", "gli", "le", a[0]]);
+
+  // «Manco i miei genitori», «ti manco» por «te extraño»: la frase española con las personas al revés (docs/loop/ronda-09-profesor.md, G3 e I5).
+  const MANC = /^manc(?:o|hi|a|hiamo|ate|ano)$/, v = a.findIndex((w) => MANC.test(w));
+  if (v >= 0 && /extrañ|de menos|falt/.test(es) && !out.some((o) => o.kind === "mancare")) {
+    const WHO: Record<string, string> = { mi: "1", me: "1", ti: "2", te: "2", ci: "4", noi: "4", vi: "5", voi: "5", gli: "3", le: "3", lui: "3", lei: "3", loro: "3" };
+    /** Quién extraña: «mi manca», «a me manca», «a Maria manca». */
+    const misses = (x: readonly string[], names_: boolean): string[] => { const k = x.findIndex((w) => MANC.test(w)); return k < 0 ? [] : x.flatMap((w, j) => (j < k && CLITIC.test(w) && WHO[w] ? [WHO[w]] : /^(?:a|ad|al|allo|alla|all'|ai|agli|alle)$/.test(w) ? (w === "a" && WHO[x[j + 1]] ? [WHO[x[j + 1]]] : names_ ? ["3"] : []) : [])); };
+    const want = new Set(all.flatMap((x) => misses(x, /extrañ/.test(es)))), got = misses(a, true), next = a[v + 1] ?? "", d = DETS.get(next), n = nounOf(a[v + 2] ?? "")?.n ?? d?.n;
+    if (want.size && !got.some((x) => want.has(x))) say("mancare", "las personas quedaron al revés, como en español. Con «mancare» el sujeto es quien no está o lo que falta, y a quien le falta va con «mi, ti, gli, le, ci, vi». «Extraño a mis padres» es «mis padres me faltan»: «mi mancano i miei genitori».", 0, v, b.slice(0, b.findIndex((w) => MANC.test(w)) + 1));
+    else if (d?.set === "def" && !d.prep && !has(a[v], next) && !/ (?:e|ed|o) /.test(` ${a.slice(v).join(" ")} `)) {
+      if (a[v] === "manca" && (d.n === "p" && n === "p")) say("mancare", `Concordancia: son varios los que faltan: «mancano ${next}…», no «manca ${next}…».`, v, v, ["mancano"]);
+      else if (a[v] === "mancano" && d.n === "s") say("mancare", `Concordancia: es uno solo el que falta: «manca ${next}…», no «mancano ${next}…».`, v, v, ["manca"]);
+    }
+  }
+  // «Davanti la casa»: a la palabra de lugar le falta su preposición.
+  for (let i = 0; i + 1 < a.length; i++) {
+    const w = a[i], d = DETS.get(a[i + 1]), r = b[b.indexOf(w) + 1] ?? "", p = /^lontan[oaie]$/.test(w) ? "da" : "a";
+    if ((/^(?:davanti|accanto|fronte)$/.test(w) || /^(?:vicino|lontan[oaie])$/.test(w)) && d?.set === "def" && !d.prep && b.includes(w) && DETS.get(r)?.prep === p && !has(w, a[i + 1])) say("prep", `Falta la preposición «${p}»: «${w}» la lleva siempre: «${w} ${r}».`, i, i + 1, [r]);
+  }
 
   // --- 6. Avere, essere, stare, tenere y «hay»
   for (let i = 0; i < a.length; i++) {
@@ -319,8 +338,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (ESSERE.test(w) && st && /^(?:bene|male|meglio|peggio)$/.test(after) && b.includes(after) && !anywhere(w)) { say("essere-stare", `Cómo está alguien de salud o de ánimo se dice con «stare»: «${st} ${after}», no «${w} ${after}».`, i, i, [st]); continue; }
     if (/^(?:è|com'è)$/.test(w) && /cómo está/.test(es) && / come sta /.test(right) && !anywhere(w)) { say("essere-stare", "«¿Cómo está?» se dice «come sta?». «Com'è?» pregunta cómo es.", i, i, ["sta", "come"]); continue; }
     // «Hay»: «è un gatto», «ha un bar», «aveva un giardino»
-    const c = b.find((x) => /^c'(?:è|era|erano)$/.test(x)) ?? (/ ci (?:sono|erano|sarà|saranno) /.exec(right)?.[0].trim());
-    if (c && !/ (?:c'|ci |vi |v')/.test(mine) && /^(?:è|sono|era|erano|ha|hanno|aveva|avevano)$/.test(w) && next === (b[b.findIndex((x) => /^c'(?:è|era|erano)$/.test(x)) + 1] ?? "") && !nounOf(a[i - 1] ?? "") && !names.has(a[i - 1] ?? "") && !/^(?:lui|lei|chi|io|loro)$/.test(a[i - 1] ?? "") && !(i === 1 && refNames.has(a[0])) && /(?<!\p{L})(?:hay|había|hubo|habrá|érase)(?!\p{L})/u.test(es) && !anywhere(w)) { say("hay", `«Hay» o «había» se dice con «ci» y «essere»: «${c}», no «${w}».`, i, i, ["ci", ...c.split(" ")]); continue; }
+    const c = b.find((x) => /^c'(?:è|era|erano)$/.test(x)) ?? (/ ci (?:sono|erano|sarà|saranno) /.exec(right)?.[0].trim()) ?? ["c'è", "ci sono", "c'era", "c'erano"].find((x) => has(...x.split(" "), next));
+    if (c && !/ (?:c'|ci |vi |v')/.test(mine) && /^(?:è|sono|era|erano|ha|hanno|aveva|avevano)$/.test(w) && has(...c.split(" "), next) && !nounOf(a[i - 1] ?? "") && !names.has(a[i - 1] ?? "") && !/^(?:lui|lei|chi|io|loro)$/.test(a[i - 1] ?? "") && !(i === 1 && refNames.has(a[0])) && /(?<!\p{L})(?:hay|había|hubo|habrá|érase)(?!\p{L})/u.test(es) && !anywhere(w)) { say("hay", `«Hay» o «había» se dice con «ci» y «essere»: «${c}», no «${w}».`, i, i, ["ci", ...c.split(" ")]); continue; }
     // Falta la «h» de «ho, hai, ha, hanno».
     if (((w === "a" && r === "ha") || (w === "o" && r === "ho") || (w === "ai" && r === "hai") || (w === "anno" && r === "hanno"))) say("h", `Ortografía: falta la «h». «${cap(r)}» es del verbo «avere»; «${w}», sin «h», es ${w === "a" ? "la preposición «a»" : w === "o" ? "la «o» de «esto o aquello»" : w === "ai" ? "«a los»" : "«año»"}.`, i, i, [r]);
   }
@@ -334,7 +353,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const good = many ? { "ci sono": "c'è", "c'erano": "c'era", "ci saranno": "ci sarà" }[verb]! : { "c'è": "ci sono", "c'era": "c'erano", "ci sarà": "ci saranno" }[verb]!;
     if (rest[0] === "una" && rest[1] === "volta" && /^ c'era una volta /.test(right) && many) { say("hay-num", "«Érase una vez» es «c'era una volta», siempre así.", i, i, ["c'era"]); continue; }
     const pl = (NUMBER.get(w) ?? 0) > 1 || (DETS.get(w)?.n === "p" && !/^(?:le|gli|i)$/.test(w)) || (n?.n === "p" && noun === w && !isVerbForm(w)), sg = /^(?:un|uno|una|un'|molta|molto|tanta|poca)$/.test(w) && n?.n === "s" && !rest.includes("e") && !rest.includes("o") && noun === a[k + 1] || (noun === "gente" && rest.indexOf("gente") <= 1) || (/^(?:un|uno|una|un')$/.test(w) && !/ e | ed | o /.test(` ${rest.join(" ")} `) && n?.n === "s");
-    if (has(verb) || (many && rest.slice(0, 2).join(" ") === "una volta")) continue;
+    if (has(verb, w) || (many && rest.slice(0, 2).join(" ") === "una volta")) continue;
     if (one && pl) say("hay-num", `Son varios: con el plural va «${good}», no «${verb}»: «${join(good, w)}…».`, i, i + len - 1, good.split(" "));
     else if (many && sg && !/^(?:paio|sacco|centinaio|decina|mucchio|migliaio|quarantina|trentina|ventina|cinquantina)$/.test(noun ?? "")) say("hay-num", `Es uno solo${noun === "gente" ? " («gente» es singular en italiano)" : ""}: va «${good}», no «${verb}»: «${join(good, w)}…».`, i, i + len - 1, good.split(" "));
   }
@@ -563,7 +582,9 @@ export function taughtError(said: string, ref: string, accepted: readonly string
   const mine = typicalErrors(said, ref, accepted, ctx);
   if (!mine.length) return undefined;
   const card = trap ? typicalErrors(trap.wrong, trap.right, [trap.right], { ...ctx, es: "" }) : [];
-  return mine.find((x) => isTaught(x.kind, codes) || card.some((y) => y.kind === x.kind && (!BROAD.test(x.kind) || y.of.join() === x.of.join())))?.text;
+  /** En la lección de los lugares, «lontano da» y «davanti a» son la lección, no un detalle. */
+  const place = (x: Typical) => x.kind === "prep" && codes.includes("ERR_VOC_DIREZIONI") && /«(?:lontan[oaie]|vicin[oaie]|davanti|accanto|di fronte|fronte)(?!\p{L})/u.test(x.text);
+  return mine.find((x) => isTaught(x.kind, codes) || place(x) || card.some((y) => y.kind === x.kind && (!BROAD.test(x.kind) || y.of.join() === x.of.join())))?.text;
 }
 
 /** Meses y días en medio de la frase con mayúscula: en italiano van con minúscula. Es un aviso, no un fallo. */

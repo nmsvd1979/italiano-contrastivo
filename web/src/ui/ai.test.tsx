@@ -7,6 +7,8 @@ import { Write } from "./items/Write";
 import { RunProvider } from "./kit/RunContext";
 import { OwnText } from "./WriteScreen";
 import { AiSettings } from "./AiSettings";
+import { checkCached } from "./AiExplain";
+import { AiCorrection } from "./CorrectionPanel";
 import type { WriteItem } from "../state/write";
 
 const CFG = { url: "https://corrector.example.workers.dev", token: "clave-larga-123" };
@@ -221,5 +223,34 @@ describe("un solo comodín", () => {
     fireEvent.click(screen.getByText("Aceptarla igual: mi versión también es correcta"));
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(true);
+  });
+});
+
+describe("la IA no manda sobre lo que enseña la lección (docs/loop/ronda-09-profesor.md)", () => {
+  const wide = { ...item, id: "w9", source_es: "¿Qué tan ancho era?", accepted_it: ["Quanto era largo?"], target: "largo", target_error_codes: ["ERR_VOC_FALSI_CASA"] } as WriteItem;
+  it("G1: «lungo» por «ancho» no se acepta aunque la IA diga que sí, ni aunque ya lo hubiera aprobado antes", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ verdict: "correcta", explanation: "Lungo sirve para la anchura." }), { status: 200 })));
+    rememberAiAccepted("¿Qué tan ancho era?", "Quanto era lungo?");
+    const onAnswer = vi.fn();
+    render(<Write item={wide} onAnswer={onAnswer} />);
+    answerWrong("Quanto era lungo?");
+    await screen.findByText(/Falso amigo/);
+    await waitFor(() => expect(screen.queryByText(/está revisando/)).toBeNull());
+    expect(screen.queryByText(/¡Correcto!/)).toBeNull(); expect(screen.queryByText(/Lungo sirve/)).toBeNull();
+  });
+  it("G3: una «corrección» igual a lo que escribiste no se muestra", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ verdict: "incorrecta", explanation: "Quien extraña es el sujeto.", correction: "Anch\u2019io ti manco" }), { status: 200 })));
+    await expect(checkCached("¡Yo también te extraño!", ["Anche tu mi manchi!"], "Anch'io ti manco!")).rejects.toThrow(/contradecía/);
+    await expect(checkCached("¡Yo también te extraño!", ["Anche tu mi manchi!"], "Anch'io ti manco!")).rejects.toThrow(/contradecía/);
+  });
+  it("G2: con «un vaso d'acqua», la corrección de la IA no dice «no encontró errores»", async () => {
+    saveAi(CFG);
+    vi.stubGlobal("fetch", reply({ corrected: "Vorrei un vaso d'acqua.", errors: [], comment: "¡Perfecto!" }));
+    render(<AiCorrection text="Vorrei un vaso d'acqua." level="A2" task="Pide agua" />);
+    fireEvent.click(screen.getByRole("button", { name: "Corregir con IA" }));
+    await screen.findByText(/se dice «bicchiere»/);
+    expect(screen.queryByText(/no encontró errores|Perfecto/)).toBeNull();
   });
 });

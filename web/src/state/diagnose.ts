@@ -344,9 +344,11 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
   // «la respuesta dice otra cosa» o «Terminación», queda la causa.
   const quoted = (n: Note) => n.of ?? [...n.text.matchAll(/«([^»]*)»/g)].flatMap((m) => words(m[1]));
   const sure = compared.filter((n) => isCertain(n.text)).flatMap(quoted);
-  const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => !t.of.some((w) => sure.includes(w))) : [];
+  const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => t.kind === "mancare" || !t.of.some((w) => sure.includes(w))) : [];
+  // Con «mancare» al revés, la persona y el pronombre también salen mal, pero son la consecuencia: se dice solo la causa.
+  const upside = new Set(typical.filter((t) => t.kind === "mancare").flatMap((t) => [...t.of, ...t.want]));
   const covered = new Set(typical.flatMap((t) => [...t.of, ...t.want]));
-  const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
+  const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !upside.size || (!/^Tu respuesta no se parece/.test(n.text) && !quoted(n).some((w) => upside.has(w)))).filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
   // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
   const rank = (n: Note) => (!isCertain(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
   const firm = notes.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = notes.filter((n) => n.maybe);

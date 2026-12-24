@@ -6,6 +6,7 @@ import { buildCorrectionPrompt, extractCorrected, LEVELS, type Level } from "../
 import { Marked } from "./kit/Feedback";
 import { DETECTED_KINDS } from "../writing/detect";
 import { AiError, correctText, loadAi, markFragments, type Correction } from "../state/ai";
+import { ownNotes } from "../state/ownNotes";
 
 const AIS = [["Claude", "https://claude.ai/new"], ["ChatGPT", "https://chatgpt.com/"], ["Gemini", "https://gemini.google.com/app"]] as const;
 
@@ -99,6 +100,8 @@ export function AiCorrection({ text, level, task, store, auto = false, seen = fa
   useEffect(() => { if (auto && text.trim() && loadAi()) void run(); }, []); // eslint-disable-line react-hooks/exhaustive-deps   // lo dicho o enviado se corrige solo
   const result = state && "result" in state ? state.result : null;
   const of = state && "result" in state ? state.of : text;   // el texto que vio la IA (puedes editar el tuyo mientras tanto)
+  /** Lo que la app ve sola: la IA dio por perfecto «un vaso d'acqua» (docs/loop/ronda-09-profesor.md, G2). */
+  const ours = result && !seen ? ownNotes(of) : [];
   const save = async () => {
     if (!result || !store) return;
     const have = new Set((await store.allCards()).map((c) => c.id));
@@ -120,7 +123,8 @@ export function AiCorrection({ text, level, task, store, auto = false, seen = fa
       {result && of !== text && <p><small>Cambiaste el texto: toca «Corregir de nuevo» para comprobar si quedó bien.</small></p>}
       {result && (
         <div role="status">
-          {result.errors.length === 0 ? seen ? <p>La IA no agregó nada a lo que ya te marcamos arriba.</p> : <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
+          {ours.length > 0 && <><p><strong>La app ve esto:</strong></p><ul>{ours.map((n) => <li key={n}>{n}</li>)}</ul></>}
+          {result.errors.length === 0 ? seen || ours.length > 0 ? <p>La IA no agregó nada a lo que ya te marcamos arriba.</p> : <p>La IA no encontró errores{result.comment ? `: ${result.comment}` : "."}</p> : <>
             <p><strong>{result.errors.length === 1 ? "La IA ve 1 posible error" : `La IA ve ${result.errors.length} posibles errores`}.</strong> {shown ? "Esta es su corrección:" : auto ? "Piensa cómo quedaría bien antes de ver la solución." : "Intenta corregirlos tú en el texto de arriba antes de ver la solución."}<br />
               <small>Es una IA, no un nativo: en la medición marcó como error 1 de cada 3 frases que estaban bien. Si crees que tu frase está bien, puede que tengas razón.</small></p>
             <p className="big" lang="it">{markFragments(of, result.errors).map((p, i) => p.error === undefined ? <span key={i}>{p.text}</span> : <mark key={i}>{p.text}<sup>{p.error + 1}</sup></mark>)}</p>

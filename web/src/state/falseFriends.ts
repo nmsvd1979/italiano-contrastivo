@@ -83,6 +83,7 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^sindacato$/u, "un sindicato de trabajadores", /alcald/, /^sindaco/],
   [/^genitori$/u, "el papá y la mamá", /parientes/, /^parenti/],
   [/^fattoria$/u, "una granja", /empresa/, /^(?:società|azienda|ditta)/],
+  [/^brodo$/u, "caldo", /sopa/, /^(?:minestra|zuppa)$/],
   [/^bicchiere$/u, "un vaso para beber", /jarrón|florero/, /^vaso$/],
   [/^lung[oaie]$/u, "de mucha longitud", /anch[oa]/, /^largh?/],
   [/^cappell[oi]$/u, "un sombrero", /pelo/, /^capell/],

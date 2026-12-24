@@ -14,8 +14,11 @@ const load = (): Cached[] => { try { const v = JSON.parse(localStorage.getItem(K
 export async function checkCached(es: string, refs: string[], answer: string): Promise<CheckVerdict> {
   const k = `${es}\u0001${answer.trim()}`;
   const hit = load().find((c) => c.k === k);
-  if (hit) return hit.v;
-  const v = await checkAnswer(es, refs, answer);
+  const v = hit?.v ?? await checkAnswer(es, refs, answer);
+  // Dice que está mal y «corrige» con la misma frase: su explicación no sirve (docs/loop/ronda-09-profesor.md, G3).
+  const bare = (t: string) => t.toLowerCase().normalize("NFC").replace(/’/g, "'").replace(/[^\p{L}\p{N}']+/gu, " ").trim();
+  if (v.verdict !== "correcta" && v.correction && bare(v.correction) === bare(answer)) throw new AiError("su explicación se contradecía y no la mostramos.");
+  if (hit) return v;
   try { localStorage.setItem(KEY, JSON.stringify([...load().filter((c) => c.k !== k), { k, v }].slice(-MAX))); } catch { /* sin espacio: se vuelve a preguntar */ }
   return v;
 }

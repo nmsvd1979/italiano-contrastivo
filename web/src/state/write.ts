@@ -99,7 +99,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
       if (aw.length !== mw.length) continue;
       const typos: [string, string][] = [];
       let all = true;
-      aw.forEach((w, i) => { if (w !== mw[i]) { if (fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w)) && !(tongue?.(mw[i]) && doubles(mw[i]) !== doubles(w)) && (!single || doubles(fold(mw[i])) === doubles(fold(w)))) typos.push([mw[i], w]); else all = false; } });
+      aw.forEach((w, i) => { if (w !== mw[i]) { if (!/^(\p{L}+)re(?:mo \1remmo|mmo \1remo)$/u.test(`${mw[i]} ${w}`) /* «vorremo» es otro tiempo: querremos */ && fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w)) && !(tongue?.(mw[i]) && doubles(mw[i]) !== doubles(w)) && (!single || doubles(fold(mw[i])) === doubles(fold(w)))) typos.push([mw[i], w]); else all = false; } });
       if (all && typos.length > 0 && typos.length <= 2) return { result: "typo", best: a, typos };
     }
   }

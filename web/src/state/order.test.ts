@@ -9,6 +9,7 @@ it.each([
   ["abbiamo la lezione finito", "abbiamo finito la lezione"],
   ["il padre la barba rade si", "il padre si rade la barba"],
   ["non lo so di", "di lo non so"],
+  ["treno un prendiamo", "prendiamo un treno"],
 ])("«%s» no existe", (mine, right) => expect(impossibleOrder(w(mine), w(right))).toBe(true));
 it.each([
   ["ieri ho dormito", "ho dormito ieri"], ["i gatti hanno due occhi soltanto", "i gatti hanno soltanto due occhi"], ["ho sempre mangiato qui", "sempre ho mangiato qui"], ["solo cinquanta persone sono venute", "sono venute solo cinquanta persone"],

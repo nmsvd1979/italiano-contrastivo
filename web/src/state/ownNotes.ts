@@ -2,6 +2,8 @@ import { detectErrors } from "../writing/detect";
 import type { VerbsDoc } from "./verbs";
 import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
+import { isInfinitive, isItalian, verbForms } from "./lexicon";
+import { verbIndex } from "./verbForms";
 
 /**
  * Lo que la app sabe ver sola en un texto propio («Ahora tú»), sin IA: su detector y los errores que son el tema de una lección. Antes solo se
@@ -31,7 +33,35 @@ const IN_COURSE: Record<string, string> = { sono: "sto", sei: "stai", è: "sta",
 /** Un error que se ve en la frase sola: el aviso y, si se sabe cómo queda, el tramo y su arreglo. */
 type Slip = { note: string; start?: number; end?: number; good?: string; code?: string };
 
-export const ownNotes = (text: string, verbs?: VerbsDoc): string[] => [...new Set(findSlips(text, verbs).map((s) => s.note))].slice(0, 3);
+export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null): string[] => {
+  const notes = [...freeSlips(text, verbs), ...findSlips(text, verbs)].map((s) => s.note), copied = notes.length ? undefined : trapIn(text, trap);
+  return [...new Set(copied ? [copied] : notes)].slice(0, 3);
+};
+/** El «No digas» de la tarjeta, copiado en el texto propio: lo que cambia entre las dos frases, con una palabra a cada lado. `text` puede venir ya en palabras. */
+export function trapIn(text: string | readonly string[], trap?: { wrong: string; right: string } | null): string | undefined {
+  if (!trap) return undefined;
+  const w = wordsOf(trap.wrong), r = wordsOf(trap.right);
+  let i = 0, k = 0;
+  while (i < w.length && w[i] === r[i]) i++;
+  while (k < w.length - i && k < r.length - i && w[w.length - 1 - k] === r[r.length - 1 - k]) k++;
+  const side = i + k >= w.length ? 2 : 1;   // si solo falta una palabra («è mio zaino»), hace falta más contexto
+  const cut = (x: string[]) => x.slice(Math.max(0, i - side), Math.min(x.length, x.length - k + side)), bad = cut(w), good = cut(r), mine = ` ${(typeof text === "string" ? wordsOf(text) : text).join(" ")} `, has = (x: string[]) => mine.includes(` ${x.join(" ")} `);
+  const show = (x: string[]) => x.join(" ").replace(/' /g, "'");
+  return bad.length > 1 && has(bad) && !has(good) ? `Escribiste «${show(bad)}»: es justo lo que esta lección enseña a evitar. Se dice «${show(good)}».` : undefined;
+}
+/** Errores que solo se afirman en un texto propio, sin una respuesta con la que comparar. */
+function freeSlips(text: string, verbs?: VerbsDoc): Slip[] {
+  const out: Slip[] = [];
+  if (/[¿¡]/.test(text)) out.push({ note: "En italiano no existen «¿» ni «¡»: el signo va solo al final." });
+  if (/(?<!\p{L})(?:manco|manchi|manchiamo)\s+(?:molto\s+|tanto\s+)?(?:(?:il|lo|la|i|gli|le|mi[oa]|miei|mie|tu[oa]|tuoi|tue)(?!\p{L})|l['’])/iu.test(text)) out.push({ note: "«Mancare» va al revés que «extrañar»: el sujeto es quien no está. «Extraño a mi familia» es «mi manca la mia famiglia»." });
+  if (/^\s*vorremo(?!\p{L})/iu.test(text)) out.push({ note: "«Vorremo», con una eme, es «querremos». Para pedir algo entre varios («quisiéramos») va «vorremmo», con dos." });
+  // «Marco, apre la porta!»: a un amigo, los verbos en -ere e -ire terminan en «-i».
+  for (const m of text.matchAll(/(?:^|[.!?]\s+)\p{Lu}\p{Ll}+,\s+(?:per favore,\s+)?(\p{L}+e)(?!\p{L})[^.!?]*!/gu)) {
+    const w = m[1].toLowerCase(), hit = [...((verbs && verbIndex(verbs).get(w)) ?? []).map((h) => ({ inf: h.inf, ok: h.tense === "presente" && h.person === 2 })), ...verbForms(w).map((h) => ({ inf: h.inf, ok: h.tense === "p" && h.person === 2 }))].find((h) => h.ok && !h.inf.endsWith("are"));
+    if (hit && !/^\W*(?:signor|professor|dottor|direttor|avvocat)/iu.test(m[0])) out.push({ note: `Escribiste «${w}»: así es «él o ella». Para pedirle algo a un amigo, los verbos en -ere e -ire terminan en «-i»: «${w.slice(0, -1)}i».` });
+  }
+  return out;
+}
 function findSlips(text: string, verbs?: VerbsDoc): Slip[] {
   const out: Slip[] = [];
   const say = (start: number, bad: string, good: string, why: string, code?: string) => out.push({ note: `Escribiste «${bad.trim()}»: se dice «${good.trim()}». ${why}`, start, end: start + bad.length, good, code });
@@ -63,6 +93,16 @@ function findSlips(text: string, verbs?: VerbsDoc): Slip[] {
     say(m.index, m[0], `${m[1]} ${art === "il" ? "al" : art === "i" ? "ai" : art === "gli" ? "agli" : `al${art}`}`, `Tras «${m[1].toLowerCase()}» va «a», que se junta con el artículo.`);
   }
   for (const m of text.matchAll(re("(accanto|di fronte|davanti|intorno|di fianco)\\s+(di(?!\\s+(?:il|lo|la|i|gli|le)(?![\\p{L}]))|del|dello|della|dei|degli|delle)"))) say(m.index, m[0], `${m[1]} ${TO_A[m[2].toLowerCase()]}`, `Tras «${m[1].toLowerCase()}» va «a», no «di».`);
+  // Los errores de las lecciones u57, u65, u86, u92 y u110, que «Ahora tú» dejaba pasar (docs/loop/ronda-09-profesor.md, I4).
+  for (const m of text.matchAll(re("(lontan[oaie])\\s+(di|del|dello|della|dei|degli|delle)"))) { const p = m[2].toLowerCase(); say(m.index, m[0], `${m[1]} ${p === "di" ? "da" : p.replace(/^de/, "da")}`, "«Lejos de» es «lontano da»."); }
+  for (const m of text.matchAll(re("quisi(?:era|[eé]ramos)"))) say(m.index, m[0], /mos$/i.test(m[0]) ? "vorremmo" : "vorrei", "«Quisiera» es español.");
+  for (const m of text.matchAll(/(?<!\p{L})(vas[oi])(?=\s+(?:d['’]\s?acqua|di\s+(?:acqua|vino|latte|birra|succo|aranciata))(?!\p{L}))/giu)) say(m.index, m[0], /i$/i.test(m[0]) ? "bicchieri" : "bicchiere", "«Vaso» en italiano es el florero o la maceta.");
+  for (const m of text.matchAll(/(?<!\p{L})(\p{L}*[aei]r)(e?)(mi|me|ti|te|lo|la|li|le|ci|vi|ne|gli)(?!\p{L})/giu)) {
+    const [w, stem, e, c] = m, end = /^[mt]e$/i.test(c) ? `${c[0]}i` : c;
+    if ((!e && end === c) || isItalian(w) || !isInfinitive(`${stem}e`.toLowerCase())) continue;
+    say(m.index, w, stem + end, e ? "Al pegar el pronombre, el infinitivo pierde la «-e» final." : `Pegado al verbo, el pronombre es «${end}».`);
+  }
+  for (const m of text.matchAll(re("(mi|ti|gli|le|ci|vi)\\s+(manca)(?=\\s+(?:i|gli)\\s)"))) say(m.index, m[0], `${m[1]} mancano`, "Son varios los que faltan, y el verbo concuerda con ellos.");
   // «Vicino di casa» es el vecino; ante un pronombre, siempre es el lugar.
   for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m.index, m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
   for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.start, e.found, e.suggestion, e.message, e.code); else out.push({ note: `Sobra «${e.found.trim()}». ${e.message}` });
