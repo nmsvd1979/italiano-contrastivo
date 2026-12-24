@@ -1590,9 +1590,14 @@
     "Bisogna prenotare."
    ],
    [
-    "no hay que",
+    "no hay que (no se debe)",
     "non bisogna",
     "Non bisogna correre."
+   ],
+   [
+    "no hay que (no hace falta)",
+    "non c'è bisogno di",
+    "Non c'è bisogno di pagare."
    ],
    [
     "había que",
@@ -5333,7 +5338,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "Para decirle a un amigo que no haga algo: «non» y el verbo sin cambiar, como en el diccionario.",
+  "lead": "Para decirle a un amigo que no haga algo: «non» y el verbo sin cambiar, como en el diccionario. A varios: «non parlate».",
   "model": {
    "es": "¡No hagas ruido y no enciendas la luz!",
    "it": "Non fare rumore e non accendere la luce!"
@@ -5350,9 +5355,9 @@
     "Non mangiare qui!"
    ],
    [
-    "no abras",
-    "non aprire",
-    "Non aprire la porta!"
+    "no hablen (ustedes)",
+    "non parlate",
+    "Ragazzi, non parlate!"
    ],
    [
     "no leas",
@@ -5928,7 +5933,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "Con verbos como «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «me he levantado» es «mi sono alzato».",
+  "lead": "Con «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «mi sono alzato». Una mujer dice «alzata»; varios, «ci siamo alzati».",
   "model": {
    "es": "Me desperté a las siete y me lavé el pelo.",
    "it": "Mi sono svegliata alle sette e mi sono lavata i capelli."
@@ -6355,7 +6360,7 @@
    ],
    [
     "los veo / las veo",
-    "li / le + vedere, conoscere",
+    "li / le + vedere, conoscere, aiutare",
     "Li aiuto spesso."
    ],
    [
