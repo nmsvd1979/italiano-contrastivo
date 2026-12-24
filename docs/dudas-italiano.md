@@ -158,3 +158,9 @@ Lo menos seguro:
 - **«Ho visto la prima puntata»** se tradujo con «episodio»; en algunos países se diría «capítulo».
 - **«Quello zaino è mio»** y **«Quello studente è italiano»**: el español usa «ese», no «aquel».
 - **Frases sueltas sin contexto** («Vacci domani», «Ti manco?», «Penso di sì»): correctas, pero se entienden mejor en un diálogo.
+
+## Barrido de la ronda 8, tercera parte (2026-12-23)
+Escrito por una IA, sin segunda revisión ni hablante nativo.
+- **Alternativas nuevas** en `content/alt_revisadas.json`; las menos seguras: «Firmerò più tardi il contratto», «Io mi alzo solitamente alle otto», «Solitamente io mi alzo alle otto», «Dalle questa lettera quando verrà», «Che vedi nella foto?», «Io non sarei sorpreso di questo».
+- **u107 (perché)** practica ahora «per questo» y «per + infinitivo» con cuatro frases de Tatoeba (`content/audits/2026-12-23-loop-ronda-8b-metas.json`). En el hueco de «per questo» también valen «perciò» y «quindi»: ¿siempre?
+- **Se dejaron como están**: «L'ascensore ha un guasto» (¿o «è guasto»?), «Io sto venendo» (¿o «sto arrivando»?) y «hanno un senso dell'umorismo» (¿o «il senso»?).

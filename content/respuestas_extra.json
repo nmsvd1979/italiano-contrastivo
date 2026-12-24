@@ -97,7 +97,8 @@
   "Ho dovuto"
  ],
  "it_cloze_s_5580079_ERR_DOVERE_PASSATO": [
-  "Ho dovuto"
+  "Ho dovuto",
+  "Io sono dovuto"
  ],
  "it_cloze_a_983e1ce7_ERR_COMPARATIVE_DI": [
   "come"
@@ -151,9 +152,6 @@
  "it_cloze_s_1794800_ERR_DOVERE_PASSATO": [
   "Io ho dovuto"
  ],
- "it_cloze_s_3783819_ERR_DOVERE_PASSATO": [
-  "Doveva"
- ],
  "it_cloze_s_4974127_ERR_DOVERE_PASSATO": [
   "Lui ha dovuto"
  ],
@@ -176,7 +174,8 @@
   "agitati"
  ],
  "it_cloze_s_401680_ERR_VOC_EMOZIONI": [
-  "agitato"
+  "agitato",
+  "teso"
  ],
  "it_cloze_s_4265830_ERR_VOC_PARENTI": [
   "celibe",
@@ -198,7 +197,8 @@
   "semplice"
  ],
  "it_cloze_s_11949804_ERR_SC_PALATAL": [
-  "Comprende"
+  "Comprende",
+  "Lui comprende"
  ],
  "it_cloze_s_1970624_ERR_SC_PALATAL": [
   "sa"
@@ -243,7 +243,8 @@
  ],
  "it_cloze_s_3507703_ERR_AVVERBI_PASSATO": [
   "Io non torno più",
-  "Non ritorno più"
+  "Non ritorno più",
+  "Non tornerò più"
  ],
  "it_cloze_s_432028_ERR_AVVERBI_PASSATO": [
   "Loro non hanno più"
@@ -271,7 +272,8 @@
   "stava parlando"
  ],
  "it_cloze_s_612180_ERR_PP_VS_IMPERFETTO": [
-  "stava camminando"
+  "stava camminando",
+  "passeggiava"
  ],
  "it_cloze_s_616997_ERR_PP_VS_IMPERFETTO": [
   "ho udito"
@@ -280,7 +282,8 @@
   "si è fatto"
  ],
  "it_cloze_s_664308_ERR_PRIMA_DI": [
-  "dopo pranzo"
+  "dopo pranzo",
+  "dopo mangiato"
  ],
  "it_cloze_s_1510822_ERR_CLITIC_DIRECT_INDIRECT": [
   "A lui"
@@ -417,6 +420,21 @@
  "it_cloze_s_14031086_ERR_AVVERBI_MENTE": [
   "specialmente"
  ],
+ "it_cloze_a_f5b885bd_ERR_SUBORDINATE": [
+  "perciò",
+  "quindi"
+ ],
+ "it_cloze_s_11202027_ERR_SUBORDINATE": [
+  "perciò",
+  "quindi"
+ ],
+ "it_cloze_s_653697_ERR_VOC_OGGETTI": [
+  "fotografia"
+ ],
+ "it_cloze_s_13976560_ERR_SUBORDINATE": [
+  "Perciò",
+  "Quindi"
+ ],
  "_sin_hueco": [
   "it_cloze_s_11710149_ERR_AVVERBI_MENTE",
   "it_cloze_s_1333588_ERR_GLI_PALATAL",
@@ -442,7 +460,7 @@
  "_pistas": {
   "it_cloze_s_1505705_ERR_PARTITIVO": "lenzuola: femenino en plural",
   "it_cloze_s_350854_ERR_C_G_PALATAL": "giocare: jugar (io gioco, tu giochi)",
-  "it_cloze_s_3622810_ERR_SC_PALATAL": "scendere: bajar (io scendo, tu scendi)",
+  "it_cloze_s_3622810_ERR_SC_PALATAL": "scendere: bajar (ustedes = voi; io scendo, tu scendi)",
   "it_cloze_s_5884991_ERR_SC_PALATAL": "scegliere: elegir (voi scegliete)",
   "it_cloze_s_2810522_ERR_SC_PALATAL": "crescere: crecer, subir",
   "it_cloze_s_1017019_ERR_GN_Z_SPELLING": "insegnare: enseñar",
@@ -450,5 +468,193 @@
   "it_cloze_s_3622809_ERR_SC_PALATAL": "scendere: bajar (usted; io scendo)",
   "it_cloze_s_7063016_ERR_SC_PALATAL": "riuscire: lograr (io riesco)",
   "it_cloze_s_1191467_ERR_GLI_PALATAL": "togliere: quitar"
- }
+ },
+ "it_cloze_s_3408341_ERR_VOC_CUCINA": [
+  "gusto"
+ ],
+ "it_cloze_s_8668373_ERR_CLITIC_CI": [
+  "Lei ci mette",
+  "Impiega",
+  "Lui ci mette"
+ ],
+ "it_cloze_s_350854_ERR_C_G_PALATAL": [
+  "sta giocando"
+ ],
+ "it_cloze_s_2255744_ERR_PARTICIPLE_AGREEMENT": [
+  "andate via",
+  "andati via"
+ ],
+ "it_cloze_a_40e5409f_ERR_CLITIC_CI": [
+  "Occorreranno"
+ ],
+ "it_cloze_s_2028804_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_1540001_ERR_CLITIC_CI": [
+  "tempo si impiega"
+ ],
+ "it_cloze_s_3590212_ERR_IMPERATIVO_PRONOMI": [
+  "Dimmi che cosa"
+ ],
+ "it_cloze_a_53e3fb59_ERR_CLITIC_CI": [
+  "ci impiegate"
+ ],
+ "it_cloze_a_f6103a54_ERR_OPINIONE": [
+  "Io penso di"
+ ],
+ "it_cloze_s_5330590_ERR_ORA_ES": [
+  "trenta",
+  "mezzo"
+ ],
+ "it_cloze_a_4e065b68_ERR_CLITIC_CI": [
+  "Occorrono",
+  "Servono"
+ ],
+ "it_cloze_s_3783819_ERR_DOVERE_PASSATO": [
+  "Io dovevo"
+ ],
+ "it_cloze_s_1587874_ERR_STARE_PER": [
+  "Io sto per"
+ ],
+ "it_cloze_s_6719615_ERR_STARE_GERUNDIO": [
+  "Lei sta",
+  "Lui sta"
+ ],
+ "it_cloze_s_1438876_ERR_PARTICIPLE_AGREEMENT": [
+  "andate via"
+ ],
+ "it_cloze_s_1689002_ERR_VOC_ACCORDO": [
+  "Chiaramente",
+  "Certo che"
+ ],
+ "it_cloze_s_2711123_ERR_STARE_PER": [
+  "sono sul punto di"
+ ],
+ "it_cloze_s_4908930_ERR_VOC_CUCINA": [
+  "gusto"
+ ],
+ "it_cloze_s_4504942_ERR_CLITIC_CI": [
+  "vado lì",
+  "vado là"
+ ],
+ "it_cloze_s_1191467_ERR_GLI_PALATAL": [
+  "leva"
+ ],
+ "it_cloze_s_1811430_ERR_PREP_FIXED_GOV": [
+  "Smettila di"
+ ],
+ "it_cloze_s_4048052_ERR_ORA_ES": [
+  "mezzo",
+  "trenta"
+ ],
+ "it_cloze_s_3768550_ERR_ORA_ES": [
+  "trenta",
+  "mezzo"
+ ],
+ "it_cloze_s_3371501_ERR_SAPERE_CONOSCERE": [
+  "Sanno",
+  "Voi sapete"
+ ],
+ "it_cloze_s_13355101_ERR_STARE_PER": [
+  "Io sto per"
+ ],
+ "it_cloze_s_1559431_ERR_STARE_GERUNDIO": [
+  "Lui sta"
+ ],
+ "it_cloze_s_3585112_ERR_ESSERE_STARE": [
+  "Lei è"
+ ],
+ "it_cloze_a_252346d4_ERR_CLITIC_CI": [
+  "Occorrerà"
+ ],
+ "it_cloze_s_11490467_ERR_COLLOCATION_CALQUE": [
+  "Prestate"
+ ],
+ "it_cloze_s_1035841_ERR_PP_AUSILIARE": [
+  "Ce l'hai fatta"
+ ],
+ "it_cloze_s_3264084_ERR_VOC_ACCORDO": [
+  "Naturalmente"
+ ],
+ "it_cloze_a_6710b0f8_ERR_OPINIONE": [
+  "Io penso di"
+ ],
+ "it_cloze_s_3758991_ERR_AVVERBI_PASSATO": [
+  "Non riesce più a"
+ ],
+ "it_cloze_s_801737_ERR_VOC_SALUTE": [
+  "timore"
+ ],
+ "it_cloze_s_10782338_ERR_DOVERE_PASSATO": [
+  "Lui ha dovuto"
+ ],
+ "it_cloze_s_2536469_ERR_CLITIC_CI": [
+  "tempo servirà"
+ ],
+ "it_cloze_s_12763379_ERR_COLLOCATION_CALQUE": [
+  "Presta"
+ ],
+ "it_cloze_s_3555318_ERR_COLLOCATION_CALQUE": [
+  "Presta"
+ ],
+ "it_cloze_s_6571786_ERR_VOC_IMPIEGO": [
+  "impieghi"
+ ],
+ "it_cloze_s_606796_ERR_DOVERE_PASSATO": [
+  "Io ho dovuto"
+ ],
+ "it_cloze_s_7886288_ERR_AUX_ESSERE": [
+  "Tu sei"
+ ],
+ "it_cloze_s_3083457_ERR_VOC_NUMERI": [
+  "5"
+ ],
+ "it_cloze_s_11071012_ERR_STARE_PER": [
+  "eravamo sul punto di"
+ ],
+ "it_cloze_s_2561137_ERR_VOC_VORREI": [
+  "Io vorrei"
+ ],
+ "it_cloze_s_14025248_ERR_RELATIVO_CHE": [
+  "quel"
+ ],
+ "it_cloze_s_375662_ERR_CONSONANTE_DOPPIA": [
+  "alla perfezione"
+ ],
+ "it_cloze_s_5766105_ERR_AVVERBI_PASSATO": [
+  "non interessa più"
+ ],
+ "it_cloze_s_5709059_ERR_PARTICIPLE_AGREEMENT_CLITIC": [
+  "informati"
+ ],
+ "it_cloze_s_387007_ERR_SAPERE_CONOSCERE": [
+  "Tu sai"
+ ],
+ "it_cloze_s_3676439_ERR_IMPERATIVO_PRONOMI": [
+  "Passami"
+ ],
+ "it_cloze_s_1305566_ERR_VOC_VORREI": [
+  "Io vorrei"
+ ],
+ "it_cloze_s_3808104_ERR_PP_AUSILIARE": [
+  "È stata"
+ ],
+ "it_cloze_s_950172_ERR_AUX_ESSERE": [
+  "Tu sei"
+ ],
+ "it_cloze_s_1552076_ERR_COLLOCATION_CALQUE": [
+  "Presta"
+ ],
+ "it_cloze_s_1272886_ERR_ACCENT_TRANSFER": [
+  "molto bello"
+ ],
+ "it_cloze_s_3812030_ERR_ACCENT_TRANSFER": [
+  "talmente"
+ ],
+ "it_cloze_s_14002417_ERR_PRESENT_ARE": [
+  "vedono"
+ ],
+ "it_cloze_s_1268766_ERR_AVVERBI_PASSATO": [
+  "Tu non sei più una bambina"
+ ]
 }

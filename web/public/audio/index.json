@@ -23149,6 +23149,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "5266c444c67d",
+    "sha1": "5266c444c67d40810c511374016bc57ced169283",
+    "text": "Per questo lei voleva stare insieme a lui.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "5274b887b26b",
     "sha1": "5274b887b26b492787e9c2e3ff3a31e7eebddae7",
     "text": "Merito una promozione.",
@@ -29879,6 +29886,13 @@
     "id": "69ded2170d44",
     "sha1": "69ded2170d442b20d9343cd300866d644b3413ef",
     "text": "Sto leggendo una lettera.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "69eb7775ce3f",
+    "sha1": "69eb7775ce3fb886e7e8dfff9f843e22a5139599",
+    "text": "Ieri abbiamo guidato, per questo non abbiamo bevuto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -69891,6 +69905,13 @@
     "id": "f932922de553",
     "sha1": "f932922de553e5898fb371856f2ae7f9c9b3699a",
     "text": "Bene! Se piove sabato, resto a casa.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f946832af0f5",
+    "sha1": "f946832af0f5db18786b7050f7f7cb7ba8a111eb",
+    "text": "Sono troppo occupato per andare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

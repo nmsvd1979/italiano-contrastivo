@@ -119,7 +119,7 @@
    "prompt_es": "¿Qué deben preparar los pasajeros del vuelo?",
    "options": [
     "Tarjeta de embarque y pasaporte",
-    "El billete de tren",
+    "El boleto de tren",
     "Solo el pasaporte"
    ],
    "answer": 0,

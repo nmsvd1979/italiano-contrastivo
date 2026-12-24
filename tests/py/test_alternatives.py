@@ -33,7 +33,7 @@ def test_cada_alternativa_del_paquete_tiene_atribucion():
     attr = (PACK / "ATTRIBUZIONI-tatoeba.md").read_text(encoding="utf8")
     with_alt = [s for s in sents if s.get("alt")]
     assert len(with_alt) > 200
-    revised = {v["id"] for v in json.loads((PACK.parents[2] / "content/audits/2026-12-23-loop-ronda-8-espanol.json").read_text(encoding="utf8"))["veredictos"]} | {v["id"] for v in json.loads((PACK.parents[2] / "content/audits/2026-12-23-barrido-08-metas.json").read_text(encoding="utf8"))["espanol"]}   # español precisado y alternativas repasadas a la vez
+    revised = {v["id"] for f in ("ronda-8", "ronda-8b") for v in json.loads((PACK.parents[2] / f"content/audits/2026-12-23-loop-{f}-espanol.json").read_text(encoding="utf8"))["veredictos"]} | {v["id"] for v in json.loads((PACK.parents[2] / "content/audits/2026-12-23-barrido-08-metas.json").read_text(encoding="utf8"))["espanol"]}   # español precisado y alternativas repasadas a la vez
     for s in with_alt:
         # «llm» solo si al español de Tatoeba se le añadió una aclaración entre paréntesis: las alternativas siguen traduciendo la misma frase.
         assert s.get("translation_kind") == "direct" or s["es"].endswith(")") or s["id"] in revised, s["id"]

@@ -513,7 +513,7 @@
     "error_codes": [
       "ERR_BISOGNA"
     ],
-    "es": "En la oficina hay que llegar a las ocho y media.",
+    "es": "Hay que llegar a la oficina a las ocho y media.",
     "es_author": "IA (Claude)",
     "id": "a_159577f4",
     "it": "In ufficio bisogna arrivare alle otto e mezza.",
@@ -9136,7 +9136,7 @@
       "ERR_SAPERE_CONOSCERE",
       "ERR_VOC_PARENTI"
     ],
-    "es": "¿Conoces a los padres de la novia?",
+    "es": "¿Conoces a los padres de la novia? (en la boda)",
     "es_author": "IA (Claude)",
     "id": "s_10880014",
     "it": "Conosci i genitori della sposa?",
@@ -10011,6 +10011,30 @@
       "ERR_VOC_VORREI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "Ayer manejamos, por eso no bebimos.",
+    "es_author": "IA (Claude)",
+    "id": "s_11202027",
+    "it": "Ieri abbiamo guidato, per questo non abbiamo bevuto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11202027",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "carlosalberto",
@@ -13550,7 +13574,7 @@
     "error_codes": [
       "ERR_SPAZIO_PREP"
     ],
-    "es": "Él vive al lado mío.",
+    "es": "Vive al lado mío.",
     "es_author": "IA (Claude)",
     "id": "s_1246329",
     "it": "Lui vive di fianco a me.",
@@ -13978,20 +14002,21 @@
     "error_codes": [
       "ERR_CLITIC_DIRECT_INDIRECT"
     ],
-    "es": "Le gusta la geografía y la historia.",
-    "es_author": "Espi",
-    "es_source_id": "790083",
+    "es": "Le gustan la geografía y la historia.",
+    "es_author": "IA (Claude)",
     "id": "s_1261611",
     "it": "Gli piacciono la geografia e la storia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1261611",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -17574,6 +17599,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "unforgiven95",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
+    "es": "Por eso ella quería estar con él.",
+    "es_author": "IA (Claude)",
+    "id": "s_13976560",
+    "it": "Per questo lei voleva stare insieme a lui.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13976560",
+    "tag_rules": {
+      "ERR_SUBORDINATE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -18010,20 +18058,21 @@
     "error_codes": [
       "ERR_RELATIVO_CHE"
     ],
-    "es": "No me importa lo que piensen.",
-    "es_author": "Seael",
-    "es_source_id": "13605150",
+    "es": "No me importa lo que ellos piensen.",
+    "es_author": "IA (Claude)",
     "id": "s_14033749",
     "it": "Non mi importa quello che pensano.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "14033749",
     "tag_rules": {
       "ERR_RELATIVO_CHE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "unforgiven95",
@@ -19085,20 +19134,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué darse tanto problema?",
-    "es_author": "marco87",
-    "es_source_id": "1506650",
+    "es": "¿Por qué hacerse tantos problemas?",
+    "es_author": "IA (Claude)",
     "id": "s_1506612",
     "it": "Perché farsi tanti problemi?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1506612",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -22794,20 +22844,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué no piensa en mí más?",
-    "es_author": "saverius",
-    "es_source_id": "10802761",
+    "es": "¿Por qué ya no piensa en mí?",
+    "es_author": "IA (Claude)",
     "id": "s_1814093",
     "it": "Perché non mi pensa più?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1814093",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -23441,7 +23492,7 @@
     "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
-    "es": "¿Ustedes saben lo que quieren?",
+    "es": "¿Ustedes saben lo que quieren ellos?",
     "es_author": "IA (Claude)",
     "id": "s_1900595",
     "it": "Voi sapete cosa vogliono?",
@@ -23598,13 +23649,13 @@
     "error_codes": [
       "ERR_AUX_ESSERE"
     ],
-    "es": "Vino a Berlín de profesor.",
-    "es_author": "Shishir",
-    "es_source_id": "1563529",
+    "es": "Vino a Berlín como profesor.",
+    "es_author": "IA (Claude)",
     "id": "s_1948343",
     "it": "È venuto a Berlino come insegnante.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -23613,7 +23664,7 @@
     "tag_rules": {
       "ERR_AUX_ESSERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Shishir",
@@ -27200,13 +27251,13 @@
     "error_codes": [
       "ERR_IMPERFETTO_FORMA"
     ],
-    "es": "Yo tenía necesidad de espacio.",
-    "es_author": "saverius",
-    "es_source_id": "10802554",
+    "es": "Yo necesitaba espacio.",
+    "es_author": "IA (Claude)",
     "id": "s_2437014",
     "it": "Io avevo bisogno di spazio.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -27215,7 +27266,7 @@
     "tag_rules": {
       "ERR_IMPERFETTO_FORMA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "al_ex_an_der",
@@ -27246,7 +27297,7 @@
     "error_codes": [
       "ERR_VOC_VORREI"
     ],
-    "es": "Quisiera un café.",
+    "es": "Quisiera tomar un café.",
     "es_author": "IA (Claude)",
     "id": "s_2443442",
     "it": "Vorrei avere un caffè.",
@@ -39794,13 +39845,13 @@
     "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
-    "es": "No todas las aves pueden volar.",
-    "es_author": "Adelpa",
-    "es_source_id": "11039667",
+    "es": "No todas las aves saben volar.",
+    "es_author": "IA (Claude)",
     "id": "s_376592",
     "it": "Non tutti gli uccelli sanno volare.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -39809,7 +39860,7 @@
     "tag_rules": {
       "ERR_SAPERE_CONOSCERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -39818,20 +39869,21 @@
     "error_codes": [
       "ERR_COMPARATIVO_IRREG"
     ],
-    "es": "Atrapé una hermosa mariposa.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1323394",
+    "es": "Atrapé una mariposa hermosísima.",
+    "es_author": "IA (Claude)",
     "id": "s_376595",
     "it": "Ho catturato una bellissima farfalla.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "376595",
     "tag_rules": {
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Pharamp",
@@ -39862,13 +39914,13 @@
     "error_codes": [
       "ERR_AUX_ESSERE"
     ],
-    "es": "Taro murió dos años atrás.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1239081",
+    "es": "Taro murió hace dos años.",
+    "es_author": "IA (Claude)",
     "id": "s_376708",
     "it": "Taro è morto due anni fa.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -39877,7 +39929,7 @@
     "tag_rules": {
       "ERR_AUX_ESSERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -47608,7 +47660,7 @@
     "error_codes": [
       "ERR_CLITICO_POSIZIONE"
     ],
-    "es": "¿Quieres que te traiga un café?",
+    "es": "¿Puedo traerte un café?",
     "es_author": "IA (Claude)",
     "id": "s_4656914",
     "it": "Posso portarti un caffè?",
@@ -56239,13 +56291,13 @@
     "error_codes": [
       "ERR_FUTURO_RADICE"
     ],
-    "es": "¿Puedes hacerme un favor?",
-    "es_author": "Dejo",
-    "es_source_id": "633062",
+    "es": "¿Podrías hacerme un favor?",
+    "es_author": "IA (Claude)",
     "id": "s_641692",
     "it": "Potresti farmi un favore?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -56254,7 +56306,7 @@
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -60695,20 +60747,21 @@
     "error_codes": [
       "ERR_STARE_PER"
     ],
-    "es": "Estamos a punto de ir a su casa.",
-    "es_author": "arh",
-    "es_source_id": "7745778",
+    "es": "Estamos a punto de ir a la casa de ellos.",
+    "es_author": "IA (Claude)",
     "id": "s_7738755",
     "it": "Stiamo per andare a casa loro.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "7738755",
     "tag_rules": {
       "ERR_STARE_PER": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -60944,13 +60997,13 @@
     "error_codes": [
       "ERR_PREP_PLACE"
     ],
-    "es": "He estado en Londres.",
-    "es_author": "Shishir",
-    "es_source_id": "866420",
+    "es": "Ya he estado en Londres.",
+    "es_author": "IA (Claude)",
     "id": "s_778332",
     "it": "Sono già stato a Londra.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -60959,7 +61012,7 @@
     "tag_rules": {
       "ERR_PREP_PLACE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -61708,20 +61761,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué se está parando ahora?",
-    "es_author": "saverius",
-    "es_source_id": "10802980",
+    "es": "¿Por qué se está deteniendo ahora?",
+    "es_author": "IA (Claude)",
     "id": "s_8011719",
     "it": "Perché si sta fermando ora?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8011719",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -62788,20 +62842,21 @@
     "error_codes": [
       "ERR_SUBORDINATE"
     ],
-    "es": "¿Por qué es esto tan importante para ti?",
-    "es_author": "Ricardo14",
-    "es_source_id": "8493258",
+    "es": "¿Por qué esto es tan importante para ti?",
+    "es_author": "IA (Claude)",
     "id": "s_8493251",
     "it": "Perché è così importante per te?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8493251",
     "tag_rules": {
       "ERR_SUBORDINATE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "riccioberto",
@@ -64942,7 +64997,7 @@
     "error_codes": [
       "ERR_PARTICIPLE_AGREEMENT"
     ],
-    "es": "Llegaron demasiado tarde.",
+    "es": "Ustedes llegaron demasiado tarde.",
     "es_author": "IA (Claude)",
     "id": "s_950173",
     "it": "Siete venuti troppo tardi.",
@@ -65119,20 +65174,21 @@
     "error_codes": [
       "ERR_COMPARATIVO_IRREG"
     ],
-    "es": "Me gustan mucho ambos.",
-    "es_author": "marcelostockle",
-    "es_source_id": "1411003",
+    "es": "Me gustan muchísimo ambos.",
+    "es_author": "IA (Claude)",
     "id": "s_962569",
     "it": "Mi piacciono entrambi moltissimo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "962569",
     "tag_rules": {
       "ERR_COMPARATIVO_IRREG": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

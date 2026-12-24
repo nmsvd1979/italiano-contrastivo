@@ -2142,7 +2142,7 @@
    ],
    [
     "excepción",
-    "leggero → leggermente",
+    "leggero → leggermente, ridicolo → ridicolmente",
     "Sono leggermente stanco."
    ]
   ],
@@ -6925,7 +6925,7 @@
    "Italiano",
    "Ejemplo"
   ],
-  "lead": "En oficinas hay palabras que engañan: «la patente» es el carné de conducir y «la domanda» es una solicitud.",
+  "lead": "En oficinas hay palabras que engañan: «la patente» es la licencia de conducir y «la domanda» es una solicitud.",
   "model": {
    "es": "Buenos días, quisiera una cita para el lunes. ¿Dónde está el cajero?",
    "it": "Buongiorno, vorrei un appuntamento per lunedì. Dov'è il bancomat?"
@@ -6942,7 +6942,7 @@
     "Ecco il contratto."
    ],
    [
-    "carné de conducir",
+    "licencia de conducir",
     "la patente",
     "Ho la patente da un anno."
    ],

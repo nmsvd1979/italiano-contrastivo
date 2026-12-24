@@ -1,0 +1,252 @@
+{
+ "fecha": "2026-12-23",
+ "auditores": "dos sesiones de IA (hallazgos del barrido de la ronda 8, juzgados por una segunda al aplicarlos); sin hablante nativo",
+ "veredictos": [
+  {
+   "id": "s_1900595",
+   "it": "Voi sapete cosa vogliono?",
+   "es": "¿Ustedes saben lo que quieren ellos?",
+   "nota": "«quieren» sin sujeto se leía como «ustedes»; el italiano dice «vogliono»"
+  },
+  {
+   "id": "s_376592",
+   "it": "Non tutti gli uccelli sanno volare.",
+   "es": "No todas las aves saben volar.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_10880014",
+   "it": "Conosci i genitori della sposa?",
+   "es": "¿Conoces a los padres de la novia? (en la boda)",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_4656914",
+   "it": "Posso portarti un caffè?",
+   "es": "¿Puedo traerte un café?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_7451728",
+   "it": "Non hanno paura di me, vero?",
+   "es": "Ellos no me tienen miedo, ¿verdad?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_10461724",
+   "it": "Hanno paura di loro.",
+   "es": "Ellos tienen miedo de ellos.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1607339",
+   "it": "Fai attenzione attraversando la strada.",
+   "es": "Ten cuidado al cruzar la calle.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_950173",
+   "it": "Siete venuti troppo tardi.",
+   "es": "Ustedes llegaron demasiado tarde.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_778332",
+   "it": "Sono già stato a Londra.",
+   "es": "Ya he estado en Londres.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1261611",
+   "it": "Gli piacciono la geografia e la storia.",
+   "es": "Le gustan la geografía y la historia.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_812801",
+   "it": "Ho bisogno di amici.",
+   "es": "Necesito amigos.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_702487",
+   "it": "Lui non è americano.",
+   "es": "Él no es estadounidense.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_641692",
+   "it": "Potresti farmi un favore?",
+   "es": "¿Podrías hacerme un favor?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2437014",
+   "it": "Io avevo bisogno di spazio.",
+   "es": "Yo necesitaba espacio.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_4480656",
+   "it": "New York è una città immensa.",
+   "es": "Nueva York es una ciudad inmensa.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_962569",
+   "it": "Mi piacciono entrambi moltissimo.",
+   "es": "Me gustan muchísimo ambos.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_376595",
+   "it": "Ho catturato una bellissima farfalla.",
+   "es": "Atrapé una mariposa hermosísima.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_677396",
+   "it": "Il suo inglese è migliorato molto.",
+   "es": "Su inglés mejoró mucho.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_12531932",
+   "it": "La Pasqua è alle porte.",
+   "es": "La Pascua está a las puertas.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_5511505",
+   "it": "Mario è un idraulico.",
+   "es": "Mario es plomero.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_12313068",
+   "it": "Tom non è un idraulico.",
+   "es": "Tom no es plomero.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1246329",
+   "it": "Lui vive di fianco a me.",
+   "es": "Vive al lado mío.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2964611",
+   "it": "Lì piove molto spesso?",
+   "es": "¿Llueve muy a menudo allí?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_8011719",
+   "it": "Perché si sta fermando ora?",
+   "es": "¿Por qué se está deteniendo ahora?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1814093",
+   "it": "Perché non mi pensa più?",
+   "es": "¿Por qué ya no piensa en mí?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1506612",
+   "it": "Perché farsi tanti problemi?",
+   "es": "¿Por qué hacerse tantos problemas?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_8493251",
+   "it": "Perché è così importante per te?",
+   "es": "¿Por qué esto es tan importante para ti?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_374254",
+   "it": "Questa è una foto recente?",
+   "es": "¿Esta es una foto reciente?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_653697",
+   "it": "Cosa vedi nella foto?",
+   "es": "¿Qué ves en la fotografía?",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2068383",
+   "it": "I soldi sono importanti per me?",
+   "es": "¿El dinero es importante para mí? (me lo pregunto)",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_14033749",
+   "it": "Non mi importa quello che pensano.",
+   "es": "No me importa lo que ellos piensen.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_7738755",
+   "it": "Stiamo per andare a casa loro.",
+   "es": "Estamos a punto de ir a la casa de ellos.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_5597361",
+   "it": "Parlate con me, per favore.",
+   "es": "Hablen conmigo, por favor. (a varios amigos)",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_4477263",
+   "it": "Io amo gli animali.",
+   "es": "Amo a los animales.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "a_159577f4",
+   "it": "In ufficio bisogna arrivare alle otto e mezza.",
+   "es": "Hay que llegar a la oficina a las ocho y media.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2738144",
+   "it": "Io farei meglio a tornare al lavoro.",
+   "es": "Haría mejor en volver al trabajo.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2737820",
+   "it": "Io non ne sarei sorpreso.",
+   "es": "Yo no estaría sorprendido de eso.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_2443442",
+   "it": "Vorrei avere un caffè.",
+   "es": "Quisiera tomar un café.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_376708",
+   "it": "Taro è morto due anni fa.",
+   "es": "Taro murió hace dos años.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_1948343",
+   "it": "È venuto a Berlino come insegnante.",
+   "es": "Vino a Berlín como profesor.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  },
+  {
+   "id": "s_10653833",
+   "it": "Lei odia i funghi.",
+   "es": "Ella odia los hongos.",
+   "nota": "barrido de la ronda 8, tercera parte: persona aclarada, español neutro o traducción que lleva a la forma que se pregunta"
+  }
+ ]
+}

@@ -76,7 +76,7 @@
     "bjoky": 1,
     "bruno_b": 13,
     "capiceddhra": 2,
-    "carlosalberto": 156,
+    "carlosalberto": 157,
     "chinro": 2,
     "ciampix": 3,
     "davzog": 1,
@@ -149,7 +149,7 @@
     "supercoolbeas30": 1,
     "tiguliano": 6,
     "tiramisu": 2,
-    "unforgiven95": 42,
+    "unforgiven95": 43,
     "valealb": 22,
     "ver": 18,
     "viorayli": 2,
@@ -253,7 +253,7 @@
     "ERR_STARE_GERUNDIO": 43,
     "ERR_STARE_PER": 54,
     "ERR_SUBORDINATA_ES": 54,
-    "ERR_SUBORDINATE": 58,
+    "ERR_SUBORDINATE": 62,
     "ERR_TEMPO_FA_DA": 58,
     "ERR_TENERE_AVERE": 56,
     "ERR_VOC_ABITI": 37,
@@ -372,16 +372,16 @@
   ],
   "levels": {
     "A1": 4000,
-    "A2": 2913,
+    "A2": 2915,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7092,
+    "llm-audit": 7094,
     "me": 24
   },
   "translation_kind": {
-    "direct": 2757,
-    "llm": 4359
+    "direct": 2729,
+    "llm": 4389
   }
 }

@@ -3252,20 +3252,21 @@
     "error_codes": [
       "ERR_TENERE_AVERE"
     ],
-    "es": "Tienen miedo de ellos.",
-    "es_author": "saverius",
-    "es_source_id": "10462188",
+    "es": "Ellos tienen miedo de ellos.",
+    "es_author": "IA (Claude)",
     "id": "s_10461724",
     "it": "Hanno paura di loro.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "10461724",
     "tag_rules": {
       "ERR_TENERE_AVERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -3865,14 +3866,14 @@
     "error_codes": [
       "ERR_VOC_FRUTTA"
     ],
-    "es": "Ella odia los champiñones.",
+    "es": "Ella odia los hongos.",
     "es_author": "IA (Claude)",
     "id": "s_10653833",
     "it": "Lei odia i funghi.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -10870,20 +10871,21 @@
     "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
-    "es": "Tom no es un fontanero.",
-    "es_author": "saverius",
-    "es_source_id": "12316121",
+    "es": "Tom no es plomero.",
+    "es_author": "IA (Claude)",
     "id": "s_12313068",
     "it": "Tom non è un idraulico.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "12313068",
     "tag_rules": {
       "ERR_VOC_IMPIEGO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -11681,7 +11683,7 @@
     "error_codes": [
       "ERR_PREP_ARTICLE_CONTRACTION"
     ],
-    "es": "La Pascua está a la vuelta de la esquina.",
+    "es": "La Pascua está a las puertas.",
     "es_author": "IA (Claude)",
     "id": "s_12531932",
     "it": "La Pasqua è alle porte.",
@@ -21978,20 +21980,21 @@
     "error_codes": [
       "ERR_COLLOCATION_CALQUE"
     ],
-    "es": "Cuidado al cruzar la calle.",
-    "es_author": "lukaszpp",
-    "es_source_id": "434309",
+    "es": "Ten cuidado al cruzar la calle.",
+    "es_author": "IA (Claude)",
     "id": "s_1607339",
     "it": "Fai attenzione attraversando la strada.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "1607339",
     "tag_rules": {
       "ERR_COLLOCATION_CALQUE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "hitori37",
@@ -25352,6 +25355,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
     "error_codes": [
+      "ERR_SUBORDINATE",
       "ERR_VOC_PREPOSIZIONI"
     ],
     "es": "No tengo tiempo para escribir.",
@@ -25366,6 +25370,7 @@
     "source": "tatoeba",
     "source_id": "1953291",
     "tag_rules": {
+      "ERR_SUBORDINATE": "metas",
       "ERR_VOC_PREPOSIZIONI": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -27275,20 +27280,21 @@
     "error_codes": [
       "ERR_VOC_DENARO"
     ],
-    "es": "¿El dinero es importante para mí?",
-    "es_author": "Shishir",
-    "es_source_id": "2068379",
+    "es": "¿El dinero es importante para mí? (me lo pregunto)",
+    "es_author": "IA (Claude)",
     "id": "s_2068383",
     "it": "I soldi sono importanti per me?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2068383",
     "tag_rules": {
       "ERR_VOC_DENARO": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Tamy",
@@ -38754,20 +38760,21 @@
     "error_codes": [
       "ERR_VOC_QUANTITA"
     ],
-    "es": "¿Llueve frecuentemente allí?",
-    "es_author": "MrMultilingual",
-    "es_source_id": "5781663",
+    "es": "¿Llueve muy a menudo allí?",
+    "es_author": "IA (Claude)",
     "id": "s_2964611",
     "it": "Lì piove molto spesso?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2964611",
     "tag_rules": {
       "ERR_VOC_QUANTITA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -50462,20 +50469,21 @@
     "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
-    "es": "¿Esta foto es reciente?",
-    "es_author": "tatoerique",
-    "es_source_id": "339580",
+    "es": "¿Esta es una foto reciente?",
+    "es_author": "IA (Claude)",
     "id": "s_374254",
     "it": "Questa è una foto recente?",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "374254",
     "tag_rules": {
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -61272,7 +61280,9 @@
     "author": "tiguliano",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A1",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_SUBORDINATE"
+    ],
     "es": "Estoy demasiado ocupado para ir.",
     "es_author": "Shishir",
     "es_source_id": "499702",
@@ -61283,7 +61293,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "433298",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_SUBORDINATE": "metas"
+    },
     "translation_kind": "direct"
   },
   {
@@ -63044,13 +63056,13 @@
     "error_codes": [
       "ERR_PRESENT_ARE"
     ],
-    "es": "Amo los animales.",
-    "es_author": "ignacio",
-    "es_source_id": "9452959",
+    "es": "Amo a los animales.",
+    "es_author": "IA (Claude)",
     "id": "s_4477263",
     "it": "Io amo gli animali.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -63059,7 +63071,7 @@
     "tag_rules": {
       "ERR_PRESENT_ARE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -63090,20 +63102,21 @@
     "error_codes": [
       "ERR_CONSONANTE_DOPPIA"
     ],
-    "es": "Nueva York es una ciudad enorme.",
-    "es_author": "Shishir",
-    "es_source_id": "721486",
+    "es": "Nueva York es una ciudad inmensa.",
+    "es_author": "IA (Claude)",
     "id": "s_4480656",
     "it": "New York è una città immensa.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "4480656",
     "tag_rules": {
       "ERR_CONSONANTE_DOPPIA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -71766,14 +71779,14 @@
     "error_codes": [
       "ERR_VOC_IMPIEGO"
     ],
-    "es": "Mario es fontanero.",
+    "es": "Mario es plomero.",
     "es_author": "IA (Claude)",
     "id": "s_5511505",
     "it": "Mario è un idraulico.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
-      "multi_translation",
-      "llm"
+      "llm",
+      "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
@@ -72308,7 +72321,7 @@
     "error_codes": [
       "ERR_IMPERATIVO_VOI"
     ],
-    "es": "Hablen conmigo, por favor.",
+    "es": "Hablen conmigo, por favor. (a varios amigos)",
     "es_author": "IA (Claude)",
     "id": "s_5597361",
     "it": "Parlate con me, per favore.",
@@ -77067,13 +77080,13 @@
     "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
-    "es": "¿Qué ves en la imagen?",
-    "es_author": "Shishir",
-    "es_source_id": "655272",
+    "es": "¿Qué ves en la fotografía?",
+    "es_author": "IA (Claude)",
     "id": "s_653697",
     "it": "Cosa vedi nella foto?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -77082,7 +77095,7 @@
     "tag_rules": {
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -80062,13 +80075,13 @@
     "error_codes": [
       "ERR_VOC_NAZIONALITA"
     ],
-    "es": "Él no es americano.",
-    "es_author": "darinmex",
-    "es_source_id": "738626",
+    "es": "Él no es estadounidense.",
+    "es_author": "IA (Claude)",
     "id": "s_702487",
     "it": "Lui non è americano.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -80077,7 +80090,7 @@
     "tag_rules": {
       "ERR_VOC_NAZIONALITA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -82389,13 +82402,13 @@
     "error_codes": [
       "ERR_TENERE_AVERE"
     ],
-    "es": "No me tienen miedo, ¿verdad?",
-    "es_author": "Seael",
-    "es_source_id": "10923312",
+    "es": "Ellos no me tienen miedo, ¿verdad?",
+    "es_author": "IA (Claude)",
     "id": "s_7451728",
     "it": "Non hanno paura di me, vero?",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -82404,7 +82417,7 @@
     "tag_rules": {
       "ERR_TENERE_AVERE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -84747,20 +84760,21 @@
     "error_codes": [
       "ERR_GN_Z_SPELLING"
     ],
-    "es": "Necesito tener amigos.",
-    "es_author": "hundo",
-    "es_source_id": "956772",
+    "es": "Necesito amigos.",
+    "es_author": "IA (Claude)",
     "id": "s_812801",
     "it": "Ho bisogno di amici.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "812801",
     "tag_rules": {
       "ERR_GN_Z_SPELLING": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "shoras",

@@ -508,7 +508,7 @@
     "ERR_SUBORDINATE": {
       "capsule": true,
       "reason": null,
-      "usable": 58
+      "usable": 62
     },
     "ERR_TEMPO_FA_DA": {
       "capsule": true,
@@ -778,17 +778,17 @@
   },
   "levels": {
     "A1": 4000,
-    "A2": 2913,
+    "A2": 2915,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7092,
+    "llm-audit": 7094,
     "me": 24
   },
-  "sentences_used": 6471,
+  "sentences_used": 6474,
   "translation_kind": {
-    "direct": 2592,
-    "llm": 3879
+    "direct": 2565,
+    "llm": 3909
   }
 }

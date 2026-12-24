@@ -1,0 +1,38 @@
+{
+ "_nota": "u107 (perché): frases ya existentes para practicar «per questo» y «per + infinitivo», que solo salían en la prueba. Las eligió una IA; sin segunda revisión ni hablante nativo.",
+ "etiquetar": [
+  {
+   "id": "s_433298",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Sono troppo occupato per andare.",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_1953291",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Non ho tempo per scrivere.",
+   "auditoria": "misma-ia"
+  }
+ ],
+ "validar": [
+  {
+   "id": "s_11202027",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Ieri abbiamo guidato, per questo non abbiamo bevuto.",
+   "es": "Ayer manejamos, por eso no bebimos.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  },
+  {
+   "id": "s_13976560",
+   "codigo": "ERR_SUBORDINATE",
+   "it": "Per questo lei voleva stare insieme a lui.",
+   "es": "Por eso ella quería estar con él.",
+   "nivel": "A2",
+   "auditoria": "misma-ia"
+  }
+ ],
+ "nuevas": [],
+ "quitar": [],
+ "espanol": []
+}

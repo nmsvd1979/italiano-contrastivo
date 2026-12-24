@@ -462,7 +462,7 @@
           "Scendete",
           "Scendete giù"
         ],
-        "hint_es": "Bajen de ahí. · scendere: bajar (io scendo, tu scendi)",
+        "hint_es": "Bajen de ahí. · scendere: bajar (ustedes = voi; io scendo, tu scendi)",
         "id": "it_cloze_s_3622810_ERR_SC_PALATAL",
         "requires_server": false,
         "review_status": "validated",
@@ -1564,7 +1564,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io penso a te."
+        "Io penso a te.",
+        "Ti penso."
       ],
       "id": "it_translate_s_10617953_ERR_PRESENT_ARE",
       "requires_server": false,
@@ -2423,7 +2424,8 @@
       },
       {
         "answers": [
-          "Sta"
+          "Sta",
+          "Lui sta"
         ],
         "hint_es": "Está cenando ahora.",
         "id": "it_cloze_s_1559431_ERR_STARE_GERUNDIO",
@@ -3096,7 +3098,8 @@
       },
       {
         "answers": [
-          "sul"
+          "sul",
+          "appesa al"
         ],
         "hint_es": "El mapa está en la pared.",
         "id": "it_cloze_s_2422698_ERR_PREP_ARTICLE_CONTRACTION",
@@ -3164,7 +3167,7 @@
         "answers": [
           "alle"
         ],
-        "hint_es": "La Pascua está a la vuelta de la esquina.",
+        "hint_es": "La Pascua está a las puertas.",
         "id": "it_cloze_s_12531932_ERR_PREP_ARTICLE_CONTRACTION",
         "requires_server": false,
         "review_status": "validated",
@@ -3212,7 +3215,8 @@
         "È nel treno.",
         "Lui è in treno.",
         "È in treno.",
-        "Lei è in treno."
+        "Lei è in treno.",
+        "Si trova sul treno."
       ],
       "id": "it_translate_s_1490161_ERR_PREP_ARTICLE_CONTRACTION",
       "requires_server": false,
@@ -3840,7 +3844,7 @@
       },
       {
         "answer": [
-          "A",
+          "a",
           "Mary",
           "piace",
           "il",
@@ -3857,7 +3861,7 @@
         ],
         "tokens": [
           "Mary",
-          "A",
+          "a",
           "latte",
           "il",
           "piace"
@@ -4194,7 +4198,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Bevi il tuo tè."
+        "Bevi il tuo tè.",
+        "Beviti il tuo tè."
       ],
       "id": "it_translate_s_13287192_ERR_IMPERATIVO_FORMA",
       "requires_server": false,
@@ -4731,7 +4736,7 @@
             "text": "Beve del tè."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «unos, unas».",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice una cantidad sin precisar (algo de, unos, unas).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2696943",
@@ -4797,7 +4802,7 @@
             "text": "Hai dei nipotos?"
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «unos, unas».",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice una cantidad sin precisar (algo de, unos, unas).",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_3015098",
@@ -4808,7 +4813,8 @@
       },
       {
         "answers": [
-          "del"
+          "del",
+          "un"
         ],
         "hint_es": "Él bebe jugo.",
         "id": "it_cloze_s_8498488_ERR_PARTITIVO",
@@ -5211,7 +5217,9 @@
       "accepted_it": [
         "A me piace l'arte.",
         "L'arte mi piace.",
-        "A me l'arte piace."
+        "A me l'arte piace.",
+        "Amo l'arte.",
+        "L'arte a me piace."
       ],
       "id": "it_translate_s_2433358_ERR_PRONOME_TONICO",
       "requires_server": false,
@@ -5347,6 +5355,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "a",
+            "mezzogiorno",
+            "si",
+            "sveglia"
+          ]
+        ],
         "answer": [
           "si",
           "sveglia",
@@ -6403,7 +6419,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "C'è un gatto."
+        "C'è un gatto.",
+        "Vi è un gatto."
       ],
       "id": "it_translate_s_374218_ERR_VOC_ANIMALI",
       "requires_server": false,
@@ -6706,6 +6723,11 @@
         "alt_answers": [
           [
             "oggi",
+            "termina",
+            "l'estate"
+          ],
+          [
+            "oggi",
             "l'estate",
             "termina"
           ]
@@ -6805,6 +6827,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "è",
+            "caldo",
+            "il",
+            "tè"
+          ]
+        ],
         "answer": [
           "il",
           "tè",
@@ -8331,7 +8361,9 @@
         "Cos'hai in mano?",
         "Cosa hai in mano?",
         "Che cosa hai in mano?",
-        "Che cos'hai in mano?"
+        "Che cos'hai in mano?",
+        "Cosa tieni in mano?",
+        "Cos'hai nella mano?"
       ],
       "id": "it_translate_s_717902_ERR_VOC_CORPO",
       "requires_server": false,
@@ -12543,7 +12575,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Lo sa già."
+        "Lo sa già.",
+        "Lo sa già lei."
       ],
       "id": "it_translate_s_2001320_ERR_ACCENT_TRANSFER",
       "requires_server": false,
@@ -12719,7 +12752,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente."
+      "text_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente. Excepciones: leggero → leggermente, violento → violentemente, ridicolo → ridicolmente."
     },
     "id": "cap_err_avverbi_mente",
     "retrieval": [
@@ -12780,6 +12813,12 @@
             "Tom",
             "sta",
             "dormendo"
+          ],
+          [
+            "Tom",
+            "sta",
+            "dormendo",
+            "probabilmente"
           ]
         ],
         "answer": [
@@ -12956,7 +12995,8 @@
         "answers": [
           "Non torno più",
           "Io non torno più",
-          "Non ritorno più"
+          "Non ritorno più",
+          "Non tornerò più"
         ],
         "hint_es": "No vuelvo más.",
         "id": "it_cloze_s_3507703_ERR_AVVERBI_PASSATO",
@@ -13018,7 +13058,8 @@
       },
       {
         "answers": [
-          "Non sei più una bambina"
+          "Non sei più una bambina",
+          "Tu non sei più una bambina"
         ],
         "hint_es": "Ya no eres una niña.",
         "id": "it_cloze_s_1268766_ERR_AVVERBI_PASSATO",
@@ -13274,7 +13315,7 @@
             "text": "C'erano un ponte là."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había».",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había» o «hubo».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1283107",
@@ -13334,7 +13375,7 @@
             "text": "C'erano una volta..."
           }
         ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había».",
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se dice «había» o «hubo».",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_9045437",
@@ -14322,7 +14363,7 @@
       {
         "answers": [
           "Dovevo",
-          "Doveva"
+          "Io dovevo"
         ],
         "hint_es": "Yo tenía que hablar con Tom.",
         "id": "it_cloze_s_3783819_ERR_DOVERE_PASSATO",
@@ -14972,7 +15013,7 @@
         ],
         "end": ".",
         "id": "it_reorder_s_2437014_ERR_IMPERFETTO_FORMA",
-        "prompt_es": "Ordena las palabras: «Yo tenía necesidad de espacio.»",
+        "prompt_es": "Ordena las palabras: «Yo necesitaba espacio.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2437014",
@@ -16362,7 +16403,9 @@
       "accepted_it": [
         "Quando sarete grandi, capirete.",
         "Capirete quando sarete grandi.",
-        "Quando sarete grandi, lo capirete."
+        "Quando sarete grandi, lo capirete.",
+        "Capirete quando sarete più grandi.",
+        "Quando sarete più grandi, capirete."
       ],
       "id": "it_translate_a_37c11772_ERR_QUANDO_FUTURO",
       "requires_server": false,
@@ -16638,8 +16681,7 @@
         "answers": [
           "quello",
           "ciò",
-          "la stessa cosa",
-          "lo stesso"
+          "la stessa cosa"
         ],
         "hint_es": "¿Piensas lo mismo que yo?",
         "id": "it_cloze_s_1136149_ERR_RELATIVO_CHE",
@@ -16687,7 +16729,9 @@
       "accepted_it": [
         "Kobe è la città che preferisco.",
         "Kobe è la mia città preferita.",
-        "La città che preferisco è Kobe."
+        "La città che preferisco è Kobe.",
+        "La mia città preferita è Kobe.",
+        "Kobe è la mia città favorita."
       ],
       "id": "it_translate_s_373678_ERR_RELATIVO_CHE",
       "requires_server": false,
@@ -16919,6 +16963,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "si",
+            "mangia",
+            "molto",
+            "bene",
+            "lì"
+          ]
+        ],
         "answer": [
           "lì",
           "si",
@@ -17195,134 +17248,137 @@
     "id": "cap_err_subordinate",
     "retrieval": [
       {
-        "id": "it_choice_s_8011656_ERR_SUBORDINATE",
+        "id": "it_choice_s_5393657_ERR_SUBORDINATE",
         "options": [
           {
             "correct": true,
-            "text": "Perché sei così forte?"
+            "text": "Sono qui per aiutare."
           },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_SUBORDINATE",
-            "text": "Per che sei così forte?"
+            "text": "Sono qui para aiutare."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_5393657",
+        "target_error_codes": [
+          "ERR_SUBORDINATE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "per"
+        ],
+        "hint_es": "Estoy demasiado ocupado para ir.",
+        "id": "it_cloze_s_433298_ERR_SUBORDINATE",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_433298",
+        "target_error_codes": [
+          "ERR_SUBORDINATE"
+        ],
+        "text": "Sono troppo occupato ___ andare.",
+        "type": "cloze"
+      },
+      {
+        "answer": [
+          "perché",
+          "sei",
+          "così",
+          "forte"
+        ],
+        "end": "?",
+        "id": "it_reorder_s_8011656_ERR_SUBORDINATE",
+        "prompt_es": "Ordena las palabras: «¿Por qué eres tan fuerte?»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_8011656",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Perché"
-        ],
-        "hint_es": "¿Por qué estoy tan cansada?",
-        "id": "it_cloze_s_3784104_ERR_SUBORDINATE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_3784104",
-        "target_error_codes": [
-          "ERR_SUBORDINATE"
-        ],
-        "text": "___ sono così stanca?",
-        "type": "cloze"
-      },
-      {
-        "answer": [
+        "tokens": [
+          "sei",
           "perché",
-          "nessuno",
-          "aiuta",
-          "Tom"
+          "forte",
+          "così"
         ],
-        "end": "?",
-        "id": "it_reorder_s_2681664_ERR_SUBORDINATE",
-        "prompt_es": "Ordena las palabras: «¿Por qué no ayuda nadie a Tom?»",
+        "type": "reorder"
+      },
+      {
+        "id": "it_choice_s_2681664_ERR_SUBORDINATE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Perché nessuno aiuta Tom?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_SUBORDINATE",
+            "text": "Per che nessuno aiuta Tom?"
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2681664",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
-        "tokens": [
-          "perché",
-          "Tom",
-          "nessuno",
-          "aiuta"
-        ],
-        "type": "reorder"
-      },
-      {
-        "id": "it_choice_s_9609394_ERR_SUBORDINATE",
-        "options": [
-          {
-            "correct": false,
-            "distractor_kind": "morphological",
-            "error_code": "ERR_ARTICLE_ALLOMORPH",
-            "text": "Perché il stiamo studiando?"
-          },
-          {
-            "correct": true,
-            "text": "Perché lo stiamo studiando?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_SUBORDINATE",
-            "text": "Per che lo stiamo studiando?"
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en cómo se unen las frases.",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_9609394",
-        "target_error_codes": [
-          "ERR_SUBORDINATE"
-        ],
         "type": "choice_l1_distractor"
       },
       {
         "answers": [
           "Perché"
         ],
-        "hint_es": "¿Por qué darse tanto problema?",
-        "id": "it_cloze_s_1506612_ERR_SUBORDINATE",
+        "hint_es": "¿Por qué lo estamos estudiando?",
+        "id": "it_cloze_s_9609394_ERR_SUBORDINATE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1506612",
+        "sentence_id": "s_9609394",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
-        "text": "___ farsi tanti problemi?",
+        "text": "___ lo stiamo studiando?",
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "perché",
+            "sono",
+            "verdi",
+            "le",
+            "piante"
+          ]
+        ],
         "answer": [
           "perché",
-          "so",
-          "parlare",
-          "in",
-          "cinese"
+          "le",
+          "piante",
+          "sono",
+          "verdi"
         ],
-        "end": ".",
-        "id": "it_reorder_s_756686_ERR_SUBORDINATE",
-        "prompt_es": "Ordena las palabras: «Porque sé hablar chino.»",
+        "end": "?",
+        "id": "it_reorder_s_13954806_ERR_SUBORDINATE",
+        "prompt_es": "Ordena las palabras: «¿Por qué las plantas son verdes?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_756686",
+        "sentence_id": "s_13954806",
         "target_error_codes": [
           "ERR_SUBORDINATE"
         ],
         "tokens": [
-          "so",
-          "in",
-          "parlare",
-          "cinese",
-          "perché"
+          "piante",
+          "perché",
+          "le",
+          "sono",
+          "verdi"
         ],
         "type": "reorder"
       }
@@ -17333,7 +17389,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Mangio per vivere."
+        "Mangio per vivere.",
+        "Mangio per poter vivere."
       ],
       "id": "it_translate_s_6173357_ERR_SUBORDINATE",
       "requires_server": false,
@@ -18292,7 +18349,7 @@
         ],
         "end": ".",
         "id": "it_reorder_s_1246329_ERR_SPAZIO_PREP",
-        "prompt_es": "Ordena las palabras: «Él vive al lado mío.»",
+        "prompt_es": "Ordena las palabras: «Vive al lado mío.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_1246329",
@@ -18619,13 +18676,13 @@
             "mancano",
             "due",
             "pagine",
-            "A",
+            "a",
             "questo",
             "libro"
           ]
         ],
         "answer": [
-          "A",
+          "a",
           "questo",
           "libro",
           "mancano",
@@ -18647,7 +18704,7 @@
           "mancano",
           "due",
           "questo",
-          "A"
+          "a"
         ],
         "type": "reorder"
       },
@@ -18690,6 +18747,15 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "la",
+            "mia",
+            "gatta",
+            "mi",
+            "manca"
+          ]
+        ],
         "answer": [
           "mi",
           "manca",
@@ -19370,7 +19436,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento)."
+      "text_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (plomero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento)."
     },
     "id": "cap_err_voc_impiego",
     "retrieval": [
@@ -19690,7 +19756,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È un adulto."
+        "È un adulto.",
+        "È adulto."
       ],
       "id": "it_translate_s_8507921_ERR_VOC_PARENTI",
       "requires_server": false,
@@ -20042,7 +20109,7 @@
     "cefr": "A2",
     "estimated_seconds": 225,
     "explanation": {
-      "text_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas."
+      "text_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas."
     },
     "id": "cap_err_voc_uffici",
     "retrieval": [
@@ -20742,7 +20809,9 @@
       },
       {
         "answers": [
-          "ci vado"
+          "ci vado",
+          "vado lì",
+          "vado là"
         ],
         "hint_es": "Yo voy allí todos los años.",
         "id": "it_cloze_s_4504942_ERR_CLITIC_CI",
@@ -20813,6 +20882,7 @@
       {
         "answers": [
           "ci mettete",
+          "ci impiegate",
           "ci mettono",
           "tempo ci mettete"
         ],

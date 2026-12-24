@@ -30,4 +30,4 @@ def test_los_significados_falsos_no_comparten_sentido_con_el_correcto():
 def test_la_ayuda_no_da_un_nombre_propio_como_significado():
     words = [w for ws in _load("new_words.json").values() for w in ws]
     assert not [w for w in words if w[1] and w[1].endswith("(nombre)")]
-    assert ["novelle", "cuentos"] in words
+    assert any(w[0] == "novelle" and w[1].startswith("cuentos") for w in words)

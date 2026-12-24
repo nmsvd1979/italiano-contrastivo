@@ -290,7 +290,7 @@ def _proper_from(texts) -> set[str]:
         prev = ""
         for i, tok in enumerate(t.split()):
             bare = _BARE.sub("", tok)
-            if i and bare[:1].isupper() and tok[:1].isalpha() and prev[-1:] not in ".?!…:\"»“":
+            if i and len(bare) > 1 and bare[:1].isupper() and tok[:1].isalpha() and prev[-1:] not in ".?!…:\"»“":
                 out.add(bare)
             prev = tok
     return out

@@ -254,7 +254,7 @@
         "answer": 2
       },
       {
-        "prompt_es": "¿Quiénes había en el acuario?",
+        "prompt_es": "¿A quiénes vieron en el acuario?",
         "options": [
           "Muchos niños.",
           "Pocos turistas.",
@@ -6182,7 +6182,7 @@
       {
         "id": "ls_a2m03_02",
         "it": "Di solito mi sveglio alle sei. Ieri ho dormito fino alle sette.",
-        "es": "Normalmente me despierto a las seis, pero ayer dormí hasta las siete.",
+        "es": "Normalmente me despierto a las seis. Ayer dormí hasta las siete.",
         "speaker": "Marco",
         "audio": "283b1de586fa"
       },
@@ -6511,7 +6511,7 @@
         "evidence": 4
       },
       {
-        "prompt_es": "¿Qué come Chiara más que fruta?",
+        "prompt_es": "¿Qué come Chiara en mayor cantidad que la fruta?",
         "options": [
           "Dulces",
           "Verdura",
@@ -8223,7 +8223,7 @@
         "options": [
           "Solo el pasaporte y el visado de entrada al país",
           "Tarjeta de embarque y pasaporte",
-          "El billete de tren y la tarjeta de crédito"
+          "El boleto de tren y la tarjeta de crédito"
         ],
         "answer": 1,
         "evidence": 8

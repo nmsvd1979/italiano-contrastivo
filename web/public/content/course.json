@@ -850,7 +850,7 @@
       "level": "A2",
       "title": "Viajar y alojarse",
       "can_do_es": [
-        "Comprar un billete y preguntar horarios y andenes.",
+        "Comprar un boleto y preguntar horarios y andenes.",
         "Reservar y pedir algo en un alojamiento.",
         "Decir cuánto se tarda (ci vuole, ci metto).",
         "Explicar un problema simple y pedir ayuda."
@@ -8531,8 +8531,7 @@
           "num": "-",
           "gloss": "mientras",
           "audio": "d55266d1aefc",
-          "sieve": "transparente",
-          "note": "mentre = mientras"
+          "sieve": "transparente"
         },
         {
           "form": "quindi",
@@ -8818,7 +8817,7 @@
       "readings": [
         "rd_casa"
       ],
-      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es el mueble (la mesa); la «tavola» es la mesa puesta para comer. Con «casa» (y a menudo con «camera») el posesivo va detrás y sin artículo cuando es «mi casa» como hogar: a casa mia, casa sua, in camera mia. También es correcto «la mia casa». «Piano» es el piso: al secondo piano (en el segundo piso).\n\nOjo con el español: camera es el dormitorio, no una cámara (la de fotos es la macchina fotografica); stanza es cualquier habitación. il tavolo es la mesa de comer.",
+      "ficha_es": "La casa: stanza y camera (habitación, «camera» es dormitorio, no «cámara»), cucina, bagno, salotto, porta, finestra, tavolo, sedia, giardino, balcone. Con vocal inicial el artículo se apostrofa: l'appartamento, l'armadio.\n\n«Tavolo» es el mueble (la mesa); la «tavola» es la mesa puesta para comer. Con «casa» (y a menudo con «camera») el posesivo va detrás y sin artículo cuando es «mi casa» como hogar: a casa mia, casa sua, in camera mia. También es correcto «la mia casa». «Piano» es el piso, pero en Italia se cuenta sin la planta baja (il piano terra): «al primo piano» es el piso que está justo encima.\n\nOjo con el español: camera es el dormitorio, no una cámara (la de fotos es la macchina fotografica); stanza es cualquier habitación. il tavolo es la mesa de comer.",
       "words": [
         {
           "form": "casa",
@@ -14661,7 +14660,7 @@
           "art": "i",
           "sieve": "regular",
           "rule": "otro",
-          "note": "p/v→b: cabello, cabra, caballo"
+          "note": "caballos→cavalli: b→v, -os→-i"
         },
         {
           "form": "uccelli",
@@ -20011,7 +20010,7 @@
         "ERR_AVVERBI_MENTE"
       ],
       "why_here": "Al contar una anécdota necesitas decir cómo pasó algo: finalmente, improvvisamente, fortunatamente.",
-      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente. Dos excepciones: leggero → leggermente, violento → violentemente.\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente.",
+      "ficha_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente. Excepciones: leggero → leggermente, violento → violentemente, ridicolo → ridicolmente.\n\nError típico: *facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente.\n\nTambién es correcto: veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r); lento → lentamente, certo → certamente.",
       "words": [
         {
           "form": "motivo",
@@ -20067,7 +20066,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente.",
+      "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente. Excepciones: leggero → leggermente, violento → violentemente, ridicolo → ridicolmente.",
       "parts": {
         "descubre": [
           "s_7138862",
@@ -21856,25 +21855,25 @@
           "a_9f494125",
           "a_b10eb048",
           "a_4f1ff150",
-          "s_1246329",
+          "s_8466610",
           "s_5733864",
           "s_1726436",
           "s_2402974",
-          "s_8466610",
+          "s_5770688",
           "s_13421711",
           "s_5796047",
           "s_5775141",
-          "s_5770688",
+          "s_1339969",
           "s_4489654",
           "s_9712492",
-          "s_1339969",
+          "s_3650323",
           "s_6556338",
           "s_2268230",
-          "s_3650323",
-          "s_8425151",
           "s_633381",
+          "s_8425151",
           "s_1238378",
           "s_826519",
+          "s_1246329",
           "s_6556340",
           "s_3134245"
         ],
@@ -21882,11 +21881,11 @@
           "s_1246330",
           "s_2458099",
           "a_8aeafbb1",
-          "s_1246329",
           "s_8466610",
           "s_5770688",
+          "s_1339969",
           "s_6556338",
-          "s_633381"
+          "s_1238378"
         ],
         "prueba": [
           "s_8466609",
@@ -22306,7 +22305,7 @@
         "ERR_VOC_UFFICI"
       ],
       "why_here": "Correos, banco, oficina pública y secretaría; el barrio y la casa; avisos, reglamentos y carteles.",
-      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat (cajero y tarjeta de débito), codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1.\n\nOjo con el español: patente: Parece 'patente' pero es el carné de conducir.",
+      "ficha_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.\n\nPalabras de la unidad: firma, ricevuta (recibo), prelevare (sacar dinero), versare (ingresar dinero), bancomat (cajero y tarjeta de débito), codice fiscale, spedire (enviar, no «expedir»), raccomandata (carta certificada). Sportello, modulo, pacco y bolletta ya las viste en A1.\n\nOjo con el español: patente: Parece 'patente' pero es la licencia de conducir.",
       "words": [
         {
           "form": "bancomat",
@@ -22424,12 +22423,12 @@
           "audio": "fd4a2013cc05",
           "art": "la",
           "sieve": "opaca",
-          "note": "Parece 'patente' pero es el carné de conducir",
+          "note": "Parece 'patente' pero es la licencia de conducir",
           "ff": true
         }
       ],
       "status": "active",
-      "explanation_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.",
+      "explanation_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.",
       "parts": {
         "descubre": [
           "s_13220814",
@@ -24580,7 +24579,7 @@
           "art": "la",
           "sieve": "regular",
           "rule": "otro",
-          "note": "viuda→vedova: vi→ve, u→o"
+          "note": "No se parece del todo a «viuda»: ve-do-va, con dos v"
         },
         {
           "form": "orfano",
@@ -25392,7 +25391,7 @@
       "codes": [
         "ERR_CLITIC_CI"
       ],
-      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "why_here": "La estación, los boletos, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "Ci reemplaza un lugar con a, in o su (Roma? Ci vado domani: voy allí mañana) y «a + algo» con verbos como pensare (Ci penso: pienso en eso). El español no tiene una palabra equivalente. Con el tiempo hay dos frases fijas: ci vuole un'ora, ci vogliono due ore (se tarda, hace falta) y ci metto un'ora (yo tardo).\n\nError típico: «voy allí» → ci vado; *tardo due ore → ci metto due ore; «se tarda dos horas» → ci vogliono due ore; *mi vado → me ne vado.\n\nTambién es correcto: vado lì; penso a questo (con pronombre: ci penso).",
       "words": [
         {
@@ -25557,7 +25556,7 @@
       "codes": [
         "ERR_VOC_FALSI_CITTA"
       ],
-      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "why_here": "La estación, los boletos, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "Palabras de la ciudad, el viaje y las acciones que engañan: pronto es «listo» (lo pronto es presto), imbarazzato/a es «avergonzado» (embarazada es incinta), officina es «taller» (oficina es ufficio), argomento es «tema», fattoria es «granja», coincidenza es el enlace entre trenes, azienda es «empresa» (no «hacienda»). Además, dos palabras útiles de la ciudad: marciapiede (acera) y parcheggio (estacionamiento).\n\nPalabras de la unidad: pronto (listo; «pronto» del español es presto), fermo (quieto), imbarazzato/a (avergonzado/a; embarazada es incinta), argomento (tema), marciapiede (acera), parcheggio (estacionamiento), officina (taller; la oficina es l'ufficio), fattoria (granja; la fábrica es la fabbrica), azienda (empresa).",
       "words": [
         {
@@ -25791,7 +25790,7 @@
       "codes": [
         "ERR_VOC_VIAGGIO"
       ],
-      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "why_here": "La estación, los boletos, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "Viajar: ritardo (retraso), volo, orario (horario), arrivo, partenza (salida), passaggio (paso; dare un passaggio = llevar a alguien en auto), atterraggio (aterrizaje), campeggio (camping), frontiera, mappa, guida (guía), gita (excursión corta), turisti, voli, ostello (albergue), guasto (avería), coincidenza (conexión), prenotare (reservar). Con el tren y el hotel de A1 (binario, biglietto, camera) forman el vocabulario del viaje.\n\nPalabras de la unidad: ritardo (retraso), volo (vuelo), orario (horario), coincidenza (conexión de trenes), prenotare (reservar), ostello (albergue), guasto (avería), campeggio (camping), gita (excursión). Binario, biglietto, valigia, camera y sciopero (huelga) ya las viste en A1.\n\nOjo con el español: la mappa tiene otro género que en español (el mapa).",
       "words": [
         {
@@ -25849,7 +25848,7 @@
           "form": "partenza",
           "gender": "f",
           "num": "s",
-          "gloss": "la salida",
+          "gloss": "la salida (de un tren o de un vuelo)",
           "audio": "00d32b14757f",
           "art": "la",
           "sieve": "opaca"
@@ -26053,7 +26052,7 @@
       "codes": [
         "ERR_MANCARE"
       ],
-      "why_here": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+      "why_here": "La estación, los boletos, el hotel, un problema simple y cuánto se tarda.",
       "ficha_es": "'Extrañar a alguien' usa mancare con estructura invertida: el sujeto es quien es extrañado (Mi manchi = te extraño).\n\nError típico: *mi manca i miei amici → mi mancano i miei amici; *mi mancano la mia casa → mi manca la mia casa; «te extraño» → mi manchi.\n\nTambién es correcto: a me manca… (con «a me» delante, para insistir).",
       "words": [
         {
@@ -26651,14 +26650,17 @@
           "s_6173357",
           "s_8011656",
           "a_f5b885bd",
-          "s_3784104"
+          "s_5393657"
         ],
         "practica": [
           "s_6173357",
           "s_8011656",
           "a_f5b885bd",
-          "s_3784104",
+          "s_5393657",
           "s_9609394",
+          "s_1512427",
+          "s_13954806",
+          "s_433298",
           "s_1506612",
           "s_756686",
           "s_7946837",
@@ -26669,16 +26671,17 @@
           "s_386848",
           "s_5352633",
           "s_10254366",
-          "s_8011719",
           "s_4463",
           "s_3602057",
           "s_794977",
           "s_1197765",
           "s_10461722",
-          "s_1082001",
+          "s_2458197",
           "s_5030936",
           "s_1814093",
           "s_1293706",
+          "s_2399609",
+          "s_3112004",
           "s_1183012",
           "s_8033337",
           "s_995515",
@@ -26701,23 +26704,23 @@
         ],
         "escucha": [
           "s_6173357",
-          "s_1506612",
-          "s_8011975",
-          "s_8011719",
-          "s_10461722",
-          "s_1183012",
-          "s_1316530",
-          "s_8012134"
+          "s_13954806",
+          "s_12612503",
+          "s_4463",
+          "s_5030936",
+          "s_8033337",
+          "s_524198",
+          "s_2900404"
         ],
         "prueba": [
-          "s_13954806",
-          "s_2399609",
+          "s_3784104",
           "s_1005829",
-          "s_2458197",
-          "s_3112004",
-          "s_5393657",
-          "s_1512427",
-          "s_5992964"
+          "s_8011719",
+          "s_1082001",
+          "s_11202027",
+          "s_5992964",
+          "s_13976560",
+          "s_1953291"
         ]
       },
       "divergences": [
@@ -26740,10 +26743,10 @@
           "wrong": "perché"
         },
         {
-          "id": "s_3784104",
-          "start": 0,
-          "end": 6,
-          "wrong": "Per che"
+          "id": "s_5393657",
+          "start": 9,
+          "end": 12,
+          "wrong": "para"
         }
       ]
     },
@@ -26756,7 +26759,7 @@
         "ERR_VOC_IMPIEGO"
       ],
       "why_here": "Contar tu experiencia y opinar sobre el trabajo: entrevista, jefe, colegas, sueldo, carrera.",
-      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico.",
+      "ficha_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (plomero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).\n\nPalabras de la unidad: colloquio, disoccupato, collega, capo, dipendente, ditta, fabbrica, riunione, cliente, progetto, esperienza, carriera, promozione, aumento, pensione, mestiere, professione, ingegnere, meccanico.",
       "words": [
         {
           "form": "colloquio",
@@ -27088,7 +27091,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).",
+      "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (plomero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).",
       "parts": {
         "descubre": [
           "s_1546922",

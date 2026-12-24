@@ -780,6 +780,34 @@
    "wrong": "perché",
    "kind": "different_word",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono troppo occupato per andare.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ho tempo per scrivere.",
+   "correct": "per",
+   "wrong": "para",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Ieri abbiamo guidato, per questo non abbiamo bevuto.",
+   "correct": "per questo",
+   "wrong": "perché",
+   "kind": "different_word",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Per questo lei voleva stare insieme a lui.",
+   "correct": "Per questo",
+   "wrong": "Perché",
+   "kind": "different_word",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_ESSERE_STARE": [
@@ -1512,9 +1540,9 @@
   {
    "it": "Vorrei prenotare per domani sera alle sei.",
    "correct": "prenotare",
-   "wrong": "riservare",
-   "kind": "l1_calque",
-   "audit2": "otra-ia"
+   "wrong": "reservare",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
   },
   {
    "it": "Bisogna prenotare un tavolo per sabato sera.",

@@ -102,12 +102,12 @@
   },
   {
    "id": "rp_a2m05_c",
-   "title": "Buscar un piso",
+   "title": "Cercare un appartamento",
    "function_es": "Comparar departamentos y preguntar el precio, cuándo se puede visitar y en qué piso está.",
    "reading": "rd_a2m05_c",
    "from": 0,
    "to": 10,
-   "goal_es": "Pregunta por un piso más grande, compara con el otro, pregunta el precio y cuándo puedes verlo.",
+   "goal_es": "Pregunta por un departamento más grande, compáralo con el otro, pregunta el precio y cuándo puedes verlo.",
    "module": "a2m05"
   },
   {

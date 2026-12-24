@@ -136,7 +136,7 @@
       "evidence": 4
     },
     {
-      "prompt_es": "¿Qué come Chiara más que fruta?",
+      "prompt_es": "¿Qué come Chiara en mayor cantidad que la fruta?",
       "options": [
         "Dulces",
         "Verdura",

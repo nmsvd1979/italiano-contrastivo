@@ -865,7 +865,7 @@
    ],
    [
     "excepción",
-    "leggero → leggermente",
+    "leggero → leggermente, ridicolo → ridicolmente",
     "Sono leggermente stanco."
    ]
   ],
@@ -1576,7 +1576,7 @@
   "model": null
  },
  "u96": {
-  "lead": "En oficinas hay palabras que engañan: «la patente» es el carné de conducir y «la domanda» es una solicitud.",
+  "lead": "En oficinas hay palabras que engañan: «la patente» es la licencia de conducir y «la domanda» es una solicitud.",
   "head": [
    "Español",
    "Italiano",
@@ -1594,7 +1594,7 @@
     "Ecco il contratto."
    ],
    [
-    "carné de conducir",
+    "licencia de conducir",
     "la patente",
     "Ho la patente da un anno."
    ],

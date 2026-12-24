@@ -467,7 +467,7 @@
  "cavalli": {
   "k": "regular",
   "r": "otro",
-  "n": "p/v→b: cabello, cabra, caballo"
+  "n": "caballos→cavalli: b→v, -os→-i"
  },
  "cavallo": {
   "k": "regular",
@@ -2633,8 +2633,7 @@
   "n": "allora = entonces"
  },
  "mentre": {
-  "k": "transparente",
-  "n": "mentre = mientras"
+  "k": "transparente"
  },
  "quindi": {
   "k": "opaca",
@@ -3043,7 +3042,7 @@
  "patente": {
   "k": "opaca",
   "ff": true,
-  "n": "Parece 'patente' pero es el carné de conducir"
+  "n": "Parece 'patente' pero es la licencia de conducir"
  },
  "permesso": {
   "k": "regular",
@@ -3460,7 +3459,7 @@
  "vedova": {
   "k": "regular",
   "r": "otro",
-  "n": "viuda→vedova: vi→ve, u→o"
+  "n": "No se parece del todo a «viuda»: ve-do-va, con dos v"
  },
  "orfano": {
   "k": "regular",

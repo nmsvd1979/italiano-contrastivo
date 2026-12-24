@@ -764,7 +764,7 @@
      "scope": "O",
      "productive": true,
      "metodo": "generador; frases de Tatoeba aprobadas por dos auditores IA",
-     "calco_es": "*facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente. Dos excepciones: leggero → leggermente, violento → violentemente",
+     "calco_es": "*facilemente → facilmente; *normalemente → normalmente; *particolaremente → particolarmente",
      "formas_validas_es": [
       "veloce → velocemente y felice → felicemente conservan la -e (no termina en -l/-r)",
       "lento → lentamente, certo → certamente"
@@ -1404,9 +1404,9 @@
    "id": "a2m09",
    "estado": "cerrado",
    "title_es": "Viajar y alojarse",
-   "situacion_es": "La estación, los billetes, el hotel, un problema simple y cuánto se tarda.",
+   "situacion_es": "La estación, los boletos, el hotel, un problema simple y cuánto se tarda.",
    "can_do_es": [
-    "Comprar un billete y preguntar horarios y andenes.",
+    "Comprar un boleto y preguntar horarios y andenes.",
     "Reservar y pedir algo en un alojamiento.",
     "Decir cuánto se tarda (ci vuole, ci metto).",
     "Explicar un problema simple y pedir ayuda."

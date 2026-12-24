@@ -1637,7 +1637,7 @@
     "error_codes": [
       "ERR_CONDIZIONALE_PERSONA"
     ],
-    "es": "No me sorprendería.",
+    "es": "Yo no estaría sorprendido de eso.",
     "es_author": "IA (Claude)",
     "id": "s_2737820",
     "it": "Io non ne sarei sorpreso.",
@@ -1660,7 +1660,7 @@
     "error_codes": [
       "ERR_CONDIZIONALE_PERSONA"
     ],
-    "es": "Mejor vuelvo al trabajo.",
+    "es": "Haría mejor en volver al trabajo.",
     "es_author": "IA (Claude)",
     "id": "s_2738144",
     "it": "Io farei meglio a tornare al lavoro.",
@@ -4101,20 +4101,21 @@
     "error_codes": [
       "ERR_POSSESSIVE_ARTICLE"
     ],
-    "es": "Su inglés mejoró bastante.",
-    "es_author": "alexmarcelo",
-    "es_source_id": "2924725",
+    "es": "Su inglés mejoró mucho.",
+    "es_author": "IA (Claude)",
     "id": "s_677396",
     "it": "Il suo inglese è migliorato molto.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "677396",
     "tag_rules": {
       "ERR_POSSESSIVE_ARTICLE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

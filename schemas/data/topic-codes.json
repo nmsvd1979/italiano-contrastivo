@@ -1320,7 +1320,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (el carné de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.",
+    "explanation_es": "Oficinas, banco y trámites: firma, fila (la cola), multa, tassa e tasse (impuestos), domanda (la solicitud; también «pregunta»), patente (la licencia de conducir, no la patente), permesso (permiso), appuntamento (cita), certificato, contratto, assegno (cheque), pagamento, bancomat (el cajero automático y también la tarjeta de débito: pagare con il bancomat), comune (ayuntamiento), impiegato (empleado). Las palabras de A1 como sportello, modulo o pacco ya están vistas.",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1404,7 +1404,7 @@
     "category": "LEXICAL_CHOICE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (fontanero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).",
+    "explanation_es": "Trabajo y empleo (más allá de A1): colloquio (entrevista de trabajo), disoccupato (desempleado), collega, capo (jefe), dipendente (empleado), ditta, fabbrica, riunione (reunión), cliente, progetto, esperienza (experiencia), carriera, promozione (ascenso), aumento (subida de sueldo), pensione (jubilación), mestiere y professione, y oficios como ingegnere, meccanico, idraulico (plomero) o elettricista. «Lavori» es «trabajos» y también «obras» (lavori in corso = obras en la vía). Cuidado: pensione es la jubilación y también una pensión pequeña (un alojamiento).",
     "example_wrong": "—",
     "example_right": "—",
     "detectors": [
@@ -1432,7 +1432,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente.",
+    "explanation_es": "Los adverbios en -mente se forman con el adjetivo en femenino + mente: lento → lentamente, certo → certamente. Si el adjetivo termina en vocal + -le o -re, pierde la -e antes de -mente: facile → facilmente, normale → normalmente, regolare → regolarmente, particolare → particolarmente. Por eso «facilemente» está mal. Los demás terminados en -e la mantienen: veloce → velocemente, felice → felicemente. Excepciones: leggero → leggermente, violento → violentemente, ridicolo → ridicolmente.",
     "example_wrong": "Parla molto facilemente.",
     "example_right": "Parla molto facilmente.",
     "detectors": [
