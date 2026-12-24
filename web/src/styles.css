@@ -94,7 +94,6 @@ li + li { margin-top: 2px; }
 
 main, #root > p:not(.banner) { max-width: 560px; margin: 0 auto; padding: 20px 20px calc(var(--tab-h) + env(safe-area-inset-bottom, 0px) + 110px); }
 main.focus { padding-bottom: calc(170px + env(safe-area-inset-bottom)); }
-body:has(nav.tabbar) main.focus { padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 130px); }
 main.center { padding-top: 48px; }
 .center { text-align: center; }
 
@@ -176,7 +175,7 @@ details.how[open] { padding-bottom: var(--sp4); }
 .actions-bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); z-index: 4; }
 .actions-bottom > * { max-width: 520px; margin: 0 auto; display: flex; }
 /* Con la barra de pestañas a la vista, ningún botón fijo queda debajo de ella (antes dependía de acordarse de «above-tabs» en cada pantalla). */
-.actions-bottom.above-tabs, body:has(nav.tabbar) .actions-bottom { bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); padding: 10px 20px; }
+.actions-bottom.above-tabs, body:has(nav.tabbar):not(:has(main.focus)) .actions-bottom { bottom: calc(var(--tab-h) + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); padding: 10px 20px; }
 
 /* voz */
 .speak { display: flex; align-items: center; gap: var(--sp2); flex-wrap: wrap; }
@@ -986,3 +985,7 @@ main.center .actions-bottom[style] { display: flex; }   /* «Ver las lecciones»
 @media (max-width: 350px) { .wkstrip button { min-width: 0; } }
 .reading .sentence { overflow-wrap: anywhere; }
 .library a, main a[href^="http"] { min-height: 44px; }
+body:has(main.focus) .tabbar { display: none; }   /* practicando no hay barra: ni en las pantallas que no son una ruta propia (la práctica de verbos) */
+::placeholder { color: var(--muted); opacity: 1; }
+.verbcard h2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp3); }
+.verbcard h2 .speak, .verbcard h2 .speak * { font-family: var(--sans, inherit); font-weight: 400; }

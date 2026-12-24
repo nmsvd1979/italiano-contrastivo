@@ -1,3 +1,4 @@
+import { MissedList } from "./kit/MissedList";
 import { useMemo, useState } from "react";
 import { drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameForm, sameVerbForm, TENSE_LABEL, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
 import { playCue } from "../state/sound";
@@ -53,8 +54,8 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
         return list.length ? (
           <section key={g} aria-label={GROUP_LABEL[g]}>
             <h2>{GROUP_LABEL[g]}</h2>
-            <p className="chips">{list.map((v) => <button key={v.inf} type="button" lang="it" aria-pressed={open === v.inf} onClick={() => { setOpen(v.inf); window.scrollTo?.(0, 0); }}>{v.inf}</button>)}</p>
             <p><button type="button" onClick={() => setPractice({ verbs: list, tense: drillTense, seed: Math.floor(Date.now() / 1000) })}>Practicar este grupo ({TENSE_LABEL[drillTense]})</button></p>
+            <p className="chips">{list.map((v) => <button key={v.inf} type="button" lang="it" aria-pressed={open === v.inf} onClick={() => { setOpen(v.inf); window.scrollTo?.(0, 0); }}>{v.inf}</button>)}</p>
           </section>
         ) : null;
       })}
@@ -70,17 +71,19 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, size = 10 }: { doc:
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<boolean | null>(null);
   const [right, setRight] = useState(0);
+  const [missed, setMissed] = useState<{ it: string; es: string }[]>([]);
   if (i >= prompts.length) {
     return (
       <main className="center fin">
         <h1>{right === prompts.length ? "¡Todas bien!" : "Tanda terminada"}</h1>
         <p>Conjugaste bien {right} de {prompts.length}.</p>
+        <MissedList items={missed} />
         <div className="actions-bottom"><button type="button" className="primary block" onClick={onExit}>Volver a los verbos</button></div>
       </main>
     );
   }
   const p = prompts[i];
-  const check = () => { const ok = sameForm(value, p.answer); setChecked(ok); if (ok) setRight(right + 1); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = sameForm(value, p.answer); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
   return (
     <main className="focus">
       <FocusHead progress={i / prompts.length} exitHref="#/verbos" />

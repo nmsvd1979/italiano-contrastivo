@@ -33,7 +33,8 @@ const ACENTO_HOWTO = [
  * «Entrena el acento»: oyes una palabra que en italiano lleva el acento en otra sílaba que en español y eliges dónde cayó.
  * Enseguida ves si acertaste y la comparación con el español. Cada respuesta cuenta para el tema del acento de palabra.
  */
-export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: ContentPack; store: Store; seed?: number }) {
+export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; store: Store; seed?: number }) {
+  const [seed, setSeed] = useState(() => fixed ?? Date.now());   // una sola vez al abrir: con un valor por defecto se volvía a sortear en cada repintado (docs/loop/ronda-08-disenador.md, G1)
   const round = useMemo(() => buildStressRound(pack.stressWords ?? [], seed), [pack.stressWords, seed]);
   const [started, setStarted] = useState(false);
   const [i, setI] = useState(0);
@@ -44,7 +45,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
   useStrandTimer(store, "foco", started && round.length > 0 && !done);
   const trial = round[i];
   const say = (w: StressWord) => void play(w.it, w.audio);
-  useEffect(() => { if (started && trial) say(trial.word); }, [i, started]);   // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (started && trial) say(trial.word); }, [i, started, seed]);   // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!started && round.length > 0) return <PreLesson heading="Antes de empezar" topics={ACENTO_INTRO} howto={ACENTO_HOWTO} onStart={() => setStarted(true)} exitHref="#/practicar" />;
   if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
@@ -58,7 +59,7 @@ export function AcentoScreen({ pack, store, seed = Date.now() }: { pack: Content
         {missed.length > 0 && <p>Repasa: <span lang="it">{missed.join(", ")}</span>. Dilas en voz alta con el golpe de voz en la sílaba italiana.</p>}
         <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. La voz es sintética.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
-          <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
+          <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setSeed((n) => n + 1); setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
           <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>
         </div>
       </main>

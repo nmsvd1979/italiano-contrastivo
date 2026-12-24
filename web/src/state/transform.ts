@@ -1,5 +1,5 @@
 import type { Course, PackSentence, TransformPair } from "../content/load";
-import { gradeWrite, type WriteResult } from "./write";
+import { writeItemOf, type WriteItem } from "./write";
 
 /**
  * «Transformar» (formato del CILS): ves una frase y la cambias para que diga lo que pide el español (otra persona, otro tiempo, otro género).
@@ -39,5 +39,6 @@ export function buildTransformRound(pairs: TransformPair[], sentences: PackSente
   return out;
 }
 
-/** Se corrige como «Escribe en italiano»: se tolera puntuación, mayúsculas y el pronombre sujeto; el acento no. */
-export const gradeTransform = (answer: string, t: TransformTrial): WriteResult => gradeWrite(answer, [t.to.it], t.to.es, true);   // transformar es gramática: sin tolerancia de ortografía
+/** El ejercicio: el mismo de «Escribe en italiano» (misma corrección, pista y explicación), con la frase de partida a la vista. */
+export type TransformItem = WriteItem & { transform_from: string };
+export const transformItem = (t: TransformTrial): TransformItem => ({ ...writeItemOf(t.to, t.code), transform_from: t.from.it }) as TransformItem;
