@@ -163,13 +163,16 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
       </main>
     );
   }
+  // Con menos de la mitad bien, felicitar y seguir no enseña nada: se muestra la regla otra vez (docs/loop/ronda-12-disenador.md, menor 14).
+  const low = !!done.total && (done.correct ?? 0) / done.total < 0.5;
   return (
     <main className="center fin" data-tone={tone}>
-      <h1>Paso completado ✓</h1>
+      <h1>{low ? "Terminaste la práctica" : "Paso completado ✓"}</h1>
       <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} fixed={contrastCards(unit, pack, 1)[0]} />
       {nextStep ? (
-        <p>Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
+        <p>{low ? "Si algo no quedó claro, vuelve a leer la regla antes de seguir. " : ""}Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
       ) : null}
+      {low && <section aria-label="La regla"><h2>La regla</h2><RuleCard card={unit.card} text={unit.explanation_es} /></section>}
       <div className="actions-bottom" style={{ gap: 10 }}>
         {nextStep && <a className="button primary" style={{ flex: 1 }} href={`#/unidad/${unit.id}/${nextStep}`}>Seguir</a>}
         <a className="button" style={{ flex: 1 }} href="#/">Hoy</a>

@@ -68,7 +68,7 @@ describe("examen de hito A2: texto propio", () => {
   it("la introducción dice el texto y que adivinar no alcanza", async () => {
     setPreview(true);
     render(<MilestoneScreen pack={pack} store={memoryStore()} level="A2" />);
-    expect(await screen.findByText(/con un mensaje de 30 a 50 palabras y un texto de 70 a 90 palabras/)).toBeTruthy();
+    expect(await screen.findByText(/Un mensaje de 30 a 50 palabras y un texto de 70 a 90 palabras/)).toBeTruthy();
     expect(screen.getByText(/adivinar no alcanza/)).toBeTruthy();
     expect(screen.getByText(/60 % o más en cada parte/)).toBeTruthy();
   });

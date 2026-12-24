@@ -7,14 +7,14 @@ export function FichasExtraScreen() {
       <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
       <h1>Fichas útiles</h1>
       {data.fichas.map((f) => (
-        <section key={f.id} aria-label={f.titulo}>
-          <h2>{f.titulo}</h2>
+        <details key={f.id} className="ficha" aria-label={f.titulo}>
+          <summary><h2>{f.titulo}</h2></summary>
           <p>{f.intro}</p>
           <dl>
             {f.puntos.map(([k, v]) => <div key={k}><dt lang="it"><strong>{k}</strong></dt><dd>{v}</dd></div>)}
           </dl>
           <p className="note"><small>{f.consejo}</small></p>
-        </section>
+        </details>
       ))}
       <p><small>{data.nota}</small></p>
     </main>

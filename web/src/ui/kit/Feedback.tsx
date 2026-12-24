@@ -56,7 +56,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
     <div className="feedback" role="status" data-state={ok ? "correct" : "wrong"}>
       <div>
         <p className="head" ref={head} tabIndex={-1}><span className="fb-icon" aria-hidden="true">{ok ? "✓" : "✕"}</span>{title ?? (mine ? "Aceptada por ti" : partial ? "Lo de la lección está bien" : ok ? "¡Correcto!" : soft ? "Tu versión es distinta" : said && answer ? "No es así. Mira la diferencia" : "No es así")}</p>
-        {partial && said && <p className="why">{causes.length ? "Cuenta como acierto, pero el resto de la frase tiene un error:" : "Cuenta como acierto. El resto no es como la frase guardada: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
+        {partial && said && <p className="why">{causes.length ? "Cuenta como acierto, pero el resto de la frase tiene un error:" : "Cuenta como acierto. El resto no es como la frase que tiene la app: puede ser otra forma correcta o un error que la app no reconoce."}</p>}
         {partial && said && answer && (
           <dl className="cmp">
             <dt>Escribiste</dt><dd lang={lang}>{said}</dd>

@@ -420,7 +420,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
     // Muy distinta: solo se dice lo que se sabe seguro (el trato del comienzo o una palabra española).
     const sure = [registerNote(a[0], b[0], right), ...a.filter((w) => ctx.tongue?.(w) === "es").slice(0, 1).map((w) => `Palabra del español: «${w}» no es italiano.`)].filter((x): x is string => !!x);
     out.push(...sure.map((text) => ({ text })));
-    return out.length ? out : [{ text: "Tu respuesta no se parece a la frase guardada: compárala palabra por palabra con la correcta." }];
+    return out.length ? out : [{ text: "Tu respuesta no se parece a la que tiene la app: compárala palabra por palabra con la correcta." }];
   }
   const question = /\?/.test(right), idx = ctx.verbs && verbIndex(ctx.verbs);
   const names = properNames(right);

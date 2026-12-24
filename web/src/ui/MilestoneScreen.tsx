@@ -184,8 +184,25 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
       <main>
         <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
         <h1>Examen de nivel {level}</h1>
-        <p>{exam.recognition} preguntas de reconocimiento ({Math.round(hitoOf(level).lex * 100)} % léxico y {100 - Math.round(hitoOf(level).lex * 100)} % gramática y sonidos), {exam.write} frases para <strong>escribir en italiano desde el español</strong> y {exam.listen} dictados{readings.length ? `, ${readings.length} textos que no has visto (${readings.filter((x) => x.listenOnly).length} para escuchar, sin ver el texto; ${readings.filter((x) => !x.listenOnly).length} para leer, sin traducción)` : ""} ({formatDuration(secs)} sin contar la lectura){texts.length ? ", dos textos tuyos con tiempo" : ""}{task ? (texts.length ? ", y al final una conversación que valora tu pareja, ahora o en su próxima sesión" : ", y al final una tarea oral que te autoevalúas con una rúbrica") : ""}.</p>
-        <p>Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte{texts.length ? `, con ${texts.map((t) => `${t.title.toLowerCase()} de ${t.min} a ${t.max} palabras`).join(" y ")}` : ""}{task ? (texts.length ? "; la parte oral es con tu pareja (60 %)" : "; en la parte oral, cumpliendo la mitad de la rúbrica") : ""}. Las preguntas mezclan elegir, completar y ordenar: adivinar no alcanza. Ves la ayuda de las palabras que no se enseñaron, pero no hay segundo intento, ni repetición de lo fallado, ni «mi versión también es correcta»: si tu frase es distinta de la guardada, decide la IA (si está encendida en Ajustes), no tú. El examen tiene un cronómetro que solo informa: el de verdad tiene tiempo, unos {Math.round(examSecs / 60)} min en total.</p>
+        <ul className="exam-parts" aria-label="Partes del examen">
+          <li><strong>{exam.recognition} preguntas</strong> de elegir, completar y ordenar</li>
+          <li><strong>{exam.write} frases</strong> para escribir en italiano y <strong>{exam.listen} dictados</strong></li>
+          {readings.length > 0 && <li><strong>{readings.length} textos nuevos</strong>: {readings.filter((x) => x.listenOnly).length} para escuchar y {readings.filter((x) => !x.listenOnly).length} para leer</li>}
+          {texts.length > 0 && <li>{texts.map((t, i) => `${i ? t.title.toLowerCase() : t.title} de ${t.min} a ${t.max} palabras`).join(" y ")}, con tiempo</li>}
+          {task && <li>{texts.length ? <>Una <strong>conversación</strong> que valora tu pareja, ahora o en su próxima sesión</> : <>Una <strong>tarea oral</strong> que te autoevalúas con una rúbrica</>}</li>}
+        </ul>
+        <p>Dura unos <strong>{Math.round(examSecs / 60)} min</strong>. Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte.</p>
+        <details className="ficha">
+          <summary><strong>Las reglas del examen</strong></summary>
+          <ul>
+            <li>No hay segundo intento ni se repite lo fallado: adivinar no alcanza.</li>
+            <li>Ves la ayuda de las palabras que no se enseñaron. Los textos van sin traducción y los de escuchar no se muestran.</li>
+            <li>Si tu frase es correcta pero distinta de la que tiene la app, decide la IA (si está encendida en Ajustes), no tú.</li>
+            <li>El cronómetro solo informa. Puedes salir y seguir después.</li>
+            <li>Las preguntas son {Math.round(hitoOf(level).lex * 100)} % de vocabulario y {100 - Math.round(hitoOf(level).lex * 100)} % de gramática y sonidos ({formatDuration(secs)} sin contar los textos).</li>
+            {task && <li>{texts.length ? "La parte oral se aprueba con 60 %, según tu pareja." : "La parte oral se aprueba cumpliendo la mitad de la rúbrica."}</li>}
+          </ul>
+        </details>
         {last && <section aria-label="Tu último intento"><h2>Tu último intento</h2><p>{new Date(last.at).toLocaleDateString("es")}: {Math.round(last.total * 100)} % en total, {last.passed ? "aprobado" : "no aprobado"}.</p></section>}
         {last && !last.passed && <Missed ids={last.missed} pack={pack} />}
         {missing && (
