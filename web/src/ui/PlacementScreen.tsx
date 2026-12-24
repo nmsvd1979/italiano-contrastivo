@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { ContentPack, CourseModule, Unit } from "../content/load";
 import { classifyModule, diagnosticItems, DIAG_PER_UNIT, moduleUnits, shouldStopDiagnostic, unitDiagnosticItems, unitsToMaster, type DiagClass } from "../state/diagnostico";
 import { placeUnits } from "../state/progress";
@@ -23,8 +23,10 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   const [mastered, setMastered] = useState<Unit[]>([]);
   const [classes, setClasses] = useState<Result["classes"]>([]);
   const [result, setResult] = useState<Result | null>(null);
+  const [attempt, setAttempt] = useState(0);   // cuántas veces ya la terminaste: cada vez salen otras frases
+  useEffect(() => { void store.allLevels().then((all) => setAttempt(all.filter((l) => l.kind === "diagnostico").length)); }, [store]);
 
-  const items = (b: Block) => (b.kind === "modulo" ? diagnosticItems(b.module, pack) : unitDiagnosticItems(b.unit, pack, DIAG_PER_UNIT));
+  const items = (b: Block) => (b.kind === "modulo" ? diagnosticItems(b.module, pack, undefined, attempt) : unitDiagnosticItems(b.unit, pack, DIAG_PER_UNIT, attempt));
 
   /** Guarda al instante lo que se sabe (si sales a medias, no se pierde). */
   const keep = (units: Unit[]) => (units.length ? placeUnits(store, units, new Date()) : Promise.resolve());

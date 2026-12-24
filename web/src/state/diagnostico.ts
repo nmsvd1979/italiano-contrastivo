@@ -41,35 +41,31 @@ export function moduleUnits(module: CourseModule, pack: ContentPack): Unit[] {
 /**
  * Preguntas de un módulo: reparte las frases de reserva de sus unidades en vueltas (una por unidad), y en cada segunda pregunta
  * pide la frase escrita desde el español. Sin repetir frases. Si el módulo tiene menos de `DIAG_PER_MODULE`, da las que haya.
+ * `attempt`: cuántas veces ya terminaste la prueba. Cada vez salen otras frases (docs/loop/ronda-11-disenador.md, M5).
  */
-export function diagnosticItems(module: CourseModule, pack: ContentPack, perModule: number = DIAG_PER_MODULE): Item[] {
-  return pickItems(moduleUnits(module, pack).map((u) => reserveAllItems(u, pack)), pack, perModule);
+export function diagnosticItems(module: CourseModule, pack: ContentPack, perModule: number = DIAG_PER_MODULE, attempt = 0): Item[] {
+  return pickItems(moduleUnits(module, pack).map((u) => reserveAllItems(u, pack)), pack, perModule, attempt);
 }
 
 /** Revisión de una unidad «a medias»: `DIAG_PER_UNIT` preguntas (una de elegir o completar, y una de escribir desde el español). */
-export function unitDiagnosticItems(unit: Unit, pack: ContentPack, n: number = DIAG_PER_UNIT): Item[] {
-  return pickItems([reserveAllItems(unit, pack)], pack, n);
+export function unitDiagnosticItems(unit: Unit, pack: ContentPack, n: number = DIAG_PER_UNIT, attempt = 0): Item[] {
+  return pickItems([reserveAllItems(unit, pack)], pack, n, attempt);
 }
 
-function pickItems(poolsIn: Item[][], pack: ContentPack, perModule: number): Item[] {
+function pickItems(poolsIn: Item[][], pack: ContentPack, perModule: number, attempt: number): Item[] {
   const sentences = new Map<string, PackSentence>(pack.sentences.map((s) => [s.id, s]));
   const pools = poolsIn.map((p) => p.filter((i) => i.type !== "translate_es_it"));
-  const seen = new Set<string>();
-  const out: Item[] = [];
-  while (out.length < perModule && pools.some((p) => p.length)) {
-    for (const pool of pools) {
-      if (out.length >= perModule) break;
-      const next = pool.shift();
-      if (!next) continue;
-      const sid = (next as Item & { sentence_id?: string }).sentence_id ?? "";
-      if (!sid || seen.has(sid)) continue;
-      seen.add(sid);
-      const s = sentences.get(sid);
-      const wantsProduction = out.length % 2 === 1 && !!s;   // cada segunda pregunta es producción
-      out.push(wantsProduction ? (writeItemOf(s!) as WriteItem as Item) : next);
-    }
+  const all = new Map<string, Item>();   // una por frase, en vueltas de una por unidad
+  while (pools.some((p) => p.length)) for (const pool of pools) {
+    const next = pool.shift(), sid = (next as (Item & { sentence_id?: string }) | undefined)?.sentence_id;
+    if (next && sid && !all.has(sid)) all.set(sid, next);
   }
-  return out;
+  // Cada vez se sigue por donde quedó la anterior; al acabarse las frases, se vuelve a empezar.
+  const order = [...all], from = order.length ? (attempt * perModule) % order.length : 0;
+  return [...order.slice(from), ...order.slice(0, from)].slice(0, perModule).map(([sid, item], k) => {
+    const s = sentences.get(sid);
+    return k % 2 === 1 && s ? (writeItemOf(s) as WriteItem as Item) : item;   // cada segunda pregunta es producción
+  });
 }
 
 /** Unidades que quedan dominadas con un módulo «sabe». Las «a medias» se revisan una por una, con `DIAG_PER_UNIT` preguntas cada una. */

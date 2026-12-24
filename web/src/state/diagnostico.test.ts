@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { reserveParts } from "../content/load";
+import { reserveParts, type CourseModule } from "../content/load";
 import { readPack } from "../test/realPack";
 import { classifyModule, DIAG_PER_MODULE, diagnosticItems, moduleUnits, shouldStopDiagnostic, unitsToMaster } from "./diagnostico";
 
@@ -46,6 +46,17 @@ describe("preguntas de un módulo con contenido real", () => {
     expect(production.length).toBe(DIAG_PER_MODULE / 2);
   });
 
+  it("la segunda vez salen otras frases, en todos los módulos", () => {
+    const ids = (m: CourseModule, n: number) => diagnosticItems(m, pack, undefined, n).map((i) => (i as { sentence_id?: string }).sentence_id);
+    const few: string[] = [];
+    for (const m of pack.course.modules ?? []) {
+      const [first, second] = [ids(m, 0), ids(m, 1)];
+      expect(second, m.id).toHaveLength(first.length);
+      const kept = second.filter((x) => first.includes(x)).length;
+      if (kept) few.push(`${m.id}: ${kept}`);
+    }
+    expect(few).toEqual([]);
+  });
   it("solo usa frases de reserva: lo que la práctica ya enseñó no se pregunta", () => {
     const units = moduleUnits(module, pack);
     const reserve = new Set(units.flatMap((u) => u.parts.reserva ?? []));
