@@ -49,6 +49,9 @@ function findSlips(text: string, verbs?: VerbsDoc): Slip[] {
   for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m.index, m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
   for (const m of text.matchAll(re("(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m.index, m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m.index, m[0], good, "Este participio tiene una forma propia."); }
+  // «Lo piace il calcio», «la telefono»: a esos verbos se les dice a quién con «gli» o «le» (docs/loop/ronda-08-principiante.md, I2).
+  for (const m of text.matchAll(re("(?<!(?:me|te|se|ce|ve)\\s)(lo|la|li)\\s+(piace|piacciono|piaceva|piacevano|piacerebbe|piacerebbero|dispiace|telefono|telefoni|telefona|telefoniamo|telefonate|telefonano)")))
+    say(m.index, m[0], `${m[1].toLowerCase() === "la" ? "le" : "gli"} ${m[2]}`, `Con «${/^telefon/i.test(m[2]) ? "telefonare" : "piacere"}» la persona va con «gli» (a él, a ellos) o «le» (a ella).`);
   // «Me sveglio», «te piace»: el pronombre español. «Per me», «secondo te», «me lo» son italiano correcto.
   for (const m of text.matchAll(new RegExp(`(?<!${B}(?:per|a|di|con|da|su|tra|fra|secondo|come|e|o|anche|solo|che|senza|verso)\\s)${B}(me|te)\\s+(chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|pettino|rado|trucco|siedo|fermo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti|annoi|prepari|piace|piacciono|manca|mancano)${E}`, "giu")))
     say(m.index, m[0], `${m[1][0]}i ${m[2]}`, `El pronombre es «${m[1][0].toLowerCase()}i», no «${m[1].toLowerCase()}».`);

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { acceptedForms, fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { acceptedForms, fitsHint, gradeWrite, hasTarget, personHint, showsTarget, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -77,7 +77,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const strict = (item.target_error_codes ?? []).some((c) => SPELLING_CODES.has(c) || /ACCENT/.test(c));
   // En los saludos lo que se enseña es la frase entera: «Hasta domani» y «Come stano?» no la demuestran aunque lleven la palabra pedida.
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, item.target, item.target_error_codes) && !notItalian(value, graded.best);   // la lección se demostró; lo demás se muestra, pero no resta
+  /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
+  const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const grade = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !malformed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
@@ -140,7 +142,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     // La forma de la lección está, la app no reconoce ningún error y no se pudo preguntar a la IA: no se dice «todavía no» de algo que puede estar
     // bien. Se muestra la diferencia y decide quien escribe (docs/loop/ronda-05-profesor.md, I2).
     // Lo mismo si se le preguntó a la IA y no contestó: la app no sabe si está mal, así que no lo afirma (docs/loop/ronda-06-profesor.md, I3).
-    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && (showsTarget(value, g.best, item.target, item.target_error_codes) || (judges && noIdea(value, g.best)));
+    const unsure = g.result === "wrong" && !fix && opinionless && !known(value) && (showsTarget(value, g.best, formIn(g.best), item.target_error_codes) || (judges && noIdea(value, g.best)));
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };

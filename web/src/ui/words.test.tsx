@@ -170,7 +170,7 @@ describe("tamices: parentesco con el español", () => {
   it("el paso Palabras dice qué tan reconocible es cada palabra", () => {
     const unit = course.units.find((u) => u.words?.some((w) => w.form === "notte"))!;
     render(<WordList words={unit.words!} />);
-    expect(screen.getAllByText(/cambio regular: ch → tt \(noche → notte\)/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/casi como en español: ch → tt \(noche → notte\)/).length).toBeGreaterThan(0);
   });
   it("calibra el repaso: parecidas = cognado (intervalos largos), opacas = neutral, falsos amigos = falso amigo", async () => {
     const { lexicalTypeOf } = await import("../state/words");

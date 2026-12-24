@@ -129,6 +129,16 @@ export function writeHint(first: WriteResult, mine: string): string {
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
 /** ¿La versión escrita trae la forma de la lección? */
 export const hasTarget = (answer: string, target?: string): boolean => !!target && ` ${clean(answer)} `.includes(` ${clean(target)} `);
+/**
+ * La forma de la lección tal como queda en la versión con la que se compara: si la guardada dice «Le piace…» y se escribió «Gli piace…», que
+ * también vale, lo que hay que buscar es «gli». Solo cuando las dos frases van palabra a palabra.
+ */
+export const targetIn = (best: string, stored: string, target?: string): string | undefined => {
+  if (!target || hasTarget(best, target)) return target;
+  const a = clean(stored).split(" "), b = clean(best).split(" "), t = clean(target).split(" ");
+  const at = a.length === b.length ? a.findIndex((_, i) => t.every((x, k) => a[i + k] === x)) : -1;
+  return at < 0 ? target : b.slice(at, at + t.length).join(" ");
+};
 const AUX = /^(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)$/;
 const LEI = /(?:^| )(?:come sta|si chiama|scusi|mi scusi)(?: |$)/, TU = /(?:^| )(?:come stai|ti chiami|scusa|scusami)(?: |$)/;
 const PLACE = "(?:accanto|di fronte|davanti|di fianco|a fianco|vicino|intorno|attorno)";

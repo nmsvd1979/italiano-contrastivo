@@ -116,7 +116,7 @@ export function AiCorrection({ text, level, task, store, auto = false, seen = fa
       <h2>{title}</h2>
       <p><small>Marca hasta 3 errores, los más importantes. Es una IA, no un nativo: puede equivocarse.</small></p>
       <p><button type="button" className="primary" disabled={state !== null && "busy" in state} onClick={() => void run()}>{state && "busy" in state ? "Corrigiendo…" : result ? "Corregir de nuevo" : "Corregir con IA"}</button></p>
-      {state && "error" in state && <p role="alert" className="alert">{state.error} <button type="button" className="mini" onClick={() => void run()}>Reintentar</button></p>}
+      {state && "error" in state && <p role="alert" className="alert">{state.error}</p>}
       {result && of !== text && <p><small>Cambiaste el texto: toca «Corregir de nuevo» para comprobar si quedó bien.</small></p>}
       {result && (
         <div role="status">

@@ -45,7 +45,7 @@ export function TodayScreen({ plan, today, goal, week, onMinutes, storeError, fi
       {firstTime && (
         <details className="how">
           <summary>Cómo empezar</summary>
-          <p>Elige cuánto tiempo tienes y sigue las filas en orden. Cada módulo es una situación, por ejemplo presentarte: la oyes, la estudias, la dices, la escribes y la usas con tu pareja. Lo que no alcances hoy no se acumula. ¿Ya sabes algo de italiano? <a href="#/ubicacion">Haz la prueba de ubicación</a>.</p>
+          <p>Elige cuánto tiempo tienes y sigue las filas en orden. Cada módulo es una situación, por ejemplo presentarte: la oyes, la estudias, la dices, la escribes y la usas con otra persona. Lo que no alcances hoy no se acumula. ¿Ya sabes algo de italiano? <a href="#/ubicacion">Haz la prueba de ubicación</a>.</p>
         </details>
       )}
       <div className="hero">

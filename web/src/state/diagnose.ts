@@ -311,7 +311,7 @@ export function lessonError(said: string, { target, codes, trap, verbs }: Slip):
   const w = words(trap?.wrong ?? ""), r = words(trap?.right ?? "");
   if (w.length === r.length) w.forEach((x, i) => { if (x !== r[i]) slips.push([x, r[i]]); });
   const hit = slips.find(([from, to]) => t.length === 1 && to === t[0] && mine.includes(from));
-  return hit && `Es justo lo de esta lección: del español sale «${hit[0]}», pero en italiano es «${hit[1]}».`;
+  return hit && `Es justo lo de esta lección: aquí no va «${hit[0]}», sino «${hit[1]}».`;
 }
 
 /** Con el pronombre delante o pegado al infinitivo es la misma frase: «ti stavo per scrivere» = «stavo per scriverti». */

@@ -46,7 +46,16 @@ const LANGS: [string, string][] = [["italiano", "l'italiano"], ["inglese", "l'in
 const LIVE: [string, string][] = [["vivo", "abito"], ["vivi", "abiti"], ["vive", "abita"], ["viviamo", "abitiamo"], ["vivete", "abitate"], ["vivono", "abitano"], ["vivere", "abitare"], ["vivevo", "abitavo"], ["vivevi", "abitavi"], ["viveva", "abitava"], ["vivevamo", "abitavamo"], ["vivevate", "abitavate"], ["vivevano", "abitavano"]];
 const NEAR = /(?:davanti|di fronte|intorno|attorno|vicino|accanto|di fianco)\s+$/i;
 
+/**
+ * «¿Qué le gusta?» no dice si es a él, a ella o a usted: valen «gli» y «le» (docs/loop/ronda-08-principiante.md, G1). Solo si la frase española
+ * empieza por ese «le», sin nadie nombrado antes ni aclarado después.
+ */
+const LE_ANYONE = /^[¿¡\s]*(?:(?:pero|y|cuál|cuáles|qué|por qué|cuándo|cuánto|no|ya|también|siempre)\s+)*le\s(?!.*(?<!\p{L})(?:a (?:él|ella|usted|la|mi|tu|su|\p{Lu}\p{L}+)|al)(?!\p{L}))(?!.*(?:\(|(?<!\p{L})(?:usted|él|ella|señora?|enferm[oa]|sol[oa])(?!\p{L})))/isu;
+const TAKES_DATIVE = /^\s+(?:è\s+|ha\s+|ho\s+|hanno\s+|sono\s+)?(?:piac|manc|dà|da(?:i|nno|rò|to)|dev|telefon|sembr|serv|va(?!\p{L})|chie|dic|dett|scri|occorr|bast|interess|dispiac|fa(?!\p{L}))/iu;
+
 const RULES: Rule[] = [
+  { es: LE_ANYONE, sets: [["gli", "le"]], when: (c) => TAKES_DATIVE.test(c.after) },
+  { es: LE_ANYONE, sets: [["a lui", "a lei"]], when: (c) => c.before === "" && /^\s+(?:non\s+)?piac/i.test(c.after) },
   // Variantes que la revisión de la ronda 1 encontró rechazadas (docs/loop/ronda-01-profesor.md, G1).
   { es: /./, sets: LANGS, when: (c) => /(?:^|\s)(?:parl|studi|impar)\p{L}*\s+(?:(?:bene|anche|solo|molto bene|un po')\s+)?$/iu.test(c.before) },
   { es: /\bviv/i, sets: LIVE, when: (c) => /^\s+(?:a|ad|in|qui|qua|lì|là|vicino|accanto|di fianco|di fronte|davanti|con|da|al|alla|nel|nella|nell'|sopra|sotto)(?![\p{L}])/iu.test(c.after) },

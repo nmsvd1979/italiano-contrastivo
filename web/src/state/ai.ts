@@ -60,7 +60,7 @@ async function call<T>(path: string, body: unknown, cfg = loadAi(), timeoutMs = 
   }
   const data = await r.json().catch(() => ({}));
   if (r.status === 401) throw new AiError("La clave de la IA no coincide (Ajustes).");
-  if (r.status === 503) throw new AiError("La IA no respondió ahora. Inténtalo en un momento.");
+  if (r.status === 503) throw new AiError("La IA no respondió ahora: es gratuita y a veces se agota por hoy. Puedes seguir sin ella; tu avance no cambia.");
   if (!r.ok) throw new AiError(typeof data?.error === "string" ? data.error : "La IA no respondió bien. Inténtalo más tarde.");
   return data as T;
 }

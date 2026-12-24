@@ -136,7 +136,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                     return (
                       <span className="wordcard" role="status">
                         <strong lang="it">{picked1.w}</strong> — {w.g}
-                        <small> · {w.k === "regular" ? `cambio regular${w.r && RULE_TEXT[w.r] ? `: ${RULE_TEXT[w.r]}` : ""}` : w.k === "transparente" ? "se parece al español" : "hay que aprenderla"}</small>
+                        <small> · {w.k === "regular" ? `casi como en español${w.r && RULE_TEXT[w.r] ? `: ${RULE_TEXT[w.r]}` : ""}` : w.k === "transparente" ? "se parece al español" : "hay que aprenderla"}</small>
                         {w.ff && <small className="note"> · ⚠ Falso amigo{w.n ? `: ${w.n}` : ""}</small>}
                         {!w.ff && w.n && <small> · {w.n}</small>}
                       </span>
