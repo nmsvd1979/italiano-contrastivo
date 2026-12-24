@@ -3,7 +3,7 @@ import type { ContentPack } from "../content/load";
 import { isOptional, STEP_LABEL, stepsFor, summary, type UnitView } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import { formatDuration, loadSamples } from "../state/timing";
-import { hitoId, hitoOf, milestoneOpen } from "../state/milestone";
+import { hitoId, milestoneOpen } from "../state/milestone";
 import { moduleTeaches } from "../state/phraseLesson";
 import { isPreview } from "../state/preview";
 import { MODULE_STEP_LABEL, moduleSummary, type ModuleView } from "../state/modules";
@@ -28,7 +28,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
         <span className="n" aria-hidden="true">★</span>
         <span className="label">
           {open ? <a href={`#/hito/${levelId}`}><strong>Examen de nivel {levelId}</strong></a> : <strong>Examen de nivel {levelId}</strong>}
-          <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? `Listo: ${hitoOf(levelId).total} preguntas de todo ${levelId}` : `Se abre al completar todos los módulos de ${levelId}`}</small>
+          <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? `Listo: preguntas, lecturas y hablar, de todo ${levelId}` : `Se abre al completar todos los módulos de ${levelId}`}</small>
         </span>
       </li>
     );
@@ -159,7 +159,7 @@ export function RouteScreen({ views, pack, hito, modules = [] }: { views: UnitVi
                     <span className="node" aria-hidden="true">{h?.completed || open ? "★" : <Icon name="candado" />}</span>
                     <span className="label">
                       {open ? <a href="#/hito/A1"><strong>Examen de nivel A1</strong></a> : <strong>Examen de nivel A1</strong>}
-                      <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? "Listo: 40 preguntas de todo A1" : "Se abre al completar todos los módulos de A1"}</small>
+                      <small>{h?.completed ? `Aprobado${h.best !== null ? ` (${Math.round(h.best * 100)} %)` : ""}` : open ? "Listo: preguntas, lecturas y hablar, de todo A1" : "Se abre al completar todos los módulos de A1"}</small>
                     </span>
                   </li>
                 );

@@ -221,6 +221,18 @@ export const milestoneProgress = (prev: UnitProgress | undefined, level: string,
   return { ...p, pendingExam: undefined, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
 };
 
+/** Las lecciones de las preguntas falladas, de la que más a la que menos: a eso se vuelve antes de reintentar. */
+export function missedUnits(pack: ContentPack, level: string, run: { item?: Item; dictation?: PackSentence }[], answers: boolean[]): string[] {
+  const units = levelUnits(pack, level), n = new Map<string, number>();
+  run.forEach((q, i) => {
+    if (answers[i] !== false) return;
+    const code = (q.item as { target_error_codes?: string[] } | undefined)?.target_error_codes?.[0], id = q.dictation?.id;
+    const u = units.find((x) => (code ? x.codes.includes(code) : !!id && Object.values(x.parts).some((p) => p?.includes(id))));
+    if (u) n.set(u.id, (n.get(u.id) ?? 0) + 1);
+  });
+  return [...n].sort((a, b) => b[1] - a[1]).map(([id]) => id);
+}
+
 /** El examen se abre al completar todas las unidades del nivel (las de sus módulos, si los tiene) o en modo de prueba. */
 export const milestoneOpen = (pack: ContentPack, done: Set<string>, level = "A1", preview = false): boolean =>
   preview || levelUnits(pack, level).every((u) => done.has(u.id));

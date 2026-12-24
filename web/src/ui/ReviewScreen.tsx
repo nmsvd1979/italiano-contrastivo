@@ -34,6 +34,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const [saveError, setSaveError] = useState(false);
   const [intro, setIntro] = useState(true);   // «Antes de empezar»: una vez por día
   useStrandTimer(store, "foco");
+  const [fails, setFails] = useState(0);
   const busy = useRef(false); // un segundo toque mientras se guarda no debe calificar dos veces
   const [missed, setMissed] = useState<Set<string>>(new Set());
   const [more, setMore] = useState<ReviewEntry[]>([]);   // lo que queda vencido al terminar la tanda
@@ -48,7 +49,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
   if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={{ href: "#/", label: "Volver a Hoy" }} />;
-  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
+  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{fails > 0 && <p>{fails === 1 ? "Una se te escapó: volverá" : `${fails} se te escaparon: volverán`} en los próximos días.</p>}{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setFails(0); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
 
   const today = localDate(now ?? new Date());
   if (intro && i === 0 && !introSeen("repaso", today)) {
@@ -112,6 +113,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     await store.addReviewLog(log);
     const day = normalizeDay(await store.getDay(localDate(at)), at);
     await store.putDay(afterReview(day, !!card && isNewWord(card)));
+    if (rating === 1) setFails((n) => n + 1);
     setRevealed(false);
     setI(i + 1);
   };
@@ -135,7 +137,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
       <main className="focus">
         <RunProvider value={{ why: "Esta frase la escribiste tú y una corrección la arregló: es justo el tipo de error que conviene fijar." }}>
           <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-          <p className="runner-meta">Repaso {i + 1} de {queue.length} · una corrección de tu texto</p>
+          <p className="runner-meta">Repaso {i + 1} de {queue.length} · una frase tuya corregida</p>
           {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
           <ItemView key={`${card!.id}-${i}`} item={fixItem} onAnswer={(c) => grade(ratingFor(fixItem, c))} />
         </RunProvider>

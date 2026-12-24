@@ -188,7 +188,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && !known(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}
             {graded.result === "wrong" && !themeOk && allowOverride && !override && !(ai && "verdict" in ai && ai.verdict.verdict === "incorrecta" && !budget) && (budget && budget.left <= 0
-              ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
+              ? (budget.total > 0 && <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>)   // en el examen no hay comodín: no se habla de él
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
                 {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}

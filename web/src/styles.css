@@ -990,3 +990,11 @@ body:has(main.focus) .tabbar { display: none; }   /* practicando no hay barra: n
 .verbcard h2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp3); }
 .verbcard h2 .speak, .verbcard h2 .speak * { font-family: var(--sans, inherit); font-weight: 400; }
 .ask > .es + p:has(> button) { padding-top: var(--sp3); }
+.examparts { text-align: left; width: 100%; }
+.examparts li[data-ok="true"] .bar i { background: var(--ok); }
+ul.missed { list-style: none; padding: 0; margin: 0 0 var(--sp3); text-align: left; display: grid; gap: var(--sp3); }
+ul.missed li { margin: 0; line-height: 1.3; }
+.twobtn { display: flex; flex-wrap: wrap; gap: var(--sp3); }
+.ask .tofix + .big { margin-top: var(--sp4); }
+main.center section[aria-label="Lo que más fallaste"] { width: 100%; text-align: left; }
+.ask .tofix del { text-decoration-color: var(--bad); text-decoration-thickness: 1.5px; }

@@ -90,7 +90,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
         <Feedback ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
           extra={unsure ? (budget && budget.left <= 0
-            ? <p><small>Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo.</small></p>
+            ? <p><small>{budget.total > 0 ? "Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo." : "En esta prueba solo cuenta el orden guardado."}</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setByMe(true); setOverride(true); }}>Mi orden también es correcto</button><br />
               <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : override ? <p><small>La frase guardada: <span lang="it">{written(item.answer)}</span></small></p> : undefined}
           onContinue={() => onAnswer(result || override)} />

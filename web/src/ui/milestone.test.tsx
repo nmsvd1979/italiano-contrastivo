@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { afterEach, describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import { masterByPlacement, emptyProgress } from "../state/course";
-import { milestoneListening, milestoneReadings, hitoId, HITO, milestoneItems, milestoneListenSentences, milestoneOpen, milestoneProgress, milestoneWriteItems, oralPassed, scoreMilestone } from "../state/milestone";
+import { milestoneListening, milestoneReadings, hitoId, HITO, milestoneItems, missedUnits, milestoneListenSentences, milestoneOpen, milestoneProgress, milestoneWriteItems, oralPassed, scoreMilestone } from "../state/milestone";
 import { setPreview } from "../state/preview";
 import { memoryStore } from "../state/store";
 import { MilestoneScreen } from "./MilestoneScreen";
@@ -176,7 +176,7 @@ describe("hito: lectura de textos no vistos", () => {
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
     expect(await screen.findByText("¡Nivel A1 completado!")).toBeTruthy();
-    expect(screen.getByText(/Leer: \d+ de \d+/)).toBeTruthy();
+    expect(screen.getByText("Leer").closest("li")!.textContent).toMatch(/\d+ de \d+Alcanza/);
   });
   it("no aprueba si no entiendes los textos aunque el resto salga perfecto", async () => {
     setPreview(true);
@@ -204,5 +204,28 @@ describe("examen de A1: segundo intento", () => {
     };
     const first = ids(0);
     expect([...ids(1)].filter((x) => first.has(x))).toEqual([]);
+  });
+});
+
+describe("examen reprobado: qué repasar y dónde queda la nota", () => {
+  const exam = async (passed: boolean) => {
+    const store = memoryStore();
+    await store.putUnit({ unitId: hitoId("A1"), done: {}, testBest: 0.18, completed: false, tries: 1, lastExam: { at: "2026-12-24T12:00:00.000Z", total: 0.18, passed, missed: ["u14", "u15", "u16", "u17"] } });
+    setPreview(true);
+    render(<MilestoneScreen pack={pack} store={store} />);
+    await screen.findByText("Tu último intento");
+  };
+  it("al volver al examen se ve la nota y se enlazan las lecciones falladas", async () => {
+    await exam(false);
+    expect(screen.getByText(/18 % en total, no aprobado/)).toBeTruthy();
+    const title = pack.course.units.find((u) => u.id === "u14")!.title;
+    expect(screen.getByText(title).getAttribute("href")).toBe("#/unidad/u14");
+    expect(screen.getByText("Ver una más")).toBeTruthy();
+  });
+  it("missedUnits ordena por fallos y encuentra la lección de un dictado", () => {
+    const u = pack.course.units.find((x) => x.id === "u15")!, v = pack.course.units.find((x) => x.id === "u14")!;
+    const q = (x: typeof u) => ({ item: { target_error_codes: x.codes } as never });
+    const heard = pack.sentences.find((s) => s.id === u.parts.escucha[0])!;
+    expect(missedUnits(pack, "A1", [q(v), q(u), { dictation: heard }, q(u)], [false, false, false, true])).toEqual(["u15", "u14"]);
   });
 });

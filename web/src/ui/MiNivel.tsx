@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { localDate, type LevelRecord, type Store } from "../state/store";
+import { localDate, type LevelRecord, type Store, type UnitProgress } from "../state/store";
 
 const LEVELS = ["—", "A1", "A2", "B1", "B2"] as const;
 const SKILLS = [["escucha", "Escucha"], ["lectura", "Lectura"], ["gramatica", "Gramática y vocabulario"]] as const;
 
 /** Resultados de nivel: los exámenes oficiales que anotas tú (fuera de la app) y los resúmenes del diagnóstico. Más reciente primero. */
 export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date }) {
+  const [exams, setExams] = useState<{ level: string; last: NonNullable<UnitProgress["lastExam"]> }[]>([]);
   const [records, setRecords] = useState<LevelRecord[] | null>(null);
   const [examen, setExamen] = useState("CILS A2");
   const [date, setDate] = useState(localDate(now));
@@ -13,7 +14,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
   const [saved, setSaved] = useState(false);
 
   const load = () => store.allLevels().then((all) => setRecords([...all].sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))));
-  useEffect(() => { void load(); }, [store]);
+  useEffect(() => { void load(); void store.allUnits().then((us) => setExams(us.flatMap((u) => (u.unitId.startsWith("hito:") && u.lastExam ? [{ level: u.unitId.slice(5), last: u.lastExam }] : [])))); }, [store]);
 
   const save = async () => {
     const given = Object.fromEntries(Object.entries(skills).filter(([, v]) => v && v !== "—"));
@@ -47,7 +48,8 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
         {saved && <p className="muted" role="status">Guardado.</p>}
       </details>
 
-      {records === null ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
+      {exams.length > 0 && <ul>{exams.map(({ level, last }) => <li key={level}><strong>{localDate(new Date(last.at))}</strong> · <a href={`#/hito/${level}`}>Examen {level} de la app</a>: {Math.round(last.total * 100)} %, {last.passed ? "aprobado" : "no aprobado"}</li>)}</ul>}
+      {records === null || (records.length === 0 && exams.length > 0) ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
         <ul>
           {records.map((r) => (
             <li key={r.id}>

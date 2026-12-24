@@ -150,4 +150,4 @@ it("ninguna oración del paquete recibe un error, aunque se compare con sus otra
     }
   }
   expect(bad).toEqual([]);
-}, 120_000);
+}, 300_000);

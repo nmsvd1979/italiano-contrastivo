@@ -30,7 +30,8 @@ describe("correcciones → ejercicios de repaso", () => {
     const card = fixCard(f, new Date("2026-11-22T10:00:00Z"));
     expect(schemaValidator("card")(card)).toBe(true);
     expect(card.subject).toEqual({ kind: "writing_fix", ref: f.id });
-    expect(fixItemOf(card)).toEqual(f.item);
+    const { hint_es: _hint, ...rest } = f.item as { hint_es?: string };
+    expect(fixItemOf(card)).toEqual({ ...rest, said_before: f.wrong });   // lo que escribiste no es el significado
     expect(fixItemOf({ ...card, subject: { kind: "lexeme", ref: "x" } })).toBeUndefined();
   });
   it("el mismo error corregido dos veces tiene el mismo id (no se duplica)", () => {

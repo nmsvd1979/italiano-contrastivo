@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { ContentPack } from "../content/load";
-import { beforeExam, type BeforeExam, HITO, hitoId, hitoOf, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOpen, milestoneOralTask, milestoneReadings, milestoneProgress, milestoneTexts, milestoneWriteItems, type Oral, oralPassed, type Part, scoreMilestone, textPassed, type TextResult } from "../state/milestone";
+import { beforeExam, type BeforeExam, HITO, hitoId, hitoOf, milestoneItems, milestoneListening, milestoneListenSentences, milestoneOpen, milestoneOralTask, milestoneReadings, milestoneProgress, milestoneTexts, milestoneWriteItems, missedUnits, type Oral, oralPassed, type Part, scoreMilestone, textPassed, type TextResult } from "../state/milestone";
 import { emptyProgress } from "../state/course";
 import { isPreview } from "../state/preview";
 import { moduleViews } from "../state/modules";
@@ -17,7 +17,24 @@ import { loadRunFrozen } from "../state/runState";
 import { MilestoneText } from "./MilestoneText";
 import { PartnerOral } from "./PartnerOral";
 
-type Result = ReturnType<typeof scoreMilestone> & { oral: Oral | null; texts: TextResult[]; passedAll: boolean };
+type Result = ReturnType<typeof scoreMilestone> & { oral: Oral | null; texts: TextResult[]; passedAll: boolean; missed: string[] };
+
+/** Lo que cambia al reintentar (ver `inForm`). */
+const VERSION_NOTE = "las frases serán otras";
+
+/** Las lecciones que fallaste, con su enlace: tres a la vista y el resto plegado. */
+function Missed({ ids, pack }: { ids: string[]; pack: ContentPack }) {
+  const rows = ids.map((id) => pack.course.units.find((u) => u.id === id)).filter((u) => !!u);
+  if (!rows.length) return null;
+  const list = (xs: typeof rows) => <ul className="missed">{xs.map((u) => <li key={u!.id}><a className="tap" href={`#/unidad/${u!.id}`}>{u!.title}</a></li>)}</ul>;
+  return (
+    <section aria-label="Lo que más fallaste">
+      <h2>Lo que más fallaste</h2>
+      {list(rows.slice(0, 3))}
+      {rows.length > 3 && <details className="how"><summary>{rows.length === 4 ? "Ver una más" : `Ver ${rows.length - 3} más`}</summary>{list(rows.slice(3))}</details>}
+    </section>
+  );
+}
 
 export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPack; store: Store; level?: string }) {
   const [open, setOpen] = useState<boolean | null>(null);
@@ -32,6 +49,8 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [partial, setPartial] = useState<ReturnType<typeof scoreMilestone> | null>(null);
   const [res, setRes] = useState<Result | null>(null);
   const [tries, setTries] = useState(0);
+  const [last, setLast] = useState<UnitProgress["lastExam"]>();
+  const [dropping, setDropping] = useState(false);   // «Descartarlo» pide confirmar: borra lo entregado
   const startedAt = useRef(0);   // cuándo se pulsó «Empezar»: el cronómetro cuenta preguntas, lecturas, texto y parte oral
   const finishedAt = useRef(0);
   const resumed = useRef(false);   // retomado otro día: el tiempo total no significa nada
@@ -40,6 +59,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
       const mine = u.find((x) => x.unitId === hitoId(level));
       setTries(mine?.pendingExam?.attempt ?? mine?.tries ?? 0);
       setPendingExam(mine?.pendingExam);
+      setLast(mine?.lastExam);
       setMissing(beforeExam(pack, u, level));
       const units = milestoneOpen(pack, new Set(u.filter((x) => x.completed).map((x) => x.unitId)), level, isPreview());
       const mods = moduleViews(pack.course, u).modules.filter((m) => m.module.level === level);
@@ -70,9 +90,10 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const written = textRes.current;
     const passedAll = s.passed && (oral === null || oralPassed(oral)) && written.length >= texts.length && written.every(textPassed);
     const prev = (await store.allUnits()).find((u) => u.unitId === hitoId(level));
-    await store.putUnit(milestoneProgress(prev, level, s.total, passedAll, new Date()));
+    const missed = missedUnits(pack, level, exam.run, runDone?.answers ?? prev?.pendingExam?.run?.answers ?? []), at = new Date();
+    await store.putUnit({ ...milestoneProgress(prev, level, s.total, passedAll, at), lastExam: { at: at.toISOString(), total: s.total, passed: passedAll, missed } });
     finishedAt.current = Date.now();
-    setRes({ ...s, oral, texts: written, passedAll });
+    setRes({ ...s, oral, texts: written, passedAll, missed });
     setPendingExam(undefined);
     setPhase("done");
   };
@@ -101,13 +122,22 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
       <main className="center">
         {res.passedAll && <Ring />}
         <h1>{res.passedAll ? `¡Nivel ${level} completado!` : "Todavía no"}</h1>
-        <p>Total: {Math.round(res.total * 100)} %. Léxico: {pct(res.lex.correct, res.lex.total)}. Gramática y sonidos: {pct(res.gram.correct, res.gram.total)}.
-          {res.write.total > 0 && <> Escribir: {pct(res.write.correct, res.write.total)}.</>}{res.listen.total > 0 && <> Escuchar: {pct(res.listen.correct, res.listen.total)}.</>}{res.read.total > 0 && <> Leer: {pct(res.read.correct, res.read.total)}.</>}
-          {res.texts.map((t, k) => <span key={k}> {texts[k]?.title}: {t.words} palabras, {t.errors} errores típicos detectados, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}.</span>)}
-          {res.oral && <> Hablar ({res.oral.by === "pareja" ? "valorado por tu pareja" : "autoevaluación"}): {pct(res.oral.checked, res.oral.total)} puntos.</>}</p>
+        <p className="figure" style={{ justifyContent: "center" }}><b>{Math.round(res.total * 100)} %</b><span>en total; hace falta {pct65} %</span></p>
+        <ul className="weaklist examparts" aria-label="Resultado por parte">
+          {([["Léxico", res.lex], ["Gramática y sonidos", res.gram], ["Escribir", res.write], ["Escuchar", res.listen], ["Leer", res.read]] as const).filter(([, t]) => t.total > 0).map(([name, t]) => (
+            <li key={name} data-ok={t.correct / t.total >= HITO.PASS_PART}>
+              <span className="t"><b>{name}</b><span className="pct">{pct(t.correct, t.total)}</span></span>
+              <span className="bar" aria-hidden="true"><i style={{ width: `${Math.round((t.correct / t.total) * 100)}%` }} /></span>
+              <small>{t.correct / t.total >= HITO.PASS_PART ? "Alcanza" : `Falta: el mínimo es ${pctPart} %`}</small>
+            </li>
+          ))}
+        </ul>
+        {res.texts.map((t, k) => <p key={k}>{texts[k]?.title}: {t.words} palabras, {t.errors} errores típicos detectados, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}.</p>)}
+        {res.oral && <p>Hablar ({res.oral.by === "pareja" ? "valorado por tu pareja" : "autoevaluación"}): {pct(res.oral.checked, res.oral.total)} puntos.</p>}
         <p>{res.passedAll
           ? `Cumpliste el criterio: ${pct65} % o más en total, ${pctPart} % o más en cada parte${texts.length ? ", dos textos que cuentan" : ""} y la parte oral.`
-          : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Repasa las lecciones que más te costaron y reintenta cuando quieras.`}</p>
+          : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Reintenta cuando quieras: ${VERSION_NOTE}.`}</p>
+        <Missed ids={res.missed} pack={pack} />
         {(res.oral || res.texts.length > 0) && <p><small>{res.oral?.by === "pareja" ? "Los textos los evaluaste tú y la parte oral, tu pareja" : res.texts.length ? "Los textos y la parte oral los evaluaste tú" : "La parte oral la evalúas tú"}: la app no mide la calidad de tu italiano ni tu pronunciación.</small></p>}
         {startedAt.current > 0 && !resumed.current && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
         <div className="actions-bottom"><a className="button primary block" href="#/ruta">Ver la ruta</a></div>
@@ -142,7 +172,9 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <h1>{rest.length === 1 && task ? "Te falta la parte oral" : "Sigue tu examen"}</h1>
         <p>Lo que ya entregaste del examen de {level} quedó guardado el {new Date(p.at).toLocaleDateString("es")}.{rest.length > 1 && ` Te falta: ${rest.slice(0, -1).join(", ")} y ${rest.at(-1)}.`}{minutes > 0 && ` Son unos ${minutes} minutos${task ? ", más la parte oral" : ""}.`}{texts.length > 0 && " La parte oral son unos 10 minutos con tu pareja, dentro de los 30 de la semana."}</p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={resume}>{rest.length === 1 && task ? "Hacer la parte oral" : "Seguir el examen"}</button></div>
-        <p><button type="button" className="link" onClick={() => void fresh()}>Descartarlo y empezar un examen nuevo</button></p>
+        {dropping
+          ? <div className="note" role="alert"><p>Se borra lo que ya entregaste y no se puede recuperar.</p><p className="twobtn"><button type="button" onClick={() => setDropping(false)}>Conservarlo</button><button type="button" onClick={() => { setDropping(false); void fresh(); }}>Sí, descartarlo</button></p></div>
+          : <p><button type="button" className="link" onClick={() => setDropping(true)}>Descartarlo y empezar un examen nuevo</button></p>}
       </main>
     );
   }
@@ -153,7 +185,9 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p>
         <h1>Examen de nivel {level}</h1>
         <p>{exam.recognition} preguntas de reconocimiento ({Math.round(hitoOf(level).lex * 100)} % léxico y {100 - Math.round(hitoOf(level).lex * 100)} % gramática y sonidos), {exam.write} frases para <strong>escribir en italiano desde el español</strong> y {exam.listen} dictados{readings.length ? `, ${readings.length} textos que no has visto (${readings.filter((x) => x.listenOnly).length} para escuchar, sin ver el texto; ${readings.filter((x) => !x.listenOnly).length} para leer, sin traducción)` : ""} ({formatDuration(secs)} sin contar la lectura){texts.length ? ", dos textos tuyos con tiempo" : ""}{task ? (texts.length ? ", y al final una conversación que valora tu pareja, ahora o en su próxima sesión" : ", y al final una tarea oral que te autoevalúas con una rúbrica") : ""}.</p>
-        <p>Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte{texts.length ? `, con ${texts.map((t) => `${t.title.toLowerCase()} de ${t.min} a ${t.max} palabras`).join(" y ")}` : ""}{task ? (texts.length ? "; la parte oral es con tu pareja (60 %)" : "; en la parte oral, cumpliendo la mitad de la rúbrica") : ""}. Las preguntas mezclan elegir, completar y ordenar: adivinar no alcanza. No hay pistas, ni repetición de lo fallado, ni «mi versión también es correcta»: si tu frase es distinta de la guardada, decide la IA (si está encendida en Ajustes), no tú. El examen tiene un cronómetro que solo informa: el de verdad tiene tiempo, unos {Math.round(examSecs / 60)} min en total.</p>
+        <p>Se aprueba con {Math.round(HITO.PASS_GLOBAL * 100)} % o más en total y {Math.round(HITO.PASS_PART * 100)} % o más en cada parte{texts.length ? `, con ${texts.map((t) => `${t.title.toLowerCase()} de ${t.min} a ${t.max} palabras`).join(" y ")}` : ""}{task ? (texts.length ? "; la parte oral es con tu pareja (60 %)" : "; en la parte oral, cumpliendo la mitad de la rúbrica") : ""}. Las preguntas mezclan elegir, completar y ordenar: adivinar no alcanza. Ves la ayuda de las palabras que no se enseñaron, pero no hay segundo intento, ni repetición de lo fallado, ni «mi versión también es correcta»: si tu frase es distinta de la guardada, decide la IA (si está encendida en Ajustes), no tú. El examen tiene un cronómetro que solo informa: el de verdad tiene tiempo, unos {Math.round(examSecs / 60)} min en total.</p>
+        {last && <section aria-label="Tu último intento"><h2>Tu último intento</h2><p>{new Date(last.at).toLocaleDateString("es")}: {Math.round(last.total * 100)} % en total, {last.passed ? "aprobado" : "no aprobado"}.</p></section>}
+        {last && !last.passed && <Missed ids={last.missed} pack={pack} />}
         {missing && (
           <section aria-label="Antes de empezar">
             <h2>Antes de empezar</h2>

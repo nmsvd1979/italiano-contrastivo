@@ -73,11 +73,14 @@ describe("errores corregidos → repaso", () => {
     cleanup();
     // el repaso la muestra (tarjeta nueva = vence ya)
     render(<ReviewScreen pack={pack} store={store} now={new Date(Date.now() + 1000)} />);
-    expect(await screen.findByText(/una corrección de tu texto/)).toBeTruthy();
-    expect(screen.getByText(/Antes escribiste: «ho»/)).toBeTruthy();
+    expect(await screen.findByText(/una frase tuya corregida/)).toBeTruthy();
+    expect(screen.getByText("Corrige lo que dijiste")).toBeTruthy();
+    expect(screen.getByText("Io ho andato a Roma.").tagName).toBe("DEL");
     fireEvent.change(screen.getByLabelText("Respuesta"), { target: { value: "sono" } });
     fireEvent.click(screen.getByText("Comprobar"));
-    fireEvent.click(await screen.findByText("Continuar"));
+    await screen.findByText("Continuar");
+    expect(screen.queryByText("Significa")).toBeNull();   // no hay traducción: lo que escribiste no es el significado
+    fireEvent.click(screen.getByText("Continuar"));
     await waitFor(async () => expect((await store.allCards()).find((c) => c.subject.kind === "writing_fix")!.fsrs.reps).toBe(1));
     expect((await store.allLogs())).toHaveLength(1);
   });

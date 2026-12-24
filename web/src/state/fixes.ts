@@ -57,4 +57,14 @@ export function fixesFromCorrection(original: string, corrected: string): Fix[] 
 }
 
 export const fixCard = (fix: Fix, now: Date): Card => ({ ...newCard({ kind: "writing_fix", ref: fix.id }, "not_applicable", now), payload: { item: fix.item, wrong: fix.wrong, right: fix.right } });
-export const fixItemOf = (card: Card): Item | undefined => (card.subject.kind === "writing_fix" ? (card.payload as { item?: Item } | undefined)?.item : undefined);
+/**
+ * El ejercicio guardado en la tarjeta. Lo que escribiste antes va aparte (`said_before`), no en `hint_es`: ahí salía como si fuera el significado
+ * («Significa: Antes escribiste…», docs/loop/ronda-09-disenador.md, importante 1). Se hace al leer para que valga también en las tarjetas ya guardadas.
+ */
+export const fixItemOf = (card: Card): (Item & { said_before?: string }) | undefined => {
+  if (card.subject.kind !== "writing_fix") return undefined;
+  const { item, wrong } = (card.payload ?? {}) as { item?: Item; wrong?: string };
+  if (item?.type !== "cloze") return item;
+  const { hint_es: _hint, ...rest } = item;
+  return { ...rest, said_before: wrong } as Item & { said_before?: string };
+};

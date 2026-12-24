@@ -54,6 +54,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const card = useCardFor(item.target_error_codes);
   const { verbs, tongue } = useDiagnoseCtx();
   const listen = (item as ClozeItem & { listen_text?: string }).listen_text;   // «escucha y escribe»: viene de un ejercicio de escucha
+  const before_said = (item as ClozeItem & { said_before?: string }).said_before;   // repaso de una corrección: tu frase, tal como la dijiste
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
   const [before, after] = item.text.split("___");
   const best = nearest(value, item.answers), full = (a: string) => fillSegments(item.text, a).map((x) => x.text).join("");
@@ -68,6 +69,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
     <div className="item">
       <div className="ask">
         {listen && <><p className="eyebrow">Escucha la frase y escribe la palabra que falta</p><p><SpeakButton text={listen} autoPlayAlways /></p></>}
+        {before_said && <><p className="eyebrow">Corrige lo que dijiste</p><p className="tofix" lang="it"><del>{before_said}</del></p></>}
         {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p>{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a))) && <p className="es-line">{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a)))}</p>}</>}
         <p className="big" lang="it">
           {before}
