@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-24 19:10
+Última actualización: 2026-12-24 18:11
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -69,4 +69,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-24 09:55 · La sesión se cortó a mitad de la ronda 8 (3 graves, 6 importantes); se retomó desde los archivos sin perder trabajo y se cerró. Empieza la medición de la ronda 9. Nada publicado.
 - 2026-12-24 10:54 · Ronda 9 medida (3 graves, 12 importantes; no limpia) y corregida. Los tres graves venían de creerle a la IA externa. Empieza la ronda 10. Nada publicado.
 - 2026-12-24 12:31 · Ronda 10 medida (3 graves, 14 importantes; no limpia) y corregida. Los tres graves eran frases correctas rechazadas. Empieza la ronda 11. Nada publicado.
-- 2026-12-24 19:10 · Ronda 11 medida (2 graves, 9 importantes; no limpia) y corregida. Nuevo barrido automático que estropea la palabra de cada lección y busca dónde la app da el punto igual. Empieza la ronda 12. Nada publicado.
+- 2026-12-24 18:11 · Ronda 11 medida (2 graves, 9 importantes; no limpia) y corregida. Nuevo barrido automático que estropea la palabra de cada lección y busca dónde la app da el punto igual. Empieza la ronda 12. Nada publicado.
