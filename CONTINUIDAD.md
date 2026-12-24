@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-24 (87) — Loop: ronda 10 corregida, ronda 11 en medición (sin publicar)
+**Hecho:** ronda 10 (3 graves, 14 importantes), todos corregidos. Detalle en `docs/loop/ronda-10.md`.
+**Decisiones:** si solo la IA ve un error, la app no tacha la frase y deja aceptarla; la prueba de módulo guarda qué lecciones fallaron (`lastExam`, como el examen); el revisor de textos propios usa las mismas reglas que «Ahora tú» (`extraSlips` en `web/src/state/ownNotes.ts`) y esos errores cuentan en el examen.
+**Comprobado:** pruebas web (3.110), raíz (29) y Python (1.887), compilación (15,74 MB) y pantallas en Chrome a 375 px.
+**Pendiente:** ronda 11 y siguientes hasta dos limpias; publicar solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-24 (86) — Loop: rondas 8 y 9 corregidas, ronda 10 en medición (sin publicar)
 **Hecho:** ronda 8 (barrido completo; 3 graves, 6 importantes) y ronda 9 (3 graves, 12 importantes), todos corregidos. Detalle en `docs/loop/ronda-08.md` y `ronda-09.md`.
 **Decisiones:** la app nombra los errores típicos por su causa con un diccionario propio (`web/src/state/typicalErrors.ts`, `lexicon/`); la IA no puede aprobar un falso amigo ni el error que la lección enseña, y se descarta si «corrige» con la misma frase; «Ahora tú» reconoce el «No digas» de cualquier tarjeta; el examen guarda la nota y dice qué repasar.
