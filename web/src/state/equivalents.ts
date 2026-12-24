@@ -50,10 +50,14 @@ const NEAR = /(?:davanti|di fronte|intorno|attorno|vicino|accanto|di fianco)\s+$
  * «¿Qué le gusta?» no dice si es a él, a ella o a usted: valen «gli» y «le» (docs/loop/ronda-08-principiante.md, G1). Solo si la frase española
  * empieza por ese «le», sin nadie nombrado antes ni aclarado después.
  */
-const LE_ANYONE = /^[¿¡\s]*(?:(?:pero|y|cuál|cuáles|qué|por qué|cuándo|cuánto|no|ya|también|siempre)\s+)*le\s(?!.*(?<!\p{L})(?:a (?:él|ella|usted|la|mi|tu|su|\p{Lu}\p{L}+)|al)(?!\p{L}))(?!.*(?:\(|(?<!\p{L})(?:usted|él|ella|señora?|enferm[oa]|sol[oa])(?!\p{L})))/isu;
+const LE_ANYONE = /^[¿¡\s]*(?:(?:pero|y|cuál|cuáles|qué|por qué|cuándo|cuánto|no|ya|también|siempre|yo|tú|él|ella|nosotros|hace todo lo que)\s+)*le\s(?!.*(?<!\p{L})(?:a (?:él|ella|usted|la|mi|tu|su|\p{Lu}\p{L}+)|al)(?!\p{L}))(?!.*(?:\(|(?<!\p{L})(?:usted|él|ella|señora?|enferm[oa]|sol[oa])(?!\p{L})))/isu;
 const TAKES_DATIVE = /^\s+(?:è\s+|ha\s+|ho\s+|hanno\s+|sono\s+)?(?:piac|manc|dà|da(?:i|nno|rò|to)|dev|telefon|sembr|serv|va(?!\p{L})|chie|dic|dett|scri|occorr|bast|interess|dispiac|fa(?!\p{L}))/iu;
 
+/** «A ella le gusta…»: «A lei piace…» y «Le piace…», las dos. Con «anche», «solo» o un contraste hace falta la forma larga, y ahí no se toca. */
+const LONG_SHORT: [RegExp, string, string][] = [["mí", "a me", "mi"], ["ti", "a te", "ti"], ["él", "a lui", "gli"], ["ella", "a lei", "le"], ["nosotr[oa]s", "a noi", "ci"], ["ustedes", "a voi", "vi"]].map(([p, long, short]) => [new RegExp(`^[¿¡\\s]*a ${p}(?!\\p{L})(?!.*(?:,|(?<!\\p{L})pero(?!\\p{L})))`, "isu"), long, short]);
+
 const RULES: Rule[] = [
+  ...LONG_SHORT.map(([es, long, short]): Rule => ({ es, sets: [[`${long} non`, `non ${short}`], [long, short]], when: (c) => c.before === "" && /^\s+(?:è\s+|sono\s+)?(?:piac|manc|sembr|serv|interess|dispiac|bast|va di )/i.test(c.after) })),
   { es: LE_ANYONE, sets: [["gli", "le"]], when: (c) => TAKES_DATIVE.test(c.after) },
   { es: LE_ANYONE, sets: [["a lui", "a lei"]], when: (c) => c.before === "" && /^\s+(?:non\s+)?piac/i.test(c.after) },
   // Variantes que la revisión de la ronda 1 encontró rechazadas (docs/loop/ronda-01-profesor.md, G1).

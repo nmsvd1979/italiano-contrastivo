@@ -11,6 +11,11 @@ describe("«le» sin decir a quién: valen «gli» y «le»", () => {
     ["Le gustan la lluvia y la nieve.", "Le piacciono la pioggia e la neve.", "Gli piacciono la pioggia e la neve."], ["Le pedí consejo.", "Le ho chiesto consiglio.", "Gli ho chiesto consiglio."],
   ])("%s", (es, stored, said) => expect(gradeWrite(said, [stored], es).result).toBe("ok"));
   it.each([
+    ["A ella le gustan los vestidos azules.", "A lei piacciono i vestiti blu.", "Le piacciono i vestiti blu."], ["A ella no le gusta el fútbol.", "A lei non piace il calcio.", "Non le piace il calcio."],
+    ["A mí me gusta leer.", "A me piace leggere.", "Mi piace leggere."], ["Él le da todo lo que pide.", "Lui le dà tutto quello che chiede.", "Lui gli dà tutto quello che chiede."],
+  ])("forma larga y corta: %s", (es, stored, said) => expect(gradeWrite(said, [stored], es).result).toBe("ok"));
+  it("«A ella también» necesita la forma larga", () => expect(gradeWrite("Le piace la cioccolata.", ["Anche a lei piace la cioccolata."], "A ella también le gusta el chocolate.").result).not.toBe("ok"));
+  it.each([
     ["A ella le gusta el café.", "Le piace il caffè.", "Gli piace il caffè."], ["A mi hermana le gusta leer.", "Le piace leggere.", "Gli piace leggere."], ["¿Le gusta el té? (a ella)", "Le piace il tè?", "Gli piace il tè?"],
     ["Le gustan las manzanas.", "Le mele le piacciono.", "Gli mele le piacciono."], ["Tom dice que no le gusta Boston.", "Tom dice che non gli piace Boston.", "Tom dice che non le piace Boston."],
   ])("con la persona dicha, no: %s", (es, stored, said) => expect(gradeWrite(said, [stored], es).result).not.toBe("ok"));
@@ -31,4 +36,5 @@ describe("«Ahora tú» avisa de «lo piace» sin IA", () => {
   it.each([["Lo piace il calcio.", "gli piace"], ["Non lo piace.", "gli piace"], ["La piace leggere.", "le piace"], ["Lo telefono spesso.", "gli telefono"]])("%s", (t, good) => expect(ownNotes(t).join(" ")).toContain(good));
   it("«gli piace», «la telefonata» y «il telefono» no se tocan", () => expect(ownNotes("Gli piace la pizza. La telefonata è lunga. Il telefono è nuovo.")).toEqual([]));
 });
+
 
