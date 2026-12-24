@@ -119,6 +119,8 @@ const RULES: Rule[] = [
   // Variantes rechazadas en la ronda 2 (docs/loop/ronda-02-profesor.md, I3).
   { es: /dónde est/i, sets: [["dov'è", "dove si trova"], ["dove sono", "dove si trovano"]] },
   { es: /\b(?:me|te|se|nos) qued|\bquedad/i, sets: [["rimasto", "restato"], ["rimasta", "restata"], ["rimasti", "restati"], ["rimaste", "restate"]] },
+  // «Quedarse / estar en casa»: «a casa» y «in casa» (docs/loop/ronda-11-principiante.md, I1). Con «casa mia» o «casa di…» no se toca.
+  { es: /\ben (?:la )?casa\b/i, sets: [["a casa", "in casa"]], when: (c) => /(?<!\p{L})(?:rest|riman|rimas|sta(?!\p{L})|st[aoei]|è|sono|sei|siamo|siete|er[aioe])\p{L}*\s+(?:\p{L}+\s+)?$/iu.test(c.before) && !/^\s+(?:mia|tua|sua|nostra|vostra|loro|di|d['’]|del|dello|della|dell['’]|dei|degli|delle)(?!\p{L})/iu.test(c.after) },
   { es: /\b(?:entend|comprend)/i, sets: [["capito", "compreso"]], when: (c) => /(?:^|\s)(?:ho|hai|ha|abbiamo|avete|hanno)\s+(?:non\s+)?$/i.test(c.before) },
   { es: /\blas doce\b|\bmediodía\b/i, sets: [["a mezzogiorno", "alle dodici"]] },
   { es: /\bsentad/i, sets: [["ero seduto", "stavo seduto"], ["ero seduta", "stavo seduta"], ["eri seduto", "stavi seduto"], ["eri seduta", "stavi seduta"], ["era seduto", "stava seduto"], ["era seduta", "stava seduta"]] },
@@ -183,6 +185,13 @@ export function timeOrder(it: string): string | undefined {
   return undefined;
 }
 
+/** «È sempre stato così» y «è stato sempre così»; en preguntas, también «sei mai stato» y «sei stato mai» (docs/loop/ronda-11-principiante.md, I2). */
+export function adverbOrder(it: string): string | undefined {
+  const aux = "(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)", part = "\\p{Ll}+[ts][oaie]", adv = /\?\s*$/.test(it) ? "(?:sempre|mai)" : "sempre";
+  const a = new RegExp(`(?<!\\p{L})(${aux}) (${adv}) (${part})(?!\\p{L})`, "iu"), b = new RegExp(`(?<!\\p{L})(${aux}) (${part}) (${adv})(?!\\p{L})`, "iu");
+  return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;
+}
+
 /**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
@@ -194,6 +203,8 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (moved) out.push(moved);
   const when = timeOrder(it);
   if (when) out.push(when);
+  const adverb = adverbOrder(it);
+  if (adverb) out.push(adverb);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
     for (const rule of RULES) {
       if (!rule.es.test(es)) continue;

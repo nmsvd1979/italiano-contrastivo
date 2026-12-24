@@ -20,6 +20,11 @@ export function clozeHint(answer: string, said = ""): string {
   const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
   // Si lo escrito ya cumple la pista («ricevito» por «ricevuto»), se dice dónde está la diferencia.
   if (words.length === 1 && a.length > 3 && s.length === a.length && s[0]?.toLowerCase() === a[0].toLowerCase()) return s.slice(-3).toLowerCase() === a.slice(-3).toLowerCase() ? "Empieza y termina bien: revisa las letras del medio." : "Empieza bien y tiene las letras justas: revisa el final.";
+  if (words.length > 1) {
+    const mine = s.toLowerCase().split(/\s+/), good = a.toLowerCase().split(/\s+/);
+    if ([...mine].sort().join(" ") === [...good].sort().join(" ")) return "Están todas las palabras: revisa el orden.";
+    if (mine.length === good.length && mine[0] === good[0]) return "La primera palabra y el número de palabras están bien: revisa las demás.";
+  }
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
 }
@@ -57,6 +62,8 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   const before_said = (item as ClozeItem & { said_before?: string }).said_before;   // repaso de una corrección: tu frase, tal como la dijiste
   const sentence = useSentenceOf((item as ClozeItem & { sentence_id?: string }).sentence_id);
   const [before, after] = item.text.split("___");
+  /** «____ così» parecía de una sola palabra y pedía tres: se dice desde el principio. */
+  const sizes = new Set(item.answers.map((a) => a.trim().split(/\s+/).length)), gap = Math.max(...sizes) < 2 ? undefined : sizes.size === 1 ? `En el hueco van ${[...sizes][0]} palabras.` : "En el hueco pueden ir varias palabras.";
   const best = nearest(value, item.answers), full = (a: string) => fillSegments(item.text, a).map((x) => x.text).join("");
   // En la práctica, el primer fallo no muestra la respuesta: da una pista y un segundo intento en el momento (recordar con ayuda enseña más
   // que leer la solución). El primer intento ya queda anotado como fallo, y el ejercicio vuelve al final igual.
@@ -68,7 +75,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
   return (
     <div className="item">
       <div className="ask">
-        {listen && <><p className="eyebrow">Escucha la frase y escribe la palabra que falta</p><p><SpeakButton text={listen} autoPlayAlways /></p></>}
+        {listen && <><p className="eyebrow">{gap ? "Escucha la frase y escribe lo que falta" : "Escucha la frase y escribe la palabra que falta"}</p><p><SpeakButton text={listen} autoPlayAlways /></p></>}
         {before_said && <><p className="eyebrow">Corrige lo que dijiste</p><p className="tofix" lang="it"><del>{before_said}</del></p></>}
         {item.hint_es && <><p className="eyebrow">Quieres decir</p><p className="es">{item.hint_es}</p>{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a))) && <p className="es-line">{personHint(item.hint_es, item.answers.map((a) => item.text.replace("___", a)))}</p>}</>}
         <p className="big" lang="it">
@@ -77,6 +84,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
             onChange={(e) => setValue(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && value.trim() && result === null) check(); }} />
           {after}
         </p>
+        {gap && result === null && <p className="es-line"><small>{gap}</small></p>}
       </div>
       {result === null && !listen && <NewWords words={sentence?.new_words} hide={item.answers} />}
       {retried && result === null && (
