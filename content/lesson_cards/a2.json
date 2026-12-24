@@ -108,7 +108,7 @@
   }
  },
  "u77": {
-  "lead": "Con verbos como «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «me he levantado» es «mi sono alzato».",
+  "lead": "Con «levantarse» o «lavarse», el pasado usa «sono», no «ho»: «mi sono alzato». Si habla una mujer, «alzata»; si son varios, «ci siamo alzati».",
   "head": [
    "Español",
    "Italiano",
@@ -899,7 +899,7 @@
    ],
    [
     "los veo / las veo",
-    "li / le + vedere, conoscere",
+    "li / le + vedere, conoscere, aiutare",
     "Li aiuto spesso."
    ],
    [
@@ -2520,9 +2520,14 @@
     "Bisogna prenotare."
    ],
    [
-    "no hay que",
+    "no hay que (no se debe)",
     "non bisogna",
     "Non bisogna correre."
+   ],
+   [
+    "no hay que (no hace falta)",
+    "non c'è bisogno di",
+    "Non c'è bisogno di pagare."
    ],
    [
     "había que",

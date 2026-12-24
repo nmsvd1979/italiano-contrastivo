@@ -53,7 +53,6 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
   const locked = view.state === "locked";
   const capsulesDone = view.units.filter((u) => u.progress.completed).length;
   const capsulesOpen = !!view.steps.find((x) => x.id === "capsulas")?.open;   // sin la Entrada hecha (o con el módulo bloqueado) las lecciones aún no se pueden abrir
-  const entered = !locked && (!!view.steps[0].done || view.units.some((u) => Object.keys(u.progress.done).length > 0));
   const heard = links ? linksHeard(links.listen, progress) : 0, seen = links ? linksHeard(links.video, progress) : 0;
   const together = (progress.sessions ?? []).length;
   const core = (id: ModuleNext) => view.steps.find((s) => s.id === id);
@@ -71,7 +70,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
   type Stage = { id: string; title: string; strand: Strand; state: "done" | "current" | "todo"; href?: string; body: ReactNode };
   const stages: (Stage | null)[] = [
     { id: "entrada", title: MODULE_STEP_LABEL.entrada, strand: "entrada", state: stateOf("entrada"), href: core("entrada")!.open ? `#/modulo/${module.id}/entrada` : undefined, body: <><small>{time("entrada")}</small>{entry && <small lang="it">«{entry.title}»</small>}</> },
-    links ? { id: "escucha", title: "Escucha real", strand: "entrada", state: heard === links.listen.length ? "done" : entered && view.state === "current" ? "current" : "todo",
+    links ? { id: "escucha", title: "Escucha real", strand: "entrada", state: heard === links.listen.length ? "done" : "todo",   // «toca ahora» es uno solo: el paso del botón «Continuar»
       body: <><small>{heard} de {links.listen.length} {links.listen.length === 1 ? "audio" : "audios"} · se abren en internet</small><Links links={links.listen} module={module.id} mode="nuevo" done={progress.done} open={!locked} /></> } : null,
     { id: "capsulas", title: MODULE_STEP_LABEL.capsulas, strand: "foco", state: stateOf("capsulas"), body: (
       <>
@@ -113,7 +112,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
     script ? { id: "pareja", title: "Con tu pareja", strand: "salida", state: together ? "done" : "todo", body: (
       <><small>30 min por semana · {together ? `${together} ${together === 1 ? "sesión hecha" : "sesiones hechas"}` : "guion listo"}</small>{!locked && <a className="button" href={`#/pareja/${module.id}`}>Ver el guion</a>}</>
     ) } : null,
-    { id: "fluidez", title: MODULE_STEP_LABEL.fluidez, strand: "fluidez", state: stateOf("fluidez"), href: core("fluidez")!.open ? `#/modulo/${module.id}/fluidez` : undefined, body: <><small>Cuéntalo tres veces · {time("fluidez")}</small>{waits("fluidez")}</> },
+    { id: "fluidez", title: MODULE_STEP_LABEL.fluidez, strand: "fluidez", state: stateOf("fluidez"), href: core("fluidez")!.open ? `#/modulo/${module.id}/fluidez` : undefined, body: <><small>Escúchalo y cuéntalo, tres veces cada uno · {time("fluidez")}</small>{waits("fluidez")}</> },
     { id: "cierre", title: MODULE_STEP_LABEL.cierre, strand: "salida", state: stateOf("cierre"), href: core("cierre")!.open ? `#/modulo/${module.id}/cierre` : undefined, body: <><small>{time("cierre")}</small>{waits("cierre")}</> },
   ];
   const shown = stages.filter((s): s is Stage => !!s);

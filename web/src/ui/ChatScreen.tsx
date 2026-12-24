@@ -30,6 +30,7 @@ function ChatPicker({ modules }: { modules: CourseModule[] }) {
   const levels = [...new Set(modules.map((m) => m.level))];
   return (
     <main>
+      <p><a className="tap" href="#/hablar" style={{ textDecoration: "none" }}>‹ Hablar</a></p>
       <h1>Conversar con la IA</h1>
       <p>Elige una situación. La IA hace de la otra persona, te contesta en italiano de tu nivel y te corrige cada mensaje.</p>
       {levels.map((lv) => (
@@ -38,7 +39,6 @@ function ChatPicker({ modules }: { modules: CourseModule[] }) {
           <ul className="chat-pick">{modules.filter((m) => m.level === lv).map((m) => <li key={m.id}><a className="button block" href={`#/conversar/${m.id}`}>{m.title}</a></li>)}</ul>
         </section>
       ))}
-      <p><a href="#/hablar">‹ Volver a Hablar</a></p>
     </main>
   );
 }

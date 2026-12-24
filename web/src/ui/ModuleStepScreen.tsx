@@ -65,7 +65,8 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   useStrandTimer(store, "entrada", !done);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de entrada de este módulo.</p></main>;
-  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las lecciones: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={{ href: exit, label: "Ver las lecciones" }} />;
+  const first = view.units.find((u) => u.state !== "completed");
+  if (done) return <Done title="Entrada completada ✓" text="Ya viste la situación en italiano real y sus frases clave. Ahora vienen las lecciones: cada una trabaja un punto de lo que acabas de leer." exit={exit} next={first && { href: `#/unidad/${first.unit.id}`, label: "Empezar la primera lección" }} />;
   const finish = () => { void finishModuleStep(store, view.module.id, "entrada", new Date()).then(() => { setDone(true); onDone(); }); };
   // Después del texto vienen las frases clave de la situación y «completa el diálogo» (si el módulo las tiene); con eso se cierra la Entrada.
   if (phrases) return <main className="focus"><PhraseLesson steps={phrases} exitHref={exit} onFinish={finish} /></main>;
