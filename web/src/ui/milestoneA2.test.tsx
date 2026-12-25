@@ -129,7 +129,7 @@ describe("examen de hito A2: texto propio", () => {
     fireEvent.click(await screen.findByRole("button", { name: "Hacer la parte oral" }));
     await oral();
     expect(await screen.findByText("¡Nivel A2 completado!")).toBeTruthy();
-    expect(screen.getByText(/valorado por tu pareja/)).toBeTruthy();
+    expect(screen.getByText(/Hablar \(lo valoró tu pareja\)/)).toBeTruthy();
     const u = (await store.getUnit(hitoId("A2")))!;
     expect([u.completed, u.tries, u.pendingExam]).toEqual([true, 1, undefined]);
   });

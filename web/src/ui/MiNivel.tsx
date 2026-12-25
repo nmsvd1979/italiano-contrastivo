@@ -49,7 +49,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
         {saved && <p className="muted" role="status">Guardado.</p>}
       </details>
 
-      {exams.length > 0 && <ul>{exams.map(({ level, last }) => <li key={level}><strong>{DAY(localDate(new Date(last.at)))}</strong> · <a className="tap" href={`#/hito/${level}`}>Examen {level} de la app</a>: {Math.round(last.total * 100)} %, {last.passed ? "aprobado" : "no aprobado"}</li>)}</ul>}
+      {exams.length > 0 && <ul>{exams.map(({ level, last }) => <li key={level}><strong>{DAY(localDate(new Date(last.at)))}</strong> · {Math.round(last.total * 100)} %, {last.passed ? "aprobado" : "no aprobado"}<br /><a className="tap" href={`#/hito/${level}`}>Examen {level} de la app</a></li>)}</ul>}
       {records === null || (records.length === 0 && exams.length > 0) ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
         <ul>
           {records.map((r) => (

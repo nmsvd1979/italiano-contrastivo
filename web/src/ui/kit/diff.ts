@@ -33,6 +33,19 @@ export function diffWords(correct: string, chosen: string): Seg[] {
   });
 }
 
+/**
+ * Las mismas palabras en otro orden: se marca lo que hay que mover, y si puede ser una cosa u otra, la palabra corta. Con «io chiamo mi» el texto habla
+ * del pronombre y se marcaba «chiamo» (docs/loop/ronda-16-disenador.md, menor 2).
+ */
+export function orderSegs(correct: string, chosen: string): Seg[] {
+  const right = joinSpelling(correct).split(/\s+/).filter(Boolean), r = right.map(strip), m = joinSpelling(chosen).split(/\s+/).filter(Boolean).map(strip);
+  const dp = Array.from({ length: m.length + 1 }, () => new Array<number>(r.length + 1).fill(0));
+  for (let i = m.length - 1; i >= 0; i--) for (let j = r.length - 1; j >= 0; j--) dp[i][j] = Math.max(dp[i + 1][j], dp[i][j + 1], m[i] === r[j] ? dp[i + 1][j + 1] + 100 + m[i].length : 0);
+  const keep = new Set<number>();
+  for (let i = 0, j = 0; i < m.length && j < r.length;) { if (m[i] === r[j] && dp[i][j] === dp[i + 1][j + 1] + 100 + m[i].length) { keep.add(j); i++; j++; } else if (dp[i + 1][j] >= dp[i][j + 1]) i++; else j++; }
+  return right.map((text, i) => ({ text, changed: !keep.has(i) }));
+}
+
 /** Frase completa con el hueco rellenado y la respuesta resaltada. */
 export function fillSegments(text: string, answer: string): Seg[] {
   const [before, after = ""] = text.split("___");

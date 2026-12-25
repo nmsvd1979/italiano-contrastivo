@@ -118,7 +118,7 @@ describe("Italiano real", () => {
     expect(link.className).toContain("primary");
     fireEvent.click(link);
     fireEvent.click(screen.getByRole("button", { name: /Hecho · registrar 10 min/ }));
-    expect(await screen.findByText(/10 min de italiano real suman/)).toBeTruthy();
+    expect(await screen.findByText(/llevas 10 min en los últimos 7 días/)).toBeTruthy();
   });
 });
 

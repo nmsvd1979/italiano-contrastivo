@@ -37,7 +37,8 @@ export function PreLesson({ heading, topics, howto, onStart, exitHref = "#/", fo
             </details>
           ) : (
             <>
-              <p className="goal">{t.goal}</p>
+              {/* La tabla ya abre con la idea: seguidas, decían dos veces lo mismo (docs/loop/ronda-16-disenador.md, menor 10). */}
+              {!t.card?.lead && <p className="goal">{t.goal}</p>}
               <RuleCard card={t.card} text={t.rule} />
               {t.ficha && (
                 <details className="fold-rule">

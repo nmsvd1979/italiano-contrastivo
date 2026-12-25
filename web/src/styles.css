@@ -174,6 +174,11 @@ details.how[open] { padding-bottom: var(--sp4); }
 .ficha dl > div { padding: var(--sp2) 0; border-top: 1px solid var(--line); }
 .ficha dl dt { font-family: var(--serif); font-size: 18px; }
 .ficha dl dd { margin: 2px 0 0; }
+.fichaex { list-style: none; margin: var(--sp2) 0 0; padding: 0; display: grid; gap: var(--sp2); }
+.fichaex li { display: flex; align-items: center; gap: var(--sp3); }
+.fichaex .mini { flex: none; }
+.fichaex [lang="it"] { font-family: var(--serif); font-size: 18px; color: var(--accent); display: block; }
+.fichaex small { display: block; }
 
 /* barra de acción fija: fondo liso, sin degradado */
 .actions-bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); z-index: 4; }
@@ -239,6 +244,7 @@ button[data-state="wrong"] { border-color: var(--bad); background: var(--bad-bg)
 .built { border-bottom: 2px solid var(--line); margin-bottom: var(--sp3); }
 .built button, .bank button { font-size: 18px; font-weight: 400; min-height: 46px; padding: 8px 14px; }
 .bank button:disabled { opacity: .25; }
+.built .lastchip { display: inline-flex; gap: var(--sp1); white-space: nowrap; }
 .built .end { align-self: center; font-size: 22px; color: var(--muted); }
 .built button + .end { margin-left: calc(var(--sp1) * -1); }
 
@@ -759,6 +765,11 @@ table.conj td { font-family: var(--serif); font-size: 20px; padding: 8px 0; bord
 table.conj td.irr { color: var(--accent); font-weight: 600; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips button { min-height: 44px; padding: 6px 14px; border-radius: 999px; }
+.chips.even { display: grid; grid-template-columns: 1fr 1fr; }
+.chips.even > * { border-radius: var(--r); min-height: 48px; padding: 8px 10px; margin: 0; }
+.chips.even > :only-child { grid-column: 1 / -1; }
+.minutes { display: grid; grid-template-columns: repeat(auto-fit, minmax(64px, 1fr)); gap: 6px; margin-bottom: var(--sp4); }
+.minutes button { min-height: 44px; padding: 8px 4px; }
 .chips button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .feedback .head:focus { outline: none; }
 .prelesson details.fold-rule summary { min-height: 44px; display: flex; align-items: center; color: var(--accent); font-weight: 600; font-size: var(--t-sm); cursor: pointer; }
@@ -858,7 +869,6 @@ main.today .wkstrip button[aria-pressed="true"] { background: var(--cs, var(--ac
 main.module .tl .body > a.button { margin-top: var(--sp2); }
 ol.howto { padding-left: 20px; margin: 0; }
 ol.howto li { margin: 0 0 var(--sp2); }
-.minutes { display: flex; gap: 6px; flex-wrap: wrap; }
 ol.script { list-style: none; padding: 0; margin: 0; }
 ol.script li { display: flex; justify-content: space-between; align-items: center; gap: var(--sp3); min-height: 46px; margin: 0; border-top: 1px solid var(--line); }
 ol.script li:first-child { border-top: 0; }
@@ -1051,3 +1061,5 @@ main.center section.note { text-align: left; }
 .rec-line { margin-bottom: var(--sp6); }
 .ask p:has(.speak) + p.big { margin-top: var(--sp3); }
 .feedback ul { margin: 0 0 var(--sp2); padding-left: 18px; font-size: var(--t-sm); line-height: 1.45; }
+ul.tips { text-align: left; padding-left: 20px; margin: 0 0 var(--sp4); }   /* centrada, cada punto quedaba lejos de su línea (ronda 16, revisión visual) */
+.actions-bottom > button.block { width: 100%; justify-content: center; }

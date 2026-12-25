@@ -164,7 +164,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                     {s.it.split(/([A-Za-zÀ-ÖØ-öø-ÿ]+)/).map((part, k, parts) => {
                       const name = /^\p{Lu}/u.test(part) && k > 1 && !/[.!?:«"]\s*$/.test(parts[k - 1]);   // «Rossi»: un nombre no es una palabra que haya que aprender
                       const found = alike(part, words[part.toLowerCase()]);
-                      const w = (name && found?.k === "opaca") || (part.length === 1 && /^['’]/.test(parts[k + 1] ?? "")) ? undefined : found;   // la «l» de «l'antipasto» no es un botón: quedaba separada
+                      const w = (name && part !== "Lei" && found?.k === "opaca") || (part.length === 1 && /^['’]/.test(parts[k + 1] ?? "")) ? undefined : found;   // la «l» de «l'antipasto» no es un botón: quedaba separada
                       return k % 2 === 1 && w
                         ? <button key={k} type="button" className="tok" data-k={w.k} aria-pressed={picked1?.i === i && picked1.w === part.toLowerCase()} onClick={() => setPicked1({ i, w: part.toLowerCase() })}>{part}</button>
                         : <span key={k}>{part}</span>;

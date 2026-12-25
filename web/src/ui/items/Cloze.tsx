@@ -21,6 +21,7 @@ const undouble = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 export function clozeHint(answer: string, said = ""): string {
   const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
   // Si lo escrito ya cumple la pista («ricevito» por «ricevuto»), se dice dónde está la diferencia.
+  if (words.length === 1 && a.length === 3 && s.length === 3 && s.toLowerCase() !== a.toLowerCase() && s[0].toLowerCase() === a[0].toLowerCase() && plain(s) !== plain(a)) return s[2].toLowerCase() === a[2].toLowerCase() ? "Empieza y termina bien: revisa la letra del medio." : "Empieza bien y tiene las letras justas: revisa el final.";   // «vas» por «vai»
   if (words.length === 1 && a.length > 3 && s.length === a.length && s[0]?.toLowerCase() === a[0].toLowerCase()) return s.slice(-3).toLowerCase() === a.slice(-3).toLowerCase() ? "Empieza y termina bien: revisa las letras del medio." : "Empieza bien y tiene las letras justas: revisa el final.";
   if (words.length > 1) {
     const mine = s.toLowerCase().split(/\s+/), good = a.toLowerCase().split(/\s+/);

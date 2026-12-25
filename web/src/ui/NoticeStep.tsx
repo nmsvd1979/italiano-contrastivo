@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import type { ContentPack, Unit } from "../content/load";
 import { meaningQuestions, noticeCards, SOUND_CODES, unitSentences } from "../state/steps";
 import { recordSample } from "../state/timing";
-import { otherPerson } from "../state/otherPerson";
 import { SpeakButton } from "./SpeakButton";
+import { plainWrong } from "./kit/ContrastCard";
 import { FocusHead } from "./kit/FocusHead";
 
 /** «Descubre»: ejemplos reales con el punto clave resaltado, y dos preguntas de inferencia de significado. */
@@ -34,7 +34,7 @@ export function NoticeStep({ unit, pack, onFinish, exitHref = "#/" }: { unit: Un
           <p className="es-line">{sentence.es}</p>
         </div>
         {!unit.codes[0].startsWith("ERR_VOC_") && (   // en vocabulario no hay error típico: cambiar una palabra por otra daba frases sin sentido
-          <p><small>{SOUND_CODES.has(unit.codes[0]) ? "Así no se escribe (no sonaría igual)" : /^piacciono$/i.test(wrong) || otherPerson(sentence.it.slice(start, end), wrong, pack.verbs) ? "Así no" /* en español tampoco se dice «me gustan esto» ni «yo venimos»: no es un error típico */ : "Error típico de hispanohablantes"}: <del lang="it">{faulty}</del></small></p>)}
+          <p><small>{SOUND_CODES.has(unit.codes[0]) ? "Así no se escribe (no sonaría igual)" : /^piacciono$/i.test(wrong) || plainWrong(sentence.it.slice(start, end), wrong, pack.verbs) ? "Así no" /* en español tampoco se dice «me gustan esto» ni «yo venimos»: no es un error típico */ : "Error típico de hispanohablantes"}: <del lang="it">{faulty}</del></small></p>)}
         <SpeakButton text={sentence.it} />
         <div className="actions-bottom"><button type="button" className="primary block" onClick={next}>Siguiente</button></div>
       </div>

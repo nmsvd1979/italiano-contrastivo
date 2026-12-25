@@ -2,7 +2,8 @@ import { Icon } from "./kit/Icon";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, Reading, RolePlay, Speaking, SpeakingTask } from "../content/load";
-import { isExamTask } from "../state/milestone";
+import { HITO, isExamTask } from "../state/milestone";
+import { reveal as showIt } from "./kit/reveal";
 import { fluencyReadings, PASSES } from "../state/fluency";
 import { addedMinutes, cappedSeconds, EXTRA_LETTERS, missingBefore, type Rating, ratingSummary, rolesOf, spell, turnsOf, voicePrompt } from "../state/speaking";
 import { addDaySeconds } from "../state/strands";
@@ -276,6 +277,7 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
   useEffect(() => { if (phase === "check" || phase === "result") try { window.scrollTo(0, 0); } catch { /* sin ventana */ } }, [phase]);
   const [checks, setChecks] = useState<ReadonlySet<string>>(new Set());
   const [rubric, setRubric] = useState<Rubric>(RUBRIC3.map(() => null));
+  const [sure, setSure] = useState(false);   // en el examen: con menos puntos de los que hacen falta se avisa antes de cerrar
   const [copied, setCopied] = useState<"ok" | "fail" | null>(null);
   const started = useRef(0);
   const [spokenSecs, setSpokenSecs] = useState(0);
@@ -290,6 +292,7 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
   const recorded = spokenSecs > 0, wanted = task.speak_min ?? task.minutes;
   const points = task.checklist_es.filter((c) => recorded || !/^Me escuch/.test(c));   // sin grabación no hay nada que escuchar
   const met = points.filter((c) => checks.has(c));
+  const need = Math.ceil(points.length * HITO.PASS_ORAL);
   const short = recorded && spokenSecs < wanted * 60 * 0.6;
   if (phase === "result") {
     const weak = rubric.findIndex((v) => v !== null && v !== "Sí"), missed = points.find((c) => !checks.has(c));
@@ -349,10 +352,11 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
           {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
           <SpokenFeedback audio={rec.blob ?? null} level={(task.level === "A2" ? "A2" : "A1")} task={task.title} store={store} />
-          <Rubric3 recorded={recorded} value={rubric} onChange={setRubric} />
+          {/* En el examen, una sola autoevaluación: con las dos, tres «Sí» en la primera valían 0 (docs/loop/ronda-16-disenador.md, I2). */}
+          {!exam && <Rubric3 recorded={recorded} value={rubric} onChange={setRubric} />}
           <h3>Marca lo que sí cumpliste</h3>
           <ul className="options">
-            {points.map((c) => <li key={c}><label><input type="checkbox" checked={checks.has(c)} onChange={(e) => { const on = e.target.checked; setChecks((x) => { const s = new Set(x); if (on) s.add(c); else s.delete(c); return s; }); }} /> {c}</label></li>)}
+            {points.map((c) => <li key={c}><label><input type="checkbox" checked={checks.has(c)} onChange={(e) => { const on = e.target.checked; setSure(false); setChecks((x) => { const s = new Set(x); if (on) s.add(c); else s.delete(c); return s; }); }} /> {c}</label></li>)}
           </ul>
           <p role="status">Cumpliste {met.length} de {points.length}. {exam ? "La app no te escuchó: esta es tu propia nota, y cuenta para aprobar el examen." : "No hay nota automática: sirve para ver qué repetir."}</p>
           <details className="how" key="check"><summary>Ver las preguntas</summary>{questions}</details>
@@ -363,7 +367,8 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
             <p><button type="button" onClick={() => void copy()}>Copiar encargo</button> {copied === "ok" && <span role="status">Copiado.</span>}{copied === "fail" && <span role="status">No se pudo copiar: selecciona el texto.</span>}</p>
           </details>
           <p><small>{task.source.chapter ? <>Preguntas de {task.source.book} ({task.source.authors}), {task.source.license}: <a href={task.source.url} target="_blank" rel="noopener noreferrer">{task.source.chapter}</a>. </> : null}{task.adaptation} Traducciones y rúbrica: IA, sin revisar por un nativo.</small></p>
-          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { onComplete?.(met.length, points.length, recorded); if (!exam) setPhase("result"); }}>Ver mi resultado</button></div>
+          {sure && <p ref={showIt} className="note retry" role="alert"><strong>Marcaste {met.length} de {points.length}.</strong> Con menos de {need} no se aprueba el examen, aunque el resto esté bien, y después no se puede cambiar. Si cumpliste algún punto más, márcalo arriba.</p>}
+          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { if (exam && !sure && met.length < need) { setSure(true); return; } onComplete?.(met.length, points.length, recorded); if (!exam) setPhase("result"); }}>{sure ? "Está bien así: ver mi resultado" : "Ver mi resultado"}</button></div>
         </>
       )}
       {phase !== "check" && <p className="back"><button type="button" className="link" onClick={onExit}>‹ Volver</button></p>}

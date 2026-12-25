@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { Item } from "../../generated/item";
-import { diffWords } from "../kit/diff";
+import { orderSegs } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { useSentenceOf } from "../../audio/AudioContext";
 import { gradeWrite } from "../../state/write";
@@ -71,11 +71,14 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
         {prompt ? <><p className="eyebrow">{prompt[1]}</p><p className="es">{prompt[2]}</p></> : <p className="es">{item.prompt_es}</p>}
       </div>
       {result === null && <NewWords words={sentence?.new_words} />}
+      {result === null && chosen.length > 0 && chosen.length < item.tokens.length && <p className="es-line">Úsalas todas: {item.tokens.length - chosen.length === 1 ? "falta 1" : `faltan ${item.tokens.length - chosen.length}`}.</p>}
       <p className="built" aria-label="Tu orden">
-        {chosen.map((idx, pos) => (
-          <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{pos === item.tokens.length - 1 ? tidy(item.tokens[idx]) : item.tokens[idx]}</button>
-        ))}
-        {end && (end !== "." || chosen.length > 0) && <span className="end" lang="it">{end}</span>}
+        {chosen.map((idx, pos) => {
+          const chip = <button key={pos} type="button" lang="it" disabled={result !== null || judging} onClick={() => setChosen(chosen.filter((_, p) => p !== pos))}>{pos === item.tokens.length - 1 ? tidy(item.tokens[idx]) : item.tokens[idx]}</button>;
+          // El signo va pegado a la última ficha: suelto, caía solo en otra línea (docs/loop/ronda-16-disenador.md, menor 1).
+          return end && pos === chosen.length - 1 ? <span key={pos} className="lastchip">{chip}<span className="end" lang="it">{end}</span></span> : chip;
+        })}
+        {end && end !== "." && chosen.length === 0 && <span className="end" lang="it">{end}</span>}
       </p>
       <p className="bank">
         {item.tokens.map((t, i) => (
@@ -87,7 +90,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           <button type="button" className="primary block" disabled={chosen.length !== item.tokens.length || judging} onClick={() => void check()}>{judging ? "La IA está revisando tu orden…" : "Comprobar"}</button>
         </div>
       ) : (
-        <Feedback orderOnly ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={diffWords(written(item.answer), written(built))} />}
+        <Feedback orderOnly ok={result || override} mine={byMe} differs={unsure} taught={false} answer={result ? undefined : override ? written(built) : <Marked segs={orderSegs(written(item.answer), written(built))} />}
           said={result || override ? undefined : written(built)} speak={written(item.answer)} es={prompt?.[2]} codes={item.target_error_codes}
           extra={unsure ? (budget && budget.left <= 0
             ? <p><small>{budget.total > 0 ? "Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo." : "En esta prueba solo cuenta el orden guardado."}</small></p>

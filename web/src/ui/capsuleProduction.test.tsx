@@ -66,7 +66,7 @@ describe("ReviewScreen con producción", () => {
     expect(await screen.findByText("Escribe en italiano")).toBeTruthy();
     fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "tengo fame" } });
     fireEvent.click(screen.getByText("Comprobar"));
-    expect(screen.getByText(/Pista: «__ fame/)).toBeTruthy();
+    expect(screen.getByText(/Todavía no/).closest("p")!.textContent).toContain("«ho»");   // la explicación ya nombra «ho»: la pista que la tapaba sobra (ronda 16)
     fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho fame" } });
     fireEvent.click(screen.getByText("Comprobar"));
     fireEvent.click(screen.getByText("Continuar"));

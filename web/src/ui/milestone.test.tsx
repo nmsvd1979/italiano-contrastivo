@@ -116,7 +116,8 @@ describe("examen de hito A1", () => {
     await answerAll(withOral);
     fireEvent.click(await screen.findByRole("button", { name: /Empezar a hablar/ }));
     fireEvent.click(await screen.findByRole("button", { name: "Terminé" }));
-    fireEvent.click(await screen.findByRole("button", { name: "Ver mi resultado" })); // 0 de 4: no cumple la rúbrica
+    fireEvent.click(await screen.findByRole("button", { name: "Ver mi resultado" })); // 0 de 4: avisa antes de cerrar (ronda 16)
+    fireEvent.click(screen.getByRole("button", { name: /Está bien así/ }));
     expect(await screen.findByText("Todavía no")).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A1"))?.completed).toBeFalsy();
   });
@@ -132,7 +133,7 @@ describe("examen de hito A1", () => {
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
     fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
     expect(await screen.findByText("¡Nivel A1 completado!")).toBeTruthy();
-    expect(screen.getByText(/Hablar \(autoevaluación\)/)).toBeTruthy();
+    expect(screen.getByText(/Hablar \(tu propia nota\)/)).toBeTruthy();
     expect((await store.allUnits()).find((u) => u.unitId === hitoId("A1"))).toMatchObject({ completed: true });
   });
 });

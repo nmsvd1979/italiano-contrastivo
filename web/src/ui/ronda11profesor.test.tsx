@@ -30,7 +30,7 @@ describe("la prueba", () => {
     ["u40", "Ellos nunca se rinden.", "Mai si arrendono."], ["u40", "Ellos nunca se rinden.", "Mai non si arrendono."], ["u04", "No tengo hambre.", "Non ho hambre."], ["u04", "No tengo sueño.", "Non ho sogno."],
     ["u44", "Me gusta el rock.", "Io piace il rock."], ["u44", "Nos gustan los frijoles.", "Noi piacciono i fagioli."], ["u82", "¡Soy tan celoso!", "Sono così gheloso!"], ["u82", "tranquilo", "tranquilo"],
     ["u80", "Ha habido un accidente.", "Ha avuto un incidente."], ["u10", "Vi a Andrea en el supermercado.", "Ho visto a Andrea in supermercato."],
-    ["u87", "¿Dónde los puso?", "Dove ha messi?"], ["u11", "Es más joven que yo.", "È più giovane di io."], ["u13", "Ustedes son fuertes.", "Voi avete forti."], ["u120", "No sabe qué decir.", "Non sa dire."], ["u43", "Tengo tos.", "Io sono la tosse."],
+    ["u87", "¿Dónde los puso?", "Dove ha messi?"], ["u11", "Tiene más libros que yo.", "Ha più libri di io."], ["u11", "Me gusta más esquiar que nadar.", "Mi piace di più sciare di nuotare."], ["u13", "Ustedes son fuertes.", "Voi avete forti."], ["u120", "No sabe qué decir.", "Non sa dire."], ["u43", "Tengo tos.", "Io sono la tosse."],
   ])("%s: el error que enseña a evitar no suma (%s ← %s)", async (u, es, said) => expect(await verdict(u, es, said)).toBe("mal"));
   it.each([["u40", "Ellos nunca se rinden.", "Non si rendono mai."], ["u10", "Vi a Andrea en el supermercado.", "Ho visto Andrea in supermercato."], ["u10", "¿Vieron a Giorgio en el centro?", "Avete visto Giorgio al centro?"], ["u82", "¡Soy tan celoso!", "Sono cosi geloso!"]])(
     "%s: con la lección bien y otra cosa distinta, cuenta (%s ← %s)", async (u, es, said) => expect(await verdict(u, es, said)).toBe("cuenta"));

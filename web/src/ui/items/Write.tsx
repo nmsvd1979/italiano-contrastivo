@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesRow, personHint, sameSentence, showsTarget as showsForm, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesLesson, missesRow, personHint, sameSentence, showsTarget as showsForm, SPELLING_CODES, targetIn, hintSaid, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -13,7 +13,7 @@ import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
 import { themeSlip } from "../../state/themeSlip";
 import { capitalNote, taughtError } from "../../state/typicalErrors";
-import { closest, distance } from "../../state/equivalents";
+import { closest, distance, usualIn } from "../../state/equivalents";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -142,12 +142,15 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     if ((item.target_error_codes ?? []).some((c) => c === "ERR_COMPARATIVO_IRREG") && g.typos!.some(([m, w]) => /issim[oaie]$/.test(w) && !/issim[oaie]$/.test(m))) return true;   // «moltisimo»
     if (!(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return false;
     const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
-    return g.typos!.some(([m, w]) => (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || calque(plain(m), plain(w), es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
+    return g.typos!.some(([m, w]) => plain(m) !== plain(w) && (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || calque(plain(m), plain(w), es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
   };
   const checked = (): WriteResult => { const g = graded_(); return copied(g) || (fix && sameSentence(value, fix)) || upsideDown(value) ? { result: "wrong", best: g.best } : g; };
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
   const grade = () => {
     const g = checked();
+    // «La panaderia» se parece a «la panetteria», pero la palabra de la lección es «il panificio»: la pista era «la ____» y llevaba a «la panificio»
+    // (docs/loop/ronda-16-profesor.md, I3).
+    if (g.result === "wrong" && item.id.startsWith("word_") && (value.match(/\p{L}{4,}/gu) ?? []).some((w) => diag.tongue?.(w.toLowerCase()) === "es")) return { ...g, best: item.accepted_it[0], only: true };
     if (g.result !== "wrong" || !item.target || hasTarget(g.best, item.target)) return g;
     if (taughtSlip(value)) return { ...g, best: item.accepted_it[0] };
     // «Il noticiero» se parece a «il notiziario» por el español, pero la lección enseña «il telegiornale» (docs/loop/ronda-13-profesor.md, menor 7).
@@ -221,6 +224,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     if (g.result !== "ok" && g.result !== "typo" && run.retry && !retried && !unsure) { run.onCheck?.(false); setAi(null); setFirstTry({ g, said: value }); return; }
     setGraded(g);
   };
+  // «Una banana è giallo»: la pista tapaba la palabra sin decir qué fallaba (docs/loop/ronda-16-profesor.md, menor 13).
+  const agrees = (g: WriteResult, said: string) => !diagnose(said, g.best, diag).some((c) => /^Concordancia: /.test(c));
+  const firstWhy = firstTry ? lesson(firstTry.said) ?? (agrees(firstTry.g, firstTry.said) ? "" : "Falla una concordancia: revisa si va en masculino o femenino, y en singular o plural.") : "";
   return (
     <div className="item">
       {fix
@@ -234,7 +240,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
       {firstTry && graded === null && (
-        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(lesson(firstTry.said) ?? "")} {writeHint(firstTry.g, firstTry.said)} Corrige tu frase y vuelve a comprobar.</p>
+        <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(firstWhy)} {hintSaid(firstTry.g, firstTry.said, firstWhy) ? "" : `${writeHint(firstTry.g, firstTry.said)} `}Corrige tu frase y vuelve a comprobar.</p>
       )}
       {graded === null ? (
         <div className="actions-bottom">
@@ -247,13 +253,14 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           said={exact ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
           cause={exact ? undefined : upsideDown(value) ? UPSIDE_DOWN : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
-          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
+          speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesLesson(value, graded.best, item.target ?? "", item.target_error_codes ?? []) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
             {graded.result === "typo" && <p className="note">Se acepta: el sentido y la gramática están bien. Ojo con la ortografía: {graded.typos!.map(([m, w], i) => <span key={i}>{i > 0 && " y "}«{m}» se escribe «<span lang="it">{inBest(w)}</span>»</span>)}.</p>}
             {item.id.startsWith("word_") && graded.result === "ok" && graded.best.replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") !== item.accepted_it[0].replace(/^(?:il|lo|la|i|gli|le) |^l'/i, "") && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {!item.id.startsWith("word_") && graded.result === "ok" && item.target && !hasTarget(graded.best, item.target) && <p><small>También se dice así. En esta lección practicas «<span lang="it">{item.accepted_it[0]}</span>».</small></p>}
             {monthNote && <p className="note">{monthNote}</p>}
+            {ok && usualIn(value, item.accepted_it[0]) && <p className="note">{usualIn(value, item.accepted_it[0])}</p>}
             {retried && ok && !override && <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p>}
             {ai && "busy" in ai && <p className="note" role="status">La IA está revisando tu frase{budget ? ": si es correcta, cuenta como acierto. Puedes seguir sin esperar" : ""}…</p>}
             {ai && "error" in ai && !known(value) && <p role="status" className="ai-off"><small>{ai.error}</small></p>}

@@ -9,10 +9,10 @@ import { FocusHead } from "./kit/FocusHead";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
 const KIND_HINT: Record<string, string> = {
-  oclusiva: "en t, p, c, b, d la doble es una pausa más larga antes de soltar el sonido",
-  nasal: "en n y m la doble se sostiene más",
-  lateral: "en l la doble se sostiene más",
-  vibrante: "la rr doble vibra más tiempo",
+  oclusiva: "con «t», «p», «c», «b» o «d», la doble es una pausa más larga antes de soltar el sonido",
+  nasal: "con «n» y «m», la doble se sostiene más",
+  lateral: "con «l», la doble se sostiene más",
+  vibrante: "con «r», la doble vibra más tiempo",
 };
 
 /**
@@ -39,7 +39,7 @@ export function OidoScreen({ pack, store, seed: fixed }: { pack: ContentPack; st
       <main className="center">
         <h1>Tanda terminada</h1>
         <p>Distinguiste {ok} de {results.length}.</p>
-        {weak.length > 0 && <p>Fíjate en: {weak.map((k) => KIND_HINT[k] ?? k).join("; ")}.</p>}
+        {weak.length === 1 ? <p>Para la próxima: {KIND_HINT[weak[0]] ?? weak[0]}.</p> : weak.length > 1 && <><p>Para la próxima:</p><ul className="tips">{weak.map((k) => <li key={k}>{(KIND_HINT[k] ?? k).replace(/^./, (c) => c.toUpperCase())}.</li>)}</ul></>}
         {missed.length > 0 && <section aria-label="Para repasar"><h2>Los pares que confundiste</h2>{missed.map((t) => <p key={t.pair.a} className="chips"><button type="button" lang="it" onClick={() => void play(t.pair.a, clipOf(t, "a"))}><Icon name="voz" /> {t.pair.a}</button><button type="button" lang="it" onClick={() => void play(t.pair.b, clipOf(t, "b"))}><Icon name="voz" /> {t.pair.b}</button></p>)}</section>}
         <p><small>Las voces son sintéticas: solo se usan los pares en que la voz alarga de verdad la consonante doble (lo medimos). Con italiano real (en Práctica extra › Más italiano real) el oído se afina más.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
@@ -70,7 +70,7 @@ export function OidoScreen({ pack, store, seed: fixed }: { pack: ContentPack; st
           {(["a", "b"] as const).map((w) => (
             <li key={w}>
               <button type="button" lang="it" data-state={stateOf(w)} disabled={!!picked} onClick={() => answer(w)}>
-                {trial.pair[w]} <small lang="es">({w === "a" ? trial.pair.gloss_a : trial.pair.gloss_b})</small>
+                {trial.pair[w]} <small lang="es">{w === "a" ? trial.pair.gloss_a : trial.pair.gloss_b}</small>
               </button>
             </li>
           ))}

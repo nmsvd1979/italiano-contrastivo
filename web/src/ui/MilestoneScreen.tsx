@@ -85,7 +85,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   ], [pack, level, tries]);
   const examSecs = exam.run.reduce((s, i) => s + estimateSeconds(i.kind), 0) + readings.length * 240 + texts.reduce((n, t) => n + t.minutes * 60, 0) + (task ? 10 * 60 : 0);   // un tiempo fijo por pregunta, más margen por lectura, texto y parte oral. Con tus propios tiempos cambiaba cada vez que se abría (de 104 a 91 min)
   if (open === null) return <p>Cargando…</p>;
-  if (!open) return <main><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
+  if (!open) return <main><p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Ruta</a></p><h1>Examen de nivel {level}</h1><p>Se abre cuando completes todos los módulos de {level} (lecciones, hablar y escribir, soltura y prueba final).</p><p><a className="button" href="#/ruta">Ver la ruta</a></p></main>;
 
   const draftKey = (k: number) => `hito:${level}:${tries}:${k}`;
   const save = async (s: ReturnType<typeof scoreMilestone>, oral: Oral | null) => {
@@ -124,23 +124,24 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   if (phase === "done" && res) {
     const pct = (a: number, b: number) => `${a} de ${b}`;
     const pct65 = Math.round(HITO.PASS_GLOBAL * 100), pctPart = Math.round(HITO.PASS_PART * 100);
+    // Lo que falta va primero: al final quedaba tapado por los botones y solo se veía «Alcanza» (ronda 16, revisión visual).
+    const parts = ([["Léxico", res.lex], ["Gramática y sonidos", res.gram], ["Escribir", res.write], ["Escuchar", res.listen], ["Leer", res.read], ...(res.oral ? [[`Hablar (${res.oral.by === "pareja" ? "lo valoró tu pareja" : "tu propia nota"})`, { correct: res.oral.checked, total: res.oral.total }]] as const : [])] as const).filter(([, t]) => t.total > 0).map(([name, t]) => { const oral = name.startsWith("Hablar"); return { name, t, oral, ok: oral ? oralPassed(res.oral!) : t.correct / t.total >= HITO.PASS_PART }; });
     return (
       <main className="center">
         {res.passedAll && <Ring />}
         <h1>{res.passedAll ? `¡Nivel ${level} completado!` : "Todavía no"}</h1>
         <p className="figure" style={{ justifyContent: "center" }}><b>{Math.round(res.total * 100)} %</b><span>en total; hace falta {pct65} %</span></p>
         <ul className="weaklist examparts" aria-label="Resultado por parte">
-          {([["Léxico", res.lex], ["Gramática y sonidos", res.gram], ["Escribir", res.write], ["Escuchar", res.listen], ["Leer", res.read]] as const).filter(([, t]) => t.total > 0).map(([name, t]) => (
-            <li key={name} data-ok={t.correct / t.total >= HITO.PASS_PART}>
+          {[...parts].sort((x, y) => +x.ok - +y.ok).map(({ name, t, oral, ok }) => (
+            <li key={name} data-ok={ok}>
               <span className="t"><b>{name}</b><span className="pct">{pct(t.correct, t.total)}</span></span>
               <span className="bar" aria-hidden="true"><i style={{ width: `${Math.round((t.correct / t.total) * 100)}%` }} /></span>
-              <small>{t.correct / t.total >= HITO.PASS_PART ? "Alcanza" : `Falta: el mínimo es ${pctPart} %`}</small>
+              <small>{ok ? "Alcanza" : oral && res.oral!.zero ? "Falta: quedó un criterio en «No»" : `Falta: el mínimo es ${oral && res.oral!.by !== "pareja" ? Math.round(HITO.PASS_ORAL * 100) : pctPart} %`}</small>
             </li>
           ))}
         </ul>
         {!!res.unsure && <p><small>{res.unsure === 1 ? "Una respuesta tuya era distinta de la guardada y la app no supo si estaba bien: no cuenta" : `${res.unsure} respuestas tuyas eran distintas de las guardadas y la app no supo si estaban bien: no cuentan`} ni a favor ni en contra.</small></p>}
         {res.texts.map((t, k) => <p key={k}>{texts[k]?.title}: {t.words} palabras, {t.errors} errores típicos detectados, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}. <strong>{textMissing(t).length ? `No cuenta: ${textMissing(t).join("; ")}.` : "Cuenta."}</strong></p>)}
-        {res.oral && <p>Hablar ({res.oral.by === "pareja" ? "valorado por tu pareja" : "autoevaluación"}): {pct(res.oral.checked, res.oral.total)} puntos.</p>}
         <p>{res.passedAll
           ? `Cumpliste el criterio: ${pct65} % o más en total, ${pctPart} % o más en cada parte${texts.length ? ", dos textos que cuentan" : ""} y la parte oral.`
           : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Reintenta cuando quieras: ${VERSION_NOTE}.`}</p>
