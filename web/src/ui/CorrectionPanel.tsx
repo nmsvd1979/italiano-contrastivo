@@ -38,17 +38,16 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
   const copy = async () => {
     try { await navigator.clipboard.writeText(prompt); setCopied("ok"); } catch { setCopied("fail"); }
   };
-  return (
-    <>
-    {loadAi() && <AiCorrection text={text} level={level} task={task} store={store} />}
+  const own = !!loadAi();
+  const other = (
     <section aria-label="Pedir corrección">
-      <h2>{loadAi() ? "O pídela a otra IA" : "Pedir una corrección más completa"}</h2>
+      {!own && <h2>Pedir una corrección más completa</h2>}
       <p>La revisión de arriba solo busca los errores más típicos. Para una corrección real, usa una IA gratuita: la app te prepara el encargo y luego te enseña qué cambió.</p>
       <label htmlFor="corr-level">Tu nivel</label>
       <select id="corr-level" value={level} onChange={(e) => setLevel(e.target.value as Level)}>{LEVELS.map((l) => <option key={l}>{l}</option>)}</select>
       <label htmlFor="corr-task">¿Qué querías lograr? (opcional)</label>
       <input id="corr-task" value={task} onChange={(e) => setTask(e.target.value)} placeholder="p. ej. presentarme a un compañero" style={{ width: "100%" }} />
-      <p style={{ marginTop: 12 }}><button type="button" className="primary" onClick={() => void copy()}>Copiar el encargo</button>{" "}
+      <p style={{ marginTop: 12 }}><button type="button" onClick={() => void copy()}>Copiar el encargo</button>{" "}
         {copied === "ok" && <small role="status">Copiado. Pégalo en la IA.</small>}
         {copied === "fail" && <small role="alert">No pude copiar solo: selecciona el texto de abajo y cópialo.</small>}</p>
       <details><summary>Ver el encargo</summary><pre className="prompt" aria-label="Encargo">{prompt}</pre></details>
@@ -78,8 +77,9 @@ export function CorrectionPanel({ text, store, defaultLevel = "A1" }: { text: st
         </div>
       )}
     </section>
-    </>
   );
+  // Con la IA de la app a mano, el camino largo (copiar, pegar, traer la respuesta) va plegado: ocupaba media pantalla.
+  return own ? <><AiCorrection text={text} level={level} task={task} store={store} /><details className="ficha"><summary><strong>O pídela a otra IA</strong></summary>{other}</details></> : other;
 }
 
 /**

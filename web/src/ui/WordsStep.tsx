@@ -72,7 +72,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
   const current = steps[step];
   return (
     <div className="wordlesson">
-      <FocusHead progress={(done + (step / steps.length) * groups[group].length) / words.length} exitHref={exitHref} count={`${group + 1}/${groups.length}`} />
+      <FocusHead progress={(done + (step / steps.length) * groups[group].length) / words.length} exitHref={exitHref} count={`${step + 1}/${steps.length}`} label={groups.length > 1 ? `Grupo ${group + 1} de ${groups.length}` : undefined} />
       {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "") ?? ownExample(cards[current.word.form])} first={group === 0 && step === 0} total={words.length} onNext={next} onList={() => setList(true)} />}
       {current.kind === "match" && <MatchItem key={`m${group}`} set={{ pairs: current.pairs }} onAnswer={next} />}
       {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${current.kind}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={() => next()} />}

@@ -36,6 +36,6 @@ describe("Mi nivel", () => {
     const store = memoryStore();
     await store.putLevel({ id: "diagnostico-1", date: "2026-12-15", kind: "diagnostico", modules: { sabe: 6, a_medias: 3, por_estudiar: 13 } });
     render(<MiNivel store={store} now={new Date("2026-12-15T12:00:00")} />);
-    expect(await screen.findByText(/Diagnóstico: 6 módulos sabidos, 3 a medias, 13 por estudiar/)).toBeTruthy();
+    expect(await screen.findByText(/«Qué sabes y qué no»: 6 módulos sabidos, 3 a medias, 13 por estudiar/)).toBeTruthy();
   });
 });

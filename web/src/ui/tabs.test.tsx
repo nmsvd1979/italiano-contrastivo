@@ -28,7 +28,8 @@ describe("barra de pestañas", () => {
     act(() => screen.getByLabelText("texto").focus());
     expect(screen.queryByRole("navigation")).toBeNull();
     act(() => screen.getByLabelText("casilla").focus());   // una casilla no abre el teclado
-    await act(() => new Promise((r) => setTimeout(r, 0)));
+    expect(screen.queryByRole("navigation")).toBeNull();   // todavía no: si vuelve antes de soltar el dedo, tapa el botón que se está tocando
+    await act(() => new Promise((r) => setTimeout(r, 300)));
     expect(screen.queryByRole("navigation")).not.toBeNull();
   });
   it("cada pestaña lleva un icono SVG y ningún emoji", () => {

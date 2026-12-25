@@ -1,7 +1,7 @@
 import { isExamTask } from "../state/milestone";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { readFileSync } from "node:fs";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { ContentPack, Speaking } from "../content/load";
 import { cappedSeconds, spell, speakersOf, turnsOf, voicePrompt } from "../state/speaking";
 import { localDate, memoryStore } from "../state/store";
@@ -96,8 +96,27 @@ describe("pantalla Hablar", () => {
     fireEvent.click(screen.getByRole("button", { name: /Empezar a hablar/ }));
     fireEvent.click(await screen.findByRole("button", { name: "Terminé" }));
     expect(await screen.findByText(/Autoevaluación/)).toBeTruthy();
-    expect(screen.getAllByRole("checkbox").length).toBe(speaking.tasks[0].checklist_es.length);
+    expect(screen.getAllByRole("checkbox").length).toBe(speaking.tasks[0].checklist_es.length - 1);   // sin grabación no se pregunta «Me escuché…»
     expect(screen.getByLabelText("Encargo para la IA")).toBeTruthy();
+  });
+  // docs/loop/ronda-14-disenador.md, I3: «Ver mi resultado» devolvía a la lista sin mostrar nada.
+  it("la tarea oral cierra con lo que lograste y una sola cosa que repetir", async () => {
+    const { TaskRun, RUBRIC3, RUBRIC3_TIP } = await import("./SpeakingScreen");
+    const task = speaking.tasks.find((t) => t.id === "ht_a2m04")!, onComplete = vi.fn(), onExit = vi.fn();
+    render(<TaskRun task={task} store={memoryStore()} onExit={onExit} onComplete={onComplete} exitLabel="Volver al módulo" />);
+    fireEvent.click(screen.getByRole("button", { name: /Empezar a hablar/ }));
+    fireEvent.click(await screen.findByRole("button", { name: "Terminé" }));
+    expect(await screen.findByText(/No quedó grabado/)).toBeTruthy();
+    expect(document.body.textContent).not.toMatch(/Se sumaron 0 min|Escúchate|nativo: \./);
+    fireEvent.click(screen.getAllByRole("checkbox")[0]);
+    fireEvent.click(screen.getByRole("group", { name: RUBRIC3[1] }).querySelectorAll("button")[0]);   // «No»: pasé al español
+    fireEvent.click(screen.getByRole("button", { name: "Ver mi resultado" }));
+    expect(onComplete).toHaveBeenCalledWith(1, 3, false);
+    expect(onExit).not.toHaveBeenCalled();
+    expect(screen.getByRole("region", { name: "Lo que lograste" }).textContent).toContain(task.checklist_es[0]);
+    expect(screen.getByRole("region", { name: "Para la próxima" }).textContent).toContain(RUBRIC3_TIP[1]);
+    fireEvent.click(screen.getByRole("button", { name: "Volver al módulo" }));
+    expect(onExit).toHaveBeenCalled();
   });
   it("el deletreo muestra el nombre de cada letra", () => {
     render(<SpeakingScreen pack={pack} store={memoryStore()} />);
@@ -153,13 +172,13 @@ describe("fluidez: releer y reescuchar", () => {
 
 
 describe("rúbrica de 3 criterios (3.4)", () => {
-  it("pregunta los tres criterios y, contestados, dice qué mejorar", async () => {
+  it("pregunta los tres criterios con botones y entrega lo marcado", async () => {
     const { Rubric3, RUBRIC3 } = await import("./SpeakingScreen");
-    render(<Rubric3 />);
-    for (const c of RUBRIC3) expect(screen.getByRole("radiogroup", { name: c })).toBeTruthy();
-    fireEvent.click(screen.getAllByRole("radio", { name: "Sí" })[0]);   // criterio 1
-    fireEvent.click(screen.getAllByRole("radio", { name: "No" })[1]);   // criterio 2
-    fireEvent.click(screen.getAllByRole("radio", { name: "Sí" })[2]);   // criterio 3
-    expect(screen.getByRole("status").textContent).toMatch(/lo dije en italiano/);
+    const onChange = vi.fn();
+    render(<Rubric3 value={["Sí", null, null]} onChange={onChange} />);
+    for (const c of RUBRIC3) expect(screen.getByRole("group", { name: c })).toBeTruthy();
+    expect(screen.getAllByRole("button", { name: "Sí" })[0].getAttribute("aria-pressed")).toBe("true");
+    fireEvent.click(screen.getAllByRole("button", { name: "No" })[1]);
+    expect(onChange).toHaveBeenCalledWith(["Sí", "No", null]);
   });
 });

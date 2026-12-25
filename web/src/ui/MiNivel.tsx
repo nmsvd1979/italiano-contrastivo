@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { localDate, type LevelRecord, type Store, type UnitProgress } from "../state/store";
 
 const LEVELS = ["—", "A1", "A2", "B1", "B2"] as const;
+const DAY = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("es", { day: "numeric", month: "short", year: "numeric" });
 const SKILLS = [["escucha", "Escucha"], ["lectura", "Lectura"], ["gramatica", "Gramática y vocabulario"]] as const;
 
 /** Resultados de nivel: los exámenes oficiales que anotas tú (fuera de la app) y los resúmenes del diagnóstico. Más reciente primero. */
@@ -28,7 +29,7 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
   return (
     <section aria-label="Mi nivel">
       <h2>Mi nivel</h2>
-      <p className="muted">Anota aquí el resultado de un examen oficial (lo haces fuera de la app). El diagnóstico guarda su propio resumen.</p>
+      <p className="muted">Anota aquí el resultado de un examen oficial (lo haces fuera de la app). La prueba «Qué sabes y qué no» guarda aquí su resumen.</p>
 
       <details className="card" style={{ marginBottom: 12 }}><summary>Anotar un examen oficial</summary>
         <label style={{ display: "block", marginBottom: 8 }}>Examen
@@ -48,14 +49,14 @@ export function MiNivel({ store, now = new Date() }: { store: Store; now?: Date 
         {saved && <p className="muted" role="status">Guardado.</p>}
       </details>
 
-      {exams.length > 0 && <ul>{exams.map(({ level, last }) => <li key={level}><strong>{localDate(new Date(last.at))}</strong> · <a href={`#/hito/${level}`}>Examen {level} de la app</a>: {Math.round(last.total * 100)} %, {last.passed ? "aprobado" : "no aprobado"}</li>)}</ul>}
+      {exams.length > 0 && <ul>{exams.map(({ level, last }) => <li key={level}><strong>{DAY(localDate(new Date(last.at)))}</strong> · <a className="tap" href={`#/hito/${level}`}>Examen {level} de la app</a>: {Math.round(last.total * 100)} %, {last.passed ? "aprobado" : "no aprobado"}</li>)}</ul>}
       {records === null || (records.length === 0 && exams.length > 0) ? null : records.length === 0 ? <p className="muted">Todavía no hay resultados.</p> : (
         <ul>
           {records.map((r) => (
             <li key={r.id}>
-              <strong>{r.date}</strong> · {r.kind === "oficial"
+              <strong>{DAY(r.date)}</strong> · {r.kind === "oficial"
                 ? `${r.examen ?? "Examen"}: ${Object.entries(r.skills ?? {}).map(([k, v]) => `${SKILLS.find(([s]) => s === k)?.[1] ?? k} ${v}`).join(" · ")}`
-                : `Diagnóstico: ${r.modules?.sabe ?? 0} módulos sabidos, ${r.modules?.a_medias ?? 0} a medias, ${r.modules?.por_estudiar ?? 0} por estudiar`}
+                : `«Qué sabes y qué no»: ${r.modules?.sabe ?? 0} módulos sabidos, ${r.modules?.a_medias ?? 0} a medias, ${r.modules?.por_estudiar ?? 0} por estudiar`}
             </li>
           ))}
         </ul>

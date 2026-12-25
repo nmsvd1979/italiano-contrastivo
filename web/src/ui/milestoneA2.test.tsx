@@ -100,7 +100,7 @@ describe("examen de hito A2: texto propio", () => {
     const store = await toText();
     writeText(BAD);
     for (const box of await screen.findAllByRole("checkbox")) fireEvent.click(box);
-    expect(screen.getByText(/todavía no cuenta/)).toBeTruthy();
+    expect(screen.getByText(/Todavía no cuenta: tiene \d+ errores típicos y el máximo es 2\.$/)).toBeTruthy();   // la rúbrica está cumplida: no se nombra
     fireEvent.click(screen.getByRole("button", { name: "Seguir" }));
     await oral();
     expect(await screen.findByText("Todavía no")).toBeTruthy();

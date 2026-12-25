@@ -33,7 +33,7 @@
   "note": "Canal de YouTube de videos para aprender italiano.",
   "task": "Mira un video corto sin pausar para ver cuánto entiendes por el contexto; después míralo con subtítulos (si los tiene) y anota 5 palabras nuevas.",
   "verified": "2026-11-23",
-  "warning": "No pude confirmar el nivel ni el formato de los videos: prueba uno y decide si lo entiendes."
+  "warning": "El nivel y el formato de los videos no están confirmados: prueba uno y decide si lo entiendes."
  },
  {
   "id": "raiplay-sound",
@@ -50,7 +50,7 @@
   "note": "Radio y podcasts de la RAI (televisión pública italiana), en italiano nativo.",
   "task": "Elige un programa breve de un tema que te interese y escucha 10 minutos. No intentes entenderlo todo: busca solo las ideas principales y 3 palabras que se repitan.",
   "verified": "2026-11-23",
-  "warning": "Italiano nativo sin adaptar. No pude confirmar si todo el contenido está disponible fuera de Italia."
+  "warning": "Italiano nativo sin adaptar. No está confirmado que todo el contenido se pueda ver fuera de Italia."
  },
  {
   "id": "raiplay",

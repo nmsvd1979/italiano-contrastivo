@@ -125,7 +125,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   const readingOf = (id: string) => (pack.readings ?? []).find((r) => r.id === id);
   if (mode.kind === "roleplay") { const r = readingOf(mode.rp.reading); return r ? <RolePlayRun rp={mode.rp} reading={r} store={store} onExit={back} exitLabel="Volver a «Hablar y escribir»" onComplete={(recorded) => void mark("habla", mode.rp.id, recorded)} /> : <p>Falta el diálogo.</p>; }
   if (mode.kind === "interview") return <InterviewRun questions={interviewRound(sp, pack.course, module.id, Math.floor(Date.now() / 86_400_000))   /* cambia cada día */} store={store} onExit={back} onComplete={(recorded) => { void mark("habla", INTERVIEW_ID, recorded); back(); }} />;
-  if (mode.kind === "task") return <TaskRun task={mode.task} store={store} onExit={back} onComplete={(_c, _t, recorded) => { void mark("habla", mode.task.id, recorded); back(); }} />;
+  if (mode.kind === "task") return <TaskRun task={mode.task} store={store} onExit={back} exitLabel="Volver a «Hablar y escribir»" onComplete={(_c, _t, recorded) => void mark("habla", mode.task.id, recorded)} />;
   if (mode.kind === "write") {
     return (
       <main>

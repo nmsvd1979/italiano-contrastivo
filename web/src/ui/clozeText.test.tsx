@@ -50,9 +50,24 @@ describe("relato con huecos", () => {
     render(<ClozeText item={relato} onAnswer={onAnswer} />);
     pick(1, "ho guardato"); pick(2, "è squillato"); pick(3, "non rispondevo"); pick(4, "rispondevo"); pick(5, "ho sentito");
     expect(screen.getByText(/3 de 5 huecos\. Se aprueba con 4/)).toBeTruthy();
-    expect(screen.getByText(/Hueco 1: guardavo/)).toBeTruthy();
+    expect(screen.getAllByRole("listitem").map((x) => x.textContent).join(" ")).toMatch(/Hueco 1: guardavo\. Mentre.*Hueco 4: ho risposto\./);
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(false);
+  });
+
+  // docs/loop/ronda-14-disenador.md, I2: las opciones salían fuera de la pantalla, el segundo toque las escondía y no se pasaba al siguiente.
+  it("las opciones están a la vista desde el principio y al elegir se pasa solo al siguiente hueco vacío", () => {
+    render(<ClozeText item={relato} onAnswer={() => undefined} />);
+    const state = (n: number) => screen.getByLabelText(`Hueco ${n}`).getAttribute("data-state");
+    expect(state(1)).toBe("open");
+    fireEvent.click(screen.getByLabelText("Hueco 1"));
+    fireEvent.click(screen.getByLabelText("Hueco 1"));   // tocarlo dos veces no lo esconde
+    fireEvent.click(screen.getByText("guardavo"));
+    expect(state(2)).toBe("open");
+    fireEvent.click(screen.getByLabelText("Hueco 5"));
+    fireEvent.click(screen.getByText("sentivo"));
+    expect(screen.getByText("ho sentito").closest("p")!.textContent).toMatch(/^Era ho sentito\. A un tratto/);   // fallado: dice cuál era
+    expect(state(2)).toBe("open");   // vuelve al que quedó vacío
   });
 
   it("un hueco contestado no se puede cambiar y la traducción está a un toque", () => {

@@ -31,17 +31,16 @@ export function LibraryScreen({ pack, store, focus }: { pack: ContentPack; store
     await finishExterna(store, new Date());
     setLogged((l) => ({ ...l, [r.id]: (l[r.id] ?? 0) + minutes }));
   };
-  const items = pick(library, level, kind);
   const card = (r: Resource, open = false) => (
     <>
-            <h2><a href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a></h2>
+            <h2><a className="tap" href={r.url} target="_blank" rel="noopener noreferrer">{r.title}</a></h2>
             <p><small>{KIND_LABEL[r.kind]} · {r.cost} · {LANG_LABEL[r.lang]} · {r.levels.join("–")}</small></p>
             <p>{r.note}</p>
             <p><strong>10 minutos:</strong> {r.task}</p>
             {r.warning && <p className="note"><small>⚠ {r.warning}</small></p>}
             <details open={open}>
               <summary>Registrar el tiempo que le dediqué</summary>
-              <p>{MINUTES.map((m) => <button key={m} type="button" className="level" style={{ marginRight: 6 }} onClick={() => void log(r, m)}>{m} min</button>)}</p>
+              <p style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>{MINUTES.map((m) => <button key={m} type="button" className="level" onClick={() => void log(r, m)}>{m} min</button>)}</p>
               <p><small>Suma a «{STRAND_LABEL[r.strand]}».</small></p>
             </details>
             {logged[r.id] ? <p role="status"><small>Registrado: {logged[r.id]} min en «{STRAND_LABEL[r.strand]}».</small></p> : null}
@@ -49,6 +48,7 @@ export function LibraryScreen({ pack, store, focus }: { pack: ContentPack; store
   );
   // la misma propuesta que anuncia «Italiano real» en Hoy: se ve al entrar por la pestaña, sin depender de un enlace
   const today = focus ? library.find((r) => r.id === focus) : suggestExternal(library, own, localDate(new Date())) ?? undefined;
+  const items = pick(library, level, kind).filter((r) => r.id !== today?.id);   // la propuesta de hoy ya está arriba: no se repite
   return (
     <main>
       <h1>Más italiano real</h1>

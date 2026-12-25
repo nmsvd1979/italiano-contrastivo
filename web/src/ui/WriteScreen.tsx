@@ -56,8 +56,9 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: reviewErrors(draft.text, pack?.verbs) } : null));
   const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs, pack && "course" in pack && "lexemes" in pack ? tongueOf(pack as ContentPack) : undefined) : []), [checked, pack]);
+  const counts = !!onChecked && !!checked && wordCount(checked.text) >= minWords && !problem, slips = checked ? checked.errors.length + extra.length : 0;
   return (
-    <section>
+    <section className="own-text">
       {message && (
         <div className="ask">
           <p className="eyebrow">Mensaje de {message.from}</p>
@@ -73,9 +74,10 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); if (draftKey) saveDraft(draftKey, { text: e.target.value }); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = reviewErrors(text, pack?.verbs); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
+      {!(exam && checked) && <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = reviewErrors(text, pack?.verbs); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>}
       {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
+      {counts && <p className="note" role="status"><strong>Este paso queda hecho.</strong> {slips > 0 ? `Pero hay ${slips === 1 ? "un error" : `${slips} errores`} por corregir: arréglalo${slips === 1 ? "" : "s"} arriba y vuelve a tocar «Revisar».` : "La app no comprueba si hiciste todo lo que pide la consigna: repásalo tú."}</p>}
       {checked && afterSent}
       {checked && (
         <section aria-live="polite" style={{ marginTop: 16 }}>
@@ -85,7 +87,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
             <ul>
               {checked.errors.map((e) => (
                 <li key={`${e.code}-${e.start}`}>
-                  <strong lang="it">«{e.found}»</strong>{e.suggestion ? <> → <strong lang="it">{e.suggestion}</strong></> : <> → bórralo</>}
+                  <strong lang="it">«{e.found.trim()}»</strong>{e.suggestion ? <> → <strong lang="it">{e.suggestion}</strong></> : <> → bórralo</>}
                   <p>{e.message}</p>
                 </li>
               ))}
@@ -100,7 +102,9 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
           <p><small>Revisión automática con reglas propias: cubre solo los errores más típicos del español y puede equivocarse.</small></p>
         </section>
       )}
-      {text.trim() && (!exam || checked !== null) && <CorrectionPanel text={text} store={store} defaultLevel={level} />}
+      {text.trim() && (!exam || checked !== null) && (exam
+        ? <details className="ficha"><summary><strong>Pedir una corrección completa (opcional)</strong></summary><CorrectionPanel text={text} store={store} defaultLevel={level} /></details>
+        : <CorrectionPanel text={text} store={store} defaultLevel={level} />)}
     </section>
   );
 }

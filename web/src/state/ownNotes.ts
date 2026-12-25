@@ -222,7 +222,7 @@ function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
   for (const m of text.matchAll(re("(mi|ti|gli|le|ci|vi)\\s+(manca)(?=\\s+(?:i|gli)\\s)"))) say(m.index, m[0], `${m[1]} mancano`, "Son varios los que faltan, y el verbo concuerda con ellos.");
   // «Vicino di casa» es el vecino; ante un pronombre, siempre es el lugar.
   for (const m of text.matchAll(re("vicino\\s+di\\s+(me|te|lui|lei|noi|voi|loro)"))) say(m.index, m[0], `vicino a ${m[1]}`, "Para decir «cerca de» o «al lado de», tras «vicino» va «a».");
-  if (detector) for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.start, e.found, e.suggestion, e.message, e.code); else out.push({ note: `Sobra «${e.found.trim()}». ${e.message}` });
+  if (detector) for (const e of detectErrors(text)) if (!seen.some(([a, b]) => e.start < b && a < e.end)) if (e.suggestion) say(e.start, e.found, e.suggestion, e.message, e.code); else if (!out.some((o) => o.start !== undefined && o.start < e.end && e.start < o.end!)) out.push({ note: `Sobra «${e.found.trim()}». ${e.message}`, start: e.start, end: e.end });
   for (const m of text.matchAll(re(`(${Object.keys(IN_COURSE).join("|")})(?=\\s+(?:sempre\\s+|ancora\\s+|già\\s+)?\\p{L}+(?:ando|endo)${E})`))) if (!NOT_GERUND.test(text.slice(m.index + m[0].length))) say(m.index, m[0], /^sono$/i.test(m[1]) && /(?<!\p{L})(?:loro|(?:i|gli|le)\s+(?:(?:miei|tuoi|suoi|mie|tue|sue|nostr[ie]|vostr[ie])\s+)?\p{L}+)\s+(?:non\s+)?$/iu.test(text.slice(0, m.index)) ? "stanno" : IN_COURSE[m[1].toLowerCase()], "Para lo que está pasando ahora se usa «stare» + gerundio, no «essere»: sto parlando.");
   return out;
 }

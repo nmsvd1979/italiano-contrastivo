@@ -29,8 +29,9 @@ export function suggestExternal(library: Resource[], level: string, date: string
   const lv = level.replace("+", "");
   const all = library.filter((r) => r.strand === "entrada" && r.cost !== "pago" && EXPOSURE.includes(r.kind) && (r.levels as string[]).includes(lv)).sort((a, b) => a.id.localeCompare(b.id));
   // Si hay recursos pensados para empezar en tu nivel, la propuesta sale de ellos (no un canal de nivel más alto el primer día).
-  const forLevel = all.filter((r) => r.levels[0] === lv);
-  const list = forLevel.length ? forLevel : all;
+  const forLevel = all.filter((r) => r.levels[0] === lv), base = forLevel.length ? forLevel : all;
+  const inItalian = base.filter((r) => r.lang !== "en");   // «Italiano real» no propone un curso explicado en inglés si hay otra cosa (docs/loop/ronda-14-disenador.md, menor 20)
+  const list = inItalian.length ? inItalian : base;
   if (!list.length) return null;
   const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
   return list[((day % list.length) + list.length) % list.length];

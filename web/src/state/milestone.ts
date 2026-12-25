@@ -203,6 +203,13 @@ export type TextResult = { words: number; errors: number; checked: number; total
 /** El texto cuenta si tiene las palabras pedidas, no tiene más de 2 errores típicos detectados al entregarlo y cumples la mitad de la rúbrica. */
 export const textPassed = (r: TextResult): boolean => r.words >= r.min && r.errors <= HITO.TEXT_MAX_ERRORS && r.total > 0 && r.checked / r.total >= HITO.PASS_ORAL;
 
+/** Lo que le falta al texto para contar, en palabras; vacío si cuenta. Antes, con 0 errores, decía igual «hacen falta 2 errores o menos» (docs/loop/ronda-14-disenador.md, menor 4). */
+export const textMissing = (r: TextResult): string[] => [
+  r.words < r.min && `llega a ${r.words} palabras y hacen falta ${r.min}`,
+  r.errors > HITO.TEXT_MAX_ERRORS && `tiene ${r.errors} errores típicos y el máximo es ${HITO.TEXT_MAX_ERRORS}`,
+  !(r.total > 0 && r.checked / r.total >= HITO.PASS_ORAL) && `cumpliste ${r.checked} de ${r.total} puntos de la lista y hacen falta ${Math.ceil(r.total * HITO.PASS_ORAL)}`,
+].filter((x): x is string => !!x);
+
 /** Quién valoró la parte oral: tu pareja (0, 1 o 2 puntos por criterio) o tú (casillas). */
 export type Oral = { checked: number; total: number; by: "pareja" | "yo"; /** Algún criterio quedó en «No». */ zero?: boolean };
 /** Con tu pareja hace falta el 60 % de los puntos, como en las demás partes, y ningún criterio en «No»; si te evalúas tú, la mitad de la rúbrica. */

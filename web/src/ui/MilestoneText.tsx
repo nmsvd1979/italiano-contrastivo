@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { HITO, milestoneTexts, TEXT_RUBRIC_ES, textPassed, type TextResult } from "../state/milestone";
+import { milestoneTexts, TEXT_RUBRIC_ES, textMissing, type TextResult } from "../state/milestone";
 import type { ContentPack } from "../content/load";
 import { clearDraft, loadDraft, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
@@ -25,11 +25,12 @@ export function MilestoneText({ spec, index, count, store, pack, draftKey, level
       <ul className="options">
         {TEXT_RUBRIC_ES.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
       </ul>
-      <p role="status">{result.errors > 0 ? `Tenía ${result.errors} ${result.errors === 1 ? "error típico" : "errores típicos"} al entregarlo. ` : "No se detectó ninguno de los errores que sé buscar. "}{textPassed(result) ? "Con esto el texto cuenta." : `Con esto el texto todavía no cuenta: hacen falta ${HITO.TEXT_MAX_ERRORS} errores o menos y la mitad de la rúbrica.`}</p>
+      <p role="status">{textMissing(result).some((m) => /errores típicos/.test(m)) ? "" : result.errors > 0 ? `Tenía ${result.errors} ${result.errors === 1 ? "error típico" : "errores típicos"} al entregarlo. ` : "No se detectó ninguno de los errores que sé buscar. "}{textMissing(result).length ? `Todavía no cuenta: ${textMissing(result).join("; ")}.` : "Con esto el texto cuenta."}</p>
     </section>
   );
   return (
     <main>
+      {!sent && <p><a className="tap" href="#/ruta" style={{ textDecoration: "none" }}>‹ Guardar y salir</a></p>}
       <p className="runner-meta">Escribir · {index + 1} de {count}</p>
       {!sent && <ExamClock startedAt={started.current} suggestedSecs={spec.minutes * 60} />}
       <h1>{spec.title}</h1>

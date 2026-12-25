@@ -147,13 +147,16 @@ function PaceCard({ pace, today }: { pace: Pace; today: string }) {
         : <small>Cuando estudies, aquí verás tus horas reales y las que harían falta para tu meta.</small>}</p>
       {pace.read.readings > 0 && <p>En «Leer más»: <b>{pace.read.words.toLocaleString("es")} palabras leídas</b> en {pace.read.readings} {pace.read.readings === 1 ? "lectura" : "lecturas"}. <a className="tap" href="#/leer">Leer otra</a></p>}
       {pace.read.readings === 0 && pace.totalHours > 0 && <p><small>Leer mucho texto fácil también cuenta: prueba <a className="tap" href="#/leer">Leer más</a>.</small></p>}
-      {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
       {goal && (
-        <p>Para llegar a {goal.id} (≈ {goal.refHours} h de referencia; el FSI da 600–750 h de clase para el italiano){" "}
+        <p>Para llegar a {goal.id}{" "}
           {goal.needs.map((n, i) => <span key={n.months}>{i > 0 ? " y " : ""}en {n.months} meses harían falta unas <b>{num(n.hoursPerWeek)} h por semana</b> (≈ {Math.round(n.minutesPerDay)} min al día)</span>)}.
           {!early && goal.monthsAtRecentPace !== undefined && <> A tu ritmo de las últimas 4 semanas serían {span(goal.monthsAtRecentPace)}.</>}</p>
       )}
-      <p><small>La guía de Hoy son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
+      <details className="fine"><summary>De dónde salen estas cifras</summary>
+        {goal && <p><small>Para {goal.id} se toman ≈ {goal.refHours} h de estudio en total; el FSI da 600–750 h de clase para el italiano.</small></p>}
+        {level && <p><small>Nivel {level.id}: referencia de ≈ {level.refHours} h acumuladas (Cambridge, para quien aprende inglés; para un hispanohablante con italiano no hay una cifra medida). Las horas no son el nivel: lo decide el examen de hito.</small></p>}
+        <p><small>La guía de Hoy son 45 min diarios más 30 a la semana con tu pareja: a ese ritmo, A1 y A2 toman cerca de un año. Es una estimación, no una promesa.</small></p>
+      </details>
     </section>
   );
 }

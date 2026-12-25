@@ -135,10 +135,11 @@ export function lessonPractice(unit: Unit, pack: ContentPack, tries = 0, failed:
   if (failed.length) {
     // Primero lo que falló en la prueba, completando y ordenando; luego el resto de la tanda. La prueba que sigue usa otras frases.
     const own = unitItems(unit, pack, failed);
-    const redo = failed.flatMap((id) => { const list = own.get(id) ?? []; return [list.find((x) => x.type === "cloze"), list.find((x) => x.type === "reorder")].filter((x): x is Item => !!x); }).slice(0, 6);
-    const rest = lessonPractice(unit, pack, tries).filter((x) => !redo.includes(x));
+    const of = (type: string) => failed.flatMap((id) => (own.get(id) ?? []).find((x) => x.type === type) ?? []).slice(0, 3), fill = of("cloze"), order = of("reorder");
+    const rest = lessonPractice(unit, pack, tries).filter((x) => !fill.includes(x) && !order.includes(x)).slice(-Math.max(1, PRACTICE_MAX - fill.length - order.length));
     // La tanda va de fácil a difícil: se recorta por el principio (elegir). Cortando el final se perdían siempre los de escribir la frase entera (docs/loop/ronda-08-profesor.md, menor 8).
-    return [...redo, ...rest.slice(-Math.max(1, PRACTICE_MAX - redo.length))];
+    // Entre completar una frase y ordenarla van otras: seguidas, la segunda se contestaba copiando la primera (docs/loop/ronda-14-principiante.md, menor 10).
+    return [...fill, ...rest.slice(0, 3), ...order, ...rest.slice(3)];
   }
   if (tries % 2 === 0) return practiceItems(unit, pack);
   const other = practiceItems(unit, pack, {}, undefined, 2);

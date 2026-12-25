@@ -17,8 +17,8 @@ const isTyping = (el: Element | null) => el instanceof HTMLTextAreaElement || (e
 function useKeyboardOpen(): boolean {
   const [open, setOpen] = useState(() => isTyping(document.activeElement));
   useEffect(() => {
-    const update = () => setOpen(isTyping(document.activeElement));
-    const onOut = () => setTimeout(update, 250);   // al pasar de un campo a otro, el foco llega un instante después; y si la barra vuelve antes de que termine el toque, el botón se mueve y el toque se pierde (docs/loop/ronda-08-disenador.md, I2)
+    const update = () => { if (isTyping(document.activeElement)) setOpen(true); else setTimeout(() => setOpen(isTyping(document.activeElement)), 250); };   // al tocar un botón, el foco pasa a él antes de soltar: si la barra vuelve ahí, tapa el botón y el toque se pierde (docs/loop/ronda-14-disenador.md, menor 5)
+    const onOut = () => setTimeout(() => setOpen(isTyping(document.activeElement)), 250);   // al pasar de un campo a otro, el foco llega un instante después; y si la barra vuelve antes de que termine el toque, el botón se mueve y el toque se pierde (docs/loop/ronda-08-disenador.md, I2)
     document.addEventListener("focusin", update);
     document.addEventListener("focusout", onOut);
     return () => { document.removeEventListener("focusin", update); document.removeEventListener("focusout", onOut); };

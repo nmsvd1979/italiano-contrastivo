@@ -261,7 +261,7 @@ main > .acts, main .how .acts, section > .acts { display: flex; flex-wrap: wrap;
 .feedback .acts details { flex: 1; min-width: 0; margin: 0; }
 .feedback .acts a.button { flex: none; }
 .feedback details p { font-size: var(--t-sm); margin-top: var(--sp1); }
-.feedback summary { min-height: 44px; display: flex; align-items: center; justify-content: flex-start; color: var(--bad); font-weight: 600; font-size: var(--t-sm); }
+.feedback summary { min-height: 44px; display: flex; align-items: center; justify-content: flex-start; color: var(--accent); font-weight: 600; font-size: var(--t-sm); }
 .feedback a.button { min-height: 44px; background: transparent; border-color: color-mix(in srgb, var(--bad) 40%, transparent); font-size: var(--t-sm); }
 .feedback button.primary { width: 100%; margin-top: var(--sp1); position: sticky; bottom: 0; box-shadow: 0 0 0 10px var(--fb-bg), 0 24px 0 10px var(--fb-bg); }   /* pegado al pie de la hoja: si la corrección es larga, no queda fuera de la pantalla */
 .feedback .speak button { background: color-mix(in srgb, var(--card) 70%, transparent); }
@@ -633,12 +633,17 @@ button.level { min-height: 44px; padding: 6px 14px; }
 
 /* Relato con huecos (cloze_text): los huecos son botones dentro del texto */
 .cloze-text .big { line-height: 2.1; }
-.cloze-text .gap { display: inline-block; min-width: 4.5em; min-height: 0; padding: 0 10px; margin: 0 2px; font: inherit; border: 1px dashed var(--line, #b9b5ad); border-radius: 8px; background: transparent; }
-.cloze-text .gap[data-state="open"] { border-style: solid; }
-.cloze-text .gap[data-state="correct"] { border-style: solid; }
-.cloze-text .gap[data-state="wrong"] { border-style: solid; text-decoration: line-through; }
-.cloze-text .gap-options { grid-template-columns: 1fr 1fr; }
-.cloze-text .why { margin: 0 0 var(--sp3); }
+.cloze-text { padding-bottom: 260px; }   /* sitio para la hoja: el último hueco también se puede subir hasta quedar a la vista */
+.cloze-text .gap { display: inline-block; min-width: 4.5em; min-height: 44px; padding: 0 10px; margin: 2px; font: inherit; line-height: 42px; border: 1.5px dashed var(--muted); border-radius: 10px; background: var(--card); color: var(--ink); opacity: 1; }
+.cloze-text .gap[data-state="open"] { border: 1.5px solid var(--accent); background: var(--accent); color: var(--accent-ink); }
+.cloze-text .gap[data-state="correct"] { border: 1.5px solid var(--ok); background: var(--ok-bg); }
+.cloze-text .gap[data-state="wrong"] { border: 1.5px solid var(--bad); color: var(--bad); text-decoration: line-through; }
+.gap-sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; padding: var(--sp3) 20px calc(var(--sp4) + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0; box-shadow: 0 -8px 24px color-mix(in srgb, var(--ink) 10%, transparent); }
+.gap-sheet > div { max-width: 520px; margin: 0 auto; }
+.gap-sheet .eyebrow { margin: 0 0 var(--sp2); }
+.gap-sheet .gap-options { grid-template-columns: 1fr 1fr; margin: 0; }
+.gap-sheet .why { margin: 0 0 var(--sp3); padding-left: var(--sp3); border-left: 3px solid var(--ok); font-size: var(--t-sm); line-height: 1.4; }
+.gap-sheet .why[data-ok="false"] { border-color: var(--bad); }
 
 /* «Ahora:» en Hoy: texto normal en vez de pequeño y apagado (el gris sobre la tarjeta daba 4,3:1). */
 .hero .now-step { color: var(--ink); font-size: var(--t-sm); }
@@ -1012,3 +1017,14 @@ ul.missed li { margin: 0; line-height: 1.3; }
 .ask .tofix + .big { margin-top: var(--sp4); }
 main.center section[aria-label="Lo que más fallaste"] { width: 100%; text-align: left; }
 .ask .tofix del { text-decoration-color: var(--bad); text-decoration-thickness: 1.5px; }
+
+/* Ronda 14: «Volver» no va pegado al botón principal; lo propio de un texto entregado se lee como una sola hoja, no como tarjetas dentro de tarjetas. */
+.back { margin-top: var(--sp6); }
+.own-text section { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; padding: var(--sp4) 0 0; margin: var(--sp4) 0 0; }
+.own-text details.ficha { margin-top: var(--sp4); }
+.own-text details.ficha section:first-of-type { border-top: 0; margin-top: 0; }
+.rubric .time button { min-height: 48px; }
+main.center section.note { text-align: left; }
+.rec-line { margin-bottom: var(--sp6); }
+.ask p:has(.speak) + p.big { margin-top: var(--sp3); }
+.feedback ul { margin: 0 0 var(--sp2); padding-left: 18px; font-size: var(--t-sm); line-height: 1.45; }

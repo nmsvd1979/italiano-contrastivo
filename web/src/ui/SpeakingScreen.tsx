@@ -241,7 +241,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
           <div className="rp-dock">
             <p className="rp-note">Compárate con el modelo. ¿Cómo te fue?</p>
             <div className="rp-rate">
-              {(["otra", "casi", "bien"] as const).map((r) => <button key={r} type="button" className={r === "bien" ? "primary" : ""} onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
+              {(["otra", "casi", "bien"] as const).map((r) => <button key={r} type="button" onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
             </div>
           </div>
         )}
@@ -250,26 +250,55 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
   );
 }
 
-/** Tarea oral. Con `onComplete` (examen de hito) termina entregando cuántos puntos de la rúbrica cumpliste, en vez de volver a Hablar. */
-export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTask; store: Store; onExit: () => void; onComplete?: (checked: number, total: number, recorded: boolean) => void }) {
+/**
+ * Tarea oral. Cierra con lo que lograste y una sola cosa que repetir: antes «Ver mi resultado» devolvía a la lista sin mostrar nada
+ * (docs/loop/ronda-14-disenador.md, I3). `onComplete` recibe cuántos puntos cumpliste; con `exam`, el resultado lo muestra el examen.
+ */
+export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Volver a Hablar" }: { task: SpeakingTask; store: Store; onExit: () => void; onComplete?: (checked: number, total: number, recorded: boolean) => void; exam?: boolean; exitLabel?: string }) {
   const player = usePlayer();
   const rec = useRecorder();
   useEffect(() => { try { window.scrollTo(0, 0); } catch { /* sin ventana */ } }, []);   // se abría a media página
-  const [phase, setPhase] = useState<"prep" | "speak" | "check">("prep");
-  const [checks, setChecks] = useState<boolean[]>(task.checklist_es.map(() => false));
+  const [phase, setPhase] = useState<"prep" | "speak" | "check" | "result">("prep");
+  useEffect(() => { if (phase === "check" || phase === "result") try { window.scrollTo(0, 0); } catch { /* sin ventana */ } }, [phase]);
+  const [checks, setChecks] = useState<ReadonlySet<string>>(new Set());
+  const [rubric, setRubric] = useState<Rubric>(RUBRIC3.map(() => null));
   const [copied, setCopied] = useState<"ok" | "fail" | null>(null);
   const started = useRef(0);
-  const [minutes, setMinutes] = useState(0);
   const [spokenSecs, setSpokenSecs] = useState(0);
   const prompt = voicePrompt(task);
   // Solo cuenta el tiempo que de verdad se grabó: antes sumaba al menos un minuto aunque no hablaras (diagnóstico 2026-12-17, G-2).
   const finish = async (recording: boolean) => {
     const secs = recording ? Math.min(task.minutes * 2 * 60, Math.round((Date.now() - started.current) / 1000)) : 0;
-    setMinutes(Math.round(secs / 60));
     setSpokenSecs(secs);
     if (secs > 0) await addDaySeconds(store, "salida", secs);
     setPhase("check");
   };
+  const recorded = spokenSecs > 0, wanted = task.speak_min ?? task.minutes;
+  const points = task.checklist_es.filter((c) => recorded || !/^Me escuch/.test(c));   // sin grabación no hay nada que escuchar
+  const met = points.filter((c) => checks.has(c));
+  const short = recorded && spokenSecs < wanted * 60 * 0.6;
+  if (phase === "result") {
+    const weak = rubric.findIndex((v) => v !== null && v !== "Sí"), missed = points.find((c) => !checks.has(c));
+    const next = weak >= 0 ? RUBRIC3_TIP[weak] : short ? "Alarga cada respuesta: añade un porqué o un detalle." : missed ? `Trabaja este punto: «${missed.replace(/\.$/, "")}».` : "Intenta hablar un poco más, sin mirar las preguntas.";
+    return (
+      <main className="center">
+        <p className="eyebrow" lang="it">{task.title}</p>
+        <h1>Listo</h1>
+        <p>{recorded ? <>Hablaste <strong>{clock(spokenSecs)}</strong>; el tiempo ya se sumó a «Escribir y hablar».</> : "Esta vez no quedó grabado, así que el tiempo no se suma."}</p>
+        {met.length > 0 ? (
+          <section className="learned" aria-label="Lo que lograste">
+            <h2>Lo que lograste ({met.length} de {points.length})</h2>
+            <ul>{met.map((c) => <li key={c}>✓ {c}</li>)}</ul>
+          </section>
+        ) : <p>No marcaste ningún punto de la lista. Es tu propia nota: la app no escuchó tu pronunciación.</p>}
+        <section className="note" aria-label="Para la próxima"><p><strong>Para la próxima, una sola cosa:</strong> {next}</p></section>
+        <div className="actions-bottom" style={{ gap: 10 }}>
+          <button type="button" style={{ flex: 1 }} onClick={() => { rec.reset?.(); setChecks(new Set()); setRubric(RUBRIC3.map(() => null)); setSpokenSecs(0); setPhase("prep"); }}>Repetirla</button>
+          <button type="button" className="primary" style={{ flex: 2 }} onClick={onExit}>{exitLabel}</button>
+        </div>
+      </main>
+    );
+  }
   const copy = async () => { try { await navigator.clipboard.writeText(prompt); setCopied("ok"); } catch { setCopied("fail"); } };
   return (
     <main>
@@ -301,45 +330,41 @@ export function TaskRun({ task, store, onExit, onComplete }: { task: SpeakingTas
           {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
           <SpokenFeedback audio={rec.blob ?? null} level={(task.level === "A2" ? "A2" : "A1")} task={task.title} store={store} />
           <h2>Autoevaluación</h2>
-          <Rubric3 recorded={!!rec.url} />
-          <p><small>Escúchate y marca lo que sí cumpliste. No hay nota automática: sirve para ver qué repetir.</small></p>
+          <p>{recorded ? <>Hablaste {clock(spokenSecs)}; la tarea pide unos {wanted} min{short ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</> : "No quedó grabado: responde con lo que recuerdes. El tiempo sin grabar no se suma."}</p>
+          <Rubric3 recorded={recorded} value={rubric} onChange={setRubric} />
+          <h3>Marca lo que sí cumpliste</h3>
           <ul className="options">
-            {task.checklist_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => setChecks((x) => x.map((v, k) => (k === i ? e.target.checked : v)))} /> {c}</label></li>)}
+            {points.map((c) => <li key={c}><label><input type="checkbox" checked={checks.has(c)} onChange={(e) => { const on = e.target.checked; setChecks((x) => { const s = new Set(x); if (on) s.add(c); else s.delete(c); return s; }); }} /> {c}</label></li>)}
           </ul>
-          <p role="status">Cumpliste {checks.filter(Boolean).length} de {checks.length}. Se sumaron {minutes} min a «Escribir y hablar».</p>
-          {spokenSecs > 0 && <p role="status">Hablaste {clock(spokenSecs)}; la tarea pide unos {task.speak_min ?? task.minutes} min{spokenSecs < (task.speak_min ?? task.minutes) * 60 * 0.6 ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</p>}
+          <p role="status">Cumpliste {met.length} de {points.length}. No hay nota automática: sirve para ver qué repetir.</p>
           <details>
             <summary>Practicar con una IA gratuita en modo de voz</summary>
             <p><small>Pega este encargo en la app gratuita de ChatGPT, Gemini o Claude y usa su modo de voz. La IA puede equivocarse al corregir: tómalo como una segunda opinión, no como verdad.</small></p>
             <textarea readOnly rows={8} value={prompt} aria-label="Encargo para la IA" style={{ width: "100%" }} onFocus={(e) => e.currentTarget.select()} />
             <p><button type="button" onClick={() => void copy()}>Copiar encargo</button> {copied === "ok" && <span role="status">Copiado.</span>}{copied === "fail" && <span role="status">No se pudo copiar: selecciona el texto.</span>}</p>
           </details>
-          <p><small>Preguntas de {task.source.book} ({task.source.authors}), {task.source.license}: <a href={task.source.url} target="_blank" rel="noopener noreferrer">{task.source.chapter}</a>. {task.adaptation} Traducciones y rúbrica: IA, sin revisar por un nativo.</small></p>
-          <div style={{ marginTop: 16 }}>{onComplete
-            ? <button type="button" className="primary block" onClick={() => onComplete(checks.filter(Boolean).length, checks.length, spokenSecs > 0)}>Ver mi resultado</button>
-            : <button type="button" className="primary block" onClick={onExit}>Volver a Hablar</button>}</div>
+          <p><small>{task.source.chapter ? <>Preguntas de {task.source.book} ({task.source.authors}), {task.source.license}: <a href={task.source.url} target="_blank" rel="noopener noreferrer">{task.source.chapter}</a>. </> : null}{task.adaptation} Traducciones y rúbrica: IA, sin revisar por un nativo.</small></p>
+          <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { onComplete?.(met.length, points.length, recorded); if (!exam) setPhase("result"); }}>Ver mi resultado</button></div>
         </>
       )}
-      {phase !== "check" && <p><button type="button" onClick={onExit}>‹ Volver</button></p>}
+      {phase !== "check" && <p className="back"><button type="button" className="link" onClick={onExit}>‹ Volver</button></p>}
     </main>
   );
 }
 
 /** Tres criterios fijos para escucharte con referencia (como los de CILS, sin nota automática de pronunciación; diagnóstico G-4, tarea 3.4). */
 export const RUBRIC3 = ["Sabía qué decir: no me quedé en blanco.", "Lo dije en italiano, sin pasar al español.", "Alguien que habla italiano me entendería."] as const;
-export function Rubric3({ recorded = true }: { recorded?: boolean }) {
-  const [vals, setVals] = useState<(string | null)[]>(RUBRIC3.map(() => null));
+/** Qué hacer la próxima vez si ese criterio no se cumplió. */
+export const RUBRIC3_TIP = ["Antes de empezar, piensa dos ideas para cada pregunta.", "Si te falta una palabra, dilo con otras en italiano en vez de pasar al español.", "Habla más despacio y pronuncia bien el final de cada palabra."] as const;
+type Rubric = (string | null)[];
+export function Rubric3({ recorded = true, value, onChange }: { recorded?: boolean; value: Rubric; onChange: (v: Rubric) => void }) {
   return (
-    <fieldset className="rubric">
-      <legend>{recorded ? "Escucha tu grabación y responde" : "Recuerda cómo te salió y responde"}</legend>
+    <section className="rubric" aria-label="Cómo te salió">
+      <p>{recorded ? "Escucha tu grabación y responde:" : "Recuerda cómo te salió y responde:"}</p>
       {RUBRIC3.map((c, i) => (
-        <div key={c} role="radiogroup" aria-label={c}>
-          <p>{c}</p>
-          {["Sí", "A medias", "No"].map((o) => <label key={o} style={{ marginRight: 12 }}><input type="radio" name={`rub${i}`} checked={vals[i] === o} onChange={() => setVals((v) => v.map((x, k) => (k === i ? o : x)))} /> {o}</label>)}
-        </div>
+        <fieldset key={c} className="time"><legend>{c}</legend><div>{["No", "A medias", "Sí"].map((o) => <button key={o} type="button" aria-pressed={value[i] === o} onClick={() => onChange(value.map((x, k) => (k === i ? o : x)))}>{o}</button>)}</div></fieldset>
       ))}
-      {vals.every(Boolean) && <p role="status"><small>{vals.every((v) => v === "Sí") ? "Bien: la próxima vez intenta hablar un poco más." : `Para la próxima: ${RUBRIC3.filter((_, i) => vals[i] !== "Sí").map((c) => c.split(":")[0].replace(/\.$/, "").toLowerCase()).join("; ")}.`}</small></p>}
-    </fieldset>
+    </section>
   );
 }
 

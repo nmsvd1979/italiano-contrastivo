@@ -25,7 +25,7 @@ export function WeekCard({ week }: { week: Seconds }) {
   return (
     <section aria-label="Tu semana">
       <h2>Tu semana</h2>
-      <p><small>{mins(total)} de {WEEK_GUIDE_MIN} min de guía ({DAILY_MIN_SECONDS / 60} min de lunes a sábado y 30 el domingo), contando solo el tiempo activo de 7 días. Cada barra va hasta su parte de la guía: ~{STRAND_GUIDE_MIN} min por tipo, en partes parecidas como propone Nation (una guía, no una meta demostrada).</small></p>
+      <p><small>{mins(total)} de {WEEK_GUIDE_MIN} min de guía en los últimos 7 días.</small></p>
       <ul className="week">
         {STRANDS.map((s) => {
           const m = (week[s] ?? 0) / 60;
@@ -33,16 +33,20 @@ export function WeekCard({ week }: { week: Seconds }) {
           const missing = Math.max(5, Math.round((STRAND_GUIDE_MIN - m) / 5) * 5);
           return (
             <li key={s} data-strand={s} data-met={met}>
-              <span className="t"><b>{STRAND_LABEL[s]}</b> <span>{met ? `${mins(week[s] ?? 0)} min ✓` : `${mins(week[s] ?? 0)} de ~${STRAND_GUIDE_MIN} min`}</span></span>
+              <span className="t"><b title={STRAND_HELP[s]}>{STRAND_LABEL[s]}</b> <span>{met ? `${mins(week[s] ?? 0)} min ✓` : `${mins(week[s] ?? 0)} de ~${STRAND_GUIDE_MIN} min`}</span></span>
               <span className="bar" aria-hidden="true"><i style={{ width: `${Math.min(100, Math.round((m / STRAND_GUIDE_MIN) * 100))}%` }} /></span>
               {met
                 ? <small>{s === "foco" ? "Cubierto: la ruta de Hoy se encarga." : "Cubierto esta semana."}</small>
-                : <small><a href={WHERE[s].href}>Te faltan ~{missing} min · {WHERE[s].label}</a> · {STRAND_HELP[s]}</small>}
+                : <small><a href={WHERE[s].href}>Te faltan ~{missing} min · {WHERE[s].label}</a></small>}
             </li>
           );
         })}
       </ul>
-      <p><small>Se mide solo lo que haces dentro de la app (y lo que registras en Italiano real); se deja de contar tras 2 min sin tocar la pantalla. La sesión con tu pareja suma si usas el reloj de la app.</small></p>
+      <details className="fine"><summary>Cómo se cuenta</summary>
+        <ul>{STRANDS.map((s) => <li key={s}><small><b>{STRAND_LABEL[s]}:</b> {STRAND_HELP[s]}</small></li>)}</ul>
+        <p><small>La guía son {DAILY_MIN_SECONDS / 60} min de lunes a sábado y 30 el domingo. Cada barra va hasta su parte: ~{STRAND_GUIDE_MIN} min por tipo, en partes parecidas como propone Nation (una guía, no una meta demostrada).</small></p>
+        <p><small>Se mide solo lo que haces dentro de la app (y lo que registras en Italiano real); se deja de contar tras 2 min sin tocar la pantalla. La sesión con tu pareja suma si usas el reloj de la app.</small></p>
+      </details>
     </section>
   );
 }

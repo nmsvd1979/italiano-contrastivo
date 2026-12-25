@@ -15,7 +15,7 @@ import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms } from "./lexicon"
 import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
-export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[]; /** La consigna en español: dice el género, el número o la palabra que se pide. */ es?: string; /** Solo vale lo que se oyó (dictado) o la opción buena: no se duda de si lo tuyo también vale. */ exact?: boolean };
+export type DiagnoseCtx = { verbs?: VerbsDoc; gloss?: (word: string) => string | undefined; /** ¿La palabra sale en los textos italianos de la app, solo en los españoles, o en ninguno? */ tongue?: (word: string) => "it" | "es" | undefined; /** Todas las respuestas aceptadas: se explica contra la más parecida, para no culpar a una palabra que otra trae. */ accepted?: readonly string[]; /** La consigna en español: dice el género, el número o la palabra que se pide. */ es?: string; /** Solo vale lo que se oyó (dictado) o la opción buena: no se duda de si lo tuyo también vale. */ exact?: boolean; /** Ejercicio de escucha: la respuesta es lo que suena. */ heard?: boolean };
 
 const PERSON_ES = ["yo (io)", "tú (tu)", "él o ella, y también usted (lui / lei / Lei)", "nosotros (noi)", "ustedes / vosotros (voi)", "ellos (loro)"];
 const TENSE_ES: Record<AnyTense, string> = { presente: "presente", imperfetto: "imperfetto", futuro: "futuro", condizionale: "condicional", passato: "passato prossimo" };
@@ -477,7 +477,7 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
   const differs = (g: Gap): Note => {
     const w = show(g.del), r = show(g.ins), one = g.ins.length === 1 ? glossOf(g.ins[0], b[g.j + 1], ctx) : "";
     const known = !ctx.tongue || g.del.every((x) => ctx.tongue!(x) === "it" || isDeterminer(x) || PRONOUNS.has(x));
-    return { text: `La respuesta de la app dice «${r}»${one}, no «${w}».${!ctx.tongue ? "" : known ? UNSURE : ` La app no conoce «${show(g.del.filter((x) => ctx.tongue!(x) !== "it" && CONTENT(x))) || w}».`}`, maybe: w };
+    return { text: `${ctx.heard ? "En el audio se oye" : "La respuesta de la app dice"} «${r}»${one}, no «${w}».${!ctx.tongue ? "" : known ? UNSURE : ` La app no conoce «${show(g.del.filter((x) => ctx.tongue!(x) !== "it" && CONTENT(x))) || w}».`}`, maybe: w };
   };
   const explain = (g: Gap): Note => { const text = causeOf(g.del[0], g.ins[0], place(g), ctx); return !text ? differs(g) : /^(?:Verbo:|Preposición: la respuesta|La respuesta)/.test(text) ? { text, maybe: g.del[0], of: g.del } : { text, of: g.del }; };
 

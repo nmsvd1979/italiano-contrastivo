@@ -49,7 +49,7 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
         <p>Vas a oír {questions.length} preguntas en italiano, <strong>sin verlas escritas</strong> y en orden al azar. Responde en voz alta con una frase completa, como en una conversación. Te puedes grabar para escucharte después.</p>
         <p><small>Si no entiendes, dilo en italiano —«Può ripetere, per favore?»— y vuelve a oírla. La app no escucha tu respuesta: al final tú decides cómo te fue.</small></p>
         <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); ask(queue[0]); }}><Icon name="oido" /> Empezar</button></div>
-        <p><button type="button" onClick={onExit}>‹ Volver</button></p>
+        <p className="back"><button type="button" className="link" onClick={onExit}>‹ Volver</button></p>
       </main>
     );
   }
@@ -91,9 +91,9 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
           <SpokenFeedback key={i} audio={rec.blob ?? null} level={q.module.startsWith("a2") ? "A2" : "A1"} task={`Responder a: ${q.it}`} store={store} />
           <p>¿Entendiste la pregunta y respondiste con una frase completa en italiano?</p>
           <div className="actions-bottom" style={{ display: "flex", gap: 8 }}>
-            <button type="button" className="primary" onClick={() => rate("bien")}>Bien</button>
-            <button type="button" onClick={() => rate("casi")}>Casi</button>
-            <button type="button" onClick={() => rate("otra")}>Otra vez</button>
+            <button type="button" style={{ flex: 1 }} onClick={() => rate("otra")}>Otra vez</button>
+            <button type="button" style={{ flex: 1 }} onClick={() => rate("casi")}>Casi</button>
+            <button type="button" style={{ flex: 1 }} onClick={() => rate("bien")}>Bien</button>
           </div>
         </>
       )}

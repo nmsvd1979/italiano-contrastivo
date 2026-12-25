@@ -98,7 +98,7 @@ export function Cloze({ item, onAnswer }: { item: ClozeItem; onAnswer: (correct:
           {retried && <button type="button" className="block" onClick={() => setResult(false)}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={result} exact={!!listen} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
+        <Feedback ok={result} heard={!!listen} exact={!!listen} answer={result ? undefined : <Marked segs={fillSegments(item.text, best)} glue="" />}
           said={result ? undefined : `${before}${spaced(value, before, after, (w) => tongue?.(w.toLowerCase()) === "it", best)}${after}`} right={listen ? undefined : full(best)} accepted={listen ? undefined : item.answers.flatMap((a) => equivalents(full(a), item.hint_es))}
           speak={listen ?? full(best)} es={item.hint_es ?? sentence?.es} codes={item.target_error_codes}
           extra={retried && result ? <p><small>Con la pista salió. La nota cuenta tu primer intento.</small></p> : undefined}

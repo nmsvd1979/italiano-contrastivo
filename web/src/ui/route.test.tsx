@@ -103,7 +103,7 @@ describe("diagnóstico «Qué sabes y qué no»", () => {
     fireEvent.click(screen.getByText("Empezar"));
     const first = pack.course.modules!.find((m) => m.units.length > 0)!;
     expect(await screen.findByText(new RegExp(first.title.slice(0, 12)))).toBeTruthy();
-    expect(screen.getByText(/bloque 1 de/)).toBeTruthy();
+    expect(screen.getByText(/Módulo 1 de/)).toBeTruthy();
     expect((await store.allUnits()).length).toBe(0);
   });
 });

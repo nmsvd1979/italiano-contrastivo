@@ -11,6 +11,8 @@ import { ItemView } from "./items/ItemView";
 import { asListenCloze } from "../state/listenCloze";
 import { SpeakItem } from "./SpeakItem";
 import { FocusHead } from "./kit/FocusHead";
+import { useSentenceOf } from "../audio/AudioContext";
+import { Feedback } from "./kit/Feedback";
 import { useTrackAttempt } from "./kit/AttemptsContext";
 import { RunProvider } from "./kit/RunContext";
 
@@ -68,6 +70,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
     if (track && current.item) trackAttempt(current.item, correct, seconds);
     if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, codes: codes.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
   };
+  const [gaveUp, setGaveUp] = useState(-1);   // posición en la que se tocó «No lo sé»: se enseña la respuesta, como al fallar
   const answer = (correct: boolean) => {
     register(correct);
     let q = queue;
@@ -106,8 +109,16 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
         ? <DictationItem key={`${idx}-${pos}`} sentence={current.dictation} partial={!!requeueWrong && idx % 2 === 0 && current.dictation.it.split(/\s+/).length >= 4} onAnswer={answer} />   /* en la práctica, uno sí y uno no: parcial (3.8); en pruebas y exámenes, siempre completo */
         : current.shadow
           ? <SpeakItem key={`${idx}-${pos}`} sentence={current.shadow} onAnswer={answer} />
-          : <ItemView key={`${idx}-${pos}`} item={asListenCloze(current.item!, idx, !!requeueWrong)} exam={overrideBudget === 0} onAnswer={answer} />}
-      {!track && checkedAt !== pos && <p className="center"><button type="button" className="tap" onClick={() => answer(false)}>No lo sé</button></p>}   {/* ubicación: sin inventar una respuesta */}
+          : <div key={`${idx}-${pos}`} inert={gaveUp === pos}><ItemView item={asListenCloze(current.item!, idx, !!requeueWrong)} exam={overrideBudget === 0} onAnswer={answer} /></div>}
+      {gaveUp === pos && current.item && <Unknown item={current.item} onContinue={() => answer(false)} />}
+      {!track && checkedAt !== pos && <p className="center"><button type="button" className="tap" onClick={() => { register(false); setGaveUp(pos); }}>No lo sé</button></p>}   {/* ubicación: sin inventar una respuesta */}
     </RunProvider>
   );
+}
+
+/** Lo que se ve tras «No lo sé»: cómo se dice, qué significa y cómo suena. */
+function Unknown({ item, onContinue }: { item: Item; onContinue: () => void }) {
+  const s = useSentenceOf((item as Item & { sentence_id?: string }).sentence_id), w = item as { accepted_it?: string[]; source_es?: string };
+  const it = s?.it ?? w.accepted_it?.[0];
+  return <Feedback ok={false} title="Se dice así" answer={it} speak={it} es={s?.es ?? w.source_es} noAi noRule onContinue={onContinue} />;
 }

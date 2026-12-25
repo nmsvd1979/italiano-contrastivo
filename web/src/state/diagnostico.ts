@@ -43,22 +43,38 @@ export function moduleUnits(module: CourseModule, pack: ContentPack): Unit[] {
  * pide la frase escrita desde el español. Sin repetir frases. Si el módulo tiene menos de `DIAG_PER_MODULE`, da las que haya.
  * `attempt`: cuántas veces ya terminaste la prueba. Cada vez salen otras frases (docs/loop/ronda-11-disenador.md, M5).
  */
-export function diagnosticItems(module: CourseModule, pack: ContentPack, perModule: number = DIAG_PER_MODULE, attempt = 0): Item[] {
-  return pickItems(moduleUnits(module, pack).map((u) => reserveAllItems(u, pack)), pack, perModule, attempt);
+export function diagnosticItems(module: CourseModule, pack: ContentPack, perModule: number = DIAG_PER_MODULE, attempt = 0, shown: ReadonlySet<string> = new Set()): Item[] {
+  return pickItems(moduleUnits(module, pack).map((u) => reserveAllItems(u, pack)), pack, perModule, attempt, shown);
 }
 
 /** Revisión de una unidad «a medias»: `DIAG_PER_UNIT` preguntas (una de elegir o completar, y una de escribir desde el español). */
-export function unitDiagnosticItems(unit: Unit, pack: ContentPack, n: number = DIAG_PER_UNIT, attempt = 0): Item[] {
-  return pickItems([reserveAllItems(unit, pack)], pack, n, attempt);
+export function unitDiagnosticItems(unit: Unit, pack: ContentPack, n: number = DIAG_PER_UNIT, attempt = 0, shown: ReadonlySet<string> = new Set()): Item[] {
+  return pickItems([reserveAllItems(unit, pack)], pack, n, attempt, shown);
 }
 
-function pickItems(poolsIn: Item[][], pack: ContentPack, perModule: number, attempt: number): Item[] {
+export type DiagBlock = { kind: "modulo"; module: CourseModule } | { kind: "unidad"; module: CourseModule; unit: Unit };
+
+/**
+ * Preguntas del último bloque de la lista, sin ninguna frase de los anteriores: al fallar, la app enseña la respuesta, y volver a preguntarla
+ * un minuto después daba por sabida una lección que solo se recordaba (docs/loop/ronda-14-disenador.md, I1).
+ */
+export function blockItems(blocks: DiagBlock[], pack: ContentPack, attempt = 0): Item[] {
+  const shown = new Set<string>();
+  let items: Item[] = [];
+  for (const b of blocks) {
+    items = b.kind === "modulo" ? diagnosticItems(b.module, pack, undefined, attempt, shown) : unitDiagnosticItems(b.unit, pack, undefined, attempt, shown);
+    for (const i of items) shown.add((i as Item & { sentence_id: string }).sentence_id);
+  }
+  return items;
+}
+
+function pickItems(poolsIn: Item[][], pack: ContentPack, perModule: number, attempt: number, shown: ReadonlySet<string>): Item[] {
   const sentences = new Map<string, PackSentence>(pack.sentences.map((s) => [s.id, s]));
   const pools = poolsIn.map((p) => p.filter((i) => i.type !== "translate_es_it"));
   const all = new Map<string, Item>();   // una por frase, en vueltas de una por unidad
   while (pools.some((p) => p.length)) for (const pool of pools) {
     const next = pool.shift(), sid = (next as (Item & { sentence_id?: string }) | undefined)?.sentence_id;
-    if (next && sid && !all.has(sid)) all.set(sid, next);
+    if (next && sid && !all.has(sid) && !shown.has(sid)) all.set(sid, next);
   }
   // Cada vez se sigue por donde quedó la anterior; al acabarse las frases, se vuelve a empezar.
   const order = [...all], from = order.length ? (attempt * perModule) % order.length : 0;

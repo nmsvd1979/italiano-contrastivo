@@ -74,7 +74,7 @@ describe("pantalla de práctica de puntos débiles", () => {
   });
   it("sin puntos débiles no falla y ofrece volver", async () => {
     render(<WeakScreen pack={pack} store={memoryStore()} />);
-    expect(await screen.findByText(/No tienes puntos débiles ahora/)).toBeTruthy();
+    expect(await screen.findByText(/Todavía no hay datos suficientes/)).toBeTruthy();
     expect(screen.getByRole("link", { name: "Volver a Hoy" }).getAttribute("href")).toBe("#/");
   });
   it("un tema sin ejercicios en el paquete tampoco falla", async () => {

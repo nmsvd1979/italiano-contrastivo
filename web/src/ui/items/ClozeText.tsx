@@ -1,4 +1,4 @@
-import { Fragment, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import type { Item } from "../../generated/item";
 import { Feedback } from "../kit/Feedback";
 
@@ -6,10 +6,17 @@ export type ClozeTextItem = Extract<Item, { type?: "cloze_text" }>;
 
 const PASS = 0.8;
 
-/** Relato con huecos: se toca un hueco, se elige entre dos tiempos, y cada respuesta muestra su pista. Aprueba con ≥ `pass_ratio` (0,8) de huecos. */
+/**
+ * Relato con huecos: el hueco activo va relleno y sus dos opciones están siempre en la hoja de abajo; al elegir se pasa solo al siguiente y se lee la
+ * pista del anterior. Antes las opciones salían bajo el texto, fuera de la pantalla (docs/loop/ronda-14-disenador.md, I2).
+ * Aprueba con ≥ `pass_ratio` (0,8) de huecos.
+ */
 export function ClozeText({ item, onAnswer }: { item: ClozeTextItem; onAnswer: (correct: boolean) => void }) {
   const [picked, setPicked] = useState<(number | undefined)[]>([]);
-  const [open, setOpen] = useState<number | null>(null);
+  const [open, setOpen] = useState(0);
+  const active = useRef<HTMLButtonElement>(null);
+  // Que la hoja no tape el hueco que se está contestando. El primero ya está a la vista: no se mueve la página al abrir.
+  useEffect(() => { if (picked.length) active.current?.scrollIntoView?.({ block: "center", behavior: matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
   const [last, setLast] = useState<number | null>(null);
   const n = item.gaps.length;
   const done = picked.filter((p) => p !== undefined).length === n;
@@ -18,14 +25,17 @@ export function ClozeText({ item, onAnswer }: { item: ClozeTextItem; onAnswer: (
   const parts = item.text.split(/\{(\d+)\}/);   // texto, índice, texto, índice…
 
   const choose = (i: number, k: number) => {
-    setPicked((p) => { const c = [...p]; c[i] = k; return c; });
-    setOpen(null);
+    const now = [...picked];
+    now[i] = k;
+    setPicked(now);
+    const empty = item.gaps.map((_, g) => g).filter((g) => now[g] === undefined);
+    setOpen(empty.find((g) => g > i) ?? empty[0] ?? i);
     setLast(i);
   };
   return (
     <div className="item cloze-text">
       <div className="ask">
-        <p className="eyebrow">Relato · elige el tiempo de cada hueco ({picked.filter((p) => p !== undefined).length} de {n})</p>
+        <p className="eyebrow">Relato · toca cada hueco y elige ({picked.filter((p) => p !== undefined).length} de {n})</p>
         <p className="big" lang="it">
           {parts.map((seg, j) => {
             if (j % 2 === 0) return <Fragment key={j}>{seg}</Fragment>;
@@ -33,29 +43,29 @@ export function ClozeText({ item, onAnswer }: { item: ClozeTextItem; onAnswer: (
             const p = picked[i];
             const state = p === undefined ? (open === i ? "open" : "idle") : p === g.answer ? "correct" : "wrong";
             return (
-              <button key={j} type="button" className="gap" data-state={state} aria-label={`Hueco ${i + 1}`} disabled={p !== undefined}
-                onClick={() => setOpen(open === i ? null : i)}>{p === undefined ? "…" : g.options[p]}</button>
+              <button key={j} ref={open === i ? active : undefined} type="button" className="gap" data-state={state} aria-label={`Hueco ${i + 1}`} disabled={p !== undefined}
+                onClick={() => setOpen(i)}>{p === undefined ? "…" : g.options[p]}</button>
             );
           })}
         </p>
       </div>
-      {open !== null && (
-        <ul className="options gap-options" aria-label={`Opciones del hueco ${open + 1}`}>
-          {item.gaps[open].options.map((o, k) => (
-            <li key={k}><button type="button" lang="it" onClick={() => choose(open, k)}>{o}</button></li>
-          ))}
-        </ul>
-      )}
-      {open === null && last !== null && !done && (
-        <p className="why" role="status"><b>{picked[last] === item.gaps[last].answer ? "Bien. " : "Casi. "}</b>{item.gaps[last].why_es}</p>
+      {!done && (
+        <div className="gap-sheet"><div>
+          {last !== null && <p className="why" role="status" data-ok={picked[last] === item.gaps[last].answer}><b>{picked[last] === item.gaps[last].answer ? "Bien. " : <>Era <span lang="it">{item.gaps[last].options[item.gaps[last].answer]}</span>. </>}</b>{item.gaps[last].why_es}</p>}
+          <p className="eyebrow">Hueco {open + 1} de {n}</p>
+          <ul className="options gap-options" aria-label={`Opciones del hueco ${open + 1}`}>
+            {item.gaps[open].options.map((o, k) => (
+              <li key={`${open}-${k}`}><button type="button" lang="it" onClick={() => choose(open, k)}>{o}</button></li>
+            ))}
+          </ul>
+        </div></div>
       )}
       {done && (
         <Feedback ok={passed} lang="es"
-          title={passed && right < n ? "Aprobado" : undefined}
+          title={passed ? (right < n ? "Aprobado" : undefined) : "Todavía no alcanza"}
           answer={<>{right} de {n} huecos. {passed ? "" : `Se aprueba con ${Math.ceil((item.pass_ratio ?? PASS) * n - 1e-9)}.`}</>}
-          why={passed ? undefined : item.gaps.map((g, i) => picked[i] === g.answer ? null : `Hueco ${i + 1}: ${g.options[g.answer]}. ${g.why_es}`).filter(Boolean).join(" ") || undefined}
           extra={<>
-            {passed && right < n && <ul>{item.gaps.map((g, i) => (picked[i] === g.answer ? null : <li key={i}>Hueco {i + 1}: <b lang="it">{g.options[g.answer]}</b>. {g.why_es}</li>))}</ul>}
+            {right < n && <ul>{item.gaps.map((g, i) => (picked[i] === g.answer ? null : <li key={i}>Hueco {i + 1}: <b lang="it">{g.options[g.answer]}</b>. {g.why_es}</li>))}</ul>}
             <details><summary>Ver la traducción</summary><p>{item.translation_es}</p></details>
           </>}
           onContinue={() => onAnswer(passed)} />
