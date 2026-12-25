@@ -2740,7 +2740,7 @@
   "n": "numero = número"
  },
  "mail": {
-  "k": "transparente",
+  "k": "opaca",
   "n": "mail = correo electrónico"
  },
  "canale": {
@@ -2753,7 +2753,7 @@
   "n": "applicazione = aplicación"
  },
  "videogioco": {
-  "k": "opaca",
+  "k": "transparente",
   "n": "videogioco = videojuego"
  },
  "rete": {

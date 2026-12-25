@@ -2531,7 +2531,7 @@
         "ERR_VOC_COMUNICAZIONE"
       ],
       "why_here": "Cierra el área «comunicación y medios» del programa A1: dejar un mensaje, dar un número, usar un sitio web.",
-      "ficha_es": "Comunicarte hoy: il messaggio (mensaje), la chiamata (llamada), il numero (número), la mail (correo electrónico), il sito (sitio web), la rete (red), l'applicazione (aplicación), la radio.\n\nOjo con el género: la radio y la mail son femeninas; il numero y il messaggio, masculinos. Para pedir algo: Lasci un messaggio. Mi manda il numero?"
+      "ficha_es": "Comunicarte hoy: il messaggio (mensaje), la chiamata (llamada), il numero (número), la mail (correo electrónico), il sito (sitio web), la rete (red), l'applicazione (aplicación), la radio.\n\nOjo con el género: la radio y la mail son femeninas; il numero y il messaggio, masculinos. Para pedirle algo a un amigo: «Lascia un messaggio» (deja un mensaje). De usted: «Lasci un messaggio»."
     },
     {
       "id": "u74",
@@ -2542,7 +2542,7 @@
         "ERR_VOC_SERVIZI"
       ],
       "why_here": "Cierra el área «oficinas públicas y servicios» del programa A1: mandar un paquete, llenar un formulario, comprar un boleto.",
-      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: Compili questo modulo. Ho bisogno di un francobollo. Dov'è la biglietteria?"
+      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: «Compili questo modulo» (rellene este formulario), «Ho bisogno di un francobollo» (necesito una estampilla), «Dov'è la biglietteria?» (¿dónde está la boletería?)."
     },
     {
       "id": "u75",

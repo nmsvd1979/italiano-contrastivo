@@ -1043,6 +1043,9 @@
  "egitto": "Egipto",
  "brasile": "Brasil",
  "_por_frase": {
+  "s_374591": {
+   "accendi": "enciende"
+  },
   "s_2617550": {
    "si è infortunato": "se lesionó"
   },
@@ -1418,7 +1421,8 @@
    "fiori": "flores"
   },
   "s_2023105": {
-   "avete": null
+   "so": "sé",
+   "avete": "tienen"
   },
   "s_2023101": {
    "hai": null
@@ -1461,7 +1465,8 @@
    "delle": "unas, algunas"
   },
   "s_978795": {
-   "della": "algo de (no se traduce)"
+   "della": "algo de (no se traduce)",
+   "cioccolata": "chocolate"
   },
   "s_387346": {
    "prendi": "toma, tómate"
@@ -1638,6 +1643,57 @@
   },
   "s_10015003": {
    "camminate": "caminen (voi)"
+  },
+  "s_379726": {
+   "cioccolata": "chocolate"
+  },
+  "s_2860164": {
+   "quella": "esa"
+  },
+  "s_2749378": {
+   "bicchiere": "vaso"
+  },
+  "s_1100207": {
+   "siamo abituati ad": "estamos acostumbrados a"
+  },
+  "s_2232696": {
+   "delle sue vacche": "de sus vacas"
+  },
+  "s_1834618": {
+   "capire": "entender"
+  },
+  "a_6412e743": {
+   "terza": "tercera"
+  },
+  "s_2157469": {
+   "quant'è": "cuánto está"
+  },
+  "s_4562309": {
+   "rubinetto": "grifo, llave del agua"
+  },
+  "s_2887453": {
+   "accogliente": "acogedora"
+  },
+  "s_1574197": {
+   "girare": "dar vuelta"
+  },
+  "s_969525": {
+   "combattere": "pelear"
+  },
+  "s_2399622": {
+   "da ora in avanti": "de ahora en adelante"
+  },
+  "s_12821884": {
+   "ridere": "reír"
+  },
+  "s_11869263": {
+   "compleanno": "cumpleaños"
+  },
+  "s_5099783": {
+   "neve": "nieve"
+  },
+  "s_5452977": {
+   "scherzare": "bromear"
   }
  },
  "_expresiones": {
@@ -1704,5 +1760,54 @@
  "democratico": "democrático",
  "pasto": "comida (del día)",
  "ricco": "rico",
- "scuro": "oscuro"
+ "scuro": "oscuro",
+ "ammettere": "admitir",
+ "bruciare": "quemar",
+ "cuocere": "cocer",
+ "esistere": "existir",
+ "scomparire": "desaparecer",
+ "ingrassare": "engordar",
+ "invidiare": "envidiar",
+ "ammalata": "enferma",
+ "crollare": "derrumbarse",
+ "rasare": "afeitar",
+ "radere": "afeitar",
+ "bussare": "golpear la puerta",
+ "esitare": "dudar, vacilar",
+ "meritare": "merecer",
+ "ammirare": "admirar",
+ "scordare": "olvidar",
+ "avvisare": "avisar",
+ "catturare": "atrapar",
+ "scoprire": "descubrir",
+ "svuotare": "vaciar",
+ "mescolare": "mezclar",
+ "scadere": "vencer (un plazo)",
+ "eleggere": "elegir (por votación)",
+ "lanciare": "lanzar",
+ "durare": "durar",
+ "attirare": "atraer",
+ "vario": "variado",
+ "barche": "botes, barcas",
+ "cuochi": "cocineros",
+ "coltivare": "cultivar",
+ "nascosto": "escondido",
+ "aumentare": "subir, aumentar",
+ "cima": "parte más alta",
+ "annoiare": "aburrir",
+ "riaprire": "volver a abrir",
+ "finalmente": "por fin",
+ "affrontare": "afrontar",
+ "rinomato": "famoso",
+ "distruggere": "destruir",
+ "pitturata": "pintada",
+ "sciogliere": "derretir",
+ "riuscire": "lograr, poder",
+ "compiere": "cumplir",
+ "vostra": "su (de ustedes)",
+ "vostro": "su (de ustedes)",
+ "mature": "maduras",
+ "fidare": "confiar",
+ "modo": "manera, modo",
+ "coscienza": "conciencia"
 }

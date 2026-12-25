@@ -28,7 +28,7 @@ WRONG_SENSE = {"stretto": ("Ha stretto",), "appena": ("Tom parla appena", "Mia f
 BEST = {"calma": "Mi piace la calma.", "dispiaciuto": "Sono molto dispiaciuto.", "soddisfatto": "Io sono molto soddisfatto.", "invitato": "Gli invitati sono arrivati.",
         "invitati": "Gli invitati sono arrivati.", "sbaglio": "È uno sbaglio.", "festa": "Per chi è la festa?", "lungo": "Lei ha il naso lungo.", "influenza": "Ha l'influenza.",
         "quello": "Quello zaino è mio.", "gioco": "Come si chiama questo gioco?", "copertina": "La copertina del libro è rossa.", "bisogno": "Ho bisogno di amici.",
-        "carne": "In macelleria compro la carne.", "latte": "Mi piace il latte."}   # antes «È carne di ratto» y «I mammiferi producono latte» (docs/loop/ronda-12-principiante.md, menor 6)
+        "carne": "In macelleria compro la carne.", "latte": "Mi piace il latte.", "mail": "Ti ho mandato una e-mail."}   # antes «È carne di ratto» y «I mammiferi producono latte» (docs/loop/ronda-12-principiante.md, menor 6)
 RANK = {"A1": 1, "A1+": 1, "A2": 2, "B1": 3, "B2": 4}
 
 

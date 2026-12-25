@@ -337,9 +337,17 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
     }
 
 
+# En los verbos, lo que de verdad sale del español: «Io veniamo» no lo dice nadie que venga del español (docs/loop/ronda-15-profesor.md, menor 2).
+TYPICAL_WRONG = {
+    "ERR_PRESENT_IRREGULAR": {"vengo": "viengo", "vado": "ando", "fa": "face", "faccio": "fago", "andiamo": "vamo", "vanno": "vano"},
+    "ERR_PRESENT_IRREGULAR_2": {"so": "sapo", "sa": "sape", "sai": "sapi", "esco": "uscio", "esce": "usce"},
+    "ERR_PRESENT_ESSERE_AVERE": {"è": "es", "ha": "a", "ho": "o"},
+}
+
+
 def _divergence(code: str, s: dict) -> dict:
     c = find_calque(code, s["it"])
-    return {"id": s["id"], "start": c.start, "end": c.end, "wrong": c.wrong}
+    return {"id": s["id"], "start": c.start, "end": c.end, "wrong": TYPICAL_WRONG.get(code, {}).get(s["it"][c.start:c.end], c.wrong)}
 
 
 def _with_contrast(w: dict) -> dict:
@@ -375,7 +383,7 @@ def _with_spanish_contrast(ficha: str, code: str, words: list[dict]) -> str:
     parts = []
     if gen:
         parts.append(f"{', '.join(gen)} {'tiene' if len(gen) == 1 else 'tienen'} otro género que en español ({', '.join(glos)})")
-    parts += [f"{w['form']}: {w['note'].rstrip('.')}" for w in words if w.get("ff") and w.get("note")]
+    parts += [(w["note"] if w["note"].startswith(f"{w['form']} =") else f"{w['form']}: {w['note']}").rstrip(".") for w in words if w.get("ff") and w.get("note")]
     if not parts:
         manual = json.loads((config.ROOT / "pipeline/vocab/contraste_manual.json").read_text(encoding="utf8"))["lineas"]
         if code not in manual:

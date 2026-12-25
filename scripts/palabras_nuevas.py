@@ -100,7 +100,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
         return {x for lemma, form, _ in content(sid) for x in (lemma, form)}
 
     # Un lema de verbo solo se muestra si es una palabra que existe en el propio contenido (spaCy inventa infinitivos como «lavoravare»).
-    real = set(glosses) | {t.text.lower() for d in docs.values() for t in d} | {t.text.lower() for d in nlp.pipe([s["it"] for s in sentences if s["id"] not in docs], batch_size=256) for t in d}
+    real = set(glosses) | set(extra) | {t.text.lower() for d in docs.values() for t in d} | {t.text.lower() for d in nlp.pipe([s["it"] for s in sentences if s["id"] not in docs], batch_size=256) for t in d}
     def every(sid: str) -> set[str]:
         """Todas las palabras de la oración (también «chi», «che», «nel»), por lema y forma."""
         return {x for t in docs[sid] if t.is_alpha for x in (t.lemma_.lower(), t.text.lower())}
@@ -149,7 +149,11 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
             for sid in parts.get(part, []):
                 asked = part == "prueba" or sid in kept   # se pide escribirla sin haberla practicado
                 writes = part != "escucha"                # la práctica también pide escribir: ahí la ayuda da las formas y las palabras cortas igual que en la prueba
-                ref = practised if asked else base
+                # En la prueba de A1 solo se da por vista una palabra si salió en «Descubre», en la lista o en otra lección: qué frases de la práctica le
+                # tocan a cada persona varía, y se suspendía por «cioccolata» o «quella» (docs/loop/ronda-15-profesor.md, I5).
+                early = u["level"].startswith("A1")
+                ref = practised if asked and not early else base
+                seen_words = met_before if asked and early else met
                 if sid in out:
                     continue
                 new, listed = [], set()
@@ -186,7 +190,7 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                 # Lo que el filtro de arriba no mira: palabras cortas o de función nunca vistas y formas que spaCy lematiza mal, si hay glosa.
                 for t in docs[sid] if writes else []:
                     form = t.text.lower()
-                    if t.is_alpha and form not in listed and form not in aim and form not in met and (not conjugates or t.lemma_.lower() not in met):
+                    if t.is_alpha and form not in listed and form not in aim and form not in seen_words and (not conjugates or t.lemma_.lower() not in seen_words):
                         gloss = extra.get(form) or glosses.get(form)
                         if gloss is None:
                             if missing is not None and asked and t.pos_ != "PROPN":

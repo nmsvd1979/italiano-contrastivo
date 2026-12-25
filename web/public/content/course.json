@@ -1649,7 +1649,7 @@
           "id": "s_759977",
           "start": 4,
           "end": 5,
-          "wrong": "sono"
+          "wrong": "es"
         },
         {
           "id": "s_5292938",
@@ -7435,19 +7435,19 @@
           "id": "s_2394512",
           "start": 3,
           "end": 8,
-          "wrong": "veniamo"
+          "wrong": "viengo"
         },
         {
           "id": "s_4150316",
           "start": 4,
           "end": 6,
-          "wrong": "fanno"
+          "wrong": "face"
         },
         {
           "id": "s_4892109",
           "start": 3,
           "end": 7,
-          "wrong": "andiamo"
+          "wrong": "ando"
         },
         {
           "id": "s_2584089",
@@ -7547,7 +7547,7 @@
           "id": "s_1682738",
           "start": 3,
           "end": 6,
-          "wrong": "sapete"
+          "wrong": "sapi"
         },
         {
           "id": "s_2845401",
@@ -7559,13 +7559,13 @@
           "id": "s_5867461",
           "start": 3,
           "end": 7,
-          "wrong": "usciamo"
+          "wrong": "uscio"
         },
         {
           "id": "s_1966537",
           "start": 3,
           "end": 5,
-          "wrong": "sappiamo"
+          "wrong": "sapo"
         }
       ]
     },
@@ -16223,7 +16223,7 @@
         "ERR_VOC_COMUNICAZIONE"
       ],
       "why_here": "Cierra el área «comunicación y medios» del programa A1: dejar un mensaje, dar un número, usar un sitio web.",
-      "ficha_es": "Comunicarte hoy: il messaggio (mensaje), la chiamata (llamada), il numero (número), la mail (correo electrónico), il sito (sitio web), la rete (red), l'applicazione (aplicación), la radio.\n\nOjo con el género: la radio y la mail son femeninas; il numero y il messaggio, masculinos. Para pedir algo: Lasci un messaggio. Mi manda il numero?",
+      "ficha_es": "Comunicarte hoy: il messaggio (mensaje), la chiamata (llamada), il numero (número), la mail (correo electrónico), il sito (sitio web), la rete (red), l'applicazione (aplicación), la radio.\n\nOjo con el género: la radio y la mail son femeninas; il numero y il messaggio, masculinos. Para pedirle algo a un amigo: «Lascia un messaggio» (deja un mensaje). De usted: «Lasci un messaggio».",
       "words": [
         {
           "form": "messaggio",
@@ -16308,7 +16308,7 @@
           "gloss": "el correo electrónico",
           "audio": "1d6e1cf70ec6",
           "art": "la",
-          "sieve": "transparente",
+          "sieve": "opaca",
           "note": "mail = correo electrónico"
         },
         {
@@ -16339,7 +16339,7 @@
           "gloss": "el videojuego",
           "audio": "45d85d6bd635",
           "art": "il",
-          "sieve": "opaca",
+          "sieve": "transparente",
           "note": "videogioco = videojuego"
         },
         {
@@ -16455,7 +16455,7 @@
         "ERR_VOC_SERVIZI"
       ],
       "why_here": "Cierra el área «oficinas públicas y servicios» del programa A1: mandar un paquete, llenar un formulario, comprar un boleto.",
-      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: Compili questo modulo. Ho bisogno di un francobollo. Dov'è la biglietteria?\n\nOjo con el español: modulo: modulo = formulario (no «módulo»); carta: carta = tarjeta o papel (no «carta» de correo: es lettera).",
+      "ficha_es": "En la oficina de correos o en una ventanilla: la posta (correo), il pacco (paquete), la busta (sobre), il francobollo (estampilla), la cartolina (postal), il modulo (formulario), lo sportello (ventanilla), la biglietteria (boletería), la dogana (aduana), la polizia (policía).\n\nTrámites útiles: «Compili questo modulo» (rellene este formulario), «Ho bisogno di un francobollo» (necesito una estampilla), «Dov'è la biglietteria?» (¿dónde está la boletería?).\n\nOjo con el español: modulo = formulario (no «módulo»); carta = tarjeta o papel (no «carta» de correo: es lettera).",
       "words": [
         {
           "form": "posta",
