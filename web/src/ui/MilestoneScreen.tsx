@@ -44,7 +44,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [pendingExam, setPendingExam] = useState<UnitProgress["pendingExam"]>();
   const [missing, setMissing] = useState<BeforeExam | null>(null);
   const [readIdx, setReadIdx] = useState(0);
-  const [runDone, setRunDone] = useState<{ parts: Part[]; answers: boolean[] } | null>(null);
+  const [runDone, setRunDone] = useState<{ parts: Part[]; answers: boolean[]; codes?: (string | null)[] } | null>(null);
   const readAcc = useRef<{ part: Part; ok: boolean }[]>([]);
   const [partial, setPartial] = useState<ReturnType<typeof scoreMilestone> | null>(null);
   const [res, setRes] = useState<Result | null>(null);
@@ -90,7 +90,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const written = textRes.current;
     const passedAll = s.passed && (oral === null || oralPassed(oral)) && written.length >= texts.length && written.every(textPassed);
     const prev = (await store.allUnits()).find((u) => u.unitId === hitoId(level));
-    const missed = missedUnits(pack, level, exam.run, runDone?.answers ?? prev?.pendingExam?.run?.answers ?? []), at = new Date();
+    const missed = missedUnits(pack, level, exam.run, runDone?.answers ?? prev?.pendingExam?.run?.answers ?? [], runDone?.codes ?? prev?.pendingExam?.run?.codes), at = new Date();
     await store.putUnit({ ...milestoneProgress(prev, level, s.total, passedAll, at), lastExam: { at: at.toISOString(), total: s.total, passed: passedAll, missed } });
     finishedAt.current = Date.now();
     setRes({ ...s, oral, texts: written, passedAll, missed });
@@ -227,8 +227,8 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <ExamClock startedAt={startedAt.current} suggestedSecs={examSecs} resumed={resumed.current} />
         <ItemRunner items={exam.run} exitHref="#/ruta" overrideBudget={0} persistKey={`hito:${level}:${tries}`} onFinish={async (r) => {
           readAcc.current = [];
-          await checkpoint({ run: { parts: exam.parts, answers: r.answers } });
-          setRunDone({ parts: exam.parts, answers: r.answers });
+          await checkpoint({ run: { parts: exam.parts, answers: r.answers, codes: r.codes } });
+          setRunDone({ parts: exam.parts, answers: r.answers, codes: r.codes });
           if (readings.length) { setReadIdx(0); setPhase("read"); return; }
           await afterQuestions(scoreMilestone(exam.parts, r.answers, level));
         }} />

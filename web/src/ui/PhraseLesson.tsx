@@ -8,13 +8,13 @@ import { SpeakButton } from "./SpeakButton";
  * «Frases clave»: cada frase se presenta (suena sola, con su significado) y se practica enseguida: qué significa, cómo se dice y, con el
  * diálogo del módulo, qué se responde. Son frases para usar tal cual; no se califican para la nota del módulo.
  */
-export function PhraseLesson({ steps, exitHref, onFinish }: { steps: PhraseStep[]; exitHref: string; onFinish: () => void }) {
+export function PhraseLesson({ steps, exitHref, onExit, onFinish }: { steps: PhraseStep[]; exitHref: string; /** Si se abrió desde la misma pantalla, la × vuelve a ella. */ onExit?: () => void; onFinish: () => void }) {
   const [i, setI] = useState(0);
   const next = () => (i + 1 < steps.length ? setI(i + 1) : onFinish());
   const step = steps[i];
   return (
     <div className="wordlesson">
-      <FocusHead progress={i / steps.length} exitHref={exitHref} />
+      <FocusHead progress={i / steps.length} exitHref={exitHref} onExit={onExit} />
       {step.kind === "card" ? (
         <div className="item" key={i}>
           {i === 0 && <p className="eyebrow">Frases clave de esta situación: escúchalas, repítelas en voz alta y luego las practicas.</p>}

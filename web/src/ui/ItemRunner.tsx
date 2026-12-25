@@ -20,7 +20,7 @@ export const fromVoice = (v: { kind: "dictation" | "shadow"; sentence: PackSente
   v.map((x) => (x.kind === "dictation" ? { id: `dict_${x.sentence.id}`, kind: "dictation" as const, dictation: x.sentence } : { id: `shadow_${x.sentence.id}`, kind: "shadow" as const, shadow: x.sentence }));
 export const fromDictations = (s: PackSentence[]): RunItem[] => s.map((dictation) => ({ id: `dict_${dictation.id}`, kind: "dictation", dictation }));
 
-export type RunResult = { correct: number; total: number; answers: boolean[] };
+export type RunResult = { correct: number; total: number; answers: boolean[]; /** El error reconocido en cada fallo (código de su lección), si la app lo sabe. */ codes?: (string | null)[] };
 
 /**
  * Recorre una lista de ejercicios en modo concentrado: salir (×), barra que avanza con cada ejercicio (lo fallado vuelve aparte, como «Repaso»),
@@ -48,6 +48,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const [done, setDone] = useState<number[]>(saved?.done ?? []);
   const [streak, setStreak] = useState(saved?.streak ?? 0);
   const first = useRef<(boolean | null)[]>(saved?.first ?? list.map(() => null));
+  const codes = useRef<(string | null)[]>(saved?.codes ?? list.map(() => null));
   const requeued = useRef(new Set<number>(saved?.requeued ?? []));
   const started = useRef(Date.now());
   useEffect(() => { started.current = Date.now(); }, [pos]);
@@ -57,14 +58,15 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   // El primer intento de un ejercicio se anota al comprobarlo (al mostrar la corrección), no al pulsar «Continuar»: así salir con la ×
   // después de fallar no lo convierte en acierto al volver. Los ejercicios sin hoja de corrección lo anotan al responder.
   const [checkedAt, setCheckedAt] = useState(-1);   // posición ya corregida: ahí sobra «No lo sé»
-  const register = (correct: boolean) => {
+  const register = (correct: boolean, code?: string) => {
     setCheckedAt(pos);
     if (first.current[idx] !== null) return;
     first.current[idx] = correct;
+    codes.current[idx] = (!correct && code) || null;
     const seconds = (Date.now() - started.current) / 1000;
     recordSample(current.kind, seconds);
     if (track && current.item) trackAttempt(current.item, correct, seconds);
-    if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
+    if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, codes: codes.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
   };
   const answer = (correct: boolean) => {
     register(correct);
@@ -82,10 +84,10 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
     if (pos + 1 >= q.length) {
       if (persistKey) clearRun(persistKey);
       const answers = first.current.map((a) => a === true);
-      onFinish({ correct: answers.filter(Boolean).length, total: list.length, answers });
+      onFinish({ correct: answers.filter(Boolean).length, total: list.length, answers, ...(codes.current.some(Boolean) ? { codes: codes.current } : {}) });
     } else {
       setPos(pos + 1);
-      if (persistKey) saveRun(persistKey, { sig: signature(ids), queue: q, pos: pos + 1, first: first.current, requeued: [...requeued.current], done: nextDone, streak: nextStreak, items: list, savedAt: Date.now() });
+      if (persistKey) saveRun(persistKey, { sig: signature(ids), queue: q, pos: pos + 1, first: first.current, codes: codes.current, requeued: [...requeued.current], done: nextDone, streak: nextStreak, items: list, savedAt: Date.now() });
     }
   };
 

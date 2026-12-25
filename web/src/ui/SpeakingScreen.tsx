@@ -411,7 +411,7 @@ export function PhrasesPanel({ phrases, onExit, only }: { phrases: NonNullable<S
 }
 
 /** Releer y reescuchar a velocidad creciente. `onComplete` se llama al terminar las tres pasadas. */
-export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Reading; store: Store; onExit: () => void; onComplete?: () => void }) {
+export function FluencyRun({ reading, store, onExit, onComplete, next }: { reading: Reading; store: Store; onExit: () => void; onComplete?: () => void; /** Lo que sigue al terminar las tres pasadas; sin esto, se sale. */ next?: { label: string; go: () => void } }) {
   const player = usePlayer();
   const [pass, setPass] = useState(0);
   const [playing, setPlaying] = useState<number | null>(null);
@@ -453,6 +453,9 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
     if (!logged.current && seconds.current > 0) { logged.current = true; void addDaySeconds(store, "fluidez", Math.round(seconds.current)); }
     onExit();
   };
+  // Cada pasada empieza arriba, donde están la instrucción y «Escuchar»: quedaba al final de la página (docs/loop/ronda-13-disenador.md, I3).
+  const shown = useRef(pass);
+  useEffect(() => { if (shown.current !== pass) { shown.current = pass; window.scrollTo?.(0, 0); } }, [pass]);
   const p = PASSES[pass];
   const show = p.showText || peek || noVoice;
   // Sin audio, la pasada se hace leyendo en voz alta (al ritmo de la pasada): así la Fluidez no queda bloqueada.
@@ -493,12 +496,12 @@ export function FluencyRun({ reading, store, onExit, onComplete }: { reading: Re
           {answers[pass] !== null && <p role="status"><small>{answers[pass] === question.answer ? "Bien entendido." : "No era esa: en la próxima pasada fíjate en esa parte."}</small></p>}
         </section>
       )}
-      <p>
-        {pass > 0 && <button type="button" onClick={() => { stop(); setPeek(false); setPass(pass - 1); }}>‹ Pasada anterior</button>}{" "}
+      <p className="acts">
+        {pass > 0 && <button type="button" onClick={() => { stop(); setPeek(false); setPass(pass - 1); }}>‹ Pasada anterior</button>}
         {pass < PASSES.length - 1 && <button type="button" disabled={!finished[pass] || (!!question && answers[pass] === null)} onClick={() => { stop(); setPeek(false); setPass(pass + 1); }}>Siguiente pasada →</button>}
       </p>
       <p><small>Se suma a «Fluidez» el tiempo que pasas escuchando.</small></p>
-      <p><button type="button" className={finished.every(Boolean) ? "primary" : ""} onClick={leave}>{finished.every(Boolean) ? "Terminar" : "← Salir"}</button></p>
+      <p><button type="button" className={finished.every(Boolean) ? "primary" : ""} onClick={finished.every(Boolean) && next ? () => { stop(); next.go(); } : leave}>{finished.every(Boolean) ? next?.label ?? "Terminar" : "← Salir"}</button></p>
     </main>
   );
 }

@@ -7,7 +7,8 @@ import { finishFluidezEscucha, finishModuleStep, finishModuleTest, finishModuleT
 import { type ModuleStepId, type ModuleView, MODULE_STEP_LABEL, fluidezKey, moduleProgressId, moduleTestItems, moduleViews, hablaItems, hablaKey, hablaMissing, salidaKey, salidaMissing, textoKey, unvoicedKey } from "../state/modules";
 import { INTERVIEW_ID, INTERVIEW_SIZE, interviewRound } from "../state/interview";
 import type { Store } from "../state/store";
-import { fromDictations, fromItems, ItemRunner, type RunResult } from "./ItemRunner";
+import { loadRunFrozen } from "../state/runState";
+import { fromDictations, fromItems, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
 import { HUMAN_DICTATION_SIZE, humanDictationRound, isHumanDictation } from "../state/humanDictation";
 import { INTONATION_SIZE, intonationRound, isIntonation } from "../state/intonation";
 import { IntonationRun } from "./IntonationRun";
@@ -108,7 +109,8 @@ function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   if (!reading) return <main><p>No encuentro el texto de este módulo.</p></main>;
   if (done) return <Done title="Soltura completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es la prueba final del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir a la prueba final" }} />;
   const leave = () => { window.location.hash = exit; };
-  if (!listened) return <FluencyRun reading={reading} store={store} onExit={leave} onComplete={() => { void finishFluidezEscucha(store, view.module.id, new Date()).then(() => setListened(true)); }} />;
+  if (!listened) return <FluencyRun reading={reading} store={store} onExit={leave} onComplete={() => { void finishFluidezEscucha(store, view.module.id, new Date()); }}
+    next={{ label: "Seguir: cuéntalo tres veces", go: () => setListened(true) }} />;
   return <TalkRun topics={talkTopics(view.module)} rounds={talkRounds(view.module.level)} store={store} exitHref={exit}
     onComplete={() => { void finishModuleStep(store, view.module.id, "fluidez", new Date()).then(() => { setDone(true); onDone(); }); }} />;
 }
@@ -188,9 +190,12 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
   };
   const [res, setRes] = useState<{ passed: boolean; correct: number; total: number; missed: string[]; wrong: { es: string; it: string }[] } | null>(null);
   const items = useMemo(() => moduleTestItems(view, pack, view.progress.tries ?? 0), [pack, view.module.id, view.progress.tries]);
+  // La prueba se guarda al ir respondiendo: salir con la × o recargar borraba las 20 frases (docs/loop/ronda-13-disenador.md, I4).
+  const runKey = `cierre:${module.id}:${view.progress.tries ?? 0}`, half = phase === "checklist" ? loadRunFrozen(runKey) : null;
+  const list = useRef<RunItem[]>([]);
   useStrandTimer(store, "salida", phase === "test");
   const lib = (pack.library ?? []).find((r) => r.id === module.library);
-  if (phase === "warmup") return <main className="focus"><PhraseLesson steps={warmup} exitHref={exit} onFinish={() => { setWarmed(true); setPhase("checklist"); }} /></main>;
+  if (phase === "warmup") return <main className="focus"><PhraseLesson steps={warmup} exitHref={exit} onExit={() => setPhase("checklist")} onFinish={() => { setWarmed(true); setPhase("checklist"); }} /></main>;
   if (phase === "checklist") {
     return (
       <main>
@@ -207,18 +212,19 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         <h2>¿Qué sabes hacer ya?</h2>
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>
-        <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Sin opciones ni «mi versión también es correcta». Con 80 % o más completas el módulo.</p>
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" disabled={items.length === 0} onClick={() => setPhase("test")}>Empezar la prueba</button></div>
+        <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Sin opciones ni «mi versión también es correcta». Con 80 % o más completas el módulo. Si la dejas a medias, sigue donde quedó durante 7 días.</p>
+        <div style={{ marginTop: 16 }}><button type="button" className="primary block" disabled={items.length === 0} onClick={() => { list.current = (half?.items as RunItem[] | undefined) ?? fromItems(items); setPhase("test"); }}>{half ? `Seguir la prueba (llevas ${half.first.filter((x) => x !== null).length} de ${half.first.length})` : "Empezar la prueba"}</button></div>
       </main>
     );
   }
   if (phase === "test") {
     return (
       <main className="focus">
-        <ItemRunner items={fromItems(items)} exitHref={exit} overrideBudget={0} onFinish={async (r: RunResult) => {
-          const missed = missedUnits(pack, module.level, fromItems(items), r.answers);
+        <ItemRunner items={list.current} persistKey={runKey} exitHref={exit} overrideBudget={0} onFinish={async (r: RunResult) => {
+          const run = list.current, mods = pack.course.modules ?? [], seen = new Set(mods.slice(0, mods.findIndex((m) => m.id === module.id) + 1).flatMap((m) => m.units));
+          const missed = missedUnits(pack, module.level, run, r.answers, r.codes, seen);
           const out = await finishModuleTest(store, module.id, r.correct, r.total, new Date(), missed);
-          const wrong = items.flatMap((x, i) => { const w = x as { source_es?: string; accepted_it?: string[] }; return r.answers[i] === false && w.source_es && w.accepted_it ? [{ es: w.source_es, it: w.accepted_it[0] }] : []; });
+          const wrong = run.flatMap(({ item: x }, i) => { const w = x as { source_es?: string; accepted_it?: string[] }; return r.answers[i] === false && w.source_es && w.accepted_it ? [{ es: w.source_es, it: w.accepted_it[0] }] : []; });
           setRes({ passed: out.passed, correct: r.correct, total: r.total, missed, wrong });
           setPhase("result");
           onDone();

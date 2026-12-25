@@ -221,13 +221,17 @@ export const milestoneProgress = (prev: UnitProgress | undefined, level: string,
   return { ...p, pendingExam: undefined, tries: (p.tries ?? 0) + 1, testBest: Math.max(p.testBest ?? 0, score), completed: passed || p.completed, completedAt: passed && !p.completed ? now.toISOString() : p.completedAt };
 };
 
-/** Las lecciones de las preguntas falladas, de la que más a la que menos: a eso se vuelve antes de reintentar. */
-export function missedUnits(pack: ContentPack, level: string, run: { item?: Item; dictation?: PackSentence }[], answers: boolean[]): string[] {
+/**
+ * Las lecciones de las preguntas falladas, de la que más a la que menos: a eso se vuelve antes de reintentar. `codes` trae el error que la app
+ * reconoció en cada fallo: manda la lección de ese error, si ya se vio (`seen`), y no la de la frase.
+ */
+export function missedUnits(pack: ContentPack, level: string, run: { item?: Item; dictation?: PackSentence }[], answers: boolean[], codes: (string | null)[] = [], seen?: ReadonlySet<string>): string[] {
   const units = levelUnits(pack, level), n = new Map<string, number>();
   run.forEach((q, i) => {
     if (answers[i] !== false) return;
     const code = (q.item as { target_error_codes?: string[] } | undefined)?.target_error_codes?.[0], id = q.dictation?.id;
-    const u = units.find((x) => (code ? x.codes.includes(code) : !!id && Object.values(x.parts).some((p) => p?.includes(id))));
+    const known = codes[i] ? pack.course.units.find((x) => x.codes.includes(codes[i]!) && (!seen || seen.has(x.id))) : undefined;
+    const u = known ?? units.find((x) => (code ? x.codes.includes(code) : !!id && Object.values(x.parts).some((p) => p?.includes(id))));
     if (u) n.set(u.id, (n.get(u.id) ?? 0) + 1);
   });
   return [...n].sort((a, b) => b[1] - a[1]).map(([id]) => id);

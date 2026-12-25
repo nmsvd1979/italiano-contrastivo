@@ -1,6 +1,6 @@
 /** Estado de un bloque de ejercicios a medias, para retomarlo (efecto Zeigarnik) si se cierra la app. Solo en este dispositivo. */
 export type RunSnapshot = {
-  sig: string; queue: number[]; pos: number; first: (boolean | null)[]; requeued: number[]; done: number[]; streak: number;
+  sig: string; queue: number[]; pos: number; first: (boolean | null)[]; /** Error reconocido en cada ejercicio fallado. */ codes?: (string | null)[]; requeued: number[]; done: number[]; streak: number;
   /** Los ejercicios del bloque, guardados con él: retomarlo no depende de volver a calcularlos (el recuento cambia con los tiempos medidos). */
   items?: unknown[];
   /** Cuándo se guardó (ms); un guardado de más de 7 días se ignora. */
