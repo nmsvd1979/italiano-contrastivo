@@ -1,4 +1,7 @@
-import { DETS, FIXED } from "./typicalErrors";
+import { menteFix } from "./adverbs";
+import { HOUR_BEFORE } from "./equivalents";
+import { CITIES, COUNTRIES } from "./places";
+import { determiner, DETS, FIXED } from "./typicalErrors";
 import { adjOf, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
 import { formsOf, type VerbsDoc } from "./verbs";
 import { verbIndex } from "./verbForms";
@@ -16,7 +19,7 @@ const PLURALS: Record<string, string> = { uove: "uova", uovi: "uova", uovos: "uo
 /** Palabras españolas que no existen en italiano (o casi: «pero» es el peral) y se escapan sin darse cuenta. */
 const SPANISH: Record<string, string> = {
   almorzo: "pranzo", almuerzo: "pranzo", desayuno: "colazione", el: "il", los: "i, gli", las: "le", y: "e", pero: "ma", mas: "più", "más": "più", hoy: "oggi", ayer: "ieri", "mañana": "domani, mattina", ahora: "adesso", "aquí": "qui", aqui: "qui", "allí": "lì", como: "come", "cómo": "come", cuando: "quando", "cuándo": "quando", porque: "perché", donde: "dove", "dónde": "dove",
-  "también": "anche", tambien: "anche", siempre: "sempre", muy: "molto", mucho: "molto", mucha: "molta", muchos: "molti", muchas: "molte", "qué": "che cosa", que: "che", quien: "chi", "quién": "chi", con_el: "con il", por: "per", para: "per", sin: "senza", bien: "bene", hay: "c'è, ci sono", soy: "sono", estoy: "sto, sono", eres: "sei", "está": "sta, è", "están": "stanno, sono", somos: "siamo", yo: "io", "él": "lui", ella: "lei", nosotros: "noi", ellos: "loro", ellas: "loro",
+  "también": "anche", tambien: "anche", siempre: "sempre", muy: "molto", mucho: "molto", mucha: "molta", muchos: "molti", muchas: "molte", "qué": "che cosa", que: "che", quien: "chi", "quién": "chi", con_el: "con il", por: "per", para: "per", sin: "senza", bien: "bene", hay: "c'è, ci sono", soy: "sono", estoy: "sto, sono", "estás": "stai, sei", estas: "stai, sei", estamos: "stiamo, siamo", eres: "sei", "está": "sta, è", "están": "stanno, sono", somos: "siamo", yo: "io", "él": "lui", ella: "lei", nosotros: "noi", ellos: "loro", ellas: "loro",
   voy: "vado", quiero: "voglio", puedo: "posso", hago: "faccio", tiene: "ha", gracias: "grazie", hola: "ciao", nada: "niente", algo: "qualcosa", pan: "pane", casi: "quasi", todos: "tutti", todo: "tutto", todas: "tutte", hermano: "fratello", hermana: "sorella", amigo: "amico", amiga: "amica", trabajo: "lavoro", noche: "sera, notte", tarde: "pomeriggio, tardi", entonces: "allora", "después": "dopo", despues: "dopo", mientras: "mentre", gusta: "piace", gustan: "piacciono",
 };
 delete SPANISH.con_el; delete SPANISH.tiene; delete SPANISH.pan;   // «tiene la mano», «pan di Spagna»: también son italiano
@@ -35,6 +38,23 @@ const KIND = (g?: "m" | "f", n?: "s" | "p") => [g === "f" ? "femenino" : g === "
 
 /** «Casi» también es «casos»: solo es «casi» en español delante de estas. */
 const CASI = /^\s+(?:sempre|mai|tutt[oaie]|niente|nulla|nessuno|ogni|un[ao]?|le|pront[oaie])(?!\p{L})/u;
+/** «Estar» es «stare» con bien, mal y gerundio, y «essere» con lo demás. La palabra que sigue lo dice (docs/loop/ronda-13-profesor.md, G1). */
+function whichOf(w: string, options: string[], before: string, after: string): { good: string; why: string } | undefined {
+  const next = lower(/^\s+(?:(?:molto|così|un po['’]|già|sempre|anche|tanto|troppo|muy|tan|ya|abbastanza)\s+)*(\p{L}+)/u.exec(after)?.[1] ?? "");
+  if (/^est/.test(w)) {
+    if (/^(?:bene|male|meglio|peggio|bien|mal)$/.test(next) || /[ae]ndo$/.test(next)) return { good: options[0], why: /ndo$/.test(next) ? "«Estar» + gerundio es «stare»." : `Con «${next}», «estar» es «stare».` };
+    if (next && !persons0(next) && (adjOf(next) || /(?:ado|ido|ada|ida)$/.test(next))) return { good: options[1], why: `Cómo está alguien («${next}») se dice con «essere»; «stare» va con «bene» y «male».` };
+    if (/^(?:a|in|en|aquí|qui|qua|lì|là|nel|nella|nello|al|alla|da|con)$/.test(next)) return { good: options[1], why: "Dónde está algo o alguien se dice con «essere»." };
+  }
+  if (w === "hay" && next) { const n = nounOf(next)?.n; if (n === "p" || NUMBERS.test(next)) return { good: "ci sono", why: "Son varios: va en plural." }; if (n === "s" || /^un/.test(next)) return { good: "c'è", why: "Es uno solo." }; }
+  if (w === "mañana" && /^(?:la|una|questa|ogni|di|della)$/.test(before)) return { good: "mattina", why: "Aquí es la parte del día." };
+  return undefined;
+}
+const persons0 = (w: string): boolean => verbForms(w).length > 0 && !adjOf(w);
+const STAND: Record<string, string> = { sono: "sto", sei: "stai", è: "sta", siamo: "stiamo", siete: "state" };
+const KNOW: Record<string, string> = { so: "conosco", sai: "conosci", sa: "conosce", sappiamo: "conosciamo", sapete: "conoscete", sanno: "conoscono" };
+/** Plurales y singulares de todos los días que el diccionario trae también como verbo («librare»): tras «gli» o «lo» son la cosa. */
+const SURE_NOUN = /^(?:(?:libr|vin|giorn|giardin|quadern|gatt|ragazz|bambin|tavol)[io]|can[ei])$/;
 /** La palabra existe si se dobla una consonante, si se quita una doble o si se acentúa la vocal final. */
 export function respell(w: string, /** Si la app trae esa palabra: con una corta o rara («figo», «libbra») no se adivina. */ known: (w: string) => boolean = () => true): { good: string; why: string } | undefined {
   if (w.length < 4 || isItalian(w) || /(?:ett[eio]|ettero|te(?:l[oaie]|ne|mi|ci))$/.test(w)) return undefined;   // «bevette», «tenetelo»: formas que el diccionario no trae
@@ -58,6 +78,8 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’])\\p{L}+(?![\\p{L}])")) {
     const w = lower(m[0]), good = Object.hasOwn(SPANISH, w) ? SPANISH[w] : undefined, before = lower(text.slice(0, m.index).match(/(\p{L}+)['’]?\s+$/u)?.[1] ?? "");
     if (!good || (/^\p{Lu}/u.test(m[0]) && !/(?:^|[.!?:]\s*)$/.test(text.slice(0, m.index))) || (w === "casi" && !CASI.test(text.slice(m.index + m[0].length))) || (w === "el" && /^\s+\p{Lu}/u.test(text.slice(m.index + m[0].length))) || (w === "pero" && /^(?:il|un|del|al|dal|sul|nel)$/.test(before)) || (w === "sin" && /^\s+d/.test(text.slice(m.index + m[0].length))) || (w === "como" && /^(?:a|di|da|lago|per)$/.test(before))) continue;
+    const sure = good.includes(",") ? whichOf(w, good.split(", "), before, text.slice(m.index + m[0].length)) : undefined;
+    if (sure) { out.push({ start: m.index, bad: m[0], good: keepCase(m[0], sure.good), why: `«${m[0]}» es español. ${sure.why}` }); continue; }
     out.push({ start: m.index, bad: m[0], good: keepCase(m[0], good.split(",")[0]), why: `«${m[0]}» es español${good.includes(",") ? `: según el caso, ${good.split(", ").map((x) => `«${x}»`).join(" o ")}` : ""}.` });
   }
   // «No fumo», «no c'è»: sin coma detrás, «no» niega al verbo. A mitad de frase («un no costa poco») solo se afirma si no puede ser un nombre.
@@ -97,10 +119,15 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’])(quant[aie])(?=\\s+cost(?:a|ano)\\s+(?:il|lo|la|i|gli|le|quest|quel|l['’]))")) add(m.index, m[1], "quanto", "Delante de «costa» o «costano», «quanto» no cambia.");
   // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
   for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
-    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (det?.set === "un" || /^(?:il|i|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
+    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
     if (!det?.g || !det.n || !n?.n || det.stem === "tutt" || (det.g === "m" && det.n === "s" && /^(?:molt|tant|poc|tropp|quant|altr)/.test(lower(m[1])))) continue;
     if (lower(m[1]) === "uno" && n.g === "m" && n.n === "s" && !/^(?:s[^aeiou]|z|gn|ps|pn|x|y|i[aeou])/.test(w)) { add(m.index, m[1], "un", "«Uno» solo va delante de s + consonante, z, gn o ps."); continue; }
-    if (det.g === n.g && det.n === n.n) continue;
+    if (det.g === n.g && det.n === n.n) {
+      // «Gli gatti», «lo armadio», «dello amico»: el artículo es del género bueno, pero no el que pide el sonido que sigue.
+      const right = det.set === "four" || /^(?:h|j|w|x|y|pn|ch(?:ef|alet|oc)|i[aeou]|[iu]$)/.test(w) || (det.set === "un" && n.g === "f") ? undefined : determiner(det, n.g, n.n, w);
+      if (right && right !== lower(m[1])) add(m.index, `${m[1]} ${w}`, /'$/.test(right) ? right + w : `${right} ${w}`, `Delante de «${w}» ${/^[aeiouàèéìòù]/.test(w) ? "(empieza por vocal)" : /^(?:s[^aeiou]|z|gn|ps)/.test(w) ? "(empieza por s + consonante, z, gn o ps)" : "(empieza por consonante simple)"} va «${right}».`);
+      continue;
+    }
     const good = [...DETS].find(([x, d]) => d.set === det.set && d.stem === det.stem && d.prep === det.prep && d.g === n.g && d.n === n.n && (det.set !== "quel" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /^quel(?:lo|la|gli|le)$/ : /^[aeiou]/.test(w) ? /^quel(?:gli|le)$/ : /^que(?:l|lla|i|lle)$/).test(x)) && (det.set !== "def" || n.g === "f" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /(?:lo|gli)$/ : /^[aeiou]/.test(w) ? /gli$/ : /(?:il|[aeou]l|i)$(?<!gli)/).test(x)) && (det.set !== "un" || x === (n.g === "f" ? "una" : /^(?:s[^aeiou]|z|gn|ps)/.test(w) ? "uno" : "un")))?.[0];
     if (good && !/['’]/.test(good)) add(m.index, m[1], good, `«${w}» es ${KIND(n.g, n.n)}.`);
   }
@@ -132,6 +159,22 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’])(c['’]è|ci\\s+sono)(?=\\s+(?:nessun\\p{L}*|niente|nulla)(?!\\p{L})[^?]*(?:[.!]|$))")) if (!/(?<!\p{L})(?:non|né|se|quando|senza)\s+(?:\p{L}+\s+)?$/iu.test(text.slice(0, m.index)) && !/^[^.!]*\?/.test(text.slice(m.index))) add(m.index, m[1], `non ${lower(m[1])}`, "Si «nessuno», «niente» o «nulla» van detrás del verbo, delante va «non».");
   for (const m of all("(?<![\\p{L}'’])(una|la|mia|tua|sua)\\s+direzione\\s+(?:di\\s+)?(?=(?:mail|e-?mail|posta|casa)(?!\\p{L}))")) add(m.index, m[0].trimEnd(), ({ una: "un indirizzo", la: "l'indirizzo", mia: "mio indirizzo", tua: "tuo indirizzo", sua: "suo indirizzo" } as Record<string, string>)[lower(m[1])], "La dirección de una casa o de un correo es «l'indirizzo»; «direzione» es el rumbo.");
   for (const m of all("(?<=(?<!\\p{L})(?:ho|hai|ha|abbiamo|avete|hanno)\\s+(?:sempre\\s+|già\\s+)?)(la|il)\\s+(fame|sete|sonno|fretta|paura)(?=\\s*(?:[.,!?]|$))")) add(m.index, m[0], m[2], `«Tener ${({ fame: "hambre", sete: "sed", sonno: "sueño", fretta: "prisa", paura: "miedo" } as Record<string, string>)[lower(m[2])]}» va sin artículo, igual que en español.`);
+  // «Sono bene, ma…»: cómo está alguien, con «bene» o «male», es «stare» (docs/loop/ronda-13-profesor.md, I6). «È bene saperlo» y «questo è male» son otra cosa.
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})ci\\s)(sono|sei|siamo|siete|è)(?=\\s+(?:(?:molto|abbastanza|così|davvero|proprio|tutt[ie])\\s+)?(bene|male)\\s*(?:[.,!?]|$|(?:e|ma|perché|oggi|adesso|ora|grazie|qui|però)(?!\\p{L})))")) {
+    const v = lower(m[1]), before = text.slice(0, m.index), they = /(?<!\p{L})(?:loro|(?:i|gli|le)\s+(?:(?:miei|tuoi|suoi|mie|tue|sue|nostr[ie]|vostr[ie])\s+)?\p{L}+)\s+(?:non\s+)?$/iu.test(before);
+    if (/^\s+così male/iu.test(text.slice(m.index + m[1].length)) || (v === "è" && !/(?<!\p{L})(?:[Ll]ui|[Ll]ei|(?:[Mm]i|[Tt]u|[Ss]u)[oa]\s+\p{Ll}+)\s+(?:non\s+)?$/u.test(before)) || (v === "sono" && /(?:^|[.!?]\s*)(?:[Qq]uest[ei]|[Qq]uell[ei]|[Cc]ose)\s+(?:non\s+)?$/u.test(before))) continue;
+    add(m.index, m[1], v === "sono" && they ? "stanno" : STAND[v], `Con «${lower(m[2])}», cómo está alguien se dice con «stare». «Essere» va con adjetivos: «sono stanco».`);
+  }
+  // «Alle otto e quarto», «alle nove meno quarto», «alle nove e media».
+  for (const m of all("(?<!\\p{L})(e|meno)\\s+(quarto|media)(?!\\p{L})")) if (HOUR_BEFORE.test(text.slice(0, m.index)) && !(m[1].toLowerCase() === "meno" && /media/i.test(m[2]))) add(m.index, m[0], /media/i.test(m[2]) ? "e mezza" : `${lower(m[1])} un quarto`, /media/i.test(m[2]) ? "La media hora del reloj es «e mezza»." : "En la hora, el cuarto lleva «un».");
+  // «Sono da Roma»: el origen con «essere» va con «di», y con un país, «vengo da».
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})ci\\s)([Ss]ono|[Ss]ei|[Ss]iamo|[Ss]iete)\\s+(da)\\s+(\\p{Lu}\\p{L}+(?:\\s\\p{Lu}\\p{L}+)?)(?!\\s+(?:a|in|fino|per|da)(?!\\p{L}))", "gu")) if (CITIES.test(m[3])) add(m.index + m[1].length + m[0].slice(m[1].length).indexOf("da"), "da", "di", `De qué ciudad eres se dice con «di»: «${lower(m[1])} di ${m[3]}». «Da» va con «venire»: «vengo da ${m[3]}».`);
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})ci\\s)([Ss]ono|[Ss]ei|[Ss]iamo|[Ss]iete)\\s+(?:dal|dalla|dall['’]|dagli)\\s*(\\p{Lu}\\p{L}+)", "gu")) if (COUNTRIES.test(m[2])) add(m.index, m[1], ({ sono: "vengo", sei: "vieni", siamo: "veniamo", siete: "venite" } as Record<string, string>)[lower(m[1])], "Con el nombre de un país se usa «venire»; con «essere» va la nacionalidad («sono cileno»).");
+  // «So Marco», «so Roma»; «conosco dov'è», «conosco che».
+  for (const m of all("(?<![\\p{L}'’])([Ss]o|[Ss]appiamo|[Ss]apete)\\s+(\\p{Lu}\\p{Ll}+)(?=\\s*(?:[.,!?]|$)|\\s+(?:e|ma|da|molto|bene|abbastanza)(?!\\p{L}))", "gu")) if (!/^\s+a memoria/iu.test(text.slice(m.index + m[0].length))) add(m.index, m[1], KNOW[lower(m[1])], "Conocer a una persona o un lugar es «conoscere»; «sapere» es saber algo.");
+  for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})(?:mi|ti|si|ci|vi|lo|la|li|le|ne|che|l['’])\\s?)(conosco|conosci|conosce|conosciamo|conoscete|conoscono)(?=\\s+(?:che|cosa|cos['’]è|come|com['’]è|dove|dov['’]è|quando|perché|quanto|se)(?!\\p{L}))")) add(m.index, m[1], Object.keys(KNOW).find((k) => KNOW[k] === lower(m[1]))!, "Saber algo es «sapere»; «conoscere» es para personas y lugares.");
+  // «Facilemente», «lentomente».
+  for (const m of all("(?<![\\p{L}'’])\\p{L}+mente(?!\\p{L})")) { const fix = menteFix(m[0]); if (fix) add(m.index, m[0], fix.good, fix.why); }
   for (const r of ownVerbRules(text)) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
   return out;
 }

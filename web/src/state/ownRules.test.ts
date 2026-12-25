@@ -25,7 +25,7 @@ describe("reglas generales de un texto propio", () => {
   it("varias palabras españolas van en un solo aviso, sin tapar el error de gramática", () => {
     const out = ownNotes("Io sono fame. Yo quiero una pizza con el queso.", pack.verbs, null, { tongue: tongueOf(pack) });
     expect(out[0]).toContain("hambre");
-    expect(out.at(-1)).toBe("Hay palabras en español: «Yo» es «Io»; «quiero» es «voglio»; «el» es «il».");
+    expect(out.at(-1)).toBe("Hay palabras en español: «Yo» es «Io»; «quiero» es «voglio»; «el» es «il»; «queso» es «formaggio».");
   });
   it.each(["No, fumo poco.", "Mi piace il pan di Spagna.", "Vuoi un poco di acqua?", "Se non è zuppa è pan bagnato.", "Gli ho reso pan per focaccia.", "Lungi dall'essere contenta, è arrabbiata.", "Sono lungi da casa.", "No dai!", "Uno parla e l'altro ascolta.", "Vado al lago di Como.", "Il pero è un albero.", "Tra te e me è finita.", "A te e me fa male la testa.", "Io e lui siamo cugini.", "Tu e Ana parlate molto.", "Penso che lui parli bene.", "Lei parli piano, per favore.", "Loro non danno nulla.", "Ho pochi libri e molti amici.", "Vivo in una casa piccola con mio figlio piccolo."])("%s está bien", (text) => expect(notes(text)).toBe(""));
 });

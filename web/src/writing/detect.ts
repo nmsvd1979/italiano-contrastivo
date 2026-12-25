@@ -329,7 +329,7 @@ const EXTRA_RULES: Rule[] = [
   {
     code: "ERR_LEXICAL_LEAK",         // «sono cansato» → stanco
     run: (t) => all(new RegExp(`${B}(${L}+)${E}`, "dgu"), t).filter((m) => LEAKS.has(m[1].toLowerCase()))
-      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(LEAKS.get(m[1].toLowerCase())!, m[1]) })),
+      .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(LEAKS.get(m[1].toLowerCase())!, m[1]), message: /^cansat/i.test(m[1]) ? `«${m[1]}» no existe en italiano: sale de «cansad${m[1].slice(-1) === "a" || m[1].slice(-1) === "e" ? "a" : "o"}».` : `«${m[1]}» es español.` })),
   },
   {
     code: "ERR_GENERE_ES",            // «la latte», «una fiore» → il latte, un fiore
