@@ -129,6 +129,7 @@ export function pathSecondsToday(day: DayProgress, pack: ContentPack, samples: S
 }
 
 const min = (s: number) => Math.max(1, Math.round(s / 60));
+const REVIEW_CARD_SECONDS = 25;   // tarjeta de Repaso: leer, escribir y mirar la corrección (criterio propio, no medido)
 const FIT_SLACK = 2 * 60;      // un paso que se pasa por 2 minutos igual cabe
 const MIN_BLOCK = 4 * 60;      // con menos de esto ya no se empieza otro paso
 /** La fila «Lección»: los pasos que caben en el bloque o, si el primero es más largo, ese solo con su duración real. */
@@ -145,7 +146,7 @@ function lessonRow(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples
   if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
   const fit: typeof steps = [];
   let acc = 0;
-  for (const s of steps) { if (fit.length && acc + s.seconds > left + FIT_SLACK) break; fit.push(s); acc += s.seconds; }
+  for (const s of steps) { if (fit.length && acc + s.seconds > left + Math.max(FIT_SLACK, (left - acc) / 2)) break;   /* si queda mucho hueco, cabe un paso algo más largo: el plan de 45 min no puede sumar 29 */ fit.push(s); acc += s.seconds; }
   const names = fit.map((s) => (s.label === "Prueba de la unidad" ? "Prueba" : s.label));
   const list = names.length > 1 ? `${names.slice(0, -1).join(", ")} y ${names.at(-1)}` : names[0];
   if (!unit && module!.step === "entrada" && left - acc >= MIN_BLOCK) return { id: "leccion", label: "Entrada y primera lección", subtitle: title, minutes: min(left), href, done: false };   // la Entrada es corta: lo que queda del bloque es la primera lección
@@ -183,7 +184,9 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
     if (firstDay && day.reviewsDone === 0) return [];
     const finished = day.reviewsDone > 0 && (pending === 0 || day.reviewsDone >= plan.review.cap);   // una tanda completa cierra el bloque aunque queden más
     if (pending + plan.review.filler === 0 && day.reviewsDone === 0) return [];
-    return [{ id: "repaso", label: "Repaso", subtitle: finished ? "Hecho hoy" : plan.review.waitingWords ? `${plan.review.waitingWords} palabras nuevas esperan a los próximos días` : "Lo que toca recordar hoy", minutes: m, href: "#/repaso", done: finished || pending + plan.review.filler === 0 }];
+    // Una o dos tarjetas no son 8 minutos: se dice lo que toma y el resto pasa a la lección (docs/loop/ronda-13-disenador.md, menor 9).
+    const cards = day.reviewsDone + pending + plan.review.filler;
+    return [{ id: "repaso", label: "Repaso", subtitle: finished ? "Hecho hoy" : plan.review.waitingWords ? `${plan.review.waitingWords} palabras nuevas esperan a los próximos días` : "Lo que toca recordar hoy", minutes: Math.min(m, min(cards * REVIEW_CARD_SECONDS)), href: "#/repaso", done: finished || pending + plan.review.filler === 0 }];
   };
   const listen = (mode: ListenMode, m: number): WeekRow[] => {
     const row = (link: ListeningLink, real: ListenMode, key: ListenMode): WeekRow =>
@@ -237,7 +240,7 @@ export function weekPlan(input: { plan: TodayPlan; day: DayProgress; days: DayPr
   const start = !anyLesson && !plan.milestone;   // aún no terminas ninguna lección: todavía no hay de qué hablar ni qué rehacer
   const shape = start ? WEEK_SHAPE[0] : WEEK_SHAPE[today];
   const rep = review(8);
-  const extra = rep.length ? 0 : 8;   // sin nada que repasar, esos minutos van a la lección
+  const extra = 8 - (rep[0]?.minutes ?? 0);   // lo que el repaso no usa va a la lección
   let rows: WeekRow[];
   if (minutes === 15) rows = [...(exam.length ? exam : rep.length ? rep : lesson(8)), ...listen("reoir", 7)];
   else {

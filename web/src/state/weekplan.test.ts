@@ -49,8 +49,17 @@ describe("la semana tipo", () => {
     expect(ids(run(dateAt(5), 45))).toEqual(["repaso", "escucha-cuento", "contar", "reescribir"]);
     expect(ids(run(dateAt(6), 45))).toEqual(["pareja"]);
   });
-  it("15 min: repaso y reoír, cualquier día, y suman 15", () => {
-    for (let i = 0; i < 7; i++) { const p = run(dateAt(i), 15); expect(ids(p)).toEqual(["repaso", "escucha-reoir"]); expect(p.rows.reduce((n, r) => n + r.minutes, 0)).toBe(15); }
+  it("15 min: repaso y reoír, cualquier día, y suman 15 con el repaso lleno", () => {
+    for (let i = 0; i < 7; i++) { const p = run(dateAt(i), 15, { day: { reviewsDone: 19 } }); expect(ids(p)).toEqual(["repaso", "escucha-reoir"]); expect(p.rows.reduce((n, r) => n + r.minutes, 0)).toBe(15); }
+  });
+  it("con una sola tarjeta el repaso no dice 8 minutos, y la lección usa el resto (ronda 13, menor 9)", () => {
+    const one = run(MONDAY, 45), full = run(MONDAY, 45, { day: { reviewsDone: 19 } });
+    const m = (p: typeof one, id: string) => p.rows.find((r) => r.id === id)!.minutes;
+    expect(m(one, "repaso")).toBe(1); expect(m(full, "repaso")).toBe(8);
+    expect(m(one, "leccion")).toBeGreaterThanOrEqual(m(full, "leccion"));
+    // Ninguna lección a medias deja el día en menos de 35 de 45 minutos, si la lección tiene más pasos.
+    const total = one.rows.reduce((n, r) => n + r.minutes, 0);
+    expect(total).toBeGreaterThanOrEqual(35); expect(total).toBeLessThanOrEqual(55);
   });
   it("75 min: agrega conversar con la IA y audio fácil; el viernes alarga la conversación en vez de repetirla", () => {
     for (let i = 0; i < 6; i++) {
@@ -87,7 +96,7 @@ describe("el bloque de lección", () => {
     expect(before.done).toBe(false);
     const unit = mods[1].units[1];
     const units = [...midway(), { ...emptyProgress(unit), done: { descubre: "x", capsula: "x", practica: "x", palabras: "x" } }];
-    const after = run(MONDAY, 45, { units, day: { stepsDone: [`${unit}:descubre`, `${unit}:capsula`, `${unit}:practica`] } }).rows.find((r) => r.id === "leccion")!;
+    const after = run(MONDAY, 45, { units, day: { reviewsDone: 19, stepsDone: [`${unit}:descubre`, `${unit}:capsula`, `${unit}:practica`] } }).rows.find((r) => r.id === "leccion")!;
     expect(after).toMatchObject({ done: true, subtitle: "Hecho hoy" });
   });
   it("el refuerzo le quita minutos a la lección, no se suma", () => {
