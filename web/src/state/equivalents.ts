@@ -67,6 +67,7 @@ const RULES: Rule[] = [
   { es: /\bcasas?\b/i, sets: [["a casa mia", "alla mia casa"], ["a casa tua", "alla tua casa"], ["a casa sua", "alla sua casa"], ["a casa nostra", "alla nostra casa"], ["a casa vostra", "alla vostra casa"]], when: (c) => NEAR.test(c.before) },
   { es: /\bjunt[oa]s\b/i, sets: [["insieme", "assieme"]] },
   { es: /\bcorreos?\b|\be-?mails?\b|\bmails?\b/i, sets: [["una e-mail", "un'e-mail", "una email", "un'email", "una mail"], ["la e-mail", "l'e-mail", "la email", "l'email", "la mail"]] },
+  { es: /\bde (?:repente|pronto|golpe)\b/i, sets: [["all'improvviso", "improvvisamente", "di colpo", "a un tratto", "tutto a un tratto"]] },
   { es: /\bnormalmente\b|\bpor lo general\b|\bgeneralmente\b/i, sets: [["di solito", "normalmente", "solitamente", "generalmente"]] },
   { es: /\btodos los días\b|\bcada día\b/iu, sets: [["ogni giorno", "tutti i giorni"]] },
   { es: /\btodas las mañanas\b|\bcada mañana\b/iu, sets: [["ogni mattina", "tutte le mattine"]] },
@@ -275,9 +276,24 @@ export function closeness(mine: string, other: string): number {
   for (const w of a) { const next = [0]; for (let j = 0; j < b.length; j++) { const s = paired(w, b[j]); next.push(Math.max(row[j + 1], next[j], s ? row[j] + s : 0)); } row = next; }
   return (2 * row[b.length]) / Math.max(1, a.length + b.length);
 }
+/**
+ * Entre las versiones que solo cambian de persona («piangeva mentre leggeva» y «piangevo mentre leggevo»), la que comparte más palabras enteras con lo
+ * escrito. Por letras, «pianto» se parece más a «piangevo», y a «ha pianto mentre leggeva» se le corregía «leggeva» (docs/loop/ronda-13-principiante.md, I3).
+ */
+export function samePerson(mine: string, best: string, all: readonly string[]): string {
+  const a = wordsOf(mine), b = wordsOf(best), shared = (x: string[]) => x.filter((w) => a.includes(w)).length;
+  let pick = best, top = shared(b);
+  for (const x of all) {
+    const w = wordsOf(x);
+    if (w.length !== b.length || !w.some((y, i) => y !== b[i]) || !w.every((y, i) => y === b[i] || (/[oia]$/.test(y) && y.length > 3 && y.slice(0, -1) === b[i].slice(0, -1)))) continue;
+    const n = shared(w);
+    if (n > top) { pick = x; top = n; }
+  }
+  return pick;
+}
 /** La respuesta más parecida a lo escrito; la primera gana los empates. */
 export const closest = (mine: string, all: readonly string[]): string => {
   let best = all[0], top = -1;
   for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9) { best = x; top = n; } }
-  return best;
+  return samePerson(mine, best, all);
 };

@@ -6,6 +6,7 @@
  * Regla de oro: solo se nombra lo SEGURO. Cada regla exige que ninguna respuesta aceptada diga lo mismo y, si la forma puede ser correcta en otra
  * frase, que la respuesta y el español la descarten. erroresTipicos.test.ts comprueba que ninguna oración del paquete recibe un error.
  */
+import { tenseSwaps, tenseText, verbGroups } from "./tenses";
 import { distance, likeness, numberWord, wordsOf } from "./equivalents";
 import { ALSO_SPANISH, FALSE_FRIENDS, GROUPS, numberEs } from "./falseFriends";
 import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
@@ -20,10 +21,10 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 const TAUGHT: Record<string, RegExp> = {
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
   "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-avere": /CE_AGREEMENT|CE_IMPERFETTO/, piace: /PIACERE/,
-  tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/,
+  tense: /PP_VS_IMPERFETTO/, tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/,
 };
 /** Errores que explican los demás de la frase: se dice la causa y no sus consecuencias, aunque la comparación haya nombrado esas palabras. */
-export const ROOT_CAUSES: ReadonlySet<string> = new Set(["mancare", "piace", "hay-avere"]);
+export const ROOT_CAUSES: ReadonlySet<string> = new Set(["mancare", "piace", "hay-avere", "tense"]);
 /** Presentes irregulares conjugados como si fueran regulares. */
 const REGULARIZED: Record<string, string> = {
   sapo: "so", sapi: "sai", sape: "sa", sapiamo: "sappiamo", sapono: "sanno", uscio: "esco", usco: "esco", usci: "esci", usce: "esce", uscono: "escono", usciono: "escono", esciamo: "usciamo", escite: "uscite",
@@ -161,6 +162,16 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   const nm = (w: string) => (refNames.has(w) || names.has(w) ? cap(w) : w);
   /** Un sustantivo sin otra lectura («modulo»), o que la respuesta usa como sustantivo («la porta»). */
   const surelyNoun = (w: string): ReturnType<typeof nounOf> => { const n = nounOf(w); return n && !verbs_(w) && !inf(w) && !NUMBER.has(w) && !/tré$/.test(w) && ((!isVerbForm(w) && !adjOf(w)) || all.some((x) => x.some((y, k) => y === w && k > 0 && (DETS.has(x[k - 1]) || POSS.test(x[k - 1]))))) ? n : undefined; };
+
+  // --- 0. El mismo verbo en el otro pasado: «mangiavo» por «ho mangiato» (docs/loop/ronda-13-principiante.md, G1 e I1).
+  for (const s of tenseSwaps(a, b, ctx.verbs)) if (!all.some((x) => verbGroups(x, ctx.verbs).some((g) => g.tense === s.said.tense && g.inf.some((v) => s.said.inf.includes(v))))) say("tense", tenseText(s), s.said.from, s.said.to, s.want.words);
+
+  // «Stiamo sempre stati», «dove state stati»: «stato» es también el participio de «essere», y su auxiliar es «essere».
+  for (let i = 0; i + 1 < a.length; i++) {
+    let k = i + 1; while (/^(?:mai|già|sempre|ancora|non|più|anche)$/.test(a[k] ?? "")) k++;
+    const p = ["sto", "stai", "sta", "stiamo", "state", "stanno"].indexOf(a[i]);
+    if (p >= 0 && /^stat[oaie]$/.test(a[k] ?? "") && b.includes(PERSON.essere[p])) say("essere-stare", `«He estado» y «he sido» se dicen con «essere»: «${PERSON.essere[p]} ${a[k]}», no «${a[i]} ${a[k]}».`, i, i, [PERSON.essere[p]]);
+  }
 
   // --- 1. «Hay que» y «tener que»
   for (let i = 0; i < a.length; i++) {
@@ -421,6 +432,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (near2 && m && rn && m !== rn && m !== rn + 12 && !anywhere(a[i]) && !done.has(i) && esHas(new RegExp(`(?<!\\p{L})(?:${numberEs(rn)}|${rn})(?!\\p{L})`, "u"))) say("number", `Número: «${a[i]}» es ${m} (${numberEs(m)}); aquí va «${r}», ${rn}.`, i, i, [r]);
     else if (!m && rn && !a[i].includes("'") && !isItalian(a[i]) && likeness(a[i], r) >= 0.5) say("number", `Número: «${a[i]}» no existe; ${rn} se escribe «${r}».`, i, i, [r]);
   }
+  // «All improvviso»: en el teclado se olvida el apóstrofo.
+  for (let i = 0; i + 1 < a.length; i++) if (/^(?:all|dell|nell|sull|dall|l|d|c|quell|quest|un)$/.test(a[i]) && b.some((y, j) => y === `${a[i]}'` && b[j + 1] === a[i + 1])) say("accent", `Ortografía: falta el apóstrofo: «${a[i]}'${a[i + 1]}».`, i, i, [`${a[i]}'`]);
   if (/(?<!\p{L})un po(?!['’\p{L}])/iu.test(said)) say("accent", "Ortografía: «un po'» lleva apóstrofo, porque es «poco» recortado.", a.indexOf("po"), a.indexOf("po"), ["po'", "po"]);
 
   // --- 8. Preposiciones
@@ -473,6 +486,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       const reflex = /^(?:mi|ti|si|ci|vi)$/.test(a[i - 1] ?? "");
       if (!(reflex && /^success/.test(x))) say("aux", `Auxiliar: «${x}» forma el pasado con «essere», no con «avere»: «${PERSON.essere[persona]} ${x}».`, i, i, [PERSON.essere[persona]]);
     } else if (persona >= 0 && (a[i - 1] === ["mi", "ti", "si", "ci", "vi", "si"][persona]) && adjOf(x) && b.includes(PERSON.essere[persona]) && b.some((y) => y.slice(0, -1) === x.slice(0, -1)) && !anywhere(w)) say("aux", `Auxiliar: con «${a[i - 1]}» (verbo reflexivo) el pasado se forma con «essere», no con «avere»: «${a[i - 1]} ${PERSON.essere[persona]} ${x}».`, i, i, [PERSON.essere[persona]]);
+    // «Il tempo ha cambiato»: «cambiare» va con los dos, pero aquí nadie lo cambia. Se sabe por la respuesta: mismo participio, otro auxiliar.
+    else if (persona >= 0 && !CLITIC.test(a[i - 1] ?? "") && k === i + 1 && adjOf(x) && b.some((y, j) => ESSERE.test(y) && b[j + 1]?.slice(0, -1) === x.slice(0, -1)) && !b.some((y) => AVERE.test(y)) && !anywhere(w) && verbGroups([PERSON.essere[persona], x], ctx.verbs).some((g) => g.tense === "passato")) say("aux", `Auxiliar: aquí «${x}» forma el pasado con «essere», no con «avere»: «${PERSON.essere[persona]} ${x}».`, i, i, [PERSON.essere[persona]]);
     else if (other >= 0 && !CLITIC.test(a[i - 1] ?? "") && (WITH_AVERE.test(x) || (/o$/.test(x) && adjOf(x)?.kind === "P" && DETS.get(a[k + 1] ?? "")?.set === "def" && !DETS.get(a[k + 1])!.prep)) && b.includes(x) && b.some((y) => PERSON.avere.includes(y)) && !b.some((y) => ESSERE.test(y)) && !anywhere(w)) say("aux", `Auxiliar: «${x}» forma el pasado con «avere», no con «essere»: «${b.find((y) => PERSON.avere.includes(y))} ${x}».`, i, i, b.filter((y) => PERSON.avere.includes(y)));
   }
 
@@ -527,7 +542,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const w = a[i], next = a[i + 1] ?? "", k = b.indexOf(w), q = k >= 0 ? b[k + 1] ?? "" : "", d = DETS.get(next);
     if (/^(?:rispo[ns]\p{L}+|chied\p{L}+|partecip\p{L}+|telefon\p{L}+)$/u.test(w) && (q === "a" || q === "ad" || DETS.get(q)?.prep === "a") && next && (d ? !d.prep : false) && b.includes(a[i + 2] ?? "") && !has(w, next)) say("prep", `Falta la preposición «a»: este verbo pide «a»: «${w} ${join(q, b[k + 2] ?? "")}».`, i, i, [q]);
     // «Mentre ho studiato»: lo que estaba en curso va en imperfecto.
-    if (w === "mentre" && [a[i + 1], a[i + 2]].some((x) => /^(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)$/.test(x ?? "")) && adjOf(a[i + 2] ?? "")?.kind) { const good = b.slice(b.indexOf("mentre") + 1).find((x) => /(?:v[oia]|vamo|vate|vano)$/.test(x)); if (good && b.includes("mentre") && !has("mentre", next)) say("imperfetto", `Tiempo: después de «mentre», lo que estaba en curso va en imperfecto: «mentre … ${good}», no «${next} ${a[i + 2]}».`, i + 1, i + 2, [good]); }
+    if (w === "mentre" && !out.some((o) => o.kind === "tense" && a.slice(i + 1, i + 3).some((x) => o.of.includes(x))) && [a[i + 1], a[i + 2]].some((x) => /^(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)$/.test(x ?? "")) && adjOf(a[i + 2] ?? "")?.kind) { const good = b.slice(b.indexOf("mentre") + 1).find((x) => /(?:v[oia]|vamo|vate|vano)$/.test(x)); if (good && b.includes("mentre") && !has("mentre", next)) say("imperfetto", `Tiempo: después de «mentre», lo que estaba en curso va en imperfecto: «mentre … ${good}», no «${next} ${a[i + 2]}».`, i + 1, i + 2, [good]); }
     if (/^(?:ha|aveva|avrà)$/.test(w) && /(?<!\p{L})(?:hace|hacía|hizo|hará)(?!\p{L})/u.test(es) && a.slice(i + 1, i + 3).some((x) => /^(?:caldo|freddo|fresco)$/.test(x)) && / f[ae]\p{L}* /u.test(right) && !anywhere(w)) { const good = b.find((x) => /^(?:fa|faceva|farà|fece)$/.test(x)); if (good) say("weather", `El clima se dice con «fare»: «${good} … ${a.includes("caldo") ? "caldo" : "freddo"}», no «${w}».`, i, i, [good]); }
     const r = at(i);
     if (/\(usted\)/.test(es) && w !== r && !anywhere(w)) {

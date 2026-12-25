@@ -185,6 +185,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     if ((/^(?:il|i)$/.test(r) && long) || (/^(?:lo|gli|uno)$/.test(r) && !long)) return `Artículo: la respuesta de la app lleva «${r}» porque usa otra palabra, no «${next}».`;
     if (at.sameNext === false) return `Artículo: con «${next}» va «${r}», no «${w}».`;   // cambió también el sustantivo
     if (r === "un'") return `Artículo: «${next}» es femenino y empieza por vocal: va «un'», con apóstrofo («un'${next}»)${w === "una" ? "" : "; «un» y «uno» son masculinos"}.`;
+    if (r === "l'" && /^(?:lo|la)$/.test(w) && /^(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+)$/u.test(next)) return `Pronombre: delante de «${next}», «lo» y «la» se escriben casi siempre «l'»: «l'${next}».`;
     if (r === "l'" && /^(?:il|lo|la)$/.test(w)) return `Artículo: delante de vocal, «il», «lo» y «la» se vuelven «l'»: «l'${next}».`;
     if (r === "gli") return `Artículo: en masculino plural, delante de ${/^[aeiouàèéìòù]/.test(next) ? "vocal" : "s + consonante, z, gn o ps"} va «gli»: «gli ${next}», no «${w}».`;
     return `Artículo: delante de «${next}» va «${r}», no «${w}». Depende del género, del número y de cómo empieza la palabra.`;
@@ -388,6 +389,12 @@ function properNames(right: string): Map<string, string> {
   return new Map(ws.flatMap((w, i) => (i > 0 && /^\p{Lu}/u.test(w) && !/^[.!?:«"]$/.test(ws[i - 1]) && !plain.has(w.toLowerCase()) ? [[w.toLowerCase(), w] as [string, string]] : [])));
 }
 
+/** ¿Comparten alguna palabra con contenido (o su raíz: «mangio» y «mangiato»)? */
+export const sharesContent = (said: string, all: readonly string[]): boolean => {
+  const stems = (t: string) => words(t).filter((w) => w.length > 3 && CONTENT(w) && !/^(?:mentre|quando|perché|come|dove|anche|ancora|sempre|molto|questo|questa|della|dello|delle|degli|alla|allo|alle|agli|nella|nello|nelle|sulla|sullo|sulle|dalla|dallo|dalle|sono)$/.test(w)).map((w) => w.slice(0, 4));
+  const mine = stems(said);
+  return all.some((x) => stems(x).some((s) => mine.includes(s)));
+};
 const CONTENT = (w: string): boolean => !isDeterminer(w) && !PRONOUNS.has(w) && !ESSERE.has(w) && !AVERE.test(w) && !/^(?:e|o|ma|che|se|non|no|è)$/.test(w);
 /** Cuánto se corresponden dos palabras de un mismo tramo: por su clase, por su verbo o por sus letras. 0 = no se emparejan. */
 function affinity(w: string, r: string, ctx: DiagnoseCtx): number {

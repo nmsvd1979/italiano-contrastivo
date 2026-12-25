@@ -4,6 +4,7 @@ import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
 import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
 import { ownRules } from "./ownRules";
+import { isActionImperfetto, toImperfetto, verbGroups } from "./tenses";
 import { verbIndex } from "./verbForms";
 
 /**
@@ -77,6 +78,12 @@ export function trapFinder(trap?: { wrong: string; right: string } | null): (tex
 /** Errores que solo se afirman en un texto propio, sin una respuesta con la que comparar. */
 function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): Slip[] {
   const out: Slip[] = [];
+  // «Mentre ho dormito», «all'improvviso suonava»: los dos pasados al revés (docs/loop/ronda-13-principiante.md, I2).
+  for (const m of text.matchAll(re("(mentre\\s+(?:(?:mi|ti|si|ci|vi|lo|la|li|le)\\s+|l['’])?)(ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\\s+(\\p{L}+[ts][oaie])"))) {
+    const good = verbGroups([m[1].trim().split(/\s+/).pop()!, m[2], m[3]], verbs).some((g) => g.tense === "passato") ? toImperfetto(m[2], m[3], verbs) : undefined, bad = `${m[2]} ${m[3]}`;
+    if (good) out.push({ note: `Escribiste «mentre … ${bad}»: después de «mentre», lo que estaba en curso va en imperfetto: «${good}».`, start: m.index + m[1].length, end: m.index + m[0].length, good });
+  }
+  for (const m of text.matchAll(re("(all['’]improvviso|improvvisamente)\\s+(?:(?:mi|ti|si|ci|vi|lo|la|li|le)\\s+)?(\\p{L}+[aei]v(?:o|i|a|amo|ate|ano))"))) if (isActionImperfetto(m[2], verbs)) out.push({ note: `«${m[1]} … ${m[2]}»: lo que pasa de repente se cuenta con el passato prossimo («all'improvviso è arrivato»). El imperfetto es para lo que ya estaba pasando.`, start: m.index + m[0].length - m[2].length, end: m.index + m[0].length });
   if (/[¿¡]/.test(text)) out.push({ note: "En italiano no existen «¿» ni «¡»: el signo va solo al final." });
   if (/(?<!\p{L})(?:manco|manchi|manchiamo)\s+(?:molto\s+|tanto\s+)?(?:(?:il|lo|la|i|gli|le|mi[oa]|miei|mie|tu[oa]|tuoi|tue)(?!\p{L})|l['’])/iu.test(text)) out.push({ note: "«Mancare» va al revés que «extrañar»: el sujeto es quien no está. «Extraño a mi familia» es «mi manca la mia famiglia»." });
   if (/^\s*vorremo(?!\p{L})/iu.test(text)) out.push({ note: "«Vorremo», con una eme, es «querremos». Para pedir algo entre varios («quisiéramos») va «vorremmo», con dos." });

@@ -36,7 +36,7 @@ export function formErrors(said: string, ref: string, accepted: readonly string[
   // «Ha parlato il presidente» por «ha parlato con il presidente». Las demás no: «vive (da) solo» y «parla (in) inglese» valen sin ella.
   if (a.length + 1 === b.length && a.length > 1) {
     const i = b.findIndex((x, k) => x !== a[k]), rest = b.slice(i + 1);
-    return i > 0 && b[i] === "con" && rest.length > 0 && rest.join(" ") === a.slice(i).join(" ") ? [{ text: `Falta la preposición «${b[i]}»: «${b.slice(i - 1, i + 2).join(" ").replace(/' /g, "'")}».`, of: [] }] : [];
+    return i > 0 && b[i] === "con" && rest.length > 0 && rest.join(" ") === a.slice(i).join(" ") ? [{ text: `Falta la preposición «${b[i]}»: «${b.slice(i - (b[i - 2] === "d'" ? 2 : 1), i + 2).join(" ").replace(/' /g, "'")}».`, of: [] }] : [];
   }
   if (a.length !== b.length || a.length < 2) return [];
   const at = a.flatMap((w, i) => (w !== b[i] ? [i] : []));

@@ -7,7 +7,7 @@ import { reveal } from "../kit/reveal";
 import { useRun } from "../kit/RunContext";
 import { useCardFor, useDiagnoseCtx, useLessonWords } from "../kit/RulesContext";
 import { mixUp } from "../../state/lessonWords";
-import { diagnose, isCertain, isFormError, lessonError } from "../../state/diagnose";
+import { diagnose, isCertain, isFormError, lessonError, sharesContent } from "../../state/diagnose";
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
@@ -82,7 +82,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const noIdea = (said: string, right: string) => {
     if (known(said)) return false;
     if (looksSimilar(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Verbo: la respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
-    // No se parece, pero es una frase hecha solo de palabras italianas: puede ser otra manera de decirlo.
+    // No se parece, pero es una frase hecha solo de palabras italianas: puede ser otra manera de decirlo. Si no comparte ni una palabra con
+    // contenido, habla de otra cosa («Mentre dormivo, è suonato il telefono» por «La encontré…»; docs/loop/ronda-13-principiante.md, menor 9).
+    if (!sharesContent(said, [right, ...item.accepted_it])) return false;
     const words = said.match(/\p{L}+/gu) ?? [];
     return words.length >= 3 && enough(said, right) && !!diag.tongue && words.every((w) => /^\p{Lu}/u.test(w) || diag.tongue!(w) === "it");
   };

@@ -3,7 +3,7 @@ import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
 import { adjOf, nounOf, verbForms } from "./lexicon";
-import { closeness, equivalents, joinSpelling } from "./equivalents";
+import { closeness, equivalents, joinSpelling, samePerson } from "./equivalents";
 
 /**
  * Corrección de «Escribe en italiano». Compara con la traducción guardada, que es UNA de varias posibles: por eso se tolera lo que no
@@ -117,7 +117,9 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   const third = thirdPerson(es);
   // «Far colazione» y «fare colazione», «aver detto» y «avere detto» son lo mismo.
   const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e");
-  const norm = (s: string) => innerSubject(full(third ? clean(s).replace(third, "") : clean(s)), es);
+  // «Lo ha interrotto» y «la ha vista» valen igual que con apóstrofo, si el participio concuerda («lo ha vista» no).
+  const elided = (s: string) => s.replace(/(?<!\p{L})(?:lo(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]o(?!\p{L}))|la(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]a(?!\p{L}))) (?=(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+) )/gu, "l'");
+  const norm = (s: string) => innerSubject(full(elided(third ? clean(s).replace(third, "") : clean(s))), es);
   const mine = norm(answer);
   const off = clash(answer);
   if (!off) for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
@@ -141,7 +143,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   const near = (a: string) => closeness(answer, a);
   const mates = off && subjectOf(answer) ? accepted.filter((a) => subjectOf(a) === subjectOf(answer)) : [], pool = mates.length ? mates : accepted;
   const best = pool.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), pool[0]);
-  return { result: "wrong", best };
+  return { result: "wrong", best: samePerson(answer, best, pool) };
 }
 
 /**
