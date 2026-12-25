@@ -42322,13 +42322,6 @@
     "license": "CC BY 4.0"
   },
   {
-    "id": "952c57cdcbb1",
-    "sha1": "eeb2c2ded96184e2d53a169a7274d497fb98cc3e",
-    "text": "Io assaggiavo un cioccolato caldo e mia sorella faceva foto.",
-    "voice": "it_IT-paola-medium",
-    "license": "CC0 1.0"
-  },
-  {
     "id": "9534d3c9a9d0",
     "sha1": "9534d3c9a9d0995397d8ae5e1d8606cd0fea5b6d",
     "text": "Ho anche preso il traghetto e ho visitato le isole di Murano e Burano.",
@@ -57209,6 +57202,13 @@
     "text": "Vuoi un po' d'acqua?",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
+  },
+  {
+    "id": "ca7945b053f6",
+    "sha1": "3107d13575e8a56bdf435d8cac8d2f8e4efc9997",
+    "text": "Io assaggiavo una cioccolata calda e mia sorella faceva foto.",
+    "voice": "it_IT-paola-medium",
+    "license": "CC0 1.0"
   },
   {
     "id": "ca7ae84081ab",

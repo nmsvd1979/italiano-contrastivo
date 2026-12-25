@@ -51,9 +51,13 @@ export function ClozeText({ item, onAnswer }: { item: ClozeTextItem; onAnswer: (
       )}
       {done && (
         <Feedback ok={passed} lang="es"
+          title={passed && right < n ? "Aprobado" : undefined}
           answer={<>{right} de {n} huecos. {passed ? "" : `Se aprueba con ${Math.ceil((item.pass_ratio ?? PASS) * n - 1e-9)}.`}</>}
-          why={item.gaps.map((g, i) => picked[i] === g.answer ? null : `Hueco ${i + 1}: ${g.options[g.answer]}. ${g.why_es}`).filter(Boolean).join(" ") || undefined}
-          extra={<details><summary>Ver la traducción</summary><p>{item.translation_es}</p></details>}
+          why={passed ? undefined : item.gaps.map((g, i) => picked[i] === g.answer ? null : `Hueco ${i + 1}: ${g.options[g.answer]}. ${g.why_es}`).filter(Boolean).join(" ") || undefined}
+          extra={<>
+            {passed && right < n && <ul>{item.gaps.map((g, i) => (picked[i] === g.answer ? null : <li key={i}>Hueco {i + 1}: <b lang="it">{g.options[g.answer]}</b>. {g.why_es}</li>))}</ul>}
+            <details><summary>Ver la traducción</summary><p>{item.translation_es}</p></details>
+          </>}
           onContinue={() => onAnswer(passed)} />
       )}
     </div>

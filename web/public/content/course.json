@@ -18629,8 +18629,7 @@
           "num": "x",
           "gloss": "llorar",
           "audio": "b178f1c06eae",
-          "sieve": "regular",
-          "rule": "ll-pi"
+          "sieve": "opaca"
         },
         {
           "form": "attraversare",
@@ -18644,7 +18643,7 @@
           "form": "improvviso",
           "gender": "m",
           "num": "s",
-          "gloss": "repentino, de repente",
+          "gloss": "repentino",
           "audio": "b99f0b7d0566",
           "sieve": "opaca",
           "note": "«De repente» es «all'improvviso»"

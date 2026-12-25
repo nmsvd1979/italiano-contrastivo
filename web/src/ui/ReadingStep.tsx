@@ -202,7 +202,11 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
           <div className="feedback" role="status">
             <div>
               <p className="head">Así lo dice el texto</p>
-              <p className="answer" lang="it">{model.it}</p>
+              {/* El panel tapa el recuadro: sin tu frase aquí no hay con qué comparar (docs/loop/ronda-13-principiante.md, menor 1). */}
+              <dl className="cmp">
+                <dt>Escribiste</dt><dd lang="it">{typed}</dd>
+                <dt>El texto</dt><dd lang="it" className="answer">{model.it}</dd>
+              </dl>
               <p className="why">{model.es}</p>
               {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
               <p className="why">No hace falta que sea igual, sino que diga lo mismo.{loadAi() ? " Abajo, la IA revisa tu italiano." : " Compara tú."}</p>

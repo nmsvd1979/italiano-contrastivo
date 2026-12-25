@@ -38,7 +38,9 @@ describe("relato con huecos", () => {
     render(<ClozeText item={relato} onAnswer={onAnswer} />);
     pick(1, "guardavo"); pick(2, "è squillato"); pick(3, "non rispondevo"); pick(4, "rispondevo"); pick(5, "ho sentito");
     expect(screen.getByText(/4 de 5 huecos/)).toBeTruthy();
-    expect(screen.getByText("¡Correcto!")).toBeTruthy();
+    expect(screen.getByText("Aprobado")).toBeTruthy();
+    expect(screen.queryByText("¡Correcto!")).toBeNull();
+    expect(screen.getByText("ho risposto").closest("li")!.textContent).toMatch(/^Hueco 4: ho risposto/);   // el fallado, con lo que iba
     fireEvent.click(screen.getByText("Continuar"));
     expect(onAnswer).toHaveBeenCalledWith(true);
   });
