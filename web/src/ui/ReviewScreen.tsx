@@ -3,6 +3,8 @@ import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
 import type { ContentPack, Lexeme } from "../content/load";
 import { GENDER_NOTE, wordLexeme, withArticle } from "../state/words";
+import { missedLine, MissedList, type MissedLine } from "./kit/MissedList";
+import { hub } from "../state/hub";
 import { recognitionStep } from "../state/wordLesson";
 import { Quiz } from "./WordsStep";
 import type { Card } from "../generated/card";
@@ -14,7 +16,7 @@ import { formatDuration, loadSamples } from "../state/timing";
 import { SpeakButton } from "./SpeakButton";
 import { WordRecall } from "./items/WordRecall";
 import { VerbRecall } from "./VerbsScreen";
-import { parseVerbRef, verbPerson, VERB_PREFIX } from "../state/verbs";
+import { formsOf, parseVerbRef, verbPerson, VERB_PREFIX } from "../state/verbs";
 import { ItemView } from "./items/ItemView";
 import { FocusHead } from "./kit/FocusHead";
 import { Ring } from "./kit/Ring";
@@ -34,7 +36,9 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const [saveError, setSaveError] = useState(false);
   const [intro, setIntro] = useState(true);   // «Antes de empezar»: una vez por día
   useStrandTimer(store, "foco");
-  const [fails, setFails] = useState(0);
+  const [lost, setLost] = useState<MissedLine[]>([]);   // lo que se escapó en la tanda: se cuenta y se muestra al final
+  const [right, setRight] = useState<Map<string, number>>(new Map());   // veces que acertaste cada tarjeta
+  const back = useMemo(hub, []);
   // Corregida la tarjeta, ya cuenta: si se sale sin tocar «Continuar» se guarda al salir, y no se vuelve a preguntar (docs/loop/ronda-13-disenador.md, menor 2).
   const answered = useRef<{ rating: 1 | 2 | 3 | 4; save: (r: 1 | 2 | 3 | 4) => Promise<void> } | null>(null);
   useEffect(() => {
@@ -46,7 +50,10 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const [missed, setMissed] = useState<Set<string>>(new Set());
   const [more, setMore] = useState<ReviewEntry[]>([]);   // lo que queda vencido al terminar la tanda
   const load = () =>
-    Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date())), store.allDays()]).then(([cards, units, day, days]) => {
+    Promise.all([store.allCards(), store.allUnits(), store.getDay(localDate(now ?? new Date())), store.allDays(), store.allLogs()]).then(([cards, units, day, days, logs]) => {
+      const ok = new Map<string, number>();
+      for (const l of logs) if (l.rating >= 2) ok.set(l.card_id, (ok.get(l.card_id) ?? 0) + 1);
+      setRight(ok);
       setMissed(pendingMisses(days, now ?? new Date()));
       return reviewQueue({ pack, cards, now: now ?? new Date(), units, samples: loadSamples(), day, pauseNew: pauseNewWords(days, localDate(now ?? new Date()), cards, now ?? new Date()) });
     });
@@ -55,8 +62,8 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   useEffect(() => { if (finished) void load().then((q) => setMore(q.some((e) => "card" in e) ? q : [])); }, [finished]);
   const sentenceIndex = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack.sentences]);
   if (!queue) return <Loading />;
-  if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={{ href: "#/", label: "Volver a Hoy" }} />;
-  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{fails > 0 && <p>{fails === 1 ? "Una se te escapó: volverá" : `${fails} se te escaparon: volverán`} en los próximos días.</p>}{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setFails(0); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href="#/">Volver a Hoy</a></div></main>;
+  if (queue.length === 0) return <EmptyState title="No tienes repasos pendientes ahora." body="Cuando vuelvan tarjetas, aparecerán en Hoy." action={back} />;
+  if (i >= queue.length) return <main className="center"><Ring /><h2>Terminaste esta tanda.</h2>{lost.length > 0 && <p>{lost.length === 1 ? "Una se te escapó: volverá" : `${lost.length} se te escaparon: volverán`} en los próximos días.</p>}<MissedList items={lost} />{more.length > 0 && <p><button type="button" className="block" onClick={() => { setQueue(more); setMore([]); setRevealed(false); setLost([]); setI(0); }}>Hacer otra tanda · {formatDuration(more.reduce((t, e) => t + entrySeconds(e, loadSamples()), 0))}</button></p>}<div className="actions-bottom"><a className="button primary block" href={back.href}>{back.label}</a></div></main>;
 
   const today = localDate(now ?? new Date());
   if (intro && i === 0 && !introSeen("repaso", today)) {
@@ -70,31 +77,41 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           "Son ejercicios de lo que ya practicaste: vuelve lo que está por olvidarse.",
           ...(words ? [`También hay ${words} ${words === 1 ? "palabra" : "palabras"} para recordar: escribes la palabra en italiano con su artículo.`] : []),
           ...(verbs ? [`Y ${verbs} ${verbs === 1 ? "verbo" : "verbos"} para conjugar: escribes la forma que pide la persona.`] : []),
-          "Si fallas un «completar» o «escribir», te damos una pista y un segundo intento; la nota cuenta solo el primero. Lo que falles no se repite en esta tanda: vuelve en los próximos días.",
+          "Si fallas un «completar» o «escribir», te damos una pista y un segundo intento; la nota cuenta solo el primero. Lo que falles vuelve una vez al final de la tanda, sin contar para la nota, y otra vez en los próximos días.",
           "Al corregir, la frase suena sola, ves qué significa y la regla del tema. Puedes repetirla u oírla lenta.",
         ]}
         onStart={() => { markIntroSeen("repaso", today); setIntro(false); }} />;
     }
   }
-  const entry = queue[i];
+  const entry = queue[i], again = !!entry.again;
+  const total = queue.filter((e) => !e.again).length;
+  const place = (extra = "") => (again ? "Otra vez: lo que se te escapó" : `Repaso ${i + 1} de ${total}${extra}`);
+  /** Pasa a la siguiente. Lo que falló se anota y vuelve una vez al final. */
+  const next = (missedNow?: MissedLine) => {
+    if (missedNow && !again) { setLost((l) => [...l, missedNow]); setQueue([...queue, { ...entry, again: true }]); }
+    setRevealed(false);
+    setI(i + 1);
+  };
   const card: Card | null = "card" in entry ? entry.card : null;
   const lexeme: Lexeme | undefined = "lexeme" in entry ? entry.lexeme : card?.subject.kind === "lexeme" ? pack.lexemes.find((l) => l.id === card.subject.ref) ?? wordLexeme(pack, card.subject.ref) : undefined;
   const items = card?.subject.kind === "error_code" ? withoutReserve(pack.itemsByCode[card.subject.ref] ?? [], pack.course) : undefined;
 
   if ("filler" in entry) {
     const code = (entry.filler as { target_error_codes?: string[] }).target_error_codes?.[0];
-    const advance = async () => {
+    const shown = fillerShown(entry.filler, i, sentenceIndex);
+    const advance = async (ok: boolean) => {
+      if (again) return next();
       const at = now ?? new Date();
       const day = normalizeDay(await store.getDay(localDate(at)), at);
       await store.putDay(afterReview(day, !!card && isNewWord(card)));
-      setI(i + 1);
+      next(ok ? undefined : missedLine(entry.filler, sentenceIndex));
     };
     return (
       <main className="focus">
         <RunProvider value={{ why: pack.capsules.find((c) => c.target_error_codes[0] === code)?.explanation.text_es }}>
-          <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-          <p className="runner-meta">Práctica de lecciones anteriores · {i + 1} de {queue.length}</p>
-          <ItemView key={`${entry.filler.id}-${i}`} item={fillerShown(entry.filler, i, sentenceIndex)} onAnswer={(c) => { void trackAttempt(store, entry.filler, c, now ?? new Date()); void advance(); }} />
+          <FocusHead progress={i / Math.max(1, queue.length)} exitHref={back.href} />
+          <p className="runner-meta">{again ? place() : `Práctica de lecciones anteriores · ${i + 1} de ${total}`}</p>
+          <ItemView key={`${entry.filler.id}-${i}`} item={shown} onAnswer={(c) => { if (!again) void trackAttempt(store, entry.filler, c, now ?? new Date()); void advance(c); }} />
         </RunProvider>
       </main>
     );
@@ -112,7 +129,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
       busy.current = false;
     }
   };
-  const hold = (rating: 1 | 2 | 3 | 4) => { answered.current = { rating, save }; };
+  const hold = (rating: 1 | 2 | 3 | 4) => { if (!again) answered.current = { rating, save }; };
   /** Lo que valdría la tarjeta si se saliera ahora: el primer intento, o lo que declare «mi versión también es correcta». */
   const onLeave = (item: { type?: string }) => {
     const put = (ok: boolean) => hold(ratingFor(item, ok));
@@ -120,6 +137,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   };
   const save = async (rating: 1 | 2 | 3 | 4) => {
     answered.current = null;
+    if (again) return next();
     const at = now ?? new Date();
     const base = card ?? newCard({ kind: "lexeme", ref: lexeme!.id }, "false_friend", at);
     const { card: updated, log } = review(base, rating, at);
@@ -127,18 +145,22 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     await store.addReviewLog(log);
     const day = normalizeDay(await store.getDay(localDate(at)), at);
     await store.putDay(afterReview(day, !!card && isNewWord(card)));
-    if (rating === 1) setFails((n) => n + 1);
-    setRevealed(false);
-    setI(i + 1);
+    next(rating === 1 ? missedOf() : undefined);
   };
 
   const verbRefd = card ? parseVerbRef(card.subject.ref) : undefined;
   const verb = verbRefd && pack.verbs?.verbs.find((v) => v.inf === verbRefd.inf);
+  const missedOf = (): MissedLine => {
+    if (verb && verbRefd && pack.verbs) { const p = verbPerson(card!.subject.ref, card!.fsrs.reps); return { it: `${pack.verbs.persons[p]} ${formsOf(verb, verbRefd.tense, pack.verbs.verbs)[p]}`, es: `${verb.inf}: ${verb.es}` }; }
+    if (lexeme) return { it: withArticle(lexeme.form, lexeme.art), es: lexeme.gloss_es };
+    const base = fixItem ? (card!.payload as { item?: Item } | undefined)?.item : shownItem;
+    return base ? missedLine(base, sentenceIndex) : { it: "", es: "" };
+  };
   if (card && verbRefd && verb && pack.verbs) {
     return (
       <main className="focus">
-        <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-        <p className="runner-meta">Repaso {i + 1} de {queue.length} · un verbo</p>
+        <FocusHead progress={i / Math.max(1, queue.length)} exitHref={back.href} />
+        <p className="runner-meta">{place(" · un verbo")}</p>
         {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
         <VerbRecall key={`${card.id}-${i}`} doc={pack.verbs} verb={verb} tense={verbRefd.tense} person={verbPerson(card.subject.ref, card.fsrs.reps)} onRate={(r) => void grade(r)} onChecked={hold} />
       </main>
@@ -150,8 +172,8 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
     return (
       <main className="focus">
         <RunProvider value={{ why: "Esta frase la escribiste tú y una corrección la arregló: es justo el tipo de error que conviene fijar.", ...onLeave(fixItem) }}>
-          <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-          <p className="runner-meta">Repaso {i + 1} de {queue.length} · una frase tuya corregida</p>
+          <FocusHead progress={i / Math.max(1, queue.length)} exitHref={back.href} />
+          <p className="runner-meta">{place(" · una frase tuya corregida")}</p>
           {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
           <ItemView key={`${card!.id}-${i}`} item={fixItem} onAnswer={(c) => grade(ratingFor(fixItem, c))} />
         </RunProvider>
@@ -164,13 +186,13 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   return (
     <main className="focus">
       <RunProvider value={{ why, retry: card?.subject.kind === "error_code", ...(shownItem ? onLeave(shownItem) : {}) }}>
-      <FocusHead progress={i / Math.max(1, queue.length)} exitHref="#/" />
-      <p className="runner-meta">Repaso {i + 1} de {queue.length}</p>
+      <FocusHead progress={i / Math.max(1, queue.length)} exitHref={back.href} />
+      <p className="runner-meta">{place()}</p>
       {saveError && <p role="alert" className="alert">No se pudo guardar tu respuesta. Inténtalo de nuevo.</p>}
       {lexeme && lexeme.id.startsWith("w:") ? (
         (() => {
           // Palabra reciente: las dos primeras veces se reconoce (significado, luego de oído); desde la tercera se escribe.
-          const rec = recognitionStep(lexeme.form, card?.fsrs.reps ?? 0, pack.course.units);
+          const rec = recognitionStep(lexeme.form, card ? right.get(card.id) ?? 0 : 0, pack.course.units);
           return rec
             ? <Quiz key={`${lexeme.id}-${i}`} step={rec} card={pack.wordCards?.[lexeme.form]} onNext={(ok) => void grade(ok ? 2 : 1)} onChecked={(ok) => hold(ok ? 2 : 1)} />
             : <WordRecall key={`${lexeme.id}-${i}`} lexeme={lexeme} onRate={(r) => void grade(r)} onChecked={hold} />;
@@ -195,7 +217,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
           )}
         </section>
       ) : (
-        <ItemView key={`${card!.id}-${i}`} item={shownItem!} onAnswer={(c) => { if (card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); void grade(ratingFor(shownItem!, c)); }} />
+        <ItemView key={`${card!.id}-${i}`} item={shownItem!} onAnswer={(c) => { if (!again && card!.subject.kind === "error_code") void trackAttemptCode(store, card!.subject.ref, c, now ?? new Date()); void grade(ratingFor(shownItem!, c)); }} />
       )}
       </RunProvider>
     </main>

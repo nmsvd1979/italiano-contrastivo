@@ -331,7 +331,10 @@ export function fitsHint(es: string, accepted: readonly string[]): string[] {
 /** «Smetta di leggere» por «Deje de leer»: un pedido a «usted» que la consigna no aclara. «Piensas en mí» termina en -s, y es de tú. */
 const formalOrder = (es: string, it: string): boolean => {
   const verb = /^[^\p{L}]*(?:non\s+)?(?:(?:mi|si|ci|lo|la|li|le|gli|ne)\s+)*(\p{L}+)/iu.exec(it)?.[1].toLowerCase() ?? "", said = /^[^\p{L}]*(?:no\s+)?(?:(?:me|se|nos|lo|la|los|las|le|les)\s+)*(\p{L}+)/iu.exec(es)?.[1].toLowerCase() ?? "";
+  if (/(?<!\p{L})(?:te|ti|tú|tu|tus|contigo)(?!\p{L})/iu.test(es)) return false;   // «Te extraño»: es de tú
   const hits = verbForms(verb);
+  // «Spegni la radio»: en los verbos en -ere e -ire, la forma en -i es de tú; la de usted acaba en -a («spenga», «scenda»).
+  if (verb === "spegni" /* el diccionario la da como de un «spegnare» que no se usa */ || hits.some((h) => h.tense === "p" && h.person === 1 && !/are$/.test(h.inf))) return false;
   return hits.some((h) => h.tense === "s" && h.person <= 2) && !hits.some((h) => h.tense === "p" && h.person === 2) && /[ea](?:me|se|nos|lo|la|le)?$/.test(said) && !/s$/.test(said);
 };
 export function personHint(es: string, it: readonly string[]): string {

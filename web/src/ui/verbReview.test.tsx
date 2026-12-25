@@ -28,12 +28,12 @@ describe("verbos de las unidades", () => {
     }
   });
   it("el passato con essere acepta las dos concordancias; el resto, la forma exacta", () => {
-    expect(sameVerbForm("sono andata", "sono andato/a")).toBe(true);
-    expect(sameVerbForm("sono andato", "sono andato/a")).toBe(true);
-    expect(sameVerbForm("siamo andate", "siamo andati/e")).toBe(true);
-    expect(sameVerbForm("sono andat", "sono andato/a")).toBe(false);
-    expect(sameVerbForm("parlo", "parlo")).toBe(true);
-    expect(sameVerbForm("parlò", "parlo")).toBe(false);
+    expect(sameVerbForm("sono andata", "sono andato/a", 0)).toBe(true);
+    expect(sameVerbForm("sono andato", "sono andato/a", 0)).toBe(true);
+    expect(sameVerbForm("siamo andate", "siamo andati/e", 0)).toBe(true);
+    expect(sameVerbForm("sono andat", "sono andato/a", 0)).toBe(false);
+    expect(sameVerbForm("parlo", "parlo", 0)).toBe(true);
+    expect(sameVerbForm("parlò", "parlo", 0)).toBe(false);
   });
   it("cada vuelta de la tarjeta pide otra persona y recorre las seis", () => {
     const ref = verbRef("essere", "presente");

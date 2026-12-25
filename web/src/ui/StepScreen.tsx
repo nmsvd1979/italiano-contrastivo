@@ -1,3 +1,4 @@
+import { missedLine, MissedList as Missed } from "./kit/MissedList";
 import { useEffect, useState } from "react";
 import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
@@ -182,16 +183,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
 }
 
 /** Las frases falladas de una tanda, con su respuesta. */
-/** `byId`: las frases de la app, para dar la traducción; un ejercicio de elegir solo trae la consigna. */
-export function MissedList({ items, byId }: { items: Item[]; byId?: ReadonlyMap<string, PackSentence> }) {
-  const missed = items.map((x) => { const w = x as { id: string; sentence_id?: string; source_es?: string; accepted_it?: string[]; prompt_es?: string; options?: { text: string; correct: boolean }[] }; return { id: w.id, it: w.accepted_it?.[0] ?? w.options?.find((o) => o.correct)?.text, es: w.source_es ?? byId?.get(w.sentence_id ?? "")?.es }; }).filter((x) => x.it);
-  return missed.length > 0 ? (
-    <section className="learned" aria-label="Lo que falló">
-      <h2>Lo que falló: así se dice</h2>
-      <ul>{missed.map((x) => <li key={x.id}><span lang="it">{x.it}</span>{x.es && <small>{x.es}</small>}</li>)}</ul>
-    </section>
-  ) : null;
-}
+export const MissedList = ({ items, byId }: { items: Item[]; byId?: ReadonlyMap<string, PackSentence> }) => <Missed items={items.map((x) => missedLine(x, byId))} />;
 /** Lo que falló en la prueba, con su respuesta y la regla: se enseña antes de volver a practicar. */
 function FailedReview({ unit, items, byId }: { unit: Unit; items: Item[]; byId: ReadonlyMap<string, PackSentence> }) {
   return (

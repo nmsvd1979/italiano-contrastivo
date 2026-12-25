@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import { Icon, type IconName } from "./Icon";
 
 /** Práctica extra (practicar, hablar, escribir, biblioteca, leer más) se abre desde Hoy: es su pestaña. */
-const PRACTICE = ["#/practicar", "#/hablar", "#/escribir", "#/biblioteca"];
+const PRACTICE = ["#/practicar", "#/hablar", "#/escribir", "#/biblioteca", "#/leer", "#/verbos", "#/fichas", "#/transformar", "#/oido", "#/prueba-dictado"];
 
 const TABS: { href: string; ico: IconName; label: string; match: (h: string) => boolean }[] = [
-  { href: "#/", ico: "hoy", label: "Hoy", match: (h) => h === "#/" || h === "" || h === "#" || PRACTICE.some((p) => h.startsWith(p)) || h === "#/leer" },
+  { href: "#/", ico: "hoy", label: "Hoy", match: (h) => h === "#/" || h === "" || h === "#" || PRACTICE.some((p) => h.startsWith(p)) },
   { href: "#/ruta", ico: "ruta", label: "Ruta", match: (h) => h.startsWith("#/ruta") || h.startsWith("#/unidad") || h.startsWith("#/modulo") },
   { href: "#/progreso", ico: "progreso", label: "Progreso", match: (h) => h.startsWith("#/progreso") || h.startsWith("#/ajustes") || h.startsWith("#/acerca") },
 ];

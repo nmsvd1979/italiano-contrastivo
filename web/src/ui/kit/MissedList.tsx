@@ -1,10 +1,23 @@
+import type { PackSentence } from "../../content/load";
+import type { Item } from "../../generated/item";
+
+export type MissedLine = { it: string; es: string };
+/** Lo que había que decir en un ejercicio y qué significa. `byId`: las frases de la app, para dar la traducción; un ejercicio de elegir solo trae la consigna. */
+export function missedLine(item: Item, byId?: ReadonlyMap<string, PackSentence>): MissedLine {
+  const x = item as { sentence_id?: string; source_es?: string; accepted_it?: string[]; hint_es?: string; text?: string; answers?: string[]; options?: { text: string; correct: boolean }[] };
+  const saved = byId?.get(x.sentence_id ?? "");
+  const filled = x.text && x.answers?.length ? x.text.replace("___", x.answers[0]) : undefined;
+  return { it: x.accepted_it?.[0] ?? filled ?? x.options?.find((o) => o.correct)?.text ?? saved?.it ?? "", es: x.source_es ?? saved?.es ?? x.hint_es ?? "" };
+}
+
 /** Al terminar una tanda: lo que falló, con su forma correcta. Sin fallos no muestra nada. */
-export function MissedList({ items }: { items: { it: string; es: string }[] }) {
-  if (!items.length) return null;
+export function MissedList({ items }: { items: MissedLine[] }) {
+  const list = [...new Map(items.filter((x) => x.it).map((x) => [x.it, x])).values()];   // cada cosa una vez
+  if (!list.length) return null;
   return (
     <section className="learned" aria-label="Lo que falló">
       <h2>Lo que falló: así se dice</h2>
-      <ul>{items.map((x, k) => <li key={`${x.it}-${k}`}><span lang="it">{x.it}</span><small>{x.es}</small></li>)}</ul>
+      <ul>{list.map((x) => <li key={x.it}><span lang="it">{x.it}</span>{x.es && <small>{x.es}</small>}</li>)}</ul>
     </section>
   );
 }

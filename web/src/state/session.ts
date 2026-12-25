@@ -44,8 +44,10 @@ export function withinNewWordQuota(cards: Card[], day?: DayProgress, /** Vuelves
 }
 
 export const FILLER_MAX = 30;
+/** Lo que toma, más o menos, una respuesta del repaso: 8 minutos son unas 32. */
+const ANSWER_SECONDS = 15;
 /** `filler` = práctica de recuperación de unidades ya completadas, para llenar el bloque cuando hay pocas tarjetas vencidas. */
-export type ReviewEntry = { card: Card } | { lexeme: Lexeme } | { filler: Item };
+export type ReviewEntry = ({ card: Card } | { lexeme: Lexeme } | { filler: Item }) & { /** Lo que fallaste vuelve una vez al final de la tanda; ahí ya no cuenta para la nota. */ again?: true };
 
 export const entrySeconds = (e: ReviewEntry, samples: Samples = {}): number =>
   "filler" in e ? estimateSeconds(kindOf(e.filler), samples) : estimateSeconds("card" in e ? (e.card.subject.kind === "error_code" ? "choice" : e.card.subject.kind === "writing_fix" ? "cloze" : "flashcard") : "flashcard", samples);
@@ -135,14 +137,16 @@ export function reviewQueue(input: { pack: ContentPack; cards: Card[]; now: Date
   const fresh = freshAllowed(input.units) && !input.pauseNew ? unseenLexemes(input.pack, input.cards).slice(0, Math.min(NEW_LEXEMES_PER_BATCH, room)).map((lexeme) => ({ lexeme })) : [];
   const queue: ReviewEntry[] = [...due, ...fresh];
   const samples = input.samples ?? {};
-  let seconds = queue.reduce((t, e) => t + entrySeconds(e, samples), 0);
+  // Lo ya repasado hoy cuenta para los 8 minutos: salir a mitad y volver no rellena otra vez la tanda. Con el bloque hecho, entrar de nuevo es querer más.
+  const spent = (day?.reviewsDone ?? 0) * ANSWER_SECONDS;
+  let seconds = queue.reduce((t, e) => t + entrySeconds(e, samples), 0) + (spent < REVIEW_SECONDS ? spent : 0);
   if (seconds >= REVIEW_SECONDS || !input.units?.length) return queue;
   const done = new Set(input.units.filter((u) => u.completed).map((u) => u.unitId));
   const pools = input.pack.course.units.filter((u) => done.has(u.id)).map((u) => {
     const ids = new Set(u.parts.practica);
     return (input.pack.itemsByCode[u.codes[0]] ?? []).filter((it) => ids.has((it as Item & { sentence_id?: string }).sentence_id ?? "") && (it.type === "choice_l1_distractor" || it.type === "cloze"));
   });
-  const seen = new Set<string>();
+  const seen = new Set<string>((day?.answers ?? []).map((a) => a.id));   // lo que ya respondiste hoy no se repite como relleno
   for (let round = 0; seconds < REVIEW_SECONDS && queue.filter((e) => "filler" in e).length < FILLER_MAX; round++) {
     let added = false;
     for (const pool of pools) {

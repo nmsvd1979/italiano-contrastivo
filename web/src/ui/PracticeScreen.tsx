@@ -14,7 +14,7 @@ export function PracticeScreen({ review, weak }: { review: TodayPlan["review"]; 
       <section aria-label="Repaso">
         <div className="top"><h2>Repaso</h2><Tag strand="foco" /></div>
         {pending > 0
-          ? <p>{pending} {pending === 1 ? "tarjeta toca" : "tarjetas tocan"} hoy · {formatDuration(review.seconds)}</p>
+          ? <p>{pending} {pending === 1 ? "tarjeta toca" : "tarjetas tocan"} hoy{review.filler > 0 && <>, más {review.filler} {review.filler === 1 ? "frase" : "frases"} de lecciones anteriores</>} · {formatDuration(review.seconds)}</p>
           : available > 0 ? <p>Práctica de recuperación de lecciones anteriores · {formatDuration(review.seconds)}</p>
           : <p>No tienes repasos pendientes ahora.</p>}
         {available > 0 && <p><a className="button primary block" href="#/repaso">Repasar</a></p>}

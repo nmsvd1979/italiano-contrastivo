@@ -223,7 +223,13 @@ describe("ReviewScreen", () => {
     render(<ReviewScreen pack={pack({ lexemes: [] })} store={store} now={NOW} />);
     fireEvent.click(await screen.findByText("Vedrai che tengo ragione."));   // opción incorrecta
     fireEvent.click(screen.getByText("Continuar"));
+    expect(await screen.findByText(/Otra vez: lo que se te escapó/)).toBeTruthy();
+    fireEvent.click(await screen.findByText("Vedrai che ho ragione."));      // vuelve al final: acertar ahora no borra el fallo
+    fireEvent.click(screen.getByText("Continuar"));
     await screen.findByText(/Terminaste esta tanda/);
+    expect(screen.getByText(/Una se te escapó/)).toBeTruthy();
+    expect(screen.getByLabelText("Lo que falló").textContent).toContain("ho ragione");
+    expect(await store.allLogs()).toHaveLength(1);
     expect((await store.getDay(localDate(NOW))).attempts?.ERR_TENERE_AVERE).toEqual({ ok: 0, n: 1 });
   });
   it("introduce un falso amigo nuevo con autocalificación", async () => {

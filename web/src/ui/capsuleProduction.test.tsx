@@ -70,7 +70,12 @@ describe("ReviewScreen con producción", () => {
     fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho fame" } });
     fireEvent.click(screen.getByText("Comprobar"));
     fireEvent.click(screen.getByText("Continuar"));
+    expect(await screen.findByText(/Otra vez: lo que se te escapó/)).toBeTruthy();   // vuelve una vez al final, sin contar
+    fireEvent.change(screen.getByLabelText("Tu traducción"), { target: { value: "Ho fame" } });
+    fireEvent.click(screen.getByText("Comprobar"));
+    fireEvent.click(screen.getByText("Continuar"));
     await screen.findByText(/Terminaste esta tanda/);
+    expect(await store.allLogs()).toHaveLength(1);
     expect((await store.allLogs())[0].rating).toBe(1);                              // primer intento fallido → «Otra vez»
     expect((await store.getDay("2026-12-15")).attempts?.ERR_TENERE_AVERE).toEqual({ ok: 0, n: 1 });
   });

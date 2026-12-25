@@ -57,6 +57,7 @@ import { LibraryScreen } from "./ui/LibraryScreen";
 import { ModuleScreen } from "./ui/ModuleScreen";
 import { ModuleStepScreen, ModuleTextScreen } from "./ui/ModuleStepScreen";
 import { SpeakingScreen } from "./ui/SpeakingScreen";
+import { visited } from "./state/hub";
 import "./styles.css";
 
 type Ready = { pack: ContentPack; store: Store; storeError: string | null; audio: AudioIndex; words: Map<string, string> };
@@ -157,6 +158,7 @@ function Routes({ ready, hash }: { ready: Ready; hash: string }) {
 
 export function App() {
   const hash = useHash();
+  visited(hash);
   useScrollTop(hash);
   const [ready, setReady] = useState<Ready | null>(null);
   const [error, setError] = useState<string | null>(null);

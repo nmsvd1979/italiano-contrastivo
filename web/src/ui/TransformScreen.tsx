@@ -26,7 +26,7 @@ export function TransformScreen({ pack, store, seed: fixed }: { pack: ContentPac
   const items = useMemo(() => fromItems(round.map((t) => transformItem(t) as Item)), [round]);
   useStrandTimer(store, "foco", round.length > 0 && !result);
   if (!units) return <main><p role="status">Cargando…</p></main>;
-  if (round.length === 0) return <main><p>Todavía no hay frases para transformar en las lecciones que tienes abiertas. Aparecen al avanzar en la ruta.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
+  if (round.length === 0) return <main><h1>Transformar frases</h1><p>Todavía no hay frases para transformar en las lecciones que tienes abiertas. Aparecen al avanzar en la ruta.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (result) {
     return (
       <main className="center">

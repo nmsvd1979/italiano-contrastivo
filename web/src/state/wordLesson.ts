@@ -64,10 +64,10 @@ export function saveGroup(unitId: string, group: number): void {
 }
 
 /**
- * Repaso de una palabra reciente: las dos primeras veces se RECONOCE (primero su significado, después de oído) y solo desde la tercera se
+ * Repaso de una palabra reciente: hasta acertarla dos veces se RECONOCE (primero su significado, después de oído) y solo después se
  * pide escribirla. Recordar escribiendo fija más, pero pedirlo el primer día con 12 palabras nuevas era puro fallo. `null` = ya toca escribir.
  */
-export function recognitionStep(form: string, reps: number, units: Unit[]): Extract<LessonStep, { kind: "meaning" | "listen" }> | null {
+export function recognitionStep(form: string, /** Veces que la acertaste: con un fallo no se pasa a algo más difícil (docs/loop/ronda-14.md, barrido de pantallas, I3). */ reps: number, units: Unit[]): Extract<LessonStep, { kind: "meaning" | "listen" }> | null {
   if (reps >= 2) return null;
   const unit = units.find((u) => u.words?.some((w) => w.form === form));
   const word = unit?.words?.find((w) => w.form === form);

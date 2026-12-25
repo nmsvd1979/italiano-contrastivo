@@ -36,3 +36,9 @@ export function suggestExternal(library: Resource[], level: string, date: string
   const day = Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
   return list[((day % list.length) + list.length) % list.length];
 }
+/** Las demás propuestas del nivel, para «Prefiero otro recurso»: primero las que están en italiano, después las explicadas en inglés. */
+export function otherExternal(library: Resource[], level: string, first: string): Resource[] {
+  const lv = level.replace("+", "");
+  return library.filter((r) => r.id !== first && r.strand === "entrada" && r.cost !== "pago" && EXPOSURE.includes(r.kind) && (r.levels as string[]).includes(lv))
+    .sort((a, b) => Number(a.lang === "en") - Number(b.lang === "en") || a.id.localeCompare(b.id));
+}

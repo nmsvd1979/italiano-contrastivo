@@ -51,12 +51,12 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
   if (round.length === 0) return <main><p>Todavía no hay palabras para entrenar el acento en este paquete.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (done) {
     const ok = results.filter((r) => r.ok).length;
-    const missed = [...new Set(results.filter((r) => !r.ok).map((r) => r.trial.word.it))];
+    const missed = [...new Map(results.filter((r) => !r.ok).map((r) => [r.trial.word.it, r.trial.word])).values()];
     return (
       <main className="center">
         <h1>Tanda terminada</h1>
         <p>Acertaste {ok} de {results.length}.</p>
-        {missed.length > 0 && <p>Repasa: <span lang="it">{missed.join(", ")}</span>. Dilas en voz alta con el golpe de voz en la sílaba italiana.</p>}
+        {missed.length > 0 && <section aria-label="Para repasar"><h2>Para repasar</h2><p>Óyelas y dilas en voz alta, con el golpe de voz en la sílaba en mayúsculas.</p><p className="chips">{missed.map((w) => <button key={w.it} type="button" onClick={() => say(w)}><Icon name="voz" /> <Stressed parts={w.right} /></button>)}</p></section>}
         <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. No todas: <span lang="it">commedia</span> y <span lang="it">tragedia</span> van como en español. La voz es sintética.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setSeed((n) => n + 1); setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>

@@ -206,7 +206,7 @@ describe("tamices: parentesco con el español", () => {
 });
 
 describe("pantalla de repaso con una palabra", () => {
-  it("una palabra recién aprendida se reconoce primero (qué significa); ya vista dos veces, se escribe con su artículo", async () => {
+  it("una palabra recién aprendida se reconoce primero (qué significa); ya acertada dos veces, se escribe con su artículo", async () => {
     const { memoryStore } = await import("../state/store");
     const { addWordCards, withArticle } = await import("../state/words");
     const { ReviewScreen } = await import("./ReviewScreen");
@@ -223,10 +223,17 @@ describe("pantalla de repaso con una palabra", () => {
     fireEvent.click(screen.getByText("Continuar"));
     await waitFor(async () => expect((await store.allCards()).some((c) => c.fsrs.reps === 1)).toBe(true));
     cleanup();
-    // Con dos repasos hechos, la misma palabra se pide escribiendo desde la glosa, sin mostrar la palabra italiana.
+    // Fallada dos veces, se sigue reconociendo: con un fallo no se pasa a algo más difícil.
+    const store1 = memoryStore();
+    await addWordCards(store1, vocab, now);
+    for (const c of await store1.allCards()) { await store1.putCard({ ...c, fsrs: { ...c.fsrs, reps: 2 } }); for (let k = 0; k < 2; k++) await store1.addReviewLog({ card_id: c.id, rating: 1, reviewed_at: now.toISOString(), origin: "review" }); }
+    render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store1} now={new Date(now.getTime() + 86_400_000 + 60_000)} /></AudioProvider>);
+    expect(await screen.findByText("¿Qué significa?")).toBeTruthy();
+    cleanup();
+    // Con dos aciertos, la misma palabra se pide escribiendo desde la glosa, sin mostrar la palabra italiana.
     const store2 = memoryStore();
     await addWordCards(store2, vocab, now);
-    for (const c of await store2.allCards()) await store2.putCard({ ...c, fsrs: { ...c.fsrs, reps: 2 } });
+    for (const c of await store2.allCards()) { await store2.putCard({ ...c, fsrs: { ...c.fsrs, reps: 2 } }); for (let k = 0; k < 2; k++) await store2.addReviewLog({ card_id: c.id, rating: 2, reviewed_at: now.toISOString(), origin: "review" }); }
     render(<AudioProvider pack={{ sentences: [], lexemes: [], readings: [] }} index={new Set()}><ReviewScreen pack={pack} store={store2} now={new Date(now.getTime() + 86_400_000 + 60_000)} /></AudioProvider>);
     expect(await screen.findByText(w.gloss)).toBeTruthy();
     expect(screen.queryByText(w.form)).toBeNull();

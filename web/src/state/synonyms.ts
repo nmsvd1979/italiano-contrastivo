@@ -6,7 +6,7 @@
  * que otra lección enseña a distinguir (largo / lungo, burro, dirección…). Con artículo si la palabra es un sustantivo.
  */
 const SETS: Record<string, string[]> = {
-  complimenti: ["congratulazioni", "felicitazioni"], prego: ["di niente", "di nulla"], scusi: ["mi scusi"], scusa: ["scusami"], buonasera: ["buon pomeriggio"],
+  complimenti: ["congratulazioni", "felicitazioni"], prego: ["di niente", "di nulla"], arrivederci: ["arrivederla"], grazie: ["grazie mille", "mille grazie", "molte grazie"], scusi: ["mi scusi"], scusa: ["scusami"], buonasera: ["buon pomeriggio"],
   cellulare: ["il telefonino", "il telefono cellulare"], sacchetto: ["la busta"], foto: ["la fotografia"], fotografia: ["la foto"], gomma: ["la gomma da cancellare"], lingua: ["l'idioma"], arancione: ["arancio"],
   magro: ["snello"], magra: ["snella"], gentile: ["cortese"], errore: ["lo sbaglio"], bugia: ["la menzogna"], gioia: ["l'allegria"],
   adesso: ["ora"], spesso: ["di frequente", "frequentemente"], subito: ["immediatamente"], dopo: ["poi"], poi: ["dopo"], stanotte: ["questa notte"], stamattina: ["questa mattina", "stamani"], stasera: ["questa sera"],

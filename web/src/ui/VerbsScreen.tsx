@@ -1,6 +1,6 @@
 import { MissedList } from "./kit/MissedList";
 import { useMemo, useState } from "react";
-import { drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameForm, sameVerbForm, TENSE_LABEL, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
+import { bothGenders, drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameVerbForm, TENSE_LABEL, THIRD_ONLY, withoutPronoun, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
 import { playCue } from "../state/sound";
 import { diagnose } from "../state/diagnose";
 import { FocusHead } from "./kit/FocusHead";
@@ -36,7 +36,8 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
   if (practice) return <VerbDrill key={practice.seed} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
   const verb = doc.verbs.find((v) => v.inf === open);
   const plain = (t: string) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, ""), wanted = plain(find.trim());
-  const matches = (v: Verb) => !wanted || plain(v.inf).includes(wanted) || plain(v.es).includes(wanted);
+  // «mangio», «sono», «capisco»: también se encuentra por una forma conjugada.
+  const matches = (v: Verb) => !wanted || plain(v.inf).includes(wanted) || plain(v.es).includes(wanted) || (wanted.length > 1 && (plain(v.participio) === wanted || Object.values(v.tenses).some((forms) => forms.some((f) => plain(f) === wanted))));
   return (
     <main>
       <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
@@ -52,14 +53,14 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
           <VerbTable verb={verb} tense={tense} doc={doc} />
           {tense === "presente" && verb.irregular?.length ? <p><small>Las formas marcadas no siguen la regla: hay que aprenderlas de memoria.</small></p> : null}
           {BACKWARDS.test(verb.inf) && <p><small>Se usa casi siempre en «lui/lei» y «loro», como «gustar» o «faltar»: <span lang="it">mi {verb.inf === "piacere" ? "piace il mare, mi piacciono i gatti" : verb.inf === "mancare" ? "manca la mia famiglia, mi mancano i miei amici" : `${verb.tenses.presente[2]}, mi ${verb.tenses.presente[5]}`}</span>.</small></p>}
-          {tense === "passato" && verb.aux === "essere" && (BACKWARDS.test(verb.inf)
+          {tense === "passato" && verb.aux === "essere" && (THIRD_ONLY.test(verb.inf)
             ? <p><small>Con «essere» el participio concuerda con {verb.inf === "piacere" ? <>lo que gusta: «mi è piaciut<strong>o</strong> il film», «mi è piaciut<strong>a</strong> la pizza»</> : <>la cosa de la que se habla (el sujeto), no con «mi» o «ti»</>}.</small></p>
             : <p><small>Con «essere» el participio concuerda con quien hace la acción: «sono andato» (él), «sono andata» (ella).</small></p>)}
           <p><button type="button" className="primary block" onClick={() => setPractice({ verbs: [verb], tense, seed: 0 })}>Practicar «{verb.inf}» ({tense === "passato" ? "Passato prossimo" : TENSE_LABEL[tense]})</button></p>
         </section>
       )}
       <p><input type="search" aria-label="Buscar un verbo en italiano o en español" placeholder="Busca: andare, comer…" value={find} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setFind(e.target.value)} style={{ width: "100%" }} /></p>
-      {wanted && !doc.verbs.some(matches) && <p role="status">Ese verbo no está entre los {doc.verbs.length}. Prueba con el infinitivo, en italiano o en español.</p>}
+      {wanted && !doc.verbs.some(matches) && <p role="status">Ese verbo no está entre los {doc.verbs.length}. Prueba con otra forma, en italiano o en español.</p>}
       {GROUP_ORDER.map((g) => {
         const group = doc.verbs.filter((v) => v.group === g), list = group.filter(matches);
         return list.length ? (
@@ -94,7 +95,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }
     );
   }
   const p = prompts[i];
-  const check = () => { const ok = tense === "passato" ? sameVerbForm(value, p.answer) : sameForm(value, p.answer); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = sameVerbForm(value, p.answer, p.person); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
   return (
     <main className="focus">
       <FocusHead progress={i / prompts.length} exitHref="#/verbos" onExit={onExit} />
@@ -110,7 +111,7 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }
               <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
               {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
               <p className="answer" lang="it">{doc.persons[p.person]} {p.answer}</p>
-              {!checked && <VerbWhy given={value} answer={p.answer} doc={doc} />}
+              {!checked && <VerbWhy given={value} answer={p.answer} person={p.person} doc={doc} />}
               <p className="fb-listen"><SpeakButton text={spoken(p.answer)} autoPlay /></p>
               {!checked && <VerbTable verb={p.verb} tense={tense} doc={doc} />}
               <button type="button" className="primary" onClick={() => { setI(i + 1); setValue(""); setChecked(null); }}>Continuar</button>
@@ -129,7 +130,7 @@ export function VerbRecall({ doc, verb, tense, person, onRate, onChecked }: { on
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<boolean | null>(null);
   const answer = formsOf(verb, tense, doc.verbs)[person];
-  const check = () => { const ok = sameVerbForm(value, answer); setChecked(ok); onChecked?.(ok ? 3 : 1); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = sameVerbForm(value, answer, person); setChecked(ok); onChecked?.(ok ? 3 : 1); playCue(ok ? "ok" : "bad"); };
   return (
     <div className="item">
       <div className="ask"><p className="eyebrow">Conjuga en {tenseName(tense)}</p><p className="es" lang="it">{doc.persons[person]} · {verb.inf}</p><p><small>{verb.es}</small></p></div>
@@ -143,7 +144,7 @@ export function VerbRecall({ doc, verb, tense, person, onRate, onChecked }: { on
             <p className="head"><span className="fb-icon" aria-hidden="true">{checked ? "✓" : "✕"}</span>{checked ? "¡Correcto!" : "No es así"}</p>
             {!checked && <p><small>Escribiste: <del lang="it">{value.trim()}</del></small></p>}
             <p className="answer" lang="it">{doc.persons[person]} {answer}</p>
-            {!checked && <VerbWhy given={value} answer={answer} doc={doc} />}
+            {!checked && <VerbWhy given={value} answer={answer} person={person} doc={doc} />}
             <p className="fb-listen"><SpeakButton text={spoken(answer)} autoPlay /></p>
             {!checked && <VerbTable verb={verb} tense={tense} doc={doc} />}
             <button type="button" className="primary" onClick={() => onRate(checked ? 3 : 1)}>Continuar</button>
@@ -155,7 +156,11 @@ export function VerbRecall({ doc, verb, tense, person, onRate, onChecked }: { on
 }
 
 /** «Tu error» en las prácticas de conjugar: qué persona o qué verbo es la forma que escribiste. */
-function VerbWhy({ given, answer, doc }: { given: string; answer: string; doc: VerbsDoc }) {
-  const causes = diagnose(given, answer.replace(/([oi])\/[ae]$/, "$1"), { verbs: doc });
+function VerbWhy({ given, answer, person, doc }: { given: string; answer: string; person: number; doc: VerbsDoc }) {
+  const { form, pronoun } = withoutPronoun(given, person), [m, f] = bothGenders(answer);
+  const other = /^(io|tu|lui|lei|noi|voi|loro)\s+(\S.*)$/.exec(form);   // quedó un pronombre: es de otra persona
+  if (!pronoun && other && sameVerbForm(other[2], answer, person)) return <section className="fb-why" aria-label="Tu error"><h3>Tu error</h3><p>Pronombre: la forma está bien, pero va con «{doc.persons[person]}», no con «{other[1]}».</p></section>;
+  // «lei è andat»: se compara con el femenino si lo que escribiste es de mujer (el pronombre o la terminación lo dicen).
+  const causes = diagnose(form, /^(?:lei|ella|esse)$/.test(pronoun ?? "") || (f !== m && !/^(?:lui|egli|essi)$/.test(pronoun ?? "") && /[ae]$/.test(form)) ? f : m, { verbs: doc });
   return causes.length ? <section className="fb-why" aria-label="Tu error"><h3>Tu error</h3><p>{causes[0]}</p></section> : null;
 }
