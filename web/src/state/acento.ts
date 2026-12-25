@@ -1,8 +1,8 @@
 import type { StressWord } from "../content/load";
 
 /**
- * «Entrena el acento»: oyes una palabra que en italiano lleva el acento en otra sílaba que en español (terapìa, no terápia)
- * y eliges dónde cayó. Una opción marca la sílaba italiana; la otra, la que pondría un hispanohablante.
+ * «Entrena el acento»: oyes una palabra y eliges dónde cayó el golpe de voz. La mayoría lo lleva en otra sílaba que en español (terapìa, no terápia)
+ * y una de cada tres, en la misma (commedia, energìa): si todas cambiaran, se acertaría sin oír (docs/loop/ronda-13-disenador.md, I7).
  */
 export const ACENTO_SIZE = 10;
 export const ACENTO_CODE = "ERR_HETEROTONIC";
@@ -25,6 +25,7 @@ function rng(seed: number): () => number {
 export function buildStressRound(words: StressWord[], seed: number, size = ACENTO_SIZE): StressTrial[] {
   if (!words.length) return [];
   const r = rng(seed);
-  const order = [...words].sort(() => r() - 0.5);
+  const mix = [...words].sort(() => r() - 0.5), same = mix.filter((w) => w.same), other = mix.filter((w) => !w.same), few = Math.min(same.length, Math.floor(size / 3));
+  const order = other.length ? [...same.slice(0, few), ...other.slice(0, Math.max(1, size - few))].sort(() => r() - 0.5) : mix;
   return Array.from({ length: size }, (_, i) => ({ word: order[i % order.length], rightFirst: r() < 0.5 }));
 }

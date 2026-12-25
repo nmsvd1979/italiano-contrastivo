@@ -56,12 +56,14 @@ describe("pantalla", () => {
     fireEvent.click(screen.getByText("Continuar"));
     expect(screen.getByText(`Entrena el acento · 2 de ${ACENTO_SIZE}`)).toBeTruthy();
   });
-  it("al fallar lo dice y muestra la comparación con el español", () => {
-    render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={memoryStore()} seed={7} />);
+  it.each([false, true])("al fallar lo dice y muestra la comparación con el español (misma sílaba: %s)", (same) => {
+    const seed = Array.from({ length: 50 }, (_, k) => k).find((k) => !!buildStressRound(words, k)[0].word.same === same)!;
+    render(<AcentoScreen pack={{ stressWords: words } as ContentPack} store={memoryStore()} seed={seed} />);
     fireEvent.click(screen.getByText("Empezar"));
-    const first = buildStressRound(words, 7)[0];
+    const first = buildStressRound(words, seed)[0];
+    expect(document.body.textContent).not.toContain("en español:");   // verla antes regalaba la respuesta
     fireEvent.click(optionButtons()[first.rightFirst ? 1 : 0]);
     expect(screen.getByText("El acento va en otra sílaba")).toBeTruthy();
-    expect(screen.getByText(new RegExp(`En español \\(${first.word.es}\\) el acento va en «${first.word.wrong[1]}»`))).toBeTruthy();
+    expect(document.body.textContent).toContain(same ? `En español (${first.word.es}) va en la misma sílaba` : `En español (${first.word.es}) el acento va en «${first.word.wrong[1]}»`);
   });
 });

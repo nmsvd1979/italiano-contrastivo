@@ -57,7 +57,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
         <h1>Tanda terminada</h1>
         <p>Acertaste {ok} de {results.length}.</p>
         {missed.length > 0 && <p>Repasa: <span lang="it">{missed.join(", ")}</span>. Dilas en voz alta con el golpe de voz en la sílaba italiana.</p>}
-        <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. La voz es sintética.</small></p>
+        <p><small>La regla que más sirve: las palabras italianas en <span lang="it">-ìa</span> que vienen del griego (<span lang="it">terapìa, magìa, democrazìa</span>) acentúan la «i», aunque en español no. No todas: <span lang="it">commedia</span> y <span lang="it">tragedia</span> van como en español. La voz es sintética.</small></p>
         <div className="actions-bottom" style={{ gap: 10 }}>
           <button type="button" className="primary" style={{ flex: 1 }} onClick={() => { setSeed((n) => n + 1); setI(0); setPicked(null); setResults([]); }}>Otra tanda</button>
           <a className="button" style={{ flex: 1 }} href="#/practicar">Volver a Práctica extra</a>
@@ -81,7 +81,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
       <p className="runner-meta">Entrena el acento · {i + 1} de {round.length}</p>
       <div className="item">
         <div className="ask">
-          <p className="es">Escucha: ¿qué sílaba suena más fuerte? <small>(en español: {w.es})</small></p>
+          <p className="es">Escucha: ¿qué sílaba suena más fuerte?</p>
           <p><small>Cada opción marca en mayúsculas la sílaba que llevaría el acento.</small></p>
           <p><button type="button" onClick={() => say(w)}><Icon name="voz" /> Oír otra vez</button></p>
         </div>
@@ -98,7 +98,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
           <div className="feedback" role="status" data-state={picked === "right" ? "correct" : "wrong"}>
             <div>
               <p className="head">{picked === "right" ? "¡Bien oído!" : "El acento va en otra sílaba"}</p>
-              <p>En italiano: <Stressed parts={w.right} />. En español ({w.es}) el acento va en «{w.wrong[1]}».</p>
+              <p>En italiano: <Stressed parts={w.right} />. {w.same ? <>En español ({w.es}) va en la misma sílaba: no todas cambian.</> : <>En español ({w.es}) el acento va en «{w.wrong[1]}».</>}</p>
               {w.note_es && <p className="why">Ojo con el significado: {w.note_es}.</p>}
               <p className="speak"><button type="button" lang="it" onClick={() => say(w)}><Icon name="voz" /> {w.it}</button></p>
               <button type="button" className="primary" onClick={() => { setPicked(null); setI(i + 1); }}>Continuar</button>

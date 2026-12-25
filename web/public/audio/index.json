@@ -10773,6 +10773,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "2637b56574dd",
+    "sha1": "2637b56574dde0b7859c3a24ee2548574fd994ab",
+    "text": "poesia",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "263fbfc31120",
     "sha1": "263fbfc3112001755bba5c4e7acaee8b345cc3b2",
     "text": "Io sono occupatissima.",
@@ -37072,6 +37079,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "831091eac82a",
+    "sha1": "831091eac82a0721221af2a96d23819ecfe16a59",
+    "text": "vittoria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "831820f3b84e",
     "sha1": "831820f3b84ee9394a91064ba2666bcb68bbe70e",
     "text": "Mio padre annaffia i fiori.",
@@ -60816,6 +60830,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "d838d60eca17",
+    "sha1": "d838d60eca1772e594c61aff9967f2ef1b671716",
+    "text": "allegria",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "d84b93777447",
     "sha1": "d84b937774477358636a4c1a04153759b24bc28f",
     "text": "Cosa diresti in questo contesto?",
@@ -64270,6 +64291,13 @@
     "id": "e4a6669180a3",
     "sha1": "e4a6669180a34015e1604650912dae94346e0a8a",
     "text": "La scuola comincia in aprile.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "e4a850fbf729",
+    "sha1": "e4a850fbf729f9719527820d5ed340bff7747d05",
+    "text": "tragedia",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -70038,6 +70066,13 @@
     "id": "f966fa494a49",
     "sha1": "f966fa494a49c2c7ad02355a798f303725e19d79",
     "text": "A che ora ti alzi?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "f968cc30f60f",
+    "sha1": "f968cc30f60fbaa3c24bd516ebb412634aed1955",
+    "text": "commedia",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

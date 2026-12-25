@@ -1,5 +1,5 @@
 {
- "_nota": "Palabras que en italiano llevan el acento en otra sílaba que en español (heterotónicas). Acento comprobado con tres fuentes que coinciden: Wiktionary (sección italiana, 2026-12-15), el diccionario de espeak-ng que usa la voz Piper, y el conocimiento de la IA. Se descartaron las que tienen dos acentos aceptados (Etiopia, zaffiro) o el mismo que en español (ironia, armonia, utopia, oceano, telefono). Glosas escritas por IA (Claude), sin revisión de un nativo.",
+ "_nota": "Palabras que en italiano llevan el acento en otra sílaba que en español (heterotónicas). Acento comprobado con tres fuentes que coinciden: Wiktionary (sección italiana, 2026-12-15), el diccionario de espeak-ng que usa la voz Piper, y el conocimiento de la IA. Se descartaron las que tienen dos acentos aceptados (Etiopia, zaffiro) o el mismo que en español (ironia, armonia, utopia, oceano, telefono). Glosas escritas por IA (Claude), sin revisión de un nativo. Las que llevan `same` se acentúan igual que en español (2026-12-24, ronda 13 del loop): sin ellas, la correcta era siempre la que no coincidía y se acertaba sin oír. Comprobadas del mismo modo (Wiktionary, sección italiana, y los fonemas de la voz Piper).",
  "words": [
   {
    "it": "terapia",
@@ -281,6 +281,156 @@
     "ba",
     "nia"
    ]
+  },
+  {
+   "it": "commedia",
+   "es": "comedia",
+   "right": [
+    "com",
+    "me",
+    "dia"
+   ],
+   "wrong": [
+    "comme",
+    "di",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "tragedia",
+   "es": "tragedia",
+   "right": [
+    "tra",
+    "ge",
+    "dia"
+   ],
+   "wrong": [
+    "trage",
+    "di",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "storia",
+   "es": "historia",
+   "right": [
+    "",
+    "sto",
+    "ria"
+   ],
+   "wrong": [
+    "sto",
+    "ri",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "memoria",
+   "es": "memoria",
+   "right": [
+    "me",
+    "mo",
+    "ria"
+   ],
+   "wrong": [
+    "memo",
+    "ri",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "vittoria",
+   "es": "victoria",
+   "right": [
+    "vit",
+    "to",
+    "ria"
+   ],
+   "wrong": [
+    "vitto",
+    "ri",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "materia",
+   "es": "materia",
+   "right": [
+    "ma",
+    "te",
+    "ria"
+   ],
+   "wrong": [
+    "mate",
+    "ri",
+    "a"
+   ],
+   "same": true
+  },
+  {
+   "it": "energia",
+   "es": "energía",
+   "right": [
+    "ener",
+    "gi",
+    "a"
+   ],
+   "wrong": [
+    "e",
+    "ner",
+    "gia"
+   ],
+   "same": true
+  },
+  {
+   "it": "economia",
+   "es": "economía",
+   "right": [
+    "econo",
+    "mi",
+    "a"
+   ],
+   "wrong": [
+    "eco",
+    "no",
+    "mia"
+   ],
+   "same": true
+  },
+  {
+   "it": "allegria",
+   "es": "alegría",
+   "right": [
+    "alle",
+    "gri",
+    "a"
+   ],
+   "wrong": [
+    "al",
+    "le",
+    "gria"
+   ],
+   "same": true
+  },
+  {
+   "it": "poesia",
+   "es": "poesía",
+   "right": [
+    "poe",
+    "si",
+    "a"
+   ],
+   "wrong": [
+    "po",
+    "e",
+    "sia"
+   ],
+   "same": true
   }
  ]
 }

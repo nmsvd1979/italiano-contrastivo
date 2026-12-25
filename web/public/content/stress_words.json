@@ -299,5 +299,165 @@
    "nia"
   ],
   "audio": "79b9d273ac6d"
+ },
+ {
+  "it": "commedia",
+  "es": "comedia",
+  "right": [
+   "com",
+   "me",
+   "dia"
+  ],
+  "wrong": [
+   "comme",
+   "di",
+   "a"
+  ],
+  "same": true,
+  "audio": "f968cc30f60f"
+ },
+ {
+  "it": "tragedia",
+  "es": "tragedia",
+  "right": [
+   "tra",
+   "ge",
+   "dia"
+  ],
+  "wrong": [
+   "trage",
+   "di",
+   "a"
+  ],
+  "same": true,
+  "audio": "e4a850fbf729"
+ },
+ {
+  "it": "storia",
+  "es": "historia",
+  "right": [
+   "",
+   "sto",
+   "ria"
+  ],
+  "wrong": [
+   "sto",
+   "ri",
+   "a"
+  ],
+  "same": true,
+  "audio": "dd843b25d2b5"
+ },
+ {
+  "it": "memoria",
+  "es": "memoria",
+  "right": [
+   "me",
+   "mo",
+   "ria"
+  ],
+  "wrong": [
+   "memo",
+   "ri",
+   "a"
+  ],
+  "same": true,
+  "audio": "7333237b9caa"
+ },
+ {
+  "it": "vittoria",
+  "es": "victoria",
+  "right": [
+   "vit",
+   "to",
+   "ria"
+  ],
+  "wrong": [
+   "vitto",
+   "ri",
+   "a"
+  ],
+  "same": true,
+  "audio": "831091eac82a"
+ },
+ {
+  "it": "materia",
+  "es": "materia",
+  "right": [
+   "ma",
+   "te",
+   "ria"
+  ],
+  "wrong": [
+   "mate",
+   "ri",
+   "a"
+  ],
+  "same": true,
+  "audio": "f5c44c2be5af"
+ },
+ {
+  "it": "energia",
+  "es": "energía",
+  "right": [
+   "ener",
+   "gi",
+   "a"
+  ],
+  "wrong": [
+   "e",
+   "ner",
+   "gia"
+  ],
+  "same": true,
+  "audio": "547d8a5e8c21"
+ },
+ {
+  "it": "economia",
+  "es": "economía",
+  "right": [
+   "econo",
+   "mi",
+   "a"
+  ],
+  "wrong": [
+   "eco",
+   "no",
+   "mia"
+  ],
+  "same": true,
+  "audio": "9077b7a6987f"
+ },
+ {
+  "it": "allegria",
+  "es": "alegría",
+  "right": [
+   "alle",
+   "gri",
+   "a"
+  ],
+  "wrong": [
+   "al",
+   "le",
+   "gria"
+  ],
+  "same": true,
+  "audio": "d838d60eca17"
+ },
+ {
+  "it": "poesia",
+  "es": "poesía",
+  "right": [
+   "poe",
+   "si",
+   "a"
+  ],
+  "wrong": [
+   "po",
+   "e",
+   "sia"
+  ],
+  "same": true,
+  "audio": "2637b56574dd"
  }
 ]

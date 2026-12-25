@@ -126,7 +126,7 @@ export type CourseModule = {
 export type CourseLevel = { id: string; title: string; guided_hours: string; /** Horas guiadas acumuladas de referencia (Cambridge, para quien aprende inglés): una sola cifra por nivel. */ ref_hours?: number; /** El nivel tiene examen de hito que bloquea el paso al siguiente (A2 lo activa al cerrarse). */ milestone?: boolean };
 /** «Entrena el acento»: palabra italiana partida en [antes, sílaba con acento, después]; `wrong` pone el acento donde va en español. */
 export type TransformPair = { id: string; from: string; to: string; unit: string };
-export type StressWord = { it: string; es: string; right: [string, string, string]; wrong: [string, string, string]; note_es?: string; audio: string };
+export type StressWord = { it: string; es: string; right: [string, string, string]; wrong: [string, string, string]; /** Se acentúa igual que en español: va mezclada para que no se acierte sin oír. */ same?: boolean; note_es?: string; audio: string };
 export type MinimalPair = { id: string; a: string; b: string; gloss_a: string; gloss_b: string; kind: string; clips: { voice: string; a: string; b: string }[] };
 export type Course = { version: number; levels: CourseLevel[]; modules?: CourseModule[]; units: Unit[]; planned: PlannedUnit[] };
 /** Un enlace externo de escucha o video. La app no copia el audio: solo abre la página. */
