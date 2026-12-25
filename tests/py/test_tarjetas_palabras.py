@@ -53,3 +53,17 @@ def test_el_archivo_publicado_apunta_a_oraciones_reales_con_la_palabra():
             stem = irregular.get(form, form.lower()[:4 if form not in chosen else max(3, min(4, len(form) - 1))])
             assert form.lower() in words if form in a1 else any(w == form.lower() or w.startswith(stem) for w in words), form
     assert set(tarjetas_palabras.load_emoji()) <= forms
+
+
+def test_dos_palabras_distintas_de_una_leccion_no_comparten_imagen():
+    """👩 era «madre» y «donna» en la misma lección (docs/loop/ronda-17-principiante.md, menor 5). El plural, el femenino y los sinónimos sí la comparten."""
+    content = ROOT / "web/public/content"
+    cards = json.loads((content / "word_cards.json").read_text(encoding="utf8"))
+    bad = []
+    for u in json.loads((content / "course.json").read_text(encoding="utf8"))["units"]:
+        first: dict[str, str] = {}
+        for w in u.get("words", []):
+            e = cards.get(w["form"], {}).get("e")
+            if e and first.setdefault(e, w["form"])[:3] != w["form"][:3] and {first[e], w["form"]} != {"macchina", "automobile"} and {first[e], w["form"]} != {"macchine", "automobile"}:
+                bad.append((u["id"], e, first[e], w["form"]))
+    assert bad == []

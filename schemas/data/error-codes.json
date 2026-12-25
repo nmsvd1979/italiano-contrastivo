@@ -4,7 +4,7 @@
     "category": "L1_SINTACTIC_CALQUE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "En italiano el posesivo lleva artículo (il mio libro), salvo con parentesco singular (mio fratello). El español 'mi libro' no lo lleva, y 'mi hermano' tampoco, lo que induce a omitirlo o a sobreusarlo.",
+    "explanation_es": "En italiano el posesivo lleva artículo (il mio libro), salvo con un solo familiar (mio fratello). En español «mi libro» no lo lleva: por eso es fácil olvidarlo, o ponerlo también con la familia.",
     "example_wrong": "mio libro",
     "example_right": "il mio libro",
     "detectors": [

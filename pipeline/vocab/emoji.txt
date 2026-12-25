@@ -1,10 +1,10 @@
 # Imagen (emoji) de las palabras concretas del vocabulario: «forma emoji». Solo donde la imagen es inequívoca; el plural usa la del singular.
 # No es contenido en italiano: es una ayuda visual elegida a mano (2026-12-19). Una palabra sin línea aquí no lleva imagen.
+# Dos palabras distintas de una lección no comparten imagen (madre y donna): se queda la más clara (docs/loop/ronda-17-principiante.md, menor 5).
 buongiorno ☀️
 buonasera 🌆
 buonanotte 🌙
 ciao 👋
-arrivederci 👋
 grazie 🙏
 auguri 🎉
 complimenti 👏
@@ -64,10 +64,6 @@ maestra 👩‍🏫
 pagina 📃
 diploma 📜
 laurea 🎓
-madre 👩
-padre 👨
-fratello 👦
-sorella 👧
 nonno 👴
 nonna 👵
 bambino 👦
@@ -101,7 +97,6 @@ vasca 🛁
 rasoio 🪒
 shampoo 🧴
 trucco 💄
-calcio ⚽
 tennis 🎾
 musica 🎵
 film 🎞️
@@ -216,7 +211,6 @@ olio 🫒
 prosciutto 🍖
 biscotto 🍪
 cioccolato 🍫
-tazza ☕
 cucchiaio 🥄
 panino 🥪
 panini 🥪
@@ -246,12 +240,9 @@ melone 🍈
 pentola 🍲
 padella 🍳
 frigorifero 🧊
-camicia 👔
 maglia 👕
 giacca 🧥
-cappotto 🧥
 pantaloni 👖
-gonna 👗
 vestito 👗
 scarpe 👟
 calzini 🧦
@@ -264,7 +255,6 @@ occhiali 👓
 orologio ⌚
 anello 💍
 stivale 👢
-jeans 👖
 euro 💶
 soldi 💰
 moneta 🪙
@@ -359,7 +349,6 @@ computer 💻
 febbre 🤒
 tosse 😷
 raffreddore 🤧
-medicina 💊
 pastiglia 💊
 ambulanza 🚑
 sonno 😴

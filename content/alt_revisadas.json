@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 16): 8 más («biancheria», «metti sopra», «se volete, torno qui»), escritas por una IA, sin segundo revisor ni hablante nativo.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 16): 8 más («biancheria», «metti sopra», «se volete, torno qui»), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25: fuera las que ya no dicen lo mismo que el español, precisado en la ronda 17 (a él, ustedes). 2026-12-25 (ronda 17): 2 más para «El café está malo.» («non è buono», «è pessimo»), escritas por una IA, sin segundo revisor ni hablante nativo.",
  "a_001145d9": [
   "È un'ora che cerco Chiara.",
   "Sto cercando Chiara da un'ora.",
@@ -1515,10 +1515,6 @@
  ],
  "s_1117015": [
   "Adoro le feste."
- ],
- "s_1118828": [
-  "A lei piace il tè.",
-  "Le piace il tè."
  ],
  "s_1119223": [
   "Mi piacerebbe tanto aprire un ristorante."
@@ -3710,9 +3706,6 @@
   "Mi sento abbastanza stanco.",
   "Mi sento piuttosto stanco."
  ],
- "s_1547634": [
-  "Dovrebbero mangiare qualcosa prima di andare."
- ],
  "s_1547780": [
   "Oggi è il 2 gennaio."
  ],
@@ -4917,8 +4910,7 @@
   "È puntuale."
  ],
  "s_2224612": [
-  "State bevendo tè verde?",
-  "Stanno bevendo del tè verde?"
+  "State bevendo tè verde?"
  ],
  "s_2229973": [
   "Ha lavorato senza sosta per mantenere i suoi figli finché si sono sposati.",
@@ -8409,10 +8401,7 @@
   "Mi serve una doccia."
  ],
  "s_389496": [
-  "Le piace questo tipo di musica.",
   "Gli piace questo tipo di musica.",
-  "A lei piace questo genere di musica.",
-  "Le piace questo genere di musica.",
   "A lui piace questo tipo di musica."
  ],
  "s_389499": [
@@ -11186,9 +11175,6 @@
  "s_677429": [
   "Però non ho soldi.",
   "Ma non ho denaro."
- ],
- "s_6775261": [
-  "Vieni qui!"
  ],
  "s_677748": [
   "Perché è bianca la neve?"
@@ -18567,5 +18553,9 @@
   "Porto la biancheria in lavanderia.",
   "Porto i panni in lavanderia.",
   "Porto gli abiti in lavanderia."
+ ],
+ "s_569349": [
+  "Il caffè non è buono.",
+  "Il caffè è pessimo."
  ]
 }

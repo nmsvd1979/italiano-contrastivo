@@ -77,7 +77,7 @@ _A2_SI_FORMALE = re.compile(r"^Si [a-zà-ù]{3,}i\b", re.I)
 
 
 def italian_issue(it: str, level: str = "A1", allow: frozenset[str] | set[str] = frozenset()) -> str | None:
-    """`allow` deja pasar, para una cápsula concreta, lo que el filtro rechaza siempre: «condizionale», «imperativo_formale», «combinati»."""
+    """`allow` deja pasar, para una cápsula concreta, lo que el filtro rechaza siempre: «condizionale», «imperativo_formale», «combinati», «metalinguistica»."""
     it = _strip(it)
     if _OBSCENO.search(it):
         return "tema inadecuado o vulgar"
@@ -122,7 +122,7 @@ def italian_issue(it: str, level: str = "A1", allow: frozenset[str] | set[str] =
             return "congiuntivo (fuera de A2)"
     if _IMPERATIVO_FORMALE.search(it) and "imperativo_formale" not in allow:
         return "imperativo formal (fuera de A1)"
-    if _META.search(it):
+    if _META.search(it) and "metalinguistica" not in allow:
         return "metalingüística o con palabra citada (poco útil)"
     if _words(it) > MAX_WORDS.get(level, 14):
         return f"demasiado larga para {level if level in MAX_WORDS else 'A1'}"

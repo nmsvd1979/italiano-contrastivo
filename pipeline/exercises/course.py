@@ -14,7 +14,7 @@ from pipeline.exercises import vocab
 from pipeline.exercises.calques import find_calque
 from pipeline.exercises.capsules import usable_sentences
 from pipeline.exercises.difficulty import grammar_load
-from pipeline.exercises.promised import PROMISED, promised_form
+from pipeline.exercises.promised import PROMISED, TABLE_ROWS, promised_form
 
 TEST_SIZE = 6
 LARGE_TEST_SIZE = 8   # unidades con suficientes oraciones: una prueba de 6 frases deja pasar demasiado por azar o autoaprobación
@@ -37,6 +37,7 @@ ALLOW_BY_CODE = {
     "ERR_VOC_VORREI": {"condizionale"},   # «vorremmo» se enseña ahí como fórmula de cortesía
     "ERR_IMPERATIVO_LEI": {"imperativo_formale"},
     "ERR_CLITIC_CI": {"combinati"},
+    "ERR_SI_IMPERSONALE": {"metalinguistica"},   # «Come si dice?» es de lo que la lección enseña
 }
 
 
@@ -250,14 +251,19 @@ def _es_key(s: dict) -> str:
     return " ".join(re.findall(r"\w+", (s.get("es") or s["id"]).lower()))
 
 
-def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset(), sole: frozenset[str] = frozenset()) -> dict:
+def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: frozenset[str] = frozenset(), sole: frozenset[str] = frozenset(),
+                 shown: frozenset[str] = frozenset()) -> dict:
     """`usable` viene de la más fácil a la más difícil. «Descubre» = las más fáciles; la prueba (reservada) se reparte
     de forma pareja por todo el resto (solo entre las aptas para prueba), para medir la dificultad real de la unidad y no solo su extremo más duro."""
     n_test = LARGE_TEST_SIZE if len(usable) >= LARGE_UNIT else TEST_SIZE
     usable = [s for s in usable if s["id"] not in late] + [s for s in usable if s["id"] in late]   # `late`: usan algo que aún no se enseñó
     if codes[0] in PROMISED:   # los ejemplos del comienzo muestran formas distintas: con las cuatro más cortas, «un» se gastaba entero ahí
         first, forms = [], set()
-        for s in usable:
+        if codes[0] in TABLE_ROWS:   # dos de lo básico, con palabras distintas si se puede
+            base = [s for s in usable if s["id"] not in late and not promised_form(codes[0], s["it"])]
+            first = base[:1] + ([s for s in base[1:] if _target_form(codes[0], s) != _target_form(codes[0], base[0])] or base[1:])[:1]
+        typical = TYPICAL_WRONG.get(codes[0], {})   # primero las que muestran un error que de verdad sale del español («viengo»)
+        for s in sorted(usable, key=lambda s: bool(typical) and _target_form(codes[0], s) not in typical):
             form = promised_form(codes[0], s["it"]) if s["id"] not in late else None
             if form and form not in forms and len(first) < DISCOVER_SIZE:
                 first.append(s)
@@ -289,9 +295,17 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
                 fallback.remove(i)
         taken.add(_es_key(rest[i]))
         test.append(rest[i])
+    for k, s in enumerate(test):   # `shown`: la tabla de la regla ya la da resuelta; se pregunta otra con la misma forma si la hay
+        if s["id"] in shown:
+            free = [x for x in rest if x["id"] not in shown | {y["id"] for y in test} and test_rank(x, level) is not None and x["id"] not in late and _es_key(x) not in taken]
+            free = [x for x in free if test_rank(x, level) == 0] or free
+            same = [x for x in free if _target_form(codes[0], x) == _target_form(codes[0], s)] or free
+            if same:
+                test[k] = same[len(same) // 2]
+                taken.add(_es_key(test[k]))
     ids = {s["id"] for s in test}
     if codes[0] in PROMISED:   # `sole`: la única frase de la lección con una palabra que se enseña; si va a la prueba, la tarjeta se queda sin ejemplo
-        spare = [s for s in rest if s["id"] not in ids | sole and test_rank(s, level) == 0 and s["id"] not in late]
+        spare = [s for s in rest if s["id"] not in ids | sole | shown and test_rank(s, level) == 0 and s["id"] not in late]
         for k, s in enumerate(test):
             same = [x for x in spare if s["id"] in sole and _target_form(codes[0], x) == _target_form(codes[0], s) and _es_key(x) not in taken]
             if same:
@@ -299,7 +313,8 @@ def assign_parts(usable: list[dict], codes: list[str], level: str = "A1", late: 
                 taken.add(_es_key(test[k]))
                 spare.remove(test[k])
         ids = {s["id"] for s in test}
-    test = cover_promised(test, [s for s in rest if s["id"] not in ids and test_rank(s, level) is not None and s["id"] not in late], codes[0], usable[:DISCOVER_SIZE], sole)
+    test = cover_promised(test, [s for s in rest if s["id"] not in ids | shown and test_rank(s, level) is not None and s["id"] not in late], codes[0],
+                          usable[:DISCOVER_SIZE] + [s for s in rest if s["id"] in shown], sole)
     ids = {s["id"] for s in test}
     pool = usable[:DISCOVER_SIZE] + [s for s in rest if s["id"] not in ids]
     # «Mi sveglio alle sei» y «Io mi sveglio alle sei» son la misma frase: si una está en la prueba, la otra no se practica (la prueba dice que son nuevas).
@@ -458,6 +473,25 @@ def _sole_carriers(items: list[dict], taught: set[str]) -> frozenset[str]:
     return frozenset(ids[0] for ids in where.values() if len(ids) == 1)
 
 
+@functools.lru_cache(maxsize=1)
+def _rule_cards() -> dict[str, frozenset[str]]:
+    """Unidad → frases de la tarjeta de su regla (tabla, trampa y modelo), sin signos ni mayúsculas."""
+    out = {}
+    for f in sorted((config.ROOT / "content/lesson_cards").glob("*.json")):
+        for uid, c in json.loads(f.read_text(encoding="utf8")).items():
+            texts = [x for row in c["rows"] for x in row] + ([c["trap"]["right"]] if c.get("trap") else []) + ([c["model"]["it"]] if c.get("model") else [])
+            out[uid] = frozenset(_plain(x) for x in texts)
+    return out
+
+
+def _plain(text: str) -> str:
+    return " ".join(re.findall(r"\w+", text.lower()))
+
+
+def _in_rule_card(items: list[dict], uid: str) -> frozenset[str]:
+    return frozenset(s["id"] for s in items if _plain(s["it"]) in _rule_cards().get(uid, ()))
+
+
 def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
     """Devuelve el curso para la app. Una unidad sin oraciones suficientes baja a `planned` con la razón (nunca se inventa)."""
     raw = load_course()
@@ -477,7 +511,7 @@ def build_course(sentences: list[dict], catalog: dict[str, dict]) -> dict:
             continue
         code = u["codes"][0]
         late = frozenset(s["id"] for s in usable[code] if u["id"] in early and _AVERE_PP.search(s["it"]))
-        parts = assign_parts(usable[code], u["codes"], u["level"], late, _sole_carriers(usable[code], taught))
+        parts = assign_parts(usable[code], u["codes"], u["level"], late, _sole_carriers(usable[code], taught), _in_rule_card(usable[code], u["id"]))
         by_id = {s["id"]: s for s in usable[code]}
         from pipeline.tts.ids import clip_id
         verbal = code in ("ERR_VOC_VORREI",)  # formas verbales: sin género ni número que mostrar

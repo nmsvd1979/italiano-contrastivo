@@ -643,6 +643,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_CI"
+    ],
+    "es": "Estoy cansada, me voy a casa.",
+    "es_author": "IA (Claude)",
+    "id": "a_179b7c90",
+    "it": "Sono stanca, me ne vado a casa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_CI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando estén en Florencia, coman la bistec.",
@@ -1149,6 +1171,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_CI"
+    ],
+    "es": "Es tarde, me voy.",
+    "es_author": "IA (Claude)",
+    "id": "a_28c699d1",
+    "it": "È tardi, me ne vado.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_CI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PERSONAL_A"
     ],
     "es": "¿Viste a Giulia esta mañana?",
@@ -1435,6 +1479,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Conoces buenos psicólogos?",
+    "es_author": "IA (Claude)",
+    "id": "a_32c9a15f",
+    "it": "Conosci dei bravi psicologi?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
     "es": "Hay una avería en el tren.",
@@ -1589,7 +1655,8 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PERSONAL_A"
+      "ERR_PERSONAL_A",
+      "ERR_SAPERE_CONOSCERE"
     ],
     "es": "Conocí a Piero en una fiesta.",
     "es_author": "IA (Claude)",
@@ -1603,7 +1670,8 @@
     "review_status": "validated",
     "source": "authored",
     "tag_rules": {
-      "ERR_PERSONAL_A": "capsule_calque"
+      "ERR_PERSONAL_A": "capsule_calque",
+      "ERR_SAPERE_CONOSCERE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -1897,6 +1965,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Tienes preguntas? No, no tengo ninguna.",
+    "es_author": "IA (Claude)",
+    "id": "a_41db907e",
+    "it": "Hai delle domande? No, non ne ho nessuna.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando pueda, el doctor te llamará.",
@@ -1934,6 +2024,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "Aquí se debe hablar en voz baja.",
+    "es_author": "IA (Claude)",
+    "id": "a_46a43c1e",
+    "it": "Qui si deve parlare piano.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -3811,6 +3923,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_OPINIONE"
+    ],
+    "es": "En tu opinión, ¿es una buena idea?",
+    "es_author": "IA (Claude)",
+    "id": "a_87b05153",
+    "it": "Secondo te è una buona idea?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_OPINIONE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_BISOGNA"
     ],
     "es": "Después de cenar hay que limpiar la cocina.",
@@ -3848,6 +3982,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Anna y Luca son arqueólogos.",
+    "es_author": "IA (Claude)",
+    "id": "a_896046ac",
+    "it": "Anna e Luca sono archeologi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -3958,6 +4114,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_CULTURA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Mis tíos son psicólogos.",
+    "es_author": "IA (Claude)",
+    "id": "a_8ed923d2",
+    "it": "I miei zii sono psicologi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -5111,6 +5289,7 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_AUSILIARE",
       "ERR_PP_PARTICIPI_IRREG"
     ],
     "es": "Me quedé en casa todo el día.",
@@ -5125,6 +5304,7 @@
     "review_status": "validated",
     "source": "authored",
     "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas",
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -5309,6 +5489,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Tienes hermanos? No, no tengo ninguno.",
+    "es_author": "IA (Claude)",
+    "id": "a_ca60db5b",
+    "it": "Hai dei fratelli? No, non ne ho nessuno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Siéntese, señora, por favor. (usted)",
@@ -5368,6 +5570,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_OPINIONE"
+    ],
+    "es": "En tu opinión, ¿quién tiene razón?",
+    "es_author": "IA (Claude)",
+    "id": "a_cf65064b",
+    "it": "Secondo te, chi ha ragione?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_OPINIONE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -6167,6 +6391,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "Antes de entrar se debe pagar.",
+    "es_author": "IA (Claude)",
+    "id": "a_f0e0b8a8",
+    "it": "Prima di entrare si deve pagare.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
     "es": "¿Decidieron adónde ir?",
@@ -6563,6 +6809,28 @@
       "ERR_VOC_NUMERI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Tradukero",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CE_IMPERFETTO"
+    ],
+    "es": "No había mucho tráfico.",
+    "es_author": "hayastan",
+    "es_source_id": "1003083",
+    "id": "s_1003079",
+    "it": "Non c'era molto traffico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1003079",
+    "tag_rules": {
+      "ERR_CE_IMPERFETTO": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Tradukero",
@@ -8499,6 +8767,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Mi esposa no pudo venir.",
+    "es_author": "IA (Claude)",
+    "id": "s_10760782",
+    "it": "Mia moglie non ha potuto venire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10760782",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_COMPARATIVE_DI"
     ],
     "es": "En verano caminamos más a menudo que en invierno.",
@@ -8912,6 +9204,29 @@
       "ERR_INDEFINITI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_INDEFINITI"
+    ],
+    "es": "No hay nada grave.",
+    "es_author": "IA (Claude)",
+    "id": "s_1082582",
+    "it": "Non c'è niente di grave.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1082582",
+    "tag_rules": {
+      "ERR_INDEFINITI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -10105,6 +10420,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "¿Hay hoteles en la isla?",
+    "es_author": "IA (Claude)",
+    "id": "s_11217701",
+    "it": "Ci sono alberghi sull'isola?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11217701",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -10675,6 +11014,29 @@
     "source_id": "11352416",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Valdast",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_AUSILIARE"
+    ],
+    "es": "¿No te gustó la película?",
+    "es_author": "IA (Claude)",
+    "id": "s_11353544",
+    "it": "Non ti è piaciuto il film?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "11353544",
+    "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -12151,6 +12513,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SUBORDINATE",
       "ERR_VOC_EMOZIONI"
     ],
     "es": "Está asustada. No sé por qué.",
@@ -12164,6 +12527,7 @@
     "source": "tatoeba",
     "source_id": "11790131",
     "tag_rules": {
+      "ERR_SUBORDINATE": "metas",
       "ERR_VOC_EMOZIONI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -12470,6 +12834,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "No logro dormir.",
+    "es_author": "IA (Claude)",
+    "id": "s_1189421",
+    "it": "Non riesco a dormire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1189421",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_COMPARATIVO_IRREG"
     ],
     "es": "Está mejor afeitado.",
@@ -12756,6 +13144,28 @@
     "source_id": "1199407",
     "tag_rules": {
       "ERR_FUTURO_RADICE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "No hay que hablar mal de los muertos.",
+    "es_author": "nancy",
+    "es_source_id": "1199713",
+    "id": "s_1199633",
+    "it": "Non bisogna parlare male dei morti.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1199633",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -14761,6 +15171,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Adelpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "El agua es más pesada que el aceite.",
+    "es_author": "Adelpa",
+    "es_source_id": "12823790",
+    "id": "s_12823724",
+    "it": "L'acqua è più pesante dell'olio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "12823724",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -16026,6 +16458,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Se estaba mejor cuando se estaba peor.",
+    "es_author": "IA (Claude)",
+    "id": "s_1328521",
+    "it": "Si stava meglio quando si stava peggio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1328521",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -16479,6 +16934,28 @@
     "source_id": "13356128",
     "tag_rules": {
       "ERR_PREP_FIXED_GOV": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No pude encontrar su casa.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1273892",
+    "id": "s_1337135",
+    "it": "Non ho potuto trovare la sua casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1337135",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
     },
     "translation_kind": "direct"
   },
@@ -17962,6 +18439,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "jacopofar",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PRIMA_DI"
+    ],
+    "es": "Salieron después de almorzar.",
+    "es_author": "IA (Claude)",
+    "id": "s_14014143",
+    "it": "Sono usciti dopo aver pranzato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "14014143",
+    "tag_rules": {
+      "ERR_PRIMA_DI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "unforgiven95",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -18486,6 +18987,29 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CE_IMPERFETTO"
+    ],
+    "es": "Ayer no había niños en el parque.",
+    "es_author": "IA (Claude)",
+    "id": "s_1412880",
+    "it": "Non c'erano bambini al parco ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1412880",
+    "tag_rules": {
+      "ERR_CE_IMPERFETTO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -18579,6 +19103,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Ustedes deberían dormir.",
+    "es_author": "IA (Claude)",
+    "id": "s_1432873",
+    "it": "Dovreste dormire.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1432873",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "nancy",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -18597,6 +19145,28 @@
     "source_id": "1433807",
     "tag_rules": {
       "ERR_ARTICLE_ALLOMORPH": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No podía olvidar nuestra relación.",
+    "es_author": "hayastan",
+    "es_source_id": "1617473",
+    "id": "s_1434506",
+    "it": "Non potevo dimenticare la nostra relazione.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1434506",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
     },
     "translation_kind": "direct"
   },
@@ -19885,6 +20455,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Aunque es rico, no es feliz.",
+    "es_author": "IA (Claude)",
+    "id": "s_1539434",
+    "it": "Anche se è ricco non è felice.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1539434",
+    "tag_rules": {
+      "ERR_SE_SI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "Estoy de acuerdo con tu propuesta.",
@@ -20335,7 +20929,7 @@
     "error_codes": [
       "ERR_PRIMA_DI"
     ],
-    "es": "Deberían comer algo antes de irse.",
+    "es": "Ustedes deberían comer algo antes de irse.",
     "es_author": "IA (Claude)",
     "id": "s_1547634",
     "it": "Dovreste mangiare qualcosa prima di andare.",
@@ -21344,6 +21938,29 @@
     "source_id": "1645905",
     "tag_rules": {
       "ERR_IMPERATIVO_NEG": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "Soñó con ser una princesa.",
+    "es_author": "IA (Claude)",
+    "id": "s_1646001",
+    "it": "Ha sognato di essere una principessa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1646001",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
     },
     "translation_kind": "llm"
   },
@@ -22950,6 +23567,30 @@
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PRIMA_DI"
+    ],
+    "es": "Me cepillo los dientes después de comer.",
+    "es_author": "IA (Claude)",
+    "id": "s_1828174",
+    "it": "Mi lavo i denti dopo aver mangiato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1828174",
+    "tag_rules": {
+      "ERR_PRIMA_DI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -25352,7 +25993,8 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PARTICIPLE_AGREEMENT"
+      "ERR_PARTICIPLE_AGREEMENT",
+      "ERR_PP_AUSILIARE"
     ],
     "es": "¿Te gustó la bicicleta?",
     "es_author": "BraveSentry",
@@ -25365,7 +26007,8 @@
     "source": "tatoeba",
     "source_id": "2137504",
     "tag_rules": {
-      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque",
+      "ERR_PP_AUSILIARE": "metas"
     },
     "translation_kind": "direct"
   },
@@ -26631,6 +27274,28 @@
       "ERR_VOC_SCIENZA": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_ACCENT_TRANSFER"
+    ],
+    "es": "Lo haremos juntos.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1683821",
+    "id": "s_2285570",
+    "it": "Lo faremo assieme.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2285570",
+    "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -29733,6 +30398,28 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_INDEFINITI"
+    ],
+    "es": "No has hecho nada malo.",
+    "es_author": "Shishir",
+    "es_source_id": "2679816",
+    "id": "s_2681643",
+    "it": "Non hai fatto niente di male.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2681643",
+    "tag_rules": {
+      "ERR_INDEFINITI": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -30158,6 +30845,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "Estoy debajo del árbol.",
+    "es_author": "IA (Claude)",
+    "id": "s_2714868",
+    "it": "Sono sotto l'albero.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2714868",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_MANCARE"
     ],
     "es": "Extraño mucho a mi madre.",
@@ -30307,6 +31018,30 @@
       "ERR_SI_IMPERSONALE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SE_SI"
+    ],
+    "es": "Aunque es joven, es sabio.",
+    "es_author": "IA (Claude)",
+    "id": "s_2723258",
+    "it": "Anche se è giovane, è saggio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2723258",
+    "tag_rules": {
+      "ERR_SE_SI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -31122,6 +31857,30 @@
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "alesimpa",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Quise pagar.",
+    "es_author": "IA (Claude)",
+    "id": "s_2803655",
+    "it": "Ho voluto pagare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2803655",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -32145,7 +32904,8 @@
     "cefr_estimate": "A2",
     "error_codes": [
       "ERR_CONGIUNTIVO_OVERUSE_RELATIVE",
-      "ERR_GEMINATE_SPELLING"
+      "ERR_GEMINATE_SPELLING",
+      "ERR_IMPERATIVO_FORMA"
     ],
     "es": "Di lo que quieras.",
     "es_author": "IA (Claude)",
@@ -32160,7 +32920,8 @@
     "source_id": "2932701",
     "tag_rules": {
       "ERR_CONGIUNTIVO_OVERUSE_RELATIVE": "relativa_libera_indicativo",
-      "ERR_GEMINATE_SPELLING": "geminata_ortografia"
+      "ERR_GEMINATE_SPELLING": "geminata_ortografia",
+      "ERR_IMPERATIVO_FORMA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -33387,6 +34148,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "¡Esta es la peor cosa que puedes hacer!",
+    "es_author": "IA (Claude)",
+    "id": "s_3103067",
+    "it": "Questa è la cosa peggiore che puoi fare!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3103067",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -33977,6 +34762,28 @@
     "source_id": "3166949",
     "tag_rules": {
       "ERR_RELATIVO_CHE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SI_IMPERSONALE"
+    ],
+    "es": "¿Cómo se dice?",
+    "es_author": "cueyayotl",
+    "es_source_id": "3695253",
+    "id": "s_3173124",
+    "it": "Come si dice?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3173124",
+    "tag_rules": {
+      "ERR_SI_IMPERSONALE": "metas"
     },
     "translation_kind": "direct"
   },
@@ -34763,6 +35570,28 @@
       "ERR_PERSONAL_A": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "El año pasado llovió mucho.",
+    "es_author": "Shishir",
+    "es_source_id": "1574735",
+    "id": "s_3331582",
+    "it": "L'anno scorso ha piovuto molto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3331582",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -36263,7 +37092,8 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_FUTURO_RADICE"
+      "ERR_FUTURO_RADICE",
+      "ERR_SE_SI"
     ],
     "es": "Iré aunque llueva.",
     "es_author": "hayastan",
@@ -36276,7 +37106,8 @@
     "source": "tatoeba",
     "source_id": "350547",
     "tag_rules": {
-      "ERR_FUTURO_RADICE": "capsule_calque"
+      "ERR_FUTURO_RADICE": "capsule_calque",
+      "ERR_SE_SI": "metas"
     },
     "translation_kind": "direct"
   },
@@ -36459,6 +37290,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "martin",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Hoy me siento peor que ayer.",
+    "es_author": "IA (Claude)",
+    "id": "s_350946",
+    "it": "Oggi mi sento peggio di ieri.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "350946",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -36551,7 +37406,9 @@
     "author": "martin",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
-    "error_codes": [],
+    "error_codes": [
+      "ERR_PP_AUSILIARE"
+    ],
     "es": "Viajé solo.",
     "es_author": "IA (Claude)",
     "id": "s_351079",
@@ -36563,7 +37420,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "351079",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -37143,6 +38002,31 @@
     "source": "tatoeba",
     "source_id": "3533143",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "No hace falta responder.",
+    "es_author": "IA (Claude)",
+    "id": "s_3533275",
+    "it": "Non c'è bisogno di rispondere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3533275",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -37982,6 +38866,31 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PLURALE_CO_CA"
+    ],
+    "es": "Hay muchos hoteles en el centro.",
+    "es_author": "IA (Claude)",
+    "id": "s_3613964",
+    "it": "Ci sono molti alberghi in centro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3613964",
+    "tag_rules": {
+      "ERR_PLURALE_CO_CA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SI_IMPERSONALE"
     ],
     "es": "En esta tienda no se venden estampillas.",
@@ -38441,6 +39350,28 @@
     "source_id": "3652667",
     "tag_rules": {
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Cuando se empieza mal, se termina peor.",
+    "es_author": "hayastan",
+    "es_source_id": "9820290",
+    "id": "s_3657186",
+    "it": "Quando si comincia male, si finisce peggio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3657186",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "metas"
     },
     "translation_kind": "direct"
   },
@@ -41441,8 +42372,10 @@
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
-    "error_codes": [],
-    "es": "Caminamos mucho.",
+    "error_codes": [
+      "ERR_PP_AUSILIARE"
+    ],
+    "es": "Hemos caminado mucho.",
     "es_author": "IA (Claude)",
     "id": "s_381869",
     "it": "Abbiamo camminato molto.",
@@ -41453,7 +42386,9 @@
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "381869",
-    "tag_rules": {},
+    "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas"
+    },
     "translation_kind": "llm"
   },
   {
@@ -42471,6 +43406,28 @@
     "source_id": "388769",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "No hay que preparar un plato diferente para cada persona.",
+    "es_author": "Shishir",
+    "es_source_id": "3015",
+    "id": "s_388784",
+    "it": "Non bisogna preparare un piatto diverso per ogni persona.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "388784",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",
@@ -44789,6 +45746,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_CONDIZIONALE_PERSONA",
       "ERR_FUTURO_RADICE"
     ],
@@ -44803,6 +45761,7 @@
     "source": "tatoeba",
     "source_id": "4188634",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_CONDIZIONALE_PERSONA": "metas",
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
@@ -45218,6 +46177,52 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "¿Ustedes querrían cantar?",
+    "es_author": "IA (Claude)",
+    "id": "s_4232920",
+    "it": "Voi vorreste cantare?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4232920",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_STARE_PER"
+    ],
+    "es": "Sé que ustedes están a punto de aprender mucho.",
+    "es_author": "IA (Claude)",
+    "id": "s_4233707",
+    "it": "So che voi state per imparare molto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4233707",
+    "tag_rules": {
+      "ERR_STARE_PER": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_DOVERE_PASSATO"
     ],
     "es": "Tuvo que compartir su habitación con su hermana.",
@@ -45520,7 +46525,8 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PARTICIPLE_AGREEMENT"
+      "ERR_PARTICIPLE_AGREEMENT",
+      "ERR_PP_AUSILIARE"
     ],
     "es": "Ella se quedó.",
     "es_author": "IA (Claude)",
@@ -45534,7 +46540,8 @@
     "source": "tatoeba",
     "source_id": "4260526",
     "tag_rules": {
-      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque"
+      "ERR_PARTICIPLE_AGREEMENT": "capsule_calque",
+      "ERR_PP_AUSILIARE": "metas"
     },
     "translation_kind": "llm"
   },
@@ -46743,6 +47750,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "Soñamos con ser millonarios.",
+    "es_author": "IA (Claude)",
+    "id": "s_4467252",
+    "it": "Sogniamo di essere milionari.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4467252",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_AVVERBI_PASSATO"
     ],
     "es": "Ya no quiero jugar.",
@@ -47246,6 +48277,30 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_AUSILIARE"
+    ],
+    "es": "Me gustó esta película.",
+    "es_author": "suiseiseki_ryu",
+    "es_source_id": "714669",
+    "id": "s_4550",
+    "it": "Questo film mi è piaciuto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4550",
+    "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -48088,7 +49143,8 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PERSONAL_A"
+      "ERR_PERSONAL_A",
+      "ERR_SAPERE_CONOSCERE"
     ],
     "es": "Conocí a Fred en la calle.",
     "es_author": "DarkHollow",
@@ -48101,7 +49157,8 @@
     "source": "tatoeba",
     "source_id": "4711088",
     "tag_rules": {
-      "ERR_PERSONAL_A": "capsule_calque"
+      "ERR_PERSONAL_A": "capsule_calque",
+      "ERR_SAPERE_CONOSCERE": "metas"
     },
     "translation_kind": "direct"
   },
@@ -48752,6 +49809,7 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITICO_POSIZIONE",
       "ERR_PREP_FIXED_GOV"
     ],
     "es": "Intenta calmarte.",
@@ -48767,6 +49825,7 @@
     "source": "tatoeba",
     "source_id": "4854683",
     "tag_rules": {
+      "ERR_CLITICO_POSIZIONE": "metas",
       "ERR_PREP_FIXED_GOV": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -50175,6 +51234,30 @@
     "translation_kind": "llm"
   },
   {
+    "author": "madriot",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "No podía ni comer ni beber.",
+    "es_author": "IA (Claude)",
+    "id": "s_5204904",
+    "it": "Non potevo né mangiare né bere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5204904",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Pharamp",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -50246,6 +51329,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITICO_POSIZIONE",
       "ERR_CONDIZIONALE_PERSONA"
     ],
     "es": "Yo podría intentar hacerlo.",
@@ -50260,6 +51344,7 @@
     "source": "tatoeba",
     "source_id": "5213768",
     "tag_rules": {
+      "ERR_CLITICO_POSIZIONE": "metas",
       "ERR_CONDIZIONALE_PERSONA": "capsule_calque"
     },
     "translation_kind": "llm"
@@ -52442,6 +53527,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "dnnywld",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Tom quería ir a Boston.",
+    "es_author": "Shishir",
+    "es_source_id": "5549047",
+    "id": "s_5551312",
+    "it": "Tom voleva andare a Boston.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5551312",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -52810,6 +53917,30 @@
     "source_id": "5653398",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_SPAZIO_PREP"
+    ],
+    "es": "Estoy debajo de la manta.",
+    "es_author": "IA (Claude)",
+    "id": "s_5677530",
+    "it": "Sono sotto la coperta.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5677530",
+    "tag_rules": {
+      "ERR_SPAZIO_PREP": "metas"
     },
     "translation_kind": "llm"
   },
@@ -54029,6 +55160,29 @@
   },
   {
     "author": "Valdast",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA"
+    ],
+    "es": "Los niños deberían estar con sus padres.",
+    "es_author": "IA (Claude)",
+    "id": "s_5898641",
+    "it": "I bambini dovrebbero stare insieme ai genitori.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5898641",
+    "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Valdast",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -55242,6 +56396,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "No hace falta pagar.",
+    "es_author": "IA (Claude)",
+    "id": "s_6132049",
+    "it": "Non c'è bisogno di pagare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6132049",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -55352,6 +56530,28 @@
     "source_id": "6143177",
     "tag_rules": {
       "ERR_REFLEXIVE_AUX": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "dnnywld",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "La plata es mucho menos cara que el oro.",
+    "es_author": "Seael",
+    "es_source_id": "7917092",
+    "id": "s_6143317",
+    "it": "L'argento è molto meno caro dell'oro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "6143317",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "metas"
     },
     "translation_kind": "direct"
   },
@@ -55512,6 +56712,29 @@
     "source_id": "616997",
     "tag_rules": {
       "ERR_PP_VS_IMPERFETTO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_TEMPO_FA_DA"
+    ],
+    "es": "¿Estabas aquí la semana pasada?",
+    "es_author": "IA (Claude)",
+    "id": "s_617188",
+    "it": "Eri qui la scorsa settimana?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "617188",
+    "tag_rules": {
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "llm"
   },
@@ -55700,6 +56923,30 @@
     "source_id": "620732",
     "tag_rules": {
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "No hace falta disculparse.",
+    "es_author": "marcelostockle",
+    "es_source_id": "1707612",
+    "id": "s_621029",
+    "it": "Non c'è bisogno di scusarsi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "621029",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -56068,6 +57315,29 @@
       "ERR_COMPARATIVE_DI": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "El sonido es menos rápido que la luz.",
+    "es_author": "IA (Claude)",
+    "id": "s_629159",
+    "it": "Il suono è meno veloce della luce.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "629159",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "metas"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -57076,6 +58346,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_ACCENT_TRANSFER",
       "ERR_DATE_ORARI"
     ],
     "es": "Desayunaremos a las ocho.",
@@ -57091,6 +58362,7 @@
     "source": "tatoeba",
     "source_id": "656395",
     "tag_rules": {
+      "ERR_ACCENT_TRANSFER": "metas",
       "ERR_DATE_ORARI": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -58699,6 +59971,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_INDEFINITI"
+    ],
+    "es": "No veo nada especial.",
+    "es_author": "IA (Claude)",
+    "id": "s_7023043",
+    "it": "Non vedo niente di speciale.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7023043",
+    "tag_rules": {
+      "ERR_INDEFINITI": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Heracleum",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -59868,6 +61164,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVO_IRREG"
+    ],
+    "es": "Tengo el peor trabajo del mundo.",
+    "es_author": "IA (Claude)",
+    "id": "s_7269935",
+    "it": "Ho il peggior lavoro del mondo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7269935",
+    "tag_rules": {
+      "ERR_COMPARATIVO_IRREG": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SAPERE_CONOSCERE"
     ],
     "es": "¿Sabes manejar un auto?",
@@ -59974,6 +61294,28 @@
     "source_id": "7321610",
     "tag_rules": {
       "ERR_PREP_FIXED_GOV": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "El león es más fuerte que el lobo.",
+    "es_author": "hayastan",
+    "es_source_id": "1251267",
+    "id": "s_732600",
+    "it": "Il leone è più forte del lupo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "732600",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "metas"
     },
     "translation_kind": "direct"
   },
@@ -60314,6 +61656,30 @@
     "source_id": "7532235",
     "tag_rules": {
       "ERR_AVVERBI_MENTE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "¿Logras dormir?",
+    "es_author": "IA (Claude)",
+    "id": "s_7546251",
+    "it": "Riesci a dormire?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "7546251",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
     },
     "translation_kind": "llm"
   },
@@ -62499,24 +63865,26 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CONDIZIONALE_PERSONA",
       "ERR_FUTURO_RADICE"
     ],
-    "es": "No deberían salir.",
-    "es_author": "Seael",
-    "es_source_id": "13627660",
+    "es": "Ellos no deberían salir.",
+    "es_author": "IA (Claude)",
     "id": "s_8267458",
     "it": "Non dovrebbero uscire.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "8267458",
     "tag_rules": {
+      "ERR_CONDIZIONALE_PERSONA": "metas",
       "ERR_FUTURO_RADICE": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -62636,6 +64004,28 @@
     "translation_kind": "llm"
   },
   {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_BISOGNA"
+    ],
+    "es": "¡No hay que soñar!",
+    "es_author": "Shishir",
+    "es_source_id": "1105297",
+    "id": "s_835469",
+    "it": "Non bisogna sognare!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "835469",
+    "tag_rules": {
+      "ERR_BISOGNA": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "jacopofar",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -62725,6 +64115,30 @@
       "ERR_DATE_ORARI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PRIMA_DI"
+    ],
+    "es": "Después de ver la televisión me fui a la cama.",
+    "es_author": "ildefonk",
+    "es_source_id": "857724",
+    "id": "s_836760",
+    "it": "Dopo aver guardato la TV sono andato a letto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "836760",
+    "tag_rules": {
+      "ERR_PRIMA_DI": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -63159,6 +64573,30 @@
     "source_id": "853744",
     "tag_rules": {
       "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "Sueño con ir a México.",
+    "es_author": "IA (Claude)",
+    "id": "s_8576559",
+    "it": "Sogno di andare in Messico.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8576559",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
     },
     "translation_kind": "llm"
   },
@@ -63803,6 +65241,28 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PREP_FIXED_GOV"
+    ],
+    "es": "No logra continuar.",
+    "es_author": "saverius",
+    "es_source_id": "10728306",
+    "id": "s_8857541",
+    "it": "Non riesce a continuare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "8857541",
+    "tag_rules": {
+      "ERR_PREP_FIXED_GOV": "metas"
+    },
+    "translation_kind": "direct"
+  },
+  {
     "author": "riccioberto",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -63944,7 +65404,8 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_REFLEXIVE_AUX"
+      "ERR_REFLEXIVE_AUX",
+      "ERR_TEMPO_FA_DA"
     ],
     "es": "Se casó el año pasado.",
     "es_author": "hayastan",
@@ -63957,7 +65418,8 @@
     "source": "tatoeba",
     "source_id": "890950",
     "tag_rules": {
-      "ERR_REFLEXIVE_AUX": "capsule_calque"
+      "ERR_REFLEXIVE_AUX": "capsule_calque",
+      "ERR_TEMPO_FA_DA": "metas"
     },
     "translation_kind": "direct"
   },
@@ -64102,6 +65564,7 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_AUSILIARE",
       "ERR_PP_PARTICIPI_IRREG"
     ],
     "es": "Tom se ha quedado en Australia.",
@@ -64115,6 +65578,7 @@
     "source": "tatoeba",
     "source_id": "8980603",
     "tag_rules": {
+      "ERR_PP_AUSILIARE": "metas",
       "ERR_PP_PARTICIPI_IRREG": "capsule_calque"
     },
     "translation_kind": "direct"
@@ -64274,6 +65738,28 @@
       "ERR_CE_IMPERFETTO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_DOVERE_PASSATO"
+    ],
+    "es": "Quería vivir en París.",
+    "es_author": "carlosalberto",
+    "es_source_id": "9035593",
+    "id": "s_9035597",
+    "it": "Volevo vivere a Parigi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "9035597",
+    "tag_rules": {
+      "ERR_DOVERE_PASSATO": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "carlosalberto",
@@ -64932,6 +66418,30 @@
       "ERR_MANCARE": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CE_IMPERFETTO"
+    ],
+    "es": "No había nadie en la habitación.",
+    "es_author": "andresevargas",
+    "es_source_id": "703137",
+    "id": "s_945444",
+    "it": "Non c'era nessuno nella stanza.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "945444",
+    "tag_rules": {
+      "ERR_CE_IMPERFETTO": "metas"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -66505,7 +68015,8 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
-      "ERR_PERSONAL_A"
+      "ERR_PERSONAL_A",
+      "ERR_SAPERE_CONOSCERE"
     ],
     "es": "Ayer conocí a Ken.",
     "es_author": "Shishir",
@@ -66520,7 +68031,8 @@
     "source": "tatoeba",
     "source_id": "995743",
     "tag_rules": {
-      "ERR_PERSONAL_A": "capsule_calque"
+      "ERR_PERSONAL_A": "capsule_calque",
+      "ERR_SAPERE_CONOSCERE": "metas"
     },
     "translation_kind": "direct"
   },

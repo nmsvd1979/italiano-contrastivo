@@ -656,7 +656,17 @@
       "phrase_groups": [],
       "library": "reverso-context",
       "library_task_es": "En Reverso Context busca «lo prendo», «gli telefono» y «ne ho»; lee 5 ejemplos de cada uno y fíjate dónde va el pronombre.",
-      "writing_es": "Escribe una nota a un compañero de piso, de 40 a 60 palabras. Cuéntale qué compraste y dónde dejaste las cosas, y a quién escribiste o a quién viste. Usa al menos 3 pronombres de objeto directo (lo, la, li, le), 1 pronombre indirecto (gli o le), 1 pronombre pegado al infinitivo (como «farlo») y 1 «ne» de cantidad.",
+      "writing_es": "Escribe una nota de 40 a 60 palabras a un compañero de piso: qué compraste, dónde dejaste las cosas y a quién escribiste o a quién viste.",
+      "writing_check_es": [
+        "Usas al menos 3 veces lo, la, li o le, en lugar de repetir la cosa.",
+        "Usas «gli» o «le» una vez para decir «a él» o «a ella».",
+        "Pegas un pronombre a un infinitivo (como «farlo»).",
+        "Usas «ne» una vez para decir una cantidad."
+      ],
+      "writing_find": [
+        ["un pronombre pegado a un infinitivo (como «farlo»)", "\\p{L}*[aeio]r(?:lo|la|li|le|gli|mi|ti|ci|vi|ne)"],
+        ["un «ne» de cantidad", "ne|n'"]
+      ],
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a una amiga: pregúntale si ha visto tu chaqueta o tus llaves y dile dónde ya las buscaste. Usa al menos 2 pronombres directos con passato prossimo (por ejemplo «l'hai vista?», «le ho cercate») y 1 pronombre indirecto.",
       "extra_readings": [
         "ls_a2m04",
@@ -694,7 +704,17 @@
       "phrase_groups": [],
       "library": "linguee",
       "library_task_es": "Cuando dudes cómo se dice «el mejor» o «tan… como», búscalo completo en Linguee y compara 3 ejemplos antes de elegir.",
-      "writing_es": "Escribe de 40 a 60 palabras sobre un regalo o una compra que quieres hacer: compara dos cosas de una tienda y di cuál es mejor y por qué. Usa al menos 2 comparaciones con «più… di» o «più… che», «meglio» o «migliore», 1 superlativo en -issimo y «qualche» con singular o «nessun».",
+      "writing_es": "Escribe de 40 a 60 palabras sobre un regalo o una compra que quieres hacer: compara dos cosas de una tienda y di cuál es mejor y por qué.",
+      "writing_check_es": [
+        "Haces al menos 2 comparaciones («più… di», «più… che», «meglio» o «migliore»).",
+        "Usas un superlativo en -issimo.",
+        "Usas «qualche» con singular o «nessun»."
+      ],
+      "writing_find": [
+        ["una comparación (più, meglio o migliore)", "più|meglio|miglior\\p{L}*"],
+        ["un superlativo en -issimo", "\\p{L}+issim[oaie]"],
+        ["«qualche» o «nessun»", "qualche|nessun\\p{L}*"]
+      ],
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: dile que quieres comprar algo para la casa (por ejemplo una tovaglia o un vaso) y pídele ayuda para elegir. Usa «qualcosa di» más un adjetivo, «quello che» y una comparación.",
       "extra_readings": [
         "ls_a2m05",
@@ -736,7 +756,15 @@
       "phrase_groups": [],
       "library": "integrazione-migranti",
       "library_task_es": "Elige en el Portale Integrazione Migranti un recurso de nivel A2 sobre servicios y trámites y haz 10 minutos de sus ejercicios.",
-      "writing_es": "Escribe en italiano un texto de 40–60 palabras sobre tu barrio: dónde están el banco y la oficina de correos. Usa al menos 3 expresiones de lugar (di fronte a, accanto a, in fondo a) y una frase con «si può».",
+      "writing_es": "Escribe de 40 a 60 palabras sobre tu barrio: dónde están el banco y la oficina de correos, y qué se puede hacer allí.",
+      "writing_check_es": [
+        "Usas al menos 3 expresiones de lugar (di fronte a, accanto a, in fondo a…).",
+        "Escribes una frase con «si può»."
+      ],
+      "writing_find": [
+        ["una expresión de lugar (di fronte a, accanto a, in fondo a…)", "di fronte|accanto|in fondo|vicino|dietro|davanti|sopra|sotto|intorno"],
+        ["«si può» o «si possono»", "si può|si possono"]
+      ],
       "writing_short_es": "Escribe en italiano un mensaje de 25–50 palabras a una oficina de correos: pregunta el horario del sábado y qué documento debes llevar para retirar un paquete. Usa «vorrei» y una hora con «dalle… alle…».",
       "extra_readings": [
         "ls_a2m06",
@@ -931,7 +959,17 @@
       "phrase_groups": [],
       "library": "vikidia-it",
       "library_task_es": "Lee en Vikidia un artículo corto de un tema que te guste y escribe en italiano tu opinión en dos frases con «secondo me».",
-      "writing_es": "Escribe un texto de 40 a 60 palabras: cuenta que no te sientes bien (dos síntomas: mi fa male..., ho la...), qué piensas hacer y por qué. Usa al menos 2 de estas fórmulas: secondo me, credo di, penso di sì/no, e un «perché» o un «per + infinitivo».",
+      "writing_es": "Escribe de 40 a 60 palabras: cuenta que no te sientes bien, qué piensas hacer y por qué.",
+      "writing_check_es": [
+        "Dices dos síntomas (mi fa male…, ho la…).",
+        "Das tu opinión con al menos 2 de estas fórmulas: secondo me, credo di, penso di sì o penso di no.",
+        "Das una razón con «perché» o con «per» más infinitivo."
+      ],
+      "writing_find": [
+        ["un síntoma (mi fa male…, ho la…)", "mi (?:fa|fanno) male|ho (?:la|il|un|una|mal)"],
+        ["una opinión (secondo me, credo di, penso di…)", "secondo me|credo di|penso di"],
+        ["una razón (perché, o per más infinitivo)", "perché|per \\p{L}+re"]
+      ],
       "writing_short_es": "Escribe un mensaje de 25 a 50 palabras a un amigo: propón un plan para el fin de semana y pídele su opinión (che ne pensi?). Usa «secondo me» o «credo di», y di cuándo y para qué.",
       "extra_readings": [
         "ls_a2m10",
@@ -1317,11 +1355,11 @@
       "codes": [
         "ERR_POSSESSIVE_ARTICLE"
       ],
-      "why_here": "Las fuentes piden frenar este calco desde el primer día.",
+      "why_here": "«Mi casa» lleva a decir «mia casa»: conviene corregirlo desde el principio.",
       "readings": [
         "rd_comesei"
       ],
-      "ficha_es": "En italiano el posesivo lleva artículo: il mio libro, la tua casa, i miei amici. El español dice «mi libro» sin artículo.\n\nExcepción importante: con parentesco en singular no se usa el artículo: mio padre, tua madre, suo fratello (pero i miei fratelli, la mia sorella maggiore). Y con loro siempre va artículo: la loro casa."
+      "ficha_es": "En italiano el posesivo lleva artículo: il mio libro, la tua casa, i miei amici. El español dice «mi libro» sin artículo.\n\nExcepción importante: con parentesco en singular no se usa el artículo: mio padre, tua madre, suo fratello (pero i miei fratelli, la mia sorellina). Y con loro siempre va artículo: la loro casa."
     },
     {
       "id": "u02",

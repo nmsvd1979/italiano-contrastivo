@@ -1706,6 +1706,31 @@
   },
   "s_756441": {
    "mi piace": "me gusta"
+  },
+  "s_2969468": {
+   "fra": "dentro de"
+  },
+  "s_5508654": {
+   "così": "tan"
+  },
+  "s_5826146": {
+   "se": null,
+   "se n'è andato": "se fue"
+  },
+  "s_1550279": {
+   "su": "sobre, de"
+  },
+  "s_5528080": {
+   "su": "sobre, de"
+  },
+  "s_5528082": {
+   "su": "sobre, de"
+  },
+  "s_4798273": {
+   "incubi": "pesadillas"
+  },
+  "s_4707850": {
+   "progetti": "planes, proyectos"
   }
  },
  "_expresiones": {
@@ -1823,5 +1848,16 @@
  "mature": "maduras",
  "fidare": "confiar",
  "modo": "manera, modo",
- "coscienza": "conciencia"
+ "coscienza": "conciencia",
+ "soluzione": "solución",
+ "relazione": "relación",
+ "milionari": "millonarios",
+ "fallire": "fracasar",
+ "onesti": "honestos",
+ "correggere": "corregir",
+ "dimenticare": "olvidar",
+ "pessimo": "pésimo",
+ "economici": "baratos",
+ "mente": "mente",
+ "mangi": "comes"
 }

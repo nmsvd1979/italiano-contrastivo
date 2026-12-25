@@ -203,6 +203,8 @@ def build(course: dict, sentences: list[dict], glosses: dict[str, str], nlp, ext
                 out[sid] = finish(sid, new, u["level"], writes)[:MAX_PER_SENTENCE]
         known = practised | {k for sid in parts.get("prueba", []) for k in keys(sid)}
         met |= {k for sid in parts.get("prueba", []) for k in every(sid)}
+    # «maria = María»: un nombre propio no necesita ayuda (docs/loop/ronda-17-principiante.md, menor 13).
+    out = {sid: [[w, g] for w, g in words if not (g and g[0].isupper() and _plain(w) == _plain(g))] for sid, words in out.items()}
     return {sid: words for sid, words in out.items() if words}
 
 

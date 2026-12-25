@@ -215,6 +215,48 @@
    "wrong": "Miei",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Aprite i vostri libri.",
+   "correct": "i vostri",
+   "wrong": "vostri",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi piace il vostro cane.",
+   "correct": "il vostro",
+   "wrong": "vostro",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Qual è il vostro libro?",
+   "correct": "il vostro",
+   "wrong": "vostro",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Conosci i loro nomi?",
+   "correct": "i loro",
+   "wrong": "loro",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "A me piace la loro casa.",
+   "correct": "la loro",
+   "wrong": "loro",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Loro stanno mangiando le loro mele.",
+   "correct": "le loro",
+   "wrong": "loro",
+   "kind": "omission",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_ORA_ES": [
@@ -230,6 +272,20 @@
    "correct": "È l'una",
    "wrong": "Sono le una",
    "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Che ore sono?",
+   "correct": "ore",
+   "wrong": "ora",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Scusami, che ora è?",
+   "correct": "ora",
+   "wrong": "ore",
+   "kind": "morphological",
    "audit2": "otra-ia"
   }
  ],
@@ -340,6 +396,27 @@
    "wrong": "ha stato",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'era molto traffico.",
+   "correct": "c'era",
+   "wrong": "aveva",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'era nessuno nella stanza.",
+   "correct": "c'era",
+   "wrong": "aveva",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'erano bambini al parco ieri.",
+   "correct": "c'erano",
+   "wrong": "c'era",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_TEMPO_FA_DA": [
@@ -418,6 +495,34 @@
    "correct": "per",
    "wrong": "durante",
    "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Eri qui la scorsa settimana?",
+   "correct": "scorsa",
+   "wrong": "scorso",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sei andata in chiesa domenica scorsa?",
+   "correct": "scorsa",
+   "wrong": "scorso",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Si è sposata l'anno scorso.",
+   "correct": "scorso",
+   "wrong": "scorsa",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'anno scorso ha piovuto molto.",
+   "correct": "scorso",
+   "wrong": "scorsa",
+   "kind": "morphological",
    "audit2": "otra-ia"
   }
  ],
@@ -560,6 +665,20 @@
    "wrong": "Vietato fumando",
    "kind": "l1_calque",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Come si dice?",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come si dice in russo?",
+   "correct": "si",
+   "wrong": "se",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_IMPERATIVO_PRONOMI": [
@@ -690,6 +809,34 @@
    "wrong": "tuto",
    "kind": "omission",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Dovremmo essere amici.",
+   "correct": "Dovremmo",
+   "wrong": "Dovremo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vorremmo un'altra bottiglia di vino.",
+   "correct": "Vorremmo",
+   "wrong": "Vorremo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Faremo colazione alle otto.",
+   "correct": "Faremo",
+   "wrong": "Faremmo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lo faremo assieme.",
+   "correct": "faremo",
+   "wrong": "faremmo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_CLITIC_CI": [
@@ -720,6 +867,20 @@
    "wrong": "pensi ci",
    "kind": "l1_calque",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "È tardi, me ne vado.",
+   "correct": "me ne vado",
+   "wrong": "mi vado",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono stanca, me ne vado a casa.",
+   "correct": "me ne vado",
+   "wrong": "mi vado",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_OPINIONE": [
@@ -743,6 +904,20 @@
    "wrong": "che sì",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Secondo te, chi ha ragione?",
+   "correct": "Secondo te",
+   "wrong": "Secondo tu",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Secondo te è una buona idea?",
+   "correct": "Secondo te",
+   "wrong": "Secondo tu",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
   }
  ],
  "ERR_SUBORDINATE": [
@@ -808,6 +983,20 @@
    "wrong": "Perché",
    "kind": "different_word",
    "audit2": "misma-ia"
+  },
+  {
+   "it": "So perché è qui.",
+   "correct": "perché",
+   "wrong": "per che",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È spaventata. Non so perché.",
+   "correct": "perché",
+   "wrong": "per che",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_ESSERE_STARE": [
@@ -956,6 +1145,34 @@
    "wrong": "Vorrebbemo",
    "kind": "morphological",
    "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non dovrebbero uscire.",
+   "correct": "dovrebbero",
+   "wrong": "dovrebbe",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "I bambini dovrebbero stare insieme ai genitori.",
+   "correct": "dovrebbero",
+   "wrong": "dovrebbe",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voi vorreste cantare?",
+   "correct": "vorreste",
+   "wrong": "vorresti",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dovreste dormire.",
+   "correct": "Dovreste",
+   "wrong": "Dovresti",
+   "kind": "morphological",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_SAPERE_CONOSCERE": [
@@ -992,6 +1209,27 @@
    "correct": "Conosci",
    "wrong": "Sai",
    "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho conosciuto Ken ieri.",
+   "correct": "conosciuto",
+   "wrong": "saputo",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho conosciuto Fred per strada.",
+   "correct": "conosciuto",
+   "wrong": "saputo",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho conosciuto Piero a una festa.",
+   "correct": "conosciuto",
+   "wrong": "saputo",
+   "kind": "different_word",
    "audit2": "otra-ia"
   }
  ],
@@ -1095,6 +1333,55 @@
    "wrong": "biance",
    "kind": "morphological",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho i capelli lunghi.",
+   "correct": "lunghi",
+   "wrong": "lungi",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lui ha le gambe lunghe.",
+   "correct": "lunghe",
+   "wrong": "lunge",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci sono molti alberghi in centro.",
+   "correct": "alberghi",
+   "wrong": "albergi",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci sono alberghi sull'isola?",
+   "correct": "alberghi",
+   "wrong": "albergi",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "I miei zii sono psicologi.",
+   "correct": "psicologi",
+   "wrong": "psicologhi",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Anna e Luca sono archeologi.",
+   "correct": "archeologi",
+   "wrong": "archeologhi",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Conosci dei bravi psicologi?",
+   "correct": "psicologi",
+   "wrong": "psicologhi",
+   "kind": "morphological",
+   "audit2": "misma-ia"
   }
  ],
  "ERR_VOC_DIMOSTRATIVI": [
@@ -1618,6 +1905,1032 @@
    "correct": "Smetta di",
    "wrong": "Lasci di",
    "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non riesco a dormire.",
+   "correct": "riesco a",
+   "wrong": "riesco",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non riesce a continuare.",
+   "correct": "riesce a",
+   "wrong": "riesce",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sogno di andare in Messico.",
+   "correct": "Sogno di",
+   "wrong": "Sogno con",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ha sognato di essere una principessa.",
+   "correct": "sognato di",
+   "wrong": "sognato con",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È interessato alla matematica.",
+   "correct": "alla",
+   "wrong": "nella",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tom è interessato alla matematica.",
+   "correct": "alla",
+   "wrong": "nella",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sogniamo di essere milionari.",
+   "correct": "Sogniamo di",
+   "wrong": "Sogniamo con",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "È molto interessato alla biologia.",
+   "correct": "alla",
+   "wrong": "nella",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Riesci a dormire?",
+   "correct": "Riesci a",
+   "wrong": "Riesci",
+   "kind": "omission",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_PLURAL_FORMA": [
+  {
+   "it": "Ha dieci mucche.",
+   "correct": "mucche",
+   "wrong": "mucce",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ha molte amiche.",
+   "correct": "amiche",
+   "wrong": "amice",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lei odia i funghi.",
+   "correct": "funghi",
+   "wrong": "fungi",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Amo i giochi.",
+   "correct": "giochi",
+   "wrong": "gioci",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Amo le arance!",
+   "correct": "arance",
+   "wrong": "arancias",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi piacciono i film.",
+   "correct": "film",
+   "wrong": "filmes",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Tutti gli autobus sono pieni.",
+   "correct": "autobus",
+   "wrong": "autobuses",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi piacciono le città.",
+   "correct": "città",
+   "wrong": "citte",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "A loro piacciono le arance?",
+   "correct": "arance",
+   "wrong": "arancias",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_CLITICO_MI_TI": [
+  {
+   "it": "Non la conosco.",
+   "correct": "la",
+   "wrong": "le",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non lo voglio.",
+   "correct": "lo",
+   "wrong": "gli",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tu la conosci.",
+   "correct": "la",
+   "wrong": "le",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vieni con me.",
+   "correct": "con me",
+   "wrong": "con mi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voglio andare con te.",
+   "correct": "con te",
+   "wrong": "con ti",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Posso correre con te?",
+   "correct": "con te",
+   "wrong": "con ti",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "È un regalo per te.",
+   "correct": "per te",
+   "wrong": "per ti",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La lettera è per me.",
+   "correct": "per me",
+   "wrong": "per mi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Voglio cucinare per te.",
+   "correct": "per te",
+   "wrong": "per ti",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PRESENT_IRREGULAR": [
+  {
+   "it": "Loro stanno bene.",
+   "correct": "stanno",
+   "wrong": "stano",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come stanno i tuoi nonni?",
+   "correct": "stanno",
+   "wrong": "stano",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come vanno le cose?",
+   "correct": "vanno",
+   "wrong": "vano",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come vanno gli affari?",
+   "correct": "vanno",
+   "wrong": "vano",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tutti fanno degli errori.",
+   "correct": "fanno",
+   "wrong": "fano",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi alzo quando vanno a letto.",
+   "correct": "vanno",
+   "wrong": "vano",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_PRESENT_IRREGULAR_2": [
+  {
+   "it": "Loro non danno nulla.",
+   "correct": "danno",
+   "wrong": "dano",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Chi mi dà la soluzione?",
+   "correct": "dà",
+   "wrong": "dai",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CE_AGREEMENT": [
+  {
+   "it": "Non c'è zucchero qui.",
+   "correct": "c'è",
+   "wrong": "ha",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'è vento oggi.",
+   "correct": "c'è",
+   "wrong": "ha",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'è tempo per spiegare.",
+   "correct": "c'è",
+   "wrong": "ci sono",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non c'è nessun problema!",
+   "correct": "c'è",
+   "wrong": "ci sono",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non ci sono parole.",
+   "correct": "ci sono",
+   "wrong": "c'è",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non ci sono commenti.",
+   "correct": "ci sono",
+   "wrong": "c'è",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non ci sono limiti.",
+   "correct": "ci sono",
+   "wrong": "c'è",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PREP_PLACE": [
+  {
+   "it": "Ha molti amici negli Stati Uniti.",
+   "correct": "negli",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Questa città è negli Stati Uniti.",
+   "correct": "negli",
+   "wrong": "in",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Volete andare nei Paesi Bassi?",
+   "correct": "nei",
+   "wrong": "ai",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Vieni da me!",
+   "correct": "da",
+   "wrong": "a",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Oggi pomeriggio devo andare dal dentista.",
+   "correct": "dal",
+   "wrong": "al",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sto andando dal medico.",
+   "correct": "dal",
+   "wrong": "al",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PIACERE_ACCORDO": [
+  {
+   "it": "Gli piace il tè.",
+   "correct": "Gli",
+   "wrong": "Lui",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gli piace questo genere di musica.",
+   "correct": "Gli",
+   "wrong": "Lui",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le piace il caffè.",
+   "correct": "Le",
+   "wrong": "Lei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le piace il gelato.",
+   "correct": "Le",
+   "wrong": "Lei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non le piace il calcio.",
+   "correct": "le",
+   "wrong": "lei",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vi piace studiare?",
+   "correct": "Vi",
+   "wrong": "Voi",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_IMPERATIVO_FORMA": [
+  {
+   "it": "Fai i tuoi compiti.",
+   "correct": "Fai",
+   "wrong": "Face",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Fai qualcosa di utile.",
+   "correct": "Fai",
+   "wrong": "Face",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vai in classe.",
+   "correct": "Vai",
+   "wrong": "Ve",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vai ad aspettare in macchina.",
+   "correct": "Vai",
+   "wrong": "Ve",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai con me.",
+   "correct": "Stai",
+   "wrong": "Estai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai tranquillo.",
+   "correct": "Stai",
+   "wrong": "Sei",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Stai con noi.",
+   "correct": "Stai",
+   "wrong": "Estai",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Di' a Tom che sono qui.",
+   "correct": "Di'",
+   "wrong": "Dici",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Di' quello che vuoi.",
+   "correct": "Di'",
+   "wrong": "Dici",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dai le chiavi a Tom.",
+   "correct": "Dai",
+   "wrong": "Dale",
+   "kind": "l1_calque",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Dai un po' di carne al gatto.",
+   "correct": "Dai",
+   "wrong": "Dale",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Pulisci la tua stanza.",
+   "correct": "Pulisci",
+   "wrong": "Puli",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Di' a Mary che la amo.",
+   "correct": "Di'",
+   "wrong": "Dici",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Dai al gatto del latte!",
+   "correct": "Dai",
+   "wrong": "Dale",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Di' agli altri di sbrigarsi.",
+   "correct": "Di'",
+   "wrong": "Dici",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Di' la verità!",
+   "correct": "Di'",
+   "wrong": "Dici",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_IMPERATIVO_NEG": [
+  {
+   "it": "Non parlate!",
+   "correct": "parlate",
+   "wrong": "parliate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non guardate!",
+   "correct": "guardate",
+   "wrong": "guardiate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non aprite la porta.",
+   "correct": "aprite",
+   "wrong": "apriate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non toccate l'erba.",
+   "correct": "toccate",
+   "wrong": "tocchiate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_IMPERATIVO_VOI": [
+  {
+   "it": "Non toccate il vetro.",
+   "correct": "toccate",
+   "wrong": "tocchiate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non firmate niente!",
+   "correct": "firmate",
+   "wrong": "firmiate",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siate felici!",
+   "correct": "Siate",
+   "wrong": "Siete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siate onesti.",
+   "correct": "Siate",
+   "wrong": "Siete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Siate puntuali.",
+   "correct": "Siate",
+   "wrong": "Siete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Abbiate pazienza.",
+   "correct": "Abbiate",
+   "wrong": "Avete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Abbiate fede.",
+   "correct": "Abbiate",
+   "wrong": "Avete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non abbiate paura di fallire.",
+   "correct": "abbiate",
+   "wrong": "avete",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_DOVERE_PASSATO": [
+  {
+   "it": "Non ho potuto trovare la sua casa.",
+   "correct": "potuto",
+   "wrong": "poduto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mia moglie non ha potuto venire.",
+   "correct": "potuto",
+   "wrong": "poduto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non potevo né mangiare né bere.",
+   "correct": "potevo",
+   "wrong": "podevo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non potevo dimenticare la nostra relazione.",
+   "correct": "potevo",
+   "wrong": "podevo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tom voleva andare a Boston.",
+   "correct": "voleva",
+   "wrong": "vuoleva",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Volevo vivere a Parigi.",
+   "correct": "Volevo",
+   "wrong": "Vuolevo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho voluto pagare.",
+   "correct": "voluto",
+   "wrong": "vuoluto",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PRIMA_DI": [
+  {
+   "it": "Dopo aver guardato la TV sono andato a letto.",
+   "correct": "Dopo aver guardato",
+   "wrong": "Dopo di guardare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mi lavo i denti dopo aver mangiato.",
+   "correct": "dopo aver mangiato",
+   "wrong": "dopo di mangiare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono usciti dopo aver pranzato.",
+   "correct": "dopo aver pranzato",
+   "wrong": "dopo di pranzare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_COMPARATIVO_IRREG": [
+  {
+   "it": "Oggi mi sento peggio di ieri.",
+   "correct": "peggio",
+   "wrong": "peggiore",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quando si comincia male, si finisce peggio.",
+   "correct": "peggio",
+   "wrong": "peggiore",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Si stava meglio quando si stava peggio.",
+   "correct": "peggio",
+   "wrong": "peggiore",
+   "kind": "different_word",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Questa è la cosa peggiore che puoi fare!",
+   "correct": "peggiore",
+   "wrong": "peggio",
+   "kind": "different_word",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho il peggior lavoro del mondo.",
+   "correct": "peggior",
+   "wrong": "più peggiore",
+   "kind": "hypercorrection",
+   "audit2": "cambiada-tras-auditoria"
+  }
+ ],
+ "ERR_INDEFINITI": [
+  {
+   "it": "Non vedo niente di speciale.",
+   "correct": "niente di speciale",
+   "wrong": "niente speciale",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non hai fatto niente di male.",
+   "correct": "niente di male",
+   "wrong": "niente malo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'è niente di grave.",
+   "correct": "niente di grave",
+   "wrong": "niente grave",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho dei libri.",
+   "correct": "dei",
+   "wrong": "uni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho dei regali.",
+   "correct": "dei",
+   "wrong": "uni",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_SPAZIO_PREP": [
+  {
+   "it": "La Terra gira intorno al Sole.",
+   "correct": "intorno al",
+   "wrong": "intorno del",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La Luna gira intorno alla Terra.",
+   "correct": "intorno alla",
+   "wrong": "intorno della",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il gatto è sotto la sedia.",
+   "correct": "sotto la",
+   "wrong": "sotto della",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il gatto è sotto il tavolo.",
+   "correct": "sotto il",
+   "wrong": "sotto del",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono sotto l'albero.",
+   "correct": "sotto l'albero",
+   "wrong": "sotto dell'albero",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Sono sotto la coperta.",
+   "correct": "sotto la",
+   "wrong": "sotto della",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_SE_SI": [
+  {
+   "it": "Andrò anche se piove.",
+   "correct": "se",
+   "wrong": "si",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Anche se è giovane, è saggio.",
+   "correct": "se",
+   "wrong": "si",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Anche se è ricco non è felice.",
+   "correct": "se",
+   "wrong": "si",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_BISOGNA": [
+  {
+   "it": "Non bisogna sognare!",
+   "correct": "Non bisogna",
+   "wrong": "Non bisogna di",
+   "kind": "hypercorrection",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non bisogna parlare male dei morti.",
+   "correct": "Non bisogna",
+   "wrong": "Non bisogna di",
+   "kind": "hypercorrection",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Non c'è bisogno di pagare.",
+   "correct": "c'è bisogno di",
+   "wrong": "fa falta",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'è bisogno di rispondere.",
+   "correct": "c'è bisogno di",
+   "wrong": "fa falta",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non c'è bisogno di scusarsi.",
+   "correct": "c'è bisogno di",
+   "wrong": "fa falta",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Qui si deve parlare piano.",
+   "correct": "si deve",
+   "wrong": "se deve",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Prima di entrare si deve pagare.",
+   "correct": "si deve",
+   "wrong": "se deve",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non bisogna preparare un piatto diverso per ogni persona.",
+   "correct": "Non bisogna",
+   "wrong": "Non bisogna di",
+   "kind": "hypercorrection",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_STARE_PER": [
+  {
+   "it": "So che voi state per imparare molto.",
+   "correct": "state",
+   "wrong": "stanno",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Stavate per dire qualcosa?",
+   "correct": "Stavate per",
+   "wrong": "Stavate a punto di",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_CLITICO_POSIZIONE": [
+  {
+   "it": "Io sto cercando di proteggerti.",
+   "correct": "di proteggerti",
+   "wrong": "di ti proteggere",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Cerca di calmarti.",
+   "correct": "di calmarti",
+   "wrong": "di ti calmare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Io potrei provare a farlo.",
+   "correct": "a farlo",
+   "wrong": "a lo fare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PP_AUSILIARE": [
+  {
+   "it": "Tom è rimasto in Australia.",
+   "correct": "è rimasto",
+   "wrong": "si è rimasto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Sono rimasto a casa tutto il giorno.",
+   "correct": "Sono rimasto",
+   "wrong": "Mi sono rimasto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Questo film mi è piaciuto.",
+   "correct": "mi è piaciuto",
+   "wrong": "mi ha piaciuto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non ti è piaciuto il film?",
+   "correct": "ti è piaciuto",
+   "wrong": "ti ha piaciuto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ti è piaciuta la bicicletta?",
+   "correct": "Ti è piaciuta",
+   "wrong": "Ti ha piaciuto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Abbiamo camminato molto.",
+   "correct": "Abbiamo camminato",
+   "wrong": "Siamo camminati",
+   "kind": "hypercorrection",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Ho viaggiato da solo.",
+   "correct": "Ho viaggiato",
+   "wrong": "Sono viaggiato",
+   "kind": "hypercorrection",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Lei è rimasta.",
+   "correct": "è rimasta",
+   "wrong": "si è rimasta",
+   "kind": "l1_calque",
+   "audit2": "misma-ia"
+  }
+ ],
+ "ERR_COMPARATIVE_DI": [
+  {
+   "it": "Il leone è più forte del lupo.",
+   "correct": "del",
+   "wrong": "che il",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'acqua è più pesante dell'olio.",
+   "correct": "dell'olio",
+   "wrong": "che l'olio",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Il suono è meno veloce della luce.",
+   "correct": "della",
+   "wrong": "che la",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "L'argento è molto meno caro dell'oro.",
+   "correct": "dell'oro",
+   "wrong": "che l'oro",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CHIAMARSI": [
+  {
+   "it": "Ci chiamiamo Anna e Luca.",
+   "correct": "Ci chiamiamo",
+   "wrong": "Noi chiamiamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Come vi chiamate? Ci chiamiamo Rossi.",
+   "correct": "Ci chiamiamo",
+   "wrong": "Noi chiamiamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CLITIC_NE": [
+  {
+   "it": "Hai dei fratelli? No, non ne ho nessuno.",
+   "correct": "ne ho",
+   "wrong": "li ho",
+   "kind": "morphological",
+   "audit2": "cambiada-tras-auditoria"
+  },
+  {
+   "it": "Hai delle domande? No, non ne ho nessuna.",
+   "correct": "ne ho",
+   "wrong": "ho",
+   "kind": "omission",
    "audit2": "otra-ia"
   }
  ]

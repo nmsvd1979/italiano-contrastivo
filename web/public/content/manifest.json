@@ -133,7 +133,7 @@
     "ERR_ACCENT_TRANSFER": {
       "capsule": true,
       "reason": null,
-      "usable": 52
+      "usable": 56
     },
     "ERR_ARTICLE_ALLOMORPH": {
       "capsule": true,
@@ -158,37 +158,37 @@
     "ERR_BISOGNA": {
       "capsule": true,
       "reason": null,
-      "usable": 44
+      "usable": 52
     },
     "ERR_CE_AGREEMENT": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 38
     },
     "ERR_CE_IMPERFETTO": {
       "capsule": true,
       "reason": null,
-      "usable": 53
+      "usable": 56
     },
     "ERR_CHIAMARSI": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 47
     },
     "ERR_CLITICO_MI_TI": {
       "capsule": true,
       "reason": null,
-      "usable": 36
+      "usable": 45
     },
     "ERR_CLITICO_POSIZIONE": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 48
     },
     "ERR_CLITIC_CI": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 52
     },
     "ERR_CLITIC_DIRECT_INDIRECT": {
       "capsule": true,
@@ -198,7 +198,7 @@
     "ERR_CLITIC_NE": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 45
     },
     "ERR_COLLOCATION_CALQUE": {
       "capsule": true,
@@ -208,17 +208,17 @@
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
       "reason": null,
-      "usable": 72
+      "usable": 76
     },
     "ERR_COMPARATIVO_IRREG": {
       "capsule": true,
       "reason": null,
-      "usable": 49
+      "usable": 54
     },
     "ERR_CONDIZIONALE_PERSONA": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 54
     },
     "ERR_CONGIUNTIVO_OPINION": {
       "capsule": true,
@@ -243,7 +243,7 @@
     "ERR_DOVERE_PASSATO": {
       "capsule": true,
       "reason": null,
-      "usable": 69
+      "usable": 76
     },
     "ERR_ESSERE_STARE": {
       "capsule": true,
@@ -273,7 +273,7 @@
     "ERR_IMPERATIVO_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 32
+      "usable": 48
     },
     "ERR_IMPERATIVO_LEI": {
       "capsule": true,
@@ -283,7 +283,7 @@
     "ERR_IMPERATIVO_NEG": {
       "capsule": true,
       "reason": null,
-      "usable": 49
+      "usable": 53
     },
     "ERR_IMPERATIVO_PRONOMI": {
       "capsule": true,
@@ -293,7 +293,7 @@
     "ERR_IMPERATIVO_VOI": {
       "capsule": true,
       "reason": null,
-      "usable": 74
+      "usable": 82
     },
     "ERR_IMPERFETTO_FORMA": {
       "capsule": true,
@@ -308,7 +308,7 @@
     "ERR_INDEFINITI": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 48
     },
     "ERR_MANCARE": {
       "capsule": true,
@@ -318,12 +318,12 @@
     "ERR_OPINIONE": {
       "capsule": true,
       "reason": null,
-      "usable": 67
+      "usable": 69
     },
     "ERR_ORA_ES": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 33
     },
     "ERR_PARTICIPIO_ES": {
       "capsule": true,
@@ -353,32 +353,32 @@
     "ERR_PIACERE_ACCORDO": {
       "capsule": true,
       "reason": null,
-      "usable": 42
+      "usable": 50
     },
     "ERR_PLURALE_CO_CA": {
       "capsule": true,
       "reason": null,
-      "usable": 52
+      "usable": 59
     },
     "ERR_PLURAL_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 55
     },
     "ERR_POSSESSIVE_ARTICLE": {
       "capsule": true,
       "reason": null,
-      "usable": 52
+      "usable": 57
     },
     "ERR_POSSESSIVE_SPELLING": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 54
     },
     "ERR_PP_AUSILIARE": {
       "capsule": true,
       "reason": null,
-      "usable": 34
+      "usable": 42
     },
     "ERR_PP_PARTICIPI_IRREG": {
       "capsule": true,
@@ -398,12 +398,12 @@
     "ERR_PREP_FIXED_GOV": {
       "capsule": true,
       "reason": null,
-      "usable": 37
+      "usable": 46
     },
     "ERR_PREP_PLACE": {
       "capsule": true,
       "reason": null,
-      "usable": 44
+      "usable": 50
     },
     "ERR_PRESENT_ARE": {
       "capsule": true,
@@ -423,12 +423,12 @@
     "ERR_PRESENT_IRREGULAR": {
       "capsule": true,
       "reason": null,
-      "usable": 79
+      "usable": 84
     },
     "ERR_PRESENT_IRREGULAR_2": {
       "capsule": true,
       "reason": null,
-      "usable": 88
+      "usable": 89
     },
     "ERR_PRESENT_MODAL": {
       "capsule": true,
@@ -438,7 +438,7 @@
     "ERR_PRIMA_DI": {
       "capsule": true,
       "reason": null,
-      "usable": 71
+      "usable": 74
     },
     "ERR_PRONOME_TONICO": {
       "capsule": true,
@@ -468,7 +468,7 @@
     "ERR_SAPERE_CONOSCERE": {
       "capsule": true,
       "reason": null,
-      "usable": 92
+      "usable": 95
     },
     "ERR_SC_PALATAL": {
       "capsule": true,
@@ -478,27 +478,27 @@
     "ERR_SE_SI": {
       "capsule": true,
       "reason": null,
-      "usable": 59
+      "usable": 62
     },
     "ERR_SI_IMPERSONALE": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 52
     },
     "ERR_SPAZIO_PREP": {
       "capsule": true,
       "reason": null,
-      "usable": 48
+      "usable": 54
     },
     "ERR_STARE_GERUNDIO": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 45
     },
     "ERR_STARE_PER": {
       "capsule": true,
       "reason": null,
-      "usable": 54
+      "usable": 55
     },
     "ERR_SUBORDINATA_ES": {
       "capsule": true,
@@ -508,12 +508,12 @@
     "ERR_SUBORDINATE": {
       "capsule": true,
       "reason": null,
-      "usable": 62
+      "usable": 64
     },
     "ERR_TEMPO_FA_DA": {
       "capsule": true,
       "reason": null,
-      "usable": 58
+      "usable": 62
     },
     "ERR_TENERE_AVERE": {
       "capsule": true,
@@ -777,18 +777,18 @@
     "B1": "items_B1.json"
   },
   "levels": {
-    "A1": 4000,
-    "A2": 2927,
+    "A1": 4047,
+    "A2": 2991,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7106,
+    "llm-audit": 7217,
     "me": 24
   },
-  "sentences_used": 6486,
+  "sentences_used": 6618,
   "translation_kind": {
-    "direct": 2564,
-    "llm": 3922
+    "direct": 2597,
+    "llm": 4021
   }
 }

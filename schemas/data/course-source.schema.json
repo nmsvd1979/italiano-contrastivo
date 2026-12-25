@@ -201,6 +201,12 @@
       }
      }
     },
+    "writing_find": {
+     "type": "array",
+     "description": "Lo que pide la consigna y se puede buscar en el texto: [nombre, patrón]. Si no está, la app lo dice; no juzga si está bien usado.",
+     "minItems": 1,
+     "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "type": "string", "minLength": 2 } }
+    },
     "writing_check_es": {
      "type": "array",
      "description": "Lista de comprobación de la Salida escrita: qué debe hacer la respuesta (en vez de restricciones de forma).",

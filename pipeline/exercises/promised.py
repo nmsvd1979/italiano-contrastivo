@@ -1,4 +1,4 @@
-"""Formas que la meta de cada lección promete y que, por eso, la práctica y la prueba deben incluir.
+"""Formas que la meta de cada lección o la tabla de su regla prometen y que, por eso, la práctica y la prueba deben incluir.
 
 Cada forma es (nombre, expresión regular). La expresión se busca en la frase en minúsculas con lo que se pregunta entre comillas angulares:
 «ho» diciotto anni. Así se exige que el ejercicio pregunte la forma y no solo que aparezca de paso. Con el reparto por dificultad, «hace /
@@ -24,12 +24,12 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_TENERE_AVERE": (("edad", r"».*\bann[io]\b"), ("fame", r"».*\bfame\b"), ("sete", r"».*\bsete\b"), ("sonno", r"».*\bsonno\b")),
     "ERR_ARTICLE_ALLOMORPH": _each("lo", "gli", "il", "l'", "i"),
     "ERR_INDEFINITE_ARTICLE": _each("un", "uno", "una", "un'"),
-    "ERR_POSSESSIVE_ARTICLE": (("parentesco sin artículo", rf"«(?:mi[oa]|tu[oa]|su[oa])» {_KIN}\b"), ("con artículo", r"«(?:il|la|i|le) ")),
+    "ERR_POSSESSIVE_ARTICLE": (("vostro", r"«(?:il|la|i|le) vostr[oaie]»"), ("loro", r"«(?:il|la|i|le) loro»"), ("parentesco sin artículo", rf"«(?:mi[oa]|tu[oa]|su[oa])» {_KIN}\b"), ("con artículo", r"«(?:il|la|i|le) ")),
     "ERR_PREP_ARTICLE_CONTRACTION": _each("nel", "nella", "sul", "sulla", "dal"),
     "ERR_PRESENT_ERE_IRE": (("-ere", r"«(?:vedo|scriv\w+|leggo|legge|leggi|credete|risponde|viviamo|vive|vivono)»"),
                             ("-ire", r"«(?:dorm\w+|apr\w+|part\w+|sent\w+|segu\w+|offr\w+)»"), ("-isc-", r"«\w+isc(?:o|i|e|ono)»")),
-    "ERR_ORA_ES": (("è l'una", r"«è l'una»"), ("e un quarto", r"«e un»"), ("mezza", r"«(?:mezza|mezzo)»"), ("meno", r"«meno un»")),
-    "ERR_STARE_GERUNDIO": _each("sto", "stai", "sta", "stiamo", "stanno"),
+    "ERR_ORA_ES": (("che ore sono", r"\bche «or[ea]»"), ("è l'una", r"«è l'una»"), ("e un quarto", r"«e un»"), ("mezza", r"«(?:mezza|mezzo)»"), ("meno", r"«meno un»")),
+    "ERR_STARE_GERUNDIO": _each("sto", "stai", "sta", "stiamo", "state", "stanno"),
     "ERR_ESSERE_STARE": (("essere", r"«(?:sono|sei|è|siamo|siete)»"), ("stare bene", r"«(?:sto|stai|sta|stiamo|state|stanno)» (?:bene|male|meglio)")),
     "ERR_VOC_DIMOSTRATIVI": _each("quel", "quell'", "quello", "quella", "quei", "quegli", "questo", "questa"),
     "ERR_PARTITIVO": _each("del", "dello", "della", "dell'", "dei", "degli", "delle"),
@@ -41,34 +41,65 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_CONSONANTE_DOPPIA": (("sette / sete", _w("sette", "sete")), ("cappello", _w("cappello")), ("nonno", _w("nonno"))),
     "ERR_VOC_VORREI": _each("vorrei", "vorremmo", "prendo", "prendiamo"),
     "ERR_VOC_CONNETTIVI": _each("e", "ma", "perché", "quando", "poi", "però", "anche"),
+    # Filas de la tabla de la regla que nadie preguntaba (revisión de todas las tablas, ronda 16).
+    "ERR_CHIAMARSI": (("ci chiamiamo", r"«ci chiamiamo»"),),
+    "ERR_PLURAL_FORMA": (("-che, -ghe", r"«\w+[cg]he»"), ("-chi, -ghi", r"«\w+[cg]hi»"), ("arance", r"«\w+(?:nce|cce|gge)»"), ("no cambia", r"«(?:film|autobus|sport|bar|città)»")),
+    "ERR_POSSESSIVE_SPELLING": (("miei, mie", _w("miei", "mie")), ("tuoi, tue", _w("tuoi", "tue")), ("suoi, sue", _w("suoi", "sue"))),
+    "ERR_CLITICO_MI_TI": (("con me, con te", r"«con (?:me|te)»"), ("per me, per te", r"«per (?:me|te)»"), ("lo, la", _w("lo", "la"))),
+    "ERR_PRESENT_IRREGULAR": (("ustedes", _w("andate", "fate", "state", "venite")), ("ellos", _w("vanno", "fanno", "stanno", "vengono")), ("andare", _w("vado", "vai", "va", "andiamo")), ("fare", _w("faccio", "fai", "fa", "facciamo")),
+                              ("venire", _w("vengo", "vieni", "viene", "veniamo")), ("stare", _w("sto", "stai", "sta", "stiamo"))),
+    "ERR_PRESENT_IRREGULAR_2": (("dare", _w("do", "dai", "dà", "diamo", "date", "danno")), ("sapere", _w("so", "sai", "sa", "sappiamo", "sapete", "sanno")), ("dire", _w("dico", "dici", "dice", "diciamo", "dite", "dicono")),
+                                ("uscire", _w("esco", "esci", "esce", "usciamo", "uscite", "escono"))),
+    "ERR_CE_AGREEMENT": (("non c'è", r"\bnon «c'è»"), ("non ci sono", r"\bnon «ci sono»"), ("c'è", r"«c'è»"), ("ci sono", r"«ci sono»")),
+    "ERR_PREP_PLACE": (("negli Stati Uniti", _w("negli", "nei")), ("da mia zia", _w("da", "dal", "dalla")), ("a", _w("a", "ad")), ("in", _w("in"))),
+    "ERR_PIACERE_ACCORDO": (("gli piace", r"«gli»|\bgli «piac"), ("le piace", r"«le»|\ble «piac"), ("ci piace, vi piace", r"«[cv]i»|«voi»|\b[cv]i «piac"), ("non mi piace", r"\bnon \w+ «piac")),
+    "ERR_IMPERATIVO_FORMA": (("fare", _w("fai", "fa'")), ("andare", _w("vai", "va'")), ("stare", _w("stai", "sta'")), ("dire", _w("di'")), ("dare", _w("dai", "da'"))),
+    "ERR_IMPERATIVO_NEG": (("ustedes", r"\bnon «\w+[aei]te»"),),
+    "ERR_IMPERATIVO_VOI": (("siate", _w("siate")), ("abbiate", _w("abbiate")), ("no… (ustedes)", r"\bnon «\w+[aei]te»")),
     # A2
-    "ERR_COMPARATIVE_DI": (("di me, di lui", r"«di» (?:me|te|lui|lei|noi|voi|loro)\b"), ("di + nombre", _w("di")), ("che", _w("che")), ("come, quanto", r"come «|«(?:come|quanto)»")),
+    "ERR_COMPARATIVE_DI": (("di + artículo", r"«(?:del|della|dello|dell'[^»]*|dei|degli|delle)»"), ("di me, di lui", r"«di» (?:me|te|lui|lei|noi|voi|loro)\b"), ("di + nombre", _w("di")), ("che", _w("che")), ("come, quanto", r"come «|«(?:come|quanto)»")),
     "ERR_AVVERBI_PASSATO": tuple((a, rf"«[^»]*\b{a}\b") for a in ("già", "ancora", "appena", "più", "mai")),
-    "ERR_CE_IMPERFETTO": (("c'era", _w("era", "c'era")), ("c'erano", _w("erano", "c'erano")), ("c'è stato", r"«c'è stat[oa]»"), ("ci sono stati", r"«ci sono stat[ie]»")),
-    "ERR_TEMPO_FA_DA": (("fa", r"\bfa»"), ("da", r"«da "), ("fra", r"«(?:fra|tra) "), ("per", _w("per"))),
+    "ERR_CE_IMPERFETTO": (("no había", r"\bnon «c'era(?:no)?»"), ("c'era", _w("era", "c'era")), ("c'erano", _w("erano", "c'erano")), ("c'è stato", r"«c'è stat[oa]»"), ("ci sono stati", r"«ci sono stat[ie]»")),
+    "ERR_TEMPO_FA_DA": (("scorso", _w("scorso", "scorsa")), ("fa", r"\bfa»"), ("da", r"«da "), ("fra", r"«(?:fra|tra) "), ("per", _w("per"))),
     "ERR_PARTICIPLE_AGREEMENT_CLITIC": (("l'ho vista", r"\bl'h?\w+ «\w+a»"), ("li ho comprati", r"\bli h?\w+ «\w+i»"), ("le ho viste", r"\ble h?\w+ «\w+e»")),
     "ERR_RELATIVO_CHE": (("quello che", _w("quello", "ciò")), ("che", _w("che"))),
-    "ERR_SPAZIO_PREP": (("di fronte a", r"\bdi fronte «"), ("accanto a", r"\baccanto «"), ("in fondo a", r"\bin fondo «")),
+    "ERR_SPAZIO_PREP": (("di fronte a", r"\bdi fronte «"), ("accanto a", r"\baccanto «"), ("in fondo a", r"\bin fondo «"), ("intorno a", r"«intorno "), ("sotto", r"«sotto ")),
     "ERR_DATE_ORARI": (("fecha", r"«il (?:primo|due|tre|dieci)[^»]*»"), ("año", _w("nel")), ("dalle… alle…", r"«dalle \w+»"), ("hora", r"«alle \w+»")),
-    "ERR_SI_IMPERSONALE": (("si", r"«si(?: \w+a)?»"), ("si vendono", r"«si \w+no»"), ("carteles", r"«vietato ")),
-    "ERR_PREP_FIXED_GOV": (("smettere di", r"\b(?:smett\w+|smesso) «di»"), ("cercare di", r"\bcerc\w+ «di»"), ("pensare a", r"\bpens\w+ «a»")),
+    "ERR_SI_IMPERSONALE": (("si dice", r"«si» dice"), ("si", r"«si(?: \w+a)?»"), ("si vendono", r"«si \w+no»"), ("carteles", r"«vietato ")),
+    "ERR_PREP_FIXED_GOV": (("smettere di", r"\b(?:smett\w+|smesso) «di»"), ("cercare di", r"\bcerc\w+ «di»"), ("pensare a", r"\bpens\w+ «a»"), ("riuscire a", r"«ri(?:esc|usc)\w+ a»"), ("sognare di", r"«sogn\w+ di»"), ("interessato a", r"\binteressat\w «")),
     "ERR_IMPERATIVO_PRONOMI": (("dammi", _w("dammi")), ("dimmi", _w("dimmi")), ("fallo", _w("falla", "fallo")), ("digli, vacci", _w("digli", "vacci", "dalle")), ("voi", _w("datemi", "chiamami"))
                                , ("non farlo", _w("farlo", "dirlo"))),
-    "ERR_ACCENT_TRANSFER": (("più", _w("più")), ("può", _w("può")), ("perché", _w("perché")), ("po'", r"«po'»"), ("qual è", _w("qual è")), ("dobles", _w("bellissimo", "tutto"))),
-    "ERR_CLITIC_CI": (("ci vuole", r"«ci v(?:uol|orr)\w+»"), ("ci vogliono", _w("ci vogliono")), ("ci metto", r"«ci mett\w+»"), ("ci vado", _w("ci vado", "ci va")), ("ci penso", _w("ci penso", "ci pensi"))),
-    "ERR_OPINIONE": (("secondo me", _w("secondo me")), ("d'accordo", r"d'accordo»"), ("penso di sì", r"«di (?:sì|no)»"), ("penso di", _w("penso di"))),
-    "ERR_SUBORDINATE": (("perché", _w("perché")), ("per + infinitivo", r"«per» \w+(?:are|ere|ire)\b"), ("per questo", _w("per questo"))),
+    "ERR_ACCENT_TRANSFER": (("più", _w("più")), ("può", _w("può")), ("perché", _w("perché")), ("po'", r"«po'»"), ("qual è", _w("qual è")), ("dobles", _w("bellissimo", "tutto")), ("-remo / -remmo", r"«\w+rem?mo»")),
+    "ERR_CLITIC_CI": (("ci vuole", r"«ci v(?:uol|orr)\w+»"), ("ci vogliono", _w("ci vogliono")), ("ci metto", r"«ci mett\w+»"), ("ci vado", _w("ci vado", "ci va")), ("ci penso", _w("ci penso", "ci pensi")), ("me ne vado", _w("me ne vado"))),
+    "ERR_OPINIONE": (("secondo me", _w("secondo me")), ("secondo te", _w("secondo te")), ("d'accordo", r"d'accordo»"), ("penso di sì", r"«di (?:sì|no)»"), ("penso di", _w("penso di"))),
+    "ERR_SUBORDINATE": (("non so perché", r"\b(?:so|sai|sa) «perché»"), ("perché", _w("perché")), ("per + infinitivo", r"«per» \w+(?:are|ere|ire)\b"), ("per questo", _w("per questo"))),
     "ERR_COLLOCATION_CALQUE": (("rendersi conto", r"«(?:res[oaie]|rend\w+)» conto"), ("fare una passeggiata", r"«\w+» una passeggiata"), ("fare attenzione", r"«\w+» (?:più )?attenzione")),
     "ERR_MANCARE": (("mi manchi, ti manco", r"«(?:mi )?manchi»|«mancate»|«ti manco»"), ("manca", _w("manca")), ("mancano", _w("mancano"))),
-    "ERR_CONDIZIONALE_PERSONA": (("vorrei", _w("vorrei")), ("dovresti", _w("dovresti")), ("vorrebbe", _w("vorrebbe")), ("potrebbe", _w("potrebbe")), ("vorremmo", _w("vorremmo", "dovremmo"))),
-    "ERR_SAPERE_CONOSCERE": (("sapere", r"«s(?:o|ai|a|app\w+|anno|apev\w+|apete)»"), ("conoscere", r"«conosc\w+»")),
-    "ERR_PLURALE_CO_CA": (("-ci", _w("amici", "nemici", "greci", "simpatici", "classici")), ("bianchi", _w("bianchi", "stanchi", "pochi", "tedeschi")), ("-che", _w("amiche", "poche", "stanche", "bianche", "tedesche", "antiche"))),
+    "ERR_CONDIZIONALE_PERSONA": (("vorrei", _w("vorrei")), ("dovresti", _w("dovresti")), ("vorrebbe", _w("vorrebbe")), ("potrebbe", _w("potrebbe")), ("vorremmo", _w("vorremmo", "dovremmo")), ("dovreste", _w("dovreste", "vorreste")), ("dovrebbero", _w("dovrebbero", "vorrebbero"))),
+    "ERR_SAPERE_CONOSCERE": (("ho conosciuto", _w("conosciuto")), ("sapere", r"«s(?:o|ai|a|app\w+|anno|apev\w+|apete)»"), ("conoscere", r"«conosc\w+»")),
+    "ERR_PLURALE_CO_CA": (("psicologi", r"«\w+ogi»"), ("-ghi, -ghe", r"«\w+gh[ie]»"), ("-ci", _w("amici", "nemici", "greci", "simpatici", "classici")), ("bianchi", _w("bianchi", "stanchi", "pochi", "tedeschi")), ("-che", _w("amiche", "poche", "stanche", "bianche", "tedesche", "antiche"))),
+    # Filas de la tabla que nadie preguntaba, A2 (ronda 16).
+    "ERR_DOVERE_PASSATO": (("ho potuto", _w("potuto")), ("potevo", r"«potev\w+»"), ("ho voluto, volevo", r"«vol(?:uto|ev\w+)»")),
+    "ERR_PRIMA_DI": (("dopo aver mangiato", r"«dopo aver \w+»"),),
+    "ERR_COMPARATIVO_IRREG": (("peggio", _w("peggio")), ("peggiore", _w("peggiore", "peggior"))),
+    "ERR_INDEFINITI": (("niente di", r"«niente di \w+»"), ("dei", _w("dei"))),
+    "ERR_SE_SI": (("anche se", r"\banche «se»"),),
+    "ERR_BISOGNA": (("non bisogna", _w("non bisogna")), ("non c'è bisogno di", r"«c'è bisogno di»"), ("si deve", _w("si deve"))),
+    "ERR_STARE_PER": (("ustedes", _w("state", "stavate per")),),
+    "ERR_CLITICO_POSIZIONE": (("cerco di farlo", r"«(?:di|a) \w+r(?:mi|ti|lo|la|ci|vi)»"),),
+    "ERR_PP_AUSILIARE": (("è rimasto", r"«(?:è|sono) rimast\w»"), ("mi è piaciuto", r"«[mt]i è piaciut\w»"), ("ho camminato", r"«\w+ (?:camminat|viaggiat)\w»")),
+    "ERR_CLITIC_NE": (("non ne ho nessuno", r"«ne ho» nessun"),),
     "ERR_VOC_FALSI_CITTA": _each("pronto", "presto", "ufficio", "incinta", "fabbrica", "fattoria"),
     "ERR_VOC_VIAGGIO": _each("prenotare", "ostello", "guasto"),
     "ERR_VOC_CARATTERE": (("straniero/a", _w("straniero", "straniera")), ("vicina", _w("vicina"))),
     "ERR_VOC_CULTURA": _each("mostra", "spettacolo", "puntata", "scaricare"),
 }
 _COMPILED = {code: tuple((name, re.compile(rx)) for name, rx in forms) for code, forms in PROMISED.items()}
+
+
+# Lecciones cuya lista de arriba son solo las filas menos frecuentes de la tabla: los ejemplos del comienzo empiezan por lo básico («apri»), no por ellas («di'»).
+TABLE_ROWS = frozenset({"ERR_CHIAMARSI", "ERR_PLURAL_FORMA", "ERR_CLITICO_MI_TI", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_DOVERE_PASSATO", "ERR_PRIMA_DI",
+                        "ERR_COMPARATIVO_IRREG", "ERR_INDEFINITI", "ERR_SE_SI", "ERR_BISOGNA", "ERR_STARE_PER", "ERR_CLITICO_POSIZIONE", "ERR_PP_AUSILIARE", "ERR_CLITIC_NE"})
 
 
 def promised_form(code: str, it: str) -> str | None:

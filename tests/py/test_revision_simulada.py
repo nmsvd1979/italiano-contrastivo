@@ -1,5 +1,6 @@
 """Fallas de la revisión simulada del 2026-12-22 (docs/revision-simulada-a1-a2-2026-12-22.md) que no deben volver."""
 import json
+import re
 
 from pipeline import config
 from pipeline.exercises.capsules import load_items
@@ -18,7 +19,8 @@ def _choices(code):
 
 def test_las_ordenes_dicen_a_quien_se_habla():
     for code, who in (("ERR_IMPERATIVO_VOI", "varios amigos (voi)"), ("ERR_IMPERATIVO_FORMA", "un amigo (tu)"), ("ERR_IMPERATIVO_NEG", "un amigo (tu)")):
-        assert _choices(code) and all(who in i["prompt_es"] for i in _choices(code)), code
+        voi = lambda i: any(o["correct"] and re.search(r"\bnon \w+[aei]te\b", o["text"], re.I) for o in i["options"])   # noqa: E731  «Non parlate!», en la lección del «no»
+        assert _choices(code) and all(("varios amigos (voi)" if voi(i) else who) in i["prompt_es"] for i in _choices(code)), code
 
 
 def test_ninguna_opcion_repite_otra_salvo_mayuscula():

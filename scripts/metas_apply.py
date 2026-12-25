@@ -68,6 +68,9 @@ for r in audit["quitar"]:
     if r["codigo"] in load(r["id"]).get("error_codes", []):
         batch.record_decision(auth, r["id"], {"action": "approve", "tags": {r["codigo"]: False}, "translation_ok": True, "reason": r["nota"]}, reviewer="llm-audit")
         done["quitadas"] += 1
+    if r.get("rechazar") and load(r["id"])["review_status"] == "validated":   # sin lección y con una forma que otra lección corrige: sale del corpus
+        batch.record_decision(auth, r["id"], {"action": "reject", "reason": r["nota"]}, reviewer="llm-audit")
+        done["rechazadas"] += 1
 for r in audit["espanol"]:
     doc = load(r["id"], r["it"])
     if (new := spanish(doc, r["es"])) is not doc:

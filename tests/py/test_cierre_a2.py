@@ -9,7 +9,7 @@ from pathlib import Path
 import pytest
 
 from pipeline.audit_rules import italian_issue
-from pipeline.exercises.course import fit_for_level
+from pipeline.exercises.course import ALLOW_BY_CODE, fit_for_level
 
 ROOT = Path(__file__).resolve().parents[2]
 PACK = ROOT / "web/public/content"
@@ -74,7 +74,7 @@ class TestCierreModuloA2:
             assert max(per.values()) <= MAX_PER_SKELETON, f"{uid}: esqueleto repetido {per.most_common(1)}"
             for s in sents:
                 assert fit_for_level({"it": s["it"], "es": s.get("es"), "cefr_estimate": s.get("cefr_estimate", "A2")}, "A2", u["codes"][0]) or "ERR_" in u["codes"][0], (uid, s["it"])
-                assert not italian_issue(s["it"], "A2", {"condizionale", "imperativo_formale", "combinati"}), (uid, s["it"])
+                assert not italian_issue(s["it"], "A2", {"condizionale", "imperativo_formale", "combinati"} | ALLOW_BY_CODE.get(u["codes"][0], set())), (uid, s["it"])
             assert 6 <= len(parts["prueba"]) <= 8, f"{uid}: la prueba debe tener 6–8 frases"
             assert all(self.sent[i].get("cefr_estimate") not in ("B2", "C1", "C2") for i in parts["prueba"]), f"{uid}: prueba con B2"
             assert len(parts.get("reserva", [])) >= 3 or len(parts["prueba"]) >= 6, uid

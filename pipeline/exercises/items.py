@@ -173,14 +173,16 @@ ORDER_TO = {"ERR_IMPERATIVO_VOI": "Es una orden a varios amigos (voi).", "ERR_IM
             "ERR_IMPERATIVO_NEG": "Es una orden a un amigo (tu)."}
 
 
-def _choice_prompt(calque: Calque) -> str:
+def _choice_prompt(calque: Calque, it: str = "") -> str:
     if calque.listen:
         return "Escucha la frase y elige cómo se escribe."
     # Con otra palabra del tema («gatto» / «cane») las dos frases son italiano correcto: se pregunta cuál dice lo del español.
     # «Non piove ancora» («todavía no llueve») también: solo lo descarta lo que se quiere decir.
     if calque.kind in ("different_word", "aspect_mismatch"):
-        return "¿Cuál dice esto en italiano?"
+        return "¿Cuál dice esto en italiano?" + (f" {ORDER_TO[calque.code]}" if calque.code in ORDER_TO else "")
     from pipeline.exercises.focus import FOCUS
+    if calque.code == "ERR_IMPERATIVO_NEG" and re.search(r"[aei]te$", it[calque.start:calque.end]):   # «Non parlate!»
+        return f"¿Cuál es la frase correcta en italiano? {ORDER_TO['ERR_IMPERATIVO_VOI']}"
     focus = FOCUS.get(calque.code)   # dónde mirar, sin decir la regla
     return "¿Cuál es la frase correcta en italiano?" + (f" {ORDER_TO[calque.code]}" if calque.code in ORDER_TO else f" Fíjate en {focus}." if focus else "")
 
@@ -208,7 +210,7 @@ def build_choice(sentence: dict, calque: Calque, seed: int) -> dict:
     # Lugar al azar, fijo por ejercicio: con el turno por `seed`, en alguna prueba la correcta caía casi siempre primera (u84: 8 de 10).
     random.Random(zlib.crc32(f"{calque.code}:{sentence['id']}".encode())).shuffle(options)
     item = {**_base("choice", sentence, calque.code), "type": "choice_l1_distractor",
-            "prompt_es": _choice_prompt(calque), "options": options}
+            "prompt_es": _choice_prompt(calque, it), "options": options}
     if calque.listen:
         item["listen"] = True
     return item
