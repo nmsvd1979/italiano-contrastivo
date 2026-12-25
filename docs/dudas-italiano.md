@@ -197,3 +197,10 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **8 alternativas nuevas** en `content/alt_revisadas.json`. La menos segura: «Porto la biancheria in lavanderia» para «la ropa» («biancheria» es sobre todo la ropa blanca y la interior).
 - **«In panificio»** se propone para «a la panadería»: correcto, aunque en muchas zonas se dice más «dal fornaio» o «in panetteria».
 - **«Alla lavanderia» y «nella libreria»** se aceptan con la nota de que lo habitual es «in».
+
+## Ronda 17 del loop (2026-12-25)
+Sin hablante nativo.
+- **Unas 180 frases** entran o cambian de lección para practicar las formas que las tablas enseñaban y nadie preguntaba (`content/audits/2026-12-25-loop-filas-de-tabla.json`). Son de Tatoeba, salvo 14 que escribió la IA. Una segunda IA revisó 183: descartó 1, corrigió 20 y dudó de 11. Las agregadas después (marcadas `misma-ia` en `pipeline/exercises/promised_calques.json`) no tuvieron segunda revisión.
+- **Los errores típicos de esas frases** (la versión equivocada que se corrige) los propuso la IA; no están medidos en alumnos.
+- **Explicaciones y equivalencias escritas por la IA:** cuándo va «fa», «da», «per», «tra» y «durante»; «è migliore» aceptado junto a «è meglio»; «qualche» + singular por «alcuni» + plural; «piani», «programmi» y «progetti» para «planes»; «merito» y «mi merito»; «come» causal corregido como «siccome»; «il caffè non è buono» y «è pessimo» para «El café está malo».
+- Menos seguras: «la mia sorella maggiore» frente a «mia sorella minore» (con un adjetivo se oyen las dos), los plurales invariables «i film» e «gli sport» (la «-s» se considera error) y «essere per» como calco de «estar por».

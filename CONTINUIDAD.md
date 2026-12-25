@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-25 (94) — Loop: ronda 17 corregida, ronda 18 en medición (sin publicar)
+**Hecho:** ronda 17 (1 grave, 9 importantes), todos corregidos. Detalle en `docs/loop/ronda-17.md`. Unas 180 frases entran o cambian de lección para practicar formas que las tablas enseñaban y nadie preguntaba.
+**Decisiones:** en las lecciones del partitivo y de «stare» + gerundio, una frase correcta sin la forma pedida recibe primero un recordatorio y a la segunda no suma. Con «essere» vale «migliore». Los menores ya no alargan la ronda: van a `docs/loop/menores-pendientes.md` (el usuario pidió avanzar más rápido).
+**Comprobado:** web 3.801, raíz 29, Python 1.936, compilación 16,34 MB (tope 17), 150.000 frases reales de Tatoeba y las pantallas cambiadas a 375 px.
+**Pendiente:** ronda 18 y siguientes hasta dos limpias; decidir si la lección 33 se parte en dos; publicar y desplegar el Worker solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-25 (93) — Loop: ronda 16 corregida, ronda 17 en medición (sin publicar)
 **Hecho:** ronda 16 (1 grave, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-16.md`. La lección de comparar (u11) ahora también practica «più… che», con diez frases reales de Tatoeba.
 **Decisiones:** «alla lavanderia» y «nella libreria» valen, con la nota de que lo habitual es «in». Un verbo inventado a la española («beves») ya no se puede dar por bueno. En el examen, la parte oral lleva una sola autoevaluación.
