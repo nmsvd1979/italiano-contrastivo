@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { audioUrls, cachedCount, cacheSupported, downloadAudio } from "../audio/offline";
 import { isPreview, setPreview } from "../state/preview";
 import { loadSound, saveSound } from "../state/sound";
@@ -25,7 +25,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
     navigator.storage?.persisted?.().then(setProtectedStorage).catch(() => setProtectedStorage(null));
   }, []);
 
-  const [audio, setAudio] = useState<{ have: number; total: number; busy: boolean; failed: number } | null>(null);
+  const [audio, setAudio] = useState<{ have: number; total: number; busy: boolean; failed: number; stopped?: boolean } | null>(null), stop = useRef<AbortController>(null);
   useEffect(() => {
     if (!cacheSupported()) return;
     audioUrls().then(async (urls) => setAudio({ have: await cachedCount(urls), total: urls.length, busy: false, failed: 0 })).catch(() => undefined);
@@ -33,9 +33,10 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
   const getAudio = async () => {
     try {
       const urls = await audioUrls();
+      const { signal } = (stop.current = new AbortController());
       setAudio({ have: 0, total: urls.length, busy: true, failed: 0 });
-      const r = await downloadAudio(urls, (have, total) => setAudio({ have, total, busy: true, failed: 0 }));
-      setAudio({ have: r.saved, total: urls.length, busy: false, failed: r.failed });
+      const r = await downloadAudio(urls, (have, total) => setAudio({ have, total, busy: true, failed: 0 }), signal);
+      setAudio({ have: r.saved, total: urls.length, busy: false, failed: r.failed, stopped: signal.aborted });
     } catch {
       setNotice({ kind: "error", text: "No se pudo descargar el audio. Revisa tu conexión e inténtalo de nuevo." });
     }
@@ -129,7 +130,8 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
           <p>{audio.have} de {audio.total} clips guardados en este teléfono. {audio.have >= audio.total ? "Todo el audio funciona sin conexión." : "Sin conexión solo suena lo que ya escuchaste; baja el resto con internet."}</p>
           {audio.busy && <progress max={audio.total} value={audio.have} aria-label="Descarga de audio" />}
           {audio.failed > 0 && <p role="alert" className="alert">No se pudieron bajar {audio.failed} clips; inténtalo de nuevo.</p>}
-          <p><button type="button" disabled={audio.busy || audio.have >= audio.total} onClick={getAudio}>{audio.busy ? "Descargando…" : "Descargar el audio"}</button></p>
+          {audio.stopped && <p role="status">Descarga detenida. Lo que ya bajó queda guardado.</p>}
+          <p>{audio.busy ? <button type="button" onClick={() => stop.current?.abort()}>Detener la descarga</button> : <button type="button" disabled={audio.have >= audio.total} onClick={getAudio}>Descargar el audio</button>}</p>
         </>
       ) : <p><small>Este navegador no guarda audio para uso sin conexión.</small></p>}
       <details className="how">

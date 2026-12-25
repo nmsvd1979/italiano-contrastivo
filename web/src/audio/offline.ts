@@ -19,8 +19,8 @@ export async function cachedCount(urls: string[]): Promise<number> {
   return urls.filter((u) => have.has(abs(u))).length;
 }
 
-/** Baja los clips que falten, de a pocos a la vez. Devuelve cuántos quedaron guardados y cuántos fallaron. */
-export async function downloadAudio(urls: string[], onProgress: (done: number, total: number) => void, concurrency = 4): Promise<{ saved: number; failed: number }> {
+/** Baja los clips que falten, de a pocos a la vez. Devuelve cuántos quedaron guardados y cuántos fallaron. Con `signal` se puede detener: lo bajado queda guardado y lo que faltaba no cuenta como fallo. */
+export async function downloadAudio(urls: string[], onProgress: (done: number, total: number) => void, signal?: AbortSignal, concurrency = 4): Promise<{ saved: number; failed: number }> {
   const cache = await caches.open(AUDIO_CACHE);
   const have = new Set((await cache.keys()).map((r) => r.url));
   const todo = urls.filter((u) => !have.has(abs(u)));
@@ -28,14 +28,15 @@ export async function downloadAudio(urls: string[], onProgress: (done: number, t
   onProgress(done, urls.length);
   let next = 0;
   await Promise.all(Array.from({ length: Math.min(concurrency, todo.length) }, async () => {
-    while (next < todo.length) {
+    while (next < todo.length && !signal?.aborted) {
       const u = todo[next++];
       try {
-        const res = await fetch(u);
+        const res = await (signal ? fetch(u, { signal }) : fetch(u));
         if (!res.ok) throw new Error(String(res.status));
         await cache.put(abs(u), res);
         done++;
       } catch {
+        if (signal?.aborted) return;
         failed++;
       }
       onProgress(done, urls.length);

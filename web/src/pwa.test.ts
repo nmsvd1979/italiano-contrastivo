@@ -103,4 +103,14 @@ describe("audio sin conexión", () => {
     expect(await cachedCount(urls)).toBe(2);
     expect(progress[0]).toBe(1);
   });
+  it("al detenerla, lo bajado queda guardado y lo que faltaba no cuenta como fallo", async () => {
+    fakeCaches();
+    const c = new AbortController(), urls = Array.from({ length: 40 }, (_, i) => `./audio/tts/${i}.mp3`);
+    vi.stubGlobal("fetch", vi.fn(async (_u: string, o?: { signal?: AbortSignal }) => { if (o?.signal?.aborted) throw new DOMException("detenida", "AbortError"); return new Response("audio"); }));
+    const r = await downloadAudio(urls, (d) => { if (d === 8) c.abort(); }, c.signal);
+    expect(r.failed).toBe(0);
+    expect(r.saved).toBeGreaterThanOrEqual(8);
+    expect(r.saved).toBeLessThan(40);
+    expect(await cachedCount(urls)).toBe(r.saved);
+  });
 });
