@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useMemo, useState } from "react";
 import type { ContentPack, CourseModule, Unit } from "../content/load";
 import { blockItems, classifyModule, diagnosticItems, moduleUnits, shouldStopDiagnostic, unitsToMaster, type DiagBlock as Block, type DiagClass } from "../state/diagnostico";
@@ -23,6 +24,7 @@ export function PlacementScreen({ pack, store }: { pack: ContentPack; store: Sto
   const [classes, setClasses] = useState<Result["classes"]>([]);
   const [result, setResult] = useState<Result | null>(null);
   const [attempt, setAttempt] = useState(0);   // cuántas veces ya la terminaste: cada vez salen otras frases
+  useTopOn(result ? "result" : started ? idx : "intro");
   useEffect(() => { void store.allLevels().then((all) => setAttempt(all.filter((l) => l.kind === "diagnostico").length)); }, [store]);
 
   const list = useMemo(() => blockItems(queue.slice(0, idx + 1), pack, attempt), [queue, idx, pack, attempt]);

@@ -153,7 +153,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
         <section aria-label="Correcciones" className="fix">
           <h2>Correcciones: {session.notes.length} de {MAX_NOTES}</h2>
           {session.notes.map((n, i) => (
-            <p key={n.right} lang="it"><del>{n.wrong}</del> → <b>{n.right}</b> <button type="button" lang="es" className="mini" onClick={() => put({ ...session, notes: session.notes.filter((_, k) => k !== i) })}>Quitar</button></p>
+            <p key={n.right} lang="it"><del>{n.wrong}</del> → <b>{n.right}</b> <button type="button" lang="es" className="mini quit" onClick={() => put({ ...session, notes: session.notes.filter((_, k) => k !== i) })}>Quitar</button></p>
           ))}
           {session.notes.length < MAX_NOTES && (
             <>

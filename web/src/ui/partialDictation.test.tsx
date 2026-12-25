@@ -38,7 +38,7 @@ describe("el dictado muestra lo que escribiste (auditoría 2026-12-20, A6)", () 
     for (const [k, w] of ["vado", "kon"].entries()) fireEvent.change(screen.getByLabelText(`Palabra ${k + 1}`), { target: { value: w } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText("Dijiste")).toBeTruthy();
-    expect(screen.getByText("Domani vado al mercato kon mia sorella.")).toBeTruthy();
+    expect(document.querySelector("dl.cmp dd")?.textContent).toBe("Domani vado al mercato kon mia sorella.");
     expect(screen.getByText("Se dice")).toBeTruthy();
   });
   it("completo: al fallar se ve lo que escribiste; al acertar, no", () => {
@@ -46,7 +46,7 @@ describe("el dictado muestra lo que escribiste (auditoría 2026-12-20, A6)", () 
     fireEvent.change(screen.getByLabelText("Lo que escuchaste"), { target: { value: "Domani vado al mare" } });
     fireEvent.click(screen.getByText("Comprobar"));
     expect(screen.getByText("Dijiste")).toBeTruthy();
-    expect(document.querySelector("dl.cmp del")?.textContent).toBe("Domani vado al mare");
+    expect(document.querySelector("dl.cmp dd")?.textContent).toBe("Domani vado al mare");
     unmount();
     render(<DictationItem sentence={sentence} onAnswer={() => undefined} />);
     fireEvent.change(screen.getByLabelText("Lo que escuchaste"), { target: { value: "Domani vado al mercato con mia sorella" } });

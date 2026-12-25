@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useRef, useState } from "react";
 import type { ContentPack, Unit } from "../content/load";
 import { meaningQuestions, noticeCards, SOUND_CODES, unitSentences } from "../state/steps";
@@ -11,6 +12,7 @@ export function NoticeStep({ unit, pack, onFinish, exitHref = "#/" }: { unit: Un
   const cards = noticeCards(unit, pack);
   const questions = meaningQuestions(cards, unitSentences(unit, pack));
   const [i, setI] = useState(0);
+  useTopOn(i);
   const [picked, setPicked] = useState<number | null>(null);
   const started = useRef(Date.now());
   useEffect(() => { started.current = Date.now(); }, [i]);

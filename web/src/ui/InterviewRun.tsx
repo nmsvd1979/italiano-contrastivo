@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
@@ -21,6 +22,7 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
   const [queue, setQueue] = useState(questions);
   const [i, setI] = useState(0);
   const [phase, setPhase] = useState<"intro" | "ask" | "check" | "done">("intro");
+  useTopOn(`${phase}:${i}`);
   const [marks, setMarks] = useState<Mark[]>([]);
   const retried = useRef(new Set<string>());
   const started = useRef(0);

@@ -74,7 +74,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
       body: <><small>{heard} de {links.listen.length} {links.listen.length === 1 ? "audio" : "audios"} · se abren en internet</small><Links links={links.listen} module={module.id} mode="nuevo" done={progress.done} open={!locked} /></> } : null,
     { id: "capsulas", title: MODULE_STEP_LABEL.capsulas, strand: "foco", state: stateOf("capsulas"), body: (
       <>
-        <small>{view.units.length} {view.units.length === 1 ? "lección" : "lecciones"} · {capsulesDone} {capsulesDone === 1 ? "completa" : "completas"}</small>
+        <small>{view.units.length} {view.units.length === 1 ? "lección" : "lecciones"} · {capsulesDone} {capsulesDone === 1 ? "completa" : "completas"}{core("capsulas")!.done && capsulesDone < view.units.length ? " · aprobaste la prueba final sin hacerlas todas" : ""}</small>
         {waits("capsulas")}
         <ul className="caps">
           {view.units.map((u) => {
@@ -162,7 +162,7 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
       {!locked && !links && <ModuleAudio module={module} pack={pack} />}
       {!locked && <p><a className="button block" href={`#/conversar/${module.id}`}>Conversar con la IA sobre esto (opcional)</a></p>}
       {!locked && module.units.includes(FIRST_SOUND_UNIT) && <p><a className="button block" href="#/acento">Vocales y acento: dónde cae el golpe de voz (opcional)</a></p>}
-      {progress.testBest !== null && <p><small>Mejor nota en la prueba de cierre: {Math.round(progress.testBest * 100)} %.</small></p>}
+      {progress.testBest !== null && <p><small>Mejor nota en la prueba final: {Math.round(progress.testBest * 100)} %.</small></p>}
       {action && (
         <div className="actions-bottom above-tabs">
           <a className="button primary block" href={action.href}>Continuar · {action.label}</a>

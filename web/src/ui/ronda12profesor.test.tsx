@@ -1,7 +1,7 @@
 /** Ronda 12 (docs/loop/ronda-12-profesor.md): el gerundio mal formado sumaba 8 de 8, y con «essere» por «avere» se aprobaba la lección de la salud. */
 import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import { readFileSync } from "node:fs";
-import { afterEach, beforeAll, describe, expect, it } from "vitest";
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 import type { ContentPack } from "../content/load";
 import { setAiOff } from "../state/ai";
 import { lessonPractice, practiceItems, ruleItems, testItems } from "../state/steps";
@@ -10,7 +10,7 @@ import { bothGenders, personHint } from "../state/write";
 import { diagnose } from "../state/diagnose";
 import { ownNotes } from "../state/ownNotes";
 import { ownVerbRules } from "../state/ownVerbRules";
-import { readPack } from "../test/realPack";
+import { askInTest, readPack } from "../test/realPack";
 import { fromItems, ItemRunner } from "./ItemRunner";
 import { glossesOf, italianOf, RulesProvider, tongueOf } from "./kit/RulesContext";
 
@@ -24,7 +24,7 @@ afterEach(cleanup);
 
 async function answer(u: string, es: string, said: string): Promise<{ verdict: string; text: string }> {
   const unit = pack.course.units.find((x) => x.id === u)!;
-  const item = [...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es);
+  const item = [...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es) ?? askInTest(pack, unit, es);
   if (!item) throw new Error(`${u}: no hay «${es}»`);
   const { container, getByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([item])} theme overrideBudget={1} onFinish={() => {}} /></RulesProvider>);
   fireEvent.change(container.querySelector("textarea, input")!, { target: { value: said } });
@@ -50,8 +50,16 @@ describe("la prueba", () => {
   });
   it.each([
     ["u43", "Este medicamento funciona bien.", "Questo medicamento funziona bene."], ["u43", "Tom tiene tos.", "Tom ha tosse."], ["u52", "Es la hora del almuerzo.", "È l'ora del pranzo."], ["u98", "Intentaré resolver el problema cueste lo que cueste.", "Cercherò di risolvere il problema a tutti i costi."],
-    ["u98", "Diles que dejen de preocuparse.", "Digli che smettano di preoccuparsi."], ["u72", "Ahora está cenando.", "Ora cena."], ["u72", "Estoy bailando.", "Ballo."], ["u72", "Está jugando aquí.", "Gioca qui."], ["u123", "Soy un ciudadano romano.", "Sono cittadino romano."],
+    ["u98", "Diles que dejen de preocuparse.", "Digli che smettano di preoccuparsi."], ["u123", "Soy un ciudadano romano.", "Sono cittadino romano."],
   ])("%s: es correcto (%s ← %s)", async (u, es, said) => expect((await answer(u, es, said)).verdict).toBe("correcto"));
+  // Desde la ronda 17 no suman sin el gerundio, que es lo que mide la lección, pero tampoco se dan por malas: primero se recuerda (docs/loop/ronda-17-profesor.md, I5).
+  it.each([["Ahora está cenando.", "Ora cena."], ["Estoy bailando.", "Ballo."], ["Está jugando aquí.", "Gioca qui."]])("u72: bien dicho, pero se pide el gerundio (%s ← %s)", async (es, said) => {
+    const unit = pack.course.units.find((x) => x.id === "u72")!, item = askInTest(pack, unit, es)!, onFinish = vi.fn();
+    const { container, getByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([item])} theme overrideBudget={1} onFinish={onFinish} /></RulesProvider>);
+    const send = async () => { fireEvent.change(container.querySelector("textarea, input")!, { target: { value: said } }); await act(async () => { fireEvent.click(getByText("Comprobar")); }); };
+    await send(); expect(container.querySelector(".feedback")).toBeNull(); expect(container.textContent).toContain("Está bien dicho, pero aquí se practica otra forma");
+    await send(); expect(container.querySelector(".feedback")!.textContent).toContain("Bien dicho, pero falta lo que se pedía");
+  });
   it("«faccio cena» se corrige con «ceno», no como un verbo mal conjugado; «faccio la cena» vale", () => {
     expect(ownNotes("Faccio cena alle otto e mangiamo pranzo a casa.")).toEqual([expect.stringContaining("se dice «ceno»"), expect.stringContaining("se dice «pranziamo»")]);
     expect(ownNotes("Faccio la cena alle otto.")).toEqual([]);

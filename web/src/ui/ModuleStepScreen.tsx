@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
 import type { ContentPack, CourseModule, PackSentence, RolePlay, SpeakingTask } from "../content/load";
@@ -68,6 +69,7 @@ function Entrada({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
   const [done, setDone] = useState(false);
   const [phrases, setPhrases] = useState<PhraseStep[] | null>(null);
   useStrandTimer(store, "entrada", !done);
+  useTopOn(done ? "done" : !!phrases);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de entrada de este módulo.</p></main>;
   const first = view.units.find((u) => u.state !== "completed");
@@ -107,6 +109,7 @@ function Textos({ view, pack, exit }: { view: ModuleView; pack: ContentPack; exi
 function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const [done, setDone] = useState(false);
   const [listened, setListened] = useState(!!view.progress.done[fluidezKey("escucha")]);
+  useTopOn(done ? "done" : listened);
   const reading = (pack.readings ?? []).find((r) => r.id === view.module.entry_reading);
   if (!reading) return <main><p>No encuentro el texto de este módulo.</p></main>;
   if (done) return <Done title="Soltura completada ✓" text="Releíste y reescuchaste el texto a tres velocidades y contaste el tema tres veces, cada vez en menos tiempo. Lo siguiente es la prueba final del módulo." exit={exit} next={{ href: `#/modulo/${view.module.id}/cierre`, label: "Ir a la prueba final" }} />;
@@ -119,6 +122,7 @@ function Fluidez({ view, pack, store, exit, onDone }: { view: ModuleView; pack: 
 
 function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onChange: () => void }) {
   const [mode, setMode] = useState<Mode>({ kind: "menu" });
+  useTopOn(mode.kind, "menu");
   const { module } = view;
   const sp = pack.speaking;
   useStrandTimer(store, "salida", mode.kind === "write");
@@ -132,7 +136,7 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
     return (
       <main>
         <h1>Tu mensaje escrito</h1>
-        <OwnText store={store} pack={pack} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} minWords={module.writing_min} checklist={module.writing_check_es} onChecked={() => void mark("escritura")} />
+        <OwnText store={store} pack={pack} prompt_es={module.writing_es ?? `Escribe 3 o 4 frases tuyas para practicar esto: «${module.can_do_es[0]}»`} message={module.writing_message} minWords={module.writing_min} checklist={module.writing_check_es} find={module.writing_find} onChecked={() => void mark("escritura")} />
         <p><button type="button" className="tap" onClick={back}>‹ Hablar y escribir</button></p>
       </main>
     );
@@ -143,7 +147,8 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   const tasks = (sp?.tasks ?? []).filter((t) => module.tasks.includes(t.id));
   const doneMark = (k: "habla" | "escritura") => (view.progress.done[salidaKey(k)] ? " ✓" : "");
   const itemDone = (id: string) => !!view.progress.done[salidaKey("habla")] || !!view.progress.done[hablaKey(id)];
-  const tick = (id: string) => (!itemDone(id) ? "" : view.progress.done[unvoicedKey(id)] ? " · hecho sin grabar tu voz" : " ✓");
+  const tick = (id: string) => (itemDone(id) ? " ✓" : "");
+  const quiet = (id: string) => itemDone(id) && !!view.progress.done[unvoicedKey(id)] && <p><small>Hecho sin grabar tu voz.</small></p>;
   const speakMissing = hablaMissing(module, view.progress).length;
   return (
     <main>
@@ -155,9 +160,9 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
         <>
           <h2>Hablar{doneMark("habla")}</h2>
           <ul className="library">
-            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{tick(rp.id)}</h3><p>{rp.goal_es}</p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>Practicar</button></li>)}
-            {tasks.map((t) => <li key={t.id}><h3>{t.title}{tick(t.id)}</h3><p><small>~{t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>Empezar</button></li>)}
-            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{tick(INTERVIEW_ID)}</h3><p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>~5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>Empezar</button></li>}
+            {rps.map((rp) => <li key={rp.id}><h3>{rp.title}{tick(rp.id)}</h3>{quiet(rp.id)}<p>{rp.goal_es}</p><button type="button" onClick={() => setMode({ kind: "roleplay", rp })}>{itemDone(rp.id) ? "Repetir" : "Practicar"}</button></li>)}
+            {tasks.map((t) => <li key={t.id}><h3>{t.title}{tick(t.id)}</h3>{quiet(t.id)}<p><small>~{t.minutes} min · tarea oral</small></p><button type="button" onClick={() => setMode({ kind: "task", task: t })}>{itemDone(t.id) ? "Repetir" : "Empezar"}</button></li>)}
+            {hablaItems(module).includes(INTERVIEW_ID) && <li key={INTERVIEW_ID}><h3>Preguntas por voz{tick(INTERVIEW_ID)}</h3>{quiet(INTERVIEW_ID)}<p>Te hacen preguntas solo al oído, en orden al azar, y respondes sin guion.</p><p><small>~5 min · {INTERVIEW_SIZE} preguntas</small></p><button type="button" onClick={() => setMode({ kind: "interview" })}>{itemDone(INTERVIEW_ID) ? "Repetir" : "Empezar"}</button></li>}
           </ul>
         </>
       )}
@@ -180,6 +185,7 @@ const Models = ({ rows }: { rows: { es: string; it: string }[] }) => <ul classNa
 function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const { module } = view;
   const [phase, setPhase] = useState<"checklist" | "warmup" | "test" | "result">("checklist");
+  useTopOn(phase);
   const [warmed, setWarmed] = useState(false);
   const warmup = useMemo(() => answerSteps(module, pack.speaking, pack.speakingAnswers, ANSWERS_MAX), [module, pack.speaking, pack.speakingAnswers]);
   const [checks, setChecks] = useState<boolean[]>(() => module.can_do_es.map((c) => !!view.progress.done[canDoKey(c)]));
@@ -205,6 +211,8 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       <main>
         <p><a className="tap" href={exit}>‹ {module.title}</a></p>
         <h1>Prueba final del módulo</h1>
+        {half ? <p role="status"><strong>Tienes la prueba a medias:</strong> llevas {half.first.filter((x) => x !== null).length} de {half.first.length}.</p>
+          : view.progress.completed && view.progress.testBest !== null && <p role="status"><strong>Ya la aprobaste</strong> con {Math.round(view.progress.testBest * 100)} %. Puedes repetirla cuando quieras.</p>}
         {warmup.length > 0 && (
           <section aria-label="Calentamiento">
             <h2>Calentamiento</h2>
@@ -217,7 +225,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>
         <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Con 80 % o más completas el módulo. Si tu versión es distinta de la guardada y la app no sabe si está bien, esa frase no cuenta. Si la dejas a medias, sigue donde quedó durante 7 días.</p>
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" disabled={items.length === 0} onClick={() => { list.current = (half?.items as RunItem[] | undefined) ?? fromItems(items); setPhase("test"); }}>{half ? `Seguir la prueba (llevas ${half.first.filter((x) => x !== null).length} de ${half.first.length})` : "Empezar la prueba"}</button></div>
+        <div className="actions-bottom"><button type="button" className="primary block" disabled={items.length === 0} onClick={() => { list.current = (half?.items as RunItem[] | undefined) ?? fromItems(items); setPhase("test"); }}>{half ? `Seguir la prueba (llevas ${half.first.filter((x) => x !== null).length} de ${half.first.length})` : "Empezar la prueba"}</button></div>
       </main>
     );
   }
@@ -251,7 +259,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         <section className="cando-done" aria-label="Ya sabes hacer">
           <h2>Ya sabes hacer</h2>
           <ul className="cando">{module.can_do_es.map((c) => <li key={c} data-state="completado"><span className="cb" aria-hidden="true">✓</span><span>{c}</span></li>)}</ul>
-          <p><small>Se dan por conseguidos al aprobar la prueba de cierre: son {res.total} frases escritas, que no evalúan cada punto ni la pronunciación.</small></p>
+          <p><small>Se dan por conseguidos al aprobar la prueba final: son {res.total} frases escritas, que no evalúan cada punto ni la pronunciación.</small></p>
         </section>
       )}
       {res?.passed && lib && <p><small>Sugerencia de 10 minutos: {module.library_task_es} (<a href={lib.url} target="_blank" rel="noopener noreferrer">{lib.title}</a>)</small></p>}
@@ -271,6 +279,7 @@ export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: 
   const [done, setDone] = useState(false);
   const [phrases, setPhrases] = useState<PhraseStep[] | null>(null);
   useStrandTimer(store, "entrada", !done);
+  useTopOn(done ? "done" : !!phrases);
   const reading = (pack.readings ?? []).find((r) => r.id === textId);
   const module = pack.course.modules?.find((m) => m.id === moduleId);
   const exit = `#/modulo/${moduleId}`;

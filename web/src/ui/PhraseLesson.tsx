@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useState } from "react";
 import type { PhraseStep } from "../state/phraseLesson";
 import { playCue } from "../state/sound";
@@ -10,6 +11,7 @@ import { SpeakButton } from "./SpeakButton";
  */
 export function PhraseLesson({ steps, meanings, exitHref, onExit, onFinish, from = 0 }: { /** Desde dónde sigue la barra, si ya hubo otra parte antes (el texto de la Entrada). */ from?: number; steps: PhraseStep[]; /** Qué significa cada frase italiana, para decirlo de la opción errada (sin eso, el fallo no enseña por qué no servía). */ meanings?: Record<string, string>; exitHref: string; /** Si se abrió desde la misma pantalla, la × vuelve a ella. */ onExit?: () => void; onFinish: () => void }) {
   const [i, setI] = useState(0);
+  useTopOn(i);
   const [again, setAgain] = useState<PhraseStep[]>([]);   // lo que falla vuelve una vez al final (docs/loop/ronda-15-principiante.md, menor 6)
   const all = [...steps, ...again];
   const next = (ok = true) => {

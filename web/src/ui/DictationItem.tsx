@@ -3,6 +3,7 @@ import { Icon } from "./kit/Icon";
 import { useState } from "react";
 import { participleNote } from "../state/diagnose";
 import { useDiagnoseCtx } from "./kit/RulesContext";
+import { useRun } from "./kit/RunContext";
 import { useSay } from "../audio/AudioContext";
 import { Feedback, Marked } from "./kit/Feedback";
 import { diffWords } from "./kit/diff";
@@ -77,8 +78,12 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
   const { parts, blanks } = partialBlanks(sentence.it);
   const [vals, setVals] = useState<string[]>(blanks.map(() => ""));
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
+  // La consigna es la de los huecos de escucha, que en la práctica dan un segundo intento: aquí también (docs/loop/ronda-17-principiante.md, menor 3).
+  const [missed, setMissed] = useState<string[] | null>(null);
+  const run = useRun();
   const check = () => {
     const each = blanks.map((i, k) => judgeDictation(vals[k], bare(parts[i])));
+    if (run.retry && !missed && each.includes("wrong")) { run.onCheck?.(false); setMissed(vals.filter((_, k) => each[k] === "wrong").map((v) => v.trim())); return; }
     setVerdict(each.every((v) => v === "exact") ? "exact" : each.every((v) => v === "exact" || v === "accent") ? "accent" : "wrong");
   };
   // Lo que escribiste, como frase entera: tus palabras puestas en sus huecos (para mostrar «Dijiste / Se dice»).
@@ -101,12 +106,13 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
             onChange={(e) => setVals((v) => v.map((x, j) => (j === k ? e.target.value : x)))} />{tail}</span>;
         })}
       </p>
+      {missed && verdict === null && <p className="note retry" role="status"><strong>Todavía no.</strong> {blanks.length === 1 ? "No es esa palabra" : `Revisa ${missed.map((w) => `«${w}»`).join(" y ")}`}. Escucha otra vez, más lento si quieres.</p>}
       {verdict === null ? (
         <div className="actions-bottom">
           <button type="button" className="primary block" disabled={vals.some((v) => !v.trim())} onClick={check}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, written)} /> : sentence.it} said={verdict === "wrong" ? written : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, written)} /> : sentence.it} said={verdict === "wrong" ? written : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{missed && verdict !== "wrong" ? "Al segundo intento salió. La nota cuenta el primero." : NOTE[verdict]}</small></p>} onContinue={() => onAnswer(!missed && verdict !== "wrong")} />
       )}
     </section>
   );

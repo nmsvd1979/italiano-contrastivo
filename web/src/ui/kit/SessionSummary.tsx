@@ -43,7 +43,7 @@ export function SessionSummary({ correct, total, daySeconds, newWords, fixed }: 
           <p className="itx" lang="it">{fixed.before}<mark>{fixed.changed}</mark>{fixed.after}</p>
         </div>
       )}
-      {missed > 0 && <p className="missed"><small>Fallaste {missed} {missed === 1 ? "ejercicio" : "ejercicios"} a la primera. Los temas en los que más fallas salen en «Lo que más te cuesta».</small></p>}
+      {missed > 0 && <p className="missed"><small>Fallaste {missed} {missed === 1 ? "ejercicio" : "ejercicios"} a la primera. Los temas en los que más fallas salen en la pestaña Progreso, en «Lo que más te cuesta».</small></p>}
     </div>
   );
 }

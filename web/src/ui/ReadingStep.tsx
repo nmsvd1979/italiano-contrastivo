@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useRef, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
@@ -8,7 +9,8 @@ import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { stopSay, waitCurrentEnd } from "./speech";
-import { detectErrors } from "../writing/detect";
+import { ownNotes } from "../state/ownNotes";
+import { useDiagnoseCtx } from "./kit/RulesContext";
 import { AiCorrection } from "./CorrectionPanel";
 import { loadAi } from "../state/ai";
 
@@ -106,6 +108,8 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   };
   const stopAll = () => { cancel.current = true; stopSay(); setPlaying(null); };
   const [q, setQ] = useState(0);
+  useTopOn(`${phase}:${q}`);
+  const { verbs, tongue } = useDiagnoseCtx();
   const [picked, setPicked] = useState<number | null>(null);
   const hits = useRef(0), missed = useRef<MissedAnswer[]>([]);
   const [askAi, setAskAi] = useState(false);
@@ -201,7 +205,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const next = () => advance(ok);
   if (q === writeIndex && question.evidence !== undefined) {
     const model = reading.sentences[question.evidence];
-    const warnings = revealed ? detectErrors(typed) : [];
+    const warnings = revealed ? ownNotes(typed, verbs, undefined, { tongue }) : [];   // los mismos avisos que «Ahora tú»: también «amigo» por «amico» (docs/loop/ronda-17-principiante.md, menor 9)
     return (
       <div>
         <FocusHead progress={(0.2 + 0.8 * (q / reading.questions.length)) * upTo} exitHref={exitHref} />
@@ -222,7 +226,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                 <dt>El texto</dt><dd lang="it" className="answer">{model.it}</dd>
               </dl>
               <p className="why">{model.es}</p>
-              {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
+              {warnings.map((w) => <p key={w} className="why">{w}</p>)}
               <p className="why">No hace falta que sea igual, sino que diga lo mismo.{" "}Compara tú: la app no sabe si dice lo mismo.</p>
               {loadAi() && !askAi && <p><button type="button" onClick={() => setAskAi(true)}>Revisar mi italiano con IA</button><br /><small>Envía tu frase a la IA. Mira si está bien escrita, no si responde a la pregunta.</small></p>}
               {askAi && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} seen={warnings.length > 0} auto title="Cómo está escrita (no si es lo que dice el texto)" />}

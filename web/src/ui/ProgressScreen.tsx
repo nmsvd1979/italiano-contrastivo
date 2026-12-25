@@ -11,7 +11,7 @@ import { Stamp } from "./kit/Stamp";
 import { WeekCard } from "./WeekCard";
 
 const DOW = ["L", "M", "M", "J", "V", "S", "D"];
-const LABEL = { completado: "módulo completado (prueba de cierre)", saltado: "módulo saltado por la prueba de ubicación", marcado: "marcado por ti", pendiente: "pendiente" } as const;
+const LABEL = { completado: "módulo completado (prueba final)", saltado: "módulo saltado por la prueba de ubicación", marcado: "marcado por ti", pendiente: "pendiente" } as const;
 
 function total(seconds: number): string {
   const min = Math.round(seconds / 60);
@@ -34,7 +34,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
         <section aria-label="Ya sabes hacer">
           <h2>Ya sabes hacer</h2>
           <p className="figure"><b aria-hidden="true">{can.checked}</b><span aria-hidden="true">de {can.total} comprobados</span><span className="sr">{can.checked} de {can.total} comprobados</span></p>
-          <progress max={can.total} value={can.checked} aria-label="«Sé hacer» comprobados con la prueba de cierre" />
+          <progress max={can.total} value={can.checked} aria-label="«Sé hacer» comprobados con la prueba final" />
           {(can.marked > 0 || can.skipped > 0) && <p><small>No cuentan como comprobados: {can.marked > 0 ? `${can.marked} marcados por ti` : ""}{can.marked > 0 && can.skipped > 0 ? " y " : ""}{can.skipped > 0 ? `${can.skipped} saltados con la prueba de ubicación` : ""}.</small></p>}
           <ul className="sealgrid" aria-label="Sellos de los módulos">
             {modules.filter((m) => m.module.level === level || m.state === "completed").map((m) => <li key={m.module.id}><Stamp index={m.index} number={m.number} earned={m.state === "completed"} size="sm" label={m.module.level === "A1" ? undefined : `Sello del módulo ${m.number} de ${m.module.level}, ${m.state === "completed" ? "ganado" : "pendiente"}`} /><small>{m.module.level === "A1" ? m.number : `${m.module.level}·${m.number}`}</small></li>)}
@@ -66,7 +66,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
               {others.length > 0 && <details className="how"><summary>Otros niveles ({[...new Set(others.map((g) => g.level))].join(", ")})</summary>{others.map(group)}</details>}
             </>;
           })()}
-          <details className="fine"><summary>Qué cuenta como comprobado</summary><p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba de cierre: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p></details>
+          <details className="fine"><summary>Qué cuenta como comprobado</summary><p><small>«Marcado por ti» es una autoevaluación. «Módulo completado» viene de la prueba final: hasta 20 frases escritas que no evalúan cada punto ni la pronunciación. «Saltado» viene de la prueba de ubicación, que es de reconocimiento. Lo que dice «escribir» o «hablar» se da por hecho al completarlo: nadie lo corrige, tú te autoevalúas. Ninguna es una verificación de un hablante nativo.</small></p></details>
         </section>
       )}
       {words && words.total > 0 && (

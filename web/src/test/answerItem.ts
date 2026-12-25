@@ -26,6 +26,8 @@ export async function answerRight(item: Item): Promise<void> {
       fireEvent.click(await screen.findByLabelText(`Hueco ${i + 1}`));
       fireEvent.click(within(await screen.findByLabelText(`Opciones del hueco ${i + 1}`)).getByText(g.options[g.answer]));
     }
+    const send = screen.queryByRole("button", { name: "Comprobar" });   // en el examen se entrega al final
+    if (send) fireEvent.click(send);
   } else if (it.type === "translate_es_it") {
     fireEvent.change(await screen.findByLabelText("Tu traducción"), { target: { value: it.accepted_it![0] } });
     fireEvent.click(screen.getByRole("button", { name: "Comprobar" }));

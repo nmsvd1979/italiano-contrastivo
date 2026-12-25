@@ -7,7 +7,7 @@ import { setAiOff } from "../state/ai";
 import { lessonPractice, practiceItems, ruleItems, testItems } from "../state/steps";
 import { withProduction } from "../state/capsuleProduction";
 import { personHint } from "../state/write";
-import { readPack } from "../test/realPack";
+import { askInTest, readPack } from "../test/realPack";
 import { fromItems, ItemRunner } from "./ItemRunner";
 import { NoticeStep } from "./NoticeStep";
 import { glossesOf, italianOf, RulesProvider, tongueOf } from "./kit/RulesContext";
@@ -22,7 +22,7 @@ afterEach(cleanup);
 
 async function answer(u: string, es: string, said: string): Promise<{ verdict: string; text: string }> {
   const unit = pack.course.units.find((x) => x.id === u)!;
-  const item = [...[0, 1, 2, 3, 4, 5].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es);
+  const item = [...[0, 1, 2, 3, 4, 5].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es) ?? askInTest(pack, unit, es);
   if (!item) throw new Error(`${u}: no hay «${es}»`);
   const { container, getByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([item])} theme overrideBudget={1} onFinish={() => {}} /></RulesProvider>);
   fireEvent.change(container.querySelector("textarea, input")!, { target: { value: said } });

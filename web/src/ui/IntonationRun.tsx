@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useState } from "react";
 import { usePlayer } from "../audio/AudioContext";
 import type { IntonationClip } from "../content/load";
@@ -13,6 +14,7 @@ const TYPES: IntonationType[] = ["pregunta", "afirmacion", "orden"];
  */
 export function IntonationRun({ round, exitHref, onFinish }: { round: IntonationClip[]; exitHref: string; onFinish: (ok: number) => void }) {
   const [i, setI] = useState(0);
+  useTopOn(i);
   const [picked, setPicked] = useState<IntonationType | null>(null);
   const [ok, setOk] = useState(0);
   const play = usePlayer();

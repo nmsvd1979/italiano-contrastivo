@@ -111,7 +111,7 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
     fireEvent.click(screen.getByText("Comparar con el texto"));
     expect(screen.getByText("Il libro è sul tavolo.")).toBeTruthy();
-    expect(screen.getByText(/Revisa «in il»/)).toBeTruthy();                             // el detector avisa del error típico
+    expect(screen.getByText(/«in il»/)).toBeTruthy();                             // el detector avisa del error típico
     fireEvent.click(screen.getByText("Dije lo mismo"));
     expect(done).toHaveBeenCalledWith(2, 2, []);
   });

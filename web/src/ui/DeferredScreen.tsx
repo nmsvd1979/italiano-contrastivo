@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useState } from "react";
 import type { ContentPack, Unit } from "../content/load";
 import type { Item } from "../generated/item";
@@ -18,6 +19,7 @@ const verdict = (pct: number) =>
 export function DeferredScreen({ pack, store }: { pack: ContentPack; store: Store }) {
   const [list, setList] = useState<{ item: Item; unit: Unit }[] | null>(null);
   const [result, setResult] = useState<RunResult | null>(null);
+  useTopOn(!!result);
   const [back] = useState(hub);
   useStrandTimer(store, "salida", list !== null && list.length > 0 && result === null);
   useEffect(() => {

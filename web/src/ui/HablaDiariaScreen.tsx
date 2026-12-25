@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useState } from "react";
 import type { ContentPack } from "../content/load";
 import { talkRounds, talkTopics } from "../state/fluency";
@@ -13,6 +14,7 @@ import { TalkRun } from "./TalkRun";
 export function HablaDiariaScreen({ pack, store, moduleId }: { pack: ContentPack; store: Store; moduleId: string }) {
   const module = (pack.course.modules ?? []).find((m) => m.id === moduleId);
   const [done, setDone] = useState(false);
+  useTopOn(done);
   const [doneUnits, setDoneUnits] = useState<number | null>(null);
   useEffect(() => { if (done) window.location.hash = "#/"; }, [done]);
   useEffect(() => {

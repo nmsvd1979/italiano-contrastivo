@@ -121,6 +121,7 @@ export type CourseModule = {
   writing_message?: { from: string; it: string; es: string };   // mensaje en italiano que se contesta (A2, plan de mejoras 2.19)
   /** Palabras mínimas del mensaje (si falta, 20). */ writing_min?: number;
   writing_check_es?: string[];         // qué debe hacer la respuesta (lista de comprobación)
+  writing_find?: [string, string][];   // lo pedido que se puede buscar en el texto: nombre y patrón. Solo dice «no lo encuentro»; no juzga si está bien usado
   library: string; library_task_es: string;                        // 10 minutos sugeridos de la Biblioteca
   gap_es?: string;                     // lo que le falta al módulo, declarado
 };

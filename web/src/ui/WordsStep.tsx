@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useMemo, useState } from "react";
 import type { PackSentence, Unit } from "../content/load";
 import { FocusHead } from "./kit/FocusHead";
@@ -51,6 +52,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
   const groups = useMemo(() => lessonGroups(words), [words]);
   const [group, setGroup] = useState(() => Math.min(savedGroup(unit.id), groups.length));
   const [step, setStep] = useState(0);
+  useTopOn(`${group}:${step}`);
   const [again, setAgain] = useState<LessonStep[]>([]);   // lo fallado del grupo vuelve una vez (docs/loop/ronda-15-principiante.md, menor 6)
   const [list, setList] = useState(false);
   const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);

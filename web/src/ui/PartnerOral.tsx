@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useRef, useState } from "react";
 import type { SpeakingTask } from "../content/load";
 import { PARTNER_RUBRIC_IT, type Oral } from "../state/milestone";
@@ -11,6 +12,7 @@ const POINTS = ["No", "In parte", "Sì"];
 export function PartnerOral({ task, store, onDone, onExit }: { task: SpeakingTask; store: Store; onDone: (o: Oral) => void; onExit: () => void }) {
   const [phase, setPhase] = useState<"intro" | "talk" | "rate">("intro");
   const [points, setPoints] = useState<(number | null)[]>(PARTNER_RUBRIC_IT.map(() => null));
+  useTopOn(phase);
   const started = useRef(0);
   const ready = points.every((p) => p !== null);
   if (phase === "intro") {

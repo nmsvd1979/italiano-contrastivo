@@ -45,6 +45,14 @@ function accentWhy(said: string, right: string): string {
 /** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
 export const AI_WAIT_MS = 4000;
 const UPSIDE_DOWN = "En italiano no existen «¿» ni «¡»: el signo va solo al final.";
+/**
+ * La forma que la lección practica y el español no obliga a usar: «Hai gatti?» y «Mangio» son italiano correcto, y con ellos se aprobaba al 100 % la
+ * prueba del partitivo sin escribir ninguno. Se pide en la consigna, y si falta se pide otra vez antes de corregir (docs/loop/ronda-17-profesor.md, I5).
+ */
+const ASKED: [code: string, form: RegExp, line: string][] = [
+  ["ERR_STARE_GERUNDIO", /(?<!\p{L})(?:st(?:o|ai|a|iamo|ate|anno)|stav\p{L}+|star\p{L}*)\s(?:.*\s)?\p{L}+[ae]ndo(?!\p{L})/iu, "Dilo con «stare» y el gerundio."],
+  ["ERR_PARTITIVO", /(?<!\p{L})(?:dei|degli|delle|del|dello|della)(?!\p{L})|(?<!\p{L})dell['’]/iu, "Dilo con «di» y el artículo juntos: «dei», «degli», «delle», «del»…"],
+];
 /** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
 const GAVE_UP = /^\W*(?:non (?:lo )?so|no (?:lo )?s[eé]|boh|x+)?\W*$/i;
 
@@ -53,6 +61,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const [graded, setGraded] = useState<WriteResult | null>(null);
   const [firstTry, setFirstTry] = useState<{ g: WriteResult; said: string } | null>(null);   // el primer intento fallido, si se pidió una pista
   const [override, setOverride] = useState(false);
+  /** Lo que la consigna pide usar, y si ya se te recordó o se corrigió por no llevarlo. */
+  const asks = ASKED.find(([code, form]) => (item.target_error_codes ?? []).includes(code) && form.test(item.accepted_it[0]));
+  const [reminded, setReminded] = useState<"" | "once" | "missed">("");
   const [ai, setAi] = useState<{ busy: true } | { verdict: CheckVerdict } | { error: string } | null>(null);
   const run = useRun();
   const card = useCardFor(item.target_error_codes);
@@ -127,7 +138,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
   const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs, item.target_error_codes);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const graded_ = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !vetoed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   /**
@@ -144,7 +155,9 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
     return g.typos!.some(([m, w]) => plain(m) !== plain(w) && (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || calque(plain(m), plain(w), es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
   };
-  const checked = (): WriteResult => { const g = graded_(); return copied(g) || (fix && sameSentence(value, fix)) || upsideDown(value) ? { result: "wrong", best: g.best } : g; };
+  /** «Figlia» vale sin artículo, pero la palabra se muestra como la enseña la lección: «la figlia» (docs/loop/ronda-17-principiante.md, menor 2). */
+  const taughtWord = (g: WriteResult): WriteResult => (item.id.startsWith("word_") && (g.result === "ok" || g.result === "typo") ? { ...g, best: item.accepted_it.find((a) => a.replace(/^(?:(?:il|lo|la|i|gli|le) |l')/i, "") === g.best && a !== g.best) ?? g.best } : g);
+  const checked = (): WriteResult => { const g = taughtWord(graded_()); return copied(g) || (fix && sameSentence(value, fix)) || upsideDown(value) ? { result: "wrong", best: g.best } : g; };
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
   const grade = () => {
     const g = checked();
@@ -198,6 +211,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const monthNote = exact && graded ? (/[¿¡]/.test(value) ? UPSIDE_DOWN : capitalNote(value, graded.best)) : undefined;
   const check = async () => {
     const g = grade();
+    if (asks && !fix && !from && (g.result === "ok" || g.result === "typo") && !asks[1].test(value)) {
+      if (!reminded) { setReminded("once"); return; }
+      setReminded("missed"); setGraded({ result: "wrong", best: item.accepted_it[0], only: true }); return;
+    }
     if (g.result === "wrong" && judges) {
       setJudging(true);
       const said = value;
@@ -233,12 +250,15 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
         ? <div className="ask"><p className="eyebrow">Esta frase tiene un error. Escríbela bien</p><p className="tofix" lang="it">{fix}</p><p className="es-line">Quiere decir: {item.source_es}</p></div>
         : from
         ? <div className="ask"><p className="eyebrow">Cambia esta frase</p><p className="es" lang="it">{from}</p><p className="es-line">para que diga: «{item.source_es}»{personHint(item.source_es, item.accepted_it) && ` ${personHint(item.source_es, item.accepted_it)}`}</p></div>
-        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}{(item.target_error_codes ?? []).includes("ERR_STARE_GERUNDIO") && /[ae]ndo(?!\p{L})/u.test(item.accepted_it[0]) && <p className="es-line">Dilo con «stare» y el gerundio.</p>}</div>}
+        : <div className="ask"><p className="eyebrow">{item.id.startsWith("word_") ? "¿Cómo se dice en italiano?" : "Escribe en italiano"}</p><p className="es">{item.source_es}</p>{personHint(item.source_es, item.accepted_it) && <p className="es-line">{personHint(item.source_es, item.accepted_it)}</p>}{asks && <p className="es-line">{asks[2]}</p>}</div>}
       {item.new_words && graded === null && (
         <p className="newwords"><span>Ayuda</span> {item.new_words.map(([it, es], i) => <span key={it}>{i > 0 && " · "}<b lang="it">{it}</b>{es && (glossFor(es).toLowerCase() === it.toLowerCase() ? " (igual que en español)" : ` = ${glossFor(es)}`)}</span>)}</p>
       )}
       <textarea lang="it" aria-label={fix ? "La frase corregida" : "Tu traducción"} rows={2} value={value} disabled={graded !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
         onChange={(e) => setValue(e.target.value)} />
+      {reminded === "once" && graded === null && (
+        <p ref={reveal} className="note retry" role="status"><strong>Está bien dicho,</strong> pero aquí se practica otra forma de decirlo. {asks![2]}</p>
+      )}
       {firstTry && graded === null && (
         <p ref={reveal} className="note retry" role="status"><strong>Todavía no.</strong> {keepEndings(firstWhy)} {hintSaid(firstTry.g, firstTry.said, firstWhy) ? "" : `${writeHint(firstTry.g, firstTry.said)} `}Corrige tu frase y vuelve a comprobar.</p>
       )}
@@ -248,11 +268,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           {retried && <button type="button" className="block" onClick={() => setGraded(grade())}>Ver la respuesta</button>}
         </div>
       ) : (
-        <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best))}
+        <Feedback title={reminded === "missed" ? "Bien dicho, pero falta lo que se pedía" : undefined} ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best))}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
-          said={exact ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
+          said={exact || reminded === "missed" ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
-          cause={exact ? undefined : upsideDown(value) ? UPSIDE_DOWN : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
+          cause={exact ? undefined : reminded === "missed" ? `«${value.trim()}» es italiano correcto. Esta prueba pide la otra forma, la de la lección.` : upsideDown(value) ? UPSIDE_DOWN : swapped(value, graded.best) /* contra la frase que se muestra: docs/loop/ronda-17-profesor.md, I4 */}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesLesson(value, graded.best, item.target ?? "", item.target_error_codes ?? []) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>
@@ -269,7 +289,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
               : <>
                 {/* Un solo comodín. Con la IA encendida y sin su opinión todavía, primero le pregunta: si dice «correcta», cuenta; si no, puedes aceptarla igual. */}
                 {!loadAi() && <p><small>La explicación con IA está apagada: enciéndela en Progreso › Ajustes.</small></p>}
-                {(looksSimilar(value, graded.best) || noIdea(value, graded.best) || (hasTarget(value, item.target) && enough(value, graded.best))) && !known(value) && !(ai && "busy" in ai) && (
+                {(looksSimilar(value, graded.best) || noIdea(value, graded.best) || (hasTarget(value, item.target) && enough(value, graded.best))) && !known(value) && reminded !== "missed" && !(ai && "busy" in ai) && (
                   <p>{loadAi() && ai === null
                     ? <button type="button" onClick={() => void askAi()}>Mi versión también es correcta</button>
                     : <button type="button" onClick={() => { setByMe(true); accept(); }}>{ai && "verdict" in ai && ai.verdict.verdict !== "correcta" ? "Aceptarla igual: mi versión también es correcta" : "Mi versión también es correcta"}</button>}

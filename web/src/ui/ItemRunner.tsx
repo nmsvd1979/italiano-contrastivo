@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useRef, useState } from "react";
 import type { PackSentence } from "../content/load";
 import { MatchItem } from "./MatchItem";
@@ -47,6 +48,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const ids = list.map((i) => i.id);
   const [queue, setQueue] = useState<number[]>(() => saved?.queue ?? list.map((_, i) => i));
   const [pos, setPos] = useState(saved?.pos ?? 0);
+  useTopOn(pos);
   const [done, setDone] = useState<number[]>(saved?.done ?? []);
   const [streak, setStreak] = useState(saved?.streak ?? 0);
   const first = useRef<(boolean | null)[]>(saved?.first ?? list.map(() => null));

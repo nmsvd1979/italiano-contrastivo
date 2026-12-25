@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { useClipPlayer } from "../audio/AudioContext";
@@ -38,6 +39,7 @@ export function AcentoScreen({ pack, store, seed: fixed }: { pack: ContentPack; 
   const round = useMemo(() => buildStressRound(pack.stressWords ?? [], seed), [pack.stressWords, seed]);
   const [started, setStarted] = useState(false);
   const [i, setI] = useState(0);
+  useTopOn(`${started}:${i}`);
   const [picked, setPicked] = useState<"right" | "wrong" | null>(null);
   const [results, setResults] = useState<{ trial: StressTrial; ok: boolean }[]>([]);
   const play = useClipPlayer();

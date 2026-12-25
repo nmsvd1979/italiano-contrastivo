@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useMemo, useRef, useState } from "react";
 import type { ContentPack } from "../content/load";
@@ -28,6 +29,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
   const env = `${standalone() ? "app instalada" : "navegador"}; reconocimiento del navegador: ${SR ? "sí" : "no"}; ${navigator.userAgent}`;
   const [stage, setStage] = useState<"intro" | "run" | "summary">("intro");
   const [idx, setIdx] = useState(0);
+  useTopOn(`${stage}:${idx}`);
   const [attempts, setAttempts] = useState<Attempt[]>([]);
   const [typed, setTyped] = useState("");
   const [last, setLast] = useState<Attempt | null>(null);

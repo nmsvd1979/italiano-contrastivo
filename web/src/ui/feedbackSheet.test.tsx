@@ -17,7 +17,8 @@ describe("hoja de corrección", () => {
     fail();
     const sheet = screen.getByRole("status");
     expect(within(sheet).getByText("Dijiste")).toBeTruthy();
-    expect(within(sheet).getByText("Io tengo fame.").tagName).toBe("DEL");
+    expect(sheet.querySelector("dl.cmp dd")?.textContent).toBe("Io tengo fame.");
+    expect([...sheet.querySelectorAll("del")].map((d) => d.textContent)).toEqual(["tengo"]);   // solo lo que falla (ronda 17, menor 15)
     expect(within(sheet).getByText("Se dice")).toBeTruthy();
     expect(sheet.querySelector("mark")?.textContent).toBe("ho");
   });

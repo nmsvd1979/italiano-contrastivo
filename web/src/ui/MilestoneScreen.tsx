@@ -141,7 +141,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
           ))}
         </ul>
         {!!res.unsure && <p><small>{res.unsure === 1 ? "Una respuesta tuya era distinta de la guardada y la app no supo si estaba bien: no cuenta" : `${res.unsure} respuestas tuyas eran distintas de las guardadas y la app no supo si estaban bien: no cuentan`} ni a favor ni en contra.</small></p>}
-        {res.texts.map((t, k) => <p key={k}>{texts[k]?.title}: {t.words} palabras, {t.errors} errores típicos detectados, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}. <strong>{textMissing(t).length ? `No cuenta: ${textMissing(t).join("; ")}.` : "Cuenta."}</strong></p>)}
+        {res.texts.map((t, k) => <p key={k}>{texts[k]?.title}: {t.words} palabras, {t.errors} {t.errors === 1 ? "error típico detectado" : "errores típicos detectados"}, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}. <strong>{textMissing(t).length ? `No cuenta: ${textMissing(t).join("; ")}.` : "Cuenta."}</strong></p>)}
         <p>{res.passedAll
           ? `Cumpliste el criterio: ${pct65} % o más en total, ${pctPart} % o más en cada parte${texts.length ? ", dos textos que cuentan" : ""} y la parte oral.`
           : `Para aprobar hace falta ${pct65} % o más en total, ${pctPart} % o más en cada parte (léxico, gramática, escribir, escuchar y leer)${texts.length ? ", dos textos propios que cuenten (palabras pedidas, hasta 2 errores típicos y la mitad de la rúbrica)" : ""} y ${texts.length ? "60 % en la parte oral con tu pareja, sin ningún «No»" : "la mitad de la rúbrica oral"}. Reintenta cuando quieras: ${VERSION_NOTE}.`}</p>
@@ -277,7 +277,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
       <main>
         <p className="runner-meta">Última parte: hablar</p>
         <h1>Hablar con tu pareja</h1>
-        <p>Tu pareja te hace cinco o seis preguntas que no has visto y valora si te entendió. Toma unos 10 minutos.</p>
+        <p>Tu pareja te hace cinco o seis preguntas que no has visto y valora si te entendió. Hablas unos {task ? task.speak_min ?? task.minutes : 3} minutos; con la preparación y la valoración, reserva 10.</p>
         <p><button type="button" className="block" onClick={() => void later()}>Guardar y hacerla en nuestra sesión</button></p>
         <p><small>Hasta que alguien te escuche, el nivel queda sin cerrar: la app no puede saber si se te entiende.</small></p>
         <div className="actions-bottom"><button type="button" className="primary block" onClick={() => setPhase("oral-pair")}>Hacerla ahora</button></div>

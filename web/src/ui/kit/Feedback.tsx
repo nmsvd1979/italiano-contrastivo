@@ -7,7 +7,7 @@ import { RuleCard } from "./RuleCard";
 import { useCardFor, useDiagnoseCtx, useRuleFor } from "./RulesContext";
 import { diagnose, isCertain } from "../../state/diagnose";
 import { keepEndings } from "./ending";
-import type { Seg } from "./diff";
+import { diffWords, type Seg } from "./diff";
 import { AiExplain } from "../AiExplain";
 import { loadAi } from "../../state/ai";
 
@@ -16,6 +16,13 @@ import { loadAi } from "../../state/ai";
 export const Marked = ({ segs, glue = " " }: { segs: Seg[]; glue?: string }) => (
   <>{segs.map((s, i) => (s.changed && (segs.length < 2 || segs.some((x) => !x.changed)) ? <mark key={i}>{s.text}</mark> : <span key={i}>{s.text}</span>)).reduce<ReactNode[]>((a, n, i) => (i ? [...a, glue, n] : [n]), [])}</>
 );
+
+/** Lo que escribiste, con solo lo que sobra o cambia tachado: en «questa articolo» se tachaba la frase entera (docs/loop/ronda-17-disenador.md, menor 15). */
+function Struck({ said, right }: { said: string; right?: string }) {
+  const segs = right ? diffWords(said, right) : [], bad = segs.filter((s) => s.changed).length;
+  if (!bad || bad === segs.length) return <del>{said}</del>;
+  return <>{segs.map((s, i) => <span key={i}>{i > 0 && " "}{s.changed ? <del>{s.text}</del> : s.text}</span>)}</>;
+}
 
 /**
  * Hoja inferior de corrección. Al acertar, confirmación breve. Al fallar: «Dijiste» (tachado) frente a «Se dice» (con lo que cambia
@@ -68,7 +75,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
         {ok && !partial && answer && <p className="answer" lang={lang}>{answer}</p>}
         {!ok && said && answer && (
           <dl className="cmp">
-            <dt>{lang === "es" ? "Elegiste" : "Dijiste"}</dt><dd lang={lang}>{soft ? said : <del>{said}</del>}</dd>
+            <dt>{lang === "es" ? "Elegiste" : "Dijiste"}</dt><dd lang={lang}>{soft ? said : lang === "it" && !orderOnly && typeof said === "string" ? <Struck said={said} right={right ?? speak} /> : <del>{said}</del>}</dd>
             <dt>{soft ? "Guardada" : lang === "es" ? "Significa" : "Se dice"}</dt><dd lang={lang} className="answer">{answer}</dd>
           </dl>
         )}

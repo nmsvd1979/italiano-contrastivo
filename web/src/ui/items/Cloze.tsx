@@ -29,6 +29,8 @@ export function clozeHint(answer: string, said = ""): string {
     if (mine.length === good.length && mine[0] === good[0]) return "La primera palabra y el número de palabras están bien: revisa las demás.";
   }
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
+  // «Filia» por «figlia»: la tarjeta ya enseñó «gli»; contar letras no lo recuerda (docs/loop/ronda-17-principiante.md, menor 4).
+  if (words.length === 1 && /gli/i.test(a) && !/gli/i.test(s) && /l[il]|ll|j|y/i.test(s) && plain(s)[0] === plain(a)[0]) return "Ese sonido, parecido a «li», en italiano se escribe con tres letras.";
   // «Messagio» por «messaggio»: contar letras no dice qué falta (docs/loop/ronda-15-principiante.md, menor 10).
   if (plain(s) !== plain(a) && undouble(plain(a)) === undouble(plain(s))) return plain(s).length < plain(a).length ? "Falta una letra: alguna consonante es doble y se oye más larga." : plain(s).length > plain(a).length ? "Sobra una letra: alguna consonante es simple." : "Revisa qué consonante es doble y cuál es simple.";
   // «D'accordo» tiene 8 letras y un apóstrofo: decir «9» daba la razón a «di accordo» (docs/loop/ronda-14-principiante.md, I1).

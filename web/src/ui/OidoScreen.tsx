@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { Icon } from "./kit/Icon";
 import { useEffect, useMemo, useState } from "react";
 import { useClipPlayer } from "../audio/AudioContext";
@@ -23,6 +24,7 @@ export function OidoScreen({ pack, store, seed: fixed }: { pack: ContentPack; st
   const [seed, setSeed] = useState(() => fixed ?? Date.now());   // una sola vez al abrir: con un valor por defecto se volvía a sortear en cada repintado (docs/loop/ronda-08-disenador.md, G1)
   const round = useMemo(() => buildRound(pack.minimalPairs ?? [], seed), [pack.minimalPairs, seed]);
   const [i, setI] = useState(0);
+  useTopOn(i);
   const [picked, setPicked] = useState<"a" | "b" | null>(null);
   const [results, setResults] = useState<{ trial: Trial; ok: boolean }[]>([]);
   const play = useClipPlayer();

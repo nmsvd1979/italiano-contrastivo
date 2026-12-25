@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useMemo, useState } from "react";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
@@ -17,6 +18,7 @@ export function TransformScreen({ pack, store, seed: fixed }: { pack: ContentPac
   const [seed, setSeed] = useState(() => fixed ?? Date.now());   // una sola vez al abrir: con un valor por defecto se volvía a sortear en cada letra (docs/loop/ronda-08-disenador.md, G2)
   const [units, setUnits] = useState<UnitProgress[] | null>(null);
   const [result, setResult] = useState<RunResult | null>(null);
+  useTopOn(!!result);
   useEffect(() => { void store.allUnits().then(setUnits); }, [store]);
   const round = useMemo(() => {
     if (!units) return [];

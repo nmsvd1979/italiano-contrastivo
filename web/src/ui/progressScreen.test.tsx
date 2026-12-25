@@ -31,12 +31,12 @@ describe("pantalla Progreso", () => {
     const units = [...mods[0].units.map((id) => ({ ...emptyProgress(id), completed: true, testBest: 1, mastery: "prueba" as const })), cierre];
     show(units);
     expect(screen.getByText(`${mods[0].can_do_es.length} de ${TOTAL} comprobados`)).toBeTruthy();
-    expect(screen.getAllByText("módulo completado (prueba de cierre)")).toHaveLength(mods[0].can_do_es.length);
+    expect(screen.getAllByText("módulo completado (prueba final)")).toHaveLength(mods[0].can_do_es.length);
   });
   it("un módulo saltado por la prueba de ubicación se rotula como tal, no como completado", () => {
     show(mods[0].units.map(placed));
     expect(screen.getAllByText("módulo saltado por la prueba de ubicación")).toHaveLength(mods[0].can_do_es.length);
-    expect(screen.queryByText("módulo completado (prueba de cierre)")).toBeNull();
+    expect(screen.queryByText("módulo completado (prueba final)")).toBeNull();
     expect(screen.queryByText("probado")).toBeNull();
   });
   it("lo que marcaste en un módulo en curso aparece como «marcado por ti» y ese módulo viene desplegado", () => {

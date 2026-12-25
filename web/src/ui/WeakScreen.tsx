@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useMemo, useState } from "react";
 import type { ContentPack } from "../content/load";
 import type { Item } from "../generated/item";
@@ -17,6 +18,7 @@ export function WeakScreen({ pack, store }: { pack: ContentPack; store: Store })
   const byId = useMemo(() => new Map(pack.sentences.map((s) => [s.id, s])), [pack]);
   const [result, setResult] = useState<RunResult | null>(null);
   const [intro, setIntro] = useState(true);
+  useTopOn(result ? "result" : intro);
   useStrandTimer(store, "foco", items !== null && items.length > 0 && result === null);
   useEffect(() => {
     store.allDays().then((days) => {

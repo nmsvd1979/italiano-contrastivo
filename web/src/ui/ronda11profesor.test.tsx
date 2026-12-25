@@ -5,7 +5,7 @@ import { afterEach, beforeAll, describe, expect, it } from "vitest";
 import type { ContentPack } from "../content/load";
 import { setAiOff } from "../state/ai";
 import { testItems } from "../state/steps";
-import { readPack } from "../test/realPack";
+import { askInTest, readPack } from "../test/realPack";
 import { fromItems, ItemRunner } from "./ItemRunner";
 import { glossesOf, RulesProvider, tongueOf } from "./kit/RulesContext";
 
@@ -17,7 +17,7 @@ beforeAll(() => setAiOff(true));
 afterEach(cleanup);
 
 async function verdict(u: string, es: string, said: string): Promise<string> {
-  const unit = pack.course.units.find((x) => x.id === u)!, item = [0, 1, 2, 3, 4, 5].flatMap((n) => testItems(unit, pack, n)).find((i) => i.type === "translate_es_it" && i.source_es === es)!;
+  const unit = pack.course.units.find((x) => x.id === u)!, item = [0, 1, 2, 3, 4, 5].flatMap((n) => testItems(unit, pack, n)).find((i) => i.type === "translate_es_it" && i.source_es === es) ?? askInTest(pack, unit, es)!;
   const { container, getByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([item])} theme overrideBudget={1} onFinish={() => {}} /></RulesProvider>);
   fireEvent.change(container.querySelector("textarea, input")!, { target: { value: said } });
   await act(async () => { fireEvent.click(getByText("Comprobar")); });

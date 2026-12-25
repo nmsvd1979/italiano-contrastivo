@@ -300,6 +300,7 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
     return (
       <main className="center">
         <p className="eyebrow" lang="it">{task.title}</p>
+        <div className="fb-icon big-ok" aria-hidden="true">✓</div>
         <h1>Listo</h1>
         <p>{recorded ? <>Hablaste <strong>{clock(spokenSecs)}</strong>; el tiempo ya se sumó a «Escribir y hablar».</> : "Esta vez no quedó grabado: la app no sabe cuánto hablaste, así que no suma tiempo."}</p>
         {met.length > 0 ? (
@@ -509,6 +510,9 @@ export function FluencyRun({ reading, store, onExit, onComplete, next }: { readi
   useEffect(() => { if (shown.current !== pass) { shown.current = pass; window.scrollTo?.(0, 0); } }, [pass]);
   const p = PASSES[pass];
   const show = p.showText || peek || noVoice;
+  // Al acabar el audio aparece la pregunta: se lleva la vista hasta ella, que quedaba más abajo sin que nada cambiara a la vista (docs/loop/ronda-17-disenador.md, menor 3).
+  const ask = useRef<HTMLElement>(null), waiting = finished[pass] && !!question && answers[pass] === null;
+  useEffect(() => { if (waiting) ask.current?.scrollIntoView?.({ block: "center", behavior: matchMedia?.("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); }, [waiting, pass]);
   // Sin audio, la pasada se hace leyendo en voz alta (al ritmo de la pasada): así la Fluidez no queda bloqueada.
   const readAloud = () => {
     const next = finished.map((v, k) => v || k === pass);
@@ -527,16 +531,17 @@ export function FluencyRun({ reading, store, onExit, onComplete, next }: { readi
         </NoVoiceNote>
       )}
       {!p.showText && !noVoice && <p><label><input type="checkbox" checked={peek} onChange={(e) => setPeek(e.target.checked)} /> Ver el texto</label></p>}
-      <div className="reading">
-        {reading.sentences.map((s, i) => (
-          <p key={s.id} data-playing={playing === i ? "true" : undefined}>
-            {s.speaker && <strong className="speaker">{s.speaker}: </strong>}
-            {show ? <span lang="it">{s.it}</span> : <span aria-hidden="true">· · ·</span>}
-          </p>
-        ))}
-      </div>
+      {show ? (
+        <div className="reading">
+          {reading.sentences.map((s, i) => (
+            <p key={s.id} data-playing={playing === i ? "true" : undefined}>
+              {s.speaker && <strong className="speaker">{s.speaker}: </strong>}<span lang="it">{s.it}</span>
+            </p>
+          ))}
+        </div>
+      ) : playing !== null && <p className="runner-meta" role="status">Suena la frase {playing + 1} de {reading.sentences.length}.</p>}
       {finished[pass] && question && (
-        <section aria-label="Pregunta de comprensión">
+        <section ref={ask} aria-label="Pregunta de comprensión">
           <p><strong>¿Entendiste?</strong> {question.prompt_es}</p>
           <ul className="options">
             {question.options.map((o, k) => (
@@ -551,6 +556,7 @@ export function FluencyRun({ reading, store, onExit, onComplete, next }: { readi
         {pass > 0 && <button type="button" onClick={() => { stop(); setPeek(false); setPass(pass - 1); }}>‹ Pasada anterior</button>}
         {pass < PASSES.length - 1 && <button type="button" disabled={!finished[pass] || (!!question && answers[pass] === null)} onClick={() => { stop(); setPeek(false); setPass(pass + 1); }}>Siguiente pasada →</button>}
       </p>
+      {pass < PASSES.length - 1 && (waiting ? <p><small>Responde la pregunta para seguir.</small></p> : !finished[pass] && <p><small>Escucha esta pasada entera para seguir.</small></p>)}
       <p><small>Se suma a «Soltura» el tiempo que pasas escuchando.</small></p>
       <p><button type="button" className={finished.every(Boolean) ? "primary" : ""} onClick={finished.every(Boolean) && next ? () => { stop(); next.go(); } : leave}>{finished.every(Boolean) ? next?.label ?? "Terminar" : "← Salir"}</button></p>
     </main>

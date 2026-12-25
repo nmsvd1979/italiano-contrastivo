@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { missedLine, MissedList as Missed } from "./kit/MissedList";
 import { useEffect, useState } from "react";
 import type { Item } from "../generated/item";
@@ -53,6 +54,7 @@ export function StepScreen({ unitId, step, pack, store }: { unitId: string; step
   const [done, setDone] = useState<Done | null>(null);
   const today = localDate(new Date());
   const [intro, setIntro] = useState(() => !!HOWTO[step] && !introSeen(`paso:${unitId}:${step}`, today));
+  useTopOn(done ? "done" : intro);
   useStrandTimer(store, STRAND_OF_STEP[step], done === null);
   useEffect(() => {
     store.allUnits().then((all) => setViews(moduleViews(pack.course, all).units));

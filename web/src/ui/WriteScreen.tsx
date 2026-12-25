@@ -41,14 +41,14 @@ export function looksSpanish(t: string): boolean {
 }
 export const wordCount = (t: string): number => t.trim().split(/\s+/).filter(Boolean).length;
 
-export function OwnText({ store, prompt_es, message, checklist, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false, pack, draftKey, afterSent, level }: {
+export function OwnText({ store, prompt_es, message, checklist, find, onChecked, minWords = OWN_TEXT_MIN_WORDS, onReviewed, exam = false, pack, draftKey, afterSent, level }: {
   /** Con el contenido a mano se comprueba que el texto esté en italiano (no en español ni con la misma palabra repetida). */ pack?: Pick<ContentPack, "sentences" | "readings"> & { verbs?: ContentPack["verbs"] };
   /** Guarda el borrador en este teléfono con esta clave, para no perderlo si se cierra la app. */ draftKey?: string;
   /** Examen: se entrega una sola vez y la corrección aparece después, no mientras escribes. */ exam?: boolean;
   /** Va justo después de entregar, antes de las correcciones. */ afterSent?: ReactNode; /** Nivel del texto, para el encargo a otra IA. */ level?: "A1" | "A2" | "B1";
   store: Store; prompt_es?: string; onChecked?: () => void;
   /** Mensaje en italiano que se contesta (con su traducción a pedido) y qué debe hacer la respuesta (plan de mejoras 2.19). */
-  message?: { from: string; it: string; es: string }; checklist?: string[];
+  message?: { from: string; it: string; es: string }; checklist?: string[]; /** Lo que pide la consigna y se puede buscar: [nombre, patrón]. */ find?: [string, string][];
   /** Palabras mínimas para que el texto cuente (por defecto 20; el examen de hito pide 70). */ minWords?: number;
   /** Se llama con el texto revisado (palabras y errores típicos encontrados) o con `null` si lo editas después de revisarlo. */ onReviewed?: (r: { words: number; errors: number } | null) => void;
 }) {
@@ -58,6 +58,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: reviewErrors(draft.text, pack?.verbs) } : null));
   const about = useMemo(() => (pack && "course" in pack && "lexemes" in pack ? { tongue: tongueOf(pack as ContentPack), italian: italianOf(pack as ContentPack) } : {}), [pack]);
   const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs, about) : []), [checked, pack, about]);
+  const absent = checked && !problem ? (find ?? []).filter(([, re]) => !new RegExp(`(?<!\\p{L})(?:${re})(?!\\p{L})`, "iu").test(checked.text)).map(([name]) => name) : [];
   const counts = !!onChecked && !!checked && wordCount(checked.text) >= minWords && !problem, slips = checked ? checked.errors.length + extra.length : 0;
   return (
     <section className="own-text">
@@ -80,6 +81,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {counts && <p className="note" role="status"><strong>Este paso queda hecho.</strong> {slips > 0 ? `Pero la app ve ${slips === 1 ? "un error" : `${slips} errores`}, y puede haber más que no reconoce: arréglalo${slips === 1 ? "" : "s"} arriba y vuelve a tocar «Revisar».` : "La app no comprueba si hiciste todo lo que pide la consigna: repásalo tú."}</p>}
+      {checked && absent.length > 0 && <p className="note" role="status">En tu texto no encuentro {absent.length > 1 ? `${absent.slice(0, -1).join(", ")} ni ${absent.at(-1)}` : absent[0]}, y la consigna lo pide. Añádelo y vuelve a tocar «Revisar».</p>}
       {checked && afterSent}
       {checked && (
         <section aria-live="polite" style={{ marginTop: 16 }}>

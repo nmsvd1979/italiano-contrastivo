@@ -1,5 +1,7 @@
 import { readFileSync } from "node:fs";
 import type { ContentPack } from "../content/load";
+import type { Item } from "../generated/item";
+import { testItems } from "../state/steps";
 
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 
@@ -40,4 +42,10 @@ export function twoLevelPack(a2Milestone = false): ContentPack {
       units: [...units, b1],
     },
   } as ContentPack;
+}
+
+/** La pregunta de la prueba para una frase de la lección, esté hoy en la práctica o en la prueba: al regenerar el contenido, las frases cambian de sitio. */
+export function askInTest(pack: ContentPack, unit: ContentPack["course"]["units"][number], es: string): Item | undefined {
+  const mine = new Set(Object.values(unit.parts!).flat()), id = pack.sentences.find((s) => s.es === es && mine.has(s.id))?.id;
+  return id ? testItems({ ...unit, parts: { ...unit.parts!, prueba: [id] } }, pack, 0).find((i) => i.type === "translate_es_it" && i.source_es === es) : undefined;
 }

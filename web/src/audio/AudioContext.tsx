@@ -1,6 +1,6 @@
 import { createContext, type ReactNode, useContext, useMemo } from "react";
 import type { ContentPack } from "../content/load";
-import { comunitariaFile, say, type SpeakResult } from "../ui/speech";
+import { comunitariaFile, forVoice, say, type SpeakResult } from "../ui/speech";
 import { type AudioIndex, audioIdFor } from "./clips";
 
 type Pack = Pick<ContentPack, "sentences" | "lexemes" | "readings"> & Partial<Pick<ContentPack, "course" | "speaking">>;
@@ -15,8 +15,8 @@ export function AudioProvider({ pack, index, words = new Map(), children }: { pa
 export function usePlayer(): (text: string, rate?: number) => Promise<SpeakResult> {
   const ctx = useContext(Ctx);
   return (text, rate = 1) => {
-    const clipId = ctx ? audioIdFor(text, ctx.pack) : undefined;
-    return say(text, { nativeFile: ctx?.words.get(text), clipId, index: ctx?.index, rate });
+    const spoken = forVoice(text), clipId = ctx ? audioIdFor(spoken, ctx.pack) : undefined;
+    return say(text, { nativeFile: ctx?.words.get(spoken), clipId, index: ctx?.index, rate });
   };
 }
 
@@ -35,9 +35,10 @@ export function useHasHuman(): (text: string) => boolean {
 /** Cómo sonará un texto: con clip (voz sintética) o con la voz del sistema, y la función que lo reproduce. */
 export function useSay(text: string): { source: "native" | "comunitaria" | "clip" | "system"; play: (rate?: number) => Promise<SpeakResult> } {
   const ctx = useContext(Ctx);
-  const clipId = ctx ? audioIdFor(text, ctx.pack) : undefined;
+  const spoken = forVoice(text);   // «timido/a» suena con el clip de «timido», no con la voz del sistema
+  const clipId = ctx ? audioIdFor(spoken, ctx.pack) : undefined;
   const hasClip = !!clipId && !!ctx?.index.has(clipId);
-  const nativeFile = ctx?.words.get(text);
+  const nativeFile = ctx?.words.get(spoken);
   const source = nativeFile ? (comunitariaFile(nativeFile) ? "comunitaria" : "native") : hasClip ? "clip" : "system";
   return { source, play: (rate = 1) => say(text, { nativeFile, clipId, index: ctx?.index, rate }) };
 }

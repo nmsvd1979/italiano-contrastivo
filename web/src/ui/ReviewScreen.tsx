@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Item } from "../generated/item";
 import { EmptyState, Loading } from "./kit/EmptyState";
@@ -35,6 +36,7 @@ export function ReviewScreen({ pack, store, now }: { pack: ContentPack; store: S
   const [revealed, setRevealed] = useState(false);
   const [saveError, setSaveError] = useState(false);
   const [intro, setIntro] = useState(true);   // «Antes de empezar»: una vez por día
+  useTopOn(`${intro}:${i}`);
   useStrandTimer(store, "foco");
   const [lost, setLost] = useState<MissedLine[]>([]);   // lo que se escapó en la tanda: se cuenta y se muestra al final
   const [right, setRight] = useState<Map<string, number>>(new Map());   // veces que acertaste cada tarjeta

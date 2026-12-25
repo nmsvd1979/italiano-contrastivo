@@ -1,3 +1,4 @@
+import { useTopOn } from "./kit/useScrollTop";
 import { useEffect, useState } from "react";
 import type { ContentPack, Resource } from "../content/load";
 import { currentView } from "../state/course";
@@ -24,6 +25,7 @@ export function RealScreen({ pack, store, id }: { pack: ContentPack; store: Stor
   const [done, setDone] = useState<{ before: boolean; week: number } | null>(null);   // si la fila de Hoy ya estaba hecha, y lo que suma la semana
   const [turn, setTurn] = useState(0);   // «Prefiero otro recurso» pasa al siguiente aquí mismo
   const [back] = useState(hub);
+  useTopOn(!!done);
   useEffect(() => {
     void store.allUnits().then((u) => setOwn(currentView(moduleViews(pack.course, u).units)?.unit.level.replace("+", "") ?? "A1")).catch(() => setOwn("A1"));
   }, [pack, store]);
