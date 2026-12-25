@@ -25,7 +25,7 @@ function agrees(d: string, n: string): boolean {
 }
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const inNoun = (w: string) => NP.test(w) || isDeterminer(w);
-export function themeSlip(said: string, right: string, accepted: readonly string[], target: string | undefined, verbs?: VerbsDoc): boolean {
+export function themeSlip(said: string, right: string, accepted: readonly string[], target: string | undefined, verbs?: VerbsDoc, codes: readonly string[] = []): boolean {
   if (!target) return false;
   const t = wordsOf(target), mine = wordsOf(said), good = wordsOf(right), all = [right, ...accepted].map((a) => ` ${wordsOf(a).join(" ")} `), has = (ws: readonly string[]) => all.some((a) => a.includes(` ${ws.join(" ")} `));
   // Lo evaluado es un artículo: tiene que ir delante de la misma palabra que en la respuesta.
@@ -38,8 +38,9 @@ export function themeSlip(said: string, right: string, accepted: readonly string
     if (at > 0 && inNoun(d) && !has([d, n]) && !agrees(d, n)) return true;
   }
   const text = said.toLowerCase().replace(/[’`´]/g, "'"), spot = new RegExp(`(?<!\\p{L})${t.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("[^\\p{L}\\d]+")}(?!\\p{L})`, "gu"), places = [...text.matchAll(spot)].map((m) => [m.index, m.index + m[0].length] as const);
+  // «Non ascolta ai suoi genitori»: la «a» de más se corrige, pero la palabra de la lección está bien (docs/loop/ronda-17-principiante.md, menor 1).
   const aboutNoun = t.some((w) => inNoun(w) || !!nounOf(w));
-  const slips = [...ownPatterns(said, { verbs }).map((r) => ({ start: r.start, end: r.start + r.bad.trimEnd().length, good: r.good })), ...detectErrors(said).map((e) => ({ start: e.start, end: e.end, good: e.suggestion }))];
+  const slips = [...ownPatterns(said, { verbs }).filter((r) => codes.includes("ERR_PERSONAL_A") || !/no se pone «a» delante de la persona/.test(r.why)).map((r) => ({ start: r.start, end: r.start + r.bad.trimEnd().length, good: r.good })), ...detectErrors(said).filter((e) => e.code !== "ERR_PERSONAL_A" || codes.includes(e.code)).map((e) => ({ start: e.start, end: e.end, good: e.suggestion }))];
   return slips.some((s) => {
     const bad = wordsOf(said.slice(s.start, s.end)), rest = wordsOf(said.slice(s.end))[0];
     if (!bad.length || has([...bad, ...(rest ? [rest] : [])])) return false;

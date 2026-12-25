@@ -120,7 +120,7 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   // «Mia sorella ha alta»: ser y estar son «essere».
   for (const m of all("(?<![\\p{L}'’])(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:(?:molto|così|troppo|tanto|un po['’]|sempre)\\s+)?(\\p{L}+)(?=\\s*(?:[.,!?]|$|(?:e|ma)(?!\\p{L})))")) {
     const w = lower(m[2]);
-    if (adjOf(w)?.kind === "A" && adjOf(w)!.g && !tagsOf(w).some((t) => /^[MFP]/.test(t)) && !FIXED.test(w) && !DETS.has(w) && !/(?:[aiu]t|[rstn]t|[eo]lt|s|rt)[oaie]$/.test(w)) add(m.index, m[1], TO_ESSERE[lower(m[1])], "«Ser» y «estar» son «essere»; «avere» es «tener».");
+    if (adjOf(w)?.kind === "A" && adjOf(w)!.g && !tagsOf(w).some((t) => /^[MFP]/.test(t)) && !FIXED.test(w) && !DETS.has(w) && !/^nessun/.test(w) && !/(?:[aiu]t|[rstn]t|[eo]lt|s|rt)[oaie]$/.test(w)) add(m.index, m[1], TO_ESSERE[lower(m[1])], "«Ser» y «estar» son «essere»; «avere» es «tener».");
   }
   // «Io parla», «tu parlo»: cada persona tiene su forma.
   for (const m of all(`(?<=^|[.!?,;:]\\s*|(?<!\\p{L})(?:e|ma|perché|quando|se|anche)\\s)(io|tu|lui|lei|noi|voi|loro)\\s+(?:non\\s+)?(?:${CLIT}\\s+)?(\\p{L}+)(?!\\p{L})(?!['’])`)) {

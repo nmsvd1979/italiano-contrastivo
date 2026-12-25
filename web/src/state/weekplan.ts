@@ -146,6 +146,9 @@ function lessonRow(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples
   // Si lo de hoy fue otra lección, no se da por hecha la que tocaba (docs/loop/ronda-15-disenador.md, menor 12).
   const at = (id?: string) => pack.course.units.findIndex((u) => u.id === id), studied = (day.stepsDone ?? []).flatMap((k) => /^(u\d+):/.exec(k)?.[1] ?? []);
   const touched = !unit || !studied.length || studied.some((id) => at(id) <= at(unit.view.unit.id)) || studied.length < (day.stepsDone ?? []).length;
+  // Un día de solo prueba final no es «Lección ✓»: se dice lo que fue (docs/loop/ronda-17-disenador.md, menor 5).
+  const only = (day.stepsDone ?? []).filter((k) => /^(?:u\d+|mod):/.test(k)), tests = only.length > 0 && only.every((k) => /^mod:\w+:cierre$/.test(k));
+  if (tests && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Prueba final", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
   if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: touched ? "Hecho hoy" : "Tu tiempo de lección de hoy ya está", minutes: min(spent), href, done: true };
   const fit: typeof steps = [];
   let acc = 0;

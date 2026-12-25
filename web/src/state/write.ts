@@ -201,6 +201,7 @@ export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Pala
 export const hasTarget = (answer: string, target?: string): boolean => {
   if (!target) return false;
   const said = ` ${clean(answer)} `, want = clean(target);
+  if (want.endsWith("'") && said.includes(` ${want}`)) return true;   // «dell'» va pegado a lo que sigue: «vorrei dell'acqua» (docs/loop/ronda-17-profesor.md, menor 3)
   return said.includes(` ${want} `) || (want.length > 2 && (said.includes(`'${want} `) || said.includes(`-${want} `)));
 };
 /**

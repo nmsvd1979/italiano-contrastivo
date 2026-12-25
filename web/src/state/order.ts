@@ -15,6 +15,9 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
   const m = mine.map((w) => w.toLowerCase()), r = right.map((w) => w.toLowerCase());
   const next = (list: string[], w: string) => list[list.indexOf(w) + 1];
   const once = (w: string) => r.indexOf(w) === r.lastIndexOf(w);
+  // «Io Sara mi chiamo»: el nombre va detrás de «mi chiamo», no entre el sujeto y el verbo (docs/loop/ronda-17-disenador.md, menor 12).
+  const name = /(?:^| )(?:mi chiamo|ti chiami|si chiama) (\p{L}+)$/u.exec(r.join(" ").replace(/[.!?]/g, ""))?.[1];
+  if (name && /^(?:io|tu|lui|lei) (\p{L}+) (?:mi|ti|si) chiam/u.exec(m.join(" "))?.[1] === name) return true;
   return r.some((w, i) => {
     if (!once(w)) return false;
     const mineNext = next(m, w);

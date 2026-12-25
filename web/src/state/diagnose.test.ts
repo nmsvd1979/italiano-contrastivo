@@ -22,7 +22,7 @@ describe("«Tu error»: el error concreto", () => {
   });
   it("artículo, preposición, pronombre", () => {
     expect(d("Il zaino è nuovo.", "Lo zaino è nuovo.")[0]).toMatch(/^Artículo: delante de «zaino» va «lo»/);
-    expect(d("Vado in Roma.", "Vado a Roma.")[0]).toMatch(/«in»: se dice «a»\. Con ciudades/);
+    expect(d("Vado in Roma.", "Vado a Roma.")[0]).toMatch(/«in Roma»: se dice «a Roma»\. Con ciudades/);
     expect(d("Ti amo io.", "Mi amo io.")[0]).toMatch(/^Pronombre/);
   });
   it("acento, doble, terminación, ortografía", () => {

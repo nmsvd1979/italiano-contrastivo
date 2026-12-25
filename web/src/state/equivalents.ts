@@ -1,4 +1,4 @@
-import { conjugate, nounOf, verbForms } from "./lexicon";
+import { adjOf, conjugate, inflect, nounOf, verbForms } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -103,6 +103,10 @@ const RULES: Rule[] = [
   { es: /\bautos?\b|\bautomóvil\b|\bcoche\b|\bcarro\b/i, sets: withArticle("macchina", "auto") },
   { es: /\bmapa\b/i, sets: [["mappa", "cartina"]] },
   { es: /\brefrigerador\b|\bnevera\b/i, sets: [["frigorifero", "frigo"]] },
+  // «È migliore» y «è meglio»: la primera es la de manual y la segunda, la de todos los días. «È meglio andare» es otra cosa (docs/loop/ronda-17-profesor.md, G1).
+  ...([["meglio", "migliore", "è|era|sarà|sembra"], ["meglio", "migliori", "sono|erano|saranno|sembrano"]] as const).map(([from, to, be]) => ({ es: /\bmejor(?:es)?\b/i, sets: [[from, to]], when: (c: { from: string; before: string; after: string }) => c.from === from && new RegExp(`(?<!\\p{L})(?:${be})\\s+(?:(?:molto|tanto|anche|ancora|decisamente|sicuramente|assai)\\s+)?$`, "iu").test(c.before) && /^\s*(?:[.!?,]|$|(?:il|lo|la|i|gli|le|di|del|dello|della|dei|degli|delle|quest\p{L}|quell?\p{L}?|mi[ao]|tu[ao])(?!\p{L})|(?:l|dell|quest|quell)['’])/iu.test(c.after) && !/^\s*di (?:no|sì|niente|così|solito)(?!\p{L})/iu.test(c.after) })),
+  { es: /\bplan(?:es)?\b/i, sets: [["piani", "programmi", "progetti"]], when: (c) => !/(?<!\p{L})(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|\d+)\s+$/iu.test(c.before) },
+  ...([["merito", "mi merito"], ["meriti", "ti meriti"], ["merita", "si merita"], ["meritano", "si meritano"]] as const).map(([one, own]) => ({ es: /\bmere[cz]/i, sets: [[one, own]], when: (c: { before: string; after: string }) => !/(?<!\p{L})(?:mi|ti|si|lo|la|li|le|se)\s+$/iu.test(c.before) && /^\s+(?:un|una|il|lo|la|i|gli|le|di)(?!\p{L})/iu.test(c.after) })),
   { es: /\bbicicleta\b|\bbici\b/i, sets: [["bicicletta", "bici"]] },
   { es: /\bbicicletas\b|\bbicis\b/i, sets: [["biciclette", "bici"]] },
   { es: /\bfotos\b|\bfotografías\b/i, sets: [["foto", "fotografie"]] },
@@ -313,6 +317,23 @@ const fullThis = (it: string): string[] => { const m = /(?<!\p{L})([Qq]uest)['�
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
  */
+/**
+ * «Alcuni animali si riproducono negli zoo» = «Qualche animale si riproduce negli zoo»: «qualche» va con el singular, y el verbo también. Se le
+ * corregía «riproducono», que con «qualche» está mal (docs/loop/ronda-17-profesor.md, I6). Si algo más concuerda con el sujeto, no se arma nada.
+ */
+export function withQualche(it: string, es: string): string[] {
+  const m = /^(.*?)(?<!\p{L})(alcuni|alcune)\s+(\p{L}+)(.*)$/iu.exec(it), noun = m && nounOf(m[3].toLowerCase());
+  if (!m || !noun || noun.n === "s" || !/(?<!\p{L})(?:algun[oa]s|un[oa]s)(?!\p{L})/iu.test(es)) return [];
+  const one = noun.n === "p" ? inflect(m[3].toLowerCase(), noun.g === "m" ? "Ms" : "Fs") : m[3], after = /^\s+(\p{L}+)/u.exec(m[4])?.[1].toLowerCase() ?? "";
+  if (!one || (adjOf(after)?.n === "p" && !verbForms(after).length)) return [];   // «alcuni amici simpatici»
+  const head = m[1].trim(), start = !head || /[,:;]$/.test(head) || /^(?:e|ma|perché|quando|che)$/iu.test(head), word = start && !head ? "Qualche" : "qualche";
+  if (/(?:^|\s)ci sono$/iu.test(head)) return [`${m[1].replace(/ci sono(\s+)$/iu, (x, gap: string) => (x[0] === "C" ? "C'è" : "c'è") + gap)}${word} ${one}${m[4]}`];
+  if (!start) return / (?:sono|erano|hanno|avevano) $/iu.test(m[1]) ? [] : [`${m[1]}${word} ${one}${m[4]}`];
+  const verb = /^(\s+(?:non\s+)?(?:(?:si|ci|mi|ti|lo|la|li|le|gli)\s+)?)(\p{L}+)(.*)$/iu.exec(m[4]), form = verb && verbForms(verb[2].toLowerCase()).find((f) => f.person === 5);
+  if (!verb || !form || /^(?:essere|avere|stare)$/.test(form.inf)) return [];
+  const single = conjugate(verb[2].toLowerCase(), `${form.tense}2`);
+  return single ? [`${m[1]}${word} ${one}${verb[1]}${single}${verb[3]}`] : [];
+}
 export function equivalents(it: string, es: string | undefined): string[] {
   const out = [it];
   if (!es) return out;
@@ -326,7 +347,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   const present = presentOf(it, es);
   if (present) out.push(present);
   out.push(...quandoTense(it, es));
-  for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es));
+  for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es), ...withQualche(x, es));
   // «Posso aiutarti» = «ti posso aiutare»; «quest'orologio» = «questo orologio» (docs/loop/ronda-14.md, I).
   for (const x of [...out]) out.push(...climb(x), ...fullThis(x));
   const usual = /^(È|Era|Sono) (generalmente|normalmente|probabilmente) (?=\p{Ll})/u.exec(it);   // «È generalmente difficile» = «Generalmente è difficile»

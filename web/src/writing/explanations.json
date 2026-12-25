@@ -12,7 +12,7 @@
   "ERR_LEXICAL_LEAK": "Palabra española usada tal cual o italianizada sin existir en italiano ('pregunta', en italiano domanda).",
   "ERR_OPINIONE": "Para opinar se dice secondo me (no *secondo io) y para estar de acuerdo, sono d'accordo (no *sto d'accordo ni *di accordo). Con el mismo sujeto el italiano usa di + infinitivo: credo di avere ragione, penso di sì.",
   "ERR_PERSONAL_A": "El español marca el objeto directo animado con 'a'; el italiano no. Verbos típicos: cercare, chiamare, aspettare, vedere, aiutare.",
-  "ERR_POSSESSIVE_ARTICLE": "En italiano el posesivo lleva artículo (il mio libro), salvo con parentesco singular (mio fratello). El español 'mi libro' no lo lleva, y 'mi hermano' tampoco, lo que induce a omitirlo o a sobreusarlo.",
+  "ERR_POSSESSIVE_ARTICLE": "En italiano el posesivo lleva artículo (il mio libro), salvo con un solo familiar (mio fratello). En español «mi libro» no lo lleva: por eso es fácil olvidarlo, o ponerlo también con la familia.",
   "ERR_PP_AUSILIARE": "El español usa siempre «haber» (he estado, me ha gustado, se ha quedado). En italiano estos verbos piden essere: sono stato, mi è piaciuto, sono rimasto, sono diventato, sono riuscito. Al revés, verbos como camminare, viaggiare, dormire o nuotare piden avere: ho camminato (no *sono camminato).",
   "ERR_PREP_ARTICLE_CONTRACTION": "El italiano funde preposición y artículo (a + la = alla, in + la = nella); el español las deja separadas: «a la», «en la».",
   "ERR_PREP_FIXED_GOV": "Cada verbo lleva su preposición fija, y a veces no es la del español: venire da (venir de), pensare a (pensar en), cercare di (tratar de).",

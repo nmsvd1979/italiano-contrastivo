@@ -17,6 +17,9 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^dormitori[oi]$/, "el de un cuartel o un internado, con muchas camas", /dormitorio|cuarto|habitaci/, /^(?:camer[ae]|stanz[ae])$/],
   [/^abitazion[ei]$/, "la vivienda, la casa entera", /habitaci/, /^(?:camer[ae]|stanz[ae])$/],
   [/^bagn(?:ars?i?|armi|arti|arci|arvi|o|i|a|iamo|ate|ano|at[oaie])$/, "mojar", /bañ|duch/, /^(?:bagno|doccia)$/],
+  // La app «no conocía» la trampa que la propia lección enseña (docs/loop/ronda-17-profesor.md, I3).
+  [/^intervist[ae]$/, "la que hace un periodista", /entrevista/, /^colloqui[o]?$/],
+  [/^uffici[o]?$/, "la oficina", /oficios?(?!\p{L})/u, /^mestier[ei]$/],
   [/^novell[ae]$/, "un cuento", /novelas?/, /^romanz[oi]$/],
   [/^accident[ei]$/, "un imprevisto o una desgracia; el de tránsito es otra palabra", /accident/, /^incident[ei]$/],
   [/^partit[ae]$/, "un partido", /partida|salida/, /^partenz[ae]$/],

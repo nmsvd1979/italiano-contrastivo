@@ -321,7 +321,9 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
   (OPTIONAL_SUBJECT.has(one) && !/^(con|per|di|da|a|su|tra|fra|come)$/.test(prev ?? "")) || (ARTICLES.has(one) && !!next && LANGUAGE.test(next) && /^(parl|studi|impar)/.test(prev ?? "")) || (one === "in" && !!next && LANGUAGE.test(next));
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
-export const isCertain = (cause: string): boolean =>
+export const isCertain = (cause: string): boolean => isSure(cause) || /^Terminación: «[^»]+», no «[^»]+»\. Concuerda/.test(cause);
+/** Lo mismo, sin la terminación suelta: dentro de `diagnose`, si otra regla sabe con qué palabra concuerda, lo dice ella. */
+const isSure = (cause: string): boolean =>
   /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Forma del adverbio|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /**
@@ -329,7 +331,7 @@ export const isCertain = (cause: string): boolean =>
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Forma del verbo: «[^»]+» no existe|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida|Mandato negativo|Relativo: |Comparación: |Orden de las palabras|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Forma del verbo: «[^»]+» no existe|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida|Mandato negativo|Relativo: |Comparación: |Orden de las palabras|Forma corta|Falta la preposición «|Terminación: «[^»]+», no «[^»]+»\. Concuerda|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -366,20 +368,24 @@ const UNSURE = " La app no sabe si lo tuyo también vale.";
  * dice que no se parece. Se compara con la respuesta aceptada más parecida (`ctx.accepted`), y `right` gana los empates.
  */
 export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): string[] {
-  const seen = explain(said, right, ctx);
-  if (seen.some(isCertain)) return seen;
+  let seen = explain(said, right, ctx);
+  // Lo que se nombra tiene que estar en la frase que se muestra: con «Merito una promozione» delante se decía «aquí va «carriera»», que es de otra
+  // versión guardada (docs/loop/ronda-17-profesor.md, I4).
+  const shown = new Set([...words(right), ...words(said)]), others = new Set((ctx.accepted ?? []).flatMap(words).filter((w) => !shown.has(w)));
+  if (seen.some((n) => /(?:aquí va|va|es|dice|falta) «([^»]+)»/i.test(n) && [...n.matchAll(/«([^»]+)»/g)].some((m) => words(m[1]).some((w) => others.has(w))))) { const again = explain(said, right, ctx, false, true); if (again.some(isSure) || !seen.some(isSure)) seen = again; }
+  if (seen.some(isSure)) return seen;
   // Nada seguro al comparar: las reglas del texto propio («non capo», «la cena è lista») pueden ver el error en la frase sola.
   const again = explain(said, right, ctx, true);
-  if (again.some(isCertain)) return again;
+  if (again.some(isSure)) return again;
   // Una sola palabra distinta, y es otra forma de la misma: se sabe qué forma es.
   const all = [right, ...(ctx.accepted ?? [])], forms = formErrors(said, closest(said, all), all);
   return forms.length ? [...forms.map((f) => f.text), ...seen.filter((s) => !forms.some((f) => f.of.some((w) => s.toLowerCase().includes(`«${w}»`))))].slice(0, 3) : seen;
 }
-function explain(said: string, right: string, ctx: DiagnoseCtx, general = false): string[] {
+function explain(said: string, right: string, ctx: DiagnoseCtx, general = false, /** Solo contra la frase que se muestra. */ only = false): string[] {
   const all = [right, ...(ctx.accepted ?? [])], stuck = new RegExp(`[aeiu]r(?:${CLITIC})(?!\\p{L})`, "iu").test(said);
   // Se explica respecto de la frase que se muestra; otra versión guardada solo cuenta si se parece de verdad. Con «Loro sono bene» se comparaba con
   // «Loro si sentono bene», que nadie veía, y salía «Falta «si»» (docs/loop/ronda-13-profesor.md, I1).
-  const near = (t: string) => { const c = closest(t, stuck ? [...all, ...all.map(attached)] : all); return c === right || closeness(t, c) >= NEAR_ENOUGH ? c : right; }, ref = near(said);
+  const near = (t: string) => { if (only) return right; const c = closest(t, stuck ? [...all, ...all.map(attached)] : all); return c === right || closeness(t, c) >= NEAR_ENOUGH ? c : right; }, ref = near(said);
   // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
   // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
   // «Para» suele ser «per», pero la respuesta dice «fa bene alla salute»: el consejo no puede contradecir lo que se muestra (docs/loop/ronda-13-disenador.md, I5).
@@ -393,21 +399,21 @@ function explain(said: string, right: string, ctx: DiagnoseCtx, general = false)
     const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });
     return [...used.reverse().map((s) => ({ text: s.note })), ...compare(text, near(text), ctx)];
   };
-  const first = slips.filter((s) => s.first), seen = fix(first).filter((n) => isCertain(n.text)).flatMap((n) => n.of ?? []);
+  const first = slips.filter((s) => s.first), seen = fix(first).filter((n) => isSure(n.text)).flatMap((n) => n.of ?? []);
   const compared = fix(slips.filter((s) => s.first || !s.bad.some((w) => seen.includes(w))));
   // Los errores típicos, por su causa (typicalErrors.ts). Si la comparación ya nombró con certeza algo de esas palabras, queda lo suyo; si solo dijo
   // «la respuesta dice otra cosa» o «Terminación», queda la causa.
   const quoted = (n: Note) => n.of ?? [...n.text.matchAll(/«([^»]*)»/g)].flatMap((m) => words(m[1]));
-  const sure = compared.filter((n) => isCertain(n.text)).flatMap(quoted);
+  const sure = compared.filter((n) => isSure(n.text)).flatMap(quoted);
   const typical = compared.length ? typicalErrors(said, ref, all, ctx).filter((t) => ROOT_CAUSES.has(t.kind) || !t.of.some((w) => sure.includes(w))) : [];
   // Con «mancare» al revés (o «noi piacciono», o «ha avuto» por «hubo»), la persona y el pronombre también salen mal, pero son la consecuencia: se dice solo la causa.
   const upside = new Set(typical.filter((t) => ROOT_CAUSES.has(t.kind)).flatMap((t) => [...t.of, ...t.want]));
   const covered = new Set(typical.flatMap((t) => [...t.of, ...t.want]));
-  const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !upside.size || (!/^Tu respuesta no se parece/.test(n.text) && !quoted(n).some((w) => upside.has(w)))).filter((n) => !typical.length || isCertain(n.text) || !quoted(n).some((w) => covered.has(w)))];
+  const notes = [...typical.map(({ text, of }): Note => ({ text, of })), ...compared.filter((n) => !upside.size || (!/^Tu respuesta no se parece/.test(n.text) && !quoted(n).some((w) => upside.has(w)))).filter((n) => !typical.length || isSure(n.text) || !quoted(n).some((w) => covered.has(w)))];
   // «I voti» por «le note»: si la palabra es otra, su artículo no es un error aparte (docs/loop/ronda-10-profesor.md, I5).
   const swapped = notes.flatMap((n) => n.text.match(/^Falso amigo: .*Aquí va «([^»]+)»/)?.[1] ?? []), told = notes.filter((n) => !swapped.some((w) => n.text.startsWith(`Artículo: con «${w}»`)));
   // Primero lo que se sabe seguro: es lo único que se ve sin desplegar. El artículo que cambia porque cambió la palabra va después de la palabra.
-  const rank = (n: Note) => (!isCertain(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
+  const rank = (n: Note) => (!isSure(n.text) ? 2 : /^Artículo: con/.test(n.text) ? 1 : 0);
   const firm = told.filter((n) => !n.maybe).sort((x, y) => rank(x) - rank(y)), mine = words(said), maybe = told.filter((n) => n.maybe);
   const doubts = [...new Set(maybe.filter((n) => words(n.maybe!).every((w) => mine.includes(w))).map((n) => `«${n.maybe}»`))];
   // Si solo se sabe el artículo, porque cambió la palabra, primero va la palabra.
@@ -562,9 +568,12 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
       if (moved.has(r) && one) return;
       if (one && PRONOUNS.has(r) && !ARTICLES.has(r) && a.some((x) => x.length > r.length + 2 && x.endsWith(r))) return;   // «portami» ya lleva el «mi»
       if (one && /^(?:del|dello|della|dell'|dei|degli|delle)$/.test(r) && (!prev || verbish(prev) || prev === "ci")) return;   // «(dei) gatti», «(della) pizza»: con o sin, vale
+      // «L'ho incontrata»: ahí «l'» es el pronombre, no un artículo (docs/loop/ronda-17-profesor.md, I7).
+      if (one && r === "l'" && AVERE.test(next ?? "")) { const long = a.some((x) => /^(?:lui|lei|loro|quest[oa]|quell[oa])$/.test(x)); out.push(long ? { of: del, text: `La respuesta de la app lleva también el pronombre «l'».${UNSURE}`, maybe: r } : { of: del, text: `Pronombre: falta «l'» («lo» o «la») delante del verbo: «${show(b.slice(j, j + 3))}».` }); return; }
       const isArticle = one && ARTICLES.has(r) && !!next && !(PRONOUNS.has(r) && idx?.has(next) && !ctx.gloss?.(next));
       if (isArticle && !(prev === "e" && next === "quarto") && (a[i] !== next || (POSSESSIVE.test(next!) ? !b[j + 2] : prev))) { out.push({ of: del, text: `La respuesta de la app lleva también el artículo «${r}».${UNSURE}`, maybe: r }); return; }
-      if (isArticle) { out.push({ of: del, text: `Falta el artículo: «${r}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» el italiano lo pone (il mio libro).` : ""}` }); return; }
+      if (isArticle) { out.push({ of: del, text: `Falta el artículo: «${r}».${POSSESSIVE.test(next!) ? ` Delante de «${next}» va el artículo (il mio libro, il mio amico); solo se quita con un familiar en singular (mio padre).` : ""}` }); return; }
+      if (ins.some((x) => names.has(x))) { out.push({ of: del, text: `Falta «${show(ins)}»: sin eso la frase está incompleta.` }); return; }   // «mi chiamo» por «Io mi chiamo Luis» (docs/loop/ronda-17-disenador.md, menor 12)
       const needed = ins.every((x) => !CONTENT(x)) && !(one && (/^(?:lo|la|li|le|gli|ne|vi)$/.test(r) || (r === "ci" && !(/^(?:vuol|vogl|vorr|è|sono|era|sarà)/.test(next ?? "") && next === a[i]))));
       out.push(needed ? { text: `Falta «${show(ins)}».` } : { text: `La respuesta de la app lleva también «${show(ins)}».${UNSURE}`, maybe: show(ins) });
       return;

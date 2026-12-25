@@ -53,6 +53,18 @@ describe("detectErrors: no marca italiano correcto", () => {
   });
 });
 
+describe("calcos frecuentes que faltaban (ronda 17 del loop)", () => {
+  it("«al dentista», «vieni a me», «in Stati Uniti» y «più forte che il lupo» se avisan con su forma", () => {
+    const fixed = (s: string) => detectErrors(s).map((e) => e.suggestion);
+    expect(fixed("Vado al dentista domani.")).toEqual(["dal"]); expect(fixed("Vieni a me!")).toEqual(["da"]);
+    expect(fixed("Ho amici in Stati Uniti.")).toEqual(["negli"]); expect(fixed("Il leone è più forte che il lupo.")).toEqual(["del"]);
+    expect(fixed("Non c'è problemi.")).toEqual(["ci sono"]); expect(fixed("Non ci sono nessun problema.")).toEqual(["c'è"]);
+  });
+  it("sin falsas alarmas en frases parecidas que están bien", () => {
+    for (const s of ["Chiedo al medico.", "È più facile che il treno arrivi tardi.", "È meno probabile che lo faccia.", "È più fortunato che intelligente.", "Chi c'è domani sera?", "Non c'è crisi."]) expect(detectErrors(s), s).toEqual([]);
+  });
+});
+
 describe("detectErrors con los calcos del corpus", () => {
   it("cada calco generado se detecta con su código", () => {
     // «ha uscito / ha entrato / ha salito» son válidos como transitivos: el detector no los marca a propósito.
@@ -63,11 +75,13 @@ describe("detectErrors con los calcos del corpus", () => {
     // «se n'ha andato»: el auxiliar pegado a un clítico elidido (n'ha) queda fuera del detector a propósito (límite conocido).
     // «ci sono la domenica» puede ser «estoy allí el domingo» (ci = ahí): el detector no lo marca.
     const ciSono = /\bci sono (?:il|la|lo|l')\b/i;
+    // «Non ha vento» (del español «no hay»): «non ha zucchero» puede ser «no tiene azúcar»; no se arriesga.
+    const haDeHay = /\bnon ha (?:vento|zucchero)\b/i;
     const elidido = /\b\w+['’](?:ha|ho|hai|hanno)\s/i;
     const pronombre = /\b(mie|miei|mio|mia|tuo|tua|tue|tuoi|suo|sua|sue|suoi)\s+(sono|è|era)\b/i;
     // «più ragazze di ragazzi»: fuera de la lección, «più libri di storia» es correcto. Lo ven la corrección y «Ahora tú» (ownNotes), no este detector.
     const cosaDeCosa = /(?:più|meno) .* di (?!(?:me|te|lui|lei|noi|voi|loro)\b)/i;
-    for (const p of pairs.filter((q) => !(q.code === "ERR_COMPARATIVE_DI" && cosaDeCosa.test(q.wrong)) && !hueco.test(q.wrong) && !pronombre.test(q.wrong) && !loro.test(q.wrong) && !elidido.test(q.wrong) && !ciSono.test(q.wrong))) expect(codes(p.wrong), p.wrong).toContain(p.code);
+    for (const p of pairs.filter((q) => !(q.code === "ERR_COMPARATIVE_DI" && cosaDeCosa.test(q.wrong)) && !hueco.test(q.wrong) && !pronombre.test(q.wrong) && !loro.test(q.wrong) && !elidido.test(q.wrong) && !ciSono.test(q.wrong) && !haDeHay.test(q.wrong))) expect(codes(p.wrong), p.wrong).toContain(p.code);
   });
 });
 

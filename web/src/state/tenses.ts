@@ -1,5 +1,5 @@
 import type { VerbsDoc } from "./verbs";
-import { adjOf, isItalian, tagsOf, verbForms } from "./lexicon";
+import { adjOf, isInfinitive, isItalian, tagsOf, verbForms } from "./lexicon";
 import { verbIndex } from "./verbForms";
 
 /**
@@ -45,7 +45,9 @@ export function verbGroups(words: readonly string[], verbs?: VerbsDoc): Group[] 
     if (HAVE.test(w[i]) || BE.test(w[i])) {
       let j = i + 1;
       while (j < w.length && j < i + 3 && BETWEEN.test(w[j])) j++;
-      const all = w[j] && adjOf(w[j]) ? participleInfs(w[j], verbs) : [], inf = HAVE.test(w[i]) || REFLEXIVE.test(w[i - 1] ?? "") ? all : all.filter((x) => GOES_WITH_BE.test(x));
+      const all = w[j] && adjOf(w[j]) ? participleInfs(w[j], verbs) : [], modal = isInfinitive((w[j + 1] ?? "").replace(/r(?:mi|ti|si|ci|vi|ne|lo|la|li|le|cene|mene|tene|sene)$/, "re"));
+      // «Siamo dovuti andare»: «dovere», «potere» y «volere» toman el auxiliar del verbo que sigue (docs/loop/ronda-17-profesor.md, I1).
+      const inf = HAVE.test(w[i]) || REFLEXIVE.test(w[i - 1] ?? "") ? all : all.filter((x) => GOES_WITH_BE.test(x) || (modal && /^(?:dovere|potere|volere)$/.test(x)));
       if (inf.length) { out.push({ inf, tense: "passato", words: [...new Set([w[i], w[j]])], from: i, to: j }); i = j; continue; }
     }
     const found = infsOf(w[i], verbs), tenses = new Set(found.map((f) => f.tense));

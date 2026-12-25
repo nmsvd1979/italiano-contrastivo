@@ -28,6 +28,8 @@ export function spanishWays({ a, b, es, say, at, anywhere, has }: WaysCtx): void
     if (/^(?:ci|qui|che|ce|cui)$/.test(w) && b.includes("chi") && !a.includes("chi") && (r === "chi" || b[i] === "chi") && esHas("qui[eé]n(?:es)?")) say("chi", `Expresión: «quién» se escribe «chi» y suena «ki». ${w === "che" ? "«Che» es «que»" : w === "ci" ? "«Ci» suena «chi» y es otra palabra" : w === "qui" ? "«Qui» es «aquí»" : `«${w}» es otra palabra`}.`, i, i, ["chi"]);
     if (w === "ce" && b.includes("che") && !a.includes("che") && !anywhere("ce")) say("spelling", "Ortografía: «que» se escribe «che», con «h», y suena «ke». «Ce» suena «che».", i, i, ["che"]);
     if (/^vogli(?:o|amo)$/.test(w) && find(/^vorre(?:i|mmo)$/) && esHas("quisi\\p{L}+|querr[ií]a\\p{L}*|gustaría")) say("vorrei", `Verbo equivocado: «quisiera» es «${find(/^vorre/)}». «${w}» es «${w === "voglio" ? "quiero" : "queremos"}», y al pedir algo suena brusco.`, i, i, [find(/^vorre/)!]);
+    // «Vorrei dell'acqua» por «quiero agua»: está bien dicho, pero es «quisiera» (docs/loop/ronda-17-profesor.md, menor 3).
+    if (/^vorre(?:i|mmo)$/.test(w) && find(/^vogli(?:o|amo)$/) && esHas("quiero|queremos")) say("vorrei", `Significado: «${w}» es «${w === "vorrei" ? "quisiera" : "quisiéramos"}», más amable. La consigna dice «${w === "vorrei" ? "quiero" : "queremos"}»: «${find(/^vogli/)}».`, i, i, [find(/^vogli/)!]);
     // «No hagas eso» a un amigo: «Non faccia» es de usted.
     if (w === "non" && !anywhere(next) && !esHas("usted")) {
       const s = verbForms(next).find((h) => h.tense === "s" && h.person === 2) ?? /^(?:sia|abbia|faccia|dica|vada|venga|dia|stia|tenga|esca|beva|rimanga|scelga|salga|metta|legga|scriva|prenda|perda|corra)$/.exec(next), good = b[b.indexOf("non") + 1] ?? "";

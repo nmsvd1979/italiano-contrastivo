@@ -83,6 +83,7 @@ const ELIDED = "Delante de vocal, el artículo singular («il», «lo», «la»)
 type Hit = { start: number; end: number; suggestion: string; message?: string };
 type Rule = { code: WritingError["code"]; run: (text: string) => Hit[] };
 
+const GOING = "vado|vai|va|andiamo|andate|vanno|andare|andando|andavo|andat[oaie]|andrò|andrai|andrà|vengo|vieni|viene|venire|torno|tornare";
 const all = (re: RegExp, text: string) => [...text.matchAll(re)];
 const span = (m: RegExpMatchArray, g: number): [number, number] => {
   const idx = (m as unknown as { indices: [number, number][] }).indices[g];
@@ -111,17 +112,27 @@ const RULES: Rule[] = [
     run: (t) => [
       ...all(new RegExp(`${B}([Ii]n)\\s+(?=(?:${CITIES})${E})`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("a", m[1]) })),
       ...all(new RegExp(`${B}([Aa])\\s+(?=(?:${COUNTRIES})${E})`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("in", m[1]) })),
+      // «Vado al dentista»: a ver a una persona se va con «da» (docs/loop/ronda-17.md). «Chiedo al medico» está bien: solo tras ir y venir.
+      ...all(new RegExp(`${B}(?:${GOING})\\s+(al|alla|all['’])\\s*(?=(?:dentista|medico|dottore|dottoressa|parrucchiere|parrucchiera|meccanico|avvocato|veterinario|oculista)${E})`, "dgiu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: /^all['’]$/i.test(m[1]) ? "dall'" : `d${m[1].toLowerCase()}`, message: "A ver a una persona se va con «da»: vado dal dentista, dalla dottoressa." })),
+      ...all(new RegExp(`${B}(?:vieni|vengo|viene|veniamo|venite|vengono)\\s+(a)\\s+(?:me|te|lui|lei|noi|voi|loro)(?=\\s*(?:[.!?,]|$))`, "dgiu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "da", message: "Hacia una persona se va y se viene con «da»: vieni da me." })),
+      // Los países en plural llevan artículo: negli Stati Uniti, nei Paesi Bassi.
+      ...all(new RegExp(`${B}([Ii]n)\\s+(?=(Stati Uniti|Paesi Bassi)${E})`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(m[2] === "Paesi Bassi" ? "nei" : "negli", m[1]), message: "Un país en plural lleva artículo: negli Stati Uniti, nei Paesi Bassi." })),
+      ...all(new RegExp(`${B}(?:${GOING})\\s+(agli|ai)\\s+(?=(Stati Uniti|Paesi Bassi)${E})`, "dgiu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: /^paesi/i.test(m[2]) ? "nei" : "negli", message: "A un país se va con «in»; en plural se une al artículo: negli Stati Uniti, nei Paesi Bassi." })),
     ],
   },
   {
     code: "ERR_CE_AGREEMENT",
     run: (t) => [
-      ...all(new RegExp(`${B}([Cc]['’]è)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
+      ...all(new RegExp(`(?<![Cc]hi\\s)${B}([Cc]['’]è)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune|parole|persone|cose|ragazze|macchine|scuse|regole|differenze|notizie|scelte|nuvole|stelle|(?!(?:crisi|tesi|ipotesi|analisi|oasi|sintesi|metropoli|brindisi|enfasi|alibi|taxi|kiwi|safari|bikini|ieri|oggi|domani|qualsiasi|quasi|anzi|fuori|dentro|avanti|davanti|altrimenti|ogni|chi|qui|poi|mai|noi|voi|lei|lui)${E})\\p{Ll}{2,}i)${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("ci sono", m[1]) })),
       // «C'era molti alberi», «c'erano molta gente» (docs/loop/ronda-11-profesor.md, I6).
       ...all(new RegExp(`${B}([Cc]['’]era)\\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|molti|molte|pochi|poche|tanti|tante|dei|delle|degli|alcuni|alcune)${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'erano", m[1]) })),
-      ...all(new RegExp(`${B}([Cc]['’]erano|[Cc]i sono)\\s+(?:(?:molta|tanta|poca)${E}|(?:molta |tanta )?gente${E})`, "dgu"), t)
+      ...all(new RegExp(`${B}([Cc]['’]erano|[Cc]i sono)\\s+(?:(?:molta|tanta|poca)${E}|(?:molta |tanta )?gente${E}|nessun[oa]?${E}|tempo per${E})`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(/^ci/i.test(m[1]) ? "c'è" : "c'era", m[1]) })),
       ...all(new RegExp(`${B}([Cc]['’]erano)\\s+(?:un|una|uno)${E}(?![^.!?;]*\\se\\s+(?:un|una|uno|due|tre|dei|degli|delle)${E})(?!\\s+(?:${L}+ina|sacco|paio|centinaio|migliaio|mucchio)\\s+di${E})(?!\\s+po['’])`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("c'era", m[1]) })),
@@ -142,7 +153,7 @@ const RULES: Rule[] = [
       const w = m[1].toLowerCase();
       if (!/^(mio|mia|miei|mie|tuo|tua|tuoi|tue|suo|sua|suoi|sue|nostro|nostra|nostri|nostre|vostro|vostra|vostri|vostre)$/.test(w)) return false;
       if (KIN.has(m[2].toLowerCase()) || KIN_ONE.has(m[2].toLowerCase()) || !isItalian(m[2])) return false;   // «mio nono» es «mio nonno» mal escrito, no un posesivo sin artículo
-      if (afterCopula(t.slice(0, s))) return false;
+      if (afterCopula(t.slice(0, s)) && !/(?<!\p{L})qual(?:i|e)?\s+(?:è|sono)\s+$/iu.test(t.slice(0, s))) return false;   // «qual è vostro libro?» sí
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
       if (p === "a" && /^(?:umile|modesto)?(?:parere|avviso|giudizio|modo|nome|favore|carico|agio|tempo|disposizione|umile|modesto|volta)$/.test(m[2].toLowerCase())) return false;
@@ -172,6 +183,12 @@ const RULES: Rule[] = [
     code: "ERR_COMPARATIVE_DI",
     run: (t) => [...all(new RegExp(`${B}(?:[Pp]iù|[Mm]eno)\\s+${L}+\\s+(che)\\s+(?:me|te|lui|lei|noi|voi|loro|\\p{Lu}${L}*)${E}`, "dgu"), t)
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "di" })),
+      // «Più forte che il lupo»: dos cosas con un adjetivo. Solo si la frase acaba ahí: «è più facile che il treno arrivi tardi» está bien.
+      ...all(new RegExp(`${B}(?:[Pp]iù|[Mm]eno)\\s+(?!(?:probabile|improbabile|facile|difficile|possibile|importante|necessario|giusto|normale|strano)${E})\\p{Ll}+[oaei]\\s+(che\\s+(?:il|lo|la|i|gli|le)(?=\\s)|che\\s+l['’])(?=\\s*\\p{L}+\\s*(?:[.!?,]|$))`, "dgu"), t)
+        .map((m) => {
+          const art = m[1].replace(/^che\s+/, "").replace("’", "'"), joined = ({ il: "del", lo: "dello", la: "della", "l'": "dell'", i: "dei", gli: "degli", le: "delle" } as Record<string, string>)[art];
+          return { start: span(m, 1)[0], end: span(m, 1)[1], suggestion: joined, message: `Al comparar dos cosas va «di», no «che»: di + ${art} = ${joined}.` };
+        }),
       // Igualdad: «alta che me» → «alta come me». Lista corta de adjetivos: «che» tras otras palabras suele ser correcto.
       ...all(new RegExp(`(?<!(?:[Pp]iù|[Mm]eno)\\s)${B}(?:alt|brav|simpatic|veloc|comod)[aeio]\\s+(che)\\s+(?:me|te|quell[oa]|(?:lui|lei|noi|voi|loro|\\p{Lu}${L}*)(?=\\s*[.!?,]|$))${E}`, "dgu"), t)
         .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "come", message: "Para decir que son iguales va «come» o «quanto», no «che»: «alta come me», «comodo quanto quello»." })),

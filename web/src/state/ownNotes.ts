@@ -6,6 +6,7 @@ import { adjOf, inflect, isInfinitive, isItalian, nounOf, tagsOf, verbForms } fr
 import { ownPatterns } from "./ownPatterns";
 import { ownRules } from "./ownRules";
 import { fromSpanish, type Known, present } from "./spanish";
+import { SPANISH_PLACES } from "./places";
 import { isActionImperfetto, toImperfetto, verbGroups } from "./tenses";
 import { verbIndex } from "./verbForms";
 
@@ -87,7 +88,7 @@ const ARTICLE_ALONE = /^(?:il|lo|la|i|gli|le|un|uno|una)$/i;   // «la»: se dic
 /** Participios que dicen cómo está alguien: «era preoccupato». */
 const FEELS = /^(?:preoccupat|arrabbiat|innamorat|emozionat|annoiat|spaventat|delus|sorpres|soddisfatt|dispiaciut|depress|agitat|sposat|sedut|malat|stressat|rilassat)[oa]$/;
 /** «una»: se dice «un'» no se lee bien: si acaba en apóstrofo, se muestra con la palabra que sigue. */
-const pair = (text: string, end: number, bad: string, good: string): string => { const next = /['’]\s*$/.test(good) || (ARTICLE_ALONE.test(good.trim()) && ARTICLE_ALONE.test(bad.trim())) ? (/^\s*(\p{L}+)/u.exec(text.slice(end))?.[1] ?? "") : ""; return `${bad.trim()}${next && !/['’]\s*$/.test(bad) ? " " : ""}${next}»: se dice «${good.trim()}${next && !/['’]\s*$/.test(good) ? " " : ""}${next}`; };
+const pair = (text: string, end: number, bad: string, good: string): string => { const next = /['’]\s*$/.test(good) || (ARTICLE_ALONE.test(good.trim()) && ARTICLE_ALONE.test(bad.trim())) || (/^(?:a|ad|in)$/i.test(good.trim()) && /^(?:a|ad|in)$/i.test(bad.trim()) && /^\s*\p{Lu}/u.test(text.slice(end))) /* «in Lima, a Perù» salían como «in»: se dice «a»» y «a»: se dice «in»» (docs/loop/ronda-17-profesor.md, menor 7) */ ? (/^\s*(\p{L}+)/u.exec(text.slice(end))?.[1] ?? "") : ""; return `${bad.trim()}${next && !/['’]\s*$/.test(bad) ? " " : ""}${next}»: se dice «${good.trim()}${next && !/['’]\s*$/.test(good) ? " " : ""}${next}`; };
 /** Los patrones de cada lección, como avisos. */
 const patternSlips = (text: string, verbs?: VerbsDoc, codes?: readonly string[]): Slip[] => ownPatterns(text, { verbs, codes }).map((r) => ({ note: `Escribiste «${pair(text, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
 /** El detector, sin lo que un patrón explica mejor: «in mia opinione» es «secondo me», no «nella mia opinione». */
@@ -131,6 +132,8 @@ function freeSlips(text: string, verbs?: VerbsDoc, { tongue, italian }: Known = 
     if (good) out.push({ note: `Escribiste «mentre … ${bad}»: después de «mentre», lo que estaba en curso va en imperfetto: «${good}».`, start: m.index + m[1].length, end: m.index + m[0].length, good });
   }
   for (const m of text.matchAll(re("(all['’]improvviso|improvvisamente)\\s+(?:(?:mi|ti|si|ci|vi|lo|la|li|le)\\s+)?(\\p{L}+[aei]v(?:o|i|a|amo|ate|ano))"))) if (isActionImperfetto(m[2], verbs)) out.push({ note: `«${m[1]} … ${m[2]}»: lo que pasa de repente se cuenta con el passato prossimo («all'improvviso è arrivato»). El imperfetto es para lo que ya estaba pasando.`, start: m.index + m[0].length - m[2].length, end: m.index + m[0].length });
+  // «Vive a Londres», «in España»: el nombre español de un lugar. «Florencia» también es nombre de persona: solo tras «a» o «in».
+  for (const m of text.matchAll(/(?<!\p{L})\p{Lu}\p{L}+(?!\p{L})/gu)) { const good = Object.hasOwn(SPANISH_PLACES, m[0].toLowerCase()) ? SPANISH_PLACES[m[0].toLowerCase()] : ""; if (good && (m[0] !== "Florencia" || /(?<!\p{L})(?:a|in)\s$/iu.test(text.slice(0, m.index)))) out.push({ note: `Escribiste «${m[0]}»: en italiano es «${good}».`, start: m.index, end: m.index + m[0].length, good }); }
   if (/[¿¡]/.test(text)) out.push({ note: "En italiano no existen «¿» ni «¡»: el signo va solo al final." });
   if (/(?<!\p{L})(?:manco|manchi|manchiamo)\s+(?:molto\s+|tanto\s+)?(?:(?:il|lo|la|i|gli|le|mi[oa]|miei|mie|tu[oa]|tuoi|tue)(?!\p{L})|l['’])/iu.test(text)) out.push({ note: "«Mancare» va al revés que «extrañar»: el sujeto es quien no está. «Extraño a mi familia» es «mi manca la mia famiglia»." });
   if (/^\s*vorremo(?!\p{L})/iu.test(text)) out.push({ note: "«Vorremo», con una eme, es «querremos». Para pedir algo entre varios («quisiéramos») va «vorremmo», con dos." });
