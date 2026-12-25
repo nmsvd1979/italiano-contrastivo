@@ -124,6 +124,11 @@ export function answerSteps(module: CourseModule, speaking: Speaking | null | un
   return picked.map((q, i) => ({ kind: "answer", question: { it: q.it, es: q.es }, right: { it: answers[q.id].it, es: answers[q.id].es }, options: options(answers[q.id].it, distractors(q), from + i + 1) }));
 }
 
+/** Significado de cada frase que puede salir como opción: líneas del texto, frases clave y respuestas modelo. */
+export function meaningsOf(phrases: Phrase[], reading: Reading | undefined, answers: ContentPack["speakingAnswers"]): Record<string, string> {
+  return Object.fromEntries([...(reading?.sentences ?? []), ...phrases, ...Object.values(answers ?? {})].map((p) => [p.it, p.es]));
+}
+
 export function phraseSteps(phrases: Phrase[], reading?: Reading, answers: PhraseStep[] = []): PhraseStep[] {
   const out: PhraseStep[] = [];
   if (phrases.length >= 3) {

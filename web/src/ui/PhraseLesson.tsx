@@ -8,7 +8,7 @@ import { SpeakButton } from "./SpeakButton";
  * «Frases clave»: cada frase se presenta (suena sola, con su significado) y se practica enseguida: qué significa, cómo se dice y, con el
  * diálogo del módulo, qué se responde. Son frases para usar tal cual; no se califican para la nota del módulo.
  */
-export function PhraseLesson({ steps, exitHref, onExit, onFinish }: { steps: PhraseStep[]; exitHref: string; /** Si se abrió desde la misma pantalla, la × vuelve a ella. */ onExit?: () => void; onFinish: () => void }) {
+export function PhraseLesson({ steps, meanings, exitHref, onExit, onFinish }: { steps: PhraseStep[]; /** Qué significa cada frase italiana, para decirlo de la opción errada (sin eso, el fallo no enseña por qué no servía). */ meanings?: Record<string, string>; exitHref: string; /** Si se abrió desde la misma pantalla, la × vuelve a ella. */ onExit?: () => void; onFinish: () => void }) {
   const [i, setI] = useState(0);
   const next = () => (i + 1 < steps.length ? setI(i + 1) : onFinish());
   const step = steps[i];
@@ -25,12 +25,12 @@ export function PhraseLesson({ steps, exitHref, onExit, onFinish }: { steps: Phr
           </section>
           <div className="actions-bottom"><button type="button" className="primary block" onClick={next}>Siguiente</button></div>
         </div>
-      ) : <Pick key={i} step={step} onNext={next} />}
+      ) : <Pick key={i} step={step} meanings={meanings} onNext={next} />}
     </div>
   );
 }
 
-function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; onNext: () => void }) {
+function Pick({ step, meanings, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; meanings?: Record<string, string>; onNext: () => void }) {
   const [picked, setPicked] = useState<string | null>(null);
   const phrase = step.kind === "meaning" || step.kind === "say" ? step.phrase : step.right;
   const right = step.kind === "meaning" ? phrase.es : phrase.it;
@@ -69,6 +69,7 @@ function Pick({ step, onNext }: { step: Exclude<PhraseStep, { kind: "card" }>; o
             <p className="head"><span className="fb-icon" aria-hidden="true">{picked === right ? "✓" : "✕"}</span>{picked === right ? "¡Correcto!" : "No es así"}</p>
             <p className="answer" lang="it">{phrase.it}</p>
             <p className="fb-es"><span>Significa</span> {phrase.es}</p>
+            {picked !== right && italian && meanings?.[picked] && <p className="fb-es"><small>Elegiste «<span lang="it">{picked}</span>»: {meanings[picked]}</small></p>}
             <p className="fb-listen"><SpeakButton text={phrase.it} autoPlay /></p>
             <button type="button" className="primary" onClick={onNext}>Continuar</button>
           </div>
