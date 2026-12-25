@@ -38784,20 +38784,21 @@
     "error_codes": [
       "ERR_PRESENT_IRREGULAR"
     ],
-    "es": "Estoy en casa de mi tía.",
-    "es_author": "saverius",
-    "es_source_id": "10086933",
+    "es": "Me estoy quedando en casa de mi tía.",
+    "es_author": "IA (Claude)",
     "id": "s_2968348",
     "it": "Io sto da mia zia.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2968348",
     "tag_rules": {
       "ERR_PRESENT_IRREGULAR": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -56091,13 +56092,13 @@
     "error_codes": [
       "ERR_VOC_OGGETTI"
     ],
-    "es": "Estoy buscando mi celular.",
-    "es_author": "Asynja",
-    "es_source_id": "4054922",
+    "es": "Estoy buscando mi teléfono.",
+    "es_author": "IA (Claude)",
     "id": "s_3860689",
     "it": "Io sto cercando il mio telefono.",
     "license": "CC BY 2.0 FR",
     "qa_flags": [
+      "llm",
       "multi_translation"
     ],
     "review_status": "validated",
@@ -56106,7 +56107,7 @@
     "tag_rules": {
       "ERR_VOC_OGGETTI": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

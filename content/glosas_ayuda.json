@@ -1694,6 +1694,18 @@
   },
   "s_5452977": {
    "scherzare": "bromear"
+  },
+  "s_13982317": {
+   "mettici": "ponle (pon ahí)"
+  },
+  "s_10881863": {
+   "voglio": "quiero"
+  },
+  "s_3615600": {
+   "c'è": "hay"
+  },
+  "s_756441": {
+   "mi piace": "me gusta"
   }
  },
  "_expresiones": {
@@ -1752,7 +1764,9 @@
   "hanno bisogno d'": "necesitan (ellos)",
   "fare colazione": "desayunar",
   "ho perso": "perdí",
-  "mi mancano": "extraño a (varios)"
+  "mi mancano": "extraño a (varios)",
+  "sto per": "estoy por, estoy a punto de",
+  "sta per": "está por, está a punto de"
  },
  "cenare": "cenar",
  "colpa": "culpa",

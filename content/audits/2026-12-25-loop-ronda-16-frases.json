@@ -1,0 +1,77 @@
+{
+ "fecha": "2026-12-25",
+ "auditores": "una sesión de IA (quien aplica la corrección); sin hablante nativo",
+ "nota": "u11 enseña «più… che» y ningún ejercicio lo pedía (docs/loop/ronda-16-profesor.md, I4). Frases reales de Tatoeba que ya estaban en la base",
+ "de_tatoeba": [
+  {
+   "id": "s_772339",
+   "it": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+   "es": "En nuestra escuela hay más chicas que chicos.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_351110",
+   "it": "Ai bambini piace più giocare che studiare.",
+   "es": "A los niños les gusta más jugar que estudiar.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_723293",
+   "it": "Mi piace di più sciare che nuotare.",
+   "es": "Me gusta más esquiar que nadar.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_3542190",
+   "it": "Correggere a volte è più difficile che scrivere.",
+   "es": "A veces corregir es más difícil que escribir.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_10763044",
+   "it": "In estate camminiamo più spesso che in inverno.",
+   "es": "En verano caminamos más a menudo que en invierno.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_1113553",
+   "it": "È più fortunato che intelligente.",
+   "es": "Él es más afortunado que inteligente.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_5749032",
+   "it": "Sono più arrabbiato che triste.",
+   "es": "Estoy más enojado que triste.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_4138029",
+   "it": "Fumare ti fa più male che bene.",
+   "es": "Fumar te hace más daño que bien.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_878519",
+   "it": "Ha più soldi che gusto.",
+   "es": "Él tiene más dinero que gusto.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  },
+  {
+   "id": "s_638916",
+   "it": "Il ferro è più utile che bello.",
+   "es": "El hierro es más útil que bello.",
+   "nivel": "A2",
+   "codigo": "ERR_COMPARATIVE_DI"
+  }
+ ]
+}

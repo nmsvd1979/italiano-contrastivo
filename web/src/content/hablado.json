@@ -6,26 +6,104 @@
    "titulo": "El género de las palabras parecidas al español",
    "intro": "Casi todas las palabras italianas que se parecen a una española tienen el mismo género. Hay reglas que no fallan y unas pocas trampas.",
    "puntos": [
-    [
-     "-zione, -sione",
-     "femeninas, como en español (-ción, -sión): la nazione, la stazione, la televisione."
-    ],
-    [
-     "-tà, -tù",
-     "femeninas, como -dad y -tud: la città, l'università, la virtù."
-    ],
-    [
-     "-ma (de origen griego)",
-     "masculinas, como en español: il problema, il programma, il clima."
-    ],
-    [
-     "-ore",
-     "siempre masculinas: il colore, il dolore… y también il fiore, aunque en español es «la flor»."
-    ],
-    [
-     "-e",
-     "pueden ser de los dos géneros: aquí están casi todas las trampas. il latte (la leche), il sale (la sal), il miele (la miel), il sangue (la sangre), la fine (el fin)."
-    ]
+    {
+     "it": "-zione, -sione",
+     "explica": "femeninas, como en español (-ción, -sión).",
+     "ejemplos": [
+      [
+       "la nazione",
+       "la nación"
+      ],
+      [
+       "la stazione",
+       "la estación"
+      ],
+      [
+       "la televisione",
+       "la televisión"
+      ]
+     ]
+    },
+    {
+     "it": "-tà, -tù",
+     "explica": "femeninas, como -dad y -tud.",
+     "ejemplos": [
+      [
+       "la città",
+       "la ciudad"
+      ],
+      [
+       "l'università",
+       "la universidad"
+      ],
+      [
+       "la virtù",
+       "la virtud"
+      ]
+     ]
+    },
+    {
+     "it": "-ma (de origen griego)",
+     "explica": "masculinas, como en español.",
+     "ejemplos": [
+      [
+       "il problema",
+       "el problema"
+      ],
+      [
+       "il programma",
+       "el programa"
+      ],
+      [
+       "il clima",
+       "el clima"
+      ]
+     ]
+    },
+    {
+     "it": "-ore",
+     "explica": "siempre masculinas, también «fiore», aunque en español es «la flor».",
+     "ejemplos": [
+      [
+       "il colore",
+       "el color"
+      ],
+      [
+       "il dolore",
+       "el dolor"
+      ],
+      [
+       "il fiore",
+       "la flor"
+      ]
+     ]
+    },
+    {
+     "it": "-e",
+     "explica": "pueden ser de los dos géneros: aquí están casi todas las trampas.",
+     "ejemplos": [
+      [
+       "il latte",
+       "la leche"
+      ],
+      [
+       "il sale",
+       "la sal"
+      ],
+      [
+       "il miele",
+       "la miel"
+      ],
+      [
+       "il sangue",
+       "la sangre"
+      ],
+      [
+       "la fine",
+       "el fin"
+      ]
+     ]
+    }
    ],
    "consejo": "Si la palabra termina en -e, apréndela siempre con su artículo: il latte, la fine."
   },
@@ -34,54 +112,104 @@
    "titulo": "Palabras del italiano hablado",
    "intro": "Palabras cortas que se oyen todo el tiempo al hablar y casi no salen en los libros. Sirven para entender a la gente y para ganar tiempo mientras piensas.",
    "puntos": [
-    [
-     "allora",
-     "«entonces» o «bueno…» para empezar a hablar: Allora, cosa prendi?"
-    ],
-    [
-     "dunque",
-     "«entonces», «pues», un poco más formal que allora."
-    ],
-    [
-     "cioè",
-     "«o sea», «es decir»: para explicar mejor lo que dijiste."
-    ],
-    [
-     "insomma",
-     "«en fin», «total», para resumir; también «más o menos» como respuesta."
-    ],
-    [
-     "ecco",
-     "«aquí está», «eso es»: Ecco il caffè. Ecco, proprio così."
-    ],
-    [
-     "boh",
-     "«no sé», «ni idea», con un gesto de hombros. Muy informal."
-    ],
-    [
-     "beh",
-     "«bueno…» al empezar una respuesta: Beh, non lo so."
-    ],
-    [
-     "dai",
-     "«¡vamos!», «¡anda!», para animar o insistir: Dai, vieni con noi!"
-    ],
-    [
-     "figurati",
-     "«¡de nada!», «¡faltaba más!», al responder a un «grazie» (a alguien de tú)."
-    ],
-    [
-     "magari",
-     "«ojalá» o «a lo mejor», según la frase: Magari! / Magari vengo domani."
-    ],
-    [
-     "comunque",
-     "«de todos modos», «igual»: Comunque, ci vediamo dopo."
-    ],
-    [
-     "anzi",
-     "«es más» o «al contrario»: Non è caro, anzi è economico."
-    ]
+    {
+     "it": "allora",
+     "explica": "«entonces» o «bueno…», para empezar a hablar.",
+     "ejemplos": [
+      [
+       "Allora, cosa prendi?",
+       "Bueno, ¿qué vas a tomar?"
+      ]
+     ]
+    },
+    {
+     "it": "dunque",
+     "explica": "«entonces», «pues», un poco más formal que «allora»."
+    },
+    {
+     "it": "cioè",
+     "explica": "«o sea», «es decir»: para explicar mejor lo que dijiste."
+    },
+    {
+     "it": "insomma",
+     "explica": "«en fin», «total», para resumir; también «más o menos» como respuesta."
+    },
+    {
+     "it": "ecco",
+     "explica": "«aquí está», «eso es».",
+     "ejemplos": [
+      [
+       "Ecco il caffè.",
+       "Aquí está el café."
+      ],
+      [
+       "Ecco, proprio così.",
+       "Eso es, exactamente así."
+      ]
+     ]
+    },
+    {
+     "it": "boh",
+     "explica": "«no sé», «ni idea», con un gesto de hombros. Muy informal."
+    },
+    {
+     "it": "beh",
+     "explica": "«bueno…», al empezar una respuesta.",
+     "ejemplos": [
+      [
+       "Beh, non lo so.",
+       "Bueno, no lo sé."
+      ]
+     ]
+    },
+    {
+     "it": "dai",
+     "explica": "«¡vamos!», «¡anda!», para animar o insistir.",
+     "ejemplos": [
+      [
+       "Dai, vieni con noi!",
+       "¡Anda, ven con nosotros!"
+      ]
+     ]
+    },
+    {
+     "it": "figurati",
+     "explica": "«¡de nada!», «¡faltaba más!», al responder a un «grazie» (a alguien de tú)."
+    },
+    {
+     "it": "magari",
+     "explica": "«ojalá» o «a lo mejor», según la frase.",
+     "ejemplos": [
+      [
+       "Magari!",
+       "¡Ojalá!"
+      ],
+      [
+       "Magari vengo domani.",
+       "A lo mejor voy mañana."
+      ]
+     ]
+    },
+    {
+     "it": "comunque",
+     "explica": "«de todos modos», «igual».",
+     "ejemplos": [
+      [
+       "Comunque, ci vediamo dopo.",
+       "De todos modos, nos vemos después."
+      ]
+     ]
+    },
+    {
+     "it": "anzi",
+     "explica": "«es más» o «al contrario».",
+     "ejemplos": [
+      [
+       "Non è caro, anzi è economico.",
+       "No es caro; al contrario, es barato."
+      ]
+     ]
+    }
    ],
    "consejo": "Úsalas con moderación: una o dos por conversación suenan naturales; muchas seguidas suenan forzadas."
   },
@@ -90,22 +218,70 @@
    "titulo": "Del pane, dei libri: el partitivo",
    "intro": "Para hablar de una cantidad que no dices exactamente («un poco de», «unos»), el italiano puede usar di + artículo: del, della, dei, delle… En español no hay nada parecido.",
    "puntos": [
-    [
-     "del, dello, della, dell'",
-     "«un poco de»: Vorrei del pane (quisiera pan). Ho comprato della frutta (compré fruta)."
-    ],
-    [
-     "dei, degli, delle",
-     "«unos, unas»: Ho visto dei ragazzi (vi a unos chicos). Ci sono delle sedie (hay unas sillas)."
-    ],
-    [
-     "Sin partitivo",
-     "También es correcto no ponerlo: Vorrei pane, Compro frutta. En las negaciones casi nunca se pone (Non ho amici qui); en las preguntas, sí es frecuente (Vuoi del caffè?)."
-    ],
-    [
-     "Con cantidad exacta",
-     "No se usa: tre mele, un chilo di pane, molti libri."
-    ]
+    {
+     "it": "del, dello, della, dell'",
+     "explica": "«un poco de».",
+     "ejemplos": [
+      [
+       "Vorrei del pane.",
+       "Quisiera pan."
+      ],
+      [
+       "Ho comprato della frutta.",
+       "Compré fruta."
+      ]
+     ]
+    },
+    {
+     "it": "dei, degli, delle",
+     "explica": "«unos», «unas».",
+     "ejemplos": [
+      [
+       "Ho visto dei ragazzi.",
+       "Vi a unos chicos."
+      ],
+      [
+       "Ci sono delle sedie.",
+       "Hay unas sillas."
+      ]
+     ]
+    },
+    {
+     "es": "Sin partitivo",
+     "explica": "También es correcto no ponerlo. En las negaciones casi nunca se pone; en las preguntas sí es frecuente.",
+     "ejemplos": [
+      [
+       "Vorrei pane.",
+       "Quisiera pan."
+      ],
+      [
+       "Non ho amici qui.",
+       "No tengo amigos aquí."
+      ],
+      [
+       "Vuoi del caffè?",
+       "¿Quieres café?"
+      ]
+     ]
+    },
+    {
+     "es": "Con cantidad exacta",
+     "explica": "No se usa.",
+     "ejemplos": [
+      [
+       "tre mele",
+       "tres manzanas"
+      ],
+      [
+       "un chilo di pane",
+       "un kilo de pan"
+      ],
+      [
+       "molti libri",
+       "muchos libros"
+      ]
+     ]
+    }
    ],
    "consejo": "No es obligatorio: si dudas, dilo sin partitivo. Pero oirás del pane y dei ragazzi todo el tiempo: reconócelo."
   },
@@ -114,26 +290,50 @@
    "titulo": "Neanche, nemmeno: «tampoco» y «ni siquiera»",
    "intro": "Neanche y nemmeno (también neppure) son el «tampoco» y el «ni siquiera» del español, y se usan casi igual.",
    "puntos": [
-    [
-     "Neanche io",
-     "«Yo tampoco»: Non mi piace. —Neanche a me. (No me gusta. —A mí tampoco.)"
-    ],
-    [
-     "Antes del verbo",
-     "Sin «non», como en español: Neanche io lo so (yo tampoco lo sé)."
-    ],
-    [
-     "Después del verbo",
-     "Con «non»: Non lo so neanche io (no lo sé yo tampoco)."
-    ],
-    [
-     "«Ni siquiera»",
-     "Non ho nemmeno un euro (no tengo ni siquiera un euro)."
-    ],
-    [
-     "Ojo",
-     "«Anche io» es «yo también» (afirmativo). Para una negación no se dice «anche io no»: se dice neanche io."
-    ]
+    {
+     "it": "Neanche io",
+     "explica": "«Yo tampoco».",
+     "ejemplos": [
+      [
+       "Non mi piace. —Neanche a me.",
+       "No me gusta. —A mí tampoco."
+      ]
+     ]
+    },
+    {
+     "es": "Antes del verbo",
+     "explica": "Sin «non», como en español.",
+     "ejemplos": [
+      [
+       "Neanche io lo so.",
+       "Yo tampoco lo sé."
+      ]
+     ]
+    },
+    {
+     "es": "Después del verbo",
+     "explica": "Con «non».",
+     "ejemplos": [
+      [
+       "Non lo so neanche io.",
+       "No lo sé yo tampoco."
+      ]
+     ]
+    },
+    {
+     "es": "«Ni siquiera»",
+     "explica": "También se dice «nemmeno».",
+     "ejemplos": [
+      [
+       "Non ho nemmeno un euro.",
+       "No tengo ni siquiera un euro."
+      ]
+     ]
+    },
+    {
+     "es": "Ojo",
+     "explica": "«Anche io» es «yo también» (afirmativo). Para una negación no se dice «anche io no»: se dice «neanche io»."
+    }
    ],
    "consejo": "Regla rápida: si en español dirías «tampoco», en italiano casi siempre es neanche o nemmeno."
   },
@@ -142,22 +342,44 @@
    "titulo": "Contar lo que alguien dijo: dice che…, ha detto che…",
    "intro": "Para repetir lo que dijo otra persona se usa dire che + la frase, como en español «dice que…».",
    "puntos": [
-    [
-     "Dice che…",
-     "En presente, el verbo no cambia: Marco dice che è stanco (Marco dice que está cansado)."
-    ],
-    [
-     "Ha detto che…",
-     "En pasado, lo que ocurría a la vez va en imperfetto: Ha detto che era stanco (dijo que estaba cansado)."
-    ],
-    [
-     "Las personas cambian",
-     "«Sono stanco», dice Marco → Marco dice che è stanco (io → lui)."
-    ],
-    [
-     "Preguntas",
-     "Mi ha chiesto se venivo (me preguntó si venía). Mi ha chiesto dove abitavo (me preguntó dónde vivía)."
-    ]
+    {
+     "it": "Dice che…",
+     "explica": "En presente, el verbo no cambia.",
+     "ejemplos": [
+      [
+       "Marco dice che è stanco.",
+       "Marco dice que está cansado."
+      ]
+     ]
+    },
+    {
+     "it": "Ha detto che…",
+     "explica": "En pasado, lo que ocurría a la vez va en imperfecto.",
+     "ejemplos": [
+      [
+       "Ha detto che era stanco.",
+       "Dijo que estaba cansado."
+      ]
+     ]
+    },
+    {
+     "es": "Las personas cambian",
+     "explica": "«Io» pasa a «lui»: «Sono stanco», dice Marco → Marco dice che è stanco."
+    },
+    {
+     "es": "Preguntas",
+     "explica": "Con «se» o con la palabra de la pregunta.",
+     "ejemplos": [
+      [
+       "Mi ha chiesto se venivo.",
+       "Me preguntó si venía."
+      ],
+      [
+       "Mi ha chiesto dove abitavo.",
+       "Me preguntó dónde vivía."
+      ]
+     ]
+    }
    ],
    "consejo": "En A2 basta con dice che y ha detto che + imperfetto; los cambios más finos de tiempos se ven en B1."
   }

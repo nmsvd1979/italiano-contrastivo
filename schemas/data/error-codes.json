@@ -288,7 +288,7 @@
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,
     "cefr_min": "A2",
-    "explanation_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).",
+    "explanation_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: venire da (venir de), pensare a (pensar en), cercare di (tratar de).",
     "example_wrong": "Dipende di te",
     "example_right": "Dipende da te",
     "detectors": [
@@ -713,7 +713,7 @@
     "category": "PREPOSITIONAL_GOVERNANCE",
     "sieve": null,
     "cefr_min": "A1",
-    "explanation_es": "El italiano funde preposición y artículo (in + la = nella); el español deja 'en la' separado.",
+    "explanation_es": "El italiano funde preposición y artículo (a + la = alla, in + la = nella); el español las deja separadas: «a la», «en la».",
     "example_wrong": "in la bocca",
     "example_right": "nella bocca",
     "detectors": [

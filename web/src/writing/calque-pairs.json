@@ -3457,7 +3457,7 @@
   {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Mio fratello è simpatico come te.",
-    "wrong": "Mio fratello è simpatico che te."
+    "wrong": "Mio fratello è simpatico come tu."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3607,7 +3607,7 @@
   {
     "code": "ERR_COMPARATIVE_DI",
     "correct": "Anna è alta come me.",
-    "wrong": "Anna è alta che me."
+    "wrong": "Anna è alta come io."
   },
   {
     "code": "ERR_PREP_PLACE",
@@ -3870,6 +3870,11 @@
     "wrong": "Per favore, aggiungete il mio nome a la lista."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "In estate camminiamo più spesso che in inverno.",
+    "wrong": "In estate camminiamo più spesso di in inverno."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quando era qui, nuotava al mattino.",
     "wrong": "Quando era qui, nuotava a il mattino."
@@ -3963,6 +3968,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Ho incontrato Tom mentre andavo a scuola.",
     "wrong": "Ho incontrato a Tom mentre andavo a scuola."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "È più fortunato che intelligente.",
+    "wrong": "È più fortunato di intelligente."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5495,6 +5505,11 @@
     "wrong": "Prendi la medicina tre volte a il giorno."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Ai bambini piace più giocare che studiare.",
+    "wrong": "Ai bambini piace più giocare di studiare."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il palazzo è crollato all'improvviso.",
     "wrong": "Il palazzo è crollato a l'improvviso."
@@ -5513,6 +5528,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Mangiate della frutta!",
     "wrong": "Mangiate di la frutta!"
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Correggere a volte è più difficile che scrivere.",
+    "wrong": "Correggere a volte è più difficile di scrivere."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -5878,6 +5898,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.",
     "wrong": "Quando mi sono reso conto che stava piovendo ho preso mio ombrello."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Fumare ti fa più male che bene.",
+    "wrong": "Fumare ti fa più male di bene."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -6310,6 +6335,11 @@
     "wrong": "La lezione comincia a le dieci."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Sono più arrabbiato che triste.",
+    "wrong": "Sono più arrabbiato di triste."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Prenderai parte alla cerimonia?",
     "wrong": "Prenderai parte a la cerimonia?"
@@ -6473,6 +6503,11 @@
     "code": "ERR_AUX_ESSERE",
     "correct": "Non siamo venuti.",
     "wrong": "Non abbiamo venuti."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Il ferro è più utile che bello.",
+    "wrong": "Il ferro è più utile di bello."
   },
   {
     "code": "ERR_POSSESSIVE_ARTICLE",
@@ -6690,6 +6725,11 @@
     "wrong": "Ho visto a James recentemente."
   },
   {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Mi piace di più sciare che nuotare.",
+    "wrong": "Mi piace di più sciare di nuotare."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Ho visto Liz questa mattina.",
     "wrong": "Ho visto a Liz questa mattina."
@@ -6748,6 +6788,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Siamo nate nello stesso anno.",
     "wrong": "Siamo nate in lo stesso anno."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+    "wrong": "In la nostra scuola ci sono più ragazze che ragazzi."
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+    "wrong": "Nella nostra scuola ci sono più ragazze di ragazzi."
   },
   {
     "code": "ERR_AUX_ESSERE",
@@ -6898,6 +6948,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Stai per scaricare il suo nuovo album?",
     "wrong": "Stai per scaricare suo nuovo album?"
+  },
+  {
+    "code": "ERR_COMPARATIVE_DI",
+    "correct": "Ha più soldi che gusto.",
+    "wrong": "Ha più soldi di gusto."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

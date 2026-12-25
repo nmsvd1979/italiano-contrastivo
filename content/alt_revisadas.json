@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 16): 8 más («biancheria», «metti sopra», «se volete, torno qui»), escritas por una IA, sin segundo revisor ni hablante nativo.",
  "a_001145d9": [
   "È un'ora che cerco Chiara.",
   "Sto cercando Chiara da un'ora.",
@@ -3188,7 +3188,10 @@
   "Abbiamo ancora molto cibo."
  ],
  "s_13982317": [
-  "Mettici un po' di sale sopra."
+  "Mettici un po' di sale sopra.",
+  "Metti sopra un po' di sale.",
+  "Metti un po' di sale sopra.",
+  "Mettici un po' di sale."
  ],
  "s_13982818": [
   "Aggiungi altro pepe.",
@@ -6128,6 +6131,7 @@
   "Lì piove molto frequentemente?"
  ],
  "s_2968348": [
+  "Sto a casa di mia zia.",
   "Sono a casa di mia zia.",
   "Sono da mia zia."
  ],
@@ -14782,7 +14786,9 @@
  "s_5702581": [
   "Tornerò qui, se volete.",
   "Se volete, ritornerò qui.",
-  "Ritornerò qui, se volete."
+  "Ritornerò qui, se volete.",
+  "Se volete, torno qui.",
+  "Torno qui, se volete."
  ],
  "s_703614": [
   "Puoi andartene, se vuoi.",
@@ -18556,5 +18562,10 @@
   "Non ci siamo rese conto dell'ora.",
   "Non ci siamo accorti dell'ora.",
   "Non ci siamo accorte dell'ora."
+ ],
+ "a_e15c4707": [
+  "Porto la biancheria in lavanderia.",
+  "Porto i panni in lavanderia.",
+  "Porto gli abiti in lavanderia."
  ]
 }

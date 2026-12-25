@@ -208,7 +208,7 @@
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
       "reason": null,
-      "usable": 62
+      "usable": 72
     },
     "ERR_COMPARATIVO_IRREG": {
       "capsule": true,
@@ -778,17 +778,17 @@
   },
   "levels": {
     "A1": 4000,
-    "A2": 2917,
+    "A2": 2927,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7096,
+    "llm-audit": 7106,
     "me": 24
   },
-  "sentences_used": 6476,
+  "sentences_used": 6486,
   "translation_kind": {
     "direct": 2564,
-    "llm": 3912
+    "llm": 3922
   }
 }

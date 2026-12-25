@@ -8499,6 +8499,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "En verano caminamos más a menudo que en invierno.",
+    "es_author": "IA (Claude)",
+    "id": "s_10763044",
+    "it": "In estate camminiamo più spesso che in inverno.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "10763044",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "carlosalberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_VIAGGIO"
     ],
     "es": "Ya voy en el vuelo de regreso a casa.",
@@ -9844,6 +9868,30 @@
     "source_id": "1113285",
     "tag_rules": {
       "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Él es más afortunado que inteligente.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113553",
+    "it": "È più fortunato che intelligente.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1113553",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -36520,6 +36568,30 @@
   },
   {
     "author": "martin",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "A los niños les gusta más jugar que estudiar.",
+    "es_author": "IA (Claude)",
+    "id": "s_351110",
+    "it": "Ai bambini piace più giocare che studiare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "351110",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "martin",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [],
@@ -37302,6 +37374,30 @@
     "source_id": "3542021",
     "tag_rules": {
       "ERR_DOVERE_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "A veces corregir es más difícil que escribir.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542190",
+    "it": "Correggere a volte è più difficile che scrivere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3542190",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
     },
     "translation_kind": "llm"
   },
@@ -44419,6 +44515,30 @@
       "ERR_GENERE_ES": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Fumar te hace más daño que bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_4138029",
+    "it": "Fumare ti fa più male che bene.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4138029",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -53320,6 +53440,30 @@
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Estoy más enojado que triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_5749032",
+    "it": "Sono più arrabbiato che triste.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5749032",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_VOC_PARENTI"
     ],
     "es": "¿Participarás en la ceremonia?",
@@ -56283,6 +56427,28 @@
       "ERR_VOC_IMPIEGO": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "El hierro es más útil que bello.",
+    "es_author": "hayastan",
+    "es_source_id": "1072596",
+    "id": "s_638916",
+    "it": "Il ferro è più utile che bello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "638916",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "rado",
@@ -59580,6 +59746,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Me gusta más esquiar que nadar.",
+    "es_author": "IA (Claude)",
+    "id": "s_723293",
+    "it": "Mi piace di più sciare che nuotare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "723293",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Ricardo14",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -60688,6 +60878,30 @@
     "source_id": "7713762",
     "tag_rules": {
       "ERR_RIFLESSIVO_PRONOME": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "En nuestra escuela hay más chicas que chicos.",
+    "es_author": "Shishir",
+    "es_source_id": "1521642",
+    "id": "s_772339",
+    "it": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "772339",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
     },
     "translation_kind": "direct"
   },
@@ -63452,6 +63666,30 @@
     "tag_rules": {
       "ERR_STARE_PER": "capsule_calque",
       "ERR_VOC_CULTURA": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COMPARATIVE_DI"
+    ],
+    "es": "Él tiene más dinero que gusto.",
+    "es_author": "IA (Claude)",
+    "id": "s_878519",
+    "it": "Ha più soldi che gusto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "878519",
+    "tag_rules": {
+      "ERR_COMPARATIVE_DI": "loop"
     },
     "translation_kind": "llm"
   },

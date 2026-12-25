@@ -190,3 +190,10 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **Tres frases nuevas** con «rendersi conto», para la lección que lleva ese nombre: «Marta non si rende conto del problema.», «Vi rendete conto del pericolo?» y «Non ci siamo resi conto dell'ora.».
 - **38 alternativas nuevas** en `content/alt_revisadas.json`. Las menos seguras: «Non pensi troppo a ciò» (escrito y algo formal) y «Quando mi sono reso conto che pioveva…» para «me di cuenta de que estaba lloviendo».
 - **Se quitaron** tres frases de Tatoeba con «fare attenzione a nuotare» para «al nadar»: el uso es dudoso.
+
+## Ronda 16 del loop (2026-12-25)
+Escrito por una IA, sin segunda revisión ni hablante nativo.
+- **Diez frases de Tatoeba** con «più… che» entran en la lección de comparar (`content/audits/2026-12-25-loop-ronda-16-frases.json`). Menos seguras: «Mi piace di più sciare che nuotare» y «Ai bambini piace più giocare che studiare» (también se oye «piace di più giocare»).
+- **8 alternativas nuevas** en `content/alt_revisadas.json`. La menos segura: «Porto la biancheria in lavanderia» para «la ropa» («biancheria» es sobre todo la ropa blanca y la interior).
+- **«In panificio»** se propone para «a la panadería»: correcto, aunque en muchas zonas se dice más «dal fornaio» o «in panetteria».
+- **«Alla lavanderia» y «nella libreria»** se aceptan con la nota de que lo habitual es «in».

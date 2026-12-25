@@ -173,7 +173,8 @@
       "library_task_es": "Lee en Piacere! un capítulo corto sobre la familia y marca los posesivos.",
       "writing_es": "Escribe 4 frases sobre una persona de tu familia: cómo se llama, cómo es y qué hace.",
       "extra_readings": [
-        "rd_medici", "ls_m04",
+        "rd_medici",
+        "ls_m04",
         "vh_m04"
       ],
       "writing_min": 20
@@ -3747,7 +3748,7 @@
         "ERR_PREP_FIXED_GOV"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
+      "ficha_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: venire da (venir de), pensare a (pensar en), cercare di (tratar de).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
       "words": [
         {
           "form": "peso",

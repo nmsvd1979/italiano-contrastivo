@@ -177,7 +177,7 @@ def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
     return {name: group for name, _ in PROMISED.get(code, ()) if (group := [s for f, s in found if f == name])}
 
 
-AT_LEAST = {"ERR_COLLOCATION_CALQUE": {"rendersi conto": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
+AT_LEAST = {"ERR_COMPARATIVE_DI": {"che": 2}, "ERR_COLLOCATION_CALQUE": {"rendersi conto": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
 
 
 def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: list[dict] = (), sole: frozenset[str] = frozenset()) -> list[dict]:

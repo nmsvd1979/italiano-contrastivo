@@ -17,7 +17,7 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 3,
     "Gloria7": 2,
-    "Guybrush88": 4619,
+    "Guybrush88": 4624,
     "Hachiko": 1,
     "Heracleum": 45,
     "IA (Claude)": 359,
@@ -35,7 +35,7 @@
     "PVTranslator": 1,
     "PazEr": 2,
     "Pepze": 1,
-    "Pharamp": 644,
+    "Pharamp": 645,
     "Prodepon": 1,
     "Ricardo14": 10,
     "RobinvanderVliet": 1,
@@ -76,7 +76,7 @@
     "bjoky": 1,
     "bruno_b": 13,
     "capiceddhra": 2,
-    "carlosalberto": 157,
+    "carlosalberto": 158,
     "chinro": 2,
     "ciampix": 3,
     "davzog": 1,
@@ -115,7 +115,7 @@
     "manu": 1,
     "marco87": 22,
     "marcospinello": 1,
-    "martin": 49,
+    "martin": 50,
     "matsuteo": 7,
     "mervert1": 5,
     "meursault": 8,
@@ -134,10 +134,10 @@
     "petrus6": 1,
     "phiz": 2,
     "piuccio": 1,
-    "rado": 79,
+    "rado": 80,
     "radu107": 1,
     "remod": 6,
-    "riccioberto": 200,
+    "riccioberto": 201,
     "rul": 4,
     "samir_t": 1,
     "saverius": 3,
@@ -176,7 +176,7 @@
     "ERR_CLITIC_DOUBLING": 4,
     "ERR_CLITIC_NE": 44,
     "ERR_COLLOCATION_CALQUE": 73,
-    "ERR_COMPARATIVE_DI": 62,
+    "ERR_COMPARATIVE_DI": 72,
     "ERR_COMPARATIVO_IRREG": 49,
     "ERR_CONDIZIONALE_PERSONA": 50,
     "ERR_CONGIUNTIVO_CONCESSIVE": 15,
@@ -372,16 +372,16 @@
   ],
   "levels": {
     "A1": 4000,
-    "A2": 2917,
+    "A2": 2927,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7096,
+    "llm-audit": 7106,
     "me": 24
   },
   "translation_kind": {
     "direct": 2728,
-    "llm": 4392
+    "llm": 4402
   }
 }

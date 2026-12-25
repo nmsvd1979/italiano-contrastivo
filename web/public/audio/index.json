@@ -8631,6 +8631,13 @@
     "license": "CC0 1.0"
   },
   {
+    "id": "1ef9439c6dda",
+    "sha1": "1ef9439c6dda2c1ac14d6ac574f664e1e1b27bb5",
+    "text": "Fumare ti fa più male che bene.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "1ef995908030",
     "sha1": "1ef995908030b55f19c50631e866f3473ffdd666",
     "text": "Suo padre è un bravissimo pianista.",
@@ -21469,6 +21476,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "4cd5f0389ea4",
+    "sha1": "4cd5f0389ea40cc0f45335e477a7f245244bbde2",
+    "text": "Mi piace di più sciare che nuotare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "4cdaae5a69e0",
     "sha1": "4cdaae5a69e049b42aca1028782a77b6303bd5fa",
     "text": "Gli piace l'insalata di patate.",
@@ -31339,6 +31353,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "6ea3b95ca6a7",
+    "sha1": "6ea3b95ca6a754d82c752f412703d7baaedb33a2",
+    "text": "Ai bambini piace più giocare che studiare.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "6ea4d049ff6a",
     "sha1": "6ea4d049ff6ac0179237c0188b3ed0f15204f6e5",
     "text": "Noi balliamo insieme.",
@@ -32084,6 +32105,13 @@
     "id": "712b3832b7a9",
     "sha1": "712b3832b7a906677d9fe26676b6d3d961159302",
     "text": "Non si può!",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "7130718aac34",
+    "sha1": "7130718aac3404494c12e431e57442d3c8863454",
+    "text": "Correggere a volte è più difficile che scrivere.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -36218,6 +36246,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "7fe6b127bae5",
+    "sha1": "7fe6b127bae5789405533e976f92e9bcf9c5f072",
+    "text": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "7fe85e148a7f",
     "sha1": "7fe85e148a7f68517620cdd5ae48429eb1079b00",
     "text": "Tom è già dentro.",
@@ -38937,6 +38972,13 @@
     "id": "89a849ae8a16",
     "sha1": "89a849ae8a16bbf974789f83e3cedfd39f10c162",
     "text": "Mary è un'assistente di volo.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "89aa5da332fb",
+    "sha1": "89aa5da332fb1b4c97543f0c7781cd733a06944a",
+    "text": "Ha più soldi che gusto.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -45965,6 +46007,13 @@
     "id": "a21f0d885715",
     "sha1": "a21f0d885715bd98f852301cb9e77653a3c5dcb1",
     "text": "Sono le nove e un quarto di mattina.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "a22215736fbc",
+    "sha1": "a22215736fbc4d9f13b256c689ae11326a4223c2",
+    "text": "Sono più arrabbiato che triste.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -54348,6 +54397,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c095680ff249",
+    "sha1": "c095680ff2492d72e1a0607e2661d33f58edf5fc",
+    "text": "In estate camminiamo più spesso che in inverno.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c0b333c1f24f",
     "sha1": "c0b333c1f24f1494026b629945f32305a1757722",
     "text": "testo",
@@ -56798,6 +56854,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "c8f09ec78701",
+    "sha1": "c8f09ec787010111148d551fe2307baacdedfa0e",
+    "text": "Il ferro è più utile che bello.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "c8f603bd3ba2",
     "sha1": "c8f603bd3ba2075b7c0e179fe5bab698b7268ac2",
     "text": "Quanto pensa che ci vorrà ad andare all'aeroporto?",
@@ -57879,6 +57942,13 @@
     "id": "ccd5685735e3",
     "sha1": "ccd5685735e3156baa9da97c666e1e8f977566f2",
     "text": "francobollo",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "ccd95d4c5e08",
+    "sha1": "ccd95d4c5e0847c452e99fcb24e779581d056d17",
+    "text": "È più fortunato che intelligente.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

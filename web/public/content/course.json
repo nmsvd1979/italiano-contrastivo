@@ -9733,7 +9733,7 @@
       ],
       "ficha_es": "La preposición se une al artículo: in + il = nel, su + il = sul, da + il = dal, di + il = del, a + il = al. Con el resto de artículos: nella, sulla, dalla, dello, agli, ai, alle, dei, delle, negli, sui…\n\nEn español solo hay «al» y «del»; en italiano casi todas las combinaciones se contraen (nel, nella, sul, dal). Error típico: «in il» o «su la». Se escribe junto: nella casa, no «in la casa».",
       "status": "active",
-      "explanation_es": "El italiano funde preposición y artículo (in + la = nella); el español deja 'en la' separado.",
+      "explanation_es": "El italiano funde preposición y artículo (a + la = alla, in + la = nella); el español las deja separadas: «a la», «en la».",
       "parts": {
         "descubre": [
           "s_1490161",
@@ -20983,27 +20983,36 @@
       "parts": {
         "descubre": [
           "s_1504749",
+          "s_374440",
           "a_b4bd51ba",
-          "a_983e1ce7",
-          "s_2894293"
+          "s_878519"
         ],
         "practica": [
           "s_1504749",
+          "s_374440",
           "a_b4bd51ba",
-          "a_983e1ce7",
-          "s_2894293",
+          "s_878519",
           "a_c8850a9f",
-          "s_3050024",
+          "s_2467562",
           "a_71efded1",
+          "a_983e1ce7",
+          "s_638916",
+          "s_2894293",
+          "s_10763044",
+          "s_3050024",
+          "s_3542190",
           "s_2567936",
-          "a_1bf39b4a",
-          "s_3760046",
+          "s_4138029",
           "s_10231935",
+          "s_5749032",
+          "s_2488338",
+          "s_1113553",
           "s_9156123",
+          "s_772339",
           "s_9156125",
           "s_11302023",
           "s_11302024",
-          "s_3591960",
+          "s_4049555",
           "s_4876290",
           "s_6890660",
           "s_8872104",
@@ -21013,44 +21022,45 @@
           "s_3591977",
           "s_4049557",
           "s_916630",
-          "s_2578620",
-          "s_374440",
+          "s_916631",
           "s_585789",
-          "s_2467562",
           "s_5797309",
+          "s_663540",
           "s_1117122",
-          "s_611876",
-          "s_1701591",
           "s_399099",
-          "s_1240492",
-          "s_6949974",
+          "s_1080041",
           "s_1167070",
+          "s_1652088",
+          "s_619812",
+          "s_1240492",
           "s_705810",
           "s_1394655",
+          "s_627271",
           "s_1750942",
           "s_425582",
           "s_610182",
-          "s_619812"
+          "s_1701591",
+          "s_6949974"
         ],
         "escucha": [
           "s_1504749",
-          "s_3050024",
-          "s_10231935",
-          "s_3591960",
-          "s_916628",
-          "s_2578620",
-          "s_1117122",
-          "s_6949974"
+          "a_71efded1",
+          "s_3542190",
+          "s_1113553",
+          "s_4049555",
+          "s_2578618",
+          "s_5797309",
+          "s_1652088"
         ],
         "prueba": [
-          "s_2488338",
-          "s_4049555",
+          "s_3760046",
+          "s_3591960",
           "s_1548309",
-          "s_916631",
-          "s_663540",
-          "s_1080041",
-          "s_627271",
-          "s_1652088"
+          "s_2578620",
+          "s_723293",
+          "s_611876",
+          "a_1bf39b4a",
+          "s_351110"
         ]
       },
       "divergences": [
@@ -21061,22 +21071,22 @@
           "wrong": "che"
         },
         {
-          "id": "a_b4bd51ba",
-          "start": 12,
+          "id": "s_374440",
+          "start": 14,
           "end": 16,
           "wrong": "che"
         },
         {
-          "id": "a_983e1ce7",
-          "start": 22,
-          "end": 28,
-          "wrong": "che"
+          "id": "a_b4bd51ba",
+          "start": 17,
+          "end": 19,
+          "wrong": "io"
         },
         {
-          "id": "s_2894293",
-          "start": 12,
-          "end": 14,
-          "wrong": "che"
+          "id": "s_878519",
+          "start": 13,
+          "end": 16,
+          "wrong": "di"
         }
       ]
     },
@@ -23442,7 +23452,7 @@
         "ERR_PREP_FIXED_GOV"
       ],
       "why_here": "Qué harás el fin de semana, el pronóstico del tiempo, invitar y rechazar con un motivo, «si llueve, no voy».",
-      "ficha_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
+      "ficha_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: venire da (venir de), pensare a (pensar en), cercare di (tratar de).\n\nError típico: «dejar de» → smettere di (no *lasciare di); «tratar de», con el sentido de intentar → cercare di (trattare di significa «tratar sobre»); *pensare in te → pensare a te; dipendere da; sognare di.\n\nTambién es correcto: penso a questo (con pronombre: ci penso).",
       "words": [
         {
           "form": "peso",
@@ -23509,7 +23519,7 @@
         }
       ],
       "status": "active",
-      "explanation_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: smettere di (dejar de), cercare di (tratar de), pensare a (pensar en), dipendere da (depender de), venire da (venir de), essere interessato a (estar interesado en).",
+      "explanation_es": "Cada verbo lleva su preposición fija, y a veces no es la del español: venire da (venir de), pensare a (pensar en), cercare di (tratar de).",
       "parts": {
         "descubre": [
           "s_11737452",

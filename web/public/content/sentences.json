@@ -789,6 +789,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Porto la biancheria in lavanderia.",
+      "Porto i panni in lavanderia.",
+      "Porto gli abiti in lavanderia."
+    ],
     "audio": "b596bb79f7d4",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -11294,7 +11299,10 @@
   },
   {
     "alt_ia": [
-      "Mettici un po' di sale sopra."
+      "Mettici un po' di sale sopra.",
+      "Metti sopra un po' di sale.",
+      "Metti un po' di sale sopra.",
+      "Mettici un po' di sale."
     ],
     "audio": "2e19dc6df949",
     "author": "Guybrush88",
@@ -24733,20 +24741,20 @@
   },
   {
     "alt_ia": [
+      "Sto a casa di mia zia.",
       "Sono a casa di mia zia.",
       "Sono da mia zia."
     ],
     "audio": "87b53e76c17e",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Estoy en casa de mi tía.",
-    "es_author": "saverius",
-    "es_source_id": "10086933",
+    "es": "Me estoy quedando en casa de mi tía.",
+    "es_author": "IA (Claude)",
     "id": "s_2968348",
     "it": "Io sto da mia zia.",
     "license": "CC BY 2.0 FR",
     "source_id": "2968348",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "c99892c2e73c",
@@ -34050,14 +34058,13 @@
     "audio": "6c889279a04c",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Estoy buscando mi celular.",
-    "es_author": "Asynja",
-    "es_source_id": "4054922",
+    "es": "Estoy buscando mi teléfono.",
+    "es_author": "IA (Claude)",
     "id": "s_3860689",
     "it": "Io sto cercando il mio telefono.",
     "license": "CC BY 2.0 FR",
     "source_id": "3860689",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "audio": "d5d11c61a33f",
@@ -61210,6 +61217,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c095680ff249",
+    "author": "carlosalberto",
+    "cefr_estimate": "A2",
+    "es": "En verano caminamos más a menudo que en invierno.",
+    "es_author": "IA (Claude)",
+    "id": "s_10763044",
+    "it": "In estate camminiamo più spesso che in inverno.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "10763044",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Sono già sul volo di ritorno a casa."
     ],
@@ -62056,6 +62075,18 @@
     "it": "Sono dovuto andare in America.",
     "license": "CC BY 2.0 FR",
     "source_id": "1113285",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "ccd95d4c5e08",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Él es más afortunado que inteligente.",
+    "es_author": "IA (Claude)",
+    "id": "s_1113553",
+    "it": "È più fortunato che intelligente.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1113553",
     "translation_kind": "llm"
   },
   {
@@ -78873,6 +78904,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "6ea3b95ca6a7",
+    "author": "martin",
+    "cefr_estimate": "A2",
+    "es": "A los niños les gusta más jugar que estudiar.",
+    "es_author": "IA (Claude)",
+    "id": "s_351110",
+    "it": "Ai bambini piace più giocare che studiare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "351110",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tutto quello che devi fare è aspettare.",
       "Tutto quel che devi fare è aspettare.",
@@ -79249,6 +79292,18 @@
     "it": "Io non dovevo studiare ieri.",
     "license": "CC BY 2.0 FR",
     "source_id": "3542021",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "7130718aac34",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A veces corregir es más difícil que escribir.",
+    "es_author": "IA (Claude)",
+    "id": "s_3542190",
+    "it": "Correggere a volte è più difficile che scrivere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3542190",
     "translation_kind": "llm"
   },
   {
@@ -83447,6 +83502,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "4135965",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "1ef9439c6dda",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Fumar te hace más daño que bien.",
+    "es_author": "IA (Claude)",
+    "id": "s_4138029",
+    "it": "Fumare ti fa più male che bene.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4138029",
+    "translation_kind": "llm"
   },
   {
     "audio": "a696c0b1b3f4",
@@ -88704,7 +88771,9 @@
     "alt_ia": [
       "Tornerò qui, se volete.",
       "Se volete, ritornerò qui.",
-      "Ritornerò qui, se volete."
+      "Ritornerò qui, se volete.",
+      "Se volete, torno qui.",
+      "Torno qui, se volete."
     ],
     "audio": "51e57085437f",
     "author": "Guybrush88",
@@ -89023,6 +89092,18 @@
     "it": "Guardate davanti a voi, per favore.",
     "license": "CC BY 2.0 FR",
     "source_id": "5733864",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a22215736fbc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Estoy más enojado que triste.",
+    "es_author": "IA (Claude)",
+    "id": "s_5749032",
+    "it": "Sono più arrabbiato che triste.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5749032",
     "translation_kind": "llm"
   },
   {
@@ -90887,6 +90968,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "6374226",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "c8f09ec78701",
+    "author": "rado",
+    "cefr_estimate": "A2",
+    "es": "El hierro es más útil que bello.",
+    "es_author": "hayastan",
+    "es_source_id": "1072596",
+    "id": "s_638916",
+    "it": "Il ferro è più utile che bello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "638916",
+    "translation_kind": "direct"
   },
   {
     "audio": "54adb59a2fa9",
@@ -93011,6 +93105,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4cd5f0389ea4",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Me gusta más esquiar que nadar.",
+    "es_author": "IA (Claude)",
+    "id": "s_723293",
+    "it": "Mi piace di più sciare che nuotare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "723293",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Tom è il miglior amico di mia figlia."
     ],
@@ -93778,6 +93884,19 @@
     "it": "Mi lavo le mani perché sono sporche.",
     "license": "CC BY 2.0 FR",
     "source_id": "7713762",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "7fe6b127bae5",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "En nuestra escuela hay más chicas que chicos.",
+    "es_author": "Shishir",
+    "es_source_id": "1521642",
+    "id": "s_772339",
+    "it": "Nella nostra scuola ci sono più ragazze che ragazzi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "772339",
     "translation_kind": "direct"
   },
   {
@@ -95597,6 +95716,18 @@
     "it": "Stai per scaricare il suo nuovo album?",
     "license": "CC BY 2.0 FR",
     "source_id": "8782534",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "89aa5da332fb",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "Él tiene más dinero que gusto.",
+    "es_author": "IA (Claude)",
+    "id": "s_878519",
+    "it": "Ha più soldi che gusto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "878519",
     "translation_kind": "llm"
   },
   {

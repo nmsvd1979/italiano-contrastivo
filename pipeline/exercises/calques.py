@@ -169,7 +169,18 @@ def _prep_article_contraction(it: str):
 _IGUAL = re.compile(r"\b(?:alt|brav|simpatic|veloc|comod)\w (come|quanto) (?=(?:me|te|lui|lei|noi|voi|loro|quello|[A-Z]\w+)\b)")
 
 
+# «Más X que Y» entre dos cosas, dos acciones o ante preposición sí es «che»: la lección lo enseña y ningún ejercicio lo pedía (docs/loop/ronda-16-profesor.md, I4).
+_COMP_CHE = re.compile(r"\b(?:più|meno) (?:\w+ )?(che) (?=(?:in|a|con|per) \w|qui\b|\w+(?:are|ere|ire|rli)\b|(?:ragazzi|intelligente|triste|bene|gusto|bello)\b)")
+_IGUAL_IO = re.compile(r"\b(?:alt|brav|simpatic|veloc|comod)\w come (me|te)\b")
+
+
 def _comparative_di(it: str):
+    che = _only(_COMP_CHE, it)
+    if che:
+        return Calque("ERR_COMPARATIVE_DI", che.start(1), che.end(1), "che", "di", "different_word")
+    as_io = _only(_IGUAL_IO, it)   # «tan alta como yo» → «alta come io»: el calco de verdad
+    if as_io:
+        return Calque("ERR_COMPARATIVE_DI", as_io.start(1), as_io.end(1), as_io.group(1), {"me": "io", "te": "tu"}[as_io.group(1)], "l1_calque")
     same = _only(_IGUAL, it)   # igualdad: «alta come me», no «alta che me»
     if same:
         return Calque("ERR_COMPARATIVE_DI", same.start(1), same.end(1), same.group(1), "che", "different_word")

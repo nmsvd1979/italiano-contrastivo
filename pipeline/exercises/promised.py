@@ -42,6 +42,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_VOC_VORREI": _each("vorrei", "vorremmo", "prendo", "prendiamo"),
     "ERR_VOC_CONNETTIVI": _each("e", "ma", "perché", "quando", "poi", "però", "anche"),
     # A2
+    "ERR_COMPARATIVE_DI": (("di me, di lui", r"«di» (?:me|te|lui|lei|noi|voi|loro)\b"), ("di + nombre", _w("di")), ("che", _w("che")), ("come, quanto", r"come «|«(?:come|quanto)»")),
     "ERR_AVVERBI_PASSATO": tuple((a, rf"«[^»]*\b{a}\b") for a in ("già", "ancora", "appena", "più", "mai")),
     "ERR_CE_IMPERFETTO": (("c'era", _w("era", "c'era")), ("c'erano", _w("erano", "c'erano")), ("c'è stato", r"«c'è stat[oa]»"), ("ci sono stati", r"«ci sono stat[ie]»")),
     "ERR_TEMPO_FA_DA": (("fa", r"\bfa»"), ("da", r"«da "), ("fra", r"«(?:fra|tra) "), ("per", _w("per"))),
