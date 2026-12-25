@@ -9,7 +9,7 @@ const NOT_PARTICIPLE = /^(?:sbagliato|soltanto|tanto|quanto|molto|tutto|questo|s
 const BETWEEN = /^(?:non|già|mai|sempre|ancora|appena|anche|almeno|solo|più|proprio|quasi|spesso|subito|finalmente|tutto|tutti|tutte|niente|nulla|molto|bene|male|\p{L}+mente)$/u;
 const CLITIC = /^(?:mi|ti|ci|vi|si|ne|m'|t'|l'|c'|v'|s')$/;
 const ARTICLE = /^(?:il|lo|i|gli|un|uno|una|un')$/;   // «la» y «le» también son pronombres
-const FUNCTION = /^(?:ho|hai|ha|abbiamo|avete|hanno|è|sono|sei|siamo|siete|non|mi|ti|ci|vi|si|a|di|da|in|con|su|per|e|che|il|lo|la|i|gli|le|un|una)$/;
+const FUNCTION = /^(?:ho|hai|ha|abbiamo|avete|hanno|è|sono|sei|siamo|siete|non|mi|ti|ci|vi|si|a|di|da|in|con|su|per|e|che|dove|dov'è|come|com'è|quando|perché|cos'è|c'è|qual|il|lo|la|i|gli|le|un|una)$/;
 
 export function impossibleOrder(mine: readonly string[], right: readonly string[]): boolean {
   const m = mine.map((w) => w.toLowerCase()), r = right.map((w) => w.toLowerCase());

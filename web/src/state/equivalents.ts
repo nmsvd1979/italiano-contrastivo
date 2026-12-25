@@ -67,6 +67,8 @@ const RULES: Rule[] = [
   { es: /\bcasas?\b/i, sets: [["a casa mia", "alla mia casa"], ["a casa tua", "alla tua casa"], ["a casa sua", "alla sua casa"], ["a casa nostra", "alla nostra casa"], ["a casa vostra", "alla vostra casa"]], when: (c) => NEAR.test(c.before) },
   { es: /\bjunt[oa]s\b/i, sets: [["insieme", "assieme"]] },
   { es: /\bcorreos?\b|\be-?mails?\b|\bmails?\b/i, sets: [["una e-mail", "un'e-mail", "una email", "un'email", "una mail"], ["la e-mail", "l'e-mail", "la email", "l'email", "la mail"]] },
+  // «Irse», sin decir adónde: «andare», «andarsene» o «andare via» (docs/loop/ronda-13-disenador.md, I6).
+  ...([["irnos", "andarcene"], ["irte", "andartene"], ["irme", "andarmene"], ["irse", ""]] as const).map(([es, own]) => ({ es: new RegExp(`\\b${es}\\b`, "i"), sets: [["andare", "andare via", ...(own ? [own] : [])]], when: (c: { after: string }) => /^\s*(?:[.,;:!?]|$)/.test(c.after) })),
   { es: /\bde (?:repente|pronto|golpe)\b/i, sets: [["all'improvviso", "improvvisamente", "di colpo", "a un tratto", "tutto a un tratto"]] },
   { es: /\bnormalmente\b|\bpor lo general\b|\bgeneralmente\b/i, sets: [["di solito", "normalmente", "solitamente", "generalmente"]] },
   { es: /\btodos los días\b|\bcada día\b/iu, sets: [["ogni giorno", "tutti i giorni"]] },

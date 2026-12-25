@@ -352,7 +352,10 @@ function explain(said: string, right: string, ctx: DiagnoseCtx, general = false)
   const near = (t: string) => closest(t, stuck ? [...all, ...all.map(attached)] : all), ref = near(said);
   // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
   // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
-  const slips = general || compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [];
+  // «Para» suele ser «per», pero la respuesta dice «fa bene alla salute»: el consejo no puede contradecir lo que se muestra (docs/loop/ronda-13-disenador.md, I5).
+  const inRefs = (good: string) => all.some((x) => words(good).every((w) => words(x).includes(w)));
+  const slips = (general || compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [])
+    .map((s) => (/ es español[.:]/.test(s.note) && !inRefs(s.good) ? { ...s, note: `Palabra del español: «${said.slice(s.start, s.end)}» no es italiano. Suele decirse «${s.good}», pero aquí la frase va de otra manera: mira la respuesta.` } : s));
   const fix = (list: typeof slips): Note[] => {
     let text = said, end = Infinity;
     const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });

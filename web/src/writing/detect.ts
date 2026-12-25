@@ -4,6 +4,7 @@
  * con listas cerradas; lo que no encaja en un patrón seguro NO se marca (preferimos no decir nada a marcar italiano correcto).
  * Cada aviso trae una sugerencia que deja la frase corregida al reemplazar el tramo; "" solo cuando hay que borrar (la «a» personal).
  */
+import { isItalian } from "../state/lexicon";
 import explanations from "./explanations.json";
 
 export type WritingError = {
@@ -294,7 +295,8 @@ const A2_RULES: Rule[] = [
       let out = w.replace(/[áéíóú](?=\p{L})/gu, (c) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" } as Record<string, string>)[c]);
       // Acento final: grave en a, o (y en i, u, que es la grafía más común); agudo solo en e cerrada (perché), que no se toca.
       out = out.replace(/[áó]$/u, (c) => (c === "á" ? "à" : "ò"));
-      return out !== w ? [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: out }] : [];
+      // Sin la tilde tiene que ser italiano: «està» no existe, y se proponía por «está» (docs/loop/ronda-13-disenador.md, G1).
+      return out !== w && isItalian(out.toLowerCase()) ? [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: out }] : [];
     }),
   },
 ];

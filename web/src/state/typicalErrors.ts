@@ -166,6 +166,18 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   // --- 0. El mismo verbo en el otro pasado: «mangiavo» por «ho mangiato» (docs/loop/ronda-13-principiante.md, G1 e I1).
   for (const s of tenseSwaps(a, b, ctx.verbs)) if (!all.some((x) => verbGroups(x, ctx.verbs).some((g) => g.tense === s.said.tense && g.inf.some((v) => s.said.inf.includes(v))))) say("tense", tenseText(s), s.said.from, s.said.to, s.want.words);
 
+  // Las palabras cortas del español que más se cuelan. «Es mio figlio» salía como «puede ser otra forma de decirlo» (docs/loop/ronda-13-disenador.md, I1).
+  for (let i = 0; i < a.length; i++) {
+    if (a[i] === "es" && !anywhere("es")) say("spanish", "Palabra del español: «es» no es italiano. Se dice «è», con acento.", i, i, ["è"]);
+    if (a[i] === "tú") say("spanish", "Ortografía: «tú» no lleva tilde en italiano: «tu».", i, i, ["tu"]);
+    if (a[i] === "mí") say("spanish", /^(?:di|a|da|per|con|su|in|tra|fra|secondo)$/.test(a[i - 1] ?? "") ? `Palabra del español: detrás de «${a[i - 1]}» se dice «me», no «mí».` : "Ortografía: «mí» no lleva tilde en italiano: «mi».", i, i, ["me", "mi"]);
+  }
+
+  for (let i = 0; i + 2 < a.length; i++) if (/^(?:fa|fanno|fare|far|faceva|facevano|farà|faranno|fatto)$/.test(a[i]) && /^(?:bene|male)$/.test(a[i + 1]) && /^(?:per|para)$/.test(a[i + 2]) && !has(a[i + 1], "per")) {
+    const j = b.findIndex((y, k) => b[k - 1] === a[i + 1] && /^(?:a|ad|al|allo|alla|all'|ai|agli|alle)$/.test(y));
+    if (j >= 0) say("prep", `Preposición: «fare ${a[i + 1]}» va con «a»: «${a[i]} ${a[i + 1]} ${b.slice(j, j + 2).join(" ").replace(/' /g, "'")}», no «${a.slice(i + 2, i + 5).join(" ")}».`, i + 2, i + 3, [b[j]]);
+  }
+
   // «Stiamo sempre stati», «dove state stati»: «stato» es también el participio de «essere», y su auxiliar es «essere».
   for (let i = 0; i + 1 < a.length; i++) {
     let k = i + 1; while (/^(?:mai|già|sempre|ancora|non|più|anche)$/.test(a[k] ?? "")) k++;
