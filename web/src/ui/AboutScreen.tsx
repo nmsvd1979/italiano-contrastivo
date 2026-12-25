@@ -1,9 +1,11 @@
 import { useState } from "react";
 import type { Manifest, PackSentence, Reading } from "../content/load";
+import type { WordCard } from "../state/wordLesson";
 
 const REVIEWER: Record<string, string> = { me: "revisadas por ti (sin conocimientos de italiano)", "llm-audit": "auditadas por IA" };
 
-export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: Manifest; sentences: PackSentence[]; readings?: Reading[] }) {
+export function AboutScreen({ manifest, sentences, readings = [], words = {} }: { manifest: Manifest; sentences: PackSentence[]; readings?: Reading[]; words?: Record<string, WordCard> }) {
+  const examples = Object.entries(words).filter(([, c]) => c.it);
   const [open, setOpen] = useState(false);   // la lista completa (miles de enlaces) solo se dibuja al abrirla
   return (
     <main>
@@ -62,6 +64,19 @@ export function AboutScreen({ manifest, sentences, readings = [] }: { manifest: 
           </ul>
         )}
       </details>
+      {examples.length > 0 && (
+        <details className="how">
+          <summary>Las {examples.length} frases de ejemplo de las tarjetas de palabras</summary>
+          <p>{examples.filter(([, c]) => c.by).length} son de Tatoeba. Las otras {examples.filter(([, c]) => !c.by).length} las escribió la IA y no las revisó un hablante nativo.</p>
+          <ul className="attributions">
+            {examples.map(([form, c]) => (
+              <li key={form}>
+                «{c.it}» — {c.by ? <>Tatoeba, autores (italiano, español): {c.by} · <a href={`https://tatoeba.org/es/sentences/show/${c.id}`}>ver en Tatoeba</a></> : "escrita por la IA"}
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
     </main>
   );
 }

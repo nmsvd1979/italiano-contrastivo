@@ -6,7 +6,8 @@ import type { Unit } from "../content/load";
  * significado y reconocer la palabra de oído. Escribirla se pide después, en el repaso espaciado. Todo sale de la lista de la unidad.
  */
 export type Word = NonNullable<Unit["words"]>[number];
-export type WordCard = { e?: string; ex?: string };
+/** `ex`: oración publicada. Si no hay, la frase va aquí (`it`, `es`); con `id` y `by` es de Tatoeba y sin ellos la escribió la IA. */
+export type WordCard = { e?: string; ex?: string; it?: string; es?: string; id?: number; by?: string };
 export const GROUP_SIZE = 5;
 
 export type LessonStep =

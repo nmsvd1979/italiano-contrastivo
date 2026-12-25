@@ -210,7 +210,7 @@ export function App() {
         : hash === "#/prueba-dictado" ? <DictationTestScreen pack={ready.pack} />
         : hash === "#/escribir" ? <WriteScreen pack={ready.pack} store={ready.store} />
         : hash === "#/ajustes" ? <SettingsScreen store={ready.store} memoryOnly={ready.storeError !== null} />
-        : hash === "#/acerca" ? <AboutScreen manifest={ready.pack.manifest} sentences={ready.pack.sentences} readings={ready.pack.readings} />
+        : hash === "#/acerca" ? <AboutScreen manifest={ready.pack.manifest} sentences={ready.pack.sentences} readings={ready.pack.readings} words={ready.pack.wordCards} />
         : hash === "#/ruta" || hash === "#/ubicacion" || hash.startsWith("#/hito/") || hash.startsWith("#/unidad/") || hash.startsWith("#/modulo/") ? <Routes ready={ready} hash={hash} />
         : capsule ? <CapsuleScreen key={capsule.id} capsule={capsule} store={ready.store} sentences={ready.pack.course?.units.find((u) => u.codes[0] === capsule.target_error_codes[0])?.productive === false ? undefined : ready.pack.sentences} />
         : <Today {...ready} />}

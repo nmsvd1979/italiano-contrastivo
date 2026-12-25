@@ -73,14 +73,17 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
   return (
     <div className="wordlesson">
       <FocusHead progress={(done + (step / steps.length) * groups[group].length) / words.length} exitHref={exitHref} count={`${group + 1}/${groups.length}`} />
-      {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "")} first={group === 0 && step === 0} total={words.length} onNext={next} onList={() => setList(true)} />}
+      {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "") ?? ownExample(cards[current.word.form])} first={group === 0 && step === 0} total={words.length} onNext={next} onList={() => setList(true)} />}
       {current.kind === "match" && <MatchItem key={`m${group}`} set={{ pairs: current.pairs }} onAnswer={next} />}
       {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${current.kind}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={() => next()} />}
     </div>
   );
 }
 
-function Card({ word: w, card, example, first, total, onNext, onList }: { word: Word; card?: WordCard; example?: PackSentence; first: boolean; total: number; onNext: () => void; onList: () => void }) {
+/** La frase que va en la propia tarjeta, cuando ninguna oración de la app trae la palabra. */
+const ownExample = (card?: WordCard) => (card?.it && card.es ? { it: card.it, es: card.es } : undefined);
+
+function Card({ word: w, card, example, first, total, onNext, onList }: { word: Word; card?: WordCard; example?: { it: string; es: string }; first: boolean; total: number; onNext: () => void; onList: () => void }) {
   return (
     <div className="item">
       {first && <p className="eyebrow">{total} palabras nuevas, en grupos pequeños: primero las conoces y enseguida las practicas.</p>}

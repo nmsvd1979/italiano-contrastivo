@@ -3,7 +3,9 @@
 La frase de ejemplo no se escribe: se elige entre las oraciones ya publicadas (la más corta que contiene la palabra tal cual; primero las de
 la propia unidad, después las de cualquier unidad del mismo nivel o anterior). Si ninguna la trae tal cual, vale otra forma de la misma
 palabra («piangere» → «Il bambino piangeva»), reconocida por su lema. La imagen es un emoji de `pipeline/vocab/emoji.txt`.
-Salida: web/public/content/word_cards.json  {forma: {"e": emoji, "ex": id de la oración}}
+Si aun así no hay ninguna, la frase viene de content/ejemplos_palabras.json (Tatoeba, elegida a mano) o de EJEMPLOS_PALABRAS (la escribió la IA) y
+va entera en la tarjeta: esas frases no entran en ejercicios ni exámenes.
+Salida: web/public/content/word_cards.json  {forma: {"e": emoji, "ex": id de la oración}} o {forma: {"e", "it", "es", "id" y "by" (Tatoeba)}}
 
 Uso: .venv/bin/python scripts/tarjetas_palabras.py
 """
@@ -15,6 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "web/public/content"
 OUT = CONTENT / "word_cards.json"
+EXTRA = ROOT / "content/ejemplos_palabras.json"
 sys.path.insert(0, str(ROOT))
 MAX_WORDS = 8
 MAX_WORDS_LEMMA = 11   # con otra forma de la palabra se acepta una frase algo más larga
@@ -42,7 +45,8 @@ def tokens(it: str) -> list[str]:
     return re.findall(r"[^\W\d_]+", it.lower())
 
 
-def build(course: dict, sentences: list[dict], emoji: dict[str, str]) -> dict[str, dict]:
+def build(course: dict, sentences: list[dict], emoji: dict[str, str], extra: dict[str, dict] = {}) -> dict[str, dict]:
+    forms = {w["form"] for u in course["units"] for w in u.get("words", [])}
     by_id = {s["id"]: s for s in sentences}
     toks = {s["id"]: tokens(s["it"]) for s in sentences}
     pool: dict[int, list[str]] = {}
@@ -77,7 +81,21 @@ def build(course: dict, sentences: list[dict], emoji: dict[str, str]) -> dict[st
     for form, it in BEST.items():
         if form in out and it in ids:
             out[form]["ex"] = ids[it]
+    for form, card in extra.items():
+        if form in forms and "ex" not in out.get(form, {}):
+            published = ids.get(card["it"])
+            out[form] = {**out.get(form, {}), **({"ex": published} if published else card)}
     return {form: card for form, card in out.items() if card}
+
+
+def load_extra() -> dict[str, dict]:
+    """Ejemplos elegidos a mano: primero lo ya publicado, luego Tatoeba y al final lo que escribió la IA (sin «id» ni «by»)."""
+    from autorales import EJEMPLOS_PALABRAS
+    doc = json.loads(EXTRA.read_text(encoding="utf8"))
+    out = {form: {"it": it, "es": es} for form, (it, es) in EJEMPLOS_PALABRAS.items()}
+    out.update({form: {"it": s["it"], "es": s["es"], "id": s["id"], "by": f"{s['author']}, {s['es_author']}"} for form, s in doc["tatoeba"].items()})
+    out.update({form: {"it": it} for form, it in doc["publicadas"].items()})
+    return out
 
 
 def word_class(w: dict) -> set[str] | None:
@@ -116,10 +134,10 @@ def add_by_lemma(out: dict[str, dict], pending: list[tuple[dict, list[str], list
 def main() -> None:
     course = json.loads((CONTENT / "course.json").read_text(encoding="utf8"))
     sentences = json.loads((CONTENT / "sentences.json").read_text(encoding="utf8"))
-    out = build(course, sentences, load_emoji())
+    out = build(course, sentences, load_emoji(), load_extra())
     OUT.write_text(json.dumps(out, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf8")
     total = len({w["form"] for u in course["units"] for w in u.get("words", [])})
-    print(f"  tarjetas de palabra: {total} palabras; {sum('ex' in c for c in out.values())} con frase de ejemplo, {sum('e' in c for c in out.values())} con imagen → {OUT.relative_to(ROOT)}")
+    print(f"  tarjetas de palabra: {total} palabras; {sum('ex' in c or 'it' in c for c in out.values())} con frase de ejemplo ({sum('it' in c for c in out.values())} fuera de los ejercicios), {sum('e' in c for c in out.values())} con imagen → {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

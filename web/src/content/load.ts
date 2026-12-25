@@ -1,5 +1,6 @@
 import type { Capsule } from "../generated/capsule";
 import type { VerbsDoc } from "../state/verbs";
+import type { WordCard } from "../state/wordLesson";
 import type { Item } from "../generated/item";
 import { schemaValidator } from "./schemas";
 
@@ -156,7 +157,7 @@ export type ContentPack = {
   /** «Transformar»: pares de frases validadas que solo cambian una forma del mismo verbo (pipeline/exercises/transform.py). */
   transforms?: TransformPair[];
   /** Tarjeta de cada palabra del vocabulario: imagen (emoji) e id de una oración de ejemplo (`scripts/tarjetas_palabras.py`). */
-  wordCards?: Record<string, { e?: string; ex?: string }>;
+  wordCards?: Record<string, WordCard>;
   /** Tablas de conjugación de los verbos más usados (`scripts/verbos.py`, formas de Morph-it!). */
   verbs?: VerbsDoc;
   speaking?: Speaking | null;
@@ -247,7 +248,7 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
     getJson<StressWord[]>(fetcher, base, "stress_words.json").catch((): StressWord[] => []),
     getJson<TransformPair[]>(fetcher, base, "transform.json").catch((): TransformPair[] => []),
     getJson<Record<string, [string, string | null][]>>(fetcher, base, "new_words.json").catch((): Record<string, [string, string | null][]> => ({})),
-    getJson<Record<string, { e?: string; ex?: string }>>(fetcher, base, "word_cards.json").catch((): Record<string, { e?: string; ex?: string }> => ({})),
+    getJson<Record<string, WordCard>>(fetcher, base, "word_cards.json").catch((): Record<string, WordCard> => ({})),
     getJson<VerbsDoc | undefined>(fetcher, base, "verbs.json").catch((): VerbsDoc | undefined => undefined),
     getJson<ContentPack["speakingAnswers"]>(fetcher, base, "speaking_answers.json").catch((): ContentPack["speakingAnswers"] => undefined),
     getJson<IntonationClip[]>(fetcher, base, "intonation.json").catch((): IntonationClip[] => []),

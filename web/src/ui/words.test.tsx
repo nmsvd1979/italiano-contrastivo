@@ -5,6 +5,7 @@ import type { Course } from "../content/load";
 import { isOptional, stepsFor, unitViews } from "../state/course";
 import { stepSeconds } from "../state/steps";
 import type { ContentPack } from "../content/load";
+import { AboutScreen } from "./AboutScreen";
 import { WordList, WordsStep } from "./WordsStep";
 import { groupSteps, lessonGroups, recognitionStep, savedGroup } from "../state/wordLesson";
 import { AudioProvider } from "../audio/AudioContext";
@@ -81,6 +82,15 @@ describe("«Palabras» como lección por grupos", () => {
     for (let i = 0; i < 5; i++) fireEvent.click(screen.getByText("Siguiente"));
     expect(screen.getByText("Empareja cada palabra con su significado")).toBeTruthy();
     expect(savedGroup(food.id)).toBe(0);
+  });
+  it("si ninguna oración de la app trae la palabra, la frase va en la tarjeta, y «Cómo se revisó» dice cuáles son de Tatoeba y cuáles de la IA", () => {
+    localStorage.clear();
+    const cards = { [food.words![0].form]: { it: "Mangio questo.", es: "Como esto." } };
+    inAudio(<WordsStep unit={food} cards={cards} sentences={[]} onFinish={() => undefined} />);
+    expect(screen.getByText(/Mangio questo\./)).toBeTruthy(); expect(screen.getByText("Como esto.")).toBeTruthy();
+    cleanup();
+    const { container } = render(<AboutScreen manifest={pack.manifest} sentences={[]} words={{ ...cards, uva: { it: "Mangio l'uva.", es: "Como uvas.", id: 7, by: "ana, beto" }, otra: { ex: "s_1" } }} />);
+    expect(container.textContent).toContain("Las 2 frases de ejemplo"); expect(container.textContent).toContain("1 son de Tatoeba. Las otras 1 las escribió la IA"); expect(container.textContent).toContain("ana, beto");
   });
   it("con todos los grupos hechos muestra la lista y deja terminar", () => {
     localStorage.setItem(`italiano-contrastivo.words.${food.id}`, "99");

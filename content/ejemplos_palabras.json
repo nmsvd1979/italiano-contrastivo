@@ -1,0 +1,1040 @@
+{
+ "_nota": "Frase de ejemplo de las palabras que ninguna oración de la ruta traía (ronda 12 del loop). «tatoeba»: elegidas entre pares directos italiano–español de Tatoeba (CC BY 2.0 FR), con autor e id. «publicadas»: oraciones que la app ya publica. Las que faltan las escribió la IA: EJEMPLOS_PALABRAS en scripts/autorales.py. Las une scripts/tarjetas_palabras.py.",
+ "publicadas": {
+  "complimenti": "Complimenti, Marco!",
+  "allora": "Allora conosci Silvia?",
+  "troppa": "Ho troppa fame per studiare.",
+  "troppi": "Ci sono troppi turisti.",
+  "pallone": "Giocheremo a pallone dopo la scuola.",
+  "volentieri": "Ti aiuto volentieri.",
+  "armadio": "Apri l'armadio di sinistra, le bottiglie sono lì.",
+  "moto": "Non vado più in moto.",
+  "pala": "Dammi la pala.",
+  "melone": "Adoro mangiare il melone.",
+  "lavandino": "Per il lavandino bisognerà chiamare l'idraulico.",
+  "biscotto": "Dammi un biscotto.",
+  "fulmine": "Ci sono dei fulmini.",
+  "sportello": "Allo sportello bisogna fare la fila.",
+  "ordinare": "È pronto per ordinare ora?",
+  "realizzare": "Svegliati se vuoi realizzare i tuoi sogni.",
+  "patrigno": "Tom è il patrigno di Mary.",
+  "vedova": "Mary è vedova."
+ },
+ "tatoeba": {
+  "arrivederci": {
+   "it": "Arrivederci e buona fortuna.",
+   "es": "Adiós y buena suerte.",
+   "id": 860808,
+   "author": "Guybrush88",
+   "es_author": "lukaszpp"
+  },
+  "benvenuto": {
+   "it": "Benvenuto a casa.",
+   "es": "Bienvenido a casa.",
+   "id": 378125,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "benvenuta": {
+   "it": "Benvenuta al nostro primo corso di italiano.",
+   "es": "Bienvenida a nuestro primer curso de italiano.",
+   "id": 11792597,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "benvenuti": {
+   "it": "Benvenuti in Francia!",
+   "es": "¡Bienvenidos a Francia!",
+   "id": 11921447,
+   "author": "Guybrush88",
+   "es_author": "Adelpa"
+  },
+  "italiana": {
+   "it": "Roma è una città italiana.",
+   "es": "Roma es una ciudad italiana.",
+   "id": 791275,
+   "author": "Pharamp",
+   "es_author": "marcelostockle"
+  },
+  "spagnola": {
+   "it": "Maria è spagnola.",
+   "es": "María es española.",
+   "id": 3235370,
+   "author": "carlosalberto",
+   "es_author": "carlosalberto"
+  },
+  "spagnoli": {
+   "it": "Gli spagnoli hanno due cognomi.",
+   "es": "Los españoles tienen dos apellidos.",
+   "id": 375317,
+   "author": "Pharamp",
+   "es_author": "Ramses"
+  },
+  "francesi": {
+   "it": "Amo i film francesi.",
+   "es": "Me encantan las películas francesas.",
+   "id": 1115656,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "inglesi": {
+   "it": "Ho imparato a memoria duemila parole inglesi.",
+   "es": "He memorizado 2000 palabras inglesas.",
+   "id": 1880206,
+   "author": "sixtynine",
+   "es_author": "Munia"
+  },
+  "russa": {
+   "it": "Mosca è una città russa.",
+   "es": "Moscú es una ciudad rusa.",
+   "id": 791274,
+   "author": "Pharamp",
+   "es_author": "christian80"
+  },
+  "portoghese": {
+   "it": "Lui parla portoghese.",
+   "es": "Él habla portugués.",
+   "id": 3472173,
+   "author": "ema_rega",
+   "es_author": "Shishir"
+  },
+  "scena": {
+   "it": "Immagino la scena.",
+   "es": "Me imagino la escena.",
+   "id": 1610452,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "scienza": {
+   "it": "L'astronomia è la scienza dell'universo.",
+   "es": "La astronomía es la ciencia del universo.",
+   "id": 1033203,
+   "author": "Guybrush88",
+   "es_author": "tatoerique"
+  },
+  "sci": {
+   "it": "Lo sci è il mio sport preferito.",
+   "es": "El esquí es mi deporte favorito.",
+   "id": 571362,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "scimmia": {
+   "it": "Le scimmie sono intelligenti.",
+   "es": "Los simios son inteligentes.",
+   "id": 391177,
+   "author": "Pharamp",
+   "es_author": "kjono"
+  },
+  "scarpa": {
+   "it": "Dove hai comprato quelle scarpe?",
+   "es": "¿Dónde compraste esos zapatos?",
+   "id": 419159,
+   "author": "meursault",
+   "es_author": "tatoerique"
+  },
+  "sciocco": {
+   "it": "Mi sono sentito uno sciocco.",
+   "es": "Me he sentido como un tonto.",
+   "id": 10249854,
+   "author": "Nuel",
+   "es_author": "saverius"
+  },
+  "sacchetto": {
+   "it": "Posso avere un sacchetto di carta?",
+   "es": "¿Me da una bolsa de papel?",
+   "id": 884238,
+   "author": "riccioberto",
+   "es_author": "darinmex"
+  },
+  "cuscino": {
+   "it": "Questo cuscino è più morbido di quell'altro.",
+   "es": "Este cojín es más blando que aquel otro.",
+   "id": 7138855,
+   "author": "Tore",
+   "es_author": "arh"
+  },
+  "quadro": {
+   "it": "Chi ha dipinto questo quadro?",
+   "es": "¿Quién ha pintado este cuadro?",
+   "id": 426125,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "candela": {
+   "it": "Abbiamo cenato a lume di candela.",
+   "es": "Cenamos a la luz de las velas.",
+   "id": 6702532,
+   "author": "dnnywld",
+   "es_author": "emigonza"
+  },
+  "quelle": {
+   "it": "Guarda quelle nuvole.",
+   "es": "Mira esas nubes.",
+   "id": 2455629,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "nera": {
+   "it": "C'è molto zucchero in questa scatola nera.",
+   "es": "Hay mucho azúcar en esta caja negra.",
+   "id": 413272,
+   "author": "nybras",
+   "es_author": "tatoerique"
+  },
+  "giallo": {
+   "it": "Questo quaderno è giallo.",
+   "es": "Este cuaderno es amarillo.",
+   "id": 6609129,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "viola": {
+   "it": "Adoro i petali viola di questo fiore.",
+   "es": "Me encantan los pétalos violáceos de esta flor.",
+   "id": 13069459,
+   "author": "carlosalberto",
+   "es_author": "Seael"
+  },
+  "arancione": {
+   "it": "Il mio colore preferito è l'arancione.",
+   "es": "Mi color favorito es el naranja.",
+   "id": 2456824,
+   "author": "ghetta",
+   "es_author": "Ricardo14"
+  },
+  "compagno": {
+   "it": "Sono Paul, il tuo compagno di stanza.",
+   "es": "Soy Paul, tu compañero de habitación.",
+   "id": 472745,
+   "author": "Pharamp",
+   "es_author": "tatoerique"
+  },
+  "materia": {
+   "it": "La matematica è la mia materia preferita.",
+   "es": "Las matemáticas son mi asignatura favorita.",
+   "id": 385827,
+   "author": "Pharamp",
+   "es_author": "massama"
+  },
+  "grammatica": {
+   "it": "Sto studiando la grammatica francese.",
+   "es": "Estoy estudiando la gramática francesa.",
+   "id": 2577081,
+   "author": "Guybrush88",
+   "es_author": "alexmarcelo"
+  },
+  "nonna": {
+   "it": "Mia nonna abita in campagna.",
+   "es": "Mi abuela vive en el campo.",
+   "id": 377162,
+   "author": "Pharamp",
+   "es_author": "darinmex"
+  },
+  "marito": {
+   "it": "Lui è mio marito.",
+   "es": "Él es mi marido.",
+   "id": 2237889,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "cugino": {
+   "it": "Helen, questo è mio cugino.",
+   "es": "Helen, éste es mi primo.",
+   "id": 399807,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "cugina": {
+   "it": "Mia cugina è giornalista.",
+   "es": "Mi prima es periodista.",
+   "id": 2852686,
+   "author": "Guybrush88",
+   "es_author": "alexmarcelo"
+  },
+  "brutto": {
+   "it": "Questo è un brutto gesto.",
+   "es": "Ése es un feo gesto.",
+   "id": 3605140,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "simpatica": {
+   "it": "Sei molto simpatica.",
+   "es": "Eres muy simpática.",
+   "id": 14022344,
+   "author": "unforgiven95",
+   "es_author": "Leono"
+  },
+  "magro": {
+   "it": "Lui è magro e alto.",
+   "es": "Él es flaco y alto.",
+   "id": 6953502,
+   "author": "dnnywld",
+   "es_author": "hayastan"
+  },
+  "grassa": {
+   "it": "Non sono grassa.",
+   "es": "¡No estoy gorda!",
+   "id": 3954241,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "biondo": {
+   "it": "Lui è biondo.",
+   "es": "Él es rubio.",
+   "id": 612043,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "contenta": {
+   "it": "Io sono molto contenta di vederti.",
+   "es": "Estoy muy feliz de verte.",
+   "id": 3589384,
+   "author": "Guybrush88",
+   "es_author": "carlosalberto"
+  },
+  "gentile": {
+   "it": "È molto gentile.",
+   "es": "Es muy amable.",
+   "id": 750462,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "successo": {
+   "it": "La missione ha avuto successo.",
+   "es": "La misión ha sido un éxito.",
+   "id": 5525622,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "bugia": {
+   "it": "Quando ho detto una bugia?",
+   "es": "¿Cuándo dije una mentira?",
+   "id": 1003930,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "aglio": {
+   "it": "Amo l'aglio.",
+   "es": "Amo el ajo.",
+   "id": 2792283,
+   "author": "Guybrush88",
+   "es_author": "Adelpa"
+  },
+  "coniglio": {
+   "it": "Un coniglio corre in giardino.",
+   "es": "Un conejo corre por el jardín.",
+   "id": 1004080,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "mese": {
+   "it": "Il quarto mese si chiama aprile.",
+   "es": "El cuarto mes se llama abril.",
+   "id": 691868,
+   "author": "Pharamp",
+   "es_author": "hayastan"
+  },
+  "mercoledì": {
+   "it": "\"Che giorno è oggi?\" \"Mercoledì.\"",
+   "es": "\"¿Qué día es hoy?\" \"Miércoles\".",
+   "id": 11800576,
+   "author": "Adelpa",
+   "es_author": "AucaCoyan"
+  },
+  "giovedì": {
+   "it": "Oggi è giovedì.",
+   "es": "Hoy es jueves.",
+   "id": 2478438,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "sabato": {
+   "it": "Oggi è sabato.",
+   "es": "Hoy es sábado.",
+   "id": 662785,
+   "author": "rado",
+   "es_author": "Shishir"
+  },
+  "settimane": {
+   "it": "Abbiamo tre settimane.",
+   "es": "Tenemos tres semanas.",
+   "id": 8454298,
+   "author": "Luiaard",
+   "es_author": "ramonj"
+  },
+  "stasera": {
+   "it": "Cosa mangiamo stasera?",
+   "es": "¿Qué comemos esta noche?",
+   "id": 1157831,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "stamattina": {
+   "it": "Ho guardato la televisione stamattina.",
+   "es": "He mirado la tele esta mañana.",
+   "id": 383884,
+   "author": "Pharamp",
+   "es_author": "jorgearestrepo"
+  },
+  "subito": {
+   "it": "Lo faccio subito.",
+   "es": "Lo hago enseguida.",
+   "id": 894174,
+   "author": "riccioberto",
+   "es_author": "hundo"
+  },
+  "asciugamano": {
+   "it": "Portami un asciugamano.",
+   "es": "Tráeme una toalla.",
+   "id": 2446895,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "squadra": {
+   "it": "Conosco il capitano della squadra.",
+   "es": "Conozco al capitán del equipo.",
+   "id": 5594533,
+   "author": "dnnywld",
+   "es_author": "saverius"
+  },
+  "nazione": {
+   "it": "La letteratura è il futuro di una nazione.",
+   "es": "La literatura es el futuro de una nación.",
+   "id": 2930804,
+   "author": "Guybrush88",
+   "es_author": "cueyayotl"
+  },
+  "tetto": {
+   "it": "La chiesa ha bisogno di un tetto nuovo.",
+   "es": "La iglesia necesita un nuevo techo.",
+   "id": 5018440,
+   "author": "ianna",
+   "es_author": "don_ramon"
+  },
+  "parete": {
+   "it": "Andiamo a dipingere la parete.",
+   "es": "Vamos a pintar la pared.",
+   "id": 975432,
+   "author": "riccioberto",
+   "es_author": "darinmex"
+  },
+  "divano": {
+   "it": "Tom sta dormendo sul divano.",
+   "es": "Tom está durmiendo en el sofá.",
+   "id": 3144858,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "piazza": {
+   "it": "La piazza è piena di gente.",
+   "es": "La plaza está llena de gente.",
+   "id": 1750935,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "museo": {
+   "it": "Il museo apre alle nove.",
+   "es": "El museo abre a las nueve.",
+   "id": 521379,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "ponte": {
+   "it": "Questo ponte è di ferro.",
+   "es": "Este puente es de hierro.",
+   "id": 427302,
+   "author": "Pharamp",
+   "es_author": "hundo"
+  },
+  "università": {
+   "it": "Studio economia all'università.",
+   "es": "Estudio económicas en la universidad.",
+   "id": 5932205,
+   "author": "Valdast",
+   "es_author": "arh"
+  },
+  "incrocio": {
+   "it": "Al prossimo incrocio giri a destra, per favore.",
+   "es": "En el siguiente cruce gire a la derecha, por favor.",
+   "id": 6699626,
+   "author": "Valdast",
+   "es_author": "arh"
+  },
+  "ovest": {
+   "it": "Il sole tramonta sempre ad ovest.",
+   "es": "El sol siempre se pone en el oeste.",
+   "id": 1529200,
+   "author": "antilope",
+   "es_author": "marcelostockle"
+  },
+  "macchine": {
+   "it": "Vendere macchine è il mio lavoro.",
+   "es": "Vender coches es mi trabajo.",
+   "id": 830111,
+   "author": "riccioberto",
+   "es_author": "darinmex"
+  },
+  "fermata": {
+   "it": "C'è una fermata del bus là vicino.",
+   "es": "Cerca hay una parada de autobús.",
+   "id": 419431,
+   "author": "meursault",
+   "es_author": "chinopinyin"
+  },
+  "binario": {
+   "it": "Il tuo treno parte dal binario dieci.",
+   "es": "Tu tren sale del andén 10.",
+   "id": 3070986,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "camion": {
+   "it": "Ho un camion.",
+   "es": "Tengo un camión.",
+   "id": 1496044,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "passaporto": {
+   "it": "Mi hanno rubato il passaporto.",
+   "es": "Me robaron el pasaporte.",
+   "id": 4279543,
+   "author": "bailujia",
+   "es_author": "arh"
+  },
+  "semaforo": {
+   "it": "Sono al semaforo.",
+   "es": "Estoy en el semáforo.",
+   "id": 11760090,
+   "author": "carlosalberto",
+   "es_author": "carlosalberto"
+  },
+  "contro": {
+   "it": "Sono contro la guerra.",
+   "es": "Estoy en contra de la guerra.",
+   "id": 741751,
+   "author": "Pharamp",
+   "es_author": "marcelostockle"
+  },
+  "pera": {
+   "it": "Lei sta mangiando una pera.",
+   "es": "Ella se está comiendo una pera.",
+   "id": 5692682,
+   "author": "Guybrush88",
+   "es_author": "Adelpa"
+  },
+  "pollo": {
+   "it": "Grazie, Mike. Non mi piace il pollo.",
+   "es": "Gracias, Mike. No me gusta el pollo.",
+   "id": 1004011,
+   "author": "Guybrush88",
+   "es_author": "cueyayotl"
+  },
+  "riso": {
+   "it": "Preferisco il riso al pane.",
+   "es": "Prefiero el arroz al pan.",
+   "id": 382275,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "formaggio": {
+   "it": "Mi piace la pizza con il formaggio.",
+   "es": "Me gusta la pizza con queso.",
+   "id": 754986,
+   "author": "Guybrush88",
+   "es_author": "JJGuzman"
+  },
+  "pomodoro": {
+   "it": "Tom mangia un pomodoro.",
+   "es": "Tom está comiendo un tomate.",
+   "id": 12769883,
+   "author": "Adelpa",
+   "es_author": "Adelpa"
+  },
+  "limone": {
+   "it": "Per me del tè al limone, per favore.",
+   "es": "Para mí un té con limón, por favor.",
+   "id": 472913,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "olio": {
+   "it": "Questo olio d'oliva è eccellente.",
+   "es": "Este aceite de oliva es excelente.",
+   "id": 12086796,
+   "author": "Guybrush88",
+   "es_author": "Adelpa"
+  },
+  "panini": {
+   "it": "Abbiamo mangiato dei panini per colazione.",
+   "es": "Tomamos sándwiches para desayunar.",
+   "id": 836239,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "prenotazione": {
+   "it": "Jack ha deciso di annullare la prenotazione.",
+   "es": "Jack decidió cancelar la reserva.",
+   "id": 409833,
+   "author": "shoras",
+   "es_author": "marcelostockle"
+  },
+  "aperitivo": {
+   "it": "L'aperitivo ci piace in spiaggia.",
+   "es": "El aperitivo nos gusta en la playa.",
+   "id": 3430568,
+   "author": "Guybrush88",
+   "es_author": "carlosalberto"
+  },
+  "fatto": {
+   "it": "Cosa hai fatto ieri?",
+   "es": "¿Qué hiciste ayer?",
+   "id": 350389,
+   "author": "martin",
+   "es_author": "Shishir"
+  },
+  "pena": {
+   "it": "Non vale la pena.",
+   "es": "No vale la pena.",
+   "id": 1008719,
+   "author": "elgranjuego",
+   "es_author": "enteka"
+  },
+  "patate": {
+   "it": "Gli piace l'insalata di patate.",
+   "es": "A él le gusta la ensalada de papas.",
+   "id": 5402329,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "panna": {
+   "it": "Il burro si fa con la panna.",
+   "es": "La mantequilla se hace con nata.",
+   "id": 1216592,
+   "author": "riccioberto",
+   "es_author": "wallebot"
+  },
+  "fornello": {
+   "it": "Avete spento il fornello?",
+   "es": "¿Apagasteis la hornilla?",
+   "id": 3929073,
+   "author": "Guybrush88",
+   "es_author": "gianich73"
+  },
+  "giacca": {
+   "it": "Questa è una bella giacca.",
+   "es": "Ésta es una bonita chaqueta.",
+   "id": 12311936,
+   "author": "Rovo",
+   "es_author": "saverius"
+  },
+  "cappotto": {
+   "it": "Il mio cappotto è leggero ma caldo.",
+   "es": "Mi abrigo es liviano, pero cálido.",
+   "id": 1701534,
+   "author": "alexmarcelo",
+   "es_author": "marcelostockle"
+  },
+  "calzini": {
+   "it": "I calzini puzzano.",
+   "es": "Los calcetines huelen mal.",
+   "id": 661606,
+   "author": "rado",
+   "es_author": "lukaszpp"
+  },
+  "guanto": {
+   "it": "Non riesco a trovare i miei guanti.",
+   "es": "No encuentro mis guantes.",
+   "id": 1491044,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "stivale": {
+   "it": "Ho preso degli stivali.",
+   "es": "Me compré unas botas.",
+   "id": 13566020,
+   "author": "Guybrush88",
+   "es_author": "carlosalberto"
+  },
+  "offerta": {
+   "it": "Questo è in offerta?",
+   "es": "¿Esto está en oferta?",
+   "id": 3475623,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "affitto": {
+   "it": "Ha finalmente pagato il suo affitto.",
+   "es": "Al final ha pagado su alquiler.",
+   "id": 7532235,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "centesimo": {
+   "it": "Un dollaro vale cento centesimi.",
+   "es": "Un dólar es igual a cien centavos.",
+   "id": 1316970,
+   "author": "giullina",
+   "es_author": "marcelostockle"
+  },
+  "pochi": {
+   "it": "Ha pochi amici.",
+   "es": "Tiene pocos amigos.",
+   "id": 378694,
+   "author": "Pharamp",
+   "es_author": "cueyayotl"
+  },
+  "poche": {
+   "it": "Lei ha poche amiche.",
+   "es": "Ella tiene pocas amigas.",
+   "id": 2948066,
+   "author": "Guybrush88",
+   "es_author": "cueyayotl"
+  },
+  "troppe": {
+   "it": "Ci sono troppe cose da fare!",
+   "es": "¡Hay demasiadas cosas que hacer!",
+   "id": 376691,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "piede": {
+   "it": "Il piede ha cinque dita.",
+   "es": "El pie tiene cinco dedos.",
+   "id": 6021606,
+   "author": "Valdast",
+   "es_author": "Adelpa"
+  },
+  "occhio": {
+   "it": "Quale occhio ti fa male?",
+   "es": "¿Cuál ojo te duele?",
+   "id": 664260,
+   "author": "Guybrush88",
+   "es_author": "ventana"
+  },
+  "gamba": {
+   "it": "Le sue gambe sono lunghe.",
+   "es": "Sus piernas son largas.",
+   "id": 422373,
+   "author": "phiz",
+   "es_author": "Leono"
+  },
+  "dito": {
+   "it": "Il suo dito sanguina.",
+   "es": "Su dedo sangra.",
+   "id": 754066,
+   "author": "Guybrush88",
+   "es_author": "marco87"
+  },
+  "collo": {
+   "it": "Le giraffe hanno un collo molto lungo.",
+   "es": "Las jirafas tienen el cuello muy largo.",
+   "id": 395217,
+   "author": "Pharamp",
+   "es_author": "hayastan"
+  },
+  "nuvola": {
+   "it": "Di che colore sono le nuvole?",
+   "es": "¿De qué color son las nubes?",
+   "id": 13521465,
+   "author": "ninefi",
+   "es_author": "ninefi"
+  },
+  "mucca": {
+   "it": "Beviamo latte di mucca.",
+   "es": "Bebemos leche de vaca.",
+   "id": 13172155,
+   "author": "Adelpa",
+   "es_author": "Adelpa"
+  },
+  "maiale": {
+   "it": "Il maiale è rosa.",
+   "es": "El cerdo es rosa.",
+   "id": 3703287,
+   "author": "Ricardo14",
+   "es_author": "Ricardo14"
+  },
+  "leone": {
+   "it": "Vedo un leone.",
+   "es": "Veo un león.",
+   "id": 617569,
+   "author": "rado",
+   "es_author": "Shishir"
+  },
+  "pecora": {
+   "it": "Ha delle pecore.",
+   "es": "Tiene ovejas.",
+   "id": 8629551,
+   "author": "Guybrush88",
+   "es_author": "Adelpa"
+  },
+  "tigre": {
+   "it": "Cosa mangiano le tigri?",
+   "es": "¿Qué comen los tigres?",
+   "id": 11821580,
+   "author": "Adelpa",
+   "es_author": "cueyayotl"
+  },
+  "capra": {
+   "it": "Beviamo latte di capra.",
+   "es": "Bebemos leche de cabra.",
+   "id": 13172183,
+   "author": "Adelpa",
+   "es_author": "Adelpa"
+  },
+  "gallina": {
+   "it": "Le galline depongono uova.",
+   "es": "Las gallinas ponen huevos.",
+   "id": 11760370,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "rana": {
+   "it": "Tutte le rane hanno quattro zampe.",
+   "es": "Todas las ranas tienen cuatro patas.",
+   "id": 13227706,
+   "author": "Adelpa",
+   "es_author": "Adelpa"
+  },
+  "formica": {
+   "it": "Mi piacciono le formiche.",
+   "es": "Me gustan las hormigas.",
+   "id": 1202077,
+   "author": "Guybrush88",
+   "es_author": "nancy"
+  },
+  "compito": {
+   "it": "Ho molti compiti.",
+   "es": "Tengo muchos deberes.",
+   "id": 423808,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "cameriere": {
+   "it": "Cameriere, il conto.",
+   "es": "Mesero, la cuenta.",
+   "id": 4264099,
+   "author": "bailujia",
+   "es_author": "baudelaire"
+  },
+  "infermiera": {
+   "it": "Sono un'infermiera.",
+   "es": "Soy enfermera.",
+   "id": 630712,
+   "author": "Guybrush88",
+   "es_author": "Dejo"
+  },
+  "segretaria": {
+   "it": "Lei lavora come segretaria in un ufficio.",
+   "es": "Ella trabaja como secretaria en una oficina.",
+   "id": 626958,
+   "author": "Cero",
+   "es_author": "hayastan"
+  },
+  "soldato": {
+   "it": "Non sono soldati.",
+   "es": "No son soldados.",
+   "id": 2828155,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "contadino": {
+   "it": "Sembra un contadino.",
+   "es": "Parece un campesino.",
+   "id": 11769047,
+   "author": "Guybrush88",
+   "es_author": "saverius"
+  },
+  "raffreddore": {
+   "it": "Credo di aver preso il raffreddore.",
+   "es": "Creo que he pillado un resfriado.",
+   "id": 777427,
+   "author": "Guybrush88",
+   "es_author": "hundo"
+  },
+  "pastiglia": {
+   "it": "Cosa sono queste pastiglie?",
+   "es": "¿Qué son estas pastillas?",
+   "id": 3149755,
+   "author": "Guybrush88",
+   "es_author": "Seael"
+  },
+  "visita": {
+   "it": "È la mia prima visita dal dentista.",
+   "es": "Es mi primera visita al dentista.",
+   "id": 980860,
+   "author": "riccioberto",
+   "es_author": "diegohn"
+  },
+  "paziente": {
+   "it": "Il chirurgo ha operato il paziente.",
+   "es": "El cirujano operó al paciente.",
+   "id": 2172638,
+   "author": "Guybrush88",
+   "es_author": "fgreco"
+  },
+  "collina": {
+   "it": "La collina è sempre verde.",
+   "es": "La colina siempre es verde.",
+   "id": 930216,
+   "author": "Guybrush88",
+   "es_author": "marcelostockle"
+  },
+  "foglia": {
+   "it": "Le foglie cadono in autunno.",
+   "es": "Las hojas caen en el otoño.",
+   "id": 511252,
+   "author": "Pharamp",
+   "es_author": "arashi_29"
+  },
+  "onda": {
+   "it": "Mi piacciono le onde del Mar Nero.",
+   "es": "Me gustan las olas del Mar Negro.",
+   "id": 2665735,
+   "author": "al_ex_an_der",
+   "es_author": "Balamax"
+  },
+  "videogioco": {
+   "it": "Sono un programmatore di videogiochi.",
+   "es": "Soy un programador de video juegos.",
+   "id": 996844,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "sognare": {
+   "it": "È bello sognare.",
+   "es": "Es bonito soñar.",
+   "id": 2034536,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "fontana": {
+   "it": "L'acqua in questa fontana è molto fredda.",
+   "es": "El agua de esta fuente está muy fría.",
+   "id": 2977223,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "fretta": {
+   "it": "Ho molta fretta.",
+   "es": "Tengo mucha prisa.",
+   "id": 7109004,
+   "author": "dnnywld",
+   "es_author": "arh"
+  },
+  "stretto": {
+   "it": "La strada è molto stretta.",
+   "es": "La calle es muy estrecha.",
+   "id": 737715,
+   "author": "Guybrush88",
+   "es_author": "winice"
+  },
+  "differenza": {
+   "it": "Qual è la differenza?",
+   "es": "¿Cuál es la diferencia?",
+   "id": 523747,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "invito": {
+   "it": "Ho accettato l'invito.",
+   "es": "Acepté la invitación.",
+   "id": 8879275,
+   "author": "carlosalberto",
+   "es_author": "carlosalberto"
+  },
+  "segnalare": {
+   "it": "Nessun problema da segnalare.",
+   "es": "Ningún problema que reportar.",
+   "id": 2848423,
+   "author": "Guybrush88",
+   "es_author": "cueyayotl"
+  },
+  "pensiero": {
+   "it": "I pensieri sono liberi.",
+   "es": "Los pensamientos son libres.",
+   "id": 13078979,
+   "author": "Adelpa",
+   "es_author": "don_ramon"
+  },
+  "scala": {
+   "it": "Non ci serve una scala.",
+   "es": "No necesitamos una escalera.",
+   "id": 2835000,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "tasse": {
+   "it": "La vita comincia quando si pagano le tasse.",
+   "es": "La vida comienza cuando uno paga impuestos.",
+   "id": 410130,
+   "author": "Pharamp",
+   "es_author": "nancy"
+  },
+  "evento": {
+   "it": "Questo è un importante evento.",
+   "es": "Este es un evento importante.",
+   "id": 861641,
+   "author": "Guybrush88",
+   "es_author": "hayastan"
+  },
+  "attimo": {
+   "it": "Fino a un attimo fa ero felice.",
+   "es": "Hasta hace un momento era feliz.",
+   "id": 3208527,
+   "author": "Guybrush88",
+   "es_author": "Seael"
+  },
+  "adottato": {
+   "it": "Tom è adottato.",
+   "es": "Tom es adoptado.",
+   "id": 2190407,
+   "author": "Guybrush88",
+   "es_author": "nancy"
+  },
+  "ritorno": {
+   "it": "Andata e ritorno? Solo andata.",
+   "es": "¿Ida y vuelta? Sólo ida.",
+   "id": 4399,
+   "author": "Pharamp",
+   "es_author": "Shishir"
+  },
+  "torre": {
+   "it": "Non ho mai visto la Torre Eiffel.",
+   "es": "Nunca he visto la Torre Eiffel.",
+   "id": 4710249,
+   "author": "Guybrush88",
+   "es_author": "DarkHollow"
+  },
+  "spegnere": {
+   "it": "Posso spegnere la TV?",
+   "es": "¿Puedo apagar la tele?",
+   "id": 1740721,
+   "author": "Guybrush88",
+   "es_author": "Shishir"
+  },
+  "soprattutto": {
+   "it": "Il traffico è intenso qui, soprattutto di mattina.",
+   "es": "El tráfico es intenso aquí, sobre todo por las mañanas.",
+   "id": 969671,
+   "author": "riccioberto",
+   "es_author": "hundo"
+  },
+  "guadagnare": {
+   "it": "Cerchi un modo per guadagnare di più?",
+   "es": "¿Buscas un modo de ganar más?",
+   "id": 3491996,
+   "author": "Guybrush88",
+   "es_author": "gianich73"
+  },
+  "riposo": {
+   "it": "Posso prendere un momento di riposo?",
+   "es": "¿Puedo tomar un descanso?",
+   "id": 1020391,
+   "author": "riccioberto",
+   "es_author": "arashi_29"
+  }
+ }
+}

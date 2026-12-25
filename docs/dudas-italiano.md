@@ -179,3 +179,8 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 ## Ronda 12 del loop (2026-12-24)
 Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **22 alternativas nuevas** en `content/alt_revisadas.json`. Las menos seguras: «Tom ha tosse» (lo habitual es «ha la tosse»), «Digli che smettano di preoccuparsi» (para «diles», en el habla), «Questo medicamento funziona bene» (hoy se dice más «medicina» o «farmaco») y «Dove sta il forno?» (uso del sur).
+
+## Frases de ejemplo de las tarjetas de palabras (2026-12-24)
+- **114 frases escritas por la IA** (`EJEMPLOS_PALABRAS` en `scripts/autorales.py`), para palabras sin una frase corta en Tatoeba. Las revisó una segunda IA: 7 cambios, ninguno por error de italiano. Sin hablante nativo.
+- Las menos seguras: «Tu credi nel fato?» (más literario que «destino»), «Ho un diploma di cuoco» (en Italia «diploma» suele ser el de secundaria) y «Vuoi una fetta di torta?» = «una rebanada de pastel» (en otros países, «un trozo»).
+- Estas frases y las de Tatoeba que se agregaron no tienen audio propio: suenan con la voz del teléfono, porque el audio ya está en su tope (98 MB).
