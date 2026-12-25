@@ -1,5 +1,7 @@
 import { adjOf, conjugate, GERUND_WHY, gerundFix, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
+import { madeUpVerb } from "./madeUpVerb";
 import type { Rule } from "./ownRules";
+import type { VerbsDoc } from "./verbs";
 
 /**
  * Reglas del verbo para un texto propio, preguntando al diccionario: gerundios y personas mal formadas, «sto mangiare», «io capo», «smetto lavorare»,
@@ -45,14 +47,16 @@ const MORE: Record<string, string> = { vado: "andare", vai: "andare", va: "andar
 /** Infinitivos que también son una cosa: «provo piacere», «cerca potere». */
 const THING = /^(?:(?:dis)?piacere|potere|dovere|sapere|parere|volere|essere|avere|dire|fare|cenere|genere|mare|altare)$/;
 
-export function ownVerbRules(text: string): Rule[] {
+export function ownVerbRules(text: string, verbs?: VerbsDoc): Rule[] {
   const out: Rule[] = [], add = (start: number, bad: string, good: string, why: string) => out.push({ start, bad, good: /^\p{Lu}/u.test(bad) ? good[0].toUpperCase() + good.slice(1) : good, why });
   const all = (s: string, flags = "giu") => text.matchAll(new RegExp(s, flags));
-  for (const m of all("(?<![\\p{L}'’])\\p{L}{5,}(?![\\p{L}'’])")) {
+  for (const m of all("(?<![\\p{L}'’])\\p{L}{4,}(?![\\p{L}'’])")) {
     const w = lower(m[0]), named = /^\p{Lu}/u.test(m[0]) && !/(?:^|[.!?:]\s*)$/.test(text.slice(0, m.index));
     if (named) continue;
     const ger = w === "accando" ? undefined : gerundFix(w), who = ger ? undefined : personFix(w);
-    if (ger) add(m.index, m[0], ger.good, GERUND_WHY(ger.inf, ger.good));
+    const made = ger || who ? undefined : madeUpVerb(w, verbs);
+    if (made) add(m.index, m[0], made.good, made.why);
+    else if (ger) add(m.index, m[0], ger.good, GERUND_WHY(ger.inf, ger.good));
     else if (who) add(m.index, m[0], who.good, `Es la forma de «${WHO[who.person]}» de «${who.inf}».`);
   }
   // «Sto mangiare», «cosa stai dici»: detrás de «stare» va el gerundio.

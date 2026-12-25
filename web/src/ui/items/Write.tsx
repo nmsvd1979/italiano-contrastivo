@@ -11,8 +11,9 @@ import { diagnose, isCertain, isFormError, lessonError, sharesContent } from "..
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
+import { themeSlip } from "../../state/themeSlip";
 import { capitalNote, taughtError } from "../../state/typicalErrors";
-import { closest } from "../../state/equivalents";
+import { closest, distance } from "../../state/equivalents";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 
 /**
@@ -40,6 +41,7 @@ function accentWhy(said: string, right: string): string {
 }
 /** Lo más que se espera a la IA antes de mostrar el resultado; si tarda más, sigue por detrás y lo corrige al llegar. */
 export const AI_WAIT_MS = 4000;
+const UPSIDE_DOWN = "En italiano no existen «¿» ni «¡»: el signo va solo al final.";
 /** «No lo sé» en cualquiera de las dos lenguas: no hay versión que revisar. */
 const GAVE_UP = /^\W*(?:non (?:lo )?so|no (?:lo )?s[eé]|boh|x+)?\W*$/i;
 
@@ -69,7 +71,10 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   };
   /** Trae la forma de la lección y todo lo demás que enseña su tabla y va en esta frase. */
   const showsTarget = (said: string, ref: string, target?: string, codes?: readonly string[]) => showsForm(said, ref, target, codes) && !missesRow(said, ref, card?.rows);
+  /** «¿Dove abiti?» en la lección que enseña que ese signo no existe. En las demás se avisa, y vale. */
+  const upsideDown = (said: string) => /[¿¡]/.test(said) && /[¿¡]/.test(card?.trap?.wrong ?? "");
   const taughtSlip = (said: string) => {
+    if (upsideDown(said)) return UPSIDE_DOWN;
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
     return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
   };
@@ -104,7 +109,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const notItalian = (said: string, right: string) => (item.target_error_codes ?? []).includes("ERR_VOC_SALUTI") && diagnose(said, right, diag).some((c) => /^(?:Palabra del español|Forma del verbo)/.test(c));
   /** La forma de la lección en la versión con la que se te compara («Gli piace» si no escribiste «Le piace»). */
   const formIn = (best: string) => targetIn(best, item.accepted_it[0], item.target);
-  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value);   // la lección se demostró; lo demás se muestra, pero no resta
+  const themeOk = !!run.theme && !fix && (graded?.result === "wrong" || (graded?.result === "accent" && !strict)) && showsTarget(value, graded.best, formIn(graded.best), item.target_error_codes) && !notItalian(value, graded.best) && !taughtSlip(value) && !themeSlip(value, graded.best, accepted, formIn(graded.best), diag.verbs);   // la lección se demostró; lo demás se muestra, pero no resta
   // Las versiones que la IA ya aceptó en este teléfono cuentan como respuestas guardadas.
   const graded_ = () => gradeWrite(value, fitsHint(item.source_es, [...item.accepted_it, ...aiAccepted(item.source_es).filter((x) => !vetoed(x))]), item.source_es, strict, (item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_")) ? undefined : item.target, diag.tongue, item.id.startsWith("word_"));
   /**
@@ -112,12 +117,16 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
    * («gheloso»): ahí no se sabe la palabra (docs/loop/ronda-11-profesor.md, I3).
    */
   const plain = (w: string) => w.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  /** «Cumpleanno», «cugnato», «ciudadino»: se parece más a la palabra española que a la italiana. No se sabe la palabra (docs/loop/ronda-14.md). */
+  const single = (w: string) => w.replace(/(.)\1/g, "$1"), calque = (m: string, w: string, es: ReadonlySet<string>) => single(m) !== single(w) && [...es].some((x) => x.length > 4 && distance(m, x) <= 3 && distance(m, x) < distance(w, x));
   const copied = (g: WriteResult) => {
-    if (g.result !== "typo" || !(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return false;
+    if (g.result !== "typo") return false;
+    if ((item.target_error_codes ?? []).some((c) => c === "ERR_COMPARATIVO_IRREG") && g.typos!.some(([m, w]) => /issim[oaie]$/.test(w) && !/issim[oaie]$/.test(m))) return true;   // «moltisimo»
+    if (!(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return false;
     const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
-    return g.typos!.some(([m, w]) => (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
+    return g.typos!.some(([m, w]) => (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || calque(plain(m), plain(w), es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
   };
-  const checked = (): WriteResult => { const g = graded_(); return copied(g) || (fix && sameSentence(value, fix)) ? { result: "wrong", best: g.best } : g; };
+  const checked = (): WriteResult => { const g = graded_(); return copied(g) || (fix && sameSentence(value, fix)) || upsideDown(value) ? { result: "wrong", best: g.best } : g; };
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
   const grade = () => {
     const g = checked();
@@ -161,7 +170,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const current = useRef(value);
   current.current = value;
   const ok = exact || themeOk;
-  const monthNote = exact && graded ? capitalNote(value, graded.best) : undefined;
+  const monthNote = exact && graded ? (/[¿¡]/.test(value) ? UPSIDE_DOWN : capitalNote(value, graded.best)) : undefined;
   const check = async () => {
     const g = grade();
     if (g.result === "wrong" && judges) {
@@ -215,7 +224,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
           said={exact ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
-          cause={exact ? undefined : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
+          cause={exact ? undefined : upsideDown(value) ? UPSIDE_DOWN : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}
           analysis={ai && "verdict" in ai ? <AiAnalysis verdict={ai.verdict} answer={value} /> : undefined}
           extra={<>

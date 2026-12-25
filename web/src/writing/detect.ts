@@ -4,7 +4,7 @@
  * con listas cerradas; lo que no encaja en un patrón seguro NO se marca (preferimos no decir nada a marcar italiano correcto).
  * Cada aviso trae una sugerencia que deja la frase corregida al reemplazar el tramo; "" solo cuando hay que borrar (la «a» personal).
  */
-import { isItalian } from "../state/lexicon";
+import { inflect, isItalian, nounOf } from "../state/lexicon";
 import explanations from "./explanations.json";
 
 export type WritingError = {
@@ -28,7 +28,7 @@ const COUNTRIES = "Italia|Spagna|Francia|Germania|Cile|Argentina|Messico|Inghilt
 const PLACES = `(?:${CITIES}|${COUNTRIES})`;
 const POSS_KIN = "(?:mia|mio|tua|tuo|sua|suo|nostra|nostro|vostra|vostro)";
 const PEOPLE_VERBS = "[Vv]edo|[Vv]edi|[Vv]ede|[Cc]onosco|[Cc]onosci|[Cc]onosce|[Aa]mo|[Aa]mi|[Aa]ma|[Aa]spetto|[Aa]spetti|[Aa]spetta|[Cc]erco|[Cc]erchi|[Cc]erca|[Cc]hiamo|[Cc]hiami|[Cc]hiama";
-const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
+export const KIN = new Set(["padre", "madre", "fratello", "sorella", "figlio", "figlia", "nonno", "nonna", "zio", "zia", "marito", "moglie", "cugino", "cugina", "nipote", "papà", "mamma", "famiglia", "genero", "nuora", "suocero", "suocera", "cognato", "cognata", "patrigno", "matrigna", "bisnonno", "bisnonna"]);
 /** Familiares escritos con una sola consonante: «nono», «mama», «fratelo» (docs/loop/ronda-11-profesor.md, G2). */
 export const KIN_ONE = new Map([...KIN].map((w) => [w.replace(/([^aeiou])\1/g, "$1"), w] as const).filter(([one, w]) => one !== w));
 // Tras «casa mia», «amico mio»… el posesivo va pospuesto y sin artículo: si lo que sigue es verbo, pronombre, adverbio o nexo, no es un error.
@@ -89,12 +89,21 @@ const span = (m: RegExpMatchArray, g: number): [number, number] => {
   return [idx[0], idx[1]];
 };
 
+const IMPURE = /^(?:s[^aeiouàèéìòù]|z|gn|ps|x|pn)/, VOWEL = /^[aeiouàèéìòù]/;
+/** Género de una palabra: el del diccionario o, si no la trae, el de su terminación más segura. */
+export const genderOf = (w: string): { g?: "m" | "f"; n?: "s" | "p" } => { const n = nounOf(w); return n ? { g: n.g, n: n.n } : /(?:zione|sione|tà|trice|ssa)$/.test(w) || (/[^mt]a$/.test(w) && !isItalian(w)) || /uta$|ata$/.test(w) ? { g: "f", n: "s" } : {}; };
+/** El artículo definido que va delante de `w`, si alguien puso `art`: «il scarpa» → la, «i scarpe» → le, «il stivali» → gli, «la una» → l'. */
+export function fitArticle(art: string, w: string): string {
+  const { g, n } = genderOf(w), many = n ? n === "p" : /^(?:i|gli|le)$/.test(art), fem = g ? g === "f" : /^l[ae]$/.test(art);
+  return many ? (fem ? "le" : IMPURE.test(w) || VOWEL.test(w) ? "gli" : "i") : VOWEL.test(w) ? "l'" : fem ? "la" : IMPURE.test(w) ? "lo" : "il";
+}
 const RULES: Rule[] = [
   {
     code: "ERR_AUX_ESSERE",
-    run: (t) => all(new RegExp(`${B}(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:andat|venut|arrivat|partit|nat|mort)[oaie]${E}`, "dgiu"), t).map((m) => {
-      const [s, e] = span(m, 1);
-      return { start: s, end: e, suggestion: cap(AUX[m[1].toLowerCase() as keyof typeof AUX], m[1]) };
+    run: (t) => all(new RegExp(`${B}(ho|hai|ha|abbiamo|avete|hanno)\\s+((?:andat|venut|arrivat|partit|tornat|ritornat|entrat|uscit|rimast|diventat|nat|mort)([oaie]))${E}`, "dgiu"), t).filter((m) => !/^(?:uscit|entrat|partit)e$/i.test(m[2])).map((m) => {
+      const [s, e] = span(m, 1), many = /^(?:abbiamo|avete|hanno)$/i.test(m[1]), be = cap(AUX[m[1].toLowerCase() as keyof typeof AUX], m[1]);
+      // Con varios, también cambia el participio: «abbiamo tornato» → siamo tornati.
+      return many && /^[oa]$/i.test(m[3]) ? { start: s, end: span(m, 2)[1], suggestion: `${be} ${m[2].slice(0, -1)}${/a/i.test(m[3]) ? "e" : "i"}` } : { start: s, end: e, suggestion: be };
     }),
   },
   {
@@ -132,7 +141,7 @@ const RULES: Rule[] = [
       const [s] = span(m, 1);
       const w = m[1].toLowerCase();
       if (!/^(mio|mia|miei|mie|tuo|tua|tuoi|tue|suo|sua|suoi|sue|nostro|nostra|nostri|nostre|vostro|vostra|vostri|vostre)$/.test(w)) return false;
-      if (KIN.has(m[2].toLowerCase()) || KIN_ONE.has(m[2].toLowerCase())) return false;   // «mio nono» es «mio nonno» mal escrito, no un posesivo sin artículo
+      if (KIN.has(m[2].toLowerCase()) || KIN_ONE.has(m[2].toLowerCase()) || !isItalian(m[2])) return false;   // «mio nono» es «mio nonno» mal escrito, no un posesivo sin artículo
       if (afterCopula(t.slice(0, s))) return false;
       const p = prevWord(t, s);
       if (p !== undefined && DET.has(p) && !/(^|[.!?…]\s*)$/.test(t.slice(0, s))) return false;
@@ -151,13 +160,12 @@ const RULES: Rule[] = [
   },
   {
     code: "ERR_PREP_ARTICLE_CONTRACTION",
-    run: (t) => all(new RegExp(`${B}(a|in|su|da|di)\\s+(?:(${ART.join("|")})\\s+(?=${L}|\\d)|(l['’])(?=${L}))`, "dgiu"), t)
+    run: (t) => all(new RegExp(`${B}(a|in|su|da|di)\\s+(?:(${ART.join("|")})(?=(\\s+)(${L}+|\\d))|(l['’])(?=${L}))`, "dgiu"), t)
       .map((m) => {
-        const g = m[2] ? 2 : 3;
-        const art = norm(m[g].toLowerCase());
-        const to = CONTRACT[m[1].toLowerCase()]?.[art];
-        const [s] = span(m, 1);
-        return { start: s, end: span(m, g)[1], suggestion: to ? cap(to, m[1]) : "" };
+        const [s] = span(m, 1), p = m[1].toLowerCase(), g = m[2] ? 2 : 5, next = (m[4] ?? "").toLowerCase(), end = span(m, g)[1];
+        // El artículo que se funde es el que pide la palabra: «in il zaino» → nello zaino; «a la una» → all'una (docs/loop/ronda-14.md, G).
+        const art = !next || /\d/.test(next) ? norm(m[g].toLowerCase()) : fitArticle(m[2].toLowerCase(), next), to = CONTRACT[p]?.[art];
+        return { start: s, end: art === "l'" && m[3] ? end + m[3].length : end, suggestion: to ? cap(to, m[1]) : "" };
       }).filter((h) => h.suggestion !== ""),
   },
   {
@@ -273,12 +281,17 @@ const A2_RULES: Rule[] = [
   {
     code: "ERR_ARTICLE_ALLOMORPH", // *il studente → lo studente; *il amore → l'amore; *i amici → gli amici; *un studente → uno studente
     run: (t) => all(new RegExp(`${B}(il|i|un)\\s+(${L}+)`, "dgiu"), t).flatMap((m) => {
-      const a = m[1].toLowerCase(), w = m[2].toLowerCase();
+      const a = m[1].toLowerCase(), w = m[2].toLowerCase(), { g, n } = genderOf(w);
       const impura = /^(s[^aeiouàèéìòù]|z|gn|ps|x)/.test(w);
       const vowel = /^[aeiouàèéìòù]/.test(w);
       if (/^(?:\p{Lu}{2,}|sms|mms|mp3)$/u.test(m[2])) return [];   // «un SMS», «un MP3»: las siglas se leen letra a letra («esse…»)
       const [s] = span(m, 1);
       const e = span(m, 2)[0];
+      // Primero el género y el número de la cosa: «un sciarpa» es una sciarpa, no «uno» (docs/loop/ronda-14.md, G).
+      if ((impura || vowel) && (g === "f" || (a === "il" && n === "p"))) {
+        const one = a === "un" && n === "p" ? inflect(w, "Fs") : undefined, right = a === "un" ? (vowel ? "un'" : "una ") : `${fitArticle(a, w)} `.replace("' ", "'");
+        return a === "un" && n === "p" ? (one ? [{ start: s, end: span(m, 2)[1], suggestion: cap(right + one, m[1]), message: `«${m[2]}» son varias; una sola es «${one}».` }] : []) : [{ start: s, end: e, suggestion: cap(right, m[1]), message: g === "f" ? `«${m[2]}» es ${n === "p" ? "femenino plural" : "femenino"}${vowel && n !== "p" ? ", y delante de vocal el artículo se apostrofa" : ""}.` : `«${m[2]}» es plural: delante de vocal, s + consonante, z, gn o ps va «gli».` }];
+      }
       const to = a === "il" ? (impura ? "lo " : vowel ? "l'" : null) : a === "i" ? (impura || vowel ? "gli " : null) : (impura ? "uno " : null);
       return to ? [{ start: s, end: e, suggestion: cap(to, m[1]), ...(to === "l'" ? { message: ELIDED } : to === "gli " ? { message: "En masculino plural va «gli» delante de vocal, s + consonante, z, gn o ps: gli amici, gli studenti." } : {}) }] : [];
     }),

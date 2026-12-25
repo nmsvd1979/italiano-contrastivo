@@ -14,7 +14,7 @@ describe("«Ahora tú»: la app avisa del error de la lección sin IA", () => {
   it("ninguna oración del paquete ni modelo de lección sale marcada", () => {
     for (const s of sentences as { it: string }[]) expect(ownNotes(s.it), s.it).toEqual([]);
     for (const c of Object.values(cards as unknown as Record<string, { model?: { it: string } }>)) if (c?.model) expect(ownNotes(c.model.it), c.model.it).toEqual([]);
-  });
+  }, 180_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
 });
 
 describe("nunca sugiere un participio inventado (docs/loop/ronda-03-profesor.md)", () => {

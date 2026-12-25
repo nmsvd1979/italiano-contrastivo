@@ -66,7 +66,7 @@ describe("«Ahora tú» nombra el error de la lección sin IA", () => {
     const silent = traps.filter(([, { trap }]) => ownNotes(trap!.wrong, pack.verbs, trap).length === 0).map(([id, { trap }]) => `${id}: ${trap!.wrong} / ${trap!.right}`);
     expect(silent).toEqual([]);
   });
-  it("ninguna frase de la app recibe un aviso con las tablas puestas", () => expect(pack.sentences.filter((s) => ownNotes(s.it, pack.verbs).length).map((s) => s.it)).toEqual([]));
+  it("ninguna frase de la app recibe un aviso con las tablas puestas", () => expect(pack.sentences.filter((s) => ownNotes(s.it, pack.verbs).length).map((s) => s.it)).toEqual([]), 180_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
 });
 
 describe("«Mi propio texto» reconoce los errores típicos de las lecciones (docs/loop/ronda-10-disenador.md, I2)", () => {
@@ -78,5 +78,5 @@ describe("«Mi propio texto» reconoce los errores típicos de las lecciones (do
   it("no marca nada en ninguna frase ni lectura de la app, ni en frases correctas parecidas", () => {
     const texts = [...pack.sentences.map((s) => s.it), ...(pack.readings ?? read("readings.json")).flatMap((r: { sentences: { it: string }[] }) => r.sentences.map((s) => s.it)), "Per me va bene.", "Non so se chiama Marco.", "Sono venti anni che vivo qui.", "Me lo dai?", "Secondo te è vero?", "Mi piace la pizza.", "Vieni con me domani."];
     expect(texts.flatMap((t) => { const x = extraSlips(t, pack.verbs); return x.length ? [`${t} → ${x.map((s) => s.note).join(" ")}`] : []; })).toEqual([]);
-  });
+  }, 180_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
 });

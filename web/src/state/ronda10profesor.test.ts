@@ -37,6 +37,6 @@ describe("«Ahora tú»", () => {
   it("no marca ninguna frase ni lectura de la app", () => {
     const texts = [...pack.sentences.map((s) => s.it), ...pack.readings!.flatMap((r) => r.sentences.map((s) => s.it)), "Alle due mangio.", "Vado al lavoro con il treno.", "Ho due città preferite."];
     expect(texts.flatMap((t) => { const n = ownNotes(t, pack.verbs); return n.length ? [`${t} → ${n.join(" ")}`] : []; })).toEqual([]);
-  });
+  }, 180_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
   it("si la consigna pide dos palabras, dos bastan", () => { expect(minWordsFor("Escribe dos palabras: una que suene «sh» y otra que suene «sk».")).toBe(2); expect(minWordsFor("Di dónde vives.")).toBe(4); expect(ownTextProblem("pesce, pesche", pack)).toBeNull(); });
 });

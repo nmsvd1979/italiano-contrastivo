@@ -365,8 +365,9 @@ describe("WriteScreen", () => {
     const box = screen.getByLabelText("Tu texto en italiano");
     fireEvent.change(box, { target: { value: "Ho andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
-    expect(screen.getByText("«Ho»")).toBeTruthy();
-    expect(screen.getByText(/ir o llegar a un lugar/)).toBeTruthy();
+    expect(screen.getByText("«Ho andato»")).toBeTruthy();
+    expect(screen.getByText("Sono andato")).toBeTruthy();
+    expect(screen.getByText(/ir, venir, quedarse o cambiar/)).toBeTruthy();
     fireEvent.change(box, { target: { value: "Sono andato a casa." } });
     fireEvent.click(screen.getByRole("button", { name: "Revisar" }));
     expect(screen.getByText(/no te puedo decir si está bien/)).toBeTruthy();   // 5.2: sin avisos no es un «sí»

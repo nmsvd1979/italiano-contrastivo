@@ -24,7 +24,9 @@ const STUCK = /^(.+?)(?:(?:glie|me|te|se|ce|ve)(?:lo|la|li|le|ne)|mi|ti|si|ci|vi
 const SHORT_ORDER = /^(?:di|da|fa|sta|va)(?:m|t|l|c|n)(?:m?[ie]|t?[ie]|l?[aoie]|c?[ie]|n?e)(?:lo|la|li|le|ne)?$|^(?:di|da|fa|sta|va)(?:gli|glie(?:lo|la|li|le|ne))$/;
 export function isItalian(word: string): boolean {
   const w = word.toLowerCase().normalize("NFC").replace(/'$/, "");
-  if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w)) return true;
+  if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w) || w === "buonanotte") return true;
+  // Oficios en femenino que el diccionario no trae: «programmatrice», «ingegnera», «avvocata» (docs/loop/ronda-14.md, G).
+  if ((/trice$/.test(w) && inDictionary(w.replace(/trice$/, "tore"))) || /^(?:ingegner|avvocat|architett|chirurg|ministr|sindac|deputat|notai|psicolog|consiglier|magistrat|assessor)[ae]$/.test(w)) return true;
   const base = STUCK.exec(w)?.[1];
   return !!base && base.length > 2 && ((/[aeio]r$|ur$/.test(base) && (inDictionary(`${base}e`) || inDictionary(`${base}re`))) || (/[aeiou]$/.test(base) && !/[aeiou]re$/.test(base) && inDictionary(base)));
 }
@@ -60,8 +62,12 @@ export const conjugate = (w: string, tag: string): string | undefined => {
 const OWN_GERUND: Record<string, string> = { dicendo: "dire", facendo: "fare", bevendo: "bere" };
 /** «cenendo» → «cenando», «tossando» → «tossendo»: el gerundio con la vocal del otro grupo de verbos. Nada si lo escrito existe o si el arreglo no. */
 export function gerundFix(w: string): { good: string; inf: string } | undefined {
+  if (isItalian(w)) return undefined;
+  // «Scriviendo», «apriendo»: la «i» del gerundio español.
+  const ie = /^(\p{L}{2,}?)iendo$/u.exec(w), plain = ie && [`${ie[1]}endo`, `${ie[1].replace(/([^g])g$/, "$1gg")}endo`].find((x) => isItalian(x));
+  if (plain) { const inf = OWN_GERUND[plain] ?? conjugate(plain, "n") ?? ["ere", "ire"].map((e) => plain.slice(0, -4) + e).find((x) => inDictionary(x)); if (inf) return { good: plain, inf }; }
   const m = /^(\p{L}{2,}?)([ae])ndo$/u.exec(w);
-  if (!m || isItalian(w)) return undefined;
+  if (!m) return undefined;
   const good = `${m[1]}${m[2] === "a" ? "e" : "a"}ndo`;
   if (!isItalian(good)) return undefined;
   const inf = OWN_GERUND[good] ?? conjugate(good, "n") ?? (m[2] === "e" ? [`${m[1]}are`] : [`${m[1]}ere`, `${m[1]}ire`]).find((x) => inDictionary(x));

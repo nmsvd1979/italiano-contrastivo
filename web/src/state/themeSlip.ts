@@ -1,0 +1,51 @@
+import { detectErrors, fitArticle, genderOf } from "../writing/detect";
+import { isDeterminer } from "./diagnose";
+import { wordsOf } from "./equivalents";
+import { nounOf } from "./lexicon";
+import { ownPatterns } from "./ownPatterns";
+import type { VerbsDoc } from "./verbs";
+
+/**
+ * ¿El error toca justo lo que la lección evalúa? «Il gatto beve la latte» trae «il», pero el de «latte» está mal; «voglio vado» trae «voglio» y no
+ * el infinitivo; «la tua madre» trae «tua» y le sobra el artículo. Contaban como acierto porque la palabra pedida estaba en la frase
+ * (docs/loop/ronda-14.md, G). Solo se mira lo que la app reconoce con seguridad y no está en ninguna respuesta aceptada.
+ */
+const NP = /^(?:il|lo|la|l'|i|gli|le|un|uno|una|un'|quest[oaei]|quel|quell[oaei]|quell'|quei|quegli|quant[oaie]|molt[oaie]|poc[oa]|poch[ie]|tant[oaie]|mi[oae]|miei|tu[oae]|tuoi|su[oae]|suoi|nostr[oaie]|vostr[oaie])$/;
+/** «Il mano», «gli cani», «sul mappa», «questo pentola»: ¿la palabrita va con el género, el número y el sonido de la cosa? Si no se sabe, sí. */
+const BASE: Record<string, string> = { l: "il", llo: "lo", lla: "la", "ll'": "l'", i: "i", gli: "gli", lle: "le" };
+function agrees(d: string, n: string): boolean {
+  const { g, n: many } = genderOf(n);
+  if (!g || !many) return true;
+  const art = /^(?:il|lo|la|l'|i|gli|le)$/.test(d) ? d : BASE[/^(?:de|a|da|ne|su)(l|llo|lla|ll'|i|gli|lle)$/.exec(d)?.[1] ?? ""];
+  if (art) return fitArticle(art, n) === art;
+  if (/^un/.test(d)) return many === "p" || (g === "f") === /^un(?:a|')$/.test(d);
+  if (/^que(?:l|ll'|i|gli)$/.test(d)) return d === "quell'" || g === "m";
+  const end = /^(?:quest|quell|quant|molt|poc|poch|tant|mi|tu|su|nostr|vostr)([oaie])$/.exec(d)?.[1];
+  return !end || end === { ms: "o", fs: "a", mp: "i", fp: "e" }[g + many as "ms" | "fs" | "mp" | "fp"];
+}
+const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const inNoun = (w: string) => NP.test(w) || isDeterminer(w);
+export function themeSlip(said: string, right: string, accepted: readonly string[], target: string | undefined, verbs?: VerbsDoc): boolean {
+  if (!target) return false;
+  const t = wordsOf(target), mine = wordsOf(said), good = wordsOf(right), all = [right, ...accepted].map((a) => ` ${wordsOf(a).join(" ")} `), has = (ws: readonly string[]) => all.some((a) => a.includes(` ${ws.join(" ")} `));
+  // Lo evaluado es un artículo: tiene que ir delante de la misma palabra que en la respuesta.
+  if (t.length === 1 && inNoun(t[0])) for (let i = 0; i < good.length - 1; i++) {
+    const at = good[i] === t[0] ? mine.indexOf(good[i + 1]) : -1;
+    if (at > 0 && inNoun(mine[at - 1]) && mine[at - 1] !== t[0] && !has(mine.slice(at - 1, at + 1))) return true;
+  }
+  for (const n of t.filter((w) => !inNoun(w) && nounOf(w))) {
+    const at = mine.indexOf(n), d = mine[at - 1];
+    if (at > 0 && inNoun(d) && !has([d, n]) && !agrees(d, n)) return true;
+  }
+  const text = said.toLowerCase().replace(/[’`´]/g, "'"), spot = new RegExp(`(?<!\\p{L})${t.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("[^\\p{L}\\d]+")}(?!\\p{L})`, "gu"), places = [...text.matchAll(spot)].map((m) => [m.index, m.index + m[0].length] as const);
+  const aboutNoun = t.some((w) => inNoun(w) || !!nounOf(w));
+  const slips = [...ownPatterns(said, { verbs }).map((r) => ({ start: r.start, end: r.start + r.bad.trimEnd().length, good: r.good })), ...detectErrors(said).map((e) => ({ start: e.start, end: e.end, good: e.suggestion }))];
+  return slips.some((s) => {
+    const bad = wordsOf(said.slice(s.start, s.end)), rest = wordsOf(said.slice(s.end))[0];
+    if (!bad.length || has([...bad, ...(rest ? [rest] : [])])) return false;
+    if (fold(said.slice(s.start, s.end).trim()) === fold(s.good.trim()) && !places.some(([a, b]) => s.start < b && a < s.end)) return false;   // un acento en otra palabra
+    if (bad.every(inNoun) && !aboutNoun) return false;   // «c'è una amica»: el artículo no es lo de «c'è»
+    // Lo toca, o solo hay en medio artículos y posesivos.
+    return places.some(([a, b]) => (s.start < b && a < s.end) || wordsOf(s.end <= a ? text.slice(s.end, a) : text.slice(b, s.start)).every(inNoun));
+  });
+}

@@ -141,7 +141,8 @@ it("meses y días con mayúscula: un aviso, y solo en medio de la frase", () => 
 it("ninguna oración del paquete recibe un error, aunque se compare con sus otras versiones", () => {
   const bad: string[] = [];
   // «Le he pedido que venga (a él…)» guarda también «le ho chiesto»: ahí la nota sobre «gli» es cierta.
-  for (const s of pack.sentences.filter((x) => x.id !== "s_6141494")) {
+  // «Mi svegliai» vale por «Me desperté», y es cierto que ese pasado es el de las novelas (ronda 14).
+  for (const s of pack.sentences.filter((x) => x.id !== "s_6141494" && x.id !== "s_5345809")) {
     const forms = [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])];
     for (const x of forms) {
       const others = forms.filter((y) => y !== x);

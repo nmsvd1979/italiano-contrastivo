@@ -1,9 +1,9 @@
 import { useMemo, useState, type ReactNode } from "react";
 import type { ContentPack } from "../content/load";
-import { detectErrors, type WritingError } from "../writing/detect";
+import type { WritingError } from "../writing/detect";
 import { loadDraft, ownTextProblem, PROBLEM_ES, saveDraft } from "../state/ownText";
 import type { Store } from "../state/store";
-import { extraSlips } from "../state/ownNotes";
+import { extraSlips, reviewErrors } from "../state/ownNotes";
 import { tongueOf } from "./kit/RulesContext";
 import { CorrectionPanel } from "./CorrectionPanel";
 import { useStrandTimer } from "./kit/useStrandTimer";
@@ -54,7 +54,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
   const [draft] = useState(() => (draftKey ? loadDraft(draftKey) : null));
   const [text, setText] = useState(draft?.text ?? "");
   const problem = useMemo(() => (pack ? ownTextProblem(text, pack) : looksSpanish(text) ? "español" as const : null), [text, pack]);
-  const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: detectErrors(draft.text) } : null));
+  const [checked, setChecked] = useState<{ text: string; errors: WritingError[] } | null>(() => (draft?.sent ? { text: draft.text, errors: reviewErrors(draft.text, pack?.verbs) } : null));
   const extra = useMemo(() => (checked ? extraSlips(checked.text, pack?.verbs, pack && "course" in pack && "lexemes" in pack ? tongueOf(pack as ContentPack) : undefined) : []), [checked, pack]);
   return (
     <section>
@@ -73,7 +73,7 @@ export function OwnText({ store, prompt_es, message, checklist, onChecked, minWo
       : <p>Escribe en italiano y revisa los errores típicos de hispanohablantes. El texto no sale de tu teléfono ni se guarda, salvo que toques «Corregir con IA» (va a tu intermediario de Cloudflare) o lo copies para pedir una corrección.</p>}
       <label htmlFor="write-text">Tu texto en italiano</label>
       <textarea id="write-text" lang="it" rows={5} autoCapitalize="sentences" autoCorrect="off" spellCheck={false} value={text} readOnly={exam && checked !== null} onChange={(e) => { setText(e.target.value); if (draftKey) saveDraft(draftKey, { text: e.target.value }); setChecked(null); onReviewed?.(null); }} />
-      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = detectErrors(text); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
+      <button type="button" disabled={!text.trim() || (exam && (checked !== null || problem !== null || wordCount(text) < minWords))} onClick={() => { const errors = reviewErrors(text, pack?.verbs); setChecked({ text, errors }); onReviewed?.({ words: problem ? 0 : wordCount(text), errors: errors.length + extraSlips(text, pack?.verbs).length }); if (wordCount(text) >= minWords && !problem) onChecked?.(); }}>{exam ? "Entregar" : "Revisar"}</button>
       {(onChecked || onReviewed) && problem && <p role="status"><small>{PROBLEM_ES[problem]}</small></p>}
       {(onChecked || onReviewed) && wordCount(text) < minWords && <p><small>Para dar este paso por hecho escribe al menos {minWords} palabras ({wordCount(text)} hasta ahora).</small></p>}
       {checked && afterSent}

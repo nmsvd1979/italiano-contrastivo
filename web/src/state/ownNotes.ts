@@ -2,8 +2,10 @@ import { detectErrors, KIN_ONE } from "../writing/detect";
 import type { VerbsDoc } from "./verbs";
 import { isDeterminer, mixedRegister } from "./diagnose";
 import { wordsOf } from "./equivalents";
-import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
+import { adjOf, inflect, isInfinitive, isItalian, nounOf, tagsOf, verbForms } from "./lexicon";
+import { ownPatterns } from "./ownPatterns";
 import { ownRules } from "./ownRules";
+import { fromSpanish, type Known, present } from "./spanish";
 import { isActionImperfetto, toImperfetto, verbGroups } from "./tenses";
 import { verbIndex } from "./verbForms";
 
@@ -36,31 +38,55 @@ const IN_COURSE: Record<string, string> = { sono: "sto", sei: "stai", è: "sta",
 type Slip = { note: string; start?: number; end?: number; good?: string; code?: string };
 
 /** Lo que se sabe de la lección al revisar «Ahora tú»: sus temas, su tabla y en qué idioma está una palabra. */
-export type OwnContext = { codes?: readonly string[]; rows?: readonly (readonly (string | null | undefined)[])[]; tongue?: (w: string) => "it" | "es" | undefined; /** Cómo se dice en italiano una palabra española, si la app la enseña. */ italian?: (w: string) => string | undefined };
+export type OwnContext = { codes?: readonly string[]; rows?: readonly (readonly (string | null | undefined)[])[]; tongue?: (w: string) => "it" | "es" | undefined; /** Cómo se dice en italiano una palabra española, si la app la enseña. */ italian?: (w: string) => string | undefined; /** La palabra más parecida a una que no existe: primero las de la lección. */ near?: (w: string, lesson: readonly string[]) => string | undefined };
 /** «bebo», «sueño», «celoso»: palabras españolas que el italiano no tiene. Si la tabla de la lección trae la italiana, se dice cuál. */
-const spanishWords = (text: string, { rows = [], tongue, italian }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<!\p{L})\p{Ll}{3,}(?!\p{L})/gu)].filter((m) => !isItalian(m[0]) && tongue(m[0]) === "es").map((m) => {
-  const row = rows.find((r) => new RegExp(`(?<!\\p{L})${m[0]}(?!\\p{L})`, "iu").test(r[0] ?? "")), it = italian?.(m[0]);
-  return { note: `«${m[0]}» es español.${it ? ` En italiano es «${it}».` : row?.[1] ? ` En la tabla de esta lección: «${row[1]}».` : " Búscala en italiano."}`, start: m.index, end: m.index + m[0].length };
+const spanishWords = (text: string, { rows = [], tongue, italian }: OwnContext, verbs?: VerbsDoc): Slip[] => !tongue ? [] : [...text.matchAll(/(?<!\p{L})(?:\p{Ll}{2,}|(?<=^|[.!?¿¡]\s*)\p{Lu}\p{Ll}+)(?!\p{L})/gu)].flatMap((m): Slip[] => {
+  const w = m[0].toLowerCase(), it = fromSpanish(w, { tongue, italian }, { ...around(text, m), verbs }), start = m.index, end = m.index + m[0].length;
+  if (!it && (w.length < 3 || isItalian(w) || tongue(w) !== "es")) return [];
+  if (it) return [{ note: `«${m[0]}» es español. En italiano es «${it.good}».${it.why ? ` ${it.why}` : ""}`, start, end, good: it.good }];
+  const row = rows.find((r) => new RegExp(`(?<!\\p{L})${w}(?!\\p{L})`, "iu").test(r[0] ?? ""));
+  return [{ note: `«${m[0]}» es español.${row?.[1] ? ` En la tabla de esta lección: «${row[1]}».` : " Búscala en italiano."}`, start, end }];
 });
-/** «Impuesti»: ni el diccionario ni la app la conocen. No se afirma que esté mal, pero callarlo parecía un visto bueno (docs/loop/ronda-12-profesor.md, I5). */
-const unknownWords = (text: string, { tongue }: OwnContext): Slip[] => !tongue ? [] : [...text.matchAll(/(?<![\p{L}\d-])\p{Ll}{4,}(?![\p{L}\d'’-])/gu)].filter((m) => !isItalian(m[0]) && !tongue(m[0])).slice(0, 1)
-  .map((m) => ({ note: `«${m[0]}» no está en el diccionario de la app. Puede estar bien: revisa cómo se escribe.`, start: m.index, end: m.index + m[0].length }));
+/** La palabra de antes y la de después. */
+const around = (text: string, m: RegExpMatchArray) => ({ before: /(\p{L}+)['’]?\s+$/u.exec(text.slice(0, m.index))?.[1], after: /^\s+(\p{L}+)/u.exec(text.slice(m.index! + m[0].length))?.[1] });
+const lessonWords = (rows: OwnContext["rows"] = [], trap?: { right: string } | null) => [...new Set([...rows.flatMap((r) => r.slice(1)), trap?.right].flatMap((x) => (x ?? "").toLowerCase().match(/\p{L}{4,}/gu) ?? []).filter((w) => isItalian(w)))];
+/**
+ * «Impuesti»: ni el diccionario ni la app la conocen. No se afirma que esté mal, pero callarlo parecía un visto bueno (docs/loop/ronda-12-profesor.md,
+ * I5). Si se parece a una palabra de la lección, se nombra: «filia» se quedaba en «puede estar bien» (docs/loop/ronda-14.md).
+ */
+const unknownWords = (text: string, { tongue, near, rows }: OwnContext, trap?: { wrong: string; right: string } | null): Slip[] => !tongue ? [] : [...text.matchAll(/(?<![\p{L}\d-])\p{Ll}{4,}(?![\p{L}\d'’-])/gu)].filter((m) => !isItalian(m[0]) && !tongue(m[0])).slice(0, 2)
+  .map((m) => { const like = near?.(m[0], lessonWords(rows, trap)); return { note: like ? `«${m[0]}» no existe en italiano, que la app sepa. ¿Querías decir «${like}»?` : `«${m[0]}» no está en el diccionario de la app. Puede estar bien: revisa cómo se escribe.`, start: m.index, end: m.index + m[0].length, ...(like ? { good: like } : {}) }; });
 export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string; right: string } | null, about: OwnContext = {}): string[] => {
   const touches = (s: Slip, o: Slip) => o.start !== undefined && s.start !== undefined && o.start < s.end! && s.start < o.end!;
-  const own = findSlips(text, verbs), free = freeSlips(text, verbs, about.tongue).filter((s) => !own.some((o) => touches(s, o))), found = [...free, ...own];
-  const all = [...found, ...spanishWords(text, about).filter((s) => !found.some((o) => touches(s, o)))];
-  all.push(...unknownWords(text, about).filter((s) => !all.some((o) => touches(s, o))));
+  // Primero lo que explica la causa; las reglas generales, solo donde aquello no dijo nada.
+  const sure = patternSlips(text, verbs, about.codes), own = findSlips(text, verbs).filter((s) => !sure.some((o) => touches(s, o))), free = freeSlips(text, verbs, about).filter((s) => ![...sure, ...own].some((o) => touches(s, o)));
+  const found = [...sure, ...free, ...own];
+  const all = [...found, ...spanishWords(text, about, verbs).filter((s) => !found.some((o) => touches(s, o)))];
+  all.push(...unknownWords(text, about, trap).filter((s) => !all.some((o) => touches(s, o))));
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
   if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
   // Varias palabras españolas van en un solo aviso: si no, ocupan los tres y tapan el error de gramática.
   const spanish = all.filter((s) => s.good && / es español(?:\.$|:)/.test(s.note)), grouped = spanish.length > 1 ? `Hay palabras en español: ${spanish.map((s) => { const either = / según el caso, (.+)\.$/.exec(s.note)?.[1]; return `«${text.slice(s.start, s.end)}» es ${either ? `${either}, según el caso` : `«${s.good}»`}`; }).join("; ")}.` : undefined;
-  const notes = grouped ? [...all.filter((s) => !spanish.includes(s)).map((s) => s.note).slice(0, 2), grouped] : all.map((s) => s.note), copied = notes.length ? undefined : trapFinder(trap)(wordsOf(text));
-  return [...new Set(copied ? [copied] : notes)].slice(0, 3);
+  const notes = grouped ? [...all.filter((s) => !spanish.includes(s)).map((s) => s.note).slice(0, 2), grouped] : all.map((s) => s.note), copied = trapFinder(trap)(wordsOf(text));
+  // El mismo trozo no se explica dos veces.
+  const once = (ns: string[]) => { const seen = new Set<string>(); return ns.filter((n) => { const bad = /^Escribiste «([^»]+)»/.exec(n)?.[1] ?? (/ es de tú\. /.test(n) ? /: «([^»]+)» es de tú/.exec(n)?.[1] : undefined) ?? n, had = seen.has(bad); seen.add(bad); return !had; }); };
+  if (!copied || !trap) return once(notes).slice(0, 3);
+  // El «No digas», copiado: manda la lección, salvo que lo encontrado ya lleve a la misma frase («il pesche» → «il pesce», no «le pesche»).
+  let fixed = text;
+  for (const s of all.filter((x) => x.good && x.start !== undefined).sort((a, b) => b.start! - a.start!)) fixed = fixed.slice(0, s.start) + s.good!.trim() + (/\s$/.test(text.slice(s.start, s.end)) ? " " : "") + fixed.slice(s.end);
+  const key = (x: string) => ` ${wordsOf(x).join(" ")} `, right = key(trap.right).trim().split(" "), mine = key(fixed), solved = right.every((x) => mine.includes(` ${x} `));
+  return once(solved && notes.length ? notes : [copied, ...all.filter((s) => s.good && wordsOf(text.slice(s.start, s.end)).every((x) => !key(trap.wrong).includes(` ${x} `))).map((s) => s.note)]).slice(0, 3);
 };
+/** «una»: se dice «un'» no se lee bien: si acaba en apóstrofo, se muestra con la palabra que sigue. */
+const pair = (text: string, end: number, bad: string, good: string): string => { const next = /['’]\s*$/.test(good) ? (/^\s*(\p{L}+)/u.exec(text.slice(end))?.[1] ?? "") : ""; return `${bad.trim()}${next && !/['’]\s*$/.test(bad) ? " " : ""}${next}»: se dice «${good.trim()}${next}`; };
+/** Los patrones de cada lección, como avisos. */
+const patternSlips = (text: string, verbs?: VerbsDoc, codes?: readonly string[]): Slip[] => ownPatterns(text, { verbs, codes }).map((r) => ({ note: `Escribiste «${pair(text, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
+/** El detector, sin lo que un patrón explica mejor: «in mia opinione» es «secondo me», no «nella mia opinione». */
+export const reviewErrors = (text: string, verbs?: VerbsDoc) => { const sure = patternSlips(text, verbs); return detectErrors(text).filter((e) => !sure.some((s) => s.start! < e.end && e.start < s.end!)); };
 /** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */
 export const extraSlips = (text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): { note: string; found?: string; good?: string }[] => {
-  const seen = detectErrors(text), out: Slip[] = [];
-  for (const s of [...freeSlips(text, verbs, tongue), ...findSlips(text, verbs, false)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
+  const seen = reviewErrors(text, verbs), out: Slip[] = [];
+  for (const s of [...patternSlips(text, verbs), ...freeSlips(text, verbs, { tongue }), ...findSlips(text, verbs, false)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
   return out.map((s) => ({ note: s.note, found: s.start === undefined ? undefined : text.slice(s.start, s.end), good: s.good }));
 };
 /** El «No digas» de la tarjeta, copiado en el texto propio: lo que cambia entre las dos frases, con una palabra a cada lado. */
@@ -70,13 +96,24 @@ export function trapFinder(trap?: { wrong: string; right: string } | null): (tex
   let i = 0, k = 0;
   while (i < w.length && w[i] === r[i]) i++;
   while (k < w.length - i && k < r.length - i && w[w.length - 1 - k] === r[r.length - 1 - k]) k++;
-  const side = i + k >= w.length ? 2 : 1;   // si solo falta una palabra («è mio zaino»), hace falta más contexto
+  // Una palabra que no existe («professora») basta sola. Si lo que cambia es italiano, hace falta el contexto: «dare una» está bien en «dare una mano» y
+  // «molto annoiato», en quien se aburre (docs/loop/ronda-14.md).
+  const changed = w.slice(i, w.length - k), side = changed.length && changed.some((x) => !/'/.test(x) && !isItalian(x)) ? 0 : i + k >= w.length ? 2 : 3;
   const cut = (x: string[]) => x.slice(Math.max(0, i - side), Math.min(x.length, x.length - k + side)), bad = cut(w), good = cut(r), key = (x: readonly string[]) => ` ${x.join(" ")} `;
-  const show = (x: string[]) => x.join(" ").replace(/' /g, "'"), note = `Escribiste «${show(bad)}»: es justo lo que esta lección enseña a evitar. Se dice «${show(good)}».`;
-  return (text) => { const mine = key(text); return bad.length > 1 && mine.includes(key(bad)) && !mine.includes(key(good)) ? note : undefined; };
+  // Se muestra lo que cambia con una palabra a cada lado, y con sus mayúsculas.
+  const near = Math.min(side, changed.length ? 1 : 2), short = (x: string[], whole: string) => { const ws = x.slice(Math.max(0, i - near), Math.min(x.length, x.length - k + near)); return new RegExp(ws.map((y) => y.replace(/'/g, "['’]")).join("[^\\p{L}\\d]*"), "iu").exec(whole)?.[0] ?? ws.join(" ").replace(/' /g, "'"); };
+  const note = `Escribiste «${short(w, trap.wrong)}»: es justo lo que esta lección enseña a evitar. Se dice «${short(r, trap.right)}».`;
+  return (text) => { const mine = key(text); return (bad.length > 1 || side === 0) && bad.length > 0 && mine.includes(key(bad)) && !mine.includes(key(good)) ? note : undefined; };
+}
+/** «Parlas», «leggemos»: la terminación española en un verbo italiano. */
+function verbFrom(w: string, verbs?: VerbsDoc): string | undefined {
+  const m = /^(\p{L}{2,})(as|es|amos|emos|imos)$/u.exec(w);
+  if (!m) return undefined;
+  for (const end of ["are", "ere", "ire"]) if (isInfinitive(m[1] + end) && isItalian(m[1] + end)) return present(m[1] + end, /mos$/.test(m[2]) ? 3 : 1, verbs);
+  return undefined;
 }
 /** Errores que solo se afirman en un texto propio, sin una respuesta con la que comparar. */
-function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): Slip[] {
+function freeSlips(text: string, verbs?: VerbsDoc, { tongue, italian }: Known = {}): Slip[] {
   const out: Slip[] = [];
   // «Mentre ho dormito», «all'improvviso suonava»: los dos pasados al revés (docs/loop/ronda-13-principiante.md, I2).
   for (const m of text.matchAll(re("(mentre\\s+(?:(?:mi|ti|si|ci|vi|lo|la|li|le)\\s+|l['’])?)(ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\\s+(\\p{L}+[ts][oaie])"))) {
@@ -87,7 +124,7 @@ function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]
   if (/[¿¡]/.test(text)) out.push({ note: "En italiano no existen «¿» ni «¡»: el signo va solo al final." });
   if (/(?<!\p{L})(?:manco|manchi|manchiamo)\s+(?:molto\s+|tanto\s+)?(?:(?:il|lo|la|i|gli|le|mi[oa]|miei|mie|tu[oa]|tuoi|tue)(?!\p{L})|l['’])/iu.test(text)) out.push({ note: "«Mancare» va al revés que «extrañar»: el sujeto es quien no está. «Extraño a mi familia» es «mi manca la mia famiglia»." });
   if (/^\s*vorremo(?!\p{L})/iu.test(text)) out.push({ note: "«Vorremo», con una eme, es «querremos». Para pedir algo entre varios («quisiéramos») va «vorremmo», con dos." });
-  const say = (start: number, bad: string, good: string, why: string) => { if (!out.some((o) => o.start !== undefined && o.start < start + bad.length && start < o.end!)) out.push({ note: `Escribiste «${bad.trim()}»: se dice «${good.trim()}». ${why}`, start, end: start + bad.length, good }); };
+  const say = (start: number, bad: string, good: string, why: string) => { if (!out.some((o) => o.start !== undefined && o.start < start + bad.length && start < o.end!)) out.push({ note: `Escribiste «${pair(text, start + bad.length, bad, good)}». ${why}`, start, end: start + bad.length, good }); };
   // Lo que el revisor de textos dejaba pasar (docs/loop/ronda-10-disenador.md, I2).
   const finite = (w: string) => verbForms(w).length > 0 || !!(verbs && verbIndex(verbs).get(w)?.length);
   for (const m of text.matchAll(/(?<![\p{L}'’]|(?<!\p{L})(?:per|a|di|con|da|su|tra|fra|secondo|come|e|ed|o|anche|solo|che|tranne|eccetto|senza|verso|quanto|contro|dopo|sotto|sopra|beat[oa]|pover[oa])\s)(me|te)\s+(\p{L}{2,})/giu)) if (finite(m[2].toLowerCase()) && !/^(?:lo|la|li|le|ne|stess[oa]|sola?|sole|insieme|prima|sei|è|ora)$/i.test(m[2])) say(m.index, m[0], `${m[1][0]}i ${m[2]}`, `El pronombre es «${m[1][0].toLowerCase()}i», no «${m[1].toLowerCase()}».`);
@@ -99,7 +136,14 @@ function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]
   for (const [w, good, why] of [["es", "è", "«Es» es español."], ["Es(?=\\s+\\p{Ll})", "È", "«Es» es español."], ["tú", "tu", "En italiano no lleva tilde."], ["Tú", "Tu", "En italiano no lleva tilde."], ["y", "e", "«Y» es español."], ["de", "di", "«De» es español."]] as const) for (const m of text.matchAll(new RegExp(`(?<![\\p{L}'’]${w === "de" ? "|(?:P|p)oco\\s|[\\p{L},]\\s\\p{Lu}\\p{L}+\\s" : ""})${w}(?![\\p{L}'’])`, "gu"))) say(m.index, m[0], good, why);
   // Los errores de u02, u34, u66, u94 y u122 que «Ahora tú» dejaba pasar (docs/loop/ronda-10-profesor.md, I2).
   for (const m of text.matchAll(re("(miei|tuoi|suoi)\\s+padri"))) say(m.index, m[0], `${m[1]} genitori`, "«Padri» son solo los papás, en masculino; el papá y la mamá son «i genitori».");
-  for (const m of text.matchAll(/(?<=[\p{L}\d,]\s+)\p{Ll}{3,}[aoe]s(?![\p{L}'’])/gu)) if (!isItalian(m[0])) out.push({ note: `«${m[0]}» lleva la «-s» del plural español. En italiano cambia la vocal final: gatto → gatti, casa → case.`, start: m.index, end: m.index + m[0].length });
+  for (const m of text.matchAll(/(?<=[\p{L}\d,]\s+)\p{Ll}{3,}[aoe]s(?![\p{L}'’])/gu)) {
+    if (isItalian(m[0])) continue;
+    const it = fromSpanish(m[0], { tongue, italian }, { ...around(text, m), verbs }), stem = m[0].slice(0, -1), n = nounOf(stem) ?? adjOf(stem), good = it?.good ?? (n?.n === "s" ? inflect(stem, tagsOf(stem).find((t) => /^[MFA]/.test(t))!.replace(/s$/, "p")) : undefined);
+    const verb = !it && /^(?:tu|noi|e|non|mi|ti|ci)$/i.test(around(text, m).before ?? "") ? verbFrom(m[0], verbs) : undefined;
+    if (verb) say(m.index, m[0], verb, "La «-s» es del español: en italiano, «tu» termina en «-i» y «noi», en «-iamo».");
+    else if (it) out.push({ note: `«${m[0]}» es español. En italiano es «${it.good}».${it.why ? ` ${it.why}` : ""}`, start: m.index, end: m.index + m[0].length, good: it.good });
+    else if (tongue?.(m[0]) !== "es") out.push({ note: `«${m[0]}» lleva la «-s» del plural español.${good ? ` Se dice «${good}»:` : ""} En italiano cambia la vocal final: gatto → gatti, casa → case.`, start: m.index, end: m.index + m[0].length, ...(good ? { good } : {}) });
+  }
   for (const m of text.matchAll(/(?<!(?<!\p{L})(?:le|alle|dalle|delle|verso|ore|virgola|numero)\s+)(?<!\p{L})(due|tre|quattro|cinque|sette|otto|nove|dieci)\s+(?!zero|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)(\p{Ll}{3,}[aoe])(?!\p{L})/giu)) if (nounOf(m[2])?.n === "s") out.push({ note: `«${m[1]} ${m[2]}»: con «${m[1].toLowerCase()}» la palabra va en plural (gatto → gatti, casa → case).`, start: m.index, end: m.index + m[0].length });
   for (const m of text.matchAll(re("nel\\s+((?:primo|secondo|terzo|quarto|quinto|sesto|settimo|ottavo|nono|decimo|ultimo)\\s+piano)"))) say(m.index, m[0], `al ${m[1]}`, "Para decir en qué piso va «a»: «al».");
   for (const m of text.matchAll(re("con\\s+(treno|aereo|autobus|macchina|metro|bici|bicicletta|moto|nave|tram)"))) say(m.index, m[0], `in ${m[1]}`, "El medio de transporte va con «in».");
@@ -132,10 +176,10 @@ function freeSlips(text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]
 }
 function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
   const out: Slip[] = [];
-  const say = (start: number, bad: string, good: string, why: string, code?: string) => out.push({ note: `Escribiste «${bad.trim()}»: se dice «${good.trim()}». ${why}`, start, end: start + bad.length, good, code });
+  const say = (start: number, bad: string, good: string, why: string, code?: string) => out.push({ note: `Escribiste «${pair(text, start + bad.length, bad, good)}». ${why}`, start, end: start + bad.length, good, code });
   const register = mixedRegister(text);
   if (register) out.push({ note: register });
-  if (/\bbuonanotte\b[^\n]{0,40}\bcome (?:stai|sta|va|state)\b/i.test(text)) out.push({ note: "«Buonanotte» es para despedirse antes de dormir. Para saludar de noche y preguntar cómo está, se dice «buonasera»." });
+  if (/\bbuona\s?notte\b[^\n]{0,40}\bcome (?:stai|sta|va|state)\b/i.test(text)) out.push({ note: "«Buonanotte» es para despedirse antes de dormir. Para saludar de noche y preguntar cómo está, se dice «buonasera»." });
   for (const m of text.matchAll(re("(ho|hai|ha|abbiamo|avete|hanno)\\s+(?:(?:già|non|sempre|anche)\\s+)?(\\p{L}{2,}?)(ad|id|ud)([oaie])"))) {
     const word = m[2] + m[3] + m[4];
     if (NOT_PARTICIPLE.test(word)) continue;
@@ -197,8 +241,10 @@ export function slipsIn(said: string, accepted: readonly string[], verbs?: Verbs
   // «Loro sono parlando»: «sono» es «sto» o «stanno»; la respuesta dice cuál (docs/loop/ronda-12-profesor.md, I3).
   const theirs = all.some((x) => x.includes("stanno")) && !all.some((x) => x.includes("sto"));
   // Y los de las reglas generales («non capo», «dame il numero», «no sentiamo»), solo si el arreglo es lo que dice una respuesta (menores 6 y 7).
-  const found = findSlips(said, verbs), more = !general ? [] : ownRules(said, verbs).filter((r) => { const rest = said.slice(r.start + r.bad.length).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", before = said.slice(0, r.start).match(/[\p{L}'’]+\s+$/u)?.[0] ?? ""; return !found.some((s) => s.start !== undefined && s.start < r.start + r.bad.length && r.start < s.end!) && (has(wordsOf(r.good + rest)) || (!rest && has(wordsOf(before + r.good)))); })
-    .map((r): Slip => ({ note: `Escribiste «${r.bad}»: se dice «${r.good}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
+  const patterns = general ? ownPatterns(said, { verbs }) : [];
+  // «In mia opinione» es «secondo me»: el patrón lo explica mejor que «falta el artículo».
+  const found = findSlips(said, verbs).filter((s) => s.code !== "ERR_POSSESSIVE_ARTICLE" || !patterns.some((p) => s.start !== undefined && s.start < p.start + p.bad.length && p.start < s.end!)), more = !general ? [] : [...patterns, ...ownRules(said, verbs).filter((r) => !patterns.some((p) => p.start < r.start + r.bad.length && r.start < p.start + p.bad.length))].filter((r) => { const rest = said.slice(r.start + r.bad.length).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", before = said.slice(0, r.start).match(/[\p{L}'’]+\s+$/u)?.[0] ?? ""; return !found.some((s) => s.start !== undefined && s.start < r.start + r.bad.length && r.start < s.end!) && (has(wordsOf(r.good + rest)) || (!rest && has(wordsOf(before + r.good)))); })
+    .map((r): Slip => ({ note: `Escribiste «${pair(said, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
   return [...found, ...more].map((s) => (theirs && s.good === "sto" ? { ...s, good: "stanno", note: s.note.replace("«sto»", "«stanno»").replace("sto parlando", "stanno parlando") } : s)).flatMap(({ note, start, end, good, code }) => {
     if (start === undefined || end === undefined || good === undefined || code === "ERR_CE_AGREEMENT") return [];   // «c'erano un castello»: con la respuesta a la vista, typicalErrors dice además si es uno o varios
     const rest = said.slice(end).match(/^\s*[\p{L}'’]+(?:['’]\p{L}+)?/u)?.[0] ?? "", noun = wordsOf(rest)[0];

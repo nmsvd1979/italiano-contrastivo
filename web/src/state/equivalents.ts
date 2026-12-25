@@ -1,4 +1,4 @@
-import { conjugate } from "./lexicon";
+import { conjugate, nounOf } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -233,6 +233,15 @@ export function asJob(it: string, es: string): string[] {
   const art = (f: boolean) => (/^[aeiou]/.test(job) ? "l'" : f ? "la " : /^(?:s[^aeiou]|z|gn|ps)/.test(job) ? "lo " : "il ");
   return [...new Set((both && !she && !he ? [false, true] : [fem]).map(art))].map((x) => it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + ` ${x}${job}` + it.slice(m.index + m[0].length));
 }
+const MODAL = "(?:poss(?:o|iamo|ono)|puoi|può|potete|pot(?:rei|resti|rebbe|remmo|reste|rebbero|evo|eva)|vogli(?:o|amo|ono)|vuoi|vuole|volete|vorr(?:ei|esti|ebbe|emmo|este|ebbero)|dev(?:o|i|e|ono)|dobbiamo|dovete|dovr(?:ei|esti|ebbe|emmo|este|ebbero)|sai|sa|so)";
+/** El pronombre va pegado al infinitivo o delante del modal: las dos valen. */
+function climb(it: string): string[] {
+  const m = new RegExp(`(?<![\\p{L}'’])(${MODAL})\\s+(\\p{L}+[aei]r)(mi|ti|ci|vi|lo|la|li|le|gli)(?!\\p{L})`, "iu").exec(it);
+  if (!m || /^(?:sembra|pare)/i.test(it)) return [];
+  const first = /^\p{Lu}/u.test(m[1]), c = first ? m[3][0].toUpperCase() + m[3].slice(1) : m[3];
+  return [`${it.slice(0, m.index)}${c} ${first ? m[1][0].toLowerCase() + m[1].slice(1) : m[1]} ${m[2]}e${it.slice(m.index + m[0].length)}`];
+}
+const fullThis = (it: string): string[] => { const m = /(?<!\p{L})([Qq]uest)['’](\p{L}+)/u.exec(it), n = m && nounOf(m[2].toLowerCase()); return m && n?.g ? [`${it.slice(0, m.index)}${m[1]}${n.g === "f" ? "a" : "o"} ${it.slice(m.index + m[1].length + 1)}`] : []; };
 /**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
@@ -249,6 +258,8 @@ export function equivalents(it: string, es: string | undefined): string[] {
   const present = presentOf(it, es);
   if (present) out.push(present);
   for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es));
+  // «Posso aiutarti» = «ti posso aiutare»; «quest'orologio» = «questo orologio» (docs/loop/ronda-14.md, I).
+  for (const x of [...out]) out.push(...climb(x), ...fullThis(x));
   const usual = /^(È|Era|Sono) (generalmente|normalmente|probabilmente) (?=\p{Ll})/u.exec(it);   // «È generalmente difficile» = «Generalmente è difficile»
   if (usual) out.push(`${usual[2][0].toUpperCase()}${usual[2].slice(1)} ${usual[1].toLowerCase()} ${it.slice(usual[0].length)}`);
   for (let i = 0; i < out.length && out.length < MAX; i++) {

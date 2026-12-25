@@ -1,3 +1,6 @@
+import { isItalian } from "../../state/lexicon";
+import { nearest } from "../../state/nearest";
+import { bare } from "../../state/spanish";
 import { ALSO_ITALIAN } from "../../state/alsoItalian";
 import { createContext, type ReactNode, useContext, useMemo } from "react";
 import type { Capsule } from "../../generated/capsule";
@@ -53,7 +56,7 @@ export function glossesOf(pack: { course: { units: { words?: { form: string; glo
   return m;
 }
 
-const italianCache = new WeakMap<object, Map<string, string>>();
+const italianCache = new WeakMap<object, Map<string, string>>(), italianPlain = new WeakMap<object, Map<string, string>>();
 /** Palabra española → la italiana que enseña la app, solo si su significado es esa única palabra («alcalde» → sindaco). La primera que se enseña manda. */
 export function italianOf(pack: Parameters<typeof glossesOf>[0]): (w: string) => string | undefined {
   let m = italianCache.get(pack);
@@ -64,7 +67,17 @@ export function italianOf(pack: Parameters<typeof glossesOf>[0]): (w: string) =>
     for (const l of pack.lexemes) put(l.form, l.gloss_es);
     italianCache.set(pack, m);
   }
-  return (w) => m!.get(w.toLowerCase());
+  const all = m, plainKey = italianPlain.get(pack) ?? new Map([...all].map(([k, v]) => [bare(k), v] as const).reverse());   // «carniceria», sin su tilde
+  italianPlain.set(pack, plainKey);
+  return (w) => all.get(w.toLowerCase()) ?? plainKey.get(bare(w.toLowerCase()));
+}
+
+const appWords = new WeakMap<object, string[]>();
+/** La palabra de la app más parecida a una que no existe, con las de la lección primero. */
+export function nearOf(pack: Parameters<typeof glossesOf>[0]): (w: string, lesson: readonly string[]) => string | undefined {
+  let words = appWords.get(pack);
+  if (!words) appWords.set(pack, (words = [...glossesOf(pack).keys()].filter((k) => /^\p{L}+$/u.test(k))));
+  return (w, lesson) => nearest(w, lesson, words);
 }
 
 const tongueCache = new WeakMap<object, NonNullable<DiagnoseCtx["tongue"]>>();
@@ -79,6 +92,7 @@ export function tongueOf(pack: ContentPack): NonNullable<DiagnoseCtx["tongue"]> 
     for (const s of pack.sentences) { for (const t of [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]) for (const w of tokens(t)) it.add(w); for (const w of s.es.normalize("NFC").match(/(?<!\p{L})\p{Ll}+/gu) ?? []) es.add(w); }   // los nombres propios no son «español»
     for (const v of pack.verbs?.verbs ?? []) for (const f of [v.inf, v.participio ?? "", ...(["presente", "imperfetto", "futuro", "condizionale"] as const).flatMap((t) => formsOf(v, t, pack.verbs!.verbs))]) for (const w of tokens(f)) it.add(w);
     for (const g of glossesOf(pack).values()) for (const w of tokens(g)) es.add(w);
+    for (const w of [...es]) { const k = bare(w); if (k !== w && !it.has(k) && !isItalian(k)) es.add(k); }   // «carniceria», «frio»: el español sin su tilde
     return { it, es };
   };
   const tongue = (w: string) => { sets ??= build(); const k = w.toLowerCase().normalize("NFC"); return sets.it.has(k) ? "it" as const : k.length > 2 && sets.es.has(k) && !ALSO_ITALIAN.has(k) ? "es" as const : undefined; };

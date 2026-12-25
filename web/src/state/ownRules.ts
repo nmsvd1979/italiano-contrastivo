@@ -31,7 +31,7 @@ const CALLS = /^(?:dai|scus[ai]|sent[ai]|guard[ai]|aspett[ai]|grazie|sai|vedi|di
 /** Adjetivos de todos los días que el diccionario trae también como nombre («il piccolo», «il rosso»): pegados a la cosa, son adjetivos. */
 const EVERYDAY = /^(?:piccol|simpatic|antipatic|bell|brutt|ross|bianc|ner|giall|italian|spagnol|stanc|vecchi|nuov|buon|cattiv|alt|bass|lung|cort|sicur)h?[oaie]$/;
 /** Están en el diccionario como nombre, pero casi siempre son otra cosa («lo faccia», «fosse», «dopo»), o su género no es seguro («madrelingua»). */
-const NOT_SURE = /^(?:insieme|dopo|cosa|sai|dire|era|ere|faccia|voglia|fec[ei]|stia|dia|sia|foss[ei]|pers[ei]|chies[ei]|mise|misi|prese|presi|pene|dei|sette|bene|anime|camice|madrelingua|asciugamani|\p{L}+ista|chiave)$/u;
+export const NOT_SURE = /^(?:insieme|dopo|cosa|sai|dire|era|ere|faccia|voglia|fec[ei]|stia|dia|sia|foss[ei]|pers[ei]|chies[ei]|mise|misi|prese|presi|pene|dei|sette|bene|anime|camice|madrelingua|asciugamani|\p{L}+ista|chiave)$/u;
 const keepCase = (bad: string, good: string) => (/^\p{Lu}/u.test(bad) ? good[0].toUpperCase() + good.slice(1) : good);
 const TO_AVERE: Record<string, string> = { sono: "ho", sei: "hai", siamo: "abbiamo", siete: "avete" }, TO_ESSERE: Record<string, string> = { ho: "sono", hai: "sei", ha: "è", abbiamo: "siamo", avete: "siete", hanno: "sono" };
 const KIND = (g?: "m" | "f", n?: "s" | "p") => [g === "f" ? "femenino" : g === "m" ? "masculino" : "", n === "p" ? "plural" : n === "s" ? "singular" : ""].filter(Boolean).join(" ");
@@ -119,7 +119,7 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’])(quant[aie])(?=\\s+cost(?:a|ano)\\s+(?:il|lo|la|i|gli|le|quest|quel|l['’]))")) add(m.index, m[1], "quanto", "Delante de «costa» o «costano», «quanto» no cambia.");
   // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
   for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
-    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
+    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
     if (!det?.g || !det.n || !n?.n || det.stem === "tutt" || (det.g === "m" && det.n === "s" && /^(?:molt|tant|poc|tropp|quant|altr)/.test(lower(m[1])))) continue;
     if (lower(m[1]) === "uno" && n.g === "m" && n.n === "s" && !/^(?:s[^aeiou]|z|gn|ps|pn|x|y|i[aeou])/.test(w)) { add(m.index, m[1], "un", "«Uno» solo va delante de s + consonante, z, gn o ps."); continue; }
     if (det.g === n.g && det.n === n.n) {
@@ -175,6 +175,6 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’]|(?<!\\p{L})(?:mi|ti|si|ci|vi|lo|la|li|le|ne|che|l['’])\\s?)(conosco|conosci|conosce|conosciamo|conoscete|conoscono)(?=\\s+(?:che|cosa|cos['’]è|come|com['’]è|dove|dov['’]è|quando|perché|quanto|se)(?!\\p{L}))")) add(m.index, m[1], Object.keys(KNOW).find((k) => KNOW[k] === lower(m[1]))!, "Saber algo es «sapere»; «conoscere» es para personas y lugares.");
   // «Facilemente», «lentomente».
   for (const m of all("(?<![\\p{L}'’])\\p{L}+mente(?!\\p{L})")) { const fix = menteFix(m[0]); if (fix) add(m.index, m[0], fix.good, fix.why); }
-  for (const r of ownVerbRules(text)) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
+  for (const r of ownVerbRules(text, verbs)) if (!out.some((o) => o.start < r.start + r.bad.length && r.start < o.start + o.bad.length)) out.push(r);
   return out;
 }

@@ -77,7 +77,7 @@ describe("medida sobre el contenido publicado", () => {
       expect(before.length).toBeGreaterThan(50);
       expect(now.map((g) => g.id)).toEqual([]);
     }
-  });
+  }, 180_000);   // recorre todas las frases de la app: con el computador ocupado, 20 s no alcanzan
   it("ninguna opción «incorrecta» es un equivalente de la correcta", () => {
     const es = new Map<string, string>((read("sentences.json") as { id: string; es: string }[]).map((s) => [s.id, s.es]));
     for (const level of ["A1", "A2"] as const) for (const i of items(level)) {

@@ -1,8 +1,9 @@
+import { madeUpVerb } from "./madeUpVerb";
 import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
-import { adjOf, nounOf, verbForms } from "./lexicon";
+import { adjOf, isItalian, nounOf, verbForms } from "./lexicon";
 import { closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
 
 /**
@@ -25,6 +26,7 @@ function distance(a: string, b: string): number {
   }
   return d[a.length][b.length];
 }
+const doubles = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 /** «Imparito» por «imparato»: la terminación del participio equivocada es gramática, no un descuido (docs/loop/ronda-04-profesor.md, I1). */
 const otherEnding = (mine: string, want: string): boolean => { const a = mine.match(/([aiu])t[oaie]$/), b = want.match(/([aiu])t[oaie]$/); return !!a && !!b && a[1] !== b[1]; };
 /**
@@ -33,6 +35,12 @@ const otherEnding = (mine: string, want: string): boolean => { const a = mine.ma
  */
 /** «Pagado» por «pagando», «utilizzamo» por «utilizziamo», «tornarò» por «tornerò»: es la forma del verbo, no un descuido (barrido de la ronda 8). */
 const otherForm = (mine: string, want: string): boolean =>
+  // «Apriendo», «doveresti», «ripeterelo», «porché»: la regla que se enseña, no un descuido. En un gerundio solo se perdona la doble (docs/loop/ronda-14.md, G).
+  !!madeUpVerb(mine) || /^(?:dov|pot|and|av|sap|ved|viv|cad)r(?:o|ai|a|emo|ete|anno|ei|esti|ebbe|emmo|este|ebbero)$/.test(want) ||
+  // «Razione» no es «ragione» mal escrita: es otra palabra.
+  (isItalian(mine) && isItalian(want)) || (/[ae]ndo$/.test(want) && doubles(mine) !== doubles(want)) || (/rr(?:o|ai|a|emo|ete|anno|ei|esti|ebbe|emmo|este|ebbero)$/.test(want) && !/rr/.test(mine)) || /^porche$/.test(mine) || (/[aei]re(?:l[oaie]|[mtcv]i)$/.test(mine) && !/[aei]re(?:l[oaie]|[mtcv]i)$/.test(want))
+  // «Lontano dell'aeroporto»: la preposición va pegada por el apóstrofo, y es otra.
+  || (/^\p{L}+'\p{L}/u.test(mine) && /^\p{L}+'\p{L}/u.test(want) && mine.split("'")[0] !== want.split("'")[0]) ||
   (/[ai]d[oaie]$/.test(mine) && !/[ai]d[oaie]$/.test(want)) || (/iamo$/.test(want) && !/iamo$/.test(mine)) || (/er(?:o|ai|a|emo|ete|anno)$/.test(want) && /ar(?:o|ai|a|emo|ete|anno)$/.test(mine));
 /**
  * «Cenendo» por «cenando», «parlevo» por «parlavo», «dormete» por «dormite»: la vocal de delante de la terminación dice de qué grupo es el verbo. Es
@@ -45,7 +53,6 @@ const otherVowel = (mine: string, want: string): boolean => {
   if (i <= 1 || mine.slice(i + 1) !== tail) return false;
   return (/[aei]/.test(mine[i]) && /[aei]/.test(want[i]) && VERB_TAIL.test(tail)) || (tail === "no" && /[aeo]/.test(mine[i]) && /[ao]/.test(want[i]));   // «costono» por «costano»
 };
-const doubles = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 const slip = (mine: string, want: string): boolean =>
   mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && !otherForm(mine, want) && !otherVowel(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
@@ -184,6 +191,8 @@ function missesLesson(answer: string, right: string, target: string, codes: read
   // «Sto ballare», «sta cena»: la lección es el gerundio, no solo «stare». «Tom è fame»: lo que se siente va con «avere» (docs/loop/ronda-12-profesor.md, I1 e I2).
   // «Guardate a la lavagna», «voglio di la pizza»: la preposición sin juntar es la lección, aunque la palabra pedida sea otra de la frase (barrido de gramática).
   if (codes.some((c) => c === "ERR_PREP_ARTICLE_CONTRACTION" || c === "ERR_PARTITIVO") && /(?:^| )(?:a|di|da|in|su) (?:il|lo|la|i|gli|le|l') ?\p{L}/u.test(mine) && !/(?:^| )(?:a|di|da|in|su) (?:il|lo|la|i|gli|le|l') ?\p{L}/u.test(good)) return true;
+  // «So ce avete ragione»: en la lección de «c» y «g», «che» y «chi» llevan «h» en cualquier parte de la frase.
+  if (codes.includes("ERR_C_G_PALATAL")) { const ms = mine.split(" "), gs = good.split(" "); if (["che", "chi"].some((w) => gs.includes(w) && !ms.includes(w) && ms.some((m) => /^(?:c[ei]|qu[ei]|k[ei])$/.test(m) && !gs.includes(m)))) return true; }
   if (codes.includes("ERR_STARE_GERUNDIO")) { const ger = good.split(" ").find((w) => /[ae]ndo$/.test(w)); if (ger ? !mine.split(" ").includes(ger) : !/[ae]ndo(?: |$)/.test(mine)) return true; }
   if (codes.includes("ERR_VOC_SALUTE")) { const have = good.split(" ").find((w) => /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(w)); if (have && !mine.split(" ").includes(have)) return true; }
   if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )(di (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»
@@ -203,6 +212,7 @@ function missesLesson(answer: string, right: string, target: string, codes: read
  * reprobar los saludos por «è libero» no mide los saludos (docs/loop/ronda-02-principiante.md, G1).
  */
 export function showsTarget(answer: string, right: string, target?: string, codes: readonly string[] = []): boolean {
+  if (codes.includes("ERR_PERSONAL_A") && /(?<!\p{L})ad?\s+\p{Lu}/u.test(answer) && !/(?<!\p{L})ad?\s+\p{Lu}/u.test(right)) return false;   // «vedo Dana e a Corina»
   // Sin «a» personal no hay palabra que buscar: se demuestra con el verbo y la persona pegados, «visto Giorgio» (docs/loop/ronda-11-profesor.md, I5).
   if (!target && codes.includes("ERR_PERSONAL_A")) {
     const who = [...right.matchAll(/(?<!\p{L})(\p{Ll}{2,})\s+(\p{Lu}\p{L}+)/gu)].find((m) => !/^(?:in|di|da|su|con|per|tra|fra|signora?|signor)$/.test(m[1])), mine = clean(answer).split(" "), good = [...new Set(clean(right).split(" "))];
@@ -291,7 +301,7 @@ export function gradeWord(answer: string, form: string, art?: string): WordGrade
  * y «usted» con Lei. Sale de la respuesta guardada, así no contradice lo que se corrige. Vacía si no hace falta.
  */
 /** Palabras en -ate, -ete, -ite que no son un verbo de «voi». */
-const NOT_VOI = new Set(["estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete", "pulite", "bagnate", "spalancate", "incrociate", "matite", "ripete"]);
+const NOT_VOI = new Set(["passeggiate", "estate", "parete", "monete", "karate", "ospite", "nate", "sposate", "emozionate", "preoccupate", "patate", "serate", "sete", "rete", "pulite", "bagnate", "spalancate", "incrociate", "matite", "ripete"]);
 /** ¿La frase italiana habla de «voi»? (forma de voi, o vostro); «siamo state» y «sono andate» son participios, no «voi». */
 const usesVoi = (it: string): boolean =>
   [...it.toLowerCase().matchAll(/(?<!\p{L})(voi|vostr[oaie]|\p{L}+(?:ate|ete|ite)(?:vi|mi|lo|la|li|le|ci|ne|gli)?)(?!\p{L})/gu)]

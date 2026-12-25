@@ -97,10 +97,22 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^lung[oaie]$/u, "de mucha longitud", /anch[oa]/, /^largh?/],
   [/^cappell[oi]$/u, "un sombrero", /pelo/, /^capell/],
   [/^conduttore$/u, "quien presenta un programa", /conductor/, /^(?:conducente|autista)/],
+  [/^parenti$/, "los parientes", /padres/, /^genitori$/],
+  [/^lis[oaie]$/, "gastado por el uso", /lis[oa]/, /^lisci/],
+  [/^alemann[oaie]$/, "de un pueblo antiguo, los alamanes", /alem[aá]n/, /^tedesc/],
+  [/^pel[oi]$/, "el vello, o el pelo de un animal", /pelo|cabello/, /^capell/],
+  [/^formulari[oi]?$/, "un libro de fórmulas o de modelos", /formulario/, /^modul[oi]$/],
+  [/^calore$/, "el calor que da una cosa o una persona", /(?:hace|hacía|hará|tengo|tiene|tenía) (?:\S+ )?calor/, /^caldo$/],
+  [/^(?:riman|rest)\p{L}+$/u, "quedarse en un lugar", /qued/, /^st(?:o|ai|a|anno|ava\p{L}*)$/u],
+  [/^tuttavia$/, "sin embargo", /todavía/, /^ancora$/],
+  [/^noios[oaie]$/, "que aburre a los demás", /aburrid/, /^annoiat/],
+  [/^fidanzat[ae]$/, "la novia antes de casarse", /novia/, /^spos[ae]$/],
+  [/^cont[oi]$/, "la cuenta del restaurante o la del banco", /cuenta/, /^(?:account|profil)/],
+  [/^alberg(?:o|hi)$/, "un hotel", /albergue/, /^ostell/],
 ];
 /** Palabras del español que por casualidad también existen en italiano, con otro sentido: solo si la consigna las trae tal cual. */
 export const ALSO_SPANISH: Record<string, [string, RegExp]> = {
-  temprano: ["", /^presto$/], bastante: ["", /^(?:abbastanza|piuttosto|parecchio)$/], gusta: ["«saborea»", /^piac/], consulta: ["una consulta de expertos", /^visita$/], propina: ["«suministra»", /^mancia$/], plaza: ["", /^piazza$/], restaurante: ["", /^ristorante$/], cola: ["«gotea»", /^(?:fila|coda)$/],
+  ya: ["", /^già$/], pasto: ["una comida, como el almuerzo o la cena", /^(?:prato|erba)$/], arena: ["la de los toros o los gladiadores", /^sabbia$/], temprano: ["", /^presto$/], bastante: ["", /^(?:abbastanza|piuttosto|parecchio)$/], gusta: ["«saborea»", /^piac/], consulta: ["una consulta de expertos", /^visita$/], propina: ["«suministra»", /^mancia$/], plaza: ["", /^piazza$/], restaurante: ["", /^ristorante$/], cola: ["«gotea»", /^(?:fila|coda)$/],
   calle: ["una calleja de Venecia", /^(?:strad[ae]|vi[ae])$/], pan: ["una forma antigua", /^pane$/], sol: ["una nota musical", /^sole$/], dia: ["«dé», de «dare»", /^giorn/], dias: ["", /^giorn/],
   mas: ["", /^(?:ma|però|più)$/], tarde: ["«tardías»", /^(?:tardi|pomeriggio|ser[ae])$/], informe: ["«sin forma»", /^(?:rapporto|relazione)$/], tomo: ["un volumen de una obra", /^(?:prendo|bevo)$/],
   come: ["«cómo»", /^mangi/], tina: ["un barreño", /^vasca$/], rio: ["un arroyo", /^fiume$/], sin: ["", /^senza$/], por: ["", /^(?:per|da)$/], cita: ["«cita», de «citare»", /^appuntamento$/],

@@ -210,7 +210,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (w === "no" && r === "non") return isVerb(next) || idx?.has(next ?? "") || /^(?:mi|ti|si|ci|vi|lo|la|li|le|gli|ne)$/.test(next ?? "") || /[aei]re$/.test(next ?? "") ? "Negación: delante del verbo va «non», no «no». «No» solo se usa suelto, para responder." : "Negación: para negar algo dentro de la frase va «non». «No» solo se usa suelto, para responder.";
   if (FALSE_PAIR[w] === r) return `Falso amigo: «${w}» existe, pero no significa eso. Aquí va «${r}».`;
   if (ODD_PLURAL[w]?.[1] === r) return `Plural irregular: «${ODD_PLURAL[w][0]}» hace «${r}», que es femenino: «le ${r}».`;
-  if (r === "d'accordo" && w.includes("accord") && w !== "concordo") return "Concordancia: «d'accordo» es una expresión fija, no cambia nunca.";
+  if (r === "d'accordo" && w.includes("accord") && w !== "concordo") return w === "accordo" ? "Expresión: estar de acuerdo es «essere d'accordo», con «d'»." : "Concordancia: «d'accordo» es una expresión fija, no cambia nunca.";
   if (/(?:dad|dade|tade|tad)$/.test(w) && r.endsWith("tà")) return `Palabra del español: los sustantivos en «-dad» terminan en «-tà»: «${r}», no «${w}».`;
   if (w === "como" && r === "come") return "Ortografía: «como» es español; en italiano es «come».";
   if (/^[mts]e$/.test(w) && r === `${w[0]}i` && after) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;

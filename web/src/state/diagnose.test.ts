@@ -28,12 +28,12 @@ describe("«Tu error»: el error concreto", () => {
   it("acento, doble, terminación, ortografía", () => {
     expect(d("Lui e stanco.", "Lui è stanco.")[0]).toMatch(/^Falta el acento: se escribe «è»/);
     expect(d("Ho sete e fame.", "Ho sette e fame.")[0]).toMatch(/^Consonante doble: se escribe «sette»/);
-    expect(d("La casa è bello.", "La casa è bella.")[0]).toBe("Concordancia: «casa» es femenino singular: «bella», no «bello».");
+    expect(d("La casa è bello.", "La casa è bella.")[0]).toMatch(/«casa»,? (?:que )?es femenino/);
     expect(d("Prendo il trano.", "Prendo il treno.")[0]).toMatch(/^Ortografía: se escribe «treno»/);
   });
   it("lo que falta, lo que sobra, la «a» personal y el orden", () => {
     expect(d("Mio libro è qui.", "Il mio libro è qui.")[0]).toMatch(/^Falta el artículo: «il»/);
-    expect(d("Vedo a Maria.", "Vedo Maria.")[0]).toMatch(/«a» personal/);
+    expect(d("Vedo a Maria.", "Vedo Maria.")[0]).toMatch(/^Sobra la «a»/);
     expect(d("Bene sto.", "Sto bene.")[0]).toMatch(/^Son las mismas palabras en otro orden/);
   });
   it("igual o vacío: nada; muy distinto: no inventa una causa", () => {
@@ -68,7 +68,7 @@ describe("nunca una causa que no se puede saber", () => {
     expect(d("Mi piace questo libro.", "Mi piace quello libro.")[0]).not.toMatch(/Ortografía/);
   });
   it("«lo» delante de un verbo es pronombre, no artículo", () => {
-    expect(d("Lei gli aiuta.", "Lei lo aiuta.")[0]).toMatch(/^Pronombre/);
+    expect(d("Lei gli aiuta.", "Lei lo aiuta.")[0]).toMatch(/«lo» \(a él\)/);
     expect(d("Prima che me il scordi.", "Prima che me lo scordi.")[0]).not.toMatch(/Artículo/);
   });
   it("auxiliar solo si el participio se conoce o el verbo es reflexivo", () => {
