@@ -1,7 +1,7 @@
 import type { Level } from "../state/correctionPrompt";
 import type { Store } from "../state/store";
 import { AiCorrection } from "./CorrectionPanel";
-import { useTranscript } from "./WhatISaid";
+import { TranscriptProblem, useTranscript } from "./WhatISaid";
 
 /**
  * Habla libre (tareas orales, entrevista, examen oral): la app pasa tu grabación a texto y la IA la corrige como un texto libre, con
@@ -11,7 +11,7 @@ export function SpokenFeedback({ audio, level, task, store }: { audio: Blob | nu
   const { on, state, retry } = useTranscript(audio);
   if (!on || !audio || !state) return null;
   if ("busy" in state) return <p className="note" role="status">Escuchando tu grabación…</p>;
-  if ("error" in state) return <p role="alert" className="alert">{state.error} <button type="button" className="mini" onClick={retry}>Reintentar</button></p>;
+  if ("error" in state) return <TranscriptProblem error={state.error} retry={retry} />;
   if (!state.text.trim()) return <p className="note">No entendí nada en la grabación: ¿se grabó tu voz?</p>;
   return (
     <div className="whatisaid">

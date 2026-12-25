@@ -385,9 +385,21 @@ export function samePerson(mine: string, best: string, all: readonly string[]): 
 }
 /** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
 export const NEAR_ENOUGH = 0.7;
+/**
+ * ¿Lo escrito es un intento de `main` y no de `other`? Lo es si solo le falla una palabra, o si le fallan las mismas que a `other` y por no más
+ * letras: «quando entrare» enseñaba «quando entrerai» en vez de «quando entri» solo porque es más larga (barrido al cerrar la ronda 14).
+ */
+export const asClose = (mine: string, main: string, other: string): boolean => {
+  const [a, b, c] = [mine, main, other].map((x) => noSubject(wordsOf(x)));
+  if (a.length !== b.length) return false;
+  const miss = (w: string[]) => w.filter((x, i) => x !== a[i]).length;
+  if (a.length !== c.length) return a.length > 2 && miss(b) === 1;
+  const letters = (w: string[]) => w.reduce((n, x, i) => n + distance(x, a[i]), 0);
+  return miss(b) <= miss(c) && letters(b) <= letters(c);
+};
 /** La respuesta más parecida a lo escrito; la primera gana los empates. */
 export const closest = (mine: string, all: readonly string[]): string => {
   let best = all[0], top = -1;
-  for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9) { best = x; top = n; } }
+  for (const x of all) { const n = closeness(mine, x); if (n > top + 1e-9 && !(top >= 0 && asClose(mine, all[0], x))) { best = x; top = n; } }
   return samePerson(mine, best, all);
 };

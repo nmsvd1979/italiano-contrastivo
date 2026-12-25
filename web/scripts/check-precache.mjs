@@ -9,10 +9,10 @@ const missing = needed.filter((f) => !sw.includes(`"${f}"`));
 const mp3 = [...sw.matchAll(/url:"([^"]+\.mp3)"/g)].map((m) => m[1]);
 const precacheUrls = [...sw.matchAll(/url:"([^"]+)"/g)].map((m) => m[1]);
 const bytes = precacheUrls.reduce((t, u) => t + (existsSync(`dist/${u}`) ? statSync(`dist/${u}`).size : 0), 0);
-// El tope total crece con los niveles que ya tienen módulos (A1 solo: 11 MB; con A2: 16 MB…); el tope por archivo (6 MiB) no cambia.
+// El tope total crece con los niveles que ya tienen módulos (A1 solo: 11 MB; con A2: 17 MB, aceptado por el usuario en el loop de diciembre de 2026…); el tope por archivo (6 MiB) no cambia.
 const course = JSON.parse(readFileSync("public/content/course.json", "utf8"));
 const levels = new Set((course.modules ?? []).map((m) => m.level)).size || 1;
-const CAP = { 1: 11_000_000, 2: 16_000_000, 3: 22_000_000 }[levels] ?? 28_000_000;
+const CAP = { 1: 11_000_000, 2: 17_000_000, 3: 22_000_000 }[levels] ?? 28_000_000;
 const FILE_CAP = 6 * 1024 * 1024;
 let bad = false;
 for (const f of list("public/content", "content/")) {

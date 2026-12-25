@@ -14,12 +14,13 @@ export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store
   // por nivel real (un texto A2 no se mezcla entre los de A1) y, dentro del nivel, de la más corta a la más larga
   const list = [...freeReadings(pack)].sort((a, b) => a.level.localeCompare(b.level) || readingWordCount(a) - readingWordCount(b) || a.title.localeCompare(b.title));
   if (!days) return <p>Cargando…</p>;
-  const done = readSummary(days);
+  const done = readSummary(days), next = list.find((r) => !done.ids.has(r.id));
   return (
     <main>
       <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
       <h1>Leer más</h1>
-      <p>Lecturas cortas en italiano sencillo, hechas con palabras que ya viste en la app. Léelas sin traducir de entrada: la traducción de cada frase está si la necesitas.</p>
+      <p>Lecturas cortas, por nivel y de la más corta a la más larga. Léelas sin traducir de entrada: la traducción de cada frase está si la necesitas.</p>
+      {next && <p><a className="button primary block" href={`#/leer/${next.id}`}><span>{done.ids.size ? "Seguir con" : "Empezar por"} «<span lang="it">{next.title}</span>»</span></a></p>}
       <p><b>{plural(done.ids.size, "lectura terminada", "lecturas terminadas")} · {done.words.toLocaleString("es")} palabras leídas.</b></p>
       {list.length === 0 ? <p><small>Todavía no hay lecturas de este tipo en el paquete.</small></p> : (
         <ul className="library">

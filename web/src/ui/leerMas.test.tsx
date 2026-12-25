@@ -19,7 +19,8 @@ describe("«Leer más»", () => {
     render(<LeerMasScreen pack={pack} store={memoryStore()} />);
     expect(await screen.findByText("Leer más")).toBeTruthy();
     expect(screen.getByText(/0 lecturas terminadas · 0 palabras leídas/)).toBeTruthy();
-    for (const r of list) expect(screen.getByText(r.title)).toBeTruthy();
+    for (const r of list) expect(screen.getByRole("heading", { name: r.title })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /Empezar por/ }).getAttribute("href")).toMatch(/^#\/leer\//);   // la primera sin leer, a un toque
     expect(screen.getAllByText(/IA\*/)).toHaveLength(list.filter((r) => r.authored).length);
     expect(screen.getAllByText(/Escritas por la IA para esta app: sin revisión de un nativo/)).toHaveLength(1);   // un solo aviso por pantalla
     expect(screen.getAllByText(/Del libro «Welcome to Italian 102!»/).length).toBeGreaterThanOrEqual(3);   // las de libros abiertos dicen de dónde salen

@@ -255,7 +255,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       if (n?.n === "s" && !has(w, a[i + 1])) { const many = inflect(a[i + 1], (n.g === "m" ? "M" : "F") + "p"); if (many && many !== a[i + 1] && b.includes(many)) say("agr", `Concordancia: con «${w}» va el plural: «${w} ${many}», no «${a[i + 1]}».`, i + 1, i + 1, [many]); }
       continue;
     }
-    if (!d) continue;
+    if (!d || /^cost(?:e|en|an)$/.test(a[i + 1])) continue;   // «quanto coste» es el «cueste» del español, no el plural de «costa»
     // Entre el determinante y el sustantivo puede ir un posesivo o un adjetivo: «le tue mani», «un buon amico».
     let k = i + 1;
     while (k < a.length - 1 && k < i + 3 && !surelyNoun(a[k]) && (POSS.test(a[k]) || (adjOf(a[k]) && !isVerbForm(a[k])) || /^(?:buon|bel|bei|begli|gran|san)$/.test(a[k])) && surelyNoun(a[k + 1])) k++;
@@ -413,6 +413,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       if (stem && (/^(?:fame|sete|sonno|fretta|paura|ragione|torto|voglia|bisogno|attenzione|fianco|fronte|fondo|improvviso|all'improvviso)$/.test(r) || (r === "conto" && /^rend|^res/.test(prev)) || (/^(?:come|bene|male|meno)$/.test(r) && !nounOf(prev)))) { say("fixed", `Expresión: aquí esta palabra no cambia nunca: «${r}», no «${w}».`, i, i, [r]); continue; }
       if (/^(?:alle|dalle)$/.test(r) && /^(?:alla|alli|al|dalla|dal|dalli)$/.test(w) && NUMBER.has(next) && next !== "una") { say("allomorph", `Preposición y artículo: con las horas va «${r}», en plural: «${r} ${next}».`, i, i, [r]); continue; }
       if (stem && /^(?:prim|second|terz|quart|quint|sest|settim|ottav|decim)[oa]$/.test(r) && nounOf(next)) { say("agr", `Concordancia: «${r}» va con «${next}», que es ${KIND(nounOf(next)!.g, "s")}: no «${w}».`, i, i, [r]); continue; }
+      if (/^cost(?:e|en|an|as)$/.test(w) && /^costa(?:no)?$/.test(r)) { say("agr", `Conjugación de «costare»: con una cosa va «costa»; con varias, «costano». «${w}» no es ninguna de las dos.`, i, i, [r]); continue; }
       if (stem && det && plain(w) !== plain(r) && nounOf(r) && adjOf(r)?.kind !== "A" && !(isVerbForm(r) && /^(?:lo|la|le|li|gli)$/.test(prev)) && (nounOf(r)!.n ?? det.n) === det.n) { say("agr", `Concordancia: con «${DETS.has(prev) ? prev : a[i - 2]}» va «${r}», no «${w}».`, i, i, [r]); continue; }
     }
     // «Ha avuto un incidente», «una volta aveva un ponte qui»: el calco de «haber» (docs/loop/ronda-11-profesor.md, I4).

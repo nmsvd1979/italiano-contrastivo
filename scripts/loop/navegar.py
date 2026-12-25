@@ -16,12 +16,14 @@ PERFIL es una carpeta propia del navegador de prueba: NO es el progreso real del
   {"escribir": "ciao", "en": 0}    escribe en el campo número N (0 = primero)
   {"tecla": "Enter"}
   {"espera": 800}                  milisegundos
+  {"desplazar": 600}               baja (o sube, con negativo) esos píxeles
   {"foto": "nombre"}               captura de lo visible en CAPTURAS/nombre.png
   {"foto_completa": "nombre"}      captura de toda la página
   {"tema": "oscuro"}               «claro» u «oscuro»: cambia el tema de la app y recarga
   {"modo_prueba": true}            abre todas las lecciones (usa otra base de datos, vacía)
   {"cerrar": true}
 Cada llamada imprime la dirección, el texto visible, los controles (con su tamaño) y los errores de consola nuevos.
+El navegador no tiene salida a internet: nada de lo que se escriba llega a la IA, que responde «503» como si estuviera caída.
 Variables: LOOP_URL (http://localhost:4317/), LOOP_CAPTURAS (carpeta de capturas; se lee al abrir el servidor).
 """
 import json
@@ -74,6 +76,9 @@ def ejecutar(page, acciones, errores):
                 page.wait_for_timeout(300)
             elif "espera" in a:
                 page.wait_for_timeout(a["espera"])
+            elif "desplazar" in a:
+                page.mouse.wheel(0, a["desplazar"])
+                page.wait_for_timeout(250)
             elif "tema" in a:
                 page.evaluate("([k, v]) => localStorage.setItem(k, v)", [THEME_KEY, a["tema"]])
                 page.reload()
@@ -108,9 +113,11 @@ def servidor(puerto, perfil):
         ctx = p.chromium.launch_persistent_context(
             perfil, headless=True, viewport={"width": 375, "height": 812},
             device_scale_factor=2, is_mobile=True, has_touch=True, locale="es-CL",
+            args=["--host-resolver-rules=MAP * ~NOTFOUND , EXCLUDE localhost , EXCLUDE 127.0.0.1"],   # nada sale del computador
         )
+        ctx.route(lambda u: not u.startswith(("http://localhost", "http://127.0.0.1", "data:", "blob:")), lambda route: route.fulfill(status=503, body="{}"))
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        page.on("console", lambda m: errores.append(m.text) if m.type == "error" else None)
+        page.on("console", lambda m: errores.append(m.text) if m.type == "error" and "503" not in m.text and "ERR_NAME_NOT_RESOLVED" not in m.text else None)
         page.on("pageerror", lambda e: errores.append("EXCEPCION: " + str(e)))
         page.goto(URL)
         page.wait_for_load_state("networkidle")

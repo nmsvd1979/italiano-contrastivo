@@ -4,7 +4,7 @@ import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
 import { adjOf, isItalian, nounOf, verbForms } from "./lexicon";
-import { closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
+import { asClose, closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
 
 /**
  * Corrección de «Escribe en italiano». Compara con la traducción guardada, que es UNA de varias posibles: por eso se tolera lo que no
@@ -159,7 +159,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   // Una palabra casi igual cuenta casi entera: «Beve suco» se parece a «Beve succo», no a «Beve del succo» (barrido de la ronda 8).
   const near = (a: string) => closeness(answer, a);
   const mates = off && subjectOf(answer) ? accepted.filter((a) => subjectOf(a) === subjectOf(answer)) : [], pool = mates.length ? mates : accepted;
-  const best = pool.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 ? a : b), pool[0]);
+  const best = pool.reduce((b, a) => (near(a) >= NEAR_ENOUGH && near(a) > near(b) + 1e-9 && !asClose(answer, pool[0], a) ? a : b), pool[0]);
   return { result: "wrong", best: samePerson(answer, best, pool) };
 }
 
@@ -179,7 +179,12 @@ export function writeHint(first: WriteResult, mine: string): string {
 
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
 /** ¿La versión escrita trae la forma de la lección? */
-export const hasTarget = (answer: string, target?: string): boolean => !!target && ` ${clean(answer)} `.includes(` ${clean(target)} `);
+/** «mail» también está en «e-mail», y «esperienza» en «dell'esperienza»; «un amico» no está en «un'amico», ni «è» en «c'è». */
+export const hasTarget = (answer: string, target?: string): boolean => {
+  if (!target) return false;
+  const said = ` ${clean(answer)} `, want = clean(target);
+  return said.includes(` ${want} `) || (want.length > 2 && (said.includes(`'${want} `) || said.includes(`-${want} `)));
+};
 /**
  * La forma de la lección tal como queda en la versión con la que se compara: si la guardada dice «Le piace…» y se escribió «Gli piace…», que
  * también vale, lo que hay que buscar es «gli». Solo cuando las dos frases van palabra a palabra.

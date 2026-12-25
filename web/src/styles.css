@@ -171,6 +171,9 @@ details.how[open] { padding-bottom: var(--sp4); }
 .ficha[open] { padding-bottom: var(--sp4); }
 .ficha summary { min-height: 44px; }
 .ficha p { font-size: 16px; }
+.ficha dl > div { padding: var(--sp2) 0; border-top: 1px solid var(--line); }
+.ficha dl dt { font-family: var(--serif); font-size: 18px; }
+.ficha dl dd { margin: 2px 0 0; }
 
 /* barra de acción fija: fondo liso, sin degradado */
 .actions-bottom { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--bg); z-index: 4; }
@@ -260,6 +263,8 @@ main > .acts, main .how .acts, section > .acts { display: flex; flex-wrap: wrap;
 .feedback .acts { display: flex; gap: var(--sp3); align-items: flex-start; justify-content: space-between; margin: 0 0 var(--sp2); }
 .feedback .acts details { flex: 1; min-width: 0; margin: 0; }
 .feedback .acts a.button { flex: none; }
+.feedback .acts > button, .feedback .acts > button.primary { flex: 1; min-height: 52px; margin: 0; position: static; box-shadow: none; }
+.feedback .acts > button.primary::before { display: none; }   /* dos respuestas del mismo peso: mismo alto y alineadas */
 .feedback details p { font-size: var(--t-sm); margin-top: var(--sp1); }
 .feedback summary { min-height: 44px; display: flex; align-items: center; justify-content: flex-start; color: var(--accent); font-weight: 600; font-size: var(--t-sm); }
 .feedback a.button { min-height: 44px; background: transparent; border-color: color-mix(in srgb, var(--bad) 40%, transparent); font-size: var(--t-sm); }
@@ -760,12 +765,16 @@ main.rp-chat { padding-bottom: 150px; }
 .rp-thread { padding: var(--sp3) 0 0; }
 .rp-thread .line.past { opacity: .62; }
 .rp-thread .bubble { display: block; }
+.ai-off { display: flex; align-items: center; gap: var(--sp2); color: var(--muted); }
+.ai-off small { flex: 1; }
+.reading .bubble .ai-off button, .ai-off button { flex: none; order: 1; min-height: 44px; }
 .rp-thread .it { display: block; font-family: var(--serif); font-size: 19px; line-height: 1.3; }
 .rp-thread .es { display: block; font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
 .reading.chat.rp-thread .line .bubble.rp-cue { background: transparent; border: 1.5px dashed var(--accent); }
 .rp-label { font-size: 12px; font-weight: 600; color: var(--accent); margin: 0 0 2px; }
 .rp-thread .say { display: block; font-size: 17px; line-height: 1.35; margin: 0; }
-.rp-hear { margin: 6px 0 0; }
+.rp-hear { margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp2); }
+.rp-hear button { min-height: 48px; margin: 0; }
 .rp-dock { display: flex; flex-direction: column; gap: var(--sp2); width: 100%; }
 .rp-note { font-size: var(--t-cap); color: var(--muted); margin: 0; text-align: center; }
 .rp-rate { display: flex; gap: var(--sp2); }

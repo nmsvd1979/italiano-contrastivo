@@ -3936,9 +3936,9 @@
       {
         "prompt_es": "¿Qué hizo mientras esperaba?",
         "options": [
-          "Comió un bocadillo y no leyó nada",
+          "Comió un bocadillo",
           "Leyó un libro",
-          "Durmió todo el tiempo y no leyó nada"
+          "Durmió en un banco"
         ],
         "answer": 1,
         "evidence": 3

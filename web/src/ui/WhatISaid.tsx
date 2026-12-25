@@ -26,11 +26,16 @@ export function useTranscript(audio: Blob | null): { on: boolean; state: Transcr
   return { on, state, retry: () => setAttempt((n) => n + 1) };
 }
 
+/** Sin la IA la frase se practica igual: se avisa en pequeño, sin alarma y sin empujar el modelo fuera de la pantalla. */
+export function TranscriptProblem({ error, retry }: { error: string; retry: () => void }) {
+  return <p role="status" className="ai-off"><small>Tu voz no se pasó a texto; puedes seguir igual. {error}</small> <button type="button" className="mini" onClick={retry}>Reintentar</button></p>;
+}
+
 export function WhatISaid({ audio, model, es }: { audio: Blob; model: string; es?: string }) {
   const { on, state, retry } = useTranscript(audio);
   if (!on || !state) return null;
   if ("busy" in state) return <p className="note" role="status">Escuchando tu grabación…</p>;
-  if ("error" in state) return <p role="alert" className="alert">{state.error} <button type="button" className="mini" onClick={retry}>Reintentar</button></p>;
+  if ("error" in state) return <TranscriptProblem error={state.error} retry={retry} />;
   return (
     <div className="whatisaid">
       <p className="head">Lo que entendí de tu voz</p>

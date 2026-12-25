@@ -46,7 +46,7 @@ export function judgeDictation(typed: string, target: string, exists?: (w: strin
 }
 
 const NOTE: Record<DictationVerdict, string> = {
-  exact: "¡Correcto!", accent: "Correcto, pero revisa las tildes.", near: "Casi: revisa una letra.", wrong: "No coincide con lo que se dijo.",
+  exact: "", accent: "Correcto, pero revisa las tildes.", near: "Casi: revisa una letra.", wrong: "No coincide con lo que se dijo.",
 };
 
 /** «Un insegnante» y «un'insegnante» suenan igual: vale, y se dice qué cambia. */
@@ -123,6 +123,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
   const [verdict, setVerdict] = useState<DictationVerdict | null>(null);
   const { gloss } = useDiagnoseCtx();
   const odd = verdict === "near" ? oddWord(strip(clean(value)), strip(clean(sentence.it))) : undefined;
+  const note = verdict === null ? "" : [odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict], verdict !== "wrong" ? earNote(value, sentence.it) : ""].filter(Boolean).join(" ");
   return (
     <section className="item">
       <div className="ask">
@@ -139,7 +140,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
           <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it, (w) => !!gloss?.(w)))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict]}{verdict !== "wrong" && earNote(value, sentence.it) ? ` ${earNote(value, sentence.it)}` : ""}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={note ? <p><small>{note}</small></p> : undefined} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );
