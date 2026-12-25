@@ -57,6 +57,8 @@ const TAKES_DATIVE = /^\s+(?:è\s+|ha\s+|ho\s+|hanno\s+|sono\s+)?(?:piac|manc|d�
 /** «A ella le gusta…»: «A lei piace…» y «Le piace…», las dos. Con «anche», «solo» o un contraste hace falta la forma larga, y ahí no se toca. */
 const LONG_SHORT: [RegExp, string, string][] = [["mí", "a me", "mi"], ["ti", "a te", "ti"], ["él", "a lui", "gli"], ["ella", "a lei", "le"], ["nosotr[oa]s", "a noi", "ci"], ["ustedes", "a voi", "vi"]].map(([p, long, short]) => [new RegExp(`^[¿¡\\s]*a ${p}(?!\\p{L})(?!.*(?:,|(?<!\\p{L})pero(?!\\p{L})))`, "isu"), long, short]);
 
+/** La hora de antes de «e mezza»: «alle due», «all'una», «mezzogiorno». */
+export const HOUR_BEFORE = /(?<!\p{L})(?:(?:le|alle|dalle|delle|sulle|verso le|per le)\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)|(?:l|all|dall|dell|un)['’]una|mezzogiorno|mezzanotte)\s+$/iu;
 const RULES: Rule[] = [
   ...LONG_SHORT.map(([es, long, short]): Rule => ({ es, sets: [[`${long} non`, `non ${short}`], [long, short]], when: (c) => c.before === "" && /^\s+(?:è\s+|sono\s+)?(?:piac|manc|sembr|serv|interess|dispiac|bast|va di )/i.test(c.after) })),
   { es: LE_ANYONE, sets: [["gli", "le"]], when: (c) => TAKES_DATIVE.test(c.after) },
@@ -144,6 +146,14 @@ const RULES: Rule[] = [
   { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
   { es: /\bhola\b/i, sets: [["salve", "buongiorno"]], when: (c) => c.from === "salve" && startsClause(c.before) && formal(c.es, c.it) },
   { es: /(?<!\p{L})(?:adiós|hasta luego|chao)(?!\p{L})/iu, sets: [["arrivederci", "ciao"]], when: (c) => c.from === "arrivederci" && startsClause(c.before) && !formal(c.es, c.it) },
+  // La hora: «le due e mezza», «e mezzo» y «e trenta»; «e un quarto» y «e quindici» (docs/loop/ronda-13-profesor.md, I2). «Un'ora e mezza» es duración y no se toca.
+  { es: /\by media\b/i, sets: [["e mezza", "e mezzo", "e trenta"]], when: (c) => HOUR_BEFORE.test(c.before) },
+  { es: /\by cuarto\b/i, sets: [["e un quarto", "e quindici"]], when: (c) => HOUR_BEFORE.test(c.before) },
+  { es: /\bqué\b|(?<!\p{L})qué(?!\p{L})/iu, sets: [["cosa", "che", "che cosa"]], when: (c) => /(?<!\p{L})(?:so|sai|sa|sappiamo|sapete|sanno|sap\p{L}+)\s+$/iu.test(c.before) && /^\s+\p{L}+(?:are|ere|ire|rre)(?!\p{L})/iu.test(c.after) },
+  { es: /\b(?:completa|total)mente\b/i, sets: [["completamente", "totalmente"]] },
+  { es: /\bgeneralmente\b|\bpor lo general\b|\ben general\b/i, sets: [["generalmente", "in genere"]] },
+  { es: /(?<!\p{L})(?:mi|tu|su) (?:cuarto|habitación|dormitorio)(?!\p{L})/iu, sets: ["mia", "tua", "sua"].map((p) => [`in camera ${p}`, `nella ${p} camera`, `nella ${p} stanza`]) },
+  { es: /\b(?:cuarto|habitación|dormitorio)(?!\p{L})/iu, sets: [["camera", "stanza"]], when: (c) => !/^\s+(?:da|d['’]|matrimoniale|singola|doppia)/iu.test(c.after) },
   // Preguntas.
   { es: /¿[^?]*\bqué(?!\p{L})|\blo que\b/iu, sets: [["cosa", "che cosa"]], when: (c) => !/\bche\s+$/i.test(c.before) && !ARTICLE_BEFORE.test(c.before) && /^\s/.test(c.after) && !/\b(?:qualche|qualunque|qualsiasi|ogni|stessa|altra)\s+$/i.test(c.before) },
   { es: /¿[^?]*\bqué(?!\p{L})/iu, sets: [["cosa", "che"]], when: (c) => c.from === "cosa" && !/\bche\s+$/i.test(c.before) && !ARTICLE_BEFORE.test(c.before) && /^\s+(?!non\b)/.test(c.after) && /\?/.test(c.after) && !/\b(?:qualche|qualunque|qualsiasi|ogni|stessa|altra)\s+$/i.test(c.before) },
@@ -203,6 +213,26 @@ export function presentOf(it: string, es: string): string | undefined {
   const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
   return m && verb ? it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + it.slice(m.index + m[0].length) : undefined;
 }
+const HOURS = ["l'una", "le due", "le tre", "le quattro", "le cinque", "le sei", "le sette", "le otto", "le nove", "le dieci", "le undici", "le dodici"];
+/** «Sono le otto meno un quarto» = «sono le sette e quarantacinque» = «manca (è) un quarto alle otto» (docs/loop/ronda-13-profesor.md, menores 1 y 10). */
+export function quarterTo(it: string, es: string): string[] {
+  const m = /(?<!\p{L})(sono)\s+(le \p{L}+)\s+meno un quarto(?!\p{L})/iu.exec(it), k = m ? HOURS.indexOf(m[2].toLowerCase()) : -1;
+  if (!m || k < 1 || !/menos cuarto|cuarto para/i.test(es)) return [];
+  const up = (s: string) => (/^S/.test(m[1]) ? s[0].toUpperCase() + s.slice(1) : s), put = (s: string) => it.slice(0, m.index) + up(s) + it.slice(m.index + m[0].length);
+  return [`${k === 1 ? "è" : "sono"} ${HOURS[k - 1]} e quarantacinque`, `manca un quarto a${m[2].toLowerCase().replace(/^le/, "lle")}`, `è un quarto a${m[2].toLowerCase().replace(/^le/, "lle")}`].map(put);
+}
+const JOBS = "attore|attrice|medico|avvocato|infermier[ea]|cuoc[oa]|camerier[ea]|commess[oa]|segretari[oa]|giornalista|traduttore|traduttrice|muratore|pilota|tassista|autista|meccanico|idraulico|architetto|ingegnere|programmatore|programmatrice|poliziott[oa]|pompiere|contadin[oa]|barista|parrucchier[ea]|professore|professoressa|maestr[oa]|elettricista|scrittore|scrittrice|musicista|cantante|pittore|pittrice|postin[oa]|insegnante|operai[oa]|dentista|veterinari[oa]|farmacista|panettiere|macellaio|falegname";
+const DO: Record<string, string> = { sono: "faccio", sei: "fai", è: "fa" };
+/** «Soy actor»: «sono un attore», «sono attore» y «faccio l'attore» (docs/loop/ronda-13-profesor.md, I7). Con un adjetivo detrás («un attore famoso») no. */
+export function asJob(it: string, es: string): string[] {
+  if (!/(?<!\p{L})(?:soy|eres|es)(?!\p{L})/iu.test(es)) return [];
+  const m = new RegExp(`(?<!\\p{L}|(?<!\\p{L})(?:[Ll]oro|[Cc]i|[Cc]he)\\s)(sono|sei|è)\\s+(?:(?:un|uno|una)\\s+|un['’])?(${JOBS})(?=\\s*[.!?,]|\\s*$|\\s+(?:e|in|a|da|ma)(?!\\p{L}))`, "iu").exec(it);
+  if (!m) return [];
+  const verb = DO[m[1].toLowerCase()], job = m[2], both = /(?:ista|pilota|ante)$/.test(job);   // «giornalista» es él o ella: lo dice el artículo o el sujeto
+  const she = /(?<!\p{L})(?:lei|una)(?!\p{L})|un['’]/iu.test(it.slice(0, m.index + m[0].length)), fem = both ? she : /(?:trice|essa|a)$/.test(job), he = /(?<!\p{L})(?:lui|un)(?!\p{L}|['’])/iu.test(it.slice(0, m.index + m[0].length));
+  const art = (f: boolean) => (/^[aeiou]/.test(job) ? "l'" : f ? "la " : /^(?:s[^aeiou]|z|gn|ps)/.test(job) ? "lo " : "il ");
+  return [...new Set((both && !she && !he ? [false, true] : [fem]).map(art))].map((x) => it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + ` ${x}${job}` + it.slice(m.index + m[0].length));
+}
 /**
  * La frase guardada y las que dicen lo mismo según las reglas (la guardada va primero). Se combinan entre sí: «Hola… ahora» da cuatro.
  * Sin español no hay con qué decidir y se devuelve solo la frase.
@@ -218,6 +248,9 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (adverb) out.push(adverb);
   const present = presentOf(it, es);
   if (present) out.push(present);
+  for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es));
+  const usual = /^(È|Era|Sono) (generalmente|normalmente|probabilmente) (?=\p{Ll})/u.exec(it);   // «È generalmente difficile» = «Generalmente è difficile»
+  if (usual) out.push(`${usual[2][0].toUpperCase()}${usual[2].slice(1)} ${usual[1].toLowerCase()} ${it.slice(usual[0].length)}`);
   for (let i = 0; i < out.length && out.length < MAX; i++) {
     for (const rule of RULES) {
       if (!rule.es.test(es)) continue;
@@ -267,7 +300,7 @@ export function distance(a: string, b: string): number {
 /** Parecido de dos palabras por sus letras, de 0 a 1. */
 export const likeness = (a: string, b: string): number => (a === b ? 1 : 0.95 - distance(a, b) / Math.max(a.length, b.length, 1) * 0.95);
 /** Palabras cortas del mismo tipo: «la computer» se parece a «il computer», no a «computer». */
-const KINDS = [/^(?:il|lo|la|l'|i|gli|le|un|uno|una|un')$/, /^(?:(?:de|a|da|ne|su)(?:l|llo|lla|ll'|i|gli|lle)|di|a|da|in|su|con|per)$/, /^(?:mi|ti|si|ci|vi|me|te|se)$/];
+const KINDS = [/^(?:il|lo|la|l'|i|gli|le|un|uno|una|un')$/, /^(?:(?:de|a|da|ne|su)(?:l|llo|lla|ll'|i|gli|lle)|di|a|da|in|su|con|per|tra|fra)$/, /^(?:mi|ti|si|ci|vi|me|te|se)$/];
 const paired = (a: string, b: string): number => { const s = likeness(a, b); return s >= 0.5 ? s : KINDS.some((k) => k.test(a) && k.test(b)) ? 0.5 : 0; };
 /** El sujeto del comienzo se omite: no cuenta. */
 const noSubject = (ws: string[]): string[] => (ws.length > 1 && /^(?:io|tu|lui|lei|noi|voi|loro)$/.test(ws[0]) ? ws.slice(1) : ws);
@@ -293,6 +326,8 @@ export function samePerson(mine: string, best: string, all: readonly string[]): 
   }
   return pick;
 }
+/** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
+export const NEAR_ENOUGH = 0.7;
 /** La respuesta más parecida a lo escrito; la primera gana los empates. */
 export const closest = (mine: string, all: readonly string[]): string => {
   let best = all[0], top = -1;

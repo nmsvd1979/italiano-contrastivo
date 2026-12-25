@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesRow, personHint, showsTarget as showsForm, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
+import { acceptedForms, fitsHint, gradeWrite, hasTarget, missesRow, personHint, sameSentence, showsTarget as showsForm, SPELLING_CODES, targetIn, writeHint, type WriteItem, type WriteResult } from "../../state/write";
 import { diffWords } from "../kit/diff";
 import { Feedback, Marked } from "../kit/Feedback";
 import { keepEndings } from "../kit/ending";
@@ -117,9 +117,16 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
     return g.typos!.some(([m, w]) => (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
   };
-  const checked = (): WriteResult => { const g = graded_(); return copied(g) ? { result: "wrong", best: g.best } : g; };
+  const checked = (): WriteResult => { const g = graded_(); return copied(g) || (fix && sameSentence(value, fix)) ? { result: "wrong", best: g.best } : g; };
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
-  const grade = () => { const g = checked(); return g.result === "wrong" && item.target && !hasTarget(g.best, item.target) && taughtSlip(value) ? { ...g, best: item.accepted_it[0] } : g; };
+  const grade = () => {
+    const g = checked();
+    if (g.result !== "wrong" || !item.target || hasTarget(g.best, item.target)) return g;
+    if (taughtSlip(value)) return { ...g, best: item.accepted_it[0] };
+    // «Il noticiero» se parece a «il notiziario» por el español, pero la lección enseña «il telegiornale» (docs/loop/ronda-13-profesor.md, menor 7).
+    const taught = accepted.filter((a) => hasTarget(a, item.target)), prompt = item.source_es.toLowerCase().split(/[^\p{L}]+/u), spanish = (value.match(/\p{L}{4,}/gu) ?? []).some((w) => diag.tongue?.(w.toLowerCase()) === "es" && prompt.includes(w.toLowerCase()));
+    return spanish && taught.length ? { ...g, best: closest(value, taught), only: true } : g;
+  };
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };
   // Segunda opinión de la IA (si está configurada en Ajustes): solo «correcta» cuenta como acierto, con el mismo comodín que declararlo tú.
@@ -206,7 +213,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
       ) : (
         <Feedback ok={ok} mine={byMe} partial={themeOk && !exact} differs={graded.result === "wrong" && !fix && !known(value) && ((hasTarget(value, item.target) && enough(value, graded.best)) || noIdea(value, graded.best))}
           answer={exact && !override && graded.result !== "typo" ? <span>{graded.best}</span> : <Marked segs={diffWords(graded.best, value)} />}
-          said={exact ? undefined : value} right={graded.best} accepted={accepted}
+          said={exact ? undefined : value} right={graded.best} accepted={graded.only ? [graded.best] : accepted}
           why={graded.result === "accent" ? accentWhy(value, graded.best) : graded.result === "wrong" ? (diffWords(graded.best, value).every((x) => x.changed) ? "Es otra frase: compárala con la tuya." : diffWords(graded.best, value).some((x) => x.changed) ? "Lo marcado es lo que tu versión no tenía." : "Tienes todas las palabras de la frase guardada; en la tuya sobra alguna.") : undefined}
           cause={exact ? undefined : swapped(value, closest(value, [item.accepted_it[0], ...accepted]))}
           speak={graded.best} es={item.source_es} codes={item.target_error_codes} noAi taught={hasTarget(value, item.target) && !missesRow(value, graded.best, card?.rows) && usedInPlace(value, graded.best, item.target)}

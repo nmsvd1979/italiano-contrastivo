@@ -6,7 +6,8 @@
  * Regla de oro (2026-12-23): solo se nombra una causa que se puede SABER con las dos frases a la vista. «Scusi» por «Scusa» decía
  * «concuerda en género y número», y era el trato. Una causa falsa enseña mal: ante la duda se dice qué va y qué no, sin porqué.
  */
-import { closeness, closest, distance, formal, likeness, wordsOf } from "./equivalents";
+import { menteFix } from "./adverbs";
+import { closeness, closest, distance, formal, likeness, NEAR_ENOUGH, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
@@ -273,7 +274,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   }
   if (stem >= 4 && w.replace(/h?[aeio]$/, "") === r.replace(/h?[aeio]$/, "")) return `Terminación: «${r}», no «${w}».`;   // matematiche / matematica, amichi / amici
   if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: aquí no se pone «e» antes de «s» + consonante, como en español: «${r}», no «${w}».`;
-  if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) return `Ortografía: se escribe «${r}» (escribiste «${w}»).`;
+  if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) { const why = menteFix(w); return `Ortografía: se escribe «${r}» (escribiste «${w}»).${why?.good === r ? ` ${why.why}` : ""}`; }
   return undefined;
 }
 /** «cerrato» → «cerrado», «sentati» → «sentados». */
@@ -294,7 +295,7 @@ const optional = (one: string, prev?: string, next?: string): boolean =>
 
 /** ¿La causa es de las que se saben con solo ver las dos palabras (acento, consonante, persona del verbo, artículo mal elegido…)? */
 export const isCertain = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Artículo: (?!aquí)|Preposición y artículo|Preposición: (?!la respuesta)|Auxiliar|Participio|Conjugación|Trato|Tiempo verbal|Modo verbal|Forma del verbo|Forma del adverbio|Futuro y condicional|Plural irregular|Condición|Repetida|Sobra la «ad?»: |Falta el artículo|Falta la preposición|Concordancia|Pronombre: (?!aquí)|Palabra del español|Negación|Falso amigo|Saludo|Despedida|Orden y palabra|«Tener que»|«A punto de»|Mandato negativo|Verbo equivocado|Expresión|Relativo: |Número: |Significado: |Comparación: |Orden de las palabras|Tiempo: |Bien o bueno|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /**
  * Errores de FORMA: lo escrito no es italiano, sea cual sea la traducción. La IA no puede aprobarlos: dio por buena «ho imparito» (ronda 5 del loop).
@@ -349,7 +350,9 @@ export function diagnose(said: string, right: string, ctx: DiagnoseCtx = {}): st
 }
 function explain(said: string, right: string, ctx: DiagnoseCtx, general = false): string[] {
   const all = [right, ...(ctx.accepted ?? [])], stuck = new RegExp(`[aeiu]r(?:${CLITIC})(?!\\p{L})`, "iu").test(said);
-  const near = (t: string) => closest(t, stuck ? [...all, ...all.map(attached)] : all), ref = near(said);
+  // Se explica respecto de la frase que se muestra; otra versión guardada solo cuenta si se parece de verdad. Con «Loro sono bene» se comparaba con
+  // «Loro si sentono bene», que nadie veía, y salía «Falta «si»» (docs/loop/ronda-13-profesor.md, I1).
+  const near = (t: string) => { const c = closest(t, stuck ? [...all, ...all.map(attached)] : all); return c === right || closeness(t, c) >= NEAR_ENOUGH ? c : right; }, ref = near(said);
   // Los errores que se ven en la frase sola, sin saber la respuesta: «lo che», «in la», «ho inviado», «davanti di casa» (docs/loop/ronda-07-profesor.md).
   // Se nombran si la comparación no los vio, y se sigue comparando con la frase ya arreglada en ese punto, para no contradecirse.
   // «Para» suele ser «per», pero la respuesta dice «fa bene alla salute»: el consejo no puede contradecir lo que se muestra (docs/loop/ronda-13-disenador.md, I5).

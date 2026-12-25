@@ -3,14 +3,14 @@ import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
 import { adjOf, nounOf, verbForms } from "./lexicon";
-import { closeness, equivalents, joinSpelling, samePerson } from "./equivalents";
+import { closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
 
 /**
  * Corrección de «Escribe en italiano». Compara con la traducción guardada, que es UNA de varias posibles: por eso se tolera lo que no
  * cambia el sentido (mayúsculas, puntuación, apóstrofo con espacio, pronombre sujeto io/tu/noi/voi, que el italiano puede omitir) y,
  * para lo demás, quien responde puede declarar que su versión también es válida. Los acentos NO se perdonan: «perche» no es «perché».
  */
-export type WriteResult = { result: "ok" | "typo" | "accent" | "wrong"; best: string; /** Con `typo`: las palabras mal escritas (tuyas → guardadas). */ typos?: [string, string][] };
+export type WriteResult = { result: "ok" | "typo" | "accent" | "wrong"; best: string; /** Con `typo`: las palabras mal escritas (tuyas → guardadas). */ typos?: [string, string][]; /** Se explica solo respecto de `best`, no de otra versión aceptada. */ only?: boolean };
 
 /** Unidades cuyo tema ES la ortografía y el sonido: ahí una letra de más o de menos sí es el error. */
 export const SPELLING_CODES = new Set(["ERR_CONSONANTE_DOPPIA", "ERR_C_G_PALATAL", "ERR_SC_PALATAL", "ERR_GLI_PALATAL", "ERR_GN_Z_SPELLING"]);
@@ -76,8 +76,6 @@ const innerSubject = (s: string, es = ""): string =>
     .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && !NOT_BEFORE_SUBJECT.test(prev) ? "" : m)))
     .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (NOT_BEFORE_SUBJECT.test(prev) ? m : ""));
 
-/** Parecido mínimo (0 a 1) para comparar con otra versión aceptada en vez de con la guardada. */
-const NEAR_ENOUGH = 0.7;
 /**
  * Si una respuesta guardada vale con «sono stato» y con «sono stata», el español no dice quién habla y las demás también valen con los dos: a una mujer
  * se le tachaba «Alcuni anni fa sono stata» (docs/loop/ronda-12-profesor.md, I7).
@@ -251,7 +249,18 @@ export const writeItemOf = (s: PackSentence, code?: string, target?: string): Wr
  */
 export type FixItem = WriteItem & { fix_wrong: string };
 export const fixItemOf = (s: PackSentence, code: string | undefined, wrong: string): FixItem =>
-  ({ ...writeItemOf(s, code), id: `fix_${s.id}`, fix_wrong: wrong }) as FixItem;
+  ({ ...writeItemOf(s, code, changedIn(wrong, s.it)), id: `fix_${s.id}`, fix_wrong: wrong }) as FixItem;
+/** Lo que cambia de la frase con el error a la buena: ahí está la lección, y una letra mal no se perdona (docs/loop/ronda-13-profesor.md, I4). */
+export function changedIn(wrong: string, right: string): string | undefined {
+  const a = right.trim().split(/\s+/), w = clean(wrong).split(" "), r = clean(right).split(" ");
+  let i = 0, k = 0;
+  while (i < r.length && w[i] === r[i]) i++;
+  while (k < r.length - i && k < w.length - i && w[w.length - 1 - k] === r[r.length - 1 - k]) k++;
+  const cut = (a.length === r.length ? a : r).slice(i, r.length - k).join(" ").replace(/[.,;:!?]+$/, "");
+  return cut || undefined;
+}
+/** Devolver la frase del error tal cual no la corrige, aunque la diferencia sea de una letra. */
+export const sameSentence = (a: string, b: string): boolean => clean(a) === clean(b);
 /** Errores que lo son por su forma: la frase mostrada no es italiano (no vale «otra palabra» ni otro tiempo, que son frases correctas). */
 const FIXABLE = new Set(["l1_calque", "omission", "morphological", "hypercorrection"]);
 /** La frase errónea de una pregunta de elegir, si su error es de forma; si no, nada. */

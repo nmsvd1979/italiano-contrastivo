@@ -11,9 +11,11 @@ import { impossibleOrder } from "../state/order";
 import { ANSWERS_MAX, answerSteps } from "../state/phraseLesson";
 import { detectErrors } from "../writing/detect";
 import { ownNotes } from "../state/ownNotes";
-import { gradeWrite } from "../state/write";
+import { gradeWrite, sameSentence, type WriteItem } from "../state/write";
+import { withProduction } from "../state/capsuleProduction";
+import { Write } from "./items/Write";
 import { tenseSwaps, verbGroups } from "../state/tenses";
-import { wordsOf } from "../state/equivalents";
+import { equivalents, wordsOf } from "../state/equivalents";
 import { emptyProgress } from "../state/course";
 import { markIntroSeen } from "../state/intro";
 import { moduleProgressId } from "../state/modules";
@@ -189,5 +191,63 @@ describe("diseñador: pantallas", () => {
     expect(document.body.textContent).toContain(`Elegiste «${wrong}»: ${Object.values(speakingAnswers).find((a) => a.it === wrong)!.es}`);
     fireEvent.click(screen.getByRole("link", { name: "Salir" }));
     expect(await screen.findByRole("button", { name: "Empezar la prueba" })).toBeTruthy();
+  });
+});
+
+describe("profesor", () => {
+  const own = (t: string) => ownNotes(t, pack.verbs, null, { tongue: tongueOf(pack) }).join(" ");
+  it("«Estoy» mira la palabra que sigue: con un adjetivo, «sono»; con «bene», «sto» (G1)", () => {
+    expect(own("Sto bene, pero estoy stanco.")).toContain("«estoy»: se dice «sono»");
+    expect(own("Bene, grazie, pero estoy cansada.")).toContain("«estoy»: se dice «sono»");
+    expect(own("Estoy bene.")).toContain("se dice «Sto»");
+    expect(own("Hola, estoy a letto tutto il giorno con mi hermano.")).toContain("«estoy»: se dice «sono»");
+    expect(own("Yo estoy.")).toContain("«sto» o «sono», según el caso");
+  });
+  it("nunca se explica respecto de una versión que no se muestra (I1)", () => {
+    const at = (said: string, right: string, accepted: string[], es: string) => diagnose(said, right, { verbs: pack.verbs, es, accepted, tongue: tongueOf(pack) } as never).join(" ");
+    expect(at("Loro sono bene.", "Loro stanno bene.", ["Stanno bene.", "Loro si sentono bene."], "Ellos están bien.")).toContain("«stanno bene», no «sono bene»");
+    expect(at("Sono da noi!", "Sono tra noi!", ["Sono tra di noi!", "Loro sono tra di noi!"], "¡Están entre nosotros!")).not.toContain("Falta");
+  });
+  it("las equivalencias de la hora, de los oficios y de «totalmente» (I2, I7 y menor 1)", () => {
+    const ok = (said: string, it: string, es: string) => expect(gradeWrite(said, [it], es).result, said).toBe("ok");
+    ok("Cosa succede qui alle due e mezzo?", "Cosa succede qui alle due e mezza?", "¿Qué pasa aquí a las dos y media?");
+    ok("Adesso sono le sette e quarantacinque.", "Sono le otto meno un quarto adesso.", "Son las ocho menos cuarto ahora.");
+    ok("Faccio l'attore.", "Io sono un attore.", "Soy actor.");
+    ok("Lei fa la giornalista.", "Lei è giornalista.", "Ella es periodista.");
+    ok("Questo non è completamente falso.", "Questo non è totalmente falso.", "Eso no es completamente falso.");
+    ok("Dormo nella mia stanza.", "Dormo in camera mia.", "Yo duermo en mi habitación.");
+    ok("Non ho detto nulla perché non sapevo che dire.", "Non ho detto nulla perché non sapevo cosa dire.", "No dije nada porque no sabía qué decir.");
+    expect(equivalents("Ho studiato un'ora e mezza.", "Estudié una hora y media.").length).toBe(1);
+    expect(equivalents("Sono un attore famoso.", "Soy un actor famoso.").some((x) => /faccio/i.test(x))).toBe(false);
+  });
+  it.each([
+    ["Voi conoscete quanto apprezzo la nostra amicizia.", "Sapete quanto apprezzo la nostra amicizia.", "Ustedes saben cuánto aprecio nuestra amistad.", "«sapete», no «conoscete»"],
+    ["Lei conosce cosa vuole.", "Lei sa cosa vuole.", "Ella sabe lo que quiere.", "«sa», no «conosce»"],
+    ["Sono le otto meno quarto ora.", "Sono le otto meno un quarto ora.", "Son las ocho menos cuarto ahora.", "«meno un quarto», no «meno quarto»"],
+    ["Tom si stanca facile.", "Tom si stanca facilmente.", "Tom se cansa fácilmente.", "«facilmente», no «facile»"],
+    ["Tom si stanca facilemente.", "Tom si stanca facilmente.", "Tom se cansa fácilmente.", "pierden la «e»"],
+    ["È da Kyoto?", "È di Kyoto?", "¿Es de Kioto?", "«è di Kyoto»"],
+    ["Da chi sono?", "Di chi sono?", "¿De quién son?", "«di chi», no «da chi»"],
+    ["Questa novella è noiosa.", "Questo romanzo è noioso.", "Esta novela es aburrida.", "Falso amigo: «novella»"],
+    ["Dormo nel mio dormitorio.", "Dormo in camera mia.", "Yo duermo en mi habitación.", "Falso amigo: «dormitorio»"],
+  ])("«%s» dice qué falla (I3, I5 y menores)", (said, right, es, want) => { const notes = say(said, right, es); expect(notes.join(" ")).toContain(want); expect(notes.some(isCertain)).toBe(true); });
+  it.each([
+    ["Sono bene, ma sono stanca.", "«Sto»"], ["Oggi sono molto bene.", "«sto»"], ["I miei genitori sono bene.", "«stanno»"], ["Ceno alle otto e quarto.", "«e un quarto»"], ["Ceno alle nove meno quarto.", "«meno un quarto»"], ["Ceno alle nove e media.", "«e mezza»"],
+    ["Sono da Santiago e vivo con mio marito.", "sono di Santiago"], ["So cucinare bene e so Roma.", "«conosco»"], ["So Marco da molto tempo.", "«Conosco»"], ["Conosco dov'è la stazione.", "«So»"], ["Amo gli gatti e gli spaghetti.", "«i gatti»"], ["Amo gli libri.", "«i libri»"], ["Ho lo armadio.", "«l'armadio»"],
+    ["Io parlo facilemente.", "«facilmente»"], ["Studio regolaremente.", "«regolarmente»"], ["Parlo lentomente.", "«lentamente»"], ["Corro velocimente.", "«velocemente»"],
+  ])("«Ahora tú» ve «%s» (I6)", (text, want) => expect(own(text)).toContain(want));
+  it.each(["Sono da Marco stasera.", "Questo è male.", "Non sono così male.", "È bene saperlo.", "Gli telefono e gli regalo un libro.", "Lo lavoro io.", "La conosco come amica.", "È l'unica persona che conosco che canta.", "So Dante a memoria.", "Ho studiato un'ora e mezza.", "Gli dei greci e lo yogurt.", "Sono le otto e un quarto."])("«Ahora tú» no marca «%s»", (text) => expect(own(text)).toBe(""));
+  it("en «Prueba la regla», devolver la frase del error o errar la forma que se enseña no es «correcto» (I4)", () => {
+    const sentences = new Map(pack.sentences.map((s) => [s.id, s]));
+    const fixes = pack.capsules.flatMap((c) => withProduction(c, sentences).retrieval).filter((x) => "fix_wrong" in x) as (WriteItem & { fix_wrong: string })[];
+    expect(fixes.length).toBeGreaterThan(50);
+    // La frase «con error» no puede ser una respuesta aceptada: no habría nada que corregir.
+    expect(fixes.filter((f) => f.accepted_it.some((a) => sameSentence(a, f.fix_wrong))).map((f) => `${f.id} ${f.fix_wrong}`)).toEqual([]);
+    const item = fixes.find((f) => f.fix_wrong.includes("lealemente"))!;
+    render(<Write item={item} onAnswer={() => undefined} />);
+    fireEvent.change(screen.getByRole("textbox"), { target: { value: item.fix_wrong } });
+    fireEvent.click(screen.getByRole("button", { name: "Comprobar" }));
+    expect(screen.queryByText("¡Correcto!")).toBeNull();
+    for (const f of fixes.filter((x) => x.target)) expect(gradeWrite(f.fix_wrong, f.accepted_it, f.source_es, false, f.target).result, f.fix_wrong).not.toBe("typo");
   });
 });
