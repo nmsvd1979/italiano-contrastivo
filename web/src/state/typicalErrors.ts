@@ -584,7 +584,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   calque(/ senza embargo /, / (?:però|tuttavia|ma|comunque) /, "spanish", "«Sin embargo» no se traduce palabra por palabra: es «però» o «tuttavia».", ["però", "tuttavia", "ma"]);
   calque(/ al lato d\p{L}+ /u, / (?:accanto|fianco|vicino) /, "conto", "Lo normal para «al lado de» es «accanto a»: «accanto a me», «accanto al bar».", ["accanto", "a", "di", "fianco"]);
   calque(/ così che /, / (?:quindi|perciò|allora|così) /, "conto", "«Así que», para sacar una conclusión, es «quindi» o «perciò».", ["quindi", "perciò"]);
-  calque(/ che (?:sì|no) /, / di (?:sì|no) /, "conto", "«Decir que sí» y «decir que no» son «dire di sì» y «dire di no», con «di».", ["di"]);
+  calque(/ che (?:sì|no) /, / di (?:sì|no) /, "conto", / (?:d[ií]\p{L}*|dic\p{L}*) (?:ella |él )?que (?:sí|no)(?!\p{L})/iu.test(` ${es ?? ""}`) ? "«Decir que sí» y «decir que no» son «dire di sì» y «dire di no», con «di»." : "«Creo que sí» y «espero que no» son «credo di sì» y «spero di no»: con «di», no con «che».", ["di"]);
   calque(/ lasc(?:io|i|ia|iamo|iate|iano|iare|iato|iando|erò|erà) di /, / sm(?:ett|ess)/, "conto", "«Dejar de» hacer algo es «smettere di». «Lasciare» es dejar una cosa o a una persona.", b.filter((x) => /^sm(?:ett|ess)/.test(x)));
   calque(/ fini(?:sco|to|sce|amo|scono) di /, / appena (?!finit)/, "conto", "«Acabo de…» es «ho appena…» o «sono appena…» más el participio. «Finire di» es terminar una tarea.", ["appena", "ho", "sono"]);
   calque(/ lo sento /, / (?:dispiace|spiacente|scusi|scusa) /, "conto", "«Lo siento», para disculparse, es «mi dispiace». «Lo sento» es «lo oigo».", ["mi", "dispiace", "spiacente"]);

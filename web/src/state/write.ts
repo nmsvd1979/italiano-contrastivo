@@ -69,14 +69,26 @@ const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
 const thirdPerson = (es?: string): RegExp | undefined => {
   if (!es) return undefined;
   const words = new Set(es.toLowerCase().normalize("NFC").split(/[^\p{L}]+/u));
-  const p = [words.has("él") ? "lui" : "", words.has("ella") ? "lei" : ""].filter(Boolean);
+  const p = [words.has("él") ? "lui" : "", words.has("ella") ? "lei" : "", words.has("ellos") || words.has("ellas") ? "loro" : ""].filter(Boolean);
   // Sin «él» ni «ella» en la consigna («Se despierta a mediodía») puede ser cualquiera de los dos, siempre que siga un verbo de esa persona.
-  return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : /^(?:lui|lei)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|ne)\s+)*(?:ha|è|può|\p{L}{2,}[ae])(?:\s|$))/u;
+  return p.length ? new RegExp(`^(${p.join("|")})\\s+`) : /^(?:(?:lui|lei)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|ne)\s+)*(?:ha|è|può|\p{L}{2,}[ae])(?:\s|$))|loro\s+(?=(?:(?:non|si|mi|ti|lo|la|li|le|ci|gli|ne)\s+)*(?:sono|\p{L}+no)(?:\s|$)))/u;
 };
 
 const NOT_BEFORE_SUBJECT = /^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|sto|stai|sta|stiamo|state|stanno|ho|hai|ha|abbiamo|avete|hanno|che|di)$/;
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
-const innerSubject = (s: string, es = ""): string =>
+const innerSubject = (s: string, es = ""): string => bareThird(innerFirst(s, es), es);
+/**
+ * «Secondo me lui ha torto» = «secondo me ha torto» (docs/loop/ronda-14.md). Si el español nombra a uno solo («él»), «lui» se pone u omite en medio; si no
+ * nombra a nadie, solo tras una palabra que abre la frase. Con los dos («Mientras él leía, ella escribía») el pronombre dice quién hace qué: no se toca.
+ */
+const OPENS = /^(?:me|te|noi|voi|oggi|ieri|domani|ora|adesso|sempre|spesso|poi|allora|quando|se|mentre|perché|forse|così)$/;
+function bareThird(s: string, es: string): string {
+  const he = /(?<!\p{L})él(?!\p{L})/iu.test(es), she = /(?<!\p{L})ella(?!\p{L})/iu.test(es), they = /(?<!\p{L})ell[oa]s(?!\p{L})/iu.test(es), said = new Set(s.match(/(?<!\p{L})(?:lui|lei|loro)(?!\p{L})/gu));
+  if (said.size !== 1 || +he + +she + +they > 1) return s;
+  return s.replace(/(?<=(?:^|\s)(\p{L}+)\s)(lui|lei|loro)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|li|ne|vi)\s+)*(\p{L}+))/gu, (m, prev: string, who: string, verb: string) =>
+    !NOT_BEFORE_SUBJECT.test(prev) && (who === "loro" ? /(?:no|nno)$/ : /^(?:è|può|ha)$|[aeòàù]$/).test(verb) && (he || she || they ? (who === "lui" ? he : who === "lei" ? she : they) : OPENS.test(prev) && !/(?<!\p{L})usted/iu.test(es)) ? "" : m);
+}
+const innerFirst = (s: string, es: string): string =>
   // «Lei» es «usted» (o «ella»): se puede poner u omitir en «come sta», «come si chiama»… y, si la consigna trata de usted, en cualquier parte como
   // sujeto («Buongiorno, Lei come si chiama?»). Si el español dice «él», no: ahí «lei» cambia de persona.
   (/(?<!\p{L})él(?!\p{L})/iu.test(es) ? s : s.replace(/(^|\s)(come (?:sta|si chiama)|di dov'è) lei(?=\s|$)/gu, "$1$2").replace(/(^|\s)lei (?=(?:come (?:sta|si chiama)|di dov'è)(?:\s|$))/gu, "$1")
@@ -121,7 +133,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   const forms = acceptedForms(stored, es), fitting = forms.filter((a) => fitsSubject(answer, a) && !otherSubject(answer, a)), accepted = fitting.length ? fitting : forms;
   const third = thirdPerson(es);
   // «Far colazione» y «fare colazione», «aver detto» y «avere detto» son lo mismo.
-  const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e");
+  const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e").replace(/(?<!\p{L})co([li])(?=\s\p{L})/gu, (_, x: string) => (x === "l" ? "con il" : "con i"));   // «col programma» = «con il programma»
   // «Lo ha interrotto» y «la ha vista» valen igual que con apóstrofo, si el participio concuerda («lo ha vista» no).
   const elided = (s: string) => s.replace(/(?<!\p{L})(?:lo(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]o(?!\p{L}))|la(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]a(?!\p{L}))) (?=(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+) )/gu, "l'");
   const norm = (s: string) => innerSubject(full(elided(third ? clean(s).replace(third, "") : clean(s))), es);

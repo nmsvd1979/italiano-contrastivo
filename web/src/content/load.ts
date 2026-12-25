@@ -2,6 +2,7 @@ import type { Capsule } from "../generated/capsule";
 import type { VerbsDoc } from "../state/verbs";
 import type { WordCard } from "../state/wordLesson";
 import type { Item } from "../generated/item";
+import { ruleText } from "./ruleText";
 import { schemaValidator } from "./schemas";
 
 /**
@@ -270,7 +271,8 @@ export async function loadContent(fetcher: Fetcher = (u) => fetch(u), base: stri
   const rd = new Set(readings.map((r) => r.id));
   for (const u of course.units) for (const id of u.readings ?? []) if (!rd.has(id)) throw new ContentError(`La unidad ${u.id} usa una lectura que no está en el paquete (${id}).`);
   reserveParts(course, sentences);
-  for (const u of course.units) if (lessonCards[u.id]) u.card = lessonCards[u.id];
+  for (const u of course.units) { if (lessonCards[u.id]) u.card = lessonCards[u.id]; u.explanation_es = ruleText(u.explanation_es ?? ""); if (u.ficha_es) u.ficha_es = ruleText(u.ficha_es); }
+  for (const c of capsules) c.explanation.text_es = ruleText(c.explanation.text_es);
   const pack: ContentPack = { testTargets, capsules, itemsByCode, lexemes, sentences, manifest, course, readings, readingItems, readingWords, library, speaking, listeningHuman, minimalPairs, stressWords, transforms, wordCards, verbs, speakingAnswers, intonation, links, partnerScripts };
   // En desarrollo, un contenido mal formado se detecta al cargar; en el teléfono no se valida (costaba ~16.000 ítems por arranque).
   if (import.meta.env.DEV) validatePack(pack);

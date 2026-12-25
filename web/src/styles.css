@@ -666,7 +666,7 @@ ul.pareja button { flex: none; min-height: 44px; }
 .feedback dl.cmp { padding: var(--sp3); border-radius: var(--r-s, 12px); background: color-mix(in srgb, var(--bad) 7%, var(--card)); }
 .feedback dl.cmp dd.answer { color: var(--ink); }
 .feedback .fb-es { display: flex; gap: var(--sp2); align-items: baseline; padding: var(--sp2) var(--sp3); border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); font-size: var(--t-sm); line-height: 1.4; }
-.feedback .fb-es span { flex: none; font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
+.feedback .fb-es span:not([lang]) { flex: none; font-size: var(--t-cap); font-weight: 700; letter-spacing: .03em; text-transform: uppercase; color: var(--muted); }
 .feedback .fb-listen { margin: 0 0 var(--sp2); }
 .feedback .fb-listen .speak { display: flex; flex-wrap: wrap; gap: var(--sp2); align-items: center; }
 .feedback .fb-listen .speak button { min-height: 44px; }

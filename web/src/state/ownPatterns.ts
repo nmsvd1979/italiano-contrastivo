@@ -88,12 +88,15 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
   on(`${B}([Uu]na|[Ll]a)\\s+carta(?=\\s+(?:per|a)\\s+(?:${POSS}\\s+${KINS}|${NAME})${E})`, (m) => `${m[1]} lettera`, "La carta que se manda es «la lettera»; «carta» es papel.", "gu");
   on(`${B}(una\\s+)((?:molto\\s+)?(?:buona|bella|cattiva|brutta|alta|bassa)\\s+)nota(?=\\s*(?:[.,!?…]|$)|\\s+(?:in|a|all|nell|di)${E})`, (m) => `un ${lower(m[2]).replace(/buona/, "buon").replace(/bella/, "bel").replace(/a\s$/, "o ")}voto`, "La nota de un examen es «il voto».");
   on(`(?<=${B}(?:è|sono|gatt[oaie]|can[ei]|colore|scarp[ae]|zain[oi]|borsa|macchina|vestit[oi]|capelli|occhi)\\s+)negr([oaie])${E}`, (m) => `ner${m[1]}`, "El color es «nero». «Negro» en italiano es un insulto.");
-  on(`${B}blue${E}`, "blu", "El azul es «blu», y no cambia: una penna blu, due penne blu.");
+  on(`${B}blue${E}`, (m) => (m[0] === "blue" ? "blu" : undefined), "El azul es «blu», y no cambia: una penna blu, due penne blu.");
   on(`(?<=${B}(?!(?:due|tre|le|delle|alle|di|con|quattro|cinque|sei|sette|otto|nove|dieci|poche|molte|tante|belle)\\s)(\\p{L}+)\\s+)rose(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|ma|per|con|sono)${E})`, (m) => (noun(m[1])?.n === "p" && noun(m[1])?.g === "f" && !adjOf(lower(m[1])) ? "rosa" : undefined), "El color «rosa» no cambia: una penna rosa, due penne rosa.");
   on(`${B}(?:il\\s+|un\\s+)?caldo\\s+di\\s+(pollo|carne|verdure|pesce)${E}`, (m) => `brodo di ${m[1]}`, "El caldo que se toma es «il brodo»; «caldo» es calor.");
   on(`${B}una\\s+cita${E}`, "un appuntamento", "La cita es «l'appuntamento».");
   on(`${B}(?:nella|in)\\s+(mia|tua|sua)\\s+opinione${E}`, (m) => `secondo ${{ mia: "me", tua: "te", sua: "lui / lei" }[lower(m[1])]}`, "Para dar tu opinión se dice «secondo me» o «per me».");
-  on(`(?<=${B}(?:è|sono|sei|siamo|siete)\\s+)(?:in|di)\\s+accordo${E}`, "d'accordo", "Se dice «essere d'accordo», con apóstrofo.");
+  on(`${B}daccordo${E}`, "d'accordo", "Se escribe con apóstrofo.");
+  on(`(?<=${B}(?:è|sono|sei|siamo|siete|ero|era|eravamo|erano)\\s+(?:(?:molto|tutti|sempre|completamente)\\s+)?)(?:(?:in|di)\\s+)?accordo${E}`, "d'accordo", "Se dice «essere d'accordo», con apóstrofo.");
+  // «Penso avere fame», «credo essere stanco»: el diccionario trae «avere» y «essere» también como nombres (docs/loop/ronda-14-principiante.md, I3).
+  on(`${B}(pens(?:o|i|a|iamo|ate|ano)|cred(?:o|i|e|iamo|ete|ono)|sper(?:o|i|a|iamo|ate|ano))\\s+((?:non\\s+)?(?:avere|essere))${E}`, (m) => `${m[1]} di ${m[2]}`, (m) => `Falta «di»: «creo que ${/avere/i.test(m[2]) ? "tengo" : "soy» o «creo que estoy"}» es «credo di ${/avere/i.test(m[2]) ? "avere" : "essere"}».`);
   on(`(?<=${B}(?:penso|pensi|pensa|credo|credi|crede|spero|speri|spera|dico|dice)\\s+)che\\s+(s[iìí]|no)(?=\\s*(?:[.,!?…]|$))`, (m) => `di ${/^n/i.test(m[1]) ? "no" : "sì"}`, "«Creo que sí» es «penso di sì»: con «di».");
   on(`(?<=${B}(?:sono|sei|siamo|siete)\\s+(?:già\\s+|quasi\\s+)?)presto(?=\\s*(?:[!.,]|$)|\\s+per\\s+\\p{L}+re${E})`, (m) => (/(?:siamo|siete)\s+(?:già\s+|quasi\s+)?$/iu.test(before(m)) ? "pronti" : "pronto"), "«Listo» es «pronto»; «presto» es «temprano».");
   on(`${B}sal(go|i|e|iamo|ite|gono)(?=\\s+(?:di|da)\\s+casa${E})`, (m) => conj("uscire", ["go", "i", "e", "iamo", "ite", "gono"].indexOf(lower(m[1]))), "Salir de casa es «uscire»; «salire» es subir.");
@@ -198,7 +201,7 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
   // --- Preposiciones y artículos.
   on(`${B}all?a\\s+(destra|sinistra)(?!\\s+d)${E}|${B}a\\s+la\\s+(destra|sinistra)(?!\\s+d)${E}`, (m) => `a ${lower(m[1] ?? m[2])}`, "«A la derecha» va sin artículo: «a destra».");
   on(`${B}(mal)\\s+(?:di\\s+(?:la|il|lo|le|i)|della|del|dello)\\s+(testa|gola|schiena|stomaco|pancia|denti|orecchie?)${E}`, (m) => `mal di ${m[2]}`, "«Mal di testa», «mal di gola»: sin artículo.");
-  on(`${B}(?:in\\s+(?:la|il|lo)|a\\s+la)\\s+(${BARE_IN})(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|ma|per|con|alle|a)${E})`, (m) => (/^(?:batteria|galleria)$/i.test(m[1]) ? undefined : `in ${m[1]}`), "Con las tiendas, los transportes y muchos lugares, «in» va sin artículo.");
+  on(`${B}(?:in\\s+(?:la|il|lo)|a\\s+la)\\s+(${BARE_IN})(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|ma|per|con|alle|a|è|perché|o|quando)${E})`, (m) => (/^(?:batteria|galleria)$/i.test(m[1]) ? undefined : `in ${m[1]}`), "Con las tiendas, los transportes y muchos lugares, «in» va sin artículo.");
   on(`(?<=${B}(?:vado|vai|va|andiamo|andate|vanno|vengo|vieni|viene|venire|andare|viaggio|viaggiare|torno|tornare|arrivo|arrivare)\\s+(?:[^.!?,]*\\s)?)nel(?:la|lo|l['’])?\\s*(treno|metro|metropolitana|macchina|autobus|aereo|bici|bicicletta|tram|moto)(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|ma|perché)${E})`, (m) => `in ${m[1]}`, "El medio de transporte va con «in», sin artículo.");
   on(`${B}(?:a|per|con)\\s+(bicicletta|bici|treno|metro)(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|ma)${E})`, (m) => `in ${m[1]}`, "El medio de transporte va con «in».");
   on(`${B}in(?=\\s+(?:${CITY_NAMES})(?!\\s+(?:di|del)\\s|\\p{L}))`, "a", "Con las ciudades va «a»; «in» es para los países.", "gu");

@@ -26,7 +26,9 @@ export function clozeHint(answer: string, said = ""): string {
     if (mine.length === good.length && mine[0] === good[0]) return "La primera palabra y el número de palabras están bien: revisa las demás.";
   }
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
-  return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}» y tiene ${a.length} letras.`;
+  // «D'accordo» tiene 8 letras y un apóstrofo: decir «9» daba la razón a «di accordo» (docs/loop/ronda-14-principiante.md, I1).
+  const letters = a.replace(/[^\p{L}]/gu, "").length, mark = /['’]/.test(a) ? " y lleva apóstrofo" : "";
+  return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}»${mark ? "," : " y"} tiene ${letters} letras${mark}.`;
 }
 
 /** De varias respuestas que valen, la que más se parece a lo escrito («chiamado» → «chiamato», no «telefonato»); si ninguna se parece, la primera. */

@@ -54,7 +54,7 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
     return (
       <div>
         <FocusHead progress={1} exitHref={exitHref} />
-        <h2>Palabras del tema</h2>
+        <h2>Palabras de la lección</h2>
         <p>{words.length} palabras. {group >= groups.length ? "Ya las viste todas: desde mañana vuelven en el repaso, unas pocas cada vez." : "Esta es la lista completa."}</p>
         <WordList words={words} />
         <div className="actions-bottom">

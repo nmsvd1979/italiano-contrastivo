@@ -57,7 +57,7 @@ describe("pantallas de módulo", () => {
     for (const [i, q] of reading.questions.entries()) {
       if (i === written) {
         fireEvent.change(await screen.findByLabelText("Tu respuesta en italiano"), { target: { value: "Ciao." } });
-        fireEvent.click(screen.getByText("Ver la frase del texto"));
+        fireEvent.click(screen.getByText("Comparar con el texto"));
         fireEvent.click(await screen.findByText("Dije lo mismo"));
         continue;
       }

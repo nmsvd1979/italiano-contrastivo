@@ -107,9 +107,9 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     fireEvent.click(screen.getByText("Continuar"));
     expect(screen.getByText("Responde en italiano, con una frase corta")).toBeTruthy();
     expect(screen.queryByRole("button", { name: "En la mesa" })).toBeNull();           // sin opciones: hay que producir
-    expect((screen.getByText("Ver la frase del texto") as HTMLButtonElement).disabled).toBe(true);
+    expect((screen.getByText("Comparar con el texto") as HTMLButtonElement).disabled).toBe(true);
     fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
-    fireEvent.click(screen.getByText("Ver la frase del texto"));
+    fireEvent.click(screen.getByText("Comparar con el texto"));
     expect(screen.getByText("Il libro è sul tavolo.")).toBeTruthy();
     expect(screen.getByText(/Revisa «in il»/)).toBeTruthy();                             // el detector avisa del error típico
     fireEvent.click(screen.getByText("Dije lo mismo"));
@@ -126,7 +126,7 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     fireEvent.click(screen.getByRole("button", { name: "Marco" }));
     fireEvent.click(screen.getByText("Continuar"));
     fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
-    fireEvent.click(screen.getByText("Ver la frase del texto"));
+    fireEvent.click(screen.getByText("Comparar con el texto"));
     expect(screen.getByText("Tu respuesta, revisada con IA")).toBeTruthy();
     expect(await screen.findByText("«su» + «il» se une.")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Ver la solución" }));

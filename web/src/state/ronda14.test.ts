@@ -5,7 +5,10 @@ import { readPack } from "../test/realPack";
 import { tongueOf } from "../ui/kit/RulesContext";
 import { diagnose, isCertain } from "./diagnose";
 import { ownNotes } from "./ownNotes";
-import { personHint } from "./write";
+import { ruleText } from "../content/ruleText";
+import { clozeHint } from "../ui/items/Cloze";
+import { keyPhrases } from "./phraseLesson";
+import { gradeWrite, personHint } from "./write";
 
 const read = (f: string) => JSON.parse(readFileSync(`public/content/${f}`, "utf8"));
 const pack = { ...readPack(), verbs: read("verbs.json"), readings: read("readings.json"), readingWords: read("reading_words.json"), lexemes: read("lexemes.json") } as Parameters<typeof tongueOf>[0], tongue = tongueOf(pack);
@@ -59,4 +62,24 @@ describe("«Ahora tú»: los errores de la lección con cualquier palabra", () =
 it("«passeggiate» es una cosa, no «ustedes»: la consigna no lleva «(ustedes = voi)»", () => {
   expect(personHint("Me encanta pasear por el bosque.", ["Amo fare passeggiate nel bosco."])).toBe("");
   expect(personHint("Miren a las chicas.", ["Guardate le ragazze."])).toBe("(ustedes = voi)");
+});
+
+describe("principiante de la ronda 14 (docs/loop/ronda-14-principiante.md)", () => {
+  it("I1: la pista de «d'accordo» no da la razón a «di accordo»", () => expect(clozeHint("d'accordo", "di accordo")).toBe("Empieza con «d», tiene 8 letras y lleva apóstrofo."));
+  it.each([["Il mio amico non è daccordo.", "Se escribe con apóstrofo"], ["Il mio amico non è accordo.", "«d'accordo»"], ["Penso avere fame.", "«Penso di avere»"], ["Credo essere stanco.", "«Credo di essere»"], ["Vivere in la città è bello.", "«in città»"]])("I2, I3: «Ahora tú» ve %s", (text, note) => expect(own(text, ["ERR_OPINIONE"])).toContain(note));
+  it("I2: «daccordo» es ortografía, no concordancia", () => expect(why("Tutti sono daccordo con te.", "Tutti sono d'accordo con te.", "Todos están de acuerdo contigo.")[0]).toMatch(/^Ortografía/));
+  it.each([
+    ["Secondo me lui ha torto.", "Secondo me ha torto.", "En mi opinión, él se equivoca.", "ok"], ["Secondo me lei ha torto.", "Secondo me ha torto.", "En mi opinión, él se equivoca.", "wrong"],
+    ["Loro vivono qui.", "Vivono qui.", "Viven aquí.", "ok"], ["Oggi lui lavora.", "Oggi lavora.", "Hoy trabaja.", "ok"], ["Mentre lei leggeva, lui scriveva.", "Mentre lui leggeva, lei scriveva.", "Mientras él leía, ella escribía.", "wrong"],
+    ["Mentre leggeva, scriveva.", "Mentre lui leggeva, lei scriveva.", "Mientras él leía, ella escribía.", "wrong"], ["Sono d'accordo col programma.", "Sono d'accordo con il programma.", "Estoy de acuerdo con el programa.", "ok"],
+    ["Sono troppo impegnato per andare.", "Sono troppo occupato per andare.", "Estoy demasiado ocupado para ir.", "ok"], ["Il bagno è impegnato.", "Il bagno è occupato.", "El baño está ocupado.", "wrong"],
+  ])("I4: el sujeto se pone u omite, «%s»", (said, right, es, result) => expect(gradeWrite(said, [right], es).result).toBe(result));
+  it("las reglas muestran lo que está mal entre comillas, sin asteriscos", () => {
+    expect(ruleText("se dice secondo me (no *secondo io) ni *sto d'accordo ni *di accordo.")).toBe("se dice secondo me (no «secondo io») ni «sto d'accordo» ni «di accordo».");
+    for (const u of pack.course.units) for (const t of [u.ficha_es, u.explanation_es]) expect(ruleText(t ?? "")).not.toMatch(/\*/);
+  });
+  it("las frases clave del último módulo son las de la situación", () => {
+    const m = pack.course.modules!.find((x) => x.id === "a2m10")!, it = keyPhrases(m, pack.readings!.find((r) => r.id === m.entry_reading), null).map((p) => p.it).join(" ");
+    for (const x of ["Secondo me", "non sono d'accordo", "mi fa male la gola"]) expect(it).toContain(x);
+  });
 });

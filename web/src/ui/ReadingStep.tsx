@@ -197,7 +197,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
           <p className="es">{question.prompt_es}</p>
         </div>
         <textarea id="read-write" lang="it" rows={2} aria-label="Tu respuesta en italiano" value={typed} disabled={revealed} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setTyped(e.target.value)} />
-        {!revealed && <div className="actions-bottom"><button type="button" className="primary block" disabled={!typed.trim()} onClick={() => setRevealed(true)}>Ver la frase del texto</button></div>}
+        {!revealed && <div className="actions-bottom"><button type="button" className="primary block" disabled={!typed.trim()} onClick={() => setRevealed(true)}>Comparar con el texto</button></div>}
         {revealed && (
           <div className="feedback" role="status">
             <div>

@@ -14,6 +14,15 @@ export type PhraseStep =
   | { kind: "dialogue"; context: { speaker?: string; it: string }[]; speaker?: string; right: Phrase; options: string[] }   // qué se responde
   | { kind: "answer"; question: Phrase; right: Phrase; options: string[] };   // pregunta por voz: eliges cómo se responde en italiano
 
+/**
+ * Las líneas del texto de entrada que sirven para la situación del módulo, elegidas a mano. Sin elegir se tomaban las ocho primeras cortas: el último
+ * módulo de A2 practicaba «Mi chiamo Chiara…» y dejaba fuera «Secondo me…» y «mi fa male la gola» (docs/loop/ronda-14-principiante.md, menor 1).
+ */
+const KEY_LINES: Record<string, readonly number[]> = {
+  m04: [1, 2, 8, 9, 10, 11, 14, 15], m06: [0, 1, 2, 3, 4], m07: [0, 2, 3, 4, 6, 7, 10, 11], m11: [0, 1, 7, 12, 16, 17],
+  a2m01: [0, 3, 5, 6, 7, 9, 13], a2m02: [0, 2, 3, 7, 9, 11, 12], a2m03: [0, 1, 3, 6, 8, 9, 10, 14], a2m04: [4, 7, 18, 19, 21, 23, 24, 25], a2m05: [0, 1, 2, 3, 5, 7, 9, 11],
+  a2m07: [0, 2, 3, 5, 6, 8, 9, 11], a2m08: [0, 1, 2, 4, 5, 8, 12, 13], a2m09: [0, 1, 2, 3, 6, 7, 8, 13], a2m10: [1, 2, 5, 6, 8, 9, 10, 13],
+};
 export const PHRASES_MAX = 8, CHUNK = 4, LINE_MAX_WORDS = 7, DIALOGUE_MAX = 4, ANSWERS_MAX = 3;
 const words = (it: string) => it.trim().split(/\s+/).length;
 const norm = (it: string) => it.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").trim();
@@ -24,7 +33,9 @@ export function keyPhrases(module: CourseModule, reading: Reading | undefined, s
   const add = (p: Phrase) => { if (p.it && p.es && !out.some((x) => norm(x.it) === norm(p.it))) out.push({ it: p.it, es: p.es }); };
   for (const g of speaking?.phrases?.groups ?? []) if (module.phrase_groups.includes(g.id)) for (const p of g.items) if (out.length < 6) add(p);
   const full = out.length >= 6;   // con el cuadro completo, las líneas del narrador («Carlo non ha una sorella») no ayudan a la situación
-  if (reading && reading.kind !== "documento") for (const s of reading.sentences) if (out.length < PHRASES_MAX && words(s.it) >= 2 && words(s.it) <= LINE_MAX_WORDS && (s.speaker || !full)) add(s);
+  const chosen = KEY_LINES[module.id];
+  if (chosen && reading) for (const i of chosen) { const s = reading.sentences[i]; if (s && out.length < PHRASES_MAX) add(s); }
+  else if (reading && reading.kind !== "documento") for (const s of reading.sentences) if (out.length < PHRASES_MAX && words(s.it) >= 2 && words(s.it) <= LINE_MAX_WORDS && (s.speaker || !full)) add(s);
   return out;
 }
 

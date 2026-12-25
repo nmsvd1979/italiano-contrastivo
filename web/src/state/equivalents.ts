@@ -107,6 +107,7 @@ const RULES: Rule[] = [
   { es: /\borgullos[oa]s?\b/i, sets: [["orgoglioso", "fiero"], ["orgogliosa", "fiera"], ["orgogliosi", "fieri"], ["orgogliose", "fiere"]], when: (c) => /^\s+(?:di|del|dello|della|dell['’]|dei|degli|delle)/i.test(c.after) },
   { es: /\binvitados\b/i, sets: [["ospiti", "invitati"]], when: (c) => c.from === "ospiti" },
   { es: /\binvitado\b/i, sets: [["ospite", "invitato"]], when: (c) => c.from === "ospite" },
+  { es: /\bocupad[oa]s?\b/i, sets: [["occupato", "impegnato"], ["occupata", "impegnata"], ["occupati", "impegnati"], ["occupate", "impegnate"]], when: (c) => /(?<!\p{L})(?:sono|sei|è|siamo|siete|ero|eri|era|eravamo|erano|sembra|sarò|sarà|stat[oaie])\s+(?:(?:molto|troppo|così|tanto|sempre|già|ancora|un po')\s+)?$/iu.test(c.before) && !/\b(?:línea|baño|asiento|puesto|teléfono|mesa)\b/i.test(c.es) },
   { es: /\bempleados\b/i, sets: [["dipendenti", "impiegati"]] },
   { es: /\bempleado\b/i, sets: [["dipendente", "impiegato"]], when: (c) => !/^\s+(?:di|del|bancario)/i.test(c.after) && !/['’]\s*$/.test(c.before) },
   { es: /\bfrente a\b|\ben frente\b|\bdelante de\b/i, sets: [["davanti", "di fronte"]], when: (c) => /^\s+(?:a|al|allo|alla|all|ai|agli|alle)(?!\p{L})/iu.test(c.after) && !/\b(?:file|passat[oaie])\s+$/i.test(c.before) },
