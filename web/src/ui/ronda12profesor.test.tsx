@@ -24,7 +24,7 @@ afterEach(cleanup);
 
 async function answer(u: string, es: string, said: string): Promise<{ verdict: string; text: string }> {
   const unit = pack.course.units.find((x) => x.id === u)!;
-  const item = [...[0, 1, 2, 3, 4, 5].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es);
+  const item = [...[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].flatMap((n) => testItems(unit, pack, n)), ...lessonPractice(unit, pack, 0), ...lessonPractice(unit, pack, 1), ...practiceItems(unit, pack, {}, undefined, 2), ...withProduction(pack.capsules.find((c) => c.target_error_codes?.[0] === unit.codes[0])!, byId, ruleItems(unit)).retrieval].find((i) => i.type === "translate_es_it" && i.source_es === es);
   if (!item) throw new Error(`${u}: no hay «${es}»`);
   const { container, getByText } = render(<RulesProvider capsules={pack.capsules} units={pack.course.units} verbs={pack.verbs} glosses={glosses} tongue={tongue}><ItemRunner items={fromItems([item])} theme overrideBudget={1} onFinish={() => {}} /></RulesProvider>);
   fireEvent.change(container.querySelector("textarea, input")!, { target: { value: said } });
@@ -76,7 +76,7 @@ describe("«Ahora tú»", () => {
   it.each([
     ["u72", "Sto parlendo con te.", "«parlando»"], ["u72", "Che stai fare?", "«stai facendo»"], ["u72", "Sto mangiare.", "«Sto mangiando»"], ["u15", "Noi vivimo in una casa.", "«viviamo»"], ["u15", "Loro dormeno.", "«dormono»"], ["u15", "Tu capi l'italiano?", "«capisci»"],
     ["u90", "Vorrei qualcosa buono.", "«qualcosa di buono»"], ["u90", "Non ho nessuno libro.", "«nessun»"], ["u98", "Smetto lavorare alle sei.", "«Smetto di lavorare»"], ["u98", "Cerco dormire.", "«Cerco di dormire»"], ["u98", "Ho imparato nuotare.", "«imparato a nuotare»"],
-    ["u52", "Almorzo a mezzogiorno.", "«Pranzo»"], ["u73", "Ti mando un mail.", "«una mail»"], ["u73", "Aspetto un chiamata.", "«una»"], ["u73", "Dame il numero.", "«Dammi»"], ["u123", "Pago le impuesti.", "«impuesti» no está en el diccionario"], ["u123", "L'alcalde è giovane.", "sindaco"],
+    ["u52", "Almorzo a mezzogiorno.", "«Pranzo»"], ["u73", "Ti mando un mail.", "«una mail»"], ["u73", "Aspetto un chiamata.", "«una chiamata»"], ["u73", "Dame il numero.", "«Dammi»"], ["u123", "Pago le impuesti.", "«impuesti» no está en el diccionario"], ["u123", "L'alcalde è giovane.", "sindaco"],
   ])("%s: %s", (u, t, why) => expect(notes(u, t)).toContain(why));
   it.each(["Sto per uscire.", "Sta bene.", "Il capo non capisce.", "Io fino ad ora ho sempre viaggiato in treno.", "Non è per niente interessante.", "Provo piacere a leggere.", "Hai trovato qualcosa sotto il letto?", "Siamo state preoccupate per lei.", "C'è nessuno?", "Le dame entrano.", "Il capo è pronto.", "Nessuno studente è arrivato."])(
     "no marca lo correcto: %s", (t) => { expect(ownVerbRules(t)).toEqual([]); expect(notes("u72", t)).toBe(""); });

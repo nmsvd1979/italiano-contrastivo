@@ -17,7 +17,7 @@ describe("reglas generales de un texto propio", () => {
     ["Mangio due uove con burro e bevo un caffè.", "«uova»"], ["Faccio colazione con due uovi e un caffè.", "«uova»"], ["Mangio un poco de pane.", "«un po' di»"], ["Bevo leche.", "«leche» es español"], ["Io faccio colazione alle otto: mangio pan con mantequilla.", "«pane»"], ["Mangio pane con mantequilla.", "«mantequilla» es español"], ["Vivo con i miei amichi.", "«amici»"],
     ["Vado ala stazione ale otto.", "«alla»"], ["Hoy sono stanca.", "«Oggi»"], ["Mi piace el calcio.", "«il»"], ["Voglio uscire pero non posso.", "«ma»"],
     ["No fumo e no bevo.", "«Non»"], ["In piazza no c'è una farmacia.", "«non»"],
-    ["Compro uno libro italiano.", "«un»"], ["Compro questa zaino.", "«questo»"], ["Ho uno zaino nera.", "«nero»"], ["Una birra piccolo, per favore.", "«piccola»"], ["Mia sorella è più alto di me.", "«alta»"],
+    ["Compro uno libro italiano.", "«un libro»"], ["Compro questa zaino.", "«questo»"], ["Ho uno zaino nera.", "«nero»"], ["Una birra piccolo, per favore.", "«piccola»"], ["Mia sorella è più alto di me.", "«alta»"],
     ["Mi sveglio alle sette e me lavo.", "«mi»"], ["Quante costano queste scarpe?", "«Quanto»"],
     ["Io parla italiano.", "«parlo»"], ["Tu parlo inglese?", "«parli»"], ["Noi mangiano la pizza.", "«mangiamo»"], ["Io andrà al mare.", "«andrò»"],
     ["Sono sete.", "«Ho»"], ["Sono trent'anni.", "«Ho»"], ["Mia sorella ha alta.", "«è»"],

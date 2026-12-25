@@ -75,7 +75,7 @@ describe("hablar", () => {
     for (let k = 0; k < 80 && !screen.queryByRole("heading", { name: "Listo" }); k++) {
       const on = screen.queryByRole("button", { name: "Continuar" });
       if (on) { fireEvent.click(on); continue; }
-      const see = screen.queryByRole("button", { name: "Ver cómo se dice" }) ?? screen.queryByRole("button", { name: /Grabarme/ });
+      const see = screen.queryByRole("button", { name: /er cómo se dice$/ }) ?? screen.queryByRole("button", { name: /Grabarme/ });
       if (see && !screen.queryByRole("button", { name: "Otra vez" })) { fireEvent.click(see); await vi.waitFor(() => screen.getByRole("button", { name: /Ver cómo se dice|Otra vez/ })); continue; }
       if (!repeated) {
         const at = screen.getByText(/^Turno/).textContent;

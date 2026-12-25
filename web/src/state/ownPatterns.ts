@@ -369,6 +369,21 @@ function findPatterns(text: string, { verbs, codes = [] }: PatternCtx): Rule[] {
     }
   }
   on(`(?<=${B}(?:una|la|mia|tua|sua)\\s+(macchina|casa|borsa|porta|finestra|camicia|gonna|maglietta|giacca|penna|sedia|bici|bicicletta|cucina|camera)\\s+)(bianc|ner|ross|giall|nuov|vecchi|piccol|brutt|grigi|azzurr|ital?ian)o${E}`, (m) => `${m[2]}a`.replace("vecchia", "vecchia"), (m) => `Va con «${m[1]}», que es femenino.`);
+  // --- «La gente chi abita qui», «il ragazzo con chi parli»: tras el nombre va «che» o «cui» (docs/loop/ronda-15-profesor.md, I4).
+  on(`${B}chi(?=\\s+(?:non\\s+)?(?:(?:io|tu|lui|lei|noi|voi|loro)\\s+)?(?:${PRON}\\s+)?(\\p{L}+)[^.!?]*(.?))`, (m) => {
+    const was = before(m), np = new RegExp(`(?:^|(\\p{L}+)\\s+|[^\\p{L}])((?:il|lo|la|i|gli|le|un|uno|una|quest[oaei]|quel|quell[oaei]|quei|quegli|(?:mi|tu|su|nostr|vostr)[oaie]|miei|tuoi|suoi|del|dello|della|dei|degli|delle)\\s+|(?:l|un|quell|dell)['’]\\s?)(?:(?:mi|tu|su|nostr|vostr)[oaie]\\s+)?(\\p{L}+)\\s+$`, "iu").exec(was);
+    if (!np || m[2] === "?" || !noun(np[3]) || !hits(m[1]).length) return undefined;
+    // «Racconta a mia madre chi hai visto», «non chiedo il nome chi…»: ahí «chi» pregunta. «Vince il premio chi arriva primo»: es quien lo gana.
+    if (/^(?:a|ad)$/i.test(np[1] ?? "") || /(?<!\p{L})(?:chied\p{L}+|chiest\p{L}|domand\p{L}+|dimmi|di[cr]\p{L}+|detto|so|sai|sa|sappiamo|sapete|sanno|sapere)(?!\p{L})/iu.test(was)) return undefined;
+    const verb = np[1] && hits(np[1]).some((h) => h.person === 2) && !/^(?:è|era|sarà|c['’]è)$/i.test(np[1]), lead = was.slice(0, np.index).trimEnd();
+    return verb && /(?:^|[.!?,;:]|(?<!\p{L})(?:non|e|ma|che))$/iu.test(lead) ? undefined : "che";
+  }, "Para unir un nombre con lo que sigue («la gente que vive aquí») va «che». «Chi» es «quien» o «quién».");
+  on(`(?<=${B}(?:il|lo|la|un|una|quel|quella|[lL]['’]|un['’])\\s?(?:mi[oa]\\s+)?(?:ragazz[oa]|amic[oa]|uomo|donna|person[ae]|signor[ea]|collega|bambin[oa]|professor[ea]|professoressa|compagn[oa]|cugin[oa])\\s+)(con|di|a)\\s+chi(?=\\s+(?:${PRON}\\s+)?(\\p{L}+))`, (m) => (hits(m[2]).some((h) => h.person !== 2) || /^(?:è|ha|vive|parla|lavora|esce|sta)$/i.test(m[2]) ? `${m[1]} cui` : undefined), "Tras una preposición, «quien» o «el que» es «cui»: «il ragazzo con cui parli».");
+  on(`(?<=${B}quest[oa]\\s+(?:non\\s+)?è\\s+)che(?=\\s+(?:${PRON}\\s+)?(\\p{L}+))`, (m) => (hits(m[1]).length ? "quello che" : undefined), "«Lo que» son dos palabras: «quello che» o «ciò che».");
+  // «Sono in ritraso», «Parighi», «vado in il cinema» (docs/loop/ronda-15-profesor.md, I2 y menores 6 y 14).
+  on(`${B}(?:ritras|retras)o${E}`, "ritardo", "«Retraso» es «ritardo».");
+  for (const [bad, good] of [["Parighi", "Parigi"], ["Luighi", "Luigi"], ["Perughia", "Perugia"], ["Norveghia", "Norvegia"], ["Ghermania", "Germania"], ["Belghio", "Belgio"], ["Ghenova", "Genova"], ["Franchia", "Francia"], ["Grechia", "Grecia"], ["Sichilia", "Sicilia"]]) on(`${B}${bad}${E}`, good, "Se escribe sin «h»: con ella sonaría «gui», «gue», «qui» o «que».");
+  on(`(?<=${B}(?:vad[oa]|vai|va|andiamo|andate|vanno|andare|andat[oaie]|andav\\p{L}+|andr\\p{L}+)\\s+(?:(?:sempre|spesso|anche|poi|domani|oggi)\\s+)?)in\\s+il(?=\\s+(?:cinema|mare|bar|ristorante|supermercato|mercato|parco|lavoro|museo|concerto|mercato|lago)${E})`, "al", "Con «andare», a estos lugares se va con «a»: «al cinema», «al bar».");
   // --- Concordancia y orden dentro del grupo.
   on(`${B}(un|una)\\s+(nera?|rossa|bianca|verde|blu|gialla|grigia|marrone|nero|rosso|bianco|giallo|grigio)\\s+(\\p{L}+)`, (m) => (noun(m[3])?.n === "s" && !adjOf(lower(m[3])) ? `${m[1]} ${m[3]} ${m[2]}` : undefined), "El color va detrás de la cosa: «una borsa nera».");
   on(`${B}un\\s+(\\p{L}+)(?=\\s*(?:[.,!?…]|$)|\\s+(?:e|per|con|al)${E})`, (m) => { const n = noun(m[1]); if (n?.n !== "p" || hits(m[1]).length > 0) return undefined; const one = inflect(lower(m[1]), n.g === "m" ? "Ms" : "Fs"); return one && n.g === "m" ? `un ${one}` : undefined; }, "Es uno solo: va en singular.");

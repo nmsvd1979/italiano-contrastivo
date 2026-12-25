@@ -55,6 +55,10 @@ const STAND: Record<string, string> = { sono: "sto", sei: "stai", è: "sta", sia
 const KNOW: Record<string, string> = { so: "conosco", sai: "conosci", sa: "conosce", sappiamo: "conosciamo", sapete: "conoscete", sanno: "conoscono" };
 /** Plurales y singulares de todos los días que el diccionario trae también como verbo («librare»): tras «gli» o «lo» son la cosa. */
 const SURE_NOUN = /^(?:(?:libr|vin|giorn|giardin|quadern|gatt|ragazz|bambin|tavol)[io]|can[ei])$/;
+/** Existen, pero son tan raras que en un texto de estudiante son la otra, con su doble o su acento: «roto» es de «rotare» (docs/loop/ronda-15-principiante.md, 2). */
+const TWINS: Record<string, string> = { spageti: "spaghetti", roto: "rotto", roti: "rotti", piato: "piatto", piati: "piatti", capotto: "cappotto", capotti: "cappotti", benne: "bene", errano: "erano", polittica: "politica", polittico: "politico", polittici: "politici", beli: "belli", fiso: "fisso", spossare: "sposare", spossiamo: "sposiamo", alenare: "allenare", aleno: "alleno", alenato: "allenato", patinare: "pattinare", patino: "pattino", diro: "dirò", dira: "dirà" };
+/** También son verbos («schermare», «numerare»), pero de los que nadie usa: con «la» delante son la cosa. */
+const NEVER_VERB = /^(?:scherm|numer|libr|modul|indirizz)[oi]$/;
 /** La palabra existe si se dobla una consonante, si se quita una doble o si se acentúa la vocal final. */
 export function respell(w: string, /** Si la app trae esa palabra: con una corta o rara («figo», «libbra») no se adivina. */ known: (w: string) => boolean = () => true): { good: string; why: string } | undefined {
   if (w.length < 4 || isItalian(w) || /(?:ett[eio]|ettero|te(?:l[oaie]|ne|mi|ci))$/.test(w)) return undefined;   // «bevette», «tenetelo»: formas que el diccionario no trae
@@ -62,6 +66,8 @@ export function respell(w: string, /** Si la app trae esa palabra: con una corta
   if (twice.length === 1 && (w.length > 6 || known(twice[0]))) return { good: twice[0], why: "Lleva consonante doble, y se oye más larga." };
   const once = [...w.matchAll(/([bcdfglmnprstvz])\1/g)].map((m) => w.slice(0, m.index) + w.slice(m.index + 1)).filter(isItalian);
   if (once.length === 1 && known(once[0])) return { good: once[0], why: "Aquí la consonante es simple." };
+  const h = [...w.matchAll(/([cg])(h?)(?=[eièéì])/g)].map((m) => w.slice(0, m.index + 1) + (m[2] ? "" : "h") + w.slice(m.index + m[0].length)).filter(isItalian);   // «ghiardino», «zuccero», «ciesa»
+  if (h.length === 1 && known(h[0])) return { good: h[0], why: h[0].length < w.length ? "Sin «h» la «c» y la «g» suenan suaves delante de «e» e «i»; con «h», «que, qui, gue, gui»." : "Delante de «e» e «i», para que suene «que, qui, gue, gui» hace falta la «h»." };
   const accent = ({ a: ["à"], e: ["è", "é"], i: ["ì"], o: ["ò"], u: ["ù"] } as Record<string, string[]>)[w.slice(-1)]?.map((v) => w.slice(0, -1) + v).filter((x) => tagsOf(x).length > 0 || isItalian(x));
   return !twice.length && accent?.length === 1 ? { good: accent[0], why: "Le falta el acento de la última vocal." } : undefined;
 }
@@ -104,7 +110,7 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
     if (good) add(m.index + m[0].length - m[2].length, m[2], good, `Con «${lower(m[1])}» va esa forma de «${hits[0].inf}».`);
   }
   // Una letra de más o de menos: la palabra no existe, y con una consonante doble o un acento sí. Hace falta saber qué palabras trae la app.
-  if (tongue) for (const m of all("(?<![\\p{L}\\d-])(?:\\p{Ll}{4,}|(?<=^|[.!?]\\s+)\\p{Lu}\\p{Ll}{3,})(?![\\p{L}'’-])", "gu")) { const w = lower(m[0]), fix = tongue(w) ? undefined : respell(w, (x) => tongue(x) === "it"); if (fix && (w === m[0] || tongue(fix.good) === "it")) add(m.index, m[0], fix.good, fix.why); }
+  if (tongue) for (const m of all("(?<![\\p{L}\\d-])(?:\\p{Ll}{4,}|(?<=^|[.!?]\\s+)\\p{Lu}\\p{Ll}{3,})(?![\\p{L}'’-])", "gu")) { const w = lower(m[0]), twin = Object.hasOwn(TWINS, w) ? TWINS[w] : undefined, fix = tongue(w) ? undefined : twin ? { good: twin, why: /[àò]$/.test(twin) ? "Le falta el acento de la última vocal." : twin.length > w.length ? "Lleva consonante doble, y se oye más larga." : "Aquí la consonante es simple." } : respell(w, (x) => tongue(x) === "it"); if (fix && (w === m[0] || tongue(fix.good) === "it")) add(m.index, m[0], fix.good, fix.why); }
   // Una sola letra donde van dos, en palabras cortas que el diccionario tiene por otra cosa.
   for (const m of all("(?<![\\p{L}'’])(quelo|quela|quele|dami|dimi|fami|dela|dele|nela|nele|sula|sule|dala|fano|dano|stano|vano|sano|oto)(?![\\p{L}'’])")) { const w = lower(m[1]); if (w !== "sano" && w !== "vano") add(m.index, m[1], w.replace(/([lmnt])([aeio])$/, "$1$1$2"), "Lleva consonante doble, y se oye más larga."); }
   for (const m of all("(?<![\\p{L}'’])\\p{L}+(?!\\p{L})")) { const good = Object.hasOwn(PLURALS, lower(m[0])) ? PLURALS[lower(m[0])] : undefined; if (good && (lower(m[0]) !== "lungi" || !/^\s+da(?:l|llo|lla|ll|i|gli|lle)?(?!\p{L})/u.test(text.slice(m.index + m[0].length)))) add(m.index, m[0], good, "Este plural tiene una forma propia."); }
@@ -121,9 +127,18 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   for (const m of all("(?<![\\p{L}'’])(la|una|questa|quella|della|nella|sulla|alla|dalla)(?=\\s+(film|bar|computer|hotel|autobus|weekend|sport|taxi|tram|yogurt|club|garage|smartphone|caffè|tè)(?!\\p{L}))")) { const det = DETS.get(lower(m[1]))!, right = determiner(det, "m", "s", lower(m[2])); if (right) add(m.index, `${m[1]} ${m[2]}`, /'$/.test(right) ? right + m[2] : `${right} ${m[2]}`, `«${m[2]}» es masculino.`); }
   // «Ho molto fame»: delante de una cosa, «molto» concuerda; delante de un adjetivo («molto bella») no cambia.
   for (const m of all("(?<=(?<!\\p{L})(?:ho|hai|ha|abbiamo|avete|hanno|avevo|aveva|c['’]è|c['’]era|fa|bevo|beve|mangio|mangia|con)\\s+)(molto|tanto|poco|troppo)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) { const n = pureNoun(m[2]); if (n?.g === "f" && n.n === "s") add(m.index, m[1], `${lower(m[1]).slice(0, -1)}a`, `«${m[2]}» es femenino: delante de una cosa, «${lower(m[1])}» concuerda con ella.`); }
+  for (const m of all("(?<![\\p{L}'’])(la|il|lo)\\s+(internet)(?![\\p{L}-])")) add(m.index, m[0], "internet", "«Internet» va sin artículo.");
+  /** «La schermo è nuova», «ho rotto la schermo»: tras un verbo, o con «è» o «del» detrás, «la» es el artículo y no «la veo» (docs/loop/ronda-15-principiante.md, 2). */
+  const thing = (art: string, w: string, start: number, end: number): boolean => {
+    if (!/^(?:la|lo|le)$/i.test(art) || /^(?:meno|disco)$/.test(w) || (w === "numero" && /^\s+(?:\d|un[oa]?(?!\p{L})|due|tre|quattro|cinque|sei|sette|otto|nove|dieci)/u.test(text.slice(end))) || !persons(w).length || persons(w).some((h) => h.p !== 0 && h.p !== 1)) return false;
+    if (NEVER_VERB.test(w) || /^\s+(?:(?:non\s+)?(?:è|era|sarà)(?!\p{L})|(?:del|dello|della|dei|degli|delle)\s|dell['’])/u.test(text.slice(end))) return true;
+    const before = text.slice(0, start), [, prior = "", verb = ""] = /(?:(\p{L}+)['’]?\s+)?(\p{L}+)\s+$/u.exec(before) ?? [], v = lower(verb);
+    if (/^(?:lo|la|li|le|l|ne)$/i.test(prior) || /(?<!\p{L})(?:se|quando|appena|mentre|che|dove|come|perché|e|ma|poi)\s[^.!?;]*$/iu.test(before)) return false;
+    return (persons(v).length > 0 && !nounOf(v)) || (/^(?:ho|hai|ha|abbiamo|avete|hanno)$/i.test(prior) && (tagsOf(v).some((t) => /^P/.test(t)) || adjOf(v)?.kind === "P" || /^pers[oaie]$/.test(v)));
+  };
   // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
   for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
-    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
+    const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined) ?? (thing(m[1], w, m.index, m.index + m[0].length + /^\s+\p{L}+/u.exec(text.slice(m.index + m[0].length))![0].length) ? nounOf(w) : undefined);
     if (!det?.g || !det.n || !n?.n || det.stem === "tutt" || (det.g === "m" && det.n === "s" && /^(?:molt|tant|poc|tropp|quant|altr)/.test(lower(m[1])))) continue;
     if (lower(m[1]) === "uno" && n.g === "m" && n.n === "s" && !/^(?:s[^aeiou]|z|gn|ps|pn|x|y|i[aeou])/.test(w)) { add(m.index, m[1], "un", "«Uno» solo va delante de s + consonante, z, gn o ps."); continue; }
     if (det.g === n.g && det.n === n.n) {

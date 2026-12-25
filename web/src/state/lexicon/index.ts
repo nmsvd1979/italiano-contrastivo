@@ -21,7 +21,8 @@ function inDictionary(w: string): boolean {
 }
 /** El verbo sin el pronombre pegado: «vederla» → «vedere», «leggetelo» → «leggete», «dimmi» → «di'». */
 const STUCK = /^(.+?)(?:(?:glie|me|te|se|ce|ve)(?:lo|la|li|le|ne)|mi|ti|si|ci|vi|lo|la|li|le|ne|gli)$/;
-const SHORT_ORDER = /^(?:di|da|fa|sta|va)(?:m|t|l|c|n)(?:m?[ie]|t?[ie]|l?[aoie]|c?[ie]|n?e)(?:lo|la|li|le|ne)?$|^(?:di|da|fa|sta|va)(?:gli|glie(?:lo|la|li|le|ne))$/;
+/** Siempre con la consonante doble: sin ella pasaban por italiano «vamo» y «face» (docs/loop/ronda-15-profesor.md, I3). */
+const SHORT_ORDER = /^(?:di|da|fa|sta|va)(?:mm[ie]|tt[ie]|ll[aoie]|cc[ie]|nne)(?:lo|la|li|le|ne)?$|^(?:di|da|fa|sta|va)(?:gli|glie(?:lo|la|li|le|ne))$/;
 export function isItalian(word: string): boolean {
   const w = word.toLowerCase().normalize("NFC").replace(/'$/, "");
   if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w) || w === "buonanotte" || w === "cucchiaia" /* existe: es un cucharón (Treccani) */) return true;
@@ -80,9 +81,12 @@ export const verbForms = (w: string): { inf: string; tense: string; person: numb
 
 export type Gender = "m" | "f";
 export type Num = "s" | "p";
+/** Personas que valen para él y para ella y que el diccionario trae solo en masculino: «la prof» está bien (docs/loop/ronda-15-profesor.md, G1). */
+const EITHER_SEX = /^(?:prof|autista|dentista|tassista|ciclista|camionista|pilota|vigile|chef|designer)$/;
 /** Género y número de un sustantivo, si son seguros: «fine» o «capitale» tienen dos géneros y no se dice nada. `n` falta si no cambia («città»). */
 export function nounOf(w: string): { g: Gender; n?: Num } | undefined {
   if (/iere$/.test(w) && w.length > 5) return undefined;   // «cassiere» es el cajero y las cajeras
+  if (EITHER_SEX.test(w)) return undefined;
   const t = tagsOf(w).filter((x) => /^[MF]/.test(x)), g = new Set(t.map((x) => x[0])), n = new Set(t.map((x) => x[1]));
   return g.size === 1 ? { g: [...g][0].toLowerCase() as Gender, n: n.size === 1 ? ([...n][0] as Num) : undefined } : undefined;
 }

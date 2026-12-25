@@ -188,7 +188,9 @@ function testWords(unit: Unit, asked: Item[], tries: number): Item[] {
   if (!isVocab(unit)) return [];
   const used = new Set(asked.map((x) => ((x as { target?: string }).target ?? "").toLowerCase()));
   const same = (w: Word) => plain(askGloss(w.gloss!)).replace(/^(?:el|la|los|las)\s+/, "") === w.form.toLowerCase();   // «internet» = internet: escribirla no prueba nada (docs/loop/ronda-12-profesor.md, menor 14)
-  const left = unit.words!.filter((w) => w.gloss && !used.has(w.form.toLowerCase()) && !same(w));
+  const free = unit.words!.filter((w) => w.gloss && !used.has(w.form.toLowerCase()) && !same(w));
+  // «Arrabbiato» suelta y «arrabbiata» en una frase es preguntar dos veces lo mismo, si quedan otras (docs/loop/ronda-15-profesor.md, menor 12).
+  const root = (s: string) => s.toLowerCase().replace(/[aeio]$/, ""), roots = new Set([...used].map(root)), apart = free.filter((w) => !roots.has(root(w.form))), left = apart.length >= TEST_WORDS ? apart : free;
   const key = ruleWords(unit).lead.filter((w) => left.includes(w)), always = rotate(key, tries * 2).slice(0, 2), rest = left.filter((w) => !always.includes(w));
   return [...always, ...rotate(rest, tries * (TEST_WORDS - always.length)).slice(0, TEST_WORDS - always.length)].map((w) => wordItem(unit, w));
 }

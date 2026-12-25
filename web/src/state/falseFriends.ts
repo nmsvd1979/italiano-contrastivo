@@ -8,6 +8,7 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^(?:salgo|sali|sale|saliamo|salite|salgono|salire|salit[oaie]|saliva\p{L}*)$/u, "subir", /sal|parti/, /^(?:usc|esc|part)/],
   [/^largh?[oaie]$/, "ancho", /larg/, /^lungh?[oaie]$/],
   [/^direzion[ei]$/, "el rumbo, o la dirección de una empresa", /direcci/, /^indirizz[oi]$/],
+  [/^valent[ei]$/, "capaz, que hace muy bien lo suyo", /valient/, /^(?:coraggios[oaie])$/],
   [/^burro$/, "mantequilla", /burr/, /^asin[oi]$/],
   [/^dormitori[oi]$/, "el de un cuartel o un internado, con muchas camas", /dormitorio|cuarto|habitaci/, /^(?:camer[ae]|stanz[ae])$/],
   [/^abitazion[ei]$/, "la vivienda, la casa entera", /habitaci/, /^(?:camer[ae]|stanz[ae])$/],

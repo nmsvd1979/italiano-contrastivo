@@ -15,12 +15,18 @@ LETTERS = "abcdefghijklmnopqrstuvwxyzàèéìòù"
 B = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ!#$%&()*+,-./:;<=>?@[]^_{|}~"  # cifras del autómata: nunca minúsculas
 NOTE = "// Generado por generar.py desde Morph-it! 0.4.8 (Marco Baroni y Eros Zanchetta, CC BY-SA 2.0 / LGPL). No editar a mano.\n"
 
+# Erratas de periódico que Morph-it! trae como lemas («messagio», «villagio»): si se quedan, el corrector las da por buenas (docs/loop/ronda-15-principiante.md, 2).
+TYPOS = set("""messagio cafè dirittto rappporto programmma programa villagio bebé dibattitto commisione comissione appettito sfratare cioé provedimento giubotto
+pulman pullmann approvigionamento trentatre ventitrè ventitre ottantatre colonello pressocché èlite anglossassone piéce tournèe oohh booh ballotaggio sovratassa
+sopravissuto accellerare perche caffo""".split())
+TYPO_FORMS = {"soddisfato", "soddisfata", "soddisfati"}
+
 rows = []
 for line in open(ROOT / "data/raw/morph-it/current_version/morph-it_048.txt", encoding="latin1"):
     r = line.rstrip("\n").split("\t")
     if len(r) == 3 and not r[2].startswith(("NPR", "PON", "SENT", "SMI", "SYM")) and not CLITIC.search(r[2]):
         w = r[0].lower()
-        if re.fullmatch(f"[{LETTERS}]{{2,}}", w):
+        if re.fullmatch(f"[{LETTERS}]{{2,}}", w) and r[1].lower() not in TYPOS and w not in TYPO_FORMS:
             rows.append((w, r[1], r[2]))
 
 

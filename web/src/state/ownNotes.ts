@@ -66,6 +66,7 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   // «Aveva una piazza» puede ser «tenía una plaza»: en la lección de «había» se pregunta, no se afirma.
   if (about.codes?.some((c) => c.startsWith("ERR_CE_")) && !all.length && /(?:^|[.!?]\s+|(?<!\p{L})e\s+)(?:aveva|avevano|ha avuto|hanno avuto)(?!\p{L})/iu.test(text)) all.push({ note: "Si querías decir «había» o «hubo», va con «ci» y «essere»: «c'era», «c'erano», «c'è stato». «Aveva» es «tenía»." });
   // Varias palabras españolas van en un solo aviso: si no, ocupan los tres y tapan el error de gramática.
+  if (all.length <= 3) all.sort((a, b) => (a.start ?? 1e9) - (b.start ?? 1e9));   // si caben todos, en el orden de lo escrito: «la schermo» antes que «nuova»
   const spanish = all.filter((s) => s.good && / es español(?:\.$|:)/.test(s.note)), grouped = spanish.length > 1 ? `Hay palabras en español: ${spanish.map((s) => { const either = / según el caso, (.+)\.$/.exec(s.note)?.[1]; return `«${text.slice(s.start, s.end)}» es ${either ? `${either}, según el caso` : `«${s.good}»`}`; }).join("; ")}.` : undefined;
   const notes = grouped ? [...all.filter((s) => !spanish.includes(s)).map((s) => s.note).slice(0, 2), grouped] : all.map((s) => s.note), copied = trapFinder(trap)(wordsOf(text));
   // El mismo trozo no se explica dos veces.
@@ -77,8 +78,11 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   const key = (x: string) => ` ${wordsOf(x).join(" ")} `, right = key(trap.right).trim().split(" "), mine = key(fixed), solved = right.every((x) => mine.includes(` ${x} `));
   return once(solved && notes.length ? notes : [copied, ...all.filter((s) => s.good && wordsOf(text.slice(s.start, s.end)).every((x) => !key(trap.wrong).includes(` ${x} `))).map((s) => s.note)]).slice(0, 3);
 };
+const ARTICLE_ALONE = /^(?:il|lo|la|i|gli|le|un|uno|una)$/i;   // «la»: se dice «il» no dice cuál de las tres «la» del texto (docs/loop/ronda-15-profesor.md, menor 10)
+/** Participios que dicen cómo está alguien: «era preoccupato». */
+const FEELS = /^(?:preoccupat|arrabbiat|innamorat|emozionat|annoiat|spaventat|delus|sorpres|soddisfatt|dispiaciut|depress|agitat|sposat|sedut|malat|stressat|rilassat)[oa]$/;
 /** «una»: se dice «un'» no se lee bien: si acaba en apóstrofo, se muestra con la palabra que sigue. */
-const pair = (text: string, end: number, bad: string, good: string): string => { const next = /['’]\s*$/.test(good) ? (/^\s*(\p{L}+)/u.exec(text.slice(end))?.[1] ?? "") : ""; return `${bad.trim()}${next && !/['’]\s*$/.test(bad) ? " " : ""}${next}»: se dice «${good.trim()}${next}`; };
+const pair = (text: string, end: number, bad: string, good: string): string => { const next = /['’]\s*$/.test(good) || (ARTICLE_ALONE.test(good.trim()) && ARTICLE_ALONE.test(bad.trim())) ? (/^\s*(\p{L}+)/u.exec(text.slice(end))?.[1] ?? "") : ""; return `${bad.trim()}${next && !/['’]\s*$/.test(bad) ? " " : ""}${next}»: se dice «${good.trim()}${next && !/['’]\s*$/.test(good) ? " " : ""}${next}`; };
 /** Los patrones de cada lección, como avisos. */
 const patternSlips = (text: string, verbs?: VerbsDoc, codes?: readonly string[]): Slip[] => ownPatterns(text, { verbs, codes }).map((r) => ({ note: `Escribiste «${pair(text, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
 /** El detector, sin lo que un patrón explica mejor: «in mia opinione» es «secondo me», no «nella mia opinione». */
@@ -162,9 +166,15 @@ function freeSlips(text: string, verbs?: VerbsDoc, { tongue, italian }: Known = 
   for (const m of text.matchAll(re("(conosco|conosci|conosce|conosciamo|conoscete|conoscono)\\s+(\\p{L}+)"))) if (isInfinitive(m[2].toLowerCase()) && !nounOf(m[2].toLowerCase())) say(m.index, m[1], ({ conosco: "so", conosci: "sai", conosce: "sa", conosciamo: "sappiamo", conoscete: "sapete", conoscono: "sanno" } as Record<string, string>)[m[1].toLowerCase()], "Saber hacer algo es «sapere»; «conoscere» es para personas y lugares.");
   for (const m of text.matchAll(/(?<!\p{L})([Tt]elefon(?:o|i|a|iamo|ate|ano))\s+(?=(?:mi[oa]|tu[oa]|su[oa])\s+(\p{L}+)|\p{Lu}\p{Ll}+)/gu)) if (!m[2] || nounOf(m[2].toLowerCase())) say(m.index, m[1], `${m[1]} a`, "«Telefonare» sí lleva «a» delante de la persona; «chiamare», no.");
   // «La mia amica Anna è timido»: el adjetivo con «essere» sigue al sujeto. Solo con el sujeto a la vista, al comienzo de la frase.
-  for (const m of text.matchAll(/(?:^|[.!?]\s+)(?:(?:[Ii]l|[Ll]a|[Ll]o|[Uu]n|[Uu]na|[Ll]['’])\s*)?(?:(?:[Mm]i|[Tt]u|[Ss]u|[Nn]ostr|[Vv]ostr)[oa]\s+)?(\p{Ll}+)\s+(?:\p{Lu}\p{Ll}+\s+)?(?:non\s+)?è\s+(?:(?:molto|così|troppo|sempre|davvero|più|meno|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|e(?!\p{L})|di(?!\p{L})|ma(?!\p{L})))/gu)) {
+  for (const m of text.matchAll(/(?:^|[.!?]\s+)(?:(?:[Ii]l|[Ll]a|[Ll]o|[Uu]n|[Uu]na|[Ll]['’])\s*)?(?:(?:[Mm]i|[Tt]u|[Ss]u|[Nn]ostr|[Vv]ostr)[oa]\s+)?(\p{Ll}+)\s+(?:\p{Lu}\p{Ll}+\s+)?(?:non\s+)?(?:è|era|sembra|sembrava|sarà)\s+(?:(?:molto|così|troppo|sempre|davvero|più|meno|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|e(?!\p{L})|di(?!\p{L})|ma(?!\p{L})))/gu)) {
     const n = nounOf(m[1].toLowerCase()), adj = adjOf(m[2]), end = m[2].slice(-1), want = n?.g === "f" ? "a" : "o", good = m[2].slice(0, -1) + want;
-    if (n?.n === "s" && adj?.g && adj.kind === "A" && adj.g !== n.g && end !== want && adjOf(good)?.g === n.g && !/^(?:medic|tecnic|politic|music|critic|sindac|ministr|soldat|avvocat|architett|chirurg|psicolog|mit|capolavor|tutt|nient)o$/.test(m[2])) { const at = m.index + m[0].length - m[2].length; say(at, m[2], good, `Va con «${m[1]}», que es ${n.g === "f" ? "femenino" : "masculino"}.`); }
+    if (n?.n === "s" && adj?.g && (adj.kind === "A" || FEELS.test(m[2])) && adj.g !== n.g && end !== want && adjOf(good)?.g === n.g && !/^(?:medic|tecnic|politic|music|critic|sindac|ministr|soldat|avvocat|architett|chirurg|psicolog|mit|capolavor|tutt|nient)o$/.test(m[2])) { const at = m.index + m[0].length - m[2].length; say(at, m[2], good, `Va con «${m[1]}», que es ${n.g === "f" ? "femenino" : "masculino"}.`); }
+  }
+  // «Quando ero piccola mia madre era preoccupato»: a mitad de frase solo con alguien de la familia, que no puede ser complemento de lo de antes.
+  for (const m of text.matchAll(/(?<![\p{L}'’])(?:(\p{L}+)\s+)?((?:[mts]ia|tua|sua)\s+(?:madre|mamma|sorella|moglie|figlia|nonna|zia|amica|cugina)|(?:[mt]io|tuo|suo)\s+(?:padre|papà|fratello|marito|figlio|nonno|zio|amico|cugino))\s+(?:non\s+)?(?:è|era|sembra|sembrava|sarà)\s+(?:(?:molto|così|troppo|sempre|davvero|più|meno|un po['’])\s+)*(\p{Ll}+[oa])(?=\s*(?:[.,!?]|$|(?:e|di|ma|per|perché|con|quando|che)(?!\p{L})))/giu)) {
+    if (m[1] && !/^(?:quando|perché|ma|che|poi|oggi|ieri|mentre|se|siccome|allora)$/i.test(m[1]) && adjOf(m[1].toLowerCase())?.kind !== "A") continue;
+    const kin = m[2].split(/\s+/)[1], she = /a$/.test(m[2].split(/\s+/)[0]), adj = adjOf(m[3]), good = m[3].slice(0, -1) + (she ? "a" : "o"), at = m.index + m[0].length - m[3].length;
+    if (adj?.g && (adj.kind === "A" || FEELS.test(m[3])) && adj.g !== (she ? "f" : "m") && adjOf(good) && !nounOf(m[3])) say(at, m[3], good, `Va con «${kin}», que es ${she ? "femenino" : "masculino"}.`);
   }
   // «Marco, apre la porta!»: a un amigo, los verbos en -ere e -ire terminan en «-i».
   for (const m of text.matchAll(/(?:^|[.!?]\s+)\p{Lu}\p{Ll}+,\s+(?:per favore,\s+)?(\p{L}+e)(?!\p{L})[^.!?]*!/gu)) {
@@ -198,7 +208,7 @@ function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
   for (const m of text.matchAll(re("(?!(?:stadio?|tornado)(?![\\p{L}]))(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m.index, m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m.index, m[0], good, "Este participio tiene una forma propia."); }
   // «Lo piace il calcio», «la telefono»: a esos verbos se les dice a quién con «gli» o «le» (docs/loop/ronda-08-principiante.md, I2).
-  for (const m of text.matchAll(re("(?<!(?:me|te|se|ce|ve)\\s)(lo|la|li)\\s+(piace|piacciono|piaceva|piacevano|piacerebbe|piacerebbero|dispiace|telefono|telefoni|telefona|telefoniamo|telefonate|telefonano)")))
+  for (const m of text.matchAll(re("(?<!(?:me|te|se|ce|ve)\\s|(?<!\\p{L})(?:ho|hai|ha|abbiamo|avete|hanno)\\s\\p{L}{3,20}\\s)(lo|la|li)\\s+(piace|piacciono|piaceva|piacevano|piacerebbe|piacerebbero|dispiace|telefono(?!\\s+(?:è|era|del\\p{L}*|nuov|rott))|telefoni|telefona|telefoniamo|telefonate|telefonano)")))
     say(m.index, m[0], `${m[1].toLowerCase() === "la" ? "le" : "gli"} ${m[2]}`, `Con «${/^telefon/i.test(m[2]) ? "telefonare" : "piacere"}» la persona va con «gli» (a él, a ellos) o «le» (a ella).`);
   // «Me sveglio», «te piace»: el pronombre español. «Per me», «secondo te», «me lo» son italiano correcto.
   for (const m of text.matchAll(new RegExp(`(?<!${B}(?:per|a|di|con|da|su|tra|fra|secondo|come|e|o|anche|solo|che|senza|verso)\\s)${B}(me|te)\\s+(chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|pettino|rado|trucco|siedo|fermo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti|annoi|prepari|piace|piacciono|manca|mancano)${E}`, "giu")))

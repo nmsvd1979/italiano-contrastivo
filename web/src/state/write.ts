@@ -173,6 +173,8 @@ export function writeHint(first: WriteResult, mine: string): string {
   const segs = alignWords(first.best, mine).original;
   const none = segs.every((s) => s.changed);
   if (segs.every((s) => !s.changed)) return "Pista: tienes todas las palabras; sobra alguna o va en otro orden.";
+  // «Arrabbiato», «l'avvocato»: de una sola palabra se deja solo cómo empieza; antes la pista era la respuesta (docs/loop/ronda-15-profesor.md, menor 3).
+  if (none && segs.length === 1) { const [, art = "", first_ = "", rest = ""] = /^(\p{L}+['’])?(\p{L})(.*?)[.?!]?$/u.exec(segs[0].text) ?? []; return `Pista: «${art}${first_}${"_".repeat(Math.max(2, rest.length))}».`; }
   const shown = segs.map((s, i) => (!s.changed || (none && i === 0) ? s.text : "_".repeat(Math.max(2, s.text.replace(/[^\p{L}\p{N}]/gu, "").length))));
   return `Pista: «${shown.join(" ").replace(/[.]$/, "")}».`;
 }
@@ -242,6 +244,8 @@ export function showsTarget(answer: string, right: string, target?: string, code
   if (t.join("").length > 2) return true;
   const at = good.findIndex((_, i) => t.every((w, k) => good[i + k] === w));
   const text = ` ${mine.join(" ")} `;
+  // «Lei sempre fa qualcosa»: el adverbio está en otro lugar, pero «fa» va con su frase (docs/loop/ronda-15-profesor.md, menor 1).
+  if (codes.some((c) => /PRESENT/.test(c)) && at >= 0) { const lean = (ws: string[]) => ws.filter((w) => !/^(?:sempre|spesso|mai|già|ancora|anche|non)$/.test(w)), g = lean(good), a = ` ${lean(mine).join(" ")} `, k = g.findIndex((_, i) => t.every((w, j) => g[i + j] === w)); if ([[g[k - 1], ...t], [...t, g[k + t.length]]].some((x) => k >= 0 && x.every(Boolean) && a.includes(` ${x.join(" ")} `))) return true; }
   return at < 0 || [[good[at - 1], ...t], [...t, good[at + t.length]]].some((x) => x.every(Boolean) && text.includes(` ${x.join(" ")} `));
 }
 

@@ -85,6 +85,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
    * (docs/loop/ronda-14-profesor.md, I3).
    */
   const afterSlip = (said: string, ref: string) => {
+    // «Sto già annoiata»: en la lección de cómo te sientes, «essere» es la mitad de la lección (docs/loop/ronda-15-profesor.md, I1).
+    if ((item.target_error_codes ?? []).some((c) => /VOC_EMOZIONI|ESSERE_STARE/.test(c))) return diagnose(said, ref, diag).find((c) => /se siente alguien se dice con «essere»/.test(c));
     if (!(item.target_error_codes ?? []).some((c) => /SUBORDINAT|QUANDO_FUTURO/.test(c))) return undefined;
     return diagnose(said, ref, diag).find((c) => /detrás de «quando» no va/.test(c) || (/aquí va el infinitivo: «([^»]+)»/.test(c) && ref.toLowerCase().includes(`per ${/aquí va el infinitivo: «([^»]+)»/.exec(c)![1]}`)));
   };

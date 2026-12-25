@@ -11,7 +11,7 @@ import { closeness, closest, distance, EITHER_PERSON, formal, likeness, NEAR_ENO
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
-import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms } from "./lexicon";
+import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms, isItalian } from "./lexicon";
 import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
@@ -242,11 +242,14 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       const voi = hr.some((y) => y.person === 4 && y.tense === "presente");
       if ([at.prev, at.prev2, at.prev3].includes("quando") && (!hw || pair)) return `Modo verbal: detrás de «quando» no va «${w}», que copia el «cuando ${hr[0].inf === "essere" ? "sea" : "venga"}» del español, sino el presente o el futuro: «${r}».`;
       if (!hw && voi && subj.some((c) => c.person === 5)) return `Modo verbal: «${w}» existe, pero es para «ustedes» muy formal (Loro) y hoy es raro. A varias personas se les habla de «voi»: «${r}».`;
+      if (!hw && !at.prev && !at.question && subj.some((c) => c.person === 2 && hr.some((y) => y.inf === c.inf && y.person === 1 && y.tense === "presente"))) return `Trato: «${w}» es la orden para usted (Lei). A un amigo (tú) se le dice «${r}».`;   // «Spenga la radio» (docs/loop/ronda-15-principiante.md, menor 2)
       if (!hw) return `Modo verbal: «${w}» existe, pero es otra forma (congiuntivo) de «${hr[0].inf}». Aquí va «${r}».`;
     }
     if (pair) {
       const { x, y } = pair;
       if (x.tense !== y.tense) return `Tiempo verbal: «${w}» es ${TENSE_ES[x.tense]} de «${y.inf}»; aquí va ${TENSE_ES[y.tense]}: «${r}».`;
+      // «Lasci un messaggio» por «lascia»: se dice qué es cada una, sin suponer si la frase cuenta algo o lo pide.
+      if (!at.prev && maybeImperative(x, at) && maybeImperative(y, at) && x.person !== y.person) { const [tu, lui] = x.person === 1 ? [w, r] : [r, w]; return `Las dos son de «${y.inf}» (${y.es}): «${lui}» es de él o ella y también la orden a un amigo (tú); «${tu}» es de tú y también la orden a usted (Lei). Aquí va «${r}».`; }
       if (maybeImperative(y, at) || maybeImperative(x, at)) return `Las dos son formas de «${y.inf}» (${y.es}), para personas distintas: aquí va «${r}», no «${w}».`;
       const of = (hits: VerbHit[]) => persons(hits.filter((h) => h.inf === y.inf && h.tense === y.tense));
       return `Conjugación de «${y.inf}» (${y.es}): «${w}» es la forma de ${of(hw!)}; aquí va la de ${of(hr)}: «${r}».`;
@@ -267,6 +270,9 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     : r.length < w.length ? `Aquí la consonante es simple: «${r}», no «${w}».` : `Las consonantes dobles van en otro lugar: «${r}», no «${w}».`;
   // «Questo medicamento» por «questa medicina»: cambió la palabra, y con la tuya la terminación está bien (docs/loop/ronda-12-profesor.md, I6).
   if (/^(?:quest|quell|nostr|vostr|mi|tu|su)[oaie]$/.test(w) && base(w) === base(r) && at.sameNext === false && !at.kinNext) return `La respuesta de la app lleva «${r}» porque usa otra palabra.`;
+  // «Parighi», «fachile», «ghiardino»: la «h» cambia el sonido. Decía «Terminación» y dejaba darla por buena (docs/loop/ronda-15-profesor.md, I2).
+  const h = hNote(w, r);
+  if (h) return `Ortografía: ${h}`;
   const stem = r.length - 1;
   if (stem >= 3 && w.length === r.length && base(w) === base(r) && /[aeioàò]$/.test(r) && /[aeioàò]$/.test(w)) {
     // Solo tras «essere» se sabe que lo que cambia es la concordancia con el sujeto («la casa è bella»). Fuera de ahí puede ser el trato, la persona…
@@ -277,6 +283,14 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (w === `e${r}` && /^s[^aeiouàèéìòù]/.test(r)) return `Ortografía: aquí no se pone «e» antes de «s» + consonante, como en español: «${r}», no «${w}».`;
   if (r.length >= 5 && w[0] === r[0] && !hw && !ctx.gloss?.(w) && ctx.tongue?.(w) !== "it" && (w.slice(-1) === r.slice(-1) || /[áíóú]$/.test(w)) && distance(w.replace("ñ", "gn"), r) <= (r.length >= 8 ? 2 : 1)) { const why = menteFix(w); return `Ortografía: se escribe «${r}» (escribiste «${w}»).${why?.good === r ? ` ${why.why}` : ""}`; }
   return undefined;
+}
+/** Solo cambia una «h» detrás de «c» o «g». Si lo escrito es otra palabra italiana («cuochi» y «cuoci»), no se afirma nada. */
+const bare = (w: string) => w.replace(/([cg])h(?=[eièéì])/g, "$1");
+export function hNote(w: string, r: string): string | undefined {
+  if (w === r || w.length < 4 || r.length < 4 || bare(w) !== bare(r) || isItalian(w)) return undefined;
+  const at = [...w].findIndex((c, i) => c !== r[i]), over = w.length > r.length, [c, v] = over ? [w[at - 1], w[at + 1]] : [r[at - 1], r[at + 1]];
+  const name = /^[A-Z]/.test(r) || /^(?:parigi|luigi|perugia|belgio|norvegia|germania|francia|grecia)$/.test(r) ? r[0].toUpperCase() + r.slice(1) : r, soft = c === "c" ? `«${c}${v}» suena como «ch${v}» en español` : `«${c}${v}» suena suave, como en «${v === "e" ? "gelato" : "giorno"}»`, hard = `«${c}h${v}» suena «${c === "c" ? "qu" : "gu"}${v}»`;
+  return over ? `se escribe «${name}», sin «h»: ${soft}; con «h», ${hard}.` : `se escribe «${name}», con «h»: ${hard}; sin ella, ${soft}.`;
 }
 /** «cerrato» → «cerrado», «sentati» → «sentados». */
 const spanishOf = (w: string): string => w.replace(/t([oaie])$/, (_m, v: string) => `d${({ i: "os", e: "as" } as Record<string, string>)[v] ?? v}`);
