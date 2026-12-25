@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-25 (93) — Loop: ronda 16 corregida, ronda 17 en medición (sin publicar)
+**Hecho:** ronda 16 (1 grave, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-16.md`. La lección de comparar (u11) ahora también practica «più… che», con diez frases reales de Tatoeba.
+**Decisiones:** «alla lavanderia» y «nella libreria» valen, con la nota de que lo habitual es «in». Un verbo inventado a la española («beves») ya no se puede dar por bueno. En el examen, la parte oral lleva una sola autoevaluación.
+**Comprobado:** web 3.763, raíz 29, Python 1.891, compilación 16,07 MB (tope 17), 150.000 frases reales de Tatoeba y las pantallas cambiadas a 375 px.
+**Pendiente:** ronda 17 y siguientes hasta dos limpias; decidir si la lección 33 (cinco verbos en una tabla) se parte en dos; publicar y desplegar el Worker solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-25 (92) — Loop: ronda 15 corregida, ronda 16 en medición (sin publicar)
 **Hecho:** ronda 15 (1 grave, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-15.md`.
 **Decisiones:** «prof», «autista», «dentista» y similares valen para los dos sexos (`EITHER_SEX` en `web/src/state/lexicon/index.ts`); en la prueba de A1 solo se da por vista una palabra que salió en «Descubre», en la lista o en otra lección, no la que salió solo en la práctica (`early` en `scripts/palabras_nuevas.py`); «Error típico» se reserva para lo que viene del español, y otra persona del mismo verbo se muestra como «Así no» (`web/src/state/otherPerson.ts`); los avisos de artículo muestran artículo y palabra juntos («una chiamata»).
