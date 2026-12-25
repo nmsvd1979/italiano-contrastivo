@@ -28,6 +28,7 @@ export function drill(verbs: Verb[], tense: AnyTense, n: number, seed: number, /
   for (let k = 0; out.length < n && k < n * 4; k++) {
     const verb = verbs[(seed + k * 7) % verbs.length], any = (seed + k * 5 + Math.floor(k / 6)) % 6;
     const person = THIRD_ONLY.test(verb.inf) ? (any < 3 ? 2 : 5) : any;   // «io piaccio», «noi succediamo»: casi nadie los dice
+    if (verb.inf === "morire" && tense === "passato" && person !== 2 && person !== 5) continue;   // «siamo morti»
     if (!out.some((p) => p.verb === verb && p.person === person)) out.push({ verb, tense, person, answer: formsOf(verb, tense, all)[person] });
   }
   return out;

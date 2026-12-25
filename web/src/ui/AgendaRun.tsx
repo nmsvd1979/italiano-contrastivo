@@ -24,7 +24,7 @@ export function AgendaRun({ agenda, onExit, seed: fixed }: { agenda: NonNullable
       <p><button type="button" className="primary" onClick={() => void listen()}><Icon name="voz" /> Escuchar a tu amiga</button></p>
       <details key={n}><summary>Ver lo que dice (si no lo entendiste)</summary><ul>{partnerLines.map((l) => <li key={l} lang="it">{l}</li>)}</ul></details>
       <h2>Tu agenda</h2>
-      <ul>{agenda.days.map((d, i) => <li key={d.it}><span lang="it">{d.it}</span>: {round.mineFree.includes(i) ? "libre" : "ocupado"}</li>)}</ul>
+      <ul className="agenda">{agenda.days.map((d, i) => <li key={d.it} data-free={round.mineFree.includes(i) ? "true" : undefined}><span lang="it">{d.it}</span><span>{round.mineFree.includes(i) ? "libre" : "ocupado"}</span></li>)}</ul>
       <p>
         {rec.phase === "idle" && <button type="button" onClick={() => void rec.start()}><Icon name="mic" /> Grabar mi propuesta</button>}
         {rec.phase === "recording" && <button type="button" onClick={rec.stop}>⏹ Terminar</button>}

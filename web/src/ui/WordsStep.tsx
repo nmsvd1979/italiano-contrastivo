@@ -4,10 +4,16 @@ import { FocusHead } from "./kit/FocusHead";
 import { SpeakButton } from "./SpeakButton";
 import { MatchItem } from "./MatchItem";
 import { falseFriendNote, GENDER_NOTE, sieveText, withArticle } from "../state/words";
-import { groupSteps, lessonGroups, saveGroup, savedGroup, shortGloss, type Word, type WordCard } from "../state/wordLesson";
+import { groupSteps, type LessonStep, lessonGroups, saveGroup, savedGroup, shortGloss, type Word, type WordCard } from "../state/wordLesson";
 import { playCue } from "../state/sound";
 
 const KIND: Record<string, string> = { "m|s": "masculino", "f|s": "femenino", "m|p": "masculino plural", "f|p": "femenino plural", "-|s": "masculino y femenino", "-|p": "plural" };
+
+/** «la pantalla (masculino)» confundía: si el género cambia respecto del español, se dice que es el italiano (docs/loop/ronda-15-principiante.md, menor 9). */
+const kindOf = (w: Word): string | undefined => {
+  const kind = KIND[`${w.gender}|${w.num}`], es = /^(?:(el|los|un)|(la|las|una))\s/.exec(w.gloss);
+  return kind && es && ((es[1] && w.gender === "f") || (es[2] && w.gender === "m")) && !/^el a|^el ha/.test(w.gloss) ? `en italiano es ${kind}` : kind;
+};
 
 /** La lista completa del tema, con significado y audio. Se puede tapar el significado para comprobar de memoria (no se califica). */
 export function WordList({ words }: { words: Word[] }) {
@@ -24,7 +30,7 @@ export function WordList({ words }: { words: Word[] }) {
             <br />
             {hide && !shown.has(w.form)
               ? <button type="button" onClick={() => toggle(w.form)}>Ver significado</button>
-              : <span>{w.gloss}{KIND[`${w.gender}|${w.num}`] && <small> ({KIND[`${w.gender}|${w.num}`]})</small>}
+              : <span>{w.gloss}{kindOf(w) && <small> ({kindOf(w)})</small>}
                   {w.sieve && <small className={`sieve ${w.sieve}`}> · {sieveText(w)}</small>}
                   {w.gdiv && <small className="note"> · ⚠ {GENDER_NOTE}</small>}
                   {w.ff && <small className="note"> · ⚠ Falso amigo: {w.note ?? falseFriendNote(w.form, w.gloss).replace(/^Falso amigo: /, "")}</small>}</span>}
@@ -45,9 +51,11 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
   const groups = useMemo(() => lessonGroups(words), [words]);
   const [group, setGroup] = useState(() => Math.min(savedGroup(unit.id), groups.length));
   const [step, setStep] = useState(0);
+  const [again, setAgain] = useState<LessonStep[]>([]);   // lo fallado del grupo vuelve una vez (docs/loop/ronda-15-principiante.md, menor 6)
   const [list, setList] = useState(false);
   const byId = useMemo(() => new Map((sentences ?? []).map((s) => [s.id, s])), [sentences]);
-  const steps = useMemo(() => (group < groups.length ? groupSteps(groups[group], words) : []), [groups, group, words]);
+  const first = useMemo(() => (group < groups.length ? groupSteps(groups[group], words) : []), [groups, group, words]);
+  const steps = [...first, ...again];
   const done = groups.slice(0, group).reduce((n, g) => n + g.length, 0);
 
   if (list || group >= groups.length) {
@@ -65,17 +73,20 @@ export function WordsStep({ unit, onFinish, exitHref = "#/", cards = {}, sentenc
       </div>
     );
   }
-  const next = () => {
-    if (step + 1 < steps.length) { setStep(step + 1); return; }
-    saveGroup(unit.id, group + 1); setGroup(group + 1); setStep(0);
+  const next = (ok = true) => {
+    const back = !ok && step < first.length;
+    if (back) setAgain([...again, first[step]]);
+    if (back || step + 1 < steps.length) { setStep(step + 1); return; }
+    saveGroup(unit.id, group + 1); setGroup(group + 1); setStep(0); setAgain([]);
   };
   const current = steps[step];
   return (
     <div className="wordlesson">
       <FocusHead progress={(done + (step / steps.length) * groups[group].length) / words.length} exitHref={exitHref} count={`${step + 1}/${steps.length}`} label={groups.length > 1 ? `Grupo ${group + 1} de ${groups.length}` : undefined} />
-      {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "") ?? ownExample(cards[current.word.form])} first={group === 0 && step === 0} total={words.length} onNext={next} onList={() => setList(true)} />}
-      {current.kind === "match" && <MatchItem key={`m${group}`} set={{ pairs: current.pairs }} onAnswer={next} />}
-      {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${current.kind}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={() => next()} />}
+      {(groups.length > 1 || step >= first.length) && <p className="runner-meta">{step >= first.length ? "Otra vez lo que falló" : `Grupo ${group + 1} de ${groups.length}`}</p>}
+      {current.kind === "card" && <Card key={current.word.form} word={current.word} card={cards[current.word.form]} example={byId.get(cards[current.word.form]?.ex ?? "") ?? ownExample(cards[current.word.form])} first={group === 0 && step === 0} total={words.length} onNext={() => next()} onList={() => setList(true)} />}
+      {current.kind === "match" && <MatchItem key={`m${group}`} set={{ pairs: current.pairs }} onAnswer={() => next()} />}
+      {(current.kind === "meaning" || current.kind === "listen") && <Quiz key={`${step}-${current.word.form}`} step={current} card={cards[current.word.form]} onNext={next} />}
     </div>
   );
 }
@@ -91,7 +102,7 @@ function Card({ word: w, card, example, first, total, onNext, onList }: { word: 
         {card?.e && <p className="pic" aria-hidden="true">{card.e}</p>}
         <p className="form" lang="it">{withArticle(w.form, w.art)}</p>
         <p><SpeakButton text={w.form} autoPlayAlways /></p>
-        <p className="gloss">{w.gloss}{KIND[`${w.gender}|${w.num}`] && <small> · {KIND[`${w.gender}|${w.num}`]}</small>}</p>
+        <p className="gloss">{w.gloss}{kindOf(w) && <small> · {kindOf(w)}</small>}</p>
         {w.gdiv && <p className="warn">⚠ {GENDER_NOTE}</p>}
         {w.ff && <p className="warn">⚠ Falso amigo: {w.note ?? falseFriendNote(w.form, w.gloss).replace(/^Falso amigo: /, "")}</p>}
         {w.sieve === "regular" && <p className="hint"><small>{sieveText(w)}</small></p>}

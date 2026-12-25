@@ -15,7 +15,7 @@ import { formatDuration, loadSamples } from "../state/timing";
 import { CapsuleScreen } from "./CapsuleScreen";
 import { fromDictations, fromItems, fromVoice, ItemRunner, type RunItem, type RunResult } from "./ItemRunner";
 import { DiloStep } from "./DiloStep";
-import { contrastCards } from "./kit/ContrastCard";
+import { contrastCards, takeaway } from "./kit/ContrastCard";
 import { ScoreRing, SessionSummary } from "./kit/SessionSummary";
 import { STRAND_OF_STEP } from "../state/strands";
 import { toneOf } from "./kit/ModuleMotif";
@@ -169,7 +169,7 @@ function StepDone({ views, view, step, done, pack, store }: { views: UnitView[];
   return (
     <main className="center fin" data-tone={tone}>
       <h1>{low ? "Terminaste la práctica" : "Paso completado ✓"}</h1>
-      <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} fixed={contrastCards(unit, pack, 1)[0]} />
+      <SessionSummary correct={done.correct} total={done.total} daySeconds={day?.seconds} newWords={day?.newWords} fixed={takeaway(unit, pack)} />
       {nextStep ? (
         <p>{low ? "Si algo no quedó claro, vuelve a leer la regla antes de seguir. " : ""}Siguiente: <strong>{STEP_LABEL[nextStep]}</strong> ({formatDuration(stepSeconds(unit, nextStep, pack, samples))}). Puedes seguir ahora o dejarlo para más tarde.</p>
       ) : null}

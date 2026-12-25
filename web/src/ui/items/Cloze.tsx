@@ -16,6 +16,7 @@ import { lessonError, registerNote } from "../../state/diagnose";
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
 const plain = (w: string) => w.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+const undouble = (w: string) => w.replace(/([b-df-hj-np-tv-z])\1/g, "$1");
 /** Pista para el segundo intento: no dice la palabra, solo cómo empieza y cuánto mide (si es muy corta, ni eso: sería regalarla). */
 export function clozeHint(answer: string, said = ""): string {
   const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
@@ -27,6 +28,8 @@ export function clozeHint(answer: string, said = ""): string {
     if (mine.length === good.length && mine[0] === good[0]) return "La primera palabra y el número de palabras están bien: revisa las demás.";
   }
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
+  // «Messagio» por «messaggio»: contar letras no dice qué falta (docs/loop/ronda-15-principiante.md, menor 10).
+  if (plain(s) !== plain(a) && undouble(plain(a)) === undouble(plain(s))) return plain(s).length < plain(a).length ? "Falta una letra: alguna consonante es doble y se oye más larga." : plain(s).length > plain(a).length ? "Sobra una letra: alguna consonante es simple." : "Revisa qué consonante es doble y cuál es simple.";
   // «D'accordo» tiene 8 letras y un apóstrofo: decir «9» daba la razón a «di accordo» (docs/loop/ronda-14-principiante.md, I1).
   const letters = a.replace(/[^\p{L}]/gu, "").length, mark = /['’]/.test(a) ? " y lleva apóstrofo" : "";
   if (plain(a) === plain(s) && a.toLowerCase() !== s.toLowerCase()) return "Las letras son esas: revisa el acento.";   // «te» por «tè»

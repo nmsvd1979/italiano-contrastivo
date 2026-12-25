@@ -14,6 +14,8 @@ import { SaveRecording } from "./SaveRecording";
 import { AgendaRun } from "./AgendaRun";
 import { NoVoiceNote } from "./kit/NoVoiceNote";
 import { clock, SpeakClock } from "./kit/ExamClock";
+import { useBackCloses } from "./kit/useBackCloses";
+import { useKeepInView } from "./kit/useKeepInView";
 import { stopSay, waitCurrentEnd } from "./speech";
 
 type View = { kind: "home" } | { kind: "agenda" } | { kind: "fluency"; reading: Reading } | { kind: "phrases" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "alphabet" };
@@ -36,8 +38,9 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
     opened.current = true;
     try { window.scrollTo(0, view.kind === "home" ? at.current : 0); } catch { /* sin ventana */ }
   }, [view]);
-  if (!sp) return <main><h1>Hablar</h1><p role="status">Todavía no hay prácticas de habla cargadas.</p></main>;
   const back = () => setView({ kind: "home" });
+  useBackCloses(view.kind !== "home", back);
+  if (!sp) return <main><h1>Hablar</h1><p role="status">Todavía no hay prácticas de habla cargadas.</p></main>;
   if (view.kind === "roleplay") return <RolePlayRun rp={view.rp} reading={(pack.readings ?? []).find((r) => r.id === view.rp.reading)!} store={store} onExit={back} />;
   if (view.kind === "task") return <TaskRun task={view.task} store={store} onExit={back} />;
   if (view.kind === "fluency") return <FluencyRun reading={view.reading} store={store} onExit={back} />;
@@ -56,6 +59,7 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
   const hint = (after: string[]) => { const m = missingBefore(after, done); return m.length ? `Mejor después de: ${m.map(titleOf).join("; ")}.` : "Ya viste lo que necesita."; };
   return (
     <main>
+      <p><a className="tap" href="#/practicar" style={{ textDecoration: "none" }}>‹ Práctica extra</a></p>
       <h1>Hablar</h1>
       <p>Oyes, hablas en voz alta y te autoevalúas. <strong>La app no mide tu pronunciación.</strong></p>
       <details className="how">
@@ -144,6 +148,8 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
   const again = useRef(0);   // cuántas veces repetiste un turno
   const logged = useRef(false);
   const rec = useRecorder();
+  const [noMic, setNoMic] = useState(false);   // si el micrófono falla una vez, los demás turnos no obligan a intentarlo
+  useEffect(() => { if (rec.problem) setNoMic(true); }, [rec.problem]);
   const turn = me ? turns[i] : undefined;
   const mine = !!turn && !!me?.includes(turn.speaker);
   useEffect(() => { // la otra voz habla sola al llegar su turno
@@ -154,6 +160,8 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
   const next = (repeat = false) => { gaps.current.push((Date.now() - mark.current) / 1000); mark.current = Date.now(); setReveal(false); if (rec.blob) voiced.current.add(i); rec.reset(); if (repeat) again.current += 1; else setI((x) => x + 1); };
   const restart = () => { gaps.current = []; voiced.current = new Set(); again.current = 0; logged.current = false; mark.current = Date.now(); setRatings([]); setReveal(false); setI(0); };
   const finished = me !== null && i >= turns.length;
+  const now = useKeepInView<HTMLDivElement>(`${i}·${me === null}·${finished}`);
+  useEffect(() => { if (finished || !i) window.scrollTo?.(0, 0); }, [finished, i]);
   useEffect(() => { // el tiempo de la vuelta suma una sola vez a «Escribir y hablar»
     if (finished && !logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); onComplete?.(voiced.current.size * 2 >= ratings.length); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -190,11 +198,12 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
       <p className="runner-meta">Turno {i + 1} de {turns.length} · tú eres «{me.find((x) => x === t.speaker) ?? me[turns.slice(0, i + 1).some((x) => x.speaker === me[1]) ? 1 : 0]}»</p>
       <div className="reading chat rp-thread">
         {past.map((p, k) => (
-          <div key={k} className="line past" data-side={me.includes(p.speaker) ? "r" : "l"}>
+          <div key={k} className={k === past.length - 1 ? "line" : "line past"} data-side={me.includes(p.speaker) ? "r" : "l"}>
             <span className="speaker">{me.includes(p.speaker) ? "Tú" : p.speaker}</span>
             <div className="bubble"><span lang="it" className="it">{p.sentence.it}</span><span className="es">{p.sentence.es}</span></div>
           </div>
         ))}
+        <div className="rp-now" ref={now}>
         {!mine ? (
           <div className="line" data-side="l">
             <span className="speaker">{t.speaker}</span>
@@ -224,13 +233,15 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
             )}
           </>
         )}
+        </div>
       </div>
       <div className="actions-bottom">
         {!mine ? (
           <button type="button" className="primary block" onClick={() => next()}>Continuar</button>
         ) : !reveal ? (
           <div className="rp-dock">
-            {rec.phase === "idle" && <button type="button" className="primary block" onClick={() => void rec.start()}><Icon name="mic" /> Grabarme</button>}
+            {rec.phase === "idle" && noMic && <button type="button" className="primary block" onClick={() => { setReveal(true); void player(t.sentence.it); }}>Ya lo dije · ver cómo se dice</button>}
+            {rec.phase === "idle" && <button type="button" className={noMic ? "block" : "primary block"} onClick={() => { setNoMic(false); void rec.start(); }}><Icon name="mic" /> {noMic ? "Intentar grabarme" : "Grabarme"}</button>}
             {rec.phase === "recording" && <button type="button" className="primary block" onClick={rec.stop}>⏹ Terminar</button>}
             {rec.phase === "done" && (
               <>
@@ -287,7 +298,7 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
       <main className="center">
         <p className="eyebrow" lang="it">{task.title}</p>
         <h1>Listo</h1>
-        <p>{recorded ? <>Hablaste <strong>{clock(spokenSecs)}</strong>; el tiempo ya se sumó a «Escribir y hablar».</> : "Esta vez no quedó grabado, así que el tiempo no se suma."}</p>
+        <p>{recorded ? <>Hablaste <strong>{clock(spokenSecs)}</strong>; el tiempo ya se sumó a «Escribir y hablar».</> : "Esta vez no quedó grabado: la app no sabe cuánto hablaste, así que no suma tiempo."}</p>
         {met.length > 0 ? (
           <section className="learned" aria-label="Lo que lograste">
             <h2>Lo que lograste ({met.length} de {points.length})</h2>
@@ -422,21 +433,22 @@ export function PhrasesPanel({ phrases, onExit, only }: { phrases: NonNullable<S
   const toggle = (k: string) => setShown((s) => { const n = new Set(s); if (n.has(k)) n.delete(k); else n.add(k); return n; });
   return (
     <main>
+      <p className="back"><button type="button" className="link" onClick={onExit}>‹ Volver</button></p>
       <h1>{phrases.title}</h1>
       <p>{phrases.intro_es}</p>
       {phrases.groups.filter((g) => !only || only.includes(g.id)).map((g) => (
         <section key={g.id} aria-label={g.title}>
           <h2>{g.title}</h2>
-          <ul className="library">
+          <ul className="phraselist">
             {g.items.map((p) => (
               <li key={p.it}>
-                <p className="big">{p.es}</p>
+                <p><strong>{p.es}</strong></p>
                 <button type="button" aria-expanded={shown.has(p.it)} onClick={() => { toggle(p.it); if (!shown.has(p.it)) void player(p.it); }}>{shown.has(p.it) ? "Ocultar" : "Ver cómo se dice"}</button>
                 {shown.has(p.it) && <p lang="it" className="big">{p.it} <button type="button" className="mini" aria-label={`Escuchar: ${p.it}`} onClick={() => void player(p.it)}><Icon name="voz" /></button></p>}
               </li>
             ))}
           </ul>
-          <p><small>{g.missing_es} Fuente: {g.source.book} ({g.source.authors}), {g.source.license}, <a href={g.source.url} target="_blank" rel="noopener noreferrer">{g.source.chapter}</a>. Traducciones: IA, sin revisar por un nativo.</small></p>
+          <p><small>{/Claude/.test(g.source.authors) ? <>{g.missing_es}</> : <>{g.missing_es} Fuente: {g.source.book} ({g.source.authors}), {g.source.license}, <a href={g.source.url} target="_blank" rel="noopener noreferrer">{g.source.chapter}</a>. Traducciones: IA, sin revisar por un nativo.</>}</small></p>
         </section>
       ))}
       <p><button type="button" onClick={onExit}>‹ Volver</button></p>

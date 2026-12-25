@@ -11,7 +11,7 @@ const unit = (over: Partial<Unit> = {}) => ({ id: "u01", codes: ["ERR_PRESENT_ES
 
 describe("tarjeta de contraste", () => {
   it("contrastCards arma antes/cambio/después con la frase y su traducción", () => {
-    expect(contrastCards(unit(), pack, 1)).toEqual([{ id: "s1", es: "¿Tú eres Tom?", before: "Tu ", changed: "sei", after: " Tom?", wrong: "siete", soundOnly: false, vocab: false, author: "a1" }]);
+    expect(contrastCards(unit(), pack, 1)).toEqual([{ id: "s1", es: "¿Tú eres Tom?", before: "Tu ", changed: "sei", after: " Tom?", wrong: "siete", soundOnly: false, vocab: false, person: false, author: "a1" }]);
   });
   it("devuelve como máximo 3 y lista vacía si la unidad no tiene divergencias", () => {
     expect(contrastCards(unit(), pack)).toHaveLength(3);

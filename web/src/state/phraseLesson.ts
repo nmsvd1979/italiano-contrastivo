@@ -27,10 +27,12 @@ export const PHRASES_MAX = 8, CHUNK = 4, LINE_MAX_WORDS = 7, DIALOGUE_MAX = 4, A
 const words = (it: string) => it.trim().split(/\s+/).length;
 const norm = (it: string) => it.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, "").trim();
 
+/** «Verdi: vu, e, erre, di, i.»: deletrear un apellido ajeno no es una frase para usar, y se reconocía por el apellido (docs/loop/ronda-15-principiante.md, menor 7). */
+const SPELLED = /^\p{L}+:(?:\s+\p{L}{1,5},){3,}/u;
 /** Hasta 8 frases: primero las del cuadro de frases útiles del módulo (máximo 6), luego las líneas cortas de su texto de entrada. */
 export function keyPhrases(module: CourseModule, reading: Reading | undefined, speaking: Speaking | null | undefined): Phrase[] {
   const out: Phrase[] = [];
-  const add = (p: Phrase) => { if (p.it && p.es && !out.some((x) => norm(x.it) === norm(p.it))) out.push({ it: p.it, es: p.es }); };
+  const add = (p: Phrase) => { if (p.it && p.es && !SPELLED.test(p.it) && !out.some((x) => norm(x.it) === norm(p.it))) out.push({ it: p.it, es: p.es }); };
   for (const g of speaking?.phrases?.groups ?? []) if (module.phrase_groups.includes(g.id)) for (const p of g.items) if (out.length < 6) add(p);
   const full = out.length >= 6;   // con el cuadro completo, las líneas del narrador («Carlo non ha una sorella») no ayudan a la situación
   const chosen = KEY_LINES[module.id];

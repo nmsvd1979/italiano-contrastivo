@@ -46,7 +46,8 @@ export function groupSteps(group: Word[], all: Word[]): LessonStep[] {
   const distinct = group.filter((w, i) => group.findIndex((x) => shortGloss(x.gloss) === shortGloss(w.gloss)) === i);
   const match: LessonStep[] = distinct.length >= 3 ? [{ kind: "match", pairs: distinct.map((w) => [w.form, shortGloss(w.gloss)]) }] : [];
   const glosses = [...group, ...all].map((w) => shortGloss(w.gloss)), forms = [...group, ...all].map((w) => w.form);
-  const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0
+  const same = (w: Word) => shortGloss(w.gloss).toLowerCase() === w.form.toLowerCase();   // «internet» = «internet»: preguntar qué significa es regalar la respuesta
+  const quiz: LessonStep[] = group.map((word, i) => (i % 2 === 0 && !same(word)
     ? { kind: "meaning", word, options: options(shortGloss(word.gloss), glosses, i + 1, sameSense, group.map((w) => shortGloss(w.gloss))) }
     : { kind: "listen", word, options: options(word.form, forms, i + 1, undefined, group.map((w) => w.form)) }));
   // En otro orden que las tarjetas: si no, se acertaba «escucha y elige» sin escuchar (docs/loop/ronda-07-principiante.md, M5).

@@ -97,7 +97,8 @@ export function ModuleScreen({ view, pack }: { view: ModuleView; pack: ContentPa
     ) },
     texts || links ? { id: "textos", title: links ? (texts ? "Video y textos" : "Video") : MODULE_STEP_LABEL.textos, strand: "entrada", state: texts ? stateOf("textos") : seen > 0 ? "done" : "todo", href: texts?.open ? `#/modulo/${module.id}/textos` : undefined, body: (
       <>
-        {texts && <small>{texts.done ? "Textos de la app leídos · repetir" : `${textCount - textosMissing(module, progress).length} de ${textCount} textos de la app`}</small>}
+        {texts && <small>{texts.done ? "Textos para leer: hechos · repetir" : `Textos para leer: ${textCount - textosMissing(module, progress).length} de ${textCount}, dentro de este paso`}</small>}
+        {texts && links && links.video.length > 0 && <small>Videos de internet:</small>}
         {texts && !texts.open && !texts.done && !locked && <small>Los textos se abren cuando termines lo anterior.</small>}
         {links && (links.video.length ? <Links links={links.video} module={module.id} mode="video" done={progress.done} open={!locked} /> : <small>{links.no_video_es}</small>)}
       </>

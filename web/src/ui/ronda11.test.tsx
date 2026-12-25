@@ -46,7 +46,7 @@ it("Hablar: cada subpantalla abre arriba y al volver la lista queda donde estaba
     Object.defineProperty(window, "scrollY", { value: 1975, configurable: true });
     fireEvent.click(screen.getByRole("button", { name }));
     expect(scrollTo).toHaveBeenLastCalledWith(0, 0);
-    fireEvent.click(screen.getByRole("button", { name: "‹ Volver" }));
+    fireEvent.click(screen.getAllByRole("button", { name: "‹ Volver" })[0]);
     expect(scrollTo).toHaveBeenLastCalledWith(0, 1975);
   }
 });

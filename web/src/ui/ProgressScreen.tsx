@@ -94,7 +94,7 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
             <p><a className="button primary" href="#/debiles">Practicar esto</a></p>
           </>
         ) : <p>Ningún tema por debajo del 80 % en las últimas 3 semanas.</p>}
-        <p><small>Cuenta solo tu primer intento en cada ejercicio, de los últimos 21 días.</small></p>
+        <p><small>Cuenta solo tu primer intento en cada ejercicio, de los últimos 21 días. Los dictados no entran: ahí puedes fallar por el oído.</small></p>
       </section>}
       {trend.length > 0 && <section aria-label="Pruebas diferidas">
         <h2>Lo que recuerdas</h2>

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import type { ContentPack, Reading } from "../content/load";
 import { finishFreeReading, freeReadings, readingWordCount, readSummary } from "../state/leerMas";
 import type { DayProgress, Store } from "../state/store";
-import { ReadingStep } from "./ReadingStep";
+import { type MissedAnswer, MissedAnswers, ReadingStep } from "./ReadingStep";
 import { useStrandTimer } from "./kit/useStrandTimer";
 
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
@@ -42,6 +42,7 @@ export function LeerMasScreen({ pack, store }: { pack: ContentPack; store: Store
 export function FreeReadingScreen({ pack, store, id }: { pack: ContentPack; store: Store; id: string }) {
   const [added, setAdded] = useState<number | null>(null);
   const [score, setScore] = useState<[number, number]>([0, 0]);
+  const [lost, setLost] = useState<MissedAnswer[]>([]);
   useStrandTimer(store, "entrada", added === null);
   const reading: Reading | undefined = freeReadings(pack).find((r) => r.id === id);
   if (!reading) return <main><p>No encuentro esa lectura.</p><p><a className="button" href="#/leer">Volver a Leer más</a></p></main>;
@@ -51,6 +52,7 @@ export function FreeReadingScreen({ pack, store, id }: { pack: ContentPack; stor
         <h1>Lectura terminada</h1>
         {score[1] > 0 && <p>Respondiste bien {score[0]} de {score[1]} preguntas.</p>}
         <p>{added > 0 ? `Sumaste ${added.toLocaleString("es")} palabras leídas.` : "Ya la habías leído: releer sirve, pero no suma palabras."}</p>
+        <MissedAnswers items={lost} />
         <div className="actions-bottom" style={{ gap: 10 }}>
           <a className="button primary" style={{ flex: 1 }} href="#/leer">Otra lectura</a>
           <a className="button" style={{ flex: 1 }} href="#/practicar">Práctica extra</a>
@@ -58,5 +60,5 @@ export function FreeReadingScreen({ pack, store, id }: { pack: ContentPack; stor
       </main>
     );
   }
-  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref="#/leer" learnerLevel={reading.level} onFinish={(correct, total) => { setScore([correct, total]); void finishFreeReading(store, reading, new Date()).then(setAdded); }} /></main>;
+  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref="#/leer" learnerLevel={reading.level} onFinish={(correct, total, missed) => { setScore([correct, total]); setLost(missed ?? []); void finishFreeReading(store, reading, new Date()).then(setAdded); }} /></main>;
 }

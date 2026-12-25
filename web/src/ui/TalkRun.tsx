@@ -7,7 +7,7 @@ import type { Store } from "../state/store";
 import { FocusHead } from "./kit/FocusHead";
 import { useRecorder } from "./recorder";
 
-const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.max(0, Math.ceil(s) % 60)).padStart(2, "0")}`;
+const mmss = (s: number) => { const t = Math.max(0, Math.ceil(s)); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };   // redondeado antes de partirlo: a 59,8 s decía 0:00
 const label = (s: number) => (s >= 60 && s % 60 === 0 ? `${s / 60} min` : s >= 60 ? `${Math.floor(s / 60)} min ${s % 60} s` : `${s} s`);
 
 /**

@@ -97,7 +97,7 @@ function PartialDictation({ sentence, onAnswer }: { sentence: PackSentence; onAn
           const k = blanks.indexOf(i);
           if (k < 0) return <span key={i}>{p}</span>;
           const tail = p.slice(bare(p).length + p.indexOf(bare(p)));
-          return <span key={i}>{p.slice(0, p.indexOf(bare(p)))}<input type="text" lang="it" aria-label={`Palabra ${k + 1}`} size={Math.max(3, bare(p).length)} value={vals[k]} disabled={verdict !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
+          return <span key={i}>{p.slice(0, p.indexOf(bare(p)))}<input type="text" lang="it" aria-label={`Palabra ${k + 1}`} size={Math.max(3, bare(p).length, (vals[k] ?? "").length + 1)} value={vals[k]} disabled={verdict !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false}
             onChange={(e) => setVals((v) => v.map((x, j) => (j === k ? e.target.value : x)))} />{tail}</span>;
         })}
       </p>

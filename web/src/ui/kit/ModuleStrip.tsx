@@ -11,7 +11,7 @@ export function ModuleStrip({ view }: { view: ModuleView }) {
   return (
     <ol className="strip" aria-label="Etapas del módulo">
       {stageStates(view).map((s) => (
-        <li key={s.id} data-state={s.state}><i aria-hidden="true" /><span>{s.label}</span></li>
+        <li key={s.id} data-state={s.state}><i aria-hidden="true" /><span>{s.label.replace(" y ", "\u00a0y ")}</span></li>
       ))}
     </ol>
   );

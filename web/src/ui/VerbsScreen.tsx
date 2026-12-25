@@ -1,5 +1,6 @@
 import { MissedList } from "./kit/MissedList";
 import { useMemo, useState } from "react";
+import { useBackCloses } from "./kit/useBackCloses";
 import { bothGenders, drill, formsOf, GROUP_LABEL, GROUP_ORDER, passato, sameVerbForm, TENSE_LABEL, THIRD_ONLY, withoutPronoun, type AnyTense, type Tense, type Verb, type VerbsDoc } from "../state/verbs";
 import { playCue } from "../state/sound";
 import { diagnose } from "../state/diagnose";
@@ -32,6 +33,7 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
   const [tense, setTense] = useState<Tense | "passato">("presente");
   const [practice, setPractice] = useState<{ verbs: Verb[]; tense: AnyTense; seed: number } | null>(null);
   const [find, setFind] = useState("");
+  useBackCloses(practice !== null, () => setPractice(null));
   if (!doc) return <main><h1>Verbos</h1><p>Las tablas de verbos no están en este paquete de contenido.</p><p><a className="button" href="#/practicar">Volver a Práctica extra</a></p></main>;
   if (practice) return <VerbDrill key={practice.seed} doc={doc} {...practice} onExit={() => setPractice(null)} onMore={() => setPractice({ ...practice, seed: practice.seed + 10 })} />;
   const verb = doc.verbs.find((v) => v.inf === open);
@@ -78,7 +80,9 @@ export function VerbsScreen({ doc }: { doc?: VerbsDoc }) {
 
 /** «Conjuga»: ves el pronombre y el infinitivo y escribes la forma. Diez por tanda; al fallar se ve la forma y la tabla entera. */
 export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }: { doc: VerbsDoc; verbs: Verb[]; tense: AnyTense; seed: number; onExit: () => void; onMore?: () => void; size?: number }) {
-  const prompts = useMemo(() => drill(verbs, tense, size, seed, doc.verbs), [verbs, tense, size, seed, doc]);
+  const first = useMemo(() => drill(verbs, tense, size, seed, doc.verbs), [verbs, tense, size, seed, doc]);
+  const [retry, setRetry] = useState<typeof first>([]);   // lo fallado vuelve una vez al final, como en Transformar
+  const prompts = [...first, ...retry];
   const [i, setI] = useState(0);
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<boolean | null>(null);
@@ -87,18 +91,19 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }
   if (i >= prompts.length) {
     return (
       <main className="center fin">
-        <h1>{right === prompts.length ? "¡Todas bien!" : "Tanda terminada"}</h1>
-        <p>Conjugaste bien {right} de {prompts.length}.</p>
+        <h1>{right === first.length ? "¡Todas bien!" : "Tanda terminada"}</h1>
+        <p>Conjugaste bien a la primera {right} de {first.length}.</p>
         <MissedList items={missed} />
-        <div className="actions-bottom"><button type="button" className="primary block" onClick={onExit}>Volver a los verbos</button>{onMore && <button type="button" className="block" onClick={onMore}>Otra tanda</button>}</div>
+        <div className="actions-bottom">{onMore && <button type="button" className="primary block" onClick={onMore}>Otra tanda</button>}<button type="button" className={onMore ? "block" : "primary block"} onClick={onExit}>Volver a los verbos</button></div>
       </main>
     );
   }
   const p = prompts[i];
-  const check = () => { const ok = sameVerbForm(value, p.answer, p.person); setChecked(ok); if (ok) setRight(right + 1); else setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = sameVerbForm(value, p.answer, p.person); setChecked(ok); if (i >= first.length) { playCue(ok ? "ok" : "bad"); return; } if (ok) setRight(right + 1); else setRetry([...retry, p]); if (!ok) setMissed([...missed, { it: `${doc.persons[p.person]} ${p.answer}`, es: `${p.verb.inf}: ${p.verb.es}` }]); playCue(ok ? "ok" : "bad"); };
   return (
     <main className="focus">
-      <FocusHead progress={i / prompts.length} exitHref="#/verbos" onExit={onExit} />
+      <FocusHead progress={i / prompts.length} count={`${i + 1} / ${prompts.length}`} exitHref="#/verbos" onExit={onExit} />
+      {i >= first.length && <p className="runner-meta">Otra vez lo que falló</p>}
       <div className="item">
         <div className="ask"><p className="eyebrow">Conjuga en {tenseName(tense)}</p><p className="es" lang="it">{doc.persons[p.person]} · {p.verb.inf}</p><p><small>{p.verb.es}</small></p></div>
         <input lang="it" aria-label="La forma conjugada" value={value} disabled={checked !== null} autoCapitalize="off" autoCorrect="off" spellCheck={false} style={{ width: "100%" }}

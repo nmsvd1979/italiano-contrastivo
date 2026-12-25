@@ -10,6 +10,7 @@ import { addDaySeconds } from "../state/strands";
 import { finishChat } from "../state/progress";
 import type { Store } from "../state/store";
 import { Icon } from "./kit/Icon";
+import { useKeepInView } from "./kit/useKeepInView";
 import { useRecorder } from "./recorder";
 import { stopSay } from "./speech";
 
@@ -28,6 +29,8 @@ export function ChatScreen({ pack, store, moduleId }: { pack: ContentPack; store
   return <ChatRun key={module.id} module={module} store={store} pack={pack} />;
 }
 
+let picked: string | undefined;   // la situación elegida en la lista: al terminar se vuelve a la lista, y si entraste desde el módulo, al módulo
+
 function ChatPicker({ modules }: { modules: CourseModule[] }) {
   const levels = [...new Set(modules.map((m) => m.level))];
   return (
@@ -38,7 +41,7 @@ function ChatPicker({ modules }: { modules: CourseModule[] }) {
       {levels.map((lv) => (
         <section key={lv}>
           <h2>{lv}</h2>
-          <ul className="chat-pick">{modules.filter((m) => m.level === lv).map((m) => <li key={m.id}><a className="button block" href={`#/conversar/${m.id}`}>{m.title}</a></li>)}</ul>
+          <ul className="chat-pick">{modules.filter((m) => m.level === lv).map((m) => <li key={m.id}><a className="button block" href={`#/conversar/${m.id}`} onClick={() => { picked = m.id; }}>{m.title}</a></li>)}</ul>
         </section>
       ))}
     </main>
@@ -77,8 +80,10 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
   const gaps = useRef<number[]>([]);
   const mark = useRef(Date.now());
   const logged = useRef(false);
-  const end = useRef<HTMLDivElement>(null);
+  const last = useKeepInView<HTMLDivElement>(`${msgs.length}·${busy}·${problem}`);
   const on = !!loadAi();
+  const [back] = useState(() => (picked === module.id ? { href: "#/conversar", label: "Elegir otra situación" } : { href: `#/modulo/${module.id}`, label: "Volver al módulo" }));
+  useEffect(() => { picked = undefined; }, []);
 
   const ask = async (history: Msg[]) => {
     setBusy("ai"); setProblem(null);
@@ -99,7 +104,6 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
     }
   };
   useEffect(() => { if (on) void ask([]); return () => stopSay(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { end.current?.scrollIntoView?.({ block: "end" }); }, [msgs, busy]);
   useEffect(() => { // lo grabado se transcribe y queda en el cuadro para que lo revises antes de enviarlo
     if (!rec.blob) return;
     let alive = true;
@@ -119,7 +123,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
     void ask([...msgs, { who: "me", it, errors: [] }]);
   };
   const finish = () => {
-    if (!msgs.some((m) => m.who === "me")) { stopSay(); window.location.hash = `#/modulo/${module.id}`; return; }   // sin escribir nada no hay resumen ni minutos
+    if (!msgs.some((m) => m.who === "me")) { stopSay(); window.location.hash = back.href; return; }   // sin escribir nada no hay resumen ni minutos
     if (!logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); void finishChat(store, new Date()); }
     stopSay(); setEnded(true);
   };
@@ -170,18 +174,20 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
         )}
         {unseen > 0 && own.length === 0 && <p><small>La app tampoco reconoce errores ahí, pero solo conoce los más típicos: no significa que esté bien.</small></p>}
         <div className="actions-bottom">
-          <a className="button primary block" href={`#/modulo/${module.id}`}>Volver al módulo</a>
+          <a className="button primary block" href={back.href}>{back.label}</a>
         </div>
       </main>
     );
   }
+  const newest = busy === "ai" || problem ? -1 : msgs.length - 1;   // lo que hay que tener a la vista: el aviso, «Escribiendo…» o el último mensaje
   return (
     <main className="rp-chat chat-ai">
+      <p><a className="tap" href={back.href} style={{ textDecoration: "none" }}>‹ {back.label}</a></p>
       <p className="runner-meta">Conversar con la IA · {module.title}</p>
       <p className="note"><small>Hablas con una IA, no con una persona: puede equivocarse y nada lo revisó un nativo. Lo que escribes o dices se envía a la IA para que te responda.</small></p>
       <div className="reading chat rp-thread">
         {msgs.map((m, k) => m.who === "ai" ? (
-          <div key={k} className="line" data-side="l">
+          <div key={k} ref={k === newest ? last : undefined} className="line" data-side="l">
             <span className="speaker">IA</span>
             <div className="bubble">
               <span lang="it" className="it">{m.it}</span>
@@ -193,7 +199,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
             </div>
           </div>
         ) : (
-          <div key={k} className="line" data-side="r">
+          <div key={k} ref={k === newest ? last : undefined} className="line" data-side="r">
             <span className="speaker">Tú</span>
             <div className="bubble"><span lang="it" className="it">{m.it}</span></div>
             {m.errors.length > 0 && (
@@ -209,11 +215,15 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
             )}
           </div>
         ))}
-        {busy === "ai" && <div className="line" data-side="l" role="status"><span className="speaker">IA</span><div className="bubble"><span className="es">Escribiendo…</span></div></div>}
-        <div ref={end} />
+        {busy === "ai" && <div ref={last} className="line" data-side="l" role="status"><span className="speaker">IA</span><div className="bubble"><span className="es">Escribiendo…</span></div></div>}
       </div>
       {rec.problem && <p role="alert" className="alert">{rec.problem.replace(/: dilo en voz alta igualmente\.?/, "").replace(/\.$/, "")}. Escríbelo.</p>}
-      {problem && <p role="alert" className="alert">{problem} {busy === null && msgs[msgs.length - 1]?.who !== "ai" && <button type="button" className="mini" onClick={() => void ask(msgs)}>Reintentar</button>}</p>}
+      {problem && (
+        <div ref={last} role="alert" className="note">
+          <p>{problem.replace(/ Puedes seguir sin ella; tu avance no cambia\.?/, "")} Esta charla necesita la IA; los juegos de roles no.</p>
+          <p className="chips">{busy === null && msgs[msgs.length - 1]?.who !== "ai" && <button type="button" onClick={() => void ask(msgs)}>Reintentar</button>}<a className="button" href="#/hablar">Practicar sin IA</a></p>
+        </div>
+      )}
       <div className="actions-bottom">
         <div className="rp-dock">
           {over || mine.length >= SUGGEST_END ? (

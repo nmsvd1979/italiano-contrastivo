@@ -56,7 +56,18 @@ function TextAgain({ reading }: { reading: Reading }) {
 
 /** Una pregunta fallada: la consigna, la respuesta y la frase del texto que la da. */
 export type MissedAnswer = { ask: string; answer: string; it?: string };
-export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false }: {
+/** Las preguntas que no salieron, con la respuesta y la frase del texto donde estaba. */
+export function MissedAnswers({ items }: { items: MissedAnswer[] }) {
+  return items.length === 0 ? null : <section className="learned" aria-label="Lo que falló"><h2>Lo que no salió</h2><ul>{items.map((m) => <li key={m.ask}><span>{m.ask}</span><small>{m.answer}{m.it && <>: «<span lang="it">{m.it}</span>»</>}</small></li>)}</ul></section>;
+}
+/** «la» — «la»: igual que en español, aunque la clasificación diga que hay que aprenderla. */
+const alike = (form: string, w?: ReadingWord): ReadingWord | undefined => {
+  const plain = (t: string) => t.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  return w && !w.ff && w.k !== "transparente" && plain(w.g) === plain(form) ? { ...w, k: "transparente" } : w;
+};
+export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false, upTo = 1 }: {
+  /** Hasta dónde llena la barra, si después viene otra parte (las frases clave de la Entrada). */
+  upTo?: number;
   reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number, missed: MissedAnswer[]) => void; exitHref?: string;
   /** Entrada del módulo: una de las preguntas se responde escribiendo en italiano y se compara con la frase del texto. */
   writeAnswer?: boolean;
@@ -111,7 +122,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   if (phase === "read") {
     return (
       <div>
-        <FocusHead progress={0.1} exitHref={exitHref} />
+        <FocusHead progress={0.1 * upTo} exitHref={exitHref} />
         <h2 lang="it">{reading.title}</h2>
         {!hideTranslation && aboveLevel(reading, learnerLevel) && (
           <p className="note"><small>⚠ Texto de nivel {reading.level}, un poco por encima del tuyo: puede traer formas que todavía no viste. Usa la traducción de cada frase; no hace falta entenderlo todo.</small></p>
@@ -152,7 +163,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                   <span className="sentence-tokens" lang="it">
                     {s.it.split(/([A-Za-zÀ-ÖØ-öø-ÿ]+)/).map((part, k, parts) => {
                       const name = /^\p{Lu}/u.test(part) && k > 1 && !/[.!?:«"]\s*$/.test(parts[k - 1]);   // «Rossi»: un nombre no es una palabra que haya que aprender
-                      const found = words[part.toLowerCase()];
+                      const found = alike(part, words[part.toLowerCase()]);
                       const w = (name && found?.k === "opaca") || (part.length === 1 && /^['’]/.test(parts[k + 1] ?? "")) ? undefined : found;   // la «l» de «l'antipasto» no es un botón: quedaba separada
                       return k % 2 === 1 && w
                         ? <button key={k} type="button" className="tok" data-k={w.k} aria-pressed={picked1?.i === i && picked1.w === part.toLowerCase()} onClick={() => setPicked1({ i, w: part.toLowerCase() })}>{part}</button>
@@ -161,7 +172,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
                   </span>{" "}
                   <button type="button" className="mini" aria-expanded={shown.has(i)} onClick={() => toggle(i)}>Traducción</button>
                   {picked1?.i === i && (() => {
-                    const w = words[picked1.w];
+                    const w = alike(picked1.w, words[picked1.w])!;
                     return (
                       <span className="wordcard" role="status">
                         <strong lang="it">{picked1.w}</strong> — {w.g}
@@ -193,7 +204,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
     const warnings = revealed ? detectErrors(typed) : [];
     return (
       <div>
-        <FocusHead progress={0.2 + 0.8 * (q / reading.questions.length)} exitHref={exitHref} />
+        <FocusHead progress={(0.2 + 0.8 * (q / reading.questions.length)) * upTo} exitHref={exitHref} />
         <p className="runner-meta">Pregunta {q + 1} de {reading.questions.length}</p>
         <div className="ask">
           <p className="eyebrow">Responde en italiano, con una frase corta</p>
@@ -227,7 +238,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   }
   return (
     <div>
-      <FocusHead progress={0.2 + 0.8 * (q / reading.questions.length)} exitHref={exitHref} />
+      <FocusHead progress={(0.2 + 0.8 * (q / reading.questions.length)) * upTo} exitHref={exitHref} />
       <p className="runner-meta">Pregunta {q + 1} de {reading.questions.length}</p>
       <h2>{question.prompt_es}</h2>
       <ul className="options">

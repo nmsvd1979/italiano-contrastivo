@@ -143,7 +143,10 @@ function lessonRow(plan: TodayPlan, day: DayProgress, pack: ContentPack, samples
     : [{ label: MODULE_STEP_LABEL[module!.step], seconds: module!.seconds }];
   const href = unit ? `#/unidad/${unit.view.unit.id}/${unit.step}` : `#/modulo/${module!.view.module.id}/${module!.step}`;
   const title = unit ? unit.view.unit.title : module!.view.module.title;
-  if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: "Hecho hoy", minutes: min(spent), href, done: true };
+  // Si lo de hoy fue otra lección, no se da por hecha la que tocaba (docs/loop/ronda-15-disenador.md, menor 12).
+  const at = (id?: string) => pack.course.units.findIndex((u) => u.id === id), studied = (day.stepsDone ?? []).flatMap((k) => /^(u\d+):/.exec(k)?.[1] ?? []);
+  const touched = !unit || !studied.length || studied.some((id) => at(id) <= at(unit.view.unit.id)) || studied.length < (day.stepsDone ?? []).length;
+  if (spent > 0 && (left < MIN_BLOCK || steps[0].seconds > left + FIT_SLACK)) return { id: "leccion", label: "Lección", subtitle: touched ? "Hecho hoy" : "Tu tiempo de lección de hoy ya está", minutes: min(spent), href, done: true };
   const fit: typeof steps = [];
   let acc = 0;
   for (const s of steps) { if (fit.length && acc + s.seconds > left + Math.max(FIT_SLACK, (left - acc) / 2)) break;   /* si queda mucho hueco, cabe un paso algo más largo: el plan de 45 min no puede sumar 29 */ fit.push(s); acc += s.seconds; }
