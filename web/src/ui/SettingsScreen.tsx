@@ -11,7 +11,7 @@ import { AiSettings } from "./AiSettings";
 
 const installed = () => { try { return window.matchMedia("(display-mode: standalone)").matches || (navigator as unknown as { standalone?: boolean }).standalone === true; } catch { return false; } };
 
-type Notice = { kind: "ok" | "error"; text: string };
+type Notice = { kind: "ok" | "error"; text: string; /** Junto a qué botón se muestra; sin esto, al pie. */ near?: "copia" };
 
 export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly: boolean }) {
   const [notice, setNotice] = useState<Notice | null>(null);
@@ -63,10 +63,10 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
         URL.revokeObjectURL(url);
       }
       markBackup(now);
-      setNotice({ kind: "ok", text: "Copia lista. Guárdala en un lugar seguro (iCloud Drive, correo a ti mismo…)." });
+      setNotice({ kind: "ok", near: "copia", text: "Copia lista. Guárdala en un lugar seguro (iCloud Drive, correo a ti mismo…)." });
     } catch (e) {
       if ((e as Error).name === "AbortError") return; // el usuario cerró la hoja de compartir
-      setNotice({ kind: "error", text: "No se pudo crear la copia." });
+      setNotice({ kind: "error", near: "copia", text: "No se pudo crear la copia." });
     }
   };
 
@@ -94,7 +94,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
         ))}
       </p>
       <h2>Voz</h2>
-      <p><label className="check"><input type="checkbox" checked={readAloud} onChange={(e) => { setReadAloud(e.target.checked); saveReadAloud(e.target.checked); }} /> Leer en voz alta la respuesta al corregir</label><br /><small>Encendido por defecto: oyes la frase correcta justo al verla. Siempre puedes repetirla o oírla más lenta.</small></p>
+      <p><label className="check"><input type="checkbox" checked={readAloud} onChange={(e) => { setReadAloud(e.target.checked); saveReadAloud(e.target.checked); }} /> Leer en voz alta la respuesta al corregir</label><br /><small>Encendido por defecto: oyes la frase correcta justo al verla. Siempre puedes repetirla u oírla más lenta.</small></p>
       <h2>Sonido</h2>
       <p><label className="check"><input type="checkbox" checked={sound} onChange={(e) => toggleSound(e.target.checked)} /> Sonido breve al acertar o fallar</label><br /><small>Apagado por defecto. Solo suena si el teléfono no está en silencio.</small></p>
       <ul className="rows">
@@ -117,6 +117,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
         </details>
       )}
       <p><button type="button" className="primary" onClick={save}>Guardar copia</button></p>
+      {notice?.near === "copia" && <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "alert" : undefined}>{notice.text}</p>}
       <p><small>{(() => { const d = lastBackup(); return d ? `Última copia: ${d.toLocaleDateString("es", { day: "numeric", month: "long" })}.` : "Aún no has guardado ninguna copia."; })()}</small></p>
       {/* Botón propio en español: el campo de archivo del navegador muestra su texto en el idioma del sistema («Choose File»). */}
       <p><label htmlFor="restore-file" className="button file-button">Restaurar desde una copia…</label></p>
@@ -138,17 +139,17 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
         </ul>
         <h3>Modo de prueba</h3>
         <p>Para revisar el contenido sin esperar a desbloquearlo: abre todas las lecciones y todos los pasos, y guarda el avance en un lugar aparte. Tu progreso real no cambia.</p>
-        <p>
-          <button type="button" onClick={() => { setPreview(!isPreview()); window.location.reload(); }}>{isPreview() ? "Salir del modo de prueba" : "Activar el modo de prueba"}</button>{" "}
+        <p className="acts">
+          <button type="button" onClick={() => { setPreview(!isPreview()); window.location.reload(); }}>{isPreview() ? "Salir del modo de prueba" : "Activar el modo de prueba"}</button>
           {isPreview() && <button type="button" onClick={async () => { if (window.confirm("Se borra solo el avance del modo de prueba. ¿Continuar?")) { await store.clearAll(); window.location.reload(); } }}>Reiniciar la prueba</button>}
         </p>
         <h3>Versión de la app</h3>
         <p>Versión <strong>{buildInfo().id}</strong>{buildInfo().date ? ` · ${buildInfo().date}` : ""}.</p>
         <p><button type="button" onClick={update}>Buscar actualización</button></p>
-        <p><small>Si algo se ve desactualizado o raro, «Reparar la app» borra la copia guardada y la baja de nuevo. Tu progreso no se toca.</small></p>
-        <p><button type="button" onClick={() => { if (window.confirm("Se borrará la copia guardada de la app y se recargará. Tu progreso se conserva. ¿Continuar?")) void repairApp(); }}>Reparar la app</button></p>
+        <p><small>Si algo se ve desactualizado o raro, «Reparar la app» vuelve a bajar los archivos de la app (textos y pantallas). Tu progreso y tus copias de seguridad no se tocan.</small></p>
+        <p><button type="button" onClick={() => { if (window.confirm("Se bajarán de nuevo los archivos de la app y se recargará. Tu progreso se conserva. ¿Continuar?")) void repairApp(); }}>Reparar la app</button></p>
       </details>
-      {notice && <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "alert" : undefined}>{notice.text}</p>}
+      {notice && !notice.near && <p role={notice.kind === "error" ? "alert" : "status"} className={notice.kind === "error" ? "alert" : undefined}>{notice.text}</p>}
     </main>
   );
 }

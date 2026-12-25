@@ -1,14 +1,31 @@
 // Lo que encontraron los lectores de la ronda 13 (docs/loop/ronda-13-*.md): cada caso, tal como lo escribieron.
-import { cleanup } from "@testing-library/react";
-import { afterEach, beforeAll, describe, expect, it } from "vitest";
-import type { ContentPack } from "../content/load";
-import { diagnose, sharesContent } from "../state/diagnose";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
+import { readFileSync } from "node:fs";
+import type { ContentPack, StressWord } from "../content/load";
+import { buildStressRound } from "../state/acento";
+import { diagnose, isCertain, sharesContent } from "../state/diagnose";
+import { errorCode } from "../state/errorCode";
+import { missedUnits } from "../state/milestone";
+import { impossibleOrder } from "../state/order";
+import { detectErrors } from "../writing/detect";
 import { ownNotes } from "../state/ownNotes";
 import { gradeWrite } from "../state/write";
 import { tenseSwaps, verbGroups } from "../state/tenses";
 import { wordsOf } from "../state/equivalents";
+import { emptyProgress } from "../state/course";
+import { markIntroSeen } from "../state/intro";
+import { moduleProgressId } from "../state/modules";
+import { newCard } from "../state/srs";
+import { localDate, memoryStore } from "../state/store";
 import { readPack } from "../test/realPack";
 import { tongueOf } from "./kit/RulesContext";
+
+// Sin clip ni voz: la pasada se hace leyendo.
+vi.mock("./speech", async (orig) => ({ ...(await orig<typeof import("./speech")>()), say: vi.fn(async () => "no_voice"), stopSay: vi.fn(), waitCurrentEnd: async () => undefined }));
+const { FluencyRun } = await import("./SpeakingScreen");
+const { ModuleStepScreen } = await import("./ModuleStepScreen");
+const { ReviewScreen } = await import("./ReviewScreen");
 
 afterEach(cleanup);
 let pack: ContentPack;
@@ -68,5 +85,92 @@ describe("menores del principiante", () => {
   it("auxiliar y apóstrofo", () => {
     expect(say("Il tempo ha cambiato all'improvviso.", "Il tempo è cambiato all'improvviso.")[0]).toMatch(/^Auxiliar: .*«è cambiato»/);
     expect(say("All improvviso ho sentito un urlo.", "All'improvviso ho sentito un urlo.")[0]).toContain("falta el apóstrofo: «all'improvviso»");
+  });
+});
+
+describe("diseñador", () => {
+  const ctx = () => ({ verbs: pack.verbs, tongue: tongueOf(pack) }) as never;
+  it("G1: «está» no se corrige con «està», que no existe", () => {
+    expect(detectErrors("Ma no está.")).toEqual([]);
+    expect(detectErrors("È molto fácile.")[0]).toMatchObject({ found: "fácile", suggestion: "facile" });
+    const notes = say("Ma no está.", "Però non c'è.").join(" ");
+    expect(notes).not.toContain("està"); expect(notes).toContain("«está» no es italiano");
+  });
+  it.each([["Es mio figlio.", "È mio figlio."], ["L'errore es mio.", "L'errore è mio."], ["Il calcio es lo sport più popolare.", "Il calcio è lo sport più popolare."]])("I1: «%s»: «es» es español y lo dice con certeza", (said, right) => {
+    expect(say(said, right).some((c) => c.includes("«es» no es italiano") && isCertain(c))).toBe(true);
+  });
+  it("I1: también en «Ahora tú», al empezar la frase, y con «tú»", () => {
+    expect(ownNotes("Es mio figlio.", pack.verbs, null, { tongue: tongueOf(pack) }).join(" ")).toContain("se dice «È»");
+    expect(ownNotes("Tú vieni con me.", pack.verbs, null, { tongue: tongueOf(pack) }).join(" ")).toContain("se dice «Tu»");
+  });
+  it.each([
+    ["È il mio figlio.", "È mio figlio.", "ERR_POSSESSIVE_ARTICLE"], ["Compro un shampoo.", "Compro uno shampoo.", "ERR_ARTICLE_ALLOMORPH"], ["Mangio uno uovo.", "Mangio un uovo.", "ERR_INDEFINITE_ARTICLE"],
+    ["Questa giornale è interessante.", "Questo giornale è interessante.", "ERR_GENERE_ES"], ["Es mio figlio.", "È mio figlio.", "ERR_PRESENT_ESSERE_AVERE"], ["Mangiavo mentre studiavo.", "Ho mangiato mentre studiavo.", "ERR_PP_VS_IMPERFETTO"],
+  ])("I2: «%s» manda a la lección de su error", (said, right, code) => expect(errorCode(said, right, [right], ctx())).toBe(code));
+  it("I2: la lección del error manda sobre la de la frase, si ya se vio; sin error reconocido queda la de la frase", () => {
+    const q = { item: { target_error_codes: ["ERR_GLI_PALATAL"] } as never };
+    expect(missedUnits(pack, "A1", [q], [false], ["ERR_POSSESSIVE_ARTICLE"])).toEqual(["u01"]);
+    expect(missedUnits(pack, "A1", [q], [false], ["ERR_PP_VS_IMPERFETTO"], new Set(["u20", "u01"]))).toEqual(["u20"]);
+    expect(missedUnits(pack, "A1", [q], [false], [null])).toEqual(["u20"]);
+  });
+  it("I5: el consejo no contradice la respuesta: «fare bene» va con «a»", () => {
+    for (const w of ["para", "per"]) expect(say(`Lo sport fa bene ${w} la salute.`, "Lo sport fa bene alla salute.")[0]).toContain("«fa bene alla salute»");
+    expect(say("Lo sport fa bene para la salute.", "Lo sport fa bene alla salute.").join(" ")).not.toContain("se dice «per»");
+  });
+  it("I6: «andare via» es «irse»; con destino no se ofrece", () => {
+    expect(gradeWrite("Possiamo andare via?", ["Noi possiamo andare?", "Possiamo andarcene?"], "¿Podemos irnos?").result).toBe("ok");
+    expect(gradeWrite("Dovete andare via.", ["Voi dovete andare.", "Dovete andarvene."], "Ustedes deben irse.").result).toBe("ok");
+    expect(gradeWrite("Non potete andare via a casa.", ["Non potete andare a casa."], "No pueden irse a casa.").result).toBe("wrong");
+  });
+  it("I7: una de cada tres palabras del acento va como en español", () => {
+    const words = JSON.parse(readFileSync("public/content/stress_words.json", "utf8")) as StressWord[];
+    for (const seed of [1, 7, 42]) expect(buildStressRound(words, seed).filter((t) => t.word.same)).toHaveLength(3);
+  });
+  it("menor 12: «Lo dov'è zoo» no es un orden posible", () => expect(impossibleOrder(["Lo", "dov'è", "zoo"], ["Dov'è", "lo", "zoo"])).toBe(true));
+});
+
+describe("diseñador: pantallas", () => {
+  it("I3: cada pasada de Soltura empieza arriba", async () => {
+    const top = vi.fn(); vi.stubGlobal("scrollTo", top);
+    const reading = { id: "r1", title: "Al bar", level: "A1", kind: "dialogo", source: { book: "x", authors: "x", url: "x", license: "x" }, translation: "", sentences: [{ id: "s1", it: "Un caffè, per favore.", es: "Un café, por favor." }], questions: [] } as never;
+    const next = vi.fn(), complete = vi.fn();
+    render(<FluencyRun reading={reading} store={memoryStore()} onExit={() => {}} onComplete={complete} next={{ label: "Seguir", go: next }} />);
+    expect(top).not.toHaveBeenCalled();
+    for (let k = 0; k < 3; k++) {
+      fireEvent.click(screen.getByText("Escuchar esta pasada")); fireEvent.click(await screen.findByText("Ya la leí en voz alta"));
+      if (k < 2) fireEvent.click(screen.getByText("Siguiente pasada →"));
+    }
+    expect(top.mock.calls).toEqual([[0, 0], [0, 0]]);
+    expect(complete).toHaveBeenCalledOnce(); expect(next).not.toHaveBeenCalled();   // la tercera pasada se cierra con un botón, no salta sola
+    fireEvent.click(screen.getByText("Seguir")); expect(next).toHaveBeenCalledOnce();
+    vi.unstubAllGlobals();
+  });
+  it("I4: la prueba final a medias se retoma donde quedó, con lo ya fallado", async () => {
+    localStorage.clear();
+    const m = pack.course.modules![0], store = memoryStore(), at = "2026-12-01T10:00:00.000Z";
+    for (const id of m.units) await store.putUnit({ ...emptyProgress(id), completed: true });
+    await store.putUnit({ ...emptyProgress(moduleProgressId(m.id)), done: { entrada: at, textos: at, salida: at, fluidez: at } });
+    const open = () => render(<ModuleStepScreen moduleId={m.id} step="cierre" pack={pack} store={store} />);
+    const first = open();
+    fireEvent.click(await screen.findByRole("button", { name: "Empezar la prueba" }));
+    for (let k = 0; k < 2; k++) {
+      fireEvent.change(await screen.findByLabelText("Tu traducción"), { target: { value: "xyz" } });
+      fireEvent.click(screen.getByRole("button", { name: "Comprobar" })); fireEvent.click(await screen.findByText("Continuar"));
+    }
+    first.unmount(); open();
+    fireEvent.click(await screen.findByRole("button", { name: /Seguir la prueba \(llevas 2 de \d+\)/ }));
+    expect(await screen.findByText(/^3 \/ \d+$/)).toBeTruthy();
+    localStorage.clear();
+  });
+  it("menor 2: en Repaso, salir después de corregir guarda la tarjeta una sola vez", async () => {
+    const NOW = new Date("2026-12-24T10:00:00"), store = memoryStore();
+    markIntroSeen("repaso", localDate(NOW));
+    await store.putCard(newCard({ kind: "lexeme", ref: "w:latte" }, "neutral", NOW));
+    const view = render(<ReviewScreen pack={pack} store={store} now={NOW} />);
+    const option = (await screen.findAllByRole("button")).find((b) => b.closest("ul.options"))!;
+    fireEvent.click(option); await screen.findByText("Continuar");
+    expect(await store.allLogs()).toHaveLength(0);
+    view.unmount();
+    await waitFor(async () => expect(await store.allLogs()).toHaveLength(1));
   });
 });

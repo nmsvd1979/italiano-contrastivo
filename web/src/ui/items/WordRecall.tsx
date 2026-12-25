@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Lexeme } from "../../content/load";
 import { askGloss, falseFriendNote, GENDER_NOTE, withArticle } from "../../state/words";
 import { gradeWord, type WordGrade } from "../../state/write";
@@ -13,11 +13,12 @@ const MESSAGE: Record<WordGrade["result"], string> = {
  * Repaso de una palabra en dirección español → italiano: ves la glosa y escribes la palabra con su artículo. Recordar (producir) fija más que
  * reconocer; por eso no se muestra la palabra italiana antes. Si tu respuesta es otra palabra válida (sinónimo), lo declaras tú.
  */
-export function WordRecall({ lexeme, onRate }: { lexeme: Lexeme & { gdiv?: boolean; ff?: boolean }; onRate: (rating: 1 | 2 | 3) => void }) {
+export function WordRecall({ lexeme, onRate, onChecked }: { /** La nota que ya tiene al corregirla, por si se sale sin «Continuar». */ onChecked?: (rating: 1 | 2 | 3) => void; lexeme: Lexeme & { gdiv?: boolean; ff?: boolean }; onRate: (rating: 1 | 2 | 3) => void }) {
   const [value, setValue] = useState("");
   const [graded, setGraded] = useState<WordGrade | null>(null);
   const [override, setOverride] = useState(false);
   const rating = override ? 3 : graded?.rating ?? 1;
+  useEffect(() => { if (graded) onChecked?.(rating); }, [graded, rating]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div className="item">
       <div className="ask"><p className="eyebrow">Escribe en italiano</p><p className="es">{askGloss(lexeme.gloss_es)}</p></div>

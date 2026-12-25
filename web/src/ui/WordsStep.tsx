@@ -112,10 +112,10 @@ function Card({ word: w, card, example, first, total, onNext, onList }: { word: 
 }
 
 /** Reconocer una palabra: «¿qué significa?» (la ves y la oyes) o «escucha y elige» (solo la oyes). También se usa en el repaso de palabras recientes. */
-export function Quiz({ step, card, onNext }: { step: { kind: "meaning" | "listen"; word: Word; options: string[] }; card?: WordCard; onNext: (ok: boolean) => void }) {
+export function Quiz({ step, card, onNext, onChecked }: { onChecked?: (ok: boolean) => void; step: { kind: "meaning" | "listen"; word: Word; options: string[] }; card?: WordCard; onNext: (ok: boolean) => void }) {
   const [picked, setPicked] = useState<string | null>(null);
   const w = step.word, right = step.kind === "meaning" ? shortGloss(w.gloss) : w.form;
-  const pick = (o: string) => { if (picked) return; setPicked(o); playCue(o === right ? "ok" : "bad"); };
+  const pick = (o: string) => { if (picked) return; setPicked(o); onChecked?.(o === right); playCue(o === right ? "ok" : "bad"); };
   return (
     <div className="item">
       <div className="ask">

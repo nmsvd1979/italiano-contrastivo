@@ -125,11 +125,11 @@ export function VerbDrill({ doc, verbs, tense, seed, onExit, onMore, size = 10 }
 export const tenseName = (t: AnyTense): string => (t === "passato" ? "passato prossimo" : TENSE_LABEL[t].toLowerCase());
 
 /** «Conjuga» en el repaso: una persona de un verbo ya estudiado. Bien = «Bien» (3); mal = «Otra vez» (1) y se ve la tabla. */
-export function VerbRecall({ doc, verb, tense, person, onRate }: { doc: VerbsDoc; verb: Verb; tense: AnyTense; person: number; onRate: (r: 1 | 3) => void }) {
+export function VerbRecall({ doc, verb, tense, person, onRate, onChecked }: { onChecked?: (r: 1 | 3) => void; doc: VerbsDoc; verb: Verb; tense: AnyTense; person: number; onRate: (r: 1 | 3) => void }) {
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<boolean | null>(null);
   const answer = formsOf(verb, tense, doc.verbs)[person];
-  const check = () => { const ok = sameVerbForm(value, answer); setChecked(ok); playCue(ok ? "ok" : "bad"); };
+  const check = () => { const ok = sameVerbForm(value, answer); setChecked(ok); onChecked?.(ok ? 3 : 1); playCue(ok ? "ok" : "bad"); };
   return (
     <div className="item">
       <div className="ask"><p className="eyebrow">Conjuga en {tenseName(tense)}</p><p className="es" lang="it">{doc.persons[person]} · {verb.inf}</p><p><small>{verb.es}</small></p></div>

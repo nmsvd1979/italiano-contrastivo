@@ -42,10 +42,11 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
           {(() => {
             // Solo el nivel en curso a la vista; los demás niveles, plegados en una fila.
             const curLevel = can.groups.find((g) => g.state === "current")?.level ?? can.groups.find((g) => g.items.some((i) => i.state === "pendiente"))?.level ?? can.groups[0]?.level;
+            const openId = (can.groups.find((g) => g.state === "current") ?? can.groups.find((g) => g.level === curLevel && g.items.some((i) => i.state === "pendiente")))?.moduleId;   // solo el módulo en curso, abierto
             const group = (g: (typeof can.groups)[number]) => {
             const known = g.items.filter((i) => i.state !== "pendiente").length;
             return (
-              <details key={g.moduleId} className="cando-group" open={g.state === "current"}>
+              <details key={g.moduleId} className="cando-group" open={g.moduleId === openId}>
                 <summary><span>{g.level === "A1" ? g.number : `${g.level} · ${g.number}`}. {g.title}</span><small>{known} de {g.items.length}{known > 0 && g.items.every((i) => i.state === "pendiente" || i.state === "saltado") ? " · saltado" : ""}</small></summary>
                 <ul className="cando">
                   {g.items.map((i) => (
@@ -60,7 +61,8 @@ export function ProgressScreen({ week, days, today, modules, weak, pace, words, 
             };
             const mine = can.groups.filter((g) => g.level === curLevel), others = can.groups.filter((g) => g.level !== curLevel);
             return <>
-              {mine.map(group)}
+              {mine.filter((g) => g.moduleId === openId).map(group)}
+              {mine.some((g) => g.moduleId !== openId) && <details className="how"><summary>{mine.some((g) => g.moduleId === openId) ? "Los demás módulos" : "Módulo por módulo"} ({mine.filter((g) => g.moduleId !== openId).length})</summary>{mine.filter((g) => g.moduleId !== openId).map(group)}</details>}
               {others.length > 0 && <details className="how"><summary>Otros niveles ({[...new Set(others.map((g) => g.level))].join(", ")})</summary>{others.map(group)}</details>}
             </>;
           })()}

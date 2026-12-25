@@ -30,8 +30,8 @@ export function AiSettings() {
       <input id="ai-url" inputMode="url" autoCapitalize="off" autoCorrect="off" spellCheck={false} placeholder="https://italiano-corrector….workers.dev" value={url} onChange={(e) => { setUrl(e.target.value); setStatus(null); }} style={{ width: "100%" }} />
       <label htmlFor="ai-token">Clave</label>
       <input id="ai-token" type="password" autoCapitalize="off" autoCorrect="off" spellCheck={false} value={token} onChange={(e) => { setToken(e.target.value); setStatus(null); }} style={{ width: "100%" }} />
-      <p>
-        <button type="button" className="primary" disabled={!valid || status?.kind === "busy"} onClick={() => void test()}>Probar conexión</button>{" "}
+      <p className="acts" style={{ marginTop: 16 }}>
+        <button type="button" className="primary" disabled={!valid || status?.kind === "busy"} onClick={() => void test()}>Probar conexión</button>
         {saved && <button type="button" onClick={() => { saveAi(null); setUrl(""); setToken(""); setStatus({ kind: "ok", text: "Clave borrada. La corrección sigue activa sin clave." }); }}>Borrar la clave</button>}
       </p>
       {status && <p role={status.kind === "error" ? "alert" : "status"} className={status.kind === "error" ? "alert" : undefined}>{status.text}</p>}

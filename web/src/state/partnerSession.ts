@@ -40,7 +40,7 @@ export type Turn = { you: string; partner: string[]; help?: PartnerScript["help"
 export function turnOf(doc: PartnerScripts, s: PartnerScript, phase: number, pairs: boolean): Turn {
   switch (phase) {
     case 0: return pairs
-      ? { you: "Escucha una palabra de cada pareja y di cuál oíste.", partner: ["Leggi ad alta voce una sola parola per ogni coppia, senza dire quale. Poi, se resta tempo:", s.listen_it], pairs: doc.pairs }
+      ? { you: "Tu pareja lee una de las dos palabras de cada fila: di cuál oíste.", partner: ["Leggi ad alta voce una sola parola per ogni coppia, senza dire quale. Poi, se resta tempo:", s.listen_it], pairs: doc.pairs }
       : { you: "Escucha sin interrumpir. Luego di en italiano qué entendiste.", partner: [s.listen_it] };
     case 1: return { you: s.you_es, partner: [s.partner_it, `Dopo un paio di minuti, aggiungi un imprevisto: ${s.twist_it[0].toLowerCase()}${s.twist_it.slice(1)}`], help: s.help };
     case 2: return { you: "Anota hasta tres y repítelas en voz alta.", partner: ["Scegli al massimo tre errori e di' la forma corretta."] };
