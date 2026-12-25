@@ -84,6 +84,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Abbiamo terminato la lezione."
+    ],
     "audio": "04de439255b1",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -430,6 +433,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È un errore."
+    ],
     "audio": "fc0d9e0fe1b2",
     "author": "IA (Claude)",
     "cefr_estimate": "A1",
@@ -1160,6 +1166,12 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Andiamo a passeggiare?",
+      "Facciamo una passeggiata?",
+      "Andiamo a fare un giro?",
+      "Facciamo un giro?"
+    ],
     "audio": "a215cdcaf204",
     "author": "elgranjuego",
     "cefr_estimate": "A1",
@@ -1696,7 +1708,10 @@
   },
   {
     "alt_ia": [
-      "Adesso è marzo."
+      "Adesso è marzo.",
+      "Siamo a marzo.",
+      "Adesso siamo a marzo.",
+      "Ora siamo a marzo."
     ],
     "audio": "5b19460ffea4",
     "author": "Guybrush88",
@@ -1711,7 +1726,10 @@
   },
   {
     "alt_ia": [
-      "Ora è marzo."
+      "Ora è marzo.",
+      "Siamo a marzo.",
+      "Adesso siamo a marzo.",
+      "Ora siamo a marzo."
     ],
     "audio": "44517bb54d14",
     "author": "Guybrush88",
@@ -1770,7 +1788,11 @@
   {
     "alt_ia": [
       "Ora non ho tempo di mangiare.",
-      "Io non ho il tempo di mangiare adesso."
+      "Io non ho il tempo di mangiare adesso.",
+      "Non ho tempo di mangiare adesso.",
+      "Non ho tempo di mangiare ora.",
+      "Non ho il tempo di mangiare adesso.",
+      "Adesso non ho tempo di mangiare."
     ],
     "audio": "02ef08e0f041",
     "author": "carlosalberto",
@@ -3207,7 +3229,9 @@
   },
   {
     "alt_ia": [
-      "Voglio un telefono nuovo."
+      "Voglio un telefono nuovo.",
+      "Voglio un cellulare nuovo.",
+      "Voglio un nuovo cellulare."
     ],
     "audio": "0035fa221872",
     "author": "dnnywld",
@@ -3329,6 +3353,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "La Cina mi piace."
+    ],
     "audio": "b5c28715a5ce",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -3460,6 +3487,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Mio padre è un medico.",
+      "Mio padre fa il medico."
+    ],
     "audio": "710e52e47b4c",
     "author": "riccioberto",
     "cefr_estimate": "A1",
@@ -3601,6 +3632,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È libera dopo la scuola?"
+    ],
     "audio": "adfd51af1a3f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -4474,6 +4508,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "I tuoi occhi mi piacciono!"
+    ],
     "audio": "fadc75d7545d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -4921,7 +4958,13 @@
   },
   {
     "alt_ia": [
-      "Fa' attenzione con quel coltello."
+      "Fa' attenzione con quel coltello.",
+      "Fai attenzione a quel coltello.",
+      "Fa' attenzione a quel coltello.",
+      "Stai attento con quel coltello.",
+      "Stai attento a quel coltello.",
+      "Stai attenta con quel coltello.",
+      "Stai attenta a quel coltello."
     ],
     "audio": "9c8208d1dfbb",
     "author": "Guybrush88",
@@ -4935,6 +4978,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fate attenzione a quel coltello.",
+      "State attenti con quel coltello.",
+      "State attenti a quel coltello."
+    ],
     "audio": "fbe62bad2a6e",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -5822,7 +5870,8 @@
   },
   {
     "alt_ia": [
-      "Lei parla bene inglese."
+      "Lei parla bene inglese.",
+      "Lei parla inglese bene."
     ],
     "audio": "0b7159232499",
     "author": "Guybrush88",
@@ -6396,6 +6445,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È mio questo cappello.",
+      "Questo è il mio cappello."
+    ],
     "audio": "7cefeff6b4c9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -8950,7 +9003,10 @@
   },
   {
     "alt_ia": [
-      "Che cosa c'è lì dentro?"
+      "Che cosa c'è lì dentro?",
+      "Che c'è là dentro?",
+      "Cosa c'è là dentro?",
+      "Che c'è lì dentro?"
     ],
     "audio": "4aa89095b25d",
     "author": "Bibi81",
@@ -9944,7 +10000,12 @@
   {
     "alt_ia": [
       "Amo la zuppa.",
-      "Adoro la minestra."
+      "Adoro la minestra.",
+      "Mi piace molto la minestra.",
+      "Mi piace la minestra.",
+      "Mi piace moltissimo la minestra.",
+      "Mi piace molto la zuppa.",
+      "Adoro la zuppa."
     ],
     "audio": "2dbd0b7fcdad",
     "author": "Guybrush88",
@@ -10068,6 +10129,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mangi mele?",
+      "Mangi delle mele?"
+    ],
     "audio": "7cfe8d8b6b1f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -11244,7 +11309,8 @@
   },
   {
     "alt_ia": [
-      "Aggiungi altro pepe."
+      "Aggiungi altro pepe.",
+      "Metti più pepe."
     ],
     "audio": "db19539d8176",
     "author": "Guybrush88",
@@ -12337,6 +12403,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Vado a passeggiare.",
+      "Vado a fare un giro."
+    ],
     "audio": "4cc38a0791e0",
     "author": "marco87",
     "cefr_estimate": "A1",
@@ -12421,6 +12491,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "La gente è fuori."
+    ],
     "audio": "9b7076241d03",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -12834,7 +12907,8 @@
   },
   {
     "alt_ia": [
-      "È la sola spiegazione."
+      "È la sola spiegazione.",
+      "Questa è l'unica spiegazione."
     ],
     "audio": "21abaca26f1a",
     "author": "Guybrush88",
@@ -13489,6 +13563,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono felice quando sono con lei."
+    ],
     "audio": "bcabae49bc2f",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -13712,7 +13789,8 @@
   },
   {
     "alt_ia": [
-      "Tom ha bisogno di un impiego."
+      "Tom ha bisogno di un impiego.",
+      "A Tom serve un lavoro."
     ],
     "audio": "f554830491f8",
     "author": "nancy",
@@ -15262,6 +15340,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Rifletti prima di agire!",
+      "Prima di agire, pensa!"
+    ],
     "audio": "e254f3d836c7",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -16233,7 +16315,9 @@
   {
     "alt_ia": [
       "Anch'io l'amo.",
-      "L'amo anche io."
+      "L'amo anche io.",
+      "Anch'io lo amo.",
+      "Anche io lo amo."
     ],
     "audio": "ed91adf4fd58",
     "author": "Guybrush88",
@@ -16490,7 +16574,8 @@
       "Io ho bisogno di un avvocato."
     ],
     "alt_ia": [
-      "Mi serve un avvocato."
+      "Mi serve un avvocato.",
+      "A me serve un avvocato."
     ],
     "audio": "5ad837ffb15a",
     "author": "Guybrush88",
@@ -17650,6 +17735,16 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Mi piace molto passeggiare nel bosco.",
+      "Mi piace tanto passeggiare nel bosco.",
+      "Mi piace fare passeggiate nel bosco.",
+      "Mi piace molto fare passeggiate nel bosco.",
+      "Mi piace molto camminare nel bosco.",
+      "Adoro passeggiare nel bosco.",
+      "Amo passeggiare nel bosco.",
+      "Adoro fare passeggiate nel bosco."
+    ],
     "audio": "e68c35fc85ac",
     "author": "Sirio60",
     "cefr_estimate": "A1",
@@ -17725,7 +17820,8 @@
   },
   {
     "alt_ia": [
-      "Mi piace il tuo sito internet."
+      "Mi piace il tuo sito internet.",
+      "Mi piace il tuo sito."
     ],
     "audio": "a9985ea37d61",
     "author": "Guybrush88",
@@ -19014,7 +19110,8 @@
   },
   {
     "alt_ia": [
-      "Ho del contante."
+      "Ho del contante.",
+      "Ho contanti."
     ],
     "audio": "d5ddb325cb22",
     "author": "Guybrush88",
@@ -19293,7 +19390,9 @@
   },
   {
     "alt_ia": [
-      "Loro abitano in Algeria?"
+      "Loro abitano in Algeria?",
+      "Vivono in Algeria?",
+      "Abitano in Algeria?"
     ],
     "audio": "d23f83cc08bf",
     "author": "Guybrush88",
@@ -19682,7 +19781,8 @@
     "alt_ia": [
       "Viviamo in un periodo meraviglioso.",
       "Stiamo vivendo in un'epoca meravigliosa.",
-      "Viviamo in un'era meravigliosa."
+      "Viviamo in un'era meravigliosa.",
+      "Viviamo in un'epoca stupenda."
     ],
     "audio": "828fdd0533f0",
     "author": "Guybrush88",
@@ -19713,6 +19813,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È tuo il cane."
+    ],
     "audio": "173ab9481c62",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -19849,6 +19952,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Prima di correre impara a camminare."
+    ],
     "audio": "1db9bd03f45b",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -20826,6 +20932,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Mi sto già annoiando.",
+      "Mi annoio già."
+    ],
     "audio": "3bd696cb5ca3",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -21266,7 +21376,9 @@
       "Lo sai di essere bella?",
       "Sai che sei bella?",
       "Tu sai che sei bella?",
-      "Sai di essere bella?"
+      "Sai di essere bella?",
+      "Sai che sei bellissima?",
+      "Lo sai che sei bellissima?"
     ],
     "audio": "026d25453d29",
     "author": "rado",
@@ -22038,6 +22150,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Questa è la verità."
+    ],
     "audio": "e6ffe11f48f1",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -22853,6 +22968,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Adoro il tè."
+    ],
     "audio": "dac8e3c46530",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -23347,7 +23465,10 @@
   {
     "alt_ia": [
       "Mi serve vederti stasera.",
-      "Ho bisogno di vederti questa sera."
+      "Ho bisogno di vederti questa sera.",
+      "Devo vederti stasera.",
+      "Devo vederti questa sera.",
+      "Ti devo vedere stasera."
     ],
     "audio": "6244d84c5228",
     "author": "hitori37",
@@ -23916,7 +24037,9 @@
   },
   {
     "alt_ia": [
-      "Adoro i libri."
+      "Adoro i libri.",
+      "Mi piacciono i libri.",
+      "Mi piacciono molto i libri."
     ],
     "audio": "a45cf24c7094",
     "author": "hitori37",
@@ -24211,6 +24334,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Quei libri sono i tuoi."
+    ],
     "audio": "613fe83cc389",
     "author": "alexmarcelo",
     "cefr_estimate": "A1",
@@ -24499,6 +24625,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Vorremmo ancora una bottiglia di vino."
+    ],
     "audio": "e9fd21e9212d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -24694,7 +24823,9 @@
   },
   {
     "alt_ia": [
-      "Come si chiama tua mamma?"
+      "Come si chiama tua mamma?",
+      "Come si chiama la tua mamma?",
+      "Qual è il nome di tua madre?"
     ],
     "audio": "f948aaec7ae3",
     "author": "Guybrush88",
@@ -25439,7 +25570,9 @@
   {
     "alt_ia": [
       "Vivo qui da 5 anni.",
-      "Abito qui da cinque anni."
+      "Abito qui da cinque anni.",
+      "Sono cinque anni che vivo qui.",
+      "Sono cinque anni che abito qui."
     ],
     "audio": "404a7dbf322a",
     "author": "rado",
@@ -27066,7 +27199,8 @@
   {
     "alt_ia": [
       "Si tratta di una buona iniziativa.",
-      "Questa è una buona iniziativa."
+      "Questa è una buona iniziativa.",
+      "È una bella iniziativa."
     ],
     "audio": "1a3a9d29115c",
     "author": "Ricardo14",
@@ -28788,7 +28922,9 @@
   },
   {
     "alt_ia": [
-      "Abitano in questa città."
+      "Abitano in questa città.",
+      "Loro abitano in questa città.",
+      "Loro vivono in questa città."
     ],
     "audio": "51cb30047833",
     "author": "martin",
@@ -28833,8 +28969,7 @@
   },
   {
     "alt_ia": [
-      "Anche mi piace ballare.",
-      "Mi piace ballare anche."
+      "Mi piace anche ballare."
     ],
     "audio": "411742a10ff8",
     "author": "Guybrush88",
@@ -28849,6 +28984,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ancora non sono pronto."
+    ],
     "audio": "e7d299a68e4a",
     "author": "martin",
     "cefr_estimate": "A1",
@@ -29069,7 +29207,8 @@
   },
   {
     "alt_ia": [
-      "Il prezzo è elevato."
+      "Il prezzo è elevato.",
+      "È alto il prezzo."
     ],
     "audio": "3a0344027712",
     "author": "Guybrush88",
@@ -29084,7 +29223,8 @@
   },
   {
     "alt_ia": [
-      "È solo acqua."
+      "È solo acqua.",
+      "Questa è soltanto acqua."
     ],
     "audio": "f45820cc1a88",
     "author": "Guybrush88",
@@ -29156,7 +29296,8 @@
       "Non c'è nel menù.",
       "Nel menù non c'è.",
       "Non c'è sul menù.",
-      "Sul menù non c'è."
+      "Sul menù non c'è.",
+      "Non è nel menu."
     ],
     "audio": "37d07b0cd4ae",
     "author": "Guybrush88",
@@ -29893,7 +30034,9 @@
   },
   {
     "alt_ia": [
-      "Scendi giù da lì."
+      "Scendi giù da lì.",
+      "Scendi di lì.",
+      "Scendi da là."
     ],
     "audio": "9855089d2bca",
     "author": "Guybrush88",
@@ -30087,7 +30230,10 @@
   },
   {
     "alt_ia": [
-      "Che cosa c'è nel menù?"
+      "Che cosa c'è nel menù?",
+      "Cosa c'è nel menu?",
+      "Cosa c'è nel menù?",
+      "Che c'è nel menù?"
     ],
     "audio": "b3f5edfae79b",
     "author": "Guybrush88",
@@ -30720,7 +30866,8 @@
       "Kobe è la mia città preferita.",
       "La città che preferisco è Kobe.",
       "La mia città preferita è Kobe.",
-      "Kobe è la mia città favorita."
+      "Kobe è la mia città favorita.",
+      "Kobe è la città che io preferisco."
     ],
     "audio": "aaa2ed9b672c",
     "author": "Pharamp",
@@ -31222,6 +31369,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Stai facendo i compiti."
+    ],
     "audio": "4ec95735cb62",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -31825,7 +31975,11 @@
   {
     "alt_ia": [
       "Dopo i pasti lavati i denti.",
-      "Lavati i denti dopo mangiare."
+      "Lavati i denti dopo mangiato.",
+      "Lavati i denti dopo aver mangiato.",
+      "Dopo mangiato lavati i denti.",
+      "Dopo aver mangiato lavati i denti.",
+      "Lavati i denti dopo ogni pasto."
     ],
     "audio": "f07fb09f98ed",
     "author": "Guybrush88",
@@ -31840,7 +31994,10 @@
   },
   {
     "alt_ia": [
-      "Dopo i pasti lavatevi i denti."
+      "Dopo i pasti lavatevi i denti.",
+      "Lavatevi i denti dopo mangiato.",
+      "Lavatevi i denti dopo aver mangiato.",
+      "Lavatevi i denti dopo ogni pasto."
     ],
     "audio": "922441f41a62",
     "author": "Guybrush88",
@@ -32362,6 +32519,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Il presidente dov'è?"
+    ],
     "audio": "27147bcf4ae9",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -33983,7 +34143,9 @@
   },
   {
     "alt_ia": [
-      "Ho alcuni amici."
+      "Ho alcuni amici.",
+      "Ho degli amici.",
+      "Io ho degli amici."
     ],
     "audio": "58dcdd91791c",
     "author": "Pharamp",
@@ -33997,6 +34159,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Telefonate a casa!"
+    ],
     "audio": "4a7d73affdfa",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -34129,6 +34294,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Come vi chiamate voi?",
+      "Come vi chiamate?"
+    ],
     "audio": "a1c6ee7b371d",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -34803,6 +34972,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "È la mia collega."
+    ],
     "audio": "c8b0f528f31a",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -35447,6 +35619,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Giochiamo a pallone!"
+    ],
     "audio": "1bd12f783838",
     "author": "shoras",
     "cefr_estimate": "A1",
@@ -35693,7 +35868,8 @@
   {
     "alt_ia": [
       "È in tasca mia.",
-      "Si trova nella mia tasca."
+      "Si trova nella mia tasca.",
+      "Ce l'ho in tasca."
     ],
     "audio": "39fb6b16eb0c",
     "author": "Guybrush88",
@@ -35722,6 +35898,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Lui è mio nonno."
+    ],
     "audio": "e0c8a2fc7a5c",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -37145,6 +37324,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Rimanete seduti!"
+    ],
     "audio": "b52fa3d1c094",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -37563,6 +37745,9 @@
     "alt": [
       "Ho mal di testa."
     ],
+    "alt_ia": [
+      "La testa mi fa male."
+    ],
     "audio": "22f98091a54e",
     "author": "Pharamp",
     "cefr_estimate": "A1",
@@ -37679,6 +37864,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Quegli uomini chi sono?"
+    ],
     "audio": "378bce113506",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -38917,6 +39105,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non abbiamo tempo di aspettare.",
+      "Non abbiamo il tempo di aspettare."
+    ],
     "audio": "1e3235f08787",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -39106,7 +39298,8 @@
       "Prendi dell'aspirina.",
       "Prendi un po' d'aspirina.",
       "Prendi un po' di aspirina, dai.",
-      "Prenditi un po' di aspirina."
+      "Prenditi un po' di aspirina.",
+      "Prendi un'aspirina."
     ],
     "audio": "f6c422ff0382",
     "author": "Guybrush88",
@@ -41107,6 +41300,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Finiscila prima di andare a dormire."
+    ],
     "audio": "1be2a63aedf9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -43416,6 +43612,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Per favore, parlate con me."
+    ],
     "audio": "c76580fe6f4f",
     "author": "dnnywld",
     "cefr_estimate": "A1",
@@ -44815,7 +45014,9 @@
   {
     "alt_ia": [
       "È da tre anni che studiamo inglese.",
-      "Da tre anni studiamo inglese."
+      "Da tre anni studiamo inglese.",
+      "Sono tre anni che studiamo inglese.",
+      "Sono tre anni che studiamo l'inglese."
     ],
     "audio": "8f4b9df14c3c",
     "author": "Pharamp",
@@ -45627,6 +45828,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Sono infermiere.",
+      "Faccio l'infermiere."
+    ],
     "audio": "367b798919e9",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -46762,6 +46967,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ho bisogno di quei documenti.",
+      "Io ho bisogno di quei documenti."
+    ],
     "audio": "4591e88c5f3b",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -47811,7 +48020,8 @@
   },
   {
     "alt_ia": [
-      "Non abbiamo sapone."
+      "Non abbiamo sapone.",
+      "Siamo rimasti senza sapone."
     ],
     "audio": "1a2a83bb8041",
     "author": "Guybrush88",
@@ -47942,7 +48152,8 @@
   },
   {
     "alt_ia": [
-      "Ho un problema."
+      "Ho un problema.",
+      "Ho dei problemi."
     ],
     "audio": "4b4c62673e48",
     "author": "Guybrush88",
@@ -49286,7 +49497,8 @@
   },
   {
     "alt_ia": [
-      "Quale frutto è verde?"
+      "Quale frutto è verde?",
+      "Che frutta è verde?"
     ],
     "audio": "a0380feb990d",
     "author": "Guybrush88",
@@ -49321,7 +49533,8 @@
   },
   {
     "alt_ia": [
-      "Dov'è il telefonino?"
+      "Dov'è il telefonino?",
+      "Dove sta il cellulare?"
     ],
     "audio": "23b0f8de816f",
     "author": "Ricardo14",
@@ -50034,7 +50247,9 @@
   },
   {
     "alt_ia": [
-      "Il clima è gradevole."
+      "Il clima è gradevole.",
+      "Il tempo è piacevole.",
+      "Il tempo è gradevole."
     ],
     "audio": "b3b3180d73cc",
     "author": "Guybrush88",
@@ -51991,7 +52206,8 @@
   },
   {
     "alt_ia": [
-      "Le piacciono i gatti."
+      "Le piacciono i gatti.",
+      "I gatti piacciono a Susan."
     ],
     "audio": "229d5e7dade5",
     "author": "Guybrush88",
@@ -52516,6 +52732,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "A lei manca il suo ex.",
+      "A lei manca la sua ex."
+    ],
     "audio": "fdc03a339cbd",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -52528,6 +52748,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "A lei manca il suo ex.",
+      "A lei manca la sua ex."
+    ],
     "audio": "b9abf138a0b8",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -52586,7 +52810,8 @@
   },
   {
     "alt_ia": [
-      "Non vi preoccupate di questo."
+      "Non vi preoccupate di questo.",
+      "Non preoccupatevi per questo."
     ],
     "audio": "e6325e856538",
     "author": "Guybrush88",
@@ -53324,7 +53549,9 @@
   {
     "alt_ia": [
       "Purtroppo non mi ricordo niente.",
-      "Purtroppo non ricordo nulla."
+      "Purtroppo non ricordo nulla.",
+      "Sfortunatamente non ricordo niente.",
+      "Sfortunatamente non ricordo nulla."
     ],
     "audio": "e6e707c7b51f",
     "author": "carlosalberto",
@@ -53623,6 +53850,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono meno alta di voi."
+    ],
     "audio": "05cb2a9109de",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -54604,7 +54834,9 @@
   },
   {
     "alt_ia": [
-      "John è un bravo studente."
+      "John è un bravo studente.",
+      "John è uno studente bravo.",
+      "John è un buono studente."
     ],
     "audio": "b6e4b557cbb8",
     "author": "Guybrush88",
@@ -54862,6 +55094,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "È il mio compleanno oggi."
+    ],
     "audio": "0f1f2d4ba09d",
     "author": "riccioberto",
     "cefr_estimate": "A1",
@@ -55356,6 +55591,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono nata nel 1995."
+    ],
     "audio": "a7d413701cf5",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -55540,6 +55778,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ieri sera c'è stata una festa."
+    ],
     "audio": "054737cad637",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -55838,6 +56079,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quando sei a Roma, visita il Colosseo."
+    ],
     "audio": "e36eddc5e1b7",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -56082,6 +56326,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "L'ascensore è guasto."
+    ],
     "audio": "b95986318ab5",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -56094,6 +56341,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "È la più bella città d'Italia."
+    ],
     "audio": "e21d4d494f93",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -56186,7 +56436,8 @@
   {
     "alt_ia": [
       "Con il treno ci mettiamo due ore.",
-      "In treno impieghiamo due ore."
+      "In treno impieghiamo due ore.",
+      "Ci mettiamo due ore in treno."
     ],
     "audio": "c426335c462b",
     "author": "IA (Claude)",
@@ -56216,6 +56467,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono successi due incidenti.",
+      "Sono accaduti due incidenti."
+    ],
     "audio": "314912107418",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -56504,7 +56759,8 @@
     "alt_ia": [
       "Avete visto Giorgio nel centro?",
       "In centro avete visto Giorgio?",
-      "Giorgio l'avete visto in centro?"
+      "Giorgio l'avete visto in centro?",
+      "Hanno visto Giorgio in centro?"
     ],
     "audio": "2db70c8ad70d",
     "author": "IA (Claude)",
@@ -56659,6 +56915,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dormiamo in un ostello della gioventù."
+    ],
     "audio": "add200bf88f3",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -57577,6 +57836,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Credo di sì."
+    ],
     "audio": "22ee444490ec",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -57690,6 +57952,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Il bagno si trova in fondo al corridoio."
+    ],
     "audio": "8811e2df8dfe",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -58188,6 +58453,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Quanti fratelli hai? Io ne ho due."
+    ],
     "audio": "65f5e1b0e311",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -58244,6 +58512,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ti accorgi del problema?"
+    ],
     "audio": "b8f685ed888f",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -58583,6 +58854,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Proibito fumare."
+    ],
     "audio": "fbfb31ac21d4",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -59263,7 +59537,8 @@
       "Mi scusi, signora, arrivo in ritardo.",
       "Mi perdoni, signora, sono in ritardo.",
       "Signora, scusi, sono in ritardo.",
-      "Mi perdoni, signora, arrivo in ritardo."
+      "Mi perdoni, signora, arrivo in ritardo.",
+      "Scusi il ritardo, signora."
     ],
     "audio": "30d673df2579",
     "author": "IA (Claude)",
@@ -59310,6 +59585,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Ieri si doveva partire molto presto."
+    ],
     "audio": "900320f4d6c6",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -59518,6 +59796,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Piove, quindi resto a casa.",
+      "Piove, perciò resto a casa.",
+      "Piove, per questo rimango a casa."
+    ],
     "audio": "f1858558b48b",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -60387,6 +60670,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Stai per diventare papà?"
+    ],
     "audio": "50341eb555ca",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -60563,6 +60849,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Hai cenato già?"
+    ],
     "audio": "f92a9946e2a3",
     "author": "leonardo",
     "cefr_estimate": "A2",
@@ -61456,7 +61745,8 @@
   },
   {
     "alt_ia": [
-      "Mi potrebbe fare un favore?"
+      "Mi potrebbe fare un favore?",
+      "Mi farebbe un favore?"
     ],
     "audio": "ea989ac24262",
     "author": "riccioberto",
@@ -61719,7 +62009,8 @@
   {
     "alt_ia": [
       "Sono dovuta andare a casa a piedi.",
-      "Ho dovuto andare a casa a piedi."
+      "Ho dovuto andare a casa a piedi.",
+      "Dovetti andare a casa a piedi."
     ],
     "audio": "7f78367b89db",
     "author": "Guybrush88",
@@ -61808,7 +62099,8 @@
   },
   {
     "alt_ia": [
-      "Non andartene."
+      "Non andartene.",
+      "Non te ne andare."
     ],
     "audio": "a2fe5c5f13ee",
     "author": "Guybrush88",
@@ -61853,6 +62145,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ieri abbiamo guidato, perciò non abbiamo bevuto.",
+      "Ieri abbiamo guidato, quindi non abbiamo bevuto."
+    ],
     "audio": "69eb7775ce3f",
     "author": "carlosalberto",
     "cefr_estimate": "A2",
@@ -62305,7 +62601,8 @@
     "alt_ia": [
       "Smetti di andare lì.",
       "Smetti di andarci.",
-      "Smettila di andare lì."
+      "Smettila di andare lì.",
+      "Smettila di andarci."
     ],
     "audio": "d01ad9ba0e7a",
     "author": "Guybrush88",
@@ -62397,7 +62694,9 @@
   },
   {
     "alt_ia": [
-      "È il mio miglior amico."
+      "È il mio miglior amico.",
+      "È il mio amico migliore.",
+      "Lui è il mio migliore amico."
     ],
     "audio": "bc33f8582f4e",
     "author": "Guybrush88",
@@ -64798,7 +65097,9 @@
   },
   {
     "alt_ia": [
-      "C'era un ponte là."
+      "C'era un ponte là.",
+      "Lì c'era un ponte.",
+      "Là c'era un ponte."
     ],
     "audio": "cc59f89bf286",
     "author": "Guybrush88",
@@ -64873,6 +65174,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Sono appena tornata.",
+      "Sono appena rientrata."
+    ],
     "audio": "212456c6e8b2",
     "author": "Tradukero",
     "cefr_estimate": "A2",
@@ -65925,7 +66230,9 @@
   },
   {
     "alt_ia": [
-      "Puoi ripeterlo?"
+      "Puoi ripeterlo?",
+      "Lo puoi ripetere?",
+      "Me lo puoi ripetere?"
     ],
     "audio": "2be2c7ee2dfe",
     "author": "Guybrush88",
@@ -67408,7 +67715,9 @@
   {
     "alt_ia": [
       "Là si mangia molto bene.",
-      "Si mangia molto bene lì."
+      "Si mangia molto bene lì.",
+      "Lì si mangia benissimo.",
+      "Là si mangia benissimo."
     ],
     "audio": "cd0bae187faf",
     "author": "marco87",
@@ -68650,6 +68959,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non lo fare!"
+    ],
     "audio": "19ad039dc7ea",
     "author": "jackhayes",
     "cefr_estimate": "A2",
@@ -69234,6 +69546,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Bisogna rispettare le regole."
+    ],
     "audio": "839961ab9b16",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -70700,7 +71015,8 @@
   },
   {
     "alt_ia": [
-      "Vi siete divertite?"
+      "Vi siete divertite?",
+      "Si sono divertiti?"
     ],
     "audio": "d70696973e03",
     "author": "Guybrush88",
@@ -71288,6 +71604,10 @@
     "alt": [
       "Ciò che dice è vero."
     ],
+    "alt_ia": [
+      "Quello che lui dice è vero.",
+      "Ciò che lui dice è vero."
+    ],
     "audio": "445b97eb2ad6",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71303,6 +71623,10 @@
   {
     "alt": [
       "Quello che dice è vero."
+    ],
+    "alt_ia": [
+      "Quello che lui dice è vero.",
+      "Ciò che lui dice è vero."
     ],
     "audio": "35fed49c0989",
     "author": "Guybrush88",
@@ -71599,6 +71923,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dovetti dire la verità."
+    ],
     "audio": "830659c920a9",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -71729,7 +72056,8 @@
   {
     "alt_ia": [
       "Mi piacerebbe andare in Giappone.",
-      "Mi piacerebbe tanto andare in Giappone."
+      "Mi piacerebbe tanto andare in Giappone.",
+      "A me piacerebbe andare in Giappone."
     ],
     "audio": "38c3c6abd761",
     "author": "Guybrush88",
@@ -71806,7 +72134,8 @@
   {
     "alt_ia": [
       "Loro sono partiti.",
-      "Se ne sono andati."
+      "Se ne sono andati.",
+      "Loro se ne sono andati."
     ],
     "audio": "3d200039e197",
     "author": "Guybrush88",
@@ -71858,7 +72187,8 @@
     "alt_ia": [
       "Loro sono ritornati.",
       "Loro sono rientrati.",
-      "Sono tornati."
+      "Sono tornati.",
+      "Sono ritornati."
     ],
     "audio": "4a61feb2c1ed",
     "author": "Guybrush88",
@@ -71888,7 +72218,10 @@
   },
   {
     "alt_ia": [
-      "Qualunque persona può farlo."
+      "Qualunque persona può farlo.",
+      "Lo può fare chiunque.",
+      "Tutti possono farlo.",
+      "Lo possono fare tutti."
     ],
     "audio": "8d62217b24f9",
     "author": "Guybrush88",
@@ -72727,7 +73060,8 @@
   },
   {
     "alt_ia": [
-      "So ciò che ho fatto."
+      "So ciò che ho fatto.",
+      "So cosa ho fatto."
     ],
     "audio": "67f2f3412ea0",
     "author": "al_ex_an_der",
@@ -74879,6 +75213,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Se sei libero, dammi una mano."
+    ],
     "audio": "4cb07ba161cc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -74891,6 +75228,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Se siete liberi, datemi una mano."
+    ],
     "audio": "413f1cf2b3a4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -75500,7 +75840,8 @@
   {
     "alt_ia": [
       "C'è un albero alto davanti alla mia casa.",
-      "C'è un albero alto di fronte a casa mia."
+      "C'è un albero alto di fronte a casa mia.",
+      "Davanti a casa mia c'è un albero alto."
     ],
     "audio": "5e9b9ee166a9",
     "author": "Guybrush88",
@@ -75896,7 +76237,8 @@
   {
     "alt_ia": [
       "A lui piace lei!",
-      "Gli piace lei!"
+      "Gli piace lei!",
+      "Lei piace a lui!"
     ],
     "audio": "8f31a411742b",
     "author": "Guybrush88",
@@ -76489,6 +76831,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Venga ad aiutare qui."
+    ],
     "audio": "c464c8534fdc",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -76902,7 +77247,10 @@
   },
   {
     "alt_ia": [
-      "Posso confidarti un segreto?"
+      "Posso confidarti un segreto?",
+      "Ti posso confidare un segreto?",
+      "Posso raccontarti un segreto?",
+      "Ti posso raccontare un segreto?"
     ],
     "audio": "4d9bfaa537ba",
     "author": "Guybrush88",
@@ -77506,6 +77854,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Ho la batteria scarica."
+    ],
     "audio": "a12f57c8dec6",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -78347,7 +78698,9 @@
   {
     "alt_ia": [
       "Dove si sono conosciute?",
-      "Dove si sono incontrati?"
+      "Dove si sono incontrati?",
+      "Dove vi siete conosciuti?",
+      "Dove vi siete conosciute?"
     ],
     "audio": "53d946817bb5",
     "author": "capiceddhra",
@@ -79259,6 +79612,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "In questo negozio non si vendono francobolli."
+    ],
     "audio": "ed10a43d61ee",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80269,6 +80625,10 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Doveva rimanere a letto.",
+      "Lui doveva rimanere a letto."
+    ],
     "audio": "2609667d40f2",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80895,6 +81255,10 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Mi piacerebbe studiare a Parigi.",
+      "A me piacerebbe studiare a Parigi."
+    ],
     "audio": "a2ecc2067a99",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -80909,6 +81273,9 @@
   {
     "alt": [
       "Vorrei studiare a Parigi."
+    ],
+    "alt_ia": [
+      "A me piacerebbe studiare a Parigi."
     ],
     "audio": "d0f287ebe91f",
     "author": "Guybrush88",
@@ -83584,7 +83951,9 @@
       "Perché loro non possono farla?",
       "Perché non la possono fare?",
       "Perché non riescono a farla?",
-      "Perché non riescono a farla loro?"
+      "Perché non riescono a farla loro?",
+      "Perché non potete farla?",
+      "Perché non la potete fare?"
     ],
     "audio": "daffdad8e196",
     "author": "Guybrush88",
@@ -84248,7 +84617,8 @@
   },
   {
     "alt_ia": [
-      "Mi piacerebbe studiare a Parigi."
+      "Mi piacerebbe studiare a Parigi.",
+      "A me piacerebbe studiare a Parigi."
     ],
     "audio": "c655ef8ffb51",
     "author": "Guybrush88",
@@ -84319,6 +84689,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Non voglio giocare più."
+    ],
     "audio": "49bf7fc8b74c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -86378,7 +86751,8 @@
   },
   {
     "alt_ia": [
-      "Amo questa ditta."
+      "Amo questa ditta.",
+      "Amo quest'azienda."
     ],
     "audio": "914ff3906bd7",
     "author": "Guybrush88",
@@ -87125,6 +87499,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "È la mia vicina di casa."
+    ],
     "audio": "e7602847d116",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -88396,7 +88773,8 @@
   },
   {
     "alt_ia": [
-      "Si parla francese in Canada?"
+      "Si parla francese in Canada?",
+      "In Canada si parla francese?"
     ],
     "audio": "e020cde3e008",
     "author": "Guybrush88",
@@ -89569,6 +89947,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Da grande voglio fare l'insegnante di inglese.",
+      "Quando sarò grande voglio fare l'insegnante di inglese.",
+      "Da grande voglio fare l'insegnante d'inglese."
+    ],
     "audio": "00d0a8ecac67",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -91110,6 +91493,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Io ho bisogno di quei documenti."
+    ],
     "audio": "b1d152c7a33f",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -92572,6 +92958,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Sono sul punto di uscire."
+    ],
     "audio": "4cd2fa9d3a88",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -92703,7 +93092,9 @@
   {
     "alt_ia": [
       "È quello che fa tutto il mondo.",
-      "È ciò che fanno tutti."
+      "È ciò che fanno tutti.",
+      "È quello che tutti fanno.",
+      "È ciò che tutti fanno."
     ],
     "audio": "489c1ff2847e",
     "author": "Guybrush88",
@@ -94958,6 +95349,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "Torna quando hai qualcosa di nuovo."
+    ],
     "audio": "690c389759d9",
     "author": "PazEr",
     "cefr_estimate": "A2",
@@ -96398,6 +96792,9 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Dovetti studiare ieri."
+    ],
     "audio": "513a213493b4",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -96985,6 +97382,9 @@
     "translation_kind": "direct"
   },
   {
+    "alt_ia": [
+      "A che partito appartieni?"
+    ],
     "audio": "95937744d693",
     "author": "Guybrush88",
     "cefr_estimate": "A2",

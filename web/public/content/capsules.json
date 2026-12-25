@@ -481,7 +481,9 @@
     "trigger": {
       "accepted_it": [
         "Scendi da lì.",
-        "Scendi giù da lì."
+        "Scendi giù da lì.",
+        "Scendi di lì.",
+        "Scendi da là."
       ],
       "id": "it_translate_s_3622808_ERR_SC_PALATAL",
       "requires_server": false,
@@ -5558,7 +5560,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Quando sono con lei sono felice."
+        "Quando sono con lei sono felice.",
+        "Sono felice quando sono con lei."
       ],
       "id": "it_translate_s_1561999_ERR_SUBORDINATA_ES",
       "requires_server": false,
@@ -11933,7 +11936,10 @@
     "trigger": {
       "accepted_it": [
         "Ora è marzo.",
-        "Adesso è marzo."
+        "Adesso è marzo.",
+        "Siamo a marzo.",
+        "Adesso siamo a marzo.",
+        "Ora siamo a marzo."
       ],
       "id": "it_translate_s_10231742_ERR_VOC_TEMPO",
       "requires_server": false,
@@ -12100,7 +12106,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Giochiamo a calcio!"
+        "Giochiamo a calcio!",
+        "Giochiamo a pallone!"
       ],
       "id": "it_translate_s_409370_ERR_VOC_TEMPOLIBERO",
       "requires_server": false,
@@ -13011,6 +13018,14 @@
         "type": "cloze"
       },
       {
+        "alt_answers": [
+          [
+            "ancora",
+            "non",
+            "sono",
+            "pronto"
+          ]
+        ],
         "answer": [
           "non",
           "sono",
@@ -13440,7 +13455,9 @@
     "trigger": {
       "accepted_it": [
         "C'era un ponte lì.",
-        "C'era un ponte là."
+        "C'era un ponte là.",
+        "Lì c'era un ponte.",
+        "Là c'era un ponte."
       ],
       "id": "it_translate_s_1283106_ERR_CE_IMPERFETTO",
       "requires_server": false,
@@ -15340,7 +15357,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Penso di sì."
+        "Penso di sì.",
+        "Credo di sì."
       ],
       "id": "it_translate_a_76bb054c_ERR_OPINIONE",
       "requires_server": false,
@@ -15648,7 +15666,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Hai già cenato?"
+        "Hai già cenato?",
+        "Hai cenato già?"
       ],
       "id": "it_translate_s_1061233_ERR_PP_AUSILIARE",
       "requires_server": false,
@@ -16198,7 +16217,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "È libero dopo la scuola?"
+        "È libero dopo la scuola?",
+        "È libera dopo la scuola?"
       ],
       "id": "it_translate_s_11036022_ERR_PRIMA_DI",
       "requires_server": false,
@@ -16732,7 +16752,8 @@
         "Kobe è la mia città preferita.",
         "La città che preferisco è Kobe.",
         "La mia città preferita è Kobe.",
-        "Kobe è la mia città favorita."
+        "Kobe è la mia città favorita.",
+        "Kobe è la città che io preferisco."
       ],
       "id": "it_translate_s_373678_ERR_RELATIVO_CHE",
       "requires_server": false,
@@ -17069,7 +17090,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Vietato fumare."
+        "Vietato fumare.",
+        "Proibito fumare."
       ],
       "id": "it_translate_a_bb673895_ERR_SI_IMPERSONALE",
       "requires_server": false,
@@ -17227,7 +17249,8 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Io sto per uscire."
+        "Io sto per uscire.",
+        "Sono sul punto di uscire."
       ],
       "id": "it_translate_s_7247215_ERR_STARE_PER",
       "requires_server": false,
@@ -18606,7 +18629,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Vado a fare una passeggiata."
+        "Vado a fare una passeggiata.",
+        "Vado a passeggiare.",
+        "Vado a fare un giro."
       ],
       "id": "it_translate_s_1497522_ERR_COLLOCATION_CALQUE",
       "requires_server": false,
@@ -18789,7 +18814,9 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Le manca il suo ex."
+        "Le manca il suo ex.",
+        "A lei manca il suo ex.",
+        "A lei manca la sua ex."
       ],
       "id": "it_translate_s_8693744_ERR_MANCARE",
       "requires_server": false,
@@ -20592,7 +20619,12 @@
       "accepted_it": [
         "Amo la minestra.",
         "Amo la zuppa.",
-        "Adoro la minestra."
+        "Adoro la minestra.",
+        "Mi piace molto la minestra.",
+        "Mi piace la minestra.",
+        "Mi piace moltissimo la minestra.",
+        "Mi piace molto la zuppa.",
+        "Adoro la zuppa."
       ],
       "id": "it_translate_s_13297731_ERR_VOC_FALSI_CASA",
       "requires_server": false,

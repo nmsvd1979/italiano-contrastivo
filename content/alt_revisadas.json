@@ -1,5 +1,5 @@
 {
- "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo.",
+ "_nota": "Otras traducciones válidas para «Escribe en italiano», propuestas por una sesión de IA (Claude) y aprobadas por una segunda sesión independiente (2026-12-15). Sin revisión de un hablante nativo. Las une pipeline/exercises/items.py a accepted. Se quitaron las de las oraciones cuyo español se corrigió después (2026-12-15), porque se habían propuesto para el español anterior. 2026-12-22 (revisión simulada): femenino o masculino cuando el español no indica el género, «Fa' attenzione» y tres casos sueltos. 2026-12-23: «racconti» por «cuentos» (se marcaba como error) y «azul» como blu o azzurro, escritas por una IA. 2026-12-23 (barrido completo de la ronda 8 del loop): unas 2.900 más para todas las frases de práctica y prueba de A1 y A2, escritas por un revisor IA y aprobadas a ciegas por otro. 2026-12-23 (hallazgos del barrido, primera mitad): alternativas que faltaban y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-23 (hallazgos del barrido, tercera parte): órdenes y alternativas que faltaban, y retiro de las que decían otra cosa o seguían el español anterior. 2026-12-24 (ronda 12 del loop): 22 alternativas señaladas por el lector con papel de profesor o derivadas de ellas («medicamento», «a tutti i costi», «l'ora del pranzo»…), escritas por una IA; sin segundo revisor ni hablante nativo. 2026-12-24 (ronda 14 del loop): 216 alternativas válidas que cinco lectores IA vieron rechazadas al probar todas las lecciones, y retiro de «Anche mi piace ballare» y «dopo mangiare»; sin segundo revisor ni hablante nativo. 2026-12-25 (ronda 14): 24 más («Credo di sì», «quindi» por «per questo», femeninos sin género en el español), escritas por una IA, sin segundo revisor ni hablante nativo.",
  "a_001145d9": [
   "È un'ora che cerco Chiara.",
   "Sto cercando Chiara da un'ora.",
@@ -160,7 +160,8 @@
  ],
  "a_3164d0aa": [
   "Con il treno ci mettiamo due ore.",
-  "In treno impieghiamo due ore."
+  "In treno impieghiamo due ore.",
+  "Ci mettiamo due ore in treno."
  ],
  "a_317a3041": [
   "Si accomodi qui, signore, c'è posto.",
@@ -212,7 +213,8 @@
  "a_4122001f": [
   "Avete visto Giorgio nel centro?",
   "In centro avete visto Giorgio?",
-  "Giorgio l'avete visto in centro?"
+  "Giorgio l'avete visto in centro?",
+  "Hanno visto Giorgio in centro?"
  ],
  "a_412459b5": [
   "Guardi, signora, questa borsa è stupenda.",
@@ -580,7 +582,8 @@
   "Mi scusi, signora, arrivo in ritardo.",
   "Mi perdoni, signora, sono in ritardo.",
   "Signora, scusi, sono in ritardo.",
-  "Mi perdoni, signora, arrivo in ritardo."
+  "Mi perdoni, signora, arrivo in ritardo.",
+  "Scusi il ritardo, signora."
  ],
  "a_e6b41344": [
   "Ora cerco Valentina, ma non risponde.",
@@ -862,10 +865,16 @@
   "Non mangia né beve."
  ],
  "s_10231742": [
-  "Adesso è marzo."
+  "Adesso è marzo.",
+  "Siamo a marzo.",
+  "Adesso siamo a marzo.",
+  "Ora siamo a marzo."
  ],
  "s_10231743": [
-  "Ora è marzo."
+  "Ora è marzo.",
+  "Siamo a marzo.",
+  "Adesso siamo a marzo.",
+  "Ora siamo a marzo."
  ],
  "s_10231935": [
   "Lei è più famosa di lui."
@@ -1293,7 +1302,9 @@
   "Lui è ancora in Florida?"
  ],
  "s_10881863": [
-  "Voglio un telefono nuovo."
+  "Voglio un telefono nuovo.",
+  "Voglio un cellulare nuovo.",
+  "Voglio un nuovo cellulare."
  ],
  "s_1097819": [
   "Sei andata dal medico?",
@@ -1323,7 +1334,8 @@
   "Ha due indirizzi di posta elettronica."
  ],
  "s_1099793": [
-  "Mi potrebbe fare un favore?"
+  "Mi potrebbe fare un favore?",
+  "Mi farebbe un favore?"
  ],
  "s_1099947": [
   "Sei arrivata troppo presto.",
@@ -1492,7 +1504,8 @@
   "Tom stava seduto due file davanti a me."
  ],
  "s_1115434": [
-  "Non andartene."
+  "Non andartene.",
+  "Non te ne andare."
  ],
  "s_1115649": [
   "Tutta la sua famiglia lavora in fattoria."
@@ -1677,7 +1690,8 @@
  "s_11444060": [
   "Smetti di andare lì.",
   "Smetti di andarci.",
-  "Smettila di andare lì."
+  "Smettila di andare lì.",
+  "Smettila di andarci."
  ],
  "s_11458303": [
   "Sognava e rideva mentre dormiva."
@@ -1710,7 +1724,9 @@
   "Sì, verrò alle 4 del pomeriggio."
  ],
  "s_1149144": [
-  "È il mio miglior amico."
+  "È il mio miglior amico.",
+  "È il mio amico migliore.",
+  "Lui è il mio migliore amico."
  ],
  "s_11504511": [
   "Saremo lì domani."
@@ -1905,7 +1921,8 @@
   "In quale pagina siete?"
  ],
  "s_1188133": [
-  "Lei parla bene inglese."
+  "Lei parla bene inglese.",
+  "Lei parla inglese bene."
  ],
  "s_1189443": [
   "Domani ci vediamo in palestra."
@@ -2501,7 +2518,9 @@
   "Sono le sette e trenta."
  ],
  "s_1283106": [
-  "C'era un ponte là."
+  "C'era un ponte là.",
+  "Lì c'era un ponte.",
+  "Là c'era un ponte."
  ],
  "s_1283382": [
   "Dobbiamo telefonare alla polizia."
@@ -2687,7 +2706,10 @@
   "A lei piace il caffè."
  ],
  "s_1310133": [
-  "Che cosa c'è lì dentro?"
+  "Che cosa c'è lì dentro?",
+  "Che c'è là dentro?",
+  "Cosa c'è là dentro?",
+  "Che c'è lì dentro?"
  ],
  "s_1310172": [
   "C'è un parrucchiere in hotel?"
@@ -2883,7 +2905,12 @@
  ],
  "s_13297731": [
   "Amo la zuppa.",
-  "Adoro la minestra."
+  "Adoro la minestra.",
+  "Mi piace molto la minestra.",
+  "Mi piace la minestra.",
+  "Mi piace moltissimo la minestra.",
+  "Mi piace molto la zuppa.",
+  "Adoro la zuppa."
  ],
  "s_1329776": [
   "Non c'è alcun dubbio.",
@@ -3016,7 +3043,9 @@
   "Il bus si ferma davanti a casa mia."
  ],
  "s_1343700": [
-  "Puoi ripeterlo?"
+  "Puoi ripeterlo?",
+  "Lo puoi ripetere?",
+  "Me lo puoi ripetere?"
  ],
  "s_1343726": [
   "Tu sai qualche cosa."
@@ -3162,7 +3191,8 @@
   "Mettici un po' di sale sopra."
  ],
  "s_13982818": [
-  "Aggiungi altro pepe."
+  "Aggiungi altro pepe.",
+  "Metti più pepe."
  ],
  "s_13995406": [
   "Tom è in libreria adesso.",
@@ -3400,7 +3430,9 @@
  ],
  "s_1490035": [
   "Là si mangia molto bene.",
-  "Si mangia molto bene lì."
+  "Si mangia molto bene lì.",
+  "Lì si mangia benissimo.",
+  "Là si mangia benissimo."
  ],
  "s_1490074": [
   "Vorrei traslocare in Australia."
@@ -3542,7 +3574,8 @@
   "Sai che cosa vuol dire questo?"
  ],
  "s_1520685": [
-  "È la sola spiegazione."
+  "È la sola spiegazione.",
+  "Questa è l'unica spiegazione."
  ],
  "s_1523830": [
   "Riuscite a venire alle nove?",
@@ -3766,7 +3799,8 @@
   "Noi andiamo a pescare ogni tanto."
  ],
  "s_1586367": [
-  "Tom ha bisogno di un impiego."
+  "Tom ha bisogno di un impiego.",
+  "A Tom serve un lavoro."
  ],
  "s_1587014": [
   "Un mese fa è andato a Londra."
@@ -4357,7 +4391,9 @@
  ],
  "s_1974598": [
   "Anch'io l'amo.",
-  "L'amo anche io."
+  "L'amo anche io.",
+  "Anch'io lo amo.",
+  "Anche io lo amo."
  ],
  "s_1974645": [
   "L'ufficio è stato spostato al sesto piano.",
@@ -4415,7 +4451,8 @@
   "Mi piace moltissimo questo lavoro."
  ],
  "s_2001783": [
-  "Mi serve un avvocato."
+  "Mi serve un avvocato.",
+  "A me serve un avvocato."
  ],
  "s_2001880": [
   "Oggi ho visto Tom."
@@ -4424,7 +4461,8 @@
   "Il buco è ampio."
  ],
  "s_2004952": [
-  "Vi siete divertite?"
+  "Vi siete divertite?",
+  "Si sono divertiti?"
  ],
  "s_2005157": [
   "Adesso è pronto.",
@@ -4639,10 +4677,14 @@
   "Chi si è sposata?"
  ],
  "s_2087186": [
-  "Ciò che dice è vero."
+  "Ciò che dice è vero.",
+  "Quello che lui dice è vero.",
+  "Ciò che lui dice è vero."
  ],
  "s_2087187": [
-  "Quello che dice è vero."
+  "Quello che dice è vero.",
+  "Quello che lui dice è vero.",
+  "Ciò che lui dice è vero."
  ],
  "s_2090461": [
   "A chi appartiene quest'ombrello?"
@@ -4749,7 +4791,8 @@
   "Sono qui già da due anni."
  ],
  "s_2178114": [
-  "Mi piace il tuo sito internet."
+  "Mi piace il tuo sito internet.",
+  "Mi piace il tuo sito."
  ],
  "s_2178194": [
   "Quanto ci vuole per andare a Okinawa in aereo?"
@@ -4793,7 +4836,8 @@
  ],
  "s_2191277": [
   "Loro sono partiti.",
-  "Se ne sono andati."
+  "Se ne sono andati.",
+  "Loro se ne sono andati."
  ],
  "s_2191283": [
   "Loro sono andati.",
@@ -4811,7 +4855,8 @@
  "s_2191762": [
   "Loro sono ritornati.",
   "Loro sono rientrati.",
-  "Sono tornati."
+  "Sono tornati.",
+  "Sono ritornati."
  ],
  "s_2191764": [
   "Loro sono ritornate."
@@ -4842,7 +4887,10 @@
   "Il clima mediterraneo è molto gradevole."
  ],
  "s_2196565": [
-  "Qualunque persona può farlo."
+  "Qualunque persona può farlo.",
+  "Lo può fare chiunque.",
+  "Tutti possono farlo.",
+  "Lo possono fare tutti."
  ],
  "s_2198626": [
   "Questo mese sono a corto di soldi.",
@@ -5003,7 +5051,8 @@
   "Detesto le feste."
  ],
  "s_2433169": [
-  "Ho del contante."
+  "Ho del contante.",
+  "Ho contanti."
  ],
  "s_2433190": [
   "Ho qualche dubbio."
@@ -5047,7 +5096,8 @@
   "Io voglio gli occhi azzurri!"
  ],
  "s_2440715": [
-  "So ciò che ho fatto."
+  "So ciò che ho fatto.",
+  "So cosa ho fatto."
  ],
  "s_2443442": [
   "Vorrei un caffè.",
@@ -5067,7 +5117,9 @@
   "Da quanto conosci Judy?"
  ],
  "s_2455653": [
-  "Loro abitano in Algeria?"
+  "Loro abitano in Algeria?",
+  "Vivono in Algeria?",
+  "Abitano in Algeria?"
  ],
  "s_2455655": [
   "Loro vivono in Algeria?",
@@ -5133,7 +5185,8 @@
  "s_2496070": [
   "Viviamo in un periodo meraviglioso.",
   "Stiamo vivendo in un'epoca meravigliosa.",
-  "Viviamo in un'era meravigliosa."
+  "Viviamo in un'era meravigliosa.",
+  "Viviamo in un'epoca stupenda."
  ],
  "s_2500270": [
   "Lo so con certezza.",
@@ -5787,7 +5840,10 @@
  ],
  "s_2832611": [
   "Mi serve vederti stasera.",
-  "Ho bisogno di vederti questa sera."
+  "Ho bisogno di vederti questa sera.",
+  "Devo vederti stasera.",
+  "Devo vederti questa sera.",
+  "Ti devo vedere stasera."
  ],
  "s_2841533": [
   "Questo ristorante è famoso per le sue specialità."
@@ -5860,7 +5916,8 @@
  ],
  "s_2853187": [
   "C'è un albero alto davanti alla mia casa.",
-  "C'è un albero alto di fronte a casa mia."
+  "C'è un albero alto di fronte a casa mia.",
+  "Davanti a casa mia c'è un albero alto."
  ],
  "s_2855302": [
   "Si può sentire l'odore di cioccolato da fuori!"
@@ -5937,7 +5994,9 @@
   "So che posso riuscirci."
  ],
  "s_2883964": [
-  "Adoro i libri."
+  "Adoro i libri.",
+  "Mi piacciono i libri.",
+  "Mi piacciono molto i libri."
  ],
  "s_2887406": [
   "Adora i treni."
@@ -6031,7 +6090,8 @@
  ],
  "s_2943978": [
   "A lui piace lei!",
-  "Gli piace lei!"
+  "Gli piace lei!",
+  "Lei piace a lui!"
  ],
  "s_2949118": [
   "Questa cartolina arriva dall'Australia."
@@ -6084,7 +6144,9 @@
   "Non ha caldo?"
  ],
  "s_2975129": [
-  "Come si chiama tua mamma?"
+  "Come si chiama tua mamma?",
+  "Come si chiama la tua mamma?",
+  "Qual è il nome di tua madre?"
  ],
  "s_2975132": [
   "Come si chiama tuo papà?"
@@ -6227,7 +6289,9 @@
  ],
  "s_3083457": [
   "Vivo qui da 5 anni.",
-  "Abito qui da cinque anni."
+  "Abito qui da cinque anni.",
+  "Sono cinque anni che vivo qui.",
+  "Sono cinque anni che abito qui."
  ],
  "s_3089743": [
   "Sono tanto geloso!",
@@ -6369,7 +6433,10 @@
   "Abito in questa strada."
  ],
  "s_3164518": [
-  "Posso confidarti un segreto?"
+  "Posso confidarti un segreto?",
+  "Ti posso confidare un segreto?",
+  "Posso raccontarti un segreto?",
+  "Ti posso raccontare un segreto?"
  ],
  "s_3166949": [
   "Condivido ciò che dici.",
@@ -6955,7 +7022,9 @@
  ],
  "s_3505209": [
   "Dove si sono conosciute?",
-  "Dove si sono incontrati?"
+  "Dove si sono incontrati?",
+  "Dove vi siete conosciuti?",
+  "Dove vi siete conosciute?"
  ],
  "s_350763": [
   "I bambini viziati non mi piacciono."
@@ -6990,7 +7059,9 @@
   "Ha 2 figlie."
  ],
  "s_351020": [
-  "Abitano in questa città."
+  "Abitano in questa città.",
+  "Loro abitano in questa città.",
+  "Loro vivono in questa città."
  ],
  "s_351077": [
   "Ci sono tanti animali nello zoo?",
@@ -7008,8 +7079,7 @@
   "Il treno partirà con ritardo."
  ],
  "s_3512064": [
-  "Anche mi piace ballare.",
-  "Mi piace ballare anche."
+  "Mi piace anche ballare."
  ],
  "s_3512161": [
   "L'edificio è crollato all'improvviso.",
@@ -7077,10 +7147,12 @@
   "Ogni giorno mi lavo i capelli."
  ],
  "s_3538198": [
-  "Il prezzo è elevato."
+  "Il prezzo è elevato.",
+  "È alto il prezzo."
  ],
  "s_3538797": [
-  "È solo acqua."
+  "È solo acqua.",
+  "Questa è soltanto acqua."
  ],
  "s_3538936": [
   "Lavorano di notte."
@@ -7091,7 +7163,8 @@
   "Non c'è nel menù.",
   "Nel menù non c'è.",
   "Non c'è sul menù.",
-  "Sul menù non c'è."
+  "Sul menù non c'è.",
+  "Non è nel menu."
  ],
  "s_3544259": [
   "È alto e attraente."
@@ -7230,7 +7303,9 @@
   "Che cosa c'è dentro la scatola?"
  ],
  "s_3622808": [
-  "Scendi giù da lì."
+  "Scendi giù da lì.",
+  "Scendi di lì.",
+  "Scendi da là."
  ],
  "s_3622809": [
   "Scenda giù da lì."
@@ -7272,7 +7347,10 @@
   "Vorrei un po' più di burro."
  ],
  "s_3636847": [
-  "Che cosa c'è nel menù?"
+  "Che cosa c'è nel menù?",
+  "Cosa c'è nel menu?",
+  "Cosa c'è nel menù?",
+  "Che c'è nel menù?"
  ],
  "s_3636895": [
   "Qual è la sua madrelingua?"
@@ -7431,7 +7509,8 @@
   "Kobe è la mia città preferita.",
   "La città che preferisco è Kobe.",
   "La mia città preferita è Kobe.",
-  "Kobe è la mia città favorita."
+  "Kobe è la mia città favorita.",
+  "Kobe è la città che io preferisco."
  ],
  "s_373708": [
   "La scuola inizia in aprile.",
@@ -7646,10 +7725,17 @@
  ],
  "s_3757872": [
   "Dopo i pasti lavati i denti.",
-  "Lavati i denti dopo mangiare."
+  "Lavati i denti dopo mangiato.",
+  "Lavati i denti dopo aver mangiato.",
+  "Dopo mangiato lavati i denti.",
+  "Dopo aver mangiato lavati i denti.",
+  "Lavati i denti dopo ogni pasto."
  ],
  "s_3757873": [
-  "Dopo i pasti lavatevi i denti."
+  "Dopo i pasti lavatevi i denti.",
+  "Lavatevi i denti dopo mangiato.",
+  "Lavatevi i denti dopo aver mangiato.",
+  "Lavatevi i denti dopo ogni pasto."
  ],
  "s_3758615": [
   "Lo vedi di frequente?"
@@ -8167,7 +8253,9 @@
   "Questo libro parla delle stelle."
  ],
  "s_386325": [
-  "Ho alcuni amici."
+  "Ho alcuni amici.",
+  "Ho degli amici.",
+  "Io ho degli amici."
  ],
  "s_3865880": [
   "Credi che voglia ancora sposarmi?"
@@ -8991,7 +9079,8 @@
   "Costa troppo!"
  ],
  "s_4461": [
-  "Mi piacerebbe studiare a Parigi."
+  "Mi piacerebbe studiare a Parigi.",
+  "A me piacerebbe studiare a Parigi."
  ],
  "s_4461306": [
   "Quale lingua parla?"
@@ -9235,7 +9324,8 @@
   "Prendi dell'aspirina.",
   "Prendi un po' d'aspirina.",
   "Prendi un po' di aspirina, dai.",
-  "Prenditi un po' di aspirina."
+  "Prenditi un po' di aspirina.",
+  "Prendi un'aspirina."
  ],
  "s_4639": [
   "Sono riuscita a entrare.",
@@ -9645,7 +9735,8 @@
   "Il frigo è sporco."
  ],
  "s_5166615": [
-  "Amo questa ditta."
+  "Amo questa ditta.",
+  "Amo quest'azienda."
  ],
  "s_5170219": [
   "All'improvviso si è ammalata.",
@@ -10173,7 +10264,8 @@
   "Pare che non ci sia modo di uscire da qui."
  ],
  "s_5709276": [
-  "Si parla francese in Canada?"
+  "Si parla francese in Canada?",
+  "In Canada si parla francese?"
  ],
  "s_5709368": [
   "So che lei ama Tom."
@@ -10456,7 +10548,9 @@
  ],
  "s_603418": [
   "È da tre anni che studiamo inglese.",
-  "Da tre anni studiamo inglese."
+  "Da tre anni studiamo inglese.",
+  "Sono tre anni che studiamo inglese.",
+  "Sono tre anni che studiamo l'inglese."
  ],
  "s_603420": [
   "Vado in Francia per studiare pittura.",
@@ -11225,7 +11319,8 @@
   "Può rompersi."
  ],
  "s_6929161": [
-  "Non abbiamo sapone."
+  "Non abbiamo sapone.",
+  "Siamo rimasti senza sapone."
  ],
  "s_692920": [
   "Ti amo moltissimo."
@@ -11265,7 +11360,8 @@
   "Sono più in salute che mai."
  ],
  "s_6980583": [
-  "Ho un problema."
+  "Ho un problema.",
+  "Ho dei problemi."
  ],
  "s_698550": [
   "Perché tu mi ami?"
@@ -11580,13 +11676,15 @@
   "Ho un dolore al torace."
  ],
  "s_724498": [
-  "Quale frutto è verde?"
+  "Quale frutto è verde?",
+  "Che frutta è verde?"
  ],
  "s_724510": [
   "Lui legge arabo."
  ],
  "s_7248404": [
-  "Dov'è il telefonino?"
+  "Dov'è il telefonino?",
+  "Dove sta il cellulare?"
  ],
  "s_725012": [
   "Sono lontana dall'albero.",
@@ -11647,7 +11745,9 @@
  ],
  "s_7362356": [
   "È quello che fa tutto il mondo.",
-  "È ciò che fanno tutti."
+  "È ciò che fanno tutti.",
+  "È quello che tutti fanno.",
+  "È ciò che tutti fanno."
  ],
  "s_736718": [
   "Desidero essere onesto."
@@ -11801,7 +11901,9 @@
   "Vado in Galles a insegnare."
  ],
  "s_759913": [
-  "Il clima è gradevole."
+  "Il clima è gradevole.",
+  "Il tempo è piacevole.",
+  "Il tempo è gradevole."
  ],
  "s_759942": [
   "A che ora ti svegli al mattino?",
@@ -12445,7 +12547,8 @@
   "Credo che lui sia felice."
  ],
  "s_850891": [
-  "Le piacciono i gatti."
+  "Le piacciono i gatti.",
+  "I gatti piacciono a Susan."
  ],
  "s_851034": [
   "Prendiamo il metrò.",
@@ -12579,7 +12682,8 @@
   "Mi deve molto denaro."
  ],
  "s_8731466": [
-  "Non vi preoccupate di questo."
+  "Non vi preoccupate di questo.",
+  "Non preoccupatevi per questo."
  ],
  "s_8736428": [
   "È arrivato più presto del solito."
@@ -12795,7 +12899,9 @@
  ],
  "s_9036047": [
   "Purtroppo non mi ricordo niente.",
-  "Purtroppo non ricordo nulla."
+  "Purtroppo non ricordo nulla.",
+  "Sfortunatamente non ricordo niente.",
+  "Sfortunatamente non ricordo nulla."
  ],
  "s_9044465": [
   "Il Natale è il 25 dicembre."
@@ -13109,7 +13215,9 @@
   "Qualcuno ha parcheggiato davanti a casa mia."
  ],
  "s_972274": [
-  "John è un bravo studente."
+  "John è un bravo studente.",
+  "John è uno studente bravo.",
+  "John è un buono studente."
  ],
  "s_975256": [
   "Posso farti una foto?",
@@ -13319,7 +13427,8 @@
  ],
  "s_1113277": [
   "Sono dovuta andare a casa a piedi.",
-  "Ho dovuto andare a casa a piedi."
+  "Ho dovuto andare a casa a piedi.",
+  "Dovetti andare a casa a piedi."
  ],
  "s_1152788": [
   "Siete venute in città?"
@@ -13407,7 +13516,13 @@
   "Ho dovuto affittare una macchina."
  ],
  "s_11490465": [
-  "Fa' attenzione con quel coltello."
+  "Fa' attenzione con quel coltello.",
+  "Fai attenzione a quel coltello.",
+  "Fa' attenzione a quel coltello.",
+  "Stai attento con quel coltello.",
+  "Stai attento a quel coltello.",
+  "Stai attenta con quel coltello.",
+  "Stai attenta a quel coltello."
  ],
  "s_1552075": [
   "Fa' attenzione a quello che dice."
@@ -14275,7 +14390,11 @@
  ],
  "s_10267428": [
   "Ora non ho tempo di mangiare.",
-  "Io non ho il tempo di mangiare adesso."
+  "Io non ho il tempo di mangiare adesso.",
+  "Non ho tempo di mangiare adesso.",
+  "Non ho tempo di mangiare ora.",
+  "Non ho il tempo di mangiare adesso.",
+  "Adesso non ho tempo di mangiare."
  ],
  "s_10989232": [
   "Quando parlo state in silenzio.",
@@ -14458,7 +14577,8 @@
  ],
  "s_2183803": [
   "Mi piacerebbe andare in Giappone.",
-  "Mi piacerebbe tanto andare in Giappone."
+  "Mi piacerebbe tanto andare in Giappone.",
+  "A me piacerebbe andare in Giappone."
  ],
  "s_2727696": [
   "Farei qualunque cosa per te.",
@@ -16578,7 +16698,9 @@
   "Perché loro non possono farla?",
   "Perché non la possono fare?",
   "Perché non riescono a farla?",
-  "Perché non riescono a farla loro?"
+  "Perché non riescono a farla loro?",
+  "Perché non potete farla?",
+  "Perché non la potete fare?"
  ],
  "s_3892600": [
   "Dov'è che le hai nascoste?"
@@ -16632,7 +16754,8 @@
  ],
  "s_4128796": [
   "È in tasca mia.",
-  "Si trova nella mia tasca."
+  "Si trova nella mia tasca.",
+  "Ce l'ho in tasca."
  ],
  "s_4260552": [
   "Controlla le tasche.",
@@ -16781,11 +16904,14 @@
   "Lo sai di essere bella?",
   "Sai che sei bella?",
   "Tu sai che sei bella?",
-  "Sai di essere bella?"
+  "Sai di essere bella?",
+  "Sai che sei bellissima?",
+  "Lo sai che sei bellissima?"
  ],
  "s_3338077": [
   "Si tratta di una buona iniziativa.",
-  "Questa è una buona iniziativa."
+  "Questa è una buona iniziativa.",
+  "È una bella iniziativa."
  ],
  "s_806717": [
   "È troppo piccola questa sedia."
@@ -18108,5 +18234,275 @@
  "s_2893529": [
   "Dove sta il forno?",
   "Dove si trova il forno?"
+ ],
+ "a_83d9b053": [
+  "È un errore."
+ ],
+ "s_13303132": [
+  "Mangi mele?",
+  "Mangi delle mele?"
+ ],
+ "s_374392": [
+  "Stai facendo i compiti."
+ ],
+ "s_3874029": [
+  "Come vi chiamate voi?",
+  "Come vi chiamate?"
+ ],
+ "s_2702315": [
+  "Questa è la verità."
+ ],
+ "s_1101898": [
+  "Mio padre è un medico.",
+  "Mio padre fa il medico."
+ ],
+ "s_4463618": [
+  "Quegli uomini chi sono?"
+ ],
+ "s_1506623": [
+  "La gente è fuori."
+ ],
+ "s_1098229": [
+  "La Cina mi piace."
+ ],
+ "s_1129795": [
+  "I tuoi occhi mi piacciono!"
+ ],
+ "s_1008460": [
+  "Andiamo a passeggiare?",
+  "Facciamo una passeggiata?",
+  "Andiamo a fare un giro?",
+  "Facciamo un giro?"
+ ],
+ "s_2792285": [
+  "Adoro il tè."
+ ],
+ "s_2947101": [
+  "Vorremmo ancora una bottiglia di vino."
+ ],
+ "s_4140830": [
+  "Lui è mio nonno."
+ ],
+ "s_1221313": [
+  "È mio questo cappello.",
+  "Questo è il mio cappello."
+ ],
+ "a_1685ccf4": [
+  "Abbiamo terminato la lezione."
+ ],
+ "s_2163408": [
+  "Mi piace molto passeggiare nel bosco.",
+  "Mi piace tanto passeggiare nel bosco.",
+  "Mi piace fare passeggiate nel bosco.",
+  "Mi piace molto fare passeggiate nel bosco.",
+  "Mi piace molto camminare nel bosco.",
+  "Adoro passeggiare nel bosco.",
+  "Amo passeggiare nel bosco.",
+  "Adoro fare passeggiate nel bosco."
+ ],
+ "s_4612569": [
+  "Non abbiamo tempo di aspettare.",
+  "Non abbiamo il tempo di aspettare."
+ ],
+ "s_5597361": [
+  "Per favore, parlate con me."
+ ],
+ "s_3863278": [
+  "Telefonate a casa!"
+ ],
+ "s_2507180": [
+  "È tuo il cane."
+ ],
+ "s_1561999": [
+  "Sono felice quando sono con lei."
+ ],
+ "s_1061233": [
+  "Hai cenato già?"
+ ],
+ "s_4448": [
+  "La testa mi fa male."
+ ],
+ "s_2564275": [
+  "Mi sto già annoiando.",
+  "Mi annoio già."
+ ],
+ "s_2168476": [
+  "Dovetti dire la verità."
+ ],
+ "s_9710033": [
+  "Dovetti studiare ieri."
+ ],
+ "a_31ef6cb5": [
+  "Sono successi due incidenti.",
+  "Sono accaduti due incidenti."
+ ],
+ "s_1287482": [
+  "Sono appena tornata.",
+  "Sono appena rientrata."
+ ],
+ "s_11490467": [
+  "Fate attenzione a quel coltello.",
+  "State attenti con quel coltello.",
+  "State attenti a quel coltello."
+ ],
+ "s_1497522": [
+  "Vado a passeggiare.",
+  "Vado a fare un giro."
+ ],
+ "a_a53f0d11": [
+  "Ti accorgi del problema?"
+ ],
+ "s_1750832": [
+  "Rifletti prima di agire!",
+  "Prima di agire, pensa!"
+ ],
+ "s_5142966": [
+  "Finiscila prima di andare a dormire."
+ ],
+ "s_7247215": [
+  "Sono sul punto di uscire."
+ ],
+ "s_10274089": [
+  "Stai per diventare papà?"
+ ],
+ "s_5328529": [
+  "È la mia vicina di casa."
+ ],
+ "s_3760081": [
+  "Doveva rimanere a letto.",
+  "Lui doveva rimanere a letto."
+ ],
+ "s_916631": [
+  "Sono meno alta di voi."
+ ],
+ "a_125fc11f": [
+  "Ieri sera c'è stata una festa."
+ ],
+ "s_2513749": [
+  "Prima di correre impara a camminare."
+ ],
+ "s_4472340": [
+  "Non voglio giocare più."
+ ],
+ "s_351263": [
+  "Ancora non sono pronto."
+ ],
+ "a_2cf64592": [
+  "È la più bella città d'Italia."
+ ],
+ "a_9f1ebc2f": [
+  "Quanti fratelli hai? Io ne ho due."
+ ],
+ "s_3796092": [
+  "Mi piacerebbe studiare a Parigi.",
+  "A me piacerebbe studiare a Parigi."
+ ],
+ "s_3796094": [
+  "A me piacerebbe studiare a Parigi."
+ ],
+ "s_6637863": [
+  "Ho bisogno di quei documenti.",
+  "Io ho bisogno di quei documenti."
+ ],
+ "s_6637860": [
+  "Io ho bisogno di quei documenti."
+ ],
+ "a_8028c096": [
+  "Il bagno si trova in fondo al corridoio."
+ ],
+ "s_3346754": [
+  "Ho la batteria scarica."
+ ],
+ "s_610281": [
+  "Da grande voglio fare l'insegnante di inglese.",
+  "Quando sarò grande voglio fare l'insegnante di inglese.",
+  "Da grande voglio fare l'insegnante d'inglese."
+ ],
+ "s_8693744": [
+  "A lei manca il suo ex.",
+  "A lei manca la sua ex."
+ ],
+ "s_8693745": [
+  "A lei manca il suo ex.",
+  "A lei manca la sua ex."
+ ],
+ "a_073e6d85": [
+  "Sono nata nel 1995."
+ ],
+ "s_2757921": [
+  "Se sei libero, dammi una mano."
+ ],
+ "s_2757926": [
+  "Se siete liberi, datemi una mano."
+ ],
+ "s_396312": [
+  "È la mia collega."
+ ],
+ "a_1f5f04f9": [
+  "Quando sei a Roma, visita il Colosseo."
+ ],
+ "s_8690517": [
+  "Torna quando hai qualcosa di nuovo."
+ ],
+ "s_1588624": [
+  "Non lo fare!"
+ ],
+ "s_3629097": [
+  "In questo negozio non si vendono francobolli."
+ ],
+ "s_378110": [
+  "Il presidente dov'è?"
+ ],
+ "s_985105": [
+  "È il mio compleanno oggi."
+ ],
+ "s_3100626": [
+  "Venga ad aiutare qui."
+ ],
+ "s_2917439": [
+  "Quei libri sono i tuoi."
+ ],
+ "s_409370": [
+  "Giochiamo a pallone!"
+ ],
+ "s_11036022": [
+  "È libera dopo la scuola?"
+ ],
+ "s_4390187": [
+  "Rimanete seduti!"
+ ],
+ "s_630713": [
+  "Sono infermiere.",
+  "Faccio l'infermiere."
+ ],
+ "a_2c038795": [
+  "L'ascensore è guasto."
+ ],
+ "a_48e31b79": [
+  "Dormiamo in un ostello della gioventù."
+ ],
+ "a_76bb054c": [
+  "Credo di sì."
+ ],
+ "a_bb673895": [
+  "Proibito fumare."
+ ],
+ "a_e8a46e08": [
+  "Ieri si doveva partire molto presto."
+ ],
+ "a_f5b885bd": [
+  "Piove, quindi resto a casa.",
+  "Piove, perciò resto a casa.",
+  "Piove, per questo rimango a casa."
+ ],
+ "s_11202027": [
+  "Ieri abbiamo guidato, perciò non abbiamo bevuto.",
+  "Ieri abbiamo guidato, quindi non abbiamo bevuto."
+ ],
+ "s_1689782": [
+  "Bisogna rispettare le regole."
+ ],
+ "s_999291": [
+  "A che partito appartieni?"
  ]
 }
