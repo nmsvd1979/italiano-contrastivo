@@ -62,6 +62,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
   if (stage === "intro") {
     return (
       <main>
+        <p><a className="tap" href="#/ajustes" style={{ textDecoration: "none" }}>‹ Ajustes</a></p>
         <h1>Prueba del dictado</h1>
         <p>Es una prueba técnica de 10 minutos, <strong>una sola vez y en tu iPhone</strong>, para saber si el dictado del teléfono puede comprobar tu pronunciación del italiano. No es parte del curso y nada se guarda.</p>
         <h2>Antes de empezar</h2>
@@ -82,6 +83,7 @@ export function DictationTestScreen({ pack }: { pack: ContentPack }) {
     const text = reportText(attempts, env);
     return (
       <main>
+        <p><a className="tap" href="#/ajustes" style={{ textDecoration: "none" }}>‹ Ajustes</a></p>
         <h1>Resultado</h1>
         {methods.map((m) => {
           const s = summarize(attempts, m);

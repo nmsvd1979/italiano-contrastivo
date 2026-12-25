@@ -117,6 +117,10 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
   // «E me lavo», «e me fa male»: tras «e» también va «mi».
   for (const m of all("(?<=(?<!\\p{L})e\\s)(me|te)\\s+(fa\\s+male|fanno\\s+male|chiamo|sveglio|alzo|lavo|vesto|addormento|sento|riposo|diverto|annoio|arrabbio|preparo|chiami|svegli|alzi|lavi|vesti|addormenti|senti|riposi|diverti)(?!\\p{L})")) if (!/(?<!\p{L})(?:a|per|con|tra|fra|di|da)\s+\p{L}+\s+e\s+$/iu.test(text.slice(0, m.index))) add(m.index, m[1], `${lower(m[1])[0]}i`, `El pronombre es «${lower(m[1])[0]}i», no «${lower(m[1])}».`);
   for (const m of all("(?<![\\p{L}'’])(quant[aie])(?=\\s+cost(?:a|ano)\\s+(?:il|lo|la|i|gli|le|quest|quel|l['’]))")) add(m.index, m[1], "quanto", "Delante de «costa» o «costano», «quanto» no cambia.");
+  // «La film», «una computer»: palabras de fuera, que no cambian en plural y son masculinas.
+  for (const m of all("(?<![\\p{L}'’])(la|una|questa|quella|della|nella|sulla|alla|dalla)(?=\\s+(film|bar|computer|hotel|autobus|weekend|sport|taxi|tram|yogurt|club|garage|smartphone|caffè|tè)(?!\\p{L}))")) { const det = DETS.get(lower(m[1]))!, right = determiner(det, "m", "s", lower(m[2])); if (right) add(m.index, `${m[1]} ${m[2]}`, /'$/.test(right) ? right + m[2] : `${right} ${m[2]}`, `«${m[2]}» es masculino.`); }
+  // «Ho molto fame»: delante de una cosa, «molto» concuerda; delante de un adjetivo («molto bella») no cambia.
+  for (const m of all("(?<=(?<!\\p{L})(?:ho|hai|ha|abbiamo|avete|hanno|avevo|aveva|c['’]è|c['’]era|fa|bevo|beve|mangio|mangia|con)\\s+)(molto|tanto|poco|troppo)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) { const n = pureNoun(m[2]); if (n?.g === "f" && n.n === "s") add(m.index, m[1], `${lower(m[1]).slice(0, -1)}a`, `«${m[2]}» es femenino: delante de una cosa, «${lower(m[1])}» concuerda con ella.`); }
   // «Questa zaino», «molte libri», «uno panino»: el determinante concuerda con lo que viene detrás.
   for (const m of all("(?<![\\p{L}'’])(\\p{L}+)(?=\\s+(\\p{Ll}+)(?![\\p{L}'’]))")) {
     const det = DETS.get(lower(m[1])), w = m[2], n = pureNoun(w) ?? (/^(?:gli|lo)$/i.test(m[1]) && SURE_NOUN.test(w) && nounOf(w)?.n === det?.n ? nounOf(w) : undefined) ?? (det?.set === "un" || /^(?:il|i|del|al|dal|nel|sul|dei|quest[oaie]|(?:molt|tant|poc|poch|tropp|altr)[aie])$/i.test(m[1]) ? nounAfter(w) : undefined);
@@ -129,7 +133,12 @@ export function ownRules(text: string, verbs?: VerbsDoc, tongue?: (w: string) =>
       continue;
     }
     const good = [...DETS].find(([x, d]) => d.set === det.set && d.stem === det.stem && d.prep === det.prep && d.g === n.g && d.n === n.n && (det.set !== "quel" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /^quel(?:lo|la|gli|le)$/ : /^[aeiou]/.test(w) ? /^quel(?:gli|le)$/ : /^que(?:l|lla|i|lle)$/).test(x)) && (det.set !== "def" || n.g === "f" || (/^(?:s[^aeiou]|z|gn|ps)/.test(w) ? /(?:lo|gli)$/ : /^[aeiou]/.test(w) ? /gli$/ : /(?:il|[aeou]l|i)$(?<!gli)/).test(x)) && (det.set !== "un" || x === (n.g === "f" ? "una" : /^(?:s[^aeiou]|z|gn|ps)/.test(w) ? "uno" : "un")))?.[0];
-    if (good && !/['’]/.test(good)) add(m.index, m[1], good, `«${w}» es ${KIND(n.g, n.n)}.`);
+    if (!good || /['’]/.test(good)) continue;
+    // «Sul mio scrivania»: cambian los dos, «sulla mia». Arreglar solo el posesivo dejaba «sul mia» (docs/loop/ronda-14.md, barrido de pantallas).
+    const art = /^(?:mi|tu|su|nostr|vostr)$/.test(det.stem ?? "") ? /(\p{L}+)(\s+)$/u.exec(text.slice(0, m.index)) : null, ad = art && DETS.get(lower(art[1]));
+    const artGood = art && ad && (ad.set === "def" || ad.set === "un") && ad.g && (ad.g !== n.g || ad.n !== n.n) ? determiner(ad, n.g, n.n, good) : undefined;
+    if (art && artGood) add(m.index - art[0].length, art[0] + m[1], `${artGood} ${good}`, `«${w}» es ${KIND(n.g, n.n)}, y lo siguen los dos.`);
+    else add(m.index, m[1], good, `«${w}» es ${KIND(n.g, n.n)}.`);
   }
   // «Una camicia bianco»: el adjetivo pegado a su sustantivo.
   for (const m of all("(?<!\\p{L})(\\p{Ll}+)(?=(\\s+)(\\p{Ll}+)(?![\\p{L}'’]))", "gu")) {

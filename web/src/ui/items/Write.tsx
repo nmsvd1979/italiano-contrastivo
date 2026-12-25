@@ -29,6 +29,9 @@ export function looksSimilar(said: string, right: string): boolean {
   return common > 0 && common * 3 >= Math.max(a.length, b.size);
 }
 
+/** Comparten algo más que un «non» o un artículo. */
+const sharesMore = (a: string, b: string): boolean => { const ws = (t: string) => t.toLowerCase().normalize("NFC").match(/\p{L}+/gu) ?? [], mine = new Set(ws(a)); return ws(b).some((w) => mine.has(w) && !/^(?:non|no|e|o|ma|che|se|il|lo|la|i|gli|le|un|uno|una|di|a|da|in|con|su|per|mi|ti|si|ci|vi|l)$/.test(w)); };
+
 /** «Alla fine della strada» trae «alla», pero no «in fondo alla»: una palabra corta de la lección solo cuenta junto a la que la acompaña. */
 const usedInPlace = (said: string, right: string, target?: string): boolean => {
   const ws = (t: string) => t.toLowerCase().normalize("NFC").split(/[^\p{L}'’]+/u).filter(Boolean), r = ws(right), i = r.indexOf((target ?? "").toLowerCase());
@@ -98,7 +101,8 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   /** Tu frase se parece y la app no reconoce nada concreto que falle (ni siquiera una preposición o una palabra que falta): no puede afirmar que esté mal. */
   const noIdea = (said: string, right: string) => {
     if (known(said)) return false;
-    if (looksSimilar(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Verbo: la respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
+    // «Non lo so» por «Però non c'è» solo comparte el «non»: no es otra manera de decirlo.
+    if (looksSimilar(said, right) && sharesMore(said, right)) return diagnose(said, right, diag).every((c) => /^(?:La respuesta de la app|Verbo: la respuesta de la app|Escribiste|Orden|Son las mismas palabras)/.test(c));
     // No se parece, pero es una frase hecha solo de palabras italianas: puede ser otra manera de decirlo. Si no comparte ni una palabra con
     // contenido, habla de otra cosa («Mentre dormivo, è suonato il telefono» por «La encontré…»; docs/loop/ronda-13-principiante.md, menor 9).
     if (!sharesContent(said, [right, ...item.accepted_it])) return false;

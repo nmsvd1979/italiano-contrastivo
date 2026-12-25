@@ -59,13 +59,14 @@ export function InterviewRun({ questions, store, onExit, onComplete }: { questio
         <h1>Ronda terminada</h1>
         <p role="status">Bien: {count("bien")} · Casi: {count("casi")} · Otra vez: {count("otra")}.</p>
         <p>{count("otra") + count("casi") > count("bien") ? "Conviene repetir la ronda otro día: las preguntas cambian de orden y algunas de tema." : voiced.current === 0 ? "No grabaste ninguna respuesta: la app no puede saber si hablaste." : "Buen trabajo: respondiste sin guion."}</p>
-        <p><small>{fromBook ? "Algunas preguntas son de Piacere! (CC BY-NC-SA). " : ""}{authored ? "Otras las escribió la IA para esta app, sin revisión de un nativo. " : ""}Traducciones: IA. El tiempo se sumó a «Escribir y hablar».</small></p>
+        <p><small>{fromBook ? `${authored ? "Algunas preguntas" : "Las preguntas"} son de Piacere! (CC BY-NC-SA). ` : ""}{authored ? `${fromBook ? "Otras" : "Las preguntas"} las escribió la IA para esta app, sin revisión de un nativo. ` : ""}Traducciones: IA. El tiempo se sumó a «Escribir y hablar».</small></p>
         <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => (onComplete ? onComplete(voiced.current * 2 >= marks.length) : onExit())}>Volver a «Hablar y escribir»</button></div>
       </main>
     );
   }
   return (
     <main>
+      <p className="back"><button type="button" className="link" onClick={() => { rec.reset(); onExit(); }}>‹ Salir de las preguntas</button></p>
       <p role="status"><Icon name="oido" /> Pregunta {i + 1} de {queue.length}</p>
       <p><button type="button" onClick={() => play(q.it)}><Icon name="voz" /> Oír otra vez</button></p>
       {phase === "ask" && (

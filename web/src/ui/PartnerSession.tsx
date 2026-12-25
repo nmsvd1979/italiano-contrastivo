@@ -167,7 +167,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
           {msg && <p role="status"><small>{msg}</small></p>}
         </section>
       )}
-      <p><button type="button" className="link" onClick={() => go(PHASES)}>Terminar ahora</button></p>
+      <p className="acts">{session.phase > 0 && <button type="button" className="link" onClick={() => go(session.phase - 1)}>‹ Parte anterior</button>}{session.phase < PHASES - 1 && <button type="button" className="link" onClick={() => go(PHASES)}>Terminar ahora</button>}</p>
       <div className="actions-bottom">
         <div className="dock">
           <button type="button" onClick={() => put(toggle(session, Date.now()))}>{session.since === null ? "Seguir" : "Pausar"}</button>

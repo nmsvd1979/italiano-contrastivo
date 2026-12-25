@@ -9,6 +9,16 @@ export const turnsOf = (rp: RolePlay, reading: Reading): Turn[] =>
 /** Voces del diálogo en el orden en que aparecen. */
 export const speakersOf = (turns: Turn[]): string[] => [...new Set(turns.map((t) => t.speaker))];
 
+/**
+ * Los papeles que puedes elegir. Si el tramo une dos conversaciones de dos personas («Rossi y Bianchi», luego «Francesca y Stefano»), un papel es una
+ * voz de cada una: con una sola hablabas una vez en nueve turnos (docs/loop/ronda-14.md, barrido de pantallas).
+ */
+export const rolesOf = (turns: Turn[]): string[][] => {
+  const all = speakersOf(turns), cut = turns.findIndex((t) => t.speaker === all[2]);
+  const [a, b] = [turns.slice(0, cut), turns.slice(cut)].map(speakersOf);
+  return all.length === 4 && a.length === 2 && b.length === 2 && !a.some((x) => b.includes(x)) ? [[a[0], b[0]], [a[1], b[1]]] : all.map((x) => [x]);
+};
+
 /** Tiempo de una vuelta: cada turno cuenta como mucho 90 s (una pausa larga no es estudio). */
 export const TURN_CAP_SECONDS = 90;
 export const cappedSeconds = (gaps: number[], cap = TURN_CAP_SECONDS): number => Math.round(gaps.reduce((t, g) => t + Math.min(Math.max(g, 0), cap), 0));
@@ -16,10 +26,14 @@ export const cappedSeconds = (gaps: number[], cap = TURN_CAP_SECONDS): number =>
 export type Rating = "bien" | "casi" | "otra";
 export const ratingSummary = (r: Rating[]) => ({ bien: r.filter((x) => x === "bien").length, casi: r.filter((x) => x === "casi").length, otra: r.filter((x) => x === "otra").length });
 
-/** Nombre de cada letra de un texto (tabla del libro; sin tildes). Las letras que la tabla no trae (j, k, w, x, y) quedan sin nombre. */
+/** «Se sumó ~1 min», «se sumaron ~3 min». */
+export const addedMinutes = (secs: number): string => { const m = Math.max(1, Math.round(secs / 60)); return `Se ${m === 1 ? "sumó" : "sumaron"} ~${m} min a «Escribir y hablar».`; };
+/** Las cinco letras de fuera, que la tabla del libro no trae y muchos nombres llevan (Javier, Karen, Ximena). Las añade la app. */
+export const EXTRA_LETTERS = [["j", "i lunga"], ["k", "cappa"], ["w", "doppia vu"], ["x", "ics"], ["y", "ipsilon"]].map(([letter, name]) => ({ letter, name }));
+/** Nombre de cada letra de un texto, sin tildes: la tabla del libro y las cinco de fuera. */
 export type SpelledLetter = { ch: string; name?: string; audio?: string };
 export function spell(text: string, alphabet: Speaking["alphabet"]): SpelledLetter[] {
-  const by = new Map(alphabet.letters.map((l) => [l.letter, l]));
+  const by = new Map<string, { letter: string; name: string; audio?: string }>([...EXTRA_LETTERS, ...alphabet.letters].map((l) => [l.letter, l]));
   return [...text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()].filter((c) => /[a-z]/.test(c)).map((ch) => ({ ch, name: by.get(ch)?.name, audio: by.get(ch)?.audio }));
 }
 

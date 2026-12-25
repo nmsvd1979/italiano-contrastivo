@@ -5,7 +5,7 @@ import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, CourseModule } from "../content/load";
 import { AiError, type ChatError, chatTurn, loadAi, transcribeAudio, transcribeOn } from "../state/ai";
 import { fixCard, fixFor } from "../state/fixes";
-import { cappedSeconds } from "../state/speaking";
+import { addedMinutes, cappedSeconds } from "../state/speaking";
 import { addDaySeconds } from "../state/strands";
 import { finishChat } from "../state/progress";
 import type { Store } from "../state/store";
@@ -151,7 +151,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
         <p>Escribiste o dijiste {mine.length} {mine.length === 1 ? "mensaje" : "mensajes"}.{" "}
           {unseen === mine.length ? (mine.length === 1 ? "La IA no respondió: no lo revisó." : "La IA no respondió: no revisó ninguno.")
             : <>{fixes.length ? `La IA corrigió ${fixes.length}.` : "La IA no vio errores."}{unseen > 0 && ` ${unseen === 1 ? "Uno quedó" : `${unseen} quedaron`} sin revisar, porque no respondió.`}</>}</p>
-        <p><small>Se sumaron ~{Math.max(1, Math.round(cappedSeconds(gaps.current) / 60))} min a «Escribir y hablar».</small></p>
+        <p><small>{addedMinutes(cappedSeconds(gaps.current))}</small></p>
         {fixes.length > 0 && <h2>Lo que conviene repasar</h2>}
         <ul className="chat-fixes">
           {fixes.map(([m, k]) => (

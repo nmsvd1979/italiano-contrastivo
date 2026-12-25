@@ -19,7 +19,7 @@ describe("Tu semana", () => {
     expect(row("Entender").textContent).toContain("18 de ~75 min");
     expect(row("Entender").querySelector("a")!.getAttribute("href")).toBe("#/real");
     expect(row("Entender").textContent).toContain("Te faltan ~55 min");
-    expect(row("Fluidez").textContent).toContain("Te faltan ~65 min");
+    expect(row("Soltura").textContent).toContain("Te faltan ~65 min");
     expect(row("Escribir y hablar").querySelector("a")!.getAttribute("href")).toBe("#/hablar");
   });
   it("el cronómetro cuenta solo tiempo activo: con toques suma, sin toques en 2 min deja de contar", async () => {

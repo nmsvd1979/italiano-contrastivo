@@ -1,6 +1,6 @@
 import { Icon } from "./kit/Icon";
-import { useEffect, useMemo, useRef, useState } from "react";
-import type { ContentPack, CourseModule, RolePlay, SpeakingTask } from "../content/load";
+import { type ReactNode, useEffect, useMemo, useRef, useState } from "react";
+import type { ContentPack, CourseModule, PackSentence, RolePlay, SpeakingTask } from "../content/load";
 import { canDoKey, setCanDo } from "../state/cando";
 import { emptyProgress } from "../state/course";
 import { finishFluidezEscucha, finishModuleStep, finishModuleTest, finishModuleText, finishSalidaPart } from "../state/progress";
@@ -18,7 +18,8 @@ import { toneOf } from "./kit/ModuleMotif";
 import { Stamp } from "./kit/Stamp";
 import { ScoreRing } from "./kit/SessionSummary";
 import { useStrandTimer } from "./kit/useStrandTimer";
-import { ReadingStep } from "./ReadingStep";
+import { MissedList } from "./kit/MissedList";
+import { type MissedAnswer, ReadingStep } from "./ReadingStep";
 import { FluencyRun, PhrasesPanel, RolePlayRun, TaskRun } from "./SpeakingScreen";
 import { PhraseLesson } from "./PhraseLesson";
 import { ANSWERS_MAX, answerSteps, keyPhrases, meaningsOf, phraseSteps, type PhraseStep } from "../state/phraseLesson";
@@ -28,7 +29,7 @@ import { InterviewRun } from "./InterviewRun";
 import { resultTitle } from "../state/resultTitle";
 import { OwnText } from "./WriteScreen";
 import { Missed } from "./MilestoneScreen";
-import { missedUnits } from "../state/milestone";
+import { judged, missedUnits } from "../state/milestone";
 
 type Mode = { kind: "menu" } | { kind: "roleplay"; rp: RolePlay } | { kind: "task"; task: SpeakingTask } | { kind: "interview" } | { kind: "write" } | { kind: "phrases" };
 
@@ -50,11 +51,12 @@ export function ModuleStepScreen({ moduleId, step, pack, store }: { moduleId: st
   return <Cierre view={view} pack={pack} store={store} exit={exit} onDone={reload} />;
 }
 
-const Done = ({ title, text, exit, next }: { title: string; text: string; exit: string; next?: { href: string; label: string } }) => (
+const Done = ({ title, text, exit, next, children }: { title: string; text: string; exit: string; next?: { href: string; label: string }; children?: ReactNode }) => (
   <main className="center">
     <Ring />
     <h1>{title}</h1>
     <p>{text}</p>
+    {children}
     <div className="actions-bottom" style={{ gap: 10 }}>
       {next && <a className="button primary" style={{ flex: 1 }} href={next.href}>{next.label}</a>}
       <a className="button" style={{ flex: 1 }} href={exit}>Ver el módulo</a>
@@ -173,6 +175,8 @@ function Salida({ view, pack, store, exit, onChange }: { view: ModuleView; pack:
   );
 }
 
+const Models = ({ rows }: { rows: { es: string; it: string }[] }) => <ul className="models">{rows.map((w) => <li key={w.es}><p className="big" lang="it">{w.it}</p><p className="es-line">{w.es}</p></li>)}</ul>;
+
 function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: ContentPack; store: Store; exit: string; onDone: () => void }) {
   const { module } = view;
   const [phase, setPhase] = useState<"checklist" | "warmup" | "test" | "result">("checklist");
@@ -188,7 +192,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       await store.putUnit(setCanDo(p, module.can_do_es[i], on, new Date()));
     }).catch(() => undefined);
   };
-  const [res, setRes] = useState<{ passed: boolean; correct: number; total: number; missed: string[]; wrong: { es: string; it: string }[] } | null>(null);
+  const [res, setRes] = useState<{ passed: boolean; correct: number; total: number; missed: string[]; wrong: { es: string; it: string }[]; unsure: { es: string; it: string }[] } | null>(null);
   const items = useMemo(() => moduleTestItems(view, pack, view.progress.tries ?? 0), [pack, view.module.id, view.progress.tries]);
   // La prueba se guarda al ir respondiendo: salir con la × o recargar borraba las 20 frases (docs/loop/ronda-13-disenador.md, I4).
   const runKey = `cierre:${module.id}:${view.progress.tries ?? 0}`, half = phase === "checklist" ? loadRunFrozen(runKey) : null;
@@ -212,7 +216,7 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
         <h2>¿Qué sabes hacer ya?</h2>
         <p><small>Marca lo que de verdad puedes hacer sin mirar. Se guarda en este dispositivo y aparece en Progreso como «marcado por ti»; no cuenta para completar el módulo. Lo que quede sin marcar conviene repasarlo antes de la prueba.</small></p>
         <ul className="options">{module.can_do_es.map((c, i) => <li key={c}><label><input type="checkbox" checked={checks[i]} onChange={(e) => toggle(i, e.target.checked)} /> {c}</label></li>)}</ul>
-        <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Sin opciones ni «mi versión también es correcta». Con 80 % o más completas el módulo. Si la dejas a medias, sigue donde quedó durante 7 días.</p>
+        <p>La prueba son {items.length} frases mezcladas de todas las lecciones, que escribes en italiano desde el español. Con 80 % o más completas el módulo. Si tu versión es distinta de la guardada y la app no sabe si está bien, esa frase no cuenta. Si la dejas a medias, sigue donde quedó durante 7 días.</p>
         <div style={{ marginTop: 16 }}><button type="button" className="primary block" disabled={items.length === 0} onClick={() => { list.current = (half?.items as RunItem[] | undefined) ?? fromItems(items); setPhase("test"); }}>{half ? `Seguir la prueba (llevas ${half.first.filter((x) => x !== null).length} de ${half.first.length})` : "Empezar la prueba"}</button></div>
       </main>
     );
@@ -222,10 +226,10 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       <main className="focus">
         <ItemRunner items={list.current} persistKey={runKey} exitHref={exit} overrideBudget={0} onFinish={async (r: RunResult) => {
           const run = list.current, mods = pack.course.modules ?? [], seen = new Set(mods.slice(0, mods.findIndex((m) => m.id === module.id) + 1).flatMap((m) => m.units));
-          const missed = missedUnits(pack, module.level, run, r.answers, r.codes, seen);
-          const out = await finishModuleTest(store, module.id, r.correct, r.total, new Date(), missed);
-          const wrong = run.flatMap(({ item: x }, i) => { const w = x as { source_es?: string; accepted_it?: string[] }; return r.answers[i] === false && w.source_es && w.accepted_it ? [{ es: w.source_es, it: w.accepted_it[0] }] : []; });
-          setRes({ passed: out.passed, correct: r.correct, total: r.total, missed, wrong });
+          const note = judged(r.answers, r.unsure), missed = missedUnits(pack, module.level, run, r.answers, r.codes, seen, note.set);
+          const out = await finishModuleTest(store, module.id, note.correct, note.total, new Date(), missed);
+          const rows = (doubt: boolean) => run.flatMap(({ item: x }, i) => { const w = x as { source_es?: string; accepted_it?: string[] }; return r.answers[i] === false && note.set[i] === doubt && w.source_es && w.accepted_it ? [{ es: w.source_es, it: w.accepted_it[0] }] : []; });
+          setRes({ passed: out.passed, correct: note.correct, total: note.total, missed, wrong: rows(false), unsure: rows(true) });
           setPhase("result");
           onDone();
         }} />
@@ -239,8 +243,10 @@ function Cierre({ view, pack, store, exit, onDone }: { view: ModuleView; pack: C
       {res?.passed && <div className="award"><Stamp index={view.index} earned size="lg" fresh label={`Sello del módulo ${view.number}${view.module.level === "A1" ? "" : ` de ${view.module.level}`}, ganado`} /></div>}
       <h1>{resultTitle(res?.correct ?? 0, res?.total ?? 0, !!res?.passed, "¡Módulo completado!")}</h1>
       <p>Acertaste {res?.correct} de {res?.total} ({pct} %). {res?.passed ? "Se abrió el módulo siguiente." : "Hacen falta 80 % o más. Repasa lo que más fallaste y reintenta cuando quieras."}</p>
+      {!!res?.unsure.length && <p><small>{res.unsure.length === 1 ? "Una respuesta tuya era distinta de la guardada y la app no supo si estaba bien: no cuenta" : `${res.unsure.length} respuestas tuyas eran distintas de las guardadas y la app no supo si estaban bien: no cuentan`} en la nota.</small></p>}
       {res && <Missed ids={res.missed} pack={pack} />}
-      {res && res.wrong.length > 0 && <details className="how"><summary>{res.wrong.length === 1 ? "La frase que falló" : `Las ${res.wrong.length} frases que fallaron`}</summary><ul className="models">{res.wrong.map((w) => <li key={w.es}><p className="big" lang="it">{w.it}</p><p className="es-line">{w.es}</p></li>)}</ul></details>}
+      {res && res.wrong.length > 0 && <details className="how"><summary>{res.wrong.length === 1 ? "La frase que falló" : `Las ${res.wrong.length} frases que fallaron`}</summary><Models rows={res.wrong} /></details>}
+      {!!res?.unsure.length && <details className="how"><summary>{res.unsure.length === 1 ? "La que no cuenta: así la tiene la app" : "Las que no cuentan: así las tiene la app"}</summary><Models rows={res.unsure} /></details>}
       {res?.passed && (
         <section className="cando-done" aria-label="Ya sabes hacer">
           <h2>Ya sabes hacer</h2>
@@ -269,6 +275,8 @@ export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: 
   const module = pack.course.modules?.find((m) => m.id === moduleId);
   const exit = `#/modulo/${moduleId}`;
   const [score, setScore] = useState(0);
+  const [missed, setMissed] = useState<MissedAnswer[]>([]), [lost, setLost] = useState<PackSentence[]>([]);   // al terminar se dice cuánto acertaste y qué no (docs/loop/ronda-14.md, barrido de pantallas)
+  const redo = (label: string) => <p><button type="button" onClick={() => setDone(false)}>{label}</button></p>;
   const hasHuman = useHasHuman();
   const intonation = useMemo(() => (isIntonation(textId) ? intonationRound(pack.intonation ?? [], Math.floor(Date.now() / 86_400_000), hasHuman) : []), [pack, textId]);   // eslint-disable-line react-hooks/exhaustive-deps
   const dictation = useMemo(() => (isHumanDictation(textId) ? humanDictationRound(pack, moduleId, Math.floor(Date.now() / 86_400_000)) : []), [pack, moduleId, textId]);
@@ -278,13 +286,18 @@ export function ModuleTextScreen({ moduleId, textId, pack, store }: { moduleId: 
     return <IntonationRun round={intonation} exitHref={exit} onFinish={(ok) => { setScore(ok); void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} />;
   }
   if (isHumanDictation(textId)) {
-    if (done) return <Done title="Dictado hecho ✓" text="Escuchaste a una persona real, no a la voz sintética. Las frases cambian cada día." exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }} />;
+    if (done) return <Done title={`Dictado hecho: ${dictation.length - lost.length} de ${dictation.length}`} text="Escuchaste a una persona real, no a la voz sintética. Las frases cambian cada día." exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }}><MissedList items={lost} />{redo("Volver a hacer el dictado")}</Done>;
     if (dictation.length === 0) return <main><p>Este módulo todavía no tiene frases con voz humana.</p><p><a className="button" href={exit}>Ver el módulo</a></p></main>;
-    return <main className="focus"><ItemRunner items={fromDictations(dictation)} exitHref={exit} why="Dictado con voz humana: frases grabadas por una persona (Tatoeba, usuario NM1, CC BY 4.0). Escucha las veces que quieras y escribe lo que oyes." onFinish={() => { void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} /></main>;
+    return <main className="focus"><ItemRunner items={fromDictations(dictation)} exitHref={exit} why="Dictado con voz humana: frases grabadas por una persona (Tatoeba, usuario NM1, CC BY 4.0). Escucha las veces que quieras y escribe lo que oyes." onFinish={(r: RunResult) => { setLost(dictation.filter((_, i) => !r.answers[i])); void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} /></main>;
   }
   if (!reading) return <main><p>No encuentro ese texto.</p><p><a className="button" href={exit}>Ver el módulo</a></p></main>;
-  if (done) return <Done title="Texto leído ✓" text="Puedes volver a leerlo cuando quieras." exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }} />;
-  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} hideTranslation listenOnly={!!reading.listen && !reading.exam} onFinish={() => { void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} /></main>;
+  if (done) return (
+    <Done title={`${reading.listen ? "Escucha hecha" : "Texto leído"}: ${score} de ${reading.questions.length}`} text={missed.length === 0 ? "Lo entendiste todo." : `Queda como hecho. ${reading.listen ? "Vuelve a escucharlo" : "Vuelve a leerlo"} buscando lo que no salió.`} exit={exit} next={{ href: `#/modulo/${moduleId}/textos`, label: "Ver los textos del módulo" }}>
+      {missed.length > 0 && <section className="learned" aria-label="Lo que falló"><h2>Lo que no salió</h2><ul>{missed.map((m) => <li key={m.ask}><span>{m.ask}</span><small>{m.answer}{m.it && <>: «<span lang="it">{m.it}</span>»</>}</small></li>)}</ul></section>}
+      {redo(reading.listen ? "Volver a escuchar" : "Volver a leer")}
+    </Done>
+  );
+  return <main className="focus"><ReadingStep reading={reading} words={pack.readingWords} exitHref={exit} hideTranslation listenOnly={!!reading.listen && !reading.exam} onFinish={(ok, _all, fails) => { setScore(ok); setMissed(fails); void (module ? finishModuleText(store, module, textId, new Date()) : Promise.resolve()).then(() => setDone(true)); }} /></main>;
 }
 
 export type { CourseModule };

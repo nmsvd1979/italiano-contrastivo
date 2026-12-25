@@ -22,7 +22,7 @@ export const fromVoice = (v: { kind: "dictation" | "shadow"; sentence: PackSente
   v.map((x) => (x.kind === "dictation" ? { id: `dict_${x.sentence.id}`, kind: "dictation" as const, dictation: x.sentence } : { id: `shadow_${x.sentence.id}`, kind: "shadow" as const, shadow: x.sentence }));
 export const fromDictations = (s: PackSentence[]): RunItem[] => s.map((dictation) => ({ id: `dict_${dictation.id}`, kind: "dictation", dictation }));
 
-export type RunResult = { correct: number; total: number; answers: boolean[]; /** El error reconocido en cada fallo (código de su lección), si la app lo sabe. */ codes?: (string | null)[] };
+export type RunResult = { correct: number; total: number; answers: boolean[]; /** El error reconocido en cada fallo (código de su lección), si la app lo sabe. */ codes?: (string | null)[]; /** Respuestas que la app no supo juzgar («Tu versión es distinta»): en las pruebas no cuentan. */ unsure?: boolean[] };
 
 /**
  * Recorre una lista de ejercicios en modo concentrado: salir (×), barra que avanza con cada ejercicio (lo fallado vuelve aparte, como «Repaso»),
@@ -51,6 +51,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const [streak, setStreak] = useState(saved?.streak ?? 0);
   const first = useRef<(boolean | null)[]>(saved?.first ?? list.map(() => null));
   const codes = useRef<(string | null)[]>(saved?.codes ?? list.map(() => null));
+  const unsure = useRef<boolean[]>(saved?.unsure ?? list.map(() => false));
   const requeued = useRef(new Set<number>(saved?.requeued ?? []));
   const started = useRef(Date.now());
   useEffect(() => { started.current = Date.now(); }, [pos]);
@@ -60,15 +61,16 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   // El primer intento de un ejercicio se anota al comprobarlo (al mostrar la corrección), no al pulsar «Continuar»: así salir con la ×
   // después de fallar no lo convierte en acierto al volver. Los ejercicios sin hoja de corrección lo anotan al responder.
   const [checkedAt, setCheckedAt] = useState(-1);   // posición ya corregida: ahí sobra «No lo sé»
-  const register = (correct: boolean, code?: string) => {
+  const register = (correct: boolean, code?: string, doubt?: boolean) => {
     setCheckedAt(pos);
     if (first.current[idx] !== null) return;
     first.current[idx] = correct;
     codes.current[idx] = (!correct && code) || null;
+    unsure.current[idx] = !correct && !!doubt;
     const seconds = (Date.now() - started.current) / 1000;
     recordSample(current.kind, seconds);
     if (track && current.item) trackAttempt(current.item, correct, seconds);
-    if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, codes: codes.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
+    if (persistKey) saveRun(persistKey, { sig: signature(ids), queue, pos, first: first.current, codes: codes.current, unsure: unsure.current, requeued: [...requeued.current], done, streak, items: list, savedAt: Date.now() });
   };
   const [gaveUp, setGaveUp] = useState(-1);   // posición en la que se tocó «No lo sé»: se enseña la respuesta, como al fallar
   const answer = (correct: boolean) => {
@@ -87,10 +89,10 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
     if (pos + 1 >= q.length) {
       if (persistKey) clearRun(persistKey);
       const answers = first.current.map((a) => a === true);
-      onFinish({ correct: answers.filter(Boolean).length, total: list.length, answers, ...(codes.current.some(Boolean) ? { codes: codes.current } : {}) });
+      onFinish({ correct: answers.filter(Boolean).length, total: list.length, answers, ...(codes.current.some(Boolean) ? { codes: codes.current } : {}), ...(unsure.current.some(Boolean) ? { unsure: unsure.current } : {}) });
     } else {
       setPos(pos + 1);
-      if (persistKey) saveRun(persistKey, { sig: signature(ids), queue: q, pos: pos + 1, first: first.current, codes: codes.current, requeued: [...requeued.current], done: nextDone, streak: nextStreak, items: list, savedAt: Date.now() });
+      if (persistKey) saveRun(persistKey, { sig: signature(ids), queue: q, pos: pos + 1, first: first.current, codes: codes.current, unsure: unsure.current, requeued: [...requeued.current], done: nextDone, streak: nextStreak, items: list, savedAt: Date.now() });
     }
   };
 
@@ -99,7 +101,7 @@ export function ItemRunner({ items, requeueWrong = false, onFinish, exitHref = "
   const count = again ? `Repaso ${pos - list.length + 1} / ${queue.length - list.length}` : `${pos + 1} / ${list.length}`;
 
   return (
-    <RunProvider value={{ why, fichaHref, theme, onCheck: register, onOverride: () => { first.current[idx] = true; }, requeue: requeueWrong && !requeued.current.has(idx), retry: requeueWrong && !requeued.current.has(idx), overrides: overrideBudget === undefined ? undefined : { left: overridesLeft, total: overrideBudget, use: () => setOverridesLeft((n) => Math.max(0, n - 1)) } }}>
+    <RunProvider value={{ why, fichaHref, theme, onCheck: register, onOverride: () => { first.current[idx] = true; unsure.current[idx] = false; }, requeue: requeueWrong && !requeued.current.has(idx), retry: requeueWrong && !requeued.current.has(idx), overrides: overrideBudget === undefined ? undefined : { left: overridesLeft, total: overrideBudget, use: () => setOverridesLeft((n) => Math.max(0, n - 1)) } }}>
       <FocusHead progress={list.length ? Math.min(pos, list.length) / list.length : 0} exitHref={exitHref} count={count} segments={{ total: list.length, done: Math.min(pos, list.length) }} />
       {saved && pos === saved.pos && pos > 0 && <p className="runner-meta">Retomado donde lo dejaste</p>}
       {streak > 0 && streak % 5 === 0 && checkedAt !== pos && <p className="cheer" role="note">¡{streak} aciertos seguidos!</p>}

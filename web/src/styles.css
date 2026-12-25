@@ -815,7 +815,7 @@ main.chat-ai { padding-bottom: 210px; }
 .time { border: 0; padding: 0; margin: 0 0 var(--sp4); min-width: 0; }
 .time legend { font-weight: 600; padding: 0; margin-bottom: var(--sp2); }
 .time div { display: flex; gap: var(--sp2); }
-.time button { flex: 1; flex-direction: column; gap: 0; padding: 6px 4px; min-height: 56px; }
+.time button { white-space: nowrap; flex: 1; flex-direction: column; gap: 0; padding: 6px 4px; min-height: 56px; }
 .time small { font-size: var(--t-cap); }
 main.today .time button[aria-pressed="true"] { border-color: var(--c, var(--accent)); background: var(--cs, var(--accent-soft)); color: var(--ci, var(--ink)); }
 .time button[aria-pressed="true"] small { color: inherit; }

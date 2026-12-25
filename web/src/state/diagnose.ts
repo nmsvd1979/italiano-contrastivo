@@ -7,7 +7,7 @@
  * «concuerda en género y número», y era el trato. Una causa falsa enseña mal: ante la duda se dice qué va y qué no, sin porqué.
  */
 import { menteFix } from "./adverbs";
-import { closeness, closest, distance, formal, likeness, NEAR_ENOUGH, wordsOf } from "./equivalents";
+import { closeness, closest, distance, EITHER_PERSON, formal, likeness, NEAR_ENOUGH, wordsOf } from "./equivalents";
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
@@ -178,6 +178,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   const both = (x: string) => ARTICLES.has(x) && PRONOUNS.has(x);
   // «Me lo scordi», «non la vedo»: tras un pronombre o «non» tampoco es artículo, aunque el verbo no esté en las tablas. «Gli telefono»: «gli» es plural.
   const pronounHere = (!!prev && /^(me|te|se|ce|ve|mi|ti|si|ci|vi|non|io|tu|lui|lei|noi|voi)$/.test(prev)) || (r === "gli" && /o$/.test(next ?? "") && !noun(next ?? "")) || isVerb(next);
+  if (/^un'?$/.test(r) && /^un'?$/.test(w) && EITHER_PERSON.test(next ?? "")) return `Artículo: «un ${next}» es un hombre y «un'${next}», una mujer. Las dos formas existen; en esta frase va «${r}».`;
   if (/^e-?mail$/.test(next ?? "") && ARTICLES.has(r) && ARTICLES.has(w)) return "Artículo: delante de «e-mail», que es femenino, va «una e-mail» o «un'e-mail».";
   if (ARTICLES.has(r) && ARTICLES.has(w) && next && !(both(r) && pronounHere)) {
     if (DEFINITE.has(r) !== DEFINITE.has(w)) return `Artículo: aquí va «${r}», no «${w}».`;

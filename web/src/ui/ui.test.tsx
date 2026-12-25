@@ -320,14 +320,14 @@ describe("etiqueta de la voz", () => {
 });
 
 describe("etiqueta de grabación nativa", () => {
-  it("una palabra con grabación nativa muestra «hablante nativo»", async () => {
+  it("una palabra con grabación nativa dice que la grabó una persona", async () => {
     const pk = pack();
     const seeded = memoryStore();
     for (const id of ["x1", "x2"]) await seeded.putUnit(masterByPlacement(emptyProgress(id), NOW));
     render(<AudioProvider pack={{ sentences: [], lexemes: [{ ...pk.lexemes[0], audio: "222222222222" }] }} index={new Set(["222222222222"])} words={new Map([["burro", "burro--ana.mp3"]])}>
       <ReviewScreen pack={pk} store={seeded} now={NOW} /></AudioProvider>);
     expect(await screen.findByText("burro")).toBeTruthy();
-    expect(screen.getByText(/grabación de un hablante nativo/)).toBeTruthy();
+    expect(screen.getByText(/grabación de una persona/)).toBeTruthy();
   });
 });
 

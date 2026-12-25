@@ -50,7 +50,7 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const folded = reasons && !noRule || (noRule && causes.length > 1);
   const ficha = !ok && run.fichaHref ? <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a> : null;   // sin nada que explicar no se esconde tras «¿Por qué?»
   // el primer intento cuenta al comprobar: salir con la × tras fallar no lo convierte en acierto
-  useEffect(() => { run.onCheck?.(ok, !ok && lang === "it" && typeof said === "string" && target ? errorCode(said, target, accepted ?? [], { ...diag, es }) : undefined); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { run.onCheck?.(ok, !ok && lang === "it" && typeof said === "string" && target ? errorCode(said, target, accepted ?? [], { ...diag, es }) : undefined, soft); playCue(ok ? "ok" : "bad"); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // El foco pasa al resultado: el lector de pantalla lo lee al aparecer y el foco no se queda en un botón que ya no está.
   const head = useRef<HTMLParagraphElement>(null);
   useEffect(() => { head.current?.focus({ preventScroll: true }); }, []);

@@ -55,9 +55,10 @@ export function summarize(attempts: Attempt[], method: Method): Summary {
 export function verdict(s: Summary): string {
   if (s.frases.n === 0 && s.pares.n === 0) return "Sin datos de este método.";
   const frases = s.frases.n ? (s.frases.exacto + s.frases.cerca) / s.frases.n : 0;
-  const pares = s.pares.n ? s.pares.fiel / s.pares.n : 0;
+  // Solo cuentan los pares en que escribió una de las dos palabras: lo demás no dice nada de la consonante.
+  const heard = s.pares.fiel + s.pares.confundido, pares = heard ? s.pares.fiel / heard : 0;
   if (s.frases.n && frases < 0.6) return "No entiende bien tu italiano: no sirve como comprobador.";
-  if (s.pares.n < 4) return "Faltan pares para saber si distingue consonantes simples de dobles.";
+  if (heard < 4) return "Faltan datos para saber si distingue consonantes simples de dobles: repite los pares.";
   if (pares >= 0.8) return "Entiende las frases y distingue simple/doble: podría servir como comprobador (hay que confirmarlo con más uso).";
   return "Entiende las frases pero NO distingue simple/doble: sirve para saber si te entienden, no para corregir geminadas.";
 }

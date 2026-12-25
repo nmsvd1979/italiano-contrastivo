@@ -1,4 +1,4 @@
-import { joinSpelling } from "../state/equivalents";
+import { byEar, joinSpelling } from "../state/equivalents";
 import { Icon } from "./kit/Icon";
 import { useState } from "react";
 import { participleNote } from "../state/diagnose";
@@ -37,7 +37,7 @@ const changesMeaning = (w: string, r: string, exists?: (w: string) => boolean): 
   r.length <= 3 || w.at(-1) !== r.at(-1) || !!participleNote(w, r) || !!exists?.(w);
 /** Compara lo escrito con la frase: ignora mayúsculas y puntuación; una tilde mal puesta o una errata de una letra cuentan como «casi». */
 export function judgeDictation(typed: string, target: string, exists?: (w: string) => boolean): DictationVerdict {
-  const a = clean(typed), b = clean(target);
+  const a = byEar(clean(typed)), b = byEar(clean(target));
   if (a === b) return "exact";
   if (strip(a) === strip(b)) return "accent";
   const odd = oddWord(strip(a), strip(b));
@@ -47,6 +47,19 @@ export function judgeDictation(typed: string, target: string, exists?: (w: strin
 
 const NOTE: Record<DictationVerdict, string> = {
   exact: "¡Correcto!", accent: "Correcto, pero revisa las tildes.", near: "Casi: revisa una letra.", wrong: "No coincide con lo que se dijo.",
+};
+
+/** «Un insegnante» y «un'insegnante» suenan igual: vale, y se dice qué cambia. */
+const earNote = (typed: string, target: string): string | undefined => {
+  const at = (s: string) => clean(s).match(/(?<!\p{L})un['’]?\s?\p{L}+/gu) ?? [], mine = at(typed), k = mine.findIndex((x, i) => at(target)[i] !== undefined && x !== at(target)[i] && byEar(x) === byEar(at(target)[i]));
+  const w = k < 0 ? "" : byEar(mine[k]).replace(/^un\s/, "");
+  return w && `Suena igual: «un ${w}» es un hombre y «un'${w}», una mujer. La frase grabada se escribe «${at(target)[k]}».`;
+};
+
+/** Qué palabra lleva otra tilde: «revisa las tildes», sin decir cuál, no ayuda. */
+const accentNote = (typed: string, target: string): string => {
+  const a = clean(typed).split(" "), b = clean(target).split(" "), odd = a.length === b.length ? b.flatMap((w, i) => (w !== a[i] ? [`«${w}», no «${a[i]}»`] : [])) : [];
+  return odd.length ? `Correcto, pero ojo con la tilde: ${odd.join("; ")}.` : NOTE.accent;
 };
 
 /** Palabras de la frase con su posición; una de cada tres (la 2.ª, 5.ª, 8.ª…) queda en blanco en el dictado parcial. */
@@ -126,7 +139,7 @@ function FullDictation({ sentence, onAnswer }: { sentence: PackSentence; onAnswe
           <button type="button" className="primary block" disabled={!value.trim()} onClick={() => setVerdict(judgeDictation(value, sentence.it, (w) => !!gloss?.(w)))}>Comprobar</button>
         </div>
       ) : (
-        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : NOTE[verdict]}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
+        <Feedback ok={verdict !== "wrong"} noAi noRule exact heard answer={verdict === "wrong" ? <Marked segs={diffWords(sentence.it, value.trim())} /> : sentence.it} said={verdict === "wrong" ? value.trim() : undefined} speak={sentence.it} es={sentence.es} extra={<p><small>{odd ? `Casi: escribiste «${odd[0]}» y es «${odd[1]}».` : verdict === "accent" ? accentNote(value, sentence.it) : NOTE[verdict]}{verdict !== "wrong" && earNote(value, sentence.it) ? ` ${earNote(value, sentence.it)}` : ""}</small></p>} onContinue={() => onAnswer(verdict !== "wrong")} />
       )}
     </section>
   );

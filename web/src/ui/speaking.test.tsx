@@ -43,10 +43,11 @@ describe("datos de habla guiada", () => {
 });
 
 describe("lógica de habla", () => {
-  it("deletrea sin tildes y marca las letras que la tabla no trae", () => {
+  it("deletrea sin tildes, también con las cinco letras de fuera", () => {
     const s = spell("Nicolás", speaking.alphabet).map((l) => l.name);
     expect(s).toEqual(["enne", "i", "ci", "o", "elle", "a", "esse"]);
-    expect(spell("Kay", speaking.alphabet).map((l) => l.name)).toEqual([undefined, "a", undefined]);
+    expect(spell("Kay", speaking.alphabet).map((l) => l.name)).toEqual(["cappa", "a", "ipsilon"]);
+    expect(spell("Javier Ñ", speaking.alphabet).map((l) => l.name)).toEqual(["i lunga", "a", "vu", "i", "e", "erre", "enne"]);
   });
   it("una pausa larga no es estudio: cada turno cuenta como mucho 90 s", () => {
     expect(cappedSeconds([10, 500, -3, 20])).toBe(10 + 90 + 0 + 20);

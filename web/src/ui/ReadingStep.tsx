@@ -54,8 +54,10 @@ function TextAgain({ reading }: { reading: Reading }) {
   );
 }
 
+/** Una pregunta fallada: la consigna, la respuesta y la frase del texto que la da. */
+export type MissedAnswer = { ask: string; answer: string; it?: string };
 export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hideTranslation = false, listenOnly = false, learnerLevel, writeAnswer = false }: {
-  reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number) => void; exitHref?: string;
+  reading: Reading; words?: Record<string, ReadingWord>; onFinish: (correct: number, total: number, missed: MissedAnswer[]) => void; exitHref?: string;
   /** Entrada del módulo: una de las preguntas se responde escribiendo en italiano y se compara con la frase del texto. */
   writeAnswer?: boolean;
   /** Nivel de la unidad o módulo: si el texto es de un nivel más alto, se avisa. */
@@ -94,7 +96,8 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   const stopAll = () => { cancel.current = true; stopSay(); setPlaying(null); };
   const [q, setQ] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
-  const hits = useRef(0);
+  const hits = useRef(0), missed = useRef<MissedAnswer[]>([]);
+  const [askAi, setAskAi] = useState(false);
   const [typed, setTyped] = useState("");
   const [revealed, setRevealed] = useState(false);
   // En la Entrada del módulo, la última pregunta que el texto responde con una frase se contesta ESCRIBIENDO en italiano: el primer paso
@@ -183,7 +186,7 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
   }
   const question = reading.questions[q];
   const ok = picked === question.answer;
-  const advance = (hit: boolean) => { if (hit) hits.current += 1; setPicked(null); setTyped(""); setRevealed(false); if (q + 1 >= reading.questions.length) onFinish(hits.current, reading.questions.length); else setQ(q + 1); };
+  const advance = (hit: boolean) => { if (hit) hits.current += 1; else missed.current.push({ ask: question.prompt_es, answer: question.options[question.answer], it: question.evidence !== undefined ? reading.sentences[question.evidence]?.it : undefined }); setPicked(null); setTyped(""); setRevealed(false); setAskAi(false); if (q + 1 >= reading.questions.length) onFinish(hits.current, reading.questions.length, missed.current); else setQ(q + 1); };
   const next = () => advance(ok);
   if (q === writeIndex && question.evidence !== undefined) {
     const model = reading.sentences[question.evidence];
@@ -209,8 +212,9 @@ export function ReadingStep({ reading, words = {}, onFinish, exitHref = "#/", hi
               </dl>
               <p className="why">{model.es}</p>
               {warnings.map((w, k) => <p key={k} className="why">Revisa «{w.found}»{w.suggestion ? <> → <span lang="it">{w.suggestion}</span></> : null}: {w.message}</p>)}
-              <p className="why">No hace falta que sea igual, sino que diga lo mismo.{loadAi() ? " Abajo, la IA revisa tu italiano." : " Compara tú."}</p>
-              {loadAi() && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} seen={warnings.length > 0} auto title="Tu respuesta, revisada con IA" />}
+              <p className="why">No hace falta que sea igual, sino que diga lo mismo.{" "}Compara tú: la app no sabe si dice lo mismo.</p>
+              {loadAi() && !askAi && <p><button type="button" onClick={() => setAskAi(true)}>Revisar mi italiano con IA</button><br /><small>Envía tu frase a la IA. Mira si está bien escrita, no si responde a la pregunta.</small></p>}
+              {askAi && <AiCorrection text={typed} level={learnerLevel === "A2" ? "A2" : "A1"} task={`Responder a: ${question.prompt_es}`} seen={warnings.length > 0} auto title="Cómo está escrita (no si es lo que dice el texto)" />}
               <div className="acts">
                 <button type="button" className="primary" onClick={() => advance(true)}>Dije lo mismo</button>
                 <button type="button" onClick={() => advance(false)}>No lo tenía</button>

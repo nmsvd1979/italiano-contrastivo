@@ -15,7 +15,7 @@ export function WriteTodayScreen({ pack, store, moduleId }: { pack: ContentPack;
     <main>
       <p><a className="tap" href="#/" style={{ textDecoration: "none" }}>‹ Hoy</a></p>
       <h1>Escribir</h1>
-      <p><small>{module.title}. Escribe sin ayuda, corrige máximo tres errores y vuelve a escribirlo. Si ya lo escribiste antes, hazlo de nuevo sin mirarlo.</small></p>
+      <p><small>{module.title}. Escribe sin ayuda, corrige los tres errores que más te importen y vuelve a escribirlo. Si ya lo escribiste antes, hazlo de nuevo sin mirarlo.</small></p>
       <OwnText store={store} pack={pack} prompt_es={module.writing_es} minWords={module.writing_min ?? OWN_TEXT_MIN_WORDS} onChecked={() => { void finishWriting(store, new Date()).then(() => setDone(true)); }} />
       {done && <div className="actions-bottom above-tabs"><a className="button primary block" href="#/">Hecho · volver a Hoy</a></div>}
     </main>

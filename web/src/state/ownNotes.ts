@@ -82,11 +82,12 @@ const pair = (text: string, end: number, bad: string, good: string): string => {
 /** Los patrones de cada lección, como avisos. */
 const patternSlips = (text: string, verbs?: VerbsDoc, codes?: readonly string[]): Slip[] => ownPatterns(text, { verbs, codes }).map((r) => ({ note: `Escribiste «${pair(text, r.start + r.bad.length, r.bad, r.good)}». ${r.why}`, start: r.start, end: r.start + r.bad.length, good: r.good }));
 /** El detector, sin lo que un patrón explica mejor: «in mia opinione» es «secondo me», no «nella mia opinione». */
-export const reviewErrors = (text: string, verbs?: VerbsDoc) => { const sure = patternSlips(text, verbs); return detectErrors(text).filter((e) => !sure.some((s) => s.start! < e.end && e.start < s.end!)); };
+export const reviewErrors = (text: string, verbs?: VerbsDoc) => { const sure = [...patternSlips(text, verbs), ...findSlips(text, verbs, false).filter((s) => s.start !== undefined && /^(?:accanto|di fronte|davanti|intorno|di fianco)\s/iu.test(text.slice(s.start)))];   // «davanti di il» es «davanti al», no «davanti del»
+  return detectErrors(text).filter((e) => !sure.some((s) => s.start! < e.end && e.start < s.end!)); };
 /** Lo mismo para la revisión de un texto propio: lo que el detector no trae («me chiamo»), sin repetir lo que él ya marcó. */
-export const extraSlips = (text: string, verbs?: VerbsDoc, tongue?: OwnContext["tongue"]): { note: string; found?: string; good?: string }[] => {
+export const extraSlips = (text: string, verbs?: VerbsDoc, /** Con las palabras de la app se reconocen también las españolas («amigos»). */ about: OwnContext = {}): { note: string; found?: string; good?: string }[] => {
   const seen = reviewErrors(text, verbs), out: Slip[] = [];
-  for (const s of [...patternSlips(text, verbs), ...freeSlips(text, verbs, { tongue }), ...findSlips(text, verbs, false)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
+  for (const s of [...patternSlips(text, verbs), ...freeSlips(text, verbs, about), ...findSlips(text, verbs, false), ...spanishWords(text, about, verbs)]) if (!seen.some((e) => s.start !== undefined && s.start < e.end && e.start < s.end!) && !out.some((o) => o.note === s.note || (s.start !== undefined && o.start !== undefined && s.start < o.end! && o.start < s.end!))) out.push(s);
   return out.map((s) => ({ note: s.note, found: s.start === undefined ? undefined : text.slice(s.start, s.end), good: s.good }));
 };
 /** El «No digas» de la tarjeta, copiado en el texto propio: lo que cambia entre las dos frases, con una palabra a cada lado. */

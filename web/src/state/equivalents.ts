@@ -17,6 +17,11 @@ export const joinSpelling = (s: string): string =>
   s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è")
     .replace(/(?<!\p{L})(men)u(?!['’\p{L}])/giu, "$1ù");   // «menu» y «menù» son la misma palabra (Treccani trae «menu»)
 
+/** Personas que se dicen igual en masculino y en femenino: «un insegnante» es él y «un'insegnante», ella. Suenan igual. */
+export const EITHER_PERSON = /^(?:insegnante|artista|autista|atleta|amante|adolescente|assistente|agente|abitante|interprete|ospite|erede|aiutante|utente|analista|economista|elettricista|estetista|ottimista|egoista|idealista|emigrante|immigrante)$/;
+/** Lo que no se distingue de oído: «un insegnante» y «un'insegnante» (docs/loop/ronda-14.md, barrido de pantallas). */
+export const byEar = (s: string): string => s.replace(/(?<!\p{L})un['’]\s?(\p{L}+)/giu, (m, w: string) => (EITHER_PERSON.test(w.toLowerCase()) ? `un ${w}` : m));
+
 /** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
 const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;
 /** El español trata de usted: ahí «ciao» y «scusa» no sirven. */
@@ -69,6 +74,10 @@ const RULES: Rule[] = [
   { es: /\bviv/i, sets: LIVE, when: (c) => /^\s+(?:a|ad|in|qui|qua|lì|là|vicino|accanto|di fianco|di fronte|davanti|con|da|al|alla|nel|nella|nell'|sopra|sotto)(?![\p{L}])/iu.test(c.after) },
   { es: /\bcasas?\b/i, sets: [["a casa mia", "alla mia casa"], ["a casa tua", "alla tua casa"], ["a casa sua", "alla sua casa"], ["a casa nostra", "alla nostra casa"], ["a casa vostra", "alla vostra casa"]], when: (c) => NEAR.test(c.before) },
   { es: /\bjunt[oa]s\b/i, sets: [["insieme", "assieme"]] },
+  // Lo que la prueba final dio por «versión distinta» (docs/loop/ronda-14.md, barrido de pantallas).
+  { es: /qué/i, sets: [["che cos'è", "cos'è", "che cosa è", "cosa è"], ["che cos'era", "cos'era", "che cosa era", "cosa era"]] },
+  { es: /\bpiano\b/i, sets: [["pianoforte", "piano"]], when: (c) => !/(?<!\p{L})(?:al|primo|secondo|terzo|ultimo)\s+$/iu.test(c.before) },
+  { es: /\bguap[oa]s?\b/i, sets: [["bello", "carino"], ["bella", "carina"], ["belli", "carini"], ["belle", "carine"]], when: (c) => !/^\s+\p{L}/u.test(c.after) },
   { es: /\bcorreos?\b|\be-?mails?\b|\bmails?\b/i, sets: [["una e-mail", "un'e-mail", "una email", "un'email", "una mail"], ["la e-mail", "l'e-mail", "la email", "l'email", "la mail"]] },
   // «Irse», sin decir adónde: «andare», «andarsene» o «andare via» (docs/loop/ronda-13-disenador.md, I6).
   ...([["irnos", "andarcene"], ["irte", "andartene"], ["irme", "andarmene"], ["irse", ""]] as const).map(([es, own]) => ({ es: new RegExp(`\\b${es}\\b`, "i"), sets: [["andare", "andare via", ...(own ? [own] : [])]], when: (c: { after: string }) => /^\s*(?:[.,;:!?]|$)/.test(c.after) })),

@@ -44,7 +44,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [pendingExam, setPendingExam] = useState<UnitProgress["pendingExam"]>();
   const [missing, setMissing] = useState<BeforeExam | null>(null);
   const [readIdx, setReadIdx] = useState(0);
-  const [runDone, setRunDone] = useState<{ parts: Part[]; answers: boolean[]; codes?: (string | null)[] } | null>(null);
+  const [runDone, setRunDone] = useState<{ parts: Part[]; answers: boolean[]; codes?: (string | null)[]; unsure?: boolean[] } | null>(null);
   const readAcc = useRef<{ part: Part; ok: boolean }[]>([]);
   const [partial, setPartial] = useState<ReturnType<typeof scoreMilestone> | null>(null);
   const [res, setRes] = useState<Result | null>(null);
@@ -53,6 +53,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
   const [dropping, setDropping] = useState(false);   // «Descartarlo» pide confirmar: borra lo entregado
   const startedAt = useRef(0);   // cuándo se pulsó «Empezar»: el cronómetro cuenta preguntas, lecturas, texto y parte oral
   const finishedAt = useRef(0);
+  const saved = useRef<UnitProgress | null>(null);
   const resumed = useRef(false);   // retomado otro día: el tiempo total no significa nada
   useEffect(() => { window.scrollTo?.(0, 0); }, [phase, textIdx, readIdx]);   // cada parte empieza arriba: el veredicto quedaba fuera de vista (docs/loop/ronda-14-disenador.md, menor 1)
   useEffect(() => {
@@ -91,8 +92,10 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
     const written = textRes.current;
     const passedAll = s.passed && (oral === null || oralPassed(oral)) && written.length >= texts.length && written.every(textPassed);
     const prev = (await store.allUnits()).find((u) => u.unitId === hitoId(level));
-    const missed = missedUnits(pack, level, exam.run, runDone?.answers ?? prev?.pendingExam?.run?.answers ?? [], runDone?.codes ?? prev?.pendingExam?.run?.codes), at = new Date();
-    await store.putUnit({ ...milestoneProgress(prev, level, s.total, passedAll, at), lastExam: { at: at.toISOString(), total: s.total, passed: passedAll, missed } });
+    const missed = missedUnits(pack, level, exam.run, runDone?.answers ?? prev?.pendingExam?.run?.answers ?? [], runDone?.codes ?? prev?.pendingExam?.run?.codes, undefined, runDone?.unsure ?? prev?.pendingExam?.run?.unsure), at = new Date();
+    const now: UnitProgress = { ...milestoneProgress(prev, level, s.total, passedAll, at), lastExam: { at: at.toISOString(), total: s.total, passed: passedAll, missed } };
+    await store.putUnit(now);
+    saved.current = now;
     finishedAt.current = Date.now();
     setRes({ ...s, oral, texts: written, passedAll, missed });
     setPendingExam(undefined);
@@ -135,6 +138,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
             </li>
           ))}
         </ul>
+        {!!res.unsure && <p><small>{res.unsure === 1 ? "Una respuesta tuya era distinta de la guardada y la app no supo si estaba bien: no cuenta" : `${res.unsure} respuestas tuyas eran distintas de las guardadas y la app no supo si estaban bien: no cuentan`} ni a favor ni en contra.</small></p>}
         {res.texts.map((t, k) => <p key={k}>{texts[k]?.title}: {t.words} palabras, {t.errors} errores típicos detectados, {pct(t.checked, t.total)} puntos de la rúbrica{t.late ? ", fuera del tiempo sugerido" : ""}. <strong>{textMissing(t).length ? `No cuenta: ${textMissing(t).join("; ")}.` : "Cuenta."}</strong></p>)}
         {res.oral && <p>Hablar ({res.oral.by === "pareja" ? "valorado por tu pareja" : "autoevaluación"}): {pct(res.oral.checked, res.oral.total)} puntos.</p>}
         <p>{res.passedAll
@@ -143,7 +147,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         <Missed ids={res.missed} pack={pack} />
         {(res.oral || res.texts.length > 0) && <p><small>{res.oral?.by === "pareja" ? "Los textos los evaluaste tú y la parte oral, tu pareja" : res.texts.length ? "Los textos y la parte oral los evaluaste tú" : "La parte oral la evalúas tú"}: la app no mide la calidad de tu italiano ni tu pronunciación.</small></p>}
         {startedAt.current > 0 && !resumed.current && <p><small>Tiempo total: {clock((finishedAt.current - startedAt.current) / 1000)} (sugerido: unos {Math.round(examSecs / 60)} min).</small></p>}
-        <div className="actions-bottom"><a className="button primary block" href="#/ruta">Ver la ruta</a></div>
+        <div className="actions-bottom" style={{ gap: 10 }}><a className="button primary" style={{ flex: 1 }} href="#/ruta">Ver la ruta</a>{!res.passedAll && <button type="button" style={{ flex: 1 }} onClick={() => { setTries(saved.current?.tries ?? tries + 1); setLast(saved.current?.lastExam); setRunDone(null); setPartial(null); setReadIdx(0); textRes.current = []; readAcc.current = []; resumed.current = false; setRes(null); setPhase("intro"); }}>Reintentar</button>}</div>
       </main>
     );
   }
@@ -161,7 +165,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
       textRes.current = p.texts;
       setRunDone(p.run!);
       readAcc.current = p.read ?? [];
-      if (!p.score && readLeft <= 0) { const read = p.read ?? []; void afterQuestions(scoreMilestone([...p.run!.parts, ...read.map((x) => x.part)], [...p.run!.answers, ...read.map((x) => x.ok)], level)); return; }
+      if (!p.score && readLeft <= 0) { const read = p.read ?? []; void afterQuestions(scoreMilestone([...p.run!.parts, ...read.map((x) => x.part)], [...p.run!.answers, ...read.map((x) => x.ok)], level, p.run!.unsure)); return; }
       if (!p.score) { setReadIdx(p.readDone ?? 0); startedAt.current = Date.now(); resumed.current = true; setPhase("read"); return; }
       setPartial(p.score);
       setTextIdx(p.texts.length);
@@ -232,10 +236,10 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
         {rest && <p className="runner-meta">Preguntas · después, {rest}</p>}
         <ItemRunner items={exam.run} exitHref="#/ruta" overrideBudget={0} persistKey={`hito:${level}:${tries}`} onFinish={async (r) => {
           readAcc.current = [];
-          await checkpoint({ run: { parts: exam.parts, answers: r.answers, codes: r.codes } });
-          setRunDone({ parts: exam.parts, answers: r.answers, codes: r.codes });
+          await checkpoint({ run: { parts: exam.parts, answers: r.answers, codes: r.codes, unsure: r.unsure } });
+          setRunDone({ parts: exam.parts, answers: r.answers, codes: r.codes, unsure: r.unsure });
           if (readings.length) { setReadIdx(0); setPhase("read"); return; }
-          await afterQuestions(scoreMilestone(exam.parts, r.answers, level));
+          await afterQuestions(scoreMilestone(exam.parts, r.answers, level, r.unsure));
         }} />
       </main>
     );
@@ -250,7 +254,7 @@ export function MilestoneScreen({ pack, store, level = "A1" }: { pack: ContentPa
           await checkpoint({ read: readAcc.current, readDone: readIdx + 1 });
           if (readIdx + 1 < readings.length) { setReadIdx(readIdx + 1); return; }
           const parts = [...runDone.parts, ...readAcc.current.map((x) => x.part)];
-          await afterQuestions(scoreMilestone(parts, [...runDone.answers, ...readAcc.current.map((x) => x.ok)], level));
+          await afterQuestions(scoreMilestone(parts, [...runDone.answers, ...readAcc.current.map((x) => x.ok)], level, runDone.unsure));
         }} />
       </main>
     );

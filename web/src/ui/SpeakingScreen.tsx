@@ -4,7 +4,7 @@ import { usePlayer } from "../audio/AudioContext";
 import type { ContentPack, Reading, RolePlay, Speaking, SpeakingTask } from "../content/load";
 import { isExamTask } from "../state/milestone";
 import { fluencyReadings, PASSES } from "../state/fluency";
-import { cappedSeconds, missingBefore, type Rating, ratingSummary, speakersOf, spell, turnsOf, voicePrompt } from "../state/speaking";
+import { addedMinutes, cappedSeconds, EXTRA_LETTERS, missingBefore, type Rating, ratingSummary, rolesOf, spell, turnsOf, voicePrompt } from "../state/speaking";
 import { addDaySeconds } from "../state/strands";
 import type { Store } from "../state/store";
 import { useRecorder } from "./recorder";
@@ -111,9 +111,9 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
           <p><button type="button" onClick={() => go({ kind: "phrases" })}>Ver las frases</button></p>
         </>
       )}
-      <h2>Fluidez: releer y reescuchar</h2>
+      <h2>Soltura: releer y reescuchar</h2>
       {fluent.length === 0
-        ? <p><small>Aparecen aquí las lecturas de las lecciones que completes. La fluidez se entrena con lo que ya entiendes.</small></p>
+        ? <p><small>Aparecen aquí las lecturas de las lecciones que completes. La soltura se entrena con lo que ya entiendes.</small></p>
         : <><p><small>Tres pasadas de una lectura que ya conoces: despacio, normal y rápido, con cada vez menos apoyo.</small></p>
           {(() => {
             const row = (r: (typeof fluent)[number]) => <li key={r.id}><h3 lang="it">{r.title}</h3><button type="button" onClick={() => go({ kind: "fluency", reading: r })}>Empezar</button></li>;
@@ -132,28 +132,30 @@ export function SpeakingScreen({ pack, store }: { pack: ContentPack; store: Stor
 /** Juego de roles. `onComplete` se llama al terminar la última réplica (el módulo lo usa para marcar la Salida). */
 export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel = "Volver a Hablar" }: { rp: RolePlay; reading: Reading; store: Store; onExit: () => void; onComplete?: (recorded: boolean) => void; exitLabel?: string }) {
   const turns = turnsOf(rp, reading);
-  const speakers = speakersOf(turns);
+  const roles = rolesOf(turns);
   const player = usePlayer();
-  const [me, setMe] = useState<string | null>(null);
+  const [me, setMe] = useState<string[] | null>(null);
   const [i, setI] = useState(0);
   const [reveal, setReveal] = useState(false);
   const [ratings, setRatings] = useState<Rating[]>([]);
   const gaps = useRef<number[]>([]);
   const mark = useRef(Date.now());
-  const voiced = useRef(0);   // réplicas con grabación
+  const voiced = useRef(new Set<number>());   // réplicas con grabación
+  const again = useRef(0);   // cuántas veces repetiste un turno
   const logged = useRef(false);
   const rec = useRecorder();
   const turn = me ? turns[i] : undefined;
-  const mine = !!turn && turn.speaker === me;
+  const mine = !!turn && !!me?.includes(turn.speaker);
   useEffect(() => { // la otra voz habla sola al llegar su turno
     if (turn && !mine) void player(turn.sentence.it);
     return () => stopSay();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [i, me]);
-  const next = () => { gaps.current.push((Date.now() - mark.current) / 1000); mark.current = Date.now(); setReveal(false); if (rec.blob) voiced.current += 1; rec.reset(); setI((x) => x + 1); };
+  const next = (repeat = false) => { gaps.current.push((Date.now() - mark.current) / 1000); mark.current = Date.now(); setReveal(false); if (rec.blob) voiced.current.add(i); rec.reset(); if (repeat) again.current += 1; else setI((x) => x + 1); };
+  const restart = () => { gaps.current = []; voiced.current = new Set(); again.current = 0; logged.current = false; mark.current = Date.now(); setRatings([]); setReveal(false); setI(0); };
   const finished = me !== null && i >= turns.length;
   useEffect(() => { // el tiempo de la vuelta suma una sola vez a «Escribir y hablar»
-    if (finished && !logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); onComplete?.(voiced.current * 2 >= ratings.length); }
+    if (finished && !logged.current) { logged.current = true; void addDaySeconds(store, "salida", cappedSeconds(gaps.current)); onComplete?.(voiced.current.size * 2 >= ratings.length); }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [finished, store]);
   if (!me) {
@@ -162,8 +164,8 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
         <h1>{rp.title}</h1>
         <p>{rp.goal_es}</p>
         <p>¿Qué voz quieres decir tú? La otra la dice la app.</p>
-        <ul className="options">{speakers.map((s) => <li key={s}><button type="button" onClick={() => { setMe(s); mark.current = Date.now(); }}>{s}</button></li>)}</ul>
-        <p><small>Diálogo de {reading.source.book} ({reading.source.authors}), {reading.source.license}. Traducción al español: IA, sin revisar por un nativo.</small></p>
+        <ul className="options">{roles.map((r) => <li key={r[0]}><button type="button" onClick={() => { setMe(r); mark.current = Date.now(); }}>{r.join(" y después ")}</button></li>)}</ul>
+        <p><small>{reading.authored ? "Diálogo y traducción escritos por la IA para esta app, sin revisar por un nativo." : `Diálogo de ${reading.source.book} (${reading.source.authors}), ${reading.source.license}. Traducción al español: IA, sin revisar por un nativo.`}</small></p>
         <p><button type="button" onClick={onExit}>‹ Volver</button></p>
       </main>
     );
@@ -173,10 +175,10 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
     return (
       <main className="center">
         <h1>Listo</h1>
-        <p>{voiced.current === 0 ? `Pasaste ${ratings.length} frases sin grabar ninguna` : `Dijiste ${ratings.length} frases`}: {sum.bien} bien, {sum.casi} casi, {sum.otra} para repetir. Es tu propia nota: la app no escuchó tu pronunciación.</p>
-        <p><small>Se sumaron ~{Math.max(1, Math.round(cappedSeconds(gaps.current) / 60))} min a «Escribir y hablar».</small></p>
-        {sum.otra + sum.casi > 0 && <p>Repítelo otro día: lo que dijiste «casi» o «otra vez» es lo que más se gana repitiendo.</p>}
-        <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={onExit}>{exitLabel}</button></div>
+        <p>{voiced.current.size === 0 ? (ratings.length === 1 ? "Pasaste una frase sin grabarla" : `Pasaste ${ratings.length} frases sin grabar ninguna`) : ratings.length === 1 ? "Dijiste una frase" : `Dijiste ${ratings.length} frases`}: {sum.bien} bien y {sum.casi} casi{again.current > 0 ? `; repetiste ${again.current === 1 ? "una vez" : `${again.current} veces`}` : ""}. Es tu propia nota: la app no escuchó tu pronunciación.</p>
+        <p><small>{addedMinutes(cappedSeconds(gaps.current))}</small></p>
+        {sum.casi > 0 && <p>Hazlo otra vez, ahora o mañana: lo que salió «casi» es lo que más se gana repitiendo.</p>}
+        <div className="actions-bottom" style={{ gap: 10 }}><button type="button" style={{ flex: 1 }} onClick={restart}>Hacerlo otra vez</button><button type="button" className="primary" style={{ flex: 2 }} onClick={onExit}>{exitLabel}</button></div>
       </main>
     );
   }
@@ -184,11 +186,12 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
   const past = turns.slice(0, i);   // lo ya dicho u oído queda a la vista, como en un chat
   return (
     <main className="rp-chat">
-      <p className="runner-meta">Turno {i + 1} de {turns.length} · tú eres «{me}»</p>
+      <p className="back"><button type="button" className="link" onClick={() => { stopSay(); rec.reset(); onExit(); }}>‹ Salir del diálogo</button></p>
+      <p className="runner-meta">Turno {i + 1} de {turns.length} · tú eres «{me.find((x) => x === t.speaker) ?? me[turns.slice(0, i + 1).some((x) => x.speaker === me[1]) ? 1 : 0]}»</p>
       <div className="reading chat rp-thread">
         {past.map((p, k) => (
-          <div key={k} className="line past" data-side={p.speaker === me ? "r" : "l"}>
-            <span className="speaker">{p.speaker === me ? "Tú" : p.speaker}</span>
+          <div key={k} className="line past" data-side={me.includes(p.speaker) ? "r" : "l"}>
+            <span className="speaker">{me.includes(p.speaker) ? "Tú" : p.speaker}</span>
             <div className="bubble"><span lang="it" className="it">{p.sentence.it}</span><span className="es">{p.sentence.es}</span></div>
           </div>
         ))}
@@ -224,7 +227,7 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
       </div>
       <div className="actions-bottom">
         {!mine ? (
-          <button type="button" className="primary block" onClick={next}>Continuar</button>
+          <button type="button" className="primary block" onClick={() => next()}>Continuar</button>
         ) : !reveal ? (
           <div className="rp-dock">
             {rec.phase === "idle" && <button type="button" className="primary block" onClick={() => void rec.start()}><Icon name="mic" /> Grabarme</button>}
@@ -239,9 +242,9 @@ export function RolePlayRun({ rp, reading, store, onExit, onComplete, exitLabel 
           </div>
         ) : (
           <div className="rp-dock">
-            <p className="rp-note">Compárate con el modelo. ¿Cómo te fue?</p>
+            <p className="rp-note">Compárate con el modelo. ¿Cómo te fue? «Otra vez» repite esta frase ahora.</p>
             <div className="rp-rate">
-              {(["otra", "casi", "bien"] as const).map((r) => <button key={r} type="button" onClick={() => { setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
+              {(["otra", "casi", "bien"] as const).map((r) => <button key={r} type="button" onClick={() => { if (r === "otra") { next(true); return; } setRatings((x) => [...x, r]); next(); }}>{r === "bien" ? "Bien" : r === "casi" ? "Casi" : "Otra vez"}</button>)}
             </div>
           </div>
         )}
@@ -300,20 +303,25 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
     );
   }
   const copy = async () => { try { await navigator.clipboard.writeText(prompt); setCopied("ok"); } catch { setCopied("fail"); } };
+  const questions = (
+    <ul className="library">
+      {task.questions.map((q) => (
+        <li key={q.it}>
+          <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}><Icon name="voz" /></button> <span lang="it">{q.it}</span><br /><small>{q.es}</small>
+        </li>
+      ))}
+    </ul>
+  );
   return (
     <main>
-      <h1>{task.title}</h1>
-      <p>{task.intro_es}</p>
-      <ul className="library">
-        {task.questions.map((q) => (
-          <li key={q.it}>
-            <button type="button" className="mini" aria-label={`Escuchar: ${q.it}`} onClick={() => void player(q.it)}><Icon name="voz" /></button> <span lang="it">{q.it}</span><br /><small>{q.es}</small>
-          </li>
-        ))}
-      </ul>
+      {phase === "check"
+        ? <><p className="eyebrow">{task.title}</p><h1>Autoevaluación</h1></>
+        : <><h1>{task.title}</h1><p>{task.intro_es}</p></>}
+      {/* Al hablar y al evaluarte las preguntas van plegadas: a la vista parecía que la tarea volvía a empezar (docs/loop/ronda-14.md, barrido de pantallas). */}
+      {phase === "prep" ? questions : phase === "speak" && <details className="how" key="speak"><summary>Ver las preguntas</summary>{questions}</details>}
       {phase === "prep" && (
         <>
-          <p>Mira las preguntas, <strong>tápalas</strong> y habla sin leer. Puedes grabarte para escucharte después.</p>
+          <p>Mira las preguntas. Al empezar <strong>se tapan</strong>, para que hables sin leer. Puedes grabarte para escucharte después.</p>
           <div style={{ marginTop: 16 }}><button type="button" className="primary block" onClick={() => { started.current = Date.now(); setPhase("speak"); void rec.start(); }}><Icon name="mic" /> Empezar a hablar</button></div>
         </>
       )}
@@ -326,17 +334,17 @@ export function TaskRun({ task, store, onExit, onComplete, exam, exitLabel = "Vo
       )}
       {phase === "check" && (
         <>
+          <p>{recorded ? <>Hablaste {clock(spokenSecs)}; la tarea pide unos {wanted} min{short ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</> : "No quedó grabado: responde con lo que recuerdes. El tiempo sin grabar no se suma."}</p>
           {rec.url && <p><audio controls src={rec.url} aria-label="Tu grabación" style={{ width: "100%" }} /></p>}
           {rec.url && <SaveRecording url={rec.url} mime={rec.blob?.type} label={task.title} />}
           <SpokenFeedback audio={rec.blob ?? null} level={(task.level === "A2" ? "A2" : "A1")} task={task.title} store={store} />
-          <h2>Autoevaluación</h2>
-          <p>{recorded ? <>Hablaste {clock(spokenSecs)}; la tarea pide unos {wanted} min{short ? ": quedaste corto, repite y alarga cada respuesta" : ""}.</> : "No quedó grabado: responde con lo que recuerdes. El tiempo sin grabar no se suma."}</p>
           <Rubric3 recorded={recorded} value={rubric} onChange={setRubric} />
           <h3>Marca lo que sí cumpliste</h3>
           <ul className="options">
             {points.map((c) => <li key={c}><label><input type="checkbox" checked={checks.has(c)} onChange={(e) => { const on = e.target.checked; setChecks((x) => { const s = new Set(x); if (on) s.add(c); else s.delete(c); return s; }); }} /> {c}</label></li>)}
           </ul>
-          <p role="status">Cumpliste {met.length} de {points.length}. No hay nota automática: sirve para ver qué repetir.</p>
+          <p role="status">Cumpliste {met.length} de {points.length}. {exam ? "La app no te escuchó: esta es tu propia nota, y cuenta para aprobar el examen." : "No hay nota automática: sirve para ver qué repetir."}</p>
+          <details className="how" key="check"><summary>Ver las preguntas</summary>{questions}</details>
           <details>
             <summary>Practicar con una IA gratuita en modo de voz</summary>
             <p><small>Pega este encargo en la app gratuita de ChatGPT, Gemini o Claude y usa su modo de voz. La IA puede equivocarse al corregir: tómalo como una segunda opinión, no como verdad.</small></p>
@@ -389,15 +397,16 @@ function AlphabetPanel({ speaking, onExit }: { speaking: Speaking; onExit: () =>
       <h1>Alfabeto y deletreo</h1>
       <p>Toca una letra para oír su nombre en italiano. En una conversación se pregunta «Come si scrive?» y se deletrea letra por letra.</p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-        {speaking.alphabet.letters.map((l) => <button key={l.letter} type="button" style={{ minHeight: 40, padding: "4px 10px" }} aria-label={`Letra ${l.letter}: ${l.name}`} onClick={() => void player(l.name)}><strong>{l.letter.toUpperCase()}</strong> <small>{l.name}</small></button>)}
+        {[...speaking.alphabet.letters, ...EXTRA_LETTERS].map((l) => <button key={l.letter} type="button" style={{ minHeight: 44, padding: "4px 12px" }} aria-label={`Letra ${l.letter}: ${l.name}`} onClick={() => void player(l.name)}><strong>{l.letter.toUpperCase()}</strong> <small>{l.name}</small></button>)}
       </div>
-      <p><small>{speaking.alphabet.missing_es} Fuente: {speaking.alphabet.source.book} ({speaking.alphabet.source.authors}), {speaking.alphabet.source.license}.</small></p>
+      <p><small>El alfabeto italiano tiene 21 letras. J, K, W, X e Y solo aparecen en nombres y palabras de fuera: sus nombres los añadió la app, no son del libro. Fuente de las 21: {speaking.alphabet.source.book} ({speaking.alphabet.source.authors}), {speaking.alphabet.source.license}.</small></p>
       <h2>Deletrea tu nombre</h2>
       <label htmlFor="spell-name">Tu nombre</label>{" "}
       <input id="spell-name" value={name} autoCapitalize="off" autoCorrect="off" spellCheck={false} onChange={(e) => setName(e.target.value)} />
       {letters.length > 0 && (
         <>
-          <p lang="it" className="big" aria-label="Nombres de las letras">{letters.map((l) => l.name ?? `(${l.ch}: sin nombre en la tabla)`).join(" – ")}</p>
+          <p lang="it" className="big" aria-label="Nombres de las letras">{letters.map((l) => l.name ?? `(${l.ch})`).join(" – ")}</p>
+          {/ñ/i.test(name) && <p><small>El italiano no tiene ñ: se dice «<span lang="it">enne con la tilde</span>» (el sonido se escribe «gn»).</small></p>}
           <p>{playing ? <button type="button" onClick={() => { cancel.current = true; stopSay(); setPlaying(false); }}>⏹ Detener</button> : <button type="button" onClick={() => void playSpelling()}><Icon name="voz" /> Escuchar el deletreo</button>}</p>
           <p><small>Ahora dilo tú en voz alta sin mirar, y comprueba.</small></p>
         </>
@@ -525,7 +534,7 @@ export function FluencyRun({ reading, store, onExit, onComplete, next }: { readi
         {pass > 0 && <button type="button" onClick={() => { stop(); setPeek(false); setPass(pass - 1); }}>‹ Pasada anterior</button>}
         {pass < PASSES.length - 1 && <button type="button" disabled={!finished[pass] || (!!question && answers[pass] === null)} onClick={() => { stop(); setPeek(false); setPass(pass + 1); }}>Siguiente pasada →</button>}
       </p>
-      <p><small>Se suma a «Fluidez» el tiempo que pasas escuchando.</small></p>
+      <p><small>Se suma a «Soltura» el tiempo que pasas escuchando.</small></p>
       <p><button type="button" className={finished.every(Boolean) ? "primary" : ""} onClick={finished.every(Boolean) && next ? () => { stop(); next.go(); } : leave}>{finished.every(Boolean) ? next?.label ?? "Terminar" : "← Salir"}</button></p>
     </main>
   );

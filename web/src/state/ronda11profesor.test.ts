@@ -46,10 +46,8 @@ describe("«Ahora tú» ve el error de su lección", () => {
     ["u80", "Aveva una piazza e aveva due scuole.", "Si querías decir"], ["u82", "Il mio amico è celoso e simpatico.", "geloso"], ["u82", "La mia amica Anna è timido e curiosa.", "timida"], ["u111", "Io bebo caffè la mattina.", "«bebo» es español"], ["u111", "Conosco nuotare.", "sapere"], ["u04", "Ho venti anni e ho sueño.", "ho sonno"], ["u10", "Telefono mia madre e aiuto mio padre.", "Telefono a"],
   ])("%s: %s", (u, text, note) => expect(own(u, text)).toContain(note));
   it("con «mio nono» no pide el artículo", () => expect(own("u64", "Mio nono ha un gatto.")).not.toContain("Il mio"));
-  it("no marca ninguna frase, lectura ni modelo de la app", () => {
-    const texts = [...new Set([...pack.sentences.flatMap((s) => [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), ...pack.readings!.flatMap((r) => r.sentences.map((s) => s.it)), ...Object.values(cards).flatMap((c) => [c.model?.it ?? "", c.trap?.right ?? ""])])].filter(Boolean);
-    const hits = (f: (t: string) => { length: number; join(s: string): string }) => texts.flatMap((t) => { const n = f(t); return n.length ? [`${t} → ${n.join(" ")}`] : []; });
-    expect(hits((t) => ownNotes(t, pack.verbs, null, { tongue: tables.tongue }))).toEqual([]);
-    expect(hits((t) => extraSlips(t, pack.verbs, tables.tongue).map((s) => s.note))).toEqual([]);
-  }, 180_000);   // recorre más de diez mil frases: con el computador ocupado, 20 s no alcanzan
+  const appTexts = () =>  [...new Set([...pack.sentences.flatMap((s) => [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])]), ...pack.readings!.flatMap((r) => r.sentences.map((s) => s.it)), ...Object.values(cards).flatMap((c) => [c.model?.it ?? "", c.trap?.right ?? ""])])].filter(Boolean);
+  const hits = (f: (t: string) => { length: number; join(s: string): string }) => appTexts().flatMap((t) => { const n = f(t); return n.length ? [`${t} → ${n.join(" ")}`] : []; });
+  it("no marca ninguna frase, lectura ni modelo de la app", () => { expect(hits((t) => ownNotes(t, pack.verbs, null, { tongue: tables.tongue }))).toEqual([]); }, 180_000);   // recorre más de diez mil frases
+  it("tampoco el revisor de «Escribir»", () => { expect(hits((t) => extraSlips(t, pack.verbs, { tongue: tables.tongue }).map((s) => s.note))).toEqual([]); }, 180_000);
 });

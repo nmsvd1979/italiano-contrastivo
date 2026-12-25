@@ -6,7 +6,7 @@ import { loadReadAloud } from "../state/voice";
 
 // «comunitaria» no es «nativo»: son voluntarios que no están verificados como hablantes nativos.
 const LABEL: Record<"native" | "comunitaria" | "clip" | "system", string> = {
-  native: "grabación de un hablante nativo",
+  native: "grabación de una persona",
   comunitaria: "voz de un voluntario de Common Voice (no verificada como nativa)",
   clip: "voz sintética",
   system: "voz del sistema",

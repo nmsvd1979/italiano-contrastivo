@@ -16,13 +16,13 @@ export function AgendaRun({ agenda, onExit, seed: fixed }: { agenda: NonNullable
   const day = (i: number) => agenda.days[i];
   const partnerLines = agenda.days.map((d, i) => fill(round.partnerFree.includes(i) ? agenda.can : agenda.cannot, d.it));
   const listen = async () => { for (const l of partnerLines) { const r = await player(l); if (r === "no_voice" || r === "superseded") break; } };
-  const next = () => { setPicked(null); rec.reset(); setN(n + 1); };
+  const next = () => { setPicked(null); rec.reset(); setN(n + 1); try { window.scrollTo(0, 0); } catch { /* sin ventana */ } };
   return (
     <main>
       <h1>¿Qué día nos vemos?</h1>
       <p>Tu amiga quiere verte esta semana. Escucha qué días puede (sin leer), mira tu agenda y <strong>propón en voz alta, en italiano,</strong> el único día en que pueden verse: «Ci vediamo…?».</p>
       <p><button type="button" className="primary" onClick={() => void listen()}><Icon name="voz" /> Escuchar a tu amiga</button></p>
-      <details><summary>Ver lo que dice (si no lo entendiste)</summary><ul>{partnerLines.map((l) => <li key={l} lang="it">{l}</li>)}</ul></details>
+      <details key={n}><summary>Ver lo que dice (si no lo entendiste)</summary><ul>{partnerLines.map((l) => <li key={l} lang="it">{l}</li>)}</ul></details>
       <h2>Tu agenda</h2>
       <ul>{agenda.days.map((d, i) => <li key={d.it}><span lang="it">{d.it}</span>: {round.mineFree.includes(i) ? "libre" : "ocupado"}</li>)}</ul>
       <p>

@@ -177,15 +177,24 @@ export const milestoneOralTask = (pack: ContentPack, level = "A1", attempt = 0):
   return tasks.length ? tasks[attempt % tasks.length] : undefined;
 };
 
+/**
+ * Lo que la app no supo juzgar sale de la nota: contarlo como fallo suspendía a quien contestó bien de otra manera (docs/loop/ronda-14.md, barrido
+ * de pantallas). Solo si queda juzgada al menos la mitad; con menos, la prueba no mide nada y cuenta todo.
+ */
+export function judged(answers: boolean[], unsure: readonly boolean[] = []): { correct: number; total: number; set: boolean[] } {
+  const out = answers.map((a, i) => !a && !!unsure[i]), left = out.filter((x) => !x).length, set = left * 2 >= answers.length ? out : answers.map(() => false);
+  return { correct: answers.filter(Boolean).length, total: set.filter((x) => !x).length, set };
+}
 export type MilestoneScore = ReturnType<typeof scoreMilestone>;
-export function scoreMilestone(parts: Part[], answers: boolean[], level = "A1") {
-  const tally = (p: Part) => ({ correct: answers.filter((a, i) => a && parts[i] === p).length, total: parts.filter((x) => x === p).length });
+export function scoreMilestone(parts: Part[], answers: boolean[], level = "A1", unsure: readonly boolean[] = []) {
+  const { set, total: counted } = judged(answers, unsure);
+  const tally = (p: Part) => ({ correct: answers.filter((a, i) => a && parts[i] === p).length, total: parts.filter((x, i) => x === p && !set[i]).length, asked: parts.filter((x) => x === p).length });
   const lex = tally("lex"), gram = tally("gram"), write = tally("write"), listen = tally("listen"), read = tally("read");
-  const total = answers.length ? answers.filter(Boolean).length / answers.length : 0;
+  const total = counted ? answers.filter(Boolean).length / counted : 0;
   const need = hitoOf(level).min;
-  const partOk = (t: { correct: number; total: number }, part: Part) => t.total >= (need[part] ?? 0) && (t.total ? t.correct / t.total : 1) >= HITO.PASS_PART;   // sin el mínimo de preguntas, la parte no se aprueba sola
+  const partOk = (t: { correct: number; total: number; asked: number }, part: Part) => t.asked >= (need[part] ?? 0) && (t.total ? t.correct / t.total : 1) >= HITO.PASS_PART;   // sin el mínimo de preguntas, la parte no se aprueba sola
   const passed = total >= HITO.PASS_GLOBAL && partOk(lex, "lex") && partOk(gram, "gram") && partOk(write, "write") && partOk(listen, "listen") && partOk(read, "read");
-  return { lex, gram, write, listen, read, total, passed };
+  return { lex, gram, write, listen, read, total, passed, ...(set.some(Boolean) ? { unsure: set.filter(Boolean).length } : {}) };
 }
 
 /** Los textos de este intento, con su consigna. */
@@ -232,10 +241,10 @@ export const milestoneProgress = (prev: UnitProgress | undefined, level: string,
  * Las lecciones de las preguntas falladas, de la que más a la que menos: a eso se vuelve antes de reintentar. `codes` trae el error que la app
  * reconoció en cada fallo: manda la lección de ese error, si ya se vio (`seen`), y no la de la frase.
  */
-export function missedUnits(pack: ContentPack, level: string, run: { item?: Item; dictation?: PackSentence }[], answers: boolean[], codes: (string | null)[] = [], seen?: ReadonlySet<string>): string[] {
+export function missedUnits(pack: ContentPack, level: string, run: { item?: Item; dictation?: PackSentence }[], answers: boolean[], codes: (string | null)[] = [], seen?: ReadonlySet<string>, unsure: readonly boolean[] = []): string[] {
   const units = levelUnits(pack, level), n = new Map<string, number>();
   run.forEach((q, i) => {
-    if (answers[i] !== false) return;
+    if (answers[i] !== false || unsure[i]) return;
     const code = (q.item as { target_error_codes?: string[] } | undefined)?.target_error_codes?.[0], id = q.dictation?.id;
     const known = codes[i] ? pack.course.units.find((x) => x.codes.includes(codes[i]!) && (!seen || seen.has(x.id))) : undefined;
     const u = known ?? units.find((x) => (code ? x.codes.includes(code) : !!id && Object.values(x.parts).some((p) => p?.includes(id))));

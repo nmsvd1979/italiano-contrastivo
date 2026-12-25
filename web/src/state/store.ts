@@ -15,7 +15,7 @@ export type StepId = "descubre" | "palabras" | "lectura" | "capsula" | "practica
 /** Avance de una unidad: pasos hechos (fecha ISO), mejor nota de la prueba y si quedó completada. */
 export type UnitProgress = {
   /** Examen de nivel a medias: lo entregado hasta ahora. Sin `score`, aún faltan lecturas; con `score`, faltan textos o la parte oral. */
-  pendingExam?: { attempt: number; at: string; run?: { parts: import("./milestone").Part[]; answers: boolean[]; codes?: (string | null)[] }; read?: { part: import("./milestone").Part; ok: boolean }[]; readDone?: number; score?: import("./milestone").MilestoneScore; texts: import("./milestone").TextResult[] };
+  pendingExam?: { attempt: number; at: string; run?: { parts: import("./milestone").Part[]; answers: boolean[]; codes?: (string | null)[]; unsure?: boolean[] }; read?: { part: import("./milestone").Part; ok: boolean }[]; readDone?: number; score?: import("./milestone").MilestoneScore; texts: import("./milestone").TextResult[] };
   /** Último examen de nivel terminado, aprobado o no: la nota y las lecciones falladas, de más a menos. */
   lastExam?: { at: string; total: number; passed: boolean; missed: string[] };
   unitId: string;

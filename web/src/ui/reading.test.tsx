@@ -113,9 +113,9 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     expect(screen.getByText("Il libro è sul tavolo.")).toBeTruthy();
     expect(screen.getByText(/Revisa «in il»/)).toBeTruthy();                             // el detector avisa del error típico
     fireEvent.click(screen.getByText("Dije lo mismo"));
-    expect(done).toHaveBeenCalledWith(2, 2);
+    expect(done).toHaveBeenCalledWith(2, 2, []);
   });
-  it("con la IA, tu respuesta escrita se revisa sola: qué falla, y al ver la solución, por qué y cómo mejorarlo", async () => {
+  it("con la IA, tu respuesta escrita se revisa si lo pides: qué falla, y al ver la solución, por qué y cómo mejorarlo", async () => {
     const fetchMock = vi.fn(async (_url: string, init: RequestInit) => {
       expect(JSON.parse(init.body as string)).toMatchObject({ text: "Il libro è in il tavolo.", task: "Responder a: ¿Dónde está el libro?" });
       return new Response(JSON.stringify({ errors: [{ fragment: "in il", fix: "sul", rule: "«su» + «il» se une.", why: "En español «en el» no se une.", tip: "Une siempre su + il." }], corrected: "Il libro è sul tavolo." }), { status: 200 });
@@ -127,7 +127,9 @@ describe("Entrada del módulo: una respuesta escrita", () => {
     fireEvent.click(screen.getByText("Continuar"));
     fireEvent.change(screen.getByLabelText("Tu respuesta en italiano"), { target: { value: "Il libro è in il tavolo." } });
     fireEvent.click(screen.getByText("Comparar con el texto"));
-    expect(screen.getByText("Tu respuesta, revisada con IA")).toBeTruthy();
+    expect(fetchMock).not.toHaveBeenCalled();                                            // nada sale sin que lo pidas
+    fireEvent.click(screen.getByRole("button", { name: "Revisar mi italiano con IA" }));
+    expect(screen.getByText("Cómo está escrita (no si es lo que dice el texto)")).toBeTruthy();
     expect(await screen.findByText("«su» + «il» se une.")).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Ver la solución" }));
     expect(screen.getByText("En español «en el» no se une.")).toBeTruthy();

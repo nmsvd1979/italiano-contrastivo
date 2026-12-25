@@ -8,7 +8,7 @@
  */
 import { adverbOf, menteFix } from "./adverbs";
 import { tenseSwaps, tenseText, verbGroups } from "./tenses";
-import { distance, likeness, numberWord, wordsOf } from "./equivalents";
+import { distance, EITHER_PERSON, likeness, numberWord, wordsOf } from "./equivalents";
 import { ALSO_SPANISH, FALSE_FRIENDS, GROUPS, numberEs } from "./falseFriends";
 import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
 import { spanishWays } from "./spanishWays";
@@ -276,7 +276,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       }
     }
     // «Quel studente», «sui alberi», «al aeroporto»: el género está bien y falla la forma.
-    if (d.set !== "four" && !(next === "uno" && b.includes("primo")) && !GROUPS.at(-1)!.some(([m]) => m === next) && !(d.set === "un" && DETS.has(a[i - 1] ?? "")) && !(nounOf(next) && d.g && nounOf(next)!.g !== d.g) && w !== "una" && w !== "quella" && !/^(?:lo|gli|la|l'|uno|quello)$/.test(d.set === "def" && !d.prep ? w : "") && !has(w, next)) {
+    if (d.set !== "four" && !(/^un'?$/.test(w) && EITHER_PERSON.test(next)) && !(next === "uno" && b.includes("primo")) && !GROUPS.at(-1)!.some(([m]) => m === next) && !(d.set === "un" && DETS.has(a[i - 1] ?? "")) && !(nounOf(next) && d.g && nounOf(next)!.g !== d.g) && w !== "una" && w !== "quella" && !/^(?:lo|gli|la|l'|uno|quello)$/.test(d.set === "def" && !d.prep ? w : "") && !has(w, next)) {
       const good = d.g ? determiner(d, d.g, d.n, next) : undefined, sure = next !== "che" && !!nounOf(next) || !!adjOf(next) || (next !== "che" && has(good ?? "", next));
       if (good && good !== w && sure && (!/^(?:quello|uno|quelli)$/.test(w) || (!isVerbForm(next) && !!nounOf(next)) || has(good, next)) && !(d.g === "f" && !has(good, next)) && !/^i[aeou]/.test(next))
         say(d.set === "quel" ? "demo" : "allomorph", `Artículo: delante de «${next}» (${fits(next) === "v" ? "empieza por vocal" : fits(next) === "l" ? "empieza por s + consonante, z, gn o ps" : "empieza por consonante simple"}) va «${good}», no «${w}»: «${join(good, next)}».`, i, i, [good]);

@@ -23,7 +23,7 @@ export function AiSettings() {
     <section aria-label="Corrección con IA">
       <h2>Corrección con IA</h2>
       <label className="check"><input type="checkbox" checked={!off} onChange={(e) => { setAiOff(!e.target.checked); setOff(!e.target.checked); setStatus(null); }} /> Explicar mis errores con IA</label>
-      <p><small>Viene encendida y no hay que configurar nada: al fallar, la app manda tu respuesta a tu intermediario gratuito de Cloudflare y la IA te explica el error. La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que se corrige. Necesita internet.</small></p>
+      <p><small>{off ? "Está apagada: nada sale del teléfono, tampoco tu voz. Si la enciendes, no hay que configurar nada: al fallar, la app manda" : "Viene encendida y no hay que configurar nada: al fallar, la app manda"} tu respuesta a tu intermediario gratuito de Cloudflare y la IA te explica el error. La IA no es un nativo: se usa como segunda opinión. Solo se envía la frase o el texto que se corrige. Necesita internet.</small></p>
       {!off && <TranscribeToggle />}
       <p><small>Opcional: usar otro intermediario (dirección y clave).</small></p>
       <label htmlFor="ai-url">Dirección del intermediario</label>
