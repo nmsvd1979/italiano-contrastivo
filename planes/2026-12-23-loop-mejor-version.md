@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-24 20:09
+Última actualización: 2026-12-24 22:27
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -53,8 +53,9 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 | 10 | Ronda 10: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 9 | sí | igual que la ronda 1 | hecha | Commits d280535, 9935f46. Medida: 3 graves y 14 importantes, corregidos, ver docs/loop/ronda-10.md. Comprobado: web 3.110, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
 | 11 | Ronda 11: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 10 | sí | igual que la ronda 1 | hecha | Commits de b81edad a ef8117d. Medida: 2 graves y 9 importantes, corregidos, ver docs/loop/ronda-11.md. Barrido automático nuevo (6.799 respuestas). Comprobado: web 3.180, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
 | 12 | Ronda 12: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 11 | sí | igual que la ronda 1 | hecha | Commits de 2657b37 a 8735c55. Medida: 1 grave y 15 importantes, corregidos, ver docs/loop/ronda-12.md. Barrido de gramática nuevo (6.822 respuestas). Comprobado: web 3.353, raíz 29, Python 1.887, compilación. Sin comprobar: iPhone y audio |
-| 13 | Ronda 13: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 12 | sí | igual que la ronda 1 | en curso | Partida: 8735c55 |
-| 14 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 13 | no | igual que la ronda 1 | pendiente | |
+| 13 | Ronda 13: medir con lecciones sorteadas nuevas y corregir lo que salga | web/src/, content/ | 12 | sí | igual que la ronda 1 | hecha | Partida: 8735c55. Commits de bca481f9 a 8960a7e4. Medida: 3 graves y 17 importantes, corregidos, ver docs/loop/ronda-13.md. Barrido de gramática repetido. Comprobado: web 3.433, raíz 29, Python 1.889, compilación. Sin comprobar: iPhone y audio |
+| 14 | Ronda 14: antes de medir, barrido del profesor en las 119 lecciones que faltaban (errores típicos y traducciones válidas contra la corrección real); luego medir con lecciones sorteadas | web/src/, content/ | 13 | sí | igual que la ronda 1 | en curso | Partida: 8960a7e4 |
+| 15 | Rondas siguientes: se agregan aquí, una fila por ronda, hasta dos seguidas sin graves ni importantes | por definir | 14 | no | igual que la ronda 1 | pendiente | |
 
 ## Registro
 - 2026-12-23 10:31 · El usuario aprueba el plan («empieza») tras la entrevista. Decisiones: libertad total en lo visual, sin tope de rondas. Se pausa `planes/2026-12-22-ajuste-a1-a2-segun-informe.md` (solo le queda la prueba en iPhone, tarea 11, y la segunda etapa). Commit de partida: faf5948.
@@ -72,3 +73,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-24 12:31 · Ronda 10 medida (3 graves, 14 importantes; no limpia) y corregida. Los tres graves eran frases correctas rechazadas. Empieza la ronda 11. Nada publicado.
 - 2026-12-24 18:11 · Ronda 11 medida (2 graves, 9 importantes; no limpia) y corregida. Nuevo barrido automático que estropea la palabra de cada lección y busca dónde la app da el punto igual. Empieza la ronda 12. Nada publicado.
 - 2026-12-24 20:09 · La sesión se cortó y se retomó («puedes volver a donde ibas?»). Ronda 12 medida (1 grave, 15 importantes; no limpia) y corregida. Nuevo barrido de gramática. Empieza la ronda 13. Nada publicado.
+- 2026-12-24 22:27 · Ronda 13 medida (3 graves, 17 importantes; no limpia) y corregida. Como cada sorteo mira 8 lecciones distintas y siempre salen fallos del mismo tipo, la ronda 14 empieza probando todas las lecciones con errores típicos antes de medir. Nada publicado.

@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-24 (90) — Loop: ronda 13 corregida, barrido de todas las lecciones en curso (sin publicar)
+**Hecho:** ronda 13 (3 graves, 17 importantes), todos corregidos. Detalle en `docs/loop/ronda-13.md`. Además, las 1.330 palabras que se enseñan tienen frase de ejemplo.
+**Decisiones:** los dos pasados se corrigen por el tiempo (`web/src/state/tenses.ts`); la corrección se explica respecto de la frase que se muestra, y otra versión guardada solo cuenta si se parece de verdad (`NEAR_ENOUGH` en `equivalents.ts`); en «Prueba la regla» la forma enseñada no admite erratas (`changedIn` en `write.ts`); un texto propio reconoce además artículo mal elegido, hora, origen y adverbios en «-mente» (`ownRules.ts`, `adverbs.ts`, `places.ts`).
+**Comprobado:** pruebas web (3.433), raíz (29) y Python (1.889), compilación y pantallas en Chrome a 375 px.
+**Pendiente:** ronda 14 y siguientes hasta dos limpias; publicar y desplegar el Worker solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-24 (89) — Loop: ronda 12 corregida, ronda 13 en medición (sin publicar)
 **Hecho:** ronda 12 (1 grave, 15 importantes), todos corregidos. Detalle en `docs/loop/ronda-12.md`.
 **Decisiones:** la app explica errores de cualquier palabra, no solo la de la lección (`web/src/state/formErrors.ts`, `ownVerbRules.ts`, `lessonWords.ts`), y calla si no está segura; en la prueba no suma lo que contradice la lección aunque la palabra pedida esté bien (`missesLesson` en `write.ts`). Barrido de gramática: `BARRIDO_GRAMATICA` en `web/src/test/barrido.test.tsx`.
