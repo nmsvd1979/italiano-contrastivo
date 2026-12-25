@@ -102,7 +102,7 @@ export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
   [/^alemann[oaie]$/, "de un pueblo antiguo, los alamanes", /alem[aá]n/, /^tedesc/],
   [/^pel[oi]$/, "el vello, o el pelo de un animal", /pelo|cabello/, /^capell/],
   [/^formulari[oi]?$/, "un libro de fórmulas o de modelos", /formulario/, /^modul[oi]$/],
-  [/^calore$/, "el calor que da una cosa o una persona", /(?:hace|hacía|hará|tengo|tiene|tenía) (?:\S+ )?calor/, /^caldo$/],
+  [/^calore$/, "el calor que da una cosa o una persona", /(?:hace|hacía|hará|haga|hizo|tengo|tiene|tenía) (?:\S+ )?calor/, /^caldo$/],
   [/^(?:riman|rest)\p{L}+$/u, "quedarse en un lugar", /qued/, /^st(?:o|ai|a|anno|ava\p{L}*)$/u],
   [/^tuttavia$/, "sin embargo", /todavía/, /^ancora$/],
   [/^noios[oaie]$/, "que aburre a los demás", /aburrid/, /^annoiat/],

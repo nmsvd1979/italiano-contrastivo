@@ -203,7 +203,7 @@
     "ERR_COLLOCATION_CALQUE": {
       "capsule": true,
       "reason": null,
-      "usable": 66
+      "usable": 68
     },
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
@@ -778,17 +778,17 @@
   },
   "levels": {
     "A1": 4000,
-    "A2": 2915,
+    "A2": 2917,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7094,
+    "llm-audit": 7096,
     "me": 24
   },
-  "sentences_used": 6474,
+  "sentences_used": 6476,
   "translation_kind": {
-    "direct": 2565,
-    "llm": 3909
+    "direct": 2564,
+    "llm": 3912
   }
 }

@@ -57,7 +57,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_CLITIC_CI": (("ci vuole", r"«ci v(?:uol|orr)\w+»"), ("ci vogliono", _w("ci vogliono")), ("ci metto", r"«ci mett\w+»"), ("ci vado", _w("ci vado", "ci va")), ("ci penso", _w("ci penso", "ci pensi"))),
     "ERR_OPINIONE": (("secondo me", _w("secondo me")), ("d'accordo", r"d'accordo»"), ("penso di sì", r"«di (?:sì|no)»"), ("penso di", _w("penso di"))),
     "ERR_SUBORDINATE": (("perché", _w("perché")), ("per + infinitivo", r"«per» \w+(?:are|ere|ire)\b"), ("per questo", _w("per questo"))),
-    "ERR_COLLOCATION_CALQUE": (("rendersi conto", r"«(?:reso|rendi|rendo)» conto"), ("fare una passeggiata", r"«\w+» una passeggiata")),
+    "ERR_COLLOCATION_CALQUE": (("rendersi conto", r"«(?:res[oaie]|rend\w+)» conto"), ("fare una passeggiata", r"«\w+» una passeggiata"), ("fare attenzione", r"«\w+» (?:più )?attenzione")),
     "ERR_MANCARE": (("mi manchi, ti manco", r"«(?:mi )?manchi»|«mancate»|«ti manco»"), ("manca", _w("manca")), ("mancano", _w("mancano"))),
     "ERR_CONDIZIONALE_PERSONA": (("vorrei", _w("vorrei")), ("dovresti", _w("dovresti")), ("vorrebbe", _w("vorrebbe")), ("potrebbe", _w("potrebbe")), ("vorremmo", _w("vorremmo", "dovremmo"))),
     "ERR_SAPERE_CONOSCERE": (("sapere", r"«s(?:o|ai|a|app\w+|anno|apev\w+|apete)»"), ("conoscere", r"«conosc\w+»")),

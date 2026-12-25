@@ -3306,6 +3306,11 @@
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Marta non si rende conto del problema.",
+    "wrong": "Marta non si rende conto di il problema."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Ho messo le chiavi sul tavolo.",
     "wrong": "Ho messo le chiavi su il tavolo."
   },
@@ -3353,6 +3358,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Avete visto Giorgio in centro?",
     "wrong": "Avete visto a Giorgio in centro?"
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Vi rendete conto del pericolo?",
+    "wrong": "Vi rendete conto di il pericolo?"
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3473,6 +3483,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Il bagno è in fondo al corridoio.",
     "wrong": "Il bagno è in fondo a il corridoio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Non ci siamo resi conto dell'ora.",
+    "wrong": "Non ci siamo resi conto di l'ora."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -4313,6 +4328,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quel neo che hai, tesoro mio, vicino alla bocca, non darlo a nessuno, tesoro mio, perché tocca a me.",
     "wrong": "Quel neo che hai, tesoro mio, vicino a la bocca, non darlo a nessuno, tesoro mio, perché tocca a me."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Alla fine si è reso conto di essersi sbagliato.",
+    "wrong": "A la fine si è reso conto di essersi sbagliato."
   },
   {
     "code": "ERR_CE_AGREEMENT",
@@ -5853,6 +5873,11 @@
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "A tutti i miei amici piace il calcio.",
     "wrong": "A tutti miei amici piace il calcio."
+  },
+  {
+    "code": "ERR_POSSESSIVE_ARTICLE",
+    "correct": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.",
+    "wrong": "Quando mi sono reso conto che stava piovendo ho preso mio ombrello."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

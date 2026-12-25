@@ -177,6 +177,9 @@ def _by_form(items: list[dict], code: str) -> dict[str, list[dict]]:
     return {name: group for name, _ in PROMISED.get(code, ()) if (group := [s for f, s in found if f == name])}
 
 
+AT_LEAST = {"ERR_COLLOCATION_CALQUE": {"rendersi conto": 2}}   # da nombre a la lección y salía en una de ocho preguntas (docs/loop/ronda-14-profesor.md, I11)
+
+
 def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: list[dict] = (), sole: frozenset[str] = frozenset()) -> list[dict]:
     """Cambia lo mínimo de `chosen` (una prueba) para que pregunte cada forma que promete la meta y que ninguna ocupe más de la mitad si hay otras.
     `spare`: frases que se pueden usar en su lugar. De cada forma queda siempre alguna para practicarla, en `spare` o en `practised` («Descubre»)."""
@@ -202,6 +205,10 @@ def cover_promised(chosen: list[dict], spare: list[dict], code: str, practised: 
         if not extra:
             break
         swap(name, [s for s in extra if count[key(s)] == max(count[key(x)] for x in extra)])
+    for name, least in AT_LEAST.get(code, {}).items():
+        while (count := Counter(map(key, out)))[name] < least and len(out) >= 2 * least and len(_by_form(spare, code).get(name, ())) + kept[name] >= 2 and _by_form(spare, code).get(name):
+            top = count.most_common(1)[0][0]
+            swap(name, [s for s in out if key(s) == top])
     while True:
         count, groups = Counter(map(key, out)), _by_form(spare, code)
         top, n = count.most_common(1)[0]

@@ -70,13 +70,25 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     return swapped(said, ref) ?? wrong ?? (missed.length ? diagnose(said, ref, diag).find((c) => isCertain(c) && missed.some((w) => c.toLowerCase().includes(w))) : undefined);
   };
   /** Trae la forma de la lección y todo lo demás que enseña su tabla y va en esta frase. */
-  const showsTarget = (said: string, ref: string, target?: string, codes?: readonly string[]) => showsForm(said, ref, target, codes) && !missesRow(said, ref, card?.rows);
+  const showsTarget = (said: string, ref: string, target?: string, codes?: readonly string[]) => {
+    // «Ascoltatemi tutti», en la lección de «ascoltate»: la forma está, con un pronombre de más (docs/loop/ronda-14-profesor.md, I8).
+    const text = codes?.includes("ERR_IMPERATIVO_VOI") && target ? said.replace(new RegExp(`(?<!\\p{L})(${target})(?=(?:mi|ci|lo|la|li|le|gli|ne)(?!\\p{L}))`, "iu"), "$1 ") : said;
+    return showsForm(text, ref, target, codes) && !missesRow(text, ref, card?.rows);
+  };
   /** «¿Dove abiti?» en la lección que enseña que ese signo no existe. En las demás se avisa, y vale. */
   const upsideDown = (said: string) => /[¿¡]/.test(said) && /[¿¡]/.test(card?.trap?.wrong ?? "");
+  /**
+   * «Quando venga», «per mangio»: la palabra pedida está, pero lo que esa lección enseña es lo que va detrás. Contaban como acierto
+   * (docs/loop/ronda-14-profesor.md, I3).
+   */
+  const afterSlip = (said: string, ref: string) => {
+    if (!(item.target_error_codes ?? []).some((c) => /SUBORDINAT|QUANDO_FUTURO/.test(c))) return undefined;
+    return diagnose(said, ref, diag).find((c) => /detrás de «quando» no va/.test(c) || (/aquí va el infinitivo: «([^»]+)»/.test(c) && ref.toLowerCase().includes(`per ${/aquí va el infinitivo: «([^»]+)»/.exec(c)![1]}`)));
+  };
   const taughtSlip = (said: string) => {
     if (upsideDown(said)) return UPSIDE_DOWN;
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
-    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
+    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
   };
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
@@ -134,7 +146,11 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     if (taughtSlip(value)) return { ...g, best: item.accepted_it[0] };
     // «Il noticiero» se parece a «il notiziario» por el español, pero la lección enseña «il telegiornale» (docs/loop/ronda-13-profesor.md, menor 7).
     const taught = accepted.filter((a) => hasTarget(a, item.target)), prompt = item.source_es.toLowerCase().split(/[^\p{L}]+/u), spanish = (value.match(/\p{L}{4,}/gu) ?? []).some((w) => diag.tongue?.(w.toLowerCase()) === "es" && prompt.includes(w.toLowerCase()));
-    return spanish && taught.length ? { ...g, best: closest(value, taught), only: true } : g;
+    if (spanish && taught.length) return { ...g, best: closest(value, taught), only: true };
+    // La variante guardada solo se muestra si escribiste algo suyo: con «tardo un'ora» enseñaba «impiego» y explicaba «ci metto»
+    // (docs/loop/ronda-14-profesor.md, I2).
+    const ws = (t: string): string[] => t.toLowerCase().match(/\p{L}+/gu) ?? [], lesson = ws(item.accepted_it[0]), mine = ws(value);
+    return taught.length && !ws(g.best).some((w) => !lesson.includes(w) && mine.includes(w)) ? { ...g, best: closest(value, taught) } : g;
   };
   const [byMe, setByMe] = useState(false);   // la aceptaste tú, no la IA
   const accept = () => { budget?.use(); run.onOverride?.(); setOverride(true); };

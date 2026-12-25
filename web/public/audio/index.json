@@ -2793,6 +2793,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "09f106159cf9",
+    "sha1": "09f106159cf9297fe8d0f0cd4fa4abb3c195bff2",
+    "text": "Vi rendete conto del pericolo?",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "09f24f96b9a7",
     "sha1": "09f24f96b9a7884b8b286b67b75fbd60756cb83e",
     "text": "Non possiamo aiutarlo ora.",
@@ -23800,6 +23807,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "54c9f575d8d3",
+    "sha1": "54c9f575d8d383cc54cd1b5309cdbfb8b854d2fc",
+    "text": "Non ci siamo resi conto dell'ora.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "54cd794f6834",
     "sha1": "54cd794f6834e7826f8cc172172df29e262c952f",
     "text": "L'ebraico è una lingua difficile.",
@@ -24540,13 +24554,6 @@
     "text": "Non so, ma lì c'è un vigile e possiamo chiedere a lui.",
     "voice": "it_IT-paola-medium",
     "license": "CC0 1.0"
-  },
-  {
-    "id": "57595880f13c",
-    "sha1": "57595880f13c36b9c5570e7bcd9eb42868dab02e",
-    "text": "Devi fare attenzione a nuotare in mare.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
   },
   {
     "id": "57625ddc4f28",
@@ -33138,6 +33145,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "74f2cda063d5",
+    "sha1": "74f2cda063d550c93be77288056bb1a5086a175f",
+    "text": "Alla fine si è reso conto di essersi sbagliato.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "74f8129d9758",
     "sha1": "74f8129d975862eef4115126e302dcd94aed3d6e",
     "text": "So pelare una mela.",
@@ -38867,13 +38881,6 @@
     "id": "895cf2b0a5af",
     "sha1": "895cf2b0a5affbd03d80ea1519dc64ec4393c03d",
     "text": "Noi non abitiamo qui.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "89605d5e3137",
-    "sha1": "89605d5e3137ef5bf892a0a2f6c0fa4001412103",
-    "text": "Deve fare attenzione a nuotare in mare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -45738,6 +45745,13 @@
     "license": "CC BY 4.0"
   },
   {
+    "id": "a15ecaf93bf3",
+    "sha1": "a15ecaf93bf3ac5fb960d5b20ee499550f05ab4b",
+    "text": "Marta non si rende conto del problema.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
     "id": "a16bc625f9ac",
     "sha1": "a16bc625f9ac7600572d8715492c78054652853a",
     "text": "Ma davvero si può?",
@@ -46861,13 +46875,6 @@
     "id": "a5e529a499ae",
     "sha1": "a5e529a499ae522af2753dfdcfae45602bb41d63",
     "text": "A mezzogiorno hanno mangiato un panino.",
-    "voice": "it_IT-serena-high",
-    "license": "CC BY 4.0"
-  },
-  {
-    "id": "a5eb03714396",
-    "sha1": "a5eb03714396c88fc4b4b8fe1547129054b78fd5",
-    "text": "Dovete fare attenzione a nuotare in mare.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },
@@ -51425,6 +51432,13 @@
     "id": "b60b5aebad6f",
     "sha1": "b60b5aebad6fd908fb046ad4e8382208b98d3593",
     "text": "Tom ha dei polli.",
+    "voice": "it_IT-serena-high",
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "b61541c494aa",
+    "sha1": "b61541c494aace5402326425ef349522f367a5d2",
+    "text": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.",
     "voice": "it_IT-serena-high",
     "license": "CC BY 4.0"
   },

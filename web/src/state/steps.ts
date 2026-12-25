@@ -316,7 +316,8 @@ export function voiceItems(unit: Unit, pack: ContentPack, samples: Samples = {})
 
 export const dictationSentences = (unit: Unit, pack: ContentPack): PackSentence[] => {
   const idx = sentenceIndex(pack);
-  return unit.parts.escucha.map((id) => idx.get(id)).filter((s): s is PackSentence => !!s);
+  // Primero las que solo llevan palabras ya vistas: en un dictado no hay ayuda («sbadigliando» en A1; docs/loop/ronda-14-profesor.md, menor 8).
+  return unit.parts.escucha.map((id) => idx.get(id)).filter((s): s is PackSentence => !!s).sort((a, b) => Number(!!a.new_words?.length) - Number(!!b.new_words?.length));
 };
 
 /** Unidades de sonidos: su «forma errónea» es una grafía armada por el generador (p. ej. «Parighi»), no un error documentado de hispanohablantes. */

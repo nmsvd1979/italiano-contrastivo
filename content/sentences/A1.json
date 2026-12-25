@@ -33815,20 +33815,21 @@
     "error_codes": [
       "ERR_VOC_CITTA"
     ],
-    "es": "Sabrina se va al hotel.",
-    "es_author": "arh",
-    "es_source_id": "5630713",
+    "es": "Sabrina va al hotel.",
+    "es_author": "IA (Claude)",
     "id": "s_2618316",
     "it": "Sabrina va in albergo.",
     "license": "CC BY 2.0 FR",
-    "qa_flags": [],
+    "qa_flags": [
+      "llm"
+    ],
     "review_status": "validated",
     "source": "tatoeba",
     "source_id": "2618316",
     "tag_rules": {
       "ERR_VOC_CITTA": "capsule_calque"
     },
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",

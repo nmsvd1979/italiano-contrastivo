@@ -24,7 +24,7 @@ const STUCK = /^(.+?)(?:(?:glie|me|te|se|ce|ve)(?:lo|la|li|le|ne)|mi|ti|si|ci|vi
 const SHORT_ORDER = /^(?:di|da|fa|sta|va)(?:m|t|l|c|n)(?:m?[ie]|t?[ie]|l?[aoie]|c?[ie]|n?e)(?:lo|la|li|le|ne)?$|^(?:di|da|fa|sta|va)(?:gli|glie(?:lo|la|li|le|ne))$/;
 export function isItalian(word: string): boolean {
   const w = word.toLowerCase().normalize("NFC").replace(/'$/, "");
-  if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w) || w === "buonanotte") return true;
+  if (w.length < 2 || inDictionary(w) || SHORT_ORDER.test(w) || w === "buonanotte" || w === "cucchiaia" /* existe: es un cucharón (Treccani) */) return true;
   // Oficios en femenino que el diccionario no trae: «programmatrice», «ingegnera», «avvocata» (docs/loop/ronda-14.md, G).
   if ((/trice$/.test(w) && inDictionary(w.replace(/trice$/, "tore"))) || /^(?:ingegner|avvocat|architett|chirurg|ministr|sindac|deputat|notai|psicolog|consiglier|magistrat|assessor)[ae]$/.test(w)) return true;
   const base = STUCK.exec(w)?.[1];

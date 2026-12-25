@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-25",
+ "auditores": "dos sesiones de IA (lector con papel de profesor, ronda 14 del loop, y quien aplica la corrección); sin hablante nativo",
+ "nota": "«rendersi conto» da nombre a la lección u109 y solo tenía tres frases (docs/loop/ronda-14-profesor.md, I11)",
+ "nuevas": [
+  {"it": "Marta non si rende conto del problema.", "es": "Marta no se da cuenta del problema.", "nivel": "A2", "codigo": "ERR_COLLOCATION_CALQUE"},
+  {"it": "Vi rendete conto del pericolo?", "es": "¿Se dan cuenta ustedes del peligro?", "nivel": "A2", "codigo": "ERR_COLLOCATION_CALQUE"},
+  {"it": "Non ci siamo resi conto dell'ora.", "es": "No nos dimos cuenta de la hora.", "nivel": "A2", "codigo": "ERR_COLLOCATION_CALQUE"}
+ ],
+ "de_tatoeba": [
+  {"id": "s_411930", "it": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.", "es": "Cuando me di cuenta de que estaba lloviendo, tomé mi paraguas.", "nivel": "A2", "codigo": "ERR_COLLOCATION_CALQUE"},
+  {"id": "s_13629880", "it": "Alla fine si è reso conto di essersi sbagliato.", "es": "Al final él se dio cuenta de que se había equivocado.", "nivel": "A2", "codigo": "ERR_COLLOCATION_CALQUE"}
+ ],
+ "rechazadas": [
+  {"id": "s_1012385", "nota": "«fare attenzione a nuotare» es dudoso para «al nadar» (ronda 14, menor 9)"},
+  {"id": "s_1012386", "nota": "«fare attenzione a nuotare» es dudoso para «al nadar» (ronda 14, menor 9)"},
+  {"id": "s_1012387", "nota": "«fare attenzione a nuotare» es dudoso para «al nadar» (ronda 14, menor 9)"}
+ ]
+}

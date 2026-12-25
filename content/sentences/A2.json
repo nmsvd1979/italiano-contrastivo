@@ -995,6 +995,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Marta no se da cuenta del problema.",
+    "es_author": "IA (Claude)",
+    "id": "a_24f707de",
+    "it": "Marta non si rende conto del problema.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "Se necesitará una hora para llegar al centro.",
@@ -1934,6 +1956,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_AVVERBI_PASSATO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Se dan cuenta ustedes del peligro?",
+    "es_author": "IA (Claude)",
+    "id": "a_47ef9f7f",
+    "it": "Vi rendete conto del pericolo?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -3606,6 +3650,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "No nos dimos cuenta de la hora.",
+    "es_author": "IA (Claude)",
+    "id": "a_8314f01f",
+    "it": "Non ci siamo resi conto dell'ora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -6836,75 +6902,6 @@
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
     },
     "translation_kind": "direct"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
-    ],
-    "es": "Debes tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012385",
-    "it": "Devi fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1012385",
-    "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
-    ],
-    "es": "Debe tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012386",
-    "it": "Deve fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1012386",
-    "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
-    },
-    "translation_kind": "llm"
-  },
-  {
-    "author": "Guybrush88",
-    "cefr_confidence": 0.3,
-    "cefr_estimate": "A2",
-    "error_codes": [
-      "ERR_COLLOCATION_CALQUE"
-    ],
-    "es": "Deben tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012387",
-    "it": "Dovete fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "qa_flags": [
-      "llm"
-    ],
-    "review_status": "validated",
-    "source": "tatoeba",
-    "source_id": "1012387",
-    "tag_rules": {
-      "ERR_COLLOCATION_CALQUE": "capsule_calque"
-    },
-    "translation_kind": "llm"
   },
   {
     "author": "Guybrush88",
@@ -17047,6 +17044,30 @@
     "source_id": "1362615",
     "tag_rules": {
       "ERR_MANCARE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Al final él se dio cuenta de que se había equivocado.",
+    "es_author": "IA (Claude)",
+    "id": "s_13629880",
+    "it": "Alla fine si è reso conto di essersi sbagliato.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13629880",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -44350,6 +44371,30 @@
     "source_id": "411054",
     "tag_rules": {
       "ERR_VOC_VIAGGIO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "shoras",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Cuando me di cuenta de que estaba lloviendo, tomé mi paraguas.",
+    "es_author": "IA (Claude)",
+    "id": "s_411930",
+    "it": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "pivot"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "411930",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },

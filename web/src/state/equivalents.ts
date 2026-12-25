@@ -1,4 +1,4 @@
-import { conjugate, nounOf } from "./lexicon";
+import { conjugate, nounOf, verbForms } from "./lexicon";
 /**
  * Respuestas igual de correctas que la guardada. La clave trae UNA forma de decirlo, y a veces el español de la consigna admite otra sin
  * ninguna pista que la descarte: «Hola» es «Ciao» o «Salve» si no se dice el trato, y «buongiorno» también se escribe «buon giorno».
@@ -14,7 +14,8 @@ const TENS = ["", "", "venti", "trenta", "quaranta", "cinquanta", "sessanta", "s
 /** 2–100 en palabras: «alle 9» es «alle nove». El 1 no, porque cambia (uno, una, un). */
 export const numberWord = (n: number): string => n < 20 ? UNITS[n] : n === 100 ? "cento" : n % 10 === 0 ? TENS[n / 10] : `${/^[18]$/.test(String(n % 10)) ? TENS[Math.floor(n / 10)].slice(0, -1) : TENS[Math.floor(n / 10)]}${n % 10 === 3 ? "tré" : UNITS[n % 10]}`;
 export const joinSpelling = (s: string): string =>
-  s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è");
+  s.replace(/(?<![\p{L}\d.,:])(\d{1,3})(?![\d\p{L}]|[.,:]\d)/gu, (m, d: string) => (+d >= 2 && +d <= 100 ? numberWord(+d) : m)).replace(/(?<!\p{L})(buon)\s+(giorno)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(buona)\s+(sera|notte)(?!\p{L})/giu, "$1$2").replace(/(?<!\p{L})(dov|com)e è(?!\p{L})/giu, "$1'è")
+    .replace(/(?<!\p{L})(men)u(?!['’\p{L}])/giu, "$1ù");   // «menu» y «menù» son la misma palabra (Treccani trae «menu»)
 
 /** Se le habla a alguien por su título: «signora», «professore»… piden usted. */
 const TITLE = /(?:^|[,\s])(?:signor[aei]?|signorina|professor(?:e|essa)?|dottor(?:e|essa)?)(?!\p{L})/iu;
@@ -214,6 +215,40 @@ export function presentOf(it: string, es: string): string | undefined {
   const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
   return m && verb ? it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + it.slice(m.index + m[0].length) : undefined;
 }
+/** «Cuando llegue», «cuando esté»: el subjuntivo español habla de algo que todavía no pasó. */
+const FUT = ["ò", "ai", "à", "emo", "ete", "anno"], TWO_TENSES: [string, string][] = [
+  ["sono sei è siamo siete sono", "sar"], ["ho hai ha abbiamo avete hanno", "avr"], ["vado vai va andiamo andate vanno", "andr"], ["faccio fai fa facciamo fate fanno", "far"], ["so sai sa sappiamo sapete sanno", "sapr"],
+  ["posso puoi può possiamo potete possono", "potr"], ["devo devi deve dobbiamo dovete devono", "dovr"], ["voglio vuoi vuole vogliamo volete vogliono", "vorr"], ["sto stai sta stiamo state stanno", "star"], ["esco esci esce usciamo uscite escono", "uscir"],
+  ["do dai dà diamo date danno", "dar"], ["scrivo scrivi scrive scriviamo scrivete scrivono", "scriver"], ["vedo vedi vede vediamo vedete vedono", "vedr"], ["vengo vieni viene veniamo venite vengono", "verr"],
+];
+/** La misma persona en el otro tiempo: «verrà» → «viene» (futuro a presente) o al revés. */
+function otherTense(w: string, from: "p" | "f"): { word: string; person: number } | undefined {
+  for (const [now, stem] of TWO_TENSES) {
+    const p = now.split(" "), f = FUT.map((e) => stem + e), at = (from === "f" ? f : p).indexOf(w);
+    if (at >= 0) return { word: (from === "f" ? p : f)[at], person: at };
+  }
+  const hit = verbForms(w).find((h) => h.tense === from), word = hit && conjugate(w, `${from === "f" ? "p" : "f"}${hit.person}`);
+  return word ? { word, person: hit!.person } : undefined;
+}
+const CUANDO_SUBJ = /(?<!\p{L})cuando (?:(?:no|se|me|te|lo|la|le|nos|les|él|ella|usted|ustedes) )*(?:est[ée][ns]?|(?:teng|veng|salg|hag|vay|pued|quier|sep|vuelv|ve|se|oig|dig|pong|le|viv|conozc|escrib)a[ns]?|(?:llegu|entr|termin|regres|acab|empiec|necesit|pas)e[ns]?|cumpla[ns]?|den?|des)(?!\p{L})/iu;
+/**
+ * Con idea de futuro, detrás de «quando» valen el futuro y el presente: «quando verrà» y «quando viene». Unas frases aceptaban los dos y otras
+ * no (docs/loop/ronda-14-profesor.md, I4 e I5). La primera versión cambia solo el verbo de «quando»; la segunda, si era futuro, también el otro
+ * cuando es un plan de quien habla («quando finisco, vado a casa»), menos con «essere» y «avere», que en presente dirían lo que pasa siempre.
+ * «Quando sarò grande» no se toca, ni las preguntas («¿cuándo…?»).
+ */
+export function quandoTense(it: string, es: string): string[] {
+  const m = /(?<!\p{L})(quando\s+(?:(?:non|mi|ti|si|ci|vi|lo|la|li|le|gli|ne|l'|io|tu|lui|lei|noi|voi)\s+)*)(\p{L}+)(?!\p{L})(?!\s+grand[ei])/iu.exec(it), form = m?.[2].toLowerCase();
+  if (!m || !form || !/(?<!\p{L})cuando(?!\p{L})/iu.test(es)) return [];
+  const future = otherTense(form, "f"), other = future ?? (CUANDO_SUBJ.test(es) ? otherTense(form, "p") : undefined);
+  if (!other) return [];
+  const at = m.index + m[1].length, first = it.slice(0, at) + other.word + it.slice(at + m[2].length), out = [first];
+  if (future && !/^(?:sar|avr|star|potr|dovr|vorr|sapr)/.test(form)) {
+    const both = first.replace(/\p{L}+/gu, (w) => { const p = otherTense(w.toLowerCase(), "f"); return p && (p.person === 0 || p.person === 3) ? (/^\p{Lu}/u.test(w) ? p.word[0].toUpperCase() + p.word.slice(1) : p.word) : w; });
+    if (both !== first) out.push(both);
+  }
+  return out;
+}
 const HOURS = ["l'una", "le due", "le tre", "le quattro", "le cinque", "le sei", "le sette", "le otto", "le nove", "le dieci", "le undici", "le dodici"];
 /** «Sono le otto meno un quarto» = «sono le sette e quarantacinque» = «manca (è) un quarto alle otto» (docs/loop/ronda-13-profesor.md, menores 1 y 10). */
 export function quarterTo(it: string, es: string): string[] {
@@ -258,6 +293,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (adverb) out.push(adverb);
   const present = presentOf(it, es);
   if (present) out.push(present);
+  out.push(...quandoTense(it, es));
   for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es));
   // «Posso aiutarti» = «ti posso aiutare»; «quest'orologio» = «questo orologio» (docs/loop/ronda-14.md, I).
   for (const x of [...out]) out.push(...climb(x), ...fullThis(x));

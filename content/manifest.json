@@ -17,10 +17,10 @@
     "Eldad": 3,
     "Emmanuel_Maldini": 3,
     "Gloria7": 2,
-    "Guybrush88": 4621,
+    "Guybrush88": 4619,
     "Hachiko": 1,
     "Heracleum": 45,
-    "IA (Claude)": 356,
+    "IA (Claude)": 359,
     "IdiomHunter": 6,
     "JLGQ_": 3,
     "JeanM": 2,
@@ -142,7 +142,7 @@
     "samir_t": 1,
     "saverius": 3,
     "scooby": 1,
-    "shoras": 38,
+    "shoras": 39,
     "simonaio": 1,
     "sixtynine": 7,
     "skywatcher": 4,
@@ -175,7 +175,7 @@
     "ERR_CLITIC_DIRECT_INDIRECT": 62,
     "ERR_CLITIC_DOUBLING": 4,
     "ERR_CLITIC_NE": 44,
-    "ERR_COLLOCATION_CALQUE": 71,
+    "ERR_COLLOCATION_CALQUE": 73,
     "ERR_COMPARATIVE_DI": 62,
     "ERR_COMPARATIVO_IRREG": 49,
     "ERR_CONDIZIONALE_PERSONA": 50,
@@ -372,16 +372,16 @@
   ],
   "levels": {
     "A1": 4000,
-    "A2": 2915,
+    "A2": 2917,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7094,
+    "llm-audit": 7096,
     "me": 24
   },
   "translation_kind": {
-    "direct": 2729,
-    "llm": 4389
+    "direct": 2728,
+    "llm": 4392
   }
 }

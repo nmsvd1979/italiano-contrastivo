@@ -15,6 +15,7 @@ import { lessonError, registerNote } from "../../state/diagnose";
 
 export type ClozeItem = Extract<Item, { type?: "cloze" }>;
 
+const plain = (w: string) => w.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
 /** Pista para el segundo intento: no dice la palabra, solo cómo empieza y cuánto mide (si es muy corta, ni eso: sería regalarla). */
 export function clozeHint(answer: string, said = ""): string {
   const a = answer.trim(), words = a.split(/\s+/), s = said.trim();
@@ -28,6 +29,7 @@ export function clozeHint(answer: string, said = ""): string {
   if (words.length > 1) return `Son ${words.length} palabras y la primera empieza con «${a[0]}».`;
   // «D'accordo» tiene 8 letras y un apóstrofo: decir «9» daba la razón a «di accordo» (docs/loop/ronda-14-principiante.md, I1).
   const letters = a.replace(/[^\p{L}]/gu, "").length, mark = /['’]/.test(a) ? " y lleva apóstrofo" : "";
+  if (plain(a) === plain(s) && a.toLowerCase() !== s.toLowerCase()) return "Las letras son esas: revisa el acento.";   // «te» por «tè»
   return a.length <= 2 ? "Es una palabra muy corta, de una o dos letras." : `Empieza con «${a[0]}»${mark ? "," : " y"} tiene ${letters} letras${mark}.`;
 }
 

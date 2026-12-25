@@ -11507,7 +11507,8 @@
   "Le hanno viste?"
  ],
  "s_712887": [
-  "Cosa fai dopo le lezioni?"
+  "Cosa fai dopo le lezioni?",
+  "Cosa fai dopo la lezione?"
  ],
  "s_712888": [
   "Cosa fanno dopo la scuola?",
@@ -13525,12 +13526,17 @@
   "Stai attenta a quel coltello."
  ],
  "s_1552075": [
-  "Fa' attenzione a quello che dice."
+  "Fa' attenzione a quello che dice.",
+  "Stai attento a quello che dice.",
+  "Fai attenzione a ciò che dice.",
+  "Stai attenta a quello che dice."
  ],
  "s_1552076": [
   "Fa' attenzione a ciò che dice.",
   "Fai attenzione a quello che dice.",
-  "Stai attento a quello che dice."
+  "Stai attento a quello che dice.",
+  "Stai attenta a quello che dice.",
+  "Stai attento a ciò che dice."
  ],
  "s_1607339": [
   "Fa' attenzione attraversando la strada."
@@ -13563,7 +13569,8 @@
   "Fa' attenzione a non fare cadere la bottiglia.",
   "Fai attenzione a non far cadere la bottiglia.",
   "Stai attenta a non fare cadere la bottiglia.",
-  "Stai attento a non far cadere la bottiglia."
+  "Stai attento a non far cadere la bottiglia.",
+  "Fai attenzione a non lasciar cadere la bottiglia."
  ],
  "s_11760339": [
   "Fa' attenzione a non rompere le uova.",
@@ -14315,7 +14322,8 @@
   "Aspettate mezz'ora, per favore.",
   "Per piacere, aspettate mezz'ora.",
   "Per favore, aspettate una mezz'ora.",
-  "Aspettate mezz'ora, per piacere."
+  "Aspettate mezz'ora, per piacere.",
+  "Per favore, attendete mezz'ora."
  ],
  "s_2620476": [
   "Ascoltate, tutti quanti!",
@@ -14386,7 +14394,8 @@
  ],
  "s_9730487": [
   "Bevete almeno due bicchieri di latte ogni giorno!",
-  "Bevete come minimo due bicchieri di latte al giorno!"
+  "Bevete come minimo due bicchieri di latte al giorno!",
+  "Prendete almeno due bicchieri di latte al giorno!"
  ],
  "s_10267428": [
   "Ora non ho tempo di mangiare.",
@@ -17394,7 +17403,9 @@
  ],
  "s_11708780": [
   "State attenti a non far cadere la bottiglia.",
-  "Fate attenzione a non far cadere la bottiglia."
+  "Fate attenzione a non far cadere la bottiglia.",
+  "Fate attenzione a non lasciar cadere la bottiglia.",
+  "State attenti a non lasciar cadere la bottiglia."
  ],
  "s_694337": [
   "Ancora non è arrivato.",
@@ -17590,7 +17601,10 @@
  ],
  "s_1664661": [
   "Lei non ci pensi troppo.",
-  "Non ci pensi tanto."
+  "Non ci pensi tanto.",
+  "Non pensi troppo a questo.",
+  "Non pensi troppo a ciò.",
+  "Non pensi troppo a quello."
  ],
  "s_10654726": [
   "Lei e io siamo amiche.",
@@ -18504,5 +18518,43 @@
  ],
  "s_999291": [
   "A che partito appartieni?"
+ ],
+ "s_5992526": [
+  "Penso a questo ogni giorno.",
+  "Ci penso tutti i giorni.",
+  "Penso a questo tutti i giorni."
+ ],
+ "s_1552078": [
+  "Fate attenzione a quello che dice.",
+  "State attenti a quello che dice.",
+  "State attenti a ciò che dice.",
+  "State attente a quello che dice."
+ ],
+ "s_411930": [
+  "Quando mi sono reso conto che stava piovendo, ho preso il mio ombrello.",
+  "Quando mi sono reso conto che stava piovendo, ho preso l'ombrello.",
+  "Quando mi sono resa conto che stava piovendo, ho preso il mio ombrello.",
+  "Quando mi sono resa conto che stava piovendo, ho preso l'ombrello.",
+  "Quando mi sono reso conto che pioveva, ho preso l'ombrello.",
+  "Quando mi sono resa conto che pioveva, ho preso l'ombrello.",
+  "Quando mi sono accorto che stava piovendo, ho preso l'ombrello."
+ ],
+ "s_13629880": [
+  "Alla fine si è reso conto che si era sbagliato.",
+  "Alla fine si è reso conto di aver sbagliato.",
+  "Alla fine lui si è reso conto di essersi sbagliato.",
+  "Alla fine si è accorto di essersi sbagliato."
+ ],
+ "a_24f707de": [
+  "Marta non si accorge del problema."
+ ],
+ "a_47ef9f7f": [
+  "Vi accorgete del pericolo?",
+  "Voi vi rendete conto del pericolo?"
+ ],
+ "a_8314f01f": [
+  "Non ci siamo rese conto dell'ora.",
+  "Non ci siamo accorti dell'ora.",
+  "Non ci siamo accorte dell'ora."
  ]
 }

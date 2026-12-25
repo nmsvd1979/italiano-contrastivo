@@ -7369,7 +7369,7 @@
         ],
         "end": ".",
         "id": "it_reorder_s_2618316_ERR_VOC_CITTA",
-        "prompt_es": "Ordena las palabras: «Sabrina se va al hotel.»",
+        "prompt_es": "Ordena las palabras: «Sabrina va al hotel.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_2618316",

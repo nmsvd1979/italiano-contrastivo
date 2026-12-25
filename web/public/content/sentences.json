@@ -13385,7 +13385,10 @@
   },
   {
     "alt_ia": [
-      "Fa' attenzione a quello che dice."
+      "Fa' attenzione a quello che dice.",
+      "Stai attento a quello che dice.",
+      "Fai attenzione a ciò che dice.",
+      "Stai attenta a quello che dice."
     ],
     "audio": "433a4267f6bf",
     "author": "Guybrush88",
@@ -13402,7 +13405,9 @@
     "alt_ia": [
       "Fa' attenzione a ciò che dice.",
       "Fai attenzione a quello che dice.",
-      "Stai attento a quello che dice."
+      "Stai attento a quello che dice.",
+      "Stai attenta a quello che dice.",
+      "Stai attento a ciò che dice."
     ],
     "audio": "8466fe79a5eb",
     "author": "Guybrush88",
@@ -13435,6 +13440,12 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Fate attenzione a quello che dice.",
+      "State attenti a quello che dice.",
+      "State attenti a ciò che dice.",
+      "State attente a quello che dice."
+    ],
     "audio": "a639a5bcfa87",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
@@ -19898,7 +19909,8 @@
       "Aspettate mezz'ora, per favore.",
       "Per piacere, aspettate mezz'ora.",
       "Per favore, aspettate una mezz'ora.",
-      "Aspettate mezz'ora, per piacere."
+      "Aspettate mezz'ora, per piacere.",
+      "Per favore, attendete mezz'ora."
     ],
     "audio": "f25896c64b49",
     "author": "Guybrush88",
@@ -21510,14 +21522,13 @@
     "audio": "56ee3dcad9a1",
     "author": "Guybrush88",
     "cefr_estimate": "A1",
-    "es": "Sabrina se va al hotel.",
-    "es_author": "arh",
-    "es_source_id": "5630713",
+    "es": "Sabrina va al hotel.",
+    "es_author": "IA (Claude)",
     "id": "s_2618316",
     "it": "Sabrina va in albergo.",
     "license": "CC BY 2.0 FR",
     "source_id": "2618316",
-    "translation_kind": "direct"
+    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -48923,7 +48934,8 @@
   },
   {
     "alt_ia": [
-      "Cosa fai dopo le lezioni?"
+      "Cosa fai dopo le lezioni?",
+      "Cosa fai dopo la lezione?"
     ],
     "audio": "5134ec9a3603",
     "author": "Guybrush88",
@@ -56186,6 +56198,21 @@
   },
   {
     "alt_ia": [
+      "Marta non si accorge del problema."
+    ],
+    "audio": "a15ecaf93bf3",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Marta no se da cuenta del problema.",
+    "es_author": "IA (Claude)",
+    "id": "a_24f707de",
+    "it": "Marta non si rende conto del problema.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
       "Ci vorrà un'ora per arrivare al centro.",
       "Per arrivare in centro ci vorrà un'ora.",
       "Per arrivare al centro ci vorrà un'ora.",
@@ -56848,6 +56875,22 @@
     "es_author": "IA (Claude)",
     "id": "a_46b4037e",
     "it": "Il treno è in ritardo: non è ancora arrivato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
+      "Vi accorgete del pericolo?",
+      "Voi vi rendete conto del pericolo?"
+    ],
+    "audio": "09f106159cf9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Se dan cuenta ustedes del peligro?",
+    "es_author": "IA (Claude)",
+    "id": "a_47ef9f7f",
+    "it": "Vi rendete conto del pericolo?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -57994,6 +58037,23 @@
     "es_author": "IA (Claude)",
     "id": "a_82bde673",
     "it": "Quando finirò il lavoro, andrò a casa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
+      "Non ci siamo rese conto dell'ora.",
+      "Non ci siamo accorti dell'ora.",
+      "Non ci siamo accorte dell'ora."
+    ],
+    "audio": "54c9f575d8d3",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "No nos dimos cuenta de la hora.",
+    "es_author": "IA (Claude)",
+    "id": "a_8314f01f",
+    "it": "Non ci siamo resi conto dell'ora.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -60156,47 +60216,6 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1010025",
     "translation_kind": "direct"
-  },
-  {
-    "alt_ia": [
-      "Devi stare attento quando nuoti in mare.",
-      "Devi fare attenzione quando nuoti nel mare.",
-      "Devi fare attenzione quando nuoti in mare."
-    ],
-    "audio": "57595880f13c",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Debes tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012385",
-    "it": "Devi fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1012385",
-    "translation_kind": "llm"
-  },
-  {
-    "audio": "89605d5e3137",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Debe tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012386",
-    "it": "Deve fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1012386",
-    "translation_kind": "llm"
-  },
-  {
-    "audio": "a5eb03714396",
-    "author": "Guybrush88",
-    "cefr_estimate": "A2",
-    "es": "Deben tener cuidado al nadar en el mar.",
-    "es_author": "IA (Claude)",
-    "id": "s_1012387",
-    "it": "Dovete fare attenzione a nuotare in mare.",
-    "license": "CC BY 2.0 FR",
-    "source_id": "1012387",
-    "translation_kind": "llm"
   },
   {
     "alt_ia": [
@@ -63034,7 +63053,8 @@
       "Fa' attenzione a non fare cadere la bottiglia.",
       "Fai attenzione a non far cadere la bottiglia.",
       "Stai attenta a non fare cadere la bottiglia.",
-      "Stai attento a non far cadere la bottiglia."
+      "Stai attento a non far cadere la bottiglia.",
+      "Fai attenzione a non lasciar cadere la bottiglia."
     ],
     "audio": "bf699544250c",
     "author": "Guybrush88",
@@ -63050,7 +63070,9 @@
   {
     "alt_ia": [
       "State attenti a non far cadere la bottiglia.",
-      "Fate attenzione a non far cadere la bottiglia."
+      "Fate attenzione a non far cadere la bottiglia.",
+      "Fate attenzione a non lasciar cadere la bottiglia.",
+      "State attenti a non lasciar cadere la bottiglia."
     ],
     "audio": "11feab971bbf",
     "author": "Guybrush88",
@@ -66527,6 +66549,24 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Alla fine si è reso conto che si era sbagliato.",
+      "Alla fine si è reso conto di aver sbagliato.",
+      "Alla fine lui si è reso conto di essersi sbagliato.",
+      "Alla fine si è accorto di essersi sbagliato."
+    ],
+    "audio": "74f2cda063d5",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Al final él se dio cuenta de que se había equivocado.",
+    "es_author": "IA (Claude)",
+    "id": "s_13629880",
+    "it": "Alla fine si è reso conto di essersi sbagliato.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13629880",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "510c6927e09e",
     "author": "riccioberto",
     "cefr_estimate": "A2",
@@ -69350,7 +69390,10 @@
   {
     "alt_ia": [
       "Lei non ci pensi troppo.",
-      "Non ci pensi tanto."
+      "Non ci pensi tanto.",
+      "Non pensi troppo a questo.",
+      "Non pensi troppo a ciò.",
+      "Non pensi troppo a quello."
     ],
     "audio": "aaa446e9334d",
     "author": "Guybrush88",
@@ -83369,6 +83412,27 @@
   },
   {
     "alt_ia": [
+      "Quando mi sono reso conto che stava piovendo, ho preso il mio ombrello.",
+      "Quando mi sono reso conto che stava piovendo, ho preso l'ombrello.",
+      "Quando mi sono resa conto che stava piovendo, ho preso il mio ombrello.",
+      "Quando mi sono resa conto che stava piovendo, ho preso l'ombrello.",
+      "Quando mi sono reso conto che pioveva, ho preso l'ombrello.",
+      "Quando mi sono resa conto che pioveva, ho preso l'ombrello.",
+      "Quando mi sono accorto che stava piovendo, ho preso l'ombrello."
+    ],
+    "audio": "b61541c494aa",
+    "author": "shoras",
+    "cefr_estimate": "A2",
+    "es": "Cuando me di cuenta de que estaba lloviendo, tomé mi paraguas.",
+    "es_author": "IA (Claude)",
+    "id": "s_411930",
+    "it": "Quando mi sono reso conto che stava piovendo ho preso il mio ombrello.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "411930",
+    "translation_kind": "llm"
+  },
+  {
+    "alt_ia": [
       "Il libro è per me e i fiori sono per noi.",
       "Il libro è per me; i fiori per noi."
     ],
@@ -89641,6 +89705,11 @@
     "translation_kind": "llm"
   },
   {
+    "alt_ia": [
+      "Penso a questo ogni giorno.",
+      "Ci penso tutti i giorni.",
+      "Penso a questo tutti i giorni."
+    ],
     "audio": "6603c97c3aa2",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -96852,7 +96921,8 @@
   {
     "alt_ia": [
       "Bevete almeno due bicchieri di latte ogni giorno!",
-      "Bevete come minimo due bicchieri di latte al giorno!"
+      "Bevete come minimo due bicchieri di latte al giorno!",
+      "Prendete almeno due bicchieri di latte al giorno!"
     ],
     "audio": "404de3c892fc",
     "author": "Guybrush88",

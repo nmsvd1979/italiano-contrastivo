@@ -60,6 +60,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_23a15e91: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_23cf8a5d: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_246b1bd4: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_24f707de: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_252346d4: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_272756ef: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_2860c57c: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -114,6 +115,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_44e4ed59: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_46333939: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_46b4037e: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_47ef9f7f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_481ae50c: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_481feeaf: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_484f4574: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -198,6 +200,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - a_8028c096: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_80754a20: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_82bde673: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
+- a_8314f01f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8321e724: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8332c62f: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
 - a_8393450c: oración escrita por IA para esta app (no es de Tatoeba ni de un libro); no la revisó un hablante nativo — texto propio de la app, escrito por IA (uso personal)
@@ -410,9 +413,6 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_1008747: italiano #1008747 por elgranjuego (https://tatoeba.org/en/sentences/show/1008747); español #1289082 por enteka (https://tatoeba.org/en/sentences/show/1289082) — CC BY 2.0 FR
 - s_1010025: italiano #1010025 por elgranjuego (https://tatoeba.org/en/sentences/show/1010025); español #1010395 por hayastan (https://tatoeba.org/en/sentences/show/1010395) — CC BY 2.0 FR
 - s_1011119: italiano #1011119 por Guybrush88 (https://tatoeba.org/en/sentences/show/1011119); español #527419 por darinmex (https://tatoeba.org/en/sentences/show/527419) — CC BY 2.0 FR
-- s_1012385: italiano #1012385 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012385); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1012386: italiano #1012386 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012386); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_1012387: italiano #1012387 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012387); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1012605: italiano #1012605 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012605); español #704382 por Shishir (https://tatoeba.org/en/sentences/show/704382) — CC BY 2.0 FR
 - s_1012690: italiano #1012690 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012690); español #1013650 por hayastan (https://tatoeba.org/en/sentences/show/1013650) — CC BY 2.0 FR
 - s_1012710: italiano #1012710 por Guybrush88 (https://tatoeba.org/en/sentences/show/1012710); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -1565,6 +1565,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_13625149: italiano #13625149 por Guybrush88 (https://tatoeba.org/en/sentences/show/13625149); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_1362615: italiano #1362615 por Guybrush88 (https://tatoeba.org/en/sentences/show/1362615); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13629687: italiano #13629687 por Adelpa (https://tatoeba.org/en/sentences/show/13629687); español #13629692 por Adelpa (https://tatoeba.org/en/sentences/show/13629692) — CC BY 2.0 FR
+- s_13629880: italiano #13629880 por Guybrush88 (https://tatoeba.org/en/sentences/show/13629880); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_13631750: italiano #13631750 por Adelpa (https://tatoeba.org/en/sentences/show/13631750); español #13631762 por Adelpa (https://tatoeba.org/en/sentences/show/13631762) — CC BY 2.0 FR
 - s_1364135: italiano #1364135 por riccioberto (https://tatoeba.org/en/sentences/show/1364135); español #1328316 por Shishir (https://tatoeba.org/en/sentences/show/1328316) — CC BY 2.0 FR
 - s_13646401: italiano #13646401 por Nuel (https://tatoeba.org/en/sentences/show/13646401); español #13646407 por Seael (https://tatoeba.org/en/sentences/show/13646407) — CC BY 2.0 FR
@@ -2850,7 +2851,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_2617909: italiano #2617909 por Guybrush88 (https://tatoeba.org/en/sentences/show/2617909); español #1520288 por Shishir (https://tatoeba.org/en/sentences/show/1520288) — CC BY 2.0 FR
 - s_2618018: italiano #2618018 por Guybrush88 (https://tatoeba.org/en/sentences/show/2618018); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2618162: italiano #2618162 por Guybrush88 (https://tatoeba.org/en/sentences/show/2618162); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
-- s_2618316: italiano #2618316 por Guybrush88 (https://tatoeba.org/en/sentences/show/2618316); español #5630713 por arh (https://tatoeba.org/en/sentences/show/5630713) — CC BY 2.0 FR
+- s_2618316: italiano #2618316 por Guybrush88 (https://tatoeba.org/en/sentences/show/2618316); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2620002: italiano #2620002 por Guybrush88 (https://tatoeba.org/en/sentences/show/2620002); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_2620039: italiano #2620039 por Guybrush88 (https://tatoeba.org/en/sentences/show/2620039); español #5557539 por baudelaire (https://tatoeba.org/en/sentences/show/5557539) — CC BY 2.0 FR
 - s_2620302: italiano #2620302 por Guybrush88 (https://tatoeba.org/en/sentences/show/2620302); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
@@ -4678,6 +4679,7 @@ Las oraciones de esta carpeta provienen de [Tatoeba](https://tatoeba.org) y se u
 - s_411442: italiano #411442 por shoras (https://tatoeba.org/en/sentences/show/411442); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_411802: italiano #411802 por shoras (https://tatoeba.org/en/sentences/show/411802); español #712267 por Shishir (https://tatoeba.org/en/sentences/show/712267) — CC BY 2.0 FR
 - s_411808: italiano #411808 por shoras (https://tatoeba.org/en/sentences/show/411808); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
+- s_411930: italiano #411930 por shoras (https://tatoeba.org/en/sentences/show/411930); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4121756: italiano #4121756 por Guybrush88 (https://tatoeba.org/en/sentences/show/4121756); español #10193478 por DJ_Saidez (https://tatoeba.org/en/sentences/show/10193478) — CC BY 2.0 FR
 - s_4122103: italiano #4122103 por Guybrush88 (https://tatoeba.org/en/sentences/show/4122103); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR
 - s_4122114: italiano #4122114 por Guybrush88 (https://tatoeba.org/en/sentences/show/4122114); español: traducción generada por IA a partir del italiano — CC BY 2.0 FR

@@ -184,3 +184,9 @@ Escrito por una IA, sin segunda revisión ni hablante nativo.
 - **114 frases escritas por la IA** (`EJEMPLOS_PALABRAS` en `scripts/autorales.py`), para palabras sin una frase corta en Tatoeba. Las revisó una segunda IA: 7 cambios, ninguno por error de italiano. Sin hablante nativo.
 - Las menos seguras: «Tu credi nel fato?» (más literario que «destino»), «Ho un diploma di cuoco» (en Italia «diploma» suele ser el de secundaria) y «Vuoi una fetta di torta?» = «una rebanada de pastel» (en otros países, «un trozo»).
 - Estas frases y las de Tatoeba que se agregaron no tienen audio propio: suenan con la voz del teléfono, porque el audio ya está en su tope (98 MB).
+
+## Ronda 14 del loop (2026-12-25)
+Escrito por una IA, sin segunda revisión ni hablante nativo.
+- **Tres frases nuevas** con «rendersi conto», para la lección que lleva ese nombre: «Marta non si rende conto del problema.», «Vi rendete conto del pericolo?» y «Non ci siamo resi conto dell'ora.».
+- **38 alternativas nuevas** en `content/alt_revisadas.json`. Las menos seguras: «Non pensi troppo a ciò» (escrito y algo formal) y «Quando mi sono reso conto che pioveva…» para «me di cuenta de que estaba lloviendo».
+- **Se quitaron** tres frases de Tatoeba con «fare attenzione a nuotare» para «al nadar»: el uso es dudoso.

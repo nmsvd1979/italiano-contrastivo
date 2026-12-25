@@ -1,0 +1,7 @@
+{
+ "fecha": "2026-12-25",
+ "auditores": "dos sesiones de IA (lector con papel de profesor, ronda 14 del loop, y quien aplica la corrección); sin hablante nativo",
+ "veredictos": [
+  {"id": "s_2618316", "it": "Sabrina va in albergo.", "es": "Sabrina va al hotel.", "nota": "«se va» sería «se ne va» (ronda 14, menor 10)"}
+ ]
+}

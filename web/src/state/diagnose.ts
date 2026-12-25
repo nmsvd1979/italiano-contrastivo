@@ -239,7 +239,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     const subj = ctx.verbs && congiuntivo(ctx.verbs).get(w)?.filter((c) => hr.some((y) => y.inf === c.inf && (y.person === c.person || !pair)));
     if (subj?.length) {
       const voi = hr.some((y) => y.person === 4 && y.tense === "presente");
-      if ([at.prev, at.prev2, at.prev3].includes("quando") && (!hw || pair)) return `Modo verbal: «${w}» es como «${hr[0].inf === "essere" ? "sea" : "venga"}» en «cuando ${hr[0].inf === "essere" ? "sea" : "venga"}»: detrás de «quando» el italiano no usa esa forma, sino el presente o el futuro: «${r}».`;
+      if ([at.prev, at.prev2, at.prev3].includes("quando") && (!hw || pair)) return `Modo verbal: detrás de «quando» no va «${w}», que copia el «cuando ${hr[0].inf === "essere" ? "sea" : "venga"}» del español, sino el presente o el futuro: «${r}».`;
       if (!hw && voi && subj.some((c) => c.person === 5)) return `Modo verbal: «${w}» existe, pero es para «ustedes» muy formal (Loro) y hoy es raro. A varias personas se les habla de «voi»: «${r}».`;
       if (!hw) return `Modo verbal: «${w}» existe, pero es otra forma (congiuntivo) de «${hr[0].inf}». Aquí va «${r}».`;
     }

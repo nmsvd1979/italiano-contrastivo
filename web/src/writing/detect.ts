@@ -262,7 +262,7 @@ const A2_RULES: Rule[] = [
   },
   {
     code: "ERR_SUBORDINATE",     // *para mangiare → per mangiare («para» no es italiano)
-    run: (t) => all(new RegExp(`${B}([Pp]ara)\\s+${L}+(?:are|ere|ire|arsi|ersi|irsi)${E}`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("per", m[1]) })),
+    run: (t) => all(new RegExp(`${B}([Pp]ara)\\s+${L}+(?:are|ere|ire|arsi|ersi|irsi)${E}`, "dgu"), t).map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap("per", m[1]), message: "«Para» es español. Delante de un verbo se dice «per»: «per mangiare», «per studiare»." })),
   },
   {
     code: "ERR_PREP_PENSARE",    // *penso in te → penso a te
