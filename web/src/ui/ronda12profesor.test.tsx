@@ -7,6 +7,7 @@ import { setAiOff } from "../state/ai";
 import { lessonPractice, practiceItems, ruleItems, testItems } from "../state/steps";
 import { withProduction } from "../state/capsuleProduction";
 import { bothGenders, personHint } from "../state/write";
+import { diagnose } from "../state/diagnose";
 import { ownNotes } from "../state/ownNotes";
 import { ownVerbRules } from "../state/ownVerbRules";
 import { readPack } from "../test/realPack";
@@ -51,6 +52,11 @@ describe("la prueba", () => {
     ["u43", "Este medicamento funciona bien.", "Questo medicamento funziona bene."], ["u43", "Tom tiene tos.", "Tom ha tosse."], ["u52", "Es la hora del almuerzo.", "È l'ora del pranzo."], ["u98", "Intentaré resolver el problema cueste lo que cueste.", "Cercherò di risolvere il problema a tutti i costi."],
     ["u98", "Diles que dejen de preocuparse.", "Digli che smettano di preoccuparsi."], ["u72", "Ahora está cenando.", "Ora cena."], ["u72", "Estoy bailando.", "Ballo."], ["u72", "Está jugando aquí.", "Gioca qui."], ["u123", "Soy un ciudadano romano.", "Sono cittadino romano."],
   ])("%s: es correcto (%s ← %s)", async (u, es, said) => expect((await answer(u, es, said)).verdict).toBe("correcto"));
+  it("«faccio cena» se corrige con «ceno», no como un verbo mal conjugado; «faccio la cena» vale", () => {
+    expect(ownNotes("Faccio cena alle otto e mangiamo pranzo a casa.")).toEqual([expect.stringContaining("se dice «ceno»"), expect.stringContaining("se dice «pranziamo»")]);
+    expect(ownNotes("Faccio la cena alle otto.")).toEqual([]);
+    expect(diagnose("Faccio cena alle sette e un quarto.", "Io ceno alle sette e un quarto.")[0]).toContain("«Cenar» tiene verbo propio");
+  });
   it.each([["u81", "Llegó de Australia hace un año.", "Lui è arrivata dall'Australia un anno fa.", "Con «lui» va en masculino"], ["u90", "No hay ningún peligro.", "C'è nessun pericolo.", "delante va «non»"], ["u52", "¿Está lista la cena?", "È lista la cena?", "«pronta»"], ["u43", "También Tom tiene hambre.", "Anche Tom ha la fame.", "sin artículo"], ["u52", "¿Cuál es su comida favorita?", "Qual'è il suo cibo preferito?", "sin apóstrofo"]])(
     "%s: cuenta, y nombra el error del resto (%s ← %s)", async (u, es, said, why) => { const r = await answer(u, es, said); expect(r.verdict).toBe("cuenta"); expect(r.text).toContain(why); });
 });

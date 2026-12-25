@@ -137,6 +137,11 @@ function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
     else out.push({ note: `Escribiste «${word}»: en italiano el participio no termina en «-${m[3]}${m[4]}». Es «-ato» (verbos en -are), «-ito» (en -ire), «-uto» (muchos en -ere) o una forma propia: búscala en «Verbos».` });
   }
   for (const m of text.matchAll(re("(?<!(?<!\\p{L})(?:o|se|di|che)\\s)no\\s+(ho|hai|ha|abbiamo|avete|hanno|sono|è|mi|ti|si|ci|vi|lo|la|vado|voglio|posso|so|mangio|parlo|capisco)"))) say(m.index, m[0], `non ${m[1]}`, "Delante del verbo va «non»; «no» solo se usa suelto, para responder.");
+  // «Faccio cena», «mangio pranzo»: hay verbo propio. «Faccio la cena» es prepararla y vale (docs/loop/ronda-12-profesor.md, menor 9).
+  for (const m of text.matchAll(re("(fare|faccio|fai|fa|facciamo|fate|fanno|mangiare|mangio|mangi|mangia|mangiamo|mangiate|mangiano)\\s+(cena|pranzo)"))) {
+    const who = { io: "o", ai: "i", fa: "a", ia: "a", mo: "iamo", te: "ate", no: "ano", re: "are", gi: "i" }[m[1].toLowerCase().slice(-2)]!, stem = m[2].toLowerCase().slice(0, -1);
+    say(m.index, m[0], stem + who, `«${stem === "cen" ? "Cenar" : "Almorzar"}» tiene verbo propio, «${stem}are». Con «fare» solo va el desayuno: «faccio colazione».`, "ERR_COLLOCATION_CALQUE");
+  }
   for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m.index, m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
   for (const m of text.matchAll(re("(?!(?:stadio?|tornado)(?![\\p{L}]))(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m.index, m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m.index, m[0], good, "Este participio tiene una forma propia."); }
@@ -194,6 +199,6 @@ export function slipsIn(said: string, accepted: readonly string[], verbs?: Verbs
     const fits = has(wordsOf(good + rest));
     if (!fits && code && NEEDS_ANSWER.has(code)) return [];
     if (!fits && code && ABOUT_NOUN.has(code) && !(noun && all.some((a) => a.includes(noun)) && all.every((a) => !a.includes(noun) || !isDeterminer(a[a.indexOf(noun) - 1] ?? "")))) return [];
-    return [{ note, bad: wordsOf(said.slice(start, end)), start, end, good, first: code === "ERR_PREP_ARTICLE_CONTRACTION" || code === "ERR_RELATIVO_CHE" }];
+    return [{ note, bad: wordsOf(said.slice(start, end)), start, end, good, first: code === "ERR_PREP_ARTICLE_CONTRACTION" || code === "ERR_RELATIVO_CHE" || code === "ERR_COLLOCATION_CALQUE" }];
   });
 }
