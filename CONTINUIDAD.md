@@ -4,6 +4,12 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
+## 2026-12-25 (92) — Loop: ronda 15 corregida, ronda 16 en medición (sin publicar)
+**Hecho:** ronda 15 (1 grave, 8 importantes), todos corregidos. Detalle en `docs/loop/ronda-15.md`.
+**Decisiones:** «prof», «autista», «dentista» y similares valen para los dos sexos (`EITHER_SEX` en `web/src/state/lexicon/index.ts`); en la prueba de A1 solo se da por vista una palabra que salió en «Descubre», en la lista o en otra lección, no la que salió solo en la práctica (`early` en `scripts/palabras_nuevas.py`); «Error típico» se reserva para lo que viene del español, y otra persona del mismo verbo se muestra como «Así no» (`web/src/state/otherPerson.ts`); los avisos de artículo muestran artículo y palabra juntos («una chiamata»).
+**Comprobado:** pruebas web (3.669), raíz (29) y Python (1.889), compilación (16,03 MB), 150.000 frases de Tatoeba sin avisos falsos nuevos y pantallas cambiadas en Chrome a 375 px, en claro y oscuro.
+**Pendiente:** ronda 16 y siguientes hasta dos limpias; publicar y desplegar el Worker solo con permiso del usuario; iPhone, audio y revisión de un nativo.
+
 ## 2026-12-25 (91) — Loop: ronda 14 corregida, ronda 15 en medición (sin publicar)
 **Hecho:** ronda 14 (1 grave, 18 importantes) y, además, barrido de las 143 lecciones y de todas las pantallas que ningún sorteo cubría (3 graves, 12 importantes), todo corregido. Detalle en `docs/loop/ronda-14.md`.
 **Decisiones:** en la prueba final y el examen, lo que la app no sabe juzgar sale de la nota si queda juzgada al menos la mitad (`judged` en `milestone.ts`, `unsure` en `ItemRunner`); la respuesta escrita de la Entrada solo va a la IA si se pide con un botón; el revisor de «Escribir» usa el mismo detector que «Ahora tú» (`extraSlips` en `ownNotes.ts`); un juego de rol con dos conversaciones da una voz de cada una (`rolesOf`); el paso y la hebra se llaman «Soltura»; si a una respuesta solo le falla una palabra, se compara con la frase principal y no con una variante (`asClose` en `equivalents.ts`); el navegador de prueba (`scripts/loop/navegar.py`) no tiene salida a internet.
