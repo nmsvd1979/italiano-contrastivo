@@ -4,6 +4,10 @@
  * escritos por una IA (2026-12-24), sin revisión de un hablante nativo.
  */
 export const FALSE_FRIENDS: [RegExp, string, RegExp, RegExp][] = [
+  [/^papa$/, "el Papa", /papa(?!\p{L})/u, /^patat[ae]$/],
+  [/^platano$/, "un árbol", /pl[aá]tano/, /^banan[ae]$/],
+  [/^fogli[ae]$/, "la hoja de un árbol", /hojas?/, /^fogli[oi]?$/],
+  [/^coma$/, "el estado de coma", /coma(?!\p{L})/u, /^virgola$/],
   [/^cart[ae]$/, "papel, o la carta del menú", /cartas?/, /^letter[ae]$/],
   [/^(?:salgo|sali|sale|saliamo|salite|salgono|salire|salit[oaie]|saliva\p{L}*)$/u, "subir", /sal|parti/, /^(?:usc|esc|part)/],
   [/^largh?[oaie]$/, "ancho", /larg/, /^lungh?[oaie]$/],

@@ -14,6 +14,7 @@ import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbF
 import { spanishWays } from "./spanishWays";
 import { verbIndex } from "./verbForms";
 import { personHint } from "./write";
+import { clearPerson, otherClitic } from "./otherPerson";
 import type { VerbsDoc } from "./verbs";
 
 export type TypicalCtx = { verbs?: VerbsDoc; es?: string; tongue?: (word: string) => "it" | "es" | undefined };
@@ -167,7 +168,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   /** Los nombres propios se muestran con su mayúscula. */
   const nm = (w: string) => (refNames.has(w) || names.has(w) ? cap(w) : w);
   /** Un sustantivo sin otra lectura («modulo»), o que la respuesta usa como sustantivo («la porta»). */
-  const surelyNoun = (w: string): ReturnType<typeof nounOf> => { const n = nounOf(w); return n && !verbs_(w) && !inf(w) && !NUMBER.has(w) && !/tré$/.test(w) && ((!isVerbForm(w) && !adjOf(w)) || all.some((x) => x.some((y, k) => y === w && k > 0 && (DETS.has(x[k - 1]) || POSS.test(x[k - 1]))))) ? n : undefined; };
+  const surelyNoun = (w: string): ReturnType<typeof nounOf> => { const n = w === "papa" && !anywhere(w) ? undefined : nounOf(w); return n && !verbs_(w) && !inf(w) && !NUMBER.has(w) && !/tré$/.test(w) && ((!isVerbForm(w) && !adjOf(w)) || all.some((x) => x.some((y, k) => y === w && k > 0 && (DETS.has(x[k - 1]) || POSS.test(x[k - 1]))))) ? n : undefined; };
 
   // --- 0. El mismo verbo en el otro pasado: «mangiavo» por «ho mangiato» (docs/loop/ronda-13-principiante.md, G1 e I1).
   for (const s of tenseSwaps(a, b, ctx.verbs)) if (!all.some((x) => verbGroups(x, ctx.verbs).some((g) => g.tense === s.said.tense && g.inf.some((v) => s.said.inf.includes(v))))) say("tense", tenseText(s), s.said.from, s.said.to, s.want.words);
@@ -350,7 +351,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   // «Me piace»: «a me piace» sí es italiano, por eso hay que mirar lo que va delante.
   for (let i = 0; i < a.length; i++) {
     const [p, w, x] = [a[i - 1] ?? "", a[i], a[i + 1] ?? ""];
-    if (/^(?:me|te)$/.test(w) && !/^(?:a|per|di|con|da|su|tra|fra|secondo|come|e|o|che|anche|solo|senza|verso|in)$/.test(p) && (isVerbForm(x) || personsOf(x, ctx.verbs).length > 0) && !texts.some((t) => new RegExp(`(?<! (?:a|per|di|con|da|secondo|e|come)) ${w} ${x} `).test(t))) say("pron-es", `Pronombre: del español sale «${w}», pero en italiano es «${w[0]}i»: «${w[0]}i ${x}».`, i, i, [`${w[0]}i`]);
+    if (/^(?:me|te)$/.test(w) && !/^(?:a|per|di|con|da|su|tra|fra|secondo|come|e|o|che|anche|solo|senza|verso|in)$/.test(p) && (isVerbForm(x) || personsOf(x, ctx.verbs).length > 0) && !texts.some((t) => new RegExp(`(?<! (?:a|per|di|con|da|secondo|e|come)) ${w} ${x} `).test(t))) { const own = `${w[0]}i`, to = otherClitic(own, [right, ...texts]); say("pron-es", to ? clearPerson(w, to, x) : `Pronombre: del español sale «${w}», pero en italiano es «${own}»: «${own} ${x}».`, i, i, [to ?? own]); }
     if (/^(?:per|con|di|a|da|su|tra|fra)$/.test(p) && w === "egli") say("pron-es", `Pronombre: detrás de «${p}» va «lui», no «egli».`, i, i, ["lui"]);
     if (/^(?:me|te|lui|lei|noi|voi|loro)$/.test(w) && p === "a" && CLITIC.test(a[i + 1] === "non" ? a[i + 2] ?? "" : x) && /^(?:piac|manc)/.test(a[i + 1] === "non" ? a[i + 3] ?? "" : a[i + 2] ?? "") && !texts.some((t) => t.includes(` a ${w} ${x} `))) { const c = a[i + 1] === "non" ? i + 2 : i + 1; say("doble", `Sobra «${a[c]}»: en italiano se dice «a ${w}» o «${a[c]}», pero no los dos juntos.`, c); }
   }
@@ -606,6 +607,17 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (/^(?:il|la|l'|i|le|gli)$/.test(w) && /^(?:nel|nella|nell'|nei|nelle|al|alla|sul|sulla|del|della|dal|dalla|degli|delle|tutt[ie]|questi|queste)$/.test(a[i - 1] ?? "") && !/^tutt/.test(a[i - 1]) && !isVerbForm(next) && !has(a[i - 1], w)) say("prep", `Sobra «${w}»: «${a[i - 1]}» ya lleva el artículo dentro.`.replace("«questi» ya lleva el artículo dentro", "con «questi» no va artículo").replace("«queste» ya lleva el artículo dentro", "con «queste» no va artículo"), i);
     if (/^(?:più|meno)$/.test(w) && adjOf(next) && a[i + 2] === "che" && (/^(?:me|te|lui|lei|noi|voi|loro|il|la|i|gli|le|l')$/.test(a[i + 3] ?? "")) && b.some((x, j) => x === next && b[j - 1] === w && (b[j + 1] === "di" || DETS.get(b[j + 1])?.prep === "di")) && !has(next, "che")) { const j = b.indexOf(next); say("comparative", `Comparación: después de «${w} ${next}», delante de un nombre o de una persona, va «di», no «che»: «${w} ${next} ${join(b[j + 1], b[j + 2] ?? "")}».`, i + 2, i + 2, [b[j + 1]]); }
   }
+  // «Più ragazze di ragazzi»: entre dos cosas, dos cualidades o dos acciones, «che» (docs/loop/ronda-16-profesor.md, I4).
+  for (let i = 1; i < a.length - 1; i++) {
+    const j = b.findIndex((x, k) => k > 0 && x === "che" && b[k + 1] === a[i + 1]), cmp = a.slice(0, i).find((x) => /^(?:più|meno)$/.test(x));
+    if (a[i] === "di" && cmp && j > 0 && b.slice(0, j).includes(cmp) && !has("di", a[i + 1])) say("comparative", `Comparación: ${inf(b[j + 1]) ? "entre dos acciones" : /^(?:a|in|con|per|da|al|alla|nel|nella)$/.test(b[j + 1]) ? `delante de «${b[j + 1]}»` : nounOf(b[j + 1]) && !adjOf(b[j - 1]) ? "entre dos cosas" : "entre dos cualidades"} va «che», no «di»: «${b.slice(j - 1, j + 2).join(" ")}».`, i, i, ["che"]);
+    const eq = b.findIndex((x, k) => /^(?:come|quanto)$/.test(x) && b[k + 1] === a[i + 1]);
+    if (a[i] === "che" && eq > 0 && adjOf(b[eq - 1]) && !b.some((x) => /^(?:più|meno)$/.test(x)) && !has("che", a[i + 1])) say("comparative", `Comparación: para decir que son iguales va «come» o «quanto», no «che»: «${b.slice(eq - 1, eq + 2).join(" ")}».`, i, i, [b[eq]]);
+    const to = ({ io: "me", tu: "te" } as Record<string, string>)[a[i + 1]];
+    if (/^(?:di|come)$/.test(a[i]) && to && b.some((x, k) => x === to && b[k - 1] === a[i]) && !anywhere(a[i + 1])) say("pron", `Pronombre: detrás de «${a[i]}» va «${to}», no «${a[i + 1]}»: «${a[i]} ${to}».`, i + 1, i + 1, [to]);
+  }
+  // «Quel è»: solo, sin sustantivo detrás, es «quello».
+  { const i = a.findIndex((w, k) => w === "quel" && /^(?:è|era|sarà)$/.test(a[k + 1] ?? "")); if (i >= 0 && b.includes("quello") && !has("quel", a[i + 1])) say("agr", `Forma corta: «quel» solo va pegado a un sustantivo («quel libro»). Si va solo, es «quello»: «quello ${a[i + 1]}».`, i, i, ["quello"]); }
   // «Ci vuole tre giorni»: el verbo concuerda con lo que hace falta. Decía «es la forma de él; aquí va la de ellos» (docs/loop/ronda-14-profesor.md, I1).
   for (let i = 1; i < a.length; i++) {
     const w = a[i], many: Record<string, string> = { vuole: "vogliono", voleva: "volevano", vorrà: "vorranno", vorrebbe: "vorrebbero" }, one = Object.keys(many).find((k) => many[k] === w), good = many[w] ?? one;
@@ -633,6 +645,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   if (/ con /.test(mine) && !/ con /.test(right) && a.some((w) => /^spos/.test(w)) && b.some((w) => /^spos/.test(w))) { const i = a.indexOf("con"); if (/^spos/.test(a[i - 1] ?? "") && !/^(?:mi|ti|si|ci|vi)$/.test(a[a.findIndex((w) => /^(?:ha|ho|hanno)$/.test(w)) - 1] ?? "") && a.some((w) => PERSON.avere.includes(w))) say("prep", "Sobra «con»: «casarse con» es «sposare» a alguien, sin preposición (o «sposarsi con»).", i); }
   if (/ conosc\p{L}+ (?:che|cosa|cos'è|chi|come|com'è|dove|dov'è|quando|perché|quant[oaie]|quale?|quali|se) /u.test(mine) || a.some((w, i) => /^conosc/.test(w) && inf(a[i + 1]))) { const i = a.findIndex((w) => /^conosc/.test(w)), good = b.find((w) => /^(?:so|sai|sa|sappiamo|sapete|sanno|sap\p{L}+)$/u.test(w)); if (good && !anywhere(a[i])) say("saber", `Saber algo, o saber hacerlo, es «sapere»: «${good}», no «${a[i]}». «Conoscere» es para personas y lugares.`, i, i, [good]); }
   { const i = a.findIndex((w) => /^(?:so|sai|sa|sappiamo|sapete|sanno)$/.test(w)), good = b.find((w) => /^conosc/.test(w)); if (i >= 0 && good && esHas(/cono[zc]/) && !esHas(/contraseña|respuesta|camino|nombre|dirección|idioma|número|palabra|canción/) && !anywhere(a[i])) say("saber", `Conocer a una persona o un lugar es «conoscere»: «${good}», no «${a[i]}». «Sapere» es saber algo.`, i, i, [good]); }
+  // «Mia madre è migliore» por «está mejor»: fallan el verbo y la palabra a la vez (docs/loop/ronda-16-profesor.md, menor 7).
+  { const i = a.findIndex((w, k) => /^miglior[ei]$/.test(w) && /^(?:è|sono|sei|siamo|siete|era|erano|ero)$/.test(a[k - 1] ?? "")), j = b.indexOf("meglio"); if (i > 0 && j > 0 && /^st/.test(b[j - 1]) && !anywhere(a[i]) && !done.has(i) && !done.has(i - 1)) say("meglio", `Bien o bueno: «estar mejor» de salud o de ánimo es «stare meglio»: «${b[j - 1]} meglio». «${cap(a[i - 1])} ${a[i]}» es «${/^(?:sono|siamo|siete|erano)$/.test(a[i - 1]) ? "son mejores" : "es mejor"}», de calidad.`, i - 1, i, [b[j - 1], "meglio"]); }
   for (const [w, r, why] of [["migliore", "meglio", "«Migliore» es adjetivo y va con un sustantivo (il migliore amico); con un verbo va «meglio»"], ["migliori", "meglio", "«Migliori» es adjetivo; con un verbo va «meglio»"], ["meglio", "migliore", "«Meglio» va con un verbo (sto meglio); con un sustantivo va «migliore»"], ["buono", "bene", "«Buono» es adjetivo; con un verbo como «stare» va «bene»"]] as const) {
     const i = a.indexOf(w); if (i >= 0 && b.includes(r) && !anywhere(w) && !b.includes(w) && !done.has(i) && !(w === "meglio" && !nounOf(a[i + 1] ?? ""))) say("meglio", `Bien o bueno: ${why}: aquí va «${r}», no «${w}».`, i, i, [r]);
   }

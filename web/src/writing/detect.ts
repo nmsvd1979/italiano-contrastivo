@@ -174,7 +174,10 @@ const RULES: Rule[] = [
       .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "di" })),
       // Igualdad: «alta che me» → «alta come me». Lista corta de adjetivos: «che» tras otras palabras suele ser correcto.
       ...all(new RegExp(`(?<!(?:[Pp]iù|[Mm]eno)\\s)${B}(?:alt|brav|simpatic|veloc|comod)[aeio]\\s+(che)\\s+(?:me|te|quell[oa]|(?:lui|lei|noi|voi|loro|\\p{Lu}${L}*)(?=\\s*[.!?,]|$))${E}`, "dgu"), t)
-        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "come" }))],
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: "come", message: "Para decir que son iguales va «come» o «quanto», no «che»: «alta come me», «comodo quanto quello»." })),
+      // «Alta come io»: el calco de «alta como yo». Con un verbo detrás («come io ho detto») está bien.
+      ...all(new RegExp(`${B}${L}+[aeio]\\s+come\\s+(io|tu)(?=\\s*(?:[.!?,]|$))`, "dgu"), t)
+        .map((m) => ({ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: m[1] === "io" ? "me" : "te", message: `Detrás de «come», al comparar, va «${m[1] === "io" ? "me" : "te"}», no «${m[1]}».` }))],
   },
   {
     code: "ERR_TENERE_AVERE",

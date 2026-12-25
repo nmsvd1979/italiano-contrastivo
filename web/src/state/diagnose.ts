@@ -11,7 +11,9 @@ import { closeness, closest, distance, EITHER_PERSON, formal, likeness, NEAR_ENO
 import type { AnyTense, VerbsDoc } from "./verbs";
 import { formErrors } from "./formErrors";
 import { slipsIn } from "./ownNotes";
+import { clearPerson, otherClitic } from "./otherPerson";
 import { GERUND_WHY, gerundFix, isVerbForm, nounOf, verbForms, isItalian } from "./lexicon";
+import { verbSlip } from "./spanishPerson";
 import { ROOT_CAUSES, typicalErrors } from "./typicalErrors";
 import { congiuntivo, endingNote, futureNote, verbIndex, type VerbHit } from "./verbForms";
 
@@ -169,6 +171,7 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   // «Os vi», «el libro», «une foto»: palabras cortas del español.
   if (UNOS.test(w)) return `${UNOS_NOTE} Aquí va «${r}».`;
   if (/^(?:os|nos)$/.test(w) && PRONOUNS.has(r)) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
+  if (w === "ella" && r === "lei") return "Pronombre: se dice «lei». «Ella» existe en italiano, pero solo como sujeto y casi solo en libros.";
   if (SPANISH_SHORT.has(w)) return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
   // «Si vuoi» por «se vuoi»: el «si» de condición no es un pronombre.
   if (r === "se" && PRONOUNS.has(w) && (at.sameNext !== false || at.kinNext) && !/^(?:ne|lo|la|li|le)$/.test(next ?? "") && !(prev && PREPS.has(prev))) return `Condición: el «si» del español («si quieres») en italiano es «se».${w === "si" ? " «Si» es otra cosa: el pronombre de «si lava» (se lava)." : ""}`;
@@ -197,6 +200,9 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
     return `Lugar: tras «${at.prev2 === "di" ? "di " : ""}${prev}» va «a», no «di»: «${prev} ${r}».`;
   if (w === "in" && r === "di" && next === "fronte") return "Lugar: «enfrente de» se dice «di fronte a», no «in fronte».";
   if (r === "di" && /^(?:qualcosa|niente|nulla)$/.test(prev ?? "")) return `Preposición: tras «${prev}» va «di» delante del adjetivo: «${prev} di ${next ?? "…"}».`;
+  if (r === "in" && w === "a" && /^\p{L}+(?:eria|ificio)$/u.test(next ?? "") && at.sameNext !== false) return `Preposición: con las tiendas va «in», sin artículo: «in ${next}», no «a ${next}».`;
+  if (r === "a" && w === "in" && /^(?:me|te|lui|lei|noi|voi|loro)$/.test(next ?? "") && at.sameNext !== false) return `Preposición: la persona va aquí con «a»: «a ${next}», no «in ${next}».`;
+  if (r === "a" && w !== "a" && prepBase(w) === "a" && /^(?:scuola|casa|teatro|letto|lezione|tavola)$/.test(next ?? "") && at.sameNext !== false) return `Artículo: «a scuola», «a casa», «a teatro» y «a letto» van sin artículo: «a ${next}», no «${w} ${next}».`;
   if (PREPS.has(r) && PREPS.has(w) && !(!prev && prepBase(r) === "da")) return prepBase(r) === prepBase(w)   // «Dagli» al comienzo es «dale»
     ? `La preposición («${prepBase(r)}») es la misma, pero aquí va ${r === prepBase(r) ? "sin artículo" : w === prepBase(w) ? "unida a su artículo" : "unida a otro artículo"}: «${r}», no «${w}».`
     : `Preposición: la respuesta de la app lleva «${r}», no «${w}». Las preposiciones no se traducen palabra por palabra desde el español.`;
@@ -215,6 +221,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   if (/(?:dad|dade|tade|tad)$/.test(w) && r.endsWith("tà")) return `Palabra del español: los sustantivos en «-dad» terminan en «-tà»: «${r}», no «${w}».`;
   if (w === "como" && r === "come") return "Ortografía: «como» es español; en italiano es «come».";
   if (/^[mts]e$/.test(w) && r === `${w[0]}i` && after) return `Pronombre: del español sale «${w}», pero aquí en italiano es «${r}».`;
+  // «Io se chiamo»: «se» no es un pronombre en italiano, sea quien sea la persona (docs/loop/ronda-16-disenador.md, menor 4).
+  if (w === "se" && /^(?:mi|ti|ci|vi)$/.test(r) && after && isVerb(next)) return `Pronombre: del español sale «se», pero «se» en italiano es la condición («si»). Aquí va «${r}».`;
   if (after && prev && /^(?:per|con|di|a|da|su|tra|fra|secondo|in)$/.test(prev) && /^(?:me|te|lui|lei|noi|voi|loro)$/.test(r) && /^(?:io|tu|mi|ti|mio|mia|tuo|tua|si|ci|vi)$/.test(w)) return `Pronombre: detrás de «${prev}» va «${r}», no «${w}».`;
   if (PRONOUNS.has(r) && PRONOUNS.has(w) && !(both(r) && !pronounHere)) return `Pronombre: aquí va «${r}», no «${w}».`;
   // Pronombre pegado al infinitivo: «mostrarti» / «mostrarvi», «farela» / «farla».
@@ -227,6 +235,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
   const participle = (prev && ARTICLES.has(prev)) || ctx.tongue?.(w) === "it" ? undefined : participleNote(w, r, ctx.verbs);
   if (participle && (!participle.includes("este verbo no") || [at.prev, at.prev2].some((x) => !!x && (ESSERE.has(x) || (AVERE.test(x) && r.endsWith("o")))))) return `${participle} Se dice «${r}».`;
   if (ctx.tongue?.(w) === "es") return `Palabra del español: «${w}» no es italiano. Aquí va «${r}».`;
+  const slip = /^(?:se|so|voi|poi)$/.test(w) && at.samePrev === false ? undefined : verbSlip(w, r, ctx.verbs);
+  if (slip) return slip;
   // «Ho letti i libri»: con «avere» el participio no concuerda, salvo tras lo, la, li, le, ne.
   const before = [at.prev, at.prev2, at.prev3].filter((x) => x && !ADVERB.has(x));
   if (after && AVERE.test(before[0] ?? "") && r.endsWith("o") && /(?:[aiu]t|[aeiou]s|ss|tt|[lnr]t|st)o$/.test(r) && w !== r && base(w) === base(r) && !/^(?:lo|la|li|le|l'|ne|mi|ti|ci|vi)$/.test(before[1] ?? "") && !/^(?:lo|la|li|le|l'|ne)$/.test(at.minePrev2 ?? "")) return `Participio: con «avere» no cambia, aunque sean varios o sea femenino: «${before[0]} ${r}», no «${w}».`;
@@ -254,6 +264,8 @@ function causeOf(w: string, r: string, at: Place, ctx: DiagnoseCtx): string | un
       const of = (hits: VerbHit[]) => persons(hits.filter((h) => h.inf === y.inf && h.tense === y.tense));
       return `Conjugación de «${y.inf}» (${y.es}): «${w}» es la forma de ${of(hw!)}; aquí va la de ${of(hr)}: «${r}».`;
     }
+    // «Vengo a Kyoto» por «vado»: con la persona a la que se va («vengo con te») sí es «venire».
+    if (hw?.some((x) => x.inf === "venire" && hr.some((y) => y.inf === "andare" && y.person === x.person)) && /(?<!\p{L})(?:voy|vas|va|vamos|van)(?!\p{L})/iu.test(ctx.es ?? "") && !/(?<!\p{L})(?:contigo|conmigo|consigo|ti|tu|tus|usted|ustedes)(?!\p{L})/iu.test(ctx.es ?? "")) return `Significado: «${w}» es de «venire» (venir). «Ir» es «andare»: «${r}».`;
     const aux = (h?: VerbHit[]) => h?.find((x) => x.inf === "essere" || x.inf === "avere")?.inf;
     if (ctx.verbs && next && aux(hw) && aux(hr) && auxOf(next, ctx.verbs) === aux(hr) && after && at.kinNext) return `Auxiliar: este verbo forma el pasado con «${aux(hr)}», no con «${aux(hw)}». Va «${r} ${next}».`;
     if (aux(hw) === "avere" && after && at.kinNext && prev && next && REFLEXIVE_ESSERE[prev]?.test(r) && /[aiu]t[oaie]$|(?:s|rt|tt)[oaie]$/.test(next)) return `Auxiliar: con «${prev}» (verbo reflexivo) el pasado se forma con «essere», no con «avere». Va «${prev} ${r} ${next}».`;
@@ -317,7 +329,7 @@ export const isCertain = (cause: string): boolean =>
  * No entran la persona, el tiempo ni el trato, que sí pueden ser otra traducción válida.
  */
 export const isFormError = (cause: string): boolean =>
-  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida|Mandato negativo|Relativo: |Comparación: |Orden de las palabras|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
+  /^(Escribiste «[^»]+»: |Lugar|Falta el acento|Sobra el acento|El acento va|Consonante doble|Aquí la consonante|Las consonantes dobles|Ortografía|Participio|Forma del verbo: «[^»]+» no existe|Concordancia|Artículo: (?!aquí)|Preposición y artículo|Futuro y condicional|Plural irregular|Condición|Repetida|Pronombre: del español|Palabra del español|Trato: «ciao»|Negación|Saludo|Despedida|Mandato negativo|Relativo: |Comparación: |Orden de las palabras|Forma corta|Falta la preposición «|(?:Falta|Sobra) (?:«[^»]+»|la «a»|el artículo|el segundo «[^»]+»): )/.test(cause);
 
 /** Errores que son el tema de una lección, palabra por palabra: lo que sale del español → lo que va. */
 const LESSON_SLIPS: Record<string, Record<string, string>> = {
@@ -374,6 +386,8 @@ function explain(said: string, right: string, ctx: DiagnoseCtx, general = false)
   const inRefs = (good: string) => all.some((x) => words(good).every((w) => words(x).includes(w)));
   const slips = (general || compare(said, ref, ctx).length ? slipsIn(said, all, ctx.verbs, general) : [])
     .map((s) => (/ es español[.:]/.test(s.note) && !inRefs(s.good) ? { ...s, note: `Palabra del español: «${said.slice(s.start, s.end)}» no es italiano. Suele decirse «${s.good}», pero aquí la frase va de otra manera: mira la respuesta.` } : s));
+  // «Io te chiamo Luis» por «mi chiamo»: decir «es «ti»» manda a escribir algo que después se marca mal (docs/loop/ronda-16-disenador.md, I1).
+  for (const s of slips) { const own = /El pronombre es «([mt]i)»/.exec(s.note)?.[1], to = own && otherClitic(own, all); if (own && to) { s.note = clearPerson(`${own[0]}e`, to, words(s.good)[1]); s.good = s.good.replace(new RegExp(`^${own}`, "i"), (x) => (/^\p{Lu}/u.test(x) ? to[0].toUpperCase() + to.slice(1) : to)); } }
   const fix = (list: typeof slips): Note[] => {
     let text = said, end = Infinity;
     const used = [...list].sort((x, y) => y.start - x.start).filter((s) => { if (s.end > end) return false; end = s.start; text = text.slice(0, s.start) + s.good + text.slice(s.end); return true; });
@@ -421,6 +435,7 @@ const CONTENT = (w: string): boolean => !isDeterminer(w) && !PRONOUNS.has(w) && 
 function affinity(w: string, r: string, ctx: DiagnoseCtx): number {
   if (FALSE_PAIR[w] === r || (/^(?:el|los|las|une|unos|unas)$/.test(w) && isDeterminer(r)) || (/^(?:nos|os|me|te)$/.test(w) && PRONOUNS.has(r)) || (w === "de" && prepBase(r) === "di") || (w === "él" && r === "lui")) return 0.9;
   if (ARTICLES.has(w) && ARTICLES.has(r)) return 0.9;
+  if (verbSlip(w, r, ctx.verbs)) return 0.9;
   if (PREPS.has(w) && PREPS.has(r)) return prepBase(w) === prepBase(r) ? 0.9 : 0.7;
   if (PRONOUNS.has(w) && PRONOUNS.has(r)) return 0.7;
   if (DEFINITE.has(w) && PREPS.has(r) && r.length > 2) return 0.4;
@@ -488,7 +503,8 @@ function compare(said: string, right: string, ctx: DiagnoseCtx): Note[] {
     return ds.length === is.length ? ds.map(([del, i], k) => ({ del, i, ins: is[k][0], j: is[k][1] })) : [{ del: ds.flatMap((d) => d[0]), i: h.i + (di === 0 ? 1 : 0), ins: is.flatMap((d) => d[0]), j: h.j + (ij === 0 ? 1 : 0) }];
   }).filter((h) => h.del.length + h.ins.length > 0);
 
-  const place = (g: Gap): Place => ({ prev: b[g.j - 1], prev2: b[g.j - 2], prev3: b[g.j - 3], next: b[g.j + 1], sameNext: a[g.i + 1] === b[g.j + 1], minePrev2: a[g.i - 2], samePrev: a[g.i - 1] === b[g.j - 1], kinNext: a[g.i + 1]?.slice(0, 3) === b[g.j + 1]?.slice(0, 3), question, sentence: right });
+  const place = (g: Gap): Place => ({ prev: b[g.j - 1], prev2: b[g.j - 2], prev3: b[g.j - 3], next: b[g.j + 1], sameNext: a[g.i + 1] === b[g.j + 1], minePrev2: a[g.i - 2], samePrev: a[g.i - 1] === b[g.j - 1] || (OPTIONAL_SUBJECT.has(b[g.j - 1]) && a[g.i - 1] === b[g.j - 2]),   /* «Beves birra?» por «tu bevi birra?»: omitir el sujeto no cambia nada */
+    kinNext: a[g.i + 1]?.slice(0, 3) === b[g.j + 1]?.slice(0, 3), question, sentence: right });
   const differs = (g: Gap): Note => {
     const w = show(g.del), r = show(g.ins), one = g.ins.length === 1 ? glossOf(g.ins[0], b[g.j + 1], ctx) : "";
     const known = !ctx.tongue || g.del.every((x) => ctx.tongue!(x) === "it" || isDeterminer(x) || PRONOUNS.has(x));

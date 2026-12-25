@@ -1,6 +1,7 @@
 import { adjOf, conjugate, GERUND_WHY, gerundFix, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms } from "./lexicon";
 import { madeUpVerb } from "./madeUpVerb";
 import type { Rule } from "./ownRules";
+import { spanishPerson } from "./spanishPerson";
 import type { VerbsDoc } from "./verbs";
 
 /**
@@ -47,6 +48,8 @@ const MORE: Record<string, string> = { vado: "andare", vai: "andare", va: "andar
 /** Infinitivos que también son una cosa: «provo piacere», «cerca potere». */
 const THING = /^(?:(?:dis)?piacere|potere|dovere|sapere|parere|volere|essere|avere|dire|fare|cenere|genere|mare|altare)$/;
 
+/** «Reagan divenne presidente», «Salas è il mio dottore»: al comienzo de la frase, ante un verbo, es un nombre propio. */
+const NAME_THEN_VERB = (rest: string): boolean => { const w = lower(/^\s+(?:non\s+)?(\p{L}+)/u.exec(rest)?.[1] ?? ""); return /^(?:è|ha|era|aveva|sono|hanno)$/.test(w) || verbForms(w).length > 0; };
 export function ownVerbRules(text: string, verbs?: VerbsDoc): Rule[] {
   const out: Rule[] = [], add = (start: number, bad: string, good: string, why: string) => out.push({ start, bad, good: /^\p{Lu}/u.test(bad) ? good[0].toUpperCase() + good.slice(1) : good, why });
   const all = (s: string, flags = "giu") => text.matchAll(new RegExp(s, flags));
@@ -55,8 +58,10 @@ export function ownVerbRules(text: string, verbs?: VerbsDoc): Rule[] {
     if (named) continue;
     const ger = w === "accando" ? undefined : gerundFix(w), who = ger ? undefined : personFix(w);
     const made = ger || who ? undefined : madeUpVerb(w, verbs);
+    let slip: ReturnType<typeof spanishPerson>;
     if (made) add(m.index, m[0], made.good, made.why);
     else if (ger) add(m.index, m[0], ger.good, GERUND_WHY(ger.inf, ger.good));
+    else if (!who && !(/^\p{Lu}/u.test(m[0]) && NAME_THEN_VERB(text.slice(m.index + m[0].length))) && !/(?<!\p{L})(?:il|lo|la|i|gli|le|un|uno|una|di|a|da|in|con|su|per|del|della|dei|delle|degli|al|alla|ai|alle|molt[ie]|due|tre|quest[ie]|e|o)\s+$/iu.test(text.slice(0, m.index)) && (slip = spanishPerson(w, verbs))) add(m.index, m[0], slip.good, `«${m[0]}» no existe en italiano. «${slip.inf[0].toUpperCase() + slip.inf.slice(1)}» con «${WHO[slip.person]}» es «${slip.good}».`);
     else if (who) add(m.index, m[0], who.good, `Es la forma de «${WHO[who.person]}» de «${who.inf}».`);
   }
   // «Sto mangiare», «cosa stai dici»: detrás de «stare» va el gerundio.

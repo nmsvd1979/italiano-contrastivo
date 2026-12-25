@@ -138,8 +138,16 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   const elided = (s: string) => s.replace(/(?<!\p{L})(?:lo(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]o(?!\p{L}))|la(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]a(?!\p{L}))) (?=(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+) )/gu, "l'");
   const norm = (s: string) => innerSubject(full(elided(third ? clean(s).replace(third, "") : clean(s))), es);
   const mine = norm(answer);
+  /** Los nombres propios de la consigna: «Kioto» por «Kyoto» es la grafía española, no el tema (docs/loop/ronda-16-principiante.md, menor 2). */
+  const names = new Set([...(es ?? "").matchAll(/(?<=\p{L},?\s)\p{Lu}\p{L}{3,}/gu)].map((m) => fold(m[0].toLowerCase())));
   const off = clash(answer);
   if (!off) for (const a of accepted) if (norm(a) === mine) return { result: "ok", best: a };
+  // «Teléfono», «cartolería»: la tilde española en medio de la palabra no la cambia por otra. Se perdonaba «mattita» y no esto (docs/loop/ronda-16-profesor.md,
+  // menor 5). El acento final sí distingue («papà», «è») y sigue contando.
+  if (!off && !strictSpelling) for (const a of accepted) {
+    const aw = norm(a).split(" "), pairs = mine.split(" ").map((w, i): [string, string] => [w, aw[i] ?? ""]).filter(([w, r]) => w !== r);
+    if (aw.length === mine.split(" ").length && pairs.length > 0 && pairs.length <= 2 && pairs.every(([w, r]) => w.length === r.length && fold(w) === r && w.at(-1) === r.at(-1))) return { result: "typo", best: a, typos: pairs };
+  }
   if (!off) for (const a of accepted) if (fold(norm(a)) === fold(mine)) return { result: "accent", best: a };
   if (!strictSpelling && !off) {
     // Un descuido de ortografía en una palabra larga no es no saber la frase: se acepta, diciendo cuál era (en los temas de ortografía, no).
@@ -149,7 +157,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
       if (aw.length !== mw.length) continue;
       const typos: [string, string][] = [];
       let all = true;
-      aw.forEach((w, i) => { if (w !== mw[i]) { if (!/^(\p{L}+)re(?:mo \1remmo|mmo \1remo)$/u.test(`${mw[i]} ${w}`) /* «vorremo» es otro tiempo: querremos */ && fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w)) && !(tongue?.(mw[i]) && doubles(mw[i]) !== doubles(w)) && (!single || doubles(fold(mw[i])) === doubles(fold(w)))) typos.push([mw[i], w]); else all = false; } });
+      aw.forEach((w, i) => { if (w !== mw[i]) { if (!/^(\p{L}+)re(?:mo \1remmo|mmo \1remo)$/u.test(`${mw[i]} ${w}`) /* «vorremo» es otro tiempo: querremos */ && fold(w) !== fold(mw[i]) && !strictWords.has(fold(w)) && names.has(fold(mw[i])) && mw[i].length === w.length && distance(fold(mw[i]), fold(w)) === 1) typos.push([mw[i], w]); else if (fold(w) !== fold(mw[i]) && !/^(\p{L}+)re(?:mo \1remmo|mmo \1remo)$/u.test(`${mw[i]} ${w}`) && !strictWords.has(fold(w)) && slip(fold(mw[i]), fold(w)) && !(tongue?.(mw[i]) && doubles(mw[i]) !== doubles(w)) && (!single || doubles(fold(mw[i])) === doubles(fold(w)))) typos.push([mw[i], w]); else all = false; } });
       if (all && typos.length > 0 && typos.length <= 2) return { result: "typo", best: a, typos };
     }
   }
@@ -170,13 +178,21 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
  */
 export function writeHint(first: WriteResult, mine: string): string {
   if (first.result === "accent") return "Las palabras son las correctas, pero un acento falta, sobra o va hacia el otro lado.";
-  const segs = alignWords(first.best, mine).original;
+  // El sujeto que no escribiste no falta: con «__ vado a _____» se ponía «Io» y se gastaba el segundo intento (docs/loop/ronda-16-principiante.md, menor 1).
+  const PRONOUN = /^(?:io|tu|lui|lei|noi|voi|loro)$/i, all = alignWords(first.best, mine).original, segs = all.length > 1 && all[0].changed && PRONOUN.test(all[0].text) && !PRONOUN.test(/\p{L}+/u.exec(mine)?.[0] ?? "") && all.slice(1).some((s) => !s.changed) ? all.slice(1) : all;
   const none = segs.every((s) => s.changed);
   if (segs.every((s) => !s.changed)) return "Pista: tienes todas las palabras; sobra alguna o va en otro orden.";
   // «Arrabbiato», «l'avvocato»: de una sola palabra se deja solo cómo empieza; antes la pista era la respuesta (docs/loop/ronda-15-profesor.md, menor 3).
   if (none && segs.length === 1) { const [, art = "", first_ = "", rest = ""] = /^(\p{L}+['’])?(\p{L})(.*?)[.?!]?$/u.exec(segs[0].text) ?? []; return `Pista: «${art}${first_}${"_".repeat(Math.max(2, rest.length))}».`; }
   const shown = segs.map((s, i) => (!s.changed || (none && i === 0) ? s.text : "_".repeat(Math.max(2, s.text.replace(/[^\p{L}\p{N}]/gu, "").length))));
   return `Pista: «${shown.join(" ").replace(/[.]$/, "")}».`;
+}
+
+/** ¿La explicación ya nombra todo lo que la pista taparía? «No va «me», sino «mi». Pista: «Io __ chiamo Luis»» daba la palabra y la escondía. */
+export function hintSaid(first: WriteResult, mine: string, why: string): boolean {
+  const quoted = new Set([...why.matchAll(/«([^»]+)»/g)].flatMap((m) => clean(m[1]).split(" ")));
+  const missing = alignWords(first.best, mine).original.filter((s) => s.changed).flatMap((s) => clean(s.text).split(" "));
+  return first.result !== "accent" && missing.length > 0 && missing.every((w) => quoted.has(w));
 }
 
 export type WriteItem = Extract<Item, { type?: "translate_es_it" }> & { /** Palabras de la respuesta que aún no se enseñaron: se dan como ayuda, para medir el tema y no el vocabulario. */ new_words?: [string, string | null][]; /** La forma que enseña la lección dentro de la frase: si tu versión la trae, lo que difiere no es el tema. */ target?: string };
@@ -204,7 +220,7 @@ const PLACE = "(?:accanto|di fronte|davanti|di fianco|a fianco|vicino|intorno|at
  * La forma está, pero falla otra cosa que esa lección también enseña (docs/loop/ronda-04-profesor.md, I2): el trato en los saludos («Salve, come ti
  * chiami?» a un «usted»), la persona del auxiliar en el pasado («ho comprato» por «compró») y la locución entera de lugar («in fronte al»).
  */
-function missesLesson(answer: string, right: string, target: string, codes: readonly string[]): boolean {
+export function missesLesson(answer: string, right: string, target: string, codes: readonly string[]): boolean {
   const mine = clean(answer), good = clean(right), t = clean(target);
   if (codes.includes("ERR_VOC_SALUTI")) return (LEI.test(good) && TU.test(mine)) || (TU.test(good) && LEI.test(mine));
   // «Sto ballare», «sta cena»: la lección es el gerundio, no solo «stare». «Tom è fame»: lo que se siente va con «avere» (docs/loop/ronda-12-profesor.md, I1 e I2).
@@ -214,12 +230,14 @@ function missesLesson(answer: string, right: string, target: string, codes: read
   if (codes.includes("ERR_C_G_PALATAL")) { const ms = mine.split(" "), gs = good.split(" "); if (["che", "chi"].some((w) => gs.includes(w) && !ms.includes(w) && ms.some((m) => /^(?:c[ei]|qu[ei]|k[ei])$/.test(m) && !gs.includes(m)))) return true; }
   if (codes.includes("ERR_STARE_GERUNDIO")) { const ger = good.split(" ").find((w) => /[ae]ndo$/.test(w)); if (ger ? !mine.split(" ").includes(ger) : !/[ae]ndo(?: |$)/.test(mine)) return true; }
   if (codes.includes("ERR_VOC_SALUTE")) { const have = good.split(" ").find((w) => /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(w)); if (have && !mine.split(" ").includes(have)) return true; }
-  if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )(di (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»
+  // «Porto i vestiti a la lavanderia»: en la lección de las tiendas, la preposición es la mitad de lo que se enseña (docs/loop/ronda-16-profesor.md, I5).
+  if (codes.includes("ERR_VOC_NEGOZI")) { const shop = /(?:^| )in (\p{L}+(?:eria|ificio))(?: |$)/u.exec(good)?.[1]; if (shop && ` ${mine} `.includes(` ${shop} `) && !new RegExp(`(?:^| )(?:in|alla|nella|dalla) ${shop}(?: |$)`).test(mine)) return true; }
+  if (codes.includes("ERR_COMPARATIVE_DI")) { const than = /(?:^| )((?:di|come) (?:me|te|lui|lei|noi|voi|loro))(?: |$)/.exec(good)?.[1]; if (than && !` ${mine} `.includes(` ${than} `)) return true; }   // «più giovane di io»
   // «Dove ha messi?»: sin el pronombre no se ve con qué concuerda el participio. «Siete state pagati»: uno de los dos participios no concuerda.
   if (codes.some((c) => /PARTICIPLE_AGREEMENT/.test(c))) {
     const clitic = (s: string) => /(?:^| )(li |le |lo |la |l'|mi |ti |ci |vi )(?:ho|hai|ha|abbiamo|avete|hanno)(?: |$)/.exec(s)?.[1], gs = good.split(" "), ms = mine.split(" ");
     if (codes.some((c) => /CLITIC/.test(c)) && clitic(good) && clitic(mine) !== clitic(good)) return true;
-    if (gs.some((w) => /(?:[aiu]t|[rst]t|s)[oaie]$/.test(w) && w.length > 4 && !ms.includes(w) && ms.some((m) => m.slice(0, -1) === w.slice(0, -1)))) return true;
+    if (gs.some((w) => /(?:[aiu]t|[rst]t|s)[oaie]$/.test(w) && w.length > 4 && !w.startsWith("tutt") && !ms.includes(w) && ms.some((m) => m.slice(0, -1) === w.slice(0, -1)))) return true;
   }
   if (codes.some((c) => /PARTICIP|_PP_|PASSATO|AUX/.test(c))) { const aux = good.split(" ").find((w) => AUX.test(w)); return !!aux && !mine.split(" ").includes(aux); }
   if (codes.includes("ERR_SPAZIO_PREP") && !t.includes(" ")) { const at = (s: string) => new RegExp(`(?:^| )${PLACE} ${t}(?: |$)`).test(s); return at(good) && !at(mine); }

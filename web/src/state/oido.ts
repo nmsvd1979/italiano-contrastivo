@@ -44,5 +44,6 @@ export function weakKinds(results: { trial: Trial; ok: boolean }[]): string[] {
     const k = by.get(trial.pair.kind) ?? { ok: 0, n: 0 };
     by.set(trial.pair.kind, { ok: k.ok + (ok ? 1 : 0), n: k.n + 1 });
   }
-  return [...by].filter(([, v]) => v.n >= 2 && v.ok / v.n < 0.75).map(([k]) => k);
+  // Todos los grupos con algún fallo, primero el que más cuesta: el resumen callaba uno de los tres (docs/loop/ronda-16-disenador.md, menor 6).
+  return [...by].filter(([, v]) => v.ok < v.n).sort(([, x], [, y]) => x.ok / x.n - y.ok / y.n).map(([k]) => k);
 }

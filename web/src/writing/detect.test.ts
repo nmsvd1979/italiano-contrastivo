@@ -65,7 +65,9 @@ describe("detectErrors con los calcos del corpus", () => {
     const ciSono = /\bci sono (?:il|la|lo|l')\b/i;
     const elidido = /\b\w+['’](?:ha|ho|hai|hanno)\s/i;
     const pronombre = /\b(mie|miei|mio|mia|tuo|tua|tue|tuoi|suo|sua|sue|suoi)\s+(sono|è|era)\b/i;
-    for (const p of pairs.filter((q) => !hueco.test(q.wrong) && !pronombre.test(q.wrong) && !loro.test(q.wrong) && !elidido.test(q.wrong) && !ciSono.test(q.wrong))) expect(codes(p.wrong), p.wrong).toContain(p.code);
+    // «più ragazze di ragazzi»: fuera de la lección, «più libri di storia» es correcto. Lo ven la corrección y «Ahora tú» (ownNotes), no este detector.
+    const cosaDeCosa = /(?:più|meno) .* di (?!(?:me|te|lui|lei|noi|voi|loro)\b)/i;
+    for (const p of pairs.filter((q) => !(q.code === "ERR_COMPARATIVE_DI" && cosaDeCosa.test(q.wrong)) && !hueco.test(q.wrong) && !pronombre.test(q.wrong) && !loro.test(q.wrong) && !elidido.test(q.wrong) && !ciSono.test(q.wrong))) expect(codes(p.wrong), p.wrong).toContain(p.code);
   });
 });
 

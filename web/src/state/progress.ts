@@ -8,7 +8,7 @@ import { normalizeDay } from "./session";
 import { updateDayStrict } from "./attempts";
 import { EXTERNA_KEY, HABLA_KEY, REFUERZO_KEY } from "./dayplan";
 import { DIFERIDA_KEY } from "./deferred";
-import { addSeconds } from "./strands";
+import { addSeconds, type Strand } from "./strands";
 import { CHAT_KEY, listenKey, PARTNER_KEY, WRITE_KEY, type ListenMode } from "./weekplan";
 
 // Todas las escrituras del día pasan por la misma cola que los intentos y el tiempo medido: si no, dos que leen a la vez se pisan.
@@ -20,6 +20,10 @@ export const finishRefuerzo = (store: Store, now: Date): Promise<void> => bumpDa
 
 /** Anota que hoy se registró tiempo con italiano real (la fila «Italiano real» de Hoy). */
 export const finishExterna = (store: Store, now: Date): Promise<void> => bumpDay(store, EXTERNA_KEY, now);
+
+/** Deshace un registro hecho por error: resta los minutos y, si la fila de Hoy quedó hecha con él, la abre otra vez. */
+export const undoExterna = (store: Store, strand: Strand, seconds: number, wasDone: boolean, now: Date): Promise<void> =>
+  updateDayStrict(store, now, (day) => ({ ...day, seconds: { ...day.seconds, [strand]: Math.max(0, (day.seconds?.[strand] ?? 0) - seconds) }, stepsDone: wasDone ? day.stepsDone : (day.stepsDone ?? []).filter((s) => s !== EXTERNA_KEY) }));
 
 /** Anota que hoy hiciste «Hablar» del plan (los segundos ya se sumaron a «Fluidez» en TalkRun). */
 export const finishHablaDiaria = (store: Store, now: Date): Promise<void> => bumpDay(store, HABLA_KEY, now);

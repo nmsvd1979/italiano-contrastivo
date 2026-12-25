@@ -65,6 +65,12 @@ const LONG_SHORT: [RegExp, string, string][] = [["mí", "a me", "mi"], ["ti", "a
 
 /** La hora de antes de «e mezza»: «alle due», «all'una», «mezzogiorno». */
 export const HOUR_BEFORE = /(?<!\p{L})(?:(?:le|alle|dalle|delle|sulle|verso le|per le)\s+(?:due|tre|quattro|cinque|sei|sette|otto|nove|dieci|undici|dodici)|(?:l|all|dall|dell|un)['’]una|mezzogiorno|mezzanotte)\s+$/iu;
+const SHOPS = ["pasticceria", "gelateria", "libreria", "macelleria", "pescheria", "tabaccheria", "profumeria", "cartoleria", "gioielleria", "lavanderia", "panetteria"];
+/** «Porto i vestiti alla lavanderia» vale, pero lo de todos los días es «in lavanderia»: el aviso, si lo guardado lleva «in». */
+export function usualIn(said: string, stored: string): string | undefined {
+  const m = new RegExp(`(?<!\\p{L})(alla|nella) (${SHOPS.join("|")})(?!\\p{L})`, "iu").exec(said);
+  return m && new RegExp(`(?<!\\p{L})in ${m[2]}(?!\\p{L})`, "iu").test(stored) ? `Vale: «${m[0].toLowerCase()}» se dice si piensas en una en particular. Lo habitual con las tiendas es «in ${m[2].toLowerCase()}», sin artículo.` : undefined;
+}
 const RULES: Rule[] = [
   ...LONG_SHORT.map(([es, long, short]): Rule => ({ es, sets: [[`${long} non`, `non ${short}`], [long, short]], when: (c) => c.before === "" && /^\s+(?:è\s+|sono\s+)?(?:piac|manc|sembr|serv|interess|dispiac|bast|va di )/i.test(c.after) })),
   { es: LE_ANYONE, sets: [["gli", "le"]], when: (c) => TAKES_DATIVE.test(c.after) },
@@ -105,6 +111,11 @@ const RULES: Rule[] = [
   { es: /\bllamada\b/i, sets: [["chiamata", "telefonata"]] },
   { es: /\bdinero\b/i, sets: [["soldi", "denaro"]], when: (c) => !ARTICLE_BEFORE.test(c.before) && !(QUANTITY_BEFORE.test(c.before) && !/abbastanza\s+$/i.test(c.before)) && !PLURAL_VERB.test(c.after) && !/\bne\b/i.test(c.after) },
   { es: /\bdinero\b/i, sets: MONEY, when: (c) => !PLURAL_VERB.test(c.after) },
+  // «Fare la doccia», «una doccia», «farmi la doccia» dicen lo mismo, y la lección enseña la primera (docs/loop/ronda-16-profesor.md, I1).
+  { es: /\bduch/i, sets: [["la doccia", "una doccia"]], when: (c) => /(?<!\p{L})(?:f[ao]\p{L}*)\s+$/iu.test(c.before) },
+  ...([["me", "mi", "farmi", "faccio"], ["te", "ti", "farti", "fai"], ["se", "si", "farsi", "fa"], ["nos", "ci", "farci", "facciamo"], ["se", "si", "farsi", "fanno"]] as const).map(([es, clitic, inf, form]) => ({ es: new RegExp(`\\b(?:${es} (?:\\p{L}+ )?duch|duchar${es}\\b)`, "iu"), sets: [["fare", inf], [form, `${clitic} ${form}`]], when: (c: { before: string; after: string }) => /^\s+(?:la|una) doccia(?!\p{L})/iu.test(c.after) && !/(?<!\p{L})(?:mi|ti|si|ci|vi)\s+(?:\p{L}+\s+)*$/iu.test(c.before) })),
+  // «Alla lavanderia», «nella libreria» están bien si se piensa en una; lo habitual es «in» (docs/loop/ronda-16-profesor.md, I5). `usualIn` lo dice.
+  ...SHOPS.map((shop) => ({ es: /(?<!\p{L})(?:en|a) la \p{L}+r[ií]a(?!\p{L})/iu, sets: [[`in ${shop}`, `alla ${shop}`, `nella ${shop}`]], when: (c: { es: string; to: string }) => c.to.startsWith("in ") || new RegExp(`(?<!\\p{L})${c.to.startsWith("alla") ? "a" : "en"} la \\p{L}+r[ií]a(?!\\p{L})`, "iu").test(c.es) })),
   { es: /\bsopa\b/i, sets: [["minestra", "zuppa"]] },
   { es: /\bayuntamiento\b/i, sets: [["municipio", "comune"]] },
   { es: /\bmédico\b|\bdoctor\b/i, sets: [["medico", "dottore"]], when: (c) => c.to === "medico" ? !/,\s*$/.test(c.before) && !/^,/.test(c.after) && !/^\s*$/.test(c.before) : !/\bcertificato\s+$/i.test(c.before) && !/^\s+di\s+professione/i.test(c.after) },
@@ -219,6 +230,15 @@ export function adverbOrder(it: string): string | undefined {
   return a.test(it) ? it.replace(a, "$1 $3 $2") : b.test(it) ? it.replace(b, "$1 $3 $2") : undefined;
 }
 
+/** «Se vuoi parlare, parla» y «Parla se vuoi parlare»; «In macelleria compro la carne» y «Compro la carne in macelleria» (docs/loop/ronda-16-profesor.md, menor 1). */
+export function clauseOrder(it: string): string[] {
+  const up = (s: string) => s[0].toUpperCase() + s.slice(1), low = (s: string) => s[0].toLowerCase() + s.slice(1);
+  const first = /^(Se [^,.!?]+), ([^,.!?]+)([.!?])$/u.exec(it), last = /^([^,.!?]+?) (se [^,.!?]+)([.!])$/u.exec(it), shop = new RegExp(`^(In (?:${SHOPS.join("|")})) ([^,.!?]+)([.!?])$`, "u").exec(it);
+  if (first && !/^(?:allora|e|ma|anche|perché|come|dove|cosa|chi)(?!\p{L})/iu.test(first[2])) return [`${up(first[2])} ${low(first[1])}${first[3]}`];
+  if (last && /\s/.test(last[1]) && !/(?<!\p{L})(?:so|sai|sa|sappiamo|sapete|sanno|sap\p{L}+|chied\p{L}+|chiest\p{L}|domand\p{L}+|vedere|vedi|dim\p{L}+|anche|come|importa|ricord\p{L}+|cap\p{L}+|cert[oaie]|sicur[oaie])$/iu.test(last[1])) return [`${up(last[2])}, ${/^\p{Lu}\p{Ll}+\s+(?:è|ha|si|va)\s/u.test(last[1]) ? last[1] : low(last[1])}${last[3]}`];
+  return shop ? [`${up(shop[2])} ${low(shop[1])}${shop[3]}`] : [];
+}
+
 /** «Está cenando» también se dice en presente: «Ora cena». Antes unas frases lo aceptaban y otras no (docs/loop/ronda-12-profesor.md, menor 11). */
 const STARE_NOW = ["sto", "stai", "sta", "stiamo", "state", "stanno"];
 export function presentOf(it: string, es: string): string | undefined {
@@ -300,6 +320,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (moved) out.push(moved);
   const when = timeOrder(it);
   if (when) out.push(when);
+  out.push(...clauseOrder(it));
   const adverb = adverbOrder(it);
   if (adverb) out.push(adverb);
   const present = presentOf(it, es);

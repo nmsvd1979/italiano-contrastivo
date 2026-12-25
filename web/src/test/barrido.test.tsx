@@ -6,6 +6,8 @@
 //     después con BARRIDO_RESPUESTAS: ninguna debería salir «correcto» o «cuenta» (salvo el sujeto omitido y una consonante doble en vocabulario)
 //   BARRIDO_GRAMATICA=entrada.json npx vitest run src/test/barrido.test.tsx  → errores de gramática en CUALQUIER palabra de la frase (persona, infinitivo,
 //     grupo del verbo, essere/avere, artículo, género, número, preposición, otra palabra de la lección). Ninguno debería salir «correcto» sin aviso
+//   BARRIDO_CALCOS=entrada.json npx vitest run src/test/barrido.test.tsx     → verbos con terminación española («beves», «sapes», «vene»), con y sin sujeto.
+//     Ninguno debería salir «distinta» ni con el botón «Mi versión también es correcta»
 //     entrada: [{ "k": "u37|write_s_1", "r": "lo escrito", "ok": true }]  (ok: ¿es italiano correcto para esa consigna?)
 import { act, cleanup, fireEvent, render } from "@testing-library/react";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -172,5 +174,36 @@ describe.skipIf(!process.env.BARRIDO_GRAMATICA)("barrido · gramática", () => {
     const seen = new Set<string>(), some = out.filter((x) => { const k = `${x.k}|${x.t}`; if (seen.has(k)) return false; seen.add(k); return true; });   // un error de cada tipo por ejercicio
     writeFileSync(process.env.BARRIDO_GRAMATICA!, JSON.stringify(some));
     expect(some.length).toBeGreaterThan(1000);
+  }, 600_000);
+});
+
+/** Terminaciones del presente español por persona, según el grupo del verbo italiano. */
+const SPANISH_ENDS: Record<string, string[]> = { are: ["o", "as", "a", "amos", "áis", "an"], ere: ["o", "es", "e", "emos", "éis", "en"], ire: ["o", "es", "e", "imos", "ís", "en"] };
+describe.skipIf(!process.env.BARRIDO_CALCOS)("barrido · verbos a la española", () => {
+  it("raíz italiana con terminación española, con y sin sujeto", () => {
+    const pack = load(), out: { k: string; r: string; t: string; it: string; es: string; de: string; a: string }[] = [], seen = new Set<string>();
+    for (const u of units(pack)) {
+      const a = asked(u, pack);
+      for (const i of [...a.regla, ...a.practica, ...a.prueba]) {
+        if (i.type !== "translate_es_it" || i.id.startsWith("word_")) continue;
+        const right = i.accepted_it[0], flat = (t: string) => t.toLowerCase().replace(/[^\p{L}' ]/gu, " ").replace(/\s+/g, " ").trim(), all = new Set(i.accepted_it.map(flat));
+        for (const m of right.matchAll(/(?<![\p{L}'’])\p{L}+(?![\p{L}'’])/gu)) {
+          const w = m[0].toLowerCase(), v = verbForms(w).find((x) => x.tense === "p") ?? pack.verbs?.verbs.flatMap((x) => x.tenses.presente.map((f, person) => ({ inf: x.inf, person, tense: "p" as const, f }))).find((x) => x.f.toLowerCase() === w);
+          if (!v || w === "è" || nounOf(w) || (/^\p{Lu}/u.test(m[0]) && m.index > 0)) continue;
+          const ends = SPANISH_ENDS[v.inf.slice(-3)]; if (!ends) continue;
+          const bad = new Set([v.inf.slice(0, -3) + ends[v.person], w.replace(/(?:iamo|ate|ete|ite|ono|ano|[oiae])$/, "") + ends[v.person]]);
+          for (const [n, x] of [...bad].entries()) {
+            if (x === w) continue;
+            const full = right.slice(0, m.index) + (/^\p{Lu}/u.test(m[0]) ? x[0].toUpperCase() + x.slice(1) : x) + right.slice(m.index + m[0].length), bare = full.replace(/^(?:Io|Tu|Lui|Lei|Noi|Voi|Loro) (\p{L})/u, (_x, c: string) => c.toUpperCase());
+            for (const [r, t] of [[full, `calco${n}`], [bare, `calco${n} sin sujeto`]]) {
+              const key = `${u.id}|${i.id}|${r}`; if (seen.has(key) || all.has(flat(r))) continue;
+              seen.add(key); out.push({ k: `${u.id}|${i.id}`, r, t, it: right, es: i.source_es, de: w, a: x });
+            }
+          }
+        }
+      }
+    }
+    writeFileSync(process.env.BARRIDO_CALCOS!, JSON.stringify(out));
+    expect(out.length).toBeGreaterThan(1500);
   }, 600_000);
 });

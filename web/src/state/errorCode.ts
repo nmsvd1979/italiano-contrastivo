@@ -14,7 +14,7 @@ const BY_KIND: Record<string, string> = {
   mezza: "ERR_ORA_ES", conto: "ERR_COLLOCATION_CALQUE", accordo: "ERR_VOC_ACCORDO", mancare: "ERR_MANCARE",
 };
 const BY_TEXT: [RegExp, string][] = [
-  [/^Palabra del español: «es»/, "ERR_PRESENT_ESSERE_AVERE"],
+  [/^Palabra del español: «es»|^Forma del verbo: .*«(?:essere|avere)»/i, "ERR_PRESENT_ESSERE_AVERE"],
   [/^Artículo: .*va «un/, "ERR_INDEFINITE_ARTICLE"], [/^Artículo: /, "ERR_ARTICLE_ALLOMORPH"],
   [/^Preposición y artículo/, "ERR_PREP_ARTICLE_CONTRACTION"], [/^Preposición: /, "ERR_VOC_PREPOSIZIONI"],
   [/^(?:Consonante doble|Aquí la consonante|Las consonantes dobles)/, "ERR_CONSONANTE_DOPPIA"],

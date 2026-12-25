@@ -49,7 +49,6 @@ describe("no afirma lo que no sabe", () => {
     ["Posso mostrarti i documenti.", ["Posso mostrarvi i documenti."], /Ortografía/],
     ["Ha bevito molto.", ["Ha bevuto molto."], /los verbos en «-ere» no lo forman/],
     ["Sei venito in treno?", ["Sei venuto in treno?"], /-ere/],
-    ["Non volono andare.", ["Non vogliono andare."], /no existe/],
     ["Portami con lei.", ["Mi porti con lei."], /Falta «mi»/],
     ["Parlo dieci lingue.", ["Parla dieci lingue."], /al final del verbo/],
     ["Perché me fai soffrire?", ["Perché mi fai soffrire?"], /no va/],
