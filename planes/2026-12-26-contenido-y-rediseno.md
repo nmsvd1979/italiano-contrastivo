@@ -23,7 +23,7 @@ Plan detallado de referencia: este archivo (aprobado por el usuario el 2026-12-2
 Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino → lección → ejercicio; barra Camino, Practicar y Progreso; cada módulo es un lugar de Italia con color y dibujo propios; el lugar cobra vida al avanzar; meta semanal que no se pierde; lectura grande y explicaciones en trozos cortos.
 
 ## Preguntas para el usuario
-- (vacío)
+- T15 · ¿Se publica la versión nueva? · subir a `main` la pone en línea.
 
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
@@ -41,8 +41,8 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 | 11 | Lección y ejercicios | StepScreen, ItemRunner, items/, Feedback, RuleCard | 9 | no | pruebas y capturas vistas por el usuario | hecha | Hecho y probado · 9b8a4805; visto y aprobado por el usuario, con letras nuevas en 77cbd504 |
 | 12 | Lectura, diálogos y escucha | ReadingStep, ListeningScreen | 9 | no | pruebas y capturas | hecha | Web 4.170 pruebas y capturas a 375 y 320 px · 49b81ad2 |
 | 13 | Practicar, Progreso, repaso, examen, pareja y ajustes | web/src/ui/ | 10, 11 | no | pruebas y capturas | hecha | Web 4.170 pruebas y capturas a 375 y 320 px · 49b81ad2 |
-| 14 | Revisión completa y arreglos | web/src/ | 10 a 13 | no | recorrido real, `recorrer.py --jugar` en claro, oscuro y 320 px, copia antigua, orientación | en curso | 1.781 pantallas medidas en claro a 375 px y en oscuro a 320 px: quedaban 2 listas de 43 px y una tabla ancha, corregidas. Copia antigua restaurada sin pérdida. Orientación con tres lectores IA: aclaradas luces, plan por partes, cuentas y vuelta. Falta el final del recorrido de A2 y la medición contestando ejercicios |
-| 15 | Publicación y prueba en iPhone | - | 14 | no | permiso; comprobación en línea; iPhone, el usuario | pendiente | |
+| 14 | Revisión completa y arreglos | web/src/ | 10 a 13 | no | recorrido real, `recorrer.py --jugar` en claro, oscuro y 320 px, copia antigua, orientación | hecha | 1.781 pantallas medidas en claro a 375 px y en oscuro a 320 px: quedaban 2 listas de 43 px y una tabla ancha, corregidas. Copia antigua restaurada sin pérdida. Orientación con tres lectores IA: aclaradas luces, plan por partes, cuentas y vuelta. Recorrido hasta el examen A2 y 1.262 pantallas contestando ejercicios: sin fallos |
+| 15 | Publicación y prueba en iPhone | - | 14 | no | permiso; comprobación en línea; iPhone, el usuario | bloqueada | Falta el permiso del usuario para subir |
 
 ## Registro
 - 2026-12-26 11:34 · El usuario aprueba el plan. Se empieza por las tareas 1, 2 y 3. Commit de partida a1480cc5.
@@ -53,3 +53,4 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 - 2026-12-26 16:10 · Tareas 12 y 13 hechas (49b81ad2), sin publicar. Sigue la 14; el recorrido completo del alumno simulado va por el módulo 7, sin fallos.
 - 2026-12-26 16:48 · Recorrido real: A1 completo y su examen aprobado. Hallazgo corregido: el examen de A1 quedaba escondido en un nivel plegado de «Todo el camino».
 - 2026-12-26 17:35 · Recorrido de A2 y su examen completos. Tareas 1 y 5 hechas. De la 14 falta la medición contestando ejercicios.
+- 2026-12-26 18:14 · Tarea 14 hecha. Todo listo en local; espera permiso para publicar.

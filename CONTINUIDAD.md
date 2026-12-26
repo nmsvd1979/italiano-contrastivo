@@ -8,10 +8,11 @@ Registro de avances. Lo más reciente arriba.
 **Diseño:** aprobado por el usuario sobre maqueta; guía en `DESIGN.md`. Cada módulo es una casa y cada lección, una ventana que se enciende al terminarla.
 **Hecho:** barra Camino, Practicar y Progreso. El inicio une el dibujo, el plan de hoy, lo que sigue en el módulo y la meta de 5 días por semana, que no castiga. «Todo el camino» es la calle completa. Pantallas nuevas de módulo, ejercicio, error y cierre de lección. Las direcciones internas y las reglas de avance no cambiaron.
 **Comprobado:** pruebas de la web, tipos, compilación (16,65 MB de 17) y capturas a 375 px y a 320 px, en claro y oscuro. El alumno simulado completa el módulo 1 con el diseño nuevo.
-**Sin comprobar:** iPhone. El recorrido hasta el examen A2 está corriendo.
+**Revisión completa:** el alumno simulado va de cero al examen de A2 (22 módulos, los dos exámenes). Encontró que el examen de A1 quedaba escondido en «Todo el camino»: corregido. 1.781 pantallas medidas en claro (375 px) y oscuro (320 px). Una copia antigua se restaura sin pérdida.
+**Sin comprobar:** iPhone, micrófono y audio.
 **Letras (elegidas por el usuario entre tres opciones):** Newsreader en títulos e italiano; Schibsted Grotesk en español. Salieron Literata, Atkinson y Archivo.
 **Resto de pantallas:** Practicar, Progreso, textos y listas van en filas con líneas, sin tarjetas anidadas (49b81ad2). Web: 4.170 pruebas.
-**Siguiente paso:** tarea 14 (revisión completa) y, con permiso, publicar.
+**Siguiente paso:** publicar con permiso del usuario y prueba en su iPhone.
 
 ## 2026-12-26 (102) — Contenido A1–A2 leído y corregido entero; maquetas del rediseño (sin publicar)
 **Plan:** `planes/2026-12-26-contenido-y-rediseno.md`. Commits locales b5ac452c a 64d16547; **nada subido**.
