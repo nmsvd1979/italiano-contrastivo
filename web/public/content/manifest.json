@@ -193,17 +193,17 @@
     "ERR_CLITIC_DIRECT_INDIRECT": {
       "capsule": true,
       "reason": null,
-      "usable": 50
+      "usable": 72
     },
     "ERR_CLITIC_NE": {
       "capsule": true,
       "reason": null,
-      "usable": 45
+      "usable": 50
     },
     "ERR_COLLOCATION_CALQUE": {
       "capsule": true,
       "reason": null,
-      "usable": 68
+      "usable": 71
     },
     "ERR_COMPARATIVE_DI": {
       "capsule": true,
@@ -253,7 +253,7 @@
     "ERR_FUTURO_RADICE": {
       "capsule": true,
       "reason": null,
-      "usable": 72
+      "usable": 82
     },
     "ERR_GENERE_ES": {
       "capsule": true,
@@ -298,7 +298,7 @@
     "ERR_IMPERFETTO_FORMA": {
       "capsule": true,
       "reason": null,
-      "usable": 43
+      "usable": 56
     },
     "ERR_INDEFINITE_ARTICLE": {
       "capsule": true,
@@ -388,7 +388,7 @@
     "ERR_PP_VS_IMPERFETTO": {
       "capsule": true,
       "reason": null,
-      "usable": 31
+      "usable": 40
     },
     "ERR_PREP_ARTICLE_CONTRACTION": {
       "capsule": true,
@@ -778,17 +778,17 @@
   },
   "levels": {
     "A1": 4146,
-    "A2": 3061,
+    "A2": 3123,
     "B1": 196,
     "B2": 7
   },
   "reviewers": {
-    "llm-audit": 7386,
+    "llm-audit": 7448,
     "me": 24
   },
-  "sentences_used": 6797,
+  "sentences_used": 6859,
   "translation_kind": {
-    "direct": 2627,
-    "llm": 4170
+    "direct": 2636,
+    "llm": 4223
   }
 }

@@ -167,12 +167,12 @@ def test_ningun_calco_aparece_en_el_corpus_validado(parte):
             assert d["it"][c.start:c.end] == c.correct
             frag = d["it"][:c.start] + c.wrong + d["it"][c.end:]
             assert frag not in sentences
-            if c.manual and code in ("ERR_PARTITIVO", "ERR_SAPERE_CONOSCERE", "ERR_CONSONANTE_DOPPIA", "ERR_POSSESSIVE_ARTICLE", "ERR_PIACERE_ACCORDO"):
-                continue   # escritas para esa frase entera: «a lei piace il caffè» es correcta y «lei piace il caffè» no; «so la risposta», «una tazza di tè» y «dei miei genitori» son correctas; «so la sua famiglia» no
+            if c.manual and code in ("ERR_PARTITIVO", "ERR_SAPERE_CONOSCERE", "ERR_CONSONANTE_DOPPIA", "ERR_POSSESSIVE_ARTICLE", "ERR_PIACERE_ACCORDO", "ERR_CLITIC_DIRECT_INDIRECT"):
+                continue   # escritas para esa frase entera: «a lei piace il caffè» es correcta y «lei piace il caffè» no; «so la risposta», «una tazza di tè» y «dei miei genitori» son correctas; «so la sua famiglia» no; «le conosco» vale por «las conozco», y en «Giulia? Le conosco bene» no
             after = re.match(r"\s*\S+", d["it"][c.end:])
             phrase = (c.wrong + (after.group(0) if after else "")).lower()
             if code == "ERR_COLLOCATION_CALQUE":   # «dato una mano» es válido: el calco es el verbo junto a su sustantivo
-                phrase = (c.wrong + re.match(r".*?\b(?:conto|passeggiat[ae]|attenzione)\b", d["it"][c.end:]).group(0)).lower()
+                phrase = (c.wrong + re.match(r".*?\b(?:conto|passeggiat[ae]|attenzione|giro)\b", d["it"][c.end:]).group(0)).lower()
             if code == "ERR_MANCARE" and not c.manual:   # «mi mancano davvero» es válido: el calco es el verbo con el determinante que fija el número
                 phrase = (c.wrong + re.match(r"(?:\s+(?:molto|tanto|davvero|ancora))?\s+\S+", d["it"][c.end:]).group(0)).lower()
             if code == "ERR_ESSERE_STARE" and not c.manual:  # el calco es stare + (adverbio) + adjetivo: «sta già dormendo» es válido, «sta già sposata» no

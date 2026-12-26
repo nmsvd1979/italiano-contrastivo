@@ -74,7 +74,7 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_CLITIC_CI": (("ci vuole", r"«ci v(?:uol|orr)\w+»"), ("ci vogliono", _w("ci vogliono")), ("ci metto", r"«ci mett\w+»"), ("ci vado", _w("ci vado", "ci va")), ("ci penso", _w("ci penso", "ci pensi")), ("me ne vado", _w("me ne vado"))),
     "ERR_OPINIONE": (("secondo me", _w("secondo me")), ("secondo te", _w("secondo te")), ("d'accordo", r"d'accordo»"), ("penso di sì", r"«di (?:sì|no)»"), ("penso di", _w("penso di"))),
     "ERR_SUBORDINATE": (("non so perché", r"\b(?:so|sai|sa) «perché»"), ("perché", _w("perché")), ("per + infinitivo", r"«per» \w+(?:are|ere|ire)\b"), ("per questo", _w("per questo"))),
-    "ERR_COLLOCATION_CALQUE": (("rendersi conto", r"«(?:res[oaie]|rend\w+)» conto"), ("fare una passeggiata", r"«\w+» una passeggiata"), ("fare attenzione", r"«\w+» (?:più )?attenzione")),
+    "ERR_COLLOCATION_CALQUE": (("rendersi conto", r"«(?:res[oaie]|rend\w+)» conto"), ("fare una passeggiata", r"«\w+» una passeggiata"), ("fare attenzione", r"«\w+» (?:più )?attenzione"), ("fare un giro", r"«\w+» un giro")),
     "ERR_MANCARE": (("mi manchi, ti manco", r"«(?:mi )?manchi»|«mancate»|«ti manco»"), ("manca", _w("manca")), ("mancano", _w("mancano"))),
     "ERR_CONDIZIONALE_PERSONA": (("vorrei", _w("vorrei")), ("dovresti", _w("dovresti")), ("vorrebbe", _w("vorrebbe")), ("potrebbe", _w("potrebbe")), ("vorremmo", _w("vorremmo", "dovremmo")), ("dovreste", _w("dovreste", "vorreste")), ("dovrebbero", _w("dovrebbero", "vorrebbero"))),
     "ERR_SAPERE_CONOSCERE": (("ho conosciuto", _w("conosciuto")), ("sapere", r"«s(?:o|ai|a|app\w+|anno|apev\w+|apete)»"), ("conoscere", r"«conosc\w+»")),
@@ -89,7 +89,13 @@ PROMISED: dict[str, tuple[tuple[str, str], ...]] = {
     "ERR_STARE_PER": (("ustedes", _w("state", "stavate per")),),
     "ERR_CLITICO_POSIZIONE": (("cerco di farlo", r"«(?:di|a) \w+r(?:mi|ti|lo|la|ci|vi)»"),),
     "ERR_PP_AUSILIARE": (("è rimasto", r"«(?:è|sono) rimast\w»"), ("mi è piaciuto", r"«[mt]i è piaciut\w»"), ("ho camminato", r"«\w+ (?:camminat|viaggiat)\w»")),
-    "ERR_CLITIC_NE": (("non ne ho nessuno", r"«ne ho» nessun"),),
+    "ERR_CLITIC_NE": (("non ne ho nessuno", r"«ne ho» nessun"), ("ne ho comprate tre", r"(?i)«ne ho \w+[ie]»"), ("ne prendo sei", r"(?i)«ne prendo»")),
+    # Tablas que enseñaban más de lo que se practicaba (ronda 21, docs/loop/ronda-21-profesor.md, I5).
+    "ERR_CLITIC_DIRECT_INDIRECT": (("gli / le telefono", r"(?i)«(?:gli|le)» telefon"), ("gli / le dico, chiedo, rispondo, scrivo", r"(?i)«(?:gli|le)» (?:dic|chied|rispond|scriv)"), ("gli ho dato, le ho mandato", r"(?i)«(?:gli|le) h[oa] \w+»"),
+                                   ("la vedo", r"(?i)«la» (?:ved|chiam|conosc|ringrazi)"), ("li vedo", r"(?i)«li» (?:ved|aiut|conosc)"), ("le vedo (las)", r"(?i)«le» (?:ved|conosc)")),
+    "ERR_IMPERFETTO_FORMA": (("tu", r"(?i)«\w+avi»|\btu «eri»"), ("noi", r"(?i)«(?:\w+[aei]vamo|eravamo)»"), ("voi", r"(?i)«(?:\w+[aei]vate|eravate)»"), ("loro", r"(?i)«(?:\w+[aei]vano|erano)»")),
+    "ERR_FUTURO_RADICE": (("verrò", r"(?i)«verr\w+»"), ("vorrò", r"(?i)«vorr(?:ò|ai|à|emo|ete|anno)»"), ("farò", r"(?i)«far(?:ò|ai|à|emo|ete|anno)»"), ("saprò, vedrò", r"(?i)«(?:sapr|vedr)\w+»")),
+    "ERR_PP_VS_IMPERFETTO": (("costumbre", r"(?i)di solito.*«\w+(?:avo|avamo)»"), ("cómo era", r"(?i)«(?:era|ero|erano|aveva|avevo)»")),
     "ERR_VOC_FALSI_CITTA": _each("pronto", "presto", "ufficio", "incinta", "fabbrica", "fattoria") + (("salire", _w("salire", "saliamo")), ("fermare / firmare", _w("ferma", "si ferma", "firmi", "firmato"))),
     "ERR_VOC_VIAGGIO": _each("prenotare", "ostello", "guasto", "l'arrivo"),
     "ERR_VOC_CARATTERE": (("straniero/a", _w("straniero", "straniera")), ("vicina", _w("vicina"))),
@@ -113,7 +119,7 @@ _COMPILED = {code: tuple((name, re.compile(rx)) for name, rx in forms) for code,
 
 # Lecciones cuya lista de arriba son solo las filas menos frecuentes de la tabla: los ejemplos del comienzo empiezan por lo básico («apri»), no por ellas («di'»).
 TABLE_ROWS = frozenset({"ERR_VOC_DENARO", "ERR_VOC_CLIMA", "ERR_VOC_INTERROG", "ERR_VOC_SALUTE", "ERR_VOC_FALSI_CASA", "ERR_VOC_QUANTITA", "ERR_VOC_AGGETTIVI", "ERR_VOC_COLORI", "ERR_VOC_NUMERI", "ERR_VOC_IGIENE", "ERR_VOC_EMOZIONI", "ERR_VOC_IMPIEGO", "ERR_CHIAMARSI", "ERR_PLURAL_FORMA", "ERR_CLITICO_MI_TI", "ERR_IMPERATIVO_FORMA", "ERR_IMPERATIVO_NEG", "ERR_IMPERATIVO_VOI", "ERR_DOVERE_PASSATO", "ERR_PRIMA_DI",
-                        "ERR_COMPARATIVO_IRREG", "ERR_INDEFINITI", "ERR_SE_SI", "ERR_BISOGNA", "ERR_STARE_PER", "ERR_CLITICO_POSIZIONE", "ERR_PP_AUSILIARE", "ERR_CLITIC_NE"})
+                        "ERR_COMPARATIVO_IRREG", "ERR_INDEFINITI", "ERR_SE_SI", "ERR_BISOGNA", "ERR_STARE_PER", "ERR_CLITICO_POSIZIONE", "ERR_PP_AUSILIARE", "ERR_CLITIC_NE", "ERR_CLITIC_DIRECT_INDIRECT", "ERR_IMPERFETTO_FORMA", "ERR_FUTURO_RADICE", "ERR_PP_VS_IMPERFETTO"})
 
 
 def promised_form(code: str, it: str) -> str | None:

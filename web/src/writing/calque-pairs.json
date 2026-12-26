@@ -3650,6 +3650,11 @@
     "wrong": "Da Roma in Napoli ci vogliono due ore."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Dormivo quando è arrivato Paolo.",
+    "wrong": "Dormivo quando ha arrivato Paolo."
+  },
+  {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Sei gelosa del mio amico?",
     "wrong": "Sei gelosa di il mio amico?"
@@ -3740,6 +3745,11 @@
     "wrong": "Il bar è di fronte a il cinema."
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Mentre cenavamo, è arrivato Marco.",
+    "wrong": "Mentre cenavamo, ha arrivato Marco."
+  },
+  {
     "code": "ERR_POSSESSIVE_ARTICLE",
     "correct": "Prenda, signora, la sua borsa.",
     "wrong": "Prenda, signora, sua borsa."
@@ -3758,6 +3768,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Oggi vedo Marco al lavoro.",
     "wrong": "Oggi vedo Marco a il lavoro."
+  },
+  {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Avevo sei anni quando è nata mia sorella.",
+    "wrong": "Avevo sei anni quando ha nata mia sorella."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
@@ -3783,6 +3798,11 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "Quanti libri leggi? Ne leggo uno al mese.",
     "wrong": "Quanti libri leggi? Ne leggo uno a il mese."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Vuoi delle mele? Sì, ne prendo due.",
+    "wrong": "Vuoi di le mele? Sì, ne prendo due."
   },
   {
     "code": "ERR_COMPARATIVE_DI",
@@ -3880,6 +3900,11 @@
     "wrong": "Oggi aspetti a Franco?"
   },
   {
+    "code": "ERR_AUX_ESSERE",
+    "correct": "Erano le otto quando siamo usciti.",
+    "wrong": "Erano le otto quando abbiamo usciti."
+  },
+  {
     "code": "ERR_PERSONAL_A",
     "correct": "Lei ama Matteo da due anni.",
     "wrong": "Lei ama a Matteo da due anni."
@@ -3898,6 +3923,11 @@
     "code": "ERR_PERSONAL_A",
     "correct": "Ho salutato Anna in corridoio.",
     "wrong": "Ho salutato a Anna in corridoio."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Domani vedrò Anna alla stazione.",
+    "wrong": "Domani vedrò Anna a la stazione."
   },
   {
     "code": "ERR_TENERE_AVERE",
@@ -3973,6 +4003,16 @@
     "code": "ERR_PREP_ARTICLE_CONTRACTION",
     "correct": "La copertina del libro è rossa.",
     "wrong": "La copertina di il libro è rossa."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Di solito la domenica mangiavamo dalla nonna.",
+    "wrong": "Di solito la domenica mangiavamo da la nonna."
+  },
+  {
+    "code": "ERR_PREP_ARTICLE_CONTRACTION",
+    "correct": "Verranno tutti alla festa.",
+    "wrong": "Verranno tutti a la festa."
   },
   {
     "code": "ERR_PREP_ARTICLE_CONTRACTION",

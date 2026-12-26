@@ -84,17 +84,17 @@
       },
       {
         "answers": [
-          "giovane"
+          "Parigi"
         ],
-        "hint_es": "Su tía parece joven.",
-        "id": "it_cloze_s_1078515_ERR_C_G_PALATAL",
+        "hint_es": "Voy a París mañana.",
+        "id": "it_cloze_s_13267986_ERR_C_G_PALATAL",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1078515",
+        "sentence_id": "s_13267986",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
-        "text": "Sua zia sembra ___.",
+        "text": "Vado a ___ domani.",
         "type": "cloze"
       },
       {
@@ -129,17 +129,18 @@
       },
       {
         "answers": [
-          "giorno"
+          "Dodici",
+          "Il dodici"
         ],
-        "hint_es": "¿Qué hago todo el día?",
-        "id": "it_cloze_s_1321950_ERR_C_G_PALATAL",
+        "hint_es": "Doce es un número par.",
+        "id": "it_cloze_s_544917_ERR_C_G_PALATAL",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1321950",
+        "sentence_id": "s_544917",
         "target_error_codes": [
           "ERR_C_G_PALATAL"
         ],
-        "text": "Cosa faccio tutto il ___?",
+        "text": "___ è un numero pari.",
         "type": "cloze"
       }
     ],
@@ -13765,23 +13766,29 @@
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_3322075_ERR_CLITIC_DIRECT_INDIRECT",
+        "id": "it_choice_s_1098236_ERR_CLITIC_DIRECT_INDIRECT",
         "options": [
-          {
-            "correct": true,
-            "text": "Lo conosce Tom?"
-          },
           {
             "correct": false,
             "distractor_kind": "l1_calque",
             "error_code": "ERR_CLITIC_DIRECT_INDIRECT",
-            "text": "Gli conosce Tom?"
+            "text": "La piace il tè?"
+          },
+          {
+            "correct": true,
+            "text": "Le piace il tè?"
+          },
+          {
+            "correct": false,
+            "distractor_kind": "l1_calque",
+            "error_code": "ERR_PAROLA_SPAGNOLA",
+            "text": "Le piace el tè?"
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3322075",
+        "sentence_id": "s_1098236",
         "target_error_codes": [
           "ERR_CLITIC_DIRECT_INDIRECT"
         ],
@@ -13792,27 +13799,27 @@
           [
             "spesso",
             "lo",
-            "vede"
+            "vedi"
           ]
         ],
         "answer": [
           "lo",
-          "vede",
+          "vedi",
           "spesso"
         ],
         "end": "?",
-        "id": "it_reorder_s_3758616_ERR_CLITIC_DIRECT_INDIRECT",
-        "prompt_es": "Ordena las palabras: «¿Lo ve a menudo?»",
+        "id": "it_reorder_s_3758615_ERR_CLITIC_DIRECT_INDIRECT",
+        "prompt_es": "Ordena las palabras: «¿Lo ves a menudo?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3758616",
+        "sentence_id": "s_3758615",
         "target_error_codes": [
           "ERR_CLITIC_DIRECT_INDIRECT"
         ],
         "tokens": [
-          "spesso",
           "lo",
-          "vede"
+          "spesso",
+          "vedi"
         ],
         "type": "reorder"
       }
@@ -14528,50 +14535,44 @@
       },
       {
         "answer": [
-          "sarà",
-          "qui",
-          "presto"
+          "farò",
+          "come",
+          "dici"
         ],
         "end": ".",
-        "id": "it_reorder_s_1020342_ERR_FUTURO_RADICE",
-        "prompt_es": "Ordena las palabras: «Él estará pronto aquí.»",
+        "id": "it_reorder_s_626465_ERR_FUTURO_RADICE",
+        "prompt_es": "Ordena las palabras: «Haré como dices.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1020342",
+        "sentence_id": "s_626465",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
         "tokens": [
-          "qui",
-          "presto",
-          "sarà"
+          "come",
+          "farò",
+          "dici"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_399671_ERR_FUTURO_RADICE",
+        "id": "it_choice_s_1020342_ERR_FUTURO_RADICE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_FUTURO_RADICE",
-            "text": "Anderai in treno?"
+            "text": "Esserà qui presto."
           },
           {
             "correct": true,
-            "text": "Andrai in treno?"
-          },
-          {
-            "correct": false,
-            "distractor_kind": "l1_calque",
-            "error_code": "ERR_PAROLA_SPAGNOLA",
-            "text": "Andrai en treno?"
+            "text": "Sarà qui presto."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en la forma del verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_399671",
+        "sentence_id": "s_1020342",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
@@ -14579,38 +14580,38 @@
       },
       {
         "answers": [
-          "avrà"
+          "faremo"
         ],
-        "hint_es": "Marie tendrá hambre.",
-        "id": "it_cloze_s_4237589_ERR_FUTURO_RADICE",
+        "hint_es": "¿Qué haremos?",
+        "id": "it_cloze_s_1998941_ERR_FUTURO_RADICE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_4237589",
+        "sentence_id": "s_1998941",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
-        "text": "Marie ___ fame.",
+        "text": "Che cosa ___?",
         "type": "cloze"
       },
       {
         "answer": [
-          "sarai",
-          "mio",
-          "genero"
+          "andrai",
+          "in",
+          "treno"
         ],
-        "end": ".",
-        "id": "it_reorder_s_949665_ERR_FUTURO_RADICE",
-        "prompt_es": "Ordena las palabras: «Serás mi yerno.»",
+        "end": "?",
+        "id": "it_reorder_s_399671_ERR_FUTURO_RADICE",
+        "prompt_es": "Ordena las palabras: «¿Irás en tren?»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_949665",
+        "sentence_id": "s_399671",
         "target_error_codes": [
           "ERR_FUTURO_RADICE"
         ],
         "tokens": [
-          "genero",
-          "mio",
-          "sarai"
+          "in",
+          "treno",
+          "andrai"
         ],
         "type": "reorder"
       }
@@ -15048,42 +15049,40 @@
       },
       {
         "answers": [
-          "ero"
+          "Avevamo"
         ],
-        "hint_es": "Yo era más flexible.",
-        "id": "it_cloze_s_1438621_ERR_IMPERFETTO_FORMA",
+        "hint_es": "Teníamos un gato.",
+        "id": "it_cloze_s_3815589_ERR_IMPERFETTO_FORMA",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_1438621",
+        "sentence_id": "s_3815589",
         "target_error_codes": [
           "ERR_IMPERFETTO_FORMA"
         ],
-        "text": "Io ___ più flessibile.",
+        "text": "___ un gatto.",
         "type": "cloze"
       },
       {
         "answer": [
           "io",
-          "avevo",
-          "bisogno",
-          "di",
-          "spazio"
+          "ero",
+          "in",
+          "montagna"
         ],
         "end": ".",
-        "id": "it_reorder_s_2437014_ERR_IMPERFETTO_FORMA",
-        "prompt_es": "Ordena las palabras: «Yo necesitaba espacio.»",
+        "id": "it_reorder_s_1923128_ERR_IMPERFETTO_FORMA",
+        "prompt_es": "Ordena las palabras: «Yo estaba en las montañas.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_2437014",
+        "sentence_id": "s_1923128",
         "target_error_codes": [
           "ERR_IMPERFETTO_FORMA"
         ],
         "tokens": [
-          "spazio",
-          "di",
+          "ero",
           "io",
-          "bisogno",
-          "avevo"
+          "montagna",
+          "in"
         ],
         "type": "reorder"
       }
@@ -15947,79 +15946,84 @@
       },
       {
         "answers": [
-          "ho sentito",
-          "ho udito"
+          "aveva"
         ],
-        "hint_es": "De repente oí un grito.",
-        "id": "it_cloze_s_616997_ERR_PP_VS_IMPERFETTO",
+        "hint_es": "La casa era pequeña y tenía un jardín.",
+        "id": "it_cloze_a_966d7b06_ERR_PP_VS_IMPERFETTO",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_616997",
+        "sentence_id": "a_966d7b06",
         "target_error_codes": [
           "ERR_PP_VS_IMPERFETTO"
         ],
-        "text": "All'improvviso ___ un urlo.",
+        "text": "La casa era piccola e ___ un giardino.",
         "type": "cloze"
       },
       {
         "alt_answers": [
           [
-            "all'improvviso",
-            "il",
-            "tempo",
-            "è",
-            "cambiato"
+            "andavo",
+            "a",
+            "scuola",
+            "a",
+            "piedi",
+            "di",
+            "solito"
           ]
         ],
         "answer": [
-          "il",
-          "tempo",
-          "è",
-          "cambiato",
-          "all'improvviso"
+          "di",
+          "solito",
+          "andavo",
+          "a",
+          "scuola",
+          "a",
+          "piedi"
         ],
         "end": ".",
-        "id": "it_reorder_s_6631430_ERR_PP_VS_IMPERFETTO",
-        "prompt_es": "Ordena las palabras: «El tiempo cambió de repente.»",
+        "id": "it_reorder_a_53bf401f_ERR_PP_VS_IMPERFETTO",
+        "prompt_es": "Ordena las palabras: «Normalmente iba a la escuela a pie.»",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_6631430",
+        "sentence_id": "a_53bf401f",
         "target_error_codes": [
           "ERR_PP_VS_IMPERFETTO"
         ],
         "tokens": [
-          "all'improvviso",
-          "il",
-          "è",
-          "tempo",
-          "cambiato"
+          "piedi",
+          "solito",
+          "scuola",
+          "a",
+          "andavo",
+          "a",
+          "di"
         ],
         "type": "reorder"
       },
       {
-        "id": "it_choice_s_3512161_ERR_PP_VS_IMPERFETTO",
+        "id": "it_choice_s_616997_ERR_PP_VS_IMPERFETTO",
         "options": [
           {
-            "correct": false,
-            "distractor_kind": "tense_mismatch",
-            "error_code": "ERR_PP_VS_IMPERFETTO",
-            "text": "Il palazzo crollava all'improvviso."
+            "correct": true,
+            "text": "All'improvviso ho sentito un urlo."
           },
           {
             "correct": false,
             "distractor_kind": "morphological",
             "error_code": "ERR_PREP_ARTICLE_CONTRACTION",
-            "text": "Il palazzo è crollato a l'improvviso."
+            "text": "A l'improvviso ho sentito un urlo."
           },
           {
-            "correct": true,
-            "text": "Il palazzo è crollato all'improvviso."
+            "correct": false,
+            "distractor_kind": "tense_mismatch",
+            "error_code": "ERR_PP_VS_IMPERFETTO",
+            "text": "All'improvviso sentivo un urlo."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el tiempo del verbo.",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3512161",
+        "sentence_id": "s_616997",
         "target_error_codes": [
           "ERR_PP_VS_IMPERFETTO"
         ],
@@ -16027,62 +16031,48 @@
       },
       {
         "answers": [
-          "sono diventato"
+          "è cambiato"
         ],
-        "hint_es": "De repente me volví afortunado.",
-        "id": "it_cloze_s_714001_ERR_PP_VS_IMPERFETTO",
+        "hint_es": "El tiempo cambió de repente.",
+        "id": "it_cloze_s_6631430_ERR_PP_VS_IMPERFETTO",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "s_6631430",
+        "target_error_codes": [
+          "ERR_PP_VS_IMPERFETTO"
+        ],
+        "text": "Il tempo ___ all'improvviso.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "sono",
+            "diventato",
+            "fortunato",
+            "all'improvviso"
+          ]
+        ],
+        "answer": [
+          "all'improvviso",
+          "sono",
+          "diventato",
+          "fortunato"
+        ],
+        "end": ".",
+        "id": "it_reorder_s_714001_ERR_PP_VS_IMPERFETTO",
+        "prompt_es": "Ordena las palabras: «De repente me volví afortunado.»",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "s_714001",
         "target_error_codes": [
           "ERR_PP_VS_IMPERFETTO"
         ],
-        "text": "All'improvviso ___ fortunato.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "il",
-            "cielo",
-            "all'improvviso",
-            "è",
-            "diventato",
-            "scuro"
-          ],
-          [
-            "il",
-            "cielo",
-            "è",
-            "diventato",
-            "scuro",
-            "all'improvviso"
-          ]
-        ],
-        "answer": [
-          "all'improvviso",
-          "il",
-          "cielo",
-          "è",
-          "diventato",
-          "scuro"
-        ],
-        "end": ".",
-        "id": "it_reorder_s_714560_ERR_PP_VS_IMPERFETTO",
-        "prompt_es": "Ordena las palabras: «De repente el cielo se oscureció.»",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "s_714560",
-        "target_error_codes": [
-          "ERR_PP_VS_IMPERFETTO"
-        ],
         "tokens": [
-          "all'improvviso",
-          "cielo",
           "diventato",
-          "il",
-          "scuro",
-          "è"
+          "sono",
+          "all'improvviso",
+          "fortunato"
         ],
         "type": "reorder"
       }
@@ -16417,62 +16407,54 @@
       },
       {
         "answers": [
-          "verrà",
-          "arriva",
-          "arriverà"
+          "vedrò"
         ],
-        "hint_es": "Cuando llegue el verano, haremos un viaje.",
-        "id": "it_cloze_a_cca8ae5f_ERR_QUANDO_FUTURO",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "a_cca8ae5f",
-        "target_error_codes": [
-          "ERR_QUANDO_FUTURO"
-        ],
-        "text": "Quando ___ l'estate, faremo un viaggio.",
-        "type": "cloze"
-      },
-      {
-        "alt_answers": [
-          [
-            "le",
-            "darò",
-            "il",
-            "tuo",
-            "regalo",
-            "quando",
-            "vedrò",
-            "Marta,"
-          ]
-        ],
-        "answer": [
-          "quando",
-          "vedrò",
-          "Marta,",
-          "le",
-          "darò",
-          "il",
-          "tuo",
-          "regalo"
-        ],
-        "end": ".",
-        "id": "it_reorder_a_da8d63dc_ERR_QUANDO_FUTURO",
-        "prompt_es": "Ordena las palabras: «Cuando vea a Marta, le daré tu regalo.»",
+        "hint_es": "Cuando vea a Marta, le daré tu regalo.",
+        "id": "it_cloze_a_da8d63dc_ERR_QUANDO_FUTURO",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_da8d63dc",
         "target_error_codes": [
           "ERR_QUANDO_FUTURO"
         ],
+        "text": "Quando ___ Marta, le darò il tuo regalo.",
+        "type": "cloze"
+      },
+      {
+        "alt_answers": [
+          [
+            "ditegli",
+            "di",
+            "chiamarmi",
+            "quando",
+            "vedrete",
+            "Paolo,"
+          ]
+        ],
+        "answer": [
+          "quando",
+          "vedrete",
+          "Paolo,",
+          "ditegli",
+          "di",
+          "chiamarmi"
+        ],
+        "end": ".",
+        "id": "it_reorder_a_484f4574_ERR_QUANDO_FUTURO",
+        "prompt_es": "Ordena las palabras: «Cuando vean a Paolo, díganle que me llame.»",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_484f4574",
+        "target_error_codes": [
+          "ERR_QUANDO_FUTURO"
+        ],
         "tokens": [
-          "Marta,",
-          "il",
-          "darò",
-          "le",
-          "tuo",
-          "vedrò",
-          "regalo",
-          "quando"
+          "quando",
+          "chiamarmi",
+          "di",
+          "ditegli",
+          "vedrete",
+          "Paolo,"
         ],
         "type": "reorder"
       }
@@ -18640,15 +18622,15 @@
         "answers": [
           "fare"
         ],
-        "hint_es": "¿Va a dar un paseo?",
-        "id": "it_cloze_s_3967015_ERR_COLLOCATION_CALQUE",
+        "hint_es": "¿Vas a dar un paseo?",
+        "id": "it_cloze_s_3967014_ERR_COLLOCATION_CALQUE",
         "requires_server": false,
         "review_status": "validated",
-        "sentence_id": "s_3967015",
+        "sentence_id": "s_3967014",
         "target_error_codes": [
           "ERR_COLLOCATION_CALQUE"
         ],
-        "text": "Sta andando a ___ una passeggiata?",
+        "text": "Stai andando a ___ una passeggiata?",
         "type": "cloze"
       },
       {
@@ -21365,26 +21347,64 @@
     "id": "cap_err_clitic_ne",
     "retrieval": [
       {
-        "id": "it_choice_a_3ca33d4e_ERR_CLITIC_NE",
+        "id": "it_choice_a_dbb942e5_ERR_CLITIC_NE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_NE",
-            "text": "Quante zie hai? Ho tre."
+            "text": "Hai soldi? Ho pochi."
           },
           {
             "correct": true,
-            "text": "Quante zie hai? Ne ho tre."
+            "text": "Hai soldi? Ne ho pochi."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_dbb942e5",
+        "target_error_codes": [
+          "ERR_CLITIC_NE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Ne ho"
+        ],
+        "hint_es": "¿Cuántas tías tienes? Tengo tres.",
+        "id": "it_cloze_a_3ca33d4e_ERR_CLITIC_NE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_3ca33d4e",
         "target_error_codes": [
           "ERR_CLITIC_NE"
         ],
+        "text": "Quante zie hai? ___ tre.",
+        "type": "cloze"
+      },
+      {
+        "id": "it_choice_a_6ed039d6_ERR_CLITIC_NE",
+        "options": [
+          {
+            "correct": true,
+            "text": "Quante camere hai? Ne ho tre."
+          },
+          {
+            "correct": false,
+            "distractor_kind": "omission",
+            "error_code": "ERR_CLITIC_NE",
+            "text": "Quante camere hai? Ho tre."
+          }
+        ],
+        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_6ed039d6",
+        "target_error_codes": [
+          "ERR_CLITIC_NE"
+        ],
         "type": "choice_l1_distractor"
       },
       {
@@ -21392,93 +21412,53 @@
           "Ne ho",
           "Io ne ho"
         ],
-        "hint_es": "¿Tienes boletos? Tengo pocos.",
-        "id": "it_cloze_a_0b3936f8_ERR_CLITIC_NE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "a_0b3936f8",
-        "target_error_codes": [
-          "ERR_CLITIC_NE"
-        ],
-        "text": "Hai biglietti? ___ pochi.",
-        "type": "cloze"
-      },
-      {
-        "id": "it_choice_a_b24bbaca_ERR_CLITIC_NE",
-        "options": [
-          {
-            "correct": true,
-            "text": "Quante cugine hai? Ne ho tre."
-          },
-          {
-            "correct": false,
-            "distractor_kind": "omission",
-            "error_code": "ERR_CLITIC_NE",
-            "text": "Quante cugine hai? Ho tre."
-          }
-        ],
-        "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
+        "hint_es": "¿Cuántas primas tienes? Tengo tres.",
+        "id": "it_cloze_a_b24bbaca_ERR_CLITIC_NE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_b24bbaca",
         "target_error_codes": [
           "ERR_CLITIC_NE"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Ne ho",
-          "Io ne ho"
-        ],
-        "hint_es": "¿Cuántos bolígrafos tienes? Tengo diez.",
-        "id": "it_cloze_a_5a02cda9_ERR_CLITIC_NE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "a_5a02cda9",
-        "target_error_codes": [
-          "ERR_CLITIC_NE"
-        ],
-        "text": "Quante penne hai? ___ dieci.",
+        "text": "Quante cugine hai? ___ tre.",
         "type": "cloze"
       },
       {
-        "id": "it_choice_a_7e71d5f7_ERR_CLITIC_NE",
+        "id": "it_choice_a_5da790f8_ERR_CLITIC_NE",
         "options": [
           {
             "correct": false,
             "distractor_kind": "omission",
             "error_code": "ERR_CLITIC_NE",
-            "text": "Quante sorelle hai? Ho una."
+            "text": "Quanti amici hai? Ho molti."
           },
           {
             "correct": true,
-            "text": "Quante sorelle hai? Ne ho una."
+            "text": "Quanti amici hai? Ne ho molti."
           }
         ],
         "prompt_es": "¿Cuál es la frase correcta en italiano? Fíjate en el pronombre.",
+        "requires_server": false,
+        "review_status": "validated",
+        "sentence_id": "a_5da790f8",
+        "target_error_codes": [
+          "ERR_CLITIC_NE"
+        ],
+        "type": "choice_l1_distractor"
+      },
+      {
+        "answers": [
+          "Ne ho"
+        ],
+        "hint_es": "¿Cuántas hermanas tienes? Tengo una.",
+        "id": "it_cloze_a_7e71d5f7_ERR_CLITIC_NE",
         "requires_server": false,
         "review_status": "validated",
         "sentence_id": "a_7e71d5f7",
         "target_error_codes": [
           "ERR_CLITIC_NE"
         ],
-        "type": "choice_l1_distractor"
-      },
-      {
-        "answers": [
-          "Ne ho",
-          "Io ne ho"
-        ],
-        "hint_es": "¿Cuántos tíos tienes? Tengo cuatro.",
-        "id": "it_cloze_a_d52a9539_ERR_CLITIC_NE",
-        "requires_server": false,
-        "review_status": "validated",
-        "sentence_id": "a_d52a9539",
-        "target_error_codes": [
-          "ERR_CLITIC_NE"
-        ],
-        "text": "Quanti zii hai? ___ quattro.",
+        "text": "Quante sorelle hai? ___ una.",
         "type": "cloze"
       }
     ],
@@ -21488,15 +21468,13 @@
     ],
     "trigger": {
       "accepted_it": [
-        "Hai soldi? Ne ho pochi.",
-        "Hai dei soldi? Ne ho pochi.",
-        "Hai denaro? Ne ho poco."
+        "Le uova? Ne prendo sei."
       ],
-      "id": "it_translate_a_dbb942e5_ERR_CLITIC_NE",
+      "id": "it_translate_a_a705d3da_ERR_CLITIC_NE",
       "requires_server": false,
       "review_status": "validated",
-      "sentence_id": "a_dbb942e5",
-      "source_es": "¿Tienes dinero? Tengo poco.",
+      "sentence_id": "a_a705d3da",
+      "source_es": "¿Los huevos? Llevo seis.",
       "target_error_codes": [
         "ERR_CLITIC_NE"
       ],

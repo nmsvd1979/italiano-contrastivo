@@ -58041,6 +58041,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8a8e63717df0",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Marta? Hace mucho que la conozco.",
+    "es_author": "IA (Claude)",
+    "id": "a_0232dd68",
+    "it": "Marta? La conosco da molto tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Hai libri in italiano? Sì, ne ho molti."
     ],
@@ -58068,6 +58080,18 @@
     "es_author": "IA (Claude)",
     "id": "a_02559005",
     "it": "Ci vuole un'ora e mezza per arrivare al lago.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6c257ef0c429",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Los veo todos los días.",
+    "es_author": "IA (Claude)",
+    "id": "a_028ae9b6",
+    "it": "Li vedo ogni giorno.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -58456,6 +58480,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d3c4ae600896",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Los niños querrán un helado.",
+    "es_author": "IA (Claude)",
+    "id": "a_161da352",
+    "it": "I bambini vorranno un gelato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Abbiamo letto insieme il giornale."
     ],
@@ -58648,6 +58684,18 @@
     "es_author": "IA (Claude)",
     "id": "a_1f5f04f9",
     "it": "Quando sarai a Roma, visita il Colosseo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "6e1c85b4e07f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "A él no le digo nada.",
+    "es_author": "IA (Claude)",
+    "id": "a_20491958",
+    "it": "Non gli dico niente.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -58885,6 +58933,18 @@
     "es_author": "IA (Claude)",
     "id": "a_2a37b288",
     "it": "Hai visto Giulia stamattina?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a097e991652f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Ustedes hablaban italiano en casa?",
+    "es_author": "IA (Claude)",
+    "id": "a_2a586075",
+    "it": "Voi parlavate italiano a casa?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -59129,6 +59189,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e41e3c5f1332",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Las veo todos los sábados.",
+    "es_author": "IA (Claude)",
+    "id": "a_360cd907",
+    "it": "Le vedo ogni sabato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c66155e73c32",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -59275,6 +59347,18 @@
     "es_author": "IA (Claude)",
     "id": "a_3b660a10",
     "it": "Senta, dottore, mi fa male la testa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5b4f3cc65d3f",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Ustedes ya estaban en la cama.",
+    "es_author": "IA (Claude)",
+    "id": "a_3c69848a",
+    "it": "Voi eravate già a letto.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -59659,6 +59743,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c38f0bdf3068",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Mi madre? La llamo después de cenar.",
+    "es_author": "IA (Claude)",
+    "id": "a_4b6e291d",
+    "it": "Mia madre? La chiamo dopo cena.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "055d065c41c7",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "A él le pediré un favor.",
+    "es_author": "IA (Claude)",
+    "id": "a_4b95a559",
+    "it": "Gli chiederò un favore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "f9c9780f1e7a",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -59759,6 +59867,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "50442eea5cea",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Tú jugabas al fútbol de niño?",
+    "es_author": "IA (Claude)",
+    "id": "a_5290dd59",
+    "it": "Tu giocavi a calcio da bambino?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "8864e31a4625",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -59766,6 +59886,18 @@
     "es_author": "IA (Claude)",
     "id": "a_530ca7a6",
     "it": "Nel vecchio lavoro bisognava indossare la divisa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5eebd8275d1c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Normalmente iba a la escuela a pie.",
+    "es_author": "IA (Claude)",
+    "id": "a_53bf401f",
+    "it": "Di solito andavo a scuola a piedi.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -60049,6 +60181,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c3e2536d47f0",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Señora, la llamo más tarde. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_5fadbd1e",
+    "it": "Signora, Le telefono più tardi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Siamo dovute andare via.",
       "Abbiamo dovuto andare via.",
@@ -60061,6 +60205,18 @@
     "es_author": "IA (Claude)",
     "id": "a_5ff84894",
     "it": "Siamo dovuti andare via.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "eb2c915054d6",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Dormía cuando llegó Paolo.",
+    "es_author": "IA (Claude)",
+    "id": "a_6150c9f5",
+    "it": "Dormivo quando è arrivato Paolo.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -60137,6 +60293,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "27b7abf18410",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Los ayudo a menudo.",
+    "es_author": "IA (Claude)",
+    "id": "a_66d47a97",
+    "it": "Li aiuto spesso.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Penso di andare in spiaggia domani.",
       "Domani penso di andare al mare."
@@ -60207,6 +60375,18 @@
     "es_author": "IA (Claude)",
     "id": "a_69f95378",
     "it": "Quante amiche hai? Ne ho molte.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "2ed4d5cea84c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "La llamo mañana. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_6a43a3cc",
+    "it": "Le telefono domani.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -60467,6 +60647,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "bf805be56731",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Nadie querrá salir con esta lluvia.",
+    "es_author": "IA (Claude)",
+    "id": "a_72450546",
+    "it": "Nessuno vorrà uscire con questa pioggia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Quanto tempo ci vuole da qui alla stazione?",
       "Quanto ci si mette da qui alla stazione?",
@@ -60567,6 +60759,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "6e52e865ddec",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Las conozco a todas.",
+    "es_author": "IA (Claude)",
+    "id": "a_7d82a715",
+    "it": "Le conosco tutte.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "76ccbf19f8f0",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -60642,6 +60846,18 @@
     "es_author": "IA (Claude)",
     "id": "a_80754a20",
     "it": "Quando scriverai a Giulia, salutala da parte mia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a42eeb093dcc",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Le agradezco, señora. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_81a71e18",
+    "it": "La ringrazio, signora.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -60850,6 +61066,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "22ebe6a3dd27",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Mientras cenábamos, llegó Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_8bbaeacb",
+    "it": "Mentre cenavamo, è arrivato Marco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "157014072117",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -60952,6 +61180,30 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "177fdad88f57",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Cuántos libros leíste? Leí dos.",
+    "es_author": "IA (Claude)",
+    "id": "a_90820fb2",
+    "it": "Quanti libri hai letto? Ne ho letti due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "bbe8cc54b7d2",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Tenía seis años cuando nació mi hermana.",
+    "es_author": "IA (Claude)",
+    "id": "a_91335f67",
+    "it": "Avevo sei anni quando è nata mia sorella.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Mi sono resa conto dell'errore.",
       "Mi sono accorto dell'errore.",
@@ -60979,6 +61231,18 @@
     "es_author": "IA (Claude)",
     "id": "a_94578c1d",
     "it": "Hai gatti? Sì, ne ho due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "c9064fda352d",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "A él le respondo enseguida.",
+    "es_author": "IA (Claude)",
+    "id": "a_950b6ddd",
+    "it": "Gli rispondo subito.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61021,6 +61285,30 @@
     "es_author": "IA (Claude)",
     "id": "a_966440e1",
     "it": "Scriva, dottoressa, il numero di telefono.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "23544f7b3d29",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "La casa era pequeña y tenía un jardín.",
+    "es_author": "IA (Claude)",
+    "id": "a_966d7b06",
+    "it": "La casa era piccola e aveva un giardino.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "e59445160179",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Cuántas fotos sacaste? Saqué muchas.",
+    "es_author": "IA (Claude)",
+    "id": "a_96a20465",
+    "it": "Quante foto hai fatto? Ne ho fatte molte.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61088,6 +61376,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "608a4c255b8a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Quieres manzanas? Sí, tomo dos.",
+    "es_author": "IA (Claude)",
+    "id": "a_97a52587",
+    "it": "Vuoi delle mele? Sì, ne prendo due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "aeb0c86b130d",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -61147,6 +61447,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "90933a914da8",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Tú eras muy tímida.",
+    "es_author": "IA (Claude)",
+    "id": "a_9ac6399a",
+    "it": "Tu eri molto timida.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Ieri sera ho chiamato Paolo.",
       "Ho telefonato a Paolo ieri sera."
@@ -61201,6 +61513,18 @@
     "es_author": "IA (Claude)",
     "id": "a_9f1ebc2f",
     "it": "Quanti fratelli hai? Ne ho due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "0d6fcc7c2e48",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Anna? No la conocemos.",
+    "es_author": "IA (Claude)",
+    "id": "a_9f3c78e0",
+    "it": "Anna? Non la conosciamo.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61289,6 +61613,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "d8350d7e50c9",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Los huevos? Llevo seis.",
+    "es_author": "IA (Claude)",
+    "id": "a_a705d3da",
+    "it": "Le uova? Ne prendo sei.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Siete d'accordo sul piano?",
       "Concordate con il piano?",
@@ -61342,6 +61678,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "68745ab4adcb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Lo llamo todos los domingos. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_abaa3deb",
+    "it": "Gli telefono ogni domenica.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "fd53e33261c7",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -61383,6 +61731,18 @@
     "es_author": "IA (Claude)",
     "id": "a_ad553696",
     "it": "Con la bici ci mettiamo mezz'ora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "9b5d1583a438",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Nosotros hablábamos a menudo con los vecinos.",
+    "es_author": "IA (Claude)",
+    "id": "a_ae7a6846",
+    "it": "Noi parlavamo spesso con i vicini.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61621,6 +61981,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "24c49f37dc1c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Tu hermana? La veo mañana.",
+    "es_author": "IA (Claude)",
+    "id": "a_baf0bba6",
+    "it": "Tua sorella? La vedo domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Proibito fumare."
     ],
@@ -61646,6 +62018,18 @@
     "es_author": "IA (Claude)",
     "id": "a_bba0130c",
     "it": "Oggi aspetti Franco?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a59a2247fbae",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Di una vuelta en bicicleta.",
+    "es_author": "IA (Claude)",
+    "id": "a_be0a9302",
+    "it": "Ho fatto un giro in bicicletta.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61726,6 +62110,30 @@
     "es_author": "IA (Claude)",
     "id": "a_c056a31f",
     "it": "Sono d'accordo con te.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5d6486b09c01",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "No salí porque estaba cansado.",
+    "es_author": "IA (Claude)",
+    "id": "a_c0f7b9e6",
+    "it": "Non sono uscito perché ero stanco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "94794e7fb3a0",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Eran las ocho cuando salimos.",
+    "es_author": "IA (Claude)",
+    "id": "a_c2536ab8",
+    "it": "Erano le otto quando siamo usciti.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -61886,6 +62294,18 @@
     "es_author": "IA (Claude)",
     "id": "a_ca60db5b",
     "it": "Hai dei fratelli? No, non ne ho nessuno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "5311e4c54cdb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Mañana veré a Anna en la estación.",
+    "es_author": "IA (Claude)",
+    "id": "a_ca8d8de0",
+    "it": "Domani vedrò Anna alla stazione.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -62281,6 +62701,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "8c7b1f71a2ff",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "De pequeños jugábamos en la calle.",
+    "es_author": "IA (Claude)",
+    "id": "a_e3313a84",
+    "it": "Da piccoli giocavamo in strada.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "3e97a395fd7e",
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
@@ -62303,6 +62735,18 @@
     "es_author": "IA (Claude)",
     "id": "a_e3e4f760",
     "it": "Penso di studiare di più.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "4883dff86acb",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Cuántas manzanas compraste? Compré tres.",
+    "es_author": "IA (Claude)",
+    "id": "a_e46c18d3",
+    "it": "Quante mele hai comprato? Ne ho comprate tre.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -62455,6 +62899,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "c4891423bb28",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Giulia? La conozco bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_ecc9f54c",
+    "it": "Giulia? La conosco bene.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Chiami il numero verde, signora."
     ],
@@ -62465,6 +62921,30 @@
     "es_author": "IA (Claude)",
     "id": "a_ed277ce6",
     "it": "Chiami, signora, il numero verde.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "338acf98d7ea",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "A ella siempre le digo todo.",
+    "es_author": "IA (Claude)",
+    "id": "a_ee3d5c9a",
+    "it": "Le dico sempre tutto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "f86ed05d339a",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Los domingos normalmente comíamos en casa de la abuela.",
+    "es_author": "IA (Claude)",
+    "id": "a_eecd520a",
+    "it": "Di solito la domenica mangiavamo dalla nonna.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -62520,6 +63000,18 @@
     "es_author": "IA (Claude)",
     "id": "a_f1e1d4a8",
     "it": "Avete deciso dove andare?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "a56056f8f78c",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Vendrán todos a la fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_f288dcd3",
+    "it": "Verranno tutti alla festa.",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -62592,6 +63084,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "485ef79d89aa",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "Era tarde cuando terminó la fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_f5648841",
+    "it": "Era tardi quando è finita la festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "Per me il film è troppo lungo.",
       "A mio parere il film è troppo lungo."
@@ -62651,6 +63155,18 @@
     "es_author": "IA (Claude)",
     "id": "a_f71a0b12",
     "it": "Sono d'accordo sul programma.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "source": "authored",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "54353f6aa9fd",
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "es": "¿Damos una vuelta por el centro?",
+    "es_author": "IA (Claude)",
+    "id": "a_f7d20b45",
+    "it": "Facciamo un giro in centro?",
     "license": "texto propio de la app, escrito por IA (uso personal)",
     "source": "authored",
     "translation_kind": "llm"
@@ -68840,6 +69356,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "5f766f733c0d",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A él le escribió muchas cartas.",
+    "es_author": "IA (Claude)",
+    "id": "s_13124357",
+    "it": "Gli ha scritto molte lettere.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "13124357",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "a35e87798efa",
     "author": "Adelpa",
     "cefr_estimate": "A2",
@@ -72322,6 +72850,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "e6d45d01ba57",
+    "author": "hitori37",
+    "cefr_estimate": "A2",
+    "es": "En esa época éramos bastante ricos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1607362",
+    "it": "A quei tempi eravamo abbastanza ricchi.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1607362",
+    "translation_kind": "llm"
+  },
+  {
     "alt_ia": [
       "L'aereo per Parigi sta per decollare.",
       "L'aereo sta per decollare verso Parigi."
@@ -72937,6 +73477,18 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1691780",
     "translation_kind": "direct"
+  },
+  {
+    "audio": "27241117f56a",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No sé si vendrá en tren o en auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_1692032",
+    "it": "Non so se verrà in treno o in macchina.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1692032",
+    "translation_kind": "llm"
   },
   {
     "audio": "a53bf1e39fd0",
@@ -74270,6 +74822,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "1996834",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "d8830fea4eae",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¿Qué haremos?",
+    "es_author": "Shishir",
+    "es_source_id": "1795052",
+    "id": "s_1998941",
+    "it": "Che cosa faremo?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "1998941",
+    "translation_kind": "direct"
   },
   {
     "alt": [
@@ -78566,6 +79131,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "47b71ae28350",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No lo haremos.",
+    "es_author": "Seael",
+    "es_source_id": "10265598",
+    "id": "s_2736366",
+    "it": "Non lo faremo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "2736366",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "9f32dd9b3d8c",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -82244,6 +82822,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "6d09bc806375",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "¡Finalmente estábamos en casa!",
+    "es_author": "gianich73",
+    "es_source_id": "3496621",
+    "id": "s_3496463",
+    "it": "Finalmente eravamo a casa!",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3496463",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Mi mancano i miei genitori.",
       "I miei genitori mi mancano.",
@@ -85292,6 +85883,18 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "1d013b43374f",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "A él le presté una revista.",
+    "es_author": "IA (Claude)",
+    "id": "s_380659",
+    "it": "Gli ho prestato una rivista.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "380659",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "812b05a503c4",
     "author": "Pharamp",
     "cefr_estimate": "A2",
@@ -85347,6 +85950,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "3810643",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "cfeece036ffc",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Teníamos un gato.",
+    "es_author": "Shishir",
+    "es_source_id": "2532458",
+    "id": "s_3815589",
+    "it": "Avevamo un gatto.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3815589",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -85586,6 +86202,18 @@
     "it": "Vorrei una tazza di tè.",
     "license": "CC BY 2.0 FR",
     "source_id": "383286",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "26becca606e3",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No tenían frío.",
+    "es_author": "IA (Claude)",
+    "id": "s_3833370",
+    "it": "Non avevano freddo.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "3833370",
     "translation_kind": "llm"
   },
   {
@@ -87008,6 +87636,18 @@
     "it": "Sono d'accordo con questo piano.",
     "license": "CC BY 2.0 FR",
     "source_id": "409358",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "11f1ec081c96",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "A él le dio un reloj.",
+    "es_author": "IA (Claude)",
+    "id": "s_409482",
+    "it": "Gli ha dato un orologio.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "409482",
     "translation_kind": "llm"
   },
   {
@@ -90018,6 +90658,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "cb6d1eb339ca",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "A ella le envié algo de dinero.",
+    "es_author": "IA (Claude)",
+    "id": "s_4836552",
+    "it": "Le ho mandato un po' di denaro.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "4836552",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "d60acd22c4ed",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -91610,6 +92262,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "5314199",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "57deb3563f23",
+    "author": "Pharamp",
+    "cefr_estimate": "A2",
+    "es": "La semana pasada estábamos muy ocupados.",
+    "es_author": "darinmex",
+    "es_source_id": "531147",
+    "id": "s_531449",
+    "it": "La settimana scorsa eravamo molto occupati.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "531449",
+    "translation_kind": "direct"
   },
   {
     "alt_ia": [
@@ -93437,6 +94102,19 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "e4e47b7a6d66",
+    "author": "dnnywld",
+    "cefr_estimate": "A2",
+    "es": "Alquilaban una casa.",
+    "es_author": "Serrot",
+    "es_source_id": "13608584",
+    "id": "s_5846814",
+    "it": "Affittavano una casa.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5846814",
+    "translation_kind": "direct"
+  },
+  {
     "alt_ia": [
       "Quando entri togliti il cappello.",
       "Quando entri, levati il cappello.",
@@ -93784,6 +94462,19 @@
     "translation_kind": "direct"
   },
   {
+    "audio": "4f80f8aabbad",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Todos querían cantar.",
+    "es_author": "Shishir",
+    "es_source_id": "13358435",
+    "id": "s_5964101",
+    "it": "Tutti volevano cantare.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5964101",
+    "translation_kind": "direct"
+  },
+  {
     "audio": "23880c82c8b0",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -93845,6 +94536,18 @@
     "it": "Non li conosci.",
     "license": "CC BY 2.0 FR",
     "source_id": "5991532",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "8ad05b775584",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "No los conocen. (ustedes)",
+    "es_author": "IA (Claude)",
+    "id": "s_5991536",
+    "it": "Non li conoscete.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "5991536",
     "translation_kind": "llm"
   },
   {
@@ -94885,6 +95588,18 @@
     "translation_kind": "llm"
   },
   {
+    "audio": "b7f049410745",
+    "author": "Guybrush88",
+    "cefr_estimate": "A2",
+    "es": "Haré como dices.",
+    "es_author": "IA (Claude)",
+    "id": "s_626465",
+    "it": "Farò come dici.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "626465",
+    "translation_kind": "llm"
+  },
+  {
     "audio": "c48b70fba7d5",
     "author": "Guybrush88",
     "cefr_estimate": "A2",
@@ -95073,6 +95788,19 @@
     "license": "CC BY 2.0 FR",
     "source_id": "635146",
     "translation_kind": "llm"
+  },
+  {
+    "audio": "dc66f5ab1b68",
+    "author": "rado",
+    "cefr_estimate": "A2",
+    "es": "¿Quién de ustedes dos vendrá conmigo?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1834300",
+    "id": "s_635526",
+    "it": "Chi di voi due verrà con me?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "635526",
+    "translation_kind": "direct"
   },
   {
     "audio": "fe2227973a81",
@@ -96148,6 +96876,19 @@
     "it": "Hai letto il libro che ti ho regalato?",
     "license": "CC BY 2.0 FR",
     "source_id": "682810",
+    "translation_kind": "direct"
+  },
+  {
+    "audio": "54de47cc502b",
+    "author": "rado",
+    "cefr_estimate": "A2",
+    "es": "Pronto sabremos la verdad.",
+    "es_author": "nancy",
+    "es_source_id": "1158690",
+    "id": "s_682985",
+    "it": "Presto sapremo la verità.",
+    "license": "CC BY 2.0 FR",
+    "source_id": "682985",
     "translation_kind": "direct"
   },
   {
@@ -99673,6 +100414,18 @@
     "it": "Gli devo molto perché mi ha salvato la vita.",
     "license": "CC BY 2.0 FR",
     "source_id": "853744",
+    "translation_kind": "llm"
+  },
+  {
+    "audio": "fe830b00c752",
+    "author": "riccioberto",
+    "cefr_estimate": "A2",
+    "es": "¿Nos llevas a dar una vuelta el próximo domingo?",
+    "es_author": "IA (Claude)",
+    "id": "s_857158",
+    "it": "Ci porti a fare un giro domenica prossima?",
+    "license": "CC BY 2.0 FR",
+    "source_id": "857158",
     "translation_kind": "llm"
   },
   {

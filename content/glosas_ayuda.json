@@ -1,5 +1,6 @@
 {
  "_nota": "Glosas de la ayuda «Palabras que aún no viste»: palabras de las frases de prueba y de cierre que no estaban en ninguna lista. Escritas por una IA (2026-12-22) según el sentido que tienen en esas frases; sin revisión de un nativo. Las usa scripts/palabras_nuevas.py. Ampliadas el 2026-12-23 (ronda 2 del loop) con las palabras de las frases que se piden escribir y que nadie había enseñado. 2026-12-23 (ronda 8): `_por_frase` da la glosa que vale en esa frase y `_expresiones` la de varias palabras juntas.",
+ "occupati": "ocupados",
  "mio": "mi, mío",
  "da": "desde, de",
  "pieno": "lleno",

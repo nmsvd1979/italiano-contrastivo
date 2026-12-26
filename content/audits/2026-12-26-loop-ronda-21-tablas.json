@@ -1,0 +1,399 @@
+{
+ "_nota": "Ronda 21: seis lecciones enseñaban en su tabla formas que ningún ejercicio pedía (u79, u83, u85, u88, u97, u109; docs/loop/ronda-21-profesor.md, I5). Frases reales de Tatoeba y, donde no había, escritas por la IA. 59 pasaron por un auditor IA independiente, que objetó 14 (cambiadas según su propuesta); las tres con «loro» de u79, de Tatoeba, no pasaron por él.",
+ "nuevas": [
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Gli chiederò un favore.",
+   "es": "A él le pediré un favor."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Anna? Non la conosciamo.",
+   "es": "¿Anna? No la conocemos."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Giulia? La conosco bene.",
+   "es": "¿Giulia? La conozco bien."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Marta? La conosco da molto tempo.",
+   "es": "¿Marta? Hace mucho que la conozco."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Le telefono domani.",
+   "es": "La llamo mañana. (telefonare)"
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Gli telefono ogni domenica.",
+   "es": "Lo llamo todos los domingos. (telefonare)"
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Signora, Le telefono più tardi.",
+   "es": "Señora, la llamo más tarde. (telefonare)"
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Le dico sempre tutto.",
+   "es": "A ella siempre le digo todo."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Non gli dico niente.",
+   "es": "A él no le digo nada."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Gli rispondo subito.",
+   "es": "A él le respondo enseguida."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Tua sorella? La vedo domani.",
+   "es": "¿Tu hermana? La veo mañana."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Mia madre? La chiamo dopo cena.",
+   "es": "¿Mi madre? La llamo después de cenar."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "La ringrazio, signora.",
+   "es": "Le agradezco, señora. (usted)"
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Li vedo ogni giorno.",
+   "es": "Los veo todos los días."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Li aiuto spesso.",
+   "es": "Los ayudo a menudo."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Le vedo ogni sabato.",
+   "es": "Las veo todos los sábados."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "nivel": "A2",
+   "it": "Le conosco tutte.",
+   "es": "Las conozco a todas."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Da piccoli giocavamo in strada.",
+   "es": "De pequeños jugábamos en la calle."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Noi parlavamo spesso con i vicini.",
+   "es": "Nosotros hablábamos a menudo con los vecinos."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Voi parlavate italiano a casa?",
+   "es": "¿Ustedes hablaban italiano en casa?"
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Voi eravate già a letto.",
+   "es": "Ustedes ya estaban en la cama."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Tu giocavi a calcio da bambino?",
+   "es": "¿Tú jugabas al fútbol de niño?"
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "nivel": "A2",
+   "it": "Tu eri molto timida.",
+   "es": "Tú eras muy tímida."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Domani vedrò Anna alla stazione.",
+   "es": "Mañana veré a Anna en la estación."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Verranno tutti alla festa.",
+   "es": "Vendrán todos a la fiesta."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "Nessuno vorrà uscire con questa pioggia.",
+   "es": "Nadie querrá salir con esta lluvia."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "nivel": "A2",
+   "it": "I bambini vorranno un gelato.",
+   "es": "Los niños querrán un helado."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Avevo sei anni quando è nata mia sorella.",
+   "es": "Tenía seis años cuando nació mi hermana."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Di solito andavo a scuola a piedi.",
+   "es": "Normalmente iba a la escuela a pie."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Di solito la domenica mangiavamo dalla nonna.",
+   "es": "Los domingos normalmente comíamos en casa de la abuela."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Mentre cenavamo, è arrivato Marco.",
+   "es": "Mientras cenábamos, llegó Marco."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Erano le otto quando siamo usciti.",
+   "es": "Eran las ocho cuando salimos."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Era tardi quando è finita la festa.",
+   "es": "Era tarde cuando terminó la fiesta."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Non sono uscito perché ero stanco.",
+   "es": "No salí porque estaba cansado."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "La casa era piccola e aveva un giardino.",
+   "es": "La casa era pequeña y tenía un jardín."
+  },
+  {
+   "codigo": "ERR_PP_VS_IMPERFETTO",
+   "nivel": "A2",
+   "it": "Dormivo quando è arrivato Paolo.",
+   "es": "Dormía cuando llegó Paolo."
+  },
+  {
+   "codigo": "ERR_CLITIC_NE",
+   "nivel": "A2",
+   "it": "Quante mele hai comprato? Ne ho comprate tre.",
+   "es": "¿Cuántas manzanas compraste? Compré tres."
+  },
+  {
+   "codigo": "ERR_CLITIC_NE",
+   "nivel": "A2",
+   "it": "Quanti libri hai letto? Ne ho letti due.",
+   "es": "¿Cuántos libros leíste? Leí dos."
+  },
+  {
+   "codigo": "ERR_CLITIC_NE",
+   "nivel": "A2",
+   "it": "Quante foto hai fatto? Ne ho fatte molte.",
+   "es": "¿Cuántas fotos sacaste? Saqué muchas."
+  },
+  {
+   "codigo": "ERR_CLITIC_NE",
+   "nivel": "A2",
+   "it": "Vuoi delle mele? Sì, ne prendo due.",
+   "es": "¿Quieres manzanas? Sí, tomo dos."
+  },
+  {
+   "codigo": "ERR_CLITIC_NE",
+   "nivel": "A2",
+   "it": "Le uova? Ne prendo sei.",
+   "es": "¿Los huevos? Llevo seis."
+  },
+  {
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "nivel": "A2",
+   "it": "Facciamo un giro in centro?",
+   "es": "¿Damos una vuelta por el centro?"
+  },
+  {
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "nivel": "A2",
+   "it": "Ho fatto un giro in bicicletta.",
+   "es": "Di una vuelta en bicicleta."
+  }
+ ],
+ "de_tatoeba": [
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "id": "s_380659",
+   "nivel": "A2",
+   "it": "Gli ho prestato una rivista.",
+   "es": "A él le presté una revista."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "id": "s_409482",
+   "nivel": "A2",
+   "it": "Gli ha dato un orologio.",
+   "es": "A él le dio un reloj."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "id": "s_4836552",
+   "nivel": "A2",
+   "it": "Le ho mandato un po' di denaro.",
+   "es": "A ella le envié algo de dinero."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "id": "s_13124357",
+   "nivel": "A2",
+   "it": "Gli ha scritto molte lettere.",
+   "es": "A él le escribió muchas cartas."
+  },
+  {
+   "codigo": "ERR_CLITIC_DIRECT_INDIRECT",
+   "id": "s_5991536",
+   "nivel": "A2",
+   "it": "Non li conoscete.",
+   "es": "No los conocen. (ustedes)"
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_531449",
+   "nivel": "A2",
+   "it": "La settimana scorsa eravamo molto occupati.",
+   "es": "La semana pasada estábamos muy ocupados."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_3496463",
+   "nivel": "A2",
+   "it": "Finalmente eravamo a casa!",
+   "es": "¡Finalmente estábamos en casa!"
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_1607362",
+   "nivel": "A2",
+   "it": "A quei tempi eravamo abbastanza ricchi.",
+   "es": "En esa época éramos bastante ricos."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_3815589",
+   "nivel": "A2",
+   "it": "Avevamo un gatto.",
+   "es": "Teníamos un gato."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_5964101",
+   "nivel": "A2",
+   "it": "Tutti volevano cantare.",
+   "es": "Todos querían cantar."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_3833370",
+   "nivel": "A2",
+   "it": "Non avevano freddo.",
+   "es": "No tenían frío."
+  },
+  {
+   "codigo": "ERR_IMPERFETTO_FORMA",
+   "id": "s_5846814",
+   "nivel": "A2",
+   "it": "Affittavano una casa.",
+   "es": "Alquilaban una casa."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_635526",
+   "nivel": "A2",
+   "it": "Chi di voi due verrà con me?",
+   "es": "¿Quién de ustedes dos vendrá conmigo?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_1692032",
+   "nivel": "A2",
+   "it": "Non so se verrà in treno o in macchina.",
+   "es": "No sé si vendrá en tren o en auto."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_682985",
+   "nivel": "A2",
+   "it": "Presto sapremo la verità.",
+   "es": "Pronto sabremos la verdad."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_626465",
+   "nivel": "A2",
+   "it": "Farò come dici.",
+   "es": "Haré como dices."
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_1998941",
+   "nivel": "A2",
+   "it": "Che cosa faremo?",
+   "es": "¿Qué haremos?"
+  },
+  {
+   "codigo": "ERR_FUTURO_RADICE",
+   "id": "s_2736366",
+   "nivel": "A2",
+   "it": "Non lo faremo.",
+   "es": "No lo haremos."
+  },
+  {
+   "codigo": "ERR_COLLOCATION_CALQUE",
+   "id": "s_857158",
+   "nivel": "A2",
+   "it": "Ci porti a fare un giro domenica prossima?",
+   "es": "¿Nos llevas a dar una vuelta el próximo domingo?"
+  }
+ ],
+ "rechazadas": []
+}

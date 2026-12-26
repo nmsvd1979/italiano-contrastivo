@@ -1442,6 +1442,27 @@
    "wrong": "do",
    "kind": "l1_calque",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Ci porti a fare un giro domenica prossima?",
+   "correct": "fare",
+   "wrong": "dare",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Facciamo un giro in centro?",
+   "correct": "Facciamo",
+   "wrong": "Diamo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Ho fatto un giro in bicicletta.",
+   "correct": "fatto",
+   "wrong": "dato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_MANCARE": [
@@ -3583,6 +3604,41 @@
    "wrong": "ho",
    "kind": "omission",
    "audit2": "otra-ia"
+  },
+  {
+   "it": "Quante mele hai comprato? Ne ho comprate tre.",
+   "correct": "Ne ho comprate",
+   "wrong": "Ho comprato",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quanti libri hai letto? Ne ho letti due.",
+   "correct": "Ne ho letti",
+   "wrong": "Ho letto",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Quante foto hai fatto? Ne ho fatte molte.",
+   "correct": "Ne ho fatte",
+   "wrong": "Ho fatto",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Vuoi delle mele? Sì, ne prendo due.",
+   "correct": "ne prendo",
+   "wrong": "prendo",
+   "kind": "omission",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le uova? Ne prendo sei.",
+   "correct": "Ne prendo",
+   "wrong": "Prendo",
+   "kind": "omission",
+   "audit2": "otra-ia"
   }
  ],
  "ERR_VOC_DENARO": [
@@ -4366,6 +4422,280 @@
    "correct": "stai",
    "wrong": "sei",
    "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_CLITIC_DIRECT_INDIRECT": [
+  {
+   "it": "Gli ho prestato una rivista.",
+   "correct": "Gli ho prestato",
+   "wrong": "L'ho prestato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gli ha dato un orologio.",
+   "correct": "Gli ha dato",
+   "wrong": "L'ha dato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gli chiederò un favore.",
+   "correct": "Gli",
+   "wrong": "Lo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le ho mandato un po' di denaro.",
+   "correct": "Le ho mandato",
+   "wrong": "L'ho mandato",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Gli ha scritto molte lettere.",
+   "correct": "Gli ha scritto",
+   "wrong": "L'ha scritto",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Anna? Non la conosciamo.",
+   "correct": "la",
+   "wrong": "le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Giulia? La conosco bene.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Marta? La conosco da molto tempo.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le dico sempre tutto.",
+   "correct": "Le",
+   "wrong": "La",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non gli dico niente.",
+   "correct": "gli",
+   "wrong": "lo",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tua sorella? La vedo domani.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mia madre? La chiamo dopo cena.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La ringrazio, signora.",
+   "correct": "La",
+   "wrong": "Le",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le vedo ogni sabato.",
+   "correct": "Le",
+   "wrong": "Gli",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Le conosco tutte.",
+   "correct": "Le",
+   "wrong": "Gli",
+   "kind": "l1_calque",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_IMPERFETTO_FORMA": [
+  {
+   "it": "La settimana scorsa eravamo molto occupati.",
+   "correct": "eravamo",
+   "wrong": "eramo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Finalmente eravamo a casa!",
+   "correct": "eravamo",
+   "wrong": "eramo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "A quei tempi eravamo abbastanza ricchi.",
+   "correct": "eravamo",
+   "wrong": "eramo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Avevamo un gatto.",
+   "correct": "Avevamo",
+   "wrong": "Avebamo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tutti volevano cantare.",
+   "correct": "volevano",
+   "wrong": "volebano",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Non avevano freddo.",
+   "correct": "avevano",
+   "wrong": "avebano",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Affittavano una casa.",
+   "correct": "Affittavano",
+   "wrong": "Affittabano",
+   "kind": "morphological",
+   "audit2": "misma-ia"
+  },
+  {
+   "it": "Voi eravate già a letto.",
+   "correct": "eravate",
+   "wrong": "erate",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Tu eri molto timida.",
+   "correct": "eri",
+   "wrong": "era",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_FUTURO_RADICE": [
+  {
+   "it": "Farò come dici.",
+   "correct": "Farò",
+   "wrong": "Facerò",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Che cosa faremo?",
+   "correct": "faremo",
+   "wrong": "faceremo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non lo faremo.",
+   "correct": "faremo",
+   "wrong": "faceremo",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Nessuno vorrà uscire con questa pioggia.",
+   "correct": "vorrà",
+   "wrong": "volerà",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "I bambini vorranno un gelato.",
+   "correct": "vorranno",
+   "wrong": "voleranno",
+   "kind": "morphological",
+   "audit2": "otra-ia"
+  }
+ ],
+ "ERR_PP_VS_IMPERFETTO": [
+  {
+   "it": "Avevo sei anni quando è nata mia sorella.",
+   "correct": "Avevo",
+   "wrong": "Ho avuto",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Di solito andavo a scuola a piedi.",
+   "correct": "andavo",
+   "wrong": "sono andato",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Di solito la domenica mangiavamo dalla nonna.",
+   "correct": "mangiavamo",
+   "wrong": "abbiamo mangiato",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Mentre cenavamo, è arrivato Marco.",
+   "correct": "cenavamo",
+   "wrong": "abbiamo cenato",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Erano le otto quando siamo usciti.",
+   "correct": "Erano",
+   "wrong": "Sono state",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Era tardi quando è finita la festa.",
+   "correct": "Era",
+   "wrong": "È stato",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Non sono uscito perché ero stanco.",
+   "correct": "ero",
+   "wrong": "sono stato",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "La casa era piccola e aveva un giardino.",
+   "correct": "aveva",
+   "wrong": "ha avuto",
+   "kind": "aspect_mismatch",
+   "audit2": "otra-ia"
+  },
+  {
+   "it": "Dormivo quando è arrivato Paolo.",
+   "correct": "Dormivo",
+   "wrong": "Ho dormito",
+   "kind": "aspect_mismatch",
    "audit2": "otra-ia"
   }
  ]

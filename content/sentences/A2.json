@@ -25,6 +25,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "¿Marta? Hace mucho que la conozco.",
+    "es_author": "IA (Claude)",
+    "id": "a_0232dd68",
+    "it": "Marta? La conosco da molto tempo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_NE"
     ],
     "es": "¿Tienes libros en italiano? Sí, tengo muchos.",
@@ -62,6 +84,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Los veo todos los días.",
+    "es_author": "IA (Claude)",
+    "id": "a_028ae9b6",
+    "it": "Li vedo ogni giorno.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -599,6 +643,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Los niños querrán un helado.",
+    "es_author": "IA (Claude)",
+    "id": "a_161da352",
+    "it": "I bambini vorranno un gelato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PP_PARTICIPI_IRREG"
     ],
     "es": "Leímos el periódico juntos.",
@@ -878,6 +944,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él no le digo nada.",
+    "es_author": "IA (Claude)",
+    "id": "a_20491958",
+    "it": "Non gli dico niente.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -1215,6 +1303,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "¿Ustedes hablaban italiano en casa?",
+    "es_author": "IA (Claude)",
+    "id": "a_2a586075",
+    "it": "Voi parlavate italiano a casa?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando tenga una casa propia, invitaré a todos los amigos.",
@@ -1545,6 +1655,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Las veo todos los sábados.",
+    "es_author": "IA (Claude)",
+    "id": "a_360cd907",
+    "it": "Le vedo ogni sabato.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_PLURALE_CO_CA"
     ],
     "es": "Son chicos simpáticos.",
@@ -1760,6 +1892,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Ustedes ya estaban en la cama.",
+    "es_author": "IA (Claude)",
+    "id": "a_3c69848a",
+    "it": "Voi eravate già a letto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
     },
     "translation_kind": "llm"
   },
@@ -2317,6 +2471,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "¿Mi madre? La llamo después de cenar.",
+    "es_author": "IA (Claude)",
+    "id": "a_4b6e291d",
+    "it": "Mia madre? La chiamo dopo cena.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él le pediré un favor.",
+    "es_author": "IA (Claude)",
+    "id": "a_4b95a559",
+    "it": "Gli chiederò un favore.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando se jubile, mi papá viajará mucho.",
@@ -2471,6 +2669,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "¿Tú jugabas al fútbol de niño?",
+    "es_author": "IA (Claude)",
+    "id": "a_5290dd59",
+    "it": "Tu giocavi a calcio da bambino?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_BISOGNA"
     ],
     "es": "En el trabajo anterior había que usar uniforme.",
@@ -2486,6 +2706,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_BISOGNA": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Normalmente iba a la escuela a pie.",
+    "es_author": "IA (Claude)",
+    "id": "a_53bf401f",
+    "it": "Di solito andavo a scuola a piedi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -2889,6 +3131,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Señora, la llamo más tarde. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_5fadbd1e",
+    "it": "Signora, Le telefono più tardi.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_DOVERE_PASSATO"
     ],
     "es": "Tuvimos que irnos.",
@@ -2904,6 +3168,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_DOVERE_PASSATO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Dormía cuando llegó Paolo.",
+    "es_author": "IA (Claude)",
+    "id": "a_6150c9f5",
+    "it": "Dormivo quando è arrivato Paolo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -3021,6 +3307,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Los ayudo a menudo.",
+    "es_author": "IA (Claude)",
+    "id": "a_66d47a97",
+    "it": "Li aiuto spesso.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "Pienso ir a la playa mañana.",
@@ -3124,6 +3432,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "La llamo mañana. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_6a43a3cc",
+    "it": "Le telefono domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -3505,6 +3835,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Nadie querrá salir con esta lluvia.",
+    "es_author": "IA (Claude)",
+    "id": "a_72450546",
+    "it": "Nessuno vorrà uscire con questa pioggia.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CLITIC_CI"
     ],
     "es": "¿Cuánto se tarda de aquí a la estación?",
@@ -3637,6 +3989,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Las conozco a todas.",
+    "es_author": "IA (Claude)",
+    "id": "a_7d82a715",
+    "it": "Le conosco tutte.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_QUANDO_FUTURO"
     ],
     "es": "Cuando vayan a Venecia, tomen el vaporetto.",
@@ -3762,6 +4136,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_QUANDO_FUTURO": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Le agradezco, señora. (usted)",
+    "es_author": "IA (Claude)",
+    "id": "a_81a71e18",
+    "it": "La ringrazio, signora.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4055,6 +4451,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Mientras cenábamos, llegó Marco.",
+    "es_author": "IA (Claude)",
+    "id": "a_8bbaeacb",
+    "it": "Mentre cenavamo, è arrivato Marco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Tome, señora, su bolso. (usted)",
@@ -4209,6 +4627,50 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Cuántos libros leíste? Leí dos.",
+    "es_author": "IA (Claude)",
+    "id": "a_90820fb2",
+    "it": "Quanti libri hai letto? Ne ho letti due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Tenía seis años cuando nació mi hermana.",
+    "es_author": "IA (Claude)",
+    "id": "a_91335f67",
+    "it": "Avevo sei anni quando è nata mia sorella.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_COLLOCATION_CALQUE"
     ],
     "es": "Me di cuenta del error.",
@@ -4246,6 +4708,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él le respondo enseguida.",
+    "es_author": "IA (Claude)",
+    "id": "a_950b6ddd",
+    "it": "Gli rispondo subito.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4312,6 +4796,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "La casa era pequeña y tenía un jardín.",
+    "es_author": "IA (Claude)",
+    "id": "a_966d7b06",
+    "it": "La casa era piccola e aveva un giardino.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Cuántas fotos sacaste? Saqué muchas.",
+    "es_author": "IA (Claude)",
+    "id": "a_96a20465",
+    "it": "Quante foto hai fatto? Ne ho fatte molte.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4409,6 +4937,28 @@
     "error_codes": [
       "ERR_CLITIC_NE"
     ],
+    "es": "¿Quieres manzanas? Sí, tomo dos.",
+    "es_author": "IA (Claude)",
+    "id": "a_97a52587",
+    "it": "Vuoi delle mele? Sì, ne prendo due.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
     "es": "¿Cuántas pizzas comen? Comemos dos.",
     "es_author": "IA (Claude)",
     "id": "a_981bcffc",
@@ -4488,6 +5038,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_VOC_CARATTERE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Tú eras muy tímida.",
+    "es_author": "IA (Claude)",
+    "id": "a_9ac6399a",
+    "it": "Tu eri molto timida.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4576,6 +5148,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "¿Anna? No la conocemos.",
+    "es_author": "IA (Claude)",
+    "id": "a_9f3c78e0",
+    "it": "Anna? Non la conosciamo.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4715,6 +5309,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Los huevos? Llevo seis.",
+    "es_author": "IA (Claude)",
+    "id": "a_a705d3da",
+    "it": "Le uova? Ne prendo sei.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "¿Están de acuerdo con el plan?",
@@ -4774,6 +5390,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "Lo llamo todos los domingos. (telefonare)",
+    "es_author": "IA (Claude)",
+    "id": "a_abaa3deb",
+    "it": "Gli telefono ogni domenica.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -4842,6 +5480,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_CI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Nosotros hablábamos a menudo con los vecinos.",
+    "es_author": "IA (Claude)",
+    "id": "a_ae7a6846",
+    "it": "Noi parlavamo spesso con i vicini.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5201,6 +5861,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "¿Tu hermana? La veo mañana.",
+    "es_author": "IA (Claude)",
+    "id": "a_baf0bba6",
+    "it": "Tua sorella? La vedo domani.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_SI_IMPERSONALE"
     ],
     "es": "Prohibido fumar. (cartel)",
@@ -5238,6 +5920,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_PERSONAL_A": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "Di una vuelta en bicicleta.",
+    "es_author": "IA (Claude)",
+    "id": "a_be0a9302",
+    "it": "Ho fatto un giro in bicicletta.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5348,6 +6052,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "No salí porque estaba cansado.",
+    "es_author": "IA (Claude)",
+    "id": "a_c0f7b9e6",
+    "it": "Non sono uscito perché ero stanco.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Eran las ocho cuando salimos.",
+    "es_author": "IA (Claude)",
+    "id": "a_c2536ab8",
+    "it": "Erano le otto quando siamo usciti.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -5592,6 +6340,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_CLITIC_NE": "metas"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Mañana veré a Anna en la estación.",
+    "es_author": "IA (Claude)",
+    "id": "a_ca8d8de0",
+    "it": "Domani vedrò Anna alla stazione.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -6171,6 +6941,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "De pequeños jugábamos en la calle.",
+    "es_author": "IA (Claude)",
+    "id": "a_e3313a84",
+    "it": "Da piccoli giocavamo in strada.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Abra la ventana, señor, hace calor. (usted)",
@@ -6208,6 +7000,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_NE"
+    ],
+    "es": "¿Cuántas manzanas compraste? Compré tres.",
+    "es_author": "IA (Claude)",
+    "id": "a_e46c18d3",
+    "it": "Quante mele hai comprato? Ne ho comprate tre.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_NE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -6413,6 +7227,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "¿Giulia? La conozco bien.",
+    "es_author": "IA (Claude)",
+    "id": "a_ecc9f54c",
+    "it": "Giulia? La conosco bene.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_IMPERATIVO_LEI"
     ],
     "es": "Llame, señora, al número gratuito. (usted)",
@@ -6428,6 +7264,50 @@
     "source": "authored",
     "tag_rules": {
       "ERR_IMPERATIVO_LEI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A ella siempre le digo todo.",
+    "es_author": "IA (Claude)",
+    "id": "a_ee3d5c9a",
+    "it": "Le dico sempre tutto.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Los domingos normalmente comíamos en casa de la abuela.",
+    "es_author": "IA (Claude)",
+    "id": "a_eecd520a",
+    "it": "Di solito la domenica mangiavamo dalla nonna.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
     },
     "translation_kind": "llm"
   },
@@ -6523,6 +7403,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Vendrán todos a la fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_f288dcd3",
+    "it": "Verranno tutti alla festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "En mi opinión, este libro es muy bueno.",
@@ -6611,6 +7513,28 @@
     "author": "IA (Claude)",
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_PP_VS_IMPERFETTO"
+    ],
+    "es": "Era tarde cuando terminó la fiesta.",
+    "es_author": "IA (Claude)",
+    "id": "a_f5648841",
+    "it": "Era tardi quando è finita la festa.",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_PP_VS_IMPERFETTO": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_OPINIONE"
     ],
     "es": "En mi opinión, la película es demasiado larga.",
@@ -6692,6 +7616,28 @@
     "source": "authored",
     "tag_rules": {
       "ERR_OPINIONE": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "IA (Claude)",
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Damos una vuelta por el centro?",
+    "es_author": "IA (Claude)",
+    "id": "a_f7d20b45",
+    "it": "Facciamo un giro in centro?",
+    "license": "texto propio de la app, escrito por IA (uso personal)",
+    "qa_flags": [
+      "llm",
+      "authored"
+    ],
+    "review_status": "validated",
+    "source": "authored",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
@@ -16590,6 +17536,30 @@
     "translation_kind": "direct"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él le escribió muchas cartas.",
+    "es_author": "IA (Claude)",
+    "id": "s_13124357",
+    "it": "Gli ha scritto molte lettere.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "13124357",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Adelpa",
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
@@ -22135,6 +23105,29 @@
     "translation_kind": "direct"
   },
   {
+    "author": "hitori37",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "En esa época éramos bastante ricos.",
+    "es_author": "IA (Claude)",
+    "id": "s_1607362",
+    "it": "A quei tempi eravamo abbastanza ricchi.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1607362",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
@@ -23082,6 +24075,30 @@
       "ERR_CLITICO_POSIZIONE": "capsule_calque"
     },
     "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "No sé si vendrá en tren o en auto.",
+    "es_author": "IA (Claude)",
+    "id": "s_1692032",
+    "it": "Non so se verrà in treno o in macchina.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1692032",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "llm"
   },
   {
     "author": "alexmarcelo",
@@ -25213,6 +26230,28 @@
       "ERR_VOC_FALSI_CITTA": "metas"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Qué haremos?",
+    "es_author": "Shishir",
+    "es_source_id": "1795052",
+    "id": "s_1998941",
+    "it": "Che cosa faremo?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "1998941",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -31920,6 +32959,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "No lo haremos.",
+    "es_author": "Seael",
+    "es_source_id": "10265598",
+    "id": "s_2736366",
+    "it": "Non lo faremo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "2736366",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -37798,6 +38861,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "¡Finalmente estábamos en casa!",
+    "es_author": "gianich73",
+    "es_source_id": "3496621",
+    "id": "s_3496463",
+    "it": "Finalmente eravamo a casa!",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3496463",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -43328,6 +44415,29 @@
   },
   {
     "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él le presté una revista.",
+    "es_author": "IA (Claude)",
+    "id": "s_380659",
+    "it": "Gli ho prestato una rivista.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "380659",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -43440,6 +44550,28 @@
     "source_id": "381446",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Teníamos un gato.",
+    "es_author": "Shishir",
+    "es_source_id": "2532458",
+    "id": "s_3815589",
+    "it": "Avevamo un gatto.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3815589",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Guybrush88",
@@ -43805,6 +44937,29 @@
     "source_id": "383286",
     "tag_rules": {
       "ERR_VOC_VORREI": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "No tenían frío.",
+    "es_author": "IA (Claude)",
+    "id": "s_3833370",
+    "it": "Non avevano freddo.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "3833370",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
     },
     "translation_kind": "llm"
   },
@@ -46123,6 +47278,30 @@
     "source": "tatoeba",
     "source_id": "409382",
     "tag_rules": {},
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A él le dio un reloj.",
+    "es_author": "IA (Claude)",
+    "id": "s_409482",
+    "it": "Gli ha dato un orologio.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "409482",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
     "translation_kind": "llm"
   },
   {
@@ -50977,6 +52156,30 @@
   },
   {
     "author": "Guybrush88",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "A ella le envié algo de dinero.",
+    "es_author": "IA (Claude)",
+    "id": "s_4836552",
+    "it": "Le ho mandato un po' di denaro.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "4836552",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -53497,6 +54700,28 @@
       "ERR_SE_SI": "capsule_calque"
     },
     "translation_kind": "llm"
+  },
+  {
+    "author": "Pharamp",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "La semana pasada estábamos muy ocupados.",
+    "es_author": "darinmex",
+    "es_source_id": "531147",
+    "id": "s_531449",
+    "it": "La settimana scorsa eravamo molto occupati.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "531449",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Pharamp",
@@ -56381,6 +57606,28 @@
   },
   {
     "author": "dnnywld",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Alquilaban una casa.",
+    "es_author": "Serrot",
+    "es_source_id": "13608584",
+    "id": "s_5846814",
+    "it": "Affittavano una casa.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5846814",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "dnnywld",
     "cefr_confidence": 0.3,
     "cefr_estimate": "A2",
     "error_codes": [
@@ -56909,6 +58156,28 @@
     "cefr_confidence": 0.6,
     "cefr_estimate": "A2",
     "error_codes": [
+      "ERR_IMPERFETTO_FORMA"
+    ],
+    "es": "Todos querían cantar.",
+    "es_author": "Shishir",
+    "es_source_id": "13358435",
+    "id": "s_5964101",
+    "it": "Tutti volevano cantare.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5964101",
+    "tag_rules": {
+      "ERR_IMPERFETTO_FORMA": "loop"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
       "ERR_CE_IMPERFETTO"
     ],
     "es": "Había dos puentes.",
@@ -57018,6 +58287,30 @@
     "source_id": "5991532",
     "tag_rules": {
       "ERR_CLITIC_DIRECT_INDIRECT": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.3,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_CLITIC_DIRECT_INDIRECT"
+    ],
+    "es": "No los conocen. (ustedes)",
+    "es_author": "IA (Claude)",
+    "id": "s_5991536",
+    "it": "Non li conoscete.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm",
+      "multi_translation"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "5991536",
+    "tag_rules": {
+      "ERR_CLITIC_DIRECT_INDIRECT": "loop"
     },
     "translation_kind": "llm"
   },
@@ -58702,6 +59995,29 @@
     "translation_kind": "llm"
   },
   {
+    "author": "Guybrush88",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Haré como dices.",
+    "es_author": "IA (Claude)",
+    "id": "s_626465",
+    "it": "Farò come dici.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "626465",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "llm"
+  },
+  {
     "author": "rado",
     "cefr_confidence": 0.9,
     "cefr_estimate": "A2",
@@ -59033,6 +60349,28 @@
     "source_id": "635492",
     "tag_rules": {},
     "translation_kind": "llm"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.9,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "¿Quién de ustedes dos vendrá conmigo?",
+    "es_author": "marcelostockle",
+    "es_source_id": "1834300",
+    "id": "s_635526",
+    "it": "Chi di voi due verrà con me?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "635526",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
+    },
+    "translation_kind": "direct"
   },
   {
     "author": "Cero",
@@ -60702,6 +62040,28 @@
     "source_id": "682810",
     "tag_rules": {
       "ERR_PARTICIPIO_ES": "capsule_calque"
+    },
+    "translation_kind": "direct"
+  },
+  {
+    "author": "rado",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_FUTURO_RADICE"
+    ],
+    "es": "Pronto sabremos la verdad.",
+    "es_author": "nancy",
+    "es_source_id": "1158690",
+    "id": "s_682985",
+    "it": "Presto sapremo la verità.",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "682985",
+    "tag_rules": {
+      "ERR_FUTURO_RADICE": "loop"
     },
     "translation_kind": "direct"
   },
@@ -66119,6 +67479,29 @@
     "source_id": "853744",
     "tag_rules": {
       "ERR_SUBORDINATA_ES": "capsule_calque"
+    },
+    "translation_kind": "llm"
+  },
+  {
+    "author": "riccioberto",
+    "cefr_confidence": 0.6,
+    "cefr_estimate": "A2",
+    "error_codes": [
+      "ERR_COLLOCATION_CALQUE"
+    ],
+    "es": "¿Nos llevas a dar una vuelta el próximo domingo?",
+    "es_author": "IA (Claude)",
+    "id": "s_857158",
+    "it": "Ci porti a fare un giro domenica prossima?",
+    "license": "CC BY 2.0 FR",
+    "qa_flags": [
+      "llm"
+    ],
+    "review_status": "validated",
+    "source": "tatoeba",
+    "source_id": "857158",
+    "tag_rules": {
+      "ERR_COLLOCATION_CALQUE": "loop"
     },
     "translation_kind": "llm"
   },
