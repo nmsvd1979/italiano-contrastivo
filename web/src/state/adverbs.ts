@@ -5,6 +5,9 @@ import { adjOf, isItalian } from "./lexicon";
  * (docs/loop/ronda-13-profesor.md, I4 e I6).
  */
 export function menteFix(word: string): { good: string; why: string } | undefined {
+  // «Leggero» y «violento» no siguen la regla: daba un adjetivo inventado, «leggere» (docs/loop/ronda-19.md).
+  if (/^legger[aoe]mente$/i.test(word)) return { good: "leggermente", why: "Es una excepción: leggero → leggermente, sin la «a»." };
+  if (/^violent[ao]mente$/i.test(word)) return { good: "violentemente", why: "Es una excepción: violento → violentemente." };
   const w = word.toLowerCase(), m = /^(\p{L}{2,}?)[aeio]?mente$/u.exec(w);
   if (!m || isItalian(w)) return undefined;
   const stem = m[1].normalize("NFD").replace(/\p{M}/gu, ""), good = [...new Set(["a", "e", ""].map((v) => `${stem}${v}mente`))].filter((x) => x !== w && isItalian(x));

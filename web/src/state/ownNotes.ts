@@ -214,7 +214,7 @@ function findSlips(text: string, verbs?: VerbsDoc, detector = true): Slip[] {
     const who = { io: "o", ai: "i", fa: "a", ia: "a", mo: "iamo", te: "ate", no: "ano", re: "are", gi: "i" }[m[1].toLowerCase().slice(-2)]!, stem = m[2].toLowerCase().slice(0, -1);
     say(m.index, m[0], stem + who, `«${stem === "cen" ? "Cenar" : "Almorzar"}» tiene verbo propio, «${stem}are». Con «fare» solo va el desayuno: «faccio colazione».`, "ERR_COLLOCATION_CALQUE");
   }
-  for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m.index, m[0], m[2], "«Andare» no lleva pronombre: «me voy» es «vado» o «vado via».");
+  for (const m of text.matchAll(re("(mi|me|ti|te)\\s+(vado|vai)"))) say(m.index, m[0], m[2], "«Andare» no lleva ese pronombre: «me voy» es «vado», «vado via» o «me ne vado».");
   for (const m of text.matchAll(re("(?!(?:stadio?|tornado)(?![\\p{L}]))(and|st|arriv|torn|entr|divent)ad([oaie])"))) say(m.index, m[0], `${m[1]}at${m[2]}`, "En italiano el participio lleva «t», no «d».");
   for (const m of text.matchAll(/\p{L}+/gu)) { const good = MADE_UP[m[0].toLowerCase()]; if (good) say(m.index, m[0], good, "Este participio tiene una forma propia."); }
   // «Lo piace il calcio», «la telefono»: a esos verbos se les dice a quién con «gli» o «le» (docs/loop/ronda-08-principiante.md, I2).

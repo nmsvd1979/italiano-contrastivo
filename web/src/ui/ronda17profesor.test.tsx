@@ -40,7 +40,7 @@ const CASES: [string, string, string, string, string][] = [
   ["u81", "Lo conozco desde hace un año.", "Lo conosco un anno.", "mal", "da"],
   ["u81", "Estuvimos juntos un año.", "Siamo stati insieme durante un anno.", "", "per"],
   ["u81", "Me encontré con ella hace una hora.", "Ho incontrato con lei un'ora fa.", "", "con"],
-  ["u81", "Llevamos tres años estudiando inglés.", "Abbiamo studiato inglese da tre anni.", "mal", "va en presente: «studiamo"],
+  ["u81", "Llevamos tres años estudiando inglés.", "Abbiamo studiato inglese da tre anni.", "mal", "va en presente"],
   ["u81", "Fue a Londres hace un mes.", "È stato andato a Londra un mese fa.", "cuenta", "sobra «stato»"],
   ["u124", "la entrevista (de trabajo o de estudio)", "l'intervista", "mal", "colloquio"],
   ["u124", "la entrevista (de trabajo o de estudio)", "il colloquio di lavoro", "correcto", ""],

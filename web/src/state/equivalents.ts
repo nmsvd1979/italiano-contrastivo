@@ -172,6 +172,21 @@ const RULES: Rule[] = [
   { es: /\bse llama usted\b/i, sets: [["come si chiama", "qual è il suo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
   { es: /\bme llamo\b/i, sets: [["io mi chiamo", "mi chiamo", "il mio nome è"]], when: (c) => c.from !== "il mio nome è" && startsClause(c.before) && /^\s+\p{Lu}/u.test(c.after) },
   { es: /\bte llamas\b/i, sets: [["come ti chiami", "qual è il tuo nome"]], when: (c) => c.from.startsWith("come") && /^\s*\?/.test(c.after) },
+  // «Mi piace» = «a me piace»; «gli piace» = «a lui piace»: unas frases lo aceptaban y otras decían «sobra la «a»» (docs/loop/ronda-19.md).
+  ...([["me", "mi", ["me"]], ["te", "ti", ["te"]], ["les?", "gli", ["lui", "loro"]], ["le", "le", ["lei"]], ["nos", "ci", ["noi"]], ["les", "vi", ["voi"]]] as const).map(([who, short, long]) => ({
+    es: new RegExp(`(?<!\\p{L})${who} (?:gust|encant)`, "iu"), sets: ["piace", "piacciono", "piaceva", "piacevano", "piacerebbe"].flatMap((v) => long.flatMap((l) => [[`non ${short} ${v}`, `a ${l} non ${v}`], [`${short} ${v}`, `a ${l} ${v}`]])),
+    when: (c: { from: string; es: string; before: string; after: string; to: string }) => !/(?<!\p{L})(?:non|a \p{L}+|anche|neanche|nemmeno|pure|solo|soltanto|\p{Lu}\p{L}+)\s+$/u.test(c.before.toLowerCase() === c.before ? c.before : c.before.replace(/^\p{Lu}/u, (x) => x.toLowerCase()))
+      && !/(?<!\p{L})a (?:me|te|lui|lei|noi|voi|loro)(?!\p{L})/u.test(c.after) && (!/ loro /.test(` ${c.to}`) || /(?<!\p{L})(?:les|ell[oa]s)(?!\p{L})/iu.test(c.es)) && !(/ lui /.test(` ${c.to}`) && /(?<!\p{L})(?:les|ella|ellas)(?!\p{L})/iu.test(c.es)),
+  })),
+  // «Niente» y «nulla» dicen lo mismo, salvo delante de una cosa («niente zucchero»).
+  { es: /\bnada\b/i, sets: [["niente", "nulla"]], when: (c) => !nounOf(/^\s+(\p{L}+)/u.exec(c.after)?.[1].toLowerCase() ?? "") },
+  { es: /\bsueldo\b|\bsalario\b/i, sets: [["lo stipendio", "il salario"], ["uno stipendio", "un salario"], ["mio stipendio", "mio salario"], ["tuo stipendio", "tuo salario"], ["suo stipendio", "suo salario"], ["di stipendio", "di salario"], ["dello stipendio", "del salario"], ["allo stipendio", "al salario"]] },
+  // «Va'», «fa'», «da'», «sta'» son la orden a un amigo igual que «vai», «fai», «dai», «stai».
+  { es: /^(?!.*\?)(?!.*(?<!\p{L})(?:vas|haces|das|estás|quedas)(?!\p{L}))/iu, sets: [["vai", "va'"], ["fai", "fa'"], ["dai", "da'"], ["stai", "sta'"]], when: (c) => startsClause(c.before) && /^\s+\p{L}/u.test(c.after) },
+  { es: /qué hora es/i, sets: [["che ora è", "che ore sono"]] },
+  { es: /\bcada\b|\btod[oa]s l[oa]s\b/i, sets: [["ogni anno", "tutti gli anni"], ["ogni mese", "tutti i mesi"], ["ogni settimana", "tutte le settimane"], ["ogni mattina", "tutte le mattine"], ["ogni sera", "tutte le sere"], ["ogni notte", "tutte le notti"]] },
+  { es: /pasad[oa]/i, sets: [["la settimana scorsa", "la scorsa settimana", "la settimana passata"], ["l'anno scorso", "lo scorso anno", "l'anno passato"], ["il mese scorso", "lo scorso mese", "il mese passato"]] },
+  { es: /\bhoteles\b/i, sets: [["alberghi", "hotel"]] },
   { es: /\ba diario\b/i, sets: [["quotidianamente", "ogni giorno", "tutti i giorni"]] },
   // «Hola» sin trato dicho: los dos. Con usted, «salve» o «buongiorno», nunca «ciao».
   { es: /\bhola\b/i, sets: [["ciao", "salve"]], when: (c) => startsClause(c.before) && (c.to !== "ciao" || !formal(c.es, c.it)) },
@@ -259,6 +274,17 @@ export function presentOf(it: string, es: string): string | undefined {
   const m = /(?<!\p{L})(sto|stai|sta|stiamo|state|stanno)\s+(\p{L}+[ae]ndo)(?!\p{L})/iu.exec(it);
   const verb = m && /(?<!\p{L})est(?:oy|ás|á|amos|áis|án)\s+\p{L}+ndo/iu.test(es) ? conjugate(m[2].toLowerCase(), `p${STARE_NOW.indexOf(m[1].toLowerCase())}`) : undefined;
   return m && verb ? it.slice(0, m.index) + (/^\p{Lu}/u.test(m[1]) ? verb[0].toUpperCase() + verb.slice(1) : verb) + it.slice(m.index + m[0].length) : undefined;
+}
+/**
+ * «Salgo dentro de diez minutos», «la próxima vez tomo el tren»: el español usa el presente y el italiano admite también el futuro. Decía «aquí va
+ * presente» (docs/loop/ronda-19.md). Solo con un verbo y con una palabra que diga que es después.
+ */
+export function futureOf(it: string, es: string): string[] {
+  if (!/(?<!\p{L})(?:mañana|próxim[oa]|dentro de|esta noche|esta tarde|más tarde|que viene|cuando)(?!\p{L})/iu.test(es) || /(?<!\p{L})(?:por|de|en|a) la mañana|(?<!\p{L})(?:hoy|cada|siempre)(?!\p{L})/iu.test(es) || !/(?<!\p{L})(?:domani|prossim[oa]|tra|fra|stasera|più tardi|stanotte|quando \p{L}*(?:rà|rò|rai|remo|rete|ranno))(?!\p{L})/iu.test(it) || /\?$/.test(it.trim())) return [];
+  const hits = [...it.matchAll(/\p{L}+/gu)].flatMap((m) => { const w = m[0].toLowerCase(), next = nounOf(w) || adjOf(w) || (w === "sei" && /(?:le|alle|delle|dalle|di) $/iu.test(it.slice(0, m.index))) ? undefined : otherTense(w, "p"); return next ? [{ m, next: next.word }] : []; });
+  if (hits.length !== 1 || /(?<!\p{L})(?:sto|stai|sta|stiamo|state|stanno)(?!\p{L})/iu.test(it) || /(?<!\p{L})(?:ho|hai|ha|abbiamo|avete|hanno|sono|sei|è|siamo|siete)\s+(?:già |appena )?\p{L}+[aiu]t[oaie](?!\p{L})/iu.test(it)) return [];
+  const [{ m, next }] = hits;
+  return [it.slice(0, m.index) + (/^\p{Lu}/u.test(m[0]) ? next[0].toUpperCase() + next.slice(1) : next) + it.slice(m.index + m[0].length)];
 }
 /** «Cuando llegue», «cuando esté»: el subjuntivo español habla de algo que todavía no pasó. */
 const FUT = ["ò", "ai", "à", "emo", "ete", "anno"], TWO_TENSES: [string, string][] = [
@@ -357,6 +383,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   const present = presentOf(it, es);
   if (present) out.push(present);
   out.push(...quandoTense(it, es));
+  for (const x of [...out]) out.push(...futureOf(x, es));
   for (const x of [...out]) out.push(...quarterTo(x, es), ...asJob(x, es), ...withQualche(x, es));
   // «Posso aiutarti» = «ti posso aiutare»; «quest'orologio» = «questo orologio» (docs/loop/ronda-14.md, I).
   for (const x of [...out]) out.push(...climb(x), ...fullThis(x));

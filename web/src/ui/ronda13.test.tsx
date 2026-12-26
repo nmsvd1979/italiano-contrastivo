@@ -42,7 +42,7 @@ describe("los dos pasados (principiante, G1, I1, I2 e I3)", () => {
     ["Il tempo cambiava all'improvviso.", "Il tempo è cambiato all'improvviso.", "va el passato prossimo: «è cambiato»"],
     ["Mangiavo mentre studiavo.", "Ho mangiato mentre studiavo.", "va el passato prossimo: «ho mangiato»"],
     ["Tom ha cantato mentre lavorava.", "Tom cantava mentre lavorava.", "va el imperfetto: «cantava»"],
-    ["Si perdeva mentre camminava nei boschi.", "Si è perso mentre camminava nei boschi.", "va el passato prossimo: «è perso»"],
+    ["Si perdeva mentre camminava nei boschi.", "Si è perso mentre camminava nei boschi.", "va el passato prossimo: «si è perso»"],
   ])("«%s» se explica por el tiempo, y por nada más", (said, right, want) => {
     const notes = say(said, right);
     expect(notes[0]).toContain("Tiempo: "); expect(notes[0]).toContain(want);

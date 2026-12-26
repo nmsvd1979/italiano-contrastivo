@@ -38,7 +38,7 @@ describe("ronda 6, profesor", () => {
   it("en «Ahora tú» también", () => {
     expect(ownNotes("No ho dormito bene.", pack.verbs)[0]).toContain("non ho"); expect(ownNotes("No, ho dormito male.", pack.verbs)).toEqual([]);
     expect(ownNotes("Ieri no ho dormito bene.", pack.verbs)[0]).toContain("non ho");
-    expect(ownNotes("Mi vado al lavoro.", pack.verbs)[0]).toContain("no lleva pronombre");
+    expect(ownNotes("Mi vado al lavoro.", pack.verbs)[0]).toContain("no lleva ese pronombre");
   });
 });
 

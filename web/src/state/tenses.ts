@@ -8,7 +8,7 @@ import { verbIndex } from "./verbForms";
  * contrasta los dos pasados daba el punto (docs/loop/ronda-13-principiante.md, G1 e I1).
  */
 export type Tense = "presente" | "imperfetto" | "futuro" | "condizionale" | "passato";
-export type Group = { inf: string[]; tense: Tense; words: string[]; from: number; to: number };
+export type Group = { inf: string[]; tense: Tense; words: string[]; from: number; to: number; /** «Mi» de «mi sono sbagliato». */ pron?: string };
 const HAVE = /^(?:ho|hai|ha|abbiamo|avete|hanno)$/, BE = /^(?:sono|sei|è|siamo|siete)$/;
 const BETWEEN = /^(?:già|mai|sempre|appena|anche|ancora|non|più|quasi|subito|solo|tutto|proprio|finalmente|davvero|molto|poi)$/;
 const TENSE: Record<string, Tense> = { p: "presente", i: "imperfetto", f: "futuro", c: "condizionale" };
@@ -48,7 +48,7 @@ export function verbGroups(words: readonly string[], verbs?: VerbsDoc): Group[] 
       const all = w[j] && adjOf(w[j]) ? participleInfs(w[j], verbs) : [], modal = isInfinitive((w[j + 1] ?? "").replace(/r(?:mi|ti|si|ci|vi|ne|lo|la|li|le|cene|mene|tene|sene)$/, "re"));
       // «Siamo dovuti andare»: «dovere», «potere» y «volere» toman el auxiliar del verbo que sigue (docs/loop/ronda-17-profesor.md, I1).
       const inf = HAVE.test(w[i]) || REFLEXIVE.test(w[i - 1] ?? "") ? all : all.filter((x) => GOES_WITH_BE.test(x) || (modal && /^(?:dovere|potere|volere)$/.test(x)));
-      if (inf.length) { out.push({ inf, tense: "passato", words: [...new Set([w[i], w[j]])], from: i, to: j }); i = j; continue; }
+      if (inf.length) { out.push({ inf, tense: "passato", words: [...new Set([w[i], w[j]])], from: i, to: j, pron: BE.test(w[i]) && REFLEXIVE.test(w[i - 1] ?? "") ? w[i - 1] : undefined }); i = j; continue; }
     }
     const found = infsOf(w[i], verbs), tenses = new Set(found.map((f) => f.tense));
     if (tenses.size === 1) out.push({ inf: [...new Set(found.map((f) => f.inf))], tense: [...tenses][0], words: [w[i]], from: i, to: i });
@@ -73,7 +73,7 @@ export function tenseSwaps(said: readonly string[], ref: readonly string[], verb
   });
 }
 export const tenseText = ({ said, want }: TenseSwap): string => {
-  const mine = said.words.join(" "), good = want.words.join(" ");
+  const mine = said.words.join(" "), good = [want.pron, ...want.words].filter(Boolean).join(" ").replace(/' /, "'");
   if (said.tense === "imperfetto" && want.tense === "passato") return `Tiempo: aquí la acción pasó y terminó, así que va el passato prossimo: «${good}». «${mine}» es imperfetto: lo que estaba pasando o era costumbre.`;
   return `Tiempo: aquí se cuenta cómo era, lo que estaba pasando o una costumbre, así que va el imperfetto: «${good}». «${mine}» es passato prossimo: algo que pasó y terminó.`;
 };

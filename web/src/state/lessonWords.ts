@@ -26,7 +26,9 @@ export function lessonWords(unit: { codes: string[]; card?: { rows: readonly (re
 export function mixUp(said: string, ref: string, accepted: readonly string[], words: ReadonlyMap<string, string[]>): string | undefined {
   if (!words.size) return undefined;
   const ws = (t: string) => t.toLowerCase().normalize("NFC").match(/\p{L}+/gu) ?? ([] as string[]), mine = ws(said), good = ws(ref), any = new Set(accepted.flatMap(ws));
-  const swapped = mine.filter((w) => words.has(w) && !any.has(w)), missing = good.filter((w) => words.has(w) && !mine.includes(w));
+  // «Mi ha invitato» es el verbo, no «el invitado» (docs/loop/ronda-19.md).
+  const verb = (w: string) => /^(?:ho|hai|ha|abbiamo|avete|hanno)$/.test(mine[mine.indexOf(w) - 1] ?? "") && /[aiu]t[oaie]$/.test(w);
+  const swapped = mine.filter((w) => words.has(w) && !any.has(w) && !verb(w)), missing = good.filter((w) => words.has(w) && !mine.includes(w));
   if (swapped.length !== 1 || missing.length !== 1) return undefined;
   // «Il caffè non è buono» por «está malo»: con «non» dice lo contrario de «buono» (docs/loop/ronda-17-profesor.md, menor 1).
   if (mine.slice(0, mine.indexOf(swapped[0])).includes("non") && !good.includes("non")) return undefined;

@@ -142,8 +142,9 @@ it("ninguna oración del paquete recibe un error, aunque se compare con sus otra
   const bad: string[] = [];
   // «Le he pedido que venga (a él…)» guarda también «le ho chiesto»: ahí la nota sobre «gli» es cierta.
   // «Mi svegliai» vale por «Me desperté», y es cierto que ese pasado es el de las novelas (ronda 14).
+  // «Non riuscii a trovare…»: lo mismo con «riuscii» (ronda 19).
   // «En quince minutos» puede ser «in» (lo que tarda) o «tra» (dentro de): la app guarda las dos (ronda 17).
-  for (const s of pack.sentences.filter((x) => x.id !== "s_6141494" && x.id !== "s_5345809" && x.id !== "s_3564817")) {
+  for (const s of pack.sentences.filter((x) => x.id !== "s_6141494" && x.id !== "s_5345809" && x.id !== "s_3564817" && x.id !== "s_1337135")) {
     const forms = [s.it, ...(s.alt ?? []), ...(s.alt_ia ?? [])];
     for (const x of forms) {
       const others = forms.filter((y) => y !== x);

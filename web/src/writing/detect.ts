@@ -328,7 +328,7 @@ const A2_RULES: Rule[] = [
       if (fixed) return [{ start: span(m, 1)[0], end: span(m, 1)[1], suggestion: cap(fixed, w), message: w === "pò" ? "Es «poco» recortado: lleva apóstrofo, no acento." : /[èé]$/.test(w) ? "El acento va hacia el otro lado." : "Lleva acento en la última vocal." }];
       // Tilde española dentro de la palabra: el italiano no escribe acento en una vocal que no sea la final.
       // Los nombres propios (con mayúscula y fuera de inicio de frase o no) se dejan: Valparaíso, Bogotá.
-      if (/^\p{Lu}/u.test(w) || lw === "él") return [];   // «él» es español («lui»), no «el» con tilde
+      if (/^\p{Lu}/u.test(w) || lw === "él" || LEAKS.has(lw) || ES_ORDER.test(lw)) return [];   // «él» es español («lui»), no «el» con tilde
       let out = w.replace(/[áéíóú](?=\p{L})/gu, (c) => ({ á: "a", é: "e", í: "i", ó: "o", ú: "u" } as Record<string, string>)[c]);
       // Acento final: grave en a, o (y en i, u, que es la grafía más común); agudo solo en e cerrada (perché), que no se toca.
       out = out.replace(/[áó]$/u, (c) => (c === "á" ? "à" : "ò"));
@@ -345,8 +345,14 @@ const STATES = "stanc[oa]|stanch[ie]|content[oaie]|felic[ei]|trist[ei]|malat[oai
 const STARE = { sto: "sono", stai: "sei", sta: "è", stiamo: "siamo", state: "siete", stanno: "sono" } as const;
 // Palabras españolas que se cuelan tal cual o italianizadas (no existen en italiano). Lista cerrada: fuera las que en italiano son otra cosa
 // («calle» es una calle de Venecia, «Silla» un nombre, «mesa» un término de geografía, «pero» se confunde con «però»).
+/** Formas de verbo del español que sin tilde son otra palabra italiana: «lávate», «cómete», «continúan». */
+const ES_ORDER = /^(?:lávate|cómete|pórtate|guárdate|págal[ao]|póngale|continúan|menús)$/;
 const LEAKS = new Map<string, string>([
   ["cansato", "stanco"], ["cansata", "stanca"], ["cansati", "stanchi"], ["cansate", "stanche"], ["cansado", "stanco"], ["cansada", "stanca"],
+  // Con la tilde quitada existen en italiano, pero son otra cosa: «día» se corregía a «dia» y «país» a «pais» (docs/loop/ronda-19-disenador.md, G1).
+  ["día", "giorno"], ["días", "giorni"], ["país", "paese"], ["países", "paesi"], ["río", "fiume"], ["ríos", "fiumi"], ["plátano", "banana"], ["plátanos", "banane"],
+  ["periódico", "giornale"], ["periódicos", "giornali"], ["género", "genere"], ["géneros", "generi"], ["zoológico", "zoo"], ["perdón", "scusa"], ["capitán", "capitano"],
+  ["mórbido", "morboso"], ["trámite", "pratica"], ["trámites", "pratiche"], ["sería", "sarebbe"], ["básico", "di base"], ["básica", "di base"],
   ["pregunta", "domanda"], ["preguntas", "domande"], ["hermano", "fratello"], ["hermana", "sorella"], ["trabajo", "lavoro"], ["ventana", "finestra"],
   ["cuchillo", "coltello"], ["queso", "formaggio"], ["llave", "chiave"], ["manzana", "mela"], ["lluvia", "pioggia"], ["hijo", "figlio"], ["hija", "figlia"],
 ]);

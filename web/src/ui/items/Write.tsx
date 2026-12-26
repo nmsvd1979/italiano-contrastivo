@@ -11,7 +11,7 @@ import { diagnose, isCertain, isFormError, lessonError, sharesContent } from "..
 import { AiError, loadAi, type CheckVerdict } from "../../state/ai";
 import { AiAnalysis, checkCached } from "../AiExplain";
 import { detectErrors } from "../../writing/detect";
-import { spellingSlip, themeSlip } from "../../state/themeSlip";
+import { wideSlip, spellingSlip, themeSlip } from "../../state/themeSlip";
 import { capitalNote, taughtError } from "../../state/typicalErrors";
 import { closest, distance, usualIn } from "../../state/equivalents";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
@@ -89,6 +89,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
     const text = codes?.includes("ERR_IMPERATIVO_VOI") && target ? said.replace(new RegExp(`(?<!\\p{L})(${target})(?=(?:mi|ci|lo|la|li|le|gli|ne)(?!\\p{L}))`, "iu"), "$1 ") : said;
     return showsForm(text, ref, target, codes) && !missesRow(text, ref, card?.rows);
   };
+  const taughtWords = useMemo(() => new Set([...lessonVocab.keys(), ...(card?.rows ?? []).flatMap((r) => (r[1] ?? "").toLowerCase().match(/\p{L}{3,}/gu) ?? [])]), [lessonVocab, card]);
   /** «¿Dove abiti?» en la lección que enseña que ese signo no existe. En las demás se avisa, y vale. */
   const upsideDown = (said: string) => /[¿¡]/.test(said) && /[¿¡]/.test(card?.trap?.wrong ?? "");
   /**
@@ -104,7 +105,7 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   const taughtSlip = (said: string) => {
     if (upsideDown(said)) return UPSIDE_DOWN;
     const against = (ref: string) => taughtError(said, ref, accepted, diag, item.target_error_codes, card?.trap);
-    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted]));
+    return against(closest(said, [gradeWrite(said, item.accepted_it, item.source_es).best, ...accepted])) ?? against(item.accepted_it[0]) ?? tableSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? afterSlip(said, closest(said, [item.accepted_it[0], ...accepted])) ?? wideSlip(diagnose(said, closest(said, [item.accepted_it[0], ...accepted]), diag), item.target_error_codes, taughtWords);
   };
   const lesson = (said: string) => lessonError(said, { target: item.target, codes: item.target_error_codes, trap: card?.trap, verbs: diag.verbs }) ?? taughtSlip(said);
   /** La app ya sabe cuál es el error: no hace falta preguntar si la versión vale. */
@@ -148,13 +149,15 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
    */
   const plain = (w: string) => w.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   /** «Cumpleanno», «cugnato», «ciudadino»: se parece más a la palabra española que a la italiana. No se sabe la palabra (docs/loop/ronda-14.md). */
-  const single = (w: string) => w.replace(/(.)\1/g, "$1"), calque = (m: string, w: string, es: ReadonlySet<string>) => single(m) !== single(w) && [...es].some((x) => x.length > 4 && distance(m, x) <= 3 && distance(m, x) < distance(w, x));
+  const single = (w: string) => w.replace(/(.)\1/g, "$1"), calque = (m: string, w: string, es: ReadonlySet<string>) => single(m) !== single(w) && [...es].some((x) => x.length > 4 && distance(m, x) <= (x.length > 6 ? 4 : 3) && distance(m, x) < distance(w, x));
   const copied = (g: WriteResult) => {
     if (g.result !== "typo") return false;
     if ((item.target_error_codes ?? []).some((c) => c === "ERR_COMPARATIVO_IRREG") && g.typos!.some(([m, w]) => /issim[oaie]$/.test(w) && !/issim[oaie]$/.test(m))) return true;   // «moltisimo»
     if (!(item.target_error_codes ?? []).some((c) => c.startsWith("ERR_VOC_"))) return false;
-    const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), lessonWords = new Set((card?.rows ?? []).flatMap((r) => plain(r[1]).match(/\p{L}+/gu) ?? []));
-    return g.typos!.some(([m, w]) => plain(m) !== plain(w) && (item.id.startsWith("word_") || lessonWords.has(plain(w))) && (es.has(plain(m)) || calque(plain(m), plain(w), es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w)));
+    const es = new Set((plain(item.source_es).match(/\p{L}+/gu) ?? [])), root = (w: string) => w.replace(/h?[aeio]$/, ""), roots = new Set([...taughtWords].map((w) => root(plain(w))));
+    // «Preocupato», «profesore», «l'acetto», «fagiogli»: la doble y el sonido son la mitad de saber la palabra. Una letra cambiada al teclear se sigue
+    // perdonando (docs/loop/ronda-19.md).
+    return g.typos!.some(([x, y]) => { const m = plain(x).replace(/^.*'/, ""), w = plain(y).replace(/^.*'/, ""); return m !== w && (item.id.startsWith("word_") || roots.has(root(w))) && (single(m) === single(w) || es.has(m) || diag.tongue?.(m) === "es" || calque(m, w, es) || /[cg]h[ei]/.test(m) !== /[cg]h[ei]/.test(w) || /gl[io]/.test(m) !== /gl[io]/.test(w) || m.replace(/u/g, "o") === w.replace(/u/g, "o")); });
   };
   /** «Figlia» vale sin artículo, pero la palabra se muestra como la enseña la lección: «la figlia» (docs/loop/ronda-17-principiante.md, menor 2). */
   const taughtWord = (g: WriteResult): WriteResult => (item.id.startsWith("word_") && (g.result === "ok" || g.result === "typo") ? { ...g, best: item.accepted_it.find((a) => a.replace(/^(?:(?:il|lo|la|i|gli|le) |l')/i, "") === g.best && a !== g.best) ?? g.best } : g);
@@ -162,11 +165,18 @@ export function Write({ item, onAnswer, allowOverride = true }: { item: WriteIte
   /** Con el error de la lección se muestra la frase que la enseña («Ci sono alcune uova»), no la variante más parecida («C'è qualche uovo»). */
   const grade = () => {
     const g = checked();
+    // «In la scatola» → «nella scatola»: si al corregir lo que la app reconoce sale una respuesta aceptada, se muestra esa y no «dentro la scatola»
+    // (docs/loop/ronda-19.md).
+    const mended = g.result === "wrong" ? [...detectErrors(value)].sort((x, y) => y.start - x.start).reduce((t, e) => t.slice(0, e.start) + e.suggestion + t.slice(e.end), value) : value;
+    const own = mended !== value ? accepted.find((a) => sameSentence(mended, a)) : undefined;
+    if (own) return { ...g, best: own };
     // «La panaderia» se parece a «la panetteria», pero la palabra de la lección es «il panificio»: la pista era «la ____» y llevaba a «la panificio»
     // (docs/loop/ronda-16-profesor.md, I3).
     if (g.result === "wrong" && item.id.startsWith("word_") && (value.match(/\p{L}{4,}/gu) ?? []).some((w) => diag.tongue?.(w.toLowerCase()) === "es")) return { ...g, best: item.accepted_it[0], only: true };
     if (g.result !== "wrong" || !item.target || hasTarget(g.best, item.target)) return g;
-    if (taughtSlip(value)) return { ...g, best: item.accepted_it[0] };
+    // Si solo falla una palabra, se queda la versión que escribiste («C'erano molta gente» → «C'era molta gente», no «C'erano molte persone»).
+    const [mineW, bestW] = [value, g.best].map((t) => t.toLowerCase().match(/[\p{L}']+/gu) ?? []);
+    if (taughtSlip(value)) return mineW.length === bestW.length && mineW.length > 2 && mineW.filter((w, i) => w !== bestW[i]).length === 1 ? g : { ...g, best: item.accepted_it[0] };
     // «Il noticiero» se parece a «il notiziario» por el español, pero la lección enseña «il telegiornale» (docs/loop/ronda-13-profesor.md, menor 7).
     const taught = accepted.filter((a) => hasTarget(a, item.target)), prompt = item.source_es.toLowerCase().split(/[^\p{L}]+/u), spanish = (value.match(/\p{L}{4,}/gu) ?? []).some((w) => diag.tongue?.(w.toLowerCase()) === "es" && prompt.includes(w.toLowerCase()));
     if (spanish && taught.length) return { ...g, best: closest(value, taught), only: true };

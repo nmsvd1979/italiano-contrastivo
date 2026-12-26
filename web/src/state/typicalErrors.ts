@@ -11,6 +11,7 @@ import { tenseSwaps, tenseText, verbGroups } from "./tenses";
 import { distance, EITHER_PERSON, likeness, numberWord, wordsOf } from "./equivalents";
 import { ALSO_SPANISH, FALSE_FRIENDS, GROUPS, numberEs } from "./falseFriends";
 import { adjOf, GERUND_WHY, gerundFix, inflect, isInfinitive, isItalian, isVerbForm, nounOf, tagsOf, verbForms, type Gender, type Num } from "./lexicon";
+import { lessonTraps } from "./lessonTraps";
 import { CITIES, SPANISH_PLACES } from "./places";
 import { spanishWays } from "./spanishWays";
 import { timeSlips, timeUses } from "./timeWords";
@@ -25,12 +26,13 @@ export type Typical = { kind: string; text: string; of: string[]; want: string[]
 
 /** Clase de error → lecciones que enseñan justo eso: ahí no suma como acierto. */
 const TAUGHT: Record<string, RegExp> = {
+  sempre: /AVVERBI/, anche: /CONNETTIVI|PRONOME_TONICO/, "più-meglio": /COMPARATIV/, "quello-che": /RELATIVO/, stuck: /CLITICO_POSIZIONE|CLITIC/, "in-fondo": /SPAZIO_PREP/, hour: /DATE_ORARI|ORA_ES/, "non-bisogna": /BISOGNA/, andarsene: /CLITIC_CI|SE_SI|COLLOCATION/,
   "neg-imp": /IMPERATIVO_NEG/, "hay-que": /BISOGNA/, "tener-que": /MODAL|DOVERE/, "di-sobra": /BISOGNA|MODAL|DOVERE/, "agr-essere": /PARTICIPLE_AGREEMENT$|REFLEXIVE_AUX|AUX_ESSERE/,
-  "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-avere": /CE_AGREEMENT|CE_IMPERFETTO/, piace: /PIACERE/,
-  doble: /PIACERE|TONICO/, "in-dove": /VOC_INTERROG|RELATIVO/, "volare": /MODAL/, tense: /PP_VS_IMPERFETTO|DOVERE_PASSATO/, tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE|VOC_EMOZIONI/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "clitic-order": /CLITIC|PRONOM|RIFLESSIVO/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE|VOC_CASA$/, accordo: /VOC_ACCORDO|OPINIONE/, anche: /VOC_CONNETTIVI/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/, mente: /AVVERBI_MENTE/, "voi-te": /IMPERATIVO_(?:VOI|FORMA)/, "non-lo": /IMPERATIVO_(?:NEG|PRONOMI)/, "imp-pron": /IMPERATIVO_PRONOMI/, ne: /CLITIC_NE/, nos: /PIACERE|CLITIC/, vorrei: /CONDIZIONALE/, usted: /IMPERATIVO_LEI/,
+  "agr-clitic": /PARTICIPLE_AGREEMENT_CLITIC/, pronoun: /CLITIC_DIRECT|AGREEMENT_CLITIC/, "pron-es": /CLITICO_MI_TI|RIFLESSIVO_PRONOME|PIACERE/, primo: /VOC_TEMPO$/, number: /VOC_NUMERI/, "hay": /CE_AGREEMENT|CE_IMPERFETTO/, "hay-num": /CE_AGREEMENT|CE_IMPERFETTO/, siate: /IMPERATIVO/, di: /IMPERATIVO_FORMA/, "modal-inf": /MODAL|DOVERE/, "quant-gen": /VOC_QUANTITA/, dolore: /VOC_SALUTE|VOC_CORPO/, "l-influenza": /VOC_SALUTE/, "imperf-io": /IMPERFETTO/, "non-ancora": /AVVERBI/, doccia: /IGIENE|COLLOCATION/, ordinal: /VOC_TEMPO$|DATE_ORARI|VOC_NUMERI/, arrivo: /VOC/, "hay-avere": /CE_AGREEMENT|CE_IMPERFETTO/, piace: /PIACERE/,
+  doble: /PIACERE|TONICO/, "in-dove": /VOC_INTERROG|RELATIVO/, "volare": /MODAL/, tense: /PP_VS_IMPERFETTO|DOVERE_PASSATO/, tenere: /TENERE_AVERE|ESSERE_AVERE/, "essere-avere": /TENERE_AVERE|ESSERE_AVERE|VOC_NUMERI/, "essere-stare": /ESSERE_STARE|VOC_EMOZIONI/, fa: /TEMPO_FA_DA/, ci: /CLITIC_CI/, "clitic-order": /CLITIC|PRONOM|RIFLESSIVO/, "a-personal": /PERSONAL_A/, bisogno: /BISOGNA/, "prima-di": /PRIMA_DI/, aux: /AUX/, neg: /VOC_AVVERBI/, demo: /DIMOSTRATIVI/, prep: /VOC_PREPOSIZIONI|PREP_FIXED/, "stare-per": /STARE_PER/, irreg: /PRESENT_IRREGULAR/, meglio: /COMPARATIVO_IRREG/, saber: /SAPERE_CONOSCERE/, mezza: /ORA_ES/, conto: /COLLOCATION/, agr: /GENERE_ES|INDEFINITI/, allomorph: /ARTICLE_ALLOMORPH|INDEFINITE_ARTICLE|VOC_CASA$/, accordo: /VOC_ACCORDO|OPINIONE/, ritorno: /MANCARE/, mancare: /MANCARE/, friend: /VOC_FALSI/, male: /VOC_CORPO/, gerund: /STARE_GERUNDIO/, mente: /AVVERBI_MENTE/, "voi-te": /IMPERATIVO_(?:VOI|FORMA)/, "non-lo": /IMPERATIVO_(?:NEG|PRONOMI)/, "imp-pron": /IMPERATIVO_PRONOMI/, ne: /CLITIC_NE/, nos: /PIACERE|CLITIC/, vorrei: /CONDIZIONALE/, usted: /IMPERATIVO_LEI/,
 };
 /** Errores que explican los demás de la frase: se dice la causa y no sus consecuencias, aunque la comparación haya nombrado esas palabras. */
-export const ROOT_CAUSES: ReadonlySet<string> = new Set(["mancare", "piace", "hay-avere", "tense", "voi-te", "non-lo", "neg-imp", "usted", "a-personal", "vorrei", "nos", "ci", "extra-clitic", "clitic-order", "whom"]);
+export const ROOT_CAUSES: ReadonlySet<string> = new Set(["mancare", "piace", "hay-avere", "tense", "voi-te", "non-lo", "neg-imp", "usted", "a-personal", "vorrei", "nos", "ci", "extra-clitic", "clitic-order", "whom", "stuck", "non-bisogna", "tonic", "andarsene", "siate", "di", "dolore", "arrivo", "male"]);
 /** Presentes irregulares conjugados como si fueran regulares. */
 const REGULARIZED: Record<string, string> = {
   sapo: "so", sapi: "sai", sape: "sa", sapiamo: "sappiamo", sapono: "sanno", uscio: "esco", usco: "esco", usci: "esci", usce: "esce", uscono: "escono", usciono: "escono", esciamo: "usciamo", escite: "uscite",
@@ -102,6 +104,7 @@ const GOVERN: [RegExp, RegExp, string, string][] = [
   [/^lontan[oaie]$/, /^(?:di|a)$/, "da", "«Lejos de» es «lontano da»"], [/^vicin[oaie]$/, /^(?:da|di)$/, "a", "«Cerca de» es «vicino a»"], [/^(?:divers[oaie]|divers[ai]|dipend\p{L}+)$/u, /^di$/, "da", "Esta palabra lleva «da»"],
   [/^(?:difficil[ei]|facil[ei])$/, /^(?:di|a)$/, "da", "«Difícil de» o «fácil de» más un verbo es «difficile da», «facile da»"], [/^(?:pens\p{L}+)$/u, /^in$/, "a", "«Pensar en» es «pensare a»"], [/^partecip\p{L}+$/u, /^in$/, "a", "«Participar en» es «partecipare a»"], [/^pien[oaie]$/, /^(?:con|da)$/, "di", "«Lleno de» es «pieno di»"],
   [/^(?:veng(?:o|ono)|vien[ie]|veniamo|venite|venire|arriv\p{L}+|part(?:o|i|e|iamo|ite|ono|ire|it[oaie])|torn\p{L}+|usc\p{L}+|esc[oie])$/u, /^di$/, "da", "De dónde se viene se dice con «da»"], [/^(?:nord|sud|est|ovest)$/, /^da$/, "di", "«Al norte de» es «a nord di»"],
+  [/^sogn\p{L}+$/u, /^(?:con|in|a)$/, "di", "«Soñar con» hacer algo es «sognare di»"], [/^interessat[oaie]$/, /^(?:in|di|per|da)$/, "a", "«Interesado en» es «interessato a»"],
   [/^gioc\p{L}+$/u, /^(?:in|di)$/, "a", "«Jugar a» es «giocare a»"], [/^(?:parl\p{L}+)$/u, /^su$/, "di", "«Hablar de» es «parlare di»"], [/^sa(?:nno)?$/, /^a$/, "di", "«Saber a» algo es «sapere di»"],
 ];
 const TRANSITIVE = /^(?:conosc|odi|am(?:o|i|a|iamo|ate|ano|are|ato)$|chiam|ved|vist|guard|ospit|aiut|aspett|cerc|trov|incontr|visit|salut|spos|attir|distru|ascolt|ringrazi|ammir|cur|lasci|baci|abbracc|accompagn|rend|assum|licenzi|convin|sostitu|svegli|disturb|salv|protegg|rispett(?!o$)|critic|sogn)/;
@@ -178,6 +181,8 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   // Si la más parecida es otra variante («dovetti dire»), se busca el otro pasado en las demás: «dovevo dire» por «ho dovuto dire» (ronda-17-profesor.md, I1).
   const swaps = tenseSwaps(a, b, ctx.verbs), other = swaps.length ? undefined : all.find((x) => { const [s] = tenseSwaps(a, x, ctx.verbs); return !!s && a.filter((w, i) => (i < s.said.from || i > s.said.to) && !x.includes(w)).length <= 1; });
   for (const s of other ? tenseSwaps(a, other, ctx.verbs) : swaps) if (!all.some((x) => verbGroups(x, ctx.verbs).some((g) => g.tense === s.said.tense && g.inf.some((v) => s.said.inf.includes(v))))) say("tense", tenseText(s), s.said.from, s.said.to, s.want.words);
+
+  for (const t of lessonTraps(a, b, all, es, (w) => isVerbForm(w) || personsOf(w, ctx.verbs).length > 0)) if (t.kind !== "ordinal" || !/\d\s*[°º]/.test(said)) say(t.kind, t.text, t.from, t.to, t.want);
 
   // Las palabras cortas del español que más se cuelan. «Es mio figlio» salía como «puede ser otra forma de decirlo» (docs/loop/ronda-13-disenador.md, I1).
   for (let i = 0; i < a.length; i++) {
@@ -462,7 +467,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
 
   // --- 7. El tiempo: «fa due anni», «il uno», «dieci e nove», «mezzo ora»
   for (let i = 0; i < a.length; i++) {
-    if (a[i] === "fa" && (COUNT.test(a[i + 1] ?? "") || NUMBER.has(a[i + 1] ?? "")) && a.slice(i + 1, i + 4).some((x) => TIME_UNIT.test(x) || x === "mezz'ora") && / fa /.test(right) && !b.some((x, k) => x === "fa" && b[k + 1] === a[i + 1])) {
+    if (a[i] === "fa" && !/^(?:bel|buon|brutto|cattivo)$/.test(a[i + 2] ?? "") && (COUNT.test(a[i + 1] ?? "") || NUMBER.has(a[i + 1] ?? "")) && a.slice(i + 1, i + 4).some((x) => TIME_UNIT.test(x) || x === "mezz'ora") && / fa /.test(right) && !b.some((x, k) => x === "fa" && b[k + 1] === a[i + 1])) {
       const end = a.findIndex((x, k) => k > i && (TIME_UNIT.test(x) || x === "mezz'ora"));
       say("fa", `Orden de las palabras: «hace…» va al revés que en español, con «fa» después del tiempo: «${join(...a.slice(i + 1, end + 1))} fa».`, i, i, ["fa"]);
     }
@@ -568,15 +573,12 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     const pi = a[i + 1] === "non" ? i + 2 : i + 1, who = ({ io: "mi", tu: "ti", lui: "gli", lei: "le", noi: "ci", voi: "vi", loro: "gli" } as Record<string, string>)[a[i]];
     if (who && /^piac(?:e|ciono|eva|evano|erebbe|erebbero)$/.test(a[pi] ?? "") && !/^(?:a|e|anche|di|da|con|per)$/.test(a[i - 1] ?? "") && a[pi + 1] !== "a" && !texts.some((t) => new RegExp(`(?<! (?:a|e|anche)) ${a[i]} (?:non )?${a[pi]} `).test(t)) && / (?:mi|ti|gli|le|ci|vi|a) (?:\S+ )?(?:non )?piac/.test(right)) say("piace", `Pronombre: quien siente el gusto no va con «${a[i]}», sino con «${who}» o «a ${({ io: "me", tu: "te" } as Record<string, string>)[a[i]] ?? a[i]}»: «${who} ${a[pi]}», no «${a[i]} ${a[pi]}».`, i, i, [who, "a", "me", "te"]);
     if (/^piac(?:e|ciono)$/.test(a[i]) && DETS.get(a[i + 1] ?? "")?.prep === "a" && a[i + 2] && new RegExp(` ${a[i]} (?:il|lo|la|l'|i|gli|le) ${a[i + 2]} `).test(right) && !has(a[i + 1], a[i + 2])) say("piace", `Sobra la «a»: lo que gusta va sin «a»: «${a[i]} ${join(b[b.indexOf(a[i + 2]) - 1], a[i + 2])}», no «${a[i]} ${a[i + 1]} ${a[i + 2]}».`, i + 1, i + 1, [b[b.indexOf(a[i + 2]) - 1]]);
-    // «Mio marito sempre legge»: detrás del verbo.
-    if (i > 0 && a[i] === "sempre" && a[i + 1] && a[i - 1] !== "non" && has(a[i + 1], "sempre") && !has("sempre", a[i + 1]) && (isVerbForm(a[i + 1]) || personsOf(a[i + 1], ctx.verbs).length > 0)) say("sempre", `Orden de las palabras: «sempre» va detrás del verbo: «${a[i + 1]} sempre».`, i, i, ["sempre"]);
     // «Vengo il venerdì» por «vengo el viernes»: es italiano, pero dice «los viernes» (docs/loop/ronda-15-profesor.md, menor 8).
     if (a[i] === "il" && WEEKDAY.test(a[i + 1] ?? "") && b.includes(a[i + 1]) && !texts.some((t) => t.includes(` il ${a[i + 1]} `)) && /\bel (?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\b/.test(es) && !/\b(?:todos|cada|próximo|que viene|pasado)\b/.test(es)) say("day", `Significado: «il ${a[i + 1]}» es todas las semanas, «los ${({ lunedì: "lunes", martedì: "martes", mercoledì: "miércoles", giovedì: "jueves", venerdì: "viernes", sabato: "sábados" } as Record<string, string>)[a[i + 1]]}». Con un día concreto no hay artículo: «${a[i + 1]}».`, i, i, [a[i + 1]]);
     // «Lei sape», «uscio tra dieci minuti»: la forma regular que inventa quien no conoce la irregular.
     const irregular = REGULARIZED[a[i]];
     if (irregular && b.includes(irregular) && !b.includes(a[i])) say("irreg", `Forma del verbo: este verbo es irregular: se dice «${irregular}», no «${a[i]}».`, i, i, [irregular]);
     if (/^(?:io|tu|lui|lei|noi|voi|loro)$/.test(a[i]) && a[i + 1] === "anche" && new RegExp(` anch(?:e |'|' ?)${a[i]} `).test(right) && !has(a[i], "anche")) say("anche", `Orden de las palabras: «anche» va delante de la persona: «${a[i] === "io" ? "anch'io" : `anche ${a[i]}`}», no «${a[i]} anche».`, i, i + 1, ["anche", "anch'io", a[i]]);
-    if (a[i] === "già" && PERSON.avere.concat(PERSON.essere).includes(a[i + 1] ?? "") && adjOf(a[i + 2] ?? "") && has(a[i + 1], "già", a[i + 2])) say("gia", `Orden de las palabras: «già» va entre los dos verbos: «${a[i + 1]} già ${a[i + 2]}».`, i, i, ["già"]);
     if (/^tutt[ie]$/.test(a[i]) && /^(?:giorni|anni|mesi|mattine|sere|notti|settimane|volte)$/.test(a[i + 1] ?? "")) say("agr", `Falta el artículo: con «${a[i]}» va también «${a[i] === "tutti" ? (a[i + 1] === "anni" ? "gli" : "i") : "le"}»: «${a[i]} ${a[i] === "tutti" ? (a[i + 1] === "anni" ? "gli" : "i") : "le"} ${a[i + 1]}».`, i, i, ["i", "gli", "le", "ogni"]);
     if (a[i] === "di" && a[i + 1] === "accordo") say("accordo", "Ortografía: se escribe «d'accordo», con apóstrofo, no «di accordo».", i, i + 1, ["d'accordo"]);
     if (a[i] === "cada" && b.includes("ogni")) say("spanish", "Palabra del español: «cada» se dice «ogni».", i, i, ["ogni"]);
@@ -647,7 +649,7 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
     if (i >= 0 && ci >= 0 && !anywhere(a[i]) && esHas(/tard/)) { const v = b[ci + 1], from = a[i - 1] === "si" ? i - 1 : i; say("ci", /^mett/.test(v) ? `Verbo equivocado: lo que tarda una persona se dice con «metterci»: «ci ${v}», no «${a.slice(from, i + 1).join(" ")}».` : `Verbo equivocado: lo que «se tarda» se dice con «volerci»: «ci ${v}», no «${a.slice(from, i + 1).join(" ")}».`, from, i, ["ci", v]); } }
   // «Metterci» y «volerci»: sin «ci» no significan «tardar».
   const wants = /(?: ci| c') ?(?:non )?(?:mett|vuol|vogl|vorr|volev|mess)\p{L}*/u;
-  if (wants.test(right) && !/ (?:ci|c'\p{L}*|mettici) /u.test(mine)) { const i = a.findIndex((w) => /^(?:mett|mess|vuole$|vogliono$|vorrà$)/.test(w)); if (i >= 0 && esHas(/tard|necesit|tom/)) say("ci", `Falta «ci»: «tardar» es «metterci» y «hacer falta» (tiempo) es «volerci»: «ci ${a[i]}…».`, i, i, ["ci"]); }
+  if (wants.test(right) && !/ (?:ci|c'\p{L}*|mettici) /u.test(mine)) { const i = a.findIndex((w) => /^(?:mett|mess|vuole$|vogliono$|vorrà$)/.test(w)); if (i >= 0 && !done.has(i) && esHas(/tard|necesit|tom/)) say("ci", `Falta «ci»: «tardar» es «metterci» y «hacer falta» (tiempo) es «volerci»: «ci ${a[i]}…».`, i, i, ["ci"]); }
   const calque = (from: RegExp, to: RegExp, kind: string, text: string, want: string[] = []) => { const m = from.exec(mine); if (m && !(kind === "conto" && / appena /.test(mine)) && to.test(right) && !texts.some((t) => from.test(t))) { const first = mine.slice(0, m.index + 1).trim().split(" ").filter(Boolean).length, n = m[0].trim().split(" ").length; say(kind, text, first, first + n - 1, want); } };
   calque(/ (?:mi|ti|si|ci|vi) (?:sono |sei |è |siamo |siete )?(?:do|dai|dà|diamo|date|danno|dat[oaie]) conto /, / conto /, "conto", "«Darse cuenta» es «rendersi conto»: «mi rendo conto», «mi sono reso conto». Con «dare» no se dice.", b.filter((x) => /^re(?:nd|s)/.test(x)));
   calque(/ (?:d[aào]|dai|diamo|date|danno|dare|dat[oa]|dando) una passeggiata /u, / una passeggiata /, "conto", "«Dar un paseo» es «fare una passeggiata», con «fare», no con «dare».", b.filter((x) => /^(?:f[aào]|fai|facc|fann|fat)/u.test(x)));
@@ -701,10 +703,11 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   if (es) for (let i = 0; i < a.length; i++) {
     const w = a[i];
     if (done.has(i) || anywhere(w)) continue;
-    const ff = FALSE_FRIENDS.find(([it, , trigger, good]) => it.test(w) && esWord(trigger) && b.some((x) => good.test(x) && !a.includes(x)));
+    // La palabra buena puede estar en otra respuesta: «una direzione e-mail» se comparaba con «una e-mail» (docs/loop/ronda-19.md).
+    const ff = FALSE_FRIENDS.find(([it, , trigger, good]) => it.test(w) && esWord(trigger) && [b, ...all].some((ws) => ws.some((x) => good.test(x) && !a.includes(x))));
     // «Las encontré» puede ser «le ho incontrate»: con «trovare» solo se corrige si se encuentra una cosa.
     if (ff && /^incontr/.test(w) && (!/^(?:un|una|un'|uno|il|la|l'|qualcosa)$/.test(a[i + 1] ?? "") || /encuentr\p{L}* (?:a|con) |encontr\p{L}* (?:a|con) /u.test(es))) continue;
-    if (ff) { const good = b.find((x) => ff[3].test(x) && !a.includes(x))!; say("friend", `Falso amigo: «${w}» existe, pero es otra cosa (${ff[1]}). Aquí va «${good}».`, i, i, [good]); continue; }
+    if (ff) { const good = [b, ...all].flat().find((x) => ff[3].test(x) && !a.includes(x))!, wrong = out.findIndex((o) => o.kind === "agr" && o.text.startsWith(`Concordancia: «${w}»`)); if (wrong >= 0) out.splice(wrong, 1); say("friend", `Falso amigo: «${w}» existe, pero es otra cosa (${ff[1]}). Aquí va «${good}».`, i, i, [good]); continue; }
     const also = ALSO_SPANISH[w], good = also && es.match(/\p{L}+/gu)?.some((t) => plain(t) === plain(w)) ? b.find((x) => also[1].test(x) && !a.includes(x)) : undefined;
     if (good) { say("spanish", `Palabra del español: «${w}» no se dice así en italiano${also[0] ? ` (allí sería ${also[0]})` : ""}. Aquí va «${good}».`, i, i, [good]); continue; }
     for (const group of GROUPS) {

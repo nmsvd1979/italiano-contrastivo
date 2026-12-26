@@ -53,6 +53,8 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
   const [more, setMore] = useState(false);
   const foldAnalysis = !ok && !!analysis && causes.length > 0 && isCertain(causes[0]);   // sin causa segura, lo de la IA explica mejor y va a la vista
   const vague = !ok && !!analysis && causes.length > 0 && !foldAnalysis;
+  // «Cosa ne pensi?» por «Qual è la tua opinione?»: es otra frase y puede valer; la app no sabe que sea un error (docs/loop/ronda-19.md).
+  const otherSentence = causes.length === 1 && /^Tu respuesta no se parece/.test(causes[0]);
   const reasons = !ok && (foldAnalysis || causes.length > 1 || (causes.length > 0 && !!(why || rule)) || (!!card && !!rule) || (askAi && !!(causes.length || rule || why)));
   const folded = reasons && !noRule || (noRule && causes.length > 1);
   const ficha = !ok && run.fichaHref ? <a className="button" href={run.fichaHref} onClick={onContinue}>Ver ficha</a> : null;   // sin nada que explicar no se esconde tras «¿Por qué?»
@@ -83,9 +85,9 @@ export function Feedback({ ok, title, mine, partial, differs, taught = true, ans
         {es && !(lang === "es" && !ok) && <p className="fb-es"><span>Significa</span> {es}</p>}
         {speak && <p className="fb-listen"><SpeakButton text={speak} autoPlay /></p>}
         {causes.length > 0 && !vague && (
-          <section className="fb-why" aria-label="Tu error">
+          <section className="fb-why" aria-label={otherSentence ? "Tu frase" : "Tu error"}>
             {/* Cuando cuenta como acierto no hay «¿Por qué?»: los demás errores van aquí (docs/loop/ronda-16-principiante.md, menor 5). */}
-            <h3>{partial && causes.length > 1 ? "Tus errores" : "Tu error"}</h3>
+            <h3>{otherSentence ? "Tu frase" : partial && causes.length > 1 ? "Tus errores" : "Tu error"}</h3>
             {partial && causes.length > 1 ? <ul>{causes.map((c) => <li key={c}>{keepEndings(c)}</li>)}</ul> : <p>{keepEndings(causes[0])}</p>}
           </section>
         )}
