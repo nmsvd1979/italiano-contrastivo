@@ -3,6 +3,7 @@
 # export → capsules → readings → respuestas modelo → palabras nuevas por oración → tts (Piper, necesita `lame`) → pares de calcos del detector.
 # Uso: sh scripts/regenerar.sh        (desde la raíz del proyecto)
 set -e
+set -o pipefail   # sin esto, un paso que falla antes de «| tail» pasaba por bueno
 cd "$(dirname "$0")/.."
 PY=.venv/bin/python
 $PY -m pipeline export | tail -1
