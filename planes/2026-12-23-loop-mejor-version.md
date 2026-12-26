@@ -1,6 +1,6 @@
 # Plan: loop para la mejor versión de la app (A1 y A2)
 Estado: activo
-Última actualización: 2026-12-26 02:10
+Última actualización: 2026-12-26 01:56
 Objetivo: mejorar por rondas qué enseña la app, cómo lo enseña y cómo se ve, hasta que A1 y A2 se aprendan bien y sin fallos.
 Terminado cuando: dos rondas seguidas de revisión independiente no encuentran nada grave ni importante según la vara de la ronda 0; `npm test`, `npm run typecheck` y `npm --prefix web run build` pasan; CONTINUIDAD.md lo registra. Sin tope de rondas (decisión del usuario).
 Plan detallado de referencia: ninguno. La vara de medir vivirá en `docs/loop/vara.md` y cada ronda en `docs/loop/ronda-NN.md`.
@@ -91,4 +91,4 @@ Los fallos que impiden avanzar se arreglan en cada ronda.
 - 2026-12-25 20:51 · El usuario autoriza publicar la app y actualizar el servicio de IA. Subida la versión de la ronda 17 (57eea294, 153 commits) y desplegado el Worker `italiano-corrector` (versión 98b71bec; la anterior, para volver atrás, es 9ddf647e). El permiso vale para esa versión: lo de la ronda 18 en adelante se vuelve a preguntar.
 - 2026-12-25 22:16 · Ronda 18 medida (3 graves, 11 importantes; no limpia) y corregida. Empieza la ronda 19. Rondas limpias seguidas: 0. Lo de esta ronda no está publicado.
 - 2026-12-26 00:09 · Ronda 19 medida (2 graves, 9 importantes; no limpia) y corregida, con dos barridos de toda la corrección. Empieza la ronda 20. Rondas limpias seguidas: 0. Las rondas 18 y 19 no están publicadas.
-- 2026-12-26 02:10 · Ronda 20 medida (4 graves, 11 importantes; no limpia) y corregida. Entran 87 frases para que la primera práctica no repita una sola forma. Empieza la ronda 21. Rondas limpias seguidas: 0. Las rondas 18, 19 y 20 no están publicadas.
+- 2026-12-26 01:56 · Ronda 20 medida (4 graves, 11 importantes; no limpia) y corregida. Entran 87 frases para que la primera práctica no repita una sola forma. Empieza la ronda 21. Rondas limpias seguidas: 0. Las rondas 18, 19 y 20 no están publicadas.
