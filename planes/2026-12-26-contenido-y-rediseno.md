@@ -28,11 +28,11 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 ## Tareas
 | # | Tarea | Archivos que toca | Depende de | Paralelo | Comprobación | Estado | Nota |
 |---|-------|-------------------|------------|----------|--------------|--------|------|
-| 1 | Recorrido real sin modo de prueba, de cero al examen A2: reprobar, repetir, repasos y copia | scripts/loop/, web/src/test/ | - | sí | se llega al final sin bloqueos | en curso | Módulos 1 a 3 completos con la versión nueva, 0 fallos (reprobar, repetir, repaso a 3 días y copia incluidos). El corte en m04 fue del guion (se le acababan las acciones con el cronómetro de hablar), no de la app. Corre de nuevo entero con el diseño nuevo |
+| 1 | Recorrido real sin modo de prueba, de cero al examen A2: reprobar, repetir, repasos y copia | scripts/loop/, web/src/test/ | - | sí | se llega al final sin bloqueos | hecha | De cero al examen de A2 en tramos (módulos 1–12; examen A1 y a2m01–a2m10; examen A2): 22 módulos y los dos exámenes, 0 fallos de la app en el tramo final; reprobar, repetir, repasos y copia incluidos. Un hallazgo real, corregido: el examen A1 escondido en «Todo el camino» |
 | 2 | Materiales: requisitos de CILS y PLIDA y fuentes contra lo que se enseña, practica y evalúa | docs/ | - | sí | tabla por requisito, huecos y fuentes no leídas | hecha | docs/materiales-a1-a2.md · b94d47ed. Único hueco: g26 de A2 se enseña, pero su prueba no trae la forma |
 | 3 | Lectura completa por dos lectores IA independientes | docs/ | - | sí | todo leído; desacuerdos a docs/dudas-italiano.md | hecha | Seis tramos, dos lectores IA y un tercero; dos más leyeron lo corregido, 0 graves. Desacuerdos en docs/dudas-italiano.md · 64d16547 |
 | 4 | Corregir en bloque y partir `u111` | content/, schemas/data/, pipeline/, scripts/autorales.py, web/src/state/ | 1, 2, 3 | no | una prueba por tipo de falla; progreso de `u111` conservado | hecha | Raíz 29, web 4.172, Python 2.006, tipos y compilación bien; 16,55 MB de 17 · 64d16547 |
-| 5 | Cierre de contenido | docs/ | 4 | no | recorrido y respuestas de lo cambiado sin fallas graves ni importantes | pendiente | Falta que termine el recorrido de la tarea 1 |
+| 5 | Cierre de contenido | docs/ | 4 | no | recorrido y respuestas de lo cambiado sin fallas graves ni importantes | hecha | Recorrido completo sin fallas graves ni importantes abiertas; los menores, en docs/loop/menores-pendientes.md |
 | 6 | Referencias de diseño de otras apps | docs/ | - | sí | qué se toma, qué se descarta y por qué, con fuente | hecha | docs/referencias-diseno-2026-12-26.md · 7de4bcdf |
 | 7 | Dos direcciones visuales navegables con contenido real | docs/maquetas/ | 5, 6 | no | el usuario elige | hecha | Aprobada la tercera, «La calle al atardecer» («Así si, dale nomas») · 4cc407d0 |
 | 8 | Guía de diseño de la elegida | DESIGN.md | 7 | no | aprobada por el usuario | hecha | Escribe la dirección ya aprobada en la maqueta · 9b8a4805 |
@@ -51,4 +51,5 @@ Un solo camino ilustrado como inicio, con «estás aquí» y un botón; camino �
 - 2026-12-26 15:15 · El usuario aprueba «La calle al atardecer». Tareas 8 y 9 hechas; 10 y 11 construidas, a la espera de que vea las capturas reales. Sin publicar.
 - 2026-12-26 16:05 · El usuario aprueba el diseño y pide mejorar las letras. Elige la opción C entre tres: Newsreader y Schibsted Grotesk (77cbd504). Siguen las tareas 12 y 13, desde 77cbd504.
 - 2026-12-26 16:10 · Tareas 12 y 13 hechas (49b81ad2), sin publicar. Sigue la 14; el recorrido completo del alumno simulado va por el módulo 7, sin fallos.
-- 2026-12-26 17:10 · Recorrido real: A1 completo y su examen aprobado. Hallazgo corregido: el examen de A1 quedaba escondido en un nivel plegado de «Todo el camino».
+- 2026-12-26 16:48 · Recorrido real: A1 completo y su examen aprobado. Hallazgo corregido: el examen de A1 quedaba escondido en un nivel plegado de «Todo el camino».
+- 2026-12-26 17:35 · Recorrido de A2 y su examen completos. Tareas 1 y 5 hechas. De la 14 falta la medición contestando ejercicios.
