@@ -4,7 +4,7 @@ Registro de avances. Lo más reciente arriba.
 
 **Decisión del usuario (2026-11-26, tras a2m06):** el tope de audio de A2 sube de 30 a **50 MB** (total 48 + 50 = 98 MB; `MAX_BYTES_A2` en `pipeline/tts/generate.py`) en vez de bajar el bitrate. Sigue valiendo: el audio solo se descarga al usarlo.
 
-## 2026-12-26 (103) — Rediseño «La calle al atardecer»: camino y lección construidos (sin publicar)
+## 2026-12-26 (103) — Rediseño «La calle al atardecer»: app rediseñada entera (publicado)
 **Diseño:** aprobado por el usuario sobre maqueta; guía en `DESIGN.md`. Cada módulo es una casa y cada lección, una ventana que se enciende al terminarla.
 **Hecho:** barra Camino, Practicar y Progreso. El inicio une el dibujo, el plan de hoy, lo que sigue en el módulo y la meta de 5 días por semana, que no castiga. «Todo el camino» es la calle completa. Pantallas nuevas de módulo, ejercicio, error y cierre de lección. Las direcciones internas y las reglas de avance no cambiaron.
 **Comprobado:** pruebas de la web, tipos, compilación (16,65 MB de 17) y capturas a 375 px y a 320 px, en claro y oscuro. El alumno simulado completa el módulo 1 con el diseño nuevo.
@@ -12,9 +12,10 @@ Registro de avances. Lo más reciente arriba.
 **Sin comprobar:** iPhone, micrófono y audio.
 **Letras (elegidas por el usuario entre tres opciones):** Newsreader en títulos e italiano; Schibsted Grotesk en español. Salieron Literata, Atkinson y Archivo.
 **Resto de pantallas:** Practicar, Progreso, textos y listas van en filas con líneas, sin tarjetas anidadas (49b81ad2). Web: 4.170 pruebas.
-**Siguiente paso:** publicar con permiso del usuario y prueba en su iPhone.
+**Publicado** con permiso del usuario (4b0234a2) y comprobado en línea. El servicio de IA no cambió.
+**Siguiente paso:** que el usuario lo pruebe en su iPhone.
 
-## 2026-12-26 (102) — Contenido A1–A2 leído y corregido entero; maquetas del rediseño (sin publicar)
+## 2026-12-26 (102) — Contenido A1–A2 leído y corregido entero; maquetas del rediseño (publicado con la 103)
 **Plan:** `planes/2026-12-26-contenido-y-rediseno.md`. Commits locales b5ac452c a 64d16547; **nada subido**.
 **Hecho:** dos lectores IA por tramo leyeron todo A1 y A2 y se corrigió en bloque. La lección 33 se parte en dos (u129 y u130) y quien ya la completó conserva el avance (`SPLIT` en `web/src/state/store.ts`). Toda forma que una lección promete ahora se practica y se pregunta. Entran unas 230 frases. Los módulos suman 128 lecciones.
 **App:** la ayuda en pantalla ya no revela la respuesta (`help.ts`); «sono viaggiato» se corrige a «ho viaggiato».
