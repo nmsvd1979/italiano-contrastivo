@@ -77,7 +77,7 @@ export function SettingsScreen({ store, memoryOnly }: { store: Store; memoryOnly
       const backup = parseBackup(await file.text());
       if (!window.confirm(`Esto reemplaza tu progreso actual por el de la copia (${backup.cards.length} tarjetas, ${backup.logs.length} repasos). ¿Continuar?`)) return;
       await restoreBackup(store, backup);
-      setNotice({ kind: "ok", text: "Progreso restaurado. Vuelve a Hoy para verlo." });
+      setNotice({ kind: "ok", text: "Progreso restaurado. Vuelve a Camino para verlo." });
     } catch (e) {
       setNotice({ kind: "error", text: e instanceof BackupError ? e.message : "No se pudo restaurar la copia." });
     }

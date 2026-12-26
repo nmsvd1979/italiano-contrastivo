@@ -103,7 +103,7 @@ describe("Con tu pareja", () => {
     expect(screen.getByRole("heading", { name: "Listo por esta semana" })).toBeTruthy();
     expect(screen.getByText(/La app no comprueba si son correctas/)).toBeTruthy();
     fireEvent.click(screen.getByRole("button", { name: "Con ayuda" }));
-    fireEvent.click(screen.getByRole("button", { name: "Guardar y volver a Hoy" }));
+    fireEvent.click(screen.getByRole("button", { name: "Guardar y volver al camino" }));
     await waitFor(() => expect(window.location.hash).toBe("#/"));
     expect(await store.allCards()).toHaveLength(3);
     const u = (await store.getUnit("mod:m02"))!;
@@ -124,7 +124,7 @@ describe("Con tu pareja", () => {
     await start({ ...store, putUnit: async () => { throw new Error("lleno"); } });
     fireEvent.click(screen.getByRole("button", { name: "Terminar ahora" }));
     fireEvent.click(screen.getByRole("button", { name: "Sí" }));
-    fireEvent.click(screen.getByRole("button", { name: "Guardar y volver a Hoy" }));
+    fireEvent.click(screen.getByRole("button", { name: "Guardar y volver al camino" }));
     expect((await screen.findByRole("alert")).textContent).toMatch(/No se pudo guardar/);
     expect(localStorage.length).toBe(1);
   });

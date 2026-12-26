@@ -175,7 +175,7 @@ function ChatRun({ module, store, pack }: { module: CourseModule; store: Store; 
           </section>
         )}
         {unseen > 0 && own.length === 0 && <p><small>La app tampoco reconoce errores ahí, pero solo conoce los más típicos: no significa que esté bien.</small></p>}
-        {unseen === mine.length && <p>En Hoy, «Hablar con la IA» sigue pendiente. Si la IA no vuelve, practica con un juego de roles, que no la necesita: <a className="tap" href="#/hablar">ver los juegos de roles</a>.</p>}
+        {unseen === mine.length && <p>En tu plan de hoy, «Hablar con la IA» sigue pendiente. Si la IA no vuelve, practica con un juego de roles, que no la necesita: <a className="tap" href="#/hablar">ver los juegos de roles</a>.</p>}
         <div className="actions-bottom">
           <a className="button primary block" href={back.href}>{back.label}</a>
         </div>

@@ -124,7 +124,7 @@ export function PartnerSession({ pack, store, moduleId }: { pack: ContentPack; s
           <div className="dock">{ANSWERS.map(([k, label]) => <button key={k} type="button" aria-pressed={achieved === k} onClick={() => setAchieved(k)}>{label}</button>)}</div>
         </section>
         {msg && <p role="alert" className="alert">{msg}</p>}
-        <div className="actions-bottom"><button type="button" className="primary block" disabled={saving} onClick={() => void save()}>Guardar y volver a Hoy</button></div>
+        <div className="actions-bottom"><button type="button" className="primary block" disabled={saving} onClick={() => void save()}>Guardar y volver al camino</button></div>
       </main>
     );
   }
