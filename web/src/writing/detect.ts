@@ -187,7 +187,7 @@ const RULES: Rule[] = [
       ...all(new RegExp(`${B}(?:[Pp]iù|[Mm]eno)\\s+(?!(?:probabile|improbabile|facile|difficile|possibile|importante|necessario|giusto|normale|strano)${E})\\p{Ll}+[oaei]\\s+(che\\s+(?:il|lo|la|i|gli|le)(?=\\s)|che\\s+l['’])(?=\\s*\\p{L}+\\s*(?:[.!?,]|$))`, "dgu"), t)
         .map((m) => {
           const art = m[1].replace(/^che\s+/, "").replace("’", "'"), joined = ({ il: "del", lo: "dello", la: "della", "l'": "dell'", i: "dei", gli: "degli", le: "delle" } as Record<string, string>)[art];
-          return { start: span(m, 1)[0], end: span(m, 1)[1], suggestion: joined, message: `Al comparar dos cosas va «di», no «che»: di + ${art} = ${joined}.` };
+          return { start: span(m, 1)[0], end: span(m, 1)[1], suggestion: joined, message: `Al comparar a uno con otro va «di», no «che»: di + ${art} = ${joined}.` };
         }),
       // Igualdad: «alta che me» → «alta come me». Lista corta de adjetivos: «che» tras otras palabras suele ser correcto.
       ...all(new RegExp(`(?<!(?:[Pp]iù|[Mm]eno)\\s)${B}(?:alt|brav|simpatic|veloc|comod)[aeio]\\s+(che)\\s+(?:me|te|quell[oa]|(?:lui|lei|noi|voi|loro|\\p{Lu}${L}*)(?=\\s*[.!?,]|$))${E}`, "dgu"), t)

@@ -9,7 +9,7 @@ import { loadAi } from "../../state/ai";
 import { aiAccepted, rememberAiAccepted } from "../../state/aiAccepted";
 import { checkCached } from "../AiExplain";
 import { AI_WAIT_MS } from "./Write";
-import { impossibleOrder } from "../../state/order";
+import { impossibleOrder, sameClauses } from "../../state/order";
 import { useRun } from "../kit/RunContext";
 
 /** ¿Tu orden es el guardado con un solo bloque movido? Más desorden que eso no es «otro orden posible». */
@@ -50,7 +50,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   const never = impossibleOrder(built, item.answer);
   const check = async () => {
     const mine = written(built), es = prompt?.[2];
-    if (same(item.answer) || (item.alt_answers ?? []).some(same) || ((end === "?" || es) && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && !never && aiAccepted(es).includes(mine))) { setResult(true); return; }
+    if (same(item.answer) || (item.alt_answers ?? []).some(same) || ((end === "?" || es) && sameClauses(built, item.answer) && gradeWrite(mine, [written(item.answer)], es).result === "ok") || (es && !never && aiAccepted(es).includes(mine))) { setResult(true); return; }
     // Las fichas son las correctas: solo cambia el orden, y a veces el italiano admite otro. Se pregunta antes de decir que no, unos segundos como mucho.
     if (es && !never && loadAi()) {
       setJudging(true);
@@ -65,6 +65,8 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
   };
   /** Son sus palabras en otro orden y la app no reconoce que sea imposible: no puede afirmar que esté mal (docs/loop/ronda-07-profesor.md, I3). */
   const unsure = result === false && !override && !refused && !never && oneBlockMoved(built, item.answer);
+  /** «Vivo io a Osaka» vale, pero suena a énfasis: se dice, y se muestra la frase de siempre (docs/loop/ronda-18-disenador.md, G1). */
+  const behind = result && end !== "?" ? [...built.join(" ").toLowerCase().matchAll(/(\p{L}+) (io|tu|lui|lei|noi|voi|loro)(?!\p{L})/gu)].map((m) => [m[1], m[2]]).find(([v, who]) => new RegExp(`(?<!\\p{L})${who} (?:\\p{L}+ ){0,2}${v}(?!\\p{L})`, "iu").test(item.answer.join(" "))) : undefined;
   return (
     <div className="item">
       <div className="ask">
@@ -95,7 +97,7 @@ export function Reorder({ item, onAnswer }: { item: ReorderItem; onAnswer: (corr
           extra={unsure ? (budget && budget.left <= 0
             ? <p><small>{budget.total > 0 ? "Ya usaste el comodín de esta prueba: aquí la respuesta cuenta como fallo." : "En esta prueba solo cuenta el orden guardado."}</small></p>
             : <p><button type="button" onClick={() => { budget?.use(); run.onOverride?.(); setByMe(true); setOverride(true); }}>Mi orden también es correcto</button><br />
-              <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : override ? <p><small>La frase guardada: <span lang="it">{written(item.answer)}</span></small></p> : undefined}
+              <small>A veces el italiano admite otro orden que no está guardado: tú decides.{budget ? ` Te queda ${budget.left} ${budget.left === 1 ? "comodín" : "comodines"} en esta prueba.` : ""}</small></p>) : override || (result && !same(item.answer)) ? <p><small>{behind && <>Con «{behind[1]}» detrás del verbo recalcas quién lo hace. </>}La frase guardada: <span lang="it">{written(item.answer)}</span></small></p> : undefined}
           onContinue={() => onAnswer(result || override)} />
       )}
     </div>

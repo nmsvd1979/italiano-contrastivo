@@ -11,6 +11,10 @@ const CLITIC = /^(?:mi|ti|ci|vi|si|ne|m'|t'|l'|c'|v'|s')$/;
 const ARTICLE = /^(?:il|lo|i|gli|un|uno|una|un')$/;   // «la» y «le» también son pronombres
 const FUNCTION = /^(?:ho|hai|ha|abbiamo|avete|hanno|è|sono|sei|siamo|siete|non|mi|ti|ci|vi|si|a|di|da|in|con|su|per|e|che|dove|dov'è|come|com'è|quando|perché|cos'è|c'è|qual|il|lo|la|i|gli|le|un|una)$/;
 
+const SPLITS = /^(?:non|mi|ti|si|ci|vi|ne|il|lo|i|gli|un|una|uno|del|dello|della|delle|dei|degli|nel|nella|nelle|nei|al|alla|alle|ai|dal|dalla|sul|sulla|ogni|qualche)$/;
+/** Estas también cierran la frase, y ahí el sujeto cabe detrás: «Sono mie loro». */
+const SPLITS_BEFORE_NOUN = /^(?:(?:mi|tu|su)[oa]|miei|tuoi|suoi|mie|tue|sue|quest[oaie]|nuov[oaie]|molt[oaie])$/;
+
 export function impossibleOrder(mine: readonly string[], right: readonly string[]): boolean {
   const m = mine.map((w) => w.toLowerCase()), r = right.map((w) => w.toLowerCase());
   const next = (list: string[], w: string) => list[list.indexOf(w) + 1];
@@ -18,6 +22,8 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
   // «Io Sara mi chiamo»: el nombre va detrás de «mi chiamo», no entre el sujeto y el verbo (docs/loop/ronda-17-disenador.md, menor 12).
   const name = /(?:^| )(?:mi chiamo|ti chiami|si chiama) (\p{L}+)$/u.exec(r.join(" ").replace(/[.!?]/g, ""))?.[1];
   if (name && /^(?:io|tu|lui|lei) (\p{L}+) (?:mi|ti|si) chiam/u.exec(m.join(" "))?.[1] === name) return true;
+  // «Una nuova lui macchina», «mi io chiamo»: el sujeto no parte un grupo ni separa el pronombre de su verbo (docs/loop/ronda-18-disenador.md, G1).
+  if (m.some((w, i) => /^(?:io|tu|lui|lei|noi|voi|loro)$/.test(w) && r.includes(w) && (SPLITS.test(m[i - 1] ?? "") || (i < m.length - 1 && SPLITS_BEFORE_NOUN.test(m[i - 1] ?? ""))) && r[r.indexOf(w) - 1] !== m[i - 1])) return true;
   return r.some((w, i) => {
     if (!once(w)) return false;
     const mineNext = next(m, w);
@@ -30,4 +36,11 @@ export function impossibleOrder(mine: readonly string[], right: readonly string[
     if (ARTICLE.test(w)) return m[m.indexOf(w) - 1] === r[i + 1] && !FUNCTION.test(r[i + 1] ?? "") && !BETWEEN.test(r[i + 1] ?? "") || mineNext === undefined || (FUNCTION.test(mineNext) && !FUNCTION.test(r[i + 1] ?? ""));
     return false;
   });
+}
+
+/** Las fichas con coma («Ciao,») cierran su parte: «Tu ciao, sei Ana?» no es otro orden de «Ciao, tu sei Ana?», aunque sin comas se parezcan. */
+export function sameClauses(mine: readonly string[], right: readonly string[]): boolean {
+  const parts = (ws: readonly string[]) => ws.join(" ").toLowerCase().split(/[,;:]\s*/).map((p) => p.split(" ").filter(Boolean).sort().join(" "));
+  const a = parts(mine), b = parts(right);
+  return a.length === 1 && b.length === 1 ? true : [...a].sort().join("|") === [...b].sort().join("|");
 }

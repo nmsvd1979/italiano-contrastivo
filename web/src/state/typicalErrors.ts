@@ -619,12 +619,12 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
       else if (stuck && b.includes(stuck[2]) && b.includes(`${stuck[1]}i`)) say("usted", `Trato: la consigna habla de usted: «${stuck[2]} ${stuck[1]}i», no «${w}», que es para tú.`, i, i, [stuck[2], `${stuck[1]}i`]);
     }
     if (/^(?:il|la|l'|i|le|gli)$/.test(w) && /^(?:nel|nella|nell'|nei|nelle|al|alla|sul|sulla|del|della|dal|dalla|degli|delle|tutt[ie]|questi|queste)$/.test(a[i - 1] ?? "") && !/^tutt/.test(a[i - 1]) && !isVerbForm(next) && !has(a[i - 1], w)) say("prep", `Sobra «${w}»: «${a[i - 1]}» ya lleva el artículo dentro.`.replace("«questi» ya lleva el artículo dentro", "con «questi» no va artículo").replace("«queste» ya lleva el artículo dentro", "con «queste» no va artículo"), i);
-    if (/^(?:più|meno)$/.test(w) && adjOf(next) && a[i + 2] === "che" && (/^(?:me|te|lui|lei|noi|voi|loro|il|la|i|gli|le|l')$/.test(a[i + 3] ?? "")) && b.some((x, j) => x === next && b[j - 1] === w && (b[j + 1] === "di" || DETS.get(b[j + 1])?.prep === "di")) && !has(next, "che")) { const j = b.indexOf(next); say("comparative", `Comparación: después de «${w} ${next}», delante de un nombre o de una persona, va «di», no «che»: «${w} ${next} ${join(b[j + 1], b[j + 2] ?? "")}».`, i + 2, i + 2, [b[j + 1]]); }
+    if (/^(?:più|meno)$/.test(w) && adjOf(next) && a[i + 2] === "che" && (/^(?:me|te|lui|lei|noi|voi|loro|il|la|i|gli|le|l')$/.test(a[i + 3] ?? "")) && b.some((x, j) => x === next && b[j - 1] === w && (b[j + 1] === "di" || DETS.get(b[j + 1])?.prep === "di")) && !has(next, "che")) { const j = b.indexOf(next); say("comparative", `Comparación: al comparar a uno con otro va «di», no «che»: «${w} ${next} ${join(b[j + 1], b[j + 2] ?? "")}».`, i + 2, i + 2, [b[j + 1]]); }
   }
   // «Più ragazze di ragazzi»: entre dos cosas, dos cualidades o dos acciones, «che» (docs/loop/ronda-16-profesor.md, I4).
   for (let i = 1; i < a.length - 1; i++) {
     const j = b.findIndex((x, k) => k > 0 && x === "che" && b[k + 1] === a[i + 1]), cmp = a.slice(0, i).find((x) => /^(?:più|meno)$/.test(x));
-    if (a[i] === "di" && cmp && j > 0 && b.slice(0, j).includes(cmp) && !has("di", a[i + 1])) say("comparative", `Comparación: ${inf(b[j + 1]) ? "entre dos acciones" : /^(?:a|in|con|per|da|al|alla|nel|nella)$/.test(b[j + 1]) ? `delante de «${b[j + 1]}»` : nounOf(b[j + 1]) && !adjOf(b[j - 1]) ? "entre dos cosas" : "entre dos cualidades"} va «che», no «di»: «${b.slice(j - 1, j + 2).join(" ")}».`, i, i, ["che"]);
+    if (a[i] === "di" && cmp && j > 0 && b.slice(0, j).includes(cmp) && !has("di", a[i + 1])) say("comparative", `Comparación: ${inf(b[j + 1]) ? "entre dos acciones" : /^(?:a|in|con|per|da|al|alla|nel|nella)$/.test(b[j + 1]) ? `delante de «${b[j + 1]}»` : nounOf(b[j + 1]) && !adjOf(b[j - 1]) ? "entre dos cantidades" : adjOf(b[j + 1]) ? "entre dos cualidades" : "entre dos opciones"} va «che», no «di»: «${b.slice(j - 1, j + 2).join(" ")}».`, i, i, ["che"]);
     const eq = b.findIndex((x, k) => /^(?:come|quanto)$/.test(x) && b[k + 1] === a[i + 1]);
     if (a[i] === "che" && eq > 0 && adjOf(b[eq - 1]) && !b.some((x) => /^(?:più|meno)$/.test(x)) && !has("che", a[i + 1])) say("comparative", `Comparación: para decir que son iguales va «come» o «quanto», no «che»: «${b.slice(eq - 1, eq + 2).join(" ")}».`, i, i, [b[eq]]);
     const to = ({ io: "me", tu: "te" } as Record<string, string>)[a[i + 1]];
@@ -680,6 +680,9 @@ export function typicalErrors(said: string, ref: string, accepted: readonly stri
   // --- 10b. Frases armadas como en español (spanishWays.ts)
   if (es) spanishWays({ a, b, es, at, anywhere, has, say: (kind, text, from, to = from, want) => { for (let i = from; i <= to; i++) if (done.has(i)) return; say(kind, text, from, to, want); } });
 
+  // «Mi io chiamo John», «non io capisco» (docs/loop/ronda-18-disenador.md, G1).
+  { const i = a.findIndex((w, k) => /^(?:io|tu|lui|lei|noi|voi|loro)$/.test(w) && /^(?:non|mi|ti|si|ci|vi)$/.test(a[k - 1] ?? "") && isVerbForm(a[k + 1] ?? "") && !has(a[k - 1], w));
+    if (i > 0) say("clitic-order", `Orden de las palabras: «${a[i]}» va delante de «${a[i - 1]}»: «${a[i]} ${a[i - 1]} ${a[i + 1]}».`, i - 1, i, [a[i], a[i - 1]]); }
   // «Abbiamo studiato inglese da tre anni»: el «da» está bien y falla el tiempo (docs/loop/ronda-17-profesor.md, menor 11).
   { const mine_ = verbGroups(a, ctx.verbs).find((g) => g.tense === "passato"), good = mine_ && verbGroups(b, ctx.verbs).find((g) => g.tense === "presente" && g.inf.some((x) => mine_.inf.includes(x))), from = timeUses(a).find((u) => u.kind === "da");
     if (mine_ && good && from && timeUses(b).some((u) => u.kind === "da") && !all.some((x) => verbGroups(x, ctx.verbs).some((g) => g.tense === "passato" && g.inf.some((y) => mine_.inf.includes(y))))) say("fa", `Tiempo: lo que empezó antes y todavía sigue va en presente: «${good.words.join(" ")} … da ${from.phrase}», no «${mine_.words.join(" ")}».`, mine_.from, mine_.to, good.words); }

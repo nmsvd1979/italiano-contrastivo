@@ -243,6 +243,13 @@ export function clauseOrder(it: string): string[] {
   return shop ? [`${up(shop[2])} ${low(shop[1])}${shop[3]}`] : [];
 }
 
+/** «Tan cómodo como»: «comodo come», «comodo quanto», «così comodo come» y «tanto comodo quanto» dicen lo mismo (docs/loop/ronda-18-principiante.md, menor 2). */
+export function equalTo(it: string, es: string): string[] {
+  if (!/(?<!\p{L})tan\s+\p{L}+\s+como(?!\p{L})/iu.test(es)) return [];
+  const m = /(?<!\p{L})(?:(?:così|tanto)\s+)?(\p{L}+[aeio])\s+(?:come|quanto)(?=\s+\p{L})/iu.exec(it);
+  return m && adjOf(m[1].toLowerCase()) ? [`${m[1]} come`, `${m[1]} quanto`, `così ${m[1]} come`, `tanto ${m[1]} quanto`].map((x) => it.slice(0, m.index) + x + it.slice(m.index + m[0].length)).filter((x) => x !== it) : [];
+}
+
 /** «Está cenando» también se dice en presente: «Ora cena». Antes unas frases lo aceptaban y otras no (docs/loop/ronda-12-profesor.md, menor 11). */
 const STARE_NOW = ["sto", "stai", "sta", "stiamo", "state", "stanno"];
 export function presentOf(it: string, es: string): string | undefined {
@@ -341,7 +348,7 @@ export function equivalents(it: string, es: string | undefined): string[] {
   if (moved) out.push(moved);
   const when = timeOrder(it);
   if (when) out.push(when);
-  out.push(...clauseOrder(it));
+  out.push(...clauseOrder(it), ...equalTo(it, es));
   const adverb = adverbOrder(it);
   if (adverb) out.push(adverb);
   const present = presentOf(it, es);

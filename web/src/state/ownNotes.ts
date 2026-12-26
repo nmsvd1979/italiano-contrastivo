@@ -69,7 +69,7 @@ export const ownNotes = (text: string, verbs?: VerbsDoc, trap?: { wrong: string;
   // «Più libri di riviste» puede ser «más libros de revistas»: en la lección de comparar se pregunta, no se afirma (docs/loop/ronda-16-profesor.md, I4).
   if (about.codes?.includes("ERR_COMPARATIVE_DI")) for (const m of text.matchAll(/(?<!\p{L})(più|meno)\s+((?:\p{L}+\s+)?\p{L}+)\s+di\s+(\p{Ll}+)(?!\p{L})/giu)) {
     const x = m[2].toLowerCase().split(/\s+/).at(-1)!, y = m[3].toLowerCase(), two = isInfinitive(x) && isInfinitive(y) && !/^(?:cercare|smettere|finire|decidere|dire|chiedere|pensare|sperare|credere|dimenticare|evitare|sognare|permettere|rischiare|tentare|promettere|accettare)$/.test(x);
-    if ((two || (nounOf(x)?.n === "p" && nounOf(y)?.n === "p")) && !all.some((s) => s.start !== undefined && s.start < m.index + m[0].length && m.index < s.end!)) all.push({ note: `Si comparas ${two ? "dos acciones" : "dos cosas"}, va «che», no «di»: «${m[0].replace(/\s+di\s+(?=\p{L}+$)/u, " che ")}».`, start: m.index, end: m.index + m[0].length });
+    if ((two || (nounOf(x)?.n === "p" && nounOf(y)?.n === "p")) && !all.some((s) => s.start !== undefined && s.start < m.index + m[0].length && m.index < s.end!)) all.push({ note: `Si comparas ${two ? "dos acciones" : "dos cantidades"}, va «che», no «di»: «${m[0].replace(/\s+di\s+(?=\p{L}+$)/u, " che ")}».`, start: m.index, end: m.index + m[0].length });
   }
   // Varias palabras españolas van en un solo aviso: si no, ocupan los tres y tapan el error de gramática.
   if (all.length <= 3) all.sort((a, b) => (a.start ?? 1e9) - (b.start ?? 1e9));   // si caben todos, en el orden de lo escrito: «la schermo» antes que «nuova»

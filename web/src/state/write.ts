@@ -3,7 +3,7 @@ import { synonymsOf } from "./synonyms";
 import type { Item } from "../generated/item";
 import type { PackSentence } from "../content/load";
 import { alignWords } from "./align";
-import { adjOf, isItalian, nounOf, verbForms } from "./lexicon";
+import { adjOf, isInfinitive, isItalian, nounOf, verbForms } from "./lexicon";
 import { asClose, closeness, equivalents, joinSpelling, NEAR_ENOUGH, samePerson } from "./equivalents";
 
 /**
@@ -56,7 +56,8 @@ const otherVowel = (mine: string, want: string): boolean => {
 const slip = (mine: string, want: string): boolean =>
   mine.length >= 6 && want.length >= 6 && !otherEnding(mine, want) && !otherForm(mine, want) && !otherVowel(mine, want) && mine[0] === want[0] && mine.slice(-2) === want.slice(-2) && distance(mine, want) <= (want.length >= 9 ? 2 : 1);
 
-const SUBJECT = /^(io|tu|noi|voi)\s+/;
+/** Al principio el sujeto se omite, salvo que no sea el del verbo que sigue: «Io e lei siamo amiche», «Tu ciao, sei Ana?», «Tu è perché…». */
+const SUBJECT = /^(io|tu|noi|voi)\s+(?!(?:e|ed|o|no|ciao|grazie|salve|buongiorno|è|ha)(?:\s|$))/;
 const clean = (s: string) =>
   joinSpelling(s.normalize("NFC").toLowerCase().replace(/[’`´]/g, "'").replace(/'\s+/g, "'").replace(/[.,;:!?¡¿«»"“”()]/g, " ").replace(/\s+/g, " ").trim()).replace(SUBJECT, "");
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
@@ -75,6 +76,26 @@ const thirdPerson = (es?: string): RegExp | undefined => {
 };
 
 const NOT_BEFORE_SUBJECT = /^(?:con|per|di|da|a|su|tra|fra|come|e|o|ma|anche|solo|neanche|nemmeno|pure|sono|sei|siamo|siete|sto|stai|sta|stiamo|state|stanno|ho|hai|ha|abbiamo|avete|hanno|che|di)$/;
+/**
+ * En medio de la frase el sujeto solo se pone u omite pegado a SU verbo: «normalmente io mi alzo», «parlate voi arabo?». Antes se quitaba de cualquier
+ * sitio, y «Mi io chiamo John», «Non io capisco» o «Vuole una nuova lui macchina» salían «¡Correcto!» (docs/loop/ronda-18-disenador.md, G1).
+ */
+const PERSON: Record<string, [number, RegExp]> = { io: [0, /(?:o|ò|ei|bbi|ssi|ia|ii)$/], tu: [1, /[ia]i?$/], lui: [2, /[aeòàùìè]$/], lei: [2, /[aeòàùìè]$/], noi: [3, /mo$/], voi: [4, /te$/], loro: [5, /no$/] };
+const BLOCKS = /^(?:mi|ti|si|ci|vi|ne|lo|la|li|le|gli|il|i|un|una|uno|non|(?:de|da|ne|su|a)(?:l|llo|lla|lle|i|gli)|(?:mi|tu|su)[oa]|miei|tuoi|suoi|mie|tue|sue|nostr[oaie]|vostr[oaie]|quest[oaie]|quel|quell[oaie]|quei|quegli|ogni|qualche|qualsiasi|molt[oaie]|poc[oa]|poch[ie]|tant[oaie]|troppo|più|meno|quasi|in)$/;
+const NO_VERB = /^(?:due|tre|quattro|cinque|sette|otto|nove|dieci|piove|nevica|bisogna|occorre|perché|allora|sempre|anche|bene|male|insieme|forse|oltre|dove|quando|mentre|se|quale|ciò|abbastanza|così|troppo|niente|nulla|là|lì|qui|qua|già|più|mai|cosa|chi|che|come)$/;
+const BETWEEN = /^(?:non|mi|ti|si|ci|vi|ne|lo|la|li|le|gli|me|te|se|ce|ve|glie\p{L}+|oggi|ieri|domani|stasera|stamattina|adesso|ora|sempre|spesso|già|ancora|solo|poi|proprio|davvero|\p{L}+mente)$/u;
+const FINITE = /^(?:sono|sei|è|siamo|siete|ero|eri|era|erano|ho|hai|ha|abbiamo|avete|hanno|vivo|vivi|vive|sto|stai|sta|so|sai|sa|fai|fa|vai|va|dai|dà|dici|dice|bevi|beve|credo|parto|parti|parte|canto|canti|conto|conti|arrivi|studi|lavori|lavoro|gioco|giochi|sogno|sogni|ballo|balli|bisogno|scrive|legge|legga)$/;
+const verbOf = (w: string, who: string): boolean => { const [n, end] = PERSON[who]; return !NO_VERB.test(w) && (verbForms(w).some((h) => h.person === n) || (end.test(w) && !BLOCKS.test(w) && !NOT_BEFORE_SUBJECT.test(w) && !isInfinitive(w) && (FINITE.test(w) || (!nounOf(w) && !adjOf(w) && !verbForms(w).length))) || (FINITE.test(w) && end.test(w))); };
+/** Participios de los verbos con «essere»: «è lei andata» no se dice. */
+const MOVED = /^(?:nat|andat|venut|arrivat|partit|uscit|entrat|tornat|rimast|stat|cadut|mort|salit|sces|diventat|alzat|svegliat)[oaie]$/;
+const MODAL = /^(?:vogl\p{L}+|vuo[il]\p{L}*|poss\p{L}+|puoi|può|pote\p{L}+|dev[oie]|devono|dobbiamo|dovete|dov\p{L}+|potr\p{L}+|vorr\p{L}+|s[oa]|sai|sapete|sappiamo|sanno|prefer\p{L}+)$/u;
+/** ¿El sujeto, entre `prev` y lo que sigue, está junto a su verbo? */
+const besideVerb = (who: string, prev: string, after: string): boolean => {
+  const next = after.split(" ").filter(Boolean), k = next.findIndex((w) => !BETWEEN.test(w)), v = (k >= 0 ? next[k] : "").replace(/^(?:l|m|t|s|c|v|n)'/, "");
+  if (NOT_BEFORE_SUBJECT.test(prev) || BLOCKS.test(prev)) return false;
+  // Detrás del verbo recalca («vengo io»), pero no parte «vuole mangiare», «è andata» ni un sustantivo de su adjetivo («una macchina lui giapponese»).
+  return (!!v && verbOf(v, who) && !(adjOf(prev) && nounOf(v) && !FINITE.test(v))) || (verbOf(prev, who) && (FINITE.test(prev) || !nounOf(prev)) && !(MODAL.test(prev) && /^(?:non|più)$|^\p{L}+(?:re|rsi|rlo|rla|rli|rle|rti|rmi|rci|rvi)$/u.test(next[0] ?? "")) && !(/^(?:è|era|ha|aveva|sarà)$/.test(prev) && MOVED.test(next[0] ?? "")));
+};
 /** «Sei tu Ana?» y «tu sei Ana?» preguntan lo mismo. El sujeto io/tu/noi/voi también se omite en medio («Normalmente io mi alzo»). No tras una preposición ni donde se opone a otro («anche io», «e tu?»). */
 const innerSubject = (s: string, es = ""): string => bareThird(innerFirst(s, es), es);
 /**
@@ -85,15 +106,15 @@ const OPENS = /^(?:me|te|noi|voi|oggi|ieri|domani|ora|adesso|sempre|spesso|poi|a
 function bareThird(s: string, es: string): string {
   const he = /(?<!\p{L})él(?!\p{L})/iu.test(es), she = /(?<!\p{L})ella(?!\p{L})/iu.test(es), they = /(?<!\p{L})ell[oa]s(?!\p{L})/iu.test(es), said = new Set(s.match(/(?<!\p{L})(?:lui|lei|loro)(?!\p{L})/gu));
   if (said.size !== 1 || +he + +she + +they > 1) return s;
-  return s.replace(/(?<=(?:^|\s)(\p{L}+)\s)(lui|lei|loro)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|li|ne|vi)\s+)*(\p{L}+))/gu, (m, prev: string, who: string, verb: string) =>
-    !NOT_BEFORE_SUBJECT.test(prev) && (who === "loro" ? /(?:no|nno)$/ : /^(?:è|può|ha)$|[aeòàù]$/).test(verb) && (he || she || they ? (who === "lui" ? he : who === "lei" ? she : they) : OPENS.test(prev) && !/(?<!\p{L})usted/iu.test(es)) ? "" : m);
+  return s.replace(/(?<=(?:^|\s)(\p{L}+)\s)(lui|lei|loro)\s+(?=(?:(?:non|si|mi|ti|lo|la|ci|gli|le|li|ne|vi)\s+)*(\p{L}+))/gu, (m, prev: string, who: string, verb: string, at: number) =>
+    besideVerb(who, prev, s.slice(at + m.length)) && (who === "loro" ? /(?:no|nno)$/ : /^(?:è|può|ha)$|[aeòàù]$/).test(verb) && (he || she || they ? (who === "lui" ? he : who === "lei" ? she : they) : OPENS.test(prev) && !/(?<!\p{L})usted/iu.test(es)) ? "" : m);
 }
 const innerFirst = (s: string, es: string): string =>
   // «Lei» es «usted» (o «ella»): se puede poner u omitir en «come sta», «come si chiama»… y, si la consigna trata de usted, en cualquier parte como
   // sujeto («Buongiorno, Lei come si chiama?»). Si el español dice «él», no: ahí «lei» cambia de persona.
   (/(?<!\p{L})él(?!\p{L})/iu.test(es) ? s : s.replace(/(^|\s)(come (?:sta|si chiama)|di dov'è) lei(?=\s|$)/gu, "$1$2").replace(/(^|\s)lei (?=(?:come (?:sta|si chiama)|di dov'è)(?:\s|$))/gu, "$1")
-    .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && !NOT_BEFORE_SUBJECT.test(prev) ? "" : m)))
-    .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=\p{L})/gu, "$1$2 ").replace(/(?<=(?:^|\s)(\p{L}+)\s)(?:io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string) => (NOT_BEFORE_SUBJECT.test(prev) ? m : ""));
+    .replace(/(?<=(^|\s)(\p{L}+)\s)lei\s+(?=\p{L})/gu, (m, _s: string, prev: string, at: number, all: string) => (/(?<!\p{L})usted(?!\p{L})/iu.test(es) && besideVerb("lei", prev, all.slice(at + m.length)) ? "" : m)))
+    .replace(/(^|\s)(sei|siete) (?:tu|voi) (?=(\p{L}+))/gu, (m, gap: string, be: string, next: string) => (MOVED.test(next) ? m : `${gap}${be} `)).replace(/(?<=(?:^|\s)(\p{L}+)\s)(io|tu|noi|voi)\s+(?=\p{L})/gu, (m, prev: string, who: string, at: number, all: string) => (besideVerb(who, prev, all.slice(at + m.length)) ? "" : m));
 
 /**
  * Si una respuesta guardada vale con «sono stato» y con «sono stata», el español no dice quién habla y las demás también valen con los dos: a una mujer
@@ -136,7 +157,7 @@ export function gradeWrite(answer: string, stored: string[], es?: string, strict
   const full = (s: string) => s.replace(/(?<!\p{L})(far|aver|voler|poter|dover|saper)(?=\s\p{L})/gu, "$1e").replace(/(?<!\p{L})co([li])(?=\s\p{L})/gu, (_, x: string) => (x === "l" ? "con il" : "con i"));   // «col programma» = «con il programma»
   // «Lo ha interrotto» y «la ha vista» valen igual que con apóstrofo, si el participio concuerda («lo ha vista» no).
   const elided = (s: string) => s.replace(/(?<!\p{L})(?:lo(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]o(?!\p{L}))|la(?= \p{L}+ (?:\p{L}+ )?\p{L}+[ts]a(?!\p{L}))) (?=(?:ho|hai|ha|abbiamo|avete|hanno|avev\p{L}+) )/gu, "l'");
-  const norm = (s: string) => innerSubject(full(elided(third ? clean(s).replace(third, "") : clean(s))), es);
+  const norm = (s: string) => innerSubject(full(elided(third ? clean(s).replace(third, (m, ...x) => { const w = clean(String(x.at(-1))).slice(m.length).split(" ").find((y) => !BETWEEN.test(y)) ?? "", h = verbForms(w); return h.some((y) => y.person === 0) && !h.some((y) => y.person === 2 || y.person === 5) ? m : ""; }) : clean(s))), es);
   const mine = norm(answer);
   /** Los nombres propios de la consigna: «Kioto» por «Kyoto» es la grafía española, no el tema (docs/loop/ronda-16-principiante.md, menor 2). */
   const names = new Set([...(es ?? "").matchAll(/(?<=\p{L},?\s)\p{Lu}\p{L}{3,}/gu)].map((m) => fold(m[0].toLowerCase())));
